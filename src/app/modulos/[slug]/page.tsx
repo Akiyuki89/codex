@@ -1,18 +1,13 @@
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ListChecks } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SectionTitle } from "@/components/section-title";
-import { conceptHref, ownerOf, publishedModules, twoDigits, type Topic } from "@/content/catalog";
+import { conceptHref, findModule, moduleSlugs, ownerOf, recapHref, twoDigits, type Topic } from "@/content/catalog";
 
 export const dynamicParams = false;
 
-const slugOf = (href: string) => href.split("/").pop()!;
-const findModule = (slug: string) => publishedModules.find((module) => slugOf(module.href) === slug);
-
-export function generateStaticParams() {
-  return publishedModules.map(({ href }) => ({ slug: slugOf(href) }));
-}
+export const generateStaticParams = () => moduleSlugs.map((slug) => ({ slug }));
 
 export async function generateMetadata({ params }: PageProps<"/modulos/[slug]">): Promise<Metadata> {
   const currentModule = findModule((await params).slug);
@@ -24,7 +19,7 @@ export async function generateMetadata({ params }: PageProps<"/modulos/[slug]">)
   };
 }
 
-function TopicRow({ topic: { title, number, concept } }: { topic: Topic }) {
+function TopicRow({ topic: { title, number, concept, isReference } }: { topic: Topic }) {
   const marker = <span className="w-8 shrink-0 font-mono text-[15px]">{number && `${twoDigits(number)}.`}</span>;
   if (!concept) {
     return (
@@ -39,7 +34,7 @@ function TopicRow({ topic: { title, number, concept } }: { topic: Topic }) {
       <span className="text-verde">{marker}</span>
       <span className="min-w-0 flex-1">
         <span className="block text-[18px] leading-6 font-bold tracking-[-0.015em]">{title}</span>
-        <span className="mt-1 block leading-6 text-texto-2">{concept.summary}</span>
+        <span className="mt-1 block leading-6 text-texto-2">{isReference ? `Leia em “${concept.title}”.` : concept.summary}</span>
       </span>
       <ArrowRight size={20} aria-hidden="true" className="seta shrink-0 self-center" />
     </Link>
@@ -74,11 +69,12 @@ export default async function ModulePage({ params }: PageProps<"/modulos/[slug]"
         )}
       </header>
 
-      {currentModule.sections.map(({ title, number, topics }, index) => {
-        const id = `secao-${number ?? index + 1}`;
+      {currentModule.sections.map(({ title, subtitle, number, topics }, index) => {
+        const id = number ? `secao-${number}` : `topicos-${index + 1}`;
         return (
           <section key={id} aria-labelledby={id} className="mt-10 scroll-mt-20">
             <SectionTitle id={id}>{title ? `${twoDigits(number!)}. ${title}` : "Tópicos"}</SectionTitle>
+            {subtitle && <p className="mt-1 text-[17px] text-lilas">{subtitle}</p>}
             {topics.length > 0 ? (
               <ol className="mt-4">
                 {topics.map((topic) => <li key={topic.title}><TopicRow topic={topic} /></li>)}
@@ -89,6 +85,18 @@ export default async function ModulePage({ params }: PageProps<"/modulos/[slug]"
           </section>
         );
       })}
+
+      <Link
+        href={recapHref(currentModule)}
+        className="mt-10 flex items-center gap-4 rounded-cartao border border-verde/45 bg-verde-fundo p-5 hover:border-verde"
+      >
+        <ListChecks size={26} aria-hidden="true" className="shrink-0 text-verde" />
+        <span className="min-w-0 flex-1">
+          <span className="block text-[18px] leading-6 font-bold tracking-[-0.015em]">Resumo do módulo</span>
+          <span className="mt-1 block leading-6 text-texto-2">O essencial de cada tópico em uma página só, para revisar.</span>
+        </span>
+        <ArrowRight size={20} aria-hidden="true" className="seta shrink-0" />
+      </Link>
     </div>
   );
 }

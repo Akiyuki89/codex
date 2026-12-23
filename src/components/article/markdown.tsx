@@ -1,14 +1,18 @@
-import { ArrowRight, Check, Lightbulb, Puzzle, TriangleAlert, X, type LucideIcon } from "lucide-react";
+import { ArrowRight, Check, ChevronDown, Crosshair, Crown, ExternalLink, FileCode, Folder, Lightbulb, Puzzle, TriangleAlert, X, type LucideIcon } from "lucide-react";
 import Link from "next/link";
 import { Children, isValidElement, type ReactElement, type ReactNode } from "react";
 import ReactMarkdown, { type Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { ScenePlayer } from "@/components/demos/scene-player";
+import { ScenePlayer } from "@/components/demos";
 import { scenes, type SceneId } from "@/components/demos/scenes";
+import type { VisualId } from "@/components/diagrams/ids";
+import { visuals } from "@/components/diagrams/registry";
 import { SectionTitle } from "@/components/section-title";
 import { headingId, splitHeading } from "@/content/texts";
 import type { CodeLanguage } from "@/content/types";
 import { CodeExample } from "./code-example";
+import { FileControls } from "./file-controls";
+import { FileTree } from "./file-tree";
 import { RichText } from "./rich-text";
 import { structure, type Tone } from "./structure";
 
@@ -17,8 +21,16 @@ const languages: Record<string, CodeLanguage> = {
   ts: "TypeScript",
   tsx: "TSX",
   js: "JavaScript",
+  py: "Python",
+  java: "Java",
   json: "JSON",
   sql: "SQL",
+  yaml: "YAML",
+  hcl: "HCL",
+  dockerfile: "Dockerfile",
+  proto: "Protobuf",
+  prisma: "Prisma",
+  redis: "Redis",
   bash: "Bash",
   text: "Texto",
 };
@@ -29,6 +41,8 @@ const callouts: Record<Tone, { Icon: LucideIcon; className: string; color: strin
   sim: { Icon: Check, className: "border-verde/45 bg-verde-fundo", color: "text-verde" },
   nao: { Icon: X, className: "border-erro/45 bg-erro/8", color: "text-erro" },
   atencao: { Icon: TriangleAlert, className: "border-lilas/45 bg-lilas-fundo", color: "text-lilas" },
+  tatica: { Icon: Crosshair, className: "border-lilas/45 bg-lilas-fundo", color: "text-lilas" },
+  dominio: { Icon: Crown, className: "border-verde/45 bg-verde-fundo", color: "text-verde" },
 };
 
 interface CodeProps {
@@ -61,7 +75,7 @@ function Flow({ steps }: { steps: string[] }) {
   return (
     <ol className="flex flex-wrap items-center gap-x-1.5 gap-y-3 rounded-cartao border border-linha bg-superficie p-5">
       {steps.map((step, index) => (
-        <li key={step} className="flex items-center gap-1.5">
+        <li key={index} className="flex items-center gap-1.5">
           <span
             className={`rounded-lg border px-2.5 py-1.5 text-[14px] leading-6 font-semibold text-texto ${
               index % 2 === 0 ? "border-verde bg-verde-fundo" : "border-lilas bg-lilas-fundo"
@@ -116,6 +130,26 @@ function Letters({ headings }: { headings: string[] }) {
   );
 }
 
+/** Parte sempre visível de uma ficha: o caminho e a explicação curta. */
+function FileSummary({ path, children }: { path: string; children: ReactNode }) {
+  const [, folder, name] = path.match(/^(.*\/)?([^/]+\/?)$/)!;
+  const isFolder = name.endsWith("/");
+  const Icon = isFolder ? Folder : FileCode;
+  return (
+    <summary className="flex cursor-pointer list-none gap-3.5 p-5 [&::-webkit-details-marker]:hidden">
+      <Icon size={20} aria-hidden="true" className={`mt-1 shrink-0 ${isFolder ? "text-verde" : "text-lilas"}`} />
+      <span className="min-w-0 flex-1">
+        <h3 className="font-mono text-[15px] leading-7 [overflow-wrap:anywhere]">
+          {folder}
+          <span className="inline-block text-[17px] font-bold text-texto">{name}</span>
+        </h3>
+        <span className="mt-1 block">{children}</span>
+      </span>
+      <ChevronDown size={20} aria-hidden="true" className="ficha-seta mt-1 shrink-0" />
+    </summary>
+  );
+}
+
 const components: Components = {
   h2: ({ children }) => {
     const { letter, title, subtitle } = splitHeading(textOf(children));
@@ -139,6 +173,9 @@ const components: Components = {
       </h3>
     );
   },
+  summary: ({ node, children }) => <FileSummary path={String(node?.properties.dataPath)}>{children}</FileSummary>,
+  button: () => <FileControls />,
+  input: ({ checked }) => <input type="checkbox" defaultChecked={checked} />,
   strong: ({ children }) => <strong className="font-semibold text-texto">{children}</strong>,
   ul: ({ className, children }) => (
     <ul className={className ?? "list-disc space-y-1.5 pl-5 marker:text-verde"}>{children}</ul>
@@ -151,9 +188,17 @@ const components: Components = {
     if (dataTone) return <Callout tone={dataTone as Tone} title={String(dataTitle)}>{children}</Callout>;
     return <blockquote className="border-l-[3px] border-lilas py-0.5 pl-4 text-texto">{children}</blockquote>;
   },
-  a: ({ href = "", children }) => (
-    <Link href={href} className="rounded font-semibold text-verde hover:underline">{children}</Link>
-  ),
+  a: ({ href = "", children }) => {
+    const className = "rounded font-semibold text-verde hover:underline";
+    if (href.startsWith("/") || href.startsWith("#")) return <Link href={href} className={className}>{children}</Link>;
+    return (
+      <a href={href} target="_blank" rel="noreferrer" className={className}>
+        {children}
+        <ExternalLink size={14} aria-hidden="true" className="ml-1 inline align-[-1px]" />
+        <span className="sr-only"> (abre em outra aba)</span>
+      </a>
+    );
+  },
   code: ({ children }) => <RichText>{`\`${textOf(children)}\``}</RichText>,
   pre: ({ children }) => {
     const blocks = Children.toArray(children)
@@ -163,7 +208,8 @@ const components: Components = {
         code: textOf(props.children).trimEnd(),
         file: props["data-file"],
       }));
-    const [{ name, code }] = blocks;
+    const [{ name, code, file }] = blocks;
+    if (name === "arvore") return <FileTree source={code} article={file} />;
     if (name === "fluxo") return <Flow steps={code.split("\n")} />;
     if (name === "ramos") {
       const [source, ...targets] = code.split("\n");
@@ -172,7 +218,17 @@ const components: Components = {
     if (name === "letras") return <Letters headings={code.split("\n")} />;
     if (name === "animacao") {
       if (!(code in scenes)) throw new Error(`Animação sem cena em scenes.ts: ${code}`);
-      return <ScenePlayer id={code as SceneId} />;
+      return <ScenePlayer scene={scenes[code as SceneId]} />;
+    }
+    if (name === "demonstracao") {
+      const visual = visuals[code as VisualId];
+      if (!visual?.interactive) throw new Error(`Demonstração sem registro em registry.tsx: ${code}`);
+      return <div className="cartao p-4 md:p-6"><visual.Component /></div>;
+    }
+    if (name === "diagrama") {
+      const visual = visuals[code as VisualId];
+      if (!visual || visual.interactive) throw new Error(`Diagrama sem registro em registry.tsx: ${code}`);
+      return <div className="cartao mx-auto w-full max-w-xl p-4 md:p-6"><visual.Component /></div>;
     }
     const samples = blocks.map((block) => {
       const language = languages[block.name];
@@ -182,13 +238,13 @@ const components: Components = {
     return <CodeExample samples={samples} />;
   },
   table: ({ children }) => (
-    <div className="overflow-x-auto rounded-cartao border border-linha bg-superficie px-5">
+    <div className="relative overflow-x-auto rounded-cartao border border-linha bg-superficie px-5">
       <table className="w-full text-left">{children}</table>
     </div>
   ),
   tr: ({ children }) => <tr className="border-b border-linha [tbody_&]:last:border-0">{children}</tr>,
-  th: ({ children }) => <th className="py-3 pr-4 text-[14px] font-semibold first:w-[38%]">{children}</th>,
-  td: ({ children }) => <td className="py-3 pr-4 align-top first:font-bold first:text-texto">{children}</td>,
+  th: ({ children }) => <th className="py-3 pr-4 text-[14px] font-semibold first:w-[31%]">{children}</th>,
+  td: ({ children }) => <td className="py-3 pr-4 align-top first:font-bold first:text-texto first:[&_code]:[overflow-wrap:break-word] max-sm:first:[&_code]:text-[12px] sm:first:[&_code]:whitespace-nowrap">{children}</td>,
 };
 
 export function Markdown({ children }: { children: string }) {

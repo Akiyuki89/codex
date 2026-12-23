@@ -1,6 +1,5 @@
 import {
   allDomains,
-  conceptHref,
   domainHref,
   generalModulesOf,
   modulesOf,
@@ -10,40 +9,57 @@ import {
 } from "./catalog";
 import type { DomainSlug } from "./types";
 
+export interface NavModule {
+  /** Ex.: “Módulo IV”. */
+  label: string;
+  href: string;
+  /** Título de cada artigo, pelo slug. */
+  articles: Record<string, string>;
+}
+
+/** Tecnologia mostrada ao expandir a área. */
+export interface NavItem {
+  label: string;
+  href: string;
+  modules: NavModule[];
+}
+
 export interface NavArea {
   slug: DomainSlug;
+  title: string;
+  /** Nome no menu, que pode ser mais curto que o título. */
   label: string;
   itemsLabel: string;
   href: string;
-  /** Tecnologias mostradas ao expandir a área. */
-  items: { label: string; href: string; pages: string[] }[];
-  /** Todas as páginas da área, para marcar onde a pessoa está. */
-  pages: string[];
+  items: NavItem[];
+  /** Módulos de conceitos gerais da área. */
+  modules: NavModule[];
 }
 
-/** Páginas dos módulos publicados e dos seus artigos. */
-const pagesOf = (modules: Module[]) =>
+/** Só os módulos publicados, que são os que têm página. */
+const navModules = (modules: Module[]): NavModule[] =>
   modules
     .filter((module) => module.articles.length > 0)
-    .flatMap((module) => [module.href, ...module.articles.map((concept) => conceptHref(concept.slug))]);
+    .map(({ label, href, articles }) => ({
+      label,
+      href,
+      articles: Object.fromEntries(articles.map(({ slug, title }) => [slug, title])),
+    }));
 
-/** O menu sai do catálogo: não há links para manter à mão. */
-export const navigation: NavArea[] = allDomains.map((domain) => {
-  const items = tracksOf(domain.slug).map((track) => ({
+/**
+ * O menu e a trilha saem do catálogo: não há links para manter à mão.
+ * Esta árvore vai em todas as páginas, então leva só o necessário.
+ */
+export const navigation: NavArea[] = allDomains.map((domain) => ({
+  slug: domain.slug,
+  title: domain.title,
+  label: domain.menuLabel ?? domain.title,
+  itemsLabel: domain.tracksLabel ?? "Tecnologias",
+  href: domainHref(domain.slug),
+  items: tracksOf(domain.slug).map((track) => ({
     label: track.title,
     href: trackHref(track.slug),
-    pages: [trackHref(track.slug), ...pagesOf(modulesOf(track.slug))],
-  }));
-  return {
-    slug: domain.slug,
-    label: domain.menuLabel ?? domain.title,
-    itemsLabel: domain.tracksLabel ?? "Tecnologias",
-    href: domainHref(domain.slug),
-    items,
-    pages: [
-      domainHref(domain.slug),
-      ...items.flatMap((item) => item.pages),
-      ...pagesOf(generalModulesOf(domain.slug)),
-    ],
-  };
-});
+    modules: navModules(modulesOf(track.slug)),
+  })),
+  modules: navModules(generalModulesOf(domain.slug)),
+}));

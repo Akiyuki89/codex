@@ -2,6 +2,17 @@ import type { Track, TrackSlug } from "./types";
 
 /** Tecnologias de cada área. Os módulos ficam em `curriculum.ts`. */
 export const tracks: Record<TrackSlug, Track> = {
+  linux: {
+    slug: "linux",
+    title: "Linux",
+    domain: "fundamentos-da-programacao",
+    description: "O sistema operacional da maioria dos servidores.",
+    intro:
+      "O Linux é a base da maior parte dos servidores, dos contêineres e da nuvem. Conhecer o terminal, os arquivos, os processos e a rede ajuda a desenvolver, publicar e investigar problemas.",
+    prerequisites: [],
+    aliases: ["GNU/Linux"],
+    keywords: ["sistema operacional", "terminal", "shell", "bash", "linha de comando", "kernel", "servidor"],
+  },
   "git-github": {
     slug: "git-github",
     title: "Git & GitHub",
@@ -13,16 +24,27 @@ export const tracks: Record<TrackSlug, Track> = {
     aliases: ["Git", "GitHub"],
     keywords: ["versionamento", "controle de versão", "repositório"],
   },
-  "html-css": {
-    slug: "html-css",
-    title: "HTML & CSS",
+  html: {
+    slug: "html",
+    title: "HTML",
     domain: "fundamentos-da-programacao",
-    description: "A estrutura e a aparência das páginas web.",
+    description: "A estrutura e o conteúdo das páginas web.",
     intro:
-      "O HTML descreve o conteúdo de uma página, e o CSS define como ela aparece. Toda interface web, com ou sem framework, chega ao navegador nesses dois formatos.",
+      "O HTML descreve o conteúdo de uma página e o papel de cada parte. Toda interface web, com ou sem framework, chega ao navegador nesse formato.",
     prerequisites: [],
-    aliases: ["HTML", "CSS", "HTML5", "CSS3"],
-    keywords: ["página", "layout", "estilo", "marcação"],
+    aliases: ["HTML5"],
+    keywords: ["página", "marcação", "tag", "semântica"],
+  },
+  css: {
+    slug: "css",
+    title: "CSS",
+    domain: "fundamentos-da-programacao",
+    description: "A aparência das páginas web.",
+    intro:
+      "O CSS define como o conteúdo do HTML aparece: cores, tamanhos, posições e animações.",
+    prerequisites: ["html"],
+    aliases: ["CSS3"],
+    keywords: ["layout", "estilo", "página"],
   },
   javascript: {
     slug: "javascript",
@@ -97,7 +119,7 @@ export const tracks: Record<TrackSlug, Track> = {
     description: "CSS com variáveis, mixins e módulos.",
     intro:
       "O Sass é uma linguagem que gera CSS. Ajuda a dividir folhas de estilo grandes em arquivos e a reaproveitar padrões.",
-    prerequisites: ["html-css"],
+    prerequisites: ["css"],
     aliases: ["Sass", "SCSS"],
     keywords: ["pré-processador", "estilos", "CSS"],
   },
@@ -108,7 +130,7 @@ export const tracks: Record<TrackSlug, Track> = {
     description: "Estilos escritos dentro dos componentes React.",
     intro:
       "O Styled Components une o CSS ao componente que o usa. Os estilos podem depender das props, e os nomes das classes são gerados sem conflito.",
-    prerequisites: ["html-css", "react"],
+    prerequisites: ["css", "react"],
     aliases: ["styled-components"],
     keywords: ["CSS-in-JS", "estilos", "React"],
   },
@@ -119,7 +141,7 @@ export const tracks: Record<TrackSlug, Track> = {
     description: "Estilos montados com classes utilitárias.",
     intro:
       "O Tailwind CSS oferece classes pequenas, que se combinam direto na marcação. Só o que é usado entra no arquivo final.",
-    prerequisites: ["html-css"],
+    prerequisites: ["css"],
     aliases: ["Tailwind", "TailwindCSS"],
     keywords: ["utilitários", "estilos", "CSS"],
   },
@@ -130,7 +152,7 @@ export const tracks: Record<TrackSlug, Track> = {
     description: "Gráficos 3D no navegador.",
     intro:
       "O Three.js cria cenas 3D com objetos, luzes e câmeras, desenhadas pela placa de vídeo dentro de um canvas.",
-    prerequisites: ["javascript", "html-css"],
+    prerequisites: ["javascript", "html"],
     aliases: ["Three", "ThreeJS"],
     keywords: ["3D", "WebGL", "animação", "canvas"],
   },
@@ -372,7 +394,7 @@ export const tracks: Record<TrackSlug, Track> = {
     description: "Anúncios, métricas e medição de resultados.",
     intro:
       "Tráfego pago é usar anúncios para levar pessoas a um site. Quem programa cuida da medição, da velocidade da página e da integração com as plataformas.",
-    prerequisites: ["html-css"],
+    prerequisites: ["html"],
     aliases: ["Anúncios", "Mídia paga"],
     keywords: ["marketing", "ads", "campanha", "conversão"],
   },
@@ -408,5 +430,16 @@ export const tracks: Record<TrackSlug, Track> = {
     prerequisites: ["condicionais", "funcoes"],
     aliases: ["Lua"],
     keywords: ["script", "jogos", "embutida"],
+  },
+  go: {
+    slug: "go",
+    title: "Linguagem Go",
+    domain: "variantes-do-programador",
+    description: "Simples, compilada e feita para concorrência.",
+    intro:
+      "Go tem poucas palavras-chave, compila rápido e gera um único executável. É muito usada em APIs, ferramentas de linha de comando e infraestrutura, como Docker e Kubernetes.",
+    prerequisites: ["condicionais", "funcoes"],
+    aliases: ["Go", "Golang"],
+    keywords: ["compilada", "concorrência", "goroutines", "APIs"],
   },
 };

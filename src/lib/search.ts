@@ -5,10 +5,6 @@ export interface SearchEntry {
   kind: "conceito" | "tecnologia" | "dominio" | "modulo" | "pagina";
   /** Nome do domínio exibido junto ao resultado. */
   domain: string;
-  /** Nome curto para o breadcrumb, como “Módulo IV”. */
-  label?: string;
-  /** Página acima desta: o módulo de um artigo, a tecnologia de um módulo. */
-  parent?: string;
   aliases: readonly string[];
   keywords: readonly string[];
 }

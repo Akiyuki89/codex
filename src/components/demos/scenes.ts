@@ -1,39 +1,6 @@
+import type { Frame, Scene } from "./scene";
+
 /** Cenas das animações por passos. As coordenadas são o centro de cada peça em um palco de 360 × 250. */
-export const stage = { width: 360, height: 250 };
-
-export type SceneTone = "neutro" | "verde" | "lilas" | "erro";
-
-/** `group` é uma caixa com o nome no topo, desenhada atrás das outras peças. */
-export interface Piece {
-  label: string;
-  width: number;
-  height?: number;
-  group?: boolean;
-}
-
-export interface SceneLink {
-  from: string;
-  to: string;
-  tone: SceneTone;
-  label?: string;
-}
-
-export interface Frame {
-  good: boolean;
-  caption: string;
-  /** Peças visíveis neste passo. As demais somem. */
-  places: Record<string, [x: number, y: number, tone?: SceneTone]>;
-  links?: SceneLink[];
-}
-
-export interface Scene {
-  title: string;
-  pieces: Record<string, Piece>;
-  frames: Frame[];
-}
-
-export const pieceHeight = ({ height = 32 }: Piece) => height;
-
 const split: Frame["places"] = {
   userService: [94, 66, "verde"],
   emailService: [266, 66, "verde"],
@@ -919,7 +886,7 @@ export const scenes = defineScenes({
       },
       {
         good: true,
-        caption: "Com Observer, cada interessado chama subscribe() uma única vez.",
+        caption: "Com Observer, cada interessado é inscrito uma única vez, com subscribe().",
         places: { pedidos: [180, 50], email: [62, 195, "lilas"], estoque: [180, 195, "lilas"], analytics: [298, 195, "lilas"] },
         links: [
           { from: "email", to: "pedidos", tone: "neutro" },
@@ -1142,6 +1109,2956 @@ export const scenes = defineScenes({
           { from: "torre", to: "br", tone: "verde" },
           { from: "torre", to: "gol", tone: "verde" },
           { from: "torre", to: "novo", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  mvc: {
+    title: "uma requisição passa por Controller, Model e View",
+    pieces: {
+      antes: { label: "GET /users/42", width: 200, height: 200, group: true },
+      entrada: { label: "ler a requisição", width: 144 },
+      regras: { label: "aplicar regras", width: 144 },
+      banco: { label: "consultar o banco", width: 144 },
+      tela: { label: "montar a resposta", width: 144 },
+      cliente: { label: "Cliente", width: 76 },
+      controller: { label: "Controller", width: 96 },
+      model: { label: "Model", width: 80 },
+      view: { label: "View", width: 80 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Sem MVC, uma única função cuida de tudo.",
+        places: { antes: [180, 125], entrada: [180, 66], regras: [180, 106], banco: [180, 146], tela: [180, 186] },
+      },
+      {
+        good: false,
+        caption: "Mudar só a resposta obriga a mexer no código das regras.",
+        places: { antes: [180, 125, "erro"], entrada: [180, 66], regras: [180, 106, "erro"], banco: [180, 146], tela: [180, 186, "erro"] },
+      },
+      {
+        good: true,
+        caption: "O Controller recebe o pedido e aciona o Model, que tem as regras e os dados.",
+        places: { cliente: [55, 125], controller: [180, 50, "verde"], model: [300, 50, "verde"], view: [180, 200] },
+        links: [
+          { from: "cliente", to: "controller", tone: "verde" },
+          { from: "controller", to: "model", tone: "verde" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Com o resultado em mãos, a View monta a resposta que volta ao cliente.",
+        places: { cliente: [55, 125, "verde"], controller: [180, 50], model: [300, 50], view: [180, 200, "verde"] },
+        links: [
+          { from: "model", to: "controller", tone: "neutro" },
+          { from: "controller", to: "view", tone: "verde", label: "dados" },
+          { from: "view", to: "cliente", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  hexagonal: {
+    title: "o núcleo se liga às tecnologias por portas e adaptadores",
+    pieces: {
+      antes: { label: "Criar usuário", width: 200, height: 160, group: true },
+      express: { label: "código do Express", width: 144 },
+      regra: { label: "regra de negócio", width: 144 },
+      mongoose: { label: "código do MongoDB", width: 144 },
+      nucleo: { label: "Núcleo: regras de negócio", width: 220, height: 120, group: true },
+      entrada: { label: "porta de entrada", width: 144 },
+      saida: { label: "porta de saída", width: 144 },
+      http: { label: "adaptador HTTP", width: 120 },
+      cli: { label: "adaptador CLI", width: 112 },
+      mongo: { label: "adaptador MongoDB", width: 144 },
+      postgres: { label: "adaptador PostgreSQL", width: 164 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Sem fronteira, a regra fica misturada com o Express e o MongoDB.",
+        places: { antes: [180, 125], express: [180, 90], regra: [180, 130], mongoose: [180, 170] },
+      },
+      {
+        good: false,
+        caption: "Trocar de banco obriga a mexer no código da regra.",
+        places: { antes: [180, 125, "erro"], express: [180, 90], regra: [180, 130, "erro"], mongoose: [180, 170, "erro"] },
+      },
+      {
+        good: true,
+        caption: "O núcleo define as portas. HTTP, CLI e MongoDB se encaixam nelas por adaptadores.",
+        places: { nucleo: [180, 125, "verde"], entrada: [180, 112], saida: [180, 152], http: [105, 26], cli: [259, 26], mongo: [180, 226] },
+        links: [
+          { from: "http", to: "nucleo", tone: "verde" },
+          { from: "cli", to: "nucleo", tone: "verde" },
+          { from: "saida", to: "mongo", tone: "verde" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Trocar o MongoDB pelo PostgreSQL troca só o adaptador. O núcleo continua igual.",
+        places: { nucleo: [180, 125], entrada: [180, 112], saida: [180, 152], http: [105, 26], cli: [259, 26], mongo: [80, 226], postgres: [264, 226, "verde"] },
+        links: [
+          { from: "http", to: "nucleo", tone: "neutro" },
+          { from: "cli", to: "nucleo", tone: "neutro" },
+          { from: "saida", to: "postgres", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  ddd: {
+    title: "um modelo único vira três contextos que conversam por eventos",
+    pieces: {
+      antes: { label: "Usuário", width: 200, height: 160, group: true },
+      login: { label: "login e senha", width: 144 },
+      cartao: { label: "dados do cartão", width: 144 },
+      endereco: { label: "endereço", width: 144 },
+      acesso: { label: "Acesso", width: 150, height: 86, group: true },
+      cobranca: { label: "Cobrança", width: 150, height: 86, group: true },
+      entrega: { label: "Entrega", width: 150, height: 86, group: true },
+      usuario: { label: "Usuário", width: 116 },
+      pagador: { label: "Pagador", width: 116 },
+      destinatario: { label: "Destinatário", width: 116 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um modelo só tenta servir ao acesso, à cobrança e à entrega.",
+        places: { antes: [180, 125], login: [180, 90], cartao: [180, 130], endereco: [180, 170] },
+      },
+      {
+        good: false,
+        caption: "Mudar a cobrança mexe na mesma classe que o login usa.",
+        places: { antes: [180, 125, "erro"], login: [180, 90, "erro"], cartao: [180, 130, "erro"], endereco: [180, 170] },
+      },
+      {
+        good: true,
+        caption: "Cada contexto tem o próprio modelo, com o nome que aquela área usa.",
+        places: {
+          acesso: [180, 62, "verde"], usuario: [180, 74], cobranca: [88, 190, "verde"], pagador: [88, 202], entrega: [272, 190, "verde"], destinatario: [272, 202],
+        },
+      },
+      {
+        good: true,
+        caption: "Quando um usuário é criado, um evento avisa os outros contextos.",
+        places: {
+          acesso: [180, 62], usuario: [180, 74, "verde"], cobranca: [88, 190], pagador: [88, 202], entrega: [272, 190], destinatario: [272, 202],
+        },
+        links: [
+          { from: "acesso", to: "cobranca", tone: "verde" },
+          { from: "acesso", to: "entrega", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  outbox: {
+    title: "o evento é gravado junto com o pedido e publicado depois",
+    pieces: {
+      orders: { label: "Orders", width: 100 },
+      banco: { label: "PostgreSQL", width: 150, height: 130, group: true },
+      pedido: { label: "Pedido", width: 116 },
+      evento: { label: "OrderPlaced", width: 116 },
+      worker: { label: "Worker", width: 100 },
+      topico: { label: "SNS", width: 100 },
+      payments: { label: "Payments", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Sem Outbox: Orders salva o pedido e só depois tenta publicar o evento.",
+        places: { orders: [88, 34, "verde"], banco: [88, 165], pedido: [88, 166, "verde"], topico: [272, 98], payments: [272, 34] },
+        links: [{ from: "orders", to: "banco", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "O processo cai antes de publicar. O pedido existe, e Payments nunca fica sabendo.",
+        places: { orders: [88, 34, "erro"], banco: [88, 165], pedido: [88, 166], topico: [272, 98], payments: [272, 34, "erro"] },
+      },
+      {
+        good: true,
+        caption: "Com Outbox: pedido e evento são gravados juntos, na mesma transação.",
+        places: {
+          orders: [88, 34], banco: [88, 165, "verde"], pedido: [88, 148, "verde"], evento: [88, 194, "verde"], worker: [272, 165], topico: [272, 98], payments: [272, 34],
+        },
+        links: [{ from: "orders", to: "banco", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Um worker lê o evento gravado e publica. Se cair no meio, tenta de novo.",
+        places: {
+          orders: [88, 34], banco: [88, 165], pedido: [88, 148], evento: [88, 194, "verde"], worker: [272, 165, "verde"], topico: [272, 98, "verde"], payments: [272, 34, "verde"],
+        },
+        links: [
+          { from: "banco", to: "worker", tone: "verde" },
+          { from: "worker", to: "topico", tone: "verde" },
+          { from: "topico", to: "payments", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "multi-tenant": {
+    title: "o banco só entrega as linhas do tenant da transação",
+    pieces: {
+      api: { label: "API da Aurora", width: 124 },
+      consulta: { label: "SELECT * FROM orders", width: 166 },
+      tabela: { label: "Tabela orders", width: 200, height: 162, group: true },
+      p1: { label: "Aurora: R$ 150", width: 140 },
+      p2: { label: "Orion: R$ 300", width: 140 },
+      p3: { label: "Aurora: R$ 500", width: 140 },
+      tenant: { label: "app.tenant_id = Aurora", width: 182 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Aurora e Orion dividem a tabela. A consulta saiu sem o filtro por tenant_id.",
+        places: { api: [74, 30, "verde"], consulta: [254, 30], tabela: [180, 163], p1: [180, 132], p2: [180, 172], p3: [180, 212] },
+        links: [{ from: "consulta", to: "tabela", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Sem RLS, o banco devolve tudo: a Aurora recebe o pedido da Orion.",
+        places: { api: [74, 30, "erro"], consulta: [254, 30], tabela: [180, 163], p1: [180, 132, "verde"], p2: [180, 172, "erro"], p3: [180, 212, "verde"] },
+        links: [{ from: "tabela", to: "api", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Com RLS, a transação começa informando ao banco qual é o tenant.",
+        places: { api: [74, 30, "verde"], tenant: [254, 30, "verde"], tabela: [180, 163], p1: [180, 132], p2: [180, 172], p3: [180, 212] },
+        links: [{ from: "tenant", to: "tabela", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "A mesma consulta, ainda sem filtro, só enxerga os pedidos da Aurora.",
+        places: { api: [74, 30, "verde"], consulta: [254, 30], tabela: [180, 163, "verde"], p1: [180, 132, "verde"], p3: [180, 212, "verde"] },
+        links: [{ from: "tabela", to: "api", tone: "verde" }],
+      },
+    ],
+  },
+  microsservicos: {
+    title: "um serviço cai, e os outros continuam",
+    pieces: {
+      cliente: { label: "Cliente", width: 92 },
+      gateway: { label: "API Gateway", width: 120 },
+      monolito: { label: "Um só processo", width: 200, height: 162, group: true },
+      catalogo: { label: "Catálogo", width: 100 },
+      pedidos: { label: "Pedidos", width: 100 },
+      pagamentos: { label: "Pagamentos", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "No monólito, catálogo, pedidos e pagamentos rodam no mesmo processo.",
+        places: { cliente: [180, 30], monolito: [180, 163], catalogo: [180, 132], pedidos: [180, 172], pagamentos: [180, 212] },
+        links: [{ from: "cliente", to: "monolito", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Um erro em pagamentos derruba o processo, e a loja inteira sai do ar.",
+        places: { cliente: [180, 30, "erro"], monolito: [180, 163, "erro"], catalogo: [180, 132, "erro"], pedidos: [180, 172, "erro"], pagamentos: [180, 212, "erro"] },
+        links: [{ from: "cliente", to: "monolito", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Separados, cada serviço tem o próprio processo, os próprios dados e o próprio deploy.",
+        places: { cliente: [180, 30], gateway: [180, 100, "verde"], catalogo: [62, 200, "verde"], pedidos: [180, 200, "verde"], pagamentos: [298, 200, "verde"] },
+        links: [{ from: "cliente", to: "gateway", tone: "verde" }, { from: "gateway", to: "catalogo", tone: "verde" }, { from: "gateway", to: "pedidos", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Pagamentos cai sozinho. A loja continua vendendo, e a cobrança espera na fila.",
+        places: { cliente: [180, 30, "verde"], gateway: [180, 100, "verde"], catalogo: [62, 200, "verde"], pedidos: [180, 200, "verde"], pagamentos: [298, 200, "erro"] },
+        links: [{ from: "cliente", to: "gateway", tone: "verde" }, { from: "gateway", to: "catalogo", tone: "verde" }, { from: "gateway", to: "pedidos", tone: "verde" }],
+      },
+    ],
+  },
+  dto: {
+    title: "o ValidationPipe confere o payload com o DTO",
+    pieces: {
+      cliente: { label: "Cliente", width: 80 },
+      sujo: { label: "email + isAdmin: true", width: 172 },
+      limpo: { label: "email válido", width: 112 },
+      pipe: { label: "ValidationPipe", width: 124 },
+      dto: { label: "CreateUserDto", width: 120 },
+      service: { label: "Service", width: 80 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Sem validação, o cliente manda um campo que não deveria existir.",
+        places: { cliente: [60, 50], sujo: [180, 125, "erro"], service: [300, 200] },
+        links: [{ from: "cliente", to: "sujo", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "O lixo chega ao service, e o usuário vira administrador.",
+        places: { cliente: [60, 50], sujo: [180, 125, "erro"], service: [300, 200, "erro"] },
+        links: [
+          { from: "cliente", to: "sujo", tone: "neutro" },
+          { from: "sujo", to: "service", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Com o DTO, o pipe recusa o campo extra: 400 Bad Request.",
+        places: { cliente: [60, 50, "erro"], sujo: [240, 50, "erro"], pipe: [180, 125, "lilas"], dto: [70, 200, "verde"], service: [300, 200] },
+        links: [
+          { from: "dto", to: "pipe", tone: "verde" },
+          { from: "sujo", to: "pipe", tone: "erro" },
+          { from: "pipe", to: "cliente", tone: "erro", label: "400" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O payload certo passa, e o service recebe só o que o DTO permite.",
+        places: { cliente: [60, 50], limpo: [240, 50, "verde"], pipe: [180, 125, "lilas"], dto: [70, 200, "verde"], service: [300, 200, "verde"] },
+        links: [
+          { from: "cliente", to: "limpo", tone: "verde" },
+          { from: "dto", to: "pipe", tone: "verde" },
+          { from: "limpo", to: "pipe", tone: "verde" },
+          { from: "pipe", to: "service", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  paginacao: {
+    title: "a paginação por offset e por cursor quando chega um item novo",
+    pieces: {
+      um: { label: "Página 1", width: 90 },
+      dois: { label: "Página 2", width: 90 },
+      cursor: { label: "cursor: D", width: 90 },
+      f: { label: "F", width: 40 },
+      e: { label: "E", width: 40 },
+      d: { label: "D", width: 40 },
+      c: { label: "C", width: 40 },
+      b: { label: "B", width: 40 },
+      a: { label: "A", width: 40 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Offset: a página 1 traz os dois primeiros, E e D.",
+        places: { um: [122, 55, "lilas"], e: [93, 125, "verde"], d: [151, 125, "verde"], c: [209, 125], b: [267, 125], a: [325, 125] },
+        links: [
+          { from: "um", to: "e", tone: "verde" },
+          { from: "um", to: "d", tone: "verde" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Chega o F. A página 2 pula dois itens e traz o D de novo.",
+        places: { dois: [180, 55, "lilas"], f: [35, 125], e: [93, 125], d: [151, 125, "erro"], c: [209, 125, "verde"], b: [267, 125], a: [325, 125] },
+        links: [
+          { from: "dois", to: "d", tone: "erro" },
+          { from: "dois", to: "c", tone: "verde" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Cursor: a página 1 traz E e D, e guarda o D como referência.",
+        places: { um: [122, 55, "lilas"], cursor: [151, 200, "lilas"], e: [93, 125, "verde"], d: [151, 125, "verde"], c: [209, 125], b: [267, 125], a: [325, 125] },
+        links: [
+          { from: "um", to: "e", tone: "verde" },
+          { from: "um", to: "d", tone: "verde" },
+          { from: "d", to: "cursor", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Chega o F. A página 2 continua depois do D: vêm C e B.",
+        places: { dois: [238, 55, "lilas"], cursor: [151, 200, "lilas"], f: [35, 125], e: [93, 125], d: [151, 125], c: [209, 125, "verde"], b: [267, 125, "verde"], a: [325, 125] },
+        links: [
+          { from: "cursor", to: "d", tone: "lilas" },
+          { from: "dois", to: "c", tone: "verde" },
+          { from: "dois", to: "b", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  csrf: {
+    title: "um site malicioso tenta usar o cookie de quem está logado no banco",
+    pieces: {
+      mau: { label: "Site malicioso", width: 122 },
+      banco: { label: "Página do banco", width: 132 },
+      falso: { label: "POST + seu cookie", width: 144 },
+      real: { label: "POST + seu cookie", width: 144 },
+      protecao: { label: "Proteção CSRF", width: 124 },
+      api: { label: "API do banco", width: 112 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O site malicioso dispara um POST, e o navegador junta o seu cookie.",
+        places: { mau: [75, 50, "erro"], falso: [180, 125, "erro"], api: [290, 200] },
+        links: [
+          { from: "mau", to: "falso", tone: "erro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "O banco vê um cookie válido e aceita a transferência.",
+        places: { mau: [75, 50, "erro"], falso: [180, 125, "erro"], api: [290, 200, "erro"] },
+        links: [
+          { from: "mau", to: "falso", tone: "neutro" },
+          { from: "falso", to: "api", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Com a proteção, o pedido que veio de outro site recebe 403.",
+        places: { mau: [75, 50, "erro"], falso: [270, 50, "erro"], protecao: [180, 125, "lilas"], api: [290, 200] },
+        links: [
+          { from: "mau", to: "falso", tone: "erro" },
+          { from: "falso", to: "protecao", tone: "erro" },
+          { from: "protecao", to: "mau", tone: "erro", label: "403" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O pedido feito na página do próprio banco passa.",
+        places: { banco: [78, 50, "verde"], real: [270, 50, "verde"], protecao: [180, 125, "lilas"], api: [290, 200, "verde"] },
+        links: [
+          { from: "banco", to: "real", tone: "verde" },
+          { from: "real", to: "protecao", tone: "verde" },
+          { from: "protecao", to: "api", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "transacao-no-orm": {
+    title: "uma transferência que falha no meio, dentro e fora da transação",
+    pieces: {
+      service: { label: "transfer()", width: 96 },
+      repo: { label: "this.wallets", width: 110 },
+      manager: { label: "manager", width: 90 },
+      debito: { label: "Débito: −50", width: 112 },
+      credito: { label: "Crédito: +50", width: 118 },
+      banco: { label: "Banco", width: 76 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O repository injetado não sabe da transação. O débito já fica gravado.",
+        places: { service: [180, 40], repo: [90, 100, "erro"], debito: [90, 160, "erro"], credito: [270, 160], banco: [180, 220] },
+        links: [
+          { from: "service", to: "repo", tone: "erro" },
+          { from: "repo", to: "debito", tone: "erro" },
+          { from: "debito", to: "banco", tone: "erro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "O crédito falha e vem o rollback, mas o débito não volta. O dinheiro sumiu.",
+        places: { service: [180, 40], repo: [90, 100], debito: [90, 160, "erro"], credito: [270, 160, "erro"], banco: [180, 220, "erro"] },
+        links: [{ from: "debito", to: "banco", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Pelo manager, débito e crédito entram na mesma transação.",
+        places: { service: [180, 40], manager: [180, 100, "lilas"], debito: [90, 160, "verde"], credito: [270, 160, "verde"], banco: [180, 220] },
+        links: [
+          { from: "service", to: "manager", tone: "lilas" },
+          { from: "manager", to: "debito", tone: "verde" },
+          { from: "manager", to: "credito", tone: "verde" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Se o crédito falha, o rollback desfaz tudo. O saldo volta ao que era.",
+        places: { service: [180, 40], manager: [180, 100, "lilas"], debito: [90, 160, "neutro"], credito: [270, 160, "erro"], banco: [180, 220, "verde"] },
+        links: [
+          { from: "credito", to: "manager", tone: "erro" },
+          { from: "manager", to: "banco", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "consulta-n-mais-um": {
+    title: "buscar os itens de três pedidos, um por vez ou todos juntos",
+    pieces: {
+      api: { label: "API", width: 60 },
+      banco: { label: "Banco", width: 76 },
+      pedidos: { label: "Pedidos", width: 90 },
+      um: { label: "Itens do 1", width: 98 },
+      dois: { label: "Itens do 2", width: 98 },
+      tres: { label: "Itens do 3", width: 98 },
+      todos: { label: "Itens de 1, 2 e 3", width: 144 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A primeira consulta traz os três pedidos.",
+        places: { api: [45, 125], pedidos: [180, 40, "verde"], um: [180, 100], dois: [180, 155], tres: [180, 210], banco: [310, 125] },
+        links: [
+          { from: "api", to: "pedidos", tone: "verde" },
+          { from: "pedidos", to: "banco", tone: "verde" },
+        ],
+      },
+      {
+        good: false,
+        caption: "O loop faz mais uma para cada pedido. Com 50 pedidos, são 51.",
+        places: { api: [45, 125], pedidos: [180, 40], um: [180, 100, "erro"], dois: [180, 155, "erro"], tres: [180, 210, "erro"], banco: [310, 125, "erro"] },
+        links: [
+          { from: "api", to: "um", tone: "erro" },
+          { from: "api", to: "dois", tone: "erro" },
+          { from: "api", to: "tres", tone: "erro" },
+          { from: "um", to: "banco", tone: "erro" },
+          { from: "dois", to: "banco", tone: "erro" },
+          { from: "tres", to: "banco", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Com relations, a primeira consulta escolhe os pedidos.",
+        places: { api: [45, 125], pedidos: [180, 70, "verde"], todos: [180, 180], banco: [310, 125] },
+        links: [
+          { from: "api", to: "pedidos", tone: "verde" },
+          { from: "pedidos", to: "banco", tone: "verde" },
+        ],
+      },
+      {
+        good: true,
+        caption: "A segunda traz os itens de todos. São duas, com 3 ou com 50 pedidos.",
+        places: { api: [45, 125], pedidos: [180, 70], todos: [180, 180, "verde"], banco: [310, 125, "verde"] },
+        links: [
+          { from: "api", to: "todos", tone: "verde" },
+          { from: "todos", to: "banco", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "cache-desatualizado": {
+    title: "o preço de um produto muda enquanto há uma cópia no cache",
+    pieces: {
+      api: { label: "API", width: 60 },
+      cliente: { label: "Cliente", width: 80 },
+      cache: { label: "Cache: R$ 10", width: 118 },
+      vazio: { label: "Cache: vazio", width: 114 },
+      novo: { label: "Cache: R$ 12", width: 118 },
+      banco: { label: "Banco: R$ 12", width: 118 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O preço muda para R$ 12 no banco. Ninguém avisa o cache.",
+        places: { cliente: [60, 50], api: [60, 180], cache: [270, 50], banco: [270, 180, "verde"] },
+        links: [{ from: "api", to: "banco", tone: "verde", label: "grava" }],
+      },
+      {
+        good: false,
+        caption: "O cliente ainda vê R$ 10 até o tempo de vida acabar.",
+        places: { cliente: [60, 50, "erro"], api: [60, 180], cache: [270, 50, "erro"], banco: [270, 180] },
+        links: [{ from: "cache", to: "cliente", tone: "erro", label: "R$ 10" }],
+      },
+      {
+        good: true,
+        caption: "Agora a API grava no banco e, em seguida, apaga a cópia.",
+        places: { cliente: [60, 50], api: [60, 180, "lilas"], vazio: [270, 50, "lilas"], banco: [270, 180, "verde"] },
+        links: [
+          { from: "api", to: "banco", tone: "verde", label: "grava" },
+          { from: "api", to: "vazio", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Na próxima leitura, o cache se enche de novo com o valor certo.",
+        places: { cliente: [60, 50, "verde"], api: [60, 180], novo: [270, 50, "verde"], banco: [270, 180, "verde"] },
+        links: [
+          { from: "banco", to: "novo", tone: "verde" },
+          { from: "novo", to: "cliente", tone: "verde", label: "R$ 12" },
+        ],
+      },
+    ],
+  },
+  "url-assinada": {
+    title: "um arquivo de 10 MB passa pela API ou vai direto ao storage",
+    pieces: {
+      cliente: { label: "Cliente", width: 80 },
+      api: { label: "API", width: 60 },
+      arquivo: { label: "Arquivo 10 MB", width: 124 },
+      link: { label: "URL assinada", width: 118 },
+      storage: { label: "Storage", width: 86 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O arquivo inteiro sobe para a API.",
+        places: { cliente: [60, 60], arquivo: [190, 125, "erro"], api: [300, 60, "erro"], storage: [300, 200] },
+        links: [
+          { from: "cliente", to: "arquivo", tone: "erro" },
+          { from: "arquivo", to: "api", tone: "erro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Depois, a API manda tudo de novo para o storage. O trabalho dobrou.",
+        places: { cliente: [60, 60], arquivo: [190, 125, "erro"], api: [300, 60, "erro"], storage: [300, 200, "erro"] },
+        links: [{ from: "api", to: "storage", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "A API só confere quem pede e devolve um link que vale por minutos.",
+        places: { cliente: [60, 60], link: [185, 60, "lilas"], api: [310, 60, "lilas"], storage: [300, 200] },
+        links: [
+          { from: "api", to: "link", tone: "lilas" },
+          { from: "link", to: "cliente", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Com o link, o cliente envia direto. A API fica livre.",
+        places: { cliente: [60, 60], arquivo: [165, 140, "verde"], api: [310, 60], storage: [300, 200, "verde"] },
+        links: [
+          { from: "cliente", to: "arquivo", tone: "verde" },
+          { from: "arquivo", to: "storage", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "refresh-token-roubado": {
+    title: "um token roubado, com validade longa ou com renovação",
+    pieces: {
+      pessoa: { label: "Ana", width: 56 },
+      ladrao: { label: "Ladrão", width: 76 },
+      longo: { label: "JWT de 30 dias", width: 122 },
+      refresh: { label: "Refresh já usado", width: 134 },
+      novo: { label: "Refresh novo", width: 108 },
+      api: { label: "API", width: 60 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um token só, que vale 30 dias. O ladrão copia.",
+        places: { pessoa: [50, 60], ladrao: [60, 190, "erro"], longo: [180, 125, "erro"], api: [310, 125] },
+        links: [
+          { from: "ladrao", to: "longo", tone: "erro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Ele entra como a Ana pelo mês inteiro. A API não percebe.",
+        places: { pessoa: [50, 60], ladrao: [60, 190, "erro"], longo: [180, 125, "erro"], api: [310, 125, "erro"] },
+        links: [
+          { from: "longo", to: "api", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Com refresh rotativo, a Ana usa o dela e recebe um novo.",
+        places: { pessoa: [50, 60, "verde"], novo: [180, 60, "verde"], refresh: [180, 190], ladrao: [60, 190], api: [310, 125, "lilas"] },
+        links: [
+          { from: "api", to: "novo", tone: "verde" },
+          { from: "novo", to: "pessoa", tone: "verde" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O ladrão usa a cópia antiga. A API nota o reuso e cancela tudo.",
+        places: { pessoa: [50, 60], novo: [180, 60, "erro"], refresh: [180, 190, "erro"], ladrao: [60, 190, "erro"], api: [310, 125, "verde"] },
+        links: [
+          { from: "refresh", to: "api", tone: "erro" },
+          { from: "api", to: "novo", tone: "erro" },
+        ],
+      },
+    ],
+  },
+  "acesso-por-recurso": {
+    title: "a Ana pede o pedido 42, que é do Beto",
+    pieces: {
+      ana: { label: "Ana", width: 56 },
+      url: { label: "GET /orders/42", width: 126 },
+      guard: { label: "Está logada?", width: 112 },
+      policy: { label: "O pedido é dela?", width: 136 },
+      pedido: { label: "Pedido do Beto", width: 122 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A Ana troca o número na URL e pede o pedido 42.",
+        places: { ana: [50, 50], url: [180, 50, "erro"], guard: [180, 125], pedido: [180, 205] },
+        links: [
+          { from: "ana", to: "url", tone: "erro" },
+          { from: "url", to: "guard", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "O guard só pergunta se ela está logada. O pedido do Beto aparece.",
+        places: { ana: [50, 50], url: [180, 50], guard: [180, 125, "verde"], pedido: [180, 205, "erro"] },
+        links: [
+          { from: "url", to: "guard", tone: "neutro" },
+          { from: "guard", to: "pedido", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Agora há uma segunda pergunta, feita com o pedido em mãos.",
+        places: { ana: [50, 50], url: [180, 50], guard: [90, 125, "verde"], policy: [260, 125, "lilas"], pedido: [260, 205] },
+        links: [
+          { from: "url", to: "guard", tone: "neutro" },
+          { from: "guard", to: "policy", tone: "verde" },
+          { from: "pedido", to: "policy", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Não é dela: a resposta é 404, como se o pedido não existisse.",
+        places: { ana: [50, 50, "erro"], url: [180, 50], guard: [90, 125], policy: [260, 125, "verde"], pedido: [260, 205, "verde"] },
+        links: [
+          { from: "policy", to: "url", tone: "erro" },
+          { from: "url", to: "ana", tone: "erro", label: "404" },
+        ],
+      },
+    ],
+  },
+  "identidade-da-carga": {
+    title: "como a API consegue a senha do banco",
+    pieces: {
+      api: { label: "API", width: 60 },
+      chave: { label: "Senha no .env", width: 118 },
+      ladrao: { label: "Ladrão", width: 76 },
+      papel: { label: "IAM Role", width: 88 },
+      cofre: { label: "Cofre", width: 72 },
+      banco: { label: "Banco", width: 72 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A senha do banco mora em um arquivo, ao lado do código.",
+        places: { api: [55, 60], chave: [180, 60, "erro"], banco: [305, 60], ladrao: [180, 190] },
+        links: [
+          { from: "api", to: "chave", tone: "neutro" },
+          { from: "chave", to: "banco", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Alguém copia o arquivo e entra no banco, de qualquer lugar.",
+        places: { api: [55, 60], chave: [180, 60, "erro"], banco: [305, 60, "erro"], ladrao: [180, 190, "erro"] },
+        links: [
+          { from: "chave", to: "ladrao", tone: "erro" },
+          { from: "ladrao", to: "banco", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Com o cofre, a nuvem reconhece a própria API. Não há chave fixa.",
+        places: { api: [55, 60, "verde"], papel: [55, 190, "lilas"], cofre: [200, 190, "lilas"], banco: [305, 60] },
+        links: [
+          { from: "papel", to: "api", tone: "lilas" },
+          { from: "papel", to: "cofre", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O cofre entrega a senha só para ela, e anota quem leu.",
+        places: { api: [55, 60, "verde"], papel: [55, 190], cofre: [200, 190, "verde"], banco: [305, 60, "verde"] },
+        links: [
+          { from: "cofre", to: "api", tone: "verde" },
+          { from: "api", to: "banco", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "ssrf": {
+    title: "a prévia de um link que aponta para dentro da rede",
+    pieces: {
+      mau: { label: "Atacante", width: 86 },
+      url: { label: "http://169.254.169.254", width: 176 },
+      api: { label: "API", width: 60 },
+      checa: { label: "IP é público?", width: 116 },
+      meta: { label: "Chaves da nuvem", width: 134 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O atacante pede a prévia de um link. O endereço é interno.",
+        places: { mau: [65, 45, "erro"], url: [180, 110, "erro"], api: [55, 190], meta: [270, 190] },
+        links: [
+          { from: "mau", to: "url", tone: "erro" },
+          { from: "url", to: "api", tone: "erro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "A API está dentro da rede e alcança o que ele não alcançaria.",
+        places: { mau: [65, 45], url: [180, 110], api: [55, 190, "erro"], meta: [270, 190, "erro"] },
+        links: [
+          { from: "api", to: "meta", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Agora a API descobre o IP e o confere antes de conectar.",
+        places: { mau: [65, 45], url: [220, 45, "erro"], api: [55, 140, "lilas"], checa: [220, 140, "lilas"], meta: [270, 210] },
+        links: [
+          { from: "url", to: "checa", tone: "erro" },
+          { from: "api", to: "checa", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "É interno: a API recusa e nem abre a conexão.",
+        places: { mau: [65, 45, "erro"], url: [220, 45], api: [55, 140, "verde"], checa: [220, 140, "verde"], meta: [270, 210, "verde"] },
+        links: [
+          { from: "checa", to: "api", tone: "verde" },
+          { from: "api", to: "mau", tone: "erro", label: "400" },
+        ],
+      },
+    ],
+  },
+  "auditoria-na-transacao": {
+    title: "um reembolso e o seu registro na auditoria",
+    pieces: {
+      service: { label: "refund()", width: 88 },
+      tx: { label: "Transação", width: 94 },
+      pedido: { label: "Pedido reembolsado", width: 158 },
+      trilha: { label: "Quem, o quê, quando", width: 160 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Duas gravações separadas. A primeira já vale.",
+        places: { service: [180, 45], pedido: [92, 140, "verde"], trilha: [268, 140] },
+        links: [
+          { from: "service", to: "pedido", tone: "verde" },
+        ],
+      },
+      {
+        good: false,
+        caption: "A segunda falha. O dinheiro saiu, e ninguém sabe quem autorizou.",
+        places: { service: [180, 45], pedido: [92, 140, "erro"], trilha: [268, 140, "erro"] },
+        links: [
+          { from: "service", to: "trilha", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Na mesma transação, as duas gravações andam juntas.",
+        places: { service: [180, 45], tx: [180, 115, "lilas"], pedido: [92, 195, "verde"], trilha: [268, 195, "verde"] },
+        links: [
+          { from: "service", to: "tx", tone: "lilas" },
+          { from: "tx", to: "pedido", tone: "verde" },
+          { from: "tx", to: "trilha", tone: "verde" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Se uma falha, a outra é desfeita. Não existe ação sem autor.",
+        places: { service: [180, 45], tx: [180, 115, "verde"], pedido: [92, 195, "neutro"], trilha: [268, 195, "erro"] },
+        links: [
+          { from: "trilha", to: "tx", tone: "erro" },
+          { from: "tx", to: "pedido", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "limite-por-conta": {
+    title: "um robô com três IPs tenta a senha da mesma conta",
+    pieces: {
+      a: { label: "IP 1", width: 60 },
+      b: { label: "IP 2", width: 60 },
+      c: { label: "IP 3", width: 60 },
+      ip: { label: "5 por IP", width: 84 },
+      conta: { label: "5 por conta + IP", width: 134 },
+      total: { label: "50 por conta", width: 110 },
+      login: { label: "Conta da Ana", width: 112 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O limite é por IP. O robô troca de endereço a cada cinco tentativas.",
+        places: { a: [50, 55, "erro"], b: [50, 125, "erro"], c: [50, 195, "erro"], ip: [165, 125], login: [290, 125] },
+        links: [
+          { from: "a", to: "ip", tone: "erro" },
+          { from: "b", to: "ip", tone: "erro" },
+          { from: "c", to: "ip", tone: "erro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Cada IP parece inocente. Somados, eles tentam sem parar.",
+        places: { a: [50, 55], b: [50, 125], c: [50, 195], ip: [165, 125, "erro"], login: [290, 125, "erro"] },
+        links: [
+          { from: "ip", to: "login", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Agora a conta também é contada. O limite curto junta conta e IP.",
+        places: { a: [50, 55, "erro"], b: [50, 125, "erro"], c: [50, 195, "erro"], conta: [180, 65, "lilas"], total: [180, 185, "lilas"], login: [295, 125] },
+        links: [
+          { from: "a", to: "conta", tone: "erro" },
+          { from: "b", to: "total", tone: "erro" },
+          { from: "c", to: "total", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O limite maior soma todos os IPs e segura o ataque espalhado.",
+        places: { a: [50, 55], b: [50, 125, "erro"], c: [50, 195, "erro"], conta: [180, 65], total: [180, 185, "verde"], login: [295, 125, "verde"] },
+        links: [
+          { from: "b", to: "total", tone: "erro" },
+          { from: "c", to: "total", tone: "erro" },
+        ],
+      },
+    ],
+  },
+  "correlacao-de-logs": {
+    title: "três linhas de log da mesma requisição",
+    pieces: {
+      login: { label: "login ok", width: 86 },
+      negado: { label: "acesso negado", width: 118 },
+      erro: { label: "erro 500", width: 84 },
+      id1: { label: "req 7f3c · login ok", width: 156 },
+      id2: { label: "req 7f3c · negado", width: 142 },
+      id3: { label: "req 7f3c · erro 500", width: 156 },
+      busca: { label: "Busca: 7f3c", width: 108 },
+      quem: { label: "De quem é?", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Três linhas, no meio de milhares. São da mesma pessoa?",
+        places: { login: [80, 60], negado: [180, 125, "erro"], erro: [280, 195, "erro"], quem: [280, 60] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Não há nada em comum entre elas. A investigação para aqui.",
+        places: { login: [80, 60], negado: [180, 125], erro: [280, 195], quem: [280, 60, "erro"] },
+        links: [
+          { from: "quem", to: "negado", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Com o request id, toda linha da mesma requisição leva a mesma marca.",
+        places: { id1: [250, 60, "lilas"], id2: [250, 125, "lilas"], id3: [250, 190, "lilas"], busca: [75, 125] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Uma busca mostra a história completa, na ordem.",
+        places: { id1: [250, 60, "verde"], id2: [250, 125, "verde"], id3: [250, 190, "verde"], busca: [75, 125, "verde"] },
+        links: [
+          { from: "busca", to: "id1", tone: "verde" },
+          { from: "busca", to: "id2", tone: "verde" },
+          { from: "busca", to: "id3", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "evento-perdido": {
+    title: "um pedido pago e o aviso que precisa chegar à nota fiscal",
+    pieces: {
+      ped: { label: "Pedido: pago", width: 116 },
+      ev: { label: "order.paid", width: 98 },
+      nota: { label: "Nota fiscal", width: 104 },
+      box: { label: "Outbox: order.paid", width: 150 },
+      pub: { label: "Publicador", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O pedido foi salvo. O aviso está só na memória.",
+        places: { ped: [80, 70, "lilas"], ev: [180, 150], nota: [290, 215] },
+        links: [
+          { from: "ped", to: "ev", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "O processo caiu antes de avisar. A nota nunca sai, e ninguém percebe.",
+        places: { ped: [80, 70, "verde"], ev: [180, 150, "erro"], nota: [290, 215, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Com o outbox, o pedido e o aviso são salvos na mesma transação.",
+        places: { ped: [80, 70, "lilas"], box: [260, 70, "lilas"], pub: [260, 140], nota: [260, 215] },
+        links: [
+          { from: "ped", to: "box", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Se o processo cair, o publicador lê a linha quando voltar. A nota sai.",
+        places: { ped: [80, 70, "verde"], box: [260, 70, "verde"], pub: [260, 140, "verde"], nota: [260, 215, "verde"] },
+        links: [
+          { from: "ped", to: "box", tone: "verde" },
+          { from: "box", to: "pub", tone: "verde" },
+          { from: "pub", to: "nota", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "cron-em-tres-replicas": {
+    title: "três réplicas da API e uma tarefa às 2h",
+    pieces: {
+      r1: { label: "Réplica 1", width: 88 },
+      r2: { label: "Réplica 2", width: 88 },
+      r3: { label: "Réplica 3", width: 88 },
+      n1: { label: "Nota nº 1", width: 88 },
+      n2: { label: "Nota nº 1", width: 88 },
+      n3: { label: "Nota nº 1", width: 88 },
+      lock: { label: "Lock", width: 64 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "São 2h. O alarme toca nas três réplicas ao mesmo tempo.",
+        places: { r1: [75, 60, "lilas"], r2: [75, 125, "lilas"], r3: [75, 190, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Cada uma emite a nota. O cliente recebe três cobranças.",
+        places: { r1: [75, 60], r2: [75, 125], r3: [75, 190], n1: [285, 60, "erro"], n2: [285, 125, "erro"], n3: [285, 190, "erro"] },
+        links: [
+          { from: "r1", to: "n1", tone: "erro" },
+          { from: "r2", to: "n2", tone: "erro" },
+          { from: "r3", to: "n3", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Agora, antes de executar, cada réplica pede a mesma trava.",
+        places: { r1: [65, 60], r2: [65, 125], r3: [65, 190], lock: [190, 125, "lilas"] },
+        links: [
+          { from: "r1", to: "lock", tone: "neutro" },
+          { from: "r2", to: "lock", tone: "lilas" },
+          { from: "r3", to: "lock", tone: "neutro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Só a réplica 2 conseguiu. As outras pulam, e sai uma nota.",
+        places: { r1: [65, 60], r2: [65, 125, "verde"], r3: [65, 190], lock: [190, 125, "verde"], n2: [300, 125, "verde"] },
+        links: [
+          { from: "r2", to: "lock", tone: "verde" },
+          { from: "lock", to: "n2", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "webhook-repetido": {
+    title: "um provedor de pagamento que reenvia o mesmo aviso",
+    pieces: {
+      prov: { label: "Provedor", width: 88 },
+      api: { label: "API", width: 64 },
+      saldo: { label: "Crédito: R$ 100", width: 130 },
+      dobro: { label: "Crédito: R$ 200", width: 130 },
+      id: { label: "evt_1 já visto", width: 124 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O pagamento é creditado, mas a resposta se perde no caminho.",
+        places: { prov: [65, 75], api: [200, 75], saldo: [265, 185, "verde"] },
+        links: [
+          { from: "prov", to: "api", tone: "lilas" },
+          { from: "api", to: "saldo", tone: "verde" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Sem resposta, o provedor reenvia. A API credita de novo.",
+        places: { prov: [65, 75], api: [200, 75], dobro: [265, 185, "erro"] },
+        links: [
+          { from: "prov", to: "api", tone: "erro" },
+          { from: "api", to: "dobro", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Agora a API grava o id do evento junto com o crédito.",
+        places: { prov: [65, 75], api: [200, 75], id: [90, 185, "lilas"], saldo: [265, 185, "verde"] },
+        links: [
+          { from: "prov", to: "api", tone: "lilas" },
+          { from: "api", to: "id", tone: "lilas" },
+          { from: "api", to: "saldo", tone: "verde" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O reenvio encontra o id. Nada muda, e a API responde 200.",
+        places: { prov: [65, 75, "verde"], api: [200, 75, "verde"], id: [90, 185, "verde"], saldo: [265, 185, "verde"] },
+        links: [
+          { from: "api", to: "prov", tone: "verde" },
+          { from: "api", to: "id", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "tempestade-de-retentativas": {
+    title: "três clientes tentando de novo depois de uma falha",
+    pieces: {
+      a: { label: "Cliente A", width: 86 },
+      b: { label: "Cliente B", width: 86 },
+      c: { label: "Cliente C", width: 86 },
+      api: { label: "API de frete", width: 108 },
+      ta: { label: "espera 0,1 s", width: 104 },
+      tb: { label: "espera 0,4 s", width: 104 },
+      tc: { label: "espera 0,9 s", width: 104 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A API falha, e os três clientes recebem o erro juntos.",
+        places: { a: [70, 60], b: [70, 125], c: [70, 190], api: [280, 125, "erro"] },
+        links: [
+          { from: "api", to: "a", tone: "erro" },
+          { from: "api", to: "b", tone: "erro" },
+          { from: "api", to: "c", tone: "erro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Os três insistem no mesmo instante, e a derrubam de novo.",
+        places: { a: [70, 60, "erro"], b: [70, 125, "erro"], c: [70, 190, "erro"], api: [280, 125, "erro"] },
+        links: [
+          { from: "a", to: "api", tone: "erro" },
+          { from: "b", to: "api", tone: "erro" },
+          { from: "c", to: "api", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Com backoff e jitter, cada um espera um tempo sorteado.",
+        places: { a: [60, 60], b: [60, 125], c: [60, 190], ta: [180, 60, "lilas"], tb: [180, 125, "lilas"], tc: [180, 190, "lilas"], api: [298, 125] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "As chamadas chegam separadas, e a API consegue se recuperar.",
+        places: { a: [70, 60, "verde"], b: [70, 125], c: [70, 190], api: [280, 125, "verde"] },
+        links: [
+          { from: "a", to: "api", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "perguntar-ou-ouvir": {
+    title: "um navegador esperando o resultado de um pedido",
+    pieces: {
+      nav: { label: "Navegador", width: 98 },
+      api: { label: "API", width: 64 },
+      p1: { label: "Já saiu?", width: 80 },
+      p2: { label: "E agora?", width: 82 },
+      p3: { label: "E agora?", width: 82 },
+      n: { label: "Saiu!", width: 64 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "No polling, o navegador pergunta de tempos em tempos.",
+        places: { nav: [70, 125], api: [300, 125], p1: [190, 60] },
+        links: [
+          { from: "nav", to: "api", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Quase toda pergunta volta sem novidade, e a resposta certa demora.",
+        places: { nav: [70, 125], api: [300, 125, "erro"], p1: [190, 50, "erro"], p2: [190, 88, "erro"], p3: [190, 200, "erro"] },
+        links: [
+          { from: "nav", to: "api", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "No SSE, ele abre uma conexão e escuta.",
+        places: { nav: [70, 125, "lilas"], api: [300, 125, "lilas"] },
+        links: [
+          { from: "nav", to: "api", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Quando algo acontece, a API envia na hora, pela mesma conexão.",
+        places: { nav: [70, 125, "verde"], api: [300, 125, "verde"], n: [185, 75, "verde"] },
+        links: [
+          { from: "api", to: "nav", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "direcao-das-dependencias": {
+    title: "as regras do pedido e o banco de dados",
+    pieces: {
+      regra: { label: "Regras do pedido", width: 132 },
+      orm: { label: "TypeORM", width: 80 },
+      novo: { label: "Prisma", width: 70 },
+      port: { label: "OrdersRepository", width: 134 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A regra importa o TypeORM direto. A seta aponta para fora.",
+        places: { regra: [180, 70], orm: [180, 195, "lilas"] },
+        links: [
+          { from: "regra", to: "orm", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Trocar o ORM agora obriga a mexer nas regras do negócio.",
+        places: { regra: [180, 70, "erro"], orm: [90, 195, "erro"], novo: [270, 195] },
+        links: [
+          { from: "regra", to: "orm", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Com um contrato no meio, é o ORM que aponta para dentro.",
+        places: { regra: [180, 50, "lilas"], port: [180, 120, "lilas"], orm: [180, 205] },
+        links: [
+          { from: "regra", to: "port", tone: "lilas" },
+          { from: "orm", to: "port", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Trocar o ORM é escrever outra peça. As regras nem percebem.",
+        places: { regra: [180, 50, "verde"], port: [180, 120, "verde"], orm: [80, 205], novo: [270, 205, "verde"] },
+        links: [
+          { from: "regra", to: "port", tone: "verde" },
+          { from: "novo", to: "port", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "leitura-e-escrita-separadas": {
+    title: "um pedido sendo gravado e listado",
+    pieces: {
+      tela: { label: "Tela", width: 58 },
+      form: { label: "Checkout", width: 84 },
+      serv: { label: "OrdersService", width: 120 },
+      cmd: { label: "Command + regras", width: 144 },
+      qry: { label: "Query + SQL", width: 106 },
+      db: { label: "Banco", width: 64 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um service só atende quem grava e quem lista.",
+        places: { form: [65, 70], tela: [65, 180], serv: [190, 125, "lilas"], db: [310, 125] },
+        links: [
+          { from: "form", to: "serv", tone: "neutro" },
+          { from: "tela", to: "serv", tone: "neutro" },
+          { from: "serv", to: "db", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "A lista carrega entidades, relações e regras que não usa. Fica lenta.",
+        places: { form: [65, 70], tela: [65, 180, "erro"], serv: [190, 125, "erro"], db: [310, 125] },
+        links: [
+          { from: "tela", to: "serv", tone: "erro" },
+          { from: "serv", to: "db", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Agora são dois caminhos. Quem grava passa pelas regras.",
+        places: { form: [60, 70, "lilas"], cmd: [190, 70, "lilas"], tela: [60, 180], qry: [190, 180], db: [315, 125] },
+        links: [
+          { from: "form", to: "cmd", tone: "lilas" },
+          { from: "cmd", to: "db", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Quem lista vai direto ao SQL, e recebe só o que mostra.",
+        places: { form: [60, 70], cmd: [190, 70], tela: [60, 180, "verde"], qry: [190, 180, "verde"], db: [315, 125, "verde"] },
+        links: [
+          { from: "tela", to: "qry", tone: "verde" },
+          { from: "qry", to: "db", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "transacao-com-chamada-externa": {
+    title: "um pagamento no meio de uma transação do banco",
+    pieces: {
+      tx: { label: "Transação aberta", width: 134 },
+      card: { label: "Cartão cobrado", width: 120 },
+      ped: { label: "Pedido: aberto", width: 118 },
+      paying: { label: "Pedido: pagando", width: 128 },
+      pago: { label: "Pedido: pago", width: 108 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A cobrança acontece com a transação ainda aberta.",
+        places: { tx: [180, 60, "lilas"], ped: [95, 180], card: [270, 180, "verde"] },
+        links: [
+          { from: "tx", to: "card", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "O commit falha, e o banco volta atrás. O cartão, não.",
+        places: { tx: [180, 60, "erro"], ped: [95, 180, "erro"], card: [270, 180, "erro"] },
+        links: [
+          { from: "tx", to: "ped", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Melhor: grave “pagando” e feche a transação antes de cobrar.",
+        places: { paying: [90, 120, "lilas"], card: [270, 120, "lilas"] },
+        links: [
+          { from: "paying", to: "card", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Depois da resposta, confirme. Se cair no meio, dá para retomar.",
+        places: { paying: [90, 75], card: [270, 75, "verde"], pago: [270, 185, "verde"] },
+        links: [
+          { from: "paying", to: "card", tone: "verde" },
+          { from: "card", to: "pago", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "publicadores-concorrentes": {
+    title: "duas réplicas lendo a mesma tabela de outbox",
+    pieces: {
+      p1: { label: "Publicador 1", width: 104 },
+      p2: { label: "Publicador 2", width: 104 },
+      m1: { label: "Msg 1", width: 62 },
+      m2: { label: "Msg 2", width: 62 },
+      brk: { label: "Broker", width: 70 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Dois publicadores procuram mensagens pendentes ao mesmo tempo.",
+        places: { p1: [75, 70, "lilas"], p2: [75, 180, "lilas"], m1: [200, 70], m2: [200, 180], brk: [310, 125] },
+        links: [
+          { from: "p1", to: "m1", tone: "neutro" },
+          { from: "p2", to: "m1", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Os dois leram a Msg 1, e ela sai em dobro.",
+        places: { p1: [75, 70, "erro"], p2: [75, 180, "erro"], m1: [200, 70, "erro"], m2: [200, 180], brk: [310, 125, "erro"] },
+        links: [
+          { from: "p1", to: "m1", tone: "erro" },
+          { from: "p2", to: "m1", tone: "erro" },
+          { from: "m1", to: "brk", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Com SKIP LOCKED, o primeiro trava a Msg 1.",
+        places: { p1: [75, 70, "lilas"], p2: [75, 180], m1: [200, 70, "lilas"], m2: [200, 180], brk: [310, 125] },
+        links: [
+          { from: "p1", to: "m1", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O segundo pula a travada e pega a próxima. Cada uma sai uma vez.",
+        places: { p1: [75, 70, "verde"], p2: [75, 180, "verde"], m1: [200, 70, "verde"], m2: [200, 180, "verde"], brk: [310, 125, "verde"] },
+        links: [
+          { from: "p1", to: "m1", tone: "verde" },
+          { from: "p2", to: "m2", tone: "verde" },
+          { from: "m1", to: "brk", tone: "verde" },
+          { from: "m2", to: "brk", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "chave-em-cada-etapa": {
+    title: "uma cobrança que passa pela API, pela fila e pelo provedor",
+    pieces: {
+      api: { label: "API", width: 56 },
+      fila: { label: "Fila", width: 58 },
+      prov: { label: "Provedor", width: 84 },
+      c1: { label: "Cobrança 1", width: 94 },
+      c2: { label: "Cobrança 2", width: 94 },
+      k: { label: "chave: pagamento 7", width: 150 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A API recusa o clique repetido. Parece resolvido.",
+        places: { api: [60, 70, "verde"], fila: [180, 70], prov: [300, 70] },
+        links: [
+          { from: "api", to: "fila", tone: "verde" },
+          { from: "fila", to: "prov", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Mas a fila entregou duas vezes, e o provedor cobrou duas.",
+        places: { api: [60, 70], fila: [180, 70, "erro"], prov: [300, 70, "erro"], c1: [170, 190, "erro"], c2: [300, 190, "erro"] },
+        links: [
+          { from: "fila", to: "prov", tone: "erro" },
+          { from: "prov", to: "c1", tone: "erro" },
+          { from: "prov", to: "c2", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Agora uma chave nasce no início e acompanha a operação.",
+        places: { api: [60, 70, "lilas"], fila: [180, 70, "lilas"], prov: [300, 70, "lilas"], k: [180, 145, "lilas"] },
+        links: [
+          { from: "api", to: "fila", tone: "lilas" },
+          { from: "fila", to: "prov", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "A segunda entrega traz a mesma chave. O provedor devolve a mesma cobrança.",
+        places: { api: [60, 70, "verde"], fila: [180, 70, "verde"], prov: [300, 70, "verde"], k: [120, 190, "verde"], c1: [300, 190, "verde"] },
+        links: [
+          { from: "api", to: "fila", tone: "verde" },
+          { from: "fila", to: "prov", tone: "verde" },
+          { from: "prov", to: "c1", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "saga-com-compensacao": {
+    title: "um pedido que passa por três serviços",
+    pieces: {
+      pag: { label: "Pagamento", width: 96 },
+      est: { label: "Estoque", width: 78 },
+      ent: { label: "Entrega", width: 78 },
+      reemb: { label: "Reembolso", width: 96 },
+      lib: { label: "Reserva liberada", width: 130 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O cartão foi cobrado, e o estoque, reservado.",
+        places: { pag: [65, 80, "verde"], est: [185, 80, "verde"], ent: [300, 80] },
+        links: [
+          { from: "pag", to: "est", tone: "verde" },
+        ],
+      },
+      {
+        good: false,
+        caption: "A entrega falhou. Sem saga, o cliente pagou e não recebe nada.",
+        places: { pag: [65, 80, "erro"], est: [185, 80, "erro"], ent: [300, 80, "erro"] },
+        links: [
+          { from: "pag", to: "est", tone: "neutro" },
+          { from: "est", to: "ent", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Com a saga, a falha dispara o caminho de volta: libera o estoque.",
+        places: { pag: [65, 80], est: [185, 80], ent: [300, 80, "erro"], lib: [240, 190, "lilas"] },
+        links: [
+          { from: "ent", to: "lib", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Depois, reembolsa o cartão. Tudo desfeito, na ordem inversa.",
+        places: { pag: [65, 80], est: [185, 80], ent: [300, 80, "erro"], lib: [240, 190, "verde"], reemb: [75, 190, "verde"] },
+        links: [
+          { from: "ent", to: "lib", tone: "verde" },
+          { from: "lib", to: "reemb", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "modelo-contaminado": {
+    title: "o status de pagamento de um provedor externo",
+    pieces: {
+      prov: { label: "Provedor: txn_st", width: 132 },
+      acl: { label: "ACL", width: 54 },
+      serv: { label: "Service", width: 76 },
+      banco: { label: "Banco", width: 66 },
+      tela: { label: "Tela", width: 56 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O campo txn_st do provedor entra no service, no banco e na tela.",
+        places: { prov: [85, 125, "lilas"], serv: [290, 60, "lilas"], banco: [290, 125, "lilas"], tela: [290, 190, "lilas"] },
+        links: [
+          { from: "prov", to: "serv", tone: "neutro" },
+          { from: "prov", to: "banco", tone: "neutro" },
+          { from: "prov", to: "tela", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "O provedor muda o nome do campo. Quebra tudo de uma vez.",
+        places: { prov: [85, 125, "erro"], serv: [290, 60, "erro"], banco: [290, 125, "erro"], tela: [290, 190, "erro"] },
+        links: [
+          { from: "prov", to: "serv", tone: "erro" },
+          { from: "prov", to: "banco", tone: "erro" },
+          { from: "prov", to: "tela", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Com a ACL no meio, só ela conhece o txn_st.",
+        places: { prov: [80, 125], acl: [195, 125, "lilas"], serv: [300, 60], banco: [300, 125], tela: [300, 190] },
+        links: [
+          { from: "prov", to: "acl", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Se o provedor mudar, a ACL muda. O resto continua igual.",
+        places: { prov: [80, 125, "erro"], acl: [195, 125, "verde"], serv: [300, 60, "verde"], banco: [300, 125, "verde"], tela: [300, 190, "verde"] },
+        links: [
+          { from: "prov", to: "acl", tone: "neutro" },
+          { from: "acl", to: "serv", tone: "verde" },
+          { from: "acl", to: "banco", tone: "verde" },
+          { from: "acl", to: "tela", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "event-loop-bloqueado": {
+    title: "três requisições em um único event loop",
+    pieces: {
+      r1: { label: "Relatório", width: 84 },
+      r2: { label: "Login", width: 60 },
+      r3: { label: "Pedido", width: 64 },
+      loop: { label: "Event loop", width: 92 },
+      wk: { label: "Worker thread", width: 112 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Três requisições dividem a mesma thread.",
+        places: { r1: [70, 55], r2: [70, 125], r3: [70, 195], loop: [240, 125, "lilas"] },
+        links: [
+          { from: "r1", to: "loop", tone: "neutro" },
+          { from: "r2", to: "loop", tone: "neutro" },
+          { from: "r3", to: "loop", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "O relatório ocupa a CPU por 300 ms. Os outros dois ficam parados.",
+        places: { r1: [70, 55, "erro"], r2: [70, 125, "erro"], r3: [70, 195, "erro"], loop: [240, 125, "erro"] },
+        links: [
+          { from: "r1", to: "loop", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O cálculo pesado vai para outra thread.",
+        places: { r1: [70, 55, "lilas"], r2: [70, 125], r3: [70, 195], loop: [230, 125], wk: [270, 40, "lilas"] },
+        links: [
+          { from: "r1", to: "wk", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O event loop fica livre, e o login responde na hora.",
+        places: { r1: [70, 55], r2: [70, 125, "verde"], r3: [70, 195, "verde"], loop: [230, 125, "verde"], wk: [270, 40, "verde"] },
+        links: [
+          { from: "r1", to: "wk", tone: "neutro" },
+          { from: "r2", to: "loop", tone: "verde" },
+          { from: "r3", to: "loop", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "memoria-que-nao-volta": {
+    title: "os objetos que um serviço guarda na memória",
+    pieces: {
+      svc: { label: "Service", width: 76 },
+      map: { label: "Map sem limite", width: 116 },
+      lru: { label: "LRU: até 5 mil", width: 116 },
+      m: { label: "Heap: 80 MB", width: 104 },
+      g: { label: "Heap: 1,9 GB", width: 108 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada requisição guarda um objeto no Map do service.",
+        places: { svc: [75, 80, "lilas"], map: [240, 80, "lilas"], m: [240, 190] },
+        links: [
+          { from: "svc", to: "map", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Ninguém apaga. A memória cresce até o processo morrer.",
+        places: { svc: [75, 80], map: [240, 80, "erro"], g: [240, 190, "erro"] },
+        links: [
+          { from: "svc", to: "map", tone: "erro" },
+          { from: "map", to: "g", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Agora a lista tem um teto.",
+        places: { svc: [75, 80], lru: [240, 80, "lilas"], m: [240, 190] },
+        links: [
+          { from: "svc", to: "lru", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Entrou um novo, saiu o mais antigo. O consumo estabiliza.",
+        places: { svc: [75, 80], lru: [240, 80, "verde"], m: [240, 190, "verde"] },
+        links: [
+          { from: "svc", to: "lru", tone: "verde" },
+          { from: "lru", to: "m", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "fila-que-so-cresce": {
+    title: "mil pedidos por segundo para quem processa cem",
+    pieces: {
+      in: { label: "1.000/s", width: 70 },
+      q: { label: "Fila: 900", width: 86 },
+      q2: { label: "Fila: 54 mil", width: 102 },
+      w: { label: "100/s", width: 58 },
+      lim: { label: "Limite", width: 66 },
+      no: { label: "503: tente já já", width: 132 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Chegam mil por segundo. Saem cem.",
+        places: { in: [60, 100, "lilas"], q: [180, 100], w: [305, 100] },
+        links: [
+          { from: "in", to: "q", tone: "neutro" },
+          { from: "q", to: "w", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Um minuto depois, são 54 mil esperando. Todos estouram o tempo.",
+        places: { in: [60, 100], q2: [180, 100, "erro"], w: [305, 100] },
+        links: [
+          { from: "in", to: "q2", tone: "erro" },
+          { from: "q2", to: "w", tone: "neutro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Um limite na entrada deixa passar só o que cabe.",
+        places: { in: [60, 100], lim: [180, 100, "lilas"], w: [305, 100] },
+        links: [
+          { from: "in", to: "lim", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Quem entrou é atendido no tempo certo. O resto sabe que deve voltar depois.",
+        places: { in: [60, 100], lim: [180, 100, "verde"], w: [305, 100, "verde"], no: [180, 200] },
+        links: [
+          { from: "in", to: "lim", tone: "neutro" },
+          { from: "lim", to: "w", tone: "verde" },
+          { from: "lim", to: "no", tone: "neutro" },
+        ],
+      },
+    ],
+  },
+  "replicas-esgotam-o-banco": {
+    title: "réplicas da API abrindo conexões no mesmo banco",
+    pieces: {
+      a: { label: "5 pods × 20", width: 96 },
+      b: { label: "+5 pods × 20", width: 104 },
+      pb: { label: "PgBouncer", width: 88 },
+      db: { label: "Banco: até 100", width: 116 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cinco pods com pool de 20 usam as 100 conexões do banco.",
+        places: { a: [75, 70, "lilas"], db: [270, 125] },
+        links: [
+          { from: "a", to: "db", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "A carga sobe, e entram mais cinco. O banco recusa todo mundo.",
+        places: { a: [75, 70, "erro"], b: [75, 180, "erro"], db: [270, 125, "erro"] },
+        links: [
+          { from: "a", to: "db", tone: "erro" },
+          { from: "b", to: "db", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Um PgBouncer no meio recebe as 200 conexões.",
+        places: { a: [65, 70], b: [65, 180], pb: [165, 125, "lilas"], db: [297, 125] },
+        links: [
+          { from: "a", to: "pb", tone: "lilas" },
+          { from: "b", to: "pb", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "E usa só 50 no banco, uma transação de cada vez.",
+        places: { a: [65, 70, "verde"], b: [65, 180, "verde"], pb: [165, 125, "verde"], db: [297, 125, "verde"] },
+        links: [
+          { from: "a", to: "pb", tone: "neutro" },
+          { from: "b", to: "pb", tone: "neutro" },
+          { from: "pb", to: "db", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "resposta-que-pesa": {
+    title: "uma lista de mil itens a caminho do cliente",
+    pieces: {
+      db: { label: "Banco: 4 ms", width: 98 },
+      ct: { label: "Transformar: 2,5 ms", width: 154 },
+      mp: { label: "map: 0,06 ms", width: 106 },
+      out: { label: "400 por segundo", width: 122 },
+      out2: { label: "O banco é o limite", width: 148 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O banco responde rápido. Falta preparar mil itens.",
+        places: { db: [75, 80, "lilas"], ct: [250, 80] },
+        links: [
+          { from: "db", to: "ct", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Cada resposta prende a CPU por 2,5 ms. O processo não passa de 400 por segundo.",
+        places: { db: [75, 80], ct: [250, 80, "erro"], out: [250, 190, "erro"] },
+        links: [
+          { from: "db", to: "ct", tone: "neutro" },
+          { from: "ct", to: "out", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Nesta rota, uma função simples escolhe os campos.",
+        places: { db: [75, 80], mp: [250, 80, "lilas"] },
+        links: [
+          { from: "db", to: "mp", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O mesmo resultado, 40 vezes mais leve. A CPU deixou de ser o gargalo.",
+        places: { db: [75, 80], mp: [250, 80, "verde"], out2: [250, 190, "verde"] },
+        links: [
+          { from: "db", to: "mp", tone: "verde" },
+          { from: "mp", to: "out2", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "cache-stampede": {
+    title: "quinhentas requisições quando um item vence",
+    pieces: {
+      r: { label: "500 requisições", width: 124 },
+      c: { label: "Cache: venceu", width: 112 },
+      c2: { label: "Cache", width: 62 },
+      db: { label: "Banco", width: 66 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O produto mais visto do site acaba de vencer no cache.",
+        places: { r: [85, 70], c: [265, 70, "lilas"], db: [265, 190] },
+        links: [
+          { from: "r", to: "c", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "As 500 não acham nada e vão todas ao banco, juntas.",
+        places: { r: [85, 70, "erro"], c: [265, 70, "erro"], db: [265, 190, "erro"] },
+        links: [
+          { from: "r", to: "c", tone: "erro" },
+          { from: "r", to: "db", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Agora só a primeira busca. As outras 499 esperam por ela.",
+        places: { r: [85, 70], c2: [265, 70, "lilas"], db: [265, 190, "lilas"] },
+        links: [
+          { from: "r", to: "c2", tone: "neutro" },
+          { from: "c2", to: "db", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Uma consulta, 500 respostas.",
+        places: { r: [85, 70, "verde"], c2: [265, 70, "verde"], db: [265, 190] },
+        links: [
+          { from: "c2", to: "r", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "compartimentos-do-navio": {
+    title: "relatórios e login na mesma API",
+    pieces: {
+      rel: { label: "20 relatórios", width: 108 },
+      log: { label: "Login", width: 60 },
+      con: { label: "Conexões", width: 82 },
+      c1: { label: "Relatórios: até 2", width: 140 },
+      c2: { label: "Todo o resto", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Relatórios e login usam as mesmas conexões.",
+        places: { rel: [75, 70], log: [75, 180], con: [265, 125, "lilas"] },
+        links: [
+          { from: "rel", to: "con", tone: "neutro" },
+          { from: "log", to: "con", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Vinte relatórios ocupam todas. Ninguém consegue entrar no sistema.",
+        places: { rel: [75, 70, "erro"], log: [75, 180, "erro"], con: [265, 125, "erro"] },
+        links: [
+          { from: "rel", to: "con", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Cada um ganha o seu compartimento.",
+        places: { rel: [75, 70], log: [75, 180], c1: [265, 70, "lilas"], c2: [265, 180, "lilas"] },
+        links: [
+          { from: "rel", to: "c1", tone: "lilas" },
+          { from: "log", to: "c2", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Os relatórios esperam a vez. O login nem percebe.",
+        places: { rel: [75, 70], log: [75, 180, "verde"], c1: [265, 70], c2: [265, 180, "verde"] },
+        links: [
+          { from: "rel", to: "c1", tone: "neutro" },
+          { from: "log", to: "c2", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "rollout-gradual": {
+    title: "um checkout novo chegando aos usuários",
+    pieces: {
+      u: { label: "Usuários", width: 80 },
+      v1: { label: "Checkout antigo", width: 122 },
+      v2: { label: "Checkout novo", width: 112 },
+      fl: { label: "Flag", width: 50 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Deploy feito. Todos recebem a versão nova de uma vez.",
+        places: { u: [65, 125], v2: [270, 125, "lilas"] },
+        links: [
+          { from: "u", to: "v2", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Ela tem um erro. Todos são afetados até sair outro deploy.",
+        places: { u: [65, 125, "erro"], v2: [270, 125, "erro"] },
+        links: [
+          { from: "u", to: "v2", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Com a flag, 5% vão para a nova. O resto continua como estava.",
+        places: { u: [60, 125], fl: [155, 125, "lilas"], v1: [280, 65, "verde"], v2: [280, 185, "lilas"] },
+        links: [
+          { from: "u", to: "fl", tone: "neutro" },
+          { from: "fl", to: "v1", tone: "verde" },
+          { from: "fl", to: "v2", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Deu erro? A flag volta para 0%. Em segundos, sem deploy.",
+        places: { u: [60, 125], fl: [155, 125, "verde"], v1: [280, 65, "verde"], v2: [280, 185] },
+        links: [
+          { from: "u", to: "fl", tone: "neutro" },
+          { from: "fl", to: "v1", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "linhas-misturadas": {
+    title: "os logs de duas requisições simultâneas",
+    pieces: {
+      a: { label: "Ana", width: 50 },
+      b: { label: "Bruno", width: 56 },
+      l1: { label: "pedido criado", width: 110 },
+      l2: { label: "cobrança falhou", width: 126 },
+      l3: { label: "pedido criado ", width: 117 },
+      l4: { label: "cobrança ok", width: 96 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Ana e Bruno compram ao mesmo tempo. Quatro linhas de log.",
+        places: { a: [60, 80], b: [60, 180], l1: [250, 45], l2: [250, 100], l3: [250, 155], l4: [250, 210] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Uma cobrança falhou. De quem? As linhas não dizem.",
+        places: { a: [60, 80, "erro"], b: [60, 180, "erro"], l1: [250, 45], l2: [250, 100, "erro"], l3: [250, 155], l4: [250, 210] },
+        links: [
+          { from: "a", to: "l2", tone: "erro" },
+          { from: "b", to: "l2", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Cada requisição recebe um id, e toda linha sai com ele.",
+        places: { a: [60, 80, "lilas"], b: [60, 180], l1: [250, 45, "lilas"], l2: [250, 155], l3: [250, 210], l4: [250, 100, "lilas"] },
+        links: [
+          { from: "a", to: "l1", tone: "lilas" },
+          { from: "a", to: "l4", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Filtrou pelo id do Bruno: está ali a história inteira.",
+        places: { a: [60, 80], b: [60, 180, "verde"], l1: [250, 45], l2: [250, 155, "verde"], l3: [250, 210, "verde"], l4: [250, 100] },
+        links: [
+          { from: "b", to: "l3", tone: "verde" },
+          { from: "b", to: "l2", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "media-esconde-a-cauda": {
+    title: "cem respostas da mesma rota",
+    pieces: {
+      r: { label: "98 em 50 ms", width: 96 },
+      c: { label: "2 em 4 s", width: 76 },
+      m: { label: "Média: 129 ms", width: 112 },
+      p: { label: "p99: 4 s", width: 74 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cem respostas: 98 rápidas, e 2 que levaram 4 segundos.",
+        places: { r: [90, 80], c: [270, 80] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "A média diz 129 ms. Parece ótimo, e ninguém investiga.",
+        places: { r: [90, 80], c: [270, 80, "erro"], m: [180, 190, "erro"] },
+        links: [
+          { from: "r", to: "m", tone: "neutro" },
+          { from: "c", to: "m", tone: "neutro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O histograma guarda quantas caíram em cada faixa.",
+        places: { r: [90, 80, "lilas"], c: [270, 80, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "O p99 aponta para a cauda: alguém está esperando 4 segundos.",
+        places: { r: [90, 80], c: [270, 80, "verde"], p: [270, 190, "verde"] },
+        links: [
+          { from: "c", to: "p", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "onde-foi-o-tempo": {
+    title: "uma compra que levou 1,8 segundo",
+    pieces: {
+      req: { label: "POST /orders: 1,8 s", width: 156 },
+      api: { label: "Service: 40 ms", width: 118 },
+      db: { label: "Banco: 12 ms", width: 100 },
+      pay: { label: "Pagamento: 1,7 s", width: 132 },
+      q: { label: "?", width: 34 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O cliente reclama que a compra demora.",
+        places: { req: [180, 60, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O log só confirma: 1,8 segundo. O time palpita que é o banco.",
+        places: { req: [180, 60, "erro"], q: [180, 170, "erro"] },
+        links: [
+          { from: "req", to: "q", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O trace abre a requisição em trechos.",
+        places: { req: [180, 50, "lilas"], api: [70, 130], db: [180, 195], pay: [285, 130] },
+        links: [
+          { from: "req", to: "api", tone: "lilas" },
+          { from: "req", to: "db", tone: "lilas" },
+          { from: "req", to: "pay", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Está ali. O banco levou 12 ms. O problema é o pagamento.",
+        places: { req: [180, 50], api: [70, 130], db: [180, 195], pay: [285, 130, "verde"] },
+        links: [
+          { from: "req", to: "pay", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "liveness-com-banco": {
+    title: "três pods quando o banco oscila",
+    pieces: {
+      db: { label: "Banco", width: 66 },
+      p1: { label: "Pod 1", width: 56 },
+      p2: { label: "Pod 2", width: 56 },
+      p3: { label: "Pod 3", width: 56 },
+      k: { label: "Reinicia todos", width: 118 },
+      b: { label: "Sem tráfego novo", width: 134 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O liveness dos três pods consulta o banco.",
+        places: { db: [180, 50, "lilas"], p1: [70, 130], p2: [180, 130], p3: [290, 130] },
+        links: [
+          { from: "p1", to: "db", tone: "neutro" },
+          { from: "p2", to: "db", tone: "neutro" },
+          { from: "p3", to: "db", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "O banco oscila por 10 segundos. O Kubernetes reinicia todos de uma vez.",
+        places: { db: [180, 50, "erro"], p1: [70, 130, "erro"], p2: [180, 130, "erro"], p3: [290, 130, "erro"], k: [180, 210, "erro"] },
+        links: [
+          { from: "k", to: "p1", tone: "erro" },
+          { from: "k", to: "p2", tone: "erro" },
+          { from: "k", to: "p3", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Agora só o readiness olha o banco. Eles saem do balanceador e continuam vivos.",
+        places: { db: [180, 50], p1: [70, 130, "verde"], p2: [180, 130, "verde"], p3: [290, 130, "verde"], b: [180, 210] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "O banco volta, e em segundos os três atendem de novo.",
+        places: { db: [180, 50, "verde"], p1: [70, 130, "verde"], p2: [180, 130, "verde"], p3: [290, 130, "verde"] },
+        links: [
+          { from: "p1", to: "db", tone: "verde" },
+          { from: "p2", to: "db", tone: "verde" },
+          { from: "p3", to: "db", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "alerta-que-ninguem-ouve": {
+    title: "os alertas que chegam ao plantão",
+    pieces: {
+      cpu: { label: "CPU 80%", width: 74 },
+      mem: { label: "Memória 70%", width: 100 },
+      err: { label: "Checkout falhando", width: 140 },
+      on: { label: "Plantão", width: 70 },
+      pan: { label: "Painel", width: 60 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Tudo vira alerta. O plantão recebe quarenta por dia.",
+        places: { cpu: [80, 50], mem: [80, 120], err: [80, 195], on: [285, 120, "lilas"] },
+        links: [
+          { from: "cpu", to: "on", tone: "neutro" },
+          { from: "mem", to: "on", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Hoje um deles é de verdade. Ninguém olhou.",
+        places: { cpu: [80, 50], mem: [80, 120], err: [80, 195, "erro"], on: [285, 120, "erro"] },
+        links: [
+          { from: "cpu", to: "on", tone: "neutro" },
+          { from: "mem", to: "on", tone: "neutro" },
+          { from: "err", to: "on", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "CPU e memória vão para o painel. Não interrompem ninguém.",
+        places: { cpu: [80, 50], mem: [80, 120], err: [80, 195], on: [285, 195], pan: [285, 85, "lilas"] },
+        links: [
+          { from: "cpu", to: "pan", tone: "lilas" },
+          { from: "mem", to: "pan", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Só toca quando o cliente é afetado. E, quando toca, alguém vai.",
+        places: { cpu: [80, 50], mem: [80, 120], err: [80, 195, "verde"], on: [285, 195, "verde"], pan: [285, 85] },
+        links: [
+          { from: "err", to: "on", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "mitigar-antes-de-entender": {
+    title: "quinze minutos de um incidente",
+    pieces: {
+      al: { label: "14:02 alerta", width: 102 },
+      in: { label: "Lendo o código", width: 116 },
+      cl: { label: "Clientes sem comprar", width: 164 },
+      rb: { label: "14:09 rollback", width: 116 },
+      ok: { label: "14:12 no ar", width: 92 },
+      pm: { label: "Amanhã: a causa", width: 122 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O alerta toca. Houve um deploy há sete minutos.",
+        places: { al: [180, 60, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O time abre o código para entender. Enquanto isso, ninguém compra.",
+        places: { al: [180, 45], in: [180, 120, "erro"], cl: [180, 200, "erro"] },
+        links: [
+          { from: "al", to: "in", tone: "neutro" },
+          { from: "in", to: "cl", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Primeiro, volte a versão. Não é preciso saber o motivo.",
+        places: { al: [80, 60], rb: [265, 60, "lilas"] },
+        links: [
+          { from: "al", to: "rb", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Em três minutos está no ar. A causa se procura com calma.",
+        places: { al: [80, 60], rb: [265, 60], ok: [265, 130, "verde"], pm: [265, 205] },
+        links: [
+          { from: "al", to: "rb", tone: "neutro" },
+          { from: "rb", to: "ok", tone: "verde" },
+          { from: "ok", to: "pm", tone: "neutro" },
+        ],
+      },
+    ],
+  },
+  "mesma-imagem": {
+    title: "a mesma aplicação em homologação e produção",
+    pieces: {
+      c: { label: "Código", width: 62 },
+      i1: { label: "Build teste", width: 92 },
+      i2: { label: "Build produção", width: 116 },
+      i: { label: "Imagem 1.4.2", width: 106 },
+      h: { label: "Homologação", width: 100 },
+      p: { label: "Produção", width: 78 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada ambiente tem o próprio build.",
+        places: { c: [50, 125], i1: [165, 65, "lilas"], i2: [165, 185, "lilas"], h: [300, 65], p: [300, 185] },
+        links: [
+          { from: "c", to: "i1", tone: "neutro" },
+          { from: "c", to: "i2", tone: "neutro" },
+          { from: "i1", to: "h", tone: "neutro" },
+          { from: "i2", to: "p", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Os testes passaram em um. Quem foi para o ar é o outro.",
+        places: { c: [50, 125], i1: [165, 65, "verde"], i2: [165, 185, "erro"], h: [300, 65, "verde"], p: [300, 185, "erro"] },
+        links: [
+          { from: "i1", to: "h", tone: "verde" },
+          { from: "i2", to: "p", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Agora é uma imagem só, testada em homologação.",
+        places: { c: [50, 125], i: [165, 125, "lilas"], h: [300, 65, "lilas"], p: [300, 185] },
+        links: [
+          { from: "c", to: "i", tone: "neutro" },
+          { from: "i", to: "h", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "A mesma imagem sobe em produção. Só as variáveis mudam.",
+        places: { c: [50, 125], i: [165, 125, "verde"], h: [300, 65, "verde"], p: [300, 185, "verde"] },
+        links: [
+          { from: "i", to: "h", tone: "verde" },
+          { from: "i", to: "p", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "canary-decide-sozinho": {
+    title: "uma versão nova recebendo tráfego",
+    pieces: {
+      u: { label: "Clientes", width: 74 },
+      v1: { label: "v1: 0,1% de erro", width: 134 },
+      v2: { label: "v2", width: 38 },
+      v2e: { label: "v2: 5% de erro", width: 116 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A v2 entra no lugar da v1 para todo mundo.",
+        places: { u: [65, 125], v2: [270, 125, "lilas"] },
+        links: [
+          { from: "u", to: "v2", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Ela tem um erro. Todos os clientes descobrem juntos.",
+        places: { u: [65, 125, "erro"], v2e: [270, 125, "erro"] },
+        links: [
+          { from: "u", to: "v2e", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "No canary, 5% vão para a v2. As métricas são comparadas.",
+        places: { u: [60, 125], v1: [265, 65, "verde"], v2: [265, 185, "lilas"] },
+        links: [
+          { from: "u", to: "v1", tone: "verde" },
+          { from: "u", to: "v2", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "A v2 erra mais que a v1. O tráfego volta, e quase ninguém percebeu.",
+        places: { u: [60, 125, "verde"], v1: [265, 65, "verde"], v2e: [265, 185] },
+        links: [
+          { from: "u", to: "v1", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "teste-que-so-testa-o-mock": {
+    title: "um teste do estorno de um pedido",
+    pieces: {
+      t: { label: "Teste", width: 56 },
+      m: { label: "Tudo é mock", width: 98 },
+      r: { label: "Regra: 7 dias", width: 109 },
+      f: { label: "Pagamento fake", width: 122 },
+      ok: { label: "Verde, com defeito", width: 147 },
+      no: { label: "Vermelho", width: 76 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O teste troca tudo por mock, até a regra.",
+        places: { t: [60, 80, "lilas"], m: [230, 80, "lilas"] },
+        links: [
+          { from: "t", to: "m", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Alguém quebra a regra. O teste continua verde.",
+        places: { t: [60, 80], m: [230, 80, "erro"], ok: [230, 190, "erro"] },
+        links: [
+          { from: "t", to: "m", tone: "neutro" },
+          { from: "m", to: "ok", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Agora a regra roda de verdade. Só o pagamento é de mentira.",
+        places: { t: [60, 80], r: [200, 80, "lilas"], f: [200, 190] },
+        links: [
+          { from: "t", to: "r", tone: "lilas" },
+          { from: "r", to: "f", tone: "neutro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Quebrou a regra? O teste acusa na hora.",
+        places: { t: [50, 80], r: [170, 80], f: [170, 190], no: [295, 80, "verde"] },
+        links: [
+          { from: "t", to: "r", tone: "neutro" },
+          { from: "r", to: "f", tone: "neutro" },
+          { from: "r", to: "no", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "mock-nao-tem-constraint": {
+    title: "dez compras da mesma peça",
+    pieces: {
+      c: { label: "10 compras", width: 88 },
+      m: { label: "Map em memória", width: 122 },
+      db: { label: "Postgres real", width: 108 },
+      ok: { label: "Teste verde", width: 92 },
+      p: { label: "Produção: −7", width: 104 },
+      s: { label: "3 vendidas, 7 recusadas", width: 185 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O teste usa um Map no lugar do banco. Tudo passa.",
+        places: { c: [65, 80], m: [230, 80, "lilas"], ok: [230, 190, "verde"] },
+        links: [
+          { from: "c", to: "m", tone: "neutro" },
+          { from: "m", to: "ok", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Em produção, dez compras juntas. O estoque fica negativo.",
+        places: { c: [65, 80, "erro"], m: [230, 80], p: [230, 190, "erro"] },
+        links: [
+          { from: "c", to: "p", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O teste sobe um Postgres de verdade, em um container.",
+        places: { c: [65, 80], db: [230, 80, "lilas"] },
+        links: [
+          { from: "c", to: "db", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Agora ele prova que só três passam, mesmo com dez ao mesmo tempo.",
+        places: { c: [65, 80], db: [230, 80, "verde"], s: [230, 190, "verde"] },
+        links: [
+          { from: "c", to: "db", tone: "neutro" },
+          { from: "db", to: "s", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "pecas-certas-montagem-errada": {
+    title: "uma rota que alguém esqueceu de proteger",
+    pieces: {
+      r: { label: "Requisição", width: 86 },
+      g: { label: "Guard: ok", width: 80 },
+      c: { label: "Controller: ok", width: 117 },
+      d: { label: "Dados", width: 56 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Guard e controller têm testes, e os dois passam.",
+        places: { r: [60, 125], g: [175, 60, "verde"], c: [270, 125, "verde"], d: [270, 205] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Mas ninguém ligou um ao outro. A rota está aberta.",
+        places: { r: [60, 125, "erro"], g: [175, 60], c: [270, 125, "erro"], d: [270, 205, "erro"] },
+        links: [
+          { from: "r", to: "c", tone: "erro" },
+          { from: "c", to: "d", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O teste E2E entra pela porta da frente, sem login, e acusa.",
+        places: { r: [60, 125, "lilas"], g: [175, 60], c: [270, 125, "lilas"], d: [270, 205] },
+        links: [
+          { from: "r", to: "c", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Com o guard ligado, a requisição para nele: 401.",
+        places: { r: [60, 125], g: [175, 60, "verde"], c: [270, 125], d: [270, 205] },
+        links: [
+          { from: "r", to: "g", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "campo-renomeado": {
+    title: "o aplicativo e a API",
+    pieces: {
+      app: { label: "App: lê total", width: 109 },
+      api: { label: "API: total", width: 86 },
+      api2: { label: "API: amount", width: 96 },
+      k: { label: "Contrato", width: 74 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O aplicativo lê o campo total. A API devolve total.",
+        places: { app: [80, 80], api: [270, 80, "lilas"] },
+        links: [
+          { from: "app", to: "api", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "A API renomeia. Os testes dos dois passam, e juntos eles quebram.",
+        places: { app: [80, 80, "erro"], api2: [270, 80, "erro"] },
+        links: [
+          { from: "app", to: "api2", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O aplicativo registra o que usa em um contrato.",
+        places: { app: [80, 80, "lilas"], api2: [270, 80], k: [175, 190, "lilas"] },
+        links: [
+          { from: "app", to: "k", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "A API confere antes de publicar. A mudança não passa.",
+        places: { app: [80, 80, "verde"], api2: [270, 80, "erro"], k: [175, 190, "verde"] },
+        links: [
+          { from: "app", to: "k", tone: "neutro" },
+          { from: "k", to: "api2", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "piramide-invertida": {
+    title: "o tempo que os testes levam",
+    pieces: {
+      e: { label: "300 E2E", width: 74 },
+      u: { label: "20 unitários", width: 100 },
+      t: { label: "40 minutos", width: 90 },
+      u2: { label: "900 unitários", width: 108 },
+      i: { label: "120 integração", width: 116 },
+      e2: { label: "15 E2E", width: 66 },
+      t2: { label: "4 minutos", width: 82 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Quase tudo é E2E. Quase nada é unitário.",
+        places: { e: [110, 70, "lilas"], u: [110, 180] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Leva 40 minutos, falha às vezes, e ninguém sabe o motivo.",
+        places: { e: [110, 70, "erro"], u: [110, 180], t: [275, 70, "erro"] },
+        links: [
+          { from: "e", to: "t", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Cada teste desce para o nível mais barato que prova o mesmo.",
+        places: { e2: [110, 55], i: [110, 125, "lilas"], u2: [110, 195, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Quatro minutos. E a falha aponta a linha.",
+        places: { e2: [110, 55, "verde"], i: [110, 125, "verde"], u2: [110, 195, "verde"], t2: [275, 125, "verde"] },
+        links: [
+          { from: "i", to: "t2", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "revisao-sobre-aspas": {
+    title: "os comentários de uma revisão de código",
+    pieces: {
+      pr: { label: "Pull request", width: 102 },
+      a: { label: "Use aspas simples", width: 140 },
+      b: { label: "Falta um espaço", width: 124 },
+      d: { label: "Pagamento em dobro", width: 146 },
+      r: { label: "Revisor", width: 68 },
+      m: { label: "Prettier + ESLint", width: 140 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Doze comentários na revisão. Todos sobre aspas e espaços.",
+        places: { pr: [70, 125, "lilas"], a: [260, 80], b: [260, 170] },
+        links: [
+          { from: "pr", to: "a", tone: "neutro" },
+          { from: "pr", to: "b", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Enquanto isso, um defeito de verdade passou sem ninguém ver.",
+        places: { pr: [70, 125], a: [260, 50], b: [260, 120], d: [260, 200, "erro"] },
+        links: [
+          { from: "pr", to: "d", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O estilo vira tarefa da máquina, antes da revisão.",
+        places: { pr: [70, 80], m: [255, 80, "lilas"] },
+        links: [
+          { from: "pr", to: "m", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Sobra atenção para o que importa.",
+        places: { pr: [70, 80], m: [255, 80, "verde"], r: [70, 195, "verde"], d: [250, 195, "verde"] },
+        links: [
+          { from: "m", to: "pr", tone: "neutro" },
+          { from: "pr", to: "r", tone: "neutro" },
+          { from: "r", to: "d", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "dependencia-da-dependencia": {
+    title: "o que vem junto com um pacote",
+    pieces: {
+      app: { label: "Sua API", width: 70 },
+      p: { label: "Pacote A", width: 76 },
+      q: { label: "Pacote B", width: 76 },
+      f: { label: "Falha conhecida", width: 124 },
+      s: { label: "Scan no CI", width: 86 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Você instalou um pacote. Ele trouxe outros junto.",
+        places: { app: [60, 80, "lilas"], p: [180, 80], q: [300, 80] },
+        links: [
+          { from: "app", to: "p", tone: "neutro" },
+          { from: "p", to: "q", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Um deles tem uma falha publicada. Você nem sabia que ele existia.",
+        places: { app: [60, 80, "erro"], p: [180, 80, "erro"], q: [300, 80, "erro"], f: [280, 180, "erro"] },
+        links: [
+          { from: "app", to: "p", tone: "erro" },
+          { from: "p", to: "q", tone: "erro" },
+          { from: "q", to: "f", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O scan lê a árvore inteira, a cada mudança.",
+        places: { app: [60, 80], p: [180, 80], q: [300, 80], s: [180, 190, "lilas"] },
+        links: [
+          { from: "s", to: "app", tone: "lilas" },
+          { from: "s", to: "p", tone: "lilas" },
+          { from: "s", to: "q", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "A versão corrigida entra antes de alguém explorar.",
+        places: { app: [60, 80, "verde"], p: [180, 80, "verde"], q: [300, 80, "verde"], s: [180, 190, "verde"] },
+        links: [
+          { from: "app", to: "p", tone: "verde" },
+          { from: "p", to: "q", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "etiqueta-e-leitor": {
+    title: "uma rota marcada com @Permissions",
+    pieces: {
+      u: { label: "Visitante", width: 80 },
+      r: { label: "@Permissions", width: 108 },
+      m: { label: "refund()", width: 74 },
+      g: { label: "Guard", width: 58 },
+      no: { label: "403", width: 44 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A rota tem a etiqueta. Parece protegida.",
+        places: { u: [60, 125], r: [260, 65, "lilas"], m: [260, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Mas ninguém lê a etiqueta. O visitante entra.",
+        places: { u: [60, 125, "erro"], r: [260, 65], m: [260, 125, "erro"] },
+        links: [
+          { from: "u", to: "m", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O guard é quem lê, e compara com o usuário.",
+        places: { u: [55, 125], g: [155, 125, "lilas"], r: [275, 65, "lilas"], m: [275, 125] },
+        links: [
+          { from: "u", to: "g", tone: "neutro" },
+          { from: "g", to: "r", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Não tem a permissão? Para ali mesmo.",
+        places: { u: [55, 125], g: [155, 125, "verde"], r: [275, 65], m: [275, 125], no: [155, 205, "verde"] },
+        links: [
+          { from: "u", to: "g", tone: "neutro" },
+          { from: "g", to: "no", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "um-guard-varias-etiquetas": {
+    title: "três rotas com regras parecidas",
+    pieces: {
+      a: { label: "Rota A", width: 60 },
+      b: { label: "Rota B", width: 60 },
+      c: { label: "Rota C", width: 60 },
+      ga: { label: "AdminGuard", width: 96 },
+      gb: { label: "FinanceGuard", width: 108 },
+      gc: { label: "SupportGuard", width: 108 },
+      g: { label: "PermissionsGuard", width: 132 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada rota ganhou o seu guard, copiado do anterior.",
+        places: { a: [60, 60], b: [60, 125], c: [60, 190], ga: [260, 60, "lilas"], gb: [260, 125, "lilas"], gc: [260, 190, "lilas"] },
+        links: [
+          { from: "a", to: "ga", tone: "neutro" },
+          { from: "b", to: "gb", tone: "neutro" },
+          { from: "c", to: "gc", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Um defeito foi corrigido em dois. O terceiro ficou para trás.",
+        places: { a: [60, 60], b: [60, 125], c: [60, 190, "erro"], ga: [260, 60], gb: [260, 125], gc: [260, 190, "erro"] },
+        links: [
+          { from: "a", to: "ga", tone: "neutro" },
+          { from: "b", to: "gb", tone: "neutro" },
+          { from: "c", to: "gc", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Um guard só, e cada rota diz do que precisa.",
+        places: { a: [60, 60], b: [60, 125], c: [60, 190], g: [260, 125, "lilas"] },
+        links: [
+          { from: "a", to: "g", tone: "lilas" },
+          { from: "b", to: "g", tone: "lilas" },
+          { from: "c", to: "g", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Corrigiu uma vez, corrigiu nas três.",
+        places: { a: [60, 60, "verde"], b: [60, 125, "verde"], c: [60, 190, "verde"], g: [260, 125, "verde"] },
+        links: [
+          { from: "a", to: "g", tone: "verde" },
+          { from: "b", to: "g", tone: "verde" },
+          { from: "c", to: "g", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "modulo-com-configuracao": {
+    title: "um módulo de SMS em dois projetos",
+    pieces: {
+      a: { label: "Loja", width: 50 },
+      b: { label: "Clínica", width: 66 },
+      m1: { label: "SMS: chave da loja", width: 146 },
+      m2: { label: "SMS: cópia", width: 92 },
+      m: { label: "SmsModule", width: 90 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O módulo de SMS nasceu na loja, com a chave dela dentro.",
+        places: { a: [60, 70], m1: [250, 70, "lilas"] },
+        links: [
+          { from: "a", to: "m1", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "A clínica precisa de SMS. Copia o módulo e troca a chave.",
+        places: { a: [60, 70], m1: [250, 70, "erro"], b: [60, 180], m2: [250, 180, "erro"] },
+        links: [
+          { from: "a", to: "m1", tone: "neutro" },
+          { from: "b", to: "m2", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O módulo deixa de saber a chave. Ela chega de fora.",
+        places: { a: [60, 70], b: [60, 180], m: [260, 125, "lilas"] },
+        links: [
+          { from: "a", to: "m", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Um módulo só, e cada projeto passa a sua configuração.",
+        places: { a: [60, 70, "verde"], b: [60, 180, "verde"], m: [260, 125, "verde"] },
+        links: [
+          { from: "a", to: "m", tone: "verde" },
+          { from: "b", to: "m", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "token-e-implementacao": {
+    title: "um service que cobra o cliente",
+    pieces: {
+      s: { label: "OrdersService", width: 112 },
+      st: { label: "Stripe", width: 60 },
+      t: { label: "PaymentGateway", width: 124 },
+      sb: { label: "Sandbox", width: 70 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O service cria o Stripe com new.",
+        places: { s: [80, 125], st: [270, 125, "lilas"] },
+        links: [
+          { from: "s", to: "st", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Nos testes, ele cobra um cartão de verdade.",
+        places: { s: [80, 125, "erro"], st: [270, 125, "erro"] },
+        links: [
+          { from: "s", to: "st", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Agora ele pede pelo token. O container decide o que entregar.",
+        places: { s: [80, 55], t: [80, 140, "lilas"], st: [280, 85], sb: [280, 195] },
+        links: [
+          { from: "s", to: "t", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Em teste, o Sandbox. Em produção, o Stripe. O service não muda.",
+        places: { s: [80, 55, "verde"], t: [80, 140, "verde"], st: [280, 85], sb: [280, 195, "verde"] },
+        links: [
+          { from: "s", to: "t", tone: "verde" },
+          { from: "t", to: "sb", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "registro-automatico": {
+    title: "tarefas administrativas espalhadas pelo sistema",
+    pieces: {
+      a: { label: "Relatórios", width: 86 },
+      b: { label: "Sessões", width: 70 },
+      c: { label: "Catálogo", width: 74 },
+      r: { label: "Registro", width: 74 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada tarefa nova precisa ser incluída na lista, à mão.",
+        places: { a: [70, 60], b: [70, 125], c: [70, 190], r: [270, 125, "lilas"] },
+        links: [
+          { from: "a", to: "r", tone: "neutro" },
+          { from: "b", to: "r", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Alguém criou a do catálogo e esqueceu a lista. Ela nunca roda.",
+        places: { a: [70, 60], b: [70, 125], c: [70, 190, "erro"], r: [270, 125, "erro"] },
+        links: [
+          { from: "a", to: "r", tone: "neutro" },
+          { from: "b", to: "r", tone: "neutro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Ao iniciar, o registro sai procurando quem tem a etiqueta.",
+        places: { a: [70, 60], b: [70, 125], c: [70, 190], r: [270, 125, "lilas"] },
+        links: [
+          { from: "r", to: "a", tone: "lilas" },
+          { from: "r", to: "b", tone: "lilas" },
+          { from: "r", to: "c", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Achou as três. A próxima entra sozinha.",
+        places: { a: [70, 60, "verde"], b: [70, 125, "verde"], c: [70, 190, "verde"], r: [270, 125, "verde"] },
+        links: [
+          { from: "a", to: "r", tone: "verde" },
+          { from: "b", to: "r", tone: "verde" },
+          { from: "c", to: "r", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "singleton-com-usuario": {
+    title: "duas requisições no mesmo service",
+    pieces: {
+      a: { label: "Ana", width: 50 },
+      b: { label: "Bruno", width: 56 },
+      s: { label: "this.user", width: 80 },
+      ca: { label: "Contexto da Ana", width: 128 },
+      cb: { label: "Contexto do Bruno", width: 140 },
+      v: { label: "Bruno", width: 56 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A requisição da Ana guarda o usuário no service.",
+        places: { a: [60, 70, "lilas"], b: [60, 180], s: [240, 125, "lilas"] },
+        links: [
+          { from: "a", to: "s", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Bruno chega no meio e sobrescreve. A Ana recebe os dados dele.",
+        places: { a: [60, 70, "erro"], b: [60, 180], s: [240, 125, "erro"], v: [240, 210, "erro"] },
+        links: [
+          { from: "b", to: "s", tone: "erro" },
+          { from: "s", to: "a", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Cada requisição ganha o seu contexto.",
+        places: { a: [60, 70], b: [60, 180], ca: [245, 70, "lilas"], cb: [245, 180, "lilas"] },
+        links: [
+          { from: "a", to: "ca", tone: "lilas" },
+          { from: "b", to: "cb", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O service continua um só, e cada um vê apenas o que é seu.",
+        places: { a: [60, 70, "verde"], b: [60, 180, "verde"], ca: [245, 70, "verde"], cb: [245, 180, "verde"] },
+        links: [
+          { from: "ca", to: "a", tone: "verde" },
+          { from: "cb", to: "b", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "troca-antes-de-ligar": {
+    title: "um teste que monta a aplicação",
+    pieces: {
+      t: { label: "Teste", width: 56 },
+      app: { label: "AppModule", width: 92 },
+      pay: { label: "Pagamento real", width: 120 },
+      fk: { label: "Pagamento fake", width: 122 },
+      ok: { label: "Montou", width: 64 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O teste monta a aplicação inteira.",
+        places: { t: [50, 80, "lilas"], app: [170, 80, "lilas"], pay: [270, 190] },
+        links: [
+          { from: "t", to: "app", tone: "neutro" },
+          { from: "app", to: "pay", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Junto vem o pagamento real. O teste liga para fora.",
+        places: { t: [50, 80, "erro"], app: [170, 80], pay: [270, 190, "erro"] },
+        links: [
+          { from: "t", to: "app", tone: "neutro" },
+          { from: "app", to: "pay", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Antes de ligar, o overrideProvider troca só essa peça.",
+        places: { t: [50, 80, "lilas"], app: [170, 80], fk: [270, 190, "lilas"] },
+        links: [
+          { from: "t", to: "app", tone: "neutro" },
+          { from: "app", to: "fk", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O resto é o de verdade. Se montou aqui, monta no deploy.",
+        places: { t: [50, 80], app: [170, 80, "verde"], fk: [270, 190, "verde"], ok: [295, 80, "verde"] },
+        links: [
+          { from: "t", to: "app", tone: "neutro" },
+          { from: "app", to: "fk", tone: "neutro" },
+          { from: "app", to: "ok", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "adapter-no-meio": {
+    title: "um controller e o servidor HTTP",
+    pieces: {
+      c: { label: "Controller", width: 84 },
+      ex: { label: "Express", width: 68 },
+      fa: { label: "Fastify", width: 64 },
+      ad: { label: "Adapter", width: 70 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O controller usa o @Res() do Express direto.",
+        places: { c: [80, 125], ex: [280, 125, "lilas"] },
+        links: [
+          { from: "c", to: "ex", tone: "neutro" },
+        ],
+      },
+      {
+        good: false,
+        caption: "Trocou para o Fastify. O res é outro, e o controller quebra.",
+        places: { c: [80, 125, "erro"], ex: [280, 70], fa: [280, 185, "erro"] },
+        links: [
+          { from: "c", to: "fa", tone: "erro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O controller só devolve um valor. Quem responde é o adapter.",
+        places: { c: [60, 125], ad: [175, 125, "lilas"], ex: [290, 70], fa: [290, 185] },
+        links: [
+          { from: "c", to: "ad", tone: "lilas" },
+        ],
+      },
+      {
+        good: true,
+        caption: "Trocar o servidor é trocar uma linha no main.ts.",
+        places: { c: [60, 125, "verde"], ad: [175, 125, "verde"], ex: [290, 70], fa: [290, 185, "verde"] },
+        links: [
+          { from: "c", to: "ad", tone: "verde" },
+          { from: "ad", to: "fa", tone: "verde" },
         ],
       },
     ],

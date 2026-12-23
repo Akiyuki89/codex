@@ -9,15 +9,17 @@ export function ModuleList({ modules }: { modules: Module[] }) {
       {modules.map((module) => {
         const isPublished = module.articles.length > 0;
         const sections = module.sections.filter((section) => section.title);
+        // Sem seções com título, a prévia mostra os tópicos.
+        const outline = sections.length > 0 ? sections : module.sections.flatMap((section) => section.topics);
         const content = (
           <>
             <span className="min-w-0 flex-1">
               <span className="block text-[18px] leading-6 font-bold tracking-[-0.015em]">
                 <span className={isPublished ? "text-verde" : ""}>{module.label}</span> — {module.title}
               </span>
-              {sections.length > 0 && (
+              {outline.length > 0 && (
                 <span className="mt-1 block text-[15px] leading-6 text-texto-2">
-                  {sections.map((section) => `${twoDigits(section.number!)}. ${section.title}`).join(" · ")}
+                  {outline.map(({ title, number }) => (number ? `${twoDigits(number)}. ${title}` : title)).join(" · ")}
                 </span>
               )}
             </span>

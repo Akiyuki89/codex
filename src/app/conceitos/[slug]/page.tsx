@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, TriangleAlert } from "lucide-react";
+import { ArrowRight, TriangleAlert } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -7,6 +7,7 @@ import { CodeExample } from "@/components/article/code-example";
 import { Contents } from "@/components/article/contents";
 import { Markdown } from "@/components/article/markdown";
 import { RichText } from "@/components/article/rich-text";
+import { StepLink } from "@/components/article/step-link";
 import { DataDiagram } from "@/components/diagrams/data-diagram";
 import { visuals } from "@/components/diagrams/registry";
 import { SectionTitle } from "@/components/section-title";
@@ -16,12 +17,13 @@ import {
   concepts,
   findConcept,
   ownerOf,
+  recapHref,
   stepOf,
   twoDigits,
 } from "@/content/catalog";
 import { domains } from "@/content/domains";
 import { headingId, headingsOf, readText } from "@/content/texts";
-import type { Concept, GuidedConcept } from "@/content/types";
+import type { GuidedConcept } from "@/content/types";
 
 export const dynamicParams = false;
 
@@ -136,31 +138,13 @@ function GuidedBody({ concept }: { concept: GuidedConcept }) {
   );
 }
 
-function StepLink({ concept, direction }: { concept: Concept; direction: "previous" | "next" }) {
-  const isNext = direction === "next";
-  const Icon = isNext ? ArrowRight : ArrowLeft;
-  return (
-    <Link
-      href={conceptHref(concept.slug)}
-      rel={isNext ? "next" : "prev"}
-      className={`cartao flex items-center gap-4 p-4 ${isNext ? "justify-between sm:col-start-2" : ""}`}
-    >
-      {!isNext && <Icon size={19} aria-hidden="true" className="shrink-0 text-verde" />}
-      <span>
-        <span className="block text-[14px] leading-5">{isNext ? "Próximo tópico" : "Tópico anterior"}</span>
-        <span className="block font-bold text-texto">{concept.title}</span>
-      </span>
-      {isNext && <Icon size={19} aria-hidden="true" className="seta shrink-0" />}
-    </Link>
-  );
-}
-
 export default async function ConceptPage({ params }: PageProps<"/conceitos/[slug]">) {
   const concept = findConcept((await params).slug);
   if (!concept) notFound();
 
   const { module: currentModule, section, topic, previous, next } = stepOf(concept);
   const owner = ownerOf(currentModule);
+  const isLast = currentModule.articles.at(-1) === concept;
   const text = "authored" in concept ? readText(concept.slug) : undefined;
   const contents = [
     ...(text ? headingsOf(text).map((title) => ({ id: headingId(title), title })) : guidedSections.map(([id, title]) => ({ id, title }))),
@@ -195,12 +179,14 @@ export default async function ConceptPage({ params }: PageProps<"/conceitos/[slu
 
         {"authored" in concept ? <Markdown>{text!}</Markdown> : <GuidedBody concept={concept} />}
 
-        {(previous || next) && (
-          <nav aria-label="Ordem de estudo" className="mt-10 grid gap-3 sm:grid-cols-2">
-            {previous && <StepLink concept={previous} direction="previous" />}
-            {next && <StepLink concept={next} direction="next" />}
-          </nav>
-        )}
+        <nav aria-label="Ordem de estudo" className="mt-10 grid gap-3 sm:grid-cols-2">
+          {previous && <StepLink href={conceptHref(previous.slug)} title={previous.title} direction="previous" />}
+          {isLast ? (
+            <StepLink href={recapHref(currentModule)} title="Resumo do módulo" direction="next" label="Para fechar" />
+          ) : (
+            next && <StepLink href={conceptHref(next.slug)} title={next.title} direction="next" />
+          )}
+        </nav>
 
         <Section id="relacionados" title="Conceitos relacionados">
           <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

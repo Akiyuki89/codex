@@ -1,6 +1,6 @@
 # CODEX — Atlas da Programação
 
-Enciclopédia navegável de programação em português do Brasil, organizada em onze áreas. O conteúdo é local e tipado, e todas as páginas são geradas no build. Não há backend, banco de dados nem serviços externos.
+Enciclopédia navegável de programação em português do Brasil, organizada em treze áreas. O conteúdo é local e tipado, e todas as páginas são geradas no build. Não há backend, banco de dados nem serviços externos.
 
 Next.js 16 (App Router), React 19, TypeScript estrito, Tailwind CSS 4, Lucide React e Vitest.
 
@@ -38,8 +38,8 @@ src/
     domains.ts          áreas
     tracks.ts           tecnologias e seus módulos
     concepts/           artigos, agrupados por assunto
-    catalog.ts          junta tudo e gera o índice da busca
-    navigation.ts       monta o menu a partir do catálogo
+    catalog.ts          junta tudo e gera o índice da busca, servido em /busca.json
+    navigation.ts       monta o menu e a trilha a partir do catálogo
   components/diagrams/  SVGs e o registro que liga um id a um componente
   components/demos/     demonstrações interativas
   lib/                  lógica pura e testada
@@ -50,18 +50,23 @@ src/
 1. Em `src/content/curriculum.ts`, inclua o slug na seção e na posição em que ele deve ser estudado. O artigo só deve depender dos que vêm antes dele.
 2. Em `src/content/concepts/`, abra o arquivo da tecnologia e acrescente um item com o mesmo slug como chave. Informe `track` para ligá-lo a uma tecnologia ou omita para um conceito geral da área. Trechos entre crases viram código, e `aliases` recebe siglas e nomes alternativos, usados na busca e no índice A–Z.
 3. Se criou um arquivo, importe-o em `src/content/catalog.ts` e inclua-o em `concepts`. Enquanto faltar um artigo, `npm run typecheck` acusa erro.
-4. Rode `npm test`. Os testes conferem slugs e links e **executam os exemplos em TypeScript e JavaScript**, comparando a saída com `example.result`.
+4. Em `src/content/recaps/`, no arquivo da tecnologia ou da área, acrescente `## slug-do-artigo` e uma lista com o que lembrar dele, em uma a três frases. A página “Resumo do módulo”, que fecha cada módulo, se monta sozinha com esses textos. Sem o resumo, os testes e o build falham.
+5. Rode `npm test`. Os testes conferem slugs e links e **executam os exemplos em TypeScript e JavaScript**, comparando a saída com `example.result`.
 
 Um artigo pode seguir as seções fixas, de “O que é” a “Erro comum”, ou ser um **texto livre** em Markdown. No texto livre, informe `authored: true` no lugar dos campos das seções fixas e escreva em `src/content/texts/<slug>.md`. Cada `##` vira uma seção e entra em “Nesta página”. O título vem do catálogo, então não use `#`. Listas, citações, tabelas, links e código com linguagem (```` ```ts ````) são formatados pelo site.
 
 Recursos visuais do texto livre:
 
-- `> [!sim] Título`, `> [!nao] Título`, `> [!atencao]`, `> [!analogia] Título` e `> [!definicao]` criam avisos. Deixe uma linha `>` vazia entre o marcador e o conteúdo. Dois avisos seguidos ficam lado a lado.
+- `> [!sim] Título`, `> [!nao] Título`, `> [!atencao]`, `> [!analogia] Título` e `> [!definicao]` criam avisos. Para as leis do Manual da Idempotência do Rei, há também `> [!tatica]` e `> [!dominio]`. Deixe uma linha `>` vazia entre o marcador e o conteúdo. Dois avisos seguidos ficam lado a lado.
 - Cada `###` vira um bloco. Sem código, os blocos ficam em cartões. Use `---` para encerrar o grupo.
 - Listas só com itens curtos viram etiquetas, exceto dentro dos cartões.
 - Em `## Título — subtítulo`, a parte depois do travessão aparece menor.
+- Um bloco ```` ```arvore ```` recebe uma árvore de pastas desenhada com `├──`. Depois do nome, `# ` começa uma explicação curta. Com o slug de um artigo na primeira linha (```` ```arvore conceitos-do-mvc ````), cada item leva à sua ficha nesse artigo. Se a árvore tem uma raiz só, o nome dela não entra no caminho da ficha; com duas ou mais, como `src/` e `test/`, entra. Uma ficha `#### apps/*/Dockerfile` serve para o mesmo arquivo em todas as pastas de `apps/`.
+- `#### src/app.ts`, com o caminho a partir da raiz, cria uma ficha. O primeiro parágrafo fica sempre à vista, e o resto, até a próxima ficha ou seção, abre com um clique. Pastas terminam em `/`.
+- Uma lista com `- [ ]` vira uma lista de verificação, que o leitor pode marcar.
 - Um bloco ```` ```fluxo ````, com uma etapa por linha, vira um desenho com setas. Em ```` ```ramos ````, a primeira linha é a origem, e as demais, quem depende dela.
 - Um bloco ```` ```animacao ```` com o nome de uma cena de `src/components/demos/scenes.ts` mostra uma animação por passos. Os testes conferem se as peças cabem no palco e não se sobrepõem.
+- Um bloco ```` ```demonstracao ```` com o nome de um visual interativo de `src/components/diagrams/registry.tsx`, como `eventos`, mostra a demonstração com os controles dela. Em ```` ```diagrama ````, o mesmo registro fornece um desenho sem controles, como `isolamento-pool`.
 - Em `## S — Single Responsibility Principle`, a letra vira um selo. Um bloco ```` ```letras ````, com um desses títulos por linha, cria atalhos para as seções.
 - Blocos de código seguidos, com o nome do arquivo depois da linguagem (```` ```ts app.module.ts ````), viram abas.
 - Os artigos de Design Patterns têm três seções, nesta ordem: Definição, Código de exemplo e Animação de exemplo.
@@ -92,6 +97,8 @@ javascript: [
   },
 ],
 ```
+
+Para apontar para um artigo que mora em outro módulo, use `{ reference: "slug", title: "Título" }`.
 
 A numeração é automática. As seções continuam a contagem de um módulo para o outro, e os tópicos recomeçam em cada seção. Um módulo sem nenhum artigo aparece como “Em preparação” e não ganha página.
 

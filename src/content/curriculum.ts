@@ -10,6 +10,7 @@
  * - `{ planned: "Título" }` mostra um tópico ainda sem artigo, sem criar link.
  * - `unnumbered` serve para aberturas, como “Visão geral”. Com artigo pronto, use
  *   `{ article: "slug", unnumbered: true }`.
+ * - `{ reference: "slug", title: "Título" }` aponta para um artigo que mora em outro módulo.
  * - Módulos recebem números romanos em sequência. `number` recomeça a contagem.
  * - As seções são numeradas de forma contínua entre os módulos. Sem `title`, os
  *   tópicos ficam direto no módulo.
@@ -24,52 +25,206 @@ interface OpeningArticle {
   unnumbered: true;
 }
 
+interface ReferenceTopic {
+  reference: string;
+  title: string;
+}
+
 interface ModuleOutline {
   title: string;
   number?: number;
   sections: readonly {
     title?: string;
-    topics: readonly (string | PlannedTopic | OpeningArticle)[];
+    /** Tradução ou explicação curta do título. */
+    subtitle?: string;
+    topics: readonly (string | PlannedTopic | OpeningArticle | ReferenceTopic)[];
   }[];
 }
 
 /** Uma chave para cada tecnologia e para cada área com conceitos gerais. */
 export const curriculum = {
   // Fundamentos da Programação
+  linux: [
+    { title: "Fundamentos do Linux", sections: [] },
+    { title: "Linha de comando e shell", sections: [] },
+    { title: "Administração de sistema", sections: [] },
+    { title: "Networking", sections: [] },
+    { title: "Segurança", sections: [] },
+    { title: "Virtualização e containers", sections: [] },
+    { title: "Automação e IaC", sections: [] },
+    { title: "Monitoramento e observabilidade", sections: [] },
+    { title: "Kernel e system programming", sections: [] },
+    { title: "Troubleshooting avançado", sections: [] },
+    { title: "High availability e disaster recovery", sections: [] },
+    { title: "Cloud e DevOps", sections: [] },
+    { title: "Especialização por área", sections: [] },
+  ],
   "git-github": [
+    { title: "Fundamentos do controle de versão", sections: [] },
     {
-      title: "Fundamentos do Git",
+      title: "Operações básicas",
       sections: [
-        { title: "Registro de mudanças", topics: ["commits-no-git"] },
-        { title: "Trabalho em paralelo", topics: ["branches-e-merge"] },
+        { topics: ["commits-no-git"] },
       ],
     },
     {
-      title: "Colaboração no GitHub",
+      title: "Operações intermediárias",
       sections: [
-        { title: "Revisão de código", topics: ["pull-requests"] },
+        { topics: ["branches-e-merge"] },
+      ],
+    },
+    { title: "Branching avançado", sections: [] },
+    { title: "Colaboração e remotes", sections: [] },
+    {
+      title: "GitHub Platform",
+      sections: [
+        { topics: ["pull-requests"] },
+      ],
+    },
+    { title: "CI/CD e automação", sections: [] },
+    { title: "Segurança", sections: [] },
+    { title: "Ferramentas avançadas", sections: [] },
+    { title: "Workflows empresariais", sections: [] },
+    { title: "Integração e APIs", sections: [] },
+    { title: "Migração e backup", sections: [] },
+    { title: "Troubleshooting", sections: [] },
+    { title: "Best practices e patterns", sections: [] },
+    { title: "Especialização avançada", sections: [] },
+  ],
+  html: [
+    { title: "Introdução ao HTML", sections: [] },
+    {
+      title: "Estrutura do Documento HTML",
+      sections: [
+        {
+          topics: [
+            "estrutura-html",
+          ],
+        },
+      ],
+    },
+    { title: "Formatação de Texto", sections: [] },
+    { title: "Links e âncoras", sections: [] },
+    {
+      title: "Imagens em HTML",
+      sections: [
+        {
+          topics: [
+            { planned: "Carregamento de imagens: loading e fetchpriority" },
+          ],
+        },
+      ],
+    },
+    { title: "Tabelas em HTML", sections: [] },
+    { title: "Formulários em HTML", sections: [] },
+    {
+      title: "Elementos Semânticos",
+      sections: [
+        {
+          topics: [
+            { planned: "Área de busca: search" },
+          ],
+        },
+      ],
+    },
+    { title: "Incorporando Multimídia", sections: [] },
+    {
+      title: "Elementos Avançados",
+      sections: [
+        {
+          topics: [
+            { planned: "Caixas de diálogo: dialog e closedby" },
+            { planned: "Conteúdo sobreposto: popover" },
+            { planned: "Botões com ação declarada: command e commandfor" },
+            { planned: "Acordeões exclusivos: details e name" },
+            { planned: "Conteúdo inativo: inert" },
+            { planned: "Shadow DOM declarativo" },
+          ],
+        },
       ],
     },
   ],
-  "html-css": [
+  css: [
+    { title: "Introdução ao CSS", sections: [] },
     {
-      title: "Fundamentos do HTML",
+      title: "Dimensões e Unidades de Medida",
       sections: [
-        { title: "Estrutura da página", topics: ["estrutura-html"] },
+        {
+          topics: [
+            { planned: "Unidades de viewport: svh, lvh e dvh" },
+            { planned: "Unidades de linha: lh e rlh" },
+            { planned: "Funções matemáticas: round(), mod() e rem()" },
+            { planned: "Campos que se ajustam ao conteúdo: field-sizing" },
+          ],
+        },
       ],
     },
     {
-      title: "Fundamentos do CSS",
+      title: "Seletores, Combinadores e Especificidade",
       sections: [
-        { title: "Regras e conflitos", topics: ["seletores-e-cascata"] },
-        { title: "Tamanho e espaço", topics: ["box-model"] },
+        {
+          topics: [
+            "seletores-e-cascata",
+            { planned: "Seletor relacional: :has()" },
+            { planned: "Aninhamento de regras (CSS Nesting)" },
+            { planned: "Camadas da cascata: @layer" },
+            { planned: "Estilos com escopo: @scope" },
+          ],
+        },
       ],
     },
     {
-      title: "Layout",
+      title: "Propriedades CSS",
       sections: [
-        { title: "Posicionamento", topics: ["flexbox-e-grid"] },
-        { title: "Adaptação às telas", topics: ["design-responsivo"] },
+        {
+          topics: [
+            "box-model",
+            { planned: "Cores modernas: OKLCH, color-mix() e cores relativas" },
+            { planned: "Tema claro e escuro: color-scheme e light-dark()" },
+            { planned: "Contraste automático: contrast-color()" },
+            { planned: "Títulos equilibrados: text-wrap: balance" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Layout e Posicionamento",
+      sections: [
+        {
+          topics: [
+            "flexbox-e-grid",
+            { planned: "Subgrid" },
+            "design-responsivo",
+            { planned: "Container queries de tamanho e de estilo" },
+            { planned: "Anchor positioning" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "CSS Avançado",
+      sections: [
+        {
+          topics: [
+            { planned: "Propriedades registradas: @property" },
+            { planned: "Animações de entrada: @starting-style e transition-behavior" },
+            { planned: "View transitions" },
+            { planned: "Animações ligadas à rolagem (scroll-driven)" },
+            { planned: "Posição entre irmãos: sibling-index() e sibling-count()" },
+            { planned: "Atributos como valores: attr() com tipos" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Práticas Avançadas",
+      sections: [
+        {
+          topics: [
+            { planned: "Compatibilidade: Baseline e @supports" },
+            { planned: "Desempenho de renderização: content-visibility" },
+          ],
+        },
       ],
     },
   ],
@@ -179,7 +334,17 @@ export const curriculum = {
       title: "Estruturas de dados complexas",
       sections: [
         { title: "Notação Big-O", topics: [] },
-        { title: "Algoritmos de Ordenação", topics: [] },
+        {
+          title: "Algoritmos de Ordenação",
+          topics: [
+            "bubble-sort",
+            "selection-sort",
+            "insertion-sort",
+            "shell-sort",
+            "merge-sort",
+            "quick-sort",
+          ],
+        },
         { title: "Vetores", topics: [] },
         { title: "Recursão", topics: [] },
         { title: "Filas", topics: [] },
@@ -295,31 +460,483 @@ export const curriculum = {
   // Front-End
   react: [
     {
-      title: "Fundamentos do React",
+      title: "Introdução ao React",
       sections: [
-        { title: "Componentes", topics: ["componentes-e-props"] },
-        { title: "Interatividade", topics: ["estado-no-react"] },
+        {
+          topics: [
+            { planned: "Criando um projeto: Vite ou framework" },
+            { planned: "O que mudou no React 19" },
+          ],
+        },
       ],
     },
     {
-      title: "Sincronização com o exterior",
+      title: "Componentes",
       sections: [
-        { title: "Efeitos", topics: ["efeitos-no-react"] },
-      ],
-    },
-  ],
-  nextjs: [
-    {
-      title: "Estrutura da aplicação",
-      sections: [
-        { title: "Rotas", topics: ["app-router"] },
+        {
+          topics: [
+            "componentes-e-props",
+            { planned: "ref como prop, sem forwardRef" },
+            { planned: "Metadados da página no componente: title, meta e link" },
+          ],
+        },
       ],
     },
     {
       title: "Renderização",
       sections: [
-        { title: "Servidor e cliente", topics: ["server-components"] },
-        { title: "Momento da renderização", topics: ["estrategias-de-renderizacao"] },
+        {
+          topics: [
+            { planned: "Esconder sem perder o estado: Activity" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Hooks",
+      sections: [
+        {
+          topics: [
+            "estado-no-react",
+            "efeitos-no-react",
+          ],
+        },
+      ],
+    },
+    {
+      title: "React Router",
+      sections: [
+        {
+          topics: [
+            { planned: "Modos do React Router: Declarative, Data e Framework" },
+            { planned: "React Router 8: fim do pacote react-router-dom" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Gerenciamento de estado",
+      sections: [
+        {
+          topics: [
+            { planned: "Contexto como provider, sem Context.Provider" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Hooks avançados",
+      sections: [
+        {
+          topics: [
+            { planned: "Actions: useTransition com funções assíncronas" },
+            { planned: "Atualizações otimistas: useOptimistic" },
+            { planned: "Eventos dentro de efeitos: useEffectEvent" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Estilização",
+      sections: [
+        {
+          topics: [
+            { planned: "Folhas de estilo no componente: precedence" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "APIs",
+      sections: [
+        {
+          topics: [
+            { planned: "Busca de dados com use() e Suspense" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Formulários",
+      sections: [
+        {
+          topics: [
+            { planned: "Actions em formulários: a prop action" },
+            { planned: "Resultado e envio: useActionState" },
+            { planned: "Estado do envio: useFormStatus" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Tópicos avançados",
+      sections: [
+        {
+          topics: [
+            { planned: "React Compiler: memoização automática" },
+            { planned: "Animações entre telas: ViewTransition" },
+            { planned: "Fragment refs" },
+            { planned: "Conteúdo só do navegador: browser()" },
+          ],
+        },
+      ],
+    },
+  ],
+  nextjs: [
+    {
+      title: "Introdução ao Next.js",
+      sections: [
+        {
+          title: "Primeiros passos",
+          topics: [
+            { planned: "O que é o Next.js e quando usar" },
+            { planned: "Criação de um projeto com create-next-app" },
+            { planned: "Estrutura de pastas e arquivos" },
+            { planned: "TypeScript, ESLint e atalhos de importação" },
+          ],
+        },
+        {
+          title: "Ambiente de desenvolvimento",
+          topics: [
+            { planned: "Turbopack" },
+            { planned: "Fast Refresh" },
+            { planned: "Variáveis de ambiente no Next.js" },
+            { planned: "Next.js DevTools" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Rotas e navegação",
+      sections: [
+        {
+          title: "Rotas por arquivos",
+          topics: [
+            "app-router",
+            { planned: "Páginas e layouts" },
+            { planned: "Rotas dinâmicas e params assíncronos" },
+            { planned: "Grupos de rotas e pastas privadas" },
+          ],
+        },
+        {
+          title: "Navegação",
+          topics: [
+            { planned: "Componente Link" },
+            { planned: "useRouter, usePathname e useSearchParams" },
+            { planned: "Redirecionamentos: redirect e permanentRedirect" },
+          ],
+        },
+        {
+          title: "Estados da rota",
+          topics: [
+            { planned: "Carregamento: loading.tsx" },
+            { planned: "Erros: error.tsx e global-error.tsx" },
+            { planned: "Página não encontrada: not-found.tsx e notFound()" },
+          ],
+        },
+        {
+          title: "Rotas avançadas",
+          topics: [
+            { planned: "Rotas paralelas e default.tsx" },
+            { planned: "Rotas interceptadas e modais" },
+            { planned: "Reinício a cada navegação: template.tsx" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Server e Client Components",
+      sections: [
+        {
+          title: "Servidor e cliente",
+          topics: [
+            "server-components",
+            { planned: "A fronteira marcada por use client" },
+            { planned: "Props serializáveis e composição com children" },
+            { planned: "Provedores de contexto" },
+            { planned: "Código exclusivo do servidor: server-only" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Renderização",
+      sections: [
+        {
+          title: "Momento da renderização",
+          topics: [
+            "estrategias-de-renderizacao",
+            { planned: "Rotas geradas no build: generateStaticParams" },
+            { planned: "Dados da requisição: cookies, headers e searchParams" },
+            { planned: "Renderização na requisição: connection()" },
+          ],
+        },
+        {
+          title: "Streaming",
+          topics: [
+            { planned: "Streaming com loading.tsx e Suspense" },
+            { planned: "Casca estática e Partial Prerendering" },
+            { planned: "Erros e códigos de status durante o streaming" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Busca de dados",
+      sections: [
+        {
+          title: "Dados no servidor",
+          topics: [
+            { planned: "Busca em Server Components" },
+            { planned: "Buscas em sequência e em paralelo" },
+            { planned: "Reaproveitamento com React.cache" },
+          ],
+        },
+        {
+          title: "Dados no cliente",
+          topics: [
+            { planned: "Promise do servidor lida com use()" },
+            { planned: "SWR e TanStack Query" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cache e revalidação",
+      sections: [
+        {
+          title: "Cache Components",
+          topics: [
+            { planned: "Ativação com cacheComponents" },
+            { planned: "Diretiva use cache" },
+            { planned: "Tempo de vida: cacheLife" },
+            { planned: "Variações: use cache: private e use cache: remote" },
+          ],
+        },
+        {
+          title: "Revalidação",
+          topics: [
+            { planned: "Etiquetas: cacheTag" },
+            { planned: "updateTag e revalidateTag" },
+            { planned: "revalidatePath e refresh" },
+          ],
+        },
+        {
+          title: "ISR e modelo anterior",
+          topics: [
+            { planned: "Incremental Static Regeneration (ISR)" },
+            { planned: "Cache sem Cache Components" },
+            { planned: "Migração para Cache Components" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Alteração de dados e APIs",
+      sections: [
+        {
+          title: "Server Functions",
+          topics: [
+            { planned: "Diretiva use server" },
+            { planned: "Formulários com Server Actions" },
+            { planned: "Validação dos dados no servidor" },
+            { planned: "Envio pendente e atualização otimista" },
+            { planned: "Trabalho após a resposta: after()" },
+          ],
+        },
+        {
+          title: "Route Handlers",
+          topics: [
+            { planned: "Arquivo route.ts e métodos HTTP" },
+            { planned: "NextRequest e NextResponse" },
+            { planned: "Next.js como back-end do front-end" },
+            { planned: "Webhooks" },
+          ],
+        },
+        {
+          title: "Proxy",
+          topics: [
+            { planned: "Arquivo proxy.ts, antes chamado middleware" },
+            { planned: "Redirecionar, reescrever e alterar cabeçalhos" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Interface, mídia e SEO",
+      sections: [
+        {
+          title: "Estilos",
+          topics: [
+            { planned: "CSS Modules e estilos globais" },
+            { planned: "Tailwind CSS no Next.js" },
+            { planned: "Sass e CSS-in-JS" },
+          ],
+        },
+        {
+          title: "Imagens, fontes e scripts",
+          topics: [
+            { planned: "Imagens: next/image" },
+            { planned: "Fontes: next/font" },
+            { planned: "Scripts de terceiros: next/script" },
+            { planned: "Vídeos" },
+          ],
+        },
+        {
+          title: "Metadados e SEO",
+          topics: [
+            { planned: "metadata e generateMetadata" },
+            { planned: "Imagens de compartilhamento: ImageResponse" },
+            { planned: "sitemap.ts e robots.ts" },
+            { planned: "Dados estruturados com JSON-LD" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Autenticação e segurança",
+      sections: [
+        {
+          title: "Autenticação",
+          topics: [
+            { planned: "Cadastro e login" },
+            { planned: "Sessões sem estado e em banco de dados" },
+            { planned: "Autorização e Data Access Layer" },
+            { planned: "Autenticação com Cache Components" },
+          ],
+        },
+        {
+          title: "Proteção da aplicação",
+          topics: [
+            { planned: "Segurança em Server Actions" },
+            { planned: "Dados expostos ao cliente e DTOs" },
+            { planned: "Content Security Policy" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Performance",
+      sections: [
+        {
+          title: "Navegação instantânea",
+          topics: [
+            { planned: "Pré-carregamento de rotas (prefetching)" },
+            { planned: "Partial Prefetching" },
+            { planned: "Validação com instant" },
+            { planned: "Estado preservado com Activity" },
+            { planned: "View transitions entre rotas" },
+          ],
+        },
+        {
+          title: "Otimização do cliente",
+          topics: [
+            { planned: "Carregamento sob demanda: next/dynamic" },
+            { planned: "Análise dos pacotes" },
+            { planned: "React Compiler no Next.js" },
+            { planned: "Core Web Vitals" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Recursos avançados",
+      sections: [
+        {
+          title: "Conteúdo",
+          topics: [
+            { planned: "Internacionalização" },
+            { planned: "Markdown e MDX" },
+            { planned: "Prévia de conteúdo: Draft Mode" },
+          ],
+        },
+        {
+          title: "Tipos de aplicação",
+          topics: [
+            { planned: "Progressive Web App (PWA)" },
+            { planned: "Aplicações multi-tenant" },
+            { planned: "Micro-frontends com Multi-Zones" },
+            { planned: "Modelos de IA com resposta em streaming" },
+            { planned: "Tarefas em segundo plano" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Testes e observabilidade",
+      sections: [
+        {
+          title: "Testes",
+          topics: [
+            { planned: "Testes unitários: Vitest e Jest" },
+            { planned: "Testes E2E: Playwright e Cypress" },
+          ],
+        },
+        {
+          title: "Diagnóstico",
+          topics: [
+            { planned: "Depuração no servidor e no navegador" },
+            { planned: "Arquivo instrumentation.ts" },
+            { planned: "OpenTelemetry no Next.js" },
+            { planned: "Métricas reais: useReportWebVitals" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Build e deploy",
+      sections: [
+        {
+          title: "Build de produção",
+          topics: [
+            { planned: "next build e leitura da saída" },
+            { planned: "Cache de build no CI" },
+            { planned: "Checklist de produção" },
+          ],
+        },
+        {
+          title: "Hospedagem",
+          topics: [
+            { planned: "Plataformas e adapters" },
+            { planned: "Servidor próprio: Node.js e Docker" },
+            { planned: "Exportação estática" },
+            { planned: "CDN" },
+            { planned: "Várias instâncias: cache compartilhado e versões" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Atualização e migração",
+      sections: [
+        {
+          title: "Atualização",
+          topics: [
+            { planned: "Codemods" },
+            { planned: "Da versão 15 para a 16" },
+          ],
+        },
+        {
+          title: "Migração",
+          topics: [
+            { planned: "Do Pages Router para o App Router" },
+            { planned: "Do Create React App e do Vite para o Next.js" },
+            { planned: "Do webpack para o Turbopack" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projetos práticos e consolidação",
+      sections: [
+        {
+          title: "Projetos",
+          topics: [
+            { planned: "Blog com conteúdo em cache" },
+            { planned: "Painel com autenticação e formulários" },
+            { planned: "Loja com catálogo, carrinho e checkout" },
+          ],
+        },
       ],
     },
   ],
@@ -335,45 +952,215 @@ export const curriculum = {
   ],
   nodejs: [
     {
-      title: "Primeiros passos",
+      title: "Introdução ao Node.js",
       sections: [
-        { title: "Projeto e pacotes", topics: ["npm-e-pacotes"] },
-        { title: "Servidores", topics: ["servidor-http-no-node"] },
+        { topics: ["npm-e-pacotes"] },
       ],
     },
+    { title: "JavaScript no Node.js", sections: [] },
+    { title: "Core Modules Essenciais", sections: [] },
     {
-      title: "Aplicações em produção",
+      title: "Core Modules Intermediários",
       sections: [
-        { title: "Configuração", topics: ["variaveis-de-ambiente"] },
-        { title: "Processamento de dados", topics: ["streams"] },
+        { topics: ["streams"] },
+      ],
+    },
+    { title: "Core Modules Avançados", sections: [] },
+    {
+      title: "Desenvolvimento Web e APIs",
+      sections: [
+        { topics: ["servidor-http-no-node"] },
+      ],
+    },
+    { title: "Performance e Escalabilidade", sections: [] },
+    { title: "Segurança Avançada", sections: [] },
+    {
+      title: "Deploy e Infraestrutura",
+      sections: [
+        { topics: ["variaveis-de-ambiente"] },
       ],
     },
   ],
   nestjs: [
     {
-      title: "Estrutura da aplicação",
+      title: "Fundamentos",
       sections: [
-        { title: "Módulos e rotas", topics: ["modulos-do-nestjs", "controladores-do-nestjs"] },
+        {
+          topics: [
+            { article: "introducao-ao-nestjs", unnumbered: true },
+            "modulos-do-nestjs",
+            "injecao-de-dependencia",
+            "lifecycle-das-requisicoes",
+            "controladores-do-nestjs",
+            "pipes-do-nestjs",
+            "guards-do-nestjs",
+            "interceptors-do-nestjs",
+            "filters-do-nestjs",
+            "middlewares-do-nestjs",
+            "lifecycle-hooks-do-nestjs",
+          ],
+        },
       ],
     },
     {
-      title: "Regras e validação",
+      title: "HTTP e APIs",
       sections: [
-        { title: "Dependências", topics: ["injecao-de-dependencia"] },
-        { title: "Entrada de dados", topics: ["validacao-com-dto"] },
+        {
+          topics: [
+            "validacao-com-dto",
+            "versionamento-no-nestjs",
+            "swagger-no-nestjs",
+            "serialization-no-nestjs",
+            "paginacao-ordenacao-e-filtros-no-nestjs",
+            "tratamento-de-erros-no-nestjs",
+            "upload-de-arquivos-no-nestjs",
+            "cors-helmet-rate-limit-e-compression",
+            "cookies-sessions-e-csrf",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Persistência e Dados",
+      sections: [
+        {
+          topics: [
+            "typeorm-no-nestjs",
+            "prisma-no-nestjs",
+            "mongoose-no-nestjs",
+            "performance-de-consultas-no-nestjs",
+            "validacao-no-dominio",
+            "multi-tenancy-no-nestjs",
+            "cache-no-nestjs",
+            "armazenamento-de-arquivos-no-nestjs",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        {
+          topics: [
+            "autenticacao-no-nestjs",
+            "autorizacao-no-nestjs",
+            "gestao-de-segredos-no-nestjs",
+            "owasp-para-apis",
+            "auditoria-no-nestjs",
+            "rate-limiting-e-protecao-contra-bots",
+            "observabilidade-de-seguranca",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Assíncrono e Integrações",
+      sections: [
+        {
+          topics: [
+            "eventos-de-dominio-no-nestjs",
+            "agendamento-no-nestjs",
+            "webhooks-no-nestjs",
+            "clientes-http-no-nestjs",
+            "sse-no-nestjs",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Arquitetura e Design",
+      sections: [
+        {
+          topics: [
+            "clean-architecture-no-nestjs",
+            "cqrs-no-nestjs",
+            "transaction-boundary-e-consistencia",
+            "outbox-e-inbox",
+            "idempotencia-end-to-end",
+            "sagas",
+            "anti-corruption-layer",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Performance e Escalabilidade",
+      sections: [
+        {
+          topics: [
+            "profiling-no-nestjs",
+            "memory-leaks",
+            "backpressure",
+            "connection-pooling",
+            "hot-paths",
+            "caching-estrategico",
+            "multi-region-e-resiliencia",
+            "feature-flags-e-rollout",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Observabilidade e Operação",
+      sections: [
+        {
+          topics: [
+            "logs-estruturados",
+            "metricas-no-nestjs",
+            "tracing-no-nestjs",
+            "health-checks",
+            "alerting",
+            "runbooks",
+            "configuracao-por-ambiente",
+            "estrategias-de-deploy",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Testes e Qualidade",
+      sections: [
+        {
+          topics: [
+            "testes-unitarios-no-nestjs",
+            "testes-de-integracao",
+            "testes-e2e",
+            "testes-de-contrato",
+            "estrategia-de-testes",
+            "linters-e-formatters",
+            "analise-estatica-e-seguranca",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Internals e Extensibilidade",
+      sections: [
+        {
+          topics: [
+            "decorators-e-metadata",
+            "enhancers-avancados",
+            "dynamic-modules",
+            "custom-providers",
+            "discovery-service",
+            "escopo-de-providers",
+            "testando-modulos-do-nestjs",
+            "internals-do-nestjs",
+          ],
+        },
       ],
     },
   ],
 
   // Bibliotecas e Complementos
   sass: [
-    {
-      title: "Fundamentos do Sass",
-      sections: [
-        { title: "Sintaxe", topics: ["variaveis-e-aninhamento-no-sass"] },
-        { title: "Reutilização", topics: ["mixins-e-modulos-no-sass"] },
-      ],
-    },
+    { title: "Introdução ao Sass", sections: [] },
+    { title: "Sintaxe Básica", sections: [{ topics: ["variaveis-e-aninhamento-no-sass"] }] },
+    { title: "Mixins e Extends", sections: [{ topics: ["mixins-e-modulos-no-sass"] }] },
+    { title: "Controle de Fluxo", sections: [] },
+    { title: "Funções e Operações", sections: [] },
+    { title: "Estrutura de Diretórios", sections: [] },
+    { title: "Avançado: Arquitetura de Estilos", sections: [] },
   ],
   "styled-components": [
     {
@@ -404,10 +1191,184 @@ export const curriculum = {
   ],
   redis: [
     {
-      title: "Fundamentos do Redis",
+      title: "O Começo de Tudo: Fundamentos do Redis",
       sections: [
-        { title: "Chaves e valores", topics: ["chaves-e-expiracao-no-redis"] },
-        { title: "Tipos de dados", topics: ["estruturas-do-redis"] },
+        { title: "O que é Redis?", topics: [] },
+        { title: "Características-Chave", topics: [] },
+        { title: "Instalando o Redis", topics: [] },
+      ],
+    },
+    {
+      title: "Chaves, Tipos e Comandos: O ABC do Redis",
+      sections: [
+        { title: "Tipos de Dados", topics: ["estruturas-do-redis"] },
+        { title: "Comandos Básicos e Interação", topics: [] },
+        { title: "TTL e Expiração", topics: ["chaves-e-expiracao-no-redis"] },
+      ],
+    },
+    {
+      title: "Redis na Prática: Aplicações Comuns",
+      sections: [
+        { title: "Cache de Requisições", topics: ["cache-com-ttl-e-estrategias"] },
+        { title: "Sessões de Usuário", topics: ["sessoes-de-usuario-no-redis"] },
+        {
+          title: "Filas e Mensageria",
+          topics: [
+            "filas-com-listas-e-streams",
+            { planned: "Pub/Sub" },
+          ],
+        },
+        { title: "Sistemas de Ranking", topics: ["ranking-com-sorted-sets"] },
+      ],
+    },
+    {
+      title: "Redis com Ferramentas: Integrações Essenciais",
+      sections: [
+        {
+          title: "Redis com Linguagens Populares",
+          topics: [
+            { article: "integracoes-do-redis", unnumbered: true },
+            "redis-com-nodejs",
+            "redis-com-python",
+            "redis-com-java",
+            "redis-com-nestjs",
+          ],
+        },
+        { title: "Redis + Docker", topics: ["redis-com-docker"] },
+        {
+          title: "Redis com ORMs e Frameworks",
+          topics: [
+            "cache-de-queries-com-redis",
+            "filas-com-bull-e-redis",
+            "cache-do-django-com-redis",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Persistência e Durabilidade",
+      sections: [
+        {
+          title: "RDB e AOF",
+          topics: [
+            { planned: "RDB (Snapshotting): configuração, intervalos" },
+            { planned: "AOF (Append Only File): como funciona" },
+            { planned: "Modo híbrido (AOF + RDB)" },
+            { planned: "Reescrita automática de AOF (auto-aof-rewrite)" },
+          ],
+        },
+        {
+          title: "Backup e Restore",
+          topics: [
+            { planned: "Dump manual (SAVE, BGSAVE)" },
+            { planned: "Restauração do dump.rdb e dos arquivos AOF" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança no Redis",
+      sections: [
+        {
+          title: "Protegendo com Autenticação",
+          topics: [
+            { planned: "requirepass e AUTH" },
+            { planned: "ACLs (Access Control Lists)" },
+          ],
+        },
+        {
+          title: "Práticas de Segurança",
+          topics: [
+            { planned: "Evitar bind 0.0.0.0 sem firewall" },
+            { planned: "Uso de namespaces" },
+            { planned: "TLS/SSL nativo" },
+          ],
+        },
+        {
+          title: "Limitação e Proteção de Comandos",
+          topics: [
+            { planned: "Desabilitar comandos perigosos (CONFIG, FLUSHALL)" },
+            { planned: "Rate limiting com scripts Lua" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Escalando o Redis: Replicação, Cluster e Alta Disponibilidade",
+      sections: [
+        {
+          title: "Replicação Master-Réplica",
+          topics: [
+            { planned: "Configuração de réplica com replicaof" },
+            { planned: "Failover manual" },
+          ],
+        },
+        {
+          title: "Redis Sentinel",
+          topics: [
+            { planned: "Monitoramento e failover automático" },
+            { planned: "Eleição de novo master" },
+            { planned: "Configuração e boas práticas" },
+          ],
+        },
+        {
+          title: "Redis Cluster",
+          topics: [
+            { planned: "Sharding automático por slots" },
+            { planned: "Comandos compatíveis com cluster" },
+            { planned: "Cluster em ambiente de produção" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Monitoramento, Diagnóstico e Performance",
+      sections: [
+        {
+          title: "Ferramentas e Comandos de Diagnóstico",
+          topics: [
+            { planned: "INFO, MONITOR, SLOWLOG, CLIENT LIST" },
+            { planned: "redis-benchmark" },
+          ],
+        },
+        {
+          title: "Monitoramento com Grafana, Prometheus",
+          topics: [
+            { planned: "Exportadores Redis" },
+            { planned: "Dashboards de métricas e alertas" },
+          ],
+        },
+        {
+          title: "Ajustes de Performance",
+          topics: [
+            { planned: "Evitando KEYS e FLUSHALL em produção" },
+            { planned: "Tuning de memória e TTL" },
+            { planned: "Gerenciamento de eviction (volatile-lru, allkeys-lfu)" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Avançado e Mercado de Trabalho",
+      sections: [
+        { title: "Transações e Pipelining", topics: [{ planned: "Pipelining" }, { planned: "Transações com MULTI e EXEC" }] },
+        {
+          title: "Scripts Lua",
+          topics: [
+            { planned: "Comando EVAL" },
+            { planned: "Operações atômicas e lógicas customizadas" },
+            { planned: "Redis Functions" },
+          ],
+        },
+        {
+          title: "Redis Enterprise e Alternativas",
+          topics: [
+            { planned: "Redis Cloud" },
+            { planned: "Valkey" },
+            { planned: "KeyDB (compatível com Redis + multithread)" },
+            { planned: "Dragonfly" },
+          ],
+        },
       ],
     },
   ],
@@ -643,11 +1604,278 @@ export const curriculum = {
   ],
   aws: [
     {
-      title: "Fundamentos da AWS",
+      title: "Introdução à AWS",
       sections: [
-        { title: "Identidade e acesso", topics: ["iam-na-aws"] },
-        { title: "Armazenamento", topics: ["amazon-s3"] },
-        { title: "Computação", topics: ["aws-lambda"] },
+        { title: "Computação em nuvem", topics: [] },
+        { title: "Infraestrutura global: regiões, AZs e edge locations", topics: [] },
+        { title: "Modelo de responsabilidade compartilhada", topics: [] },
+        { title: "AWS Well-Architected Framework", topics: [] },
+      ],
+    },
+    {
+      title: "Primeiros passos na sua nova Cloud",
+      sections: [
+        {
+          title: "Base da conta AWS",
+          topics: [
+            { planned: "Usuário root e MFA" },
+            { planned: "Alertas de custo com AWS Budgets" },
+          ],
+        },
+        { title: "Solicitações de aumento de limites (Service Quotas / Support)", topics: [] },
+      ],
+    },
+    {
+      title: "Automação de Políticas e Padrões",
+      sections: [
+        {
+          title: "Arquitetura da Governança",
+          topics: [
+            { planned: "AWS Organizations" },
+            { planned: "AWS Control Tower" },
+          ],
+        },
+        { title: "Políticas de Controle: SCPs", topics: [] },
+        { title: "Controle Granular com IAM", topics: ["iam-na-aws"] },
+        { title: "Identidade Temporária e Acesso Cruzado", topics: [] },
+        { title: "AWS Config e Auditoria Automatizada", topics: [] },
+        { title: "Estratégias Avançadas e Boas Práticas", topics: [] },
+        { title: "Representação visual", topics: [] },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        { title: "Amazon Cognito", topics: [] },
+        { title: "AWS IAM Identity Center (antigo AWS SSO)", topics: [] },
+        { title: "AWS KMS (criptografia)", topics: [] },
+        {
+          title: "Segredos e configurações",
+          topics: [
+            { planned: "AWS Secrets Manager" },
+            { planned: "Parameter Store" },
+          ],
+        },
+        { title: "Proteção de aplicações web", topics: [{ planned: "AWS WAF" }, { planned: "AWS Shield" }] },
+        {
+          title: "Detecção de ameaças e vulnerabilidades",
+          topics: [
+            { planned: "Amazon GuardDuty" },
+            { planned: "Amazon Inspector" },
+            { planned: "Amazon Macie" },
+            { planned: "AWS Security Hub CSPM" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Networking e DNS",
+      sections: [
+        { title: "O que é?", topics: [] },
+        { title: "Fundamentos de VPC", topics: [{ planned: "Passo a passo: VPC com 3 AZs" }] },
+        { title: "Conectividade com Internet", topics: [] },
+        {
+          title: "Segurança de Rede",
+          topics: [
+            { planned: "Security groups e network ACLs" },
+            { planned: "AWS Network Firewall" },
+          ],
+        },
+        { title: "VPC Endpoints & Private Connectivity", topics: [] },
+        { title: "VPC-to-VPC Connectivity", topics: [{ planned: "VPC peering" }, { planned: "AWS Transit Gateway" }] },
+        {
+          title: "Hybrid Connectivity",
+          topics: [
+            { planned: "AWS Site-to-Site VPN" },
+            { planned: "AWS Direct Connect" },
+          ],
+        },
+        {
+          title: "DNS e Certificados",
+          topics: [
+            { planned: "Amazon Route 53" },
+            { planned: "AWS Certificate Manager" },
+          ],
+        },
+        {
+          title: "Elastic Load Balancing",
+          topics: [
+            { planned: "Application Load Balancer (ALB)" },
+            { planned: "Network Load Balancer (NLB)" },
+          ],
+        },
+        {
+          title: "Global Networking",
+          topics: [
+            { planned: "Amazon CloudFront" },
+            { planned: "AWS Global Accelerator" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Amazon Migration Services",
+      sections: [
+        { title: "Estratégias de Migração", topics: [] },
+        { title: "AWS Database Migration Service", topics: [] },
+        { title: "AWS Transform MGN (antigo Application Migration Service)", topics: [] },
+        { title: "AWS DataSync", topics: [] },
+        { title: "AWS Storage Gateway", topics: [] },
+        { title: "AWS Transfer Family", topics: [] },
+        { title: "Transferência física: AWS Data Transfer Terminal", topics: [] },
+      ],
+    },
+    {
+      title: "Compute, Containers e Serverless",
+      sections: [
+        { title: "Amazon Lightsail", topics: [] },
+        { title: "Amazon EC2", topics: [] },
+        { title: "AWS Elastic Beanstalk", topics: [] },
+        { title: "AWS Amplify", topics: [] },
+        { title: "Amazon ECR", topics: [] },
+        { title: "Amazon ECS", topics: [{ planned: "Containers sem servidor: AWS Fargate" }] },
+        { title: "Amazon EKS", topics: [] },
+        { title: "AWS Lambda", topics: ["aws-lambda"] },
+        { title: "Amazon API Gateway", topics: [] },
+        { title: "AWS Batch", topics: [] },
+      ],
+    },
+    {
+      title: "Amazon Storage Services",
+      sections: [
+        { title: "Amazon EBS", topics: [] },
+        { title: "Amazon EFS", topics: [] },
+        { title: "Amazon FSx", topics: [] },
+        { title: "Amazon S3", topics: ["amazon-s3", { planned: "Classes de armazenamento e ciclo de vida" }] },
+      ],
+    },
+    {
+      title: "Bancos de Dados",
+      sections: [
+        { title: "Amazon RDS", topics: [] },
+        { title: "Amazon Aurora", topics: [] },
+        { title: "Amazon DynamoDB", topics: [] },
+        { title: "Amazon ElastiCache", topics: [] },
+        { title: "Amazon Neptune", topics: [] },
+        { title: "Amazon DocumentDB", topics: [] },
+      ],
+    },
+    {
+      title: "Analytics",
+      sections: [
+        { title: "Amazon EMR", topics: [] },
+        {
+          title: "Dados em streaming",
+          topics: [
+            { planned: "Amazon Kinesis Data Streams" },
+            { planned: "Amazon Data Firehose" },
+            { planned: "Amazon MSK" },
+          ],
+        },
+        { title: "Amazon Redshift", topics: [] },
+        { title: "AWS Lake Formation", topics: [] },
+        { title: "AWS Glue", topics: [] },
+        { title: "Amazon Athena", topics: [] },
+        { title: "Amazon OpenSearch Service", topics: [] },
+      ],
+    },
+    {
+      title: "Customer Engagement",
+      sections: [
+        { title: "Amazon SES", topics: [] },
+        { title: "AWS End User Messaging (no lugar do Amazon Pinpoint)", topics: [] },
+        { title: "Amazon Chime SDK", topics: [] },
+      ],
+    },
+    {
+      title: "Application Integration",
+      sections: [
+        { title: "Amazon SNS", topics: [] },
+        { title: "Amazon SQS", topics: [] },
+        { title: "Amazon EventBridge", topics: [] },
+        { title: "AWS Step Functions", topics: [] },
+        { title: "Amazon MQ", topics: [] },
+      ],
+    },
+    {
+      title: "Inteligência Artificial e Machine Learning",
+      sections: [
+        { title: "Amazon Bedrock", topics: [] },
+        { title: "Amazon SageMaker AI", topics: [] },
+        { title: "Amazon Personalize", topics: [] },
+      ],
+    },
+    {
+      title: "Monitoramento e Logs",
+      sections: [
+        { title: "Amazon CloudWatch", topics: [] },
+        { title: "AWS X-Ray com OpenTelemetry", topics: [] },
+        { title: "AWS CloudTrail", topics: [] },
+        { title: "AWS Health e AWS Trusted Advisor", topics: [] },
+      ],
+    },
+    {
+      title: "Automações e Scripting",
+      sections: [
+        { title: "AWS CLI", topics: [{ planned: "AWS CloudShell" }] },
+        { title: "AWS SDK", topics: [] },
+        {
+          title: "Infraestrutura como Código",
+          topics: [
+            { planned: "Preparação do ambiente" },
+            { planned: "AWS CloudFormation" },
+            { planned: "AWS CDK" },
+          ],
+        },
+        { title: "AWS Systems Manager (SSM)", topics: [] },
+        {
+          title: "Entrega contínua",
+          topics: [
+            { planned: "AWS CodeBuild" },
+            { planned: "AWS CodeDeploy" },
+            { planned: "AWS CodePipeline" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Alta Disponibilidade, Tolerância a Falhas e DR",
+      sections: [
+        { title: "ASG (Auto Scaling Group)", topics: [] },
+        { title: "Multi-AZ, Multi-Region", topics: [] },
+        { title: "RTO / RPO", topics: [] },
+        { title: "Backup & Restore, Pilot Light, Warm Standby, Multi-Site", topics: [] },
+        {
+          title: "Backup e recuperação",
+          topics: [
+            { planned: "AWS Backup" },
+            { planned: "AWS Elastic Disaster Recovery" },
+          ],
+        },
+        { title: "Testes de falha: AWS Fault Injection Service", topics: [] },
+      ],
+    },
+    {
+      title: "Custos e FinOps",
+      sections: [
+        { title: "Análise de custos: AWS Cost Explorer", topics: [] },
+        {
+          title: "Modelos de compra",
+          topics: [
+            { planned: "Savings Plans e instâncias reservadas" },
+            { planned: "Instâncias Spot" },
+          ],
+        },
+        { title: "Dimensionamento: AWS Compute Optimizer", topics: [] },
+        { title: "Etiquetas e divisão de custos", topics: [] },
+      ],
+    },
+    {
+      title: "Arquiteturas e projetos",
+      sections: [
+        { title: "Aplicação web em três camadas", topics: [] },
+        { title: "API serverless", topics: [] },
+        { title: "Pipeline de dados orientado a eventos", topics: [] },
       ],
     },
   ],
@@ -717,43 +1945,184 @@ export const curriculum = {
   ],
   opentelemetry: [
     {
-      title: "Instrumentação",
+      title: "O Mapa da Observabilidade Moderna",
       sections: [
-        { title: "Traces", topics: ["rastreamento-distribuido"] },
-        { title: "Emissão de sinais", topics: ["instrumentacao-com-opentelemetry"] },
+        { title: "O que é OpenTelemetry?", topics: [] },
+        { title: "Histórico: de OpenTracing + OpenCensus → OpenTelemetry", topics: [] },
+        { title: "Vantagens de um padrão aberto", topics: [] },
+        { title: "Componentes principais: SDK, Collector, Exporters", topics: [] },
+        { title: "Quando e por que usar OpenTelemetry?", topics: [] },
       ],
     },
     {
-      title: "Coleta",
+      title: "Decifrando a Stack: Arquitetura do OpenTelemetry",
       sections: [
-        { title: "Processamento e envio", topics: ["opentelemetry-collector"] },
+        { title: "Application Instrumentation (API/SDK)", topics: [] },
+        { title: "OTel Collector: o core do processamento", topics: [] },
+        { title: "Exporters: Prometheus, Jaeger, OTLP, Grafana Tempo, Zipkin, etc.", topics: [] },
+        { title: "Pipelines: receivers, processors, exporters", topics: [] },
+        { title: "Push vs Pull: como os dados fluem", topics: [] },
+      ],
+    },
+    {
+      title: "Rastreando da Raiz: Instrumentação de Aplicações",
+      sections: [
+        { title: "Auto-instrumentação vs manual", topics: ["instrumentacao-com-opentelemetry"] },
+        { title: "Linguagens suportadas (JS, Python, Go, Java, .NET, etc.)", topics: [] },
+        { title: "Integrando com frameworks (Express, NestJS, Spring Boot, etc.)", topics: [] },
+        { title: "Exemplos de spans, context e baggage", topics: [] },
+        { title: "Instrumentação de métricas e logs", topics: [] },
+      ],
+    },
+    {
+      title: "O Coração da Telemetria: OpenTelemetry Collector",
+      sections: [
+        { title: "O que é o Collector e por que usá-lo?", topics: ["opentelemetry-collector"] },
+        { title: "Instalação via binário, Docker ou Helm", topics: [] },
+        { title: "Configurando receivers (OTLP, Prometheus, Jaeger, etc.)", topics: [] },
+        { title: "Processors úteis: batch, memory_limiter, resource", topics: [] },
+        { title: "Exportando para Grafana Tempo, Prometheus, Jaeger, etc.", topics: [] },
+        { title: "Rodando Collector em modo agent vs modo gateway", topics: [] },
+      ],
+    },
+    {
+      title: "O Domínio dos Dados: Traces, Métricas e Logs",
+      sections: [
+        { title: "Diferença entre trace, span, log e métrica", topics: [] },
+        { title: "Estrutura de um trace distribuído", topics: ["rastreamento-distribuido"] },
+        { title: "Exemplos de métricas OTel: http.server.request.duration, db.client.operation.duration", topics: [] },
+        { title: "Enriquecimento com atributos (attributes/tags)", topics: [] },
+        { title: "Uso de context propagation entre microsserviços", topics: [] },
+      ],
+    },
+    {
+      title: "Visualizando o Invisível: Integração com Backends",
+      sections: [
+        { title: "Exportando traces para Jaeger", topics: [] },
+        { title: "Exportando métricas para Prometheus e visualizando no Grafana", topics: [] },
+        { title: "Tempo vs Jaeger: qual usar?", topics: [] },
+        { title: "Enviando logs para Loki", topics: [] },
+        { title: "Exporters OTLP vs específicos (Prometheus, Zipkin)", topics: [] },
+      ],
+    },
+    {
+      title: "CI/CD Observável: OTel no Pipeline",
+      sections: [
+        { title: "Coletando métricas e traces de builds e testes", topics: [] },
+        { title: "Observabilidade em pipelines CI/CD com GitHub Actions ou GitLab CI", topics: [] },
+        { title: "Publicação de telemetria em ambientes de staging e prod", topics: [] },
+        { title: "Validando dados com otel-cli e health checks", topics: [] },
+      ],
+    },
+    {
+      title: "OpenTelemetry no Kubernetes (K8s All-In)",
+      sections: [
+        { title: "Rodando o Collector via Helm (otel-operator)", topics: [] },
+        { title: "Exportando métricas de pods, containers e nodes", topics: [] },
+        { title: "Sidecar vs DaemonSet vs Agent Mode", topics: [] },
+        { title: "Instrumentação automática em workloads", topics: [] },
+        { title: "Integração com kube-prometheus-stack", topics: [] },
+      ],
+    },
+    {
+      title: "Boas Práticas de Instrumentação",
+      sections: [
+        { title: "Evitando spans em excesso (overhead)", topics: [] },
+        { title: "Como escolher o que rastrear", topics: [] },
+        { title: "Nomeação de spans e métricas com semântica", topics: [] },
+        { title: "Coleta de logs estruturados (JSON, correlation IDs)", topics: [] },
+        { title: "Práticas para produção: sampling, rate limiting", topics: [] },
+      ],
+    },
+    {
+      title: "Debugando a Telemetria",
+      sections: [
+        { title: "Logs do Collector", topics: [] },
+        { title: "Verificando se métricas/spans estão chegando", topics: [] },
+        { title: "TraceID e propagação quebrada", topics: [] },
+        { title: "Ferramentas úteis: otel-cli, curl, tcollector", topics: [] },
+        { title: "Troubleshooting de exportação (timeout, erro 404/500)", topics: [] },
+      ],
+    },
+    {
+      title: "Observabilidade com Segurança",
+      sections: [
+        { title: "Transmissão segura via TLS", topics: [] },
+        { title: "OTLP sobre gRPC ou HTTPS", topics: [] },
+        { title: "Filtragem de dados sensíveis", topics: [] },
+        { title: "Autenticação e autorização nos backends", topics: [] },
+        { title: "Segurança no Collector", topics: [] },
+      ],
+    },
+    {
+      title: "Preparando para Escalar",
+      sections: [
+        { title: "Collector horizontal + escalabilidade com Kubernetes", topics: [] },
+        { title: "Uso de OTLP ingest com backends escaláveis (Tempo, Prometheus Remote Write, etc.)", topics: [] },
+        { title: "Multi-tenant com labels e atributos", topics: [] },
+        { title: "Partitioning por serviço ou namespace", topics: [] },
+        { title: "Armazenamento de longa duração com ClickHouse, S3, etc.", topics: [] },
       ],
     },
   ],
   "prometheus-grafana": [
+    { title: "A Jornada Começa: Introdução à Observabilidade", sections: [] },
     {
-      title: "Métricas",
+      title: "Despertando o Guardião das Métricas: Fundamentos do Prometheus",
       sections: [
-        { title: "Coleta", topics: ["metricas-do-prometheus"] },
-        { title: "Consultas", topics: ["promql"] },
+        { topics: ["metricas-do-prometheus"] },
+      ],
+    },
+    { title: "Montando a Torre de Vigilância: Instalação e Configuração", sections: [] },
+    { title: "Extraindo Métricas do Submundo: Exporters e Instrumentação", sections: [] },
+    {
+      title: "A Arte de Consultar: PromQL do Básico ao Avançado",
+      sections: [
+        { topics: ["promql"] },
       ],
     },
     {
-      title: "Painéis e alertas",
+      title: "O Alarme Tocou: Alertas com Prometheus e Alertmanager",
       sections: [
-        { title: "Visualização", topics: ["paineis-no-grafana"] },
-        { title: "Notificação", topics: ["alertas-no-prometheus"] },
+        { topics: ["alertas-no-prometheus"] },
       ],
     },
+    { title: "O Mago dos Dashboards: Entrando no Mundo do Grafana", sections: [] },
+    {
+      title: "Painéis que Encantam: Visualizações no Grafana",
+      sections: [
+        { topics: ["paineis-no-grafana"] },
+      ],
+    },
+    { title: "Grafana Power-Up: Funcionalidades Avançadas", sections: [] },
+    { title: "Conectando o Universo: Integrações e Observabilidade Fullstack", sections: [] },
+    { title: "Boas Práticas e Armadilhas Comuns", sections: [] },
+    { title: "Mente do Observador: Performance, Debug e Troubleshooting", sections: [] },
+    { title: "Segurança no Observatório", sections: [] },
+    { title: "Pronto para a Escala: Deploy Prod Ready", sections: [] },
   ],
   sonarqube: [
+    { title: "Sementes da Qualidade: Fundamentos do SonarQube", sections: [] },
+    { title: "Preparando o Terreno: Instalação e Configuração", sections: [] },
+    { title: "Guardiões da Qualidade: Autenticação e Segurança", sections: [] },
     {
-      title: "Qualidade contínua",
+      title: "O Laboratório da Qualidade: Análise de Código",
       sections: [
-        { title: "Análise do código", topics: ["analise-com-sonarqube"] },
-        { title: "Critérios de aprovação", topics: ["quality-gate"] },
+        { topics: ["analise-com-sonarqube"] },
       ],
     },
+    {
+      title: "Sinal Verde: Qualidade no CI/CD",
+      sections: [
+        { topics: ["quality-gate"] },
+      ],
+    },
+    { title: "Código sob a Lupa: Regras, Plugins e Extensões", sections: [] },
+    { title: "Métricas que Contam Histórias", sections: [] },
+    { title: "Detetive de Problemas: Troubleshooting e Logs", sections: [] },
+    { title: "Sonar para Todos: Multi-Projetos e Escalabilidade", sections: [] },
+    { title: "Sempre em Evolução: Manutenção e Atualizações", sections: [] },
+    { title: "Kit DevOps Pro: Dicas, Hacks e Casos de Uso", sections: [] },
   ],
 
   // Arquitetura de Software
@@ -813,22 +2182,96 @@ export const curriculum = {
       ],
     },
     {
-      title: "Organização do código",
+      title: "Arquiteturas",
       sections: [
-        { title: "Camadas", topics: ["arquitetura-em-camadas"] },
+        {
+          title: "Arquitetura MVC",
+          topics: [
+            { article: "introducao-a-arquitetura-mvc", unnumbered: true },
+            "estrutura-base-do-mvc",
+            "conceitos-do-mvc",
+          ],
+        },
+        {
+          title: "Arquitetura em Camadas",
+          topics: [
+            "arquitetura-em-camadas",
+          ],
+        },
+        {
+          title: "Arquitetura Hexagonal",
+          topics: [
+            { article: "introducao-a-arquitetura-hexagonal", unnumbered: true },
+            "estrutura-base-da-hexagonal",
+            "conceitos-da-hexagonal",
+          ],
+        },
+        {
+          title: "Domain-Driven Design (DDD)",
+          topics: [
+            { article: "introducao-ao-ddd", unnumbered: true },
+            "estrutura-base-do-ddd",
+            "conceitos-do-ddd",
+          ],
+        },
+        {
+          title: "Arquitetura de Microsserviços",
+          topics: [
+            { article: "monolito-e-microsservicos", unnumbered: true },
+            "estrutura-base-dos-microsservicos",
+            "conceitos-dos-microsservicos",
+            "api-gateway",
+          ],
+        },
+        {
+          title: "Arquitetura Orientada a Eventos (EDA)",
+          topics: [
+            { article: "arquitetura-orientada-a-eventos", unnumbered: true },
+            "estrutura-base-da-eda",
+            "conceitos-da-eda",
+            "idempotencia",
+          ],
+        },
+        {
+          title: "Arquitetura Multi-Tenant",
+          topics: [
+            { article: "introducao-a-arquitetura-multi-tenant", unnumbered: true },
+            "estrutura-base-da-multi-tenant",
+            "conceitos-da-multi-tenant",
+          ],
+        },
       ],
     },
     {
-      title: "Divisão do sistema",
+      title: "Resiliência e Tolerância a Falhas",
       sections: [
-        { title: "Estilos de arquitetura", topics: ["monolito-e-microsservicos"] },
-        { title: "Comunicação entre serviços", topics: ["api-gateway", "arquitetura-orientada-a-eventos"] },
+        {
+          topics: [
+            { planned: "Introdução", unnumbered: true },
+            "circuit-breaker",
+            { planned: "Retry com backoff" },
+            { planned: "Bulkhead Isolation" },
+            { planned: "Graceful degradation" },
+            { planned: "Feature Flags" },
+            { planned: "Dead Letter Queues" },
+            { planned: "Outbox Pattern" },
+          ],
+        },
       ],
     },
     {
-      title: "Sistemas distribuídos",
+      title: "Migração e modernização de sistemas",
       sections: [
-        { title: "Tolerância a falhas", topics: ["idempotencia", "circuit-breaker"] },
+        {
+          topics: [
+            { planned: "Introdução", unnumbered: true },
+            { planned: "Strangler Fig Pattern" },
+            { planned: "Anti-Corruption Layer" },
+            { planned: "Shadow Traffic" },
+            { planned: "Blue/Green" },
+            { planned: "Canary Deployments" },
+          ],
+        },
       ],
     },
   ],
@@ -991,76 +2434,913 @@ export const curriculum = {
   // Variantes do Programador
   matematica: [
     {
-      title: "Lógica",
+      title: "Pré-Cálculo",
       sections: [
-        { title: "Verdadeiro e falso", topics: ["logica-booleana"] },
+        { title: "Fundamentos da Matemágica: A Base do Pré-Cálculo", topics: ["logica-booleana"] },
+        { title: "Transformações e Relações: Entendendo as Funções", topics: [] },
+        { title: "Funções que Dominam o Mundo", topics: ["potencias-e-logaritmos"] },
+        { title: "Trigonometria", topics: [] },
+        { title: "Raciocínio Avançado", topics: [] },
+        { title: "Ferramentas do Vidente Matemático", topics: [] },
       ],
     },
     {
-      title: "Números",
+      title: "Cálculo",
       sections: [
-        { title: "Crescimento", topics: ["potencias-e-logaritmos"] },
-        { title: "Incerteza", topics: ["probabilidade"] },
+        { title: "Cálculo 1", topics: [] },
+        { title: "Cálculo 2", topics: [] },
+        { title: "Cálculo 3", topics: [] },
+        { title: "Cálculo 4", topics: [] },
+      ],
+    },
+    {
+      title: "Geometria Analítica e Álgebra Linear",
+      sections: [
+        { title: "Fundamentos no plano cartesiano", topics: [] },
+        { title: "Vetores na geometria", topics: [] },
+        { title: "Estudo da reta", topics: [] },
+        { title: "Circunferência", topics: [] },
+        { title: "Cônicas", topics: [] },
+        { title: "Geometria no espaço", topics: [] },
+        { title: "Posições relativas", topics: [] },
+        { title: "Produtos vetoriais", topics: [] },
+        { title: "Mudança de referencial", topics: [] },
+        { title: "Superfícies quádricas", topics: [] },
+        { title: "Tópicos avançados de Geometria Analítica", topics: [] },
+        { title: "Fundamentos da Álgebra Linear", topics: [] },
+        { title: "Sistemas lineares", topics: [] },
+        { title: "Matrizes", topics: [] },
+        { title: "Determinantes", topics: [] },
+        { title: "Espaços vetoriais", topics: [] },
+        { title: "Dependência e independência linear", topics: [] },
+        { title: "Transformações lineares", topics: [] },
+        { title: "Produto interno e ortogonalidade", topics: [] },
+        { title: "Ortogonalização", topics: [] },
+        { title: "Autovalores e autovetores", topics: [] },
+        { title: "Diagonalização", topics: [] },
+        { title: "Tópicos avançados de Álgebra Linear", topics: [] },
+      ],
+    },
+    {
+      title: "Análise Combinatória, Probabilidade e Estatística",
+      sections: [
+        { title: "Análise Combinatória do básico ao avançado", topics: [] },
+        { title: "Probabilidade do básico ao avançado", topics: ["probabilidade"] },
+        { title: "Estatística do básico ao avançado", topics: [] },
       ],
     },
   ],
   "trafego-pago": [
     {
-      title: "Fundamentos de tráfego pago",
+      title: "Fundamentos",
       sections: [
-        { title: "Estrutura dos anúncios", topics: ["campanhas-e-leilao"] },
-        { title: "Análise de resultados", topics: ["metricas-de-anuncios"] },
+        { topics: ["campanhas-e-leilao"] },
       ],
     },
     {
-      title: "Medição",
+      title: "Tracking & Mensuração",
       sections: [
-        { title: "Conversões", topics: ["rastreamento-de-conversoes"] },
+        { topics: ["metricas-de-anuncios", "rastreamento-de-conversoes"] },
       ],
     },
+    { title: "As principais fontes", sections: [] },
+    { title: "Segmentação", sections: [] },
   ],
   python: [
     {
-      title: "Fundamentos do Python",
+      title: "Primeiros passos",
       sections: [
-        { title: "Primeiros passos", topics: ["sintaxe-do-python"] },
-        { title: "Coleções", topics: ["listas-e-dicionarios"] },
+        { title: "Instalação e ambiente", topics: [] },
+        { title: "Editor e ferramentas", topics: [] },
+        { title: "Execução de programas", topics: [] },
+        { title: "Conceitos iniciais importantes", topics: [] },
       ],
     },
     {
-      title: "Recursos avançados",
+      title: "Fundamentos da linguagem",
       sections: [
-        { title: "Processamento sob demanda", topics: ["geradores-em-python"] },
+        { title: "Sintaxe básica", topics: ["sintaxe-do-python"] },
+        { title: "Variáveis e atribuição", topics: [] },
+        { title: "Tipos primitivos", topics: [] },
+        { title: "Operadores", topics: [] },
+        { title: "Entrada e saída", topics: [] },
+        { title: "Conversão de tipos", topics: [] },
+        { title: "Strings no básico", topics: [] },
+      ],
+    },
+    {
+      title: "Controle de fluxo",
+      sections: [
+        { title: "Condicionais", topics: [] },
+        { title: "Verdadeiro e falso em Python", topics: [] },
+        { title: "Laços de repetição", topics: [] },
+        { title: "Controle de laços", topics: [] },
+        { title: "Boas práticas de lógica", topics: [] },
+      ],
+    },
+    {
+      title: "Estruturas de dados",
+      sections: [
+        { title: "Listas", topics: ["listas-e-dicionarios"] },
+        { title: "Tuplas", topics: [] },
+        { title: "Dicionários", topics: [] },
+        { title: "Conjuntos", topics: [] },
+        { title: "Strings em profundidade", topics: [] },
+        { title: "Estruturas aninhadas", topics: [] },
+        { title: "Iteração: avançando um pouco", topics: [] },
+      ],
+    },
+    {
+      title: "Funções e modularização",
+      sections: [
+        { title: "Funções", topics: [] },
+        { title: "Tipos de argumentos", topics: [] },
+        { title: "Escopo", topics: [] },
+        { title: "Funções como bloco de reutilização", topics: [] },
+        { title: "Documentação básica", topics: [] },
+        { title: "Módulos", topics: [] },
+        { title: "Pacotes", topics: [] },
+      ],
+    },
+    {
+      title: "Arquivos e tratamento de erros",
+      sections: [
+        { title: "Arquivos", topics: [] },
+        { title: "Leitura e escrita", topics: [] },
+        { title: "Formatos comuns", topics: [] },
+        { title: "Tratamento de exceções", topics: [] },
+        { title: "Erros comuns", topics: [] },
+        { title: "Validação de dados", topics: [] },
+      ],
+    },
+    {
+      title: "Orientação a objetos",
+      sections: [
+        { title: "Conceitos de OOP", topics: [] },
+        { title: "Construção de classes", topics: [] },
+        { title: "Encapsulamento", topics: [] },
+        { title: "Herança", topics: [] },
+        { title: "Polimorfismo", topics: [] },
+        { title: "Métodos especiais", topics: [] },
+        { title: "Composição vs herança", topics: [] },
+        { title: "Dataclasses", topics: [] },
+      ],
+    },
+    {
+      title: "Recursos da linguagem",
+      sections: [
+        { title: "Compreensões", topics: [] },
+        { title: "Funções lambda", topics: [] },
+        { title: "Iteradores e iteráveis", topics: [] },
+        { title: "Geradores", topics: ["geradores-em-python"] },
+        { title: "Desempacotamento", topics: [] },
+        { title: "Decorators", topics: [] },
+        { title: "Closures", topics: [] },
+        { title: "Recursão", topics: [] },
+        { title: "Ordenação e chave customizada", topics: [] },
+        { title: "Tipagem em Python", topics: [] },
+        { title: "Boas práticas de escrita", topics: [] },
+      ],
+    },
+    {
+      title: "Biblioteca padrão",
+      sections: [
+        { title: "os e pathlib", topics: [] },
+        { title: "sys", topics: [] },
+        { title: "datetime", topics: [] },
+        { title: "math e statistics", topics: [] },
+        { title: "random", topics: [] },
+        { title: "collections", topics: [] },
+        { title: "itertools", topics: [] },
+        { title: "functools", topics: [] },
+        { title: "json, csv, re", topics: [] },
+        { title: "subprocess", topics: [] },
+      ],
+    },
+    {
+      title: "Testes e qualidade",
+      sections: [
+        { title: "Testes automatizados", topics: [] },
+        { title: "Ferramentas de teste", topics: [] },
+        { title: "Qualidade de código", topics: [] },
+        { title: "Ferramentas úteis", topics: [] },
+        { title: "Design de código", topics: [] },
+        { title: "Logging", topics: [] },
+        { title: "Configuração e ambiente", topics: [] },
+      ],
+    },
+    {
+      title: "Banco de dados e web",
+      sections: [
+        { title: "Integração com banco", topics: [] },
+        { title: "Bibliotecas", topics: [] },
+        { title: "ORM", topics: [] },
+        { title: "Modelagem de dados", topics: [] },
+        { title: "Flask", topics: [] },
+      ],
+    },
+    {
+      title: "Concorrência e assincronia",
+      sections: [
+        { title: "Processos vs threads", topics: [] },
+        { title: "threading", topics: [] },
+        { title: "multiprocessing", topics: [] },
+        { title: "Programação assíncrona", topics: [] },
+        { title: "asyncio", topics: [] },
+      ],
+    },
+    {
+      title: "Python em produção",
+      sections: [
+        { title: "Refatoração", topics: [] },
+        { title: "Performance", topics: [] },
+        { title: "Segurança", topics: [] },
+        { title: "Deploy e operação", topics: [] },
+      ],
+    },
+    {
+      title: "Python avançado",
+      sections: [
+        { title: "Internals do Python", topics: [] },
+        { title: "Gerenciamento de memória", topics: [] },
+        { title: "Data model do Python", topics: [] },
+        { title: "Metaprogramação", topics: [] },
+        { title: "Tipagem avançada", topics: [] },
+        { title: "Empacotamento profissional", topics: [] },
       ],
     },
   ],
   cpp: [
     {
-      title: "Fundamentos do C++",
+      title: "Fundamentos da linguagem C++",
       sections: [
-        { title: "Primeiros passos", topics: ["compilacao-em-cpp"] },
+        { topics: ["compilacao-em-cpp"] },
       ],
     },
     {
-      title: "Memória",
+      title: "Gerenciamento de memória",
       sections: [
-        { title: "Acesso a valores", topics: ["referencias-e-ponteiros"] },
-        { title: "Gestão de recursos", topics: ["raii-em-cpp"] },
+        { topics: ["referencias-e-ponteiros", "raii-em-cpp"] },
       ],
     },
+    { title: "Orientação a objetos e C++ moderno", sections: [] },
+    { title: "Standard Library e estruturas de dados", sections: [] },
+    { title: "Matemática aplicada ao desenvolvimento de jogos", sections: [] },
+    { title: "Engenharia de performance e otimização", sections: [] },
+    { title: "Concorrência e processamento paralelo", sections: [] },
+    { title: "Arquitetura de software em C++", sections: [] },
+    { title: "Fundamentos de Game Engine Architecture", sections: [] },
+    { title: "Computação gráfica e renderização", sections: [] },
+    { title: "Física, colisões e simulação", sections: [] },
+    { title: "Gameplay Programming", sections: [] },
+    { title: "Inteligência artificial para jogos", sections: [] },
+    { title: "Animação e sistemas audiovisuais", sections: [] },
+    { title: "Desenvolvimento multiplayer e networking", sections: [] },
+    { title: "Mundos abertos e geração procedural", sections: [] },
+    { title: "Serialização, persistência e Asset Pipeline", sections: [] },
+    { title: "Scripting, extensibilidade e modding", sections: [] },
+    { title: "Game Engine Editor e ferramentas", sections: [] },
+    { title: "Desenvolvimento multiplataforma", sections: [] },
+    { title: "Build Systems, tooling e DevOps", sections: [] },
+    { title: "Testes, debugging e observabilidade", sections: [] },
+    { title: "Unreal Engine com C++", sections: [] },
+    { title: "Outras engines e frameworks", sections: [] },
+    { title: "Arquitetura de uma Game Engine própria", sections: [] },
+    { title: "Projetos práticos e consolidação", sections: [] },
   ],
   lua: [
     {
-      title: "Fundamentos da Lua",
+      title: "Fundamentos da linguagem Lua",
       sections: [
-        { title: "Primeiros passos", topics: ["sintaxe-da-lua"] },
-        { title: "Estrutura de dados", topics: ["tabelas-em-lua"] },
+        { topics: ["sintaxe-da-lua"] },
+      ],
+    },
+    { title: "Funções e programação funcional", sections: [] },
+    {
+      title: "Tables e estruturas de dados",
+      sections: [
+        { topics: ["tabelas-em-lua"] },
       ],
     },
     {
-      title: "Objetos",
+      title: "Metatables, metaprogramação e orientação a objetos",
       sections: [
-        { title: "Metatabelas", topics: ["metatabelas-em-lua"] },
+        { topics: ["metatabelas-em-lua"] },
+      ],
+    },
+    { title: "Biblioteca padrão e modularização", sections: [] },
+    { title: "Coroutines, concorrência e sistemas assíncronos", sections: [] },
+    { title: "Internals, memória e performance", sections: [] },
+    { title: "Arquitetura de software em Lua", sections: [] },
+    { title: "Matemática aplicada a jogos", sections: [] },
+    { title: "Game scripting e arquitetura de engines", sections: [] },
+    { title: "Gameplay Programming", sections: [] },
+    { title: "Inteligência artificial para jogos", sections: [] },
+    { title: "Física, animações, áudio e interface", sections: [] },
+    { title: "Multiplayer e networking", sections: [] },
+    { title: "Persistência, conteúdo e geração procedural", sections: [] },
+    { title: "Integração avançada Lua/C e Lua/C++", sections: [] },
+    { title: "Modding e extensibilidade", sections: [] },
+    { title: "Segurança de scripting e isolamento", sections: [] },
+    { title: "Engines e frameworks Lua", sections: [] },
+    { title: "Testes, debugging e observabilidade", sections: [] },
+    { title: "Tooling, qualidade e distribuição", sections: [] },
+    { title: "Arquitetura de um framework de scripting próprio", sections: [] },
+    { title: "Projetos práticos e consolidação", sections: [] },
+  ],
+  go: [
+    {
+      title: "Introdução ao Go",
+      sections: [
+        {
+          title: "Primeiros passos",
+          topics: [
+            { planned: "O que é Go e onde é usado" },
+            { planned: "Instalação e editor" },
+            { planned: "Primeiro programa: package main e func main" },
+            { planned: "go run, go build e go fmt" },
+          ],
+        },
+        {
+          title: "Organização do código",
+          topics: [
+            { planned: "Pacotes e nomes exportados" },
+            { planned: "Módulos e go.mod" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Fundamentos da linguagem",
+      sections: [
+        {
+          title: "Variáveis e tipos",
+          topics: [
+            { planned: "Variáveis e valor zero" },
+            { planned: "Tipos básicos e conversões" },
+            { planned: "Constantes e iota" },
+            { planned: "Saída formatada com fmt" },
+          ],
+        },
+        {
+          title: "Controle de fluxo",
+          topics: [
+            { planned: "if e switch" },
+            { planned: "for e range" },
+            { planned: "defer" },
+          ],
+        },
+        {
+          title: "Funções",
+          topics: [
+            { planned: "Parâmetros e múltiplos retornos" },
+            { planned: "Funções variádicas" },
+            { planned: "Funções anônimas e closures" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Estruturas de dados",
+      sections: [
+        {
+          title: "Coleções",
+          topics: [
+            { planned: "Arrays e slices" },
+            { planned: "Crescimento de slices: len, cap e append" },
+            { planned: "Maps" },
+            { planned: "Strings, bytes e runes" },
+            { planned: "Pacotes slices e maps" },
+          ],
+        },
+        {
+          title: "Structs e ponteiros",
+          topics: [
+            { planned: "Structs" },
+            { planned: "Ponteiros" },
+            { planned: "new e make" },
+            { planned: "Tags de struct" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Métodos, interfaces e composição",
+      sections: [
+        {
+          title: "Métodos",
+          topics: [
+            { planned: "Métodos e receptores" },
+            { planned: "Receptor por valor ou por ponteiro" },
+            { planned: "Composição com embedding" },
+          ],
+        },
+        {
+          title: "Interfaces",
+          topics: [
+            { planned: "Interfaces implícitas" },
+            { planned: "Type assertion e type switch" },
+            { planned: "Interfaces pequenas: io.Reader e io.Writer" },
+            { planned: "Interfaces e nil" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Tratamento de erros",
+      sections: [
+        {
+          title: "Erros como valores",
+          topics: [
+            { planned: "O tipo error" },
+            { planned: "Contexto com %w" },
+            { planned: "Erros próprios" },
+            { planned: "errors.Is, errors.As e errors.AsType" },
+          ],
+        },
+        {
+          title: "Falhas graves",
+          topics: [
+            { planned: "panic e recover" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Generics e iteradores",
+      sections: [
+        {
+          title: "Generics",
+          topics: [
+            { planned: "Funções genéricas" },
+            { planned: "Restrições de tipo" },
+            { planned: "Tipos e métodos genéricos" },
+          ],
+        },
+        {
+          title: "Iteradores",
+          topics: [
+            { planned: "range sobre funções" },
+            { planned: "iter.Seq e iter.Seq2" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Concorrência",
+      sections: [
+        {
+          title: "Goroutines e channels",
+          topics: [
+            { planned: "Goroutines" },
+            { planned: "Channels" },
+            { planned: "Channels com buffer e fechamento" },
+            { planned: "select" },
+          ],
+        },
+        {
+          title: "Sincronização",
+          topics: [
+            { planned: "sync.WaitGroup" },
+            { planned: "Mutex e RWMutex" },
+            { planned: "Operações atômicas" },
+            { planned: "Detector de condições de corrida" },
+          ],
+        },
+        {
+          title: "Padrões de concorrência",
+          topics: [
+            { planned: "Cancelamento e prazos com context" },
+            { planned: "Worker pool" },
+            { planned: "Pipeline" },
+            { planned: "Vazamento de goroutines" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Biblioteca padrão",
+      sections: [
+        {
+          title: "Arquivos e dados",
+          topics: [
+            { planned: "Leitura e escrita com io e bufio" },
+            { planned: "Arquivos com os e os.Root" },
+            { planned: "JSON com encoding/json/v2" },
+            { planned: "Datas e durações com time" },
+            { planned: "Identificadores com uuid" },
+          ],
+        },
+        {
+          title: "Aplicações",
+          topics: [
+            { planned: "Argumentos com flag" },
+            { planned: "Logs estruturados com log/slog" },
+            { planned: "Arquivos embutidos com embed" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "APIs e web",
+      sections: [
+        {
+          title: "Servidor HTTP",
+          topics: [
+            { planned: "Handlers com net/http" },
+            { planned: "Rotas com método e parâmetros" },
+            { planned: "Middlewares" },
+            { planned: "Timeouts e encerramento gracioso" },
+          ],
+        },
+        {
+          title: "Construção de APIs",
+          topics: [
+            { planned: "API REST com JSON" },
+            { planned: "Validação de entrada" },
+            { planned: "Cliente HTTP" },
+            { planned: "Páginas com html/template" },
+            { planned: "Frameworks: quando usar" },
+            { planned: "gRPC em Go" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Banco de dados",
+      sections: [
+        {
+          title: "database/sql",
+          topics: [
+            { planned: "Conexão e pool" },
+            { planned: "Consultas com parâmetros" },
+            { planned: "Transações" },
+            { planned: "Cancelamento de consultas" },
+          ],
+        },
+        {
+          title: "Ferramentas",
+          topics: [
+            { planned: "Migrações" },
+            { planned: "SQL direto, geração de código ou ORM" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Testes e qualidade",
+      sections: [
+        {
+          title: "Testes",
+          topics: [
+            { planned: "Primeiro teste com testing" },
+            { planned: "Testes em tabela e subtestes" },
+            { planned: "Testes de HTTP com httptest" },
+            { planned: "Código concorrente com testing/synctest" },
+            { planned: "Fuzzing" },
+            { planned: "Cobertura" },
+          ],
+        },
+        {
+          title: "Qualidade do código",
+          topics: [
+            { planned: "go vet e go fix" },
+            { planned: "Linters" },
+            { planned: "Vulnerabilidades com govulncheck" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Performance e runtime",
+      sections: [
+        {
+          title: "Medição",
+          topics: [
+            { planned: "Benchmarks com b.Loop" },
+            { planned: "Profiling com pprof" },
+            { planned: "Rastreamento com runtime/trace" },
+          ],
+        },
+        {
+          title: "Como o runtime funciona",
+          topics: [
+            { planned: "Pilha, heap e escape analysis" },
+            { planned: "Coletor de lixo" },
+            { planned: "Scheduler e GOMAXPROCS" },
+            { planned: "Otimização guiada por perfil (PGO)" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Arquitetura de aplicações",
+      sections: [
+        {
+          title: "Estrutura do projeto",
+          topics: [
+            { planned: "cmd, internal e pacotes" },
+            { planned: "Injeção de dependência sem framework" },
+            { planned: "Configuração por ambiente" },
+          ],
+        },
+        {
+          title: "Módulos e dependências",
+          topics: [
+            { planned: "Versionamento de módulos" },
+            { planned: "Ferramentas do projeto com go tool" },
+            { planned: "Workspaces" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Build, deploy e operação",
+      sections: [
+        {
+          title: "Build",
+          topics: [
+            { planned: "Compilação para outros sistemas" },
+            { planned: "Build tags" },
+            { planned: "Imagem de contêiner mínima" },
+          ],
+        },
+        {
+          title: "Operação",
+          topics: [
+            { planned: "Health checks no Kubernetes" },
+            { planned: "Métricas e traces com OpenTelemetry" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Recursos avançados",
+      sections: [
+        {
+          title: "Metaprogramação",
+          topics: [
+            { planned: "Reflexão com reflect" },
+            { planned: "Geração de código com go generate" },
+          ],
+        },
+        {
+          title: "Além do Go",
+          topics: [
+            { planned: "cgo" },
+            { planned: "unsafe" },
+            { planned: "WebAssembly" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projetos práticos e consolidação",
+      sections: [
+        {
+          title: "Projetos",
+          topics: [
+            { planned: "Ferramenta de linha de comando" },
+            { planned: "API REST com banco de dados" },
+            { planned: "Processador concorrente de tarefas" },
+            { planned: "Serviço gRPC observável" },
+          ],
+        },
+      ],
+    },
+  ],
+  "cybersec-devsecops": [
+    { title: "Sistemas Operacionais", sections: [] },
+    { title: "Redes de computadores", sections: [] },
+    { title: "HTTP e web básico", sections: [] },
+    { title: "Virtualização e laboratório", sections: [] },
+    { title: "Princípios de segurança da informação", sections: [] },
+    { title: "Blue Team", sections: [] },
+    { title: "Red Team", sections: [] },
+    { title: "Principais ataques", sections: [] },
+    { title: "Malwares", sections: [] },
+    { title: "Ferramentas", sections: [] },
+  ],
+  "manual-da-idempotencia-do-rei": [
+    { title: "Introdução", sections: [{ topics: ["introducao-ao-manual-do-rei"] }] },
+    { title: "O Comandante e sua Tropa (Líder para Liderados)", sections: [{ topics: ["o-comandante-e-sua-tropa"] }] },
+    { title: "O Jogo dos Tronos (Líder para Líderes)", sections: [{ topics: ["o-jogo-dos-tronos"] }] },
+    { title: "As 5 Variáveis", sections: [{ topics: ["as-5-variaveis"] }] },
+    {
+      title: "Soft Skills",
+      sections: [{ topics: ["triade-tecnologica", "servant-leadership", "pragmatismo-arquitetural", "lei-de-conway"] }],
+    },
+    {
+      title: "Governança, Liderança e Gestão de Tecnologia",
+      sections: [
+        { topics: [{ article: "introducao-a-governanca-de-tecnologia", unnumbered: true }] },
+        {
+          title: "Technology Governance",
+          subtitle: "Governança de tecnologia",
+          topics: [
+            "it-governance",
+            "federated-governance",
+            "finops",
+            "risk-management",
+            "grc",
+            "cobit-2019",
+            "itil",
+            "iso-iec-38500",
+            "technology-business-management",
+          ],
+        },
+        {
+          title: "Technology Leadership & Councils",
+          subtitle: "Liderança e conselhos tecnológicos",
+          topics: [
+            "technology-leadership-council",
+            "engineering-leadership-team",
+            "architecture-review-board",
+            "technical-working-groups",
+            "engineering-guilds",
+            "communities-of-practice",
+            "technical-steering-committee",
+            "product-council",
+            "security-steering-committee",
+            "data-governance-council",
+            "cloud-center-of-excellence",
+            "ai-governance-council",
+          ],
+        },
+        {
+          title: "Agile & Software Development Methodologies",
+          subtitle: "Metodologias ágeis e desenvolvimento de software",
+          topics: [
+            "agile-manifesto",
+            "scrum",
+            "kanban",
+            "scrumban",
+            "lean-software-development",
+            "extreme-programming",
+            "shape-up",
+            "plan-build-ship",
+            "dual-track-agile",
+            "modern-agile",
+            "fast-agile",
+          ],
+        },
+        {
+          title: "Agile at Scale",
+          subtitle: "Agilidade em escala",
+          topics: [
+            "scrum-of-scrums",
+            "spotify-model",
+            "flight-levels",
+            "safe",
+            "less",
+            "nexus",
+            "scrum-at-scale",
+            "enterprise-kanban",
+            "unfix-model",
+          ],
+        },
+        {
+          title: "Organizational Design & Team Structures",
+          subtitle: "Arquitetura organizacional e estruturação de equipes",
+          topics: [
+            "team-topologies",
+            "cross-functional-teams",
+            "autonomous-teams",
+            "product-teams",
+            "platform-teams",
+            "squads-tribes-chapters-guilds",
+            { reference: "lei-de-conway", title: "Conway's Law" },
+            "inverse-conway-maneuver",
+            "two-pizza-teams",
+            "product-operating-model",
+            "single-threaded-leadership",
+            "management-3-0",
+            "network-of-teams",
+            "sociocracy-3-0",
+          ],
+        },
+        {
+          title: "Decision-Making & Accountability",
+          subtitle: "Tomada de decisão e responsabilidades",
+          topics: [
+            "raci",
+            "daci",
+            "directly-responsible-individual",
+            "request-for-comments",
+            "architecture-decision-records",
+            "ownership-e-accountability",
+            "disagree-and-commit",
+            "one-way-two-way-doors",
+            "rapid",
+            "advice-process",
+            "delegation-poker",
+            "delegation-board",
+            "decision-rights-framework",
+            "consent-decision-making",
+          ],
+        },
+        {
+          title: "Strategy & Performance Management",
+          subtitle: "Estratégia e gestão de desempenho",
+          topics: [
+            "okrs",
+            "kpis",
+            "north-star-metric",
+            "strategic-roadmaps",
+            "quarterly-business-review",
+            "monthly-business-review",
+            "weekly-business-review",
+            "evidence-based-management",
+            "wardley-mapping",
+            "lean-portfolio-management",
+            "balanced-scorecard",
+            "theory-of-constraints",
+            "hoshin-kanri",
+          ],
+        },
+        {
+          title: "Product Management & Innovation",
+          subtitle: "Gestão de produtos e inovação",
+          topics: [
+            "lean-startup",
+            "product-discovery",
+            "product-delivery",
+            "product-market-fit",
+            "minimum-viable-product",
+            "design-thinking",
+            "jobs-to-be-done",
+            "continuous-discovery",
+            "product-led-growth",
+            "a-b-testing",
+            "rice",
+            "moscow",
+            "design-sprint",
+            "double-diamond",
+            "opportunity-solution-tree",
+            "working-backwards",
+            "pr-faq",
+            "wsjf",
+            "cost-of-delay",
+            "kano-model",
+          ],
+        },
+        {
+          title: "Engineering Excellence & Operations",
+          subtitle: "Excelência de engenharia e operações",
+          topics: [
+            "devops",
+            "devsecops",
+            "site-reliability-engineering",
+            "platform-engineering",
+            { reference: "integracao-e-entrega-continuas", title: "CI/CD" },
+            { reference: "gitops", title: "GitOps" },
+            "trunk-based-development",
+            "feature-flags",
+            "progressive-delivery",
+            "tdd-bdd-atdd",
+            "code-review",
+            "incident-management",
+            "blameless-postmortem",
+            "dora-metrics",
+            "sli-slo-sla",
+            "error-budget",
+            "space-framework",
+            "developer-experience",
+            "developer-productivity",
+            "chaos-engineering",
+            "resilience-engineering",
+            "dataops",
+            "mlops",
+            "aiops",
+          ],
+        },
+        {
+          title: "Continuous Improvement & Process Management",
+          subtitle: "Melhoria contínua e gestão de processos",
+          topics: [
+            "pdca",
+            "kaizen",
+            "retrospectives",
+            "root-cause-analysis",
+            "5-whys",
+            "continuous-improvement",
+            "value-stream-mapping",
+            "ishikawa",
+            "ooda-loop",
+            "cynefin-framework",
+            "bpm",
+          ],
+        },
+        {
+          title: "Real-World Technology Case Studies",
+          subtitle: "Estudos de caso de empresas de tecnologia",
+          topics: ["estudos-de-caso-de-tecnologia"],
+        },
+        {
+          title: "From Startup to Enterprise",
+          subtitle: "Aplicabilidade por estágio da empresa",
+          topics: ["da-startup-a-grande-empresa"],
+        },
       ],
     },
   ],

@@ -1,8 +1,9 @@
 "use client";
 
 import { Check, Pause, Play, RotateCcw, X } from "lucide-react";
-import { useEffect, useRef, useState, type CSSProperties } from "react";
-import { pieceHeight, scenes, stage, type Frame, type Piece, type Scene, type SceneId, type SceneLink, type SceneTone } from "./scenes";
+import type { CSSProperties } from "react";
+import { pieceHeight, stage, type Frame, type Piece, type Scene, type SceneLink, type SceneTone } from "./scene";
+import { usePlayback } from "./use-playback";
 
 const stepDuration = 3800;
 
@@ -40,6 +41,9 @@ function PieceShape({ piece, x, y, tone, visible }: { piece: Piece } & ReturnTyp
   );
 }
 
+/** Servidor e navegador divergem na última casa de hypot e atan2; arredondar evita o aviso de hidratação. */
+const round = (value: number) => Math.round(value * 100) / 100;
+
 /** Liga a borda de uma peça à borda da outra. */
 function LinkShape({ link, scene, frame }: { link: SceneLink; scene: Scene; frame: Frame }) {
   const [[x1, y1], [x2, y2]] = [link.from, link.to].map((id) => frame.places[id]);
@@ -50,8 +54,8 @@ function LinkShape({ link, scene, frame }: { link: SceneLink; scene: Scene; fram
     return Math.min(piece.width / 2 / Math.abs(dx), pieceHeight(piece) / 2 / Math.abs(dy)) + 4 / length;
   };
   const [start, end] = [border(link.from), 1 - border(link.to)];
-  const from = { x: x1 + dx * start, y: y1 + dy * start };
-  const to = { x: x1 + dx * end, y: y1 + dy * end };
+  const from = { x: round(x1 + dx * start), y: round(y1 + dy * start) };
+  const to = { x: round(x1 + dx * end), y: round(y1 + dy * end) };
   const color = link.tone === "neutro" ? "var(--texto-2)" : colors[link.tone].stroke;
   const vertical = Math.abs(dy) > Math.abs(dx);
   return (
@@ -62,7 +66,7 @@ function LinkShape({ link, scene, frame }: { link: SceneLink; scene: Scene; fram
         fill="none"
         stroke={color}
         strokeWidth={1.6}
-        transform={`translate(${to.x} ${to.y}) rotate(${(Math.atan2(dy, dx) * 180) / Math.PI})`}
+        transform={`translate(${to.x} ${to.y}) rotate(${round((Math.atan2(dy, dx) * 180) / Math.PI)})`}
       />
       {link.label && (
         <text
@@ -88,45 +92,14 @@ function LinkShape({ link, scene, frame }: { link: SceneLink; scene: Scene; fram
   );
 }
 
-/** Animação por passos: toca uma vez ao aparecer na tela e pode ser controlada. */
-export function ScenePlayer({ id }: { id: SceneId }) {
-  const scene = scenes[id];
+/**
+ * Animação por passos: toca uma vez ao aparecer na tela e pode ser controlada.
+ * Recebe a cena pronta, para a página não baixar as de todos os artigos.
+ */
+export function ScenePlayer({ scene }: { scene: Scene }) {
   const { frames } = scene;
-  const last = frames.length - 1;
-  const [index, setIndex] = useState(0);
-  const [playing, setPlaying] = useState(false);
-  const stageRef = useRef<HTMLDivElement>(null);
-  const touched = useRef(false);
+  const { index, last, playing, stageRef, goTo } = usePlayback(frames.length, stepDuration);
   const frame = frames[index];
-
-  useEffect(() => {
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting) return;
-        observer.disconnect();
-        if (!touched.current) setPlaying(true);
-      },
-      { threshold: 0.7 },
-    );
-    observer.observe(stageRef.current!);
-    return () => observer.disconnect();
-  }, []);
-
-  useEffect(() => {
-    if (!playing) return;
-    const timer = setTimeout(() => {
-      setIndex(index + 1);
-      if (index + 1 === last) setPlaying(false);
-    }, stepDuration);
-    return () => clearTimeout(timer);
-  }, [playing, index, last]);
-
-  const goTo = (step: number, play: boolean) => {
-    touched.current = true;
-    setIndex(step);
-    setPlaying(play);
-  };
 
   const finished = index === last;
   const [Icon, action] = playing ? [Pause, "Pausar"] : finished ? [RotateCcw, "Repetir"] : [Play, "Reproduzir"];

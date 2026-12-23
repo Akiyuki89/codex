@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { Sidebar } from "@/components/shell/sidebar";
 import { Topbar } from "@/components/shell/topbar";
-import { searchIndex } from "@/content/catalog";
 import { navigation } from "@/content/navigation";
 import "./globals.css";
 
@@ -27,10 +26,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <div className="flex min-h-dvh">
           <Sidebar areas={navigation} />
           <div className="min-w-0 flex-1">
-            <Topbar areas={navigation} entries={searchIndex} />
+            <Topbar areas={navigation} />
             <main id="conteudo" tabIndex={-1} className="px-(--margem) pb-7 outline-none">
               <div className="pt-4 lg:hidden">
-                <Breadcrumb entries={searchIndex} />
+                <Breadcrumb areas={navigation} />
               </div>
               {children}
             </main>

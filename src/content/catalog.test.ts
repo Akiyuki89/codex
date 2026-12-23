@@ -4,10 +4,12 @@ import { visuals } from "@/components/diagrams/registry";
 import { allConcepts, allDomains, allTracks, concepts, features, generalModulesOf, linkTo, modulesOf, publishedModules, searchIndex, stepOf, tracksOf } from "./catalog";
 import { domains } from "./domains";
 import { navigation } from "./navigation";
-import { headingId, headingsOf, readText, textSlugs } from "./texts";
+import { cardFor, cardsOf, headingId, headingsOf, parseTree, readText, textSlugs, type TreeNode } from "./texts";
 import { tracks } from "./tracks";
 import { curriculum } from "./curriculum";
 import { domainSlugs, type TrackSlug } from "./types";
+import { pagesOf } from "@/lib/trail";
+import { readRecaps } from "./recaps";
 
 const hrefs = new Set(searchIndex.map((entry) => entry.href));
 
@@ -30,7 +32,7 @@ describe("integridade do catálogo", () => {
   it("só tem links para rotas existentes", () => {
     expect(navigation).toHaveLength(domainSlugs.length);
     expect(navigation.map((area) => area.slug)).toEqual(domainSlugs);
-    const links = navigation.flatMap((area) => area.pages);
+    const links = navigation.flatMap(pagesOf);
     expect(new Set([...links, "/indice-a-z"])).toEqual(hrefs);
     links.forEach((href) => expect(hrefs.has(href), href).toBe(true));
     allTracks.forEach((track) => {
@@ -49,6 +51,31 @@ describe("integridade do catálogo", () => {
   it("tem um arquivo de texto para cada artigo de texto livre", () => {
     const authored = allConcepts.filter((concept) => "authored" in concept).map((concept) => concept.slug);
     expect(textSlugs().sort()).toEqual(authored.sort());
+  });
+
+  it("tem um resumo curto para cada artigo, usado no fim do módulo", () => {
+    const recaps = readRecaps();
+    expect(recaps.map(([slug]) => slug).sort()).toEqual(allConcepts.map((concept) => concept.slug).sort());
+    for (const [slug, points] of recaps) {
+      expect(points.length, slug).toBeGreaterThan(0);
+      for (const point of points) {
+        expect(point.length, `${slug}: ${point}`).toBeLessThanOrEqual(240);
+        // A página só interpreta crases.
+        expect(point.split("`").length % 2, `${slug}: ${point}`).toBe(1);
+        expect(point.replace(/`[^`]*`/g, ""), slug).not.toMatch(/\*|\]\(/);
+      }
+    }
+  });
+
+  it("tem uma ficha para cada item das árvores de pastas, e vice-versa", () => {
+    const pathsOf = (nodes: TreeNode[]): string[] => nodes.flatMap((node) => [node.path, ...pathsOf(node.children)]);
+    const trees = textSlugs().flatMap((slug) => [...readText(slug).matchAll(/^```arvore (\S+)\n([\s\S]*?)^```/gm)]);
+    expect(trees.length).toBeGreaterThan(0);
+    for (const [, article, source] of trees) {
+      const files = cardsOf(readText(article));
+      const linked = pathsOf(parseTree(source)).map((path) => cardFor(path, files) ?? path);
+      expect(files.sort(), article).toEqual([...new Set(linked)].sort());
+    }
   });
 
   it("coloca cada artigo em um único módulo, na sua tecnologia ou área", () => {
@@ -96,7 +123,7 @@ describe("integridade do catálogo", () => {
       previous: concepts["lacos-de-repeticao"],
       next: concepts["escopo-e-closures"],
     });
-    expect(stepOf(concepts["promises-e-async-await"]).next).toBe(concepts["tipos-basicos"]);
+    expect(stepOf(concepts["quick-sort"]).next).toBe(concepts["tipos-basicos"]);
     expect(stepOf(concepts.http).next).toBe(concepts["npm-e-pacotes"]);
     allConcepts.forEach((concept) => {
       const { next } = stepOf(concept);
@@ -116,7 +143,7 @@ describe("integridade do catálogo", () => {
         const headings = headingsOf(text).map(headingId);
         expect(headings.length).toBeGreaterThan(0);
         expect(new Set(headings).size).toBe(headings.length);
-        expect(text, "o título vem do catálogo").not.toMatch(/^# /m);
+        expect(text.replace(/^```[\s\S]*?^```/gm, ""), "o título vem do catálogo").not.toMatch(/^# /m);
         const links = [...text.matchAll(/\]\((\/[^)#]*)/g)].map((match) => match[1]);
         links.forEach((href) => expect(hrefs.has(href), href).toBe(true));
         return;

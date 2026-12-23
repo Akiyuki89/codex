@@ -14,11 +14,15 @@ export const domainSlugs = [
   "arquitetura-de-software",
   "engenharia-de-performance",
   "variantes-do-programador",
+  "cybersec-devsecops",
+  "manual-da-idempotencia-do-rei",
 ] as const;
 
 export const trackSlugs = [
+  "linux",
   "git-github",
-  "html-css",
+  "html",
+  "css",
   "javascript",
   "typescript",
   "react",
@@ -54,6 +58,7 @@ export const trackSlugs = [
   "python",
   "cpp",
   "lua",
+  "go",
 ] as const;
 
 
@@ -99,6 +104,7 @@ export type CodeLanguage =
   | "TypeScript"
   | "Python"
   | "C++"
+  | "Java"
   | "TSX"
   | "JavaScript"
   | "SQL"
@@ -115,6 +121,7 @@ export type CodeLanguage =
   | "SCSS"
   | "Redis"
   | "Protobuf"
+  | "Prisma"
   | "Lua"
   | "Texto";
 

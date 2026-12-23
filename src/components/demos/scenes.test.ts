@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { readText, textSlugs } from "@/content/texts";
-import { pieceHeight, scenes, stage, type Scene } from "./scenes";
+import { pieceHeight, stage, type Scene } from "./scene";
+import { scenes } from "./scenes";
 
 describe.each(Object.entries(scenes) as [string, Scene][])("cena %s", (id, { pieces, frames }) => {
   const box = (places: Scene["frames"][number]["places"], piece: string) => {

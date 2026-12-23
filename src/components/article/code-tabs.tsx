@@ -1,8 +1,11 @@
 "use client";
 
 import { Check, Copy, TriangleAlert } from "lucide-react";
-import { useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
+import { useEffect, useId, useRef, useState, type KeyboardEvent, type RefObject } from "react";
 import type { CodeSample } from "@/content/types";
+
+/** `html` é o código já colorido, vindo de `highlight.ts`. */
+type RenderedSample = Pick<CodeSample, "file" | "language"> & { html: string };
 
 type CopyStatus = "parado" | "copiado" | "falhou";
 
@@ -12,7 +15,7 @@ const copyLabels: Record<CopyStatus, string> = {
   falhou: "Falha ao copiar",
 };
 
-function CopyButton({ code }: { code: string }) {
+function CopyButton({ source }: { source: RefObject<HTMLElement | null> }) {
   const [status, setStatus] = useState<CopyStatus>("parado");
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
 
@@ -22,7 +25,7 @@ function CopyButton({ code }: { code: string }) {
     clearTimeout(timer.current);
     try {
       // `navigator.clipboard` não existe fora de contextos seguros (HTTPS ou localhost).
-      await navigator.clipboard.writeText(code);
+      await navigator.clipboard.writeText(source.current?.textContent ?? "");
       setStatus("copiado");
     } catch {
       setStatus("falhou");
@@ -52,11 +55,12 @@ function CopyButton({ code }: { code: string }) {
   );
 }
 
-const labelOf = ({ file, language }: CodeSample) => file ?? language;
+const labelOf = ({ file, language }: RenderedSample) => file ?? language;
 
 /** Com um exemplo, mostra só o nome. Com vários, exibe uma aba por linguagem ou por arquivo. */
-export function CodeTabs({ samples, rendered }: { samples: CodeSample[]; rendered: ReactNode[] }) {
+export function CodeTabs({ samples }: { samples: RenderedSample[] }) {
   const id = useId();
+  const code = useRef<HTMLElement>(null);
   const [selected, setSelected] = useState(0);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
   const sample = samples[selected];
@@ -114,15 +118,15 @@ export function CodeTabs({ samples, rendered }: { samples: CodeSample[]; rendere
             ))}
           </div>
         ) : (
-          <span className="px-3 text-[14px] font-semibold text-texto-2">{labelOf(sample)}</span>
+          <span className="min-w-0 px-3 text-[14px] font-semibold text-texto-2 [overflow-wrap:anywhere]">{labelOf(sample)}</span>
         )}
         {hasFiles ? (
           <div className="mt-2 flex min-h-[42px] items-center justify-between border-t border-linha">
             <span className="px-3 text-[14px] font-semibold text-texto-2">{sample.language}</span>
-            <CopyButton key={labelOf(sample)} code={sample.code} />
+            <CopyButton key={labelOf(sample)} source={code} />
           </div>
         ) : (
-          <CopyButton key={labelOf(sample)} code={sample.code} />
+          <CopyButton key={labelOf(sample)} source={code} />
         )}
       </div>
       <pre
@@ -133,7 +137,7 @@ export function CodeTabs({ samples, rendered }: { samples: CodeSample[]; rendere
         tabIndex={0}
         className="overflow-x-auto p-4 font-mono text-[14px] leading-[1.65] text-texto focus-visible:-outline-offset-2"
       >
-        {rendered[selected]}
+        <code ref={code} dangerouslySetInnerHTML={{ __html: sample.html }} />
       </pre>
     </div>
   );

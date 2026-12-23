@@ -1,19 +1,4 @@
-import { Arrow, Diagram, Label, Node, fillOf, strokeOf } from "./primitives";
-
-function Cylinder({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
-  const rx = w / 2;
-  const top = y - h / 2;
-  const bottom = y + h / 2;
-  return (
-    <g stroke={strokeOf("lilas")} strokeWidth={1.4}>
-      <path
-        d={`M${x - rx} ${top}V${bottom}A${rx} 6 0 0 0 ${x + rx} ${bottom}V${top}`}
-        fill={fillOf("lilas")}
-      />
-      <ellipse cx={x} cy={top} rx={rx} ry={6} fill="var(--superficie-2)" />
-    </g>
-  );
-}
+import { Arrow, Cylinder, Diagram, Label, Node, fillOf, strokeOf } from "./primitives";
 
 export function ComponentScreen() {
   return (
@@ -82,20 +67,20 @@ export function AddOns() {
 }
 
 export function Variants() {
-  const subjects = ["Matemática", "Tráfego", "Python", "C++", "Lua"];
+  const subjects = ["Matemática", "Tráfego", "Python", "C++", "Lua", "Go"];
   return (
     <Diagram
       width={206}
       height={150}
-      label="Quem programa pode seguir por matemática, tráfego pago, Python, C++ e Lua."
+      label="Quem programa pode seguir por matemática, tráfego pago, Python, C++, Lua e Go."
     >
       {subjects.map((name, index) => {
-        const y = 15 + index * 30;
+        const y = 12.5 + index * 25;
         const language = index > 1;
         return (
           <g key={name}>
             <Arrow points={[[90, 75], [106, 75], [106, y], [121, y]]} />
-            <Node x={163} y={y} w={82} h={22} tone={language ? "lilas" : undefined} lines={[name]} />
+            <Node x={163} y={y} w={82} h={20} tone={language ? "lilas" : undefined} lines={[name]} />
           </g>
         );
       })}
@@ -144,6 +129,22 @@ function Table({ x, title, columns, rows, active, activeColumn }: {
         );
       })}
     </g>
+  );
+}
+
+export function Defense() {
+  return (
+    <Diagram width={206} height={150} label="O Red Team testa as defesas em volta de um sistema, e o Blue Team cuida delas.">
+      <rect x={112} y={10} width={90} height={76} rx={8} fill="none" stroke="var(--verde)" strokeWidth={1.4} strokeDasharray="4 3" />
+      <Label x={157} y={24} size={10.5} muted>Defesas</Label>
+      <Node x={157} y={54} w={66} h={34} lines={["Sistema"]} />
+      <Node x={37} y={54} w={68} h={30} tone="lilas" lines={["Red Team"]} />
+      <Arrow points={[[71, 54], [110, 54]]} />
+      <Label x={90} y={43} size={10.5} muted>testa</Label>
+      <Node x={157} y={130} w={74} h={30} lines={["Blue Team"]} />
+      <Arrow points={[[157, 115], [157, 88]]} />
+      <Label x={150} y={102} anchor="end" size={10.5} muted>protege</Label>
+    </Diagram>
   );
 }
 
@@ -265,6 +266,24 @@ export function SearchComparison() {
       <Label x={3} y={88} anchor="start">Busca binária</Label>
       <Label x={203} y={88} anchor="end" muted>5 passos</Label>
       <Cells y={102} visited={[7, 11, 13, 14, 15]} tone="verde" />
+    </Diagram>
+  );
+}
+
+export function Leadership() {
+  const leaders = [50, 156];
+  return (
+    <Diagram width={206} height={150} label="O rei se relaciona com outros líderes, e cada líder cuida dos seus liderados.">
+      <Arrow points={[[103, 36], [103, 49], [50, 49], [50, 60]]} />
+      <Arrow points={[[103, 36], [103, 49], [156, 49], [156, 60]]} />
+      <Node x={103} y={21} w={66} h={30} tone="lilas" lines={["Rei"]} />
+      {leaders.map((x) => (
+        <g key={x}>
+          <Arrow points={[[x, 90], [x, 113]]} color="var(--verde)" />
+          <Node x={x} y={76} w={78} h={28} tone="lilas" lines={["Líder"]} />
+          <Node x={x} y={129} w={84} h={28} lines={["Liderados"]} />
+        </g>
+      ))}
     </Diagram>
   );
 }

@@ -1,67 +1,6 @@
 import type { ConceptMap } from "../types";
 
 export const arquiteturaGeral = {
-  "monolito-e-microsservicos": {
-    slug: "monolito-e-microsservicos",
-    title: "Monólito e microsserviços",
-    domain: "arquitetura-de-software",
-    aliases: ["Microsserviços", "Microservices", "Monólito", "Monólito modular"],
-    keywords: ["deploy", "equipe", "fronteira", "acoplamento", "distribuído"],
-    summary: "Duas formas de publicar um sistema: como uma unidade ou como vários serviços independentes.",
-    visual: {
-      type: "comparacao",
-      columns: [
-        { title: "Monólito", items: ["Uma publicação.", "Chamadas em memória.", "Um banco e transações simples."] },
-        { title: "Microsserviços", items: ["Publicações independentes.", "Chamadas pela rede.", "Dados separados por serviço."] },
-      ],
-    },
-    visualCaption: "A diferença está na unidade de publicação, não na qualidade da organização interna.",
-    whatItIs: ["Em um monólito, todas as partes são publicadas juntas e rodam no mesmo processo. Em microsserviços, cada serviço cobre uma capacidade do negócio, tem os próprios dados e pode ser publicado sozinho."],
-    problem: ["Quando muitas equipes alteram o mesmo sistema, uma publicação depende de todas. Separar em serviços dá autonomia, mas troca a complexidade do código pela de um sistema distribuído."],
-    howItWorks: [
-      "As fronteiras seguem o negócio, como pedidos e pagamentos, e não camadas técnicas.",
-      "Os serviços conversam por APIs ou eventos.",
-      "Cada um é dono dos próprios dados. Os demais não acessam seu banco.",
-      "Monitoramento, publicação automática e tratamento de falhas passam a ser indispensáveis.",
-    ],
-    whenToUse: ["Monólito modular: produto novo, equipe pequena, domínio ainda em descoberta.", "Microsserviços: equipes que se atrapalham ao publicar ou partes com necessidades muito diferentes de escala."],
-    limitations: ["Um monólito sem módulos claros vira um emaranhado.", "Microsserviços trazem latência, falhas parciais e consistência eventual.", "Dividir cedo demais fixa fronteiras erradas, caras de mudar."],
-    example: {
-      intro: "Em um monólito modular, um módulo usa só a interface pública do outro.",
-      samples: [{ language: "TypeScript", code: `interface Estoque {
-  reservar(produto: string, quantidade: number): boolean;
-}
-
-function criarEstoque(saldos: Map<string, number>): Estoque {
-  return {
-    reservar(produto, quantidade) {
-      const saldo = saldos.get(produto) ?? 0;
-      if (saldo < quantidade) return false;
-      saldos.set(produto, saldo - quantidade);
-      return true;
-    },
-  };
-}
-
-function criarPedidos(estoque: Estoque) {
-  return {
-    comprar: (produto: string, quantidade: number) =>
-      estoque.reservar(produto, quantidade) ? "confirmado" : "sem estoque",
-  };
-}
-
-const pedidos = criarPedidos(criarEstoque(new Map([["caderno", 5]])));
-console.log(pedidos.comprar("caderno", 3));
-console.log(pedidos.comprar("caderno", 3));` }],
-      result: "confirmado\nsem estoque",
-      explanation: "Pedidos não conhece os saldos. Se um dia Estoque virar um serviço, a fronteira já existe, embora a chamada passe a ser assíncrona e sujeita a falhas.",
-    },
-    commonMistake: {
-      title: "Compartilhar o banco entre serviços",
-      description: "Se dois serviços leem e alteram as mesmas tabelas, uma mudança no esquema quebra os dois. O resultado é um monólito distribuído: os custos da rede sem a independência.",
-    },
-    related: ["api-gateway", "arquitetura-orientada-a-eventos", "arquitetura-em-camadas"],
-  },
   "arquitetura-em-camadas": {
     slug: "arquitetura-em-camadas",
     title: "Arquitetura em camadas",

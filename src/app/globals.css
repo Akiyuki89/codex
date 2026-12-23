@@ -1,6 +1,16 @@
 @import "tailwindcss";
 @import "@fontsource-variable/inter/wght.css";
 
+/* Usada até a Inter chegar: a Arial com as medidas da Inter, para o texto não mudar de lugar. */
+@font-face {
+  font-family: "Inter Provisória";
+  src: local("Arial"), local("Liberation Sans"), local("Roboto");
+  size-adjust: 107.12%;
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+}
+
 :root {
   color-scheme: dark;
 
@@ -26,19 +36,6 @@
   --serie-linear: #c98500;
   --serie-linearitmica: #a868ee;
   --serie-quadratica: #e5603f;
-
-  /* Código */
-  --codigo-foreground: var(--texto);
-  --codigo-background: transparent;
-  --codigo-token-keyword: #cf9dff;
-  --codigo-token-string: #8ee9c6;
-  --codigo-token-string-expression: #8ee9c6;
-  --codigo-token-function: #8fbcff;
-  --codigo-token-constant: #ffbd8a;
-  --codigo-token-comment: #8b99ab;
-  --codigo-token-parameter: var(--texto);
-  --codigo-token-punctuation: var(--texto-2);
-  --codigo-token-link: #8fbcff;
 
   /* Medidas */
   --largura-lateral: 272px;
@@ -72,7 +69,7 @@
   --color-lilas: var(--lilas);
   --color-lilas-fundo: var(--lilas-fundo);
   --color-erro: var(--erro);
-  --font-sans: "Inter Variable", Inter, system-ui, sans-serif;
+  --font-sans: "Inter Variable", "Inter Provisória", system-ui, sans-serif;
   --font-mono: var(--fonte-mono);
   --radius-cartao: var(--raio);
 }
@@ -88,6 +85,8 @@
   }
 
   body {
+
+    overflow-wrap: break-word;
     background: var(--fundo);
     color: var(--texto);
     font-family: var(--font-sans);
@@ -194,6 +193,10 @@
         stroke 500ms;
     }
 
+    .barra {
+      transition: transform 600ms cubic-bezier(0.5, 0, 0.2, 1);
+    }
+
     .ligacao {
       animation: aparecer 400ms 600ms backwards;
     }
@@ -245,6 +248,67 @@
   .trilho {
     border-left: 2px solid var(--linha);
     padding-left: 20px;
+  }
+
+  .ficha {
+    border: 1px solid var(--linha);
+    border-radius: var(--raio);
+    background: var(--superficie);
+  }
+
+  .ficha:hover,
+  .ficha[open] {
+    border-color: var(--linha-forte);
+  }
+
+  .ficha-seta {
+    transition: rotate var(--duracao);
+  }
+
+  .ficha[open] .ficha-seta {
+    rotate: 180deg;
+  }
+
+  .arvore .arvore {
+    margin-left: 8px;
+    border-left: 1px solid var(--linha-forte);
+    padding-left: 2px;
+
+    @media (width >= 40rem) {
+      margin-left: 16px;
+      padding-left: 6px;
+    }
+  }
+
+  .contains-task-list {
+    border: 1px solid var(--linha);
+    border-radius: var(--raio);
+    padding: 8px;
+    background: var(--superficie);
+  }
+
+  .contains-task-list label {
+    display: flex;
+    gap: 12px;
+    border-radius: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
+  }
+
+  .contains-task-list label:hover {
+    background: var(--superficie-2);
+  }
+
+  .contains-task-list input {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    margin-top: 5px;
+    accent-color: var(--verde);
+  }
+
+  .contains-task-list label:has(:checked) {
+    color: var(--texto);
   }
 
   [data-aviso="sim"] li::marker {
@@ -384,3 +448,16 @@
     transform: scaleX(0);
   }
 }
+
+/* Código colorido por `highlight.ts` */
+pre code i {
+  font-style: normal;
+}
+.c-keyword { color: #cf9dff; }
+.c-string,
+.c-string-expression { color: #8ee9c6; }
+.c-function,
+.c-link { color: #8fbcff; }
+.c-constant { color: #ffbd8a; }
+.c-comment { color: #8b99ab; }
+.c-punctuation { color: var(--texto-2); }

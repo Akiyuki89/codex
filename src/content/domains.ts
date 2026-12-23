@@ -130,10 +130,34 @@ export const domains: Record<DomainSlug, Domain> = {
     description: "Outras linguagens e áreas que ampliam o que você sabe fazer.",
     intro: [
       "Programar bem também envolve assuntos fora da trilha principal. A matemática ajuda a raciocinar sobre problemas, e o tráfego pago mostra como um produto chega às pessoas.",
-      "Aprender outra linguagem revela novas formas de pensar. Python é direta, C++ dá controle sobre a memória, e Lua se encaixa dentro de outros programas.",
+      "Aprender outra linguagem revela novas formas de pensar. Python é direta, C++ dá controle sobre a memória, Lua se encaixa dentro de outros programas, e Go simplifica a concorrência.",
     ],
     visual: "variantes",
     aliases: ["Variantes"],
     keywords: ["linguagens", "matemática", "marketing", "complementar"],
+  },
+  "cybersec-devsecops": {
+    slug: "cybersec-devsecops",
+    title: "Cybersec & DevSecOps",
+    description: "Como proteger sistemas, do código à operação.",
+    intro: [
+      "Segurança começa por entender o que está sendo protegido: sistemas operacionais, redes e a web. Com essa base, fica mais fácil reconhecer ataques e escolher as defesas.",
+      "O Blue Team protege e monitora, e o Red Team testa as defesas com autorização. O DevSecOps leva esses cuidados para cada etapa do desenvolvimento.",
+    ],
+    visual: "defesa",
+    aliases: ["Cybersec", "DevSecOps", "Cibersegurança", "Segurança da informação"],
+    keywords: ["segurança", "Blue Team", "Red Team", "ataques", "malware", "redes"],
+  },
+  "manual-da-idempotencia-do-rei": {
+    slug: "manual-da-idempotencia-do-rei",
+    title: "Manual da Idempotência do Rei",
+    description: "Como liderar pessoas e chegar aos cargos de alto escalão.",
+    intro: [
+      "Este manual é sobre a força silenciosa de quem lidera sem coroa e sobre o paradoxo de parecer menos dominante para ser mais eficaz.",
+      "O caminho começa na relação com os liderados e segue até a relação entre líderes, onde atuam cargos como Principal Architect e CIO. Depois, trata das decisões técnicas, das soft skills e da governança de tecnologia.",
+    ],
+    visual: "lideranca",
+    aliases: ["Liderança", "Manual do Rei"],
+    keywords: ["líder", "liderados", "gestão", "carreira", "alto escalão", "Principal Architect", "CIO", "CTO"],
   },
 };

@@ -5,7 +5,35 @@ import { useRouter } from "next/navigation";
 import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import { normalize, searchEntries, type SearchEntry } from "@/lib/search";
 
-export function SearchBox({ entries }: { entries: SearchEntry[] }) {
+const messages = {
+  carregando: "Carregando a busca…",
+  pronto: "Nenhum conceito encontrado.",
+  falhou: "Não foi possível carregar a busca. Digite de novo para tentar.",
+};
+
+type Index = { status: "carregando" | "pronto" | "falhou"; entries: SearchEntry[] };
+
+/** Baixa o índice ao usar a busca, e não em toda página. Depois de uma falha, tenta de novo. */
+function useSearchIndex() {
+  const [index, setIndex] = useState<Index>({ status: "carregando", entries: [] });
+  const request = useRef<Promise<void>>(undefined);
+
+  function load() {
+    if (request.current) return;
+    if (index.status === "falhou") setIndex({ status: "carregando", entries: [] });
+    request.current = fetch("/busca.json")
+      .then((response) => (response.ok ? response.json() : Promise.reject(new Error(response.statusText))))
+      .then((entries: SearchEntry[]) => setIndex({ status: "pronto", entries }))
+      .catch(() => {
+        request.current = undefined;
+        setIndex({ status: "falhou", entries: [] });
+      });
+  }
+  return { ...index, load };
+}
+
+export function SearchBox() {
+  const { status, entries, load } = useSearchIndex();
   const router = useRouter();
   const listId = useId();
   const input = useRef<HTMLInputElement>(null);
@@ -98,11 +126,16 @@ export function SearchBox({ entries }: { entries: SearchEntry[] }) {
         placeholder="Buscar um conceito..."
         value={query}
         onChange={(event) => {
+          load();
           setQuery(event.target.value);
           setActive(0);
           setOpen(true);
         }}
-        onFocus={() => setOpen(true)}
+        onPointerEnter={load}
+        onFocus={() => {
+          load();
+          setOpen(true);
+        }}
         onBlur={() => setOpen(false)}
         onKeyDown={handleKeyDown}
         className="h-10 w-full rounded-[7px] border border-linha-forte/70 bg-superficie pr-3 pl-[47px] text-base placeholder:text-texto-2 hover:border-linha-forte md:h-[34px] md:text-[15px]"
@@ -138,7 +171,7 @@ export function SearchBox({ entries }: { entries: SearchEntry[] }) {
             </ul>
           ) : (
             <p className="px-3 py-3 text-[15px] text-texto-2">
-              Nenhum conceito encontrado para “{query.trim()}”.
+              {status === "pronto" ? `Nenhum conceito encontrado para “${query.trim()}”.` : messages[status]}
             </p>
           )}
         </div>
@@ -146,7 +179,7 @@ export function SearchBox({ entries }: { entries: SearchEntry[] }) {
       <p role="status" className="sr-only">
         {showPopup &&
           (results.length === 0
-            ? "Nenhum conceito encontrado."
+            ? messages[status]
             : `${results.length} ${results.length === 1 ? "resultado" : "resultados"}.`)}
       </p>
     </div>

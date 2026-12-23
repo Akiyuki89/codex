@@ -1,13 +1,16 @@
 import { toRoman } from "@/lib/roman";
 import type { SearchEntry } from "@/lib/search";
 import { bigO, buscaBinaria } from "./concepts/algoritmos";
-import { apiGateway, eventos } from "./concepts/arquitetura";
+import { apiGateway } from "./concepts/arquitetura";
 import { idempotencia } from "./concepts/engenharia";
 import { arvoresBinarias, listasEncadeadas } from "./concepts/estruturas";
 import { conteineres, http, indices } from "./concepts/infraestrutura";
 import { arquiteturaGeral } from "./concepts/arquitetura-geral";
 import { ciCd } from "./concepts/ci-cd";
 import { cpp } from "./concepts/cpp";
+import { arquiteturas } from "./concepts/arquiteturas";
+import { governanca } from "./concepts/governanca";
+import { lideranca } from "./concepts/lideranca";
 import { designPatterns } from "./concepts/design-patterns";
 import { dockerKubernetes } from "./concepts/docker-kubernetes";
 import { estilos } from "./concepts/estilos";
@@ -27,6 +30,7 @@ import { performance } from "./concepts/performance";
 import { postgresql } from "./concepts/postgresql";
 import { python } from "./concepts/python";
 import { react } from "./concepts/react";
+import { redis } from "./concepts/redis";
 import { sql } from "./concepts/sql";
 import { terraform } from "./concepts/terraform";
 import { threejs } from "./concepts/threejs";
@@ -59,7 +63,6 @@ export const concepts: Record<ConceptSlug, Concept> = {
   "complexidade-big-o": bigO,
   "programacao-orientada-a-objetos": poo,
   "programacao-funcional": funcional,
-  "arquitetura-orientada-a-eventos": eventos,
   "api-gateway": apiGateway,
   idempotencia,
   http,
@@ -86,12 +89,16 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...estilos,
   ...threejs,
   ...mensageria,
+  ...redis,
   ...matematica,
   ...trafegoPago,
   ...python,
   ...cpp,
   ...lua,
   ...designPatterns,
+  ...arquiteturas,
+  ...lideranca,
+  ...governanca,
 };
 
 export const allDomains: Domain[] = domainSlugs.map((slug) => domains[slug]);
@@ -103,10 +110,13 @@ export interface Topic {
   number?: number;
   /** Ausente enquanto o artigo não foi escrito. */
   concept?: Concept;
+  /** O artigo mora em outro módulo, e aqui há só um atalho para ele. */
+  isReference?: boolean;
 }
 
 export interface Section {
   title?: string;
+  subtitle?: string;
   number?: number;
   topics: Topic[];
 }
@@ -130,16 +140,17 @@ function buildModules(trail: TrailSlug): Module[] {
     const sections = outline.sections.map((section): Section => {
       let topicNumber = 0;
       const topics = section.topics.map((topic): Topic => {
-        if (typeof topic !== "string" && "article" in topic) {
-          return { title: concepts[topic.article].title, concept: concepts[topic.article] };
+        if (typeof topic === "string") {
+          return { title: concepts[topic].title, number: (topicNumber += 1), concept: concepts[topic] };
         }
-        if (typeof topic !== "string" && "unnumbered" in topic) return { title: topic.planned };
-        topicNumber += 1;
-        return typeof topic === "string"
-          ? { title: concepts[topic].title, number: topicNumber, concept: concepts[topic] }
-          : { title: topic.planned, number: topicNumber };
+        const number = "unnumbered" in topic ? undefined : (topicNumber += 1);
+        if ("article" in topic) return { title: concepts[topic.article].title, number, concept: concepts[topic.article] };
+        if ("reference" in topic) return { title: topic.title, number, concept: concepts[topic.reference], isReference: true };
+        return { title: topic.planned, number };
       });
-      return "title" in section ? { title: section.title, number: (sectionNumber += 1), topics } : { topics };
+      if (!("title" in section)) return { topics };
+      const subtitle = "subtitle" in section ? section.subtitle : undefined;
+      return { title: section.title, subtitle, number: (sectionNumber += 1), topics };
     });
     return {
       href: `/modulos/${trail}-${moduleNumber}`,
@@ -147,7 +158,7 @@ function buildModules(trail: TrailSlug): Module[] {
       title: outline.title,
       label: `Módulo ${toRoman(moduleNumber)}`,
       sections,
-      articles: sections.flatMap((section) => section.topics.flatMap((topic) => topic.concept ?? [])),
+      articles: sections.flatMap((section) => section.topics.flatMap((topic) => (topic.isReference ? [] : topic.concept ?? []))),
     };
   });
 }
@@ -164,6 +175,13 @@ export function modulesOf(trail: TrailSlug): Module[] {
 export const publishedModules: Module[] = Object.values(modules)
   .flat()
   .filter((module) => module.articles.length > 0);
+
+const slugOfModule = ({ href }: Module) => href.split("/").pop()!;
+export const moduleSlugs: string[] = publishedModules.map(slugOfModule);
+export const findModule = (slug: string) => publishedModules.find((module) => slugOfModule(module) === slug);
+
+/** Página que fecha o módulo, com o essencial de cada tópico. */
+export const recapHref = (module: Module) => `${module.href}/resumo`;
 
 /** Todos os artigos, na ordem de estudo. */
 export const allConcepts: Concept[] = publishedModules.flatMap((module) => module.articles);
@@ -273,7 +291,7 @@ export const features: Feature[] = [
   },
 ];
 
-/** Índice enxuto enviado ao navegador para a busca e o breadcrumb. */
+/** Índice da busca, baixado pelo navegador em `/busca.json`. */
 export const searchIndex: SearchEntry[] = [
   ...allTracks.map((track): SearchEntry => ({
     href: trackHref(track.slug),
@@ -288,7 +306,6 @@ export const searchIndex: SearchEntry[] = [
     title: concept.title,
     kind: "conceito",
     domain: domains[concept.domain].title,
-    parent: moduleByConcept.get(concept)?.href,
     aliases: concept.aliases,
     keywords: concept.keywords,
   })),
@@ -306,9 +323,7 @@ export const searchIndex: SearchEntry[] = [
       href: module.href,
       title: module.title,
       kind: "modulo",
-      label: module.label,
       domain: domains[owner.domain].title,
-      parent: owner.href,
       aliases: [],
       keywords: [owner.title],
     };

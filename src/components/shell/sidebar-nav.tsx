@@ -8,12 +8,14 @@ import {
   Braces,
   ChevronDown,
   Cloud,
+  Crown,
   Database,
   Gauge,
   type LucideIcon,
   Network,
   Server,
   Shapes,
+  ShieldCheck,
   Workflow,
 } from "lucide-react";
 import Link from "next/link";
@@ -21,9 +23,8 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import type { NavArea } from "@/content/navigation";
 import type { DomainSlug } from "@/content/types";
+import { findPlace, INDEX_PAGE } from "@/lib/trail";
 import { LogoMark } from "./logo";
-
-const INDEX_HREF = "/indice-a-z";
 
 const icons: Record<DomainSlug, LucideIcon> = {
   "fundamentos-da-programacao": Braces,
@@ -37,6 +38,8 @@ const icons: Record<DomainSlug, LucideIcon> = {
   "arquitetura-de-software": Network,
   "engenharia-de-performance": Gauge,
   "variantes-do-programador": Shapes,
+  "cybersec-devsecops": ShieldCheck,
+  "manual-da-idempotencia-do-rei": Crown,
 };
 
 interface SidebarNavProps {
@@ -48,7 +51,8 @@ interface SidebarNavProps {
 
 export function SidebarNav({ areas, collapsible = false, onNavigate }: SidebarNavProps) {
   const pathname = usePathname();
-  const currentArea = areas.find((area) => area.pages.includes(pathname))?.slug;
+  const place = findPlace(areas, pathname);
+  const currentArea = place?.area.slug;
 
   // Só uma área fica aberta. A escolha manual vale até a próxima navegação,
   // quando volta a abrir a área da página atual.
@@ -125,7 +129,7 @@ export function SidebarNav({ areas, collapsible = false, onNavigate }: SidebarNa
                   <div id={listId} hidden={!isOpen}>
                     <ul className={`mt-1 mb-2 ml-[19px] border-l border-linha pl-[13px] ${onlyExpanded}`}>
                       {area.items.map((item) => {
-                        const isActive = item.pages.includes(pathname);
+                        const isActive = item === place?.item;
                         return (
                           <li key={item.href}>
                             <Link
@@ -149,16 +153,16 @@ export function SidebarNav({ areas, collapsible = false, onNavigate }: SidebarNa
           })}
         </ul>
         <Link
-          href={INDEX_HREF}
+          href={INDEX_PAGE.href}
           onClick={onNavigate}
-          title={collapsible ? "Índice A–Z" : undefined}
-          aria-current={pathname === INDEX_HREF ? "page" : undefined}
+          title={collapsible ? INDEX_PAGE.label : undefined}
+          aria-current={pathname === INDEX_PAGE.href ? "page" : undefined}
           className={`mt-4 flex h-11 items-center gap-3 rounded-lg border border-linha text-[14.5px] font-semibold hover:border-verde ${
-            pathname === INDEX_HREF ? "text-verde" : ""
+            pathname === INDEX_PAGE.href ? "text-verde" : ""
           } ${collapsible ? "justify-center xl:justify-start xl:pl-[9px]" : "pl-[9px]"}`}
         >
           <BookA size={20} strokeWidth={1.7} aria-hidden="true" className="shrink-0" />
-          <span className={label}>Índice A–Z</span>
+          <span className={label}>{INDEX_PAGE.label}</span>
         </Link>
       </nav>
     </div>

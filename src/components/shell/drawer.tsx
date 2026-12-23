@@ -1,7 +1,7 @@
 "use client";
 
 import { Menu, X } from "lucide-react";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { NavArea } from "@/content/navigation";
 import { SidebarNav } from "./sidebar-nav";
 
@@ -11,6 +11,8 @@ import { SidebarNav } from "./sidebar-nav";
  */
 export function Drawer({ areas }: { areas: NavArea[] }) {
   const dialog = useRef<HTMLDialogElement>(null);
+  // O menu da gaveta repete o da lateral: só é montado na primeira vez que ela abre.
+  const [mounted, setMounted] = useState(false);
   const close = () => dialog.current?.close();
 
   useEffect(() => {
@@ -27,7 +29,10 @@ export function Drawer({ areas }: { areas: NavArea[] }) {
         type="button"
         aria-label="Abrir menu"
         aria-haspopup="dialog"
-        onClick={() => dialog.current?.showModal()}
+        onClick={() => {
+          setMounted(true);
+          dialog.current?.showModal();
+        }}
         className="grid size-10 shrink-0 place-items-center rounded-lg border border-linha hover:border-verde xl:hidden"
       >
         <Menu size={20} aria-hidden="true" />
@@ -46,7 +51,7 @@ export function Drawer({ areas }: { areas: NavArea[] }) {
         >
           <X size={20} aria-hidden="true" />
         </button>
-        <SidebarNav areas={areas} onNavigate={close} />
+        {mounted && <SidebarNav areas={areas} onNavigate={close} />}
       </dialog>
     </>
   );

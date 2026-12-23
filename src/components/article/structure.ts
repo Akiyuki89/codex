@@ -1,7 +1,8 @@
 import type { Element, ElementContent, Root, RootContent } from "hast";
+import { fileId } from "@/content/texts";
 
 /** Tipos de aviso, escritos em Markdown como `> [!sim] Use quando:`. */
-export const tones = ["definicao", "analogia", "sim", "nao", "atencao"] as const;
+export const tones = ["definicao", "analogia", "sim", "nao", "atencao", "tatica", "dominio"] as const;
 export type Tone = (typeof tones)[number];
 
 type Node = RootContent | ElementContent;
@@ -75,9 +76,31 @@ function markChips(list: Element) {
   });
 }
 
+/** `#### src/app.ts` e o que vem depois viram uma ficha: o primeiro parágrafo fica à vista, e o resto abre com um clique. */
+function fileCard([heading, intro, ...body]: Node[]): Element {
+  const path = textOf(heading).trim();
+  if (!isElement(intro, "p")) throw new Error(`A ficha de ${path} precisa começar com um parágrafo.`);
+  return {
+    type: "element",
+    tagName: "details",
+    properties: { id: fileId(path), className: ["ficha"] },
+    children: [
+      { type: "element", tagName: "summary", properties: { dataPath: path }, children: intro.children },
+      box("space-y-4 border-t border-linha p-5", body),
+    ],
+  };
+}
+
+/** Em listas de verificação, clicar no texto também marca o item. */
+function labelChecklist(list: Element) {
+  for (const item of list.children) {
+    if (isElement(item, "li")) item.children = [{ type: "element", tagName: "label", properties: {}, children: item.children }];
+  }
+}
+
 /**
  * Dá forma ao texto corrido: cada `###` e o que vem depois viram um bloco, até o
- * próximo título ou um `---`. Blocos sem código ficam em cartões lado a lado.
+ * próximo título ou um `---`. Blocos sem código nem tabela ficam em cartões lado a lado.
  */
 export function structure() {
   return (tree: Root) => {
@@ -87,11 +110,22 @@ export function structure() {
     });
 
     const chips = (node: Node) => {
-      if (isElement(node, "ul") && !markTerms(node)) markChips(node);
+      if (isElement(node, "ul") && String(node.properties.className).includes("task-list")) labelChecklist(node);
+      else if (isElement(node, "ul") && !markTerms(node)) markChips(node);
     };
     const result: Node[] = [];
     let groups: Node[][] = [];
     let pair: Element[] = [];
+    let files: Node[][] = [];
+    let hasControls = false;
+    const closeFiles = () => {
+      if (!files.length) return;
+      files.flat().forEach(chips);
+      if (!hasControls) result.push({ type: "element", tagName: "button", properties: {}, children: [] });
+      hasControls = true;
+      result.push(box("space-y-3", files.map(fileCard)));
+      files = [];
+    };
     const closePair = () => {
       const fitsSideBySide = pair.length > 1 && !pair.some((callout) => contains(callout, "pre"));
       result.push(...(fitsSideBySide ? [box("grid gap-4 sm:grid-cols-2", pair)] : pair));
@@ -99,10 +133,10 @@ export function structure() {
     };
     const closeGroups = () => {
       if (!groups.length) return;
-      const hasCode = groups.flat().some((node) => contains(node, "pre"));
-      if (hasCode) groups.flat().forEach(chips);
+      const isWide = groups.flat().some((node) => contains(node, "pre") || contains(node, "table"));
+      if (isWide) groups.flat().forEach(chips);
       result.push(
-        hasCode
+        isWide
           ? box("space-y-10", groups.map((group) => box("trilho space-y-4", group)))
           : box("grid gap-4 sm:grid-cols-2", groups.map((group) => box("bloco space-y-3", group))),
       );
@@ -111,8 +145,14 @@ export function structure() {
 
     for (const node of nodes) {
       const isBreak = isElement(node, "hr") || isElement(node, "h2");
-      if (isBreak) closeGroups();
-      if (isElement(node, "h3")) {
+      if (isBreak || isElement(node, "h4")) closeGroups();
+      if (isBreak || isElement(node, "h3")) closeFiles();
+      if (isElement(node, "h4")) {
+        closePair();
+        files.push([node]);
+      } else if (files.length) {
+        files.at(-1)!.push(node);
+      } else if (isElement(node, "h3")) {
         closePair();
         groups.push([node]);
       } else if (groups.length) {
@@ -127,6 +167,7 @@ export function structure() {
     }
     closePair();
     closeGroups();
+    closeFiles();
     tree.children = result as RootContent[];
   };
 }

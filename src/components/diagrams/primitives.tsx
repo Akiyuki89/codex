@@ -200,3 +200,19 @@ export function CubeGlyph({
     />
   );
 }
+
+/** Cilindro de banco de dados, centrado em (x, y). */
+export function Cylinder({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
+  const rx = w / 2;
+  const top = y - h / 2;
+  const bottom = y + h / 2;
+  return (
+    <g stroke={strokeOf("lilas")} strokeWidth={1.4}>
+      <path
+        d={`M${x - rx} ${top}V${bottom}A${rx} 6 0 0 0 ${x + rx} ${bottom}V${top}`}
+        fill={fillOf("lilas")}
+      />
+      <ellipse cx={x} cy={top} rx={rx} ry={6} fill="var(--superficie-2)" />
+    </g>
+  );
+}
