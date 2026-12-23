@@ -1,0 +1,154 @@
+"use client";
+
+import { Search } from "lucide-react";
+import { useRouter } from "next/navigation";
+import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from "react";
+import { normalize, searchEntries, type SearchEntry } from "@/lib/search";
+
+export function SearchBox({ entries }: { entries: SearchEntry[] }) {
+  const router = useRouter();
+  const listId = useId();
+  const input = useRef<HTMLInputElement>(null);
+  const focusBefore = useRef<HTMLElement | null>(null);
+  const [query, setQuery] = useState("");
+  const [open, setOpen] = useState(false);
+  const [active, setActive] = useState(0);
+
+  const results = useMemo(() => searchEntries(entries, query), [entries, query]);
+  const showPopup = open && normalize(query) !== "";
+  const showResults = showPopup && results.length > 0;
+  const optionId = (index: number) => `${listId}-${index}`;
+
+  useEffect(() => {
+    function focusSearch(event: globalThis.KeyboardEvent) {
+      if (event.key.toLowerCase() !== "k" || !(event.ctrlKey || event.metaKey)) return;
+      event.preventDefault();
+      // Com a gaveta aberta o restante da página fica inerte.
+      document.querySelector<HTMLDialogElement>("dialog[open]")?.close();
+      if (document.activeElement !== input.current) {
+        focusBefore.current = document.activeElement as HTMLElement | null;
+      }
+      input.current?.focus();
+      input.current?.select();
+      setOpen(true);
+    }
+    window.addEventListener("keydown", focusSearch);
+    return () => window.removeEventListener("keydown", focusSearch);
+  }, []);
+
+  function goTo(entry: SearchEntry) {
+    setOpen(false);
+    setQuery("");
+    setActive(0);
+    focusBefore.current = null;
+    input.current?.blur();
+    router.push(entry.href);
+  }
+
+  function handleKeyDown(event: KeyboardEvent<HTMLInputElement>) {
+    if (event.nativeEvent.isComposing) return;
+
+    if (event.key === "Escape") {
+      event.preventDefault();
+      if (showPopup) {
+        setOpen(false);
+        return;
+      }
+      setQuery("");
+      input.current?.blur();
+      focusBefore.current?.focus();
+      focusBefore.current = null;
+      return;
+    }
+    if (results.length === 0) return;
+
+    if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+      event.preventDefault();
+      if (!showResults) {
+        setOpen(true);
+        return;
+      }
+      const step = event.key === "ArrowDown" ? 1 : -1;
+      setActive((active + step + results.length) % results.length);
+    } else if (event.key === "Enter" && showResults) {
+      event.preventDefault();
+      goTo(results[active]);
+    }
+  }
+
+  return (
+    <div role="search" className="relative w-full lg:w-[300px] min-[87.5rem]:w-[398px]">
+      <Search
+        size={18}
+        aria-hidden="true"
+        className="pointer-events-none absolute top-1/2 left-[14px] -translate-y-1/2"
+      />
+      <input
+        ref={input}
+        type="text"
+        role="combobox"
+        aria-label="Buscar um conceito"
+        aria-autocomplete="list"
+        aria-expanded={showResults}
+        aria-controls={listId}
+        aria-activedescendant={showResults ? optionId(active) : undefined}
+        aria-keyshortcuts="Control+K Meta+K"
+        autoComplete="off"
+        spellCheck={false}
+        placeholder="Buscar um conceito..."
+        value={query}
+        onChange={(event) => {
+          setQuery(event.target.value);
+          setActive(0);
+          setOpen(true);
+        }}
+        onFocus={() => setOpen(true)}
+        onBlur={() => setOpen(false)}
+        onKeyDown={handleKeyDown}
+        className="h-10 w-full rounded-[7px] border border-linha-forte/70 bg-superficie pr-3 pl-[47px] text-base placeholder:text-texto-2 hover:border-linha-forte md:h-[34px] md:text-[15px]"
+      />
+
+      {showPopup && (
+        <div
+          // Evita que o clique tire o foco do campo antes de navegar.
+          onMouseDown={(event) => event.preventDefault()}
+          className="absolute top-full right-0 left-0 z-40 mt-2 max-h-[min(440px,70dvh)] overflow-y-auto rounded-cartao border border-linha-forte bg-superficie p-1.5 shadow-2xl shadow-black/60"
+        >
+          {showResults ? (
+            <ul id={listId} role="listbox" aria-label="Resultados da busca">
+              {results.map((entry, index) => (
+                <li
+                  key={entry.href}
+                  id={optionId(index)}
+                  role="option"
+                  aria-selected={index === active}
+                  ref={(element) => {
+                    if (index === active) element?.scrollIntoView({ block: "nearest" });
+                  }}
+                  onMouseMove={() => setActive(index)}
+                  onClick={() => goTo(entry)}
+                  className="cursor-pointer rounded-lg px-3 py-2 aria-selected:bg-verde-fundo aria-selected:text-verde"
+                >
+                  <span className="block text-[15px] font-semibold">{entry.title}</span>
+                  <span className="block text-[13px] text-texto-2">
+                    {entry.kind === "dominio" ? "Área" : entry.domain}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p className="px-3 py-3 text-[15px] text-texto-2">
+              Nenhum conceito encontrado para “{query.trim()}”.
+            </p>
+          )}
+        </div>
+      )}
+      <p role="status" className="sr-only">
+        {showPopup &&
+          (results.length === 0
+            ? "Nenhum conceito encontrado."
+            : `${results.length} ${results.length === 1 ? "resultado" : "resultados"}.`)}
+      </p>
+    </div>
+  );
+}
