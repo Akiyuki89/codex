@@ -25,7 +25,7 @@ describe("searchEntries", () => {
     ["indice", "Índices"],
     ["redes", "HTTP"],
     ["js", "JavaScript"],
-    ["useState", "Estado no React"],
+    ["useState", "useState"],
     ["n+1", "Consultas N+1"],
     ["s3", "Amazon S3"],
     ["k8s", "Kubernetes"],
@@ -70,7 +70,7 @@ describe("searchEntries", () => {
     ["design patterns", "Introdução a Design Patterns"],
     ["strategy", "Strategy"],
     ["mvc", "Introdução à Arquitetura MVC"],
-    ["estrutura de pastas", "Estrutura base do MVC"],
+    ["estrutura de pastas", "Estrutura de pastas"],
     ["conceitos do mvc", "Conceitos do MVC"],
     ["hexagonal", "Introdução à Arquitetura Hexagonal"],
     ["ports and adapters", "Introdução à Arquitetura Hexagonal"],
@@ -153,7 +153,7 @@ describe("searchEntries", () => {
   });
 
   it("deixa os módulos por último", () => {
-    const kinds = searchEntries(searchIndex, "fundamentos", 50).map((entry) => entry.kind);
+    const kinds = searchEntries(searchIndex, "fundamentos", searchIndex.length).map((entry) => entry.kind);
     expect(kinds.indexOf("modulo")).toBeGreaterThan(0);
     expect(kinds.slice(kinds.indexOf("modulo")).every((kind) => kind === "modulo")).toBe(true);
   });

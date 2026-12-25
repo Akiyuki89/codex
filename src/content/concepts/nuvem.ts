@@ -117,7 +117,7 @@ aws s3 presign s3://relatorios-exemplo/publicos/relatorio.pdf \\
       "Ambientes ociosos são encerrados depois de um tempo.",
     ],
     whenToUse: ["Processar arquivos enviados.", "Tarefas agendadas e integrações.", "APIs com tráfego irregular."],
-    limitations: ["Uma execução comum dura no máximo 15 minutos.", "A partida a frio acrescenta latência.", "O ambiente é temporário. Guarde estado fora da função.", "Muitas execuções simultâneas podem esgotar as conexões do banco."],
+    limitations: ["Uma execução comum dura no máximo 30 minutos.", "A partida a frio acrescenta latência.", "O ambiente é temporário. Guarde estado fora da função.", "Muitas execuções simultâneas podem esgotar as conexões do banco."],
     example: {
       intro: "Uma função que responde a uma requisição HTTP.",
       samples: [{ language: "TypeScript", code: `interface Evento {

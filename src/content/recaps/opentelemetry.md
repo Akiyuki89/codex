@@ -1,6 +1,6 @@
 ## instrumentacao-com-opentelemetry
 - Faz a aplicação emitir traces, métricas e logs em um formato comum, o OTLP.
-- Carregue o SDK antes da aplicação. Depois, nada é registrado, e nenhum erro aparece.
+- Carregue o SDK antes da aplicação. O que já foi importado fica sem registro, e nenhum erro aparece.
 - Não crie spans dentro de laços grandes.
 
 ## opentelemetry-collector

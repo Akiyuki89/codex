@@ -45,19 +45,227 @@ interface ModuleOutline {
 export const curriculum = {
   // Fundamentos da Programação
   linux: [
-    { title: "Fundamentos do Linux", sections: [] },
-    { title: "Linha de comando e shell", sections: [] },
-    { title: "Administração de sistema", sections: [] },
-    { title: "Networking", sections: [] },
-    { title: "Segurança", sections: [] },
-    { title: "Virtualização e containers", sections: [] },
-    { title: "Automação e IaC", sections: [] },
-    { title: "Monitoramento e observabilidade", sections: [] },
-    { title: "Kernel e system programming", sections: [] },
-    { title: "Troubleshooting avançado", sections: [] },
-    { title: "High availability e disaster recovery", sections: [] },
-    { title: "Cloud e DevOps", sections: [] },
-    { title: "Especialização por área", sections: [] },
+    {
+      title: "Fundamentos do Linux",
+      sections: [
+        {
+          topics: [
+            "o-que-e-o-linux",
+            "distribuicoes-linux",
+            "terminal-shell-e-console",
+            "wsl",
+            "estrutura-de-diretorios",
+            "arquivos-e-links",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Linha de comando e shell",
+      sections: [
+        {
+          topics: [
+            "anatomia-de-um-comando",
+            "navegacao-e-arquivos",
+            "leitura-de-arquivos",
+            "pipes-e-redirecionamentos",
+            "grep-e-find",
+            "sed-e-awk",
+            "aspas-e-variaveis-no-shell",
+            "jobs-e-tmux",
+            "vim-e-nano",
+            "shell-script",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Administração de sistema",
+      sections: [
+        {
+          title: "Usuários e permissões",
+          topics: [
+            "usuarios-e-grupos",
+            "permissoes-no-linux",
+            "permissoes-especiais-e-acl",
+          ],
+        },
+        {
+          title: "Programas e serviços",
+          topics: [
+            "gerenciamento-de-pacotes",
+            "processos-no-linux",
+            "sinais-e-prioridade",
+            "systemd-e-servicos",
+            "criando-um-servico-systemd",
+            "logs-no-linux",
+          ],
+        },
+        {
+          title: "Armazenamento",
+          topics: [
+            "disco-e-armazenamento",
+            "montagem-e-fstab",
+            "lvm-e-raid",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Networking",
+      sections: [
+        {
+          topics: [
+            "fundamentos-de-rede-no-linux",
+            "comandos-de-rede",
+            "curl-e-wget",
+            "dns-no-linux",
+            "configuracao-de-rede",
+            "ssh",
+            "tuneis-e-transferencia-por-ssh",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        {
+          topics: [
+            "seguranca-basica-do-servidor",
+            "firewall-no-linux",
+            "ssh-seguro",
+            "selinux-e-apparmor",
+            "auditoria-e-fail2ban",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Virtualização e containers",
+      sections: [
+        {
+          topics: [
+            "maquinas-virtuais-no-linux",
+            "namespaces-do-linux",
+            "cgroups",
+            "containers-no-linux",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Automação e IaC",
+      sections: [
+        {
+          topics: [
+            "automacao-no-linux",
+            "cron",
+            "systemd-timers",
+            "cloud-init",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Monitoramento e observabilidade",
+      sections: [
+        {
+          topics: [
+            "metodo-use",
+            "cpu-e-load-average",
+            "memoria-swap-e-oom",
+            "disco-e-rede-em-numeros",
+            "node-exporter-e-alertas",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Kernel e system programming",
+      sections: [
+        {
+          topics: [
+            "kernel-e-boot",
+            "modulos-e-sysctl",
+            "chamadas-de-sistema",
+            "fork-e-exec",
+            "descritores-de-arquivo",
+            "memoria-virtual",
+            "ebpf",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Troubleshooting avançado",
+      sections: [
+        {
+          topics: [
+            "metodo-de-diagnostico",
+            "servidor-lento",
+            "servico-fora-do-ar",
+            "disco-cheio",
+            "permissao-negada",
+            "strace-lsof-e-tcpdump",
+            "perf-e-flame-graphs",
+          ],
+        },
+      ],
+    },
+    {
+      title: "High availability e disaster recovery",
+      sections: [
+        {
+          topics: [
+            "backup-e-restore",
+            "ferramentas-de-backup",
+            "alta-disponibilidade",
+            "balanceamento-e-failover",
+            "quorum-e-split-brain",
+            "recuperacao-de-desastres",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cloud e DevOps",
+      sections: [
+        {
+          topics: [
+            "linux-na-nuvem",
+            "provisionando-um-servidor",
+            "nginx-como-proxy-reverso",
+            "deploy-em-um-servidor-linux",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Especialização por área",
+      sections: [
+        {
+          topics: [
+            "linux-para-back-end",
+            "linux-para-devops-e-sre",
+            "linux-para-seguranca",
+            "linux-para-bancos-de-dados",
+            "linux-para-kernel-e-embarcados",
+            "certificacoes-de-linux",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            "cheat-sheet-de-comandos-linux",
+          ],
+        },
+      ],
+    },
   ],
   "git-github": [
     { title: "Fundamentos do controle de versão", sections: [] },
@@ -464,8 +672,9 @@ export const curriculum = {
       sections: [
         {
           topics: [
-            { planned: "Criando um projeto: Vite ou framework" },
-            { planned: "O que mudou no React 19" },
+            "o-que-e-o-react",
+            "instalacao-do-react",
+            "estrutura-de-pastas-do-react",
           ],
         },
       ],
@@ -475,9 +684,16 @@ export const curriculum = {
       sections: [
         {
           topics: [
+            "o-que-e-um-componente",
+            "criando-e-aninhando-componentes",
+            "componentes-elementos-e-instancias",
+            "jsx",
             "componentes-e-props",
-            { planned: "ref como prop, sem forwardRef" },
-            { planned: "Metadados da página no componente: title, meta e link" },
+            "estado-no-react",
+            "renderizacao-condicional",
+            "componentes-funcionais",
+            "componentes-de-classe",
+            "metadados-no-componente",
           ],
         },
       ],
@@ -486,8 +702,33 @@ export const curriculum = {
       title: "Renderização",
       sections: [
         {
+          title: "Como funciona",
           topics: [
-            { planned: "Esconder sem perder o estado: Activity" },
+            "como-o-react-renderiza",
+            "ciclo-de-vida-de-componentes",
+            "listas-e-chaves",
+          ],
+        },
+        {
+          title: "Eventos",
+          topics: [
+            "introducao-aos-eventos",
+            "manipulacao-de-eventos",
+            "eventos-sinteticos",
+            "eventos-de-formulario",
+            "prevencao-do-comportamento-padrao",
+            "propagacao-de-eventos",
+            "eventos-personalizados",
+          ],
+        },
+        {
+          title: "Refs e padrões",
+          topics: [
+            "refs-no-react",
+            "ref-como-prop",
+            "render-props",
+            "componentes-de-alta-ordem",
+            "activity",
           ],
         },
       ],
@@ -497,8 +738,12 @@ export const curriculum = {
       sections: [
         {
           topics: [
-            "estado-no-react",
+            "introducao-aos-hooks",
+            "use-state",
             "efeitos-no-react",
+            "array-de-dependencias",
+            "cleanup-do-use-effect",
+            "quando-nao-usar-use-effect",
           ],
         },
       ],
@@ -508,8 +753,19 @@ export const curriculum = {
       sections: [
         {
           topics: [
-            { planned: "Modos do React Router: Declarative, Data e Framework" },
-            { planned: "React Router 8: fim do pacote react-router-dom" },
+            "o-que-e-o-react-router",
+            "modos-do-react-router",
+            "configurando-o-react-router",
+            "navegacao-entre-paginas",
+            "link-ativo",
+            "rotas-dinamicas",
+            "rotas-aninhadas",
+            "pagina-404",
+            "search-params",
+            "redirecionamento-de-url",
+            "carregando-dados-com-loaders",
+            "protegendo-rotas",
+            "react-router-8",
           ],
         },
       ],
@@ -518,8 +774,44 @@ export const curriculum = {
       title: "Gerenciamento de estado",
       sections: [
         {
+          title: "Visão geral",
           topics: [
-            { planned: "Contexto como provider, sem Context.Provider" },
+            "introducao-ao-gerenciamento-de-estado",
+          ],
+        },
+        {
+          title: "Context API",
+          topics: [
+            "introducao-ao-contexto",
+            "contexto-em-um-hook",
+            "contexto-mais-complexo",
+            "consumindo-contexto",
+            "atualizacoes-do-contexto",
+            "estado-local-e-contexto",
+            "multiplos-contextos",
+            "dados-assincronos-no-contexto",
+          ],
+        },
+        {
+          title: "Redux",
+          topics: [
+            "introducao-ao-redux",
+            "configurando-o-redux",
+            "conceitos-do-redux",
+            "fluxo-de-dados-do-redux",
+            "actions-do-redux",
+            "reducers-do-redux",
+            "store-do-redux",
+            "normalizacao-no-redux",
+            "selectors-do-redux",
+            "middleware-do-redux",
+            "redux-devtools",
+          ],
+        },
+        {
+          title: "Alternativas",
+          topics: [
+            "zustand",
           ],
         },
       ],
@@ -528,10 +820,24 @@ export const curriculum = {
       title: "Hooks avançados",
       sections: [
         {
+          title: "Hooks comuns",
           topics: [
-            { planned: "Actions: useTransition com funções assíncronas" },
-            { planned: "Atualizações otimistas: useOptimistic" },
-            { planned: "Eventos dentro de efeitos: useEffectEvent" },
+            "use-ref",
+            "use-reducer",
+            "use-context",
+            "use-memo",
+            "use-callback",
+            "use-layout-effect-e-use-id",
+            "hooks-personalizados",
+          ],
+        },
+        {
+          title: "Atualizações",
+          topics: [
+            "use-transition",
+            "use-deferred-value",
+            "use-optimistic",
+            "use-effect-event",
           ],
         },
       ],
@@ -541,7 +847,12 @@ export const curriculum = {
       sections: [
         {
           topics: [
-            { planned: "Folhas de estilo no componente: precedence" },
+            "introducao-a-estilizacao-no-react",
+            "css-modules-no-react",
+            "styled-components-no-react",
+            "material-ui",
+            "tokens-e-tema-escuro",
+            "folhas-de-estilo-no-componente",
           ],
         },
       ],
@@ -551,7 +862,14 @@ export const curriculum = {
       sections: [
         {
           topics: [
-            { planned: "Busca de dados com use() e Suspense" },
+            "introducao-as-apis-no-react",
+            "buscando-dados-com-fetch",
+            "axios-no-react",
+            "axios-erros-e-interceptors",
+            "tanstack-query",
+            "tanstack-query-mutations",
+            "apollo-client",
+            "busca-de-dados-com-use",
           ],
         },
       ],
@@ -560,10 +878,27 @@ export const curriculum = {
       title: "Formulários",
       sections: [
         {
+          title: "O básico",
           topics: [
-            { planned: "Actions em formulários: a prop action" },
-            { planned: "Resultado e envio: useActionState" },
-            { planned: "Estado do envio: useFormStatus" },
+            "criando-formularios",
+            "inputs-controlados",
+            "textarea-e-select-no-react",
+            "resetando-formularios",
+          ],
+        },
+        {
+          title: "React 19",
+          topics: [
+            "action-de-formulario",
+            "use-action-state",
+            "use-form-status",
+          ],
+        },
+        {
+          title: "Bibliotecas",
+          topics: [
+            "react-hook-form",
+            "validacao-de-formularios-com-zod",
           ],
         },
       ],
@@ -573,10 +908,15 @@ export const curriculum = {
       sections: [
         {
           topics: [
-            { planned: "React Compiler: memoização automática" },
-            { planned: "Animações entre telas: ViewTransition" },
-            { planned: "Fragment refs" },
-            { planned: "Conteúdo só do navegador: browser()" },
+            "suspense-e-lazy-loading",
+            "react-compiler",
+            "animacoes-em-react",
+            "view-transition",
+            "typescript-com-react",
+            "ssr-e-csr",
+            "conteudo-so-do-navegador",
+            "fragment-refs",
+            "novidades-do-react-19",
           ],
         },
       ],
@@ -954,30 +1294,143 @@ export const curriculum = {
     {
       title: "Introdução ao Node.js",
       sections: [
-        { topics: ["npm-e-pacotes"] },
+        {
+          topics: [
+            { article: "introducao-ao-nodejs", unnumbered: true },
+            "npm-e-pacotes",
+          ],
+        },
       ],
     },
-    { title: "JavaScript no Node.js", sections: [] },
-    { title: "Core Modules Essenciais", sections: [] },
+    {
+      title: "JavaScript no Node.js",
+      sections: [
+        {
+          topics: [
+            "commonjs",
+            "es-modules-no-node",
+          ],
+        },
+        {
+          title: "Assincronismo",
+          topics: [
+            "callbacks",
+            "promises",
+            "async-await",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Core Modules Essenciais",
+      sections: [
+        {
+          topics: [
+            "file-system",
+            "path-module",
+            "os-module",
+            "timers-module",
+            "url-module",
+          ],
+        },
+      ],
+    },
     {
       title: "Core Modules Intermediários",
       sections: [
-        { topics: ["streams"] },
+        {
+          topics: [
+            "events-module",
+            "streams",
+            "buffer-module",
+            "util-module",
+            "readline-module",
+          ],
+        },
       ],
     },
-    { title: "Core Modules Avançados", sections: [] },
+    {
+      title: "Core Modules Avançados",
+      sections: [
+        {
+          topics: [
+            "crypto-module",
+            "dns-module",
+            "assert-module",
+          ],
+        },
+      ],
+    },
     {
       title: "Desenvolvimento Web e APIs",
       sections: [
-        { topics: ["servidor-http-no-node"] },
+        {
+          topics: [
+            "servidor-http-no-node",
+            "https-module",
+            "bancos-de-dados-no-node",
+            "recapitulando-crud-com-express",
+            "seguranca-e-autenticacao-no-node",
+            "testes-e-qualidade-no-node",
+          ],
+        },
       ],
     },
-    { title: "Performance e Escalabilidade", sections: [] },
-    { title: "Segurança Avançada", sections: [] },
+    {
+      title: "Arquiteturas Avançadas",
+      sections: [
+        {
+          topics: [
+            "ddd-no-node",
+            "microservices-no-node",
+            "filas-no-node",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Performance e Escalabilidade",
+      sections: [
+        {
+          topics: [
+            "clusterizacao-e-load-balancing",
+            "worker-threads",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança Avançada",
+      sections: [
+        {
+          topics: [
+            "protecao-contra-ataques",
+            "rate-limiting-e-helmet",
+          ],
+        },
+      ],
+    },
     {
       title: "Deploy e Infraestrutura",
       sections: [
-        { topics: ["variaveis-de-ambiente"] },
+        {
+          topics: [
+            "variaveis-de-ambiente",
+            "docker-kubernetes-serverless",
+            "aws-lambda-e-azure-functions",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Observabilidade e Monitoramento",
+      sections: [
+        {
+          topics: [
+            "logging-estruturado-no-node",
+            "opentelemetry-e-jaeger",
+          ],
+        },
       ],
     },
   ],

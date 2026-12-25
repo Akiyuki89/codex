@@ -28,8 +28,14 @@ const languages: Record<string, CodeLanguage> = {
   yaml: "YAML",
   hcl: "HCL",
   dockerfile: "Dockerfile",
+  nginx: "Nginx",
+  ini: "INI",
+  c: "C",
+  promql: "PromQL",
   proto: "Protobuf",
   prisma: "Prisma",
+  html: "HTML",
+  css: "CSS",
   redis: "Redis",
   bash: "Bash",
   text: "Texto",
@@ -244,7 +250,7 @@ const components: Components = {
   ),
   tr: ({ children }) => <tr className="border-b border-linha [tbody_&]:last:border-0">{children}</tr>,
   th: ({ children }) => <th className="py-3 pr-4 text-[14px] font-semibold first:w-[31%]">{children}</th>,
-  td: ({ children }) => <td className="py-3 pr-4 align-top first:font-bold first:text-texto first:[&_code]:[overflow-wrap:break-word] max-sm:first:[&_code]:text-[12px] sm:first:[&_code]:whitespace-nowrap">{children}</td>,
+  td: ({ children }) => <td className="py-3 pr-4 align-top xl:[&_code]:[overflow-wrap:break-word] first:font-bold first:text-texto first:[&_code]:[overflow-wrap:break-word] max-sm:first:[&_code]:text-[12px] sm:first:[&_code]:whitespace-nowrap">{children}</td>,
 };
 
 export function Markdown({ children }: { children: string }) {

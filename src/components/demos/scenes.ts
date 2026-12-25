@@ -1251,6 +1251,1011 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "leitura-de-arquivo": {
+    title: "a leitura sai da Call Stack, e o callback volta pela fila",
+    pieces: {
+      pilha: { label: "Call Stack", width: 156, height: 210, group: true },
+      libuv: { label: "libuv", width: 156, height: 90, group: true },
+      fila: { label: "Fila", width: 156, height: 90, group: true },
+      leitura: { label: "Ler o arquivo", width: 124 },
+      outro: { label: "Outro pedido", width: 124 },
+      callback: { label: "Seu callback", width: 124 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Com readFileSync, a leitura ocupa a Call Stack até o disco responder.",
+        places: { pilha: [88, 125, "erro"], libuv: [272, 65], fila: [272, 185], leitura: [88, 90, "erro"] },
+      },
+      {
+        good: false,
+        caption: "Enquanto isso, o pedido de outra pessoa fica esperando.",
+        places: { pilha: [88, 125, "erro"], libuv: [272, 65], fila: [272, 185], leitura: [88, 90, "erro"], outro: [272, 194, "erro"] },
+      },
+      {
+        good: true,
+        caption: "Com readFile, a leitura vai para a libuv, e a Call Stack atende o outro pedido.",
+        places: { pilha: [88, 125, "verde"], libuv: [272, 65, "lilas"], fila: [272, 185], leitura: [272, 74, "lilas"], outro: [88, 90, "verde"] },
+      },
+      {
+        good: true,
+        caption: "Leitura pronta: o callback entra na fila, e o event loop o leva à Call Stack vazia.",
+        places: { pilha: [88, 125, "verde"], libuv: [272, 65], fila: [272, 185, "verde"], callback: [88, 90, "verde"] },
+        links: [
+          { from: "libuv", to: "fila", tone: "verde" },
+          { from: "fila", to: "pilha", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "await-em-serie": {
+    title: "duas buscas em série somam os tempos; juntas, não",
+    pieces: {
+      usuarios: { label: "getUsers: 2 s", width: 152 },
+      produtos: { label: "getProducts: 2 s", width: 152 },
+      quatro: { label: "Total: 4 s", width: 110 },
+      dois: { label: "Total: 2 s", width: 110 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Em série: o primeiro await segura a função. A segunda busca nem começou.",
+        places: { usuarios: [92, 70, "verde"] },
+      },
+      {
+        good: false,
+        caption: "Só depois começa a segunda. Os dois tempos se somam.",
+        places: { usuarios: [92, 70], produtos: [260, 125, "erro"], quatro: [281, 195, "erro"] },
+      },
+      {
+        good: true,
+        caption: "Juntas: as duas buscas começam ao mesmo tempo.",
+        places: { usuarios: [92, 70, "verde"], produtos: [92, 125, "verde"] },
+      },
+      {
+        good: true,
+        caption: "O Promise.all espera as duas. O total é o tempo da mais demorada.",
+        places: { usuarios: [92, 70], produtos: [92, 125], dois: [113, 195, "verde"] },
+      },
+    ],
+  },
+  "intervalo-sobreposto": {
+    title: "setInterval sobrepõe execuções; o setTimeout reagendado espera",
+    pieces: {
+      relogio: { label: "setInterval: 1 s", width: 140 },
+      reagenda: { label: "setTimeout no fim", width: 146 },
+      primeira: { label: "Execução 1", width: 104 },
+      segunda: { label: "Execução 2", width: 104 },
+      terceira: { label: "Execução 3", width: 104 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A tarefa leva 2 s, mas o setInterval dispara a cada 1 s.",
+        places: { relogio: [180, 40, "lilas"], primeira: [80, 110, "verde"] },
+        links: [{ from: "relogio", to: "primeira", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Ele não espera: novas execuções começam com a anterior em andamento.",
+        places: { relogio: [180, 40, "erro"], primeira: [80, 110, "erro"], segunda: [180, 160, "erro"], terceira: [280, 210, "erro"] },
+      },
+      {
+        good: true,
+        caption: "Com o setTimeout reagendado, a primeira execução vai até o fim.",
+        places: { reagenda: [180, 40, "lilas"], primeira: [70, 130, "verde"] },
+      },
+      {
+        good: true,
+        caption: "Só então a próxima é marcada. Nunca há duas ao mesmo tempo.",
+        places: { reagenda: [180, 40, "lilas"], primeira: [70, 130], segunda: [290, 130, "verde"] },
+        links: [
+          { from: "primeira", to: "reagenda", tone: "neutro" },
+          { from: "reagenda", to: "segunda", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  backpressure: {
+    title: "a leitura do disco espera a rede lenta esvaziar o buffer",
+    pieces: {
+      disco: { label: "Disco: rápido", width: 114 },
+      buffer: { label: "Memória", width: 108, height: 178, group: true },
+      a: { label: "64 KB", width: 74 },
+      b: { label: "64 KB", width: 74 },
+      c: { label: "64 KB", width: 74 },
+      rede: { label: "Rede: lenta", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Sem controle: o disco entrega mais rápido do que a rede envia.",
+        places: { disco: [64, 40, "verde"], buffer: [180, 145], a: [180, 100], rede: [302, 210] },
+        links: [{ from: "disco", to: "buffer", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "Os pedaços se acumulam até estourar a memória.",
+        places: { disco: [64, 40, "erro"], buffer: [180, 145, "erro"], a: [180, 100, "erro"], b: [180, 145, "erro"], c: [180, 190, "erro"], rede: [302, 210] },
+        links: [{ from: "disco", to: "buffer", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Com backpressure: o buffer encheu, e a leitura entra em pausa.",
+        places: { disco: [64, 40, "lilas"], buffer: [180, 145], a: [180, 145], rede: [302, 210, "verde"] },
+        links: [{ from: "buffer", to: "rede", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Esvaziou: o evento drain avisa, e a leitura continua.",
+        places: { disco: [64, 40, "verde"], buffer: [180, 145], b: [180, 100, "verde"], rede: [302, 210, "verde"] },
+        links: [{ from: "disco", to: "buffer", tone: "verde" }],
+      },
+    ],
+  },
+  "um-processo-por-nucleo": {
+    title: "um processo usa um núcleo; o cluster usa todos",
+    pieces: {
+      sozinho: { label: "Processo Node", width: 118 },
+      primario: { label: "Primário", width: 90 },
+      n1: { label: "Núcleo 1", width: 86 },
+      n2: { label: "Núcleo 2", width: 86 },
+      n3: { label: "Núcleo 3", width: 86 },
+      w1: { label: "Worker 1", width: 86 },
+      w2: { label: "Worker 2", width: 86 },
+      w3: { label: "Worker 3", width: 86 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um processo só: o seu JavaScript ocupa um núcleo.",
+        places: { sozinho: [66, 50, "verde"], n1: [66, 200, "verde"], n2: [180, 200], n3: [294, 200] },
+        links: [{ from: "sozinho", to: "n1", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "Com mais carga, ele satura, e os outros continuam parados.",
+        places: { sozinho: [66, 50, "erro"], n1: [66, 200, "erro"], n2: [180, 200], n3: [294, 200] },
+        links: [{ from: "sozinho", to: "n1", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O cluster cria um worker para cada núcleo.",
+        places: { primario: [180, 40, "lilas"], w1: [66, 120, "verde"], w2: [180, 120, "verde"], w3: [294, 120, "verde"], n1: [66, 200], n2: [180, 200], n3: [294, 200] },
+        links: [
+          { from: "primario", to: "w1", tone: "neutro" },
+          { from: "primario", to: "w2", tone: "neutro" },
+          { from: "primario", to: "w3", tone: "neutro" },
+        ],
+      },
+      {
+        good: true,
+        caption: "O primário distribui as conexões, e todos os núcleos trabalham.",
+        places: { primario: [180, 40, "lilas"], w1: [66, 120, "verde"], w2: [180, 120, "verde"], w3: [294, 120, "verde"], n1: [66, 200, "verde"], n2: [180, 200, "verde"], n3: [294, 200, "verde"] },
+        links: [
+          { from: "w1", to: "n1", tone: "verde" },
+          { from: "w2", to: "n2", tone: "verde" },
+          { from: "w3", to: "n3", tone: "verde" },
+        ],
+      },
+    ],
+  },
+  "calculo-fora-do-event-loop": {
+    title: "o cálculo pesado sai do event loop e vai para uma worker thread",
+    pieces: {
+      loop: { label: "Event loop", width: 142, height: 170, group: true },
+      worker: { label: "Worker thread", width: 142, height: 170, group: true },
+      calculo: { label: "Cálculo", width: 90 },
+      reqA: { label: "GET /a", width: 80 },
+      reqB: { label: "GET /b", width: 80 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um cálculo pesado ocupa o event loop.",
+        places: { loop: [90, 125], calculo: [90, 90, "erro"] },
+      },
+      {
+        good: false,
+        caption: "As outras requisições ficam paradas até ele terminar.",
+        places: { loop: [90, 125, "erro"], calculo: [90, 90, "erro"], reqA: [270, 90, "erro"], reqB: [270, 150, "erro"] },
+      },
+      {
+        good: true,
+        caption: "Com uma worker thread, o cálculo roda ao lado.",
+        places: { loop: [90, 125], worker: [270, 125, "lilas"], calculo: [270, 90, "lilas"] },
+        links: [{ from: "loop", to: "worker", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "O event loop fica livre e atende todo mundo.",
+        places: { loop: [90, 125, "verde"], worker: [270, 125, "lilas"], calculo: [270, 90, "lilas"], reqA: [90, 90, "verde"], reqB: [90, 150, "verde"] },
+      },
+    ],
+  },
+  "pedido-forjado": {
+    title: "com SameSite, o navegador não envia o cookie em pedidos de outro site",
+    pieces: {
+      site: { label: "Outro site", width: 100 },
+      navegador: { label: "Navegador", width: 100 },
+      cookie: { label: "Cookie", width: 76 },
+      servidor: { label: "Sua API", width: 90 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Você abre outro site, que envia um pedido para a sua API.",
+        places: { site: [64, 60, "erro"], navegador: [180, 125], servidor: [300, 190] },
+        links: [{ from: "site", to: "navegador", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "O navegador junta o cookie sozinho. A API acha que foi você.",
+        places: { site: [64, 60, "erro"], navegador: [180, 125, "erro"], cookie: [180, 190, "erro"], servidor: [300, 190, "erro"] },
+        links: [{ from: "navegador", to: "servidor", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Com SameSite, o cookie não acompanha o pedido.",
+        places: { site: [64, 60, "erro"], navegador: [180, 125, "lilas"], cookie: [64, 190, "verde"], servidor: [300, 190] },
+        links: [{ from: "site", to: "navegador", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Sem cookie, a API não reconhece ninguém e recusa.",
+        places: { site: [64, 60, "erro"], navegador: [180, 125, "lilas"], cookie: [64, 190, "verde"], servidor: [300, 190, "verde"] },
+        links: [{ from: "servidor", to: "navegador", tone: "verde", label: "401" }],
+      },
+    ],
+  },
+  "props-descem-eventos-sobem": {
+    title: "os dados descem por props, e o filho avisa o pai por uma função",
+    pieces: {
+      pai: { label: "Carrinho", width: 104 },
+      filho: { label: "Botão", width: 104 },
+      velho: { label: "qtd: 1", width: 76 },
+      novo: { label: "qtd: 2", width: 76 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O pai guarda a quantidade e a passa por prop.",
+        places: { pai: [110, 60], filho: [110, 190], velho: [250, 125] },
+        links: [{ from: "pai", to: "filho", tone: "neutro", label: "prop" }],
+      },
+      {
+        good: false,
+        caption: "O filho tenta mudar a prop. O pai não fica sabendo.",
+        places: { pai: [110, 60], filho: [110, 190, "erro"], velho: [250, 60], novo: [250, 190, "erro"] },
+      },
+      {
+        good: true,
+        caption: "O certo: o filho chama a função que o pai entregou.",
+        places: { pai: [110, 60, "lilas"], filho: [110, 190, "verde"], velho: [250, 60] },
+        links: [{ from: "filho", to: "pai", tone: "verde", label: "aoSomar" }],
+      },
+      {
+        good: true,
+        caption: "O pai muda o estado, e o valor novo desce.",
+        places: { pai: [110, 60, "verde"], filho: [110, 190, "verde"], novo: [250, 125, "verde"] },
+        links: [{ from: "pai", to: "filho", tone: "verde", label: "prop" }],
+      },
+    ],
+  },
+  "renderizar-nao-e-mudar-a-tela": {
+    title: "o React renderiza, compara e só toca no que mudou",
+    pieces: {
+      componente: { label: "Componente", width: 110 },
+      titulo: { label: "Título", width: 80 },
+      total: { label: "Total: 1", width: 90 },
+      totalNovo: { label: "Total: 2", width: 90 },
+      tela: { label: "Tela", width: 130, height: 170, group: true },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A tela mostra o resultado da última renderização.",
+        places: { componente: [80, 60], tela: [270, 125], titulo: [270, 95], total: [270, 155] },
+      },
+      {
+        good: false,
+        caption: "O estado muda. A tela ainda mostra o valor antigo.",
+        places: { componente: [80, 60, "lilas"], tela: [270, 125], titulo: [270, 95], total: [270, 155, "erro"] },
+      },
+      {
+        good: true,
+        caption: "O React chama o componente e compara os resultados.",
+        places: { componente: [80, 60, "verde"], totalNovo: [80, 155, "verde"], tela: [270, 125], titulo: [270, 95], total: [270, 155] },
+        links: [{ from: "componente", to: "totalNovo", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "No commit, só o total é trocado. O título nem é tocado.",
+        places: { componente: [80, 60], tela: [270, 125], titulo: [270, 95], totalNovo: [270, 155, "verde"] },
+      },
+    ],
+  },
+  "key-pelo-indice": {
+    title: "com o índice como key, o que foi digitado troca de linha",
+    pieces: {
+      ana: { label: "Ana", width: 80 },
+      bia: { label: "Bia", width: 80 },
+      nova: { label: "Caio", width: 80 },
+      texto: { label: "nota da Ana", width: 110 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A key é o índice. A nota foi escrita na linha da Ana.",
+        places: { ana: [100, 60], bia: [100, 110], texto: [240, 60] },
+      },
+      {
+        good: false,
+        caption: "Caio entra no topo. A nota fica na linha 0, com ele.",
+        places: { nova: [100, 60, "erro"], ana: [100, 110], bia: [100, 160], texto: [240, 60, "erro"] },
+      },
+      {
+        good: true,
+        caption: "Agora, a key é o id de cada pessoa.",
+        places: { ana: [100, 60, "verde"], bia: [100, 110, "verde"], texto: [240, 60] },
+      },
+      {
+        good: true,
+        caption: "Caio entra no topo, e a nota desce junto com a Ana.",
+        places: { nova: [100, 60, "lilas"], ana: [100, 110, "verde"], bia: [100, 160, "verde"], texto: [240, 110, "verde"] },
+      },
+    ],
+  },
+  "evento-sobe-pela-arvore": {
+    title: "o clique sobe do botão até os elementos de fora",
+    pieces: {
+      cartao: { label: "Cartão: abrir", width: 260, height: 170, group: true },
+      botao: { label: "Excluir", width: 90 },
+      abriu: { label: "Abriu", width: 80 },
+      excluiu: { label: "Excluiu", width: 80 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O cartão abre ao clicar. Dentro dele, há um botão.",
+        places: { cartao: [180, 125], botao: [120, 125] },
+      },
+      {
+        good: false,
+        caption: "Clicar em Excluir também abre o cartão. O clique subiu.",
+        places: { cartao: [180, 125, "erro"], botao: [120, 125, "erro"], excluiu: [250, 100], abriu: [250, 160, "erro"] },
+      },
+      {
+        good: true,
+        caption: "Com stopPropagation, o clique para no botão.",
+        places: { cartao: [180, 125], botao: [120, 125, "verde"] },
+      },
+      {
+        good: true,
+        caption: "Só a exclusão acontece.",
+        places: { cartao: [180, 125], botao: [120, 125, "verde"], excluiu: [250, 125, "verde"] },
+      },
+    ],
+  },
+  "render-prop-devolve-a-tela": {
+    title: "um componente cuida da lógica, e quem usa decide o visual",
+    pieces: {
+      lista: { label: "Posição + lista", width: 140 },
+      mapa: { label: "Posição + mapa", width: 140 },
+      posicao: { label: "Posição", width: 90 },
+      soLista: { label: "Lista", width: 90 },
+      soMapa: { label: "Mapa", width: 90 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um componente lê a posição e desenha uma lista.",
+        places: { lista: [100, 125] },
+      },
+      {
+        good: false,
+        caption: "Para desenhar um mapa, a mesma lógica é copiada.",
+        places: { lista: [100, 125, "erro"], mapa: [260, 125, "erro"] },
+      },
+      {
+        good: true,
+        caption: "A lógica fica em um só lugar e recebe uma função.",
+        places: { posicao: [180, 60, "verde"] },
+      },
+      {
+        good: true,
+        caption: "Ele entrega a posição, e cada uso devolve a sua tela.",
+        places: { posicao: [180, 60, "verde"], soLista: [90, 185, "lilas"], soMapa: [270, 185, "lilas"] },
+        links: [{ from: "posicao", to: "soLista", tone: "verde" }, { from: "posicao", to: "soMapa", tone: "verde" }],
+      },
+    ],
+  },
+  "activity-guarda-o-rascunho": {
+    title: "Activity esconde a aba sem perder o que foi digitado",
+    pieces: {
+      tela: { label: "Na tela", width: 150, height: 170, group: true },
+      guardado: { label: "Escondido", width: 150, height: 170, group: true },
+      rascunho: { label: "Rascunho", width: 100 },
+      vazio: { label: "Vazio", width: 100 },
+      fotos: { label: "Fotos", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Você escreve um rascunho e muda para a aba Fotos.",
+        places: { tela: [94, 125], rascunho: [94, 125, "lilas"] },
+      },
+      {
+        good: false,
+        caption: "Com uma condição, a aba é destruída. Ao voltar, está vazia.",
+        places: { tela: [94, 125, "erro"], vazio: [94, 125, "erro"] },
+      },
+      {
+        good: true,
+        caption: "Com Activity, a aba só fica escondida.",
+        places: { tela: [94, 125], fotos: [94, 125], guardado: [266, 125], rascunho: [266, 125, "lilas"] },
+      },
+      {
+        good: true,
+        caption: "Ao voltar, o rascunho está lá.",
+        places: { tela: [94, 125, "verde"], rascunho: [94, 125, "verde"], guardado: [266, 125], fotos: [266, 125] },
+      },
+    ],
+  },
+  "hooks-pela-ordem": {
+    title: "o React entrega os estados pela ordem das chamadas",
+    pieces: {
+      h1: { label: "1º useState", width: 112 },
+      h2: { label: "2º useState", width: 112 },
+      nome: { label: "nome", width: 80 },
+      idade: { label: "idade", width: 80 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O primeiro hook, dentro de um if, guarda o nome.",
+        places: { h1: [100, 80], h2: [100, 170], nome: [264, 80], idade: [264, 170] },
+        links: [{ from: "h1", to: "nome", tone: "neutro" }, { from: "h2", to: "idade", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "O if falha. O segundo hook recebe o valor do primeiro.",
+        places: { h2: [100, 170, "erro"], nome: [264, 80, "erro"], idade: [264, 170] },
+        links: [{ from: "h2", to: "nome", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "No topo, os dois são chamados sempre.",
+        places: { h1: [100, 80, "verde"], h2: [100, 170, "verde"] },
+      },
+      {
+        good: true,
+        caption: "A ordem não muda, e cada um recebe o seu valor.",
+        places: { h1: [100, 80, "verde"], h2: [100, 170, "verde"], nome: [264, 80, "verde"], idade: [264, 170, "verde"] },
+        links: [{ from: "h1", to: "nome", tone: "verde" }, { from: "h2", to: "idade", tone: "verde" }],
+      },
+    ],
+  },
+  "efeito-liga-e-desliga": {
+    title: "a limpeza desliga a conexão antiga antes de ligar a nova",
+    pieces: {
+      sala: { label: "Componente", width: 110 },
+      a: { label: "Sala A", width: 90 },
+      b: { label: "Sala B", width: 90 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O efeito conecta o componente à sala A.",
+        places: { sala: [90, 125], a: [270, 70] },
+        links: [{ from: "sala", to: "a", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Sem limpeza, trocar de sala deixa as duas ligadas.",
+        places: { sala: [90, 125, "erro"], a: [270, 70, "erro"], b: [270, 180] },
+        links: [{ from: "sala", to: "a", tone: "erro" }, { from: "sala", to: "b", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Com limpeza, o React primeiro desliga a sala A.",
+        places: { sala: [90, 125, "lilas"], a: [270, 70] },
+      },
+      {
+        good: true,
+        caption: "Só então o efeito roda de novo e liga a sala B.",
+        places: { sala: [90, 125, "verde"], b: [270, 180, "verde"] },
+        links: [{ from: "sala", to: "b", tone: "verde" }],
+      },
+    ],
+  },
+  "rota-troca-so-o-miolo": {
+    title: "o roteador troca só o conteúdo e mantém o resto da página",
+    pieces: {
+      pagina: { label: "Página", width: 200, height: 200, group: true },
+      menu: { label: "Menu", width: 150 },
+      inicio: { label: "Início", width: 150 },
+      produtos: { label: "Produtos", width: 150 },
+      branco: { label: "Recarregando", width: 150 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um link comum leva da tela inicial para Produtos.",
+        places: { pagina: [180, 125], menu: [180, 80], inicio: [180, 150] },
+      },
+      {
+        good: false,
+        caption: "O navegador joga tudo fora e baixa a página de novo.",
+        places: { pagina: [180, 125, "erro"], branco: [180, 125, "erro"] },
+      },
+      {
+        good: true,
+        caption: "Com o Link do React Router, o menu continua no lugar.",
+        places: { pagina: [180, 125], menu: [180, 80, "verde"], inicio: [180, 150] },
+      },
+      {
+        good: true,
+        caption: "Só o conteúdo muda, sem recarregar.",
+        places: { pagina: [180, 125], menu: [180, 80, "verde"], produtos: [180, 150, "verde"] },
+      },
+    ],
+  },
+  "outlet-recebe-a-rota-filha": {
+    title: "a rota filha aparece no espaço do Outlet",
+    pieces: {
+      layout: { label: "Produtos", width: 200, height: 200, group: true },
+      lista: { label: "Lista", width: 150 },
+      outlet: { label: "Outlet", width: 150 },
+      detalhe: { label: "Produto 1", width: 110 },
+      url: { label: "/produtos/1", width: 110 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O endereço muda para /produtos/1.",
+        places: { url: [70, 40, "lilas"], layout: [246, 125], lista: [246, 80] },
+      },
+      {
+        good: false,
+        caption: "Sem Outlet, o pai não tem onde mostrar o detalhe.",
+        places: { url: [70, 40, "erro"], layout: [246, 125, "erro"], lista: [246, 80], detalhe: [86, 190, "erro"] },
+      },
+      {
+        good: true,
+        caption: "O Outlet reserva o lugar da rota filha.",
+        places: { url: [70, 40, "lilas"], layout: [246, 125], lista: [246, 80], outlet: [246, 160, "lilas"] },
+      },
+      {
+        good: true,
+        caption: "O detalhe entra ali, e a lista continua na tela.",
+        places: { url: [70, 40, "verde"], layout: [246, 125], lista: [246, 80], detalhe: [246, 160, "verde"] },
+      },
+    ],
+  },
+  "loader-busca-antes-da-tela": {
+    title: "o loader busca os dados antes de a tela aparecer",
+    pieces: {
+      clique: { label: "Clique", width: 80 },
+      tela: { label: "Tela", width: 80 },
+      vazio: { label: "Carregando", width: 110 },
+      loader: { label: "Loader", width: 90 },
+      dados: { label: "Dados", width: 80 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Com um efeito, a tela aparece antes dos dados.",
+        places: { clique: [60, 70], tela: [180, 70] },
+        links: [{ from: "clique", to: "tela", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Ela mostra um carregando e só então começa a buscar.",
+        places: { clique: [60, 70], tela: [180, 70, "erro"], vazio: [180, 180, "erro"], dados: [300, 180] },
+        links: [{ from: "tela", to: "vazio", tone: "erro" }, { from: "vazio", to: "dados", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Com um loader, a busca começa já no clique.",
+        places: { clique: [60, 70], loader: [180, 70, "verde"], dados: [180, 180, "verde"] },
+        links: [{ from: "clique", to: "loader", tone: "verde" }, { from: "loader", to: "dados", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "A tela nova aparece com os dados prontos.",
+        places: { clique: [60, 70], loader: [180, 70], dados: [180, 180, "verde"], tela: [300, 180, "verde"] },
+        links: [{ from: "dados", to: "tela", tone: "verde" }],
+      },
+    ],
+  },
+  "contexto-atravessa-a-arvore": {
+    title: "o contexto leva o valor direto a quem precisa",
+    pieces: {
+      app: { label: "App", width: 80 },
+      pagina: { label: "Página", width: 80 },
+      topo: { label: "Topo", width: 80 },
+      avatar: { label: "Avatar", width: 80 },
+      provider: { label: "Provider", width: 90 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O usuário está na App. Só o Avatar precisa dele.",
+        places: { app: [100, 30, "lilas"], pagina: [100, 94], topo: [100, 158], avatar: [100, 222, "lilas"] },
+      },
+      {
+        good: false,
+        caption: "Por props, Página e Topo repassam algo que não usam.",
+        places: { app: [100, 30, "lilas"], pagina: [100, 94, "erro"], topo: [100, 158, "erro"], avatar: [100, 222, "lilas"] },
+        links: [{ from: "app", to: "pagina", tone: "erro" }, { from: "pagina", to: "topo", tone: "erro" }, { from: "topo", to: "avatar", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Um provider guarda o valor acima de todos.",
+        places: { app: [100, 30], provider: [270, 30, "verde"], pagina: [100, 94], topo: [100, 158], avatar: [100, 222] },
+        links: [{ from: "app", to: "provider", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O Avatar lê direto. Os do meio nem ficam sabendo.",
+        places: { app: [100, 30], provider: [270, 30, "verde"], pagina: [100, 94], topo: [100, 158], avatar: [100, 222, "verde"] },
+        links: [{ from: "provider", to: "avatar", tone: "verde", label: "useContext" }],
+      },
+    ],
+  },
+  "redux-uma-volta-completa": {
+    title: "toda mudança passa pelo mesmo caminho",
+    pieces: {
+      telaA: { label: "Tela A", width: 80 },
+      telaB: { label: "Tela B", width: 80 },
+      estado: { label: "Estado", width: 80 },
+      action: { label: "Action", width: 80 },
+      reducer: { label: "Reducer", width: 84 },
+      store: { label: "Store", width: 80 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Duas telas alteram o mesmo estado por conta própria.",
+        places: { telaA: [80, 60], telaB: [280, 60], estado: [180, 190] },
+        links: [{ from: "telaA", to: "estado", tone: "erro" }, { from: "telaB", to: "estado", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Um valor aparece errado. Qual das duas mudou?",
+        places: { telaA: [80, 60, "erro"], telaB: [280, 60, "erro"], estado: [180, 190, "erro"] },
+      },
+      {
+        good: true,
+        caption: "Com Redux, a tela envia uma action, que vai ao reducer.",
+        places: { telaA: [70, 60], action: [280, 60, "lilas"], reducer: [280, 190, "lilas"] },
+        links: [{ from: "telaA", to: "action", tone: "verde" }, { from: "action", to: "reducer", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "A store guarda o estado novo, e a tela se atualiza.",
+        places: { telaA: [70, 60, "verde"], action: [280, 60], reducer: [280, 190], store: [70, 190, "verde"] },
+        links: [{ from: "reducer", to: "store", tone: "verde" }, { from: "store", to: "telaA", tone: "verde" }],
+      },
+    ],
+  },
+  "middleware-no-caminho-da-action": {
+    title: "o middleware fica entre o dispatch e o reducer",
+    pieces: {
+      telaA: { label: "Tela A", width: 80 },
+      telaB: { label: "Tela B", width: 80 },
+      logA: { label: "log", width: 60 },
+      logB: { label: "log", width: 60 },
+      middleware: { label: "Middleware", width: 110 },
+      reducer: { label: "Reducer", width: 84 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Você quer registrar todas as actions.",
+        places: { telaA: [60, 60], telaB: [60, 190], reducer: [300, 125] },
+        links: [{ from: "telaA", to: "reducer", tone: "neutro" }, { from: "telaB", to: "reducer", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Repetir o registro em cada tela cansa e alguma escapa.",
+        places: { telaA: [60, 60], logA: [160, 60, "erro"], telaB: [60, 190], logB: [160, 190, "erro"], reducer: [300, 125] },
+        links: [{ from: "telaA", to: "logA", tone: "erro" }, { from: "telaB", to: "logB", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O middleware vê todas passarem, em um só lugar.",
+        places: { telaA: [60, 60], telaB: [60, 190], middleware: [180, 125, "verde"], reducer: [300, 125] },
+        links: [{ from: "telaA", to: "middleware", tone: "verde" }, { from: "telaB", to: "middleware", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Ele registra e chama next, que segue até o reducer.",
+        places: { telaA: [60, 60], telaB: [60, 190], middleware: [180, 125, "verde"], reducer: [300, 125, "verde"] },
+        links: [{ from: "middleware", to: "reducer", tone: "verde" }],
+      },
+    ],
+  },
+  "otimista-mostra-antes": {
+    title: "a tela mostra o resultado esperado enquanto o servidor responde",
+    pieces: {
+      tela: { label: "Curtir", width: 90 },
+      espera: { label: "Aguarde", width: 90 },
+      curtido: { label: "Curtido", width: 90 },
+      servidor: { label: "Servidor", width: 90 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A pessoa toca em Curtir.",
+        places: { tela: [80, 125], servidor: [280, 125] },
+        links: [{ from: "tela", to: "servidor", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Nada muda até o servidor responder. Parece travado.",
+        places: { espera: [80, 125, "erro"], servidor: [280, 125] },
+      },
+      {
+        good: true,
+        caption: "Com useOptimistic, o toque aparece na hora.",
+        places: { curtido: [80, 125, "lilas"], servidor: [280, 125] },
+        links: [{ from: "curtido", to: "servidor", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "O servidor confirma. Se falhasse, voltaria a Curtir.",
+        places: { curtido: [80, 125, "verde"], servidor: [280, 125, "verde"] },
+        links: [{ from: "servidor", to: "curtido", tone: "verde" }],
+      },
+    ],
+  },
+  "query-mostra-o-antigo-e-busca": {
+    title: "o cache responde na hora e se atualiza em segundo plano",
+    pieces: {
+      tela: { label: "Tela", width: 80 },
+      espera: { label: "Carregando", width: 110 },
+      cache: { label: "Cache", width: 80 },
+      servidor: { label: "Servidor", width: 90 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A pessoa volta para uma lista que já tinha visto.",
+        places: { tela: [70, 60], servidor: [290, 60] },
+        links: [{ from: "tela", to: "servidor", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Sem cache, ela espera tudo outra vez.",
+        places: { espera: [70, 60, "erro"], servidor: [290, 60] },
+      },
+      {
+        good: true,
+        caption: "Com cache, a lista guardada aparece na hora.",
+        places: { tela: [70, 60, "verde"], cache: [180, 180, "verde"], servidor: [290, 60] },
+        links: [{ from: "cache", to: "tela", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Enquanto isso, o cache busca a versão nova.",
+        places: { tela: [70, 60, "verde"], cache: [180, 180, "lilas"], servidor: [290, 60, "verde"] },
+        links: [{ from: "servidor", to: "cache", tone: "verde" }],
+      },
+    ],
+  },
+  "suspense-segura-o-lugar": {
+    title: "o Suspense deixa cada parte aparecer no seu tempo",
+    pieces: {
+      pagina: { label: "Página", width: 220, height: 200, group: true },
+      artigo: { label: "Artigo", width: 150 },
+      espera: { label: "Carregando", width: 150 },
+      comentarios: { label: "Comentários", width: 150 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O artigo está pronto. Os comentários demoram.",
+        places: { pagina: [180, 125], espera: [180, 125, "erro"] },
+      },
+      {
+        good: false,
+        caption: "Com um só carregando, a parte lenta segura tudo.",
+        places: { pagina: [180, 125, "erro"], espera: [180, 125, "erro"] },
+      },
+      {
+        good: true,
+        caption: "Um Suspense em volta dos comentários libera o artigo.",
+        places: { pagina: [180, 125], artigo: [180, 85, "verde"], espera: [180, 165, "lilas"] },
+      },
+      {
+        good: true,
+        caption: "Quando a Promise termina, os comentários entram.",
+        places: { pagina: [180, 125], artigo: [180, 85, "verde"], comentarios: [180, 165, "verde"] },
+      },
+    ],
+  },
+  "links-simbolicos-e-hard": {
+    title: "hard link é outro nome, link simbólico é um atalho",
+    pieces: { original: { label: "original", width: 76 }, hard: { label: "hard", width: 60 }, simbolico: { label: "simbolico", width: 86 }, inode: { label: "inode 12 (dados)", width: 134 } },
+    frames: [
+      { good: false, caption: "O nome original aponta para o inode, onde estão os dados.", places: { original: [70, 125], inode: [270, 125] }, links: [{ from: "original", to: "inode", tone: "neutro" }] },
+      { good: false, caption: "ln cria outro nome para o mesmo inode. ln -s cria um atalho para o nome.", places: { original: [70, 125], inode: [270, 125], hard: [270, 50], simbolico: [70, 205] }, links: [{ from: "original", to: "inode", tone: "neutro" }, { from: "hard", to: "inode", tone: "verde" }, { from: "simbolico", to: "original", tone: "lilas" }] },
+      { good: true, caption: "O original é apagado, mas ainda existe um nome ligado ao inode.", places: { original: [70, 125, "erro"], inode: [270, 125, "verde"], hard: [270, 50, "verde"], simbolico: [70, 205, "lilas"] }, links: [{ from: "hard", to: "inode", tone: "verde" }, { from: "simbolico", to: "original", tone: "erro" }] },
+      { good: true, caption: "O hard link abre os dados. O atalho ficou quebrado.", places: { inode: [270, 125, "verde"], hard: [270, 50, "verde"], simbolico: [70, 205, "erro"] }, links: [{ from: "hard", to: "inode", tone: "verde" }] },
+    ],
+  },
+  "pipe-entre-comandos": {
+    title: "a saída de um comando vira a entrada do próximo",
+    pieces: { journal: { label: "journalctl", width: 90 }, grep: { label: "grep", width: 60 }, tail: { label: "tail", width: 60 }, tela: { label: "Tela", width: 60 }, arquivo: { label: "arquivo temporário", width: 150 } },
+    frames: [
+      { good: false, caption: "Sem pipe, cada passo grava um arquivo para o próximo ler.", places: { journal: [60, 50], arquivo: [250, 50], grep: [60, 190] }, links: [{ from: "journal", to: "arquivo", tone: "neutro" }, { from: "arquivo", to: "grep", tone: "neutro" }] },
+      { good: false, caption: "Os arquivos se acumulam, e cada etapa espera a anterior terminar.", places: { journal: [60, 50], arquivo: [250, 50, "erro"], grep: [60, 190], tail: [250, 190] }, links: [{ from: "journal", to: "arquivo", tone: "erro" }, { from: "arquivo", to: "grep", tone: "erro" }, { from: "grep", to: "tail", tone: "neutro" }] },
+      { good: true, caption: "Com o pipe, a saída de um já é a entrada do outro.", places: { journal: [60, 125, "verde"], grep: [170, 125, "verde"], tail: [280, 125, "verde"] }, links: [{ from: "journal", to: "grep", tone: "verde" }, { from: "grep", to: "tail", tone: "verde" }] },
+      { good: true, caption: "Todos rodam ao mesmo tempo, e só o resultado chega à tela.", places: { journal: [60, 125, "verde"], grep: [170, 125, "verde"], tail: [280, 125, "verde"], tela: [280, 210, "lilas"] }, links: [{ from: "journal", to: "grep", tone: "verde" }, { from: "grep", to: "tail", tone: "verde" }, { from: "tail", to: "tela", tone: "lilas" }] },
+    ],
+  },
+  "permissao-em-numeros": {
+    title: "de 777 para 640",
+    pieces: { arquivo: { label: "config.env", width: 90 }, dono: { label: "dono", width: 60 }, grupo: { label: "grupo", width: 60 }, outros: { label: "outros", width: 64 }, seteDono: { label: "7 = rwx", width: 70 }, seteGrupo: { label: "7 = rwx", width: 70 }, seteOutros: { label: "7 = rwx", width: 70 }, seis: { label: "6 = rw-", width: 70 }, quatro: { label: "4 = r--", width: 70 }, zero: { label: "0 = ---", width: 70 } },
+    frames: [
+      { good: false, caption: "chmod 777: dono, grupo e outros leem, alteram e executam.", places: { arquivo: [180, 40], dono: [70, 125], grupo: [180, 125], outros: [290, 125], seteDono: [70, 200], seteGrupo: [180, 200], seteOutros: [290, 200, "erro"] }, links: [{ from: "dono", to: "seteDono", tone: "neutro" }, { from: "grupo", to: "seteGrupo", tone: "neutro" }, { from: "outros", to: "seteOutros", tone: "erro" }] },
+      { good: false, caption: "Qualquer programa da máquina consegue trocar a senha que está no arquivo.", places: { arquivo: [180, 40, "erro"], dono: [70, 125], grupo: [180, 125], outros: [290, 125, "erro"], seteDono: [70, 200], seteGrupo: [180, 200], seteOutros: [290, 200, "erro"] }, links: [{ from: "outros", to: "arquivo", tone: "erro" }] },
+      { good: true, caption: "chmod 640: o dono lê e escreve, porque 4 + 2 = 6.", places: { arquivo: [180, 40, "verde"], dono: [70, 125, "verde"], grupo: [180, 125], outros: [290, 125], seis: [70, 200, "verde"] }, links: [{ from: "dono", to: "seis", tone: "verde" }, { from: "dono", to: "arquivo", tone: "verde" }] },
+      { good: true, caption: "O grupo só lê, com 4. Os outros ficam sem acesso, com 0.", places: { arquivo: [180, 40, "verde"], dono: [70, 125, "verde"], grupo: [180, 125, "lilas"], outros: [290, 125], seis: [70, 200, "verde"], quatro: [180, 200, "lilas"], zero: [290, 200] }, links: [{ from: "dono", to: "seis", tone: "verde" }, { from: "grupo", to: "quatro", tone: "lilas" }, { from: "outros", to: "zero", tone: "neutro" }, { from: "dono", to: "arquivo", tone: "verde" }, { from: "grupo", to: "arquivo", tone: "lilas" }] },
+    ],
+  },
+  "sigterm-e-sigkill": {
+    title: "SIGTERM pede, SIGKILL corta",
+    pieces: { voce: { label: "Você", width: 60 }, app: { label: "Aplicação", width: 88 }, requisicao: { label: "requisição", width: 90 }, codigo: { label: "código 0", width: 78 } },
+    frames: [
+      { good: false, caption: "kill -9 encerra na hora, sem avisar a aplicação.", places: { voce: [60, 60], app: [260, 60], requisicao: [260, 190] }, links: [{ from: "voce", to: "app", tone: "erro", label: "SIGKILL" }, { from: "requisicao", to: "app", tone: "neutro" }] },
+      { good: false, caption: "A requisição que estava em andamento é cortada no meio.", places: { voce: [60, 60], app: [260, 60, "erro"], requisicao: [260, 190, "erro"] } },
+      { good: true, caption: "Com SIGTERM, a aplicação para de aceitar novas e termina a atual.", places: { voce: [60, 60], app: [260, 60, "lilas"], requisicao: [260, 190, "verde"] }, links: [{ from: "voce", to: "app", tone: "verde", label: "SIGTERM" }, { from: "app", to: "requisicao", tone: "verde" }] },
+      { good: true, caption: "Terminou o que faltava, então ela mesma encerra com sucesso.", places: { voce: [60, 60], app: [260, 60, "verde"], codigo: [260, 190, "verde"] }, links: [{ from: "app", to: "codigo", tone: "verde" }] },
+    ],
+  },
+  "systemd-reinicia-servico": {
+    title: "quem traz a API de volta quando ela cai",
+    pieces: { terminal: { label: "Seu terminal", width: 108 }, systemd: { label: "systemd", width: 74 }, api: { label: "minha-api", width: 88 }, usuario: { label: "Usuário", width: 72 } },
+    frames: [
+      { good: false, caption: "Iniciada à mão, a API depende do seu terminal.", places: { terminal: [80, 45], api: [180, 125], usuario: [290, 205] }, links: [{ from: "terminal", to: "api", tone: "neutro" }, { from: "usuario", to: "api", tone: "neutro" }] },
+      { good: false, caption: "O terminal fecha ou a API cai, e ninguém a traz de volta.", places: { terminal: [80, 45, "erro"], api: [180, 125, "erro"], usuario: [290, 205] }, links: [{ from: "usuario", to: "api", tone: "erro" }] },
+      { good: true, caption: "Como serviço, o systemd vigia o processo e percebe a queda.", places: { systemd: [80, 45, "lilas"], api: [180, 125, "erro"], usuario: [290, 205] }, links: [{ from: "systemd", to: "api", tone: "lilas" }] },
+      { good: true, caption: "Ele reinicia a API sozinho, e também a inicia junto com a máquina.", places: { systemd: [80, 45, "lilas"], api: [180, 125, "verde"], usuario: [290, 205, "verde"] }, links: [{ from: "systemd", to: "api", tone: "lilas" }, { from: "usuario", to: "api", tone: "verde" }] },
+    ],
+  },
+  "caminho-do-dns": {
+    title: "do nome até o IP",
+    pieces: { app: { label: "Aplicação", width: 88 }, hosts: { label: "/etc/hosts", width: 92 }, cache: { label: "systemd-resolved", width: 138 }, dns: { label: "Servidor DNS", width: 108 }, ip: { label: "IP", width: 48 } },
+    frames: [
+      { good: false, caption: "A aplicação só tem o nome, e a conexão precisa de um IP.", places: { app: [80, 45], ip: [280, 45, "erro"] } },
+      { good: false, caption: "O /etc/hosts é consultado primeiro. O nome não está lá.", places: { app: [80, 45], hosts: [80, 125, "erro"], ip: [280, 45, "erro"] }, links: [{ from: "app", to: "hosts", tone: "neutro" }] },
+      { good: true, caption: "O serviço local olha o cache e, se preciso, pergunta ao servidor DNS.", places: { app: [80, 45], hosts: [80, 125], cache: [80, 205, "lilas"], dns: [280, 205, "lilas"] }, links: [{ from: "app", to: "hosts", tone: "neutro" }, { from: "hosts", to: "cache", tone: "lilas" }, { from: "cache", to: "dns", tone: "lilas" }] },
+      { good: true, caption: "O IP volta, fica em cache pelo tempo do TTL, e a conexão começa.", places: { app: [80, 45, "verde"], hosts: [80, 125], cache: [80, 205, "lilas"], dns: [280, 205, "lilas"], ip: [280, 45, "verde"] }, links: [{ from: "dns", to: "ip", tone: "verde" }, { from: "ip", to: "app", tone: "verde" }] },
+    ],
+  },
+  "chave-ssh": {
+    title: "a chave privada nunca sai do seu computador",
+    pieces: { notebook: { label: "Seu notebook", width: 108 }, servidor: { label: "Servidor", width: 78 }, senha: { label: "senha", width: 56 }, robo: { label: "Robô", width: 56 }, privada: { label: "chave privada", width: 114 }, publica: { label: "chave pública", width: 114 } },
+    frames: [
+      { good: false, caption: "Com senha, ela é enviada ao servidor em cada login.", places: { notebook: [70, 60], senha: [185, 60], servidor: [290, 60] }, links: [{ from: "notebook", to: "senha", tone: "neutro" }, { from: "senha", to: "servidor", tone: "neutro" }] },
+      { good: false, caption: "E qualquer robô da internet pode ficar tentando adivinhar.", places: { notebook: [70, 60], robo: [180, 190, "erro"], servidor: [290, 60, "erro"] }, links: [{ from: "robo", to: "servidor", tone: "erro" }] },
+      { good: true, caption: "Com chave, o servidor guarda só a parte pública e envia um desafio.", places: { notebook: [70, 60], servidor: [290, 60], privada: [70, 190, "verde"], publica: [290, 190, "lilas"] }, links: [{ from: "servidor", to: "notebook", tone: "lilas", label: "desafio" }, { from: "privada", to: "notebook", tone: "neutro" }, { from: "publica", to: "servidor", tone: "neutro" }] },
+      { good: true, caption: "O notebook assina com a privada, e o servidor confere com a pública.", places: { notebook: [70, 60, "verde"], servidor: [290, 60, "verde"], privada: [70, 190, "verde"], publica: [290, 190, "lilas"] }, links: [{ from: "notebook", to: "servidor", tone: "verde", label: "assinatura" }, { from: "privada", to: "notebook", tone: "verde" }, { from: "publica", to: "servidor", tone: "lilas" }] },
+    ],
+  },
+  "tunel-ssh": {
+    title: "acessar o banco sem abri-lo para a internet",
+    pieces: { notebook: { label: "Seu notebook", width: 108 }, internet: { label: "Internet", width: 78 }, bastion: { label: "bastion", width: 70 }, banco: { label: "Banco privado", width: 114 }, porta: { label: "localhost:5433", width: 122 } },
+    frames: [
+      { good: false, caption: "O banco só aceita conexões da rede interna.", places: { notebook: [80, 60], banco: [280, 190] }, links: [{ from: "notebook", to: "banco", tone: "erro" }] },
+      { good: false, caption: "Abrir a porta dele deixaria qualquer um tentar entrar.", places: { notebook: [80, 60], internet: [280, 60, "erro"], banco: [280, 190, "erro"] }, links: [{ from: "internet", to: "banco", tone: "erro" }, { from: "notebook", to: "banco", tone: "neutro" }] },
+      { good: true, caption: "O SSH já chega ao bastion, que enxerga o banco.", places: { notebook: [80, 60], bastion: [280, 60, "lilas"], banco: [280, 190] }, links: [{ from: "notebook", to: "bastion", tone: "lilas", label: "SSH" }, { from: "bastion", to: "banco", tone: "neutro" }] },
+      { good: true, caption: "A porta 5433 do notebook entra no túnel e sai no banco.", places: { notebook: [80, 60, "verde"], porta: [80, 190, "verde"], bastion: [280, 60, "lilas"], banco: [280, 190, "verde"] }, links: [{ from: "porta", to: "notebook", tone: "verde" }, { from: "notebook", to: "bastion", tone: "verde", label: "SSH" }, { from: "bastion", to: "banco", tone: "verde" }] },
+    ],
+  },
+  "namespace-de-processos": {
+    title: "o mesmo processo, visto de dentro e de fora",
+    pieces: { systemd: { label: "systemd: PID 1", width: 122 }, postgres: { label: "postgres: 700", width: 114 }, app: { label: "app: 812", width: 78 }, caixa: { label: "Namespace", width: 150, height: 130, group: true }, dentro: { label: "app: PID 1", width: 92 } },
+    frames: [
+      { good: false, caption: "Sem namespace, a aplicação enxerga todos os processos da máquina.", places: { systemd: [80, 45], postgres: [80, 125], app: [270, 125] }, links: [{ from: "app", to: "systemd", tone: "neutro" }, { from: "app", to: "postgres", tone: "neutro" }] },
+      { good: false, caption: "Se for invadida, ela já sabe quem são os vizinhos.", places: { systemd: [80, 45], postgres: [80, 125, "erro"], app: [270, 125, "erro"] }, links: [{ from: "app", to: "systemd", tone: "erro" }, { from: "app", to: "postgres", tone: "erro" }] },
+      { good: true, caption: "Em um namespace de PID, ela vê só o que está dentro dele.", places: { systemd: [80, 45], postgres: [80, 125], caixa: [270, 125], dentro: [270, 135, "verde"] } },
+      { good: true, caption: "Para ela, o PID é 1. Para o host, o mesmo processo é o 812.", places: { systemd: [80, 45], postgres: [80, 125], app: [80, 205, "lilas"], caixa: [270, 125], dentro: [270, 135, "verde"] }, links: [{ from: "app", to: "dentro", tone: "lilas" }] },
+    ],
+  },
+  "load-average-e-nucleos": {
+    title: "load average em uma máquina de 2 núcleos",
+    pieces: { nucleo1: { label: "núcleo 1", width: 78 }, nucleo2: { label: "núcleo 2", width: 78 }, tarefa1: { label: "tarefa", width: 62 }, tarefa2: { label: "tarefa", width: 62 }, tarefa3: { label: "tarefa", width: 62 }, tarefa4: { label: "tarefa", width: 62 }, disco: { label: "disco", width: 56 } },
+    frames: [
+      { good: false, caption: "Load 4: duas tarefas rodam e outras duas querem a CPU.", places: { nucleo1: [290, 70], nucleo2: [290, 170], tarefa1: [175, 70, "lilas"], tarefa2: [175, 170, "lilas"], tarefa3: [60, 70], tarefa4: [60, 170] }, links: [{ from: "tarefa1", to: "nucleo1", tone: "lilas" }, { from: "tarefa2", to: "nucleo2", tone: "lilas" }] },
+      { good: false, caption: "O load passa do número de núcleos. Há fila, e tudo fica mais lento.", places: { nucleo1: [290, 70, "erro"], nucleo2: [290, 170, "erro"], tarefa1: [175, 70, "lilas"], tarefa2: [175, 170, "lilas"], tarefa3: [60, 70, "erro"], tarefa4: [60, 170, "erro"] }, links: [{ from: "tarefa1", to: "nucleo1", tone: "lilas" }, { from: "tarefa2", to: "nucleo2", tone: "lilas" }, { from: "tarefa3", to: "tarefa1", tone: "erro" }, { from: "tarefa4", to: "tarefa2", tone: "erro" }] },
+      { good: true, caption: "Load 2: os núcleos estão ocupados, mas ninguém espera.", places: { nucleo1: [290, 70, "verde"], nucleo2: [290, 170, "verde"], tarefa1: [175, 70, "verde"], tarefa2: [175, 170, "verde"] }, links: [{ from: "tarefa1", to: "nucleo1", tone: "verde" }, { from: "tarefa2", to: "nucleo2", tone: "verde" }] },
+      { good: true, caption: "Load 2 com a CPU livre: as tarefas esperam o disco, e isso também conta.", places: { nucleo1: [290, 70], nucleo2: [290, 170], tarefa3: [60, 70, "lilas"], tarefa4: [60, 170, "lilas"], disco: [175, 120, "lilas"] }, links: [{ from: "tarefa3", to: "disco", tone: "lilas" }, { from: "tarefa4", to: "disco", tone: "lilas" }] },
+    ],
+  },
+  "chamada-de-sistema": {
+    title: "o kernel fica entre o programa e o hardware",
+    pieces: { app: { label: "Aplicação", width: 88 }, outro: { label: "Outro programa", width: 122 }, kernel: { label: "Kernel", width: 64 }, ssd: { label: "SSD", width: 50 } },
+    frames: [
+      { good: false, caption: "Sem uma fronteira, cada programa mexeria direto no disco.", places: { app: [80, 45], outro: [270, 45], ssd: [180, 205] }, links: [{ from: "app", to: "ssd", tone: "neutro" }, { from: "outro", to: "ssd", tone: "neutro" }] },
+      { good: false, caption: "Um defeito em um deles estragaria os dados do outro.", places: { app: [80, 45, "erro"], outro: [270, 45, "erro"], ssd: [180, 205, "erro"] }, links: [{ from: "app", to: "ssd", tone: "erro" }, { from: "outro", to: "ssd", tone: "erro" }] },
+      { good: true, caption: "Com o kernel no meio, o programa precisa pedir. É a chamada de sistema.", places: { app: [80, 45, "verde"], outro: [270, 45], kernel: [180, 125, "lilas"], ssd: [180, 205] }, links: [{ from: "app", to: "kernel", tone: "verde" }] },
+      { good: true, caption: "O kernel confere a permissão, lê o disco e devolve os dados.", places: { app: [80, 45, "verde"], outro: [270, 45], kernel: [180, 125, "lilas"], ssd: [180, 205, "verde"] }, links: [{ from: "ssd", to: "kernel", tone: "lilas" }, { from: "kernel", to: "app", tone: "verde" }] },
+    ],
+  },
+  "fork-e-exec": {
+    title: "o que acontece quando você digita ls",
+    pieces: { bash: { label: "bash: PID 100", width: 116 }, filho: { label: "bash: PID 101", width: 116 }, ls: { label: "ls: PID 101", width: 100 }, codigo: { label: "código 0", width: 78 } },
+    frames: [
+      { good: false, caption: "O bash é um processo. Se ele mesmo virasse o ls, você perderia o shell.", places: { bash: [80, 60, "erro"] } },
+      { good: false, caption: "fork: nasce um filho, que ainda é uma cópia do bash.", places: { bash: [80, 60], filho: [270, 60, "lilas"] }, links: [{ from: "bash", to: "filho", tone: "lilas", label: "fork" }] },
+      { good: true, caption: "exec: o filho troca de programa e vira o ls, com o mesmo PID.", places: { bash: [80, 60], ls: [270, 60, "verde"] }, links: [{ from: "bash", to: "ls", tone: "verde", label: "exec" }] },
+      { good: true, caption: "wait: o ls termina, e o bash lê o código e devolve o prompt.", places: { bash: [80, 60, "verde"], ls: [270, 60], codigo: [180, 190, "verde"] }, links: [{ from: "ls", to: "codigo", tone: "verde" }, { from: "codigo", to: "bash", tone: "verde" }] },
+    ],
+  },
+  "memoria-virtual-paginas": {
+    title: "cada processo com os próprios endereços",
+    pieces: { processoA: { label: "Processo A", width: 92 }, processoB: { label: "Processo B", width: 92 }, tabela: { label: "Tabela de páginas", width: 142 }, ram: { label: "RAM", width: 54 }, disco: { label: "disco", width: 56 } },
+    frames: [
+      { good: false, caption: "Sem memória virtual, os dois usariam os mesmos endereços da RAM.", places: { processoA: [80, 45], processoB: [280, 45], ram: [180, 205] }, links: [{ from: "processoA", to: "ram", tone: "neutro" }, { from: "processoB", to: "ram", tone: "neutro" }] },
+      { good: false, caption: "Um escreveria por cima dos dados do outro.", places: { processoA: [80, 45, "erro"], processoB: [280, 45, "erro"], ram: [180, 205, "erro"] }, links: [{ from: "processoA", to: "ram", tone: "erro" }, { from: "processoB", to: "ram", tone: "erro" }] },
+      { good: true, caption: "O kernel traduz: o mesmo endereço virtual leva a lugares diferentes.", places: { processoA: [80, 45, "verde"], processoB: [280, 45, "verde"], tabela: [180, 125, "lilas"], ram: [110, 205, "verde"] }, links: [{ from: "processoA", to: "tabela", tone: "verde" }, { from: "processoB", to: "tabela", tone: "verde" }, { from: "tabela", to: "ram", tone: "lilas" }] },
+      { good: true, caption: "Se a página não está na RAM, ele a busca no disco. É o page fault.", places: { processoA: [80, 45, "verde"], processoB: [280, 45, "verde"], tabela: [180, 125, "lilas"], ram: [110, 205, "verde"], disco: [250, 205, "lilas"] }, links: [{ from: "tabela", to: "disco", tone: "lilas" }, { from: "disco", to: "ram", tone: "lilas" }] },
+    ],
+  },
+  "diagnostico-por-camadas": {
+    title: "de dentro para fora, até achar a camada que falha",
+    pieces: { usuario: { label: "Usuário", width: 70 }, nginx: { label: "nginx", width: 56 }, porta: { label: "porta 3000", width: 90 }, processo: { label: "processo", width: 78 } },
+    frames: [
+      { good: false, caption: "O usuário vê um 502. O defeito pode estar em qualquer camada.", places: { usuario: [55, 60, "erro"], nginx: [175, 60], porta: [295, 60], processo: [295, 190] }, links: [{ from: "usuario", to: "nginx", tone: "erro" }, { from: "nginx", to: "porta", tone: "neutro" }, { from: "porta", to: "processo", tone: "neutro" }] },
+      { good: false, caption: "Reiniciar tudo de uma vez derruba o que estava bem e apaga as pistas.", places: { usuario: [55, 60, "erro"], nginx: [175, 60, "erro"], porta: [295, 60, "erro"], processo: [295, 190, "erro"] } },
+      { good: true, caption: "De dentro para fora: o processo está de pé, e a porta responde.", places: { usuario: [55, 60], nginx: [175, 60, "erro"], porta: [295, 60, "verde"], processo: [295, 190, "verde"] }, links: [{ from: "processo", to: "porta", tone: "verde" }, { from: "porta", to: "nginx", tone: "erro" }] },
+      { good: true, caption: "O nginx apontava para a porta errada. Uma linha corrigida, e tudo volta.", places: { usuario: [55, 60, "verde"], nginx: [175, 60, "verde"], porta: [295, 60, "verde"], processo: [295, 190, "verde"] }, links: [{ from: "usuario", to: "nginx", tone: "verde" }, { from: "nginx", to: "porta", tone: "verde" }, { from: "porta", to: "processo", tone: "verde" }] },
+    ],
+  },
+  "backup-3-2-1": {
+    title: "três cópias, dois armazenamentos, uma fora",
+    pieces: { servidor: { label: "Servidor", width: 150, height: 180, group: true }, dados: { label: "dados", width: 60 }, copia: { label: "cópia", width: 60 }, storage: { label: "Storage", width: 74 }, fora: { label: "Outra conta", width: 100 } },
+    frames: [
+      { good: false, caption: "O backup fica no mesmo servidor que os dados.", places: { servidor: [90, 125], dados: [90, 95], copia: [90, 170] }, links: [{ from: "dados", to: "copia", tone: "neutro" }] },
+      { good: false, caption: "O servidor é perdido, e as duas cópias vão junto.", places: { servidor: [90, 125, "erro"], dados: [90, 95, "erro"], copia: [90, 170, "erro"] } },
+      { good: true, caption: "3-2-1: outra cópia em outro armazenamento, e uma fora do local.", places: { servidor: [90, 125], dados: [90, 125, "verde"], storage: [280, 70, "verde"], fora: [280, 185, "lilas"] }, links: [{ from: "dados", to: "storage", tone: "verde" }, { from: "dados", to: "fora", tone: "lilas" }] },
+      { good: true, caption: "O servidor se foi, e ainda há duas cópias para restaurar.", places: { servidor: [90, 125, "erro"], dados: [90, 125, "erro"], storage: [280, 70, "verde"], fora: [280, 185, "verde"] } },
+    ],
+  },
+  "balanceador-com-healthcheck": {
+    title: "quem falha no teste sai da lista",
+    pieces: { clientes: { label: "Clientes", width: 78 }, balanceador: { label: "Balanceador", width: 100 }, web1: { label: "web1", width: 56 }, web2: { label: "web2", width: 56 } },
+    frames: [
+      { good: false, caption: "Todos dependem de um servidor só.", places: { clientes: [55, 125], web1: [300, 125] }, links: [{ from: "clientes", to: "web1", tone: "neutro" }] },
+      { good: false, caption: "Ele cai, e ninguém é atendido.", places: { clientes: [55, 125, "erro"], web1: [300, 125, "erro"] }, links: [{ from: "clientes", to: "web1", tone: "erro" }] },
+      { good: true, caption: "O balanceador testa os dois servidores e reparte as requisições.", places: { clientes: [55, 125], balanceador: [180, 125, "lilas"], web1: [300, 60, "verde"], web2: [300, 190, "verde"] }, links: [{ from: "clientes", to: "balanceador", tone: "lilas" }, { from: "balanceador", to: "web1", tone: "verde" }, { from: "balanceador", to: "web2", tone: "verde" }] },
+      { good: true, caption: "O web1 falha no teste e sai da lista. O web2 continua atendendo.", places: { clientes: [55, 125, "verde"], balanceador: [180, 125, "lilas"], web1: [300, 60, "erro"], web2: [300, 190, "verde"] }, links: [{ from: "clientes", to: "balanceador", tone: "lilas" }, { from: "balanceador", to: "web2", tone: "verde" }] },
+    ],
+  },
+  "quorum-em-cluster": {
+    title: "só o lado com a maioria continua gravando",
+    pieces: { noA: { label: "Nó A", width: 60 }, noB: { label: "Nó B", width: 60 }, noC: { label: "Nó C", width: 60 }, dadosA: { label: "gravações 1", width: 100 }, dadosB: { label: "gravações 2", width: 100 }, maioria: { label: "2 de 3 votos", width: 108 } },
+    frames: [
+      { good: false, caption: "Dois nós, e a rede entre eles cai. Nenhum sabe se o outro morreu.", places: { noA: [80, 60], noB: [280, 60] }, links: [{ from: "noA", to: "noB", tone: "erro" }] },
+      { good: false, caption: "Os dois se acham o principal e gravam dados diferentes.", places: { noA: [80, 60, "erro"], noB: [280, 60, "erro"], dadosA: [80, 180, "erro"], dadosB: [280, 180, "erro"] }, links: [{ from: "noA", to: "dadosA", tone: "erro" }, { from: "noB", to: "dadosB", tone: "erro" }] },
+      { good: true, caption: "Com três nós, B e C ainda conversam e somam a maioria.", places: { noA: [80, 60], noB: [280, 60, "verde"], noC: [280, 180, "verde"], maioria: [150, 180, "lilas"] }, links: [{ from: "noB", to: "noC", tone: "verde" }, { from: "noC", to: "maioria", tone: "lilas" }] },
+      { good: true, caption: "O nó A, sozinho, para de gravar. Só existe um principal.", places: { noA: [80, 60, "erro"], noB: [280, 60, "verde"], noC: [280, 180, "verde"], dadosB: [150, 120, "verde"] }, links: [{ from: "noB", to: "noC", tone: "verde" }, { from: "noB", to: "dadosB", tone: "verde" }] },
+    ],
+  },
+  "deploy-com-link": {
+    title: "publicar é mover um link",
+    pieces: { servico: { label: "serviço", width: 72 }, mistura: { label: "arquivos misturados", width: 156 }, atual: { label: "atual", width: 56 }, versao1: { label: "versão 1", width: 80 }, versao2: { label: "versão 2", width: 80 } },
+    frames: [
+      { good: false, caption: "Atualizar no lugar: por um tempo, há um pouco de cada versão.", places: { servico: [55, 125], mistura: [250, 125] }, links: [{ from: "servico", to: "mistura", tone: "neutro" }] },
+      { good: false, caption: "Se algo falha no meio, não há versão inteira para onde voltar.", places: { servico: [55, 125, "erro"], mistura: [250, 125, "erro"] }, links: [{ from: "servico", to: "mistura", tone: "erro" }] },
+      { good: true, caption: "Cada versão tem a sua pasta, e o link diz qual está valendo.", places: { servico: [55, 125], atual: [165, 125, "lilas"], versao1: [290, 60, "verde"], versao2: [290, 190] }, links: [{ from: "servico", to: "atual", tone: "lilas" }, { from: "atual", to: "versao1", tone: "verde" }] },
+      { good: true, caption: "Publicar é mover o link. Voltar atrás é movê-lo de novo.", places: { servico: [55, 125], atual: [165, 125, "lilas"], versao1: [290, 60], versao2: [290, 190, "verde"] }, links: [{ from: "servico", to: "atual", tone: "lilas" }, { from: "atual", to: "versao2", tone: "verde" }] },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

@@ -29,6 +29,7 @@ import { observabilidade } from "./concepts/observabilidade";
 import { performance } from "./concepts/performance";
 import { postgresql } from "./concepts/postgresql";
 import { python } from "./concepts/python";
+import { linux } from "./concepts/linux";
 import { react } from "./concepts/react";
 import { redis } from "./concepts/redis";
 import { sql } from "./concepts/sql";
@@ -70,6 +71,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   indices,
   ...javascript,
   ...typescript,
+  ...linux,
   ...react,
   ...nextjs,
   ...nodejs,
