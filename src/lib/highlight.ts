@@ -20,6 +20,7 @@ const grammars: Partial<Record<CodeLanguage, BundledLanguage>> = {
   INI: "ini",
   C: "c",
   HCL: "hcl",
+  Go: "go",
   Properties: "properties",
   HTML: "html",
   CSS: "css",

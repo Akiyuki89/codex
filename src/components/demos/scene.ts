@@ -28,6 +28,8 @@ export interface Frame {
 
 export interface Scene {
   title: string;
+  /** Só explica uma sequência, sem comparar um jeito ruim com um melhor. Tira o selo e o vermelho dos passos. */
+  neutral?: boolean;
   pieces: Record<string, Piece>;
   frames: Frame[];
 }

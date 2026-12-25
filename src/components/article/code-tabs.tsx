@@ -1,7 +1,7 @@
 "use client";
 
 import { Check, Copy, TriangleAlert } from "lucide-react";
-import { useEffect, useId, useRef, useState, type KeyboardEvent, type RefObject } from "react";
+import { useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode, type RefObject } from "react";
 import type { CodeSample } from "@/content/types";
 
 /** `html` é o código já colorido, vindo de `highlight.ts`. */
@@ -58,7 +58,7 @@ function CopyButton({ source }: { source: RefObject<HTMLElement | null> }) {
 const labelOf = ({ file, language }: RenderedSample) => file ?? language;
 
 /** Com um exemplo, mostra só o nome. Com vários, exibe uma aba por linguagem ou por arquivo. */
-export function CodeTabs({ samples }: { samples: RenderedSample[] }) {
+export function CodeTabs({ samples, children }: { samples: RenderedSample[]; children?: ReactNode }) {
   const id = useId();
   const code = useRef<HTMLElement>(null);
   const [selected, setSelected] = useState(0);
@@ -139,6 +139,7 @@ export function CodeTabs({ samples }: { samples: RenderedSample[] }) {
       >
         <code ref={code} dangerouslySetInnerHTML={{ __html: sample.html }} />
       </pre>
+      {children}
     </div>
   );
 }

@@ -173,7 +173,7 @@ export const tracks: Record<TrackSlug, Track> = {
     domain: "bibliotecas-e-complementos",
     description: "Filas de tarefas em Node.js, sobre o Redis.",
     intro:
-      "Bull e BullMQ guardam tarefas no Redis para outro processo executar. Cuidam de novas tentativas, agendamento e concorrência.",
+      "Bull e BullMQ guardam tarefas, quase sempre no Redis, para outro processo executar. Cuidam de novas tentativas, agendamento e concorrência.",
     prerequisites: ["redis", "promises-e-async-await"],
     aliases: ["Bull", "BullMQ"],
     keywords: ["fila", "worker", "segundo plano", "job"],
@@ -272,7 +272,7 @@ export const tracks: Record<TrackSlug, Track> = {
     domain: "infraestrutura-devops",
     description: "Como empacotar aplicações com tudo de que precisam para rodar.",
     intro:
-      "O Docker cria e executa contêineres, que levam a aplicação com suas dependências. Assim, ela roda da mesma forma no computador de quem desenvolve e no servidor.",
+      "O Docker cria e executa containers, que levam a aplicação com suas dependências. Assim, ela roda da mesma forma no computador de quem desenvolve e no servidor.",
     prerequisites: ["http"],
     aliases: ["Docker Engine", "Docker CLI"],
     keywords: ["contêineres", "containers", "imagem", "Dockerfile"],
@@ -281,12 +281,12 @@ export const tracks: Record<TrackSlug, Track> = {
     slug: "kubernetes",
     title: "Kubernetes",
     domain: "infraestrutura-devops",
-    description: "Como operar contêineres em várias máquinas.",
+    description: "Como operar containers em várias máquinas.",
     intro:
-      "O Kubernetes distribui contêineres entre máquinas, substitui os que falham e ajusta a quantidade em execução.",
+      "O Kubernetes distribui containers entre máquinas, substitui os que falham e ajusta a quantidade em execução.",
     prerequisites: ["docker"],
     aliases: ["K8s"],
-    keywords: ["contêineres", "orquestração", "cluster"],
+    keywords: ["contêineres", "containers", "orquestração", "cluster"],
   },
   terraform: {
     slug: "terraform",

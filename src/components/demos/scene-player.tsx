@@ -108,14 +108,16 @@ export function ScenePlayer({ scene }: { scene: Scene }) {
   return (
     <div role="group" aria-label={`Animação: ${scene.title}`} className="overflow-hidden rounded-cartao border border-linha bg-superficie sm:grid sm:grid-cols-[1.25fr_1fr]">
       <div ref={stageRef} className="palco relative flex items-center border-b border-linha px-2 pt-12 pb-3 sm:border-r sm:border-b-0">
-        <p
-          className={`absolute top-3 left-3 flex items-center gap-1.5 rounded-full border px-2.5 text-[13px] leading-6 font-bold ${
-            frame.good ? "border-verde/60 bg-verde-fundo text-verde" : "border-erro/60 bg-erro/8 text-erro"
-          }`}
-        >
-          {frame.good ? <Check size={14} aria-hidden="true" /> : <X size={14} aria-hidden="true" />}
-          {frame.good ? "Melhor" : "Ruim"}
-        </p>
+        {!scene.neutral && (
+          <p
+            className={`absolute top-3 left-3 flex items-center gap-1.5 rounded-full border px-2.5 text-[13px] leading-6 font-bold ${
+              frame.good ? "border-verde/60 bg-verde-fundo text-verde" : "border-erro/60 bg-erro/8 text-erro"
+            }`}
+          >
+            {frame.good ? <Check size={14} aria-hidden="true" /> : <X size={14} aria-hidden="true" />}
+            {frame.good ? "Melhor" : "Ruim"}
+          </p>
+        )}
         <svg viewBox={`0 0 ${stage.width} ${stage.height}`} aria-hidden="true" className="diagram">
           {ordered.map(([pieceId, piece]) => (
             <PieceShape key={pieceId} piece={piece} {...placeOf(frames, index, pieceId)} />
@@ -140,7 +142,7 @@ export function ScenePlayer({ scene }: { scene: Scene }) {
                 <span
                   aria-hidden="true"
                   className={`grid size-[22px] shrink-0 place-items-center rounded-full border text-[12px] font-bold ${
-                    good ? "border-verde text-verde" : "border-erro text-erro"
+                    scene.neutral ? "border-lilas text-lilas" : good ? "border-verde text-verde" : "border-erro text-erro"
                   }`}
                 >
                   {step + 1}

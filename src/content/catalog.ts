@@ -4,7 +4,7 @@ import { bigO, buscaBinaria } from "./concepts/algoritmos";
 import { apiGateway } from "./concepts/arquitetura";
 import { idempotencia } from "./concepts/engenharia";
 import { arvoresBinarias, listasEncadeadas } from "./concepts/estruturas";
-import { conteineres, http, indices } from "./concepts/infraestrutura";
+import { http, indices } from "./concepts/infraestrutura";
 import { arquiteturaGeral } from "./concepts/arquitetura-geral";
 import { ciCd } from "./concepts/ci-cd";
 import { cpp } from "./concepts/cpp";
@@ -12,14 +12,20 @@ import { arquiteturas } from "./concepts/arquiteturas";
 import { governanca } from "./concepts/governanca";
 import { lideranca } from "./concepts/lideranca";
 import { designPatterns } from "./concepts/design-patterns";
-import { dockerKubernetes } from "./concepts/docker-kubernetes";
+import { docker } from "./concepts/docker";
+import { kubernetes } from "./concepts/kubernetes";
 import { estilos } from "./concepts/estilos";
 import { gitGithub } from "./concepts/git-github";
-import { htmlCss } from "./concepts/html-css";
+import { css } from "./concepts/css";
+import { html } from "./concepts/html";
 import { javascript } from "./concepts/javascript";
 import { lua } from "./concepts/lua";
 import { matematica } from "./concepts/matematica";
 import { mensageria } from "./concepts/mensageria";
+import { bullmq } from "./concepts/bullmq";
+import { grpc } from "./concepts/grpc";
+import { rabbitmq } from "./concepts/rabbitmq";
+import { websocket } from "./concepts/websocket";
 import { mongodb } from "./concepts/mongodb";
 import { nestjs } from "./concepts/nestjs";
 import { nextjs } from "./concepts/nextjs";
@@ -67,7 +73,6 @@ export const concepts: Record<ConceptSlug, Concept> = {
   "api-gateway": apiGateway,
   idempotencia,
   http,
-  conteineres,
   indices,
   ...javascript,
   ...typescript,
@@ -79,7 +84,8 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...sql,
   ...postgresql,
   ...mongodb,
-  ...dockerKubernetes,
+  ...docker,
+  ...kubernetes,
   ...nuvem,
   ...arquiteturaGeral,
   ...performance,
@@ -87,10 +93,15 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...ciCd,
   ...terraform,
   ...observabilidade,
-  ...htmlCss,
+  ...html,
+  ...css,
   ...estilos,
   ...threejs,
   ...mensageria,
+  ...bullmq,
+  ...rabbitmq,
+  ...websocket,
+  ...grpc,
   ...redis,
   ...matematica,
   ...trafegoPago,

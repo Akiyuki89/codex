@@ -223,7 +223,7 @@ export function Containers() {
     <Diagram
       width={320}
       height={186}
-      label="Três contêineres, cada um com sua aplicação e dependências, sobre o ambiente de contêineres, o kernel compartilhado do hospedeiro e a máquina."
+      label="Três containers, cada um com sua aplicação e dependências, sobre o ambiente de containers, o kernel compartilhado do hospedeiro e a máquina."
     >
       {["API", "Site", "Tarefas"].map((name, i) => {
         const x = 54 + i * 106;
@@ -235,7 +235,7 @@ export function Containers() {
           </g>
         );
       })}
-      <Node x={160} y={107} w={310} h={26} tone="verde" size={12} lines={["Ambiente de contêineres"]} />
+      <Node x={160} y={107} w={310} h={26} tone="verde" size={12} lines={["Ambiente de containers"]} />
       <Node x={160} y={138} w={310} h={26} tone="lilas" size={12} lines={["Kernel compartilhado do hospedeiro"]} />
       <Node x={160} y={169} w={310} h={26} tone="neutro" size={12} lines={["Máquina"]} />
     </Diagram>

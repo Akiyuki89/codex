@@ -31,11 +31,14 @@ const languages: Record<string, CodeLanguage> = {
   nginx: "Nginx",
   ini: "INI",
   c: "C",
+  go: "Go",
+  http: "HTTP",
   promql: "PromQL",
   proto: "Protobuf",
   prisma: "Prisma",
   html: "HTML",
   css: "CSS",
+  scss: "SCSS",
   redis: "Redis",
   bash: "Bash",
   text: "Texto",
@@ -55,6 +58,7 @@ interface CodeProps {
   className?: string;
   children?: ReactNode;
   "data-file"?: string;
+  "data-live"?: string;
 }
 
 function textOf(node: ReactNode): string {
@@ -213,6 +217,7 @@ const components: Components = {
         name: props.className?.replace("language-", "") ?? "text",
         code: textOf(props.children).trimEnd(),
         file: props["data-file"],
+        live: props["data-live"],
       }));
     const [{ name, code, file }] = blocks;
     if (name === "arvore") return <FileTree source={code} article={file} />;
@@ -235,6 +240,24 @@ const components: Components = {
       const visual = visuals[code as VisualId];
       if (!visual || visual.interactive) throw new Error(`Diagrama sem registro em registry.tsx: ${code}`);
       return <div className="cartao mx-auto w-full max-w-xl p-4 md:p-6"><visual.Component /></div>;
+    }
+    if (blocks[0].live !== undefined) {
+      const sourceOf = (language: string) => blocks.filter((block) => block.name.startsWith(language)).map((block) => block.code).join("\n");
+      const options = blocks.map((block) => block.live).join(" ");
+      const visible = blocks.filter((block) => block.name.endsWith("-vivo"));
+      if (!visible.length) throw new Error(`Resultado ao vivo sem código visível: ${code}`);
+      return (
+        <CodeExample
+          samples={visible.map((block) => ({ language: languages[block.name.split("-")[0]], code: block.code }))}
+          preview={{
+            html: sourceOf("html"),
+            css: sourceOf("css"),
+            height: Number(options.match(/altura=(\d+)/)?.[1]) || undefined,
+            resizable: options.includes("redimensionar"),
+            tailwind: options.includes("tailwind"),
+          }}
+        />
+      );
     }
     const samples = blocks.map((block) => {
       const language = languages[block.name];

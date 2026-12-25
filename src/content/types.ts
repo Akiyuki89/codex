@@ -117,6 +117,7 @@ export type CodeLanguage =
   | "INI"
   | "C"
   | "HCL"
+  | "Go"
   | "PromQL"
   | "Properties"
   | "HTML"

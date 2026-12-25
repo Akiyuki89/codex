@@ -40,6 +40,11 @@ function joinFiles(nodes: Node[]): Node[] {
   for (const node of nodes) {
     const code = isElement(node, "pre") ? node.children.find((child) => isElement(child, "code")) : undefined;
     const file = (code?.data as { meta?: string } | undefined)?.meta;
+    if (code && code.properties.dataLive !== undefined) {
+      open = undefined;
+      result.push(node);
+      continue;
+    }
     if (code && file) code.properties.dataFile = file;
     if (code && file && open) {
       open.children.push(code);
@@ -47,6 +52,30 @@ function joinFiles(nodes: Node[]): Node[] {
     }
     open = file ? (node as Element) : undefined;
     result.push(node);
+  }
+  return result;
+}
+
+/**
+ * Blocos seguidos com resultado ao vivo viram um só: ```html-vivo e ```css-vivo aparecem no
+ * código, e ```html-oculto e ```css-oculto só entram no resultado. ```scss-vivo e ```tsx-vivo
+ * só aparecem no código. Depois do nome, valem `altura=240`, `redimensionar` e `tailwind`,
+ * que gera o CSS a partir das classes do HTML.
+ */
+function joinLive(nodes: Node[]): Node[] {
+  const result: Node[] = [];
+  let open: Element | undefined;
+  for (const node of nodes) {
+    const code = isElement(node, "pre") ? node.children.find((child) => isElement(child, "code")) : undefined;
+    const isLive = /language-(html|css|scss|tsx)-(vivo|oculto)/.test(String(code?.properties.className));
+    if (!code || !isLive) {
+      open = undefined;
+      result.push(node);
+      continue;
+    }
+    code.properties.dataLive = (code.data as { meta?: string } | undefined)?.meta ?? "";
+    if (open) open.children.push(code);
+    else result.push((open = node as Element));
   }
   return result;
 }
@@ -94,7 +123,12 @@ function fileCard([heading, intro, ...body]: Node[]): Element {
 /** Em listas de verificação, clicar no texto também marca o item. */
 function labelChecklist(list: Element) {
   for (const item of list.children) {
-    if (isElement(item, "li")) item.children = [{ type: "element", tagName: "label", properties: {}, children: item.children }];
+    if (!isElement(item, "li")) continue;
+    const [box, ...text] = item.children;
+    // O texto fica em um elemento só: solto, cada negrito ou código viraria uma coluna do label.
+    item.children = [
+      { type: "element", tagName: "label", properties: {}, children: [box, { type: "element", tagName: "span", properties: { className: ["min-w-0"] }, children: text }] },
+    ];
   }
 }
 
@@ -104,7 +138,7 @@ function labelChecklist(list: Element) {
  */
 export function structure() {
   return (tree: Root) => {
-    const nodes = joinFiles(tree.children.filter((node) => node.type !== "text"));
+    const nodes = joinFiles(joinLive(tree.children.filter((node) => node.type !== "text")));
     nodes.forEach((node) => {
       if (isElement(node, "blockquote")) markCallout(node);
     });

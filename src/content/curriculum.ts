@@ -268,101 +268,430 @@ export const curriculum = {
     },
   ],
   "git-github": [
-    { title: "Fundamentos do controle de versão", sections: [] },
+    {
+      title: "Fundamentos do controle de versão",
+      sections: [
+        {
+          topics: [
+            "o-que-e-git",
+            "as-tres-areas-do-git",
+            "configuracao-inicial-do-git",
+            "criar-e-clonar-repositorios",
+          ],
+        },
+      ],
+    },
     {
       title: "Operações básicas",
       sections: [
-        { topics: ["commits-no-git"] },
+        {
+          topics: [
+            "commits-no-git",
+            "status-e-diff",
+            "gitignore",
+            "historico-e-inspecao",
+            "mover-remover-e-restaurar",
+          ],
+        },
       ],
     },
     {
       title: "Operações intermediárias",
       sections: [
-        { topics: ["branches-e-merge"] },
+        {
+          topics: [
+            "branches-no-git",
+            "branches-e-merge",
+            "conflitos-de-merge",
+            "desfazer-no-git",
+            "git-revert",
+            "stash-no-git",
+            "tags-no-git",
+          ],
+        },
       ],
     },
-    { title: "Branching avançado", sections: [] },
-    { title: "Colaboração e remotes", sections: [] },
+    {
+      title: "Branching avançado",
+      sections: [
+        {
+          topics: [
+            "rebase-no-git",
+            "rebase-ou-merge",
+            "rebase-interativo",
+            "force-push-com-seguranca",
+            "cherry-pick",
+            "git-worktree",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Colaboração e remotes",
+      sections: [
+        {
+          topics: [
+            "autenticacao-no-github",
+            "remotos-no-git",
+            "fetch-pull-e-push",
+            "forks",
+          ],
+        },
+      ],
+    },
     {
       title: "GitHub Platform",
       sections: [
-        { topics: ["pull-requests"] },
+        {
+          topics: [
+            "conhecendo-o-github",
+            "issues-e-projects",
+            "pull-requests",
+            "revisao-de-codigo",
+            "metodos-de-merge-no-github",
+            "pull-requests-empilhados",
+            "releases-no-github",
+          ],
+        },
       ],
     },
-    { title: "CI/CD e automação", sections: [] },
-    { title: "Segurança", sections: [] },
-    { title: "Ferramentas avançadas", sections: [] },
-    { title: "Workflows empresariais", sections: [] },
-    { title: "Integração e APIs", sections: [] },
-    { title: "Migração e backup", sections: [] },
-    { title: "Troubleshooting", sections: [] },
-    { title: "Best practices e patterns", sections: [] },
-    { title: "Especialização avançada", sections: [] },
+    {
+      title: "CI/CD e automação",
+      sections: [
+        {
+          topics: [
+            "git-hooks",
+            "ci-no-pull-request",
+            { reference: "workflow-do-github-actions", title: "Workflows do GitHub Actions" },
+            "dependabot",
+            "release-automatizada",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        {
+          topics: [
+            "segredos-no-repositorio",
+            { reference: "segredos-no-github-actions", title: "Segredos no GitHub Actions" },
+            "protecao-de-branches",
+            "assinatura-de-commits",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Ferramentas avançadas",
+      sections: [
+        {
+          topics: [
+            "git-bisect",
+            "blame-e-busca-no-historico",
+            "submodules-e-subtrees",
+            "git-lfs",
+            "repositorios-grandes",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Workflows empresariais",
+      sections: [
+        {
+          topics: [
+            "github-flow",
+            "git-flow",
+            { reference: "trunk-based-development", title: "Trunk-Based Development" },
+            "codeowners",
+            "fila-de-merge",
+            "monorepo-no-git",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Integração e APIs",
+      sections: [
+        {
+          topics: [
+            "github-cli",
+            "api-do-github",
+            "webhooks-do-github",
+            "github-apps",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Migração e backup",
+      sections: [
+        {
+          topics: [
+            "backup-de-repositorios",
+            "migrar-repositorios",
+            "patches-no-git",
+            "limpar-o-historico",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Troubleshooting",
+      sections: [
+        {
+          topics: [
+            "push-rejeitado",
+            "detached-head",
+            "recuperar-commits-perdidos",
+            "conflitos-complexos",
+            "recuperar-o-vinculo-com-o-remoto",
+            "finais-de-linha",
+            "manutencao-do-git",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Best practices e patterns",
+      sections: [
+        {
+          topics: [
+            "commits-de-respeito",
+            "fluxo-profissional",
+            "documentacao-do-repositorio",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Especialização avançada",
+      sections: [
+        {
+          topics: [
+            "objetos-do-git",
+            "head-e-referencias",
+            "plumbing-do-git",
+            "sha-256-e-git-3",
+            "servidor-git-proprio",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            "cheat-sheet-de-comandos-git",
+          ],
+        },
+      ],
+    },
   ],
   html: [
-    { title: "Introdução ao HTML", sections: [] },
+    {
+      title: "Introdução ao HTML",
+      sections: [
+        {
+          topics: [
+            "o-que-e-html",
+            "como-criar-uma-pagina-html",
+            "tags-elementos-e-atributos",
+            "comentarios-e-entidades-html",
+          ],
+        },
+      ],
+    },
     {
       title: "Estrutura do Documento HTML",
       sections: [
         {
           topics: [
             "estrutura-html",
+            "codificacao-e-meta-tags",
+            "titulos-e-cabecalhos",
+            "paragrafos-e-divisoes",
+            "listas-em-html",
+            "listas-de-descricao",
+            "favicon",
+            "do-html-ao-dom",
           ],
         },
       ],
     },
-    { title: "Formatação de Texto", sections: [] },
-    { title: "Links e âncoras", sections: [] },
+    {
+      title: "Formatação de Texto",
+      sections: [
+        {
+          topics: [
+            "formatacao-de-texto-em-html",
+            "marcacao-de-texto",
+            "citacao-e-codigo-em-html",
+            "datas-abreviacoes-e-idioma",
+            "aparencia-do-texto",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Links e âncoras",
+      sections: [
+        {
+          topics: [
+            "links-em-html",
+            "links-internos-e-externos",
+            "ancoras-na-pagina",
+            "links-de-contato-e-download",
+          ],
+        },
+      ],
+    },
     {
       title: "Imagens em HTML",
       sections: [
         {
           topics: [
-            { planned: "Carregamento de imagens: loading e fetchpriority" },
+            "imagens-em-html",
+            "texto-alternativo",
+            "formatos-de-imagem",
+            "dimensoes-de-imagens",
+            "imagens-responsivas",
+            "carregamento-de-imagens",
+            "mapas-de-imagens",
           ],
         },
       ],
     },
-    { title: "Tabelas em HTML", sections: [] },
-    { title: "Formulários em HTML", sections: [] },
+    {
+      title: "Tabelas em HTML",
+      sections: [
+        {
+          topics: [
+            "tabelas-em-html",
+            "cabecalhos-de-tabela",
+            "mesclagem-de-celulas",
+            "estilizacao-de-tabelas",
+            "tabelas-responsivas",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Formulários em HTML",
+      sections: [
+        {
+          topics: [
+            "formularios-em-html",
+            "campos-de-formulario",
+            "rotulos-e-grupos",
+            "tipos-de-input",
+            "checkbox-radio-e-campo-oculto",
+            "campos-de-senha",
+            "botoes-de-formulario",
+            "validacao-de-formularios-em-html",
+            "formularios-avancados",
+          ],
+        },
+      ],
+    },
     {
       title: "Elementos Semânticos",
       sections: [
         {
           topics: [
-            { planned: "Área de busca: search" },
+            "elementos-de-secao",
+            "elemento-search",
+            "acessibilidade-no-html",
+            "aria-basico",
           ],
         },
       ],
     },
-    { title: "Incorporando Multimídia", sections: [] },
+    {
+      title: "Incorporando Multimídia",
+      sections: [
+        {
+          topics: [
+            "audio-em-html",
+            "video-em-html",
+            "legendas-de-video",
+            "iframe",
+            "svg-e-canvas",
+          ],
+        },
+      ],
+    },
     {
       title: "Elementos Avançados",
       sections: [
         {
           topics: [
-            { planned: "Caixas de diálogo: dialog e closedby" },
-            { planned: "Conteúdo sobreposto: popover" },
-            { planned: "Botões com ação declarada: command e commandfor" },
-            { planned: "Acordeões exclusivos: details e name" },
-            { planned: "Conteúdo inativo: inert" },
-            { planned: "Shadow DOM declarativo" },
+            "details-e-acordeoes",
+            "elemento-dialog",
+            "popover",
+            "command-e-commandfor",
+            "conteudo-inativo",
+            "atributos-data",
+            "template-e-slot",
+            "shadow-dom-declarativo",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Publicação e Qualidade",
+      sections: [
+        {
+          topics: [
+            "scripts-na-pagina",
+            "seo-e-open-graph",
+            "validador-de-html",
           ],
         },
       ],
     },
   ],
   css: [
-    { title: "Introdução ao CSS", sections: [] },
+    {
+      title: "Introdução ao CSS",
+      sections: [
+        {
+          topics: [
+            "o-que-e-css",
+            "como-incorporar-css",
+            "sintaxe-do-css",
+            "historia-do-css",
+          ],
+        },
+      ],
+    },
     {
       title: "Dimensões e Unidades de Medida",
       sections: [
         {
+          title: "Tamanhos",
           topics: [
-            { planned: "Unidades de viewport: svh, lvh e dvh" },
-            { planned: "Unidades de linha: lh e rlh" },
-            { planned: "Funções matemáticas: round(), mod() e rem()" },
-            { planned: "Campos que se ajustam ao conteúdo: field-sizing" },
+            "largura-e-altura",
+          ],
+        },
+        {
+          title: "Unidades",
+          topics: [
+            "unidades-absolutas",
+            "em-e-rem",
+            "unidades-de-viewport",
+            "unidades-de-linha",
+            "angulo-tempo-e-resolucao",
+          ],
+        },
+        {
+          title: "Contas e ajustes",
+          topics: [
+            "calc-min-max-e-clamp",
+            "funcoes-matematicas-do-css",
+            "field-sizing",
           ],
         },
       ],
@@ -371,12 +700,31 @@ export const curriculum = {
       title: "Seletores, Combinadores e Especificidade",
       sections: [
         {
+          title: "Escolher elementos",
           topics: [
+            "seletores-basicos",
+            "seletores-de-atributo",
+            "combinadores",
+            "pseudo-classes",
+            "pseudo-elementos",
+            "not-is-e-where",
+            "seletor-has",
+          ],
+        },
+        {
+          title: "Resolver conflitos",
+          topics: [
+            "heranca-no-css",
+            "especificidade",
             "seletores-e-cascata",
-            { planned: "Seletor relacional: :has()" },
-            { planned: "Aninhamento de regras (CSS Nesting)" },
-            { planned: "Camadas da cascata: @layer" },
-            { planned: "Estilos com escopo: @scope" },
+          ],
+        },
+        {
+          title: "Organizar as regras",
+          topics: [
+            "css-nesting",
+            "camadas-da-cascata",
+            "css-scope",
           ],
         },
       ],
@@ -385,12 +733,41 @@ export const curriculum = {
       title: "Propriedades CSS",
       sections: [
         {
+          title: "A caixa",
           topics: [
             "box-model",
-            { planned: "Cores modernas: OKLCH, color-mix() e cores relativas" },
-            { planned: "Tema claro e escuro: color-scheme e light-dark()" },
-            { planned: "Contraste automático: contrast-color()" },
-            { planned: "Títulos equilibrados: text-wrap: balance" },
+            "margens-que-colapsam",
+            "bordas-e-sombras",
+          ],
+        },
+        {
+          title: "Texto",
+          topics: [
+            "fontes-e-texto",
+            "fontes-web",
+            "espacamento-e-decoracao-do-texto",
+            "quebra-de-texto",
+            "titulos-equilibrados",
+          ],
+        },
+        {
+          title: "Cores e fundos",
+          topics: [
+            "cores-no-css",
+            "variaveis-css",
+            "cores-modernas",
+            "tema-claro-e-escuro",
+            "contraste-automatico",
+            "fundos-no-css",
+            "gradientes-no-css",
+          ],
+        },
+        {
+          title: "Imagens, tabelas e formulários",
+          topics: [
+            "imagens-no-css",
+            "tabelas-no-css",
+            "formularios-no-css",
           ],
         },
       ],
@@ -399,12 +776,37 @@ export const curriculum = {
       title: "Layout e Posicionamento",
       sections: [
         {
+          title: "Fluxo e posição",
           topics: [
+            "fluxo-e-display",
+            "posicionamento-css",
+            "z-index-e-empilhamento",
+            "overflow-e-rolagem",
+            "float-e-clear",
+          ],
+        },
+        {
+          title: "Flexbox e Grid",
+          topics: [
+            "flexbox",
+            "itens-flexiveis",
+            "css-grid",
+            "areas-do-grid",
+            "grid-que-se-adapta",
             "flexbox-e-grid",
-            { planned: "Subgrid" },
+            "centralizar-no-css",
+            "subgrid",
+            "propriedades-logicas",
+          ],
+        },
+        {
+          title: "Responsividade",
+          topics: [
             "design-responsivo",
-            { planned: "Container queries de tamanho e de estilo" },
-            { planned: "Anchor positioning" },
+            "media-queries",
+            "tipografia-fluida",
+            "container-queries",
+            "anchor-positioning",
           ],
         },
       ],
@@ -413,13 +815,38 @@ export const curriculum = {
       title: "CSS Avançado",
       sections: [
         {
+          title: "Movimento",
           topics: [
-            { planned: "Propriedades registradas: @property" },
-            { planned: "Animações de entrada: @starting-style e transition-behavior" },
-            { planned: "View transitions" },
-            { planned: "Animações ligadas à rolagem (scroll-driven)" },
-            { planned: "Posição entre irmãos: sibling-index() e sibling-count()" },
-            { planned: "Atributos como valores: attr() com tipos" },
+            "transformacoes-css",
+            "transicoes-css",
+            "animacoes-com-keyframes",
+            "animar-em-um-caminho",
+          ],
+        },
+        {
+          title: "Efeitos e desenhos",
+          topics: [
+            "recorte-com-clip-path",
+            "filtros-e-mistura",
+            "svg-com-css",
+            "graficos-com-css",
+          ],
+        },
+        {
+          title: "Entradas, trocas e rolagem",
+          topics: [
+            "animacoes-de-entrada",
+            "modais-com-css",
+            "view-transitions",
+            "animacoes-com-rolagem",
+          ],
+        },
+        {
+          title: "Valores que se calculam",
+          topics: [
+            "propriedades-registradas",
+            "contagem-de-irmaos",
+            "atributos-como-valores",
           ],
         },
       ],
@@ -428,9 +855,21 @@ export const curriculum = {
       title: "Práticas Avançadas",
       sections: [
         {
+          title: "Organização",
           topics: [
-            { planned: "Compatibilidade: Baseline e @supports" },
-            { planned: "Desempenho de renderização: content-visibility" },
+            "reset-css",
+            "metodologias-css",
+            "temas-no-css",
+            "css-com-javascript",
+          ],
+        },
+        {
+          title: "Qualidade",
+          topics: [
+            "acessibilidade-visual",
+            "css-no-devtools",
+            "compatibilidade-no-css",
+            "desempenho-de-renderizacao",
           ],
         },
       ],
@@ -1607,29 +2046,510 @@ export const curriculum = {
 
   // Bibliotecas e Complementos
   sass: [
-    { title: "Introdução ao Sass", sections: [] },
-    { title: "Sintaxe Básica", sections: [{ topics: ["variaveis-e-aninhamento-no-sass"] }] },
-    { title: "Mixins e Extends", sections: [{ topics: ["mixins-e-modulos-no-sass"] }] },
-    { title: "Controle de Fluxo", sections: [] },
-    { title: "Funções e Operações", sections: [] },
-    { title: "Estrutura de Diretórios", sections: [] },
-    { title: "Avançado: Arquitetura de Estilos", sections: [] },
+    {
+      title: "Introdução ao Sass",
+      sections: [
+        {
+          title: "O que é e para que serve",
+          topics: [
+            "o-que-e-sass",
+            "sintaxes-do-sass",
+          ],
+        },
+        {
+          title: "Preparar o projeto",
+          topics: [
+            "instalar-o-sass",
+            "sass-no-react-e-no-nextjs",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Sintaxe Básica",
+      sections: [
+        {
+          title: "Variáveis e valores",
+          topics: [
+            "variaveis-no-sass",
+            "escopo-das-variaveis-no-sass",
+            "tipos-de-dados-no-sass",
+          ],
+        },
+        {
+          title: "Seletores",
+          topics: [
+            "aninhamento-no-sass",
+            "seletor-pai-no-sass",
+            "interpolacao-no-sass",
+          ],
+        },
+        {
+          title: "Módulos",
+          topics: [
+            "partials-e-use",
+            "configurar-modulos-do-sass",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Mixins e Extends",
+      sections: [
+        {
+          title: "Mixins",
+          topics: [
+            "mixins-no-sass",
+            "argumentos-de-mixins",
+            "content-no-sass",
+          ],
+        },
+        {
+          title: "Extends",
+          topics: [
+            "extends-no-sass",
+            "mixin-extend-ou-classe",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Controle de Fluxo",
+      sections: [
+        {
+          title: "Condições e laços",
+          topics: [
+            "if-e-else-no-sass",
+            "for-e-while-no-sass",
+          ],
+        },
+        {
+          title: "Listas e mapas",
+          topics: [
+            "each-no-sass",
+            "mapas-no-sass",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Funções e Operações",
+      sections: [
+        {
+          title: "Contas e cores",
+          topics: [
+            "operacoes-matematicas-no-sass",
+            "funcoes-embutidas-do-sass",
+            "cores-no-sass",
+          ],
+        },
+        {
+          title: "Funções próprias",
+          topics: [
+            "funcoes-proprias-no-sass",
+            "depurar-sass",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Estrutura de Diretórios",
+      sections: [
+        {
+          topics: [
+            "pastas-no-sass",
+            "forward-no-sass",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Avançado: Arquitetura de Estilos",
+      sections: [
+        {
+          title: "Organização",
+          topics: [
+            "arquitetura-de-estilos-no-sass",
+            "bem-com-sass",
+          ],
+        },
+        {
+          title: "Sistema de design",
+          topics: [
+            "tokens-e-temas-com-sass",
+            "breakpoints-no-sass",
+          ],
+        },
+        {
+          title: "Qualidade e futuro",
+          topics: [
+            "css-gerado-pelo-sass",
+            "migrar-para-o-sass-2",
+            "sass-ou-css-moderno",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            "cheat-sheet-de-sass",
+          ],
+        },
+      ],
+    },
   ],
   "styled-components": [
     {
-      title: "Fundamentos do Styled Components",
+      title: "Introdução ao Styled Components",
       sections: [
-        { title: "Componentes", topics: ["componentes-estilizados"] },
-        { title: "Temas", topics: ["temas-no-styled-components"] },
+        {
+          topics: [
+            "o-que-e-styled-components",
+            "como-o-styled-components-funciona",
+            "instalar-o-styled-components",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Sintaxe Básica",
+      sections: [
+        {
+          title: "Primeiros componentes",
+          topics: [
+            "estilizar-elementos-basicos",
+            "aninhar-no-styled-components",
+          ],
+        },
+        {
+          title: "Estilo que depende de props",
+          topics: [
+            "interpolacao-no-styled-components",
+            "props-transientes",
+            "helper-css",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Estilizando Componentes React",
+      sections: [
+        {
+          title: "Componentes",
+          topics: [
+            "estilizar-componentes-funcionais",
+            "estender-estilos",
+          ],
+        },
+        {
+          title: "Atributos e tags",
+          topics: [
+            "attrs-do-styled-components",
+            "prop-as",
+          ],
+        },
+        {
+          title: "Variações e contexto",
+          topics: [
+            "variantes-no-styled-components",
+            "componente-como-seletor",
+          ],
+        },
+        {
+          title: "Tipos",
+          topics: [
+            "tipos-no-styled-components",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Temas e Estilos Globais",
+      sections: [
+        {
+          topics: [
+            "temas-no-styled-components",
+            "estilos-globais-no-styled-components",
+            "tema-claro-e-escuro-no-styled-components",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Animações e Transições",
+      sections: [
+        {
+          topics: [
+            "transicoes-no-styled-components",
+            "animacoes-no-styled-components",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Pseudo-Elementos e Pseudo-Classes",
+      sections: [
+        {
+          topics: [
+            "pseudo-classes-no-styled-components",
+            "pseudo-elementos-no-styled-components",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Styled Components no projeto",
+      sections: [
+        {
+          title: "Organização e telas",
+          topics: [
+            "organizar-styled-components",
+            "responsividade-no-styled-components",
+          ],
+        },
+        {
+          title: "Servidor e desempenho",
+          topics: [
+            "styled-components-no-nextjs",
+            "desempenho-do-styled-components",
+          ],
+        },
+        {
+          title: "Qualidade",
+          topics: [
+            "testar-styled-components",
+            "erros-comuns-no-styled-components",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Versões e alternativas",
+      sections: [
+        {
+          topics: [
+            "versoes-do-styled-components",
+            "alternativas-ao-styled-components",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            "cheat-sheet-de-styled-components",
+          ],
+        },
       ],
     },
   ],
   tailwindcss: [
     {
-      title: "Fundamentos do Tailwind CSS",
+      title: "Introdução ao Tailwind CSS",
       sections: [
-        { title: "Utilitários", topics: ["classes-utilitarias"] },
-        { title: "Personalização", topics: ["tema-no-tailwind"] },
+        {
+          topics: [
+            "o-que-e-tailwind",
+            "tailwind-ou-bootstrap",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Configuração e Instalação",
+      sections: [
+        {
+          title: "Instalação",
+          topics: [
+            "instalar-o-tailwind",
+            "tailwind-no-react-e-no-nextjs",
+          ],
+        },
+        {
+          title: "Personalização e editor",
+          topics: [
+            "tema-no-tailwind",
+            "editor-e-prettier-no-tailwind",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Princípios Básicos do Tailwind",
+      sections: [
+        {
+          title: "Como pensar em classes",
+          topics: [
+            "classes-utilitarias",
+            "nomes-das-classes-no-tailwind",
+            "preflight",
+          ],
+        },
+        {
+          title: "Espaço, texto e cor",
+          topics: [
+            "espacamento-no-tailwind",
+            "tipografia-no-tailwind",
+            "cores-no-tailwind",
+            "bordas-sombras-e-fundos-no-tailwind",
+          ],
+        },
+        {
+          title: "Fora da escala",
+          topics: [
+            "valores-arbitrarios",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Construção de Layouts com Flexbox e Grid",
+      sections: [
+        {
+          title: "Flexbox e Grid",
+          topics: [
+            "flexbox-no-tailwind",
+            "grid-no-tailwind",
+          ],
+        },
+        {
+          title: "Posição e receitas",
+          topics: [
+            "posicionamento-no-tailwind",
+            "receitas-de-layout-no-tailwind",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Responsividade em Tailwind",
+      sections: [
+        {
+          topics: [
+            "classes-responsivas-no-tailwind",
+            "breakpoints-no-tailwind",
+            "container-queries-no-tailwind",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Estados e Variantes",
+      sections: [
+        {
+          title: "Interação",
+          topics: [
+            "estados-no-tailwind",
+            "group-peer-e-has",
+            "data-e-aria-no-tailwind",
+          ],
+        },
+        {
+          title: "Formulários e temas",
+          topics: [
+            "formularios-no-tailwind",
+            "modo-escuro-no-tailwind",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Animações e Transições",
+      sections: [
+        {
+          topics: [
+            "transicoes-no-tailwind",
+            "animacoes-no-tailwind",
+            "entrada-e-3d-no-tailwind",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Estilização de Componentes",
+      sections: [
+        {
+          title: "Reaproveitar",
+          topics: [
+            "componentes-com-tailwind",
+            "apply-no-tailwind",
+          ],
+        },
+        {
+          title: "Condições e variantes",
+          topics: [
+            "classes-condicionais-no-tailwind",
+            "variantes-no-tailwind",
+            "tailwind-merge",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Plugins e Extensões",
+      sections: [
+        {
+          topics: [
+            "plugins-do-tailwind",
+            "utilitarios-proprios-no-tailwind",
+            "bibliotecas-de-componentes-com-tailwind",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Desenvolvimento com Tailwind JIT",
+      sections: [
+        {
+          topics: [
+            "como-o-tailwind-gera-o-css",
+            "deteccao-de-classes-no-tailwind",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Configuração para Produção",
+      sections: [
+        {
+          topics: [
+            "tailwind-em-producao",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projetos grandes e migração",
+      sections: [
+        {
+          title: "Padrões",
+          topics: [
+            "tokens-no-tailwind",
+            "tailwind-em-time",
+          ],
+        },
+        {
+          title: "Decisões",
+          topics: [
+            "migrar-para-o-tailwind-4",
+            "tailwind-ou-css",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            "cheat-sheet-de-tailwind",
+          ],
+        },
       ],
     },
   ],
@@ -1827,10 +2747,124 @@ export const curriculum = {
   ],
   bullmq: [
     {
-      title: "Fundamentos de filas",
+      title: "Conceitos base",
       sections: [
-        { title: "Tarefas e workers", topics: ["filas-de-tarefas"] },
-        { title: "Tratamento de falhas", topics: ["novas-tentativas-no-bullmq"] },
+        {
+          topics: [
+            "filas-de-tarefas",
+            "producer-queue-e-worker",
+            "estados-do-job",
+            "entrega-pelo-menos-uma-vez",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Redis (o “banco” da fila)",
+      sections: [
+        {
+          topics: [
+            "redis-por-tras-da-fila",
+            "persistencia-do-redis-para-filas",
+            "seguranca-do-redis-nas-filas",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Bull",
+      sections: [
+        {
+          title: "Primeiros passos",
+          topics: [
+            "instalar-o-bull",
+            "producer-e-processor-no-bull",
+          ],
+        },
+        {
+          title: "Recursos",
+          topics: [
+            "eventos-e-repeticao-no-bull",
+            "falhas-e-limites-no-bull",
+            "paineis-de-filas",
+          ],
+        },
+      ],
+    },
+    {
+      title: "BullMQ",
+      sections: [
+        {
+          title: "Primeiros passos",
+          topics: [
+            "componentes-do-bullmq",
+            "conexao-do-bullmq",
+            "adicionar-jobs-no-bullmq",
+            "worker-do-bullmq",
+            "eventos-do-bullmq",
+          ],
+        },
+        {
+          title: "Agendar, dividir e limitar",
+          topics: [
+            "agendar-jobs-no-bullmq",
+            "fluxos-no-bullmq",
+            "rate-limit-no-bullmq",
+            "jobs-grandes-em-partes",
+          ],
+        },
+        {
+          title: "Falhas e duplicidade",
+          topics: [
+            "novas-tentativas-no-bullmq",
+            "jobs-travados",
+            "mensagens-venenosas-na-fila",
+            "jobs-sem-duplicidade",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Filas em produção",
+      sections: [
+        {
+          title: "Arquitetura",
+          topics: [
+            "arquitetura-de-filas",
+            "bullmq-com-nestjs",
+            "filas-multi-tenant",
+          ],
+        },
+        {
+          title: "Operação",
+          topics: [
+            "redis-em-alta-disponibilidade",
+            "observabilidade-de-filas",
+            "desligar-workers",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Como escolher",
+      sections: [
+        {
+          topics: [
+            "bull-ou-bullmq",
+            "migrar-para-o-bullmq",
+            "bullmq-6",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            "cheat-sheet-de-bullmq",
+          ],
+        },
       ],
     },
   ],
@@ -1838,22 +2872,290 @@ export const curriculum = {
     {
       title: "Fundamentos do RabbitMQ",
       sections: [
-        { title: "Roteamento", topics: ["exchanges-e-filas"] },
-        { title: "Entrega confiável", topics: ["confirmacao-de-mensagens"] },
+        {
+          title: "O que ele resolve",
+          topics: [
+            "o-que-e-rabbitmq",
+            "rabbitmq-ou-kafka",
+          ],
+        },
+        {
+          title: "Mão na massa",
+          topics: [
+            "rodar-o-rabbitmq",
+            "primeira-mensagem-no-rabbitmq",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Componentes e roteamento",
+      sections: [
+        {
+          topics: [
+            "exchanges-e-filas",
+            "tipos-de-exchange",
+            "vhosts-do-rabbitmq",
+            "conexoes-e-canais",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Entrega confiável",
+      sections: [
+        {
+          title: "De quem publica",
+          topics: [
+            "garantias-de-entrega",
+            "durabilidade-no-rabbitmq",
+            "publisher-confirms",
+          ],
+        },
+        {
+          title: "De quem consome",
+          topics: [
+            "confirmacao-de-mensagens",
+            "prefetch-no-rabbitmq",
+            "ordem-das-mensagens",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Falhas, retries e duplicidade",
+      sections: [
+        {
+          title: "Quando dá errado",
+          topics: [
+            "dead-letter-queue",
+            "retry-no-rabbitmq",
+            "limite-de-entregas",
+          ],
+        },
+        {
+          title: "Não repetir nem perder",
+          topics: [
+            "consumidor-idempotente",
+            "outbox-com-rabbitmq",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Modelagem de mensagens",
+      sections: [
+        {
+          topics: [
+            "envelope-de-mensagens",
+            "nomes-no-rabbitmq",
+            "comando-ou-evento",
+            "versionar-mensagens",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Operação e alta disponibilidade",
+      sections: [
+        {
+          topics: [
+            "tipos-de-fila",
+            "cluster-do-rabbitmq",
+            "proteger-o-broker",
+            "mudar-topologia-sem-parar",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança e observabilidade",
+      sections: [
+        {
+          title: "Segurança",
+          topics: [
+            "usuarios-e-permissoes-no-rabbitmq",
+            "seguranca-do-rabbitmq",
+          ],
+        },
+        {
+          title: "Observabilidade",
+          topics: [
+            "metricas-do-rabbitmq",
+            "logs-e-tracing-no-rabbitmq",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Padrões na prática",
+      sections: [
+        {
+          topics: [
+            "work-queues",
+            "pub-sub-no-rabbitmq",
+            "saga-com-rabbitmq",
+            "rpc-no-rabbitmq",
+            "rabbitmq-com-nestjs",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            "cheat-sheet-de-rabbitmq",
+          ],
+        },
       ],
     },
   ],
   websocket: [
     {
-      title: "WebSocket",
+      title: "Fundamentos de tempo real",
       sections: [
-        { title: "Protocolo", topics: ["conexao-websocket"] },
+        {
+          topics: [
+            "tempo-real-na-web",
+            "conexao-websocket",
+            "conexao-persistente",
+            "websocket-ou-socket-io",
+          ],
+        },
+      ],
+    },
+    {
+      title: "WebSocket puro",
+      sections: [
+        {
+          title: "Conexão",
+          topics: [
+            "handshake-do-websocket",
+            "mensagens-do-websocket",
+            "heartbeat-do-websocket",
+            "reconexao-do-websocket",
+          ],
+        },
+        {
+          title: "O que você implementa",
+          topics: [
+            "ack-e-retry-no-websocket",
+            "canais-no-websocket-puro",
+          ],
+        },
       ],
     },
     {
       title: "Socket.IO",
       sections: [
-        { title: "Grupos de conexões", topics: ["salas-no-socket-io"] },
+        {
+          title: "Conceitos centrais",
+          topics: [
+            "o-que-e-socket-io",
+            "ciclo-de-vida-no-socket-io",
+          ],
+        },
+        {
+          title: "Dia a dia",
+          topics: [
+            "salas-no-socket-io",
+            "namespaces-no-socket-io",
+            "contrato-de-eventos",
+            "confirmacoes-no-socket-io",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        {
+          topics: [
+            "autenticacao-no-websocket",
+            "autorizacao-em-tempo-real",
+            "seguranca-do-websocket",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Presença e entrega",
+      sections: [
+        {
+          topics: [
+            "presenca-online",
+            "entrega-de-mensagens-em-tempo-real",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Escala horizontal",
+      sections: [
+        {
+          title: "Vários servidores",
+          topics: [
+            "websocket-em-varios-servidores",
+            "adapter-redis-do-socket-io",
+            "sticky-sessions",
+          ],
+        },
+        {
+          title: "Muita gente",
+          topics: [
+            "gateway-de-tempo-real",
+            "salas-em-escala",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Desempenho e estabilidade",
+      sections: [
+        {
+          topics: [
+            "payload-em-tempo-real",
+            "flood-em-tempo-real",
+            "backpressure-no-websocket",
+            "handlers-rapidos",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Observabilidade",
+      sections: [
+        {
+          topics: [
+            "observabilidade-de-websocket",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Casos de uso",
+      sections: [
+        {
+          topics: [
+            "chat-em-tempo-real",
+            "notificacoes-em-tempo-real",
+            "streaming-de-estado",
+            "colaboracao-em-tempo-real",
+            "websocket-com-nestjs",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            "cheat-sheet-de-websocket",
+          ],
+        },
       ],
     },
   ],
@@ -1861,8 +3163,146 @@ export const curriculum = {
     {
       title: "Fundamentos do gRPC",
       sections: [
-        { title: "Contrato", topics: ["protocol-buffers"] },
-        { title: "Comunicação", topics: ["chamadas-grpc"] },
+        {
+          topics: [
+            "o-que-e-grpc",
+            "grpc-ou-rest",
+            "http2-no-grpc",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Protocol Buffers",
+      sections: [
+        {
+          title: "Contrato e mensagens",
+          topics: [
+            "protocol-buffers",
+            "estrutura-do-proto",
+            "mensagens-no-protobuf",
+            "presenca-de-campos",
+          ],
+        },
+        {
+          title: "Contratos que duram",
+          topics: [
+            "evoluir-um-proto",
+            "boas-praticas-de-contrato",
+          ],
+        },
+      ],
+    },
+    {
+      title: "gRPC no Node.js",
+      sections: [
+        {
+          topics: [
+            "grpc-no-node",
+            "tipos-gerados-do-proto",
+            "grpc-com-nestjs",
+            "estrutura-de-projeto-grpc",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Tipos de chamada",
+      sections: [
+        {
+          title: "Unary e streaming",
+          topics: [
+            "chamadas-grpc",
+            "server-streaming",
+            "client-streaming",
+            "streaming-bidirecional",
+          ],
+        },
+        {
+          title: "Prazo",
+          topics: [
+            "deadlines-no-grpc",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Erros e retries",
+      sections: [
+        {
+          topics: [
+            "status-codes-do-grpc",
+            "erros-no-grpc",
+            "retries-no-grpc",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Interceptors, validação e observabilidade",
+      sections: [
+        {
+          topics: [
+            "interceptors-no-grpc",
+            "observabilidade-no-grpc",
+            "validacao-no-grpc",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        {
+          topics: [
+            "autenticacao-no-grpc",
+            "autorizacao-no-grpc",
+            "hardening-no-grpc",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Produção",
+      sections: [
+        {
+          title: "Disponibilidade",
+          topics: [
+            "health-checks-no-grpc",
+            "balanceamento-no-grpc",
+            "desligar-um-servidor-grpc",
+          ],
+        },
+        {
+          title: "Desempenho e diagnóstico",
+          topics: [
+            "tamanho-de-mensagens-no-grpc",
+            "fluxo-e-buffer-no-grpc",
+            "depurar-grpc",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Arquitetura",
+      sections: [
+        {
+          topics: [
+            "gateway-grpc",
+            "grpc-e-eventos",
+            "versionar-servicos-grpc",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            "cheat-sheet-de-grpc",
+          ],
+        },
       ],
     },
   ],
@@ -1956,66 +3396,1051 @@ export const curriculum = {
     {
       title: "Fundamentos da containerização",
       sections: [
-        { topics: ["conteineres"] },
+        {
+          title: "Introdução à containerização",
+          topics: [
+            "conteineres",
+            "containers-ou-maquinas-virtuais",
+          ],
+        },
+        {
+          title: "Fundamentos de Linux",
+          topics: [
+            { reference: "containers-no-linux", title: "Containers para o kernel" },
+            { reference: "namespaces-do-linux", title: "Namespaces: o que ele enxerga" },
+            { reference: "cgroups", title: "cgroups: quanto ele pode usar" },
+          ],
+        },
+        {
+          title: "Arquitetura do Docker",
+          topics: [
+            "arquitetura-do-docker",
+          ],
+        },
       ],
     },
-    { title: "Instalação, ambiente e Docker CLI", sections: [] },
+    {
+      title: "Instalação, ambiente e Docker CLI",
+      sections: [
+        {
+          title: "Configuração do ambiente",
+          topics: [
+            "instalar-o-docker",
+            "daemon-json",
+            "docker-contexts",
+          ],
+        },
+        {
+          title: "Gerenciamento de containers",
+          topics: [
+            "primeiro-container",
+            "gerenciar-containers",
+            "inspecionar-containers",
+          ],
+        },
+        {
+          title: "Imagens e recursos",
+          topics: [
+            "gerenciar-imagens",
+            "limpar-espaco-no-docker",
+          ],
+        },
+      ],
+    },
     {
       title: "Imagens e Dockerfile",
       sections: [
-        { topics: ["camadas-de-imagem"] },
+        {
+          title: "Arquitetura de imagens",
+          topics: [
+            "camadas-de-imagem",
+            "tags-e-digests",
+            "build-context-e-dockerignore",
+          ],
+        },
+        {
+          title: "Instruções e execução",
+          topics: [
+            "instrucoes-do-dockerfile",
+            "cmd-ou-entrypoint",
+            "pid-1-e-sinais",
+            "codigos-de-saida",
+          ],
+        },
+        {
+          title: "Boas práticas",
+          topics: [
+            "imagem-base",
+            "multi-stage-build",
+            "boas-praticas-de-dockerfile",
+          ],
+        },
       ],
     },
-    { title: "BuildKit e engenharia de build", sections: [] },
-    { title: "Ciclo de vida, configuração e recursos", sections: [] },
-    { title: "Docker Networking", sections: [] },
-    { title: "Storage e persistência", sections: [] },
+    {
+      title: "BuildKit e engenharia de build",
+      sections: [
+        {
+          title: "BuildKit e cache",
+          topics: [
+            "buildkit-e-buildx",
+            "cache-de-build",
+          ],
+        },
+        {
+          title: "Builds avançados",
+          topics: [
+            "segredos-no-build",
+            "imagens-multi-plataforma",
+            "sbom-e-provenance",
+            "docker-bake",
+          ],
+        },
+        {
+          title: "Containerização por stack",
+          topics: [
+            "dockerfile-para-nodejs",
+            "dockerfile-para-nextjs",
+            "dockerfile-para-sites-estaticos",
+            "dockerfile-para-python",
+            "dockerfile-para-go-java-e-cpp",
+            "docker-em-monorepo",
+            "migrations-em-containers",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Ciclo de vida, configuração e recursos",
+      sections: [
+        {
+          title: "Configuração em runtime",
+          topics: [
+            "configuracao-em-runtime",
+          ],
+        },
+        {
+          title: "Lifecycle e disponibilidade",
+          topics: [
+            "ciclo-de-vida-do-container",
+            "politicas-de-restart",
+            "healthcheck-no-docker",
+          ],
+        },
+        {
+          title: "Limites de recursos",
+          topics: [
+            "limites-de-memoria",
+            "limites-de-cpu",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Docker Networking",
+      sections: [
+        {
+          title: "Fundamentos de redes",
+          topics: [
+            "rede-do-docker",
+            "publicar-portas",
+            "localhost-no-container",
+            "dns-entre-containers",
+          ],
+        },
+        {
+          title: "Drivers e isolamento",
+          topics: [
+            "drivers-de-rede",
+            "isolar-redes-no-docker",
+          ],
+        },
+        {
+          title: "Operação e tráfego",
+          topics: [
+            "diagnosticar-a-rede-do-docker",
+            "proxy-reverso-com-docker",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Storage e persistência",
+      sections: [
+        {
+          title: "Filesystem",
+          topics: [
+            "copy-on-write",
+          ],
+        },
+        {
+          title: "Tipos de montagem",
+          topics: [
+            "volumes-no-docker",
+            "bind-mounts",
+            "permissoes-em-volumes",
+          ],
+        },
+        {
+          title: "Dados que duram",
+          topics: [
+            "backup-de-volumes",
+            "banco-de-dados-em-container",
+            { reference: "redis-com-docker", title: "Redis com Docker" },
+            "atualizar-o-banco-em-container",
+          ],
+        },
+      ],
+    },
     {
       title: "Docker Compose",
       sections: [
-        { topics: ["docker-compose"] },
+        {
+          title: "Fundamentos do Compose",
+          topics: [
+            "docker-compose",
+            "comandos-do-compose",
+            "variaveis-no-compose",
+            "depends-on-e-healthcheck",
+          ],
+        },
+        {
+          title: "Configuração avançada",
+          topics: [
+            "perfis-e-multiplos-arquivos",
+            "escalar-com-o-compose",
+          ],
+        },
+        {
+          title: "Desenvolvimento e produção",
+          topics: [
+            "compose-watch",
+            "compose-para-desenvolvimento",
+            "compose-em-producao",
+          ],
+        },
       ],
     },
-    { title: "Registries e distribuição de imagens", sections: [] },
-    { title: "Segurança e DevSecOps", sections: [] },
-    { title: "Performance e otimização de containers", sections: [] },
-    { title: "Observabilidade e troubleshooting", sections: [] },
-    { title: "CI/CD e automação", sections: [] },
-    { title: "Orquestração e ecossistema Docker", sections: [] },
-    { title: "Projetos práticos e consolidação", sections: [] },
+    {
+      title: "Registries e distribuição de imagens",
+      sections: [
+        {
+          title: "Registries",
+          topics: [
+            "registries",
+            "escolher-um-registry",
+            "amazon-ecr",
+          ],
+        },
+        {
+          title: "Versionamento e promoção",
+          topics: [
+            "versionar-imagens",
+            "promover-imagens",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança e DevSecOps",
+      sections: [
+        {
+          title: "Isolamento e hardening",
+          topics: [
+            "seguranca-de-containers",
+            "container-sem-root",
+            "hardening-de-containers",
+            "docker-rootless",
+          ],
+        },
+        {
+          title: "Secrets e acesso ao daemon",
+          topics: [
+            "secrets-no-docker",
+            "docker-sock",
+          ],
+        },
+        {
+          title: "Segurança de imagens",
+          topics: [
+            "escanear-imagens",
+            "assinar-imagens",
+          ],
+        },
+        {
+          title: "Políticas e auditoria",
+          topics: [
+            "auditoria-e-resposta",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Performance e otimização de containers",
+      sections: [
+        {
+          title: "Otimização",
+          topics: [
+            "imagens-menores",
+            "performance-de-containers",
+          ],
+        },
+        {
+          title: "Benchmarking e capacidade",
+          topics: [
+            "benchmark-e-capacidade",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Observabilidade e troubleshooting",
+      sections: [
+        {
+          title: "Logs e métricas",
+          topics: [
+            "logs-no-docker",
+            "metricas-de-containers",
+          ],
+        },
+        {
+          title: "Diagnóstico de falhas",
+          topics: [
+            "diagnosticar-containers",
+            "container-que-nao-sobe",
+          ],
+        },
+        {
+          title: "Operação e manutenção",
+          topics: [
+            "runbook-de-containers",
+          ],
+        },
+      ],
+    },
+    {
+      title: "CI/CD e automação",
+      sections: [
+        {
+          title: "Pipeline de imagens",
+          topics: [
+            "pipeline-de-imagens",
+            "build-no-github-actions",
+          ],
+        },
+        {
+          title: "Testes com containers",
+          topics: [
+            "testcontainers",
+          ],
+        },
+        {
+          title: "Deploy e automação",
+          topics: [
+            "deploy-com-docker",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Orquestração e ecossistema Docker",
+      sections: [
+        {
+          title: "Docker Swarm",
+          topics: [
+            "docker-swarm",
+            "servicos-no-swarm",
+          ],
+        },
+        {
+          title: "Alternativas e interoperabilidade",
+          topics: [
+            "podman-e-outras-ferramentas",
+            "qual-orquestrador",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projetos práticos e consolidação",
+      sections: [
+        {
+          title: "Laboratórios",
+          topics: [
+            "laboratorios-de-docker",
+          ],
+        },
+        {
+          title: "Projetos",
+          topics: [
+            "projeto-full-stack-com-docker",
+            "projetos-avancados-de-docker",
+            "projeto-final-de-docker",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            "cheat-sheet-de-comandos-docker",
+          ],
+        },
+      ],
+    },
   ],
   kubernetes: [
-    { title: "Fundamentos de orquestração", sections: [] },
-    { title: "Arquitetura interna do Kubernetes", sections: [] },
-    { title: "Kubernetes API, manifests e kubectl", sections: [] },
+    {
+      title: "Fundamentos de orquestração",
+      sections: [
+        {
+          title: "Introdução ao Kubernetes",
+          topics: [
+            "o-que-e-kubernetes",
+            "estado-desejado",
+            "kubernetes-ou-compose-ou-ecs",
+          ],
+        },
+        {
+          title: "Ecossistema cloud native",
+          topics: [
+            "ecossistema-cloud-native",
+          ],
+        },
+        {
+          title: "Ambiente de desenvolvimento",
+          topics: [
+            "cluster-local-com-kind",
+            "kubeconfig-e-contextos",
+            "primeiro-deploy-no-kubernetes",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Arquitetura interna do Kubernetes",
+      sections: [
+        {
+          title: "As peças do cluster",
+          topics: [
+            "control-plane",
+            "worker-nodes",
+            "etcd",
+          ],
+        },
+        {
+          title: "Do pedido ao container",
+          topics: [
+            "o-caminho-de-um-pod",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Kubernetes API, manifests e kubectl",
+      sections: [
+        {
+          title: "API e objetos",
+          topics: [
+            "objetos-do-kubernetes",
+            "labels-e-selectors",
+            "donos-e-finalizers",
+          ],
+        },
+        {
+          title: "Manifests declarativos",
+          topics: [
+            "manifests-yaml",
+            "kubectl-apply",
+          ],
+        },
+        {
+          title: "kubectl",
+          topics: [
+            "comandos-do-kubectl",
+            "kubectl-para-investigar",
+            "saidas-do-kubectl",
+          ],
+        },
+      ],
+    },
     {
       title: "Pods e workloads",
       sections: [
-        { topics: ["pods-e-deployments"] },
+        {
+          title: "Pods",
+          topics: [
+            "pods",
+            "ciclo-de-vida-do-pod",
+            "encerramento-do-pod",
+          ],
+        },
+        {
+          title: "Mais de um container",
+          topics: [
+            "init-containers",
+            "sidecars",
+          ],
+        },
+        {
+          title: "Deployments e ReplicaSets",
+          topics: [
+            "pods-e-deployments",
+            "rolling-update",
+            "rollback-no-kubernetes",
+          ],
+        },
+        {
+          title: "StatefulSets e DaemonSets",
+          topics: [
+            "statefulsets",
+            "daemonsets",
+          ],
+        },
+        {
+          title: "Jobs e CronJobs",
+          topics: [
+            "jobs-no-kubernetes",
+            "cronjobs-no-kubernetes",
+            "qual-workload-usar",
+          ],
+        },
       ],
     },
-    { title: "Namespaces, configuração e secrets", sections: [] },
+    {
+      title: "Namespaces, configuração e secrets",
+      sections: [
+        {
+          title: "Namespaces",
+          topics: [
+            "namespaces-do-kubernetes",
+            "quotas-e-limites-por-namespace",
+          ],
+        },
+        {
+          title: "ConfigMaps",
+          topics: [
+            "configmaps",
+            "atualizar-configuracao",
+          ],
+        },
+        {
+          title: "Secrets",
+          topics: [
+            "secrets-no-kubernetes",
+          ],
+        },
+        {
+          title: "Configuração de aplicações",
+          topics: [
+            "configuracao-de-aplicacoes-no-kubernetes",
+          ],
+        },
+      ],
+    },
     {
       title: "Networking e Services",
       sections: [
-        { topics: ["services-no-kubernetes"] },
+        {
+          title: "Fundamentos de rede",
+          topics: [
+            "rede-do-kubernetes",
+          ],
+        },
+        {
+          title: "Services",
+          topics: [
+            "services-no-kubernetes",
+            "tipos-de-service",
+            "endpointslices",
+          ],
+        },
+        {
+          title: "DNS",
+          topics: [
+            "dns-no-kubernetes",
+          ],
+        },
+        {
+          title: "Plugins de rede",
+          topics: [
+            "cni-e-plugins-de-rede",
+            "kube-proxy-e-ebpf",
+          ],
+        },
+        {
+          title: "NetworkPolicies",
+          topics: [
+            "networkpolicy",
+          ],
+        },
       ],
     },
-    { title: "Ingress, Gateway API e tráfego externo", sections: [] },
-    { title: "Storage e workloads stateful", sections: [] },
-    { title: "Scheduling e gerenciamento de recursos", sections: [] },
-    { title: "Scaling e capacity planning", sections: [] },
-    { title: "Segurança, identidade e controle de acesso", sections: [] },
-    { title: "Helm, Kustomize e configuração declarativa", sections: [] },
-    { title: "CI/CD, GitOps e estratégias de deploy", sections: [] },
-    { title: "Observabilidade e SRE", sections: [] },
-    { title: "Troubleshooting e performance", sections: [] },
-    { title: "Administração, upgrades e disaster recovery", sections: [] },
-    { title: "Extensibilidade e programação de Kubernetes", sections: [] },
-    { title: "Service Mesh e networking avançado", sections: [] },
-    { title: "Amazon EKS e Kubernetes em cloud", sections: [] },
-    { title: "FinOps, arquitetura de produção e platform engineering", sections: [] },
-    { title: "Projetos práticos e consolidação", sections: [] },
+    {
+      title: "Ingress, Gateway API e tráfego externo",
+      sections: [
+        {
+          title: "Ingress",
+          topics: [
+            "ingress-no-kubernetes",
+          ],
+        },
+        {
+          title: "Gateway API",
+          topics: [
+            "gateway-api",
+            "migrar-do-ingress-nginx",
+          ],
+        },
+        {
+          title: "Balanceadores e HTTPS",
+          topics: [
+            "load-balancer-no-kubernetes",
+            "cert-manager",
+          ],
+        },
+        {
+          title: "Diagnóstico de tráfego",
+          topics: [
+            "diagnosticar-trafego-no-kubernetes",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Storage e workloads stateful",
+      sections: [
+        {
+          title: "Volumes",
+          topics: [
+            "volumes-no-kubernetes",
+          ],
+        },
+        {
+          title: "Discos persistentes",
+          topics: [
+            "persistentvolume-e-pvc",
+            "storageclass",
+          ],
+        },
+        {
+          title: "CSI e snapshots",
+          topics: [
+            "csi-e-snapshots",
+          ],
+        },
+        {
+          title: "Bancos de dados",
+          topics: [
+            "banco-de-dados-no-kubernetes",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Scheduling e gerenciamento de recursos",
+      sections: [
+        {
+          title: "Requests, limits e QoS",
+          topics: [
+            "requests-e-limits",
+            "classes-de-qos",
+          ],
+        },
+        {
+          title: "Onde o pod vai rodar",
+          topics: [
+            "scheduler",
+            "afinidade-no-kubernetes",
+            "taints-e-tolerations",
+            "topology-spread",
+            "prioridade-e-preempcao",
+          ],
+        },
+        {
+          title: "Manutenção sem queda",
+          topics: [
+            "manutencao-de-nodes",
+            "poddisruptionbudget",
+          ],
+        },
+        {
+          title: "Probes",
+          topics: [
+            "probes",
+            "configurar-probes",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Scaling e capacity planning",
+      sections: [
+        {
+          title: "Escalar pods",
+          topics: [
+            "hpa",
+            "configurar-o-hpa",
+            "vpa",
+          ],
+        },
+        {
+          title: "Escalar por eventos",
+          topics: [
+            "keda",
+          ],
+        },
+        {
+          title: "Escalar máquinas",
+          topics: [
+            "autoscaling-de-nodes",
+          ],
+        },
+        {
+          title: "Planejamento de capacidade",
+          topics: [
+            "planejamento-de-capacidade",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança, identidade e controle de acesso",
+      sections: [
+        {
+          title: "Autenticação e RBAC",
+          topics: [
+            "autenticacao-no-kubernetes",
+            "rbac-no-kubernetes",
+          ],
+        },
+        {
+          title: "Admissão e políticas",
+          topics: [
+            "admission-control",
+            "pod-security-standards",
+            "politicas-como-codigo",
+          ],
+        },
+        {
+          title: "Segurança dos pods",
+          topics: [
+            "securitycontext",
+          ],
+        },
+        {
+          title: "Secrets e imagens",
+          topics: [
+            "secrets-externos",
+            "criptografia-de-secrets",
+            "imagens-confiaveis-no-kubernetes",
+          ],
+        },
+        {
+          title: "Segurança do cluster",
+          topics: [
+            "seguranca-do-cluster",
+            "auditoria-e-incidentes-no-kubernetes",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Helm, Kustomize e configuração declarativa",
+      sections: [
+        {
+          title: "Helm",
+          topics: [
+            "helm",
+            "primeiro-chart",
+            "templates-do-helm",
+            "dependencias-e-hooks-do-helm",
+          ],
+        },
+        {
+          title: "Kustomize",
+          topics: [
+            "kustomize",
+          ],
+        },
+        {
+          title: "Ambientes",
+          topics: [
+            "ambientes-no-kubernetes",
+          ],
+        },
+      ],
+    },
+    {
+      title: "CI/CD, GitOps e estratégias de deploy",
+      sections: [
+        {
+          title: "Pipelines",
+          topics: [
+            "pipeline-para-kubernetes",
+            "validar-manifests",
+          ],
+        },
+        {
+          title: "GitOps",
+          topics: [
+            { reference: "gitops", title: "GitOps" },
+            "argo-cd-e-flux",
+            { reference: "sincronizacao-no-argo-cd", title: "Sincronização no Argo CD" },
+          ],
+        },
+        {
+          title: "Estratégias de deploy",
+          topics: [
+            { reference: "estrategias-de-deploy", title: "Estratégias de deploy" },
+            "canary-no-kubernetes",
+            "migrations-no-kubernetes",
+          ],
+        },
+        {
+          title: "Releases",
+          topics: [
+            "deploy-sem-queda-no-kubernetes",
+            "operacao-de-releases",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Observabilidade e SRE",
+      sections: [
+        {
+          title: "Métricas",
+          topics: [
+            "metricas-no-kubernetes",
+            "prometheus-operator",
+            { reference: "metricas-do-prometheus", title: "Métricas do Prometheus" },
+          ],
+        },
+        {
+          title: "Logs e eventos",
+          topics: [
+            "logs-no-kubernetes",
+            "eventos-do-kubernetes",
+          ],
+        },
+        {
+          title: "Tracing",
+          topics: [
+            "tracing-no-kubernetes",
+            { reference: "opentelemetry-e-jaeger", title: "OpenTelemetry e Jaeger" },
+          ],
+        },
+        {
+          title: "SRE e alertas",
+          topics: [
+            { reference: "sli-slo-sla", title: "SLI, SLO e SLA" },
+            "alertas-e-runbooks",
+            { reference: "alertas-no-prometheus", title: "Alertas no Prometheus" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Troubleshooting e performance",
+      sections: [
+        {
+          title: "Pods com problema",
+          topics: [
+            "pod-que-nao-sobe",
+            "pod-pending",
+            "imagepullbackoff",
+            "crashloopbackoff",
+            "oomkilled-e-evicted",
+          ],
+        },
+        {
+          title: "Cluster com problema",
+          topics: [
+            "falhas-do-cluster",
+          ],
+        },
+        {
+          title: "Ferramentas de debug",
+          topics: [
+            "kubectl-debug",
+            "ferramentas-do-node",
+          ],
+        },
+        {
+          title: "Performance",
+          topics: [
+            "performance-no-kubernetes",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Administração, upgrades e disaster recovery",
+      sections: [
+        {
+          title: "Instalação",
+          topics: [
+            "kubeadm",
+          ],
+        },
+        {
+          title: "Upgrades",
+          topics: [
+            "upgrades-do-kubernetes",
+          ],
+        },
+        {
+          title: "Backup e recuperação",
+          topics: [
+            "backup-do-cluster",
+          ],
+        },
+        {
+          title: "Governança",
+          topics: [
+            "governanca-de-clusters",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Extensibilidade e programação de Kubernetes",
+      sections: [
+        {
+          title: "Tipos novos e operators",
+          topics: [
+            "crds",
+            "operators",
+          ],
+        },
+        {
+          title: "API por código",
+          topics: [
+            "api-do-kubernetes-por-codigo",
+          ],
+        },
+        {
+          title: "Extensões do cluster",
+          topics: [
+            "extensoes-do-cluster",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Service Mesh e networking avançado",
+      sections: [
+        {
+          title: "Fundamentos",
+          topics: [
+            "service-mesh",
+          ],
+        },
+        {
+          title: "Istio e Linkerd",
+          topics: [
+            "istio-e-linkerd",
+          ],
+        },
+        {
+          title: "Resiliência",
+          topics: [
+            "resiliencia-com-service-mesh",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Amazon EKS e Kubernetes em cloud",
+      sections: [
+        {
+          title: "Amazon EKS",
+          topics: [
+            "amazon-eks",
+            "identidade-no-eks",
+            "rede-no-eks",
+            "storage-e-integracoes-no-eks",
+          ],
+        },
+        {
+          title: "Provisionar e escalar",
+          topics: [
+            "provisionar-o-eks",
+            "karpenter",
+          ],
+        },
+        {
+          title: "Outros Kubernetes",
+          topics: [
+            "outros-kubernetes",
+          ],
+        },
+      ],
+    },
+    {
+      title: "FinOps, arquitetura de produção e platform engineering",
+      sections: [
+        {
+          title: "FinOps",
+          topics: [
+            "custos-do-kubernetes",
+            { reference: "finops", title: "FinOps" },
+          ],
+        },
+        {
+          title: "Arquitetura de produção",
+          topics: [
+            "arquitetura-de-clusters",
+          ],
+        },
+        {
+          title: "Platform engineering",
+          topics: [
+            "plataforma-no-kubernetes",
+            { reference: "platform-engineering", title: "Platform Engineering" },
+          ],
+        },
+        {
+          title: "Workloads especializados",
+          topics: [
+            "workloads-especializados",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projetos práticos e consolidação",
+      sections: [
+        {
+          title: "Laboratórios",
+          topics: [
+            "laboratorios-de-kubernetes",
+          ],
+        },
+        {
+          title: "Projetos",
+          topics: [
+            "projeto-full-stack-no-kubernetes",
+            "projetos-avancados-de-kubernetes",
+            "projeto-final-de-kubernetes",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            "cheat-sheet-de-kubernetes",
+            "glossario-do-kubernetes",
+          ],
+        },
+      ],
+    },
   ],
   terraform: [
     {

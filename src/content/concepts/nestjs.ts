@@ -787,7 +787,7 @@ export const nestjs = {
     title: "Custom pipes/guards/interceptors avançados",
     domain: "back-end",
     track: "nestjs",
-    aliases: ["Enhancers", "Mixin"],
+    aliases: ["Enhancers", "Mixin do NestJS"],
     keywords: ["guard", "pipe", "interceptor", "APP_GUARD", "APP_INTERCEPTOR", "concatMap", "NestJS"],
     summary: "Como criar peças reutilizáveis que recebem opções e usam a injeção.",
     authored: true,
