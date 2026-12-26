@@ -1011,7 +1011,7 @@ export const react = {
     keywords: ["graphql", "query", "mutation", "cache", "gql"],
     summary: "Como buscar e alterar dados de uma API GraphQL.",
     authored: true,
-    related: ["tanstack-query", "introducao-as-apis-no-react", "http"],
+    related: ["o-que-e-graphql", "tipos-gerados-do-schema", "tanstack-query", "introducao-as-apis-no-react"],
   },
   "busca-de-dados-com-use": {
     slug: "busca-de-dados-com-use",

@@ -27,6 +27,7 @@ const grammars: Partial<Record<CodeLanguage, BundledLanguage>> = {
   SCSS: "scss",
   Protobuf: "proto",
   Prisma: "prisma",
+  GraphQL: "graphql",
 };
 
 /** As cores ficam em `globals.css`, nas classes `c-*`. */

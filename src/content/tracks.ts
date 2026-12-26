@@ -211,6 +211,17 @@ export const tracks: Record<TrackSlug, Track> = {
     aliases: ["Google RPC"],
     keywords: ["RPC", "Protobuf", "microsserviços", "HTTP/2"],
   },
+  graphql: {
+    slug: "graphql",
+    title: "GraphQL",
+    domain: "bibliotecas-e-complementos",
+    description: "Uma API em que o cliente escolhe os campos.",
+    intro:
+      "No GraphQL, o cliente descreve os dados que quer e recebe exatamente aquilo. A trilha vai da primeira consulta ao servidor em produção, com schema, resolvers, desempenho, segurança e NestJS.",
+    prerequisites: ["http", "nodejs"],
+    aliases: ["Graph QL"],
+    keywords: ["API", "consulta", "Apollo Server", "campos"],
+  },
   sql: {
     slug: "sql",
     title: "Linguagem SQL",

@@ -38,6 +38,7 @@ export const trackSlugs = [
   "rabbitmq",
   "websocket",
   "grpc",
+  "graphql",
   "sql",
   "postgresql",
   "mongodb",
@@ -126,6 +127,7 @@ export type CodeLanguage =
   | "Redis"
   | "Protobuf"
   | "Prisma"
+  | "GraphQL"
   | "Lua"
   | "Texto";
 

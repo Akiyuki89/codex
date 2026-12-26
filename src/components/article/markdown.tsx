@@ -36,6 +36,7 @@ const languages: Record<string, CodeLanguage> = {
   promql: "PromQL",
   proto: "Protobuf",
   prisma: "Prisma",
+  graphql: "GraphQL",
   html: "HTML",
   css: "CSS",
   scss: "SCSS",

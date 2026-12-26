@@ -1128,7 +1128,7 @@ export const kubernetes = {
     title: "Tracing: seguir um pedido",
     domain: "infraestrutura-devops",
     track: "kubernetes",
-    aliases: ["Distributed tracing no Kubernetes", "OpenTelemetry Operator", "OTLP", "Sampling", "Context propagation", "Span"],
+    aliases: ["Distributed tracing no Kubernetes", "OpenTelemetry Operator", "Tracing em pods"],
     keywords: ["rastrear", "lentidão", "microsserviços", "collector", "jaeger", "tempo", "instrumentação"],
     summary: "Um pedido passa por seis serviços. O trace mostra em qual deles ficou parado.",
     authored: true,

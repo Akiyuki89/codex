@@ -23,6 +23,9 @@ import { lua } from "./concepts/lua";
 import { matematica } from "./concepts/matematica";
 import { mensageria } from "./concepts/mensageria";
 import { bullmq } from "./concepts/bullmq";
+import { graphql } from "./concepts/graphql";
+import { opentelemetry } from "./concepts/opentelemetry";
+import { githubActions } from "./concepts/github-actions";
 import { grpc } from "./concepts/grpc";
 import { rabbitmq } from "./concepts/rabbitmq";
 import { websocket } from "./concepts/websocket";
@@ -102,6 +105,9 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...rabbitmq,
   ...websocket,
   ...grpc,
+  ...graphql,
+  ...opentelemetry,
+  ...githubActions,
   ...redis,
   ...matematica,
   ...trafegoPago,

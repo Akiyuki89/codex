@@ -3306,6 +3306,214 @@ export const curriculum = {
       ],
     },
   ],
+  graphql: [
+    {
+      title: "Fundamentos do GraphQL",
+      sections: [
+        {
+          title: "Por que ele existe",
+          topics: [
+            "o-que-e-graphql",
+            "por-que-graphql",
+            "graphql-ou-rest",
+            "o-que-o-graphql-nao-resolve",
+          ],
+        },
+        {
+          title: "Por dentro",
+          topics: [
+            "componentes-do-graphql",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Schema",
+      sections: [
+        {
+          title: "Contrato e tipos",
+          topics: [
+            "schema-do-graphql",
+            "tipos-do-graphql",
+            "scalars-personalizados",
+          ],
+        },
+        {
+          title: "Modelagem",
+          topics: [
+            "modelagem-de-schema",
+            "boas-praticas-de-schema",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Consultas",
+      sections: [
+        {
+          topics: [
+            "queries-no-graphql",
+            "argumentos-e-variaveis",
+            "fragments-no-graphql",
+            "aliases-e-diretivas",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Servidor e resolvers",
+      sections: [
+        {
+          topics: [
+            "servidor-graphql-no-node",
+            "resolvers-do-graphql",
+            "context-no-graphql",
+            "anti-patterns-em-resolvers",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Mutations",
+      sections: [
+        {
+          topics: [
+            "mutations-no-graphql",
+            "inputs-e-validacao-no-graphql",
+            "retorno-de-mutations",
+            "idempotencia-em-mutations",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Erros",
+      sections: [
+        {
+          topics: [
+            "erros-no-graphql",
+            "null-e-non-null-no-graphql",
+            "estrategia-de-erros-no-graphql",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Paginação",
+      sections: [
+        {
+          topics: [
+            "paginacao-offset-no-graphql",
+            "paginacao-por-cursor",
+            "connections-do-relay",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Desempenho",
+      sections: [
+        {
+          title: "Buscar menos",
+          topics: [
+            "problema-n-mais-1",
+            "dataloader",
+          ],
+        },
+        {
+          title: "Guardar e limitar",
+          topics: [
+            "cache-no-graphql",
+            "persisted-queries",
+            "limites-no-graphql",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        {
+          topics: [
+            "autenticacao-no-graphql",
+            "autorizacao-no-graphql",
+            "hardening-do-graphql",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Subscriptions e tempo real",
+      sections: [
+        {
+          topics: [
+            "subscriptions-no-graphql",
+            "transporte-de-subscriptions",
+            "subscriptions-em-escala",
+          ],
+        },
+      ],
+    },
+    {
+      title: "GraphQL com NestJS",
+      sections: [
+        {
+          topics: [
+            "code-first-ou-schema-first",
+            "graphql-com-nestjs",
+            "dataloader-no-nestjs",
+            "guards-e-pipes-no-graphql",
+            "estrutura-de-projeto-graphql",
+          ],
+        },
+      ],
+    },
+    {
+      title: "No front-end",
+      sections: [
+        {
+          topics: [
+            { reference: "apollo-client", title: "Apollo Client" },
+            "tipos-gerados-do-schema",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Arquitetura",
+      sections: [
+        {
+          topics: [
+            "monolito-ou-gateway-graphql",
+            "graphql-como-bff",
+            "federation",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Testes e produção",
+      sections: [
+        {
+          topics: [
+            "testes-de-graphql",
+            "evolucao-do-schema",
+            "observabilidade-do-graphql",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            "cheat-sheet-de-graphql",
+          ],
+        },
+      ],
+    },
+  ],
 
   // Banco de Dados
   sql: [
@@ -3374,10 +3582,66 @@ export const curriculum = {
   ],
   "github-actions": [
     {
-      title: "Automação do repositório",
+      title: "Primeiros passos",
       sections: [
-        { title: "Workflows", topics: ["workflow-do-github-actions"] },
-        { title: "Segurança", topics: ["segredos-no-github-actions"] },
+        { topics: ["o-que-e-github-actions", "workflow-do-github-actions", "primeiro-workflow-do-github-actions"] },
+      ],
+    },
+    {
+      title: "Quando o workflow roda",
+      sections: [
+        { topics: ["gatilhos-do-github-actions", "execucao-manual-e-agendada"] },
+      ],
+    },
+    {
+      title: "Jobs, steps e runners",
+      sections: [
+        { topics: ["runners-do-github-actions", "jobs-e-dependencias", "steps-e-actions"] },
+      ],
+    },
+    {
+      title: "Dados, variáveis e condições",
+      sections: [
+        { topics: ["contextos-e-expressoes", "variaveis-no-github-actions", "outputs-entre-jobs", "condicoes-e-falhas"] },
+      ],
+    },
+    {
+      title: "Integração contínua na prática",
+      sections: [
+        { title: "O portão de qualidade", topics: ["ci-de-projeto-node", "matrix-no-github-actions", "servicos-no-github-actions"] },
+        { title: "Guardar e reaproveitar", topics: ["cache-no-github-actions", "artefatos-no-github-actions"] },
+        { title: "Proteger a main", topics: ["checks-obrigatorios"] },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        { title: "Credenciais", topics: ["segredos-no-github-actions", "environments-e-aprovacao", "permissoes-do-github-token", "oidc-no-github-actions"] },
+        { title: "Código de outras pessoas", topics: ["actions-de-terceiros", "injecao-de-script", "pull-request-target"] },
+      ],
+    },
+    {
+      title: "Reaproveitar",
+      sections: [
+        { topics: ["workflows-reutilizaveis", "actions-compostas", "criar-action-em-javascript"] },
+      ],
+    },
+    {
+      title: "Entrega contínua",
+      sections: [
+        { topics: ["concorrencia-no-github-actions", "deploy-com-github-actions", "releases-com-github-actions", "monorepo-no-github-actions"] },
+      ],
+    },
+    {
+      title: "Operação no dia a dia",
+      sections: [
+        { topics: ["self-hosted-runners", "custo-e-desempenho-no-github-actions", "depurar-workflows"] },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        { topics: ["cheat-sheet-de-github-actions"] },
       ],
     },
   ],
@@ -4825,121 +5089,116 @@ export const curriculum = {
     {
       title: "O Mapa da Observabilidade Moderna",
       sections: [
-        { title: "O que é OpenTelemetry?", topics: [] },
-        { title: "Histórico: de OpenTracing + OpenCensus → OpenTelemetry", topics: [] },
-        { title: "Vantagens de um padrão aberto", topics: [] },
-        { title: "Componentes principais: SDK, Collector, Exporters", topics: [] },
-        { title: "Quando e por que usar OpenTelemetry?", topics: [] },
+        { title: "O que é OpenTelemetry?", topics: ["o-que-e-opentelemetry"] },
+        { title: "Histórico: de OpenTracing + OpenCensus → OpenTelemetry, e as vantagens de um padrão aberto", topics: ["historia-do-opentelemetry"] },
+        { title: "Componentes principais: SDK, Collector, Exporters", topics: ["componentes-do-opentelemetry"] },
+        { title: "Quando e por que usar OpenTelemetry?", topics: ["quando-usar-opentelemetry"] },
       ],
     },
     {
       title: "Decifrando a Stack: Arquitetura do OpenTelemetry",
       sections: [
-        { title: "Application Instrumentation (API/SDK)", topics: [] },
-        { title: "OTel Collector: o core do processamento", topics: [] },
-        { title: "Exporters: Prometheus, Jaeger, OTLP, Grafana Tempo, Zipkin, etc.", topics: [] },
-        { title: "Pipelines: receivers, processors, exporters", topics: [] },
-        { title: "Push vs Pull: como os dados fluem", topics: [] },
+        { title: "Application Instrumentation (API/SDK)", topics: ["api-e-sdk-do-opentelemetry"] },
+        { title: "Exporters: Prometheus, Jaeger, OTLP, Grafana Tempo, Zipkin, etc.", topics: ["protocolo-otlp"] },
+        { title: "Pipelines: receivers, processors, exporters", topics: ["pipelines-do-collector"] },
+        { title: "Push vs Pull: como os dados fluem", topics: ["push-ou-pull-na-telemetria"] },
       ],
     },
     {
       title: "Rastreando da Raiz: Instrumentação de Aplicações",
       sections: [
         { title: "Auto-instrumentação vs manual", topics: ["instrumentacao-com-opentelemetry"] },
-        { title: "Linguagens suportadas (JS, Python, Go, Java, .NET, etc.)", topics: [] },
-        { title: "Integrando com frameworks (Express, NestJS, Spring Boot, etc.)", topics: [] },
-        { title: "Exemplos de spans, context e baggage", topics: [] },
-        { title: "Instrumentação de métricas e logs", topics: [] },
+        { title: "Linguagens suportadas e integração com frameworks (Express, NestJS, Spring Boot, etc.)", topics: ["opentelemetry-em-cada-linguagem"] },
+        { title: "Exemplos de spans, context e baggage", topics: ["spans-manuais", "contexto-e-baggage"] },
+        { title: "Instrumentação de métricas e logs", topics: ["metricas-com-opentelemetry", "logs-com-opentelemetry"] },
       ],
     },
     {
       title: "O Coração da Telemetria: OpenTelemetry Collector",
       sections: [
         { title: "O que é o Collector e por que usá-lo?", topics: ["opentelemetry-collector"] },
-        { title: "Instalação via binário, Docker ou Helm", topics: [] },
-        { title: "Configurando receivers (OTLP, Prometheus, Jaeger, etc.)", topics: [] },
-        { title: "Processors úteis: batch, memory_limiter, resource", topics: [] },
-        { title: "Exportando para Grafana Tempo, Prometheus, Jaeger, etc.", topics: [] },
-        { title: "Rodando Collector em modo agent vs modo gateway", topics: [] },
+        { title: "Instalação via binário, Docker ou Helm", topics: ["instalar-o-collector"] },
+        { title: "Configurando receivers (OTLP, Prometheus, Jaeger, etc.)", topics: ["receivers-do-collector"] },
+        { title: "Processors úteis: batch, memory_limiter, resource", topics: ["processors-do-collector"] },
+        { title: "Exportando para Grafana Tempo, Prometheus, Jaeger, etc.", topics: ["enviar-do-collector-aos-backends"] },
+        { title: "Rodando Collector em modo agent vs modo gateway", topics: ["agent-ou-gateway"] },
       ],
     },
     {
       title: "O Domínio dos Dados: Traces, Métricas e Logs",
       sections: [
-        { title: "Diferença entre trace, span, log e métrica", topics: [] },
+        { title: "Diferença entre trace, span, log e métrica", topics: ["trace-span-log-e-metrica"] },
         { title: "Estrutura de um trace distribuído", topics: ["rastreamento-distribuido"] },
-        { title: "Exemplos de métricas OTel: http.server.request.duration, db.client.operation.duration", topics: [] },
-        { title: "Enriquecimento com atributos (attributes/tags)", topics: [] },
-        { title: "Uso de context propagation entre microsserviços", topics: [] },
+        { title: "Exemplos de métricas OTel e enriquecimento com atributos (attributes/tags)", topics: ["convencoes-semanticas"] },
+        { title: "Uso de context propagation entre microsserviços", topics: ["propagacao-entre-microsservicos"] },
       ],
     },
     {
       title: "Visualizando o Invisível: Integração com Backends",
       sections: [
-        { title: "Exportando traces para Jaeger", topics: [] },
-        { title: "Exportando métricas para Prometheus e visualizando no Grafana", topics: [] },
-        { title: "Tempo vs Jaeger: qual usar?", topics: [] },
-        { title: "Enviando logs para Loki", topics: [] },
-        { title: "Exporters OTLP vs específicos (Prometheus, Zipkin)", topics: [] },
+        { title: "Exportando traces para Jaeger", topics: ["jaeger-com-opentelemetry"] },
+        { title: "Exportando métricas para Prometheus e visualizando no Grafana", topics: ["prometheus-e-grafana-com-opentelemetry"] },
+        { title: "Tempo vs Jaeger: qual usar?", topics: ["tempo-ou-jaeger"] },
+        { title: "Enviando logs para Loki", topics: ["loki-com-opentelemetry"] },
+        { title: "Exporters OTLP vs específicos (Prometheus, Zipkin)", topics: ["otlp-ou-exporter-especifico"] },
       ],
     },
     {
       title: "CI/CD Observável: OTel no Pipeline",
       sections: [
-        { title: "Coletando métricas e traces de builds e testes", topics: [] },
-        { title: "Observabilidade em pipelines CI/CD com GitHub Actions ou GitLab CI", topics: [] },
-        { title: "Publicação de telemetria em ambientes de staging e prod", topics: [] },
-        { title: "Validando dados com otel-cli e health checks", topics: [] },
+        { title: "Coletando métricas e traces de builds e testes", topics: ["traces-no-pipeline"] },
+        { title: "Observabilidade em pipelines CI/CD com GitHub Actions ou GitLab CI", topics: ["opentelemetry-no-github-actions"] },
+        { title: "Publicação de telemetria em ambientes de staging e prod", topics: ["telemetria-em-homologacao-e-producao"] },
+        { title: "Validando dados com otel-cli e health checks", topics: ["validar-a-instrumentacao"] },
       ],
     },
     {
       title: "OpenTelemetry no Kubernetes (K8s All-In)",
       sections: [
-        { title: "Rodando o Collector via Helm (otel-operator)", topics: [] },
-        { title: "Exportando métricas de pods, containers e nodes", topics: [] },
-        { title: "Sidecar vs DaemonSet vs Agent Mode", topics: [] },
-        { title: "Instrumentação automática em workloads", topics: [] },
-        { title: "Integração com kube-prometheus-stack", topics: [] },
+        { title: "Rodando o Collector via Helm (otel-operator)", topics: ["operator-do-opentelemetry"] },
+        { title: "Métricas de pods, containers e nodes, e integração com kube-prometheus-stack", topics: ["metricas-do-cluster-com-opentelemetry"] },
+        { title: "Sidecar vs DaemonSet vs Agent Mode", topics: ["sidecar-ou-daemonset"] },
+        { title: "Instrumentação automática em workloads", topics: ["instrumentacao-automatica-no-kubernetes"] },
       ],
     },
     {
       title: "Boas Práticas de Instrumentação",
       sections: [
-        { title: "Evitando spans em excesso (overhead)", topics: [] },
-        { title: "Como escolher o que rastrear", topics: [] },
-        { title: "Nomeação de spans e métricas com semântica", topics: [] },
-        { title: "Coleta de logs estruturados (JSON, correlation IDs)", topics: [] },
-        { title: "Práticas para produção: sampling, rate limiting", topics: [] },
+        { title: "Evitando spans em excesso (overhead) e como escolher o que rastrear", topics: ["o-que-rastrear"] },
+        { title: "Nomeação de spans e métricas com semântica", topics: ["nomes-e-cardinalidade"] },
+        { title: "Coleta de logs estruturados (JSON, correlation IDs)", topics: ["correlacao-de-sinais"] },
+        { title: "Práticas para produção: sampling, rate limiting", topics: ["amostragem-no-opentelemetry"] },
       ],
     },
     {
       title: "Debugando a Telemetria",
       sections: [
-        { title: "Logs do Collector", topics: [] },
-        { title: "Verificando se métricas/spans estão chegando", topics: [] },
-        { title: "TraceID e propagação quebrada", topics: [] },
-        { title: "Ferramentas úteis: otel-cli, curl, tcollector", topics: [] },
-        { title: "Troubleshooting de exportação (timeout, erro 404/500)", topics: [] },
+        { title: "Logs do Collector e se métricas/spans estão chegando", topics: ["depurar-o-collector"] },
+        { title: "TraceID e propagação quebrada", topics: ["trace-quebrado"] },
+        { title: "Ferramentas úteis: otel-cli, curl, tcollector", topics: ["testar-telemetria-na-mao"] },
+        { title: "Troubleshooting de exportação (timeout, erro 404/500)", topics: ["erros-de-exportacao"] },
       ],
     },
     {
       title: "Observabilidade com Segurança",
       sections: [
-        { title: "Transmissão segura via TLS", topics: [] },
-        { title: "OTLP sobre gRPC ou HTTPS", topics: [] },
-        { title: "Filtragem de dados sensíveis", topics: [] },
-        { title: "Autenticação e autorização nos backends", topics: [] },
-        { title: "Segurança no Collector", topics: [] },
+        { title: "TLS, OTLP sobre gRPC ou HTTPS e autenticação nos backends", topics: ["telemetria-com-tls-e-autenticacao"] },
+        { title: "Filtragem de dados sensíveis", topics: ["dados-sensiveis-na-telemetria"] },
+        { title: "Segurança no Collector", topics: ["collector-seguro"] },
       ],
     },
     {
       title: "Preparando para Escalar",
       sections: [
-        { title: "Collector horizontal + escalabilidade com Kubernetes", topics: [] },
-        { title: "Uso de OTLP ingest com backends escaláveis (Tempo, Prometheus Remote Write, etc.)", topics: [] },
-        { title: "Multi-tenant com labels e atributos", topics: [] },
-        { title: "Partitioning por serviço ou namespace", topics: [] },
-        { title: "Armazenamento de longa duração com ClickHouse, S3, etc.", topics: [] },
+        { title: "Collector horizontal + escalabilidade com Kubernetes", topics: ["escalar-o-collector"] },
+        { title: "Multi-tenant com labels e atributos, e partitioning por serviço ou namespace", topics: ["telemetria-multi-tenant"] },
+        { title: "Ingest OTLP, Remote Write e armazenamento de longa duração com ClickHouse, S3, etc.", topics: ["armazenamento-de-longa-duracao"] },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        { topics: ["cheat-sheet-de-opentelemetry"] },
       ],
     },
   ],

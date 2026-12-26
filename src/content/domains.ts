@@ -44,12 +44,12 @@ export const domains: Record<DomainSlug, Domain> = {
     title: "Bibliotecas e Complementos",
     description: "Ferramentas que se somam ao front-end e ao back-end.",
     intro: [
-      "Um projeto raramente vive só do framework principal. Bibliotecas de estilo e de 3D ampliam o que a interface faz, e filas, mensagens e conexões em tempo real ampliam o servidor.",
+      "Um projeto raramente vive só do framework principal. Bibliotecas de estilo e de 3D ampliam o que a interface faz. Filas, mensagens, conexões em tempo real e APIs com gRPC ou GraphQL ampliam o servidor.",
       "Cada uma resolve um problema específico e traz um custo de manutenção. Conheça o problema antes de escolher a ferramenta.",
     ],
     visual: "complementos",
     aliases: ["Bibliotecas", "Complementos"],
-    keywords: ["estilos", "filas", "tempo real", "mensageria", "3D", "ferramentas"],
+    keywords: ["estilos", "filas", "tempo real", "mensageria", "APIs", "3D", "ferramentas"],
   },
   "banco-de-dados": {
     slug: "banco-de-dados",
