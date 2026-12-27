@@ -35,17 +35,18 @@ export interface TreeNode {
 /** Lê uma árvore desenhada com `├──`. O que vem depois de `# ` é a explicação do item. */
 export function parseTree(source: string): TreeNode[] {
   const roots: TreeNode[] = [];
-  const parents: TreeNode[] = [];
+  const parents: { indent: number; node: TreeNode }[] = [];
   const lines = source.split("\n");
   const rootDepth = lines.filter((line) => /^[^\s│├└─]/.test(line)).length > 1 ? 0 : 1;
   for (const line of lines) {
-    const [, indent, name, note] = line.match(/^([│├└─\s]*)([^\s│├└─]\S*)(?:\s+# (.+))?$/) ?? [];
+    const [, indent, name, comment, aside] = line.match(/^([│├└─\s]*)([^\s│├└─]\S*(?: -> \S+)?)(?:\s+(?:# (.+)|\((.+)\)))?$/) ?? [];
     if (!name) continue;
-    const depth = indent.length / 4;
-    const parent = parents[depth - 1];
-    const node: TreeNode = { name, note, path: depth > rootDepth ? parent.path + name : name, children: [] };
+    // O nível vem do recuo da linha de cima, seja ele de dois ou de quatro espaços.
+    while (parents.length && parents[parents.length - 1].indent >= indent.length) parents.pop();
+    const parent = parents.at(-1)?.node;
+    const node: TreeNode = { name, note: comment ?? aside, path: parent && parents.length > rootDepth ? parent.path + name : name, children: [] };
     (parent?.children ?? roots).push(node);
-    parents[depth] = node;
+    parents.push({ indent: indent.length, node });
   }
   return roots;
 }

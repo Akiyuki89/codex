@@ -108,7 +108,7 @@ describe("searchEntries", () => {
     ["outbox", "Outbox pattern / inbox pattern"],
     ["multitenant", "Introdução à Arquitetura Multi-Tenant"],
     ["multi-tenant", "Introdução à Arquitetura Multi-Tenant"],
-    ["rls", "Conceitos da Multi-Tenant"],
+    ["rls", "Row Level Security"],
     ["conceitos da multi-tenant", "Conceitos da Multi-Tenant"],
     ["microsservicos", "Introdução à Arquitetura de Microsserviços"],
     ["estrutura base dos microsservicos", "Estrutura base dos Microsserviços"],

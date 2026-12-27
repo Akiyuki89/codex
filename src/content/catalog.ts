@@ -4,7 +4,7 @@ import { bigO, buscaBinaria } from "./concepts/algoritmos";
 import { apiGateway } from "./concepts/arquitetura";
 import { idempotencia } from "./concepts/engenharia";
 import { arvoresBinarias, listasEncadeadas } from "./concepts/estruturas";
-import { http, indices } from "./concepts/infraestrutura";
+import { http } from "./concepts/infraestrutura";
 import { arquiteturaGeral } from "./concepts/arquitetura-geral";
 import { ciCd } from "./concepts/ci-cd";
 import { cpp } from "./concepts/cpp";
@@ -78,7 +78,6 @@ export const concepts: Record<ConceptSlug, Concept> = {
   "api-gateway": apiGateway,
   idempotencia,
   http,
-  indices,
   ...javascript,
   ...typescript,
   ...linux,

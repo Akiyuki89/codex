@@ -7,10 +7,11 @@ function Branch({ nodes, href, cards }: { nodes: TreeNode[]; href?: string; card
   return (
     <ul className="arvore">
       {nodes.map(({ path, name, note, children }) => {
-        const Icon = name.endsWith("/") ? Folder : FileCode;
+        const folder = name.endsWith("/") || children.length > 0;
+        const Icon = folder ? Folder : FileCode;
         const content = (
           <>
-            <Icon size={17} aria-hidden="true" className={`mt-1 shrink-0 ${name.endsWith("/") ? "text-verde" : "text-lilas"}`} />
+            <Icon size={17} aria-hidden="true" className={`mt-1 shrink-0 ${folder ? "text-verde" : "text-lilas"}`} />
             <span className="min-w-0 sm:flex sm:gap-3">
               <span className="block font-mono text-[14px] leading-6 font-semibold text-texto [overflow-wrap:anywhere]">
                 {/* Nome longo quebra depois de um ponto, sem separar a extensão. */}

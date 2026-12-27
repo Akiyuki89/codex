@@ -3518,39 +3518,258 @@ export const curriculum = {
   // Banco de Dados
   sql: [
     {
-      title: "Consultas",
+      title: "Introdução",
       sections: [
-        { title: "Leitura", topics: ["select-e-filtros"] },
-        { title: "Combinação e resumo", topics: ["join", "agregacao-com-group-by"] },
+        { topics: ["o-que-e-sql", "tabelas-linhas-e-colunas", "sgbds-e-dialetos", "ambiente-para-praticar-sql"] },
       ],
     },
     {
-      title: "Modelagem e acesso",
+      title: "Sintaxe básica",
       sections: [
-        { title: "Modelagem", topics: ["normalizacao"] },
-        { title: "Desempenho", topics: ["indices"] },
+        { title: "Como se escreve", topics: ["palavras-chave-do-sql"] },
+        { title: "Tipos e vazio", topics: ["tipos-de-dados-no-sql", "null-no-sql"] },
+        { title: "Operadores", topics: ["operadores-do-sql"] },
+        { title: "Consultar", topics: ["select-e-filtros", "order-by-e-limit", "distinct-e-aliases", "ordem-de-execucao-do-select"] },
       ],
     },
     {
-      title: "Consultas avançadas",
+      title: "DDL & DML",
       sections: [
-        { title: "Composição", topics: ["cte"] },
+        { title: "Estrutura", topics: ["familias-do-sql", "create-table", "alter-e-drop-table"] },
+        { title: "Dados", topics: ["insert", "update-e-delete", "upsert-e-merge"] },
+      ],
+    },
+    {
+      title: "Restrições de Dados",
+      sections: [
+        { title: "Restrições", topics: ["chave-primaria", "chave-estrangeira", "not-null-unique-e-check"] },
+        { title: "Ligar tabelas", topics: ["relacionamentos-entre-tabelas", "normalizacao"] },
+      ],
+    },
+    {
+      title: "Consultas Agregadas",
+      sections: [
+        { topics: ["funcoes-de-agregacao", "agregacao-com-group-by", "having", "rollup-e-cube"] },
+      ],
+    },
+    {
+      title: "Consultas de JOINs",
+      sections: [
+        { topics: ["join", "left-right-e-full-join", "cross-join-e-self-join", "join-com-varias-tabelas"] },
+      ],
+    },
+    {
+      title: "Expressões Regulares",
+      sections: [
+        { topics: ["like-e-curingas", "regex-no-sql", "regex-na-pratica-no-sql"] },
+      ],
+    },
+    {
+      title: "Sub Queries",
+      sections: [
+        { topics: ["subqueries", "exists-e-subqueries-correlacionadas", "union-intersect-e-except", "cte", "cte-recursiva"] },
+      ],
+    },
+    {
+      title: "Funções avançadas",
+      sections: [
+        { title: "Funções prontas", topics: ["case-coalesce-e-nullif", "funcoes-de-texto-no-sql", "conversao-e-numeros", "funcoes-de-data-no-sql"] },
+        { title: "Window functions", topics: ["window-functions", "ranking-no-sql", "lag-lead-e-acumulados"] },
+      ],
+    },
+    {
+      title: "Índices",
+      sections: [
+        { topics: ["indices", "indice-composto", "quando-nao-criar-indice", "explain-no-sql"] },
+      ],
+    },
+    {
+      title: "Views",
+      sections: [
+        { topics: ["views", "views-materializadas"] },
+      ],
+    },
+    {
+      title: "Transações",
+      sections: [
+        { topics: ["transacoes", "acid", "isolamento-de-transacoes"] },
+      ],
+    },
+    {
+      title: "Integridade e segurança de dados",
+      sections: [
+        { topics: ["sql-injection", "grant-e-revoke", "auditoria-e-exclusao-logica", "dados-sensiveis-no-banco"] },
+      ],
+    },
+    {
+      title: "Stored Procedures e Funções",
+      sections: [
+        { topics: ["funcoes-no-banco", "stored-procedures", "triggers", "logica-no-banco-ou-na-aplicacao"] },
+      ],
+    },
+    {
+      title: "Conceitos avançados",
+      sections: [
+        { topics: ["paginacao-no-sql", "pivot-no-sql", "sequencias-e-lacunas-no-sql", "json-no-sql", "sql-que-escala"] },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        { topics: ["cheat-sheet-de-funcoes-sql", "cheat-sheet-de-sql"] },
       ],
     },
   ],
   postgresql: [
     {
-      title: "Fundamentos do PostgreSQL",
+      title: "Fundamentos",
       sections: [
-        { title: "Estrutura dos dados", topics: ["tabelas-e-restricoes"] },
-        { title: "Consistência", topics: ["transacoes"] },
+        { title: "O banco por dentro", topics: ["o-que-e-postgresql", "arquitetura-do-postgresql", "instalar-o-postgresql", "database-schema-e-tabela", "roles-no-postgresql"] },
+        { title: "Tipos de dados", topics: ["tipos-numericos-e-de-texto-no-postgresql", "datas-e-fusos-no-postgresql", "uuid-arrays-e-enums"] },
       ],
     },
     {
-      title: "Recursos avançados",
+      title: "SQL Essencial",
       sections: [
-        { title: "Dados flexíveis", topics: ["jsonb"] },
-        { title: "Análise de consultas", topics: ["plano-de-execucao"] },
+        { topics: ["sql-essencial-no-postgresql", "returning", "copy-no-postgresql"] },
+      ],
+    },
+    {
+      title: "Relacionamentos e JOINs",
+      sections: [
+        { topics: ["tabelas-e-restricoes", "restricoes-avancadas-no-postgresql", "lateral-join"] },
+      ],
+    },
+    {
+      title: "Modelagem de Dados",
+      sections: [
+        { topics: ["chaves-naturais-ou-artificiais", "uuid-ou-identity", "desnormalizacao", "nomes-e-convencoes-no-banco"] },
+      ],
+    },
+    {
+      title: "Queries Intermediárias",
+      sections: [
+        { topics: ["cte-no-postgresql", "distinct-on-e-top-n", "generate-series"] },
+      ],
+    },
+    {
+      title: "Transactions",
+      sections: [
+        { topics: ["savepoints", "niveis-de-isolamento-no-postgresql", "serializable-no-postgresql"] },
+      ],
+    },
+    {
+      title: "Concorrência e MVCC",
+      sections: [
+        { topics: ["mvcc", "locks-no-postgresql", "select-for-update", "deadlocks-no-postgresql", "lock-otimista-e-pessimista"] },
+      ],
+    },
+    {
+      title: "Índices",
+      sections: [
+        { topics: ["b-tree", "tipos-de-indice-no-postgresql", "indices-parciais-e-de-expressao", "covering-index", "seletividade-e-scans", "criar-indice-em-producao"] },
+      ],
+    },
+    {
+      title: "Query Planner e Performance",
+      sections: [
+        { topics: ["plano-de-execucao", "algoritmos-de-join-no-postgresql", "estatisticas-do-planner", "pg-stat-statements", "receita-para-query-lenta"] },
+      ],
+    },
+    {
+      title: "Vacuum e armazenamento",
+      sections: [
+        { topics: ["paginas-e-tuplas", "vacuum", "autovacuum", "bloat-e-repack"] },
+      ],
+    },
+    {
+      title: "JSON e JSONB",
+      sections: [
+        { topics: ["jsonb", "consultas-em-jsonb", "indices-em-jsonb", "jsonb-ou-coluna"] },
+      ],
+    },
+    {
+      title: "Views e lógica no banco",
+      sections: [
+        { topics: ["materialized-views-no-postgresql", "plpgsql", "triggers-no-postgresql", "generated-columns"] },
+      ],
+    },
+    {
+      title: "Partitioning",
+      sections: [
+        { topics: ["particionamento-de-tabelas", "tipos-de-particao", "manutencao-de-particoes"] },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        { topics: ["permissoes-no-postgresql", "row-level-security", "pg-hba-e-tls", "multi-tenant-no-postgresql"] },
+      ],
+    },
+    {
+      title: "Backup e Recovery",
+      sections: [
+        { topics: ["pg-dump-e-pg-restore", "pitr", "rpo-e-rto-no-banco"] },
+      ],
+    },
+    {
+      title: "WAL",
+      sections: [
+        { topics: ["wal", "checkpoints"] },
+      ],
+    },
+    {
+      title: "Replicação",
+      sections: [
+        { topics: ["replicacao-fisica", "replicacao-sincrona", "replication-slots", "replicacao-logica"] },
+      ],
+    },
+    {
+      title: "High Availability",
+      sections: [
+        { topics: ["failover-e-switchover", "patroni", "roteamento-de-conexoes"] },
+      ],
+    },
+    {
+      title: "Connection Pooling",
+      sections: [
+        { topics: ["pool-de-conexoes-no-postgresql", "pgbouncer", "tamanho-do-pool"] },
+      ],
+    },
+    {
+      title: "Configuração e Tuning",
+      sections: [
+        { topics: ["memoria-do-postgresql", "configuracao-do-postgresql", "disco-e-planner"] },
+      ],
+    },
+    {
+      title: "Monitoramento",
+      sections: [
+        { topics: ["visoes-de-estatisticas", "locks-e-conexoes-presas", "painel-do-postgresql"] },
+      ],
+    },
+    {
+      title: "PostgreSQL em Cloud",
+      sections: [
+        { topics: ["rds-e-aurora-postgresql", "operar-rds-postgresql", "seguranca-no-rds"] },
+      ],
+    },
+    {
+      title: "Extensões importantes",
+      sections: [
+        { topics: ["extensoes-do-postgresql", "busca-textual-e-pg-trgm", "pgvector", "postgis-e-timescaledb"] },
+      ],
+    },
+    {
+      title: "Arquitetura avançada",
+      sections: [
+        { topics: ["leitura-e-escrita-separadas", "sharding-no-postgresql", "outbox-e-inbox-no-postgresql", "cdc-no-postgresql", "event-sourcing-e-cqrs-no-postgresql", "migracoes-sem-parada", "saga-e-banco-por-servico"] },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        { topics: ["cheat-sheet-do-psql", "cheat-sheet-de-diagnostico-postgresql"] },
       ],
     },
   ],
