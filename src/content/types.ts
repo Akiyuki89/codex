@@ -30,6 +30,7 @@ export const trackSlugs = [
   "vuejs",
   "nuxtjs",
   "nodejs",
+  "express",
   "nestjs",
   "sass",
   "styled-components",

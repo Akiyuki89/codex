@@ -26,6 +26,7 @@ import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
 import { gcp } from "./concepts/gcp";
 import { graphql } from "./concepts/graphql";
+import { express } from "./concepts/express";
 import { digitalocean } from "./concepts/digitalocean";
 import { nuxtjs } from "./concepts/nuxtjs";
 import { ansible } from "./concepts/ansible";
@@ -58,7 +59,7 @@ import { trafegoPago } from "./concepts/trafego-pago";
 import { typescript } from "./concepts/typescript";
 import { condicionais, lacos } from "./concepts/logica";
 import { funcional, poo } from "./concepts/paradigmas";
-import { curriculum } from "./curriculum";
+import { curriculum, type ModuleOutline } from "./curriculum";
 import { domains } from "./domains";
 import { tracks } from "./tracks";
 import {
@@ -116,6 +117,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...websocket,
   ...grpc,
   ...graphql,
+  ...express,
   ...digitalocean,
   ...nuxtjs,
   ...ansible,
@@ -173,22 +175,23 @@ export interface Module {
 function buildModules(trail: TrailSlug): Module[] {
   let moduleNumber = 0;
   let sectionNumber = 0;
-  return curriculum[trail].map((outline) => {
-    moduleNumber = "number" in outline ? outline.number : moduleNumber + 1;
+  // O tipo comum evita que o TypeScript combine os tipos literais de todos os módulos.
+  const outlines: readonly ModuleOutline<ConceptSlug>[] = curriculum[trail];
+  return outlines.map((outline) => {
+    moduleNumber = outline.number ?? moduleNumber + 1;
     const sections = outline.sections.map((section): Section => {
       let topicNumber = 0;
       const topics = section.topics.map((topic): Topic => {
         if (typeof topic === "string") {
           return { title: concepts[topic].title, number: (topicNumber += 1), concept: concepts[topic] };
         }
-        const number = "unnumbered" in topic ? undefined : (topicNumber += 1);
+        const number = "unnumbered" in topic && topic.unnumbered ? undefined : (topicNumber += 1);
         if ("article" in topic) return { title: concepts[topic.article].title, number, concept: concepts[topic.article] };
         if ("reference" in topic) return { title: topic.title, number, concept: concepts[topic.reference], isReference: true };
         return { title: topic.planned, number };
       });
-      if (!("title" in section)) return { topics };
-      const subtitle = "subtitle" in section ? section.subtitle : undefined;
-      return { title: section.title, subtitle, number: (sectionNumber += 1), topics };
+      if (!section.title) return { topics };
+      return { title: section.title, subtitle: section.subtitle, number: (sectionNumber += 1), topics };
     });
     return {
       href: `/modulos/${trail}-${moduleNumber}`,

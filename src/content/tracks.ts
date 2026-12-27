@@ -123,6 +123,17 @@ export const tracks: Record<TrackSlug, Track> = {
     aliases: ["Node", "NodeJS"],
     keywords: ["servidor", "event loop", "npm"],
   },
+  express: {
+    slug: "express",
+    title: "Express.js",
+    domain: "back-end",
+    description: "Framework pequeno e direto para criar servidores e APIs em Node.js.",
+    intro:
+      "O Express cuida do caminho entre o pedido e a resposta, e deixa o resto por sua conta. Aqui você começa com uma rota de três linhas e termina com uma API organizada, segura, testada e no ar.",
+    prerequisites: ["nodejs", "javascript", "http"],
+    aliases: ["Express", "ExpressJS", "Express 5"],
+    keywords: ["rotas", "middleware", "API", "servidor", "Node.js"],
+  },
   nestjs: {
     slug: "nestjs",
     title: "NestJS",

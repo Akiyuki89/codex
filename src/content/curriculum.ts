@@ -20,24 +20,24 @@ interface PlannedTopic {
   unnumbered?: boolean;
 }
 
-interface OpeningArticle {
-  article: string;
+interface OpeningArticle<Slug> {
+  article: Slug;
   unnumbered: true;
 }
 
-interface ReferenceTopic {
-  reference: string;
+interface ReferenceTopic<Slug> {
+  reference: Slug;
   title: string;
 }
 
-interface ModuleOutline {
+export interface ModuleOutline<Slug extends string = string> {
   title: string;
   number?: number;
   sections: readonly {
     title?: string;
     /** Tradução ou explicação curta do título. */
     subtitle?: string;
-    topics: readonly (string | PlannedTopic | OpeningArticle | ReferenceTopic)[];
+    topics: readonly (Slug | PlannedTopic | OpeningArticle<Slug> | ReferenceTopic<Slug>)[];
   }[];
 }
 
@@ -1990,6 +1990,118 @@ export const curriculum = {
             "opentelemetry-e-jaeger",
           ],
         },
+      ],
+    },
+  ],
+  express: [
+    {
+      title: "Primeiros passos",
+      sections: [
+        { title: "O básico", topics: ["o-que-e-express", "primeiro-servidor-express", "express-ou-outro-framework"] },
+        { title: "Montar o projeto", topics: ["typescript-no-express", "app-do-express", "depuracao-no-express"] },
+      ],
+    },
+    {
+      title: "Rotas",
+      sections: [
+        { title: "Endereços", topics: ["rotas-no-express", "parametros-de-rota-no-express", "caminhos-do-express-5", "query-string-no-express"] },
+        { title: "Organizar as rotas", topics: ["router-do-express", "ordem-das-rotas-no-express"] },
+      ],
+    },
+    {
+      title: "Pedido e resposta",
+      sections: [
+        { title: "O que chega", topics: ["objeto-req-do-express"] },
+        { title: "O que volta", topics: ["objeto-res-do-express", "status-no-express"] },
+      ],
+    },
+    {
+      title: "Middleware",
+      sections: [
+        { title: "A ideia", topics: ["middleware-do-express", "next-no-express"] },
+        { title: "Na prática", topics: ["escrever-middleware-no-express", "middlewares-prontos-do-express", "dados-entre-middlewares-no-express"] },
+      ],
+    },
+    {
+      title: "Corpo, arquivos e páginas",
+      sections: [
+        { title: "Receber dados", topics: ["corpo-da-requisicao-no-express", "formularios-no-express", "webhooks-no-express", "upload-com-multer"] },
+        { title: "Entregar arquivos", topics: ["arquivos-estaticos-no-express", "enviar-arquivos-no-express"] },
+        { title: "Montar páginas", topics: ["templates-no-express"] },
+      ],
+    },
+    {
+      title: "Erros e validação",
+      sections: [
+        { title: "Tratar erros", topics: ["erros-no-express", "erros-assincronos-no-express", "formato-de-erro-no-express"] },
+        { title: "Conferir os dados", topics: ["validacao-no-express", "middleware-de-validacao-no-express"] },
+      ],
+    },
+    {
+      title: "Organização do código",
+      sections: [
+        { topics: ["camadas-no-express", "dependencias-no-express", "configuracao-no-express"] },
+      ],
+    },
+    {
+      title: "Banco de dados",
+      sections: [
+        { title: "Guardar e consultar", topics: ["banco-de-dados-no-express", "postgresql-no-express", "drizzle-no-express"] },
+        { title: "Manter em ordem", topics: ["transacoes-no-express"] },
+      ],
+    },
+    {
+      title: "Autenticação e autorização",
+      sections: [
+        { title: "Senha e sessão", topics: ["senhas-no-express", "cookies-no-express", "sessoes-no-express", "login-no-express"] },
+        { title: "Token e estratégias", topics: ["jwt-no-express", "refresh-token-no-express", "passport-no-express"] },
+        { title: "Quem pode o quê", topics: ["autorizacao-no-express"] },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        { title: "Proteger a porta", topics: ["helmet-no-express", "cors-no-express", "limite-de-requisicoes-no-express"] },
+        { title: "Não confiar no que chega", topics: ["csrf-no-express", "trust-proxy-no-express", "injecoes-no-express"] },
+      ],
+    },
+    {
+      title: "Desenho de API",
+      sections: [
+        { topics: ["api-rest-no-express", "paginacao-no-express", "versionamento-no-express", "idempotencia-no-express", "openapi-no-express"] },
+      ],
+    },
+    {
+      title: "Tempo real e tarefas",
+      sections: [
+        { topics: ["sse-no-express", "websocket-no-express", "tarefas-em-segundo-plano-no-express"] },
+      ],
+    },
+    {
+      title: "Testes",
+      sections: [
+        { topics: ["testes-no-express", "testes-com-banco-no-express", "testes-de-login-no-express"] },
+      ],
+    },
+    {
+      title: "Desempenho e produção",
+      sections: [
+        { title: "Enxergar", topics: ["logs-no-express", "metricas-no-express"] },
+        { title: "Responder mais rápido", topics: ["desempenho-no-express", "cache-no-express", "compressao-no-express"] },
+        { title: "Ir para o ar", topics: ["tempo-limite-no-express", "encerramento-limpo-no-express", "deploy-do-express"] },
+      ],
+    },
+    {
+      title: "Por dentro e migração",
+      sections: [
+        { topics: ["como-o-express-funciona", "migrar-do-express-4", "erros-comuns-no-express"] },
+      ],
+    },
+    {
+      title: "Projetos e cheat sheet",
+      sections: [
+        { title: "Projetos guiados", topics: ["projeto-encurtador-de-links-com-express", "projeto-api-da-biblioteca-com-express", "projeto-api-da-biblioteca-testes-e-deploy"] },
+        { title: "Cheat sheet", topics: ["cheat-sheet-de-express", "cheat-sheet-de-express-em-producao"] },
       ],
     },
   ],
