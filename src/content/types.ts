@@ -53,6 +53,7 @@ export const trackSlugs = [
   "aws",
   "gcp",
   "azure",
+  "digitalocean",
   "opentelemetry",
   "prometheus-grafana",
   "sonarqube",

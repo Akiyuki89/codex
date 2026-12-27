@@ -376,6 +376,17 @@ export const tracks: Record<TrackSlug, Track> = {
     aliases: ["Microsoft Azure"],
     keywords: ["nuvem", "cloud"],
   },
+  digitalocean: {
+    slug: "digitalocean",
+    title: "DigitalOcean",
+    domain: "infraestrutura-devops",
+    description: "Nuvem direta ao ponto: servidores, redes, bancos, aplicações, Kubernetes e IA.",
+    intro:
+      "A DigitalOcean aluga computadores, discos, redes e bancos de dados pela internet, com poucos botões e preço previsível. Aqui você começa sem saber o que é nuvem e termina com uma aplicação no ar, em rede privada, com backup, alerta e custo sob controle.",
+    prerequisites: ["linux", "http"],
+    aliases: ["Digital Ocean", "DO", "Droplets"],
+    keywords: ["Droplets", "App Platform", "Spaces", "DOKS", "doctl"],
+  },
   opentelemetry: {
     slug: "opentelemetry",
     title: "OpenTelemetry",

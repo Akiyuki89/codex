@@ -690,3 +690,42 @@
 - Uma classe diz o que encaixa, e o sinal depois dela diz quantas vezes.
 - O escape é `%`, e não a barra invertida.
 - Não há “ou” com barra vertical nem repetição por número.
+
+## mod-em-lua-com-arquitetura-limpa
+- O mod Street Heat dá de 0 a 5 estrelas de procurado, conforme os crimes do jogador.
+- São quatro camadas: domain, application, adapters e infrastructure.
+- A dependência aponta sempre para dentro: a regra não sabe que o jogo existe.
+- Por isso o núcleo roda e é testado no terminal, sem abrir o jogo.
+
+## dominio-do-mod-em-lua
+- Value object é um valor com regra embutida: o calor nunca sai de 0 a 1000.
+- Somar calor não muda o objeto: devolve um novo.
+- A entidade WantedState guarda o calor e decide quantas estrelas ele vale.
+- Port é um contrato: diz o que é preciso, sem dizer quem faz.
+
+## casos-de-uso-do-mod-em-lua
+- Um caso de uso é uma ação completa: buscar, aplicar a regra, guardar e avisar.
+- Ele recebe prontas as peças de que precisa. Isso é injeção de dependência.
+- A polícia só é avisada quando o número de estrelas muda.
+
+## adaptadores-do-mod-em-lua
+- O controller transforma o evento do jogo num pedido para o caso de uso.
+- Os gateways cumprem os contratos do domínio: um guarda, o outro avisa.
+- O presenter transforma estrelas em texto para a tela.
+- A infrastructure é a única camada que toca o jogo.
+
+## montagem-do-mod-em-lua
+- O init.lua é o único arquivo que conhece as quatro camadas.
+- Ele cria as peças de baixo, entrega às de cima e liga os eventos.
+- Trocar uma peça é mudar uma linha dele.
+
+## testes-do-mod-em-lua
+- Abrir o jogo a cada mudança leva minutos. O teste leva menos de um segundo.
+- O fake guarda o estado na memória. O spy anota quem foi chamado, e com o quê.
+- O teste principal prova que a polícia só é avisada quando a estrela muda.
+
+## levar-o-mod-para-o-jogo
+- Dentro do CET não existem debug nem package, e o require recebe um caminho com barras.
+- Só dois arquivos mudam: init.lua e bindings.lua. As regras ficam iguais.
+- Os eventos onInit, onUpdate e as teclas ligam o jogo ao controller.
+- O que falta é achar o método do jogo que avisa sobre um crime de verdade.

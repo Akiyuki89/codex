@@ -5772,6 +5772,114 @@ export const curriculum = {
       ],
     },
   ],
+  digitalocean: [
+    {
+      title: "A nuvem e a DigitalOcean",
+      sections: [
+        { title: "Conceitos", topics: ["o-que-e-computacao-em-nuvem", "o-que-e-digitalocean"] },
+        { title: "Onde fica e quem cuida", topics: ["regioes-da-digitalocean", "responsabilidade-na-digitalocean"] },
+        { title: "Dinheiro e escolha", topics: ["precos-da-digitalocean", "digitalocean-ou-outra-nuvem"] },
+      ],
+    },
+    {
+      title: "Conta, times e ferramentas",
+      sections: [
+        { title: "Conta e organização", topics: ["primeiros-passos-na-digitalocean", "times-e-papeis-na-digitalocean", "projetos-e-tags-na-digitalocean", "limites-da-digitalocean"] },
+        { title: "Ferramentas de acesso", topics: ["tokens-da-digitalocean", "doctl", "api-da-digitalocean", "terraform-na-digitalocean"] },
+      ],
+    },
+    {
+      title: "Droplets: seus servidores",
+      sections: [
+        { title: "O que escolher", topics: ["droplets", "tamanhos-de-droplets", "imagens-de-droplets"] },
+        { title: "Criar e entrar", topics: ["chaves-ssh-na-digitalocean", "criar-um-droplet", "cloud-init-na-digitalocean", "primeiro-acesso-ao-droplet"] },
+        { title: "Cuidar e crescer", topics: ["snapshots-na-digitalocean", "backups-de-droplets", "redimensionar-droplets", "recuperar-um-droplet", "autoscale-pools"] },
+      ],
+    },
+    {
+      title: "Rede",
+      sections: [
+        { title: "Rede privada e portões", topics: ["vpc-na-digitalocean", "cloud-firewalls", "ips-na-digitalocean"] },
+        { title: "Nome, tráfego e cadeado", topics: ["dns-na-digitalocean", "balanceadores-da-digitalocean", "certificados-na-digitalocean"] },
+        { title: "Redes avançadas", topics: ["droplets-privados-e-nat-gateway", "vpc-peering-na-digitalocean"] },
+      ],
+    },
+    {
+      title: "Armazenamento",
+      sections: [
+        { title: "Discos e pastas", topics: ["qual-armazenamento-na-digitalocean", "volumes-da-digitalocean", "network-file-storage"] },
+        { title: "Spaces", topics: ["spaces", "acesso-ao-spaces", "cdn-do-spaces", "ciclo-de-vida-no-spaces"] },
+      ],
+    },
+    {
+      title: "App Platform",
+      sections: [
+        { title: "Conhecer", topics: ["app-platform", "componentes-do-app-platform", "app-spec"] },
+        { title: "Publicar", topics: ["deploy-no-app-platform", "build-no-app-platform", "variaveis-no-app-platform"] },
+        { title: "Operar", topics: ["dominios-e-rede-no-app-platform", "escala-no-app-platform", "jobs-e-workers-no-app-platform", "logs-e-saude-no-app-platform"] },
+      ],
+    },
+    {
+      title: "Funções, contêineres e Kubernetes",
+      sections: [
+        { title: "Functions e MicroVMs", topics: ["digitalocean-functions", "projeto-de-functions", "microvms-da-digitalocean"] },
+        { title: "Imagens", topics: ["container-registry-da-digitalocean"] },
+        { title: "Kubernetes gerenciado", topics: ["doks", "criar-um-cluster-doks", "node-pools-no-doks", "trafego-no-doks", "armazenamento-no-doks", "atualizacoes-do-doks"] },
+      ],
+    },
+    {
+      title: "Bancos de dados gerenciados",
+      sections: [
+        { title: "Escolher", topics: ["bancos-gerenciados-da-digitalocean", "postgresql-na-digitalocean", "mysql-na-digitalocean"] },
+        { title: "Usar e proteger", topics: ["conectar-ao-banco-na-digitalocean", "pool-de-conexoes-na-digitalocean", "standby-e-replicas-na-digitalocean", "backup-de-banco-na-digitalocean"] },
+        { title: "Outros motores", topics: ["valkey-na-digitalocean", "mongodb-na-digitalocean", "kafka-na-digitalocean", "opensearch-na-digitalocean"] },
+      ],
+    },
+    {
+      title: "Inteligência artificial",
+      sections: [
+        { title: "Usar modelos", topics: ["ia-na-digitalocean", "inferencia-serverless-na-digitalocean", "inferencia-dedicada-na-digitalocean", "gpu-droplets"] },
+        { title: "Dados e agentes", topics: ["knowledge-bases-na-digitalocean", "managed-agents-na-digitalocean"] },
+      ],
+    },
+    {
+      title: "Monitoramento e alertas",
+      sections: [
+        { title: "Ver", topics: ["digitalocean-insights", "agente-de-metricas-do-droplet", "logs-na-digitalocean"] },
+        { title: "Ser avisado", topics: ["alertas-na-digitalocean", "uptime-na-digitalocean"] },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        { title: "Conta e segredos", topics: ["conta-segura-na-digitalocean", "secrets-manager-da-digitalocean"] },
+        { title: "Ataques e auditoria", topics: ["ddos-na-digitalocean", "cspm-da-digitalocean", "auditoria-e-incidentes-na-digitalocean"] },
+      ],
+    },
+    {
+      title: "Automação e entrega",
+      sections: [
+        { title: "Atalhos prontos", topics: ["marketplace-da-digitalocean"] },
+        { title: "CI/CD", topics: ["github-actions-na-digitalocean", "deploy-no-droplet-com-github-actions"] },
+        { title: "Infraestrutura como código", topics: ["terraform-em-time-na-digitalocean", "ansible-na-digitalocean"] },
+      ],
+    },
+    {
+      title: "Produção de verdade",
+      sections: [
+        { title: "Desenhar", topics: ["qual-servico-da-digitalocean", "tres-camadas-na-digitalocean", "alta-disponibilidade-na-digitalocean", "recuperacao-de-desastre-na-digitalocean"] },
+        { title: "Operar", topics: ["reduzir-custos-na-digitalocean", "migrar-para-a-digitalocean", "erros-comuns-na-digitalocean"] },
+      ],
+    },
+    {
+      title: "Laboratórios, projeto e cheat sheet",
+      sections: [
+        { title: "Laboratórios", topics: ["lab-site-estatico-na-digitalocean", "lab-droplet-com-docker-e-nginx", "lab-api-com-banco-na-digitalocean", "lab-tres-camadas-na-digitalocean", "lab-doks"] },
+        { title: "Projeto final", topics: ["projeto-final-digitalocean"] },
+        { title: "Cheat sheet", topics: ["cheat-sheet-doctl", "cheat-sheet-terraform-digitalocean", "servicos-da-digitalocean-em-uma-frase", "digitalocean-para-quem-vem-da-aws"] },
+      ],
+    },
+  ],
 
   // Observabilidade e Qualidade
   "observabilidade-e-qualidade": [
@@ -6648,7 +6756,8 @@ export const curriculum = {
     {
       title: "Projetos práticos e consolidação",
       sections: [
-        { title: "Projetos", topics: ["projeto-lista-de-tarefas-em-lua", "projeto-analisador-de-log-em-lua", "projeto-jogo-em-lua", "projeto-configuracao-segura-em-lua"] },
+        { title: "Projetos 1 a 4", topics: ["projeto-lista-de-tarefas-em-lua", "projeto-analisador-de-log-em-lua", "projeto-jogo-em-lua", "projeto-configuracao-segura-em-lua"] },
+        { title: "Projeto 5: mod com Lua e arquitetura limpa", topics: ["mod-em-lua-com-arquitetura-limpa", "dominio-do-mod-em-lua", "casos-de-uso-do-mod-em-lua", "adaptadores-do-mod-em-lua", "montagem-do-mod-em-lua", "testes-do-mod-em-lua", "levar-o-mod-para-o-jogo"] },
         { title: "Cheat sheet", topics: ["cheat-sheet-de-lua", "cheat-sheet-da-biblioteca-em-lua", "cheat-sheet-de-padroes-em-lua"] },
       ],
     },
