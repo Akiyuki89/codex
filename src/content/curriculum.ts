@@ -5253,17 +5253,101 @@ export const curriculum = {
     { title: "Projetos e consolidação", sections: [] },
   ],
   ansible: [
-    { title: "Fundamentos de automação e Ansible", sections: [] },
-    { title: "Inventories e conectividade", sections: [] },
-    { title: "YAML, variáveis e templates", sections: [] },
-    { title: "Comandos e módulos", sections: [] },
-    { title: "Playbooks e controle de execução", sections: [] },
-    { title: "Roles, collections e organização", sections: [] },
-    { title: "Secrets e segurança", sections: [] },
-    { title: "Automação de infraestrutura e aplicações", sections: [] },
-    { title: "Performance, testes e troubleshooting", sections: [] },
-    { title: "CI/CD e automação corporativa", sections: [] },
-    { title: "Projetos práticos e consolidação", sections: [] },
+    {
+      title: "Fundamentos de automação e Ansible",
+      sections: [
+        { title: "Configuration management", topics: ["o-que-e-ansible", "idempotencia-no-ansible", "ansible-ou-terraform"] },
+        { title: "Arquitetura Ansible", topics: ["arquitetura-do-ansible"] },
+        { title: "Ambiente e instalação", topics: ["instalar-o-ansible", "laboratorio-do-ansible", "ansible-cfg"] },
+      ],
+    },
+    {
+      title: "Inventories e conectividade",
+      sections: [
+        { title: "Inventories", topics: ["inventario-do-ansible", "variaveis-no-inventario", "patterns-do-ansible"] },
+        { title: "Inventário dinâmico", topics: ["inventario-dinamico"] },
+        { title: "Conexões", topics: ["conexao-ssh-no-ansible", "become-no-ansible"] },
+      ],
+    },
+    {
+      title: "YAML, variáveis e templates",
+      sections: [
+        { title: "YAML", topics: ["yaml-para-ansible"] },
+        { title: "Variáveis e facts", topics: ["variaveis-no-ansible", "facts-do-ansible", "precedencia-de-variaveis-no-ansible"] },
+        { title: "Jinja2", topics: ["jinja2-no-ansible", "templates-do-ansible", "filtros-de-dados-no-ansible"] },
+      ],
+    },
+    {
+      title: "Comandos e módulos",
+      sections: [
+        { title: "Ad hoc commands", topics: ["comandos-ad-hoc", "command-ou-shell-no-ansible"] },
+        { title: "Gerenciamento de sistemas", topics: ["pacotes-servicos-e-usuarios", "arquivos-no-ansible", "lineinfile-e-blockinfile"] },
+        { title: "Redes e APIs", topics: ["apis-com-ansible", "downloads-com-ansible", "assert-debug-e-wait-for"] },
+      ],
+    },
+    {
+      title: "Playbooks e controle de execução",
+      sections: [
+        { title: "Estrutura de playbooks", topics: ["playbooks-do-ansible", "ordem-do-playbook"] },
+        { title: "Controle de fluxo", topics: ["when-no-ansible", "loops-no-ansible", "erros-no-ansible"] },
+        { title: "Handlers e execução", topics: ["handlers-no-ansible", "tags-e-recortes-no-ansible", "check-mode-no-ansible"] },
+        { title: "Orquestração avançada", topics: ["delegate-to-e-run-once", "paralelismo-no-ansible", "rolling-update-com-ansible"] },
+      ],
+    },
+    {
+      title: "Roles, collections e organização",
+      sections: [
+        { title: "Roles", topics: ["roles-no-ansible", "parametros-e-dependencias-de-roles"] },
+        { title: "Collections", topics: ["collections-do-ansible", "criar-uma-collection"] },
+        { title: "Arquitetura de repositórios", topics: ["organizar-um-repositorio-ansible"] },
+      ],
+    },
+    {
+      title: "Secrets e segurança",
+      sections: [
+        { title: "Ansible Vault", topics: ["ansible-vault", "vault-ids-e-rotacao"] },
+        { title: "Segurança operacional", topics: ["segredos-fora-dos-logs", "menor-privilegio-no-ansible"] },
+        { title: "Hardening de servidores", topics: ["hardening-com-ansible", "conformidade-com-ansible"] },
+      ],
+    },
+    {
+      title: "Automação de infraestrutura e aplicações",
+      sections: [
+        { title: "Linux e serviços", topics: ["manutencao-linux-com-ansible", "nginx-e-tls-com-ansible"] },
+        { title: "Docker e aplicações", topics: ["docker-com-ansible", "deploy-com-docker-e-ansible"] },
+        { title: "Kubernetes e cloud", topics: ["kubernetes-com-ansible", "nuvem-com-ansible"] },
+        { title: "Windows e networking", topics: ["windows-com-ansible", "redes-com-ansible"] },
+      ],
+    },
+    {
+      title: "Performance, testes e troubleshooting",
+      sections: [
+        { title: "Otimização", topics: ["ansible-mais-rapido"] },
+        { title: "Testes e qualidade", topics: ["ansible-lint", "molecule"] },
+        { title: "Troubleshooting", topics: ["depurar-playbooks", "erros-comuns-do-ansible"] },
+      ],
+    },
+    {
+      title: "CI/CD e automação corporativa",
+      sections: [
+        { title: "Pipeline Ansible", topics: ["pipeline-do-ansible", "deploy-e-rollback-com-ansible"] },
+        { title: "AWX e Automation Platform", topics: ["awx"] },
+        { title: "Extensibilidade", topics: ["criar-modulos-do-ansible", "criar-plugins-do-ansible", "execution-environments"] },
+      ],
+    },
+    {
+      title: "Projetos práticos e consolidação",
+      sections: [
+        { title: "Laboratórios", topics: ["laboratorios-de-ansible", "laboratorios-avancados-de-ansible"] },
+        { title: "Projeto final", topics: ["projeto-final-de-ansible", "operacao-do-projeto-final-de-ansible"] },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        { topics: ["cheat-sheet-de-comandos-ansible", "cheat-sheet-de-modulos-ansible"] },
+      ],
+    },
   ],
   aws: [
     {
