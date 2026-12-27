@@ -27,6 +27,7 @@ export const trackSlugs = [
   "typescript",
   "react",
   "nextjs",
+  "vuejs",
   "nodejs",
   "nestjs",
   "sass",

@@ -1719,6 +1719,132 @@ export const curriculum = {
       ],
     },
   ],
+  vuejs: [
+    {
+      title: "Primeiros passos",
+      sections: [
+        { title: "O básico", topics: ["o-que-e-vue", "primeiro-projeto-vue", "componente-de-arquivo-unico", "script-setup"] },
+        { title: "Por dentro do projeto", topics: ["estrutura-do-projeto-vue", "createapp-no-vue", "ferramentas-do-vue"] },
+      ],
+    },
+    {
+      title: "Template",
+      sections: [
+        { title: "Mostrar dados", topics: ["interpolacao-no-vue", "v-bind", "classes-e-estilos-no-vue"] },
+        { title: "Decidir e repetir", topics: ["v-if-e-v-show", "v-for-e-key"] },
+        { title: "Ouvir a pessoa", topics: ["eventos-no-vue", "modificadores-de-evento-no-vue"] },
+        { title: "Outras diretivas", topics: ["diretivas-do-vue"] },
+      ],
+    },
+    {
+      title: "Reatividade",
+      sections: [
+        { title: "Fundamentos", topics: ["reatividade-no-vue", "ref-no-vue", "reactive-no-vue", "computed-no-vue"] },
+        { title: "Reagir a mudanças", topics: ["watch-no-vue", "watcheffect", "nexttick"] },
+        { title: "Por dentro", topics: ["torefs-e-tovalue", "como-a-reatividade-funciona", "reatividade-rasa-no-vue"] },
+      ],
+    },
+    {
+      title: "Formulários",
+      sections: [
+        { topics: ["v-model", "v-model-em-cada-campo", "formulario-completo-no-vue", "validacao-de-formularios-no-vue", "upload-de-arquivos-no-vue"] },
+      ],
+    },
+    {
+      title: "Componentes",
+      sections: [
+        { title: "Conversa entre componentes", topics: ["componentes-no-vue", "props-no-vue", "emits-no-vue", "definemodel", "v-model-em-componentes"] },
+        { title: "Conteúdo e atributos", topics: ["slots-no-vue", "slots-com-escopo-no-vue", "atributos-herdados-no-vue"] },
+        { title: "Ligações à distância", topics: ["provide-e-inject", "componentes-dinamicos-no-vue"] },
+      ],
+    },
+    {
+      title: "Ciclo de vida e acesso ao DOM",
+      sections: [
+        { topics: ["ciclo-de-vida-no-vue", "refs-de-template-no-vue", "diretivas-personalizadas-no-vue"] },
+      ],
+    },
+    {
+      title: "Reaproveitar lógica",
+      sections: [
+        { topics: ["composables", "composables-flexiveis", "vueuse", "plugins-do-vue"] },
+      ],
+    },
+    {
+      title: "Estilos e movimento",
+      sections: [
+        { topics: ["estilos-com-escopo-no-vue", "transition-no-vue", "transitiongroup"] },
+      ],
+    },
+    {
+      title: "Componentes prontos do Vue",
+      sections: [
+        { topics: ["teleport", "keepalive", "componentes-assincronos-no-vue", "suspense-no-vue"] },
+      ],
+    },
+    {
+      title: "Vue Router",
+      sections: [
+        { title: "Páginas", topics: ["vue-router", "navegacao-no-vue-router", "rotas-dinamicas-no-vue", "rotas-aninhadas-no-vue"] },
+        { title: "Controle", topics: ["guardas-de-rota-no-vue", "filtros-na-url-com-vue", "carregamento-de-rotas-no-vue", "rotas-por-arquivos-no-vue"] },
+      ],
+    },
+    {
+      title: "Pinia",
+      sections: [
+        { topics: ["pinia", "getters-e-actions-no-pinia", "persistencia-e-plugins-no-pinia", "estado-compartilhado-no-vue"] },
+      ],
+    },
+    {
+      title: "Buscar dados",
+      sections: [
+        { topics: ["buscar-dados-no-vue", "composable-de-busca-no-vue", "tanstack-query-no-vue", "erros-no-vue"] },
+      ],
+    },
+    {
+      title: "TypeScript",
+      sections: [
+        { topics: ["typescript-no-vue", "tipar-componentes-no-vue", "componentes-genericos-no-vue"] },
+      ],
+    },
+    {
+      title: "Testes",
+      sections: [
+        { topics: ["testes-no-vue", "testar-componentes-no-vue", "testar-composables-e-stores-no-vue", "testar-rotas-e-requisicoes-no-vue"] },
+      ],
+    },
+    {
+      title: "Qualidade e produção",
+      sections: [
+        { title: "Bom para todos", topics: ["acessibilidade-no-vue", "seguranca-no-vue"] },
+        { title: "Rápido e organizado", topics: ["desempenho-no-vue", "listas-grandes-no-vue", "organizacao-de-projeto-vue", "build-e-deploy-no-vue"] },
+      ],
+    },
+    {
+      title: "Por dentro do Vue",
+      sections: [
+        { topics: ["como-o-vue-renderiza", "funcoes-de-renderizacao-no-vue", "ssr-no-vue", "vapor-mode"] },
+      ],
+    },
+    {
+      title: "Código antigo e escolhas",
+      sections: [
+        { topics: ["options-api", "migrar-do-vue-2", "vue-ou-react", "erros-comuns-no-vue"] },
+      ],
+    },
+    {
+      title: "Projeto guiado",
+      sections: [
+        { topics: ["projeto-loja-de-plantas-com-vue", "projeto-loja-de-plantas-dados-e-testes"] },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        { topics: ["cheat-sheet-de-vue", "cheat-sheet-de-vue-router-e-pinia"] },
+      ],
+    },
+  ],
 
   // Back-End
   "back-end": [

@@ -90,6 +90,17 @@ export const tracks: Record<TrackSlug, Track> = {
     aliases: ["Next", "NextJS"],
     keywords: ["React", "rotas", "SSR", "renderização no servidor"],
   },
+  vuejs: {
+    slug: "vuejs",
+    title: "Vue.js",
+    domain: "front-end",
+    description: "Framework progressivo para construir telas que acompanham os dados.",
+    intro:
+      "No Vue, cada pedaço da tela é um arquivo com a lógica, o HTML e o estilo juntos. Você muda os dados, e o Vue atualiza só o que depende deles, com roteador e estado global oficiais para quando a aplicação crescer.",
+    prerequisites: ["html", "css", "javascript"],
+    aliases: ["Vue", "VueJS", "Vue 3"],
+    keywords: ["componentes", "reatividade", "Composition API", "Vue Router", "Pinia"],
+  },
   nodejs: {
     slug: "nodejs",
     title: "Node.js",
