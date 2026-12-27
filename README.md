@@ -20,6 +20,18 @@ npm run dev        # http://localhost:3000
 | `npm run typecheck` | Gera os tipos de rota e verifica o TypeScript |
 | `npm test` | Testes de busca, catálogo, curvas, busca binária e simulação |
 
+## Publicar na Netlify
+
+O site é todo estático. `npm run build:estatico` gera a pasta `out`, e o `netlify.toml` já aponta para ela.
+
+```bash
+npm run build:estatico
+npx netlify deploy --no-build --dir out          # rascunho, para conferir
+npx netlify deploy --no-build --dir out --prod   # endereço principal
+```
+
+São mais de 16 mil arquivos. Se a rede cair no meio, rode o mesmo comando de novo: só vai o que faltou.
+
 ## Organização
 
 **Área → tecnologia → módulo → seção → tópico.** O menu lateral mostra só as áreas e, ao expandir uma delas, as tecnologias. A página da tecnologia lista os módulos, e a do módulo, as seções com seus tópicos. Cada tópico é um artigo. Artigos sem tecnologia, como *Idempotência*, são conceitos gerais da área.
