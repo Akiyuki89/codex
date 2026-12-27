@@ -142,6 +142,19 @@ O **verify** pergunta de fora: a página abre e diz o que deveria? Não repita a
 cd roles/nginx && molecule test 2>&1
 ```
 
+```text
+DETAILS
+default > destroy: Executed: Successful
+default > syntax: Executed: Successful
+default > create: Executed: Successful
+default > converge: Executed: Successful
+default > idempotence: Executed: Successful
+default > verify: Executed: Successful
+default > destroy: Executed: Successful
+SCENARIO RECAP
+default                   : actions=7  successful=7  disabled=0  skipped=0  missing=0  failed=0
+```
+
 Se qualquer passo falhar, o `molecule test` para, mostra o erro e apaga o servidor.
 
 ## O ciclo do dia a dia

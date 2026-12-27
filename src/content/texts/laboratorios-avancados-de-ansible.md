@@ -105,7 +105,19 @@ O `ansible_connection: local` faz tudo na própria máquina de controle, sem SSH
       become: false
 ```
 
-O `state: healthy` espera o teste de saúde do Docker. O `delegate_to: localhost` faz a visita **a partir da sua máquina**, o que prova também a porta publicada e o firewall.
+```bash
+ansible-playbook lab6.yml | grep ok=
+ansible-playbook lab6.yml | grep ok=
+ansible-playbook lab6.yml -e loja_versao=1.29-alpine | grep ok=
+```
+
+```text
+web1                       : ok=2    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web1                       : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web1                       : ok=2    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+```
+
+O `changed` conta a história: um na primeira vez, zero na repetição, um na troca de versão. O `state: healthy` espera o teste de saúde do Docker. O `delegate_to: localhost` faz a visita **a partir da sua máquina**, o que prova também a porta publicada e o firewall.
 
 ## 7. Trocar sem derrubar
 
@@ -122,7 +134,25 @@ O `state: healthy` espera o teste de saúde do Docker. O `delegate_to: localhost
   max_fail_percentage: 0
 ```
 
-Com `serial: 1`, cada servidor é um lote. A falha do `web1` encerra o playbook antes de o lote seguinte começar. O [artigo do rolling update](/conceitos/rolling-update-com-ansible) mostra também como tirar o servidor do balanceador durante a troca.
+Salve o play inteiro como `lab7.yml` e faça a prova:
+
+```bash
+ansible-playbook lab7.yml | grep ok=
+ansible-playbook lab7.yml -e loja_versao=nao-existe > saida.txt || grep ok= saida.txt
+ansible web -b -a "docker ps --format '{% raw %}{{ .Image }}{% endraw %}'"
+```
+
+```text
+web1                       : ok=2    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web2                       : ok=2    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web1                       : ok=0    changed=0    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0
+web1 | CHANGED | rc=0 >>
+nginx:1.30-alpine
+web2 | CHANGED | rc=0 >>
+nginx:1.30-alpine
+```
+
+Na segunda rodada, o `web2` nem aparece no resumo. Com `serial: 1`, cada servidor é um lote. A falha do `web1` encerra o playbook antes de o lote seguinte começar. O [artigo do rolling update](/conceitos/rolling-update-com-ansible) mostra também como tirar o servidor do balanceador durante a troca.
 
 **Vá além.** Numa segunda janela, visite as duas páginas em laço, uma vez por segundo, durante a troca. Conte quantas visitas falham em cada servidor. Com um balanceador na frente, esse número deveria ser zero para quem está de fora.
 
@@ -150,6 +180,39 @@ Com `serial: 1`, cada servidor é um lote. A falha do `web1` encerra o playbook 
         that: vitrine.content is search('<h1>Cantina da Ana</h1>')
         fail_msg: A página abriu, mas sem o título
 ```
+
+```bash
+cd roles/vitrine && molecule test 2>&1
+```
+
+```text
+DETAILS
+default > destroy: Executed: Successful
+default > syntax: Executed: Successful
+default > create: Executed: Successful
+default > converge: Executed: Successful
+default > idempotence: Executed: Successful
+default > verify: Executed: Successful
+default > destroy: Executed: Successful
+SCENARIO RECAP
+default                   : actions=7  successful=7  disabled=0  skipped=0  missing=0  failed=0
+```
+
+Agora, a sabotagem:
+
+```bash
+cd roles/vitrine
+printf -- '\n- name: Olhar a data\n  ansible.builtin.command: date\n' >> tasks/main.yml
+molecule test 2>&1
+```
+
+```text
+CRITICAL Idempotence test failed because of the following tasks:
+*  => vitrine : Olhar a data
+ERROR    [default > idempotence] Executed: Failed
+```
+
+O `date` diz “mudou” a cada execução, e o teste não perdoa.
 
 ## O desafio que junta tudo
 

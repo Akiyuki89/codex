@@ -107,8 +107,8 @@ ansible-playbook site.yml
 
 ```text
 TASK [Gathering Facts] ***
-ok: [web2]
 ok: [web1]
+ok: [web2]
 TASK [nginx : O pacote está instalado] ***
 changed: [web1]
 changed: [web2]
@@ -116,17 +116,22 @@ TASK [nginx : O site está configurado] ***
 changed: [web1]
 changed: [web2]
 TASK [nginx : O serviço está ligado] ***
-changed: [web1]
 changed: [web2]
+changed: [web1]
 RUNNING HANDLER [nginx : Recarregar o nginx] ***
-changed: [web2]
 changed: [web1]
+changed: [web2]
 ```
 
 Na saída, o nome da role vem antes do nome da tarefa: `nginx : O pacote está instalado`. E a página responde:
 
 ```bash
 ansible web1 -m ansible.builtin.command -a "python3 -c 'import urllib.request as u; print(u.urlopen(\"http://localhost\").read().decode())'"
+```
+
+```text
+web1 | CHANGED | rc=0 >>
+Cantina da Ana
 ```
 
 ## Três jeitos de chamar

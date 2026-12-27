@@ -44,6 +44,11 @@ vistoria-do-elevador-ansible
 ansible-playbook atualizar.yml
 ```
 
+```text
+    msg: 'mudou: False, pediu para reiniciar: False'
+    msg: 'mudou: False, pediu para reiniciar: False'
+```
+
 - **`serial: 1`** — [um por vez](/conceitos/rolling-update-com-ansible). Se uma atualização quebrar algo, só um servidor sofre.
 - **`reboot`** — reinicia, espera e só segue quando o SSH responde de novo.
 - **`upgrade: safe`** — não remove pacotes para conseguir atualizar.
@@ -73,6 +78,10 @@ Na família Red Hat, `ansible.builtin.dnf` com `security: true` aplica **só** a
 
 ```bash
 ansible-playbook automatico.yml | grep ok=
+```
+
+```text
+web1                       : ok=2    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
 ```
 
 ## Anotar quem mexeu
@@ -144,6 +153,15 @@ Uma receita só com perguntas e um `assert` responde “estamos em dia?”:
 
 ```bash
 ansible-playbook vistoria.yml
+```
+
+```text
+web1: 'ok: arquivo de senhas protegido'
+web1: 'ok: root não entra pelo SSH'
+web1: 'ok: senha não abre o SSH'
+web2: 'REPROVADO: root não entra pelo SSH'
+web2: 'REPROVADO: senha não abre o SSH'
+web2: 'ok: arquivo de senhas protegido'
 ```
 
 Um servidor que ainda não recebeu o [hardening](/conceitos/hardening-com-ansible) aparece aqui com o nome de cada item que falta. O `sshd -T` mostra a configuração **em vigor**, já com todos os arquivos somados, e isso é melhor que procurar texto num arquivo só.

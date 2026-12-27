@@ -142,6 +142,12 @@ ansible-playbook cofre-externo.yml | grep ok=
 ansible web1 -b -a "stat -c '%a %U %s bytes' /etc/loja.env"
 ```
 
+```text
+web1                       : ok=1    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web1 | CHANGED | rc=0 >>
+600 root 23 bytes
+```
+
 O mesmo código serve ao **OpenBao**, a versão de código aberto do HashiCorp Vault, que tem a mesma API. O token de acesso vem de uma variável de ambiente.
 
 | Cofre | Como ler |

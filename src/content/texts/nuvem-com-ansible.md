@@ -73,6 +73,10 @@ ok: [localhost]
 TASK [Quem sou eu] ***
 ok: [loja-web-1] =>
     msg: loja-web-1, pronta para configurar
+localhost                  : ok=3    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+loja-web-1                 : ok=1    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+localhost                  : ok=3    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+loja-web-1                 : ok=1    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
 ```
 
 O exemplo rodou contra o **moto**, um programa que imita a API da AWS para testes. Na nuvem de verdade, o segundo play começaria assim:

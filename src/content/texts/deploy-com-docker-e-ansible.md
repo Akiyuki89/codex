@@ -110,12 +110,24 @@ ansible-playbook deploy.yml
 ansible-playbook deploy.yml -e loja_versao=1.30-alpine
 ```
 
+```text
+    msg: web1 responde com nginx/1.29.8
+    msg: web2 responde com nginx/1.29.8
+    msg: web1 responde com nginx/1.30.9
+    msg: web2 responde com nginx/1.30.9
+```
+
 A segunda execução troca a versão nos dois servidores, **um depois do outro**. Em cada um, o `wait: true` só deixa a receita seguir quando o teste de saúde passa.
 
 ## E a volta?
 
 ```bash
 ansible-playbook deploy.yml -e loja_versao=1.29-alpine
+```
+
+```text
+    msg: web1 responde com nginx/1.29.8
+    msg: web2 responde com nginx/1.29.8
 ```
 
 A volta é o mesmo comando, com o número antigo. Por isso a versão fica **numa variável**, e a imagem antiga não deve ser apagada no mesmo dia.

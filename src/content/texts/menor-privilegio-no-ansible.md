@@ -49,6 +49,12 @@ ansible-playbook preparar-acesso.yml | grep ok=
 ansible web1 -u automacao --private-key automacao -b -a "whoami"
 ```
 
+```text
+web1                       : ok=3    changed=3    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web1 | CHANGED | rc=0 >>
+root
+```
+
 - **`from=`** — a chave roubada não funciona de outro endereço.
 - **`password: "*"`** — não há senha que sirva.
 - **`log_output`** — o `sudo` grava o que os comandos dele mostraram.
@@ -80,6 +86,12 @@ Do lado do servidor, cada módulo já se anota no diário do sistema:
 
 ```bash
 ansible web1 -b -m ansible.builtin.shell -a "journalctl -o cat --no-pager | grep -m2 'Invoked with'"
+```
+
+```text
+web1 | CHANGED | rc=0 >>
+Invoked with name=automacao password=$REDACTED$ shell=/bin/bash state=present non_unique=False force=False remove=False create_home=True system=False
+Invoked with exclusive=True key=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKB10Ipym2xqKOyLAO4mmbPtIv8p3PVPhUbV1/E2SdQU automacao key_options=from="172.16.0.
 ```
 
 Ficam o módulo e os argumentos, com os segredos conhecidos mascarados. Para esconder um caso especial, `no_log: true`. Mande esses registros para [fora do servidor](/conceitos/logs-no-linux): o invasor apaga o que está dentro.

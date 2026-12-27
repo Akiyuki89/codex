@@ -35,6 +35,7 @@ porto-e-guindaste-ansible
           - containerd.io
           - docker-buildx-plugin
           - docker-compose-plugin
+          - python3-requests
         update_cache: true
 
     - name: O registro de cada contêiner tem limite de tamanho
@@ -67,7 +68,16 @@ ansible-playbook docker.yml | grep ok=
 ansible web1 -b -a "docker info --format '{% raw %}{{ .LoggingDriver }}{% endraw %}'"
 ```
 
+```text
+web1                       : ok=6    changed=5    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web1                       : ok=5    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web1 | CHANGED | rc=0 >>
+local
+```
+
 O `signed_by` baixa a chave e a prende **a este** repositório. É a forma atual. O antigo `apt_key` valia para todos os repositórios de uma vez.
+
+O último pacote da lista, `python3-requests`, é para os **módulos** do Ansible. Eles rodam no servidor e usam essa biblioteca para conversar com o Docker. Sem ela, a receita seguinte para com `Failed to import the required Python library (requests)`.
 
 O `{% raw %}` avisa o Ansible: “estas chaves não são suas, passe adiante”. O Docker usa o mesmo símbolo.
 
@@ -112,6 +122,17 @@ O `{% raw %}` avisa o Ansible: “estas chaves não são suas, passe adiante”.
 ```bash
 ansible-playbook cardapio.yml
 ansible-playbook cardapio.yml | grep ok=
+```
+
+```text
+TASK [A imagem está no servidor] ***
+changed: [web1]
+TASK [A rede existe] ***
+changed: [web1]
+TASK [O cardápio está no ar e saudável] ***
+changed: [web1]
+web1                       : ok=3    changed=3    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web1                       : ok=3    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
 ```
 
 - **`state: healthy`** — só segue quando o [teste de saúde](/conceitos/healthcheck-no-docker) passa.

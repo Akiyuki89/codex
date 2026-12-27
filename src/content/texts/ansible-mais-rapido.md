@@ -42,10 +42,10 @@ ansible-playbook lento.yml
 ```
 
 ```text
-Baixar o cardápio ------------------------------------------------------- 2.24s
-Conferir as mesas ------------------------------------------------------- 1.18s
-Gathering Facts --------------------------------------------------------- 1.10s
-Dar bom dia ------------------------------------------------------------- 0.02s
+Baixar o cardápio ------------------------------------------------------- 2.36s
+Conferir as mesas ------------------------------------------------------- 1.30s
+Gathering Facts --------------------------------------------------------- 0.99s
+Dar bom dia ------------------------------------------------------------- 0.03s
 ```
 
 O **`profile_tasks`** é um [callback](/conceitos/criar-plugins-do-ansible) que põe o tempo ao lado de cada tarefa, da mais lenta para a mais rápida. Comece sempre pela primeira linha da lista. O `Gathering Facts` costuma aparecer lá em cima, e muita gente nem sabe que ele roda.

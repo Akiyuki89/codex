@@ -85,6 +85,22 @@ ansible-playbook cluster.yml
 ansible-playbook cluster.yml | grep ok=
 ```
 
+```text
+TASK [O espaço da cantina existe] ***
+changed: [localhost]
+TASK [O cardápio está no ar] ***
+changed: [localhost]
+TASK [Olhar o resultado] ***
+ok: [localhost]
+TASK [Quantos estão prontos] ***
+ok: [localhost] =>
+    msg: 2 de 2 prontos
+localhost                  : ok=4    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+localhost                  : ok=4    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+```
+
+Tiramos da saída alguns avisos de depreciação, que falam do código da própria collection.
+
 - **`definition`** aceita o objeto direto na tarefa. `src` lê um arquivo pronto, e `template` preenche as lacunas antes.
 - **`wait`** com **`wait_condition`** espera o *Deployment* dizer que está disponível.
 - **`module_defaults`** evita repetir o `kubeconfig` em cada tarefa.
@@ -117,6 +133,11 @@ ansible-playbook cluster.yml | grep ok=
 ```bash
 ansible-playbook chart.yml | grep ok=
 ansible-playbook chart.yml | grep ok=
+```
+
+```text
+localhost                  : ok=1    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+localhost                  : ok=1    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
 ```
 
 **Fixe o `chart_version`.** Sem ele, cada execução pode trazer uma versão nova. O módulo compara melhor o que mudou se o plugin `helm-diff` estiver instalado.

@@ -61,6 +61,12 @@ ansible-inventory -i lab1.yml --graph --vars
 ansible cantina -i lab1.yml -m ansible.builtin.ping
 ```
 
+```text
+web1 | SUCCESS =>
+db1 | SUCCESS =>
+web2 | SUCCESS =>
+```
+
 O `ping` do Ansible entra por SSH e confere o Python. Três `SUCCESS` provam o caminho inteiro.
 
 **Vá além.** Mostre só o reserva: `ansible web -i lab1.yml -m ansible.builtin.debug -a "var=reserva"`. O que aparece no `web1`, e por quê?
@@ -112,6 +118,12 @@ O `ping` do Ansible entra por SSH e confere o Python. Três `SUCCESS` provam o c
 ```bash
 ansible-playbook lab2.yml > /dev/null
 ansible-playbook lab2.yml | grep ok=
+```
+
+```text
+db1                        : ok=5    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web1                       : ok=5    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web2                       : ok=5    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
 ```
 
 Se o seu `changed` não zerou, procure um `command` ou `shell`: quase sempre há um módulo para aquilo.
@@ -182,6 +194,14 @@ server {
 ansible-playbook lab3.yml > /dev/null
 ansible-playbook lab3.yml -e vitrine_porta=8081 | grep -A2 HANDLER
 echo "== de novo =="; ansible-playbook lab3.yml -e vitrine_porta=8081 | grep -c HANDLER || true
+```
+
+```text
+RUNNING HANDLER [vitrine : Recarregar o nginx]
+changed: [web2]
+changed: [web1]
+== de novo ==
+0
 ```
 
 A página é um arquivo comum: mudar o texto não pede recarga. Por isso só o `template` da configuração leva o `notify`.

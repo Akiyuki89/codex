@@ -131,6 +131,16 @@ ansible-playbook site.yml | grep ok=
 ansible web1 -b -m ansible.builtin.shell -a "systemctl is-active loja; crontab -l; cat /etc/sysctl.d/60-loja.conf"
 ```
 
+```text
+web1                       : ok=11   changed=10   unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web1                       : ok=10   changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web1 | CHANGED | rc=0 >>
+active
+#Ansible: backup da loja
+15 3 * * * /usr/local/bin/backup-loja
+net.core.somaxconn=4096
+```
+
 - **`daemon_reload`** — o systemd não percebe sozinho que o arquivo mudou.
 - **`name` no `cron`** — vira o comentário `#Ansible:` na agenda. É por ele que o módulo acha a linha. Mudou o `name`, ele cria **outra**, e a antiga continua.
 - **`Restart=on-failure`** — se o programa cair, o systemd o levanta.
@@ -206,6 +216,10 @@ Um backup no mesmo disco some junto com ele. A regra **3-2-1** pede 3 cópias, e
 
 ```bash
 ansible-playbook provar-backup.yml
+```
+
+```text
+    msg: O backup volta
 ```
 
 Para levar a cópia para fora, use `fetch`, `ansible.posix.synchronize` ou um armazenamento de objetos, com `amazon.aws.s3_object`. Bancos de dados pedem a ferramenta própria, como o `pg_dump`: copiar os arquivos com o banco ligado dá uma cópia quebrada.

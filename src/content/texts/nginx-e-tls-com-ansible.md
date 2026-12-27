@@ -130,6 +130,12 @@ ansible-playbook site.yml | grep ok=
 curl -sk --resolve loja.exemplo.com:443:$(getent hosts web1 | cut -d' ' -f1) https://loja.exemplo.com
 ```
 
+```text
+web1                       : ok=9    changed=8    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+web1                       : ok=7    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0
+Cantina aberta
+```
+
 O teste supõe uma aplicação já respondendo na porta 3000 do servidor. O `-k` do `curl` aceita o certificado de teste, que ninguém de fora assinou.
 
 ## O certificado de verdade
@@ -191,6 +197,10 @@ Para testar, acrescente `--staging`. O serviço de verdade limita quantos certif
 
 ```bash
 ansible-playbook validade.yml
+```
+
+```text
+    msg: Válido por mais de 30 dias
 ```
 
 > [!nao] Um erro comum

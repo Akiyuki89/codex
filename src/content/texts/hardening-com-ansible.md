@@ -87,10 +87,44 @@ chave-no-bolso-ansible
 ansible-playbook trancar.yml
 ```
 
+```text
+TASK [Gathering Facts] ***
+ok: [web1]
+TASK [Programas antigos e inseguros não estão instalados] ***
+ok: [web1]
+TASK [O SSH segue as nossas regras] ***
+changed: [web1]
+TASK [O firewall está instalado] ***
+changed: [web1]
+TASK [A chave está no bolso, o SSH está liberado] ***
+changed: [web1]
+TASK [As portas públicas estão liberadas] ***
+changed: [web1] => (item=80)
+changed: [web1] => (item=443)
+TASK [Agora sim, o resto está fechado] ***
+changed: [web1]
+RUNNING HANDLER [Recarregar o SSH] ***
+changed: [web1]
+TASK [Esquecer a conexão aberta e entrar de novo] ***
+TASK [Provar a porta] ***
+ok: [web1]
+```
+
 O último play **abre uma conexão nova**. Sem ele, a conexão antiga, ainda aberta, esconderia que você se trancou para fora.
 
 ```bash
 ansible web1 -b -a "ufw status"
+```
+
+```text
+web1 | CHANGED | rc=0 >>
+Status: active
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     LIMIT       Anywhere
+80/tcp                     ALLOW       Anywhere
+443/tcp                    ALLOW       Anywhere
 ```
 
 O `rule: limit` libera e também barra quem tenta entrar muitas vezes em pouco tempo.
@@ -147,6 +181,21 @@ Se você **negar primeiro**, a própria conexão do Ansible pode cair na tarefa 
 
 ```bash
 ansible-playbook contas.yml
+```
+
+```text
+    msg:
+    - /usr/lib/dbus-1.0/dbus-daemon-launch-helper
+    - /usr/lib/openssh/ssh-keysign
+    - /usr/bin/umount
+    - /usr/bin/su
+    - /usr/bin/newgrp
+    - /usr/bin/chfn
+    - /usr/bin/mount
+    - /usr/bin/gpasswd
+    - /usr/bin/passwd
+    - /usr/bin/chsh
+    - /usr/bin/sudo
 ```
 
 Essa lista mostra os programas **SUID**, que rodam como root para qualquer usuário. Guarde-a: um nome novo nela pede explicação. Veja [permissões no Linux](/conceitos/permissoes-no-linux).
