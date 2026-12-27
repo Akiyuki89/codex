@@ -61,6 +61,7 @@ import { trafegoPago } from "./concepts/trafego-pago";
 import { typescript } from "./concepts/typescript";
 import { condicionais, lacos } from "./concepts/logica";
 import { funcional, poo } from "./concepts/paradigmas";
+import { author } from "./about";
 import { curriculum, type ModuleOutline } from "./curriculum";
 import { domains } from "./domains";
 import { tracks } from "./tracks";
@@ -380,5 +381,13 @@ export const searchIndex: SearchEntry[] = [
     domain: "Biblioteca",
     aliases: ["Índice alfabético", "Enciclopédia"],
     keywords: ["todos os conceitos"],
+  },
+  {
+    href: "/sobre",
+    title: "Sobre o CODEX",
+    kind: "pagina",
+    domain: "Biblioteca",
+    aliases: [author.name, "Direitos autorais do CODEX", "Autor do CODEX"],
+    keywords: ["quem criou o codex", "copyright"],
   },
 ];

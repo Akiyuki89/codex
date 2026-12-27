@@ -1,6 +1,9 @@
 import type { NavArea, NavItem, NavModule } from "@/content/navigation";
 
 export const INDEX_PAGE = { label: "Índice A–Z", href: "/indice-a-z" };
+export const ABOUT_PAGE = { label: "Sobre o CODEX", href: "/sobre" };
+/** Páginas que não pertencem a nenhuma área. */
+const loosePages = [INDEX_PAGE, ABOUT_PAGE];
 
 const articleHref = (slug: string) => `/conceitos/${slug}`;
 
@@ -51,7 +54,8 @@ export interface Crumb {
 
 export function crumbsFor(areas: NavArea[], pathname: string): Crumb[] {
   if (pathname === "/") return [{ label: "Visão geral" }];
-  if (pathname === INDEX_PAGE.href) return [{ label: INDEX_PAGE.label }];
+  const loosePage = loosePages.find(({ href }) => href === pathname);
+  if (loosePage) return [{ label: loosePage.label }];
 
   const place = findPlace(areas, pathname);
   if (!place) return [{ label: "Página não encontrada" }];

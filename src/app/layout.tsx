@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
+import { Footer } from "@/components/shell/footer";
 import { Sidebar } from "@/components/shell/sidebar";
 import { Topbar } from "@/components/shell/topbar";
+import { author } from "@/content/about";
 import { navigation } from "@/content/navigation";
 import "./globals.css";
 
@@ -9,6 +11,8 @@ export const metadata: Metadata = {
   title: { default: "CODEX — Atlas da Programação", template: "%s — CODEX" },
   description:
     "Biblioteca de conceitos de programação em português, da lógica à arquitetura de sistemas.",
+  authors: [{ name: author.name, url: author.github }],
+  creator: author.name,
 };
 
 export const viewport: Viewport = { themeColor: "#070a10" };
@@ -33,6 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               </div>
               {children}
             </main>
+            <Footer />
           </div>
         </div>
       </body>

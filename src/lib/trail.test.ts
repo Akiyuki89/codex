@@ -8,6 +8,7 @@ describe("trilha de navegação", () => {
   it.each([
     ["/", ["Visão geral"]],
     ["/indice-a-z", ["Índice A–Z"]],
+    ["/sobre", ["Sobre o CODEX"]],
     ["/nao-existe", ["Página não encontrada"]],
     ["/dominios/ci-cd", ["CI/CD"]],
     ["/tecnologias/javascript", ["Fundamentos da Programação", "JavaScript"]],

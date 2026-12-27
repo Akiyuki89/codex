@@ -11,6 +11,7 @@ import {
   Crown,
   Database,
   Gauge,
+  Info,
   type LucideIcon,
   Network,
   Server,
@@ -23,7 +24,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import type { NavArea } from "@/content/navigation";
 import type { DomainSlug } from "@/content/types";
-import { findPlace, INDEX_PAGE } from "@/lib/trail";
+import { ABOUT_PAGE, findPlace, INDEX_PAGE } from "@/lib/trail";
 import { LogoMark } from "./logo";
 
 const icons: Record<DomainSlug, LucideIcon> = {
@@ -41,6 +42,11 @@ const icons: Record<DomainSlug, LucideIcon> = {
   "cybersec-devsecops": ShieldCheck,
   "manual-da-idempotencia-do-rei": Crown,
 };
+
+const footerLinks = [
+  { ...INDEX_PAGE, Icon: BookA },
+  { ...ABOUT_PAGE, Icon: Info },
+];
 
 interface SidebarNavProps {
   areas: NavArea[];
@@ -152,18 +158,24 @@ export function SidebarNav({ areas, collapsible = false, onNavigate }: SidebarNa
             );
           })}
         </ul>
-        <Link
-          href={INDEX_PAGE.href}
-          onClick={onNavigate}
-          title={collapsible ? INDEX_PAGE.label : undefined}
-          aria-current={pathname === INDEX_PAGE.href ? "page" : undefined}
-          className={`mt-4 flex h-11 items-center gap-3 rounded-lg border border-linha text-[14.5px] font-semibold hover:border-verde ${
-            pathname === INDEX_PAGE.href ? "text-verde" : ""
-          } ${collapsible ? "justify-center xl:justify-start xl:pl-[9px]" : "pl-[9px]"}`}
-        >
-          <BookA size={20} strokeWidth={1.7} aria-hidden="true" className="shrink-0" />
-          <span className={label}>{INDEX_PAGE.label}</span>
-        </Link>
+        <ul className="mt-4 space-y-2">
+          {footerLinks.map(({ label: pageLabel, href, Icon }) => (
+            <li key={href}>
+              <Link
+                href={href}
+                onClick={onNavigate}
+                title={collapsible ? pageLabel : undefined}
+                aria-current={pathname === href ? "page" : undefined}
+                className={`flex h-11 items-center gap-3 rounded-lg border border-linha text-[14.5px] font-semibold hover:border-verde ${
+                  pathname === href ? "text-verde" : ""
+                } ${collapsible ? "justify-center xl:justify-start xl:pl-[9px]" : "pl-[9px]"}`}
+              >
+                <Icon size={20} strokeWidth={1.7} aria-hidden="true" className="shrink-0" />
+                <span className={label}>{pageLabel}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
       </nav>
     </div>
   );

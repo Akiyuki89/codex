@@ -19,7 +19,7 @@ describe("integridade do catálogo", () => {
       expect(item.slug).toBe(key);
       expect(item.slug).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
     }
-    expect(hrefs.size).toBe(allConcepts.length + allDomains.length + allTracks.length + publishedModules.length + 1);
+    expect(hrefs.size).toBe(allConcepts.length + allDomains.length + allTracks.length + publishedModules.length + 2);
   });
 
   it("não deixa área vazia nem visual sem registro", () => {
@@ -33,7 +33,7 @@ describe("integridade do catálogo", () => {
     expect(navigation).toHaveLength(domainSlugs.length);
     expect(navigation.map((area) => area.slug)).toEqual(domainSlugs);
     const links = navigation.flatMap(pagesOf);
-    expect(new Set([...links, "/indice-a-z"])).toEqual(hrefs);
+    expect(new Set([...links, "/indice-a-z", "/sobre"])).toEqual(hrefs);
     links.forEach((href) => expect(hrefs.has(href), href).toBe(true));
     allTracks.forEach((track) => {
       track.prerequisites.forEach((slug) => expect(hrefs.has(linkTo(slug).href), `${track.slug}: ${slug}`).toBe(true));

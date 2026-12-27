@@ -151,3 +151,7 @@ export function Fila() {
 ```
 
 Prefira um `width` de até 360 com texto a partir de 11 ou 12 unidades, para que os rótulos continuem legíveis no celular.
+
+## Autoria e direitos
+
+© 2026 Akiyuki Miyama. Todos os direitos reservados. O que é permitido e como pedir autorização está na página `/sobre`, que lê os textos de `src/content/about.ts`.
