@@ -5022,31 +5022,132 @@ export const curriculum = {
     },
   ],
   gcp: [
-    { title: "Fundamentos do Google Cloud e arquitetura", sections: [] },
-    { title: "Identidade, projetos e governança", sections: [] },
-    { title: "Networking e conectividade", sections: [] },
-    { title: "Compute Engine", sections: [] },
-    { title: "Containers e Kubernetes", sections: [] },
+    {
+      title: "Fundamentos do Google Cloud e arquitetura",
+      sections: [
+        { title: "Cloud computing", topics: ["o-que-e-google-cloud", "responsabilidade-compartilhada-no-gcp", "regioes-e-zonas-do-gcp", "cotas-do-gcp"] },
+        { title: "Ferramentas e acesso", topics: ["primeiros-passos-no-gcp", "gcloud-cli", "application-default-credentials", "terraform-no-gcp"] },
+        { title: "Architecture Framework", topics: ["architecture-framework-do-gcp"] },
+      ],
+    },
+    {
+      title: "Identidade, projetos e governança",
+      sections: [
+        { title: "Resource hierarchy", topics: ["hierarquia-do-gcp", "projetos-no-gcp", "labels-e-tags-no-gcp"] },
+        { title: "IAM", topics: ["iam-do-gcp", "papeis-do-iam-no-gcp", "deny-e-conditions-no-gcp", "investigar-permissoes-no-gcp"] },
+        { title: "Identidade de workloads", topics: ["service-accounts", "impersonation-no-gcp", "workload-identity-federation-no-gcp", "organization-policy"] },
+      ],
+    },
+    {
+      title: "Networking e conectividade",
+      sections: [
+        { title: "VPC", topics: ["vpc-do-gcp", "sub-redes-no-gcp", "firewall-do-gcp", "vpc-flow-logs-no-gcp"] },
+        { title: "Acesso à internet e privado", topics: ["cloud-nat", "private-google-access", "private-service-connect"] },
+        { title: "Redes híbridas e compartilhadas", topics: ["shared-vpc", "vpc-peering-no-gcp", "cloud-vpn-e-interconnect", "network-connectivity-center"] },
+        { title: "DNS e load balancing", topics: ["cloud-dns", "load-balancing-no-gcp", "application-load-balancer-do-gcp", "network-load-balancer-do-gcp", "negs-e-health-checks"] },
+      ],
+    },
+    {
+      title: "Compute Engine",
+      sections: [
+        { title: "Máquinas virtuais", topics: ["compute-engine", "familias-de-maquina-no-gcp", "imagens-e-startup-script-no-gcp", "ssh-e-os-login", "spot-vms-no-gcp"] },
+        { title: "Storage e operação de VMs", topics: ["discos-no-compute-engine", "snapshots-no-gcp", "operacao-de-vms-no-gcp"] },
+        { title: "Escalabilidade", topics: ["managed-instance-groups", "autoscaling-de-migs", "atualizacoes-de-migs"] },
+      ],
+    },
+    {
+      title: "Containers e Kubernetes",
+      sections: [
+        { title: "Artifact Registry", topics: ["artifact-registry", "seguranca-no-artifact-registry"] },
+        { title: "Google Kubernetes Engine", topics: ["gke", "gke-autopilot-ou-standard", "rede-no-gke", "identidade-no-gke", "gateway-api-no-gke"] },
+        { title: "Operação GKE", topics: ["escala-no-gke", "atualizacoes-do-gke", "operacao-do-gke"] },
+      ],
+    },
     {
       title: "Serverless e APIs",
       sections: [
-        { topics: ["cloud-run"] },
+        { title: "Cloud Run", topics: ["cloud-run", "revisoes-no-cloud-run", "escala-no-cloud-run", "rede-no-cloud-run", "cloud-run-jobs"] },
+        { title: "Funções e APIs", topics: ["cloud-run-functions", "api-gateway-do-gcp", "apigee"] },
+        { title: "Orquestração", topics: ["workflows-do-gcp", "cloud-scheduler", "batch-no-gcp"] },
       ],
     },
-    { title: "Storage e distribuição", sections: [] },
-    { title: "Bancos de dados e caching", sections: [] },
-    { title: "Mensageria e integração", sections: [] },
-    { title: "Segurança e DevSecOps", sections: [] },
-    { title: "Observabilidade e SRE", sections: [] },
-    { title: "IaC, CI/CD e platform engineering", sections: [] },
+    {
+      title: "Storage e distribuição",
+      sections: [
+        { title: "Cloud Storage", topics: ["cloud-storage", "classes-e-lifecycle-no-cloud-storage", "protecao-no-cloud-storage", "signed-urls-no-cloud-storage"] },
+        { title: "File e block storage", topics: ["filestore", "storage-transfer-e-backup-dr"] },
+        { title: "CDN e edge", topics: ["cloud-cdn", "certificate-manager"] },
+      ],
+    },
+    {
+      title: "Bancos de dados e caching",
+      sections: [
+        { title: "Cloud SQL e AlloyDB", topics: ["cloud-sql", "resiliencia-do-cloud-sql", "conexoes-no-cloud-sql", "alloydb"] },
+        { title: "Bancos distribuídos", topics: ["spanner", "chaves-no-spanner", "firestore", "bigtable"] },
+        { title: "Memorystore", topics: ["memorystore"] },
+      ],
+    },
+    {
+      title: "Mensageria e integração",
+      sections: [
+        { title: "Pub/Sub", topics: ["pub-sub", "entrega-no-pub-sub", "ordem-e-repeticao-no-pub-sub"] },
+        { title: "Eventarc e Cloud Tasks", topics: ["eventarc", "cloud-tasks"] },
+        { title: "Arquitetura orientada a eventos", topics: ["qual-mensageria-no-gcp", "padroes-de-eventos-no-gcp"] },
+      ],
+    },
+    {
+      title: "Segurança e DevSecOps",
+      sections: [
+        { title: "Criptografia e secrets", topics: ["cloud-kms", "secret-manager-do-gcp"] },
+        { title: "Perímetro e proteção", topics: ["cloud-armor", "identity-aware-proxy", "vpc-service-controls"] },
+        { title: "Detecção e compliance", topics: ["security-command-center", "cloud-audit-logs", "sensitive-data-protection", "binary-authorization", "resposta-a-incidentes-no-gcp"] },
+      ],
+    },
+    {
+      title: "Observabilidade e SRE",
+      sections: [
+        { title: "Cloud Monitoring", topics: ["cloud-monitoring", "alertas-no-gcp", "slo-no-gcp"] },
+        { title: "Logging e tracing", topics: ["cloud-logging", "log-router", "cloud-trace"] },
+        { title: "Troubleshooting", topics: ["diagnostico-no-gcp", "rede-que-nao-fala-no-gcp"] },
+      ],
+    },
+    {
+      title: "IaC, CI/CD e platform engineering",
+      sections: [
+        { title: "Infraestrutura como código", topics: ["terraform-state-no-gcp", "modulos-terraform-no-gcp", "infrastructure-manager"] },
+        { title: "CI/CD", topics: ["cloud-build", "cloud-deploy", "github-actions-no-gcp"] },
+        { title: "Platform engineering", topics: ["landing-zone-no-gcp", "platform-engineering-no-gcp"] },
+      ],
+    },
     {
       title: "Data engineering, analytics e AI",
       sections: [
-        { topics: ["bigquery"] },
+        { title: "BigQuery", topics: ["bigquery", "particao-e-cluster-no-bigquery", "custo-do-bigquery", "seguranca-no-bigquery"] },
+        { title: "Data pipelines", topics: ["dataflow", "dataproc", "cloud-composer", "datastream-e-dataform", "governanca-de-dados-no-gcp"] },
+        { title: "AI e ML", topics: ["vertex-ai", "gemini-na-vertex-ai", "rag-no-gcp", "mlops-na-vertex-ai", "seguranca-de-ia-no-gcp"] },
       ],
     },
-    { title: "Resiliência e FinOps", sections: [] },
-    { title: "Arquiteturas e projetos", sections: [] },
+    {
+      title: "Resiliência e FinOps",
+      sections: [
+        { title: "Disponibilidade e recuperação", topics: ["alta-disponibilidade-no-gcp", "recuperacao-de-desastre-no-gcp", "teste-de-falhas-no-gcp"] },
+        { title: "FinOps", topics: ["custos-no-gcp", "descontos-no-gcp", "otimizacao-de-custos-no-gcp"] },
+      ],
+    },
+    {
+      title: "Arquiteturas e projetos",
+      sections: [
+        { title: "Arquiteturas de referência", topics: ["tres-camadas-no-gcp", "microsservicos-e-serverless-no-gcp", "saas-multi-tenant-no-gcp", "dados-em-tempo-real-no-gcp", "nuvem-hibrida-no-gcp", "servidores-de-jogos-no-gke"] },
+        { title: "Laboratórios", topics: ["lab-shared-vpc-no-gcp", "lab-mig-no-gcp", "lab-cloud-run-no-gcp", "lab-gke-no-gcp"] },
+        { title: "Projeto final", topics: ["projeto-final-gcp"] },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        { topics: ["cheat-sheet-gcloud", "cheat-sheet-terraform-gcp", "gcp-para-quem-vem-da-aws"] },
+      ],
+    },
   ],
   azure: [
     {

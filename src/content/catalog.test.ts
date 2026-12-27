@@ -69,7 +69,7 @@ describe("integridade do catálogo", () => {
 
   it("tem uma ficha para cada item das árvores de pastas, e vice-versa", () => {
     const pathsOf = (nodes: TreeNode[]): string[] => nodes.flatMap((node) => [node.path, ...pathsOf(node.children)]);
-    const trees = textSlugs().flatMap((slug) => [...readText(slug).matchAll(/^```arvore (\S+)\n([\s\S]*?)^```/gm)]);
+    const trees = textSlugs().flatMap((slug) => [...readText(slug).matchAll(/^```arvore ([^\n]+)\n([\s\S]*?)^```/gm)]);
     expect(trees.length).toBeGreaterThan(0);
     for (const [, article, source] of trees) {
       const files = cardsOf(readText(article));

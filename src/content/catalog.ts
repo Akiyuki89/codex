@@ -24,6 +24,7 @@ import { matematica } from "./concepts/matematica";
 import { mensageria } from "./concepts/mensageria";
 import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
+import { gcp } from "./concepts/gcp";
 import { graphql } from "./concepts/graphql";
 import { opentelemetry } from "./concepts/opentelemetry";
 import { githubActions } from "./concepts/github-actions";
@@ -107,6 +108,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...websocket,
   ...grpc,
   ...graphql,
+  ...gcp,
   ...azure,
   ...opentelemetry,
   ...githubActions,

@@ -338,8 +338,8 @@ export const tracks: Record<TrackSlug, Track> = {
     domain: "infraestrutura-devops",
     description: "A plataforma de nuvem do Google.",
     intro:
-      "O Google Cloud, também chamado de GCP, oferece computação, armazenamento, análise de dados e redes sob demanda, com cobrança conforme o uso.",
-    prerequisites: ["conteineres", "sql"],
+      "O Google Cloud, também chamado de GCP, aluga computadores, bancos, redes e IA pela internet, com cobrança conforme o uso. Aqui, cada serviço vem com uma analogia, o jeito de criar com Terraform e as armadilhas que só se aprende em produção.",
+    prerequisites: ["http"],
     aliases: ["Google Cloud", "Google Cloud Platform"],
     keywords: ["nuvem", "cloud"],
   },
