@@ -26,6 +26,8 @@ import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
 import { gcp } from "./concepts/gcp";
 import { graphql } from "./concepts/graphql";
+import { argocd } from "./concepts/argocd";
+import { go } from "./concepts/go";
 import { rust } from "./concepts/rust";
 import { opentelemetry } from "./concepts/opentelemetry";
 import { githubActions } from "./concepts/github-actions";
@@ -108,6 +110,8 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...websocket,
   ...grpc,
   ...graphql,
+  ...argocd,
+  ...go,
   ...rust,
   ...gcp,
   ...azure,

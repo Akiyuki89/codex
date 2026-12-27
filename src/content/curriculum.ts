@@ -3866,10 +3866,82 @@ export const curriculum = {
   ],
   argocd: [
     {
-      title: "Entrega contínua com Argo CD",
+      title: "Começando do zero",
       sections: [
-        { title: "Modelo de entrega", topics: ["gitops"] },
-        { title: "Operação", topics: ["sincronizacao-no-argo-cd"] },
+        { title: "A ideia", topics: ["o-que-e-argo-cd", "gitops", "arquitetura-do-argo-cd"] },
+        { title: "Mãos à obra", topics: ["instalar-o-argo-cd", "primeiro-acesso-ao-argo-cd", "git-de-laboratorio-do-argo-cd", "primeira-aplicacao-no-argo-cd"] },
+      ],
+    },
+    {
+      title: "A Application",
+      sections: [
+        { title: "A ficha da aplicação", topics: ["application-do-argo-cd", "status-de-sync", "health-no-argo-cd"] },
+        { title: "Vida e fim", topics: ["como-o-argo-cd-percebe-mudancas", "apagar-uma-application"] },
+      ],
+    },
+    {
+      title: "Sincronização",
+      sections: [
+        { title: "Automática, com freios", topics: ["sincronizacao-no-argo-cd", "self-heal", "prune-no-argo-cd", "opcoes-de-sync"] },
+        { title: "Diferenças", topics: ["diff-e-ignore-differences"] },
+        { title: "Ordem e hora certa", topics: ["hooks-do-argo-cd", "sync-waves", "janelas-de-sync"] },
+      ],
+    },
+    {
+      title: "De onde vem o YAML",
+      sections: [
+        { title: "Uma origem", topics: ["origens-do-argo-cd", "kustomize-no-argo-cd", "helm-no-argo-cd"] },
+        { title: "Além de uma pasta", topics: ["varias-origens-no-argo-cd", "manifestos-renderizados-no-argo-cd"] },
+      ],
+    },
+    {
+      title: "Acesso e segurança",
+      sections: [
+        { title: "O que cada time pode", topics: ["appproject", "repositorios-privados-no-argo-cd"] },
+        { title: "Quem entra e o que faz", topics: ["usuarios-e-sso-no-argo-cd", "rbac-no-argo-cd", "seguranca-do-argo-cd"] },
+      ],
+    },
+    {
+      title: "Muitas aplicações, muitos clusters",
+      sections: [
+        { title: "Aplicações que criam aplicações", topics: ["app-of-apps", "applicationset", "geradores-do-applicationset"] },
+        { title: "Vários clusters", topics: ["varios-clusters-no-argo-cd"] },
+      ],
+    },
+    {
+      title: "Ambientes e promoção",
+      sections: [
+        { title: "Organizar", topics: ["estrutura-de-repositorios-gitops"] },
+        { title: "Promover", topics: ["promocao-entre-ambientes", "argo-cd-image-updater", "ambientes-de-preview-no-argo-cd"] },
+      ],
+    },
+    {
+      title: "Segredos",
+      sections: [
+        { title: "Escolher", topics: ["segredos-no-gitops"] },
+        { title: "Na prática", topics: ["sealed-secrets", "external-secrets-no-argo-cd"] },
+      ],
+    },
+    {
+      title: "Entrega progressiva",
+      sections: [
+        { title: "Voltar atrás", topics: ["rollback-no-argo-cd"] },
+        { title: "Argo Rollouts", topics: ["argo-rollouts", "blue-green-com-argo-rollouts", "canary-com-argo-rollouts", "analise-no-argo-rollouts"] },
+      ],
+    },
+    {
+      title: "Operação",
+      sections: [
+        { title: "Observar", topics: ["notificacoes-do-argo-cd", "metricas-do-argo-cd"] },
+        { title: "Manter", topics: ["desempenho-e-alta-disponibilidade-do-argo-cd", "backup-e-atualizacao-do-argo-cd", "problemas-comuns-do-argo-cd"] },
+        { title: "Decidir", topics: ["escolher-entre-argo-cd-e-flux"] },
+      ],
+    },
+    {
+      title: "Fechamento",
+      sections: [
+        { title: "Projeto", topics: ["projeto-final-de-argo-cd"] },
+        { title: "Cheat sheet", topics: ["cheat-sheet-do-argo-cd"] },
       ],
     },
   ],
@@ -6310,360 +6382,115 @@ export const curriculum = {
     {
       title: "Introdução ao Go",
       sections: [
-        {
-          title: "Primeiros passos",
-          topics: [
-            { planned: "O que é Go e onde é usado" },
-            { planned: "Instalação e editor" },
-            { planned: "Primeiro programa: package main e func main" },
-            { planned: "go run, go build e go fmt" },
-          ],
-        },
-        {
-          title: "Organização do código",
-          topics: [
-            { planned: "Pacotes e nomes exportados" },
-            { planned: "Módulos e go.mod" },
-          ],
-        },
+        { title: "Primeiros passos", topics: ["o-que-e-go", "instalar-o-go", "primeiro-programa-em-go", "go-run-build-e-fmt", "erros-do-compilador-go"] },
+        { title: "Organização do código", topics: ["pacotes-no-go", "modulos-e-go-mod", "dependencias-no-go"] },
       ],
     },
     {
       title: "Fundamentos da linguagem",
       sections: [
-        {
-          title: "Variáveis e tipos",
-          topics: [
-            { planned: "Variáveis e valor zero" },
-            { planned: "Tipos básicos e conversões" },
-            { planned: "Constantes e iota" },
-            { planned: "Saída formatada com fmt" },
-          ],
-        },
-        {
-          title: "Controle de fluxo",
-          topics: [
-            { planned: "if e switch" },
-            { planned: "for e range" },
-            { planned: "defer" },
-          ],
-        },
-        {
-          title: "Funções",
-          topics: [
-            { planned: "Parâmetros e múltiplos retornos" },
-            { planned: "Funções variádicas" },
-            { planned: "Funções anônimas e closures" },
-          ],
-        },
+        { title: "Variáveis e tipos", topics: ["variaveis-no-go", "tipos-basicos-do-go", "constantes-e-iota", "fmt-no-go"] },
+        { title: "Controle de fluxo", topics: ["if-e-switch-no-go", "for-e-range-no-go", "defer-no-go"] },
+        { title: "Funções", topics: ["funcoes-no-go", "closures-no-go", "jogo-de-adivinhacao-em-go"] },
       ],
     },
     {
       title: "Estruturas de dados",
       sections: [
-        {
-          title: "Coleções",
-          topics: [
-            { planned: "Arrays e slices" },
-            { planned: "Crescimento de slices: len, cap e append" },
-            { planned: "Maps" },
-            { planned: "Strings, bytes e runes" },
-            { planned: "Pacotes slices e maps" },
-          ],
-        },
-        {
-          title: "Structs e ponteiros",
-          topics: [
-            { planned: "Structs" },
-            { planned: "Ponteiros" },
-            { planned: "new e make" },
-            { planned: "Tags de struct" },
-          ],
-        },
+        { title: "Coleções", topics: ["arrays-e-slices-no-go", "len-cap-e-append", "slices-compartilhados", "maps-no-go", "strings-bytes-e-runes", "pacote-strings-no-go", "pacotes-slices-e-maps"] },
+        { title: "Structs e ponteiros", topics: ["structs-no-go", "ponteiros-no-go", "new-e-make", "tags-de-struct"] },
       ],
     },
     {
       title: "Métodos, interfaces e composição",
       sections: [
-        {
-          title: "Métodos",
-          topics: [
-            { planned: "Métodos e receptores" },
-            { planned: "Receptor por valor ou por ponteiro" },
-            { planned: "Composição com embedding" },
-          ],
-        },
-        {
-          title: "Interfaces",
-          topics: [
-            { planned: "Interfaces implícitas" },
-            { planned: "Type assertion e type switch" },
-            { planned: "Interfaces pequenas: io.Reader e io.Writer" },
-            { planned: "Interfaces e nil" },
-          ],
-        },
+        { title: "Métodos", topics: ["metodos-no-go", "embedding-no-go"] },
+        { title: "Interfaces", topics: ["interfaces-no-go", "type-assertion-e-type-switch", "io-reader-e-io-writer", "interface-com-nil", "desenho-de-interfaces-no-go"] },
       ],
     },
     {
       title: "Tratamento de erros",
       sections: [
-        {
-          title: "Erros como valores",
-          topics: [
-            { planned: "O tipo error" },
-            { planned: "Contexto com %w" },
-            { planned: "Erros próprios" },
-            { planned: "errors.Is, errors.As e errors.AsType" },
-          ],
-        },
-        {
-          title: "Falhas graves",
-          topics: [
-            { planned: "panic e recover" },
-          ],
-        },
+        { title: "Erros como valores", topics: ["o-tipo-error", "embrulhar-erros-no-go", "erros-proprios-no-go", "errors-is-as-e-astype"] },
+        { title: "Falhas graves", topics: ["panic-e-recover"] },
       ],
     },
     {
       title: "Generics e iteradores",
       sections: [
-        {
-          title: "Generics",
-          topics: [
-            { planned: "Funções genéricas" },
-            { planned: "Restrições de tipo" },
-            { planned: "Tipos e métodos genéricos" },
-          ],
-        },
-        {
-          title: "Iteradores",
-          topics: [
-            { planned: "range sobre funções" },
-            { planned: "iter.Seq e iter.Seq2" },
-          ],
-        },
+        { title: "Generics", topics: ["funcoes-genericas-no-go", "restricoes-de-tipo-no-go", "tipos-e-metodos-genericos-no-go"] },
+        { title: "Iteradores", topics: ["iteradores-no-go"] },
       ],
     },
     {
       title: "Concorrência",
       sections: [
-        {
-          title: "Goroutines e channels",
-          topics: [
-            { planned: "Goroutines" },
-            { planned: "Channels" },
-            { planned: "Channels com buffer e fechamento" },
-            { planned: "select" },
-          ],
-        },
-        {
-          title: "Sincronização",
-          topics: [
-            { planned: "sync.WaitGroup" },
-            { planned: "Mutex e RWMutex" },
-            { planned: "Operações atômicas" },
-            { planned: "Detector de condições de corrida" },
-          ],
-        },
-        {
-          title: "Padrões de concorrência",
-          topics: [
-            { planned: "Cancelamento e prazos com context" },
-            { planned: "Worker pool" },
-            { planned: "Pipeline" },
-            { planned: "Vazamento de goroutines" },
-          ],
-        },
+        { title: "Goroutines e channels", topics: ["goroutines", "channels-no-go", "channels-com-buffer-e-fechamento", "select-no-go"] },
+        { title: "Sincronização", topics: ["waitgroup-no-go", "mutex-e-rwmutex", "atomic-once-e-pool", "data-race-no-go", "deadlock-no-go"] },
+        { title: "Padrões de concorrência", topics: ["context-no-go", "errgroup-no-go", "worker-pool-no-go", "pipeline-no-go", "vazamento-de-goroutines"] },
       ],
     },
     {
       title: "Biblioteca padrão",
       sections: [
-        {
-          title: "Arquivos e dados",
-          topics: [
-            { planned: "Leitura e escrita com io e bufio" },
-            { planned: "Arquivos com os e os.Root" },
-            { planned: "JSON com encoding/json/v2" },
-            { planned: "Datas e durações com time" },
-            { planned: "Identificadores com uuid" },
-          ],
-        },
-        {
-          title: "Aplicações",
-          topics: [
-            { planned: "Argumentos com flag" },
-            { planned: "Logs estruturados com log/slog" },
-            { planned: "Arquivos embutidos com embed" },
-          ],
-        },
+        { title: "Arquivos e dados", topics: ["io-e-bufio", "arquivos-no-go", "json-no-go", "json-v2-no-go", "time-no-go", "uuid-e-aleatorio-no-go"] },
+        { title: "Aplicações", topics: ["flag-no-go", "slog-no-go", "embed-no-go"] },
       ],
     },
     {
       title: "APIs e web",
       sections: [
-        {
-          title: "Servidor HTTP",
-          topics: [
-            { planned: "Handlers com net/http" },
-            { planned: "Rotas com método e parâmetros" },
-            { planned: "Middlewares" },
-            { planned: "Timeouts e encerramento gracioso" },
-          ],
-        },
-        {
-          title: "Construção de APIs",
-          topics: [
-            { planned: "API REST com JSON" },
-            { planned: "Validação de entrada" },
-            { planned: "Cliente HTTP" },
-            { planned: "Páginas com html/template" },
-            { planned: "Frameworks: quando usar" },
-            { planned: "gRPC em Go" },
-          ],
-        },
+        { title: "Servidor HTTP", topics: ["handlers-no-go", "rotas-no-go", "middlewares-no-go", "timeouts-e-encerramento-gracioso"] },
+        { title: "Construção de APIs", topics: ["api-rest-em-go", "validacao-de-entrada-no-go", "seguranca-de-api-em-go", "cliente-http-no-go", "html-template-no-go", "frameworks-web-no-go", "grpc-em-go"] },
       ],
     },
     {
       title: "Banco de dados",
       sections: [
-        {
-          title: "database/sql",
-          topics: [
-            { planned: "Conexão e pool" },
-            { planned: "Consultas com parâmetros" },
-            { planned: "Transações" },
-            { planned: "Cancelamento de consultas" },
-          ],
-        },
-        {
-          title: "Ferramentas",
-          topics: [
-            { planned: "Migrações" },
-            { planned: "SQL direto, geração de código ou ORM" },
-          ],
-        },
+        { title: "database/sql", topics: ["database-sql-no-go", "consultas-no-go", "transacoes-no-go"] },
+        { title: "Ferramentas", topics: ["migracoes-no-go", "sql-sqlc-ou-orm-no-go"] },
       ],
     },
     {
       title: "Testes e qualidade",
       sections: [
-        {
-          title: "Testes",
-          topics: [
-            { planned: "Primeiro teste com testing" },
-            { planned: "Testes em tabela e subtestes" },
-            { planned: "Testes de HTTP com httptest" },
-            { planned: "Código concorrente com testing/synctest" },
-            { planned: "Fuzzing" },
-            { planned: "Cobertura" },
-          ],
-        },
-        {
-          title: "Qualidade do código",
-          topics: [
-            { planned: "go vet e go fix" },
-            { planned: "Linters" },
-            { planned: "Vulnerabilidades com govulncheck" },
-          ],
-        },
+        { title: "Testes", topics: ["testes-em-go", "testes-em-tabela-no-go", "cobertura-e-ajudantes-de-teste", "dubles-de-teste-no-go", "httptest-no-go", "synctest-no-go", "fuzzing-no-go"] },
+        { title: "Qualidade do código", topics: ["go-vet-e-go-fix", "linters-e-govulncheck", "depurar-no-go"] },
       ],
     },
     {
       title: "Performance e runtime",
       sections: [
-        {
-          title: "Medição",
-          topics: [
-            { planned: "Benchmarks com b.Loop" },
-            { planned: "Profiling com pprof" },
-            { planned: "Rastreamento com runtime/trace" },
-          ],
-        },
-        {
-          title: "Como o runtime funciona",
-          topics: [
-            { planned: "Pilha, heap e escape analysis" },
-            { planned: "Coletor de lixo" },
-            { planned: "Scheduler e GOMAXPROCS" },
-            { planned: "Otimização guiada por perfil (PGO)" },
-          ],
-        },
+        { title: "Medição", topics: ["benchmarks-no-go", "pprof-no-go", "trace-no-go"] },
+        { title: "Como o runtime funciona", topics: ["escape-analysis-no-go", "coletor-de-lixo-do-go", "scheduler-do-go", "otimizacoes-no-go"] },
       ],
     },
     {
       title: "Arquitetura de aplicações",
       sections: [
-        {
-          title: "Estrutura do projeto",
-          topics: [
-            { planned: "cmd, internal e pacotes" },
-            { planned: "Injeção de dependência sem framework" },
-            { planned: "Configuração por ambiente" },
-          ],
-        },
-        {
-          title: "Módulos e dependências",
-          topics: [
-            { planned: "Versionamento de módulos" },
-            { planned: "Ferramentas do projeto com go tool" },
-            { planned: "Workspaces" },
-          ],
-        },
+        { title: "Estrutura do projeto", topics: ["estrutura-de-projeto-go", "injecao-de-dependencia-no-go", "configuracao-no-go", "opcoes-funcionais-no-go"] },
+        { title: "Módulos e dependências", topics: ["versionamento-de-modulos-go", "workspaces-no-go"] },
       ],
     },
     {
       title: "Build, deploy e operação",
       sections: [
-        {
-          title: "Build",
-          topics: [
-            { planned: "Compilação para outros sistemas" },
-            { planned: "Build tags" },
-            { planned: "Imagem de contêiner mínima" },
-          ],
-        },
-        {
-          title: "Operação",
-          topics: [
-            { planned: "Health checks no Kubernetes" },
-            { planned: "Métricas e traces com OpenTelemetry" },
-          ],
-        },
+        { title: "Build", topics: ["cross-compile-no-go", "build-tags-no-go", "docker-minimo-para-go"] },
+        { title: "Operação", topics: ["health-checks-em-go", "opentelemetry-em-go"] },
       ],
     },
     {
       title: "Recursos avançados",
       sections: [
-        {
-          title: "Metaprogramação",
-          topics: [
-            { planned: "Reflexão com reflect" },
-            { planned: "Geração de código com go generate" },
-          ],
-        },
-        {
-          title: "Além do Go",
-          topics: [
-            { planned: "cgo" },
-            { planned: "unsafe" },
-            { planned: "WebAssembly" },
-          ],
-        },
+        { title: "Metaprogramação", topics: ["reflexao-no-go", "go-generate-e-go-tool"] },
+        { title: "Além do Go", topics: ["cgo-e-unsafe", "webassembly-com-go"] },
       ],
     },
     {
       title: "Projetos práticos e consolidação",
       sections: [
-        {
-          title: "Projetos",
-          topics: [
-            { planned: "Ferramenta de linha de comando" },
-            { planned: "API REST com banco de dados" },
-            { planned: "Processador concorrente de tarefas" },
-            { planned: "Serviço gRPC observável" },
-          ],
-        },
+        { title: "Projetos", topics: ["projeto-cli-em-go", "projeto-api-rest-em-go", "projeto-processador-de-tarefas-em-go", "projeto-grpc-observavel-em-go"] },
+        { title: "Cheat sheet", topics: ["cheat-sheet-de-go", "cheat-sheet-do-comando-go"] },
       ],
     },
   ],

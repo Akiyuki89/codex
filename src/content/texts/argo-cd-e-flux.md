@@ -68,4 +68,4 @@ spec:
 
 > [!nao] `prune` ligado sem ninguém entender
 >
-> Mover uma pasta no Git pode **apagar** tudo o que ela criava, inclusive volumes. Comece com ele desligado e olhe o que seria removido.
+> Mudar **parte** dos arquivos de lugar pode **apagar** o que eles criavam, inclusive volumes. Se a pasta inteira some, o Argo CD para e avisa, em vez de apagar. Comece com a poda desligada e olhe o que seria removido.
