@@ -7422,6 +7422,169 @@ export const curriculum = {
       ],
     },
   ],
+  "machine-learning": [
+    {
+      title: "Comece por aqui",
+      sections: [
+        { topics: ["como-estudar-machine-learning", "bibliotecas-de-machine-learning", "laboratorio-da-reta-em-numpy"] },
+      ],
+    },
+    {
+      title: "Fundamentos e Python aplicado",
+      sections: [
+        { title: "Qual problema merece um modelo?", topics: ["qual-decisao-o-modelo-apoia", "tipos-de-tarefa-em-ml", "quando-nao-usar-ml", "pratica-priorizar-tickets"] },
+        { title: "Como uma máquina aprende", topics: ["vocabulario-de-machine-learning", "paradigmas-de-aprendizado", "generalizacao-e-overfitting", "pratica-do-dado-a-decisao"] },
+        { title: "Python para quem já programa", topics: ["tipos-e-colecoes-em-python-para-ml", "fluxo-em-python-para-ml", "organizacao-de-codigo-python-para-ml", "pratica-leitor-de-eventos-jsonl"] },
+        { title: "Ambiente de experimentação", topics: ["ambiente-isolado-para-ml", "reproducao-de-experimentos", "estrutura-de-projeto-de-ml", "pratica-notebook-e-cli-iguais"] },
+        { title: "NumPy e computação vetorizada", topics: ["arrays-no-numpy", "operacoes-no-numpy", "desempenho-no-numpy", "pratica-cosseno-em-lote"] },
+        { title: "Dados tabulares e visualização", topics: ["pandas-para-ml", "formatos-de-dados-para-ml", "graficos-para-ml", "pratica-relatorio-por-cliente"] },
+      ],
+    },
+    {
+      title: "Matemática para entender os modelos",
+      sections: [
+        { title: "Álgebra linear e geometria", topics: ["vetores-e-distancias", "transformacoes-lineares-para-ml", "svd-e-minimos-quadrados", "pratica-projecao-com-svd"] },
+        { title: "Cálculo diferencial e autodiferenciação", topics: ["funcoes-e-derivadas-para-ml", "gradiente-e-regra-da-cadeia", "autodiferenciacao", "pratica-conferir-o-gradiente"] },
+        { title: "Probabilidade", topics: ["probabilidade-condicional-e-bayes", "variaveis-aleatorias", "distribuicoes-de-probabilidade", "pratica-teste-com-classe-rara"] },
+        { title: "Estatística descritiva e inferencial", topics: ["estatistica-descritiva-para-ml", "amostragem-e-bootstrap", "intervalos-e-testes-de-hipotese", "pratica-comparar-duas-coortes"] },
+        { title: "Otimização de modelos", topics: ["funcao-objetivo-e-convexidade", "descida-do-gradiente", "taxa-de-aprendizado-e-convergencia", "pratica-tres-taxas-de-aprendizado"] },
+        { title: "Informação, perdas e estimação", topics: ["maxima-verossimilhanca", "entropia-e-divergencia-kl", "funcoes-de-perda", "pratica-custo-da-confianca"] },
+      ],
+    },
+    {
+      title: "Dados, atributos e validade experimental",
+      sections: [
+        { title: "SQL analítico e eventos", topics: ["grao-da-observacao", "sql-analitico-para-ml", "tempo-do-evento-e-da-ingestao", "pratica-uma-linha-por-conta-e-corte"] },
+        { title: "Construção do dataset e dos rótulos", topics: ["janela-de-observacao-e-horizonte", "rotulagem-de-dados", "amostragem-do-dataset", "pratica-rotulo-de-inatividade"] },
+        { title: "Análise exploratória e qualidade", topics: ["analise-exploratoria", "valores-ausentes", "contratos-de-dados-com-pandera", "pratica-defeitos-na-fonte"] },
+        { title: "Separação de dados e vazamento", topics: ["treino-validacao-e-teste", "vazamento-de-dados-em-ml", "validacao-temporal", "pratica-particao-aleatoria-ou-temporal"] },
+        { title: "Pré-processamento reproduzível", topics: ["preparar-numeros-para-ml", "preparar-categorias-para-ml", "pipeline-do-scikit-learn", "pratica-pipeline-unica"] },
+        { title: "Engenharia e seleção de atributos", topics: ["engenharia-de-atributos", "selecao-de-atributos", "consistencia-entre-treino-e-producao", "pratica-ablacao-de-atributos"] },
+      ],
+    },
+    {
+      title: "Modelos supervisionados",
+      sections: [
+        { title: "Primeiro modelo de ponta a ponta", topics: ["baseline-em-ml", "primeiro-treino-com-scikit-learn", "registrar-o-primeiro-resultado", "laboratorio-de-classificacao"] },
+        { title: "Regressão linear e generalizada", topics: ["regressao-linear", "regularizacao-ridge-e-lasso", "alem-da-reta", "pratica-volume-de-chamados"] },
+        { title: "Classificadores lineares e probabilísticos", topics: ["regressao-logistica", "naive-bayes", "analise-discriminante", "pratica-tickets-em-tres-temas"] },
+        { title: "Vizinhos, margens e kernels", topics: ["knn", "svm", "custo-de-knn-e-svm", "pratica-duas-luas"] },
+        { title: "Árvores, bagging e florestas", topics: ["arvores-de-decisao", "bagging", "random-forest", "pratica-arvore-que-decora"] },
+        { title: "Boosting para dados tabulares", topics: ["gradient-boosting", "ferramentas-de-boosting", "controlar-o-boosting", "pratica-boosting-ou-logistica"] },
+      ],
+    },
+    {
+      title: "Avaliação, diagnóstico e escolha",
+      sections: [
+        { title: "Métricas de classificação e decisão", topics: ["matriz-de-confusao-precisao-e-recall", "curvas-roc-e-precisao-recall", "limiar-e-custo-do-erro", "pratica-vinte-casos-por-dia"] },
+        { title: "Métricas de regressão e incerteza", topics: ["metricas-de-regressao", "analise-de-residuos", "intervalos-de-previsao", "pratica-intervalo-conformal"] },
+        { title: "Classes raras e probabilidades calibradas", topics: ["classes-desbalanceadas", "calibracao-de-probabilidades", "mudanca-de-prevalencia", "pratica-pesos-e-calibracao"] },
+        { title: "Validação cruzada e ajuste de hiperparâmetros", topics: ["validacao-cruzada", "busca-de-hiperparametros", "incerteza-na-comparacao-de-modelos", "pratica-vinte-tentativas"] },
+        { title: "Interpretabilidade e análise dos erros", topics: ["explicacao-global-de-modelos", "explicacao-local-com-shap", "analise-de-erros-em-ml", "pratica-revisar-vinte-erros"] },
+        { title: "Ensembles e seleção final", topics: ["combinar-modelos", "curvas-de-aprendizado-e-ablacao", "escolha-do-modelo-final", "pratica-ensemble-vale-a-pena"] },
+      ],
+    },
+    {
+      title: "Padrões, séries e recomendação",
+      sections: [
+        { title: "Clusterização e segmentação", topics: ["k-means-e-misturas-gaussianas", "clusterizacao-hierarquica-e-dbscan", "validar-clusters", "pratica-grupos-de-colecionadores"] },
+        { title: "Redução de dimensionalidade", topics: ["pca", "t-sne-e-umap", "avaliar-reducao-de-dimensionalidade", "pratica-pca-e-o-mapa-que-muda"] },
+        { title: "Detecção de anomalias e novidade", topics: ["anomalias-com-estatistica", "modelos-de-anomalia", "operar-deteccao-de-anomalias", "pratica-picos-em-uma-api"] },
+        { title: "Séries temporais e previsão", topics: ["sinais-em-series-temporais", "modelos-de-previsao-temporal", "backtesting", "pratica-prever-24-horas"] },
+        { title: "Recomendação e personalização", topics: ["dados-para-recomendacao", "gerar-candidatos-em-recomendacao", "qualidade-da-recomendacao", "pratica-recomendar-cartas"] },
+        { title: "Learning to rank e outros tipos de saída", topics: ["learning-to-rank", "multirrotulo-e-saidas-multiplas", "analise-de-sobrevivencia", "pratica-retorno-em-sete-dias"] },
+      ],
+    },
+    {
+      title: "Deep learning com PyTorch",
+      sections: [
+        { title: "Da regressão ao perceptron multicamadas", topics: ["perceptron", "rede-neural-densa", "backpropagation", "pratica-xor-em-numpy"] },
+        { title: "PyTorch e autograd", topics: ["tensores-no-pytorch", "autograd-no-pytorch", "modulos-do-pytorch", "pratica-numpy-igual-ao-pytorch"] },
+        { title: "Loop de treinamento e checkpoints", topics: ["dataset-e-dataloader", "loop-de-treinamento", "checkpoints-no-pytorch", "pratica-interromper-e-retomar"] },
+        { title: "Estabilidade, regularização e eficiência", topics: ["regularizacao-em-redes-neurais", "depurar-o-treino-de-redes", "treinar-mais-rapido-na-gpu", "pratica-tres-ablacoes"] },
+        { title: "Visão computacional", topics: ["convolucao-e-imagens", "cnn-resnet-e-vision-transformer", "deteccao-e-segmentacao-de-imagens", "pratica-classificar-imagens-proprias"] },
+        { title: "Sequências, áudio e sinais", topics: ["redes-recorrentes", "audio-e-espectrogramas", "transcricao-e-sinais", "pratica-gru-ou-media-movel"] },
+      ],
+    },
+    {
+      title: "Linguagem, Transformers e LLMs",
+      sections: [
+        { title: "NLP clássico e recuperação lexical", topics: ["texto-e-normalizacao-em-nlp", "bag-of-words-tf-idf-e-bm25", "aplicacoes-de-nlp-classico", "pratica-busca-com-erros-de-digitacao"] },
+        { title: "Embeddings e aprendizado contrastivo", topics: ["embeddings", "aprendizado-contrastivo", "bi-encoder-e-cross-encoder", "pratica-busca-lexical-ou-densa"] },
+        { title: "Tokenização e montagem de sequências", topics: ["tokenizacao-de-texto", "sequencias-mascaras-e-padding", "custo-em-tokens", "pratica-dois-tokenizadores"] },
+        { title: "Transformer por dentro", topics: ["atencao-em-transformers", "bloco-transformer", "familias-de-transformers", "pratica-atencao-causal"] },
+        { title: "Treinamento de um modelo de linguagem pequeno", topics: ["corpus-para-modelo-de-linguagem", "objetivos-de-modelos-de-linguagem", "treinar-um-decoder-pequeno", "pratica-bigramas-ou-transformer"] },
+        { title: "Inferência, prompts e saídas confiáveis", topics: ["geracao-de-texto-em-llms", "prompts-para-llms", "saidas-estruturadas-de-llms", "pratica-extrair-campos-de-tickets"] },
+      ],
+    },
+    {
+      title: "RAG do zero",
+      sections: [
+        { title: "Arquitetura e limites do RAG", topics: ["o-que-e-rag", "indexacao-no-rag", "consulta-no-rag", "pratica-busca-sql-ou-rag"] },
+        { title: "Ingestão documental e rastreabilidade", topics: ["conectores-de-documentos-para-rag", "limpeza-de-documentos-para-rag", "identidade-e-origem-dos-trechos", "pratica-tres-formatos-rastreaveis"] },
+        { title: "Chunking e preservação do contexto", topics: ["chunking", "chunks-com-estrutura", "experimentos-de-chunking", "pratica-tamanho-do-chunk"] },
+        { title: "Embeddings para busca em português", topics: ["escolher-modelo-de-embedding", "codificar-textos-em-lote", "trocar-o-modelo-de-embedding", "pratica-dois-modelos-de-embedding"] },
+        { title: "PostgreSQL, pgvector e índices vetoriais", topics: ["busca-vetorial-exata", "hnsw-e-ivfflat", "operar-busca-vetorial-no-postgresql", "pratica-top-10-exato-ou-aproximado"] },
+        { title: "Busca híbrida e reranking", topics: ["candidatos-da-busca-hibrida", "reciprocal-rank-fusion", "reranking", "pratica-quatro-buscas"] },
+      ],
+    },
+    {
+      title: "RAG avançado, avaliação e isolamento",
+      sections: [
+        { title: "Consulta, roteamento e conversa", topics: ["interpretar-a-pergunta-no-rag", "expandir-a-consulta-no-rag", "roteamento-de-consultas-no-rag", "pratica-conversa-com-pronomes"] },
+        { title: "Montagem do contexto e citações", topics: ["orcamento-de-contexto", "citacoes-e-fundamentacao", "abstencao-no-rag", "pratica-duas-politicas-em-conflito"] },
+        { title: "Conjunto de avaliação e métricas de busca", topics: ["conjunto-de-avaliacao-para-rag", "metricas-de-busca", "protocolo-de-avaliacao-de-busca", "pratica-hit-e-recall"] },
+        { title: "Avaliação da resposta gerada", topics: ["rubrica-de-resposta-gerada", "medir-abstencao", "juiz-llm-e-ragas", "pratica-onde-o-rag-falhou"] },
+        { title: "RAG multi-tenant e ciclo de vida", topics: ["autorizacao-no-rag", "isolamento-de-cache-e-historico-no-rag", "sincronizar-o-indice-do-rag", "pratica-dois-clientes-e-revogacao"] },
+        { title: "RAG especializado e arquiteturas alternativas", topics: ["rag-hierarquico", "graphrag", "rag-multimodal", "pratica-cruzar-documentos"] },
+      ],
+    },
+    {
+      title: "Adaptação de modelos, ferramentas e agentes",
+      sections: [
+        { title: "Escolha entre prompt, RAG e treinamento", topics: ["diagnosticar-erros-de-llm", "prompt-rag-ou-treinamento", "viabilidade-do-fine-tuning", "pratica-trinta-erros-por-causa"] },
+        { title: "Fine-tuning supervisionado", topics: ["dados-para-fine-tuning", "treinar-um-fine-tuning", "avaliar-um-fine-tuning", "pratica-fine-tuning-de-extracao"] },
+        { title: "LoRA, QLoRA e compressão", topics: ["lora", "memoria-e-qlora", "entregar-um-modelo-adaptado", "pratica-dois-ranks-de-lora"] },
+        { title: "Preferências e avaliação humana", topics: ["dados-de-preferencia", "rlhf-e-dpo", "riscos-do-treino-por-preferencia", "pratica-avaliacao-as-cegas"] },
+        { title: "Ferramentas, contratos e MCP", topics: ["chamada-de-ferramentas-e-mcp", "execucao-segura-de-ferramentas", "resiliencia-de-ferramentas-de-ia", "pratica-ferramenta-so-de-leitura"] },
+        { title: "Workflows com agentes e memória", topics: ["orquestracao-de-agentes-de-ia", "memoria-de-agentes-de-ia", "controle-de-agentes-de-ia", "pratica-fluxo-fixo-ou-agente"] },
+      ],
+    },
+    {
+      title: "MLOps, LLMOps e arquitetura de produção",
+      sections: [
+        { title: "Experimentos e registro de modelos", topics: ["rastrear-experimentos-com-mlflow", "registro-de-modelos", "governanca-de-modelos", "pratica-reproduzir-em-outro-ambiente"] },
+        { title: "Pipelines de dados e treino contínuo", topics: ["pipelines-de-treino", "feature-store", "ci-cd-e-treino-continuo", "pratica-reprocessar-sem-duplicar"] },
+        { title: "Servir modelos com Python e NestJS", topics: ["servir-modelos-com-fastapi", "topologia-nestjs-e-python", "operar-um-servico-de-modelo", "pratica-endpoint-de-previsao"] },
+        { title: "Inferência eficiente e capacidade", topics: ["batching-e-kv-cache", "onnx-e-vllm", "medir-inferencia", "pratica-achar-o-limite-do-servico"] },
+        { title: "Implantação, monitoramento e incidentes", topics: ["implantar-modelos", "drift-e-observabilidade-de-modelos", "qualidade-e-incidentes-em-ml", "pratica-simular-drift"] },
+        { title: "Segurança, privacidade e responsabilidade", topics: ["privacidade-de-dados-em-ml", "seguranca-de-sistemas-com-llm", "equidade-em-modelos", "pratica-bloqueios-de-release"] },
+      ],
+    },
+    {
+      title: "Especializações e pesquisa aplicada",
+      sections: [
+        { title: "Experimentação e inferência causal", topics: ["experimentos-ab", "inferencia-causal", "metodos-causais", "pratica-confundidor-simulado"] },
+        { title: "Modelagem probabilística e aprendizado online", topics: ["modelagem-bayesiana", "aprendizado-online", "incerteza-em-modelos", "pratica-taxa-de-falha-beta-binomial"] },
+        { title: "Aprendizado por reforço", topics: ["formulacao-do-aprendizado-por-reforco", "algoritmos-de-aprendizado-por-reforco", "avaliar-aprendizado-por-reforco", "pratica-agente-no-gymnasium"] },
+        { title: "Grafos e redes neurais geométricas", topics: ["grafos-para-ml", "redes-neurais-em-grafos", "predicao-em-grafos", "pratica-prever-links"] },
+        { title: "Modelos generativos e multimodais", topics: ["modelos-generativos", "modelos-multimodais", "avaliar-modelos-generativos", "pratica-busca-entre-imagem-e-texto"] },
+        { title: "Treino distribuído e reprodução de pesquisa", topics: ["memoria-no-treino-distribuido", "paralelismo-de-treino", "reproduzir-pesquisa-em-ml", "pratica-reproduzir-uma-tabela"] },
+      ],
+    },
+    {
+      title: "Projetos integradores",
+      sections: [
+        { topics: ["projeto-previsao-de-inatividade", "projeto-modelo-de-linguagem-de-laboratorio", "projeto-copiloto-de-documentacao", "projeto-operacao-na-aws-com-nestjs-e-python"] },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        { topics: ["cheat-sheet-de-machine-learning", "cheat-sheet-de-scikit-learn-e-pytorch", "cheat-sheet-de-llms-e-rag"] },
+      ],
+    },
+  ],
   "cybersec-devsecops": [
     { title: "Sistemas Operacionais", sections: [] },
     { title: "Redes de computadores", sections: [] },

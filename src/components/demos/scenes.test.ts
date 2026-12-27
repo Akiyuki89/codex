@@ -3,6 +3,13 @@ import { readText, textSlugs } from "@/content/texts";
 import { pieceHeight, stage, type Scene } from "./scene";
 import { scenes } from "./scenes";
 
+/** Textos em que cada animação aparece. Montado uma vez: são milhares de cenas e de textos. */
+const textsByScene = new Map<string, string[]>();
+for (const slug of textSlugs()) {
+  const ids = new Set([...readText(slug).matchAll(/```animacao\n(.+?)\n```/g)].map(([, id]) => id));
+  for (const id of ids) textsByScene.set(id, [...(textsByScene.get(id) ?? []), slug]);
+}
+
 describe.each(Object.entries(scenes) as [string, Scene][])("cena %s", (id, { pieces, frames }) => {
   const box = (places: Scene["frames"][number]["places"], piece: string) => {
     const [x, y] = places[piece];
@@ -42,7 +49,6 @@ describe.each(Object.entries(scenes) as [string, Scene][])("cena %s", (id, { pie
   });
 
   it("aparece em um único texto", () => {
-    const block = `\`\`\`animacao\n${id}\n\`\`\``;
-    expect(textSlugs().filter((slug) => readText(slug).includes(block))).toHaveLength(1);
+    expect(textsByScene.get(id) ?? []).toHaveLength(1);
   });
 });

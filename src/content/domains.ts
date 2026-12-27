@@ -129,12 +129,12 @@ export const domains: Record<DomainSlug, Domain> = {
     tracksLabel: "Temas",
     description: "Outras linguagens e áreas que ampliam o que você sabe fazer.",
     intro: [
-      "Programar bem também envolve assuntos fora da trilha principal. A matemática ajuda a raciocinar sobre problemas, e o tráfego pago mostra como um produto chega às pessoas.",
+      "Programar bem também envolve assuntos fora da trilha principal. A matemática ajuda a raciocinar sobre problemas, o machine learning ensina o computador a aprender com exemplos, e o tráfego pago mostra como um produto chega às pessoas.",
       "Aprender outra linguagem revela novas formas de pensar. Python é direta, C++ dá controle sobre a memória, Lua se encaixa dentro de outros programas, Go simplifica a concorrência, e Rust barra erros de memória antes de o programa rodar.",
     ],
     visual: "variantes",
     aliases: ["Variantes"],
-    keywords: ["linguagens", "matemática", "marketing", "complementar"],
+    keywords: ["linguagens", "matemática", "machine learning", "marketing", "complementar"],
   },
   "cybersec-devsecops": {
     slug: "cybersec-devsecops",

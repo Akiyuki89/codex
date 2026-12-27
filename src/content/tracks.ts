@@ -530,4 +530,15 @@ export const tracks: Record<TrackSlug, Track> = {
     aliases: ["Rust", "Rustlang", "Linguagem de programação Rust"],
     keywords: ["compilada", "ownership", "borrow checker", "cargo", "segurança de memória", "sistemas"],
   },
+  "machine-learning": {
+    slug: "machine-learning",
+    title: "Machine Learning",
+    domain: "variantes-do-programador",
+    description: "Como ensinar o computador com exemplos, em vez de regras.",
+    intro:
+      "Em vez de escrever cada regra à mão, você mostra exemplos, e o programa descobre o padrão. A trilha explica como isso funciona, quando vale a pena e onde costuma dar errado.",
+    prerequisites: ["python", "matematica"],
+    aliases: ["Machine Learning", "Aprendizado de máquina", "ML"],
+    keywords: ["inteligência artificial", "modelo", "dados", "treinamento", "previsão"],
+  },
 };
