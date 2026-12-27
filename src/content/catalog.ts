@@ -26,6 +26,7 @@ import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
 import { gcp } from "./concepts/gcp";
 import { graphql } from "./concepts/graphql";
+import { fastify } from "./concepts/fastify";
 import { express } from "./concepts/express";
 import { digitalocean } from "./concepts/digitalocean";
 import { nuxtjs } from "./concepts/nuxtjs";
@@ -117,6 +118,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...websocket,
   ...grpc,
   ...graphql,
+  ...fastify,
   ...express,
   ...digitalocean,
   ...nuxtjs,

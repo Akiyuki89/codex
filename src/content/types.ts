@@ -31,6 +31,7 @@ export const trackSlugs = [
   "nuxtjs",
   "nodejs",
   "express",
+  "fastify",
   "nestjs",
   "sass",
   "styled-components",

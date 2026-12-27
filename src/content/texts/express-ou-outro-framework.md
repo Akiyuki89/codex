@@ -42,7 +42,7 @@ terreno-ou-casa-express
 | --- | --- |
 | Está aprendendo como um servidor funciona | Express |
 | Tem um serviço pequeno, ou um projeto Express que funciona | Express |
-| Quer uma API com esquema em todas as rotas | Fastify |
+| Quer uma API com esquema em todas as rotas | [Fastify](/tecnologias/fastify) |
 | Tem um time grande e quer regras iguais para todos | [NestJS](/tecnologias/nestjs) |
 | Quer um site completo, com banco e login prontos | AdonisJS |
 | Vai rodar em Workers ou em mais de um ambiente | Hono |

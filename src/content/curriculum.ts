@@ -2105,6 +2105,112 @@ export const curriculum = {
       ],
     },
   ],
+  fastify: [
+    {
+      title: "Primeiros passos",
+      sections: [
+        { title: "O básico", topics: ["o-que-e-fastify", "primeiro-servidor-fastify", "fastify-ou-outro-framework"] },
+        { title: "Montar o projeto", topics: ["fastify-cli", "typescript-no-fastify"] },
+      ],
+    },
+    {
+      title: "Rotas",
+      sections: [
+        { title: "Endereços", topics: ["rotas-no-fastify", "parametros-de-rota-no-fastify"] },
+        { title: "Organizar e separar", topics: ["prefixos-de-rota-no-fastify", "restricoes-de-rota-no-fastify"] },
+      ],
+    },
+    {
+      title: "Pedido e resposta",
+      sections: [
+        { topics: ["objeto-request-do-fastify", "objeto-reply-do-fastify", "async-ou-reply-send"] },
+      ],
+    },
+    {
+      title: "Schemas",
+      sections: [
+        { title: "Entrada e saída", topics: ["json-schema-no-fastify", "validacao-no-fastify", "serializacao-no-fastify"] },
+        { title: "Ir além", topics: ["ajv-no-fastify", "schemas-compartilhados-no-fastify", "mensagens-de-validacao-no-fastify"] },
+        { title: "Tipos que saem do schema", topics: ["typebox-no-fastify", "zod-no-fastify"] },
+      ],
+    },
+    {
+      title: "Plugins",
+      sections: [
+        { title: "A ideia central", topics: ["plugins-do-fastify", "encapsulamento-no-fastify", "decorators-do-fastify", "fastify-plugin"] },
+        { title: "Montar o quebra-cabeça", topics: ["ordem-de-carregamento-no-fastify", "dependencias-entre-plugins-no-fastify", "autoload-no-fastify"] },
+      ],
+    },
+    {
+      title: "Ciclo de vida e hooks",
+      sections: [
+        { topics: ["ciclo-de-vida-no-fastify", "hooks-do-fastify", "hooks-de-resposta-no-fastify", "hooks-da-aplicacao-no-fastify"] },
+      ],
+    },
+    {
+      title: "Erros e logs",
+      sections: [
+        { title: "Quando algo falha", topics: ["erros-no-fastify", "formato-de-erro-no-fastify"] },
+        { title: "Saber o que aconteceu", topics: ["logs-no-fastify", "logs-em-producao-no-fastify"] },
+      ],
+    },
+    {
+      title: "Configuração, corpo e arquivos",
+      sections: [
+        { title: "Preparar", topics: ["configuracao-no-fastify"] },
+        { title: "Receber", topics: ["corpo-da-requisicao-no-fastify", "upload-no-fastify"] },
+        { title: "Entregar", topics: ["arquivos-e-paginas-no-fastify"] },
+      ],
+    },
+    {
+      title: "Banco de dados",
+      sections: [
+        { topics: ["banco-de-dados-no-fastify", "postgresql-no-fastify", "transacoes-no-fastify", "drizzle-no-fastify", "camadas-no-fastify"] },
+      ],
+    },
+    {
+      title: "Autenticação e autorização",
+      sections: [
+        { title: "Quem é você", topics: ["cookies-e-sessoes-no-fastify", "login-no-fastify", "jwt-no-fastify"] },
+        { title: "O que você pode", topics: ["fastify-auth", "autorizacao-no-fastify"] },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        { topics: ["helmet-no-fastify", "cors-no-fastify", "limite-de-requisicoes-no-fastify", "csrf-no-fastify"] },
+      ],
+    },
+    {
+      title: "API pronta para o uso",
+      sections: [
+        { title: "Contrato", topics: ["openapi-no-fastify"] },
+        { title: "Resposta na medida", topics: ["cache-e-compressao-no-fastify", "tempo-limite-no-fastify"] },
+        { title: "Tempo real", topics: ["sse-no-fastify", "websocket-no-fastify"] },
+      ],
+    },
+    {
+      title: "Testes e desempenho",
+      sections: [
+        { topics: ["testes-no-fastify", "testes-com-banco-no-fastify", "desempenho-no-fastify"] },
+      ],
+    },
+    {
+      title: "Ir para o ar",
+      sections: [
+        { title: "Manter de pé", topics: ["health-check-no-fastify", "encerramento-limpo-no-fastify"] },
+        { title: "Publicar", topics: ["proxy-reverso-no-fastify", "deploy-do-fastify", "fastify-serverless"] },
+      ],
+    },
+    {
+      title: "Migração, projeto e cheat sheet",
+      sections: [
+        { title: "Por dentro e migração", topics: ["como-o-fastify-funciona", "fastify-no-nestjs", "migrar-do-express-para-fastify", "migrar-do-fastify-4", "erros-comuns-no-fastify"] },
+        { title: "Projeto guiado", topics: ["projeto-api-da-padaria-com-fastify", "projeto-api-da-padaria-testes-e-deploy"] },
+        { title: "Cheat sheet", topics: ["cheat-sheet-de-fastify", "cheat-sheet-de-plugins-do-fastify"] },
+      ],
+    },
+  ],
   nestjs: [
     {
       title: "Fundamentos",

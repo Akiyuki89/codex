@@ -134,6 +134,17 @@ export const tracks: Record<TrackSlug, Track> = {
     aliases: ["Express", "ExpressJS", "Express 5"],
     keywords: ["rotas", "middleware", "API", "servidor", "Node.js"],
   },
+  fastify: {
+    slug: "fastify",
+    title: "Fastify",
+    domain: "back-end",
+    description: "Framework para APIs em Node.js com validação, plugins e registro de eventos já incluídos.",
+    intro:
+      "No Fastify, você descreve o formato dos dados uma vez, e ele confere o que entra e filtra o que sai. Aqui você começa pela primeira rota e termina com uma API em plugins, documentada, testada e no ar.",
+    prerequisites: ["nodejs", "javascript", "http"],
+    aliases: ["Fastify 5", "Fastify.js"],
+    keywords: ["schemas", "plugins", "hooks", "API", "Node.js"],
+  },
   nestjs: {
     slug: "nestjs",
     title: "NestJS",
