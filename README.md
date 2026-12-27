@@ -18,6 +18,7 @@ npm run dev        # http://localhost:3000
 | `npm run build` e `npm start` | Gera e serve a versão de produção |
 | `npm run lint` | ESLint |
 | `npm run typecheck` | Gera os tipos de rota e verifica o TypeScript |
+| `npm run navegacao` | Atualiza o menu depois de mudar o catálogo. O `dev` e o `build` já fazem isso |
 | `npm test` | Testes de busca, catálogo, curvas, busca binária e simulação |
 
 ## Publicar na Netlify
@@ -42,7 +43,7 @@ O programa segue do **básico ao avançado** e fica em `src/content/curriculum.t
 
 ```
 src/
-  app/                  rotas: /, /dominios (áreas), /tecnologias, /modulos, /conceitos, /indice-a-z e 404
+  app/                  rotas: /, /dominios (áreas), /tecnologias, /modulos, /conceitos, /indice-a-z, /sobre e 404
   content/              catálogo: única fonte da navegação, busca, destaques e páginas
     curriculum.ts       módulos, seções e tópicos, na ordem de estudo
     types.ts            slugs de áreas e tecnologias e formato de áreas, tecnologias e artigos
@@ -52,6 +53,8 @@ src/
     concepts/           artigos, agrupados por assunto
     catalog.ts          junta tudo e gera o índice da busca, servido em /busca.json
     navigation.ts       monta o menu e a trilha a partir do catálogo
+    navigation.generated.json  cópia pronta do menu, para o navegador; não edite à mão
+    index-a-z.ts        verbetes do índice, separados por letra
   components/diagrams/  SVGs e o registro que liga um id a um componente
   components/demos/     demonstrações interativas
   lib/                  lógica pura e testada
@@ -63,7 +66,7 @@ src/
 2. Em `src/content/concepts/`, abra o arquivo da tecnologia e acrescente um item com o mesmo slug como chave. Informe `track` para ligá-lo a uma tecnologia ou omita para um conceito geral da área. Trechos entre crases viram código, e `aliases` recebe siglas e nomes alternativos, usados na busca e no índice A–Z.
 3. Se criou um arquivo, importe-o em `src/content/catalog.ts` e inclua-o em `concepts`. Enquanto faltar um artigo, `npm run typecheck` acusa erro.
 4. Em `src/content/recaps/`, no arquivo da tecnologia ou da área, acrescente `## slug-do-artigo` e uma lista com o que lembrar dele, em uma a três frases. A página “Resumo do módulo”, que fecha cada módulo, se monta sozinha com esses textos. Sem o resumo, os testes e o build falham.
-5. Rode `npm test`. Os testes conferem slugs e links e **executam os exemplos em TypeScript e JavaScript**, comparando a saída com `example.result`.
+5. Rode `npm run navegacao`, que atualiza o menu, e depois `npm test`. Os testes conferem slugs e links e **executam os exemplos em TypeScript e JavaScript**, comparando a saída com `example.result`.
 
 Um artigo pode seguir as seções fixas, de “O que é” a “Erro comum”, ou ser um **texto livre** em Markdown. No texto livre, informe `authored: true` no lugar dos campos das seções fixas e escreva em `src/content/texts/<slug>.md`. Cada `##` vira uma seção e entra em “Nesta página”. O título vem do catálogo, então não use `#`. Listas, citações, tabelas, links e código com linguagem (```` ```ts ````) são formatados pelo site.
 

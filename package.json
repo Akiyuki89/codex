@@ -3,8 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "navegacao": "vitest run src/content/navigation.test.ts --update",
+    "predev": "npm run navegacao",
     "dev": "next dev",
+    "prebuild": "npm run navegacao",
     "build": "next build",
+    "prebuild:estatico": "npm run navegacao",
     "build:estatico": "CODEX_ESTATICO=1 next build",
     "start": "next start",
     "lint": "eslint",

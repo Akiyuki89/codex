@@ -48,7 +48,7 @@ const navModules = (modules: Module[]): NavModule[] =>
 
 /**
  * O menu e a trilha saem do catálogo: não há links para manter à mão.
- * Esta árvore vai em todas as páginas, então leva só o necessário.
+ * No navegador, use `navigation-tree.ts`: importar este arquivo levaria o catálogo inteiro junto.
  */
 export const navigation: NavArea[] = allDomains.map((domain) => ({
   slug: domain.slug,

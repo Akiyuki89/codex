@@ -2,14 +2,13 @@
 
 import { Menu, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import type { NavArea } from "@/content/navigation";
 import { SidebarNav } from "./sidebar-nav";
 
 /**
  * Usa <dialog> nativo: o navegador prende o foco, fecha com Escape e devolve
  * o foco ao botão que abriu.
  */
-export function Drawer({ areas }: { areas: NavArea[] }) {
+export function Drawer() {
   const dialog = useRef<HTMLDialogElement>(null);
   // O menu da gaveta repete o da lateral: só é montado na primeira vez que ela abre.
   const [mounted, setMounted] = useState(false);
@@ -51,7 +50,7 @@ export function Drawer({ areas }: { areas: NavArea[] }) {
         >
           <X size={20} aria-hidden="true" />
         </button>
-        {mounted && <SidebarNav areas={areas} onNavigate={close} />}
+        {mounted && <SidebarNav onNavigate={close} />}
       </dialog>
     </>
   );

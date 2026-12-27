@@ -5,6 +5,11 @@ export const ABOUT_PAGE = { label: "Sobre o CODEX", href: "/sobre" };
 /** Páginas que não pertencem a nenhuma área. */
 const loosePages = [INDEX_PAGE, ABOUT_PAGE];
 
+/** Página do índice que junta números e símbolos. */
+export const OTHER_LETTERS = "0-9";
+/** `a` vira “Letra A”. */
+export const letterLabel = (slug: string) => (slug === OTHER_LETTERS ? "0–9 e símbolos" : `Letra ${slug.toUpperCase()}`);
+
 const articleHref = (slug: string) => `/conceitos/${slug}`;
 
 interface Place {
@@ -54,6 +59,9 @@ export interface Crumb {
 
 export function crumbsFor(areas: NavArea[], pathname: string): Crumb[] {
   if (pathname === "/") return [{ label: "Visão geral" }];
+  if (pathname.startsWith(`${INDEX_PAGE.href}/`)) {
+    return [INDEX_PAGE, { label: letterLabel(pathname.slice(INDEX_PAGE.href.length + 1)) }];
+  }
   const loosePage = loosePages.find(({ href }) => href === pathname);
   if (loosePage) return [{ label: loosePage.label }];
 

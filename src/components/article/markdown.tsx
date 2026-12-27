@@ -82,7 +82,7 @@ function textOf(node: ReactNode): string {
 function Callout({ tone, title, children }: { tone: Tone; title: string; children: ReactNode }) {
   const { Icon, className, color } = callouts[tone];
   return (
-    <div data-aviso={tone} className={`flex gap-3.5 rounded-cartao border p-5 ${className}`}>
+    <div data-aviso={tone} className={`flex min-w-0 gap-3.5 rounded-cartao border p-5 ${className}`}>
       <Icon size={21} aria-hidden="true" className={`mt-1 shrink-0 ${color}`} />
       <div className="min-w-0 flex-1 space-y-3">
         {title && <p className="font-bold text-texto">{title}</p>}

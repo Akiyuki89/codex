@@ -4,7 +4,6 @@ import { Footer } from "@/components/shell/footer";
 import { Sidebar } from "@/components/shell/sidebar";
 import { Topbar } from "@/components/shell/topbar";
 import { author } from "@/content/about";
-import { navigation } from "@/content/navigation";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -28,12 +27,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Ir para o conteúdo
         </a>
         <div className="flex min-h-dvh">
-          <Sidebar areas={navigation} />
+          <Sidebar />
           <div className="min-w-0 flex-1">
-            <Topbar areas={navigation} />
+            <Topbar />
             <main id="conteudo" tabIndex={-1} className="px-(--margem) pb-7 outline-none">
               <div className="pt-4 lg:hidden">
-                <Breadcrumb areas={navigation} />
+                <Breadcrumb />
               </div>
               {children}
             </main>

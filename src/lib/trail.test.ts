@@ -9,6 +9,8 @@ describe("trilha de navegação", () => {
     ["/", ["Visão geral"]],
     ["/indice-a-z", ["Índice A–Z"]],
     ["/sobre", ["Sobre o CODEX"]],
+    ["/indice-a-z/b", ["Índice A–Z", "Letra B"]],
+    ["/indice-a-z/0-9", ["Índice A–Z", "0–9 e símbolos"]],
     ["/nao-existe", ["Página não encontrada"]],
     ["/dominios/ci-cd", ["CI/CD"]],
     ["/tecnologias/javascript", ["Fundamentos da Programação", "JavaScript"]],

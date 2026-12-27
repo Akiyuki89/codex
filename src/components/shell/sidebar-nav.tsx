@@ -22,7 +22,7 @@ import {
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import type { NavArea } from "@/content/navigation";
+import { navigationTree } from "@/content/navigation-tree";
 import type { DomainSlug } from "@/content/types";
 import { ABOUT_PAGE, findPlace, INDEX_PAGE } from "@/lib/trail";
 import { LogoMark } from "./logo";
@@ -49,15 +49,14 @@ const footerLinks = [
 ];
 
 interface SidebarNavProps {
-  areas: NavArea[];
   /** Recolhe para um trilho de ícones abaixo de 1280 px. */
   collapsible?: boolean;
   onNavigate?: () => void;
 }
 
-export function SidebarNav({ areas, collapsible = false, onNavigate }: SidebarNavProps) {
+export function SidebarNav({ collapsible = false, onNavigate }: SidebarNavProps) {
   const pathname = usePathname();
-  const place = findPlace(areas, pathname);
+  const place = findPlace(navigationTree, pathname);
   const currentArea = place?.area.slug;
 
   // Só uma área fica aberta. A escolha manual vale até a próxima navegação,
@@ -87,7 +86,7 @@ export function SidebarNav({ areas, collapsible = false, onNavigate }: SidebarNa
 
       <nav aria-label="Biblioteca" className="py-4">
         <ul className="space-y-1">
-          {areas.map((area) => {
+          {navigationTree.map((area) => {
             const Icon = icons[area.slug];
             const isCurrent = area.slug === currentArea;
             const isOpen = area.slug === openArea;
@@ -167,7 +166,7 @@ export function SidebarNav({ areas, collapsible = false, onNavigate }: SidebarNa
                 title={collapsible ? pageLabel : undefined}
                 aria-current={pathname === href ? "page" : undefined}
                 className={`flex h-11 items-center gap-3 rounded-lg border border-linha text-[14.5px] font-semibold hover:border-verde ${
-                  pathname === href ? "text-verde" : ""
+                  pathname.startsWith(href) ? "text-verde" : ""
                 } ${collapsible ? "justify-center xl:justify-start xl:pl-[9px]" : "pl-[9px]"}`}
               >
                 <Icon size={20} strokeWidth={1.7} aria-hidden="true" className="shrink-0" />

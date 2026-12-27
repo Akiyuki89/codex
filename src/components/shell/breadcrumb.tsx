@@ -3,11 +3,11 @@
 import { House } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import type { NavArea } from "@/content/navigation";
+import { navigationTree } from "@/content/navigation-tree";
 import { crumbsFor, type Crumb } from "@/lib/trail";
 
-export function Breadcrumb({ areas }: { areas: NavArea[] }) {
-  const crumbs: Crumb[] = [{ label: "Biblioteca", href: "/" }, ...crumbsFor(areas, usePathname())];
+export function Breadcrumb() {
+  const crumbs: Crumb[] = [{ label: "Biblioteca", href: "/" }, ...crumbsFor(navigationTree, usePathname())];
 
   return (
     <nav aria-label="Trilha de navegação" className="min-w-0">
