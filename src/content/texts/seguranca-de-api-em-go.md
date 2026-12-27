@@ -66,12 +66,12 @@ true
 ```
 
 - Guarde o **resumo** do token. Se o banco vazar, os tokens não vazam juntos.
-- Aqui o `sha256` serve, porque o token já é longo e sorteado. Não há o que adivinhar.
+- Aqui o `sha256` serve, porque o token já é longo e sorteado. Não há o que adivinhar. Para um token que carrega os dados dentro, veja [JWT](/conceitos/jwt-no-go).
 - O `==` para na primeira letra diferente, e o tempo de resposta conta quantas letras acertaram. O **`ConstantTimeCompare`** demora sempre o mesmo.
 
 ## Pedidos que vêm de outro site
 
-Se a sua API usa **cookies**, uma página maliciosa pode fazer o navegador da Ana mandar um pedido em nome dela. É o ataque *CSRF*. Desde o Go 1.25, a proteção vem pronta:
+Se a sua API usa **cookies**, uma página maliciosa pode fazer o navegador da Ana mandar um pedido em nome dela. É o ataque *CSRF*. (Liberar a leitura para outro site é outro assunto: o [CORS](/conceitos/cors-no-go).) Desde o Go 1.25, a proteção vem pronta:
 
 ```go
 package main
@@ -145,14 +145,14 @@ func main() {
 true true true false false true
 ```
 
-Barrado, responda **429**. Em produção, limpe de vez em quando os clientes sumidos, ou o map cresce sem fim. Com vários servidores, a conta precisa morar num lugar comum, como o Redis.
+Barrado, responda **429**. Em produção, limpe de vez em quando os clientes sumidos, ou o map cresce sem fim. Com vários servidores, a conta precisa morar num lugar comum, como o Redis: veja [Redis em Go](/conceitos/redis-no-go).
 
 ## Lista de conferência
 
 - [ ] HTTPS na frente de tudo.
 - [ ] [Prazos](/conceitos/timeouts-e-encerramento-gracioso) no servidor e limite no tamanho do corpo.
 - [ ] Consultas com [parâmetros](/conceitos/consultas-no-go), nunca texto colado.
-- [ ] Cookie com `HttpOnly`, `Secure` e `SameSite`.
+- [ ] Cookie com `HttpOnly`, `Secure` e `SameSite`, como em [cookies e sessões](/conceitos/cookies-e-sessoes-no-go).
 - [ ] Nome de arquivo vindo de fora passa pelo [os.Root](/conceitos/arquivos-no-go).
 - [ ] Segredos fora do código e dos registros.
 - [ ] [govulncheck](/conceitos/linters-e-govulncheck) na integração contínua.

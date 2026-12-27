@@ -186,4 +186,4 @@ O `go fix` só sugere o que existe na versão escrita no `go.mod`. Quer a novida
 
 > [!atencao] Aposentar uma função sua
 >
-> Se você mantém um pacote, a marca `//go:fix inline` em cima de uma função velha, cujo corpo só chama a nova, faz o `go fix` dos **seus usuários** trocar uma pela outra. A migração deles vira um comando.
+> Se você mantém um pacote, a marca `//go:fix inline` em cima de uma função velha, cujo corpo só chama a nova, faz o `go fix` dos **seus usuários** trocar uma pela outra. A migração deles vira um comando. E dá para [escrever a sua própria conferência](/conceitos/ast-no-go).

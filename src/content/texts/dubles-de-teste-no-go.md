@@ -148,7 +148,7 @@ func main() {
 true false
 ```
 
-No programa de verdade, `Agora: time.Now`. (Para testar esperas e prazos, veja o [synctest](/conceitos/synctest-no-go).)
+No programa de verdade, `Agora: time.Now`. Para interfaces grandes, há os [dublês gerados](/conceitos/mocks-gerados-no-go). (Para testar esperas e prazos, veja o [synctest](/conceitos/synctest-no-go).)
 
 > [!nao] Dublê de tudo
 >
@@ -156,4 +156,4 @@ No programa de verdade, `Agora: time.Now`. (Para testar esperas e prazos, veja o
 
 > [!atencao] O banco falso mente
 >
-> Um map não tem chave repetida recusada, nem transação, nem ordem de colunas. Para a camada que fala com o banco, teste com um **banco de verdade**, descartável. O [Testcontainers](/conceitos/testcontainers) sobe um PostgreSQL só para o teste.
+> Um map não tem chave repetida recusada, nem transação, nem ordem de colunas. Para a camada que fala com o banco, teste com um **banco de verdade**, descartável. O [Testcontainers](/conceitos/testcontainers) sobe um PostgreSQL só para o teste. O passo a passo está em [testes com banco](/conceitos/testes-com-banco-no-go).

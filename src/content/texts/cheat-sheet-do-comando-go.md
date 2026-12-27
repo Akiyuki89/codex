@@ -11,7 +11,9 @@
 | Compilar | `go build -o loja .` |
 | Instalar uma ferramenta | `go install pacote@latest` |
 | Ver a versão e as variáveis | `go version`, `go env` |
-| Ler a documentação | `go doc strings.Cut` |
+| Ler a [documentação](/conceitos/comentarios-e-documentacao-no-go) | `go doc strings.Cut` |
+| Ler o código da função | `go doc -src strings.Cut` |
+| Abrir o manual no navegador | `go doc -http` |
 
 ## Dependências
 
@@ -22,6 +24,7 @@
 | Só correções | `go get -u=patch ./...` |
 | Remover | `go get pacote@none` |
 | Limpar o `go.mod` | `go mod tidy` |
+| Só ver o que mudaria | `go mod tidy -diff` |
 | Por que isto está aqui? | `go mod why pacote` |
 | Há versão mais nova? | `go list -m -u all` |
 | Registrar uma ferramenta | `go get -tool pacote` |
@@ -45,16 +48,24 @@ Mais em [dependências](/conceitos/dependencias-no-go) e [versionamento](/concei
 | Medir velocidade | `go test -bench=. -benchmem` |
 | [Fuzzing](/conceitos/fuzzing-no-go) | `go test -fuzz=FuzzX -fuzztime=30s` |
 | Ordem embaralhada | `go test -shuffle=on ./...` |
+| Pular os demorados | `go test -short ./...` |
+| Com os de [integração](/conceitos/testes-de-integracao-no-go) | `go test -tags integracao ./...` |
+| Regravar os [golden files](/conceitos/golden-files-no-go) | `go test -update .`, se o seu teste criou essa opção |
+| Cobertura do programa rodando | `go build -cover`, rodar com `GOCOVERDIR=cob`, `go tool covdata percent -i=cob` |
 
 ## Cuidar do código
 
 | Quero | Digito |
 | --- | --- |
 | Formatar | `gofmt -w .` |
+| Só listar os sem formato | `gofmt -l .` |
+| Trocar uma chamada em todo lugar | `gofmt -r 'a.Velho(x) -> a.Novo(x)' -w .` |
 | Procurar enganos | `go vet ./...` |
+| Com uma [regra sua](/conceitos/ast-no-go) | `go vet -vettool=./minha-regra ./...` |
 | Modernizar | `go fix ./...` |
 | Gerar código | `go generate ./...` |
 | Falhas de segurança | `govulncheck ./...` |
+| No executável já pronto | `govulncheck -mode=binary programa` |
 
 ## Entregar
 
@@ -66,6 +77,8 @@ Mais em [dependências](/conceitos/dependencias-no-go) e [versionamento](/concei
 | Gravar a versão | `-ldflags="-X main.versao=1.0.0"` |
 | Com etiqueta | `go build -tags integracao` |
 | Ver como foi feito | `go version -m programa` |
+| Com um [perfil de uso](/conceitos/pgo-no-go) | `default.pgo` na pasta da `main`, ou `go build -pgo=cpu.pprof` |
+| Ensaiar um [lançamento](/conceitos/goreleaser-no-go) | `goreleaser release --snapshot --clean` |
 
 Mais em [compilar para outros sistemas](/conceitos/cross-compile-no-go).
 
@@ -77,7 +90,8 @@ Mais em [compilar para outros sistemas](/conceitos/cross-compile-no-go).
 | Quem pede memória | `go test -bench=. -memprofile=mem.prof` |
 | Abrir o perfil | `go tool pprof -http=: cpu.prof` |
 | De um servidor no ar | `go tool pprof http://127.0.0.1:6060/debug/pprof/heap` |
-| O que vai para o heap | `go build -gcflags=-m` |
+| O que vai para o heap, e o que foi [embutido](/conceitos/inlining-no-go) | `go build -gcflags=-m` |
+| As [instruções](/conceitos/assembly-no-go) de uma função | `go tool objdump -s 'main.Somar$' programa` |
 | Linha do tempo | `go tool trace trace.out` |
 | Passo a passo | `dlv debug` |
 
@@ -91,6 +105,8 @@ Mais em [compilar para outros sistemas](/conceitos/cross-compile-no-go).
 | `GOPRIVATE` | Endereços que não devem ir ao serviço público |
 | `GOTOOLCHAIN` | Qual versão do Go usar |
 | `GODEBUG` | Ajustes de investigação, como `gctrace=1` |
+| `GOCOVERDIR` | Pasta em que o programa compilado com `-cover` grava a cobertura |
+| `GOEXPERIMENT` | Liga recursos ainda em experiência, como o pacote `simd` |
 
 ## Um dia de trabalho
 

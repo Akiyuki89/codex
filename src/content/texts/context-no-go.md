@@ -105,7 +105,7 @@ Você raramente escreve o `select`. Basta **passar adiante**: `http.NewRequestWi
 
 ## Valores: com parcimônia
 
-`context.WithValue` pendura um dado, como o número do pedido para os registros. Use só para o que **acompanha** o pedido. Se a função precisa do dado para trabalhar, ele é um parâmetro.
+`context.WithValue` pendura um dado, como o número do pedido para os registros. Use só para o que **acompanha** o pedido. Se a função precisa do dado para trabalhar, ele é um parâmetro. O jeito seguro de criar a chave está em [valores no context](/conceitos/valores-no-context-go).
 
 ```go
 type chave struct{} // um tipo só seu evita conflito de nomes

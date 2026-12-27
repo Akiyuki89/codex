@@ -136,6 +136,8 @@ A falha também pode estar **no próprio Go**, em `net/http` ou `crypto/tls`. Ne
 
 ## Na esteira
 
+Está tudo num arquivo pronto em [integração contínua](/conceitos/ci-para-projetos-go):
+
 - [ ] `gofmt -l .` vazio.
 - [ ] `go vet ./...`.
 - [ ] `golangci-lint run`.

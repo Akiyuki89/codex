@@ -104,6 +104,8 @@ strconv.Atoi: parsing "quarenta": invalid syntax
 - **`Itoa`**: do inteiro para o texto.
 - **`ParseFloat`**, **`ParseBool`**: os outros casos.
 
+Bases, limites e moeda estão em [conversões e strconv](/conceitos/conversoes-e-strconv-no-go).
+
 > [!nao] string(65) não vira "65"
 >
 > A conversão direta de inteiro para `string` entende o número como **código de uma letra**, e o resultado seria `"A"`. O `go vet` avisa desse engano.

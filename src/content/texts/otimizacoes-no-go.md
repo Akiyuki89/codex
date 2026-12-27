@@ -134,7 +134,7 @@ go version -m app | grep pgo
     build    -pgo=/home/ana/otimizacoes-no-go/cmd/app/default.pgo
 ```
 
-A equipe do Go fala em ganhos de **2 a 14%** de CPU, conforme o programa. É pouco esforço, sem mudar uma linha.
+A equipe do Go fala em ganhos de **2 a 14%** de CPU, conforme o programa. É pouco esforço, sem mudar uma linha. Como colher o perfil em produção está em [PGO](/conceitos/pgo-no-go).
 
 > [!sim] Renove o perfil de vez em quando
 >

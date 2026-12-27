@@ -154,4 +154,4 @@ A função `TestMain(m *testing.M)` roda antes de todos os testes do pacote. Ser
 
 > [!atencao] Cobertura do programa inteiro
 >
-> `go build -cover` gera um executável que registra o que rodou. Rode o seu [teste de ponta a ponta](/conceitos/testes-e2e) contra ele, com `GOCOVERDIR` apontando para uma pasta, e veja o que nem o uso real alcançou.
+> `go build -cover` gera um executável que registra o que rodou. Rode o seu [teste de ponta a ponta](/conceitos/testes-e2e) contra ele, com `GOCOVERDIR` apontando para uma pasta, e veja o que nem o uso real alcançou. Há um exemplo em [testes de integração](/conceitos/testes-de-integracao-no-go).

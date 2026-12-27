@@ -157,6 +157,8 @@ Repare: o corpo de entrada é uma struct **diferente** da `Livro`. Assim, ningu�
 | 422 | Li, e os [valores não servem](/conceitos/validacao-de-entrada-no-go) |
 | 500 | A culpa é nossa |
 
+A lista ficou grande? Veja [paginação](/conceitos/paginacao-no-go). Outros times vão usar a API? Descreva-a com [OpenAPI](/conceitos/openapi-no-go).
+
 > [!nao] Mandar o erro cru para o cliente
 >
 > `falhar(w, 500, err.Error())` pode contar o nome da tabela, o caminho do arquivo ou a consulta. Registre o erro completo no [log](/conceitos/slog-no-go) e responda “erro interno”.

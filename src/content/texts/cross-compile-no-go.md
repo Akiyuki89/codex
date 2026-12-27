@@ -121,7 +121,7 @@ As mensagens de `panic` continuam com arquivo e linha.
 
 > [!sim] Uma ferramenta para publicar
 >
-> Para gerar todos os sistemas, compactar e criar a página de versão, muita gente usa o GoReleaser. Ele chama o mesmo `go build` desta página.
+> Para gerar todos os sistemas, compactar e criar a página de versão, muita gente usa o GoReleaser. Veja [como configurar](/conceitos/goreleaser-no-go). Ele chama o mesmo `go build` desta página.
 
 > [!nao] Testar só no seu sistema
 >

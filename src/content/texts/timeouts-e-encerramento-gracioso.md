@@ -124,7 +124,7 @@ Fechar banco e filas
 O programa termina
 ```
 
-O Docker e o Kubernetes mandam **SIGTERM**, esperam (10 e 30 segundos, por padrão) e depois matam à força. O seu prazo precisa caber dentro do deles.
+O Docker e o Kubernetes mandam **SIGTERM**, esperam (10 e 30 segundos, por padrão) e depois matam à força. O seu prazo precisa caber dentro do deles. Os outros avisos do sistema estão em [sinais](/conceitos/sinais-no-go).
 
 > [!nao] log.Fatal no meio
 >

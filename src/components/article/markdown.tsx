@@ -33,6 +33,7 @@ const languages: Record<string, CodeLanguage> = {
   c: "C",
   go: "Go",
   rust: "Rust",
+  lua: "Lua",
   vue: "Vue",
   toml: "TOML",
   csv: "CSV",

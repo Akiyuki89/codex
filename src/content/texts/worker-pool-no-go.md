@@ -117,7 +117,7 @@ O [errgroup com SetLimit](/conceitos/errgroup-no-go) é isso, pronto e com erros
 
 ## Limitar por tempo
 
-“No máximo 10 por **segundo**” é outra coisa: não importa quantos rodam juntos, e sim o ritmo. Para isso existe o módulo `golang.org/x/time/rate`, com `rate.NewLimiter` e o método `Wait(ctx)`.
+“No máximo 10 por **segundo**” é outra coisa: não importa quantos rodam juntos, e sim o ritmo. Para isso existe o módulo `golang.org/x/time/rate`, com `rate.NewLimiter` e o método `Wait(ctx)`. O exemplo completo está em [rate limiting](/conceitos/rate-limiting-no-go).
 
 > [!nao] O trabalhador que morre
 >

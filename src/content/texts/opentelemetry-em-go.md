@@ -166,7 +166,7 @@ Jaeger ou Tempo para traces, Prometheus para métricas
 Grafana, para ver
 ```
 
-Troque o exportador de memória pelo `otlptracegrpc`, e o `WithSyncer` por `WithBatcher`, que envia em lotes. O endereço vem da variável `OTEL_EXPORTER_OTLP_ENDPOINT`. O nome do serviço, de `OTEL_SERVICE_NAME`.
+Troque o exportador de memória pelo `otlptracegrpc`, e o `WithSyncer` por `WithBatcher`, que envia em lotes. O endereço vem da variável `OTEL_EXPORTER_OTLP_ENDPOINT`. O nome do serviço, de `OTEL_SERVICE_NAME`. Só precisa de números e gráficos? Veja [Prometheus](/conceitos/prometheus-em-go).
 
 > [!sim] O número da viagem no registro
 >

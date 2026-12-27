@@ -118,4 +118,4 @@ Desde o **Go 1.26**, o coletor padrão é o ***Green Tea***. Ele varre a memóri
 
 > [!atencao] Coletor de lixo não evita vazamento
 >
-> Um map global que só cresce, ou uma [goroutine presa](/conceitos/vazamento-de-goroutines), continua **em uso** aos olhos dele. Se alguém aponta, não é lixo.
+> Um map global que só cresce, ou uma [goroutine presa](/conceitos/vazamento-de-goroutines), continua **em uso** aos olhos dele. Se alguém aponta, não é lixo. A exceção é o [ponteiro fraco](/conceitos/weak-e-unique-no-go).

@@ -727,3 +727,386 @@
 - Os comandos estão agrupados pelo que você quer fazer.
 - `./...` quer dizer “este pacote e todos abaixo”.
 - go help mostra a ajuda de qualquer um.
+
+## comentarios-e-documentacao-no-go
+- O comentário colado acima de um nome é a documentação dele, sem ferramenta extra.
+- A primeira frase começa com o próprio nome e diz o que ele faz.
+- O comando go doc mostra o manual no terminal, da biblioteca padrão e do seu código.
+- Um nome entre colchetes no comentário vira link para aquele nome.
+
+## escopo-e-sombra-no-go
+- Um nome vale das chaves em que nasceu para dentro.
+- Criar o mesmo nome num bloco interno faz sombra no de fora, e o Go permite.
+- O caso que mais machuca é o err que nasce de novo dentro de um if.
+- Cada volta do for tem a sua própria variável desde o Go 1.22.
+
+## conversoes-e-strconv-no-go
+- Entre números, a conversão é explícita e nunca falha: ela corta o que não cabe.
+- De texto para número pode falhar, e por isso volta um erro junto.
+- Itoa e Atoi cuidam do int; as funções Parse e Format cuidam do resto.
+- string(n) não escreve o número: devolve a letra que tem aquele código.
+
+## operadores-no-go
+- Divisão entre inteiros descarta o resto; o operador % devolve só ele.
+- && e || param assim que a resposta está decidida.
+- Os operadores de bit tratam o número como uma fileira de interruptores.
+- Não há operador ternário nem potência: use if e math.Pow.
+
+## ordenacao-no-go
+- slices.Sort resolve números e textos; slices.SortFunc aceita o seu critério.
+- A função de comparar devolve negativo, zero ou positivo.
+- SortStableFunc mantém a ordem de chegada dos empatados.
+- Textos com acento pedem um comparador do idioma, do módulo x/text.
+
+## heap-e-listas-no-go
+- O heap entrega sempre o item mais urgente, sem ordenar a lista inteira.
+- Você ensina o heap com cinco métodos: Len, Less, Swap, Push e Pop.
+- Chame heap.Push e heap.Pop, nunca os métodos direto.
+- A lista encadeada serve para mover itens no meio; para o resto, slice.
+
+## metodos-como-valores-no-go
+- Sem os parênteses, ana.Saudar é uma função que já sabe quem é a Ana.
+- Com o nome do tipo na frente, Pessoa.Saudar pede a pessoa como primeiro argumento.
+- O receptor por valor é copiado no momento em que você guarda o método.
+- Um tipo função também pode ter métodos, e assim cumprir uma interface.
+
+## stringer-no-go
+- Quem tem o método String() string escolhe como aparece no Println.
+- O fmt procura esse método sozinho, pela interface fmt.Stringer.
+- Para o JSON e as chaves de map, o método é MarshalText.
+- Imprimir a si mesmo dentro do String dá uma volta sem fim.
+
+## tipos-fechados-no-go
+- Quando cada opção tem dados diferentes, uma struct para cada uma evita campos vazios.
+- Um método com letra minúscula na interface impede que outros pacotes a cumpram.
+- O type switch trata cada opção e já entrega os dados certos.
+- O compilador não avisa se faltou um caso: ponha um default que grita.
+
+## menos-if-err-no-go
+- A repetição costuma indicar que falta uma função no meio do caminho.
+- Um tipo pode guardar o primeiro erro e ignorar os passos seguintes.
+- Passos iguais cabem numa lista percorrida por um for.
+- Nenhuma dessas formas esconde o erro: todas o devolvem no fim.
+
+## erros-em-goroutines-no-go
+- O retorno de uma função chamada com go é jogado fora, com erro e tudo.
+- Quem quer a notícia cria um caminho: channel, posição num slice ou errgroup.
+- Um panic numa goroutine derruba o programa inteiro.
+- O recover só vale na mesma goroutine em que o panic aconteceu.
+
+## erros-em-apis-no-go
+- O miolo do programa devolve erros seus, sem saber o que é HTTP.
+- Um único ponto traduz cada erro para um status.
+- O erro inesperado vira 500 com uma frase neutra, e o detalhe vai para o registro.
+- O formato problem+json dá aos clientes um corpo de erro padronizado.
+
+## inferencia-de-tipos-no-go
+- O Go deduz os tipos olhando os argumentos que você passou.
+- Se o tipo só aparece no retorno, não há pista: escreva entre colchetes.
+- Tipos genéricos, como Caixa[T], sempre pedem os colchetes; uma função que cria a caixa os dispensa.
+- O par S ~[]E, E any aceita uma lista com nome próprio e devolve o mesmo tipo.
+
+## estruturas-genericas-no-go
+- Um conjunto é um map cujas chaves são os itens e cujos valores não ocupam nada.
+- Um cache LRU junta um map, para achar, e uma lista, para saber quem é o mais antigo.
+- A restrição comparable é exigida porque os itens viram chave de map.
+- Diga na documentação se a estrutura pode ser usada por várias goroutines.
+
+## restricoes-avancadas-no-go
+- Uma restrição pode ter parâmetro e falar do próprio tipo que está sendo restringido.
+- Desde o Go 1.26, um tipo genérico pode citar a si mesmo nos próprios colchetes.
+- Quando o método é por ponteiro, use dois parâmetros: o tipo e o ponteiro dele.
+- Se a assinatura ficou difícil de ler, uma interface comum talvez resolva.
+
+## filtrar-mapear-e-reduzir-no-go
+- Filtrar escolhe, mapear transforma e reduzir junta tudo num valor só.
+- A biblioteca padrão não traz essas três; cada uma cabe em poucas linhas.
+- Com iteradores, os itens passam um a um, sem listas no meio do caminho.
+- Um for com if costuma ser mais claro quando há uma ou duas etapas.
+
+## iter-pull-no-go
+- No range, o iterador empurra os itens; com iter.Pull, você puxa.
+- Ele devolve duas funções: next, que dá o próximo, e stop, que encerra.
+- Sirva-se dele para andar em dois iteradores ao mesmo tempo.
+- Escreva defer stop() logo depois, ou a limpeza do iterador pode não acontecer.
+
+## sync-cond-no-go
+- O Cond junta uma trava e uma lista de quem está dormindo.
+- Wait solta a trava enquanto dorme e a pega de volta ao acordar.
+- Confira a condição num for, porque acordar não garante que ela valha.
+- Para avisar uma única vez, fechar um channel costuma ser melhor.
+
+## valores-no-context-go
+- O context carrega dados que acompanham o pedido, como o número dele e quem o fez.
+- A chave é um tipo só seu, com letra minúscula, para ninguém colidir.
+- Duas funções, uma que põe e outra que lê, escondem a chave do resto do código.
+- O que a função precisa para trabalhar é parâmetro, e não valor escondido.
+
+## semaforo-no-go
+- Semáforo é um contador de vagas: entra quem encontra lugar, e os outros esperam.
+- Com vagas iguais, um channel com buffer basta.
+- O semaphore.Weighted aceita pesos: tarefa pesada ocupa mais vagas.
+- Adquirir recebe um context, e por isso a espera pode ter prazo.
+
+## rate-limiting-no-go
+- O limitador guarda fichas num balde, que recebe novas num ritmo constante.
+- O ritmo é a média permitida; o tamanho do balde é a folga para rajadas.
+- Allow recusa na hora, Wait espera a vez, Reserve diz quanto falta.
+- Quem recebe pedidos usa Allow; quem faz pedidos a outros usa Wait.
+
+## fan-out-e-fan-in-no-go
+- Fan-out é repartir uma fila entre vários ajudantes; fan-in é juntar as saídas numa só.
+- Para juntar channels, uma goroutine por entrada e um WaitGroup que fecha a saída.
+- Para manter a ordem, cada resposta vai para a posição da sua pergunta.
+- Para ficar com a primeira, dispare todas e cancele o resto.
+
+## singleflight-no-go
+- Pedidos com a mesma chave, ao mesmo tempo, dividem uma única execução.
+- Não é cache: assim que a resposta chega, o próximo pedido busca de novo.
+- Fica bem na frente de um cache, no momento em que um item vence.
+- O erro também é dividido entre todos os que esperavam.
+
+## csv-no-go
+- O pacote encoding/csv entende aspas e vírgulas dentro do campo; o strings.Split não.
+- Read devolve uma linha por vez, e io.EOF no fim.
+- Todo campo chega como texto: converter e conferir é com você.
+- Ao gravar, chame Flush e depois Error.
+
+## regexp-no-go
+- Uma expressão regular descreve a forma do texto que você procura.
+- Compile uma vez, numa variável do pacote, e use quantas vezes quiser.
+- Parênteses separam os pedaços que você quer extrair.
+- O tempo cresce em linha reta com o texto: não há padrão que trave o servidor.
+
+## text-template-no-go
+- O modelo é um texto comum, com ações entre chaves duplas.
+- O ponto é o dado do momento, e muda dentro de um range.
+- Os traços junto das chaves comem os espaços e as linhas em branco.
+- Para HTML, use html/template: o de texto não protege contra código malicioso.
+
+## os-exec-no-go
+- Cada argumento vai separado: não há shell no meio, e por isso não há injeção.
+- Output traz a saída; o ExitError traz o código e o que o programa reclamou.
+- CommandContext encerra o programa quando o prazo acaba.
+- Nada de barra vertical, asterisco ou til: quem entende isso é o shell.
+
+## sinais-no-go
+- Um sinal é um aviso curto que o sistema manda a um programa.
+- Sem tratamento, Ctrl+C e SIGTERM encerram na hora, sem rodar os defers.
+- signal.NotifyContext transforma o sinal no cancelamento de um context.
+- SIGKILL não se ouve: por isso o encerramento precisa ser rápido.
+
+## tcp-e-udp-no-go
+- TCP é uma conversa: chega tudo, em ordem, ou você fica sabendo que caiu.
+- UDP é um bilhete: chega rápido, ou não chega, e ninguém avisa.
+- No servidor, um Accept em laço e uma goroutine por conexão.
+- TCP entrega bytes, não mensagens: você decide onde uma termina.
+
+## criptografia-no-go
+- O hash mostra se algo mudou; ele não esconde nada nem prova quem mandou.
+- O HMAC prova que veio de alguém com a mesma chave.
+- O AES-GCM esconde o conteúdo e percebe se mexeram nele.
+- A assinatura prova o autor a quem só tem a chave pública.
+
+## paginacao-no-go
+- Toda lista precisa de um limite, mesmo que hoje ela seja curta.
+- Por número de página, itens novos fazem a lista andar, e alguém se repete.
+- Por cursor, o cliente diz qual foi o último que viu, e a lista continua dali.
+- Peça um item a mais do que vai mostrar: se ele vier, há próxima página.
+
+## upload-de-arquivos-no-go
+- Ponha um limite no corpo antes de ler qualquer coisa.
+- Leia em fluxo com MultipartReader, da rede direto para o destino.
+- Descubra o tipo pelos primeiros bytes, e não pelo que o cliente declarou.
+- O nome do arquivo é do cliente: guarde-o como texto e invente outro para o disco.
+
+## openapi-no-go
+- OpenAPI é um arquivo que descreve cada rota, o que entra e o que sai.
+- Com o contrato primeiro, a ferramenta gera a interface que o seu servidor cumpre.
+- Mudou o contrato, o código que ficou para trás não compila.
+- Com o código primeiro, o arquivo é gerado a partir dos seus tipos.
+
+## cookies-e-sessoes-no-go
+- O cookie leva só um número sorteado; os dados ficam no servidor.
+- HttpOnly, Secure e SameSite são os três atributos que não podem faltar.
+- Sair é apagar a sessão no servidor, e não só o cookie.
+- Ao entrar, sorteie um número novo; nunca aproveite o que já veio.
+
+## jwt-no-go
+- O JWT leva os dados do usuário e uma assinatura que prova que ninguém mexeu.
+- Os dados não são secretos: qualquer pessoa com o token consegue ler.
+- Ao conferir, diga qual algoritmo, qual emissor e qual destino você aceita.
+- Um token emitido vale até vencer; por isso, prazos curtos.
+
+## cors-no-go
+- CORS é uma regra do navegador; o curl e outros servidores não ligam para ela.
+- A permissão vai em cabeçalhos da resposta, um deles com a origem liberada.
+- Antes de certos pedidos, o navegador manda um OPTIONS para perguntar.
+- Compare a origem com uma lista exata, e nunca devolva qualquer uma.
+
+## sse-no-go
+- No SSE, a página abre um pedido comum, e o servidor vai mandando avisos por ele.
+- É de mão única: do servidor para a página.
+- Depois de cada aviso, chame Flush, ou ele fica preso no rascunho.
+- O navegador reconecta sozinho e diz qual foi o último aviso que viu.
+
+## websocket-no-go
+- O WebSocket começa como um pedido HTTP e vira uma conversa de duas mãos.
+- Cada conexão tem um laço que lê; escrever pode ser feito por várias goroutines.
+- A origem é conferida ao aceitar, porque o navegador não barra WebSocket com CORS.
+- Escreva sempre com prazo, para um cliente lento não segurar o servidor.
+
+## tipos-proprios-no-banco-go
+- NULL não cabe num string nem num int: receba com sql.Null ou com ponteiro.
+- O método Value diz como o seu tipo é gravado; o método Scan, como é lido.
+- Um tipo com os dois se usa nas consultas como se fosse um int.
+- Uma coluna JSON é um caso desses: Value monta, Scan desmonta.
+
+## insercao-em-lote-no-go
+- O que demora num laço de inserts é a ida e volta, uma por linha.
+- Uma transação com um comando preparado já corta boa parte do custo.
+- Várias linhas no mesmo INSERT diminuem as viagens, até o limite de parâmetros.
+- Lotes de tamanho fixo deixam o progresso visível e o erro pequeno.
+
+## pgx-no-go
+- O pgxpool cuida das conexões, com um teto que você define.
+- CollectRows transforma as linhas em structs, sem o laço de Scan.
+- CopyFrom carrega milhares de linhas numa viagem.
+- O erro do banco traz um código, como 23505 para valor repetido.
+
+## redis-no-go
+- O Redis guarda pares de chave e valor na memória, à disposição de todas as cópias.
+- Chave que não existe volta como redis.Nil, que é ausência, e não defeito.
+- Toda entrada de cache tem prazo de validade.
+- Se o Redis cair, o serviço deve seguir mais devagar, e não parar.
+
+## mocks-gerados-no-go
+- A ferramenta lê a sua interface e escreve um tipo que a cumpre.
+- No teste, você preenche só as funções que o caso usa.
+- O dublê anota as chamadas, com os argumentos de cada uma.
+- Para interfaces de um ou dois métodos, escrever à mão continua melhor.
+
+## golden-files-no-go
+- A resposta certa fica num arquivo, na pasta testdata.
+- O teste gera a saída e compara com o arquivo guardado.
+- Uma opção do teste, como -update, regrava os arquivos quando a mudança é de propósito.
+- O que varia, como data e id, precisa ser fixado antes de comparar.
+
+## testes-com-banco-no-go
+- SQL só se testa com o banco que vai rodá-lo.
+- Cada teste trabalha numa transação que termina em Rollback, e nada fica.
+- Quando o código abre a própria transação, dê a cada teste um banco copiado de um modelo.
+- O Testcontainers sobe o banco num contêiner; uma variável de ambiente também serve.
+
+## testes-de-integracao-no-go
+- O teste de integração confere o encaixe entre peças que já passaram sozinhas.
+- Compile o executável uma vez e fale com ele como um usuário falaria.
+- Espere o programa ficar pronto perguntando, e nunca dormindo um tempo fixo.
+- Separe os lentos com testing.Short ou com uma etiqueta de compilação.
+
+## alinhamento-de-structs-no-go
+- Cada tipo só pode começar em certos endereços, e sobram buracos entre os campos.
+- Pôr os campos maiores primeiro costuma eliminar os buracos.
+- O ganho só importa quando há milhões daquela struct na memória.
+- A ferramenta fieldalignment aponta as structs que podem encolher.
+
+## inlining-no-go
+- O compilador copia funções pequenas para dentro de quem chama.
+- Isso poupa a chamada e abre caminho para outras melhorias.
+- Cada acesso a um slice é conferido, a não ser quando ele prova que cabe.
+- A opção -gcflags=-m mostra as decisões, linha por linha.
+
+## pgo-no-go
+- Um perfil de CPU colhido em produção conta quais funções são mais usadas.
+- Guardado como default.pgo na pasta do main, ele entra no go build sozinho.
+- Funções quentes ganham um orçamento bem maior para serem embutidas.
+- O perfil envelhece devagar; renove a cada tantas versões.
+
+## arquitetura-hexagonal-em-go
+- O núcleo guarda as regras e não importa banco, HTTP nem framework.
+- As portas são interfaces pequenas, escritas dentro do núcleo.
+- Os adaptadores ficam em volta e cumprem ou chamam essas portas.
+- A direção dos imports é a prova: todos apontam para o centro.
+
+## repositorios-em-go
+- O repositório guarda e busca coisas do negócio, e esconde o SQL.
+- Os métodos têm nome de pergunta do negócio, e não de tabela.
+- Quando duas gravações precisam andar juntas, uma função abre a transação.
+- Um repositório genérico para tudo costuma atrapalhar mais do que ajuda.
+
+## eventos-internos-em-go
+- Um evento conta algo que já aconteceu, com nome no passado.
+- Quem publica não sabe quem escuta, e assim os módulos não se importam.
+- Comece entregando na hora e em ordem; é mais fácil de entender e testar.
+- O que não pode se perder vai para uma tabela, na mesma transação.
+
+## mensageria-com-nats-em-go
+- Um servidor de mensagens fica no meio: quem envia não espera quem recebe.
+- No NATS comum, o recado só chega a quem está ouvindo naquele momento.
+- Com o JetStream, o recado fica guardado até alguém confirmar que tratou.
+- A mesma mensagem pode voltar, e por isso o tratamento precisa aguentar repetição.
+
+## ci-para-projetos-go
+- A máquina repete, a cada mudança, o que você deveria rodar antes de enviar.
+- O que é rápido vem primeiro, para a má notícia chegar cedo.
+- Teste com -race e -shuffle=on, que pegam o que o uso normal esconde.
+- Escreva os comandos num script, para rodar igual no seu computador.
+
+## goreleaser-no-go
+- Lançar uma versão é compilar para vários alvos, compactar, somar e publicar.
+- O GoReleaser faz isso a partir de um arquivo de configuração.
+- Ensaie no seu computador com --snapshot, que não publica nada.
+- A versão vem da etiqueta do Git, e entra no executável ao compilar.
+
+## assinatura-e-sbom-no-go
+- Todo executável Go já carrega a lista dos módulos usados nele.
+- Com -trimpath e a mesma versão do Go, o mesmo código gera os mesmos bytes.
+- O SBOM é essa lista num formato que outras ferramentas leem.
+- A atestação prova em qual servidor e de qual commit o arquivo saiu.
+
+## prometheus-em-go
+- O serviço expõe os números em /metrics, e o Prometheus passa para buscar.
+- Contador só sobe, medidor sobe e desce, histograma mostra a distribuição.
+- Use a rota cadastrada como etiqueta, e nunca o endereço com o id.
+- Quatro medidas bastam para começar: pedidos, erros, demora e ocupação.
+
+## ast-no-go
+- AST é a árvore que representa a estrutura de um programa.
+- go/parser lê o arquivo, e ast.Inspect passeia por cada peça.
+- go/types acrescenta o significado: de que tipo e de que pacote é cada nome.
+- O go/analysis transforma a sua regra numa ferramenta que roda com o go vet.
+
+## assembly-no-go
+- Assembly é o nome legível das instruções do processador.
+- go tool objdump mostra as instruções ao lado da linha de Go.
+- Ler ajuda a achar conferências que o compilador não conseguiu tirar.
+- Para somar vários números de uma vez, há o pacote simd, ainda experimental.
+
+## plugins-no-go
+- Comece registrando as extensões ao compilar, como fazem os drivers de banco.
+- O pacote plugin carrega código em funcionamento, com muitas exigências.
+- Um processo separado aceita qualquer linguagem e não derruba o seu.
+- WebAssembly roda código de terceiros dentro de uma cerca.
+
+## weak-e-unique-no-go
+- unique.Make devolve um cartão pequeno que representa um valor.
+- Dois cartões iguais significam valores iguais, e comparar é instantâneo.
+- Um ponteiro fraco lembra onde algo está, sem segurá-lo na memória.
+- runtime.AddCleanup roda uma função depois que o objeto se foi.
+
+## projeto-monitor-de-sites-em-go
+- Uma goroutine por site, cada uma com o seu relógio.
+- Só avisa quando a situação muda, e depois de duas falhas seguidas.
+- Toda visita tem prazo, para um site travado não prender o vigia.
+- O tempo é testado com synctest, sem esperar de verdade.
+
+## projeto-chat-em-go
+- Cada pessoa tem uma fila só dela e uma goroutine que a esvazia.
+- Quem fala com todos nunca espera: fila cheia encerra aquela conexão.
+- Quem entra recebe as últimas mensagens.
+- Ao desligar, o servidor se despede de cada um.
+
+## glossario-de-go
+- As palavras estão agrupadas por assunto, do básico ao avançado.
+- Cada uma tem uma frase e o link para a explicação completa.
+- O nome em inglês é o que aparece na documentação.

@@ -100,4 +100,4 @@ Faça a conta com todas as cópias do serviço: 10 conexões × 8 cópias = 80 n
 
 > [!atencao] No PostgreSQL, há dois caminhos
 >
-> O **pgx** funciona por baixo do `database/sql` e também tem a sua própria interface, com o `pgxpool`. A própria dá acesso a recursos do PostgreSQL, como carga em massa com `COPY` e avisos com `LISTEN`. Se o projeto só vai usar PostgreSQL, vale começar por ela.
+> O **pgx** funciona por baixo do `database/sql` e também tem a sua própria interface, com o `pgxpool`. A própria dá acesso a recursos do PostgreSQL, como carga em massa com `COPY` e avisos com `LISTEN`. Se o projeto só vai usar PostgreSQL, vale começar por ela: veja [pgx](/conceitos/pgx-no-go).

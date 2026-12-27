@@ -151,4 +151,4 @@ Nada roda na linha do `Filtrar`. O trabalho só acontece quando alguém percorre
 
 > [!atencao] E se der erro no meio?
 >
-> O costume é um `iter.Seq2[T, error]`: cada volta traz o valor e o erro. Quem percorre confere o segundo, como em qualquer chamada: `for linha, err := range Ler(arquivo)`.
+> O costume é um `iter.Seq2[T, error]`: cada volta traz o valor e o erro. Quem percorre confere o segundo, como em qualquer chamada: `for linha, err := range Ler(arquivo)`. E, para pedir um item por vez, fora de um `for`, há o [iter.Pull](/conceitos/iter-pull-no-go).

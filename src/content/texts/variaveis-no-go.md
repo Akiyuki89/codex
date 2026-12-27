@@ -93,7 +93,7 @@ fmt.Println("total:", total)
 total: 100
 ```
 
-Você queria mudar o `total` de fora? Então era `=`, sem os dois-pontos. Esse engano se chama *shadowing*, “fazer sombra”.
+Você queria mudar o `total` de fora? Então era `=`, sem os dois-pontos. Esse engano se chama *shadowing*, “fazer sombra”. Há mais sobre ele em [escopo e sombra](/conceitos/escopo-e-sombra-no-go).
 
 > [!nao] var com valor óbvio
 >

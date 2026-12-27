@@ -446,12 +446,12 @@ export const tracks: Record<TrackSlug, Track> = {
     slug: "lua",
     title: "Linguagem Lua",
     domain: "variantes-do-programador",
-    description: "Uma linguagem leve para embutir em programas.",
+    description: "Linguagem pequena e rápida, criada no Brasil, que vive dentro de jogos, editores, bancos e servidores.",
     intro:
-      "Lua é pequena e fácil de integrar a outros programas. É muito usada para criar regras e extensões em jogos e editores.",
+      "A Lua cabe em poucas páginas: oito tipos, uma única estrutura de dados e um punhado de palavras. Com essas peças você monta listas, objetos, módulos e corrotinas, e depois leva tudo para dentro de um jogo, do Neovim, do Redis ou do seu próprio programa em C.",
     prerequisites: ["condicionais", "funcoes"],
-    aliases: ["Lua"],
-    keywords: ["script", "jogos", "embutida"],
+    aliases: ["Lua", "Linguagem de programação Lua"],
+    keywords: ["tables", "metatables", "corrotinas", "LuaJIT", "LuaRocks"],
   },
   go: {
     slug: "go",

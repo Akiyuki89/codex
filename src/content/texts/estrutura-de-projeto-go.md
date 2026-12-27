@@ -127,7 +127,7 @@ Você vai encontrar projetos com `pkg/`, querendo dizer “isto pode ser usado p
 
 > [!sim] O nome do pacote é parte da frase
 >
-> Quem usa lê `pedido.Novo()`, e não `pedido.NovoPedido()`. E fuja de `util`, `common` e `helpers`: não dizem o que há dentro, e viram depósito.
+> Quem usa lê `pedido.Novo()`, e não `pedido.NovoPedido()`. E fuja de `util`, `common` e `helpers`: não dizem o que há dentro, e viram depósito. Para separar a regra do banco e da web, veja [arquitetura hexagonal](/conceitos/arquitetura-hexagonal-em-go).
 
 > [!nao] Copiar um esqueleto com vinte pastas
 >

@@ -91,7 +91,7 @@ As do meio acrescentam contexto e devolvem
 A de cima, uma só, registra e responde
 ```
 
-Num servidor, a “de cima” é o tratador da rota. Num programa de terminal, é a `main`.
+Num servidor, a “de cima” é o tratador da rota. Num programa de terminal, é a `main`. Para o caso de um serviço web, veja [erros em APIs](/conceitos/erros-em-apis-no-go).
 
 > [!atencao] Go não traz o rastro completo
 >

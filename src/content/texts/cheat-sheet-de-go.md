@@ -152,6 +152,43 @@ porta 80 true
 7 a "a" Olá, Go {X:1} string 1.50 00042
 ```
 
+## Texto e número
+
+```go
+n, err := strconv.ParseInt("ff", 16, 64) // texto, base, bits
+fmt.Println(n, err, strconv.Itoa(42)+"!", strconv.Quote("a\tb"))
+
+_, err = strconv.Atoi("12x")
+fmt.Println(err)
+```
+
+```text
+255 <nil> 42! "a\tb"
+strconv.Atoi: parsing "12x": invalid syntax
+```
+
+Mais em [conversões e strconv](/conceitos/conversoes-e-strconv-no-go) e [operadores](/conceitos/operadores-no-go).
+
+## Ordenar
+
+```go
+type Livro struct {
+	Autor string
+	Ano   int
+}
+l := []Livro{{"Rosa", 1956}, {"Assis", 1899}, {"Assis", 1881}}
+slices.SortFunc(l, func(a, b Livro) int {
+	return cmp.Or(cmp.Compare(a.Autor, b.Autor), -cmp.Compare(a.Ano, b.Ano)) // ano ao contrário
+})
+fmt.Println(l)
+```
+
+```text
+[{Assis 1899} {Assis 1881} {Rosa 1956}]
+```
+
+Mais em [ordenação](/conceitos/ordenacao-no-go) e [heap e listas](/conceitos/heap-e-listas-no-go).
+
 ## Structs, métodos e interfaces
 
 ```go
@@ -237,6 +274,33 @@ func main() {
 5 b [a]
 ```
 
+## Iteradores
+
+```go
+pares := func(ate int) iter.Seq[int] {
+	return func(yield func(int) bool) {
+		for i := 0; i <= ate; i += 2 {
+			if !yield(i) { // quem percorre deu break
+				return
+			}
+		}
+	}
+}
+fmt.Println(slices.Collect(pares(6)))
+
+proximo, parar := iter.Pull(pares(6)) // um por vez, quando você pedir
+defer parar()
+v, ok := proximo()
+fmt.Println(v, ok)
+```
+
+```text
+[0 2 4 6]
+0 true
+```
+
+Mais em [iteradores](/conceitos/iteradores-no-go) e [iter.Pull](/conceitos/iter-pull-no-go).
+
 ## Concorrência
 
 ```go
@@ -273,6 +337,11 @@ grupo.Wait()
 | Contador | `atomic.Int64` |
 | Uma vez só | `sync.OnceValue` |
 | Entregar dados | channel |
+| No máximo N ao mesmo tempo | [Semáforo](/conceitos/semaforo-no-go): channel com buffer, ou `SetLimit` do errgroup |
+| No máximo N por segundo | [`rate.NewLimiter`](/conceitos/rate-limiting-no-go) |
+| Juntar pedidos iguais | [`singleflight`](/conceitos/singleflight-no-go) |
+| Repartir e juntar | [Fan-out e fan-in](/conceitos/fan-out-e-fan-in-no-go) |
+| O erro de cada uma | [Uma posição por tarefa, e `errors.Join`](/conceitos/erros-em-goroutines-no-go) |
 
 ## HTTP
 
@@ -283,6 +352,15 @@ mux.HandleFunc("GET /livros/{id}", func(w http.ResponseWriter, r *http.Request) 
 })
 log.Fatal(http.ListenAndServe("localhost:8080", mux))
 ```
+
+| Preciso | Veja |
+| --- | --- |
+| Lembrar quem é a pessoa | [Cookies e sessões](/conceitos/cookies-e-sessoes-no-go), [JWT](/conceitos/jwt-no-go) |
+| Liberar para outro site | [CORS](/conceitos/cors-no-go) |
+| Lista grande | [Paginação](/conceitos/paginacao-no-go) |
+| Receber arquivos | [Upload](/conceitos/upload-de-arquivos-no-go) |
+| Avisar a página na hora | [SSE](/conceitos/sse-no-go), [WebSocket](/conceitos/websocket-no-go) |
+| Descrever a API | [OpenAPI](/conceitos/openapi-no-go) |
 
 ## JSON
 
@@ -303,6 +381,41 @@ fmt.Println(l, err)
 {"titulo":"Vidas Secas"} <nil>
 {Iracema 9} <nil>
 ```
+
+## Do dia a dia
+
+```go
+// procurar um padrão
+re := regexp.MustCompile(`(\d+)-(\d+)`)
+fmt.Println(re.FindStringSubmatch("fone 5555-1234"))
+
+// ler um CSV
+linhas, err := csv.NewReader(strings.NewReader("nome,nota\nana,9\n")).ReadAll()
+fmt.Println(linhas, err)
+
+// preencher um texto
+t := template.Must(template.New("").Parse("Olá, {{.}}!\n")) // text/template
+t.Execute(os.Stdout, "Ana")
+
+// rodar outro programa
+saida, err := exec.CommandContext(context.Background(), "echo", "oi").Output()
+fmt.Printf("%q %v\n", saida, err)
+
+// saber que mandaram parar
+ctx, parar := signal.NotifyContext(context.Background(), os.Interrupt)
+defer parar()
+fmt.Println(ctx.Err())
+```
+
+```text
+[5555-1234 5555 1234]
+[[nome nota] [ana 9]] <nil>
+Olá, Ana!
+"oi\n" <nil>
+<nil>
+```
+
+Mais em [regexp](/conceitos/regexp-no-go), [CSV](/conceitos/csv-no-go), [text/template](/conceitos/text-template-no-go), [os/exec](/conceitos/os-exec-no-go) e [sinais](/conceitos/sinais-no-go).
 
 > [!atencao] Os enganos que mais custam
 >

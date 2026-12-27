@@ -6414,56 +6414,127 @@ export const curriculum = {
   ],
   lua: [
     {
-      title: "Fundamentos da linguagem Lua",
+      title: "Introdução à Lua",
       sections: [
-        { topics: ["sintaxe-da-lua"] },
+        { title: "Conhecendo a linguagem", topics: ["o-que-e-lua", "onde-se-usa-lua", "versoes-da-lua"] },
+        { title: "Primeiros passos", topics: ["instalar-lua", "primeiro-programa-em-lua", "repl-em-lua", "linha-de-comando-em-lua"] },
       ],
     },
-    { title: "Funções e programação funcional", sections: [] },
+    {
+      title: "Fundamentos da linguagem Lua",
+      sections: [
+        { title: "Sintaxe e variáveis", topics: ["sintaxe-da-lua", "variaveis-em-lua", "constantes-em-lua", "declaracao-global-em-lua"] },
+        { title: "Tipos e operadores", topics: ["tipos-em-lua", "verdade-e-nil-em-lua", "numeros-em-lua", "operadores-em-lua"] },
+        { title: "Controle de fluxo", topics: ["condicionais-em-lua", "while-e-repeat-em-lua", "for-em-lua", "goto-em-lua", "jogo-de-adivinhacao-em-lua"] },
+      ],
+    },
+    {
+      title: "Funções",
+      sections: [
+        { title: "Fundamentos", topics: ["funcoes-em-lua", "varias-devolucoes-em-lua", "varargs-em-lua"] },
+        { title: "Funções como valores", topics: ["funcoes-como-valor-em-lua", "closures-em-lua", "recursao-em-lua"] },
+      ],
+    },
+    {
+      title: "Textos",
+      sections: [
+        { title: "Trabalhar com strings", topics: ["strings-em-lua", "biblioteca-string-em-lua", "string-format-em-lua", "utf8-em-lua"] },
+        { title: "Padrões", topics: ["padroes-em-lua", "capturas-em-lua", "gsub-em-lua"] },
+      ],
+    },
     {
       title: "Tables e estruturas de dados",
       sections: [
-        { topics: ["tabelas-em-lua"] },
+        { title: "Fundamentos", topics: ["tabelas-em-lua", "listas-em-lua", "dicionarios-em-lua", "percorrer-tabelas-em-lua", "buracos-em-listas-em-lua", "referencias-e-copias-em-lua"] },
+        { title: "Ferramentas", topics: ["biblioteca-table-em-lua", "ordenar-em-lua", "iteradores-em-lua"] },
+        { title: "Estruturas", topics: ["matrizes-em-lua", "pilhas-e-filas-em-lua", "conjuntos-em-lua"] },
       ],
     },
     {
       title: "Metatables, metaprogramação e orientação a objetos",
       sections: [
-        { topics: ["metatabelas-em-lua"] },
+        { title: "Metatables", topics: ["metatabelas-em-lua", "index-e-newindex-em-lua", "operadores-com-metatabelas-em-lua", "tostring-call-e-len-em-lua"] },
+        { title: "Orientação a objetos", topics: ["classes-em-lua", "heranca-em-lua", "encapsulamento-em-lua", "mixins-em-lua"] },
+        { title: "Metaprogramação", topics: ["tabelas-somente-leitura-em-lua", "ambientes-em-lua", "load-em-lua"] },
       ],
     },
-    { title: "Biblioteca padrão e modularização", sections: [] },
-    { title: "Coroutines, concorrência e sistemas assíncronos", sections: [] },
-    { title: "Internals, memória e performance", sections: [] },
-    { title: "Arquitetura de software em Lua", sections: [] },
-    { title: "Matemática aplicada a jogos", sections: [] },
-    { title: "Game scripting e arquitetura de engines", sections: [] },
-    { title: "Gameplay Programming", sections: [] },
-    { title: "Inteligência artificial para jogos", sections: [] },
-    { title: "Física, animações, áudio e interface", sections: [] },
-    { title: "Multiplayer e networking", sections: [] },
-    { title: "Persistência, conteúdo e geração procedural", sections: [] },
-    { title: "Integração avançada Lua/C e Lua/C++", sections: [] },
-    { title: "Modding e extensibilidade", sections: [] },
-    { title: "Segurança de scripting e isolamento", sections: [] },
-    { title: "Engines e frameworks Lua", sections: [] },
-    { title: "Testes, debugging e observabilidade", sections: [] },
-    { title: "Tooling, qualidade e distribuição", sections: [] },
-    { title: "Arquitetura de um framework de scripting próprio", sections: [] },
-    { title: "Projetos práticos e consolidação", sections: [] },
+    {
+      title: "Módulos e pacotes",
+      sections: [
+        { title: "Módulos", topics: ["modulos-em-lua", "require-em-lua", "estrutura-de-projeto-em-lua"] },
+        { title: "Pacotes", topics: ["luarocks-em-lua", "rockspec-em-lua"] },
+      ],
+    },
+    {
+      title: "Tratamento de erros",
+      sections: [
+        { title: "Erros", topics: ["error-em-lua", "pcall-em-lua", "xpcall-em-lua", "assert-em-lua"] },
+        { title: "Boas práticas", topics: ["nil-e-mensagem-em-lua", "close-em-lua", "mensagens-de-erro-em-lua"] },
+      ],
+    },
+    {
+      title: "Corrotinas",
+      sections: [
+        { title: "Fundamentos", topics: ["corrotinas-em-lua", "yield-e-resume-em-lua", "erros-em-corrotinas-em-lua"] },
+        { title: "Padrões", topics: ["geradores-em-lua", "produtor-e-consumidor-em-lua", "agendador-em-lua"] },
+      ],
+    },
+    {
+      title: "Biblioteca padrão",
+      sections: [
+        { title: "Arquivos e sistema", topics: ["entrada-e-saida-em-lua", "arquivos-em-lua", "sistema-com-os-em-lua", "datas-em-lua"] },
+        { title: "Dados e introspecção", topics: ["math-em-lua", "aleatorio-em-lua", "debug-em-lua"] },
+        { title: "Bibliotecas de fora", topics: ["json-em-lua", "lpeg-em-lua"] },
+      ],
+    },
+    {
+      title: "Desempenho e memória",
+      sections: [
+        { title: "Memória", topics: ["coletor-de-lixo-em-lua", "finalizadores-em-lua", "tabelas-fracas-em-lua"] },
+        { title: "Velocidade", topics: ["medir-desempenho-em-lua", "otimizacoes-em-lua", "bytecode-em-lua", "luajit", "ffi-no-luajit"] },
+      ],
+    },
+    {
+      title: "API em C",
+      sections: [
+        { title: "Conversa entre C e Lua", topics: ["embutir-lua-em-c", "pilha-da-api-em-lua", "funcoes-em-c-para-lua"] },
+        { title: "Além do básico", topics: ["userdata-em-lua", "sandbox-em-lua"] },
+      ],
+    },
+    {
+      title: "Onde a Lua trabalha",
+      sections: [
+        { title: "Jogos", topics: ["love-em-lua", "movimento-no-love-em-lua", "luau", "tipos-no-luau"] },
+        { title: "Editores e servidores", topics: ["neovim-em-lua", "scripts-no-redis-em-lua", "openresty-em-lua"] },
+      ],
+    },
+    {
+      title: "Testes e qualidade",
+      sections: [
+        { title: "Testes", topics: ["testes-em-lua", "dubles-de-teste-em-lua"] },
+        { title: "Qualidade do código", topics: ["luacheck-em-lua", "stylua-em-lua", "anotacoes-de-tipo-em-lua", "depurar-em-lua"] },
+      ],
+    },
+    {
+      title: "Projetos práticos e consolidação",
+      sections: [
+        { title: "Projetos", topics: ["projeto-lista-de-tarefas-em-lua", "projeto-analisador-de-log-em-lua", "projeto-jogo-em-lua", "projeto-configuracao-segura-em-lua"] },
+        { title: "Cheat sheet", topics: ["cheat-sheet-de-lua", "cheat-sheet-da-biblioteca-em-lua", "cheat-sheet-de-padroes-em-lua"] },
+      ],
+    },
   ],
   go: [
     {
       title: "Introdução ao Go",
       sections: [
         { title: "Primeiros passos", topics: ["o-que-e-go", "instalar-o-go", "primeiro-programa-em-go", "go-run-build-e-fmt", "erros-do-compilador-go"] },
-        { title: "Organização do código", topics: ["pacotes-no-go", "modulos-e-go-mod", "dependencias-no-go"] },
+        { title: "Organização do código", topics: ["pacotes-no-go", "modulos-e-go-mod", "dependencias-no-go", "comentarios-e-documentacao-no-go"] },
       ],
     },
     {
       title: "Fundamentos da linguagem",
       sections: [
-        { title: "Variáveis e tipos", topics: ["variaveis-no-go", "tipos-basicos-do-go", "constantes-e-iota", "fmt-no-go"] },
+        { title: "Variáveis e tipos", topics: ["variaveis-no-go", "escopo-e-sombra-no-go", "tipos-basicos-do-go", "conversoes-e-strconv-no-go", "operadores-no-go", "constantes-e-iota", "fmt-no-go"] },
         { title: "Controle de fluxo", topics: ["if-e-switch-no-go", "for-e-range-no-go", "defer-no-go"] },
         { title: "Funções", topics: ["funcoes-no-go", "closures-no-go", "jogo-de-adivinhacao-em-go"] },
       ],
@@ -6471,64 +6542,70 @@ export const curriculum = {
     {
       title: "Estruturas de dados",
       sections: [
-        { title: "Coleções", topics: ["arrays-e-slices-no-go", "len-cap-e-append", "slices-compartilhados", "maps-no-go", "strings-bytes-e-runes", "pacote-strings-no-go", "pacotes-slices-e-maps"] },
+        { title: "Coleções", topics: ["arrays-e-slices-no-go", "len-cap-e-append", "slices-compartilhados", "maps-no-go", "strings-bytes-e-runes", "pacote-strings-no-go", "pacotes-slices-e-maps", "ordenacao-no-go", "heap-e-listas-no-go"] },
         { title: "Structs e ponteiros", topics: ["structs-no-go", "ponteiros-no-go", "new-e-make", "tags-de-struct"] },
       ],
     },
     {
       title: "Métodos, interfaces e composição",
       sections: [
-        { title: "Métodos", topics: ["metodos-no-go", "embedding-no-go"] },
-        { title: "Interfaces", topics: ["interfaces-no-go", "type-assertion-e-type-switch", "io-reader-e-io-writer", "interface-com-nil", "desenho-de-interfaces-no-go"] },
+        { title: "Métodos", topics: ["metodos-no-go", "metodos-como-valores-no-go", "embedding-no-go"] },
+        { title: "Interfaces", topics: ["interfaces-no-go", "stringer-no-go", "type-assertion-e-type-switch", "tipos-fechados-no-go", "io-reader-e-io-writer", "interface-com-nil", "desenho-de-interfaces-no-go"] },
       ],
     },
     {
       title: "Tratamento de erros",
       sections: [
-        { title: "Erros como valores", topics: ["o-tipo-error", "embrulhar-erros-no-go", "erros-proprios-no-go", "errors-is-as-e-astype"] },
-        { title: "Falhas graves", topics: ["panic-e-recover"] },
+        { title: "Erros como valores", topics: ["o-tipo-error", "embrulhar-erros-no-go", "erros-proprios-no-go", "errors-is-as-e-astype", "menos-if-err-no-go"] },
+        { title: "Falhas graves e goroutines", topics: ["panic-e-recover", "erros-em-goroutines-no-go"] },
+        { title: "Erros para quem usa", topics: ["erros-em-apis-no-go"] },
       ],
     },
     {
       title: "Generics e iteradores",
       sections: [
-        { title: "Generics", topics: ["funcoes-genericas-no-go", "restricoes-de-tipo-no-go", "tipos-e-metodos-genericos-no-go"] },
-        { title: "Iteradores", topics: ["iteradores-no-go"] },
+        { title: "Generics", topics: ["funcoes-genericas-no-go", "restricoes-de-tipo-no-go", "inferencia-de-tipos-no-go", "tipos-e-metodos-genericos-no-go", "estruturas-genericas-no-go", "restricoes-avancadas-no-go"] },
+        { title: "Iteradores", topics: ["iteradores-no-go", "filtrar-mapear-e-reduzir-no-go", "iter-pull-no-go"] },
       ],
     },
     {
       title: "Concorrência",
       sections: [
         { title: "Goroutines e channels", topics: ["goroutines", "channels-no-go", "channels-com-buffer-e-fechamento", "select-no-go"] },
-        { title: "Sincronização", topics: ["waitgroup-no-go", "mutex-e-rwmutex", "atomic-once-e-pool", "data-race-no-go", "deadlock-no-go"] },
-        { title: "Padrões de concorrência", topics: ["context-no-go", "errgroup-no-go", "worker-pool-no-go", "pipeline-no-go", "vazamento-de-goroutines"] },
+        { title: "Sincronização", topics: ["waitgroup-no-go", "mutex-e-rwmutex", "atomic-once-e-pool", "sync-cond-no-go", "data-race-no-go", "deadlock-no-go"] },
+        { title: "Padrões de concorrência", topics: ["context-no-go", "valores-no-context-go", "errgroup-no-go", "worker-pool-no-go", "semaforo-no-go", "rate-limiting-no-go", "fan-out-e-fan-in-no-go", "pipeline-no-go", "singleflight-no-go", "vazamento-de-goroutines"] },
       ],
     },
     {
       title: "Biblioteca padrão",
       sections: [
-        { title: "Arquivos e dados", topics: ["io-e-bufio", "arquivos-no-go", "json-no-go", "json-v2-no-go", "time-no-go", "uuid-e-aleatorio-no-go"] },
+        { title: "Arquivos e dados", topics: ["io-e-bufio", "arquivos-no-go", "json-no-go", "json-v2-no-go", "csv-no-go", "time-no-go", "uuid-e-aleatorio-no-go"] },
+        { title: "Texto", topics: ["regexp-no-go", "text-template-no-go"] },
         { title: "Aplicações", topics: ["flag-no-go", "slog-no-go", "embed-no-go"] },
+        { title: "Sistema, rede e segurança", topics: ["os-exec-no-go", "sinais-no-go", "tcp-e-udp-no-go", "criptografia-no-go"] },
       ],
     },
     {
       title: "APIs e web",
       sections: [
         { title: "Servidor HTTP", topics: ["handlers-no-go", "rotas-no-go", "middlewares-no-go", "timeouts-e-encerramento-gracioso"] },
-        { title: "Construção de APIs", topics: ["api-rest-em-go", "validacao-de-entrada-no-go", "seguranca-de-api-em-go", "cliente-http-no-go", "html-template-no-go", "frameworks-web-no-go", "grpc-em-go"] },
+        { title: "Construção de APIs", topics: ["api-rest-em-go", "validacao-de-entrada-no-go", "paginacao-no-go", "upload-de-arquivos-no-go", "openapi-no-go", "cliente-http-no-go", "html-template-no-go", "frameworks-web-no-go", "grpc-em-go"] },
+        { title: "Segurança e navegador", topics: ["seguranca-de-api-em-go", "cookies-e-sessoes-no-go", "jwt-no-go", "cors-no-go"] },
+        { title: "Tempo real", topics: ["sse-no-go", "websocket-no-go"] },
       ],
     },
     {
       title: "Banco de dados",
       sections: [
-        { title: "database/sql", topics: ["database-sql-no-go", "consultas-no-go", "transacoes-no-go"] },
-        { title: "Ferramentas", topics: ["migracoes-no-go", "sql-sqlc-ou-orm-no-go"] },
+        { title: "database/sql", topics: ["database-sql-no-go", "consultas-no-go", "tipos-proprios-no-banco-go", "transacoes-no-go", "insercao-em-lote-no-go"] },
+        { title: "Ferramentas", topics: ["migracoes-no-go", "sql-sqlc-ou-orm-no-go", "pgx-no-go", "redis-no-go"] },
       ],
     },
     {
       title: "Testes e qualidade",
       sections: [
-        { title: "Testes", topics: ["testes-em-go", "testes-em-tabela-no-go", "cobertura-e-ajudantes-de-teste", "dubles-de-teste-no-go", "httptest-no-go", "synctest-no-go", "fuzzing-no-go"] },
+        { title: "Testes", topics: ["testes-em-go", "testes-em-tabela-no-go", "cobertura-e-ajudantes-de-teste", "dubles-de-teste-no-go", "mocks-gerados-no-go", "httptest-no-go", "synctest-no-go", "fuzzing-no-go", "golden-files-no-go"] },
+        { title: "Testes com peças reais", topics: ["testes-com-banco-no-go", "testes-de-integracao-no-go"] },
         { title: "Qualidade do código", topics: ["go-vet-e-go-fix", "linters-e-govulncheck", "depurar-no-go"] },
       ],
     },
@@ -6536,13 +6613,14 @@ export const curriculum = {
       title: "Performance e runtime",
       sections: [
         { title: "Medição", topics: ["benchmarks-no-go", "pprof-no-go", "trace-no-go"] },
-        { title: "Como o runtime funciona", topics: ["escape-analysis-no-go", "coletor-de-lixo-do-go", "scheduler-do-go", "otimizacoes-no-go"] },
+        { title: "Como o runtime funciona", topics: ["escape-analysis-no-go", "alinhamento-de-structs-no-go", "coletor-de-lixo-do-go", "scheduler-do-go", "otimizacoes-no-go", "inlining-no-go", "pgo-no-go"] },
       ],
     },
     {
       title: "Arquitetura de aplicações",
       sections: [
         { title: "Estrutura do projeto", topics: ["estrutura-de-projeto-go", "injecao-de-dependencia-no-go", "configuracao-no-go", "opcoes-funcionais-no-go"] },
+        { title: "Desenho da aplicação", topics: ["arquitetura-hexagonal-em-go", "repositorios-em-go", "eventos-internos-em-go", "mensageria-com-nats-em-go"] },
         { title: "Módulos e dependências", topics: ["versionamento-de-modulos-go", "workspaces-no-go"] },
       ],
     },
@@ -6550,21 +6628,23 @@ export const curriculum = {
       title: "Build, deploy e operação",
       sections: [
         { title: "Build", topics: ["cross-compile-no-go", "build-tags-no-go", "docker-minimo-para-go"] },
-        { title: "Operação", topics: ["health-checks-em-go", "opentelemetry-em-go"] },
+        { title: "Entrega", topics: ["ci-para-projetos-go", "goreleaser-no-go", "assinatura-e-sbom-no-go"] },
+        { title: "Operação", topics: ["health-checks-em-go", "prometheus-em-go", "opentelemetry-em-go"] },
       ],
     },
     {
       title: "Recursos avançados",
       sections: [
-        { title: "Metaprogramação", topics: ["reflexao-no-go", "go-generate-e-go-tool"] },
-        { title: "Além do Go", topics: ["cgo-e-unsafe", "webassembly-com-go"] },
+        { title: "Metaprogramação", topics: ["reflexao-no-go", "go-generate-e-go-tool", "ast-no-go"] },
+        { title: "Além do Go", topics: ["cgo-e-unsafe", "assembly-no-go", "webassembly-com-go", "plugins-no-go"] },
+        { title: "Memória avançada", topics: ["weak-e-unique-no-go"] },
       ],
     },
     {
       title: "Projetos práticos e consolidação",
       sections: [
-        { title: "Projetos", topics: ["projeto-cli-em-go", "projeto-api-rest-em-go", "projeto-processador-de-tarefas-em-go", "projeto-grpc-observavel-em-go"] },
-        { title: "Cheat sheet", topics: ["cheat-sheet-de-go", "cheat-sheet-do-comando-go"] },
+        { title: "Projetos", topics: ["projeto-cli-em-go", "projeto-monitor-de-sites-em-go", "projeto-api-rest-em-go", "projeto-chat-em-go", "projeto-processador-de-tarefas-em-go", "projeto-grpc-observavel-em-go"] },
+        { title: "Cheat sheet", topics: ["cheat-sheet-de-go", "cheat-sheet-do-comando-go", "glossario-de-go"] },
       ],
     },
   ],

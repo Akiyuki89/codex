@@ -98,7 +98,7 @@ Repare na diferença com `any`: se `Primeiro` devolvesse `any`, quem chama teria
 
 ## Alguém já fez
 
-Antes de escrever a sua, olhe os [pacotes slices e maps](/conceitos/pacotes-slices-e-maps). `slices.Contains`, `slices.Index` e `maps.Clone` são funções genéricas prontas.
+Antes de escrever a sua, olhe os [pacotes slices e maps](/conceitos/pacotes-slices-e-maps). `slices.Contains`, `slices.Index` e `maps.Clone` são funções genéricas prontas. Filtrar e transformar listas tem [artigo próprio](/conceitos/filtrar-mapear-e-reduzir-no-go).
 
 > [!nao] Generics em tudo
 >

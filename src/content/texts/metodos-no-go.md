@@ -123,4 +123,4 @@ O método foi chamado num ponteiro `nil`, e não quebrou, porque ele confere ant
 
 > [!atencao] O método também é um valor
 >
-> `aumentar := tv.Aumentar` guarda a função **já presa** àquela TV. Você pode passá-la adiante, por exemplo como tratador de uma rota HTTP: `mux.HandleFunc("/subir", servidor.subir)`.
+> `aumentar := tv.Aumentar` guarda a função **já presa** àquela TV. Você pode passá-la adiante, por exemplo como tratador de uma rota HTTP: `mux.HandleFunc("/subir", servidor.subir)`. Veja [métodos como valores](/conceitos/metodos-como-valores-no-go).

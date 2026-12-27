@@ -93,7 +93,7 @@ Repartir assim se chama *fan-out* (abrir o leque). Juntar as saídas num channel
 | Etapas rápidas, tudo na memória | Um `for` com três chamadas de função |
 | Percorrer em etapas, sem paralelismo | [Iteradores](/conceitos/iteradores-no-go) |
 | Etapas que **esperam** rede ou disco | Pipeline |
-| Uma etapa muito mais lenta que as outras | Pipeline com vários trabalhadores nela |
+| Uma etapa muito mais lenta que as outras | Pipeline com vários trabalhadores nela. Veja [fan-out e fan-in](/conceitos/fan-out-e-fan-in-no-go) |
 
 > [!nao] Uma etapa por linha de código
 >

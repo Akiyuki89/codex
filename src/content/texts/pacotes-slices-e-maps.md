@@ -113,7 +113,7 @@ prato 2 [prato 1]
 ana [bia]
 ```
 
-Se a ordem de saída é por **prioridade**, existe o pacote `container/heap`.
+Se a ordem de saída é por **prioridade**, existe o pacote `container/heap`. Veja [heap e listas](/conceitos/heap-e-listas-no-go).
 
 | Quero | Função |
 | --- | --- |
