@@ -28,6 +28,9 @@ const grammars: Partial<Record<CodeLanguage, BundledLanguage>> = {
   Protobuf: "proto",
   Prisma: "prisma",
   GraphQL: "graphql",
+  Bicep: "bicep",
+  XML: "xml",
+  KQL: "kusto",
 };
 
 /** As cores ficam em `globals.css`, nas classes `c-*`. */

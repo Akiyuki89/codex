@@ -5049,31 +5049,132 @@ export const curriculum = {
     { title: "Arquiteturas e projetos", sections: [] },
   ],
   azure: [
-    { title: "Fundamentos do Microsoft Azure e arquitetura", sections: [] },
+    {
+      title: "Fundamentos do Microsoft Azure e arquitetura",
+      sections: [
+        { title: "Cloud computing", topics: ["o-que-e-azure", "responsabilidade-compartilhada-no-azure", "regioes-e-zonas-do-azure", "cotas-do-azure"] },
+        { title: "Ferramentas e acesso", topics: ["primeiros-passos-no-azure", "azure-cli-e-powershell", "terraform-no-azure", "azure-service-health"] },
+        { title: "Frameworks de arquitetura", topics: ["azure-well-architected", "cloud-adoption-framework"] },
+      ],
+    },
     {
       title: "Identidade, organização e governança",
       sections: [
-        { topics: ["microsoft-entra-id"] },
+        { title: "Hierarquia de recursos", topics: ["hierarquia-do-azure", "resource-groups", "azure-resource-manager", "tags-e-locks-no-azure"] },
+        { title: "Microsoft Entra ID e RBAC", topics: ["microsoft-entra-id", "service-principals", "managed-identities", "azure-rbac"] },
+        { title: "Segurança de identidade e governança", topics: ["conditional-access-e-mfa", "privileged-identity-management", "workload-identity-federation", "azure-policy"] },
       ],
     },
-    { title: "Networking e conectividade", sections: [] },
-    { title: "Virtual Machines e compute", sections: [] },
-    { title: "Containers e Kubernetes", sections: [] },
+    {
+      title: "Networking e conectividade",
+      sections: [
+        { title: "Virtual Network", topics: ["azure-vnet", "rotas-no-azure", "nat-gateway-no-azure"] },
+        { title: "Segurança de redes", topics: ["network-security-groups", "azure-firewall", "ddos-protection-no-azure", "vnet-flow-logs"] },
+        { title: "Redes privadas e híbridas", topics: ["vnet-peering", "private-endpoint", "hub-and-spoke-no-azure", "vpn-gateway-e-expressroute", "azure-virtual-wan"] },
+        { title: "Balanceamento e DNS", topics: ["azure-dns", "azure-load-balancer", "application-gateway", "azure-front-door", "traffic-manager", "qual-balanceador-no-azure"] },
+      ],
+    },
+    {
+      title: "Virtual Machines e compute",
+      sections: [
+        { title: "Virtual Machines", topics: ["azure-virtual-machines", "tamanhos-de-vm-no-azure", "imagens-e-cloud-init-no-azure", "disponibilidade-de-vms-no-azure", "spot-vms-no-azure"] },
+        { title: "Storage e operação de VMs", topics: ["discos-de-vm-no-azure", "azure-bastion", "operacao-de-vms-no-azure"] },
+        { title: "Escalabilidade", topics: ["vm-scale-sets", "autoscale-no-azure", "reserva-de-capacidade-no-azure"] },
+      ],
+    },
+    {
+      title: "Containers e Kubernetes",
+      sections: [
+        { title: "Azure Container Registry", topics: ["azure-container-registry", "seguranca-de-imagens-no-acr"] },
+        { title: "Azure Kubernetes Service", topics: ["aks", "redes-no-aks", "identidade-no-aks", "armazenamento-no-aks", "ingress-e-gateway-api-no-aks"] },
+        { title: "Operação AKS", topics: ["escala-no-aks", "atualizacoes-do-aks", "operacao-do-aks"] },
+        { title: "Outros serviços de containers", topics: ["azure-container-apps", "revisoes-e-escala-no-container-apps", "azure-container-instances", "aks-ou-container-apps"] },
+      ],
+    },
     {
       title: "Serverless, aplicações e APIs",
       sections: [
-        { topics: ["azure-app-service"] },
+        { title: "Azure Functions", topics: ["azure-functions", "planos-do-azure-functions", "durable-functions"] },
+        { title: "App Service", topics: ["azure-app-service", "deployment-slots", "app-service-em-producao", "azure-static-web-apps"] },
+        { title: "APIs e orquestração", topics: ["azure-api-management", "politicas-do-api-management", "azure-logic-apps"] },
       ],
     },
-    { title: "Storage e distribuição de conteúdo", sections: [] },
-    { title: "Bancos de dados e caching", sections: [] },
-    { title: "Mensageria e arquitetura orientada a eventos", sections: [] },
-    { title: "Segurança e DevSecOps", sections: [] },
-    { title: "Observabilidade e SRE", sections: [] },
-    { title: "IaC, CI/CD e platform engineering", sections: [] },
-    { title: "Data engineering, analytics e AI", sections: [] },
-    { title: "Resiliência, recuperação e FinOps", sections: [] },
-    { title: "Arquiteturas e projetos", sections: [] },
+    {
+      title: "Storage e distribuição de conteúdo",
+      sections: [
+        { title: "Azure Storage", topics: ["azure-storage-account", "azure-blob-storage", "camadas-e-ciclo-de-vida-do-blob", "protecao-de-dados-no-blob", "acesso-ao-blob-com-sas"] },
+        { title: "File e block storage", topics: ["azure-files", "azure-managed-disks"] },
+        { title: "Redundância e edge", topics: ["redundancia-do-azure-storage", "cache-no-azure-front-door", "migrar-do-azure-cdn"] },
+      ],
+    },
+    {
+      title: "Bancos de dados e caching",
+      sections: [
+        { title: "Bancos relacionais", topics: ["azure-sql-database", "opcoes-do-azure-sql", "azure-database-for-postgresql", "resiliencia-do-postgresql-no-azure", "azure-database-for-mysql"] },
+        { title: "Bancos distribuídos", topics: ["azure-cosmos-db", "partition-key-no-cosmos-db", "consistencia-no-cosmos-db", "change-feed-do-cosmos-db"] },
+        { title: "Caching e data access", topics: ["azure-managed-redis", "cache-aside-no-azure"] },
+      ],
+    },
+    {
+      title: "Mensageria e arquitetura orientada a eventos",
+      sections: [
+        { title: "Azure Service Bus", topics: ["azure-service-bus", "locks-e-dlq-no-service-bus", "sessoes-e-duplicatas-no-service-bus"] },
+        { title: "Event Grid e Event Hubs", topics: ["azure-event-grid", "azure-event-hubs"] },
+        { title: "Arquitetura de integração", topics: ["qual-mensageria-no-azure", "padroes-de-integracao-no-azure"] },
+      ],
+    },
+    {
+      title: "Segurança e DevSecOps",
+      sections: [
+        { title: "Criptografia e secrets", topics: ["azure-key-vault", "chaves-e-managed-hsm"] },
+        { title: "Segurança de aplicações e perímetro", topics: ["waf-no-azure", "microsoft-entra-external-id", "zero-trust-no-azure"] },
+        { title: "Detecção e compliance", topics: ["defender-for-cloud", "microsoft-sentinel", "compliance-no-azure", "resposta-a-incidentes-no-azure"] },
+      ],
+    },
+    {
+      title: "Observabilidade e SRE",
+      sections: [
+        { title: "Azure Monitor", topics: ["azure-monitor", "coleta-no-azure-monitor", "alertas-no-azure"] },
+        { title: "Logging e tracing", topics: ["kql", "application-insights", "custo-de-logs-no-azure"] },
+        { title: "Troubleshooting e confiabilidade", topics: ["network-watcher", "diagnostico-no-azure", "slo-no-azure"] },
+      ],
+    },
+    {
+      title: "IaC, CI/CD e platform engineering",
+      sections: [
+        { title: "Infraestrutura como código", topics: ["bicep", "deployment-stacks-e-what-if", "terraform-state-no-azure", "modulos-e-providers-terraform-no-azure"] },
+        { title: "CI/CD", topics: ["azure-devops", "azure-pipelines", "github-actions-no-azure"] },
+        { title: "Platform engineering", topics: ["azure-landing-zones", "platform-engineering-no-azure"] },
+      ],
+    },
+    {
+      title: "Data engineering, analytics e AI",
+      sections: [
+        { title: "Data platforms", topics: ["azure-data-lake-storage", "azure-data-factory", "azure-databricks", "microsoft-fabric"] },
+        { title: "Analytics e AI", topics: ["azure-synapse-e-power-bi", "azure-machine-learning", "microsoft-foundry", "azure-ai-search", "seguranca-de-ia-no-azure"] },
+      ],
+    },
+    {
+      title: "Resiliência, recuperação e FinOps",
+      sections: [
+        { title: "Alta disponibilidade e DR", topics: ["alta-disponibilidade-no-azure", "azure-backup", "azure-site-recovery", "azure-chaos-studio"] },
+        { title: "FinOps", topics: ["custos-no-azure", "reservas-e-savings-plan", "otimizacao-de-custos-no-azure"] },
+      ],
+    },
+    {
+      title: "Arquiteturas e projetos",
+      sections: [
+        { title: "Arquiteturas de referência", topics: ["tres-camadas-no-azure", "microsservicos-e-serverless-no-azure", "saas-multi-tenant-no-azure", "dados-em-tempo-real-no-azure", "nuvem-hibrida-no-azure", "servidores-de-jogos-no-azure"] },
+        { title: "Laboratórios", topics: ["lab-hub-and-spoke-no-azure", "lab-vm-scale-set-no-azure", "lab-container-apps-no-azure", "lab-aks-no-azure"] },
+        { title: "Projeto final", topics: ["projeto-final-azure"] },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        { topics: ["cheat-sheet-azure-cli", "cheat-sheet-terraform-azure", "azure-para-quem-vem-da-aws"] },
+      ],
+    },
   ],
 
   // Observabilidade e Qualidade

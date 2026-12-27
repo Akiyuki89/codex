@@ -349,7 +349,7 @@ export const tracks: Record<TrackSlug, Track> = {
     domain: "infraestrutura-devops",
     description: "A plataforma de nuvem da Microsoft.",
     intro:
-      "O Microsoft Azure oferece computação, armazenamento, bancos de dados e redes sob demanda, com cobrança conforme o uso.",
+      "O Microsoft Azure aluga computadores, bancos, redes e IA pela internet, com cobrança conforme o uso. Aqui, cada serviço vem com uma analogia, o jeito de criar com Terraform e as armadilhas que só se aprende em produção.",
     prerequisites: ["http"],
     aliases: ["Microsoft Azure"],
     keywords: ["nuvem", "cloud"],

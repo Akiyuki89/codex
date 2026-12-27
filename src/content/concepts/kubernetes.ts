@@ -1436,7 +1436,7 @@ export const kubernetes = {
     title: "GKE, AKS, K3s e os outros",
     domain: "infraestrutura-devops",
     track: "kubernetes",
-    aliases: ["GKE", "AKS", "K3s", "K0s", "MicroK8s", "Talos", "OpenShift", "Rancher", "DigitalOcean Kubernetes", "Kubernetes gerenciado"],
+    aliases: ["GKE", "K3s", "K0s", "MicroK8s", "Talos", "OpenShift", "Rancher", "DigitalOcean Kubernetes", "Kubernetes gerenciado"],
     keywords: ["comparação", "escolher", "nuvem", "leve", "borda", "raspberry", "distribuição", "vps"],
     summary: "Por dentro é o mesmo Kubernetes. Muda quem cuida, quanto pesa e o que já vem na caixa.",
     authored: true,
