@@ -96,7 +96,7 @@ O recurso existe desde o Vue 3.0, mas a documentação o mantém como **experime
 | --- | --- |
 | Projeto comum com Vite | Estados de espera explícitos, com `ref` ou [TanStack Query](/conceitos/tanstack-query-no-vue) |
 | Vários blocos que devem aparecer juntos | Suspense |
-| Nuxt | Já o usa por baixo, para você |
+| [Nuxt](/tecnologias/nuxtjs) | Já o usa por baixo, para você |
 
 > [!atencao] Hooks antes do await
 >

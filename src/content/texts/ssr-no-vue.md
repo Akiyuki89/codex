@@ -95,4 +95,4 @@ Se o conteúdo muda pouco, gere o HTML **no build** (*SSG*, geração estática)
 
 > [!atencao] Não monte à mão
 >
-> Rotas, busca de dados, repasse do estado, divisão de arquivos: é muita peça para encaixar. O **Nuxt** faz isso e é o caminho que a própria documentação do Vue recomenda.
+> Rotas, busca de dados, repasse do estado, divisão de arquivos: é muita peça para encaixar. O **[Nuxt](/tecnologias/nuxtjs)** faz isso e é o caminho que a própria documentação do Vue recomenda.

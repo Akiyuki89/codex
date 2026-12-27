@@ -101,6 +101,17 @@ export const tracks: Record<TrackSlug, Track> = {
     aliases: ["Vue", "VueJS", "Vue 3"],
     keywords: ["componentes", "reatividade", "Composition API", "Vue Router", "Pinia"],
   },
+  nuxtjs: {
+    slug: "nuxtjs",
+    title: "Nuxt",
+    domain: "front-end",
+    description: "Framework feito sobre o Vue: páginas prontas no servidor, rotas por arquivos e API no mesmo projeto.",
+    intro:
+      "O Nuxt pega o Vue e entrega a casa montada: rotas, servidor, busca de dados e SEO já no lugar. Você cria arquivos nas pastas certas, e o mesmo projeto vira site estático, aplicativo ou servidor completo.",
+    prerequisites: ["html", "css", "javascript", "vuejs"],
+    aliases: ["Nuxt.js", "NuxtJS", "Nuxt 4"],
+    keywords: ["Vue", "renderização no servidor", "rotas por arquivos", "useFetch", "Nitro"],
+  },
   nodejs: {
     slug: "nodejs",
     title: "Node.js",

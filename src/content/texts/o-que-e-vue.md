@@ -74,7 +74,7 @@ O Vue se apresenta como *the progressive framework*. A ideia é usar **só o que
 | Dar vida a um pedaço de uma página pronta | Só o Vue |
 | Um site com várias telas | Vue e [Vue Router](/conceitos/vue-router) |
 | Dados usados por muitas telas | Mais o [Pinia](/conceitos/pinia) |
-| Páginas prontas já no servidor | Nuxt, feito sobre o Vue |
+| Páginas prontas já no servidor | [Nuxt](/tecnologias/nuxtjs), feito sobre o Vue |
 
 ## Quando usar
 

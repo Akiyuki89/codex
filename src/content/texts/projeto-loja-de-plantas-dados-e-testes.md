@@ -264,7 +264,7 @@ npm run preview
 - Troque o `usePlantas` pelo [TanStack Query](/conceitos/tanstack-query-no-vue): o detalhe para de buscar a lista outra vez.
 - Faça a página de fechar a compra com um [formulário validado](/conceitos/validacao-de-formularios-no-vue).
 - [Publique](/conceitos/build-e-deploy-no-vue) e confira o F5 em `/carrinho`.
-- Refaça a loja com o Nuxt e compare o que sumiu do seu código.
+- Refaça a loja com o [Nuxt](/tecnologias/nuxtjs) e compare o que sumiu do seu código.
 
 > [!atencao] Onde este projeto para
 >

@@ -1709,6 +1709,136 @@ export const curriculum = {
       ],
     },
   ],
+  nuxtjs: [
+    {
+      title: "Primeiros passos",
+      sections: [
+        { title: "O básico", topics: ["o-que-e-nuxt", "nuxt-vue-ou-next", "primeiro-projeto-nuxt"] },
+        { title: "Por dentro do projeto", topics: ["estrutura-de-pastas-do-nuxt", "nuxt-config", "comandos-do-nuxt"] },
+      ],
+    },
+    {
+      title: "Páginas e navegação",
+      sections: [
+        { title: "Rotas por arquivos", topics: ["paginas-no-nuxt", "rotas-dinamicas-no-nuxt", "rotas-aninhadas-no-nuxt"] },
+        { title: "Andar pelo site", topics: ["nuxtlink"] },
+        { title: "Regras da página", topics: ["layouts-no-nuxt", "definepagemeta", "middleware-de-rota-no-nuxt"] },
+      ],
+    },
+    {
+      title: "Componentes e auto-imports",
+      sections: [
+        { topics: ["auto-imports-no-nuxt", "componentes-no-nuxt", "composables-no-nuxt", "pasta-shared-no-nuxt", "typescript-no-nuxt"] },
+      ],
+    },
+    {
+      title: "Renderização",
+      sections: [
+        { title: "Servidor e navegador", topics: ["renderizacao-universal", "hidratacao-no-nuxt", "clientonly", "payload-do-nuxt"] },
+        { title: "Escolher o modo", topics: ["spa-com-nuxt", "geracao-estatica-no-nuxt", "route-rules", "swr-e-isr-no-nuxt"] },
+        { title: "Menos JavaScript", topics: ["server-components-no-nuxt", "hidratacao-tardia-no-nuxt"] },
+      ],
+    },
+    {
+      title: "Busca de dados",
+      sections: [
+        { title: "As três ferramentas", topics: ["buscar-dados-no-nuxt", "usefetch", "useasyncdata"] },
+        { title: "Controle", topics: ["chaves-de-dados-no-nuxt", "atualizar-dados-no-nuxt", "estados-da-busca-no-nuxt", "transformar-dados-no-nuxt"] },
+        { title: "No projeto real", topics: ["cliente-de-api-no-nuxt"] },
+      ],
+    },
+    {
+      title: "Estado",
+      sections: [
+        { topics: ["usestate-no-nuxt", "usecookie", "pinia-no-nuxt"] },
+      ],
+    },
+    {
+      title: "Servidor com Nitro",
+      sections: [
+        { title: "Rotas de API", topics: ["nitro", "rotas-de-api-no-nuxt", "ler-a-requisicao-no-nuxt", "validacao-no-nuxt", "erros-na-api-do-nuxt"] },
+        { title: "Em toda requisição", topics: ["middleware-de-servidor-no-nuxt", "plugins-do-nitro"] },
+        { title: "Guardar dados", topics: ["storage-no-nitro", "banco-de-dados-no-nuxt", "cache-no-nitro"] },
+        { title: "Além do pedido e resposta", topics: ["upload-de-arquivos-no-nuxt", "tarefas-no-nitro", "tempo-real-no-nuxt"] },
+      ],
+    },
+    {
+      title: "Configuração",
+      sections: [
+        { topics: ["runtime-config", "app-config-no-nuxt"] },
+      ],
+    },
+    {
+      title: "Aparência e mídia",
+      sections: [
+        { title: "Estilos", topics: ["estilos-no-nuxt", "tailwind-no-nuxt", "transicoes-no-nuxt"] },
+        { title: "Arquivos e mídia", topics: ["assets-e-public-no-nuxt", "nuxt-image", "nuxt-fonts", "nuxt-scripts"] },
+      ],
+    },
+    {
+      title: "SEO",
+      sections: [
+        { topics: ["meta-tags-no-nuxt", "sitemap-e-robots-no-nuxt"] },
+      ],
+    },
+    {
+      title: "Estender o Nuxt",
+      sections: [
+        { title: "Plugins e módulos", topics: ["plugins-do-nuxt", "modulos-do-nuxt", "criar-um-modulo-nuxt"] },
+        { title: "Reaproveitar um projeto", topics: ["layers-do-nuxt"] },
+      ],
+    },
+    {
+      title: "Conteúdo e idiomas",
+      sections: [
+        { topics: ["nuxt-content", "i18n-no-nuxt"] },
+      ],
+    },
+    {
+      title: "Login e segurança",
+      sections: [
+        { title: "Quem é você", topics: ["sessoes-no-nuxt", "login-no-nuxt", "proteger-rotas-no-nuxt"] },
+        { title: "Proteção", topics: ["seguranca-no-nuxt"] },
+      ],
+    },
+    {
+      title: "Erros e testes",
+      sections: [
+        { title: "Quando algo falha", topics: ["pagina-de-erro-no-nuxt"] },
+        { title: "Testes", topics: ["testes-no-nuxt", "testes-de-ponta-a-ponta-no-nuxt"] },
+      ],
+    },
+    {
+      title: "Qualidade e desempenho",
+      sections: [
+        { topics: ["acessibilidade-no-nuxt", "desempenho-no-nuxt", "observabilidade-no-nuxt"] },
+      ],
+    },
+    {
+      title: "Publicar",
+      sections: [
+        { topics: ["build-do-nuxt", "deploy-do-nuxt-em-servidor-node", "deploy-do-nuxt-na-borda"] },
+      ],
+    },
+    {
+      title: "Manter e evoluir",
+      sections: [
+        { topics: ["atualizar-o-nuxt", "migrar-do-nuxt-3-para-o-4", "erros-comuns-no-nuxt"] },
+      ],
+    },
+    {
+      title: "Projeto guiado",
+      sections: [
+        { topics: ["projeto-pousada-com-nuxt", "projeto-pousada-reservas-e-painel"] },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        { topics: ["cheat-sheet-de-nuxt", "cheat-sheet-do-servidor-nuxt"] },
+      ],
+    },
+  ],
 
   // Back-End
   "back-end": [

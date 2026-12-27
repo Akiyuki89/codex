@@ -106,7 +106,7 @@ O **`definePage`** é uma macro: acrescenta à rota o que não cabe no nome do a
 
 ## De onde veio
 
-Antes era um pacote à parte, o `unplugin-vue-router`. Se o seu projeto o usa, a troca é nos imports: `unplugin-vue-router/vite` passa a ser `vue-router/vite`. O Nuxt segue a mesma ideia de pastas.
+Antes era um pacote à parte, o `unplugin-vue-router`. Se o seu projeto o usa, a troca é nos imports: `unplugin-vue-router/vite` passa a ser `vue-router/vite`. O [Nuxt](/tecnologias/nuxtjs) segue a mesma ideia de pastas.
 
 > [!atencao] Componentes não são páginas
 >

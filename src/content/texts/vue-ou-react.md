@@ -65,7 +65,7 @@ export function ContadorReact() {
 | Esquecimento comum | O `.value` | A lista de dependências |
 | Vagas e bibliotecas | Muitas | **Mais ainda** |
 | Aplicativo de celular | Capacitor, NativeScript | React Native, mais adotado |
-| Servidor | Nuxt | [Next.js](/tecnologias/nextjs) |
+| Servidor | [Nuxt](/tecnologias/nuxtjs) | [Next.js](/tecnologias/nextjs) |
 
 O React ganhou um **compilador** que guarda contas repetidas sozinho. Com ele, parte do cuidado manual com `useMemo` deixa de ser necessária.
 
