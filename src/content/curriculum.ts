@@ -1469,357 +1469,117 @@ export const curriculum = {
     {
       title: "Introdução ao Next.js",
       sections: [
-        {
-          title: "Primeiros passos",
-          topics: [
-            { planned: "O que é o Next.js e quando usar" },
-            { planned: "Criação de um projeto com create-next-app" },
-            { planned: "Estrutura de pastas e arquivos" },
-            { planned: "TypeScript, ESLint e atalhos de importação" },
-          ],
-        },
-        {
-          title: "Ambiente de desenvolvimento",
-          topics: [
-            { planned: "Turbopack" },
-            { planned: "Fast Refresh" },
-            { planned: "Variáveis de ambiente no Next.js" },
-            { planned: "Next.js DevTools" },
-          ],
-        },
+        { title: "Primeiros passos", topics: ["o-que-e-nextjs", "criar-projeto-nextjs", "estrutura-de-pastas-do-nextjs", "typescript-no-nextjs", "next-config"] },
+        { title: "Ambiente de desenvolvimento", topics: ["turbopack", "fast-refresh", "variaveis-de-ambiente-no-nextjs", "nextjs-devtools", "agentes-de-ia-no-nextjs"] },
       ],
     },
     {
       title: "Rotas e navegação",
       sections: [
-        {
-          title: "Rotas por arquivos",
-          topics: [
-            "app-router",
-            { planned: "Páginas e layouts" },
-            { planned: "Rotas dinâmicas e params assíncronos" },
-            { planned: "Grupos de rotas e pastas privadas" },
-          ],
-        },
-        {
-          title: "Navegação",
-          topics: [
-            { planned: "Componente Link" },
-            { planned: "useRouter, usePathname e useSearchParams" },
-            { planned: "Redirecionamentos: redirect e permanentRedirect" },
-          ],
-        },
-        {
-          title: "Estados da rota",
-          topics: [
-            { planned: "Carregamento: loading.tsx" },
-            { planned: "Erros: error.tsx e global-error.tsx" },
-            { planned: "Página não encontrada: not-found.tsx e notFound()" },
-          ],
-        },
-        {
-          title: "Rotas avançadas",
-          topics: [
-            { planned: "Rotas paralelas e default.tsx" },
-            { planned: "Rotas interceptadas e modais" },
-            { planned: "Reinício a cada navegação: template.tsx" },
-          ],
-        },
+        { title: "Rotas por arquivos", topics: ["app-router", "paginas-e-layouts-no-nextjs", "rotas-dinamicas-no-nextjs", "grupos-de-rotas-no-nextjs"] },
+        { title: "Navegação", topics: ["componente-link", "hooks-de-navegacao-no-nextjs", "estado-na-url-no-nextjs", "redirecionamentos-no-nextjs"] },
+        { title: "Estados da rota", topics: ["loading-no-nextjs", "erros-no-nextjs", "pagina-nao-encontrada-no-nextjs"] },
+        { title: "Rotas avançadas", topics: ["rotas-paralelas", "rotas-interceptadas", "template-no-nextjs"] },
       ],
     },
     {
       title: "Server e Client Components",
       sections: [
-        {
-          title: "Servidor e cliente",
-          topics: [
-            "server-components",
-            { planned: "A fronteira marcada por use client" },
-            { planned: "Props serializáveis e composição com children" },
-            { planned: "Provedores de contexto" },
-            { planned: "Código exclusivo do servidor: server-only" },
-          ],
-        },
+        { title: "Servidor e cliente", topics: ["server-components", "use-client", "props-serializaveis", "provedores-de-contexto-no-nextjs", "server-only"] },
+        { title: "Do servidor à tela", topics: ["rsc-payload-e-hidratacao", "erros-de-hidratacao"] },
       ],
     },
     {
       title: "Renderização",
       sections: [
-        {
-          title: "Momento da renderização",
-          topics: [
-            "estrategias-de-renderizacao",
-            { planned: "Rotas geradas no build: generateStaticParams" },
-            { planned: "Dados da requisição: cookies, headers e searchParams" },
-            { planned: "Renderização na requisição: connection()" },
-          ],
-        },
-        {
-          title: "Streaming",
-          topics: [
-            { planned: "Streaming com loading.tsx e Suspense" },
-            { planned: "Casca estática e Partial Prerendering" },
-            { planned: "Erros e códigos de status durante o streaming" },
-          ],
-        },
+        { title: "Momento da renderização", topics: ["estrategias-de-renderizacao", "generate-static-params", "dados-da-requisicao-no-nextjs", "connection-e-io"] },
+        { title: "Streaming", topics: ["streaming-no-nextjs", "partial-prerendering", "dados-fora-do-suspense", "status-durante-o-streaming"] },
       ],
     },
     {
       title: "Busca de dados",
       sections: [
-        {
-          title: "Dados no servidor",
-          topics: [
-            { planned: "Busca em Server Components" },
-            { planned: "Buscas em sequência e em paralelo" },
-            { planned: "Reaproveitamento com React.cache" },
-          ],
-        },
-        {
-          title: "Dados no cliente",
-          topics: [
-            { planned: "Promise do servidor lida com use()" },
-            { planned: "SWR e TanStack Query" },
-          ],
-        },
+        { title: "Dados no servidor", topics: ["busca-em-server-components", "banco-de-dados-no-nextjs", "buscas-em-paralelo", "react-cache"] },
+        { title: "Dados no cliente", topics: ["promise-lida-com-use", "swr-e-tanstack-query"] },
       ],
     },
     {
       title: "Cache e revalidação",
       sections: [
-        {
-          title: "Cache Components",
-          topics: [
-            { planned: "Ativação com cacheComponents" },
-            { planned: "Diretiva use cache" },
-            { planned: "Tempo de vida: cacheLife" },
-            { planned: "Variações: use cache: private e use cache: remote" },
-          ],
-        },
-        {
-          title: "Revalidação",
-          topics: [
-            { planned: "Etiquetas: cacheTag" },
-            { planned: "updateTag e revalidateTag" },
-            { planned: "revalidatePath e refresh" },
-          ],
-        },
-        {
-          title: "ISR e modelo anterior",
-          topics: [
-            { planned: "Incremental Static Regeneration (ISR)" },
-            { planned: "Cache sem Cache Components" },
-            { planned: "Migração para Cache Components" },
-          ],
-        },
+        { title: "Cache Components", topics: ["cache-components", "use-cache", "chaves-do-use-cache", "cache-life", "use-cache-private-e-remote"] },
+        { title: "Revalidação", topics: ["cache-tag", "update-tag-e-revalidate-tag", "revalidate-path-e-refresh"] },
+        { title: "Visão completa do cache", topics: ["camadas-de-cache-no-nextjs"] },
+        { title: "ISR e modelo anterior", topics: ["isr", "cache-sem-cache-components", "migrar-para-cache-components"] },
       ],
     },
     {
       title: "Alteração de dados e APIs",
       sections: [
-        {
-          title: "Server Functions",
-          topics: [
-            { planned: "Diretiva use server" },
-            { planned: "Formulários com Server Actions" },
-            { planned: "Validação dos dados no servidor" },
-            { planned: "Envio pendente e atualização otimista" },
-            { planned: "Trabalho após a resposta: after()" },
-          ],
-        },
-        {
-          title: "Route Handlers",
-          topics: [
-            { planned: "Arquivo route.ts e métodos HTTP" },
-            { planned: "NextRequest e NextResponse" },
-            { planned: "Next.js como back-end do front-end" },
-            { planned: "Webhooks" },
-          ],
-        },
-        {
-          title: "Proxy",
-          topics: [
-            { planned: "Arquivo proxy.ts, antes chamado middleware" },
-            { planned: "Redirecionar, reescrever e alterar cabeçalhos" },
-          ],
-        },
+        { title: "Server Functions", topics: ["use-server", "formularios-com-server-actions", "validacao-no-nextjs", "erros-em-server-actions", "envio-pendente-e-otimista", "upload-de-arquivos-no-nextjs", "after-no-nextjs"] },
+        { title: "Route Handlers", topics: ["route-handlers", "next-request-e-next-response", "nextjs-como-bff", "cors-no-nextjs", "webhooks-no-nextjs"] },
+        { title: "Proxy", topics: ["proxy-no-nextjs", "redirecionar-e-reescrever-no-proxy", "regras-de-rota-no-next-config"] },
       ],
     },
     {
       title: "Interface, mídia e SEO",
       sections: [
-        {
-          title: "Estilos",
-          topics: [
-            { planned: "CSS Modules e estilos globais" },
-            { planned: "Tailwind CSS no Next.js" },
-            { planned: "Sass e CSS-in-JS" },
-          ],
-        },
-        {
-          title: "Imagens, fontes e scripts",
-          topics: [
-            { planned: "Imagens: next/image" },
-            { planned: "Fontes: next/font" },
-            { planned: "Scripts de terceiros: next/script" },
-            { planned: "Vídeos" },
-          ],
-        },
-        {
-          title: "Metadados e SEO",
-          topics: [
-            { planned: "metadata e generateMetadata" },
-            { planned: "Imagens de compartilhamento: ImageResponse" },
-            { planned: "sitemap.ts e robots.ts" },
-            { planned: "Dados estruturados com JSON-LD" },
-          ],
-        },
+        { title: "Estilos", topics: ["css-modules-no-nextjs", "tailwind-css-no-nextjs", "sass-e-css-in-js-no-nextjs", "tema-escuro-no-nextjs"] },
+        { title: "Imagens, fontes e scripts", topics: ["next-image", "next-font", "next-script", "videos-no-nextjs"] },
+        { title: "Metadados e SEO", topics: ["metadata-no-nextjs", "image-response", "sitemap-e-robots", "json-ld", "icones-e-manifest-no-nextjs"] },
       ],
     },
     {
       title: "Autenticação e segurança",
       sections: [
-        {
-          title: "Autenticação",
-          topics: [
-            { planned: "Cadastro e login" },
-            { planned: "Sessões sem estado e em banco de dados" },
-            { planned: "Autorização e Data Access Layer" },
-            { planned: "Autenticação com Cache Components" },
-          ],
-        },
-        {
-          title: "Proteção da aplicação",
-          topics: [
-            { planned: "Segurança em Server Actions" },
-            { planned: "Dados expostos ao cliente e DTOs" },
-            { planned: "Content Security Policy" },
-          ],
-        },
+        { title: "Autenticação", topics: ["cadastro-e-login-no-nextjs", "sessoes-no-nextjs", "data-access-layer", "forbidden-e-unauthorized", "autenticacao-com-cache-components", "bibliotecas-de-autenticacao-no-nextjs"] },
+        { title: "Proteção da aplicação", topics: ["seguranca-em-server-actions", "dtos-e-dados-expostos", "content-security-policy", "limite-de-requisicoes-no-nextjs"] },
       ],
     },
     {
       title: "Performance",
       sections: [
-        {
-          title: "Navegação instantânea",
-          topics: [
-            { planned: "Pré-carregamento de rotas (prefetching)" },
-            { planned: "Partial Prefetching" },
-            { planned: "Validação com instant" },
-            { planned: "Estado preservado com Activity" },
-            { planned: "View transitions entre rotas" },
-          ],
-        },
-        {
-          title: "Otimização do cliente",
-          topics: [
-            { planned: "Carregamento sob demanda: next/dynamic" },
-            { planned: "Análise dos pacotes" },
-            { planned: "React Compiler no Next.js" },
-            { planned: "Core Web Vitals" },
-          ],
-        },
+        { title: "Navegação instantânea", topics: ["prefetching-no-nextjs", "partial-prefetching", "instant-no-nextjs", "activity-no-nextjs", "view-transitions-no-nextjs"] },
+        { title: "Otimização do cliente", topics: ["next-dynamic", "analise-dos-pacotes", "react-compiler-no-nextjs", "core-web-vitals"] },
       ],
     },
     {
       title: "Recursos avançados",
       sections: [
-        {
-          title: "Conteúdo",
-          topics: [
-            { planned: "Internacionalização" },
-            { planned: "Markdown e MDX" },
-            { planned: "Prévia de conteúdo: Draft Mode" },
-          ],
-        },
-        {
-          title: "Tipos de aplicação",
-          topics: [
-            { planned: "Progressive Web App (PWA)" },
-            { planned: "Aplicações multi-tenant" },
-            { planned: "Micro-frontends com Multi-Zones" },
-            { planned: "Modelos de IA com resposta em streaming" },
-            { planned: "Tarefas em segundo plano" },
-          ],
-        },
+        { title: "Conteúdo", topics: ["internacionalizacao-no-nextjs", "markdown-e-mdx", "draft-mode"] },
+        { title: "Tipos de aplicação", topics: ["pwa-com-nextjs", "multi-tenant-no-nextjs", "multi-zones", "ia-em-streaming-no-nextjs", "tempo-real-no-nextjs", "tarefas-em-segundo-plano-no-nextjs"] },
       ],
     },
     {
       title: "Testes e observabilidade",
       sections: [
-        {
-          title: "Testes",
-          topics: [
-            { planned: "Testes unitários: Vitest e Jest" },
-            { planned: "Testes E2E: Playwright e Cypress" },
-          ],
-        },
-        {
-          title: "Diagnóstico",
-          topics: [
-            { planned: "Depuração no servidor e no navegador" },
-            { planned: "Arquivo instrumentation.ts" },
-            { planned: "OpenTelemetry no Next.js" },
-            { planned: "Métricas reais: useReportWebVitals" },
-          ],
-        },
+        { title: "Testes", topics: ["testes-unitarios-no-nextjs", "testes-e2e-no-nextjs"] },
+        { title: "Diagnóstico", topics: ["depuracao-no-nextjs", "instrumentation-no-nextjs", "opentelemetry-no-nextjs", "use-report-web-vitals"] },
       ],
     },
     {
       title: "Build e deploy",
       sections: [
-        {
-          title: "Build de produção",
-          topics: [
-            { planned: "next build e leitura da saída" },
-            { planned: "Cache de build no CI" },
-            { planned: "Checklist de produção" },
-          ],
-        },
-        {
-          title: "Hospedagem",
-          topics: [
-            { planned: "Plataformas e adapters" },
-            { planned: "Servidor próprio: Node.js e Docker" },
-            { planned: "Exportação estática" },
-            { planned: "CDN" },
-            { planned: "Várias instâncias: cache compartilhado e versões" },
-          ],
-        },
+        { title: "Build de produção", topics: ["next-build", "cache-de-build-do-nextjs-no-ci", "checklist-de-producao-do-nextjs"] },
+        { title: "Hospedagem", topics: ["hospedar-nextjs", "nextjs-em-servidor-proprio", "exportacao-estatica-no-nextjs", "cdn-com-nextjs", "varias-instancias-do-nextjs"] },
       ],
     },
     {
       title: "Atualização e migração",
       sections: [
-        {
-          title: "Atualização",
-          topics: [
-            { planned: "Codemods" },
-            { planned: "Da versão 15 para a 16" },
-          ],
-        },
-        {
-          title: "Migração",
-          topics: [
-            { planned: "Do Pages Router para o App Router" },
-            { planned: "Do Create React App e do Vite para o Next.js" },
-            { planned: "Do webpack para o Turbopack" },
-          ],
-        },
+        { title: "Atualização", topics: ["codemods-do-nextjs", "nextjs-15-para-16"] },
+        { title: "Migração", topics: ["pages-router", "pages-router-para-app-router", "migrar-de-cra-ou-vite-para-nextjs", "webpack-para-turbopack"] },
       ],
     },
     {
       title: "Projetos práticos e consolidação",
       sections: [
-        {
-          title: "Projetos",
-          topics: [
-            { planned: "Blog com conteúdo em cache" },
-            { planned: "Painel com autenticação e formulários" },
-            { planned: "Loja com catálogo, carrinho e checkout" },
-          ],
-        },
+        { topics: ["projeto-blog-com-nextjs", "projeto-painel-com-nextjs", "projeto-loja-com-nextjs"] },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        { topics: ["cheat-sheet-de-nextjs", "cheat-sheet-de-cache-no-nextjs"] },
       ],
     },
   ],
