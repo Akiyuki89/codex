@@ -112,6 +112,17 @@ export const tracks: Record<TrackSlug, Track> = {
     aliases: ["Nuxt.js", "NuxtJS", "Nuxt 4"],
     keywords: ["Vue", "renderização no servidor", "rotas por arquivos", "useFetch", "Nitro"],
   },
+  angular: {
+    slug: "angular",
+    title: "Angular",
+    domain: "front-end",
+    description: "Framework completo do Google para aplicações web: componentes, rotas, formulários e testes no mesmo pacote.",
+    intro:
+      "O Angular já vem com quase tudo o que uma aplicação grande precisa, e cada coisa tem o seu lugar. Aqui você começa montando um componente e termina com uma aplicação testada, rápida e no ar.",
+    prerequisites: ["html", "css", "javascript", "typescript"],
+    aliases: ["Angular 22", "Angular CLI", "Angular 2+"],
+    keywords: ["componentes", "signals", "injeção de dependência", "RxJS", "TypeScript"],
+  },
   nodejs: {
     slug: "nodejs",
     title: "Node.js",

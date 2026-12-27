@@ -29,6 +29,7 @@ export const trackSlugs = [
   "nextjs",
   "vuejs",
   "nuxtjs",
+  "angular",
   "nodejs",
   "express",
   "fastify",

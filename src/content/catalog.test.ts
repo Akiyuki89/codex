@@ -43,7 +43,8 @@ describe("integridade do catálogo", () => {
 
   it("não usa itálico em Markdown, que as páginas não interpretam", () => {
     allConcepts.forEach((concept) => {
-      const prose = JSON.stringify(concept, (key, value) => (["samples", "sample", "result"].includes(key) ? undefined : value));
+      // Nomes alternativos podem ser código, como `*ngIf`.
+      const prose = JSON.stringify(concept, (key, value) => (["samples", "sample", "result", "aliases", "keywords"].includes(key) ? undefined : value));
       expect(prose.replace(/`[^`]*`/g, ""), concept.slug).not.toMatch(/\*\p{L}[^*]*\*/u);
     });
   });

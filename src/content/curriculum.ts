@@ -1839,6 +1839,149 @@ export const curriculum = {
       ],
     },
   ],
+  angular: [
+    {
+      title: "Primeiros passos",
+      sections: [
+        { title: "O básico", topics: ["o-que-e-angular", "primeiro-projeto-angular", "angular-cli"] },
+        { title: "Por dentro do projeto", topics: ["estrutura-do-projeto-angular", "inicializacao-do-angular", "ferramentas-do-angular"] },
+      ],
+    },
+    {
+      title: "Componentes e templates",
+      sections: [
+        { title: "O componente", topics: ["componentes-no-angular", "interpolacao-no-angular", "propriedades-no-template-do-angular", "classes-e-estilos-no-angular", "eventos-no-angular", "variaveis-no-template-do-angular"] },
+        { title: "Controle de fluxo", topics: ["if-no-angular", "for-e-track-no-angular", "switch-no-angular"] },
+      ],
+    },
+    {
+      title: "Signals",
+      sections: [
+        { title: "Fundamentos", topics: ["signals-no-angular", "signals-com-objetos-e-listas", "computed-no-angular", "effect-no-angular"] },
+        { title: "Casos especiais", topics: ["linked-signal", "untracked-e-igualdade-no-angular"] },
+        { title: "Por dentro", topics: ["deteccao-de-mudancas-no-angular", "angular-sem-zonejs"] },
+      ],
+    },
+    {
+      title: "Conversa entre componentes",
+      sections: [
+        { title: "Entradas e saídas", topics: ["input-no-angular", "output-no-angular", "model-no-angular"] },
+        { title: "Conteúdo e acesso", topics: ["projecao-de-conteudo-no-angular", "ng-template-no-angular", "elemento-host-no-angular", "consultas-no-angular"] },
+        { title: "Tempo de vida", topics: ["ciclo-de-vida-no-angular", "componentes-dinamicos-no-angular"] },
+      ],
+    },
+    {
+      title: "Diretivas e pipes",
+      sections: [
+        { title: "Diretivas", topics: ["diretivas-no-angular", "diretivas-estruturais-no-angular"] },
+        { title: "Pipes", topics: ["pipes-no-angular", "pipe-personalizado-no-angular"] },
+      ],
+    },
+    {
+      title: "Serviços e injeção de dependência",
+      sections: [
+        { title: "Fundamentos", topics: ["servicos-no-angular", "injecao-de-dependencia-no-angular"] },
+        { title: "Configurar", topics: ["providers-no-angular", "tokens-de-injecao-no-angular", "hierarquia-de-injetores-no-angular", "contexto-de-injecao-no-angular"] },
+      ],
+    },
+    {
+      title: "RxJS essencial",
+      sections: [
+        { title: "Fluxos", topics: ["observables-no-angular", "operadores-do-rxjs", "subjects-no-angular"] },
+        { title: "Uso no Angular", topics: ["switchmap-e-companhia", "inscricoes-no-angular", "rxjs-com-signals-no-angular"] },
+      ],
+    },
+    {
+      title: "Buscar e enviar dados",
+      sections: [
+        { title: "HTTP", topics: ["httpclient-no-angular", "salvar-dados-no-angular", "interceptadores-no-angular"] },
+        { title: "Dados com signals", topics: ["resource-no-angular", "http-resource-no-angular", "busca-com-espera-no-angular"] },
+        { title: "Quando algo falha", topics: ["erros-de-http-no-angular", "tratamento-de-erros-no-angular"] },
+      ],
+    },
+    {
+      title: "Rotas",
+      sections: [
+        { title: "Páginas", topics: ["rotas-no-angular", "navegacao-no-angular", "parametros-de-rota-no-angular", "filtros-na-url-com-angular", "rotas-aninhadas-no-angular"] },
+        { title: "Controle", topics: ["carregamento-sob-demanda-no-angular", "guards-no-angular", "resolvers-no-angular", "titulos-e-transicoes-no-angular"] },
+      ],
+    },
+    {
+      title: "Formulários",
+      sections: [
+        { title: "Signal Forms", topics: ["formularios-no-angular", "signal-forms", "validacao-com-signal-forms", "envio-com-signal-forms", "listas-em-formularios-no-angular", "controles-personalizados-no-angular"] },
+        { title: "Os modelos anteriores", topics: ["formularios-reativos-no-angular", "formularios-por-template-no-angular"] },
+      ],
+    },
+    {
+      title: "Estado da aplicação",
+      sections: [
+        { topics: ["estado-no-angular", "signal-store", "entidades-e-features-no-signal-store", "ngrx-store", "persistir-estado-no-angular"] },
+      ],
+    },
+    {
+      title: "Aparência e interface",
+      sections: [
+        { title: "Estilos", topics: ["estilos-de-componente-no-angular", "animacoes-no-angular"] },
+        { title: "Peças prontas", topics: ["angular-material", "angular-cdk", "angular-aria"] },
+        { title: "Para todos", topics: ["acessibilidade-no-angular"] },
+      ],
+    },
+    {
+      title: "Desempenho",
+      sections: [
+        { topics: ["desempenho-no-angular", "defer-no-angular", "tamanho-do-pacote-no-angular", "imagens-no-angular"] },
+      ],
+    },
+    {
+      title: "Renderização no servidor",
+      sections: [
+        { topics: ["ssr-no-angular", "modos-de-renderizacao-no-angular", "hidratacao-no-angular", "hidratacao-incremental-no-angular"] },
+      ],
+    },
+    {
+      title: "Testes",
+      sections: [
+        { title: "Fundamentos", topics: ["testes-no-angular", "testar-componentes-no-angular", "testar-servicos-no-angular"] },
+        { title: "Casos comuns", topics: ["testar-http-no-angular", "testar-rotas-no-angular"] },
+        { title: "Mais alto nível", topics: ["harnesses-no-angular", "testes-e2e-no-angular"] },
+      ],
+    },
+    {
+      title: "Segurança, idiomas e PWA",
+      sections: [
+        { title: "Segurança", topics: ["seguranca-no-angular", "autenticacao-no-angular"] },
+        { title: "Alcance", topics: ["internacionalizacao-no-angular", "pwa-com-angular"] },
+      ],
+    },
+    {
+      title: "Projeto grande e produção",
+      sections: [
+        { title: "Organização", topics: ["organizacao-de-projeto-angular", "bibliotecas-no-angular", "monorepo-com-angular", "angular-elements"] },
+        { title: "No ar", topics: ["build-do-angular", "deploy-do-angular"] },
+      ],
+    },
+    {
+      title: "Versões, código antigo e escolhas",
+      sections: [
+        { title: "Manter em dia", topics: ["ng-update"] },
+        { title: "Código que você vai encontrar", topics: ["angularjs-e-angular", "ngmodules-no-angular", "sintaxe-antiga-do-angular"] },
+        { title: "Escolhas", topics: ["angular-react-ou-vue", "erros-comuns-no-angular"] },
+      ],
+    },
+    {
+      title: "Projeto guiado",
+      sections: [
+        { topics: ["projeto-clinica-com-angular", "projeto-clinica-agendamento-com-angular", "projeto-clinica-testes-e-publicacao-com-angular"] },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        { topics: ["cheat-sheet-de-angular", "cheat-sheet-de-rxjs-rotas-e-formularios-no-angular"] },
+      ],
+    },
+  ],
 
   // Back-End
   "back-end": [
