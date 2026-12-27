@@ -6667,6 +6667,135 @@ export const curriculum = {
       ],
     },
   ],
+  rust: [
+    {
+      title: "Introdução ao Rust",
+      sections: [
+        { title: "Primeiros passos", topics: ["o-que-e-rust", "instalar-o-rust", "primeiro-programa-em-rust", "cargo-no-dia-a-dia", "erros-do-compilador-rust"] },
+        { title: "Versões da linguagem", topics: ["edicoes-do-rust"] },
+      ],
+    },
+    {
+      title: "Fundamentos da linguagem",
+      sections: [
+        { title: "Variáveis e tipos", topics: ["variaveis-e-mutabilidade-em-rust", "tipos-basicos-em-rust", "string-e-str", "formatacao-com-println"] },
+        { title: "Funções e fluxo", topics: ["funcoes-em-rust", "expressoes-em-rust", "if-e-lacos-em-rust"] },
+      ],
+    },
+    {
+      title: "Ownership e empréstimos",
+      sections: [
+        { title: "O dono do valor", topics: ["ownership", "move-em-rust", "copy-e-clone"] },
+        { title: "Empréstimos", topics: ["emprestimos-em-rust", "emprestimo-mutavel", "borrow-checker", "slices-em-rust"] },
+        { title: "Lifetimes", topics: ["lifetimes", "anotacoes-de-lifetime", "lifetimes-em-structs-e-static"] },
+      ],
+    },
+    {
+      title: "Structs, enums e padrões",
+      sections: [
+        { title: "Structs", topics: ["structs-em-rust", "metodos-em-rust", "derive-em-rust"] },
+        { title: "Enums e padrões", topics: ["enums-em-rust", "option-em-rust", "match-em-rust", "if-let-e-let-else"] },
+      ],
+    },
+    {
+      title: "Coleções, closures e iteradores",
+      sections: [
+        { title: "Coleções", topics: ["vec-em-rust", "texto-e-utf-8-em-rust", "hashmap-em-rust", "outras-colecoes-em-rust"] },
+        { title: "Closures e iteradores", topics: ["closures-em-rust", "iteradores-em-rust", "adaptadores-de-iteradores", "iterador-proprio-em-rust"] },
+      ],
+    },
+    {
+      title: "Tratamento de erros",
+      sections: [
+        { title: "Erros da linguagem", topics: ["result-em-rust", "operador-interrogacao-em-rust", "panic-em-rust", "erros-proprios-em-rust"] },
+        { title: "Bibliotecas de erro", topics: ["thiserror", "anyhow"] },
+      ],
+    },
+    {
+      title: "Módulos, crates e Cargo",
+      sections: [
+        { title: "Dentro do projeto", topics: ["modulos-em-rust"] },
+        { title: "Dependências", topics: ["crates-e-versoes-no-cargo", "features-do-cargo", "workspaces-do-cargo", "seguranca-das-dependencias-em-rust"] },
+      ],
+    },
+    {
+      title: "Generics e traits",
+      sections: [
+        { title: "Generics", topics: ["generics-em-rust", "traits-em-rust", "trait-bounds", "trait-objects"] },
+        { title: "Traits importantes", topics: ["conversoes-em-rust", "display-em-rust", "tipos-associados-em-rust", "drop-em-rust"] },
+      ],
+    },
+    {
+      title: "Smart pointers",
+      sections: [
+        { title: "Um dono ou vários", topics: ["box-em-rust", "rc-e-weak"] },
+        { title: "Mudar por dentro e adiar cópias", topics: ["refcell-em-rust", "cow-em-rust"] },
+      ],
+    },
+    {
+      title: "Concorrência com threads",
+      sections: [
+        { title: "Threads e canais", topics: ["threads-em-rust", "canais-em-rust"] },
+        { title: "Dados compartilhados", topics: ["arc-e-mutex-em-rust", "rwlock-e-atomicos-em-rust", "send-e-sync"] },
+      ],
+    },
+    {
+      title: "Programação assíncrona",
+      sections: [
+        { title: "Base do async", topics: ["async-em-rust", "tokio", "tarefas-do-tokio", "canais-do-tokio"] },
+        { title: "Controle", topics: ["select-do-tokio", "cancelamento-no-tokio", "streams-em-rust"] },
+      ],
+    },
+    {
+      title: "Ferramentas para aplicações",
+      sections: [
+        { title: "Dados e arquivos", topics: ["serde", "arquivos-em-rust"] },
+        { title: "Linha de comando e logs", topics: ["clap", "tracing-em-rust"] },
+      ],
+    },
+    {
+      title: "APIs web e banco de dados",
+      sections: [
+        { title: "Servidor com axum", topics: ["axum", "extratores-do-axum", "erros-no-axum", "middlewares-do-axum", "encerramento-gracioso-em-rust"] },
+        { title: "Banco e clientes", topics: ["sqlx", "migracoes-e-transacoes-com-sqlx", "cliente-http-em-rust", "testar-uma-api-axum"] },
+      ],
+    },
+    {
+      title: "Testes e qualidade",
+      sections: [
+        { title: "Testes", topics: ["testes-unitarios-em-rust", "testes-de-integracao-em-rust", "testes-de-documentacao-em-rust", "proptest", "benchmarks-em-rust"] },
+        { title: "Qualidade do código", topics: ["clippy-e-rustfmt"] },
+      ],
+    },
+    {
+      title: "Desempenho e memória",
+      sections: [
+        { title: "Entender", topics: ["custo-zero-em-rust", "pilha-e-heap-em-rust", "layout-de-memoria-em-rust"] },
+        { title: "Medir", topics: ["profiling-em-rust"] },
+      ],
+    },
+    {
+      title: "Recursos avançados",
+      sections: [
+        { title: "Metaprogramação", topics: ["macros-declarativas-em-rust", "macros-procedurais-em-rust", "const-generics"] },
+        { title: "Além das garantias", topics: ["unsafe-em-rust", "ffi-em-rust", "no-std", "rust-no-webassembly"] },
+      ],
+    },
+    {
+      title: "Padrões de projeto em Rust",
+      sections: [
+        { topics: ["newtype-em-rust", "builder-em-rust", "typestate-em-rust"] },
+      ],
+    },
+    {
+      title: "Build, deploy e projetos práticos",
+      sections: [
+        { title: "Build e deploy", topics: ["build-de-release-em-rust", "compilacao-cruzada-em-rust", "docker-minimo-para-rust"] },
+        { title: "Projetos", topics: ["projeto-cli-em-rust", "projeto-api-em-rust", "projeto-worker-em-rust"] },
+        { title: "Cheat sheet", topics: ["cheat-sheet-de-rust", "cheat-sheet-do-cargo"] },
+      ],
+    },
+  ],
   "cybersec-devsecops": [
     { title: "Sistemas Operacionais", sections: [] },
     { title: "Redes de computadores", sections: [] },

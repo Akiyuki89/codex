@@ -453,4 +453,15 @@ export const tracks: Record<TrackSlug, Track> = {
     aliases: ["Go", "Golang"],
     keywords: ["compilada", "concorrência", "goroutines", "APIs"],
   },
+  rust: {
+    slug: "rust",
+    title: "Linguagem Rust",
+    domain: "variantes-do-programador",
+    description: "Rápida como C, com um compilador que barra erros de memória antes de o programa rodar.",
+    intro:
+      "Rust gera programas pequenos e rápidos, sem coletor de lixo e sem os erros de memória clássicos. Aqui você vai do primeiro programa até APIs, concorrência e WebAssembly, no ritmo de quem nunca viu a linguagem.",
+    prerequisites: ["condicionais", "funcoes"],
+    aliases: ["Rust", "Rustlang", "Linguagem de programação Rust"],
+    keywords: ["compilada", "ownership", "borrow checker", "cargo", "segurança de memória", "sistemas"],
+  },
 };

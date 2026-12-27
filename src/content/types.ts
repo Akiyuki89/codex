@@ -60,6 +60,7 @@ export const trackSlugs = [
   "cpp",
   "lua",
   "go",
+  "rust",
 ] as const;
 
 
