@@ -6654,17 +6654,62 @@ export const curriculum = {
     {
       title: "Fundamentos",
       sections: [
-        { topics: ["campanhas-e-leilao"] },
+        { title: "Como funciona o tráfego pago", topics: ["o-que-e-trafego-pago", "campanhas-e-leilao", "funil-de-conversao"] },
+        { title: "Métricas do anúncio", topics: ["metricas-de-anuncios", "cpm-ctr-e-cpc", "cvr-cpl-e-cpa", "como-as-metricas-se-ligam"] },
+        { title: "Métricas do negócio", topics: ["cpa-e-cac", "margem-roas-e-roi", "ticket-medio-e-cpa-maximo", "ltv-e-payback"] },
+        { title: "Decidir com os números", topics: ["exemplo-completo-de-campanha", "diagnostico-de-campanha", "metricas-de-vaidade", "continuar-ajustar-ou-cortar", "rotina-de-trafego-pago"] },
       ],
     },
     {
       title: "Tracking & Mensuração",
       sections: [
-        { topics: ["metricas-de-anuncios", "rastreamento-de-conversoes"] },
+        { title: "De onde a pessoa veio", topics: ["rastreamento-de-conversoes", "utms", "click-ids", "redirecionamentos-e-varios-dominios"] },
+        { title: "O que a pessoa fez", topics: ["eventos-de-conversao", "identificadores-proprios", "conversoes-primarias-e-secundarias", "google-tag-manager-e-ga4"] },
+        { title: "Do navegador ao servidor", topics: ["pixel-ou-servidor", "conversions-api-da-meta", "conversoes-no-google-ads", "deduplicacao-de-conversoes"] },
+        { title: "Laboratório server-side", topics: ["coletor-de-eventos", "outbox-de-conversoes", "reconciliacao-de-conversoes"] },
+        { title: "Atribuição", topics: ["modelos-de-atribuicao", "por-que-os-numeros-nao-batem"] },
+        { title: "Privacidade e consentimento", topics: ["lgpd-no-trafego-pago", "consent-mode"] },
       ],
     },
-    { title: "As principais fontes", sections: [] },
-    { title: "Segmentação", sections: [] },
+    {
+      title: "Plataformas de tráfego",
+      sections: [
+        { title: "Visão geral por categoria", topics: ["categorias-de-trafego", "outras-categorias-de-trafego"] },
+        { title: "Search / Intenção ativa", topics: ["search-ads", "google-ads", "palavras-chave-e-negativas", "indice-de-qualidade", "performance-max-e-shopping", "microsoft-advertising"] },
+        { title: "Social Ads / Discovery", topics: ["social-ads", "meta-ads", "tiktok-ads", "kwai-ads", "x-ads", "outras-redes-com-anuncios"] },
+        { title: "B2B / Profissional", topics: ["anuncios-b2b", "linkedin-ads"] },
+        { title: "Native / Open Web", topics: ["native-ads", "taboola", "outbrain", "mgid"] },
+        { title: "Programática / DSP", topics: ["midia-programatica", "criteo"] },
+        { title: "Vídeo, streaming, live e CTV", topics: ["anuncios-em-video", "youtube-ads", "ctv-e-streaming", "twitch-ads"] },
+      ],
+    },
+    {
+      title: "Tráfego Black",
+      sections: [
+        { title: "O nicho e as regras", topics: ["nicho-black", "politicas-de-anuncios", "apostas-no-brasil", "compliance-publicitario"] },
+        { title: "Práticas proibidas e o risco", topics: ["cloaking", "anti-detect", "contingencia-castle", "como-as-plataformas-detectam"] },
+        { title: "Conta segura e recurso", topics: ["seguranca-das-contas-de-anuncio", "evitar-bloqueio-de-conta", "recorrer-de-bloqueio"] },
+        { title: "Infraestrutura legítima", topics: ["ip-proxy-e-vpn", "reverse-proxy-na-pagina-de-anuncio", "mautic"] },
+        { title: "Continuidade e proteção da marca", topics: ["plano-de-contingencia-de-trafego", "protecao-contra-clones"] },
+      ],
+    },
+    {
+      title: "Segmentação e Otimização",
+      sections: [
+        { title: "Tipos de segmentação", topics: ["tipos-de-segmentacao", "segmentacao-por-comportamento-e-jornada", "segmentacao-rfm", "segmentacao-responsavel"] },
+        { title: "Públicos nas plataformas", topics: ["publicos-personalizados-e-semelhantes", "remarketing"] },
+        { title: "Anúncio e página", topics: ["criativos-de-anuncio", "pagina-de-destino"] },
+        { title: "Lance e orçamento", topics: ["estrategias-de-lance", "escalar-campanha"] },
+        { title: "Experimentos", topics: ["teste-a-b-de-anuncios", "incrementalidade"] },
+        { title: "Resultado real", topics: ["analise-de-coorte", "painel-de-trafego-pago", "trafego-invalido"] },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        { topics: ["cheat-sheet-de-trafego-pago", "cheat-sheet-de-tracking"] },
+      ],
+    },
   ],
   python: [
     {

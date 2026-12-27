@@ -457,12 +457,12 @@ export const tracks: Record<TrackSlug, Track> = {
     slug: "trafego-pago",
     title: "Tráfego Pago",
     domain: "variantes-do-programador",
-    description: "Anúncios, métricas e medição de resultados.",
+    description: "Anúncios do zero: métricas, medição, plataformas, riscos e otimização.",
     intro:
-      "Tráfego pago é usar anúncios para levar pessoas a um site. Quem programa cuida da medição, da velocidade da página e da integração com as plataformas.",
+      "Tráfego pago é usar anúncios para levar pessoas a um site ou aplicativo. A trilha começa pelo leilão e pelas contas do lucro, passa pela medição no navegador e no servidor, compara as plataformas, explica os riscos e as regras, e termina em testes e escala.",
     prerequisites: ["html"],
-    aliases: ["Anúncios", "Mídia paga"],
-    keywords: ["marketing", "ads", "campanha", "conversão"],
+    aliases: ["Anúncios", "Mídia paga", "Tráfego", "Ads", "Gestão de tráfego"],
+    keywords: ["marketing", "ads", "campanha", "conversão", "google ads", "meta ads", "tiktok ads", "pixel", "utm", "cpa", "roas", "tracking", "segmentação", "remarketing"],
   },
   python: {
     slug: "python",
