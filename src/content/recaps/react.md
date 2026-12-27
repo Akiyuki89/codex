@@ -567,3 +567,299 @@
 - O 19 trouxe Actions, `use`, ref como prop e metadados. O 19.2, `Activity` e `useEffectEvent`. O 19.3, `ViewTransition`, `browser()` e refs em Fragment.
 - Saíram `ReactDOM.render`, `propTypes`, `defaultProps` em funções e refs em texto.
 - Mantenha o React atualizado, principalmente se usar Server Components.
+
+## children-e-composicao
+- O que você escreve entre a abertura e o fechamento da tag chega ao componente na prop children.
+- Quando há mais de um espaço para preencher, crie uma prop para cada um. JSX é um valor e pode ir em qualquer prop.
+- Passar o componente já montado evita levar um dado por vários níveis que não o usam.
+- O conteúdo recebido em children não renderiza de novo quando só o estado da moldura muda.
+
+## fragments-no-react
+- Um componente devolve um valor só. O fragment junta vários elementos em um, sem criar uma tag no HTML.
+- A forma curta usa uma tag vazia e não aceita nenhuma prop.
+- Em listas, use a forma longa, Fragment, porque só ela aceita a key.
+- Uma div a mais pode quebrar tabelas, listas e layouts com flex ou grid.
+
+## componentes-puros-e-strict-mode
+- Um componente puro devolve a mesma tela para as mesmas props e o mesmo estado, sem mexer em nada de fora.
+- Alterar durante a renderização algo que já existia antes dela é o erro mais comum. Alterar o que nasceu ali dentro pode.
+- O StrictMode renderiza cada componente duas vezes em desenvolvimento, para as impurezas aparecerem cedo.
+- Em produção não há repetição. Tirar o StrictMode esconde o defeito, sem corrigir.
+
+## atualizar-objetos-e-listas-no-estado
+- O React compara a referência. Se o objeto é o mesmo, para ele nada mudou, e a tela fica como estava.
+- Objetos: copie com reticências e troque só o campo que mudou.
+- Listas: map para alterar, filter para remover, reticências para incluir e toSorted para ordenar.
+- Em dado aninhado, copie cada nível do caminho até o que mudou. O resto pode ser reaproveitado.
+
+## compartilhar-estado-entre-componentes
+- Dois irmãos não conversam direto. O dado mora no pai comum mais próximo e desce por props.
+- O pai entrega o valor e uma função. O filho chama a função para pedir a mudança.
+- Cada dado tem um dono só. Duas cópias sincronizadas acabam se desencontrando.
+- Um componente controlado obedece às props. Um não controlado cuida do próprio estado.
+
+## como-organizar-o-estado
+- Não guarde o que dá para calcular com o que já existe.
+- Vários booleanos que não podem ser verdadeiros juntos viram um texto só, com a situação atual.
+- Guarde o id do item escolhido, e não uma cópia dele.
+- Valores que mudam sempre juntos ficam no mesmo objeto.
+- Prefira listas simples a dados dentro de dados.
+
+## preservar-e-resetar-o-estado
+- O React liga o estado ao lugar que o componente ocupa na árvore, e ao tipo dele.
+- Mesmo tipo no mesmo lugar: o estado fica. Tipo diferente, ou saiu da tela: o estado some.
+- Mudar a key avisa que é outro componente, e tudo recomeça do zero, inclusive os filhos.
+- Componente declarado dentro de outro perde o estado a cada renderização do pai.
+
+## batching-e-fila-de-atualizacoes
+- Cada chamada do set entra em uma fila. O React só renderiza depois que o evento termina.
+- Várias atualizações no mesmo evento resultam em uma renderização só.
+- Passar um valor quer dizer troque por isto. Passar uma função quer dizer calcule a partir do que estiver na fila.
+- O agrupamento também vale em Promises e setTimeout. O flushSync força a tela na hora, e quase nunca é preciso.
+
+## portals-no-react
+- createPortal recebe o que mostrar e o elemento da página onde mostrar.
+- Só o lugar no HTML muda. Props, estado e contexto continuam funcionando como antes.
+- Os eventos sobem pela árvore do React, e não pela do HTML. Um clique no portal chega ao componente pai.
+- Para janelas modais, o elemento dialog já resolve a camada sem portal.
+
+## error-boundaries
+- Um erro na renderização sem ninguém para segurá-lo faz o React tirar a tela inteira.
+- O error boundary segura o erro dos componentes de dentro e mostra uma reserva no lugar.
+- Ele não pega erros de eventos nem de código assíncrono comum. Ali, use try e catch.
+- Espalhe vários, um por área que possa falhar sozinha, e ofereça um botão de tentar de novo.
+
+## compound-components
+- São componentes feitos para serem usados juntos, como o select e o option do HTML.
+- O de fora guarda o estado e o entrega por contexto. Os de dentro leem dali.
+- Quem usa decide a ordem e o que entra no meio, sem uma prop para cada variação.
+- Um erro claro ao usar uma peça fora do conjunto poupa muito tempo.
+
+## componentes-headless
+- Um componente headless traz estado, teclado, foco e ARIA, sem nenhum estilo.
+- Você escolhe a aparência com CSS comum, CSS Modules ou Tailwind.
+- A versão mais simples da ideia é um hook próprio que devolve o estado e as props do elemento.
+- Para menus, selects e janelas, use uma biblioteca. O teclado e o leitor de tela dão mais trabalho do que parece.
+
+## closures-velhas-no-react
+- Cada renderização tem os próprios valores. Uma função criada ali enxerga aqueles, para sempre.
+- O problema aparece em funções que vivem mais que a renderização, como timers, ouvintes e respostas de API.
+- Para calcular a partir do atual, use a forma com função do set.
+- Para reagir ao valor novo, declare a dependência. Para só ler o mais recente em um efeito, use useEffectEvent.
+
+## qual-estado-usar-onde
+- Faça as perguntas nesta ordem: dá para calcular, vem do servidor, cabe na URL, quem usa, com que frequência muda.
+- Dado do servidor vai para um cache de servidor. Isso costuma esvaziar o estado global.
+- Contexto transporta um valor. Ele é ótimo para o que muda pouco e ruim para o que muda a cada tecla.
+- Misturar ferramentas é normal. Cada tipo de dado fica com a sua.
+
+## jotai
+- Um átomo é uma unidade pequena de estado, usada como o useState, só que por qualquer componente.
+- Um átomo derivado é calculado a partir de outros e se atualiza sozinho.
+- Só renderizam os componentes que leem o átomo que mudou.
+- Declare os átomos fora dos componentes. Criado na renderização, ele é outro a cada vez.
+
+## maquinas-de-estado-no-react
+- Uma máquina tem uma lista de estados, uma lista de eventos e um mapa de quais passos são permitidos.
+- Um evento que não está no mapa do estado atual é ignorado. Cliques fora de hora deixam de ser um problema.
+- Um useReducer que olha primeiro a situação atual já é uma máquina de estados.
+- O XState acrescenta contexto, ações, chamadas assíncronas e um diagrama do fluxo.
+
+## rtk-query
+- Você descreve os endereços da API uma vez, e a biblioteca cria um hook para cada um.
+- Componentes que pedem o mesmo dado dividem uma requisição e um cache.
+- Etiquetas ligam leitura e escrita. Uma mutation invalida a etiqueta, e as listas se atualizam sozinhas.
+- Faz sentido para quem já usa Redux. Sem Redux, o TanStack Query é mais leve.
+
+## receitas-de-hooks-no-react
+- useDebounce devolve o valor só depois que ele para de mudar por um tempo.
+- useMediaQuery lê o tamanho da tela em JavaScript. Para mudar só a aparência, o CSS basta.
+- useLocalStorage guarda um estado no navegador e precisa lidar com dado velho ou estragado.
+- Escreva os pequenos. Instale quando há muitos casos de borda.
+
+## use-sync-external-store
+- Serve para valores que não são do React, como APIs do navegador, uma store própria ou uma biblioteca antiga.
+- Você entrega duas funções, uma que assina as mudanças e uma que tira a foto do valor atual.
+- A foto precisa ser a mesma enquanto nada mudar. Criar um objeto novo a cada leitura causa laço infinito.
+- A terceira função informa o valor no servidor e na hidratação.
+
+## use-imperative-handle
+- Ele escolhe o que o pai recebe ao pôr uma ref no seu componente.
+- Em vez do elemento inteiro, o pai recebe um objeto com poucos métodos, como focar e abrir.
+- Serve para ações do momento, como focar, rolar e tocar. O que é um estado deve ser prop.
+- Desde o React 19, a ref chega como uma prop comum, sem forwardRef.
+
+## corrida-de-requisicoes-no-react
+- Requisições não chegam na ordem em que saíram. A última a chegar pode ser a mais antiga.
+- No efeito, a limpeza deve ignorar ou cancelar a busca anterior.
+- Em um clique, guarde o AbortController em uma ref e cancele o anterior antes de começar outro.
+- Cancelar serve para leituras. Um envio cancelado pode já ter sido gravado no servidor.
+
+## paginacao-e-scroll-infinito-no-react
+- Página numerada ajuda a voltar a um ponto e a compartilhar. Lista que cresce serve para passear pelo conteúdo.
+- Ponha a página na chave da busca e na URL. O placeholderData mantém a anterior na tela até a nova chegar.
+- O useInfiniteQuery guarda as páginas juntas e pergunta a você qual é a próxima.
+- Ofereça sempre um botão de carregar mais, porque a rolagem sozinha deixa gente de fora.
+
+## tempo-real-no-react
+- Polling pergunta de tempos em tempos. Resolve mais casos do que parece, com uma linha.
+- SSE é o servidor falando sem parar com a tela. O navegador reconecta sozinho.
+- WebSocket é conversa nos dois sentidos. Você cuida da reconexão.
+- A conexão é aberta em um efeito e fechada na limpeza. Sem isso, cada visita deixa uma aberta.
+
+## listas-dinamicas-em-formularios
+- Cada linha precisa de uma identidade própria. A posição muda quando uma linha sai.
+- O useFieldArray cuida de incluir, remover e mover, e entrega um id para a key.
+- Use field.id como key, e nunca o índice.
+- O Zod valida a lista inteira, com mínimo e máximo de itens, e cada item dela.
+
+## formulario-em-etapas
+- Um formulário só, com um useForm no topo. As etapas são apenas pedaços da tela.
+- O trigger valida os campos da etapa atual antes de avançar.
+- Voltar nunca apaga nem valida. A pessoa pode ter voltado justamente para corrigir.
+- Ao mudar de etapa, leve o foco para o título, para quem usa leitor de tela perceber a mudança.
+
+## upload-de-arquivos-no-react
+- O campo de arquivo é sempre não controlado. Você lê o arquivo no onChange.
+- Confira tipo e tamanho antes de enviar, para poupar tempo. O servidor confere de novo.
+- A prévia usa um endereço temporário, que precisa ser liberado depois.
+- O fetch não informa o progresso do envio. Para a barra, use XMLHttpRequest ou Axios.
+
+## medir-desempenho-no-react
+- Separe os dois tipos de lentidão, demora para abrir ou trava ao usar. Cada um tem a sua ferramenta.
+- O Profiler das React DevTools mostra quem renderizou, quanto demorou e por quê.
+- Meça na versão de produção. A de desenvolvimento faz trabalho extra e é bem mais lenta.
+- Mude uma coisa por vez e meça de novo com o mesmo roteiro.
+
+## evitar-renderizacoes-desnecessarias
+- Quando um componente muda de estado, todos os filhos dele renderizam junto, por padrão.
+- Descer o estado para perto de quem usa é o conserto mais barato.
+- Passar a parte pesada como children a deixa fora da renderização.
+- O memo só ajuda se as props forem iguais. Um objeto ou uma função nova a cada vez o anula.
+- Com o React Compiler, a memorização é automática. A posição do estado continua com você.
+
+## listas-virtualizadas-no-react
+- Virtualizar é manter no HTML só as linhas visíveis e algumas de folga.
+- Uma caixa interna com a altura total faz a barra de rolagem parecer verdadeira.
+- O TanStack Virtual calcula quais linhas mostrar e onde. O HTML e o estilo são seus.
+- Antes, tente paginar ou o content-visibility do CSS. Virtualizar tem custos, como a busca do navegador.
+
+## tamanho-do-bundle-no-react
+- O bundle é o JavaScript que o navegador baixa, lê e executa antes de a tela funcionar.
+- O próprio build do Vite mostra o tamanho de cada arquivo. Olhe para a coluna gzip.
+- Divida por rota com lazy, para cada página levar só o que usa.
+- Importe só a função de que precisa e confira o tamanho de uma biblioteca antes de instalar.
+
+## introducao-aos-testes-no-react
+- Um teste repete para você, em segundos, a conferência que faria na mão a cada mudança.
+- Vitest roda os testes, jsdom imita o navegador e Testing Library usa a tela como uma pessoa.
+- Teste o que a pessoa vê e faz, e não o estado interno nem o nome das funções.
+- Regras puras ficam em funções comuns, com testes pequenos e rápidos.
+
+## testing-library-no-react
+- Procure pelo papel e pelo nome, com getByRole. É como a pessoa e o leitor de tela acham as coisas.
+- getBy exige que exista agora, queryBy confere que não existe, findBy espera aparecer.
+- O user-event simula a ação completa, com foco, teclas e clique.
+- Se o teste não acha o botão pelo papel, quem usa leitor de tela também não acha.
+
+## testar-hooks-e-formularios-no-react
+- Um hook só roda dentro de um componente. O renderHook cria um de mentira para ele.
+- Em formulários, teste o que falta, o que está errado e o que dá certo.
+- Para componentes que precisam de provider, crie uma função de render própria do projeto.
+- Com timers, use o relógio falso e adiante o tempo, em vez de esperar de verdade.
+
+## simular-api-com-msw
+- O MSW intercepta o pedido na rede. O componente, o fetch e o cache rodam de verdade.
+- Você descreve as respostas em handlers, que servem para os testes e para o navegador.
+- Um teste pode trocar uma resposta só para ele, como um erro 500, com server.use.
+- Configure para acusar pedidos sem handler, ou um endereço errado passa despercebido.
+- A versão 3 mudou nomes. A opção onUnhandledRequest virou onUnhandledFrame.
+
+## testes-de-ponta-a-ponta-no-react
+- O Playwright abre um navegador real e usa a aplicação pronta, como uma pessoa.
+- Escolha poucos caminhos, os que não podem quebrar de jeito nenhum.
+- As buscas são as mesmas da Testing Library, e as conferências esperam sozinhas.
+- Espera fixa de segundos é a maior causa de teste que falha às vezes. Espere por algo visível.
+- Quando falhar no servidor, abra o trace. Ele mostra cada passo com a tela do momento.
+
+## acessibilidade-no-react
+- O React não torna nada acessível nem inacessível. O que conta é o HTML que sai do seu JSX.
+- Uma div com onClick não recebe foco nem responde ao teclado. Use button.
+- Telas que mudam sem recarregar precisam avisar, com foco no título e regiões vivas.
+- Lint, axe e um passeio pelo teclado pegam problemas diferentes. Use os três.
+
+## foco-e-modais-no-react
+- O foco diz onde o teclado está. Toda mudança grande de tela precisa decidir para onde ele vai.
+- O dialog com showModal prende o foco, fecha com Esc, fica por cima e devolve o foco ao botão.
+- Um efeito sincroniza a prop aberto com os métodos do dialog.
+- Ao remover um item com foco, leve o foco para um vizinho, e não para o nada.
+
+## internacionalizacao-no-react
+- Tire os textos dos componentes e dê uma chave a cada um. Cada idioma é um arquivo com as mesmas chaves.
+- Não monte frases somando pedaços. A ordem das palavras muda de um idioma para outro.
+- Plural é trabalho da biblioteca. Há idiomas com mais de duas formas.
+- Datas, números e moedas saem do Intl, que já vem no navegador.
+- Mude também o lang da página, para o leitor de tela usar a pronúncia certa.
+
+## seguranca-no-react
+- Todo texto entre chaves no JSX é mostrado como texto, e nunca executado.
+- As portas abertas são o dangerouslySetInnerHTML, os links vindos de fora e o HTML escrito por ref.
+- Se precisa mostrar HTML de alguém, limpe com o DOMPurify antes.
+- Tudo que chega ao navegador é público, inclusive variáveis com o prefixo VITE_.
+- Quem decide permissão é o servidor. Esconder um botão não protege nada.
+
+## organizar-por-funcionalidade-no-react
+- Agrupe por assunto, como carrinho e produtos, e não por tipo de arquivo.
+- Cada pasta tem uma porta de entrada. O resto do projeto só importa por ela.
+- A pasta compartilhada recebe apenas o que várias funcionalidades usam de verdade.
+- As dependências andam em um sentido só, do app para as funcionalidades e delas para o compartilhado.
+
+## autenticacao-no-react
+- O servidor cria a sessão e a guarda em um cookie que o JavaScript não lê.
+- Ao abrir, a aplicação pergunta quem está logado. Até a resposta chegar, a situação é desconhecida.
+- Um 401 em qualquer pedido quer dizer que a sessão acabou. Trate isso em um lugar só.
+- Ao sair, limpe todo o cache, para o próximo usuário não ver dados do anterior.
+
+## design-system-e-storybook
+- Um design system reúne decisões, como cores e espaços, e componentes que as seguem.
+- O Storybook mostra cada componente sozinho, em todas as situações, sem abrir a aplicação.
+- Uma story é uma versão do componente com as props escolhidas. Ela também serve de teste.
+- Comece pelo que se repete, como botão, campo e janela, e cresça conforme o uso.
+
+## micro-frontends-com-react
+- Micro-frontend é cada time publicar o seu pedaço da tela sem esperar os outros.
+- Ele resolve um problema de organização de pessoas, e não de desempenho nem de código.
+- Com Module Federation, a página principal carrega os pedaços enquanto roda e divide uma cópia só do React.
+- Cada pedaço pode falhar sozinho. Ponha um error boundary e um Suspense em volta de cada um.
+- Antes disso, tente pastas por funcionalidade em um projeto só.
+
+## publicar-uma-aplicacao-react
+- O build gera a pasta dist, só com arquivos. Qualquer servidor de arquivos a publica.
+- Toda rota desconhecida deve devolver o index.html, ou o F5 em uma página interna dá 404.
+- O index.html nunca fica em cache. Os arquivos com código no nome ficam para sempre.
+- Variáveis do Vite entram no build. Mudou o valor, faça outro build.
+- Abas abertas durante a publicação procuram arquivos antigos. Trate o erro recarregando.
+
+## erros-comuns-no-react
+- Leia a primeira linha do erro e o nome do seu componente. O resto costuma ser arquivo do React.
+- Função chamada em vez de passada, no onClick, é a causa mais comum de laço infinito.
+- Alguns defeitos não dão erro nenhum, como o zero na tela e a lista alterada por dentro.
+- Trate avisos do console como erros. Quase sempre eles avisam de um defeito que ainda não apareceu.
+
+## projeto-completo-em-react
+- O projeto junta rotas, dados do servidor, filtro na URL, formulário validado, erro tratado e teste.
+- A API de mentira mora em um arquivo só. Trocar por uma de verdade não mexe nas telas.
+- O filtro fica no endereço, e a lista de livros fica no cache. Não há estado global.
+- Cada passo termina com algo funcionando na tela.
+
+## cheat-sheet-de-react
+- Componente é função que recebe props e devolve JSX. Nome com letra maiúscula.
+- Estado é trocado, nunca alterado por dentro.
+- Calcule o que der, responda a cliques em eventos e use efeito só para o que está fora do React.
+- Dado do servidor fica em um cache, filtro fica na URL e o resto fica perto de quem usa.
+
+## cheat-sheet-de-hooks
+- Hooks são chamados no topo de componentes e de outros hooks. A função use é a exceção.
+- useState, useEffect e useRef cobrem a maior parte do dia a dia.
+- Com o React Compiler, useMemo e useCallback ficam raros.
+- Antes de um useEffect, pergunte se há algo de fora do React envolvido.

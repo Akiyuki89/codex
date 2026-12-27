@@ -1122,16 +1122,34 @@ export const curriculum = {
       title: "Componentes",
       sections: [
         {
+          title: "O básico",
           topics: [
             "o-que-e-um-componente",
             "criando-e-aninhando-componentes",
             "componentes-elementos-e-instancias",
             "jsx",
+            "fragments-no-react",
             "componentes-e-props",
+            "children-e-composicao",
+          ],
+        },
+        {
+          title: "Estado",
+          topics: [
             "estado-no-react",
             "renderizacao-condicional",
+            "atualizar-objetos-e-listas-no-estado",
+            "compartilhar-estado-entre-componentes",
+            "como-organizar-o-estado",
+            "preservar-e-resetar-o-estado",
+          ],
+        },
+        {
+          title: "Tipos e regras",
+          topics: [
             "componentes-funcionais",
             "componentes-de-classe",
+            "componentes-puros-e-strict-mode",
             "metadados-no-componente",
           ],
         },
@@ -1144,6 +1162,7 @@ export const curriculum = {
           title: "Como funciona",
           topics: [
             "como-o-react-renderiza",
+            "batching-e-fila-de-atualizacoes",
             "ciclo-de-vida-de-componentes",
             "listas-e-chaves",
           ],
@@ -1167,6 +1186,10 @@ export const curriculum = {
             "ref-como-prop",
             "render-props",
             "componentes-de-alta-ordem",
+            "compound-components",
+            "componentes-headless",
+            "portals-no-react",
+            "error-boundaries",
             "activity",
           ],
         },
@@ -1181,6 +1204,7 @@ export const curriculum = {
             "use-state",
             "efeitos-no-react",
             "array-de-dependencias",
+            "closures-velhas-no-react",
             "cleanup-do-use-effect",
             "quando-nao-usar-use-effect",
           ],
@@ -1216,6 +1240,7 @@ export const curriculum = {
           title: "Visão geral",
           topics: [
             "introducao-ao-gerenciamento-de-estado",
+            "qual-estado-usar-onde",
           ],
         },
         {
@@ -1245,12 +1270,15 @@ export const curriculum = {
             "selectors-do-redux",
             "middleware-do-redux",
             "redux-devtools",
+            "rtk-query",
           ],
         },
         {
           title: "Alternativas",
           topics: [
             "zustand",
+            "jotai",
+            "maquinas-de-estado-no-react",
           ],
         },
       ],
@@ -1268,6 +1296,9 @@ export const curriculum = {
             "use-callback",
             "use-layout-effect-e-use-id",
             "hooks-personalizados",
+            "receitas-de-hooks-no-react",
+            "use-sync-external-store",
+            "use-imperative-handle",
           ],
         },
         {
@@ -1303,12 +1334,15 @@ export const curriculum = {
           topics: [
             "introducao-as-apis-no-react",
             "buscando-dados-com-fetch",
+            "corrida-de-requisicoes-no-react",
             "axios-no-react",
             "axios-erros-e-interceptors",
             "tanstack-query",
             "tanstack-query-mutations",
+            "paginacao-e-scroll-infinito-no-react",
             "apollo-client",
             "busca-de-dados-com-use",
+            "tempo-real-no-react",
           ],
         },
       ],
@@ -1338,6 +1372,49 @@ export const curriculum = {
           topics: [
             "react-hook-form",
             "validacao-de-formularios-com-zod",
+            "listas-dinamicas-em-formularios",
+            "formulario-em-etapas",
+            "upload-de-arquivos-no-react",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Desempenho",
+      sections: [
+        {
+          topics: [
+            "medir-desempenho-no-react",
+            "evitar-renderizacoes-desnecessarias",
+            "listas-virtualizadas-no-react",
+            "tamanho-do-bundle-no-react",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Testes",
+      sections: [
+        {
+          topics: [
+            "introducao-aos-testes-no-react",
+            "testing-library-no-react",
+            "testar-hooks-e-formularios-no-react",
+            "simular-api-com-msw",
+            "testes-de-ponta-a-ponta-no-react",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Qualidade para quem usa",
+      sections: [
+        {
+          topics: [
+            "acessibilidade-no-react",
+            "foco-e-modais-no-react",
+            "internacionalizacao-no-react",
+            "seguranca-no-react",
           ],
         },
       ],
@@ -1356,6 +1433,33 @@ export const curriculum = {
             "conteudo-so-do-navegador",
             "fragment-refs",
             "novidades-do-react-19",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Aplicações de verdade",
+      sections: [
+        {
+          topics: [
+            "organizar-por-funcionalidade-no-react",
+            "autenticacao-no-react",
+            "design-system-e-storybook",
+            "micro-frontends-com-react",
+            "publicar-uma-aplicacao-react",
+            "erros-comuns-no-react",
+            "projeto-completo-em-react",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            "cheat-sheet-de-react",
+            "cheat-sheet-de-hooks",
           ],
         },
       ],

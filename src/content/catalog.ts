@@ -46,6 +46,7 @@ import { postgresql } from "./concepts/postgresql";
 import { python } from "./concepts/python";
 import { linux } from "./concepts/linux";
 import { react } from "./concepts/react";
+import { reactMais } from "./concepts/react-mais";
 import { redis } from "./concepts/redis";
 import { sql } from "./concepts/sql";
 import { terraform } from "./concepts/terraform";
@@ -86,6 +87,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...typescript,
   ...linux,
   ...react,
+  ...reactMais,
   ...nextjs,
   ...nodejs,
   ...nestjs,
