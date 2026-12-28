@@ -15,10 +15,10 @@ chave-mestra-do-predio-kt
 | Onde | O que se faz | Ferramentas |
 | --- | --- | --- |
 | **Android** | Aplicativos de celular, tablet, relógio e TV | Jetpack Compose, Room, WorkManager |
-| **Servidor** | A parte que guarda dados e responde ao aplicativo | Ktor, Spring Boot |
-| **Android e iPhone juntos** | Regras escritas uma vez só | Kotlin Multiplatform |
-| **Telas em vários sistemas** | A mesma interface em celular e computador | Compose Multiplatform |
-| **Navegador** | Páginas e partes pesadas de sites | Kotlin/JS e Kotlin/Wasm |
+| **Servidor** | A parte que guarda dados e responde ao aplicativo | [Ktor](/conceitos/ktor), [Spring Boot](/conceitos/spring-boot-com-kotlin) |
+| **Android e iPhone juntos** | Regras escritas uma vez só | [Kotlin Multiplatform](/conceitos/kotlin-multiplatform) |
+| **Telas em vários sistemas** | A mesma interface em celular e computador | [Compose Multiplatform](/conceitos/compose-multiplatform) |
+| **Navegador** | Páginas e partes pesadas de sites | [Kotlin/JS e Kotlin/Wasm](/conceitos/kotlin-para-a-web) |
 | **Montagem de projetos** | Arquivos `build.gradle.kts` | [Gradle](/conceitos/gradle-em-poucas-palavras-em-kotlin) |
 
 ## Um exemplo que atravessa as salas

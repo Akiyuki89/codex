@@ -123,7 +123,7 @@ A tela recebe o id e busca o resto no [repositório](/conceitos/repositorios-e-f
 
 ## Links que abrem uma tela
 
-Um **deep link** é um endereço que abre o aplicativo numa tela específica: `https://passeador.exemplo/caes/7`. O sistema entrega o endereço à Activity, num [Intent](/conceitos/intents-em-kotlin). Transformá-lo em chave é tarefa sua, e uma função comum resolve:
+Um **[deep link](/conceitos/deep-links-e-app-links-em-kotlin)** é um endereço que abre o aplicativo numa tela específica: `https://passeador.exemplo/caes/7`. O sistema entrega o endereço à Activity, num [Intent](/conceitos/intents-em-kotlin). Transformá-lo em chave é tarefa sua, e uma função comum resolve:
 
 ```kotlin Links.kt
 import android.net.Uri

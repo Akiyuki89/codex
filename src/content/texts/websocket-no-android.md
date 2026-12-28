@@ -130,7 +130,7 @@ A cada 20 segundos vai um *ping*. Sem resposta até o seguinte, vira `onFailure`
 
 ## Só enquanto olham
 
-Colete com [`collectAsStateWithLifecycle`](/conceitos/viewmodel-em-kotlin): ao ir para o segundo plano, a coleta para e a ligação fecha. Tentar mantê-la aberta com o aplicativo escondido não funciona: o sistema corta a rede para poupar bateria. Para avisar com o aplicativo fechado, use notificações push.
+Colete com [`collectAsStateWithLifecycle`](/conceitos/viewmodel-em-kotlin): ao ir para o segundo plano, a coleta para e a ligação fecha. Tentar mantê-la aberta com o aplicativo escondido não funciona: o sistema corta a rede para poupar bateria. Para avisar com o aplicativo fechado, use [notificações push](/conceitos/notificacoes-push-com-firebase-em-kotlin).
 
 | Preciso de | Use |
 | --- | --- |

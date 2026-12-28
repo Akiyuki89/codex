@@ -155,7 +155,7 @@ O `MockEngine` é outra vantagem: ele troca o motor inteiro por uma função, e 
 | 404 | Só lança com `expectSuccess` | Lança |
 | Exemplos e vagas | Menos | Muitos |
 
-Os dois são ótimos. Se o código vai ser compartilhado com o iPhone, é o Ktor. Num aplicativo só de Android, com equipe que já conhece o Retrofit, não há por que trocar.
+Os dois são ótimos. Se o código vai ser [compartilhado com o iPhone](/conceitos/kotlin-multiplatform), é o Ktor. Num aplicativo só de Android, com equipe que já conhece o Retrofit, não há por que trocar.
 
 > [!nao] Criar e esquecer
 >

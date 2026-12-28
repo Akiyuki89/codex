@@ -87,7 +87,7 @@ O IntelliJ IDEA e o Android Studio têm um conversor: cole código Java num arqu
 
 ## Quando ficar no Java
 
-Se a equipe domina Java, o sistema está estável e ninguém pediu recursos novos, trocar tudo de uma vez é risco sem ganho. O caminho seguro é escrever **o próximo arquivo** em Kotlin e deixar os velhos como estão. Veja Kotlin e Java no mesmo projeto.
+Se a equipe domina Java, o sistema está estável e ninguém pediu recursos novos, trocar tudo de uma vez é risco sem ganho. O caminho seguro é escrever **o próximo arquivo** em Kotlin e deixar os velhos como estão. Veja [Kotlin e Java no mesmo projeto](/conceitos/kotlin-e-java-no-mesmo-projeto).
 
 > [!atencao] A fronteira tem um buraco
 >

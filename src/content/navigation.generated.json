@@ -2624,6 +2624,44 @@
        "arquivos-e-armazenamento-compartilhado-em-kotlin": "Arquivos e armazenamento compartilhado",
        "sincronizacao-e-conflitos-em-kotlin": "Sincronização e conflitos"
       }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/kotlin-12",
+      "articles": {
+       "camera-com-camerax-em-kotlin": "Câmera com CameraX",
+       "localizacao-e-mapas-em-kotlin": "Localização e mapas no Android",
+       "notificacoes-em-kotlin": "Notificações no Android",
+       "notificacoes-push-com-firebase-em-kotlin": "Notificações push com Firebase",
+       "servicos-em-primeiro-plano-em-kotlin": "Serviços em primeiro plano no Android",
+       "biometria-e-credential-manager-em-kotlin": "Biometria e Credential Manager no Android",
+       "alarmes-e-tarefas-exatas-em-kotlin": "Alarmes e tarefas exatas no Android",
+       "audio-e-video-com-media3-em-kotlin": "Áudio e vídeo com Media3",
+       "sensores-em-kotlin": "Sensores no Android",
+       "bluetooth-em-kotlin": "Bluetooth no Android",
+       "deep-links-e-app-links-em-kotlin": "Deep links e App Links no Android",
+       "compartilhar-com-outros-aplicativos-em-kotlin": "Compartilhar com outros aplicativos no Android",
+       "compras-no-google-play-em-kotlin": "Compras e assinaturas no Google Play",
+       "wear-os-tv-e-carro-em-kotlin": "Wear OS, TV e carro"
+      }
+     },
+     {
+      "label": "Módulo XIII",
+      "href": "/modulos/kotlin-13",
+      "articles": {
+       "ktor": "Ktor",
+       "spring-boot-com-kotlin": "Spring Boot com Kotlin",
+       "banco-de-dados-com-exposed-em-kotlin": "Banco de dados com Exposed",
+       "kotlin-e-java-no-mesmo-projeto": "Kotlin e Java no mesmo projeto",
+       "kotlin-multiplatform": "Kotlin Multiplatform",
+       "compose-multiplatform": "Compose Multiplatform",
+       "expect-e-actual-em-kotlin": "expect e actual",
+       "estrutura-de-um-projeto-multiplataforma-em-kotlin": "Estrutura de um projeto Kotlin Multiplatform",
+       "usar-codigo-kotlin-no-iphone": "Usar código Kotlin no iPhone",
+       "kotlin-native": "Kotlin/Native",
+       "kotlin-para-a-web": "Kotlin para a web",
+       "o-que-compartilhar-e-o-que-nao-em-kotlin": "O que compartilhar e o que não"
+      }
      }
     ]
    },

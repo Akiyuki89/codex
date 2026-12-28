@@ -17,7 +17,7 @@ mobiliar-duas-casas-rn
 | Nativo | [Kotlin](/tecnologias/kotlin) e [Swift](/tecnologias/swift) | O sistema | Dois |
 | React Native | TypeScript | O sistema, a pedido do seu código | Um, com ajustes |
 | [Flutter](/tecnologias/flutter-dart) | Dart | O próprio Flutter, ponto a ponto | Um, com ajustes |
-| Kotlin Multiplatform | Kotlin | Você escolhe: nativa em cada sistema, ou compartilhada | A lógica é uma só |
+| [Kotlin Multiplatform](/conceitos/kotlin-multiplatform) | Kotlin | Você escolhe: nativa em cada sistema, ou compartilhada | A lógica é uma só |
 
 Há ainda o site dentro de um aplicativo (Capacitor e parecidos). Serve quando o site já existe e a loja é só uma vitrine.
 

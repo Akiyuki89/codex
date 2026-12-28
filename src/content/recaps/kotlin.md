@@ -1168,3 +1168,185 @@
 - Um número de versão deixa o servidor perceber o conflito.
 - Juntar campo por campo salva quase tudo.
 - Apagar também precisa ser enviado: guarde uma marca.
+
+## camera-com-camerax-em-kotlin
+- Para uma foto avulsa, chame o aplicativo de câmera. CameraX é para a câmera dentro da sua tela.
+- Preview mostra, ImageCapture fotografa e ImageAnalysis entrega cada quadro ao seu código.
+- A câmera é ligada ao ciclo de vida: tela fechada, câmera desligada.
+- Todo quadro analisado precisa ser fechado, ou nenhum outro chega.
+- Confira a permissão CAMERA antes de ligar.
+
+## localizacao-e-mapas-em-kotlin
+- A pessoa escolhe entre a localização exata e a aproximada. Funcione com as duas.
+- Peça as duas permissões juntas, a partir de um toque.
+- getCurrentLocation responde uma vez. requestLocationUpdates avisa sempre.
+- Todo ponto vem com uma margem de erro, em metros. Use-a.
+- Quem não para de pedir localização esvazia a bateria.
+
+## notificacoes-em-kotlin
+- Toda notificação pertence a um canal, e a pessoa controla cada canal.
+- Do Android 13 em diante, é preciso pedir permissão para avisar.
+- O mesmo número de id atualiza a notificação. Outro número cria uma nova.
+- O toque leva ao assunto, e não à tela inicial.
+- Aviso demais ensina a pessoa a desligar todos.
+
+## notificacoes-push-com-firebase-em-kotlin
+- O seu servidor fala com o Firebase, e o Firebase fala com o aparelho.
+- Cada instalação tem um endereço, e ele pode mudar.
+- Mensagem de notificação o sistema mostra. Mensagem de dados o seu código trata.
+- Você tem poucos segundos para tratar. Trabalho longo vai para o WorkManager.
+- Push pode atrasar ou não chegar. A verdade fica no servidor.
+
+## servicos-em-primeiro-plano-em-kotlin
+- Serve para o que a pessoa começou e percebe: um passeio, uma música.
+- Ele mostra uma notificação enquanto roda. Escondido, não vale.
+- Cada serviço declara o tipo, como location, e a permissão do tipo.
+- Só começa com o aplicativo visível, salvo poucas exceções.
+- Tarefa que pode esperar é do WorkManager.
+
+## biometria-e-credential-manager-em-kotlin
+- Entrar na conta é uma coisa. Confirmar que é a mesma pessoa é outra.
+- Credential Manager entra na conta: passkey, senha salva ou conta Google.
+- A passkey não pode ser roubada do servidor, porque lá só há a metade pública.
+- A digital nunca sai do aparelho, e o seu aplicativo nunca a vê.
+- Sempre ofereça outro caminho: nem todo mundo tem digital.
+
+## alarmes-e-tarefas-exatas-em-kotlin
+- O alarme dispara com o aplicativo fechado e o aparelho dormindo.
+- Hora aproximada é o normal, e não pede permissão.
+- Hora exata é para despertador, agenda e remédio, e pede permissão.
+- Reiniciar o aparelho apaga todos os alarmes. Marque-os de novo.
+- Calcule a hora com fuso. Somar 24 horas erra na troca de horário.
+
+## audio-e-video-com-media3-em-kotlin
+- ExoPlayer toca. A tela só mostra. São peças separadas.
+- Um player é caro: crie um, reaproveite e solte com release.
+- MediaSession liga o player aos botões de fora do aplicativo.
+- Para seguir com a tela apagada, o player mora num MediaSessionService.
+- O player só pode ser usado na thread principal.
+
+## sensores-em-kotlin
+- Pergunte se o sensor existe. Muitos aparelhos não têm todos.
+- Quem liga desliga. O sistema não desliga por você com a tela apagada.
+- O sensor treme sempre. Suavize antes de mostrar ou decidir.
+- O contador de passos conta desde que o aparelho ligou, e não desde hoje.
+- Use a taxa mais lenta que ainda resolve.
+
+## bluetooth-em-kotlin
+- Há dois Bluetooth: o clássico, para som, e o BLE, para pouca informação.
+- O BLE anuncia, o celular procura, conecta e só então lê.
+- Procurar gasta muito. Filtre, ponha um limite de tempo e pare ao achar.
+- Um pedido por vez. Espere a resposta antes de mandar o próximo.
+- O que chega são bytes. O manual do aparelho diz o que significam.
+
+## deep-links-e-app-links-em-kotlin
+- Deep link é um endereço que abre uma tela específica.
+- App Link é o deep link provado: o site confirma que o aplicativo é dele.
+- Prove o endereço com o arquivo assetlinks.json no seu site.
+- O link vem de fora. Trate cada pedaço dele como suspeito.
+- Sem o aplicativo, o mesmo link abre no site. Nada se perde.
+
+## compartilhar-com-outros-aplicativos-em-kotlin
+- Diga o que é, e o Android mostra quem sabe receber.
+- Use a janela de compartilhar do sistema. Não monte a sua.
+- Arquivo vai como endereço content, nunca como caminho no disco.
+- A permissão é só daquele arquivo, só de leitura e por pouco tempo.
+- Ao receber, desconfie: pode vir qualquer coisa.
+
+## compras-no-google-play-em-kotlin
+- Recurso digital se vende pelo Google Play. Serviço do mundo real, não.
+- Quem confere a compra é o seu servidor, e não o aplicativo.
+- Compra pendente não é compra paga. Não entregue ainda.
+- Sem confirmar em três dias, o Google devolve o dinheiro.
+- Ao abrir, pergunte sempre o que a pessoa já comprou.
+
+## wear-os-tv-e-carro-em-kotlin
+- Não é o mesmo aplicativo encolhido ou esticado. É outro uso.
+- A lógica e os dados são os mesmos. A tela é outra.
+- No relógio, uma tarefa por tela e poucos segundos de atenção.
+- Na TV, não há toque: tudo se faz com as setas do controle.
+- No carro, você entrega um modelo pronto, e o carro desenha.
+
+## ktor
+- Um servidor Ktor começa sem nada. Cada recurso é instalado à parte.
+- As rotas são escritas em Kotlin comum, sem anotações.
+- Cada pedido roda numa coroutine. Não a prenda com chamada que bloqueia.
+- Trate os erros num lugar só, com StatusPages.
+- O teste não abre porta: testApplication chama a rota direto.
+
+## spring-boot-com-kotlin
+- O Spring Boot traz a casa mobiliada: servidor, JSON, banco e validação.
+- Classe Kotlin é final, e o Spring precisa estendê-la. Um plugin resolve.
+- Entidade de banco pede construtor sem parâmetros. Outro plugin resolve.
+- Não use data class como entidade.
+- O construtor da classe já é a injeção de dependência.
+
+## banco-de-dados-com-exposed-em-kotlin
+- A tabela é um objeto Kotlin, e cada coluna tem o seu tipo.
+- Coluna errada não compila. O erro aparece no editor, e não no servidor.
+- Tudo acontece dentro de uma transaction: ou tudo vale, ou nada.
+- Há dois jeitos: DSL, próximo do SQL, e DAO, próximo dos objetos.
+- Ligue o registro de SQL e olhe o que está sendo mandado.
+
+## kotlin-e-java-no-mesmo-projeto
+- As duas linguagens convivem na mesma pasta de projeto e se chamam direto.
+- Kotlin chama Java quase sem notar. No sentido contrário, há arestas.
+- As anotações @Jvm mudam como o Java enxerga o seu Kotlin.
+- Comece pelos testes ou por código novo, e converta aos poucos.
+- Depois de converter, releia. O conversor deixa exclamações duplas.
+
+## kotlin-multiplatform
+- Uma regra, escrita uma vez, vira programa em cada plataforma.
+- Você escolhe quanto compartilhar: só as contas, os dados ou até as telas.
+- O código comum só usa o que existe em todos os lugares.
+- O teste também é escrito uma vez, e roda em cada plataforma.
+- O aplicativo do iPhone continua precisando de um Mac.
+
+## compose-multiplatform
+- É o Compose que você já conhece, desenhando também fora do Android.
+- No Android, é o próprio Jetpack Compose. Nos outros, ele desenha a tela.
+- A tela comum mora em commonMain. Cada plataforma só a abre.
+- Dá para misturar com telas nativas, nos dois sentidos.
+- O teste de tela também é escrito uma vez.
+
+## expect-e-actual-em-kotlin
+- expect, no código comum, diz o que é preciso ter.
+- actual, em cada plataforma, traz a versão de lá.
+- Faltou uma plataforma, não compila.
+- Prefira funções pequenas. Para serviços inteiros, use interface.
+- Antes de escrever a sua, procure uma biblioteca que já fez.
+
+## estrutura-de-um-projeto-multiplataforma-em-kotlin
+- Um source set é uma pasta de código com um destino.
+- commonMain vai para todos. androidMain e iosMain, só para um lado.
+- Cada aplicativo é um módulo próprio, fino, que só abre a tela.
+- Separe a lógica das telas se alguma plataforma tiver tela nativa.
+- O iPhone é um projeto do Xcode, ao lado, e não um módulo do Gradle.
+
+## usar-codigo-kotlin-no-iphone
+- O Kotlin vira um framework, a biblioteca que o Xcode entende.
+- Para o Swift, é uma biblioteca comum: import, e usar.
+- Há dois caminhos: por Objective-C, o clássico, e direto em Swift, o novo.
+- Exceção sem @Throws derruba o aplicativo do iPhone.
+- Montar o pacote final exige um Mac com Xcode.
+
+## kotlin-native
+- O resultado é um executável. Quem usa não instala Java.
+- Abre na hora e ocupa pouca memória.
+- É como o Kotlin chega ao iPhone, onde não há máquina virtual.
+- Conversa direto com bibliotecas em C.
+- Compilar demora mais, e as bibliotecas do Java não servem.
+
+## kotlin-para-a-web
+- Dois destinos: JavaScript, para conviver com a página, e WebAssembly, para calcular e desenhar.
+- @JsExport escolhe o que o JavaScript enxerga.
+- Os tipos do TypeScript saem prontos.
+- Nem todo tipo atravessa a fronteira. Exponha pouco e simples.
+- Para um site comum, continue com as ferramentas da web.
+
+## o-que-compartilhar-e-o-que-nao-em-kotlin
+- Compartilhe o que tem de ser igual. Deixe separado o que deve ser diferente.
+- Regras e formatos primeiro. Telas por último, se for o caso.
+- Compartilhar tem custo: um time espera pelo outro.
+- A pergunta que decide: se isto mudar, muda nos dois?
+- Duplicar uma tela simples sai mais barato que uma abstração ruim.

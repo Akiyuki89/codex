@@ -143,7 +143,7 @@ O menor intervalo é **15 minutos**. Pedir menos não dá erro: ele usa 15. E o 
 
 ## O que não prometer
 
-- **Hora exata.** Um lembrete às 8h em ponto é alarme.
+- **Hora exata.** Um lembrete às 8h em ponto é [alarme](/conceitos/alarmes-e-tarefas-exatas-em-kotlin).
 - **Já.** Com pouca bateria, ou num aplicativo pouco usado, pode levar horas.
 - **Tempo sem fim.** Uma tarefa comum tem cerca de **10 minutos**. Depois disso é interrompida, e volta mais tarde.
 - **Uma vez só.** Se o aparelho desliga no último segundo, ela roda **de novo**. Repetir tem de dar no mesmo.
@@ -153,7 +153,7 @@ O menor intervalo é **15 minutos**. Pedir menos não dá erro: ele usa 15. E o 
 | --- | --- |
 | Enquanto a tela está aberta | `viewModelScope` |
 | Tem de acontecer, pode esperar | WorkManager |
-| A pessoa está acompanhando: rota, música | Serviço em primeiro plano |
+| A pessoa está acompanhando: rota, música | [Serviço em primeiro plano](/conceitos/servicos-em-primeiro-plano-em-kotlin) |
 | Numa hora exata | Alarme |
 
 > [!nao] Mandar a lista dentro da tarefa

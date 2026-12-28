@@ -144,7 +144,7 @@ Muito artigo ainda diz que o Koin **só** falha ao rodar. Com o plugin, não é 
 | Você escreve | Um módulo em Kotlin | Anotações nas classes |
 | Confere na compilação | Com o plugin | Sempre |
 | Tempo de montagem | Menor | Maior, por gerar código |
-| Fora do Android | Sim, e em multiplataforma | Não |
+| Fora do Android | Sim, e em [multiplataforma](/conceitos/kotlin-multiplatform) | Não |
 | Integra com WorkManager, Navigation | Sim | Sim, e é o da documentação oficial |
 
 Os dois resolvem. Em vaga de Android, o Hilt aparece mais. Em projeto que também roda no iPhone, o Koin é a escolha natural.

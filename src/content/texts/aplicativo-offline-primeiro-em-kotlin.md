@@ -150,7 +150,7 @@ No túnel, o Rex apareceu na mesma hora, com um aviso de que falta enviar. Nada 
 | Ao puxar a lista | O mesmo |
 | Depois de a pessoa gravar | [WorkManager](/conceitos/workmanager-em-kotlin), que espera o sinal |
 | De tempos em tempos | WorkManager periódico |
-| Quando algo muda no servidor | Push, que manda sincronizar |
+| Quando algo muda no servidor | [Push](/conceitos/notificacoes-push-com-firebase-em-kotlin), que manda sincronizar |
 
 O WorkManager é o que faz a fila andar mesmo se a pessoa **fechou** o aplicativo dentro do túnel.
 

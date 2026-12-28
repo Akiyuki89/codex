@@ -89,4 +89,4 @@ A consequência aparece no celular: a **primeira** abertura de um aplicativo rec
 
 > [!atencao] Uma biblioteca não serve em qualquer forma
 >
-> Compartilhar a massa tem limite. Uma biblioteca que usa classes do Java só funciona na JVM e no Android. Para rodar também no iPhone, ela precisa ter sido escrita para vários destinos. Antes de adotar uma num projeto multiplataforma, confira na página dela a lista de alvos.
+> Compartilhar a massa tem limite. Uma biblioteca que usa classes do Java só funciona na JVM e no Android. Para rodar também no iPhone, ela precisa ter sido escrita para vários destinos. Antes de adotar uma num projeto [multiplataforma](/conceitos/kotlin-multiplatform), confira na página dela a lista de alvos.
