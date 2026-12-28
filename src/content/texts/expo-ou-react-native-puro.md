@@ -21,7 +21,7 @@ O React Native entrega as peças de tela e o motor. Um aplicativo precisa de mai
 | Câmera, avisos, arquivos | Pacotes `expo-*`, testados juntos | Um pacote de cada autor |
 | Pastas `android` e `ios` | Geradas por comando | Suas, para cuidar à mão |
 | Versões que combinam | `npx expo install` escolhe | Você confere |
-| Montar para iPhone sem Mac | Serviço na nuvem, com cota grátis | Precisa de um Mac |
+| Montar para iPhone sem Mac | [Serviço na nuvem](/conceitos/builds-com-eas-build), com cota grátis | Precisa de um Mac |
 
 A documentação oficial do React Native recomenda um framework para projetos novos, e o que ela indica é o Expo.
 

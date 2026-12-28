@@ -2325,6 +2325,47 @@
        "tamanho-de-fonte-e-contraste-no-react-native": "Tamanho de fonte e contraste no React Native",
        "traducao-e-formatos-regionais-no-react-native": "Tradução e formatos regionais no React Native"
       }
+     },
+     {
+      "label": "Módulo XIV",
+      "href": "/modulos/react-native-14",
+      "articles": {
+       "o-que-testar-em-um-aplicativo-no-react-native": "O que testar em um aplicativo no React Native",
+       "testes-do-dominio-sem-celular-no-react-native": "Testes do domínio sem celular",
+       "jest-e-react-native-testing-library": "Jest e React Native Testing Library",
+       "testes-de-ponta-a-ponta-com-maestro-no-react-native": "Testes de ponta a ponta com Maestro",
+       "simular-rede-e-modulos-nativos-no-react-native": "Simular rede e módulos nativos nos testes do React Native",
+       "testes-visuais-no-react-native": "Testes visuais no React Native",
+       "detox-no-react-native": "Detox",
+       "testes-em-varios-aparelhos-no-react-native": "Testes em vários aparelhos no React Native"
+      }
+     },
+     {
+      "label": "Módulo XV",
+      "href": "/modulos/react-native-15",
+      "articles": {
+       "icone-splash-e-identidade-no-react-native": "Ícone, splash e identidade no React Native",
+       "ambientes-desenvolvimento-homologacao-e-producao-no-react-native": "Ambientes no React Native: desenvolvimento, homologação e produção",
+       "versoes-e-numeros-de-build-no-react-native": "Versões e números de build no React Native",
+       "assinatura-do-aplicativo-no-react-native": "Assinatura do aplicativo no React Native",
+       "builds-com-eas-build": "EAS Build: montar o aplicativo na nuvem",
+       "teste-interno-e-testflight-no-react-native": "Teste interno e TestFlight no React Native",
+       "google-play-e-app-store-no-react-native": "Publicar na Google Play e na App Store com React Native",
+       "liberacao-gradual-e-volta-atras-no-react-native": "Liberação gradual e volta atrás no React Native",
+       "ci-cd-para-react-native": "CI/CD para React Native",
+       "atualizacoes-pelo-ar-com-eas-update": "EAS Update: atualizações pelo ar",
+       "relatorio-de-falhas-em-producao-no-react-native": "Relatório de falhas em produção no React Native",
+       "monitorar-depois-de-publicar-no-react-native": "Monitorar o aplicativo depois de publicar com React Native",
+       "atualizar-a-versao-do-react-native": "Atualizar a versão do React Native"
+      }
+     },
+     {
+      "label": "Módulo XVI",
+      "href": "/modulos/react-native-16",
+      "articles": {
+       "cheat-sheet-de-react-native": "Cheat sheet de React Native",
+       "cheat-sheet-do-expo-e-da-eas": "Cheat sheet do Expo e da EAS"
+      }
      }
     ]
    },

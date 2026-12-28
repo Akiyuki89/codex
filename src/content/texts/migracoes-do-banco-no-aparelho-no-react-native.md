@@ -167,7 +167,7 @@ Ele anota os passos aplicados em uma tabela dele, no lugar do `user_version`. Le
 
 ## E se falhar?
 
-Um erro aqui, sem tratamento, é um aplicativo que **nunca mais abre**. No `onError` do provider, mostre uma tela com duas saídas: tentar de novo, e “apagar os dados deste aparelho e baixar de novo”, dizendo o que se perde. Envie o erro e a versão de partida ao relatório de falhas.
+Um erro aqui, sem tratamento, é um aplicativo que **nunca mais abre**. No `onError` do provider, mostre uma tela com duas saídas: tentar de novo, e “apagar os dados deste aparelho e baixar de novo”, dizendo o que se perde. Envie o erro e a versão de partida ao [relatório de falhas](/conceitos/relatorio-de-falhas-em-producao-no-react-native).
 
 > [!atencao] A volta que não existe
 >

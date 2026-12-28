@@ -59,7 +59,7 @@ O pacote entra em um aplicativo nativo de verdade, montado pelas ferramentas de 
 | Android | `.apk` para instalar direto, `.aab` para a loja | Gradle |
 | iPhone | `.ipa` | Xcode, só em Mac |
 
-Lá dentro vão o bytecode, as imagens, o motor Hermes e o código nativo das bibliotecas, como o da câmera. Sem Mac, um serviço na nuvem monta a versão de iPhone para você.
+Lá dentro vão o bytecode, as imagens, o motor Hermes e o código nativo das bibliotecas, como o da câmera. Sem Mac, um [serviço na nuvem](/conceitos/builds-com-eas-build) monta a versão de iPhone para você.
 
 ## 4. Abrir
 
@@ -89,4 +89,4 @@ O caminhão não viaja. O aplicativo instalado no seu celular busca o pacote **n
 
 > [!atencao] Dois tipos de mudança
 >
-> Mexeu só em JavaScript? O aplicativo instalado serve, e dá até para entregar a mudança pelo ar, sem passar pela loja. Instalou uma biblioteca com **código nativo**, como a da câmera? A lona mudou: é preciso montar e instalar o aplicativo de novo.
+> Mexeu só em JavaScript? O aplicativo instalado serve, e dá até para entregar a mudança [pelo ar](/conceitos/atualizacoes-pelo-ar-com-eas-update), sem passar pela loja. Instalou uma biblioteca com **código nativo**, como a da câmera? A lona mudou: é preciso montar e instalar o aplicativo de novo.

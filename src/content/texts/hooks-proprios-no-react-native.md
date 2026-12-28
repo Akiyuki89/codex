@@ -126,7 +126,7 @@ Duas telas com `useContagem(30)` têm **duas** contagens. O hook reaproveita a l
 >
 > Mudou de arquivo, e continua emaranhado. Prefira três hooks pequenos.
 
-Para testar um hook sem montar tela, existe o `renderHook`, da Testing Library.
+Para testar um hook sem montar tela, existe o `renderHook`, da [Testing Library](/conceitos/jest-e-react-native-testing-library).
 
 > [!atencao] No React Native 0.89 já vem um
 >

@@ -1105,3 +1105,162 @@
 - Plural tem regra em cada língua; não some um s.
 - Data, número e moeda são do Intl, e não da tradução.
 - Para línguas com mais de duas formas de plural, complete o Hermes.
+
+## o-que-testar-em-um-aplicativo-no-react-native
+- Teste primeiro onde a queda dói: dinheiro, dados perdidos, tela que não abre.
+- Quatro níveis: verificação sem rodar, regra, tela e caminho completo.
+- Use o nível mais barato que consegue pegar o defeito.
+- Caminho completo é caro: escolha de três a cinco.
+- Aplicativo publicado não se conserta na hora, então o teste vale mais.
+
+## testes-do-dominio-sem-celular-no-react-native
+- Regra em função comum se testa no computador, sem emulador.
+- Uma tabela de casos mostra os limites de uma olhada.
+- Data entra por argumento; nunca leia o relógio dentro da regra.
+- Fixe o fuso horário: o servidor de testes costuma usar outro.
+- Teste de propriedade sorteia valores e procura o que você não pensou.
+
+## jest-e-react-native-testing-library
+- O Jest roda os testes; a Testing Library desenha e toca na tela.
+- Procure pelo que a pessoa vê: papel e nome, depois texto.
+- Tudo devolve promessa na versão 14: não esqueça o await.
+- findBy espera aparecer; queryBy serve para provar que não está lá.
+- Nada disso roda em um celular: o layout não é calculado.
+
+## testes-de-ponta-a-ponta-com-maestro-no-react-native
+- O Maestro usa o aplicativo instalado, por fora, como uma pessoa.
+- O teste é uma lista de passos em um arquivo YAML.
+- Ele espera cada coisa aparecer; não é preciso mandar esperar.
+- O texto procurado tem de ser o texto inteiro, ou uma expressão.
+- Três a cinco passeios essenciais bastam para começar.
+
+## simular-rede-e-modulos-nativos-no-react-native
+- No Jest não há celular nem servidor: alguém precisa fazer o papel deles.
+- Se o código tem portas, passe um objeto de mentira e acabou.
+- O MSW responde no lugar do servidor, e o seu fetch nem percebe.
+- O jest.mock troca um pacote inteiro, como o do GPS.
+- Dublê que nunca falha só testa os dias bons.
+
+## testes-visuais-no-react-native
+- Há dois tipos: comparar a descrição da tela ou comparar a imagem dela.
+- O snapshot do Jest compara texto e não enxerga a tela.
+- A captura de tela mostra o que a pessoa vê, em um aparelho fixo.
+- O limite de semelhança engana: um preço que some é menos de 1% da tela.
+- Recorte a região que importa e suba o limite.
+
+## detox-no-react-native
+- O Detox instala um ajudante dentro do aplicativo de teste.
+- O ajudante avisa quando rede, tela e animações terminaram.
+- O teste é JavaScript, rodado pelo Jest.
+- Animação sem fim e pedido que não termina travam o teste.
+- Confira a compatibilidade: ele demora a acompanhar o React Native.
+
+## testes-em-varios-aparelhos-no-react-native
+- O que muda entre aparelhos: tela, letra, sistema, memória e fabricante.
+- Escolha pelos extremos, e não pelo celular da equipe.
+- Largura pequena com letra grande acha a maioria dos cortes.
+- Fazenda de aparelhos aluga celulares de verdade pela internet.
+- O Google Play testa sozinho cada versão que você envia.
+
+## icone-splash-e-identidade-no-react-native
+- Uma imagem quadrada de 1024 pontos, sem transparência, gera os ícones do iPhone.
+- O Android recorta o ícone em formas diferentes: deixe folga nas bordas.
+- A tela de abertura é uma cor de fundo com um desenho pequeno no meio.
+- O identificador do aplicativo não muda depois de publicado.
+- Um script de conferência pega o ícone errado antes da loja.
+
+## ambientes-desenvolvimento-homologacao-e-producao-no-react-native
+- São três aplicativos: o de quem programa, o de quem testa e o do público.
+- Cada um tem identificador, nome e servidor próprios.
+- Identificadores diferentes deixam os três instalados no mesmo celular.
+- O arquivo `app.config.ts` escolhe os valores por uma variável.
+- Ambiente desconhecido deve parar a montagem, e não virar produção.
+
+## versoes-e-numeros-de-build-no-react-native
+- Há dois números: a versão, para pessoas, e o número de build, para a loja.
+- O número de build só sobe, e cada envio precisa de um novo.
+- A EAS pode guardar e aumentar esse número por você.
+- Comparar versões como texto erra: “1.10.0” fica antes de “1.9.0”.
+- O servidor precisa saber qual é a versão mais velha que ainda aceita.
+
+## assinatura-do-aplicativo-no-react-native
+- A assinatura prova quem fez o pacote e que ele não foi alterado.
+- No Android há duas chaves: a de envio, sua, e a de assinatura, do Google.
+- No iPhone são duas peças: o certificado e o perfil de provisionamento.
+- Perder a chave de envio tem conserto: o Google troca, a pedido.
+- Chave nenhuma entra no repositório.
+
+## builds-com-eas-build
+- A EAS Build monta o pacote na nuvem, inclusive o do iPhone sem você ter um Mac.
+- O `eas.json` guarda perfis: desenvolvimento, teste e produção.
+- APK instala direto no Android; AAB só serve para a Play Store.
+- O que o `.gitignore` esconde não chega ao servidor.
+- Dá para montar no próprio computador com `--local`.
+
+## teste-interno-e-testflight-no-react-native
+- Há três caminhos: um link direto, o teste interno da loja e o teste aberto a convidados.
+- No Android, o teste interno aceita até 100 pessoas e sai em minutos.
+- No iPhone, o TestFlight separa a sua equipe, sem revisão, dos convidados, com revisão.
+- Conta pessoal nova na Play Store precisa de 12 testadores por 14 dias.
+- Um teste sem roteiro e sem lugar para reclamar não ensina nada.
+
+## google-play-e-app-store-no-react-native
+- O código é metade do trabalho: a outra é conta, ficha e formulários.
+- Google cobra 25 dólares uma vez; a Apple, 99 dólares por ano.
+- A loja quer entrar no aplicativo: deixe um usuário de teste que funcione.
+- Fruta se paga fora da compra da loja; assinatura digital, dentro.
+- Quem deixa criar conta precisa deixar apagar.
+
+## liberacao-gradual-e-volta-atras-no-react-native
+- No celular não existe desfazer: quem baixou continua com o pacote.
+- A Play Store libera na porcentagem que você escolher, e você pode parar.
+- A App Store segue sete dias fixos e deixa pausar.
+- Pouca gente e pouco tempo provam pouco: faça a conta.
+- Voltar atrás é publicar o código antigo com número novo.
+
+## ci-cd-para-react-native
+- Primeiro conferir em toda proposta; depois montar, só na linha principal.
+- Tipos, regras, testes e empacotamento pegam quase tudo sem um celular.
+- Montar é caro: a impressão digital diz quando dá para pular.
+- As chaves das lojas ficam em cofre, nunca no arquivo da automação.
+- Deixe uma pessoa entre a automação e o público.
+
+## atualizacoes-pelo-ar-com-eas-update
+- O pacote tem duas partes: a nativa, fixa, e a de JavaScript, trocável.
+- A versão de execução garante que a atualização caiba no pacote instalado.
+- Por padrão, a pessoa só vê a novidade na segunda abertura.
+- Uma troca de texto viajou em 3 KB, em vez de 2,8 MB.
+- Serve para corrigir e ajustar, nunca para esconder uma função nova da loja.
+
+## relatorio-de-falhas-em-producao-no-react-native
+- Quase ninguém reclama: a pessoa desinstala, e você nunca fica sabendo.
+- Há cinco jeitos de um aplicativo falhar, e nem todos têm pilha de JavaScript.
+- Sem o mapa de código, a pilha aponta para a linha 17, coluna 192, de um arquivo só.
+- O mapa de outra versão mostra uma linha errada, e com ar de certeza.
+- Limpe o relatório antes de enviar: nome, telefone e token não vão.
+
+## monitorar-depois-de-publicar-no-react-native
+- Compare sempre com a versão anterior, no mesmo dia da semana.
+- O Google esconde da busca quem falha demais: 1,09% das pessoas por dia.
+- Um aplicativo sem falha nenhuma pode estar quebrado: olhe também as encomendas.
+- Alarme bom tem dono, limite e resposta combinada.
+- As avaliações da loja são um sensor lento e valioso.
+
+## atualizar-a-versao-do-react-native
+- No Expo, uma versão do SDK fixa a do React Native e a das bibliotecas.
+- Suba um SDK por vez, mesmo que faltem três.
+- Deixe o `expo install --fix` escolher as versões das bibliotecas.
+- Leia a lista de quebras antes de mexer no código.
+- Quem para no tempo é barrado pelas lojas, e não pelo React Native.
+
+## cheat-sheet-de-react-native
+- Todo texto vai dentro de `Text`.
+- O padrão é coluna, sem unidade: `padding: 16` são 16 pontos.
+- Lista longa é `FlatList` ou FlashList, e não `map` dentro de `ScrollView`.
+- Desempenho se mede em pacote de produção, e não no de desenvolvimento.
+
+## cheat-sheet-do-expo-e-da-eas
+- `npx expo` cuida do projeto no seu computador.
+- `eas` conversa com os servidores da Expo e pede conta.
+- Biblioteca se instala com `npx expo install`, e não com `npm install`.
+- Na dúvida, `npx expo-doctor`.

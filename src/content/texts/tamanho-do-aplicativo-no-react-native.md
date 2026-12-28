@@ -22,7 +22,7 @@ O código nativo vem em uma cópia por tipo de processador. Um APK com tudo dent
 
 ## Android: publique em bundle
 
-O **App Bundle**, arquivo `.aab`, é enviado inteiro à loja. O Google Play monta, para cada aparelho, um APK só com o processador, a densidade de tela e o idioma certos. O EAS Build já gera `.aab` no perfil de produção, em builds com EAS Build.
+O **App Bundle**, arquivo `.aab`, é enviado inteiro à loja. O Google Play monta, para cada aparelho, um APK só com o processador, a densidade de tela e o idioma certos. O EAS Build já gera `.aab` no perfil de produção, em [builds com EAS Build](/conceitos/builds-com-eas-build).
 
 Já o APK único, que você manda para testes, carrega tudo. Não se assuste com o tamanho dele, e não o use como medida.
 

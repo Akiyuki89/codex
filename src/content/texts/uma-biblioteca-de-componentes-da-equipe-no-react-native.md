@@ -109,7 +109,7 @@ export default function Galeria() {
 }
 ```
 
-O terceiro selo é o mais importante: **o caso feio**. Texto comprido, lista vazia, letra grande do sistema, tema escuro. É ali que a peça quebra, e é melhor quebrar na vitrine. O [Storybook](https://storybook.js.org) faz o mesmo com mais recursos, quando a tela ficar pequena. A galeria também alimenta os testes visuais.
+O terceiro selo é o mais importante: **o caso feio**. Texto comprido, lista vazia, letra grande do sistema, tema escuro. É ali que a peça quebra, e é melhor quebrar na vitrine. O [Storybook](https://storybook.js.org) faz o mesmo com mais recursos, quando a tela ficar pequena. A galeria também alimenta os [testes visuais](/conceitos/testes-visuais-no-react-native).
 
 ## O juiz
 

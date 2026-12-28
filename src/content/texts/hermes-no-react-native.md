@@ -80,7 +80,7 @@ Ninguém escreve `with`. Mas uma biblioteca velha pode trazer, e aí a mensagem 
 
 > [!sim] Guarde os mapas do código
 >
-> Um erro em produção aponta para uma posição no bytecode, e não para a sua linha. O **mapa** (*source map*) gerado junto traduz de volta. Sem ele, o relatório de falhas é ilegível.
+> Um erro em produção aponta para uma posição no bytecode, e não para a sua linha. O **mapa** (*source map*) gerado junto traduz de volta. Sem ele, o [relatório de falhas](/conceitos/relatorio-de-falhas-em-producao-no-react-native) é ilegível.
 
 > [!atencao] Bytecode não é segredo
 >

@@ -25,7 +25,7 @@ Há ainda o site dentro de um aplicativo (Capacitor e parecidos). Serve quando o
 
 **Aparência.** No React Native, o campo de texto do iPhone é o campo do iPhone. Quando a Apple muda o visual do sistema, ele muda junto. No Flutter, a tela sai **igual** nos dois, porque ele mesmo a pinta. Isso é ótimo para uma marca com desenho próprio. Para parecer “da casa” em cada sistema, dá mais trabalho.
 
-**Atualização.** O JavaScript pode ser trocado pelo ar, dentro das regras das lojas. O nativo passa pela loja a cada correção. O Flutter também, a menos que você contrate um serviço de fora, como o Shorebird.
+**Atualização.** O JavaScript pode ser [trocado pelo ar](/conceitos/atualizacoes-pelo-ar-com-eas-update), dentro das regras das lojas. O nativo passa pela loja a cada correção. O Flutter também, a menos que você contrate um serviço de fora, como o Shorebird.
 
 **Novidades do sistema.** O nativo as recebe no dia do lançamento. Os outros esperam alguém escrever a ligação, ou você mesmo escreve um [módulo nativo](/conceitos/modulos-nativos-com-expo-modules).
 

@@ -158,7 +158,7 @@ A mensagem do `z.prettifyError` diz onde procurar. Com o preço em texto, saiu i
   → at [0].preco
 ```
 
-> [!sim] Mande isso ao seu relatório de falhas
+> [!sim] Mande isso ao seu [relatório de falhas](/conceitos/relatorio-de-falhas-em-producao-no-react-native)
 >
 > É o servidor que mudou sem avisar, e você quer saber antes das pessoas.
 
