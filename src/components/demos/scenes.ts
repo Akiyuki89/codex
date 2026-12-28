@@ -99461,6 +99461,296 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "formas-de-encaixar-typescript": {
+    title: "A peça errada não entra",
+    neutral: true,
+    pieces: {
+      "a": { label: "uf em SP", width: 74 },
+      "b": { label: "uf acima de 3", width: 118 },
+      "t": { label: "tipo", width: 44 },
+      "m": { label: "motor", width: 50 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Duas regras querem entrar no motor.",
+        places: { "a": [70, 60], "b": [70, 190], "t": [190, 125, "lilas"], "m": [300, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "A regra que faz sentido encaixa.",
+        places: { "a": [70, 60, "verde"], "b": [70, 190], "t": [190, 125, "verde"], "m": [300, 125, "verde"] },
+        links: [{ from: "a", to: "t", tone: "verde" }, { from: "t", to: "m", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "A outra não tem forma para passar.",
+        places: { "a": [70, 60], "b": [70, 190, "erro"], "t": [190, 125, "erro"], "m": [300, 125] },
+        links: [{ from: "b", to: "t", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Ela fica de fora antes de o programa rodar.",
+        places: { "a": [70, 60], "b": [70, 190, "erro"], "t": [190, 125], "m": [300, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "adaptador-de-viagem-typescript": {
+    title: "O secador é o mesmo",
+    neutral: true,
+    pieces: {
+      "r": { label: "regra", width: 50 },
+      "a": { label: "porta", width: 50 },
+      "s": { label: "SQLite", width: 66 },
+      "m": { label: "memória", width: 66 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A regra precisa guardar um envio.",
+        places: { "r": [60, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Ela fala com a porta, que tem uma forma combinada.",
+        places: { "r": [60, 125, "lilas"], "a": [170, 125, "lilas"] },
+        links: [{ from: "r", to: "a", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "No servidor, o SQLite encaixa na porta.",
+        places: { "r": [60, 125], "a": [170, 125, "lilas"], "s": [295, 60, "verde"] },
+        links: [{ from: "s", to: "a", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Noutro lugar, um objeto na memória com a mesma forma também serve.",
+        places: { "r": [60, 125], "a": [170, 125, "lilas"], "s": [295, 60], "m": [295, 190, "verde"] },
+        links: [{ from: "m", to: "a", tone: "verde" }],
+      },
+    ],
+  },
+  "bilhete-do-cinema-typescript": {
+    title: "A máquina só oferece o que existe",
+    neutral: true,
+    pieces: {
+      "c": { label: "campo", width: 50 },
+      "u": { label: "uf", width: 28 },
+      "w": { label: "peso", width: 44 },
+      "l": { label: "está na lista", width: 112 },
+      "a": { label: "acima de", width: 74 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Você escolhe o campo da regra.",
+        places: { "c": [60, 125, "lilas"], "u": [160, 60], "w": [160, 190] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Escolheu estado: aparece só “está na lista”.",
+        places: { "c": [60, 125], "u": [160, 60, "verde"], "w": [160, 190], "l": [290, 60, "verde"] },
+        links: [{ from: "c", to: "u", tone: "verde" }, { from: "u", to: "l", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Escolheu peso: aparece “acima de”.",
+        places: { "c": [60, 125], "u": [160, 60], "w": [160, 190, "verde"], "a": [290, 190, "verde"] },
+        links: [{ from: "c", to: "w", tone: "verde" }, { from: "w", to: "a", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Estado com “acima de” nem está no cardápio.",
+        places: { "c": [60, 125], "u": [160, 60, "erro"], "w": [160, 190], "a": [290, 190, "erro"] },
+        links: [{ from: "u", to: "a", tone: "erro" }],
+      },
+    ],
+  },
+  "caderno-do-carteiro-typescript": {
+    title: "Do mapa ao caderno",
+    pieces: {
+      "m": { label: "mapa", width: 44 },
+      "c": { label: "carteiro", width: 74 },
+      "a": { label: "480 perguntas", width: 116 },
+      "k": { label: "caderno SP", width: 88 },
+      "r": { label: "as que valem", width: 104 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Sem caderno, o carteiro relê o mapa a cada carta.",
+        places: { "m": [60, 60, "lilas"], "c": [60, 190], "a": [260, 125] },
+        links: [{ from: "m", to: "c", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "São 480 perguntas por pacote, quase sempre as mesmas.",
+        places: { "m": [60, 60, "erro"], "c": [60, 190], "a": [260, 125, "erro"] },
+        links: [{ from: "c", to: "a", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Antes de sair, ele monta um caderno para cada estado.",
+        places: { "m": [60, 60, "lilas"], "c": [60, 190], "k": [250, 60, "lilas"] },
+        links: [{ from: "m", to: "k", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Na rua, só olha o que vale naquele estado.",
+        places: { "m": [60, 60], "c": [60, 190, "verde"], "k": [250, 60, "verde"], "r": [250, 190, "verde"] },
+        links: [{ from: "k", to: "r", tone: "verde" }, { from: "r", to: "c", tone: "verde" }],
+      },
+    ],
+  },
+  "alfandega-do-aeroporto-typescript": {
+    title: "Conferir uma vez, na chegada",
+    neutral: true,
+    pieces: {
+      "j": { label: "JSON", width: 52 },
+      "e": { label: "esquema", width: 66 },
+      "d": { label: "domínio", width: 66 },
+      "x": { label: "erros", width: 50 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A mala chega. Ninguém sabe o que há dentro.",
+        places: { "j": [50, 125, "lilas"], "e": [180, 125], "d": [300, 60], "x": [300, 190] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O fiscal abre e confere cada campo.",
+        places: { "j": [50, 125], "e": [180, 125, "lilas"], "d": [300, 60], "x": [300, 190] },
+        links: [{ from: "j", to: "e", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Tudo certo: ela ganha um tipo e segue.",
+        places: { "j": [50, 125], "e": [180, 125, "verde"], "d": [300, 60, "verde"], "x": [300, 190] },
+        links: [{ from: "e", to: "d", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Algo errado: volta com o endereço de cada problema.",
+        places: { "j": [50, 125, "erro"], "e": [180, 125], "d": [300, 60], "x": [300, 190, "erro"] },
+        links: [{ from: "e", to: "x", tone: "erro" }],
+      },
+    ],
+  },
+  "bola-no-meio-typescript": {
+    title: "Um combinado, dois lados",
+    neutral: true,
+    pieces: {
+      "k": { label: "contrato", width: 74 },
+      "s": { label: "servidor", width: 74 },
+      "c": { label: "cliente", width: 66 },
+      "n": { label: "prazoDias", width: 82 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O combinado é escrito num lugar só.",
+        places: { "k": [180, 60, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Dele saem os dois lados.",
+        places: { "k": [180, 60, "lilas"], "s": [70, 190, "verde"], "c": [290, 190, "verde"] },
+        links: [{ from: "k", to: "s", tone: "lilas" }, { from: "k", to: "c", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Alguém muda um nome no contrato.",
+        places: { "k": [180, 60, "lilas"], "n": [300, 60, "lilas"], "s": [70, 190], "c": [290, 190] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Os dois lados deixam de compilar até acompanhar.",
+        places: { "k": [180, 60, "verde"], "s": [70, 190, "erro"], "c": [290, 190, "erro"] },
+        links: [{ from: "k", to: "s", tone: "erro" }, { from: "k", to: "c", tone: "erro" }],
+      },
+    ],
+  },
+  "lagarta-e-borboleta-typescript": {
+    title: "Não existe lagarta com asas",
+    neutral: true,
+    pieces: {
+      "c": { label: "contratado", width: 88 },
+      "o": { label: "coletado", width: 74 },
+      "e": { label: "entregue", width: 74 },
+      "q": { label: "quem recebeu", width: 104 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O envio nasce contratado. Não tem data de entrega.",
+        places: { "c": [65, 60, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Foi coletado. Agora existe a hora da coleta.",
+        places: { "c": [65, 60], "o": [190, 125, "lilas"] },
+        links: [{ from: "c", to: "o", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Foi entregue. Só aqui existe quem recebeu.",
+        places: { "c": [65, 60], "o": [190, 125], "e": [290, 200, "verde"], "q": [290, 125, "verde"] },
+        links: [{ from: "o", to: "e", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Pular a coleta é uma casa vazia na tabela.",
+        places: { "c": [65, 60, "erro"], "o": [190, 125], "e": [65, 200, "erro"] },
+        links: [{ from: "c", to: "e", tone: "erro" }],
+      },
+    ],
+  },
+  "uma-caixa-por-viagem-typescript": {
+    title: "Conte as viagens",
+    pieces: {
+      "a": { label: "loja", width: 44 },
+      "b": { label: "motor", width: 50 },
+      "u": { label: "1 pacote", width: 74 },
+      "m": { label: "mil pacotes", width: 96 },
+      "t": { label: "2.001 ms", width: 76 },
+      "v": { label: "26 ms", width: 50 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Uma caixa por viagem: dez mil viagens.",
+        places: { "a": [60, 125], "b": [300, 125], "u": [180, 125, "erro"] },
+        links: [{ from: "a", to: "u", tone: "erro" }, { from: "u", to: "b", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "A conta é rápida. A estrada é que demora.",
+        places: { "a": [60, 125], "b": [300, 125], "t": [180, 200, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Agora o caminhão vai cheio.",
+        places: { "a": [60, 125], "b": [300, 125], "m": [180, 125, "verde"] },
+        links: [{ from: "a", to: "m", tone: "verde" }, { from: "m", to: "b", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Dez viagens, a mesma conta.",
+        places: { "a": [60, 125, "verde"], "b": [300, 125, "verde"], "v": [180, 200, "verde"] },
+        links: [],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

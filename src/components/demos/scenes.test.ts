@@ -10,6 +10,10 @@ for (const slug of textSlugs()) {
   for (const id of ids) textsByScene.set(id, [...(textsByScene.get(id) ?? []), slug]);
 }
 
+it("tem cena para toda animação citada nos textos", () => {
+  expect([...textsByScene.keys()].filter((id) => !(id in scenes))).toEqual([]);
+});
+
 describe.each(Object.entries(scenes) as [string, Scene][])("cena %s", (id, { pieces, frames }) => {
   const box = (places: Scene["frames"][number]["places"], piece: string) => {
     const [x, y] = places[piece];
