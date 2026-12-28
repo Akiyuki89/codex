@@ -116,7 +116,7 @@ Quando a peça tem mais de uma ação, ela costuma ser uma [interface](/conceito
 
 ## O Flutter é feito disso
 
-Um botão com margem e fundo não é uma classe que herda de botão. É uma peça **dentro** de outra: `Padding` com um `ColoredBox`, com um botão. Você quase nunca herda de um widget pronto. Você o **embrulha**. Mais em composição de widgets.
+Um botão com margem e fundo não é uma classe que herda de botão. É uma peça **dentro** de outra: `Padding` com um `ColoredBox`, com um botão. Você quase nunca herda de um widget pronto. Você o **embrulha**. Mais em [composição de widgets](/conceitos/composicao-de-widgets-no-flutter).
 
 | Pergunta | Herança | Composição |
 | --- | --- | --- |

@@ -22,7 +22,7 @@ Impeller: a placa gráfica acende os pontos
 ```
 
 - **build** é a parte que você escreve. É a função que devolve widgets.
-- **layout** é uma conversa entre pai e filho. O pai diz “você tem até 300 de largura”. O filho responde “vou usar 120”. As regras estão em como as restrições funcionam.
+- **layout** é uma conversa entre pai e filho. O pai diz “você tem até 300 de largura”. O filho responde “vou usar 120”. As regras estão em [como as restrições funcionam](/conceitos/como-as-restricoes-funcionam-no-flutter).
 - **paint** não acende ponto nenhum. Ele anota ordens: “retângulo aqui, texto ali”.
 
 ## Espiando por dentro

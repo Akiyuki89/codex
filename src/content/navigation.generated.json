@@ -2883,6 +2883,57 @@
        "erros-como-valores-em-dart": "Erros como valores em Dart",
        "registro-de-logs-em-dart": "Registro de logs em Dart"
       }
+     },
+     {
+      "label": "Módulo V",
+      "href": "/modulos/flutter-dart-5",
+      "articles": {
+       "tudo-e-widget-no-flutter": "Tudo é widget no Flutter",
+       "statelesswidget-e-statefulwidget-no-flutter": "StatelessWidget e StatefulWidget",
+       "composicao-de-widgets-no-flutter": "Composição de widgets no Flutter",
+       "ciclo-de-vida-do-state-no-flutter": "Ciclo de vida do State no Flutter",
+       "buildcontext-no-flutter": "BuildContext no Flutter",
+       "keys-no-flutter": "Keys no Flutter",
+       "as-tres-arvores-do-flutter": "As três árvores do Flutter",
+       "const-e-widgets-que-nao-mudam-no-flutter": "const e widgets que não mudam no Flutter",
+       "quando-o-flutter-reconstroi": "Quando o Flutter reconstrói",
+       "globalkey-no-flutter": "GlobalKey no Flutter",
+       "text-image-e-icon-no-flutter": "Text, Image e Icon no Flutter",
+       "container-padding-e-sizedbox-no-flutter": "Container, Padding e SizedBox no Flutter",
+       "botoes-e-toques-no-flutter": "Botões e toques no Flutter",
+       "scaffold-e-appbar-no-flutter": "Scaffold e AppBar no Flutter",
+       "dialogos-folhas-e-avisos-no-flutter": "Diálogos, folhas e avisos no Flutter",
+       "icones-e-imagens-da-rede-no-flutter": "Ícones e imagens da rede no Flutter",
+       "gestos-com-gesturedetector-no-flutter": "Gestos com GestureDetector no Flutter",
+       "builder-futurebuilder-e-streambuilder-no-flutter": "Builder, FutureBuilder e StreamBuilder no Flutter",
+       "widgets-proprios-e-parametros-no-flutter": "Widgets próprios e parâmetros no Flutter",
+       "uma-biblioteca-de-componentes-no-flutter": "Uma biblioteca de componentes no Flutter",
+       "widget-previewer-no-flutter": "Widget Previewer no Flutter"
+      }
+     },
+     {
+      "label": "Módulo VI",
+      "href": "/modulos/flutter-dart-6",
+      "articles": {
+       "row-column-e-expanded-no-flutter": "Row, Column e Expanded no Flutter",
+       "flex-espaco-e-estouro-da-tela-no-flutter": "Flex, espaço e estouro da tela no Flutter",
+       "wrap-e-fluxo-no-flutter": "Wrap e fluxo no Flutter",
+       "stack-e-positioned-no-flutter": "Stack e Positioned no Flutter",
+       "como-as-restricoes-funcionam-no-flutter": "Como as restrições funcionam no Flutter",
+       "safearea-e-telas-diferentes-no-flutter": "SafeArea e telas diferentes no Flutter",
+       "layout-responsivo-e-adaptativo-no-flutter": "Layout responsivo e adaptativo no Flutter",
+       "layoutbuilder-e-mediaquery-no-flutter": "LayoutBuilder e MediaQuery no Flutter",
+       "layouts-proprios-no-flutter": "Layouts próprios no Flutter",
+       "dobraveis-tablets-e-orientacao-no-flutter": "Dobráveis, tablets e orientação no Flutter",
+       "material-3-e-themedata-no-flutter": "Material 3 e ThemeData no Flutter",
+       "cupertino-no-flutter": "Cupertino no Flutter",
+       "fontes-imagens-e-recursos-no-flutter": "Fontes, imagens e recursos no Flutter",
+       "tema-claro-e-escuro-no-flutter": "Tema claro e escuro no Flutter",
+       "cores-dinamicas-no-flutter": "Cores dinâmicas no Flutter",
+       "extensoes-de-tema-e-tokens-de-design-no-flutter": "Extensões de tema e tokens de design no Flutter",
+       "animacoes-de-tema-no-flutter": "Animações de tema no Flutter",
+       "svg-e-icones-proprios-no-flutter": "SVG e ícones próprios no Flutter"
+      }
      }
     ]
    }

@@ -108,7 +108,7 @@ The relevant error-causing widget was:
 
 - **O que:** `overflowed by 140 pixels on the right`. Sobraram 140 à direita. A conta bate: 500 menos 360.
 - **Onde:** depois de `relevant error-causing widget`, está a peça e a linha.
-- **Como:** mais abaixo, o texto sugere usar um `Expanded`. As soluções estão em flex, espaço e estouro da tela.
+- **Como:** mais abaixo, o texto sugere usar um `Expanded`. As soluções estão em [flex, espaço e estouro da tela](/conceitos/flex-espaco-e-estouro-da-tela-no-flutter).
 
 ## Frases que você vai encontrar
 

@@ -480,3 +480,276 @@
 - O pacote logging separa quem anota de quem guarda.
 - Só anote aviso e erro no aplicativo da loja.
 - Nunca registre senha, token ou dado pessoal.
+
+## tudo-e-widget-no-flutter
+- Widget é a descrição de um pedaço da tela, e não o pedaço em si.
+- Texto, botão, espaço, alinhamento, tema e até o toque são widgets.
+- Uma peça vai dentro da outra, e o conjunto forma uma árvore.
+- Quer um comportamento a mais? Envolva a peça em outra.
+- Cores, estilos e medidas não são widgets: são valores que você entrega a eles.
+
+## statelesswidget-e-statefulwidget-no-flutter
+- StatelessWidget mostra o que recebeu e não lembra de nada.
+- StatefulWidget tem ao lado um State, que guarda o que muda.
+- setState guarda o valor novo e pede para desenhar de novo.
+- O widget é trocado muitas vezes; o State continua o mesmo.
+- Comece sem estado e só mude quando a própria peça precisar lembrar.
+
+## composicao-de-widgets-no-flutter
+- No Flutter você junta peças prontas em vez de herdar de uma peça maior.
+- Um build comprido vira várias classes pequenas, cada uma com um nome.
+- Uma peça pode receber outra pelo construtor: é um lugar vago.
+- Classe própria tem vida própria; um método que devolve widget, não.
+- Divida quando o pedaço tiver nome, se repetir ou mudar sozinho.
+
+## ciclo-de-vida-do-state-no-flutter
+- initState roda uma vez, na chegada: é onde se liga o que precisa ser ligado.
+- build pode rodar muitas vezes, então só monta peças.
+- didUpdateWidget avisa que a mãe mandou uma descrição nova.
+- dispose roda uma vez, na saída: desligue tudo o que ligou.
+- Depois de um await, confira mounted antes de mexer na tela.
+
+## buildcontext-no-flutter
+- BuildContext é o lugar de uma peça dentro da árvore.
+- Algo.of(context) sobe a partir dali até achar o que procura.
+- Só se enxerga quem está acima, nunca ao lado ou dentro.
+- Perguntar com of também assina: se a resposta mudar, a peça se redesenha.
+- Depois de um await, confira context.mounted antes de usar o context.
+
+## keys-no-flutter
+- Sem key, o Flutter reconhece a peça pelo tipo e pela posição.
+- Com key, ele reconhece pelo nome, mesmo que a posição mude.
+- Use em listas de peças com memória que mudam de ordem ou perdem itens.
+- A key vem do dado, como o código do livro, e nunca do índice.
+- Trocar a key de propósito faz a peça recomeçar do zero.
+
+## as-tres-arvores-do-flutter
+- Widget é a descrição: barata, fixa e trocada a toda hora.
+- Element ocupa o lugar na tela, guarda o State e compara descrições.
+- RenderObject mede, posiciona e pinta; é o que custa caro.
+- Mesmo tipo e mesma key: o Flutter aproveita o que existe.
+- Tipo diferente: joga fora aquele galho inteiro e monta outro.
+
+## const-e-widgets-que-nao-mudam-no-flutter
+- const cria o widget uma vez, antes de o programa rodar.
+- No redesenho, o Flutter vê o mesmo objeto e não entra nele.
+- Só serve quando todos os valores já são conhecidos ao escrever.
+- Uma peça const ainda se redesenha se consultar o tema ou o tamanho da tela.
+- O efeito vem de ser o mesmo objeto; uma variável final também consegue.
+
+## quando-o-flutter-reconstroi
+- O build roda porque a peça pediu, porque a mãe rodou ou porque algo consultado mudou.
+- A reconstrução desce pela árvore; nunca sobe.
+- Ela para em peças que são o mesmo objeto de antes.
+- Vários setState no mesmo quadro geram um desenho só.
+- Rodar o build não é repintar: sem diferença, nada é pintado.
+
+## globalkey-no-flutter
+- GlobalKey é única no aplicativo e dá acesso à peça que a usa.
+- currentState alcança o State, e currentContext, o lugar.
+- O uso mais comum é validar um formulário.
+- Com ela, uma peça muda de lugar na árvore sem perder a memória.
+- Crie uma vez, no State; dentro do build ela apaga tudo.
+
+## text-image-e-icon-no-flutter
+- Text escreve; o estilo vem do tema, com ajustes por cima.
+- maxLines e overflow decidem o que fazer com texto comprido.
+- Image mostra uma figura do aplicativo, da internet ou do aparelho.
+- fit diz como a figura se acomoda em um espaço de outra proporção.
+- Icon é um desenho de uma cor só, que cresce sem perder nitidez.
+
+## container-padding-e-sizedbox-no-flutter
+- Padding dá folga por dentro, entre a borda e o conteúdo.
+- SizedBox fixa um tamanho ou abre um espaço vazio.
+- Container junta margem, borda, cor, folga e tamanho em uma peça só.
+- Precisa de uma coisa só? Use a peça só daquela coisa.
+- color e decoration juntos no Container são um erro.
+
+## botoes-e-toques-no-flutter
+- O tipo do botão diz a importância da ação.
+- Um botão cheio por tela; o resto com menos destaque.
+- onPressed com null desliga o botão e muda a aparência.
+- Durante um pedido ao servidor, desligue para evitar o toque duplo.
+- Para deixar qualquer peça tocável, com efeito de onda, use InkWell.
+
+## scaffold-e-appbar-no-flutter
+- Scaffold é a estrutura de uma tela, com lugares já definidos.
+- appBar fica no alto, body no meio, e o botão flutuante no canto.
+- Cada tela tem o seu próprio Scaffold.
+- A seta de voltar aparece sozinha quando há para onde voltar.
+- O corpo encolhe quando o teclado abre, para o campo não ficar escondido.
+
+## dialogos-folhas-e-avisos-no-flutter
+- O aviso rápido informa e some; não exige resposta.
+- A folha sobe de baixo com opções ligadas ao que se está fazendo.
+- O diálogo para tudo e exige uma decisão.
+- showDialog devolve a resposta; tocar fora devolve null.
+- Aviso com botão fica na tela até a pessoa agir, desde o Flutter 3.38.
+
+## icones-e-imagens-da-rede-no-flutter
+- Reserve o espaço da figura antes de ela chegar, para a tela não pular.
+- loadingBuilder cuida da espera, e errorBuilder, da falha.
+- Um ícone é um ótimo substituto quando a capa não existe.
+- cacheWidth guarda na memória uma versão do tamanho certo.
+- No Android, o aplicativo da loja precisa pedir a permissão de internet.
+
+## gestos-com-gesturedetector-no-flutter
+- GestureDetector dá ouvidos a uma peça, e não desenha nada.
+- Toque, toque longo, arraste e pinça têm cada um a sua função.
+- Vários podem escutar o mesmo dedo; só um ganha.
+- Escutar o toque duplo atrasa o toque simples.
+- Área transparente não recebe toque, a menos que você peça.
+
+## builder-futurebuilder-e-streambuilder-no-flutter
+- Um builder é uma função que devolve a peça, chamada na hora certa.
+- FutureBuilder espera uma resposta; StreamBuilder acompanha várias.
+- O snapshot traz a situação: esperando, com dado ou com erro.
+- Crie o Future uma vez, fora do build, senão o pedido se repete.
+- Trate os três casos, e não só o do sucesso.
+
+## widgets-proprios-e-parametros-no-flutter
+- Os parâmetros do construtor são a porta de entrada da peça.
+- Valores descem pelo construtor; avisos sobem por funções.
+- required no que não pode faltar, valor padrão no resto.
+- Um enum de variações é mais claro do que três valores bool.
+- Desde o Dart 3.13, a classe pode declarar os campos em uma linha só.
+
+## uma-biblioteca-de-componentes-no-flutter
+- Uma biblioteca reúne as peças que se repetem, com nome e regras da casa.
+- Um arquivo exporta o que é público; o resto fica em src.
+- Ela depende do Flutter, e nunca dos livros e das reservas.
+- Um catálogo mostra cada peça em cada situação.
+- Comece com uma pasta e só vire pacote quando houver motivo.
+
+## widget-previewer-no-flutter
+- Uma função marcada com Preview aparece em um painel, sozinha.
+- Dá para ver a mesma peça clara, escura, ocupada e com letra grande.
+- Ele roda no navegador, então código nativo e dart:io não funcionam ali.
+- O que a anotação recebe precisa ser constante e público.
+- O previewer é estável desde o Flutter 3.47.
+
+## row-column-e-expanded-no-flutter
+- Row põe lado a lado; Column, de cima para baixo.
+- O eixo principal é o da fila; o cruzado é o outro.
+- Quem tem tamanho próprio é medido primeiro.
+- Expanded fica com o que sobrou; vários dividem.
+- spacing abre um vão igual entre todas as peças.
+
+## flex-espaco-e-estouro-da-tela-no-flutter
+- A fila mede primeiro quem não é flexível, sem impor limite no eixo dela.
+- A faixa amarela e preta quer dizer que a soma passou do espaço.
+- Texto comprido em uma Row pede Expanded.
+- Formulário com teclado aberto pede rolagem.
+- Lista dentro de Column pede Expanded em volta da lista.
+
+## wrap-e-fluxo-no-flutter
+- Wrap enfileira e, sem espaço, passa para a linha seguinte.
+- spacing separa na linha; runSpacing separa as linhas.
+- É ideal para etiquetas, filtros e grupos de botões.
+- Cada peça fica do seu tamanho; não há Expanded ali.
+- Ele monta tudo de uma vez, então não serve para listas longas.
+
+## stack-e-positioned-no-flutter
+- Stack empilha; a última da lista fica por cima.
+- Positioned prende a peça pela distância até as bordas.
+- O tamanho da pilha vem das peças sem Positioned.
+- O que passa da borda da pilha aparece cortado e não recebe toque.
+- IndexedStack mostra uma de cada vez e guarda a memória das outras.
+
+## como-as-restricoes-funcionam-no-flutter
+- Os limites descem, os tamanhos sobem, e a mãe decide a posição.
+- Limite é um par: mínimo e máximo de largura e de altura.
+- Quando mínimo e máximo são iguais, a filha não tem escolha.
+- Limite infinito é o que há dentro de algo que rola.
+- O tamanho pedido só vale se couber nos limites recebidos.
+
+## safearea-e-telas-diferentes-no-flutter
+- A tela inteira é sua, inclusive atrás do relógio e da câmera.
+- SafeArea empurra o conteúdo para longe do que o sistema ocupa.
+- Uma dentro da outra não soma: a folga só entra uma vez.
+- AppBar, NavigationBar e listas já cuidam da própria parte.
+- Fundo e fotos podem ir até a borda; texto e botão, não.
+
+## layout-responsivo-e-adaptativo-no-flutter
+- Responsivo é caber no espaço; adaptativo é combinar com o aparelho.
+- Decida pela largura da janela, e nunca pelo nome do aparelho.
+- 600 e 840 são os pontos de virada do Material.
+- A navegação desce para a barra no estreito e vai para a lateral no largo.
+- Mude a estrutura de fora e reaproveite as mesmas peças de dentro.
+
+## layoutbuilder-e-mediaquery-no-flutter
+- MediaQuery fala da janela inteira do aplicativo.
+- LayoutBuilder fala do espaço que aquela peça recebeu.
+- Peça reutilizável decide por LayoutBuilder; moldura da tela, por MediaQuery.
+- Use sizeOf, e não of, para não se redesenhar à toa.
+- Largura de janela não é largura do aparelho.
+
+## layouts-proprios-no-flutter
+- Quase sempre Row, Column e Stack resolvem; tente primeiro.
+- CustomSingleChildLayout posiciona uma peça com uma regra sua.
+- CustomMultiChildLayout mede várias e usa o tamanho de uma para colocar outra.
+- O tamanho do conjunto não pode depender das filhas; se precisar, é RenderObject.
+- shouldRelayout diz quando a conta precisa ser refeita.
+
+## dobraveis-tablets-e-orientacao-no-flutter
+- Trate dobrável aberto e tablet como o que são: mais largura.
+- Lista e detalhe lado a lado é o arranjo que mais aproveita o espaço.
+- displayFeatures diz onde está a dobra; não ponha um botão em cima dela.
+- Nas telas grandes com Android 17, o pedido de travar a orientação é ignorado.
+- Guarde o que estava aberto para a virada da tela não recomeçar tudo.
+
+## material-3-e-themedata-no-flutter
+- O tema guarda cores, letras e estilos do aplicativo inteiro.
+- Uma cor semente gera a paleta completa, já combinando.
+- Cada cor tem um papel, e a dupla com on é a cor do que vai por cima.
+- Peça a cor pelo papel, e nunca pelo valor.
+- O estilo de um tipo de peça também mora no tema.
+
+## cupertino-no-flutter
+- Cupertino é o conjunto de peças que imita o visual do iPhone.
+- Ele vive no pacote cupertino_ui, separado do Flutter.
+- As versões adaptive trocam de cara conforme o sistema.
+- Rolagem e gesto de voltar já mudam sozinhos em cada um.
+- Escolha entre marca própria e jeito local; meio a meio confunde.
+
+## fontes-imagens-e-recursos-no-flutter
+- Um recurso é um arquivo que viaja dentro do aplicativo.
+- Só entra o que está declarado no pubspec.yaml.
+- Declarar uma pasta não inclui as subpastas dela.
+- As pastas 2.0x e 3.0x guardam versões para telas mais densas.
+- Mudou o pubspec? Pare e rode de novo; hot reload não basta.
+
+## tema-claro-e-escuro-no-flutter
+- MaterialApp aceita dois temas e escolhe pelo aparelho.
+- themeMode deixa a pessoa decidir: claro, escuro ou o do sistema.
+- Gere os dois da mesma semente, mudando só o brilho.
+- Cor escrita na mão é o que some no escuro.
+- Leia a escolha guardada antes de abrir a primeira tela.
+
+## cores-dinamicas-no-flutter
+- A paleta pode vir do papel de parede, em Android 12 ou mais novo.
+- Onde não houver cor do sistema, chega null: tenha a sua de reserva.
+- Harmonizar puxa uma cor fixa para perto da paleta do momento.
+- Dá também para tirar a paleta de uma imagem, como a capa do livro.
+- Cor de marca e cor dinâmica disputam: escolha qual manda.
+
+## extensoes-de-tema-e-tokens-de-design-no-flutter
+- Token é uma decisão de design com nome: folga média, livro atrasado.
+- ThemeExtension põe os seus tokens dentro do ThemeData.
+- copyWith troca uma parte; lerp mistura dois temas na transição.
+- O que não muda com o tema pode ser só uma constante.
+- Dê nome pelo uso, e não pela cor.
+
+## animacoes-de-tema-no-flutter
+- O MaterialApp já troca de tema aos poucos, em 200 ms.
+- Durante a troca, quem lê o tema se reconstrói a cada quadro.
+- themeAnimationStyle ajusta o tempo e a curva, ou desliga tudo.
+- As suas cores entram na transição se o lerp estiver certo.
+- Cores lidas fora do tema trocam de uma vez, e destoam.
+
+## svg-e-icones-proprios-no-flutter
+- SVG guarda instruções de desenho, e por isso serve em qualquer tamanho.
+- O Flutter não lê SVG sozinho: use flutter_svg ou vector_graphics.
+- Um SVG com bloco style perde as cores e aparece preto.
+- colorFilter pinta o desenho todo de uma cor do tema.
+- Muitos símbolos de uma cor só? Uma fonte de ícones resolve.

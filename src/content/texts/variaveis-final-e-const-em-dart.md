@@ -116,7 +116,7 @@ true
 false
 ```
 
-`identical` pergunta se são a mesma coisa, e não duas parecidas. Quando uma peça da tela é `const`, o Flutter percebe que é **a mesma** do quadro anterior e pula o trabalho. É barato para você e bom para o celular: veja const e widgets que não mudam.
+`identical` pergunta se são a mesma coisa, e não duas parecidas. Quando uma peça da tela é `const`, o Flutter percebe que é **a mesma** do quadro anterior e pula o trabalho. É barato para você e bom para o celular: veja [const e widgets que não mudam](/conceitos/const-e-widgets-que-nao-mudam-no-flutter).
 
 > [!sim] Comece por final
 >

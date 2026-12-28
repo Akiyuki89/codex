@@ -98,7 +98,7 @@ Chegou algo depois? false
 
 Na tela do Flutter, guarde a assinatura em um campo e cancele no **`dispose`**. Sem isso, os avisos continuam chegando a uma tela que já fechou, e ela não sai da memória.
 
-Para só **mostrar** o último valor, o StreamBuilder assina e cancela por você.
+Para só **mostrar** o último valor, o [StreamBuilder](/conceitos/builder-futurebuilder-e-streambuilder-no-flutter) assina e cancela por você.
 
 ## Um ouvinte, ou vários
 
