@@ -64,7 +64,7 @@ Regras do `lateinit`:
 - Não vale para `Int`, `Double`, `Boolean` e os outros tipos primitivos.
 - Dá para perguntar se já chegou: `::mapa.isInitialized`, dentro da própria classe.
 
-Os lugares de sempre: a Activity, em que o sistema cria o objeto e só depois chama `onCreate`; a injeção de dependência em campos; e a preparação de testes, em `@BeforeTest`.
+Os lugares de sempre: a [Activity](/conceitos/activity-e-ciclo-de-vida-em-kotlin), em que o sistema cria o objeto e só depois chama `onCreate`; a injeção de dependência em campos; e a preparação de testes, em `@BeforeTest`.
 
 ## `by lazy`
 

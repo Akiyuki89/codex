@@ -32,7 +32,7 @@ Se um texto apareceu na parte de baixo da janela, a bancada está pronta.
 
 ## Já sei que quero Android
 
-Instale o **Android Studio** no lugar do IntelliJ. Ele é construído sobre o IntelliJ, com emulador, editor de telas e o kit do Android. Traz o Kotlin e um JDK. O passo a passo está em Android Studio e o primeiro aplicativo.
+Instale o **Android Studio** no lugar do IntelliJ. Ele é construído sobre o IntelliJ, com emulador, editor de telas e o kit do Android. Traz o Kotlin e um JDK. O passo a passo está em [Android Studio e o primeiro aplicativo](/conceitos/android-studio-e-o-primeiro-aplicativo).
 
 Os primeiros módulos desta trilha funcionam bem em qualquer um dos dois.
 

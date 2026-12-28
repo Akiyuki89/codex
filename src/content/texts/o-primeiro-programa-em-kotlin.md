@@ -127,7 +127,7 @@ fun main(args: Array<String>) {
 
 > [!sim] No Android não há main
 >
-> Num aplicativo de celular você não escreve `main`. O sistema abre uma **tela**, a Activity, e chama as funções dela. A ideia é a mesma: existe um ponto de entrada combinado.
+> Num aplicativo de celular você não escreve `main`. O sistema abre uma **tela**, a [Activity](/conceitos/activity-e-ciclo-de-vida-em-kotlin), e chama as funções dela. A ideia é a mesma: existe um ponto de entrada combinado.
 
 > [!atencao] Onde fica essa função solta
 >

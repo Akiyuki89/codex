@@ -2381,6 +2381,57 @@
        "callbackflow-em-kotlin": "callbackFlow em Kotlin",
        "combine-zip-e-flatmaplatest-em-kotlin": "combine, zip e flatMapLatest em Kotlin"
       }
+     },
+     {
+      "label": "Módulo VIII",
+      "href": "/modulos/kotlin-8",
+      "articles": {
+       "android-studio-e-o-primeiro-aplicativo": "Android Studio e o primeiro aplicativo",
+       "versoes-do-android-e-do-sdk": "Versões do Android e do SDK",
+       "estrutura-do-projeto-android": "Estrutura do projeto Android",
+       "logcat-e-depuracao-em-kotlin": "Logcat e depuração no Android",
+       "activity-e-ciclo-de-vida-em-kotlin": "Activity e ciclo de vida",
+       "manifesto-e-permissoes-em-kotlin": "Manifesto e permissões no Android",
+       "recursos-telas-e-idiomas-em-kotlin": "Recursos, telas e idiomas no Android",
+       "intents-em-kotlin": "Intents no Android",
+       "mudanca-de-configuracao-e-morte-do-processo-em-kotlin": "Mudança de configuração e morte do processo",
+       "gradle-no-android-e-catalogo-de-versoes": "Gradle no Android e catálogo de versões",
+       "fragments-e-telas-em-xml-em-kotlin": "Fragments e telas em XML",
+       "viewbinding-em-kotlin": "ViewBinding"
+      }
+     },
+     {
+      "label": "Módulo IX",
+      "href": "/modulos/kotlin-9",
+      "articles": {
+       "funcoes-composable-em-kotlin": "Funções composable",
+       "previews-em-kotlin": "Previews no Compose",
+       "textos-imagens-e-botoes-em-kotlin": "Textos, imagens e botões no Compose",
+       "column-row-e-box-em-kotlin": "Column, Row e Box",
+       "modifier-em-kotlin": "Modifier no Compose",
+       "material-3-em-kotlin": "Material 3 no Compose",
+       "lazycolumn-e-lazyrow-em-kotlin": "LazyColumn e LazyRow",
+       "scaffold-barras-e-menus-em-kotlin": "Scaffold, barras e menus no Compose",
+       "campos-de-texto-e-formularios-em-kotlin": "Campos de texto e formulários no Compose",
+       "temas-cores-e-tipografia-em-kotlin": "Temas, cores e tipografia no Compose",
+       "layout-proprio-em-kotlin": "Layout próprio no Compose",
+       "remember-e-mutablestateof-em-kotlin": "remember e mutableStateOf",
+       "remembersaveable-em-kotlin": "rememberSaveable",
+       "elevacao-de-estado-em-kotlin": "Elevação de estado",
+       "recomposicao-em-kotlin": "Recomposição",
+       "efeitos-colaterais-no-compose": "Efeitos colaterais no Compose",
+       "tipos-estaveis-em-kotlin": "Tipos estáveis",
+       "compositionlocal-em-kotlin": "CompositionLocal",
+       "derivedstateof-e-snapshotflow-em-kotlin": "derivedStateOf, computedStateOf e snapshotFlow",
+       "navegacao-no-compose": "Navegação no Compose",
+       "navegacao-com-tipos-em-kotlin": "Navegação com tipos",
+       "animacoes-no-compose": "Animações no Compose",
+       "telas-grandes-e-dobraveis-em-kotlin": "Telas grandes e dobráveis",
+       "gestos-no-compose": "Gestos no Compose",
+       "desenho-com-canvas-em-kotlin": "Desenho com Canvas",
+       "compose-e-telas-antigas-juntos": "Compose e telas antigas juntos",
+       "glance-e-widgets-em-kotlin": "Glance e widgets"
+      }
      }
     ]
    },

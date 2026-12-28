@@ -127,4 +127,4 @@ Dentro das chaves ela é mutável. Fora, já é só de leitura.
 
 > [!atencao] O Compose repara na diferença
 >
-> Para o Jetpack Compose, `List` é um tipo **instável**: como pode mudar pelas costas, ele não confia na comparação para pular o redesenho em todos os casos. Listas grandes de tela costumam usar `ImmutableList`, que promete no tipo. Os detalhes estão em tipos estáveis.
+> Para o Jetpack Compose, `List` é um tipo **instável**: como pode mudar pelas costas, ele não confia na comparação para pular o redesenho em todos os casos. Listas grandes de tela costumam usar `ImmutableList`, que promete no tipo. Os detalhes estão em [tipos estáveis](/conceitos/tipos-estaveis-em-kotlin).

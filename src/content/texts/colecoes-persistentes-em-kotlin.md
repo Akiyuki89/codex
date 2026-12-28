@@ -108,7 +108,7 @@ fun main() {
 
 > [!sim] Use em
 >
-> Estado de tela no Compose, que passa a pular redesenhos com mais segurança. Histórico de desfazer. Dados lidos por várias tarefas ao mesmo tempo, sem trava nenhuma.
+> Estado de tela no [Compose](/conceitos/tipos-estaveis-em-kotlin), que passa a pular redesenhos com mais segurança. Histórico de desfazer. Dados lidos por várias tarefas ao mesmo tempo, sem trava nenhuma.
 
 > [!nao] Não precisa em
 >

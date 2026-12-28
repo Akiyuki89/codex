@@ -136,7 +136,7 @@ Há, portanto, um objeto a mais por propriedade e uma chamada a mais por leitura
 
 ## Você vai ver muito no Android
 
-- `var texto by remember { mutableStateOf("") }`, no Compose: ler e gravar passam pelo estado, e a tela se redesenha.
+- `var texto by remember { mutableStateOf("") }`, no [Compose](/conceitos/remember-e-mutablestateof-em-kotlin): ler e gravar passam pelo estado, e a tela se redesenha.
 - `val viewModel: AgendaViewModel by viewModels()`: o ViewModel é buscado na primeira leitura.
 
 Quando o `by` do Compose aparece sublinhado de vermelho, quase sempre falta importar `getValue` e `setValue`. Agora você sabe por quê.

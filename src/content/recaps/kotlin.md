@@ -629,3 +629,276 @@
 - flatMapLatest troca de fluxo e larga o anterior.
 - merge mistura fluxos do mesmo tipo, na ordem de chegada.
 - Em tela, combine é o mais usado.
+
+## android-studio-e-o-primeiro-aplicativo
+- O Android Studio é o programa oficial para criar aplicativos de Android.
+- O modelo Empty Activity já vem com Kotlin e Jetpack Compose.
+- O emulador é um celular de mentira dentro do computador.
+- setContent diz o que aparece na tela.
+- O nome do pacote identifica o aplicativo para sempre na loja.
+
+## versoes-do-android-e-do-sdk
+- Cada versão do Android tem um número, chamado nível de API.
+- minSdk é o Android mais antigo em que o aplicativo instala.
+- targetSdk é o Android para o qual você testou e se adaptou.
+- compileSdk é o catálogo de funções que o compilador enxerga.
+- Recurso novo em aparelho velho pede um if com SDK_INT.
+
+## estrutura-do-projeto-android
+- O código fica em src/main/kotlin ou src/main/java.
+- Textos, imagens e cores ficam em src/main/res.
+- O manifesto apresenta o aplicativo ao Android.
+- A classe R transforma cada recurso num nome conferido pelo compilador.
+- A pasta build é gerada e pode ser apagada.
+
+## logcat-e-depuracao-em-kotlin
+- Logcat é a lista de mensagens de tudo o que roda no aparelho.
+- Log.d e Log.e escrevem nela, com uma marca para achar depois.
+- O filtro package:mine mostra só o seu aplicativo.
+- Quando o app fecha sozinho, procure a primeira linha sua no relato do erro.
+- O breakpoint para o programa e mostra o valor de cada variável.
+
+## activity-e-ciclo-de-vida-em-kotlin
+- Activity é a janela onde o seu aplicativo aparece.
+- Quem cria, mostra e destrói a Activity é o Android.
+- onCreate roda uma vez. onStart e onResume rodam a cada volta.
+- Depois de onStop, a tela não é mais vista.
+- No Compose, efeitos ligados ao ciclo substituem essas funções.
+
+## manifesto-e-permissoes-em-kotlin
+- O manifesto lista tudo o que o aplicativo pretende usar.
+- Permissões comuns, como internet, são dadas na instalação.
+- As perigosas, como câmera, a pessoa decide na hora do uso.
+- Peça no momento em que faz sentido, e não ao abrir.
+- O não é uma resposta normal, e a tela continua funcionando.
+
+## recursos-telas-e-idiomas-em-kotlin
+- Texto que a pessoa lê mora em strings.xml, e não no código.
+- O sobrenome da pasta diz para quem ela serve, como values-pt-rBR.
+- O Android procura a pasta mais parecida e cai na padrão se não achar.
+- dp é medida de tamanho. sp é medida de letra e cresce com a preferência da pessoa.
+- Plural se escreve com plurals, porque cada idioma tem a sua regra.
+
+## intents-em-kotlin
+- Intent é um pedido entregue ao Android.
+- A explícita diz o nome da tela. A implícita diz a tarefa.
+- Extras são os dados que vão junto, sempre pequenos.
+- Pode não haver ninguém para atender, e isso lança uma exceção.
+- O que chega de fora não é confiável.
+
+## mudanca-de-configuracao-e-morte-do-processo-em-kotlin
+- Girar a tela destrói a Activity e cria outra no lugar.
+- Com pouca memória, o Android encerra o aplicativo inteiro.
+- O ViewModel sobrevive ao giro, e não ao fim do processo.
+- Estado salvo sobrevive aos dois, mas só cabe coisa pequena.
+- O que não pode se perder vai para o disco.
+
+## gradle-no-android-e-catalogo-de-versoes
+- O plugin do Android ensina o Gradle a montar um aplicativo.
+- O catálogo guarda nomes e versões num arquivo só.
+- O BOM do Compose escolhe versões que combinam entre si.
+- debug é para você. release é para a loja.
+- Desde a versão 9 do plugin, o Kotlin já vem embutido.
+
+## fragments-e-telas-em-xml-em-kotlin
+- Antes do Compose, a tela era descrita num arquivo XML.
+- Um Fragment é um pedaço de tela com ciclo de vida próprio.
+- Ele vive dentro de uma Activity, numa moldura.
+- addToBackStack faz o botão voltar desfazer a troca.
+- A vista do Fragment pode morrer antes dele, e daí vêm os defeitos.
+
+## viewbinding-em-kotlin
+- findViewById só descobre o erro com o aplicativo rodando.
+- O ViewBinding gera uma classe por arquivo de layout.
+- Cada peça com id vira uma propriedade com o tipo certo.
+- No Fragment, solte o binding quando a vista morrer.
+- Em Compose, nada disso é necessário.
+
+## funcoes-composable-em-kotlin
+- Um composable descreve um pedaço de tela para os dados que recebeu.
+- Mudou o dado, o Compose chama a função de novo.
+- Uma função composable só pode ser chamada por outra.
+- Ela não devolve a tela, e não guarda botões em variáveis.
+- Deve ser rápida e não fazer nada além de descrever.
+
+## previews-em-kotlin
+- A anotação Preview desenha um composable dentro do Android Studio.
+- Um preview chama a sua peça com dados de exemplo.
+- Dá para ver claro, escuro, letra grande e tablet lado a lado.
+- Peça que recebe dados prontos é fácil de mostrar. Peça que busca dados, não.
+- Preview não é teste, e não substitui o aparelho.
+
+## textos-imagens-e-botoes-em-kotlin
+- Text mostra letras, com estilo vindo do tema.
+- Image mostra figuras, e contentDescription conta o que elas são.
+- Button chama uma função no toque. O texto vai dentro dele.
+- Há um botão para cada importância, do cheio ao de texto.
+- Ícone sozinho precisa de descrição para quem não enxerga.
+
+## column-row-e-box-em-kotlin
+- Column empilha de cima para baixo.
+- Row põe lado a lado.
+- Box põe um por cima do outro.
+- Arrangement cuida do eixo principal, e Alignment, do outro.
+- weight reparte o espaço que sobrou.
+
+## modifier-em-kotlin
+- Modifier ajusta tamanho, espaço, fundo, borda e toque.
+- Os ajustes são aplicados de fora para dentro, na ordem escrita.
+- padding antes do fundo é margem. Depois do fundo, é recheio.
+- Todo composable seu deve aceitar um modifier e usá-lo na peça de fora.
+- Guarde a corrente numa variável em vez de repeti-la.
+
+## material-3-em-kotlin
+- Material 3 é o conjunto de regras visuais do Google.
+- A biblioteca material3 traz as peças prontas para o Compose.
+- MaterialTheme guarda cores, letras e formas.
+- As peças já cuidam de toque, contraste e leitor de tela.
+- Você pode mudar o tema e manter as peças.
+
+## lazycolumn-e-lazyrow-em-kotlin
+- LazyColumn cria só os itens que aparecem na tela.
+- Use para qualquer lista cujo tamanho você não controla.
+- Dê a cada item uma key que não muda, como o id.
+- Sem key, a memória do item fica presa à posição.
+- Não ponha uma LazyColumn dentro de uma Column que rola.
+
+## scaffold-barras-e-menus-em-kotlin
+- Scaffold reserva o lugar de cada barra da tela.
+- Ele entrega um espaço interno que você precisa aplicar no conteúdo.
+- Snackbar avisa sem interromper. Diálogo interrompe e pede resposta.
+- Menu aberto ou fechado é um estado como outro qualquer.
+- Barra de baixo é para três a cinco destinos principais.
+
+## campos-de-texto-e-formularios-em-kotlin
+- O campo atual recebe um TextFieldState, que guarda texto e cursor.
+- InputTransformation decide o que pode entrar.
+- OutputTransformation muda só o que se vê.
+- Escolha o teclado certo para cada campo.
+- Mostre o erro depois que a pessoa saiu do campo ou tentou enviar.
+
+## temas-cores-e-tipografia-em-kotlin
+- O tema reúne cores, letras e formas do aplicativo.
+- As peças pedem a cor pelo papel, e o tema responde.
+- Claro e escuro são dois conjuntos de cores com os mesmos papéis.
+- Cor em cima de cor sempre anda em par, para dar leitura.
+- Cores do papel de parede existem a partir do Android 12.
+
+## layout-proprio-em-kotlin
+- Todo layout faz três coisas. Mede os filhos, escolhe o seu tamanho e os posiciona.
+- As restrições dizem o mínimo e o máximo permitidos.
+- Cada filho é medido uma vez só.
+- Modifier.layout serve para mexer numa peça só.
+- Antes de criar um, veja se Row, Column e FlowRow não resolvem.
+
+## remember-e-mutablestateof-em-kotlin
+- mutableStateOf cria um valor observado. Mudou, a tela atualiza.
+- remember guarda um objeto entre uma chamada e outra da função.
+- Um sem o outro não funciona para estado de tela.
+- Trocar o conteúdo de uma lista comum não avisa ninguém.
+- remember com chave refaz o valor quando a chave muda.
+
+## remembersaveable-em-kotlin
+- rememberSaveable é o remember que resiste ao giro e à morte do processo.
+- Números, textos e booleanos funcionam sem nada a mais.
+- Para uma classe sua, use rememberSerializable ou um Saver.
+- Guarde pouco. Um id, e não o objeto que ele busca.
+- retain guarda qualquer objeto no giro, e perde tudo se o processo morrer.
+
+## elevacao-de-estado-em-kotlin
+- Elevar é trocar o estado interno por um valor e uma função.
+- O valor desce pelos parâmetros. O acontecimento sobe pela função.
+- Suba o estado só até quem abraça todos os que precisam dele.
+- Peça sem estado serve em mais lugares e é fácil de testar.
+- Estado que só a peça usa pode ficar com ela.
+
+## recomposicao-em-kotlin
+- Recompor é chamar de novo as funções que leram o que mudou.
+- Quem não leu o valor é pulado, mesmo estando dentro do mesmo pai.
+- Mudar o valor não redesenha na hora. O pedido entra no próximo quadro.
+- Onde você lê o estado decide quanto será refeito.
+- Animação deve ler o valor nas fases de posição ou de desenho.
+
+## efeitos-colaterais-no-compose
+- Efeito colateral é tudo o que a função faz além de descrever a tela.
+- LaunchedEffect começa uma coroutine quando a peça entra.
+- A chave decide quando recomeçar.
+- DisposableEffect obriga você a escrever como desfazer.
+- Para reagir a um toque, use rememberCoroutineScope.
+
+## tipos-estaveis-em-kotlin
+- Estável é o tipo cujo valor não muda sem o Compose saber.
+- Data class só com val e tipos simples é estável, sem anotação.
+- Com um var comum, a classe vira instável.
+- O instável é comparado por ser o mesmo objeto. O estável, por ser igual.
+- Immutable e Stable são promessas suas: o compilador não confere.
+
+## compositionlocal-em-kotlin
+- Um valor fica disponível para tudo o que está abaixo na árvore.
+- LocalContext, LocalDensity e o tema funcionam assim.
+- Um provedor mais perto vence o que está mais longe.
+- Serve para o que muitos usam e quase ninguém decide.
+- Para dados da tela, prefira parâmetro.
+
+## derivedstateof-e-snapshotflow-em-kotlin
+- Servem quando a entrada muda muito e a resposta muda pouco.
+- computedStateOf é a escolha para contas rápidas.
+- derivedStateOf guarda o resultado, e serve para contas demoradas.
+- snapshotFlow transforma estado do Compose em Flow.
+- Com snapshotFlow, dá para esperar a pessoa parar de digitar.
+
+## navegacao-no-compose
+- As telas abertas formam uma pilha, e a de cima é a que se vê.
+- Ir em frente é acrescentar. Voltar é tirar o último.
+- No Navigation 3, a pilha é uma lista sua.
+- NavDisplay observa a lista e mostra a tela certa.
+- A tela avisa que quer navegar. Quem mexe na pilha é quem está acima.
+
+## navegacao-com-tipos-em-kotlin
+- Cada destino é uma classe, e os parâmetros são as propriedades dela.
+- Esquecer um parâmetro ou trocar o tipo não compila.
+- Passe o id, e não o objeto inteiro.
+- Com sealed interface, o when cobra todas as telas.
+- Um link de fora vira chave no seu código, conferido por você.
+
+## animacoes-no-compose
+- Uma animação é um valor que caminha até o alvo.
+- animateAsState anima cor, tamanho e número quando o alvo muda.
+- AnimatedVisibility anima quem entra e quem sai.
+- Mola aceita mudança no meio do caminho. Tween tem duração fixa.
+- Respeite quem desligou as animações no aparelho.
+
+## telas-grandes-e-dobraveis-em-kotlin
+- O que conta é o tamanho da janela, e não o do aparelho.
+- WindowSizeClass divide a largura em faixas com nome.
+- Lista e detalhe: uma tela no celular, duas lado a lado no tablet.
+- Travar em pé não funciona mais nas telas grandes.
+- O espaço muda com o aplicativo aberto. O estado precisa resistir.
+
+## gestos-no-compose
+- Comece pelo mais alto nível. Botão e clickable já cuidam de muita coisa.
+- combinedClickable traz toque longo e toque duplo.
+- draggable move num sentido. pointerInput dá o dedo cru.
+- O detector só avisa. Quem move a peça é o seu estado.
+- Todo gesto escondido precisa de outro caminho.
+
+## desenho-com-canvas-em-kotlin
+- Canvas é uma peça em que você desenha formas, e não coloca peças.
+- O zero fica no canto de cima, à esquerda, e o y cresce para baixo.
+- As medidas são em pixels. Converta dp com toPx.
+- Quem é desenhado por último fica por cima.
+- O leitor de tela não vê o desenho. Descreva-o.
+
+## compose-e-telas-antigas-juntos
+- ComposeView é uma View que mostra Compose. Vai no XML.
+- AndroidView é um composable que mostra uma View.
+- factory cria a View uma vez. update roda quando o estado muda.
+- Em Fragment, diga ao ComposeView quando descartar tudo.
+- Migre de tela em tela, começando pelas pequenas.
+
+## glance-e-widgets-em-kotlin
+- Um widget mora na tela inicial, que é outro aplicativo.
+- O Glance parece Compose, e tem peças próprias.
+- O que você escreve vira uma descrição enviada à tela inicial.
+- Quem atualiza o widget é o seu aplicativo, com update.
+- Mostre uma informação só, e de longe.

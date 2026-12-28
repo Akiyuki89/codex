@@ -77,7 +77,7 @@ export const flutterDart = {
     keywords: ["como instalar flutter", "flutter doctor erro android toolchain", "instalar flutter no windows", "flutter precisa de mac", "comando flutter não encontrado"],
     summary: "O que instalar, em que ordem, e como o flutter doctor diz o que falta.",
     authored: true,
-    related: ["o-primeiro-aplicativo-no-flutter", "emulador-simulador-e-celular-de-verdade-no-flutter", "dartpad-no-flutter"],
+    related: ["o-primeiro-aplicativo-no-flutter", "emulador-simulador-e-celular-de-verdade-no-flutter", "dartpad-no-flutter", "android-studio-e-o-primeiro-aplicativo"],
   },
   "o-primeiro-aplicativo-no-flutter": {
     slug: "o-primeiro-aplicativo-no-flutter",
