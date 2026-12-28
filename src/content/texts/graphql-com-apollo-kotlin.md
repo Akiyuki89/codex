@@ -39,9 +39,9 @@ query FichaDoCao($id: ID!) {
 
 ```arvore
 app/src/main/graphql/
-schema.graphqls         # o balcão: tudo o que o servidor oferece
-FichaDoCao.graphql      # um pedido
-MarcarPasseio.graphql   # outro
+├── schema.graphqls  # o balcão: tudo o que o servidor oferece
+├── FichaDoCao.graphql  # um pedido
+└── MarcarPasseio.graphql  # outro
 ```
 
 O esquema vem do servidor, e descreve os tipos:
