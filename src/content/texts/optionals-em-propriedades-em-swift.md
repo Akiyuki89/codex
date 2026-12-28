@@ -58,7 +58,7 @@ Doada para a Bia, sem data, e morta no dia 12, sem causa. O compilador aceitou. 
 
 ## O modelo que não aceita
 
-Um enum com valores associados diz exatamente quais situações existem:
+Um [enum com valores associados](/conceitos/enums-com-valores-associados-em-swift) diz exatamente quais situações existem:
 
 ```swift Depois.swift
 struct Planta {
@@ -120,7 +120,7 @@ Ou há um lugar completo, ou não há lugar.
 | Na vida real, isso pode faltar? | Optional |
 | Uma lista, texto ou zero já diz “não tem”? | Sem interrogação |
 | Só falta enquanto a tela carrega? | Um enum de estado: carregando, pronto, falhou |
-| Só falta porque o objeto ainda está sendo montado? | Exija no construtor |
+| Só falta porque o objeto ainda está sendo montado? | Exija no [construtor](/conceitos/construtores-e-inicializacao-em-swift) |
 | Falta quando outro campo existe? | Enum |
 
 > [!sim] Trate a falta na entrada

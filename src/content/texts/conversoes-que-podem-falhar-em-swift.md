@@ -131,7 +131,7 @@ O erro virou `nil`, e o motivo foi para o lixo: faltou permissão, o disco enche
 
 > [!sim] Escolha pelo que quem chama vai fazer
 >
-> Se a única reação possível é “não deu”, `nil` serve. Se a pessoa precisa saber o que corrigir, lance um erro com o motivo.
+> Se a única reação possível é “não deu”, `nil` serve. Se a pessoa precisa saber o que corrigir, [lance um erro](/conceitos/throws-try-e-catch-em-swift) com o motivo.
 
 > [!nao] Não conserte em silêncio
 >
@@ -139,4 +139,4 @@ O erro virou `nil`, e o motivo foi para o lixo: faltou permissão, o disco enche
 
 > [!atencao] try? pode calar um defeito novo
 >
-> Você pôs `try?` porque o arquivo podia não existir. Meses depois, a leitura passa a falhar por outro motivo, e ninguém fica sabendo. Se usar, registre o erro antes de descartá-lo, com um `do`, um `catch` e um registro.
+> Você pôs `try?` porque o arquivo podia não existir. Meses depois, a leitura passa a falhar por outro motivo, e ninguém fica sabendo. Se usar, registre o erro antes de descartá-lo, com um `do`, um `catch` e um [registro](/conceitos/registro-de-logs-com-oslog-em-swift).

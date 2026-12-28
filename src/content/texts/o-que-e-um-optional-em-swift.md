@@ -81,7 +81,7 @@ Em muitas linguagens, qualquer objeto pode ser nulo a qualquer momento, e o esqu
 
 ## Por dentro
 
-A interrogação é um apelido. O tipo de verdade é um enum com dois casos:
+A interrogação é um apelido. O tipo de verdade é um [enum](/conceitos/enums-com-valores-associados-em-swift) com dois casos:
 
 ```swift main.swift
 let a: Int? = 14

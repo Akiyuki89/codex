@@ -99,7 +99,7 @@ Rega caprichada: 800 ml
 Nota: Brotou!
 ```
 
-O tipo é explicado em enums com valores associados.
+O tipo é explicado em [enums com valores associados](/conceitos/enums-com-valores-associados-em-swift).
 
 ## Fora do switch
 

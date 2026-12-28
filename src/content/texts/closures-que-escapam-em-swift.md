@@ -119,7 +119,7 @@ main.swift:5:26: error: reference to property 'regas' in closure requires explic
 7 | }
 ```
 
-O `self.` é um lembrete: “esta closure está segurando **a tela**”. A mensagem já sugere as duas saídas. Quando segurar for um problema, a solução é o weak.
+O `self.` é um lembrete: “esta closure está segurando **a tela**”. A mensagem já sugere as duas saídas. Quando segurar for um problema, a solução é o [weak](/conceitos/weak-unowned-e-ciclos-de-referencia-em-swift).
 
 ## Onde você encontra
 

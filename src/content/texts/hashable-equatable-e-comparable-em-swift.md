@@ -1,6 +1,6 @@
 > [!definicao]
 >
-> São três protocolos, ou seja, promessas de um tipo. **`Equatable`**: dá para saber se dois são **iguais**. **`Hashable`**: dá para resumir em um número e **achar rápido**. **`Comparable`**: dá para saber qual vem **antes**.
+> São três [protocolos](/conceitos/protocolos-em-swift), ou seja, promessas de um tipo. **`Equatable`**: dá para saber se dois são **iguais**. **`Hashable`**: dá para resumir em um número e **achar rápido**. **`Comparable`**: dá para saber qual vem **antes**.
 
 > [!analogia] Armários e fila
 >

@@ -97,7 +97,7 @@ Pediu duas vezes, calculou duas vezes. O `Array(…)` trabalha nos três itens e
 
 ## Outros preguiçosos
 
-A mesma ideia aparece com outros nomes. `lazy var` é uma propriedade calculada no primeiro uso, e **essa** fica guardada. `LazyVStack`, no SwiftUI, só monta as linhas que estão perto de aparecer na tela.
+A mesma ideia aparece com outros nomes. `lazy var` é uma [propriedade](/conceitos/propriedades-e-observadores-em-swift) calculada no primeiro uso, e **essa** fica guardada. `LazyVStack`, no SwiftUI, só monta as linhas que estão perto de aparecer na tela.
 
 > [!sim] Feche com Array ao guardar
 >

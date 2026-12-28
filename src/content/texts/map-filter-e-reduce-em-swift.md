@@ -44,7 +44,7 @@ print(total)
 
 O `reduce` recebe um **começo**, o 0, e uma regra para juntar o que já tem com o próximo item. Ele anda assim: 0, 200, 350, 600.
 
-Um atalho para o `map` de uma propriedade só: `regas.map(\.planta)`. A barra é um key path.
+Um atalho para o `map` de uma propriedade só: `regas.map(\.planta)`. A barra é um [key path](/conceitos/key-paths-em-swift).
 
 ## Encadear
 

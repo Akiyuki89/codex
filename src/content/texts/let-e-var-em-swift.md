@@ -117,9 +117,9 @@ main.swift:2:7: error: cannot use mutating member on immutable value: 'horta' is
 3 |
 ```
 
-O mesmo vale para as structs, as fichas de dados. Com `let`, nada dentro delas muda.
+O mesmo vale para as [structs](/conceitos/structs-em-swift), as fichas de dados. Com `let`, nada dentro delas muda.
 
-Com classes é diferente. O nome guarda o **endereço** do objeto. O `let` trava o endereço, e a casa por dentro continua podendo ser reformada:
+Com [classes](/conceitos/classes-em-swift) é diferente. O nome guarda o **endereço** do objeto. O `let` trava o endereço, e a casa por dentro continua podendo ser reformada:
 
 ```swift main.swift
 class Vaso {

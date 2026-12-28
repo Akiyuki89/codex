@@ -135,4 +135,4 @@ E quanto custa cada pergunta, conforme a coleção cresce:
 
 > [!atencao] Copiar é barato
 >
-> `let copia = horta` não duplica cinco mil plantas na hora. As duas dividem a mesma memória até alguém **mudar** uma delas. A explicação está em cópia só quando muda.
+> `let copia = horta` não duplica cinco mil plantas na hora. As duas dividem a mesma memória até alguém **mudar** uma delas. A explicação está em [cópia só quando muda](/conceitos/copia-so-quando-muda-em-swift).

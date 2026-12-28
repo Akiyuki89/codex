@@ -164,4 +164,4 @@ print("\(vasos) \(vasos == 1 ? "vaso" : "vasos")")
 
 > [!atencao] Só em alguns lugares
 >
-> A expressão vale do lado direito de um `=`, em um `return` ou como único conteúdo de uma função ou closure. Dentro de uma conta ou de um argumento, como `print(if seco { 1 } else { 2 })`, não compila. Dê um nome ao valor antes. No SwiftUI, o `if` dentro de uma tela é **outra coisa**: ali quem trabalha é o result builder.
+> A expressão vale do lado direito de um `=`, em um `return` ou como único conteúdo de uma função ou closure. Dentro de uma conta ou de um argumento, como `print(if seco { 1 } else { 2 })`, não compila. Dê um nome ao valor antes. No SwiftUI, o `if` dentro de uma tela é **outra coisa**: ali quem trabalha é o [result builder](/conceitos/result-builders-em-swift).

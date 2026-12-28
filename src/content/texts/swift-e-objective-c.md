@@ -42,7 +42,7 @@ struct Planta {
 }
 ```
 
-As duas não são idênticas por dentro. A de cima é uma classe, e a de baixo é uma struct. Para uma ficha simples de dados, a struct é o caminho comum no Swift.
+As duas não são idênticas por dentro. A de cima é uma [classe](/conceitos/classes-em-swift), e a de baixo é uma [struct](/conceitos/structs-em-swift). Para uma ficha simples de dados, a struct é o caminho comum no Swift.
 
 ## Como ler Objective-C sem medo
 

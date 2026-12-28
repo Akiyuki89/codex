@@ -143,7 +143,7 @@ Regando com 350 ml
 Combinado: 200 ml
 ```
 
-Os colchetes são a **lista de captura**: “guarde o valor de agora”. Ela fica importante quando a closure guarda um objeto, assunto de closures que prendem objetos.
+Os colchetes são a **lista de captura**: “guarde o valor de agora”. Ela fica importante quando a closure guarda um objeto, assunto de [closures que prendem objetos](/conceitos/closures-que-prendem-objetos-em-swift).
 
 > [!nao] Não encadeie seis blocos
 >

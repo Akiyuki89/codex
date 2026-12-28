@@ -145,4 +145,4 @@ Todos em [map, filter e reduce](/conceitos/map-filter-e-reduce-em-swift). O `for
 
 > [!atencao] O for trabalha numa foto da lista
 >
-> Ao começar, `for planta in horta` guarda a lista daquele momento. Se o corpo do laço fizer `horta.append(...)`, as voltas **não** aumentam: a novidade não estava na foto. Não há queda nem repetição infinita. Isso vem do jeito como o Swift copia listas.
+> Ao começar, `for planta in horta` guarda a lista daquele momento. Se o corpo do laço fizer `horta.append(...)`, as voltas **não** aumentam: a novidade não estava na foto. Não há queda nem repetição infinita. Isso vem do jeito como o Swift [copia listas](/conceitos/copia-so-quando-muda-em-swift).

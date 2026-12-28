@@ -2457,6 +2457,54 @@
        "filas-e-pilhas-em-swift": "Filas e pilhas em Swift",
        "criar-a-sua-propria-sequencia-em-swift": "Criar a sua própria sequência em Swift"
       }
+     },
+     {
+      "label": "Módulo V",
+      "href": "/modulos/swift-5",
+      "articles": {
+       "structs-em-swift": "Structs em Swift",
+       "construtores-e-inicializacao-em-swift": "Construtores e inicialização em Swift",
+       "metodos-que-modificam-em-swift": "Métodos que modificam em Swift",
+       "classes-em-swift": "Classes em Swift",
+       "struct-ou-classe-em-swift": "Struct ou classe em Swift",
+       "enums-com-valores-associados-em-swift": "Enums com valores associados em Swift",
+       "propriedades-e-observadores-em-swift": "Propriedades e observadores em Swift",
+       "extensions-em-swift": "Extensions em Swift",
+       "propriedades-estaticas-em-swift": "Propriedades estáticas em Swift",
+       "subscripts-em-swift": "Subscripts em Swift",
+       "tipos-aninhados-em-swift": "Tipos aninhados em Swift",
+       "key-paths-em-swift": "Key paths em Swift",
+       "heranca-e-final-em-swift": "Herança e final em Swift",
+       "composicao-no-lugar-de-heranca-em-swift": "Composição no lugar de herança em Swift",
+       "protocolos-em-swift": "Protocolos em Swift",
+       "programacao-orientada-a-protocolos-em-swift": "Programação orientada a protocolos em Swift",
+       "generics-em-swift": "Generics em Swift",
+       "tipos-associados-em-swift": "Tipos associados em Swift",
+       "some-e-any-em-swift": "some e any em Swift",
+       "property-wrappers-em-swift": "Property wrappers em Swift",
+       "macros-em-swift": "Macros em Swift",
+       "extensoes-com-condicoes-em-swift": "Extensões com condições em Swift",
+       "result-builders-em-swift": "Result builders em Swift",
+       "operadores-proprios-em-swift": "Operadores próprios em Swift"
+      }
+     },
+     {
+      "label": "Módulo VI",
+      "href": "/modulos/swift-6",
+      "articles": {
+       "throws-try-e-catch-em-swift": "throws, try e catch em Swift",
+       "erros-proprios-e-erros-com-tipo-em-swift": "Erros próprios e erros com tipo em Swift",
+       "result-em-swift": "Result em Swift",
+       "precondition-assert-e-fatalerror-em-swift": "precondition, assert e fatalError em Swift",
+       "registro-de-logs-com-oslog-em-swift": "Registro de logs com OSLog em Swift",
+       "tipos-de-valor-e-de-referencia-na-memoria-em-swift": "Tipos de valor e de referência na memória em Swift",
+       "contagem-automatica-de-referencias-arc-em-swift": "Contagem automática de referências (ARC) em Swift",
+       "weak-unowned-e-ciclos-de-referencia-em-swift": "weak, unowned e ciclos de referência em Swift",
+       "copia-so-quando-muda-em-swift": "Cópia só quando muda em Swift",
+       "closures-que-prendem-objetos-em-swift": "Closures que prendem objetos em Swift",
+       "tipos-que-nao-podem-ser-copiados-em-swift": "Tipos que não podem ser copiados em Swift",
+       "inlinearray-e-span-em-swift": "InlineArray e Span em Swift"
+      }
      }
     ]
    },

@@ -107,7 +107,7 @@ for (posicao, planta) in horta.enumerated() {
 | Situação | Use |
 | --- | --- |
 | Dois valores que saem de uma função e são usados na linha seguinte | Tupla |
-| O grupo tem nome no assunto: planta, rega, medida | Struct |
+| O grupo tem nome no assunto: planta, rega, medida | [Struct](/conceitos/structs-em-swift) |
 | Vai para uma lista, para um arquivo ou para outra tela | Struct |
 | Tem mais de três valores | Struct |
 

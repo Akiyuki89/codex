@@ -319,3 +319,255 @@
 - Ao seguir Sequence, o tipo ganha map, filter, prefix e muitos outros.
 - Uma sequência pode não ter fim, desde que alguém pare de pedir.
 - Para casos curtos, sequence(first:next:) dispensa criar um tipo.
+
+## structs-em-swift
+- Uma struct junta valores que pertencem à mesma coisa e dá um nome ao conjunto.
+- Ela guarda dados, as propriedades, e sabe fazer coisas, os métodos.
+- O construtor com todos os campos vem de graça.
+- Ao passar uma struct adiante, o outro recebe uma cópia.
+- No Swift, quase todo tipo seu começa como struct.
+
+## construtores-e-inicializacao-em-swift
+- O init prepara a instância e precisa preencher todos os campos.
+- Structs ganham um construtor pronto; classes, não.
+- Escrever um init dentro da struct faz o pronto desaparecer.
+- Um init escrito numa extensão convive com o pronto.
+- Em classes, os campos da filha são preenchidos antes de chamar o init da mãe.
+
+## metodos-que-modificam-em-swift
+- Num tipo de valor, um método comum não pode mudar a própria instância.
+- A palavra mutating libera a mudança e avisa quem lê.
+- Um método mutating só pode ser chamado em uma var.
+- Mudar um item de uma lista exige mexer pela posição, e não pela cópia do for.
+- Classes não usam mutating.
+
+## classes-em-swift
+- Uma classe cria objetos, e a variável guarda o endereço do objeto.
+- Copiar a variável não copia o objeto: os dois nomes veem o mesmo.
+- Três iguais perguntam se é o mesmo objeto; dois perguntam se o conteúdo é igual.
+- O deinit roda quando ninguém mais usa o objeto.
+- Classes podem herdar de outra; structs, não.
+
+## struct-ou-classe-em-swift
+- Struct é valor: cada um tem a sua cópia.
+- Classe é referência: todos olham para o mesmo objeto.
+- Pergunte se a mudança feita aqui deve aparecer lá.
+- Comece por struct e troque quando houver motivo.
+- Um projeto comum tem muitas structs e poucas classes.
+
+## enums-com-valores-associados-em-swift
+- Um enum lista as possibilidades, e o valor é sempre uma delas.
+- Cada caso pode carregar os seus próprios dados.
+- O switch abre o caso e exige resposta para todos.
+- rawValue é um valor fixo por caso, útil para arquivos e servidores.
+- Um enum bem feito torna impossível escrever uma combinação sem sentido.
+
+## propriedades-e-observadores-em-swift
+- Uma propriedade armazenada guarda um valor na memória.
+- Uma propriedade calculada faz a conta a cada leitura e não guarda nada.
+- willSet e didSet rodam antes e depois de cada troca de valor.
+- lazy var faz a conta no primeiro uso e guarda o resultado.
+- Os observadores não rodam enquanto o init está preenchendo os campos.
+
+## extensions-em-swift
+- Uma extensão acrescenta métodos e contas a um tipo pronto.
+- Funciona com tipos seus, do Swift e da Apple.
+- Ela não pode guardar dados novos.
+- Também serve para dizer que o tipo segue um protocolo.
+- Dentro do projeto, ajuda a separar um arquivo grande por assunto.
+
+## propriedades-estaticas-em-swift
+- static põe o valor no tipo, e existe um só para todas as instâncias.
+- Acessa-se pelo nome do tipo, como Planta.limite.
+- Um static let é criado no primeiro uso, uma única vez.
+- No modo Swift 6, um static var solto não compila sem proteção.
+- Um singleton é prático e dificulta testes; receba-o de fora quando puder.
+
+## subscripts-em-swift
+- Um subscript define o que acontece quando alguém escreve colchetes.
+- Pode ler, ler e escrever, e receber mais de um valor.
+- Um tipo pode ter vários, desde que os parâmetros sejam diferentes.
+- Um subscript com rótulo deixa claro que o acesso é especial.
+- Use quando a leitura for uma busca simples e óbvia.
+
+## tipos-aninhados-em-swift
+- Um tipo pode ser declarado dentro de outro.
+- De fora, o nome completo usa ponto, como Planta.Porte.
+- De dentro, o nome curto basta.
+- Evita nomes compridos e choques entre tipos de nome igual.
+- O tipo de dentro não enxerga os campos de uma instância do de fora.
+
+## key-paths-em-swift
+- Um key path aponta para uma propriedade, sem apontar para uma instância.
+- Escreve-se com barra invertida, o tipo e o caminho.
+- Ele pode ser guardado, passado a uma função e usado mais tarde.
+- Onde cabe uma função que lê um campo, cabe o key path.
+- Os que permitem escrita também servem para alterar o campo.
+
+## heranca-e-final-em-swift
+- Só classes herdam, e cada uma tem uma mãe só.
+- A filha recebe tudo da mãe e pode substituir com override.
+- super chama a versão da mãe.
+- final proíbe herdar da classe ou substituir um método.
+- Em código novo, protocolos e composição quase sempre servem melhor.
+
+## composicao-no-lugar-de-heranca-em-swift
+- Compor é ter uma parte; herdar é ser uma versão de outra coisa.
+- As partes são pequenas, trocáveis e testadas sozinhas.
+- Características independentes combinam sem multiplicar classes.
+- Uma closure ou um protocolo servem de encaixe entre as partes.
+- No SwiftUI, tudo é composição: telas dentro de telas.
+
+## protocolos-em-swift
+- Um protocolo diz o que um tipo precisa ter, sem dizer como.
+- Structs, enums e classes podem seguir o mesmo protocolo.
+- O compilador confere se nada faltou.
+- Um tipo pode seguir vários protocolos ao mesmo tempo.
+- Quem usa o protocolo não precisa saber qual é o tipo de verdade.
+
+## programacao-orientada-a-protocolos-em-swift
+- Uma extensão de protocolo dá métodos prontos a todos os que o seguem.
+- O tipo escreve só o que é dele e ganha o resto.
+- Structs e enums também ganham, sem herança nenhuma.
+- Um método que está na lista de exigências pode ser substituído.
+- Um método que só está na extensão não é substituído de verdade.
+
+## generics-em-swift
+- Um tipo genérico tem um espaço em branco, preenchido por quem usa.
+- O compilador descobre o tipo pelo que você entrega.
+- Depois de preenchido, o tipo é fixo e conferido como qualquer outro.
+- Uma exigência com dois pontos diz o que o tipo precisa saber fazer.
+- Array, Dictionary e Optional são genéricos.
+
+## tipos-associados-em-swift
+- Um protocolo pode ter um tipo em aberto, declarado com associatedtype.
+- Cada tipo que segue o protocolo escolhe o seu.
+- O compilador costuma descobrir a escolha pelos métodos escritos.
+- O nome entre sinais, como em Fonte<Planta>, permite pedir um tipo certo.
+- Sequence e Collection funcionam assim, com o tipo Element.
+
+## some-e-any-em-swift
+- some quer dizer um tipo só, que o compilador sabe e você não precisa dizer.
+- any quer dizer uma caixa que aceita qualquer tipo que siga o protocolo.
+- Uma lista com tipos diferentes precisa de any.
+- some é mais rápido e guarda mais informação.
+- Comece por some e troque por any quando os tipos variarem.
+
+## property-wrappers-em-swift
+- Um property wrapper guarda o campo por você e cuida de ler e escrever.
+- Aplica-se com um arroba na frente da propriedade.
+- wrappedValue é o valor que o resto do código vê.
+- O cifrão dá acesso a uma segunda face, o projectedValue.
+- @State, @Binding e @AppStorage do SwiftUI são feitos assim.
+
+## macros-em-swift
+- Uma macro recebe o seu código e devolve mais código, antes de compilar.
+- As que começam com jogo da velha ficam no lugar de uma expressão ou declaração.
+- As que começam com arroba acrescentam algo a um tipo ou função.
+- Uma macro só acrescenta: nunca apaga nem altera o que você escreveu.
+- Usar é simples; escrever uma exige um pacote separado e o swift-syntax.
+
+## extensoes-com-condicoes-em-swift
+- Uma extensão com where só vale para os tipos que cumprem a condição.
+- Dois iguais exigem um tipo exato; dois-pontos exigem um protocolo.
+- Um tipo pode seguir um protocolo só quando a parte de dentro também segue.
+- É por isso que uma lista de Equatable é Equatable.
+- Fora da condição, chamar o método não compila.
+
+## result-builders-em-swift
+- Um result builder junta as linhas soltas de um bloco em um valor só.
+- É o que faz o SwiftUI aceitar vários itens sem vírgula nem return.
+- buildBlock recebe todas as linhas; outros métodos tratam if e for.
+- O if ali dentro é traduzido pelo builder, e não é o if como expressão.
+- Usar é comum; escrever um próprio é raro.
+
+## operadores-proprios-em-swift
+- Um operador é uma função com nome de sinal.
+- Você pode ensinar os sinais existentes aos seus tipos.
+- Também pode criar sinais novos, dizendo em que ordem são resolvidos.
+- Use só quando o significado for o mesmo da matemática.
+- Operador demais deixa o código ilegível e a compilação lenta.
+
+## throws-try-e-catch-em-swift
+- throws na declaração avisa que a função pode falhar.
+- throw interrompe a função e entrega o erro a quem chamou.
+- try marca, em cada chamada, o ponto em que algo pode dar errado.
+- do e catch tratam a falha; quem não trata passa adiante.
+- O erro é um retorno comum, e não um salto caro como em outras linguagens.
+
+## erros-proprios-e-erros-com-tipo-em-swift
+- Qualquer tipo que siga o protocolo Error pode ser lançado.
+- Um enum lista as falhas possíveis e carrega os detalhes de cada uma.
+- LocalizedError permite escrever a frase que a pessoa vai ler.
+- throws(Tipo) promete que só aquele tipo de erro sai dali.
+- Em código de aplicativo, o throws sem tipo continua sendo o padrão.
+
+## result-em-swift
+- Result é um enum com dois casos, success e failure.
+- Serve para guardar um resultado que será olhado mais tarde.
+- get() devolve o valor ou lança o erro.
+- Result { } transforma uma chamada com try em um valor.
+- Com async e await, throws resolve quase tudo; Result ficou para casos próprios.
+
+## precondition-assert-e-fatalerror-em-swift
+- São para defeitos do programa, e não para problemas da vida real.
+- assert só confere durante o desenvolvimento.
+- precondition confere também na versão publicada.
+- fatalError para sempre, sem pergunta.
+- Na versão publicada, a mensagem do precondition se perde; a do fatalError fica.
+
+## registro-de-logs-com-oslog-em-swift
+- print só aparece com o aparelho ligado ao Xcode; o Logger fica registrado no sistema.
+- Cada mensagem tem um assunto e um nível de gravidade.
+- Textos variáveis são escondidos por padrão, para proteger a pessoa.
+- O nível decide se a mensagem vai para o disco ou some da memória.
+- Os registros são lidos no Xcode, no programa Console ou pelo comando log.
+
+## tipos-de-valor-e-de-referencia-na-memoria-em-swift
+- Um valor mora direto na variável; um objeto de classe mora longe, e a variável guarda o endereço.
+- A pilha é rápida e se limpa sozinha quando a função acaba.
+- O heap aceita dados de qualquer tamanho e duração, e custa mais.
+- Array e String são valores por fora e guardam o conteúdo no heap.
+- MemoryLayout mostra quantos bytes um tipo ocupa.
+
+## contagem-automatica-de-referencias-arc-em-swift
+- Cada objeto de classe tem um contador de quantos o seguram.
+- Guardar o objeto em uma variável soma um; a variável sumir tira um.
+- No zero, o deinit roda e a memória é devolvida na hora.
+- Structs e enums não são contados; os objetos dentro deles são.
+- Não há coletor de lixo nem pausa para limpeza.
+
+## weak-unowned-e-ciclos-de-referencia-em-swift
+- Dois objetos que se seguram formam um ciclo e nunca são apagados.
+- weak não conta e vira nil quando o objeto some.
+- unowned não conta e derruba o programa se o objeto já sumiu.
+- O dono segura o filho com força; o filho aponta de volta com weak.
+- O sinal do problema é um deinit que nunca aparece.
+
+## copia-so-quando-muda-em-swift
+- Copiar uma lista copia só um endereço; o conteúdo fica dividido.
+- A cópia de verdade acontece quando um dos lados vai mudar.
+- Se só um usa a lista, ela é alterada no lugar.
+- Array, Dictionary, Set, String e Data funcionam assim.
+- As suas structs não ganham isso sozinhas, e raramente precisam.
+
+## closures-que-prendem-objetos-em-swift
+- Uma closure segura com força os objetos que menciona.
+- Se o objeto também guarda a closure, forma-se um ciclo.
+- A lista entre colchetes muda como cada valor é capturado.
+- weak self solta o objeto, e o guard let self o recupera só durante a execução.
+- Closure que não escapa não precisa de nada disso.
+
+## tipos-que-nao-podem-ser-copiados-em-swift
+- O til em ~Copyable retira de um tipo a permissão de ser copiado.
+- Passar adiante entrega o valor, e quem entregou não pode mais usar.
+- borrowing empresta para leitura; consuming leva embora.
+- Uma struct assim pode ter deinit, sem precisar ser classe.
+- É ferramenta para recursos únicos, e não para dados comuns.
+
+## inlinearray-e-span-em-swift
+- InlineArray tem tamanho fixo e guarda os itens dentro do próprio valor.
+- O tamanho faz parte do tipo e é conferido na compilação.
+- Span é uma janela para ler itens de outro, sem copiar.
+- O compilador não deixa a janela viver mais do que o dono.
+- São para trechos que você mediu e que rodam muitas vezes.

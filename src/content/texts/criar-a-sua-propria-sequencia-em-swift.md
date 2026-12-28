@@ -118,7 +118,7 @@ Salsa
 Alecrim
 ```
 
-O `some IteratorProtocol<String>` esconde qual é o iterador de verdade, e deixa você trocar a lista por outra coisa depois. Veja some e any.
+O `some IteratorProtocol<String>` esconde qual é o iterador de verdade, e deixa você trocar a lista por outra coisa depois. Veja [some e any](/conceitos/some-e-any-em-swift).
 
 > [!sim] Comece pelo sequence(first:next:)
 >

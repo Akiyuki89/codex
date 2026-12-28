@@ -127,9 +127,9 @@ A regra se chama **exclusividade**. Sem ela, o resultado dependeria da ordem das
 | Situação | Prefira |
 | --- | --- |
 | Produzir um valor novo | Devolver com `return` |
-| O tipo é seu e a mudança faz parte dele | Um método `mutating`: `alecrim.regar()` |
+| O tipo é seu e a mudança faz parte dele | Um [método `mutating`](/conceitos/metodos-que-modificam-em-swift): `alecrim.regar()` |
 | Mexer em um valor de outro tipo, passo a passo | `inout` |
-| Várias partes do aplicativo olhando o mesmo objeto | Classe |
+| Várias partes do aplicativo olhando o mesmo objeto | [Classe](/conceitos/struct-ou-classe-em-swift) |
 
 > [!sim] Comece devolvendo
 >
@@ -141,4 +141,4 @@ A regra se chama **exclusividade**. Sem ela, o resultado dependeria da ordem das
 
 > [!atencao] O & não é um endereço
 >
-> Quem vem de C pensa em ponteiro. A definição do Swift é outra: o valor entra, é alterado e **volta** no fim da função. Se a variável tiver um observador, o `didSet` dispara **uma vez**, na volta, mesmo que a função mexa cinco vezes, e mesmo que não mexa em nada.
+> Quem vem de C pensa em ponteiro. A definição do Swift é outra: o valor entra, é alterado e **volta** no fim da função. Se a variável tiver um [observador](/conceitos/propriedades-e-observadores-em-swift), o `didSet` dispara **uma vez**, na volta, mesmo que a função mexa cinco vezes, e mesmo que não mexa em nada.

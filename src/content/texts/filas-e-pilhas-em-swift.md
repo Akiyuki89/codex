@@ -103,7 +103,7 @@ Enviando a.jpg - faltam 1
 Enviando b.jpg - faltam 0
 ```
 
-A arrumação acontece só quando **mais da metade** já passou. Assim, cada item é empurrado pouquíssimas vezes na vida. O `<Item>` faz a fila servir para qualquer tipo, assunto de generics.
+A arrumação acontece só quando **mais da metade** já passou. Assim, cada item é empurrado pouquíssimas vezes na vida. O `<Item>` faz a fila servir para qualquer tipo, assunto de [generics](/conceitos/generics-em-swift).
 
 ## Na prática: Deque
 

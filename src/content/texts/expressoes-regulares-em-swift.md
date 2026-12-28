@@ -122,7 +122,7 @@ if let achado = "alecrim: 250 ml".wholeMatch(of: rega) {
 alecrim 300
 ```
 
-`quantidade` já chega como `Int`. As duas formas podem ser misturadas: dá para pôr um `/\d+/` dentro do `Regex { }`. O mecanismo por trás desse bloco é o result builder, o mesmo do SwiftUI.
+`quantidade` já chega como `Int`. As duas formas podem ser misturadas: dá para pôr um `/\d+/` dentro do `Regex { }`. O mecanismo por trás desse bloco é o [result builder](/conceitos/result-builders-em-swift), o mesmo do SwiftUI.
 
 > [!sim] Use para formato, não para significado
 >
