@@ -10917,6 +10917,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "galeria-de-fotos-na-aws",
+            "galeria-de-fotos-na-aws-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "galeria-de-fotos-na-aws-envio",
+            "galeria-de-fotos-na-aws-fila",
+            "galeria-de-fotos-na-aws-reducao",
+            "galeria-de-fotos-na-aws-vitrine",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "galeria-de-fotos-na-aws-desempenho",
+            "galeria-de-fotos-na-aws-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   gcp: [
     {
@@ -11279,6 +11307,34 @@ export const curriculum = {
         { title: "Laboratórios", topics: ["lab-site-estatico-na-digitalocean", "lab-droplet-com-docker-e-nginx", "lab-api-com-banco-na-digitalocean", "lab-tres-camadas-na-digitalocean", "lab-doks"] },
         { title: "Projeto final", topics: ["projeto-final-digitalocean"] },
         { title: "Cheat sheet", topics: ["cheat-sheet-doctl", "cheat-sheet-terraform-digitalocean", "servicos-da-digitalocean-em-uma-frase", "digitalocean-para-quem-vem-da-aws"] },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "agenda-de-bairro-na-digitalocean",
+            "agenda-de-bairro-na-digitalocean-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "agenda-de-bairro-na-digitalocean-marcar",
+            "agenda-de-bairro-na-digitalocean-vagas",
+            "agenda-de-bairro-na-digitalocean-vizinhos",
+            "agenda-de-bairro-na-digitalocean-tarefas",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "agenda-de-bairro-na-digitalocean-custo",
+            "agenda-de-bairro-na-digitalocean-testes-e-entrega",
+          ],
+        },
       ],
     },
   ],

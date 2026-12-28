@@ -654,3 +654,51 @@
 - Equivalente quer dizer parecido no uso, e não igual nos detalhes.
 - Um traço indica que a DigitalOcean não tem um serviço próprio para aquilo.
 - As maiores diferenças: não há zonas, nem papéis de acesso por recurso.
+
+## agenda-de-bairro-na-digitalocean
+- O projeto é um serviço só, usado por centenas de negócios pequenos que não se conhecem.
+- Cinco perigos guiam o desenho: conta que cresce, horário em dobro, vizinho barulhento, página repetida e mistura de clientes.
+- Nada foi criado numa conta de verdade: o banco é um PostgreSQL 18 no próprio computador, com o aperto do plano menor.
+- A página de horários passou de 156 para 5.781 visitas por segundo, sem contratar mais nada.
+
+## agenda-de-bairro-na-digitalocean-arquitetura
+- O domínio só sabe calcular horários livres, no relógio de quem atende.
+- Quem pede uma agenda recebe um acesso que enxerga um negócio só.
+- O programa web e a tarefa agendada usam a mesma regra, em processos diferentes.
+- Trocar o Spaces ou o mensageiro muda um arquivo.
+
+## agenda-de-bairro-na-digitalocean-marcar
+- Um atendimento de 45 minutos ocupa três linhas, e a chave primária impede duas iguais.
+- A ordem fixa das linhas evita que dois pedidos fiquem esperando um pelo outro.
+- Marcação, horários, lembrete e versão são gravados juntos ou não são gravados.
+- O celular que repete o pedido recebe a mesma marcação de volta.
+
+## agenda-de-bairro-na-digitalocean-vagas
+- A página de horários caiu de 57 perguntas ao banco para uma.
+- A resposta pronta fica na memória e vale enquanto a versão da agenda for a mesma.
+- Uma marcação feita numa cópia do programa vale na outra no pedido seguinte.
+- O celular que já tem a lista recebe uma resposta sem corpo.
+
+## agenda-de-bairro-na-digitalocean-vizinhos
+- O plano de 1 GiB aceita 22 conexões, e elas são de todos os clientes juntos.
+- Quem espera uma trava no banco segura uma conexão, mesmo sem trabalhar.
+- Cada negócio usa no máximo duas conexões por cópia do programa, e o resto espera do lado de fora.
+- Com a regra, a espera do vizinho caiu de 128 para 5 milissegundos.
+
+## agenda-de-bairro-na-digitalocean-tarefas
+- A fila de lembretes é uma tabela, gravada junto com a marcação.
+- A tarefa agendada custa centavos, porque só é cobrada enquanto roda.
+- Se duas rodarem juntas, cada uma separa lembretes diferentes.
+- A planilha fica num balde privado, com link de cinco minutos, e some em dois dias.
+
+## agenda-de-bairro-na-digitalocean-custo
+- Um app e um banco por cliente custam US$ 20 cada, para sempre.
+- O desenho dividido custa o mesmo com dez ou com trezentos clientes.
+- O que não contratamos também é projeto: cache, trabalhador e banco reserva.
+- Cada corte tem um risco escrito ao lado, e um sinal de que chegou a hora de gastar mais.
+
+## agenda-de-bairro-na-digitalocean-testes-e-entrega
+- Os testes usam o mesmo banco da produção, com o mesmo aperto de conexões.
+- A migração roda antes da versão nova, com trava contra duas ao mesmo tempo.
+- A primeira publicação tem duas voltas: criar o app e então fechar o banco para o resto do mundo.
+- A lista final traz o que só dá para conferir na nuvem.

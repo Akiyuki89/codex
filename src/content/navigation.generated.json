@@ -5530,6 +5530,20 @@
       "articles": {
        "amazon-s3": "Amazon S3"
       }
+     },
+     {
+      "label": "Módulo XIX",
+      "href": "/modulos/aws-19",
+      "articles": {
+       "galeria-de-fotos-na-aws": "Galeria de fotos: o desafio",
+       "galeria-de-fotos-na-aws-arquitetura": "Galeria de fotos: arquitetura limpa",
+       "galeria-de-fotos-na-aws-envio": "Galeria de fotos: envio direto ao S3",
+       "galeria-de-fotos-na-aws-fila": "Galeria de fotos: fila e repetição",
+       "galeria-de-fotos-na-aws-reducao": "Galeria de fotos: reduzir com cuidado",
+       "galeria-de-fotos-na-aws-vitrine": "Galeria de fotos: a vitrine",
+       "galeria-de-fotos-na-aws-desempenho": "Galeria de fotos: desempenho e custo",
+       "galeria-de-fotos-na-aws-testes-e-entrega": "Galeria de fotos: testes e entrega"
+      }
      }
     ]
    },
@@ -6245,6 +6259,20 @@
        "cheat-sheet-terraform-digitalocean": "Cheat sheet do Terraform na DigitalOcean",
        "servicos-da-digitalocean-em-uma-frase": "Os serviços em uma frase",
        "digitalocean-para-quem-vem-da-aws": "De AWS, Azure e GCP para DigitalOcean"
+      }
+     },
+     {
+      "label": "Módulo XV",
+      "href": "/modulos/digitalocean-15",
+      "articles": {
+       "agenda-de-bairro-na-digitalocean": "Agenda de bairro: o desafio",
+       "agenda-de-bairro-na-digitalocean-arquitetura": "Agenda de bairro: arquitetura limpa",
+       "agenda-de-bairro-na-digitalocean-marcar": "Agenda de bairro: marcar sem cruzar",
+       "agenda-de-bairro-na-digitalocean-vagas": "Agenda de bairro: horários num instante",
+       "agenda-de-bairro-na-digitalocean-vizinhos": "Agenda de bairro: o vizinho barulhento",
+       "agenda-de-bairro-na-digitalocean-tarefas": "Agenda de bairro: lembretes e planilhas",
+       "agenda-de-bairro-na-digitalocean-custo": "Agenda de bairro: a conta do mês",
+       "agenda-de-bairro-na-digitalocean-testes-e-entrega": "Agenda de bairro: testes e entrega"
       }
      }
     ]
