@@ -1971,3 +1971,57 @@
 - O que tem controlador tem `dispose`.
 - Depois de um `await`, confira o `mounted` antes de usar o `context`.
 - Desempenho se mede em profile, em um aparelho.
+
+## garimpo-com-flutter
+- São 60 mil livros usados, e cada um existe uma vez só.
+- A busca responde a cada letra, no próprio aparelho, sem internet.
+- Quando duas pessoas querem o mesmo livro, uma leva e a outra entra na fila.
+- O mesmo código roda no celular, no navegador e no computador, e as regras rodam também no servidor.
+
+## garimpo-com-flutter-arquitetura
+- As regras não conhecem Flutter, rede nem disco, e por isso servem ao aparelho e ao servidor.
+- Uma porta diz o que a aplicação precisa, com a promessa escrita ao lado.
+- Dois vigias reprovam a importação errada: o analisador e um programa de 38 linhas.
+- Um arquivo só, a montagem, escolhe as peças de verdade.
+
+## garimpo-com-flutter-regras
+- Toda operação devolve uma fila nova, já acertada, com no máximo uma pessoa com o livro.
+- O número do pedido nasce no aparelho: repetir o mesmo número não muda nada.
+- Desistir de um pedido desconhecido deixa uma marca, para o caso de o “quero” chegar depois.
+- Mil histórias sorteadas procuram a sequência que ninguém imaginou.
+
+## garimpo-com-flutter-busca
+- O índice é montado uma vez, no servidor, e o aparelho só consulta.
+- Abrir o acervo lê um cabeçalho de 72 bytes, e não 60 mil livros.
+- Cada palavra digitada vira uma fileira de luzes. Juntar palavras é ver onde todas estão acesas.
+- O erro de digitação só é perdoado quando nenhuma palavra começa daquele jeito.
+
+## garimpo-com-flutter-disputa
+- O pedido é gravado no aparelho antes de sair. Fechar o aplicativo não o perde.
+- O número do pedido nasce no aparelho. Mandar dez vezes é igual a mandar uma.
+- No servidor, a tranca vem antes da leitura, e o banco ainda recusa um segundo dono.
+- A cada falha, a espera dobra, com uma parte sorteada.
+
+## garimpo-com-flutter-seguranca
+- Não há senha para vazar: um código de seis números, por e-mail, vira uma ficha de acesso.
+- Dez erros por dia, e pedir outro código não zera a conta.
+- O banco guarda resumos. Quem o roubar não leva fichas que funcionem.
+- Todo jeito de a rede falhar vira um de três avisos.
+
+## garimpo-com-flutter-tela
+- Com 60 mil livros, a lista monta 12 linhas por letra digitada.
+- Altura fixa por linha é o que permite pular para o fim sem montar o caminho.
+- A seta do teclado troca o fundo de duas linhas, sem refazer nenhum texto.
+- A mesma tela serve ao celular e ao computador, com letra em 200% e sem corte.
+
+## garimpo-com-flutter-web
+- Entre celular, web e computador, só muda onde os arquivos são guardados.
+- A importação condicional escolhe a peça certa na compilação.
+- No navegador, um service worker pequeno faz o aplicativo abrir sem internet.
+- Letras, motor e código vêm do nosso endereço: a página não pede nada a outros.
+
+## garimpo-com-flutter-desempenho-e-entrega
+- O caos mata o servidor com SIGKILL, perde mensagens e entrega cópias atrasadas.
+- Um teste só merece confiança depois de pegar um defeito plantado.
+- O maior ganho veio de não fazer: não abrir o arquivo, não montar a linha, não avisar a rede.
+- Com gzip, o nosso arquivo ficou maior que o JSON. Está aqui também.

@@ -5238,24 +5238,25 @@ export const curriculum = {
         {
           title: "O projeto",
           topics: [
-            { planned: "O desafio" },
-            { planned: "Arquitetura limpa em pacotes" },
+            "garimpo-com-flutter",
+            "garimpo-com-flutter-arquitetura",
           ],
         },
         {
           title: "A construção",
           topics: [
-            { planned: "Dados offline com Drift" },
-            { planned: "Isolates para o trabalho pesado" },
-            { planned: "Animações e desenho próprio" },
-            { planned: "Segurança e login" },
+            "garimpo-com-flutter-regras",
+            "garimpo-com-flutter-busca",
+            "garimpo-com-flutter-disputa",
+            "garimpo-com-flutter-seguranca",
+            "garimpo-com-flutter-tela",
           ],
         },
         {
           title: "Pronto para o mundo",
           topics: [
-            { planned: "Desempenho medido" },
-            { planned: "Testes e entrega" },
+            "garimpo-com-flutter-web",
+            "garimpo-com-flutter-desempenho-e-entrega",
           ],
         },
       ],

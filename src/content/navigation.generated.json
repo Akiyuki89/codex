@@ -3552,6 +3552,21 @@
        "cheat-sheet-de-dart": "Cheat sheet de Dart",
        "cheat-sheet-de-flutter": "Cheat sheet de Flutter"
       }
+     },
+     {
+      "label": "Módulo XIX",
+      "href": "/modulos/flutter-dart-19",
+      "articles": {
+       "garimpo-com-flutter": "Garimpo: o desafio",
+       "garimpo-com-flutter-arquitetura": "Garimpo: arquitetura limpa em pacotes",
+       "garimpo-com-flutter-regras": "Garimpo: a fila de um livro só",
+       "garimpo-com-flutter-busca": "Garimpo: a busca em um piscar",
+       "garimpo-com-flutter-disputa": "Garimpo: a disputa pelo exemplar único",
+       "garimpo-com-flutter-seguranca": "Garimpo: entrar sem senha e desconfiar",
+       "garimpo-com-flutter-tela": "Garimpo: a tela que monta só o que aparece",
+       "garimpo-com-flutter-web": "Garimpo: um código, celular, web e computador",
+       "garimpo-com-flutter-desempenho-e-entrega": "Garimpo: caos, medida e entrega"
+      }
      }
     ]
    }
