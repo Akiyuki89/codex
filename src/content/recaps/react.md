@@ -863,3 +863,51 @@
 - useState, useEffect e useRef cobrem a maior parte do dia a dia.
 - Com o React Compiler, useMemo e useCallback ficam raros.
 - Antes de um useEffect, pergunte se há algo de fora do React envolvido.
+
+## quadro-de-obras-em-react
+- O projeto organiza dez mil serviços de uma construtora em cinco colunas.
+- Cinco perigos guiam o desenho: volume, arrasto, falta de sinal, conflito e arrependimento.
+- Quem está sem internet continua trabalhando, e tudo é entregue quando o sinal volta.
+- Na medição final, abrir o quadro caiu de cerca de 2,3 s para 0,4 s num processador lento.
+
+## quadro-de-obras-em-react-arquitetura
+- O domínio não importa o React: são funções que recebem um cartão e devolvem outro.
+- Uma operação muda um campo só e lembra o valor de antes, o que serve para desfazer e para achar conflito.
+- A ordem é um texto entre dois vizinhos, e por isso mover um cartão muda só esse cartão.
+- O main.tsx é o único arquivo que conhece todas as peças.
+
+## quadro-de-obras-em-react-loja
+- A tela mostra a soma de duas coisas: o que o servidor confirmou e o que ainda está na fila.
+- Voltar atrás é só tirar a operação da fila, porque o valor confirmado nunca foi apagado.
+- Desfazer é uma operação nova ao contrário, e por isso também chega ao servidor.
+- Cada componente assina um assunto e só renderiza quando esse assunto é tocado.
+
+## quadro-de-obras-em-react-sem-internet
+- O IndexedDB guarda os cartões e a fila, e o service worker guarda o HTML, o JavaScript e o CSS.
+- A tela só diz que há algo para enviar depois que o aparelho confirmou a gravação.
+- A entrega é uma por vez, na ordem, com espera sorteada e crescente entre as falhas.
+- Confirmar um cartão e riscar a fila acontecem na mesma transação: ou os dois, ou nenhum.
+
+## quadro-de-obras-em-react-conflitos
+- Conflito é quando o campo já não tem o valor que a pessoa viu ao mudar.
+- Campos diferentes do mesmo cartão se somam, sem perguntar nada a ninguém.
+- A mesma operação repetida recebe a mesma resposta e não é aplicada de novo.
+- Quem volta depois de horas recebe só os cartões que mudaram desde a última versão que tem.
+
+## quadro-de-obras-em-react-lista
+- A lista desenha o que cabe na janela e quatro cartões de folga para cada lado.
+- Uma caixa vazia com a altura total mantém a barra de rolagem honesta.
+- O estado guarda o número da primeira linha, então rolar dez pixels não renderiza nada.
+- Cada cartão assina só o próprio id, e os vizinhos nem ficam sabendo que ele mudou.
+
+## quadro-de-obras-em-react-arrastar
+- O mouse só anota a posição; o trabalho sai uma vez por quadro da tela.
+- O cartão que voa é movido por uma ref, sem passar pelo estado do React.
+- O React só renderiza quando a vaga muda de lugar.
+- O teclado usa as mesmas funções de pegar, mirar e soltar, e o leitor de tela ouve a posição.
+
+## quadro-de-obras-em-react-desempenho-e-entrega
+- As duas versões usam as mesmas regras, o mesmo servidor e o mesmo roteiro de medição.
+- A medição usa a versão de produção e um processador quatro vezes mais lento.
+- O React Compiler ajudou pouco nestes números, porque o trabalho já estava recortado.
+- Cada perigo do início tem um teste que o provoca de propósito.

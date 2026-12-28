@@ -570,3 +570,51 @@
 - Uma consulta para cada pergunta, em ordem de urgência.
 - Todas só leem. As que derrubam algo estão marcadas.
 - Cada resposta leva ao artigo com o conserto.
+
+## agenda-com-postgresql
+- O projeto marca, remarca e cancela consultas, mostra horários livres e envia lembretes.
+- Cinco perigos guiam o desenho: horário cruzado, clínica curiosa, tabela gigante, lembrete perdido e pergunta lenta.
+- A regra mais importante mora no banco, onde nenhum programa consegue pular por cima dela.
+- Medimos tudo com dois milhões de consultas, em três desenhos de tabela.
+
+## agenda-com-postgresql-arquitetura
+- Regra que depende só do pedido fica no domínio, em funções puras.
+- Regra que depende das outras linhas fica no banco, porque só ele vê todas ao mesmo tempo.
+- As portas falam de consultas e horários, sem citar SQL.
+- O dia da consulta é o do relógio da parede da clínica, e não o do servidor.
+
+## agenda-com-postgresql-horarios
+- Conferir e depois gravar deixa uma brecha: na medição, cinquenta pessoas marcaram o mesmo horário.
+- A restrição de exclusão recusa dois períodos que se sobrepõem para o mesmo profissional.
+- Sozinha, ela é correta e lenta na disputa, porque os pedidos esperam uns pelos outros em círculo.
+- Uma trava por profissional e dia organiza a fila, e a restrição continua como última barreira.
+
+## agenda-com-postgresql-isolamento
+- Com segurança por linha, a clínica errada recebe zero linhas, e não um erro que alguém ignora.
+- A clínica da vez vale só dentro da transação, porque as conexões são reaproveitadas.
+- As partições não recebem permissão, pois a regra da tabela mãe não vale na porta dos fundos.
+- A restrição de horários enxerga todas as clínicas, inclusive o que quem pediu não pode ver.
+
+## agenda-com-postgresql-particoes
+- Cada mês é uma tabela, e o banco abre só as que a pergunta precisa.
+- A partição nasce solta e depois é encaixada, para a agenda não parar.
+- O grande ganho está em jogar fora um mês antigo, e não em ler mais rápido.
+- Horários livres saem de uma subtração: o expediente menos o que está ocupado.
+
+## agenda-com-postgresql-lembretes
+- O lembrete é gravado na mesma transação da consulta, então não existe um sem o outro.
+- SKIP LOCKED faz cada trabalhador pular o que outro já está pegando.
+- Pegar um aviso é adiá-lo por um minuto: se o trabalhador cair, ele volta sozinho.
+- Nenhuma trava fica aberta enquanto o serviço de mensagens pensa.
+
+## agenda-com-postgresql-desempenho
+- Os índices deram o grande salto na leitura, e as partições quase não mudaram esse tempo.
+- A versão com partições perdeu no histórico do paciente e ocupou o dobro do disco.
+- A fila em lotes, sem segurar trava, enviou cerca de 50 vezes mais que o FOR UPDATE simples.
+- Soltar um mês antigo gravou de 50 a 270 vezes menos no diário do banco, conforme a rodada.
+
+## agenda-com-postgresql-testes-e-entrega
+- Os testes criam um banco novo com as mesmas migrações da produção.
+- O programa testado entra com o papel limitado, e não com o do dono.
+- A entrega migra primeiro e só depois liga os trabalhadores.
+- Ao desligar, o trabalhador termina o que pegou antes de sair.

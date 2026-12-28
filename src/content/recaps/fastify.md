@@ -514,3 +514,51 @@
 - Cada plugin diz no README que versão do Fastify aceita.
 - A ordem de registro muda o resultado em alguns.
 - Antes de escrever um plugin, procure aqui.
+
+## onibus-com-fastify
+- O projeto recebe posições de GPS, grava a história de cada ônibus e transmite o mapa de cada linha.
+- Cinco perigos guiam o desenho: volume, dado torto, disco lento, consulta enorme e plateia lenta.
+- Posição de GPS pode se perder sem drama, porque outra chega em segundos. Essa escolha muda o projeto inteiro.
+- Na medição final, a coleta foi de até 10 mil para cerca de 34 mil posições por segundo na mesma máquina.
+
+## onibus-com-fastify-arquitetura
+- O domínio sabe geografia e bom senso: distância, velocidade possível e hora possível.
+- A frota guarda só a última posição de cada ônibus, então cabe na memória.
+- Posição atrasada entra na história e não mexe no mapa.
+- Só há três portas para o mundo: gravar a história, avisar a plateia e ler o relógio.
+
+## onibus-com-fastify-porta-de-entrada
+- O Fastify transforma cada schema numa função pronta, uma vez só, quando o servidor liga.
+- O mesmo schema confere o dado, dá o tipo ao TypeScript e filtra a resposta.
+- O gancho que pede a chave vale só dentro do plugin da coleta, e o mapa continua público.
+- Erros viram status em um lugar só, e a recusa por lotação leva um prazo para voltar.
+
+## onibus-com-fastify-contrapressao
+- O coletor responde assim que a posição entra na memória, e a gravação segue atrás.
+- A leva cresce sozinha: enquanto uma é gravada, a próxima se enche.
+- A sala de espera tem limite. Cheia, ela recusa com 503 e um prazo sorteado.
+- Se o disco falhar, a mesma leva é tentada de novo, e nada é pulado.
+
+## onibus-com-fastify-gravacao
+- A gravação acontece em outra thread, e a que atende os pedidos fica livre.
+- As posições viajam entre as threads num bloco de números, entregue sem cópia.
+- A chave ônibus e hora deixa os pontos de cada veículo vizinhos no disco e impede repetição.
+- A resposta sai em páginas, com uma pausa entre elas para os outros pedidos passarem.
+
+## onibus-com-fastify-ao-vivo
+- Quem entra recebe uma foto da linha e, depois, um quadro por segundo só com o que mudou.
+- O texto do quadro é montado uma vez e enviado igual para todos.
+- Várias posições do mesmo ônibus no mesmo segundo viram uma.
+- Quem lê devagar perde quadros e depois recebe uma foto nova, sem acumular memória no servidor.
+
+## onibus-com-fastify-desempenho
+- A gravação em levas triplicou a coleta, ou mais, conforme o humor do disco.
+- Os quadros por segundo derrubaram o gasto com a plateia de cerca de 75% para cerca de 8% de um núcleo.
+- Dados compactos ocupam menos de um terço do disco.
+- A thread separada quase não aumentou a vazão. O que ela reduz são as paradas do servidor.
+
+## onibus-com-fastify-testes-e-entrega
+- O disco quebrado é um objeto de três linhas, porque a gravação é uma porta.
+- O app.inject manda pedidos sem abrir rede, e dois mil ônibus simultâneos levam milissegundos.
+- Fechar e abrir o sistema prova que nada fica preso na memória.
+- Antes de ir ao ar, há uma lista com chave, retenção, privacidade e alertas.

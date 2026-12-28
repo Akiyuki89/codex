@@ -2234,6 +2234,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "quadro-de-obras-em-react",
+            "quadro-de-obras-em-react-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "quadro-de-obras-em-react-loja",
+            "quadro-de-obras-em-react-sem-internet",
+            "quadro-de-obras-em-react-conflitos",
+            "quadro-de-obras-em-react-lista",
+            "quadro-de-obras-em-react-arrastar",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "quadro-de-obras-em-react-desempenho-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   nextjs: [
     {
@@ -3179,6 +3207,34 @@ export const curriculum = {
         { title: "Cheat sheet", topics: ["cheat-sheet-de-fastify", "cheat-sheet-de-plugins-do-fastify"] },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "onibus-com-fastify",
+            "onibus-com-fastify-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "onibus-com-fastify-porta-de-entrada",
+            "onibus-com-fastify-contrapressao",
+            "onibus-com-fastify-gravacao",
+            "onibus-com-fastify-ao-vivo",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "onibus-com-fastify-desempenho",
+            "onibus-com-fastify-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   nestjs: [
     {
@@ -3345,6 +3401,34 @@ export const curriculum = {
             "escopo-de-providers",
             "testando-modulos-do-nestjs",
             "internals-do-nestjs",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "entregas-com-nestjs",
+            "entregas-com-nestjs-fronteiras",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "entregas-com-nestjs-saga",
+            "entregas-com-nestjs-correio",
+            "entregas-com-nestjs-cqrs",
+            "entregas-com-nestjs-modulos",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "entregas-com-nestjs-desempenho",
+            "entregas-com-nestjs-testes-e-entrega",
           ],
         },
       ],
@@ -5315,6 +5399,34 @@ export const curriculum = {
       title: "Cheat sheet",
       sections: [
         { topics: ["cheat-sheet-do-psql", "cheat-sheet-de-diagnostico-postgresql"] },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "agenda-com-postgresql",
+            "agenda-com-postgresql-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "agenda-com-postgresql-horarios",
+            "agenda-com-postgresql-isolamento",
+            "agenda-com-postgresql-particoes",
+            "agenda-com-postgresql-lembretes",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "agenda-com-postgresql-desempenho",
+            "agenda-com-postgresql-testes-e-entrega",
+          ],
+        },
       ],
     },
   ],

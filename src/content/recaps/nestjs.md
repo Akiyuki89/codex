@@ -387,3 +387,51 @@
 - O Nest é um container de injeção e um montador de rotas. Quem fala HTTP é o adapter.
 - Ao iniciar: monta o grafo, cria as instâncias, registra as rotas, roda os hooks e abre a porta.
 - `@Res()` prende você à plataforma e desliga o `return`. O `ExecutionContext` diz se veio de HTTP, fila ou WebSocket.
+
+## entregas-com-nestjs
+- Quatro módulos trabalham juntos: pedidos, pagamentos, cozinha e entregadores.
+- Cinco perigos guiam o desenho: falha no meio, resposta atrasada, corrida, módulos misturados e tela lenta.
+- O cliente recebe a resposta em milissegundos, e o resto acontece depois, por um correio interno.
+- Um teste percorre todas as ordens possíveis dos acontecimentos e confere que ninguém paga por pedido cancelado.
+
+## entregas-com-nestjs-fronteiras
+- O contrato é um arquivo curto com as mensagens que o módulo aceita e as que ele publica.
+- Nenhum módulo exporta serviço, então ninguém consegue injetar a peça do vizinho.
+- Cada módulo tem tabelas com o próprio prefixo e não encosta nas outras.
+- Um teste lê os arquivos do projeto e falha quando alguém atravessa a fronteira.
+
+## entregas-com-nestjs-saga
+- O roteiro é uma tabela pura: situação mais acontecimento resulta na próxima situação e nas ordens.
+- Desfazer é uma ação nova, como estornar, porque não existe voltar no tempo entre módulos.
+- Um pedido cancelado continua ouvindo: a resposta que chega tarde também precisa ser desfeita.
+- O teste monta sozinho todas as ordens possíveis e confere o final de cada uma.
+
+## entregas-com-nestjs-correio
+- A mensagem é gravada na mesma transação da mudança que a causou.
+- O efeito e a retirada da mensagem também são gravados juntos, então nada acontece duas vezes no banco.
+- A conversa com o mundo de fora vem antes da transação, sem segurar o banco.
+- Um decorator próprio liga cada método ao tipo de mensagem que ele trata.
+
+## entregas-com-nestjs-cqrs
+- O comando muda dados e responde pouco; a consulta lê e não muda nada.
+- A tela do cliente fica pronta em uma linha, atualizada na mesma transação do pedido.
+- O número do pedido nasce no celular, e por isso tocar duas vezes não cria dois pedidos.
+- O controller só traduz HTTP em comando ou consulta.
+
+## entregas-com-nestjs-modulos
+- Ocupar uma vaga e conferir se ela existe é o mesmo comando, então não há brecha no meio.
+- A maquininha é uma porta com dois métodos, e trocá-la não muda a regra.
+- Sem entregador livre, o módulo manda uma mensagem para si mesmo, com hora marcada.
+- A cozinha ouve a notícia de que o pedido saiu e libera o fogão sozinha.
+
+## entregas-com-nestjs-desempenho
+- Responder antes de cobrar fez a espera cair de cerca de 300 ms para algumas dezenas.
+- A vazão subiu porque o correio cuida de 256 conversas ao mesmo tempo, e não só das 100 pessoas na fila.
+- Para um pedido sozinho, o tempo até o fim é o mesmo.
+- Com a maquininha falhando, a versão da rota deixa clientes cobrados sem pedido.
+
+## entregas-com-nestjs-testes-e-entrega
+- O teste da tempestade não prevê o resultado de cada pedido: confere verdades que valem para todos.
+- Reabrir o sistema com o mesmo banco prova que nenhuma mensagem se perde.
+- Os testes de roteiro e de fronteira rodam em milissegundos e pegam os erros mais caros.
+- Antes de ir ao ar, há uma lista com chaves, alertas e mensagens paradas.

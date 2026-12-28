@@ -982,6 +982,20 @@
        "cheat-sheet-de-react": "Cheat sheet de React",
        "cheat-sheet-de-hooks": "Cheat sheet de hooks"
       }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/react-17",
+      "articles": {
+       "quadro-de-obras-em-react": "Quadro de obras: o desafio",
+       "quadro-de-obras-em-react-arquitetura": "Quadro de obras: arquitetura limpa",
+       "quadro-de-obras-em-react-loja": "Quadro de obras: mudar na hora e voltar atrás",
+       "quadro-de-obras-em-react-sem-internet": "Quadro de obras: trabalhar sem internet",
+       "quadro-de-obras-em-react-conflitos": "Quadro de obras: duas pessoas, um cartão",
+       "quadro-de-obras-em-react-lista": "Quadro de obras: dez mil cartões na tela",
+       "quadro-de-obras-em-react-arrastar": "Quadro de obras: arrastar com mouse e teclado",
+       "quadro-de-obras-em-react-desempenho-e-entrega": "Quadro de obras: desempenho, testes e entrega"
+      }
      }
     ]
    },
@@ -2393,6 +2407,20 @@
        "cheat-sheet-de-fastify": "Cheat sheet de Fastify",
        "cheat-sheet-de-plugins-do-fastify": "Cheat sheet de plugins"
       }
+     },
+     {
+      "label": "Módulo XVI",
+      "href": "/modulos/fastify-16",
+      "articles": {
+       "onibus-com-fastify": "Rastreador de ônibus: o desafio",
+       "onibus-com-fastify-arquitetura": "Rastreador: arquitetura limpa",
+       "onibus-com-fastify-porta-de-entrada": "Rastreador: a porta de entrada",
+       "onibus-com-fastify-contrapressao": "Rastreador: quando a sala lota",
+       "onibus-com-fastify-gravacao": "Rastreador: gravar e reler a história",
+       "onibus-com-fastify-ao-vivo": "Rastreador: o mapa ao vivo",
+       "onibus-com-fastify-desempenho": "Rastreador: desempenho medido",
+       "onibus-com-fastify-testes-e-entrega": "Rastreador: testes e entrega"
+      }
      }
     ]
    },
@@ -2536,6 +2564,20 @@
        "escopo-de-providers": "Request scope vs singleton (trade-offs)",
        "testando-modulos-do-nestjs": "Testing module internals e override de providers",
        "internals-do-nestjs": "Nest internals (execution context, adapters, platform express/fastify)"
+      }
+     },
+     {
+      "label": "Módulo XI",
+      "href": "/modulos/nestjs-11",
+      "articles": {
+       "entregas-com-nestjs": "Entregas do bairro: o desafio",
+       "entregas-com-nestjs-fronteiras": "Entregas: fronteiras entre módulos",
+       "entregas-com-nestjs-saga": "Entregas: a saga e o caminho de volta",
+       "entregas-com-nestjs-correio": "Entregas: o correio interno",
+       "entregas-com-nestjs-cqrs": "Entregas: escrever de um jeito, ler de outro",
+       "entregas-com-nestjs-modulos": "Entregas: pagamentos, cozinha e entregadores",
+       "entregas-com-nestjs-desempenho": "Entregas: desempenho medido",
+       "entregas-com-nestjs-testes-e-entrega": "Entregas: testes e entrega"
       }
      }
     ]
@@ -4080,6 +4122,20 @@
       "articles": {
        "cheat-sheet-do-psql": "Cheat sheet: psql e PostgreSQL",
        "cheat-sheet-de-diagnostico-postgresql": "Cheat sheet: socorro no PostgreSQL"
+      }
+     },
+     {
+      "label": "Módulo XXVI",
+      "href": "/modulos/postgresql-26",
+      "articles": {
+       "agenda-com-postgresql": "Agenda de clínicas: o desafio",
+       "agenda-com-postgresql-arquitetura": "Agenda: arquitetura limpa",
+       "agenda-com-postgresql-horarios": "Agenda: um horário, um paciente",
+       "agenda-com-postgresql-isolamento": "Agenda: cada clínica no seu quadrado",
+       "agenda-com-postgresql-particoes": "Agenda: uma gaveta por mês",
+       "agenda-com-postgresql-lembretes": "Agenda: o lembrete que não se perde",
+       "agenda-com-postgresql-desempenho": "Agenda: desempenho medido",
+       "agenda-com-postgresql-testes-e-entrega": "Agenda: testes e entrega"
       }
      }
     ]
