@@ -219,3 +219,51 @@
 - Toda fila com DLQ, limite de entregas e tamanho máximo.
 - reject devolve contando falha. nack devolve sem contar, desde a 4.3.
 - Alerta para DLQ, backlog, unacked e alarmes do servidor.
+
+## pizzarias-com-rabbitmq
+- A central recebe o pedido, procura uma loja com vaga, cobra e manda assar.
+- Cinco perigos guiam o desenho: loja muda, mensagem perdida, mensagem repetida, dinheiro sem pizza e servidor que cai.
+- Cada serviço tem o próprio banco, e eles só conversam por mensagens.
+- O projeto roda com três RabbitMQ, e derrubamos um deles várias vezes.
+
+## pizzarias-com-rabbitmq-arquitetura
+- Um fato conta algo que já aconteceu, e uma ordem pede algo que pode ser recusado.
+- As regras são funções puras: entra o estado e a mensagem, sai o estado novo e o que enviar.
+- Cada serviço anota tudo num caderno, com uma gravação só.
+- Central, caixa e loja usam o mesmo correio e regras diferentes.
+
+## pizzarias-com-rabbitmq-saga
+- Não existe transação que cubra três bancos, então cada passo ganha um passo contrário.
+- O pedido é uma ficha com a situação atual e a loja da vez.
+- Todo passo tem prazo, e o prazo vencido também é um fato.
+- Resposta atrasada ou repetida não muda nada.
+
+## pizzarias-com-rabbitmq-recibos
+- A mensagem a enviar é gravada junto com a mudança que a causou.
+- Ela só sai do caderno depois do recibo do RabbitMQ.
+- Quem recebe risca o número da mensagem, e a segunda via não faz efeito.
+- Conexão e canal caem por motivos diferentes, e o correio se recupera dos dois.
+
+## pizzarias-com-rabbitmq-esperas
+- Uma fila sem leitor, com validade, funciona como despertador.
+- Quem falha volta para a própria fila e espera cada vez mais.
+- Depois de seis entregas, a mensagem vai para as mortas e não atrapalha mais ninguém.
+- Consertada a causa, um comando devolve cada uma ao lugar de onde saiu.
+
+## pizzarias-com-rabbitmq-cluster
+- Cada fila tem três cópias, e uma mensagem só ganha recibo quando duas a guardaram.
+- Com um servidor fora, a maioria continua trabalhando.
+- Os programas usam um nome só e se reconectam a quem estiver de pé.
+- Uma configuração reduziu de um minuto para segundos o tempo de perceber a queda.
+
+## pizzarias-com-rabbitmq-desempenho
+- Pedir recibo por lote enviou cerca de trinta vezes mais que pedir um por um.
+- Segurar muitas mensagens ajuda tarefas instantâneas e atrapalha as demoradas.
+- Sem confirmação de leitura, a queda de um programa perdeu 900 de mil mensagens.
+- A rede inteira completou cerca de mil pedidos por segundo, com o forno instantâneo.
+
+## pizzarias-com-rabbitmq-testes-e-entrega
+- Os testes ligam central, caixa e lojas de verdade, com prazos curtos.
+- Cada perigo do primeiro artigo tem um teste que o provoca.
+- Um comando sobe três RabbitMQ, quatro serviços e um banco de mentira.
+- Ao desligar, cada serviço termina o que tem na mão e envia o que falta.

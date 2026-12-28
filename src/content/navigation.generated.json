@@ -3447,6 +3447,20 @@
       "articles": {
        "cheat-sheet-de-rabbitmq": "Cheat sheet de RabbitMQ"
       }
+     },
+     {
+      "label": "Módulo X",
+      "href": "/modulos/rabbitmq-10",
+      "articles": {
+       "pizzarias-com-rabbitmq": "Rede de pizzarias: o desafio",
+       "pizzarias-com-rabbitmq-arquitetura": "Rede de pizzarias: a arquitetura",
+       "pizzarias-com-rabbitmq-saga": "Rede de pizzarias: a saga",
+       "pizzarias-com-rabbitmq-recibos": "Rede de pizzarias: enviar e receber",
+       "pizzarias-com-rabbitmq-esperas": "Rede de pizzarias: filas de espera",
+       "pizzarias-com-rabbitmq-cluster": "Rede de pizzarias: três correios",
+       "pizzarias-com-rabbitmq-desempenho": "Rede de pizzarias: medir antes e depois",
+       "pizzarias-com-rabbitmq-testes-e-entrega": "Rede de pizzarias: testes e entrega"
+      }
      }
     ]
    },

@@ -4864,6 +4864,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "pizzarias-com-rabbitmq",
+            "pizzarias-com-rabbitmq-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "pizzarias-com-rabbitmq-saga",
+            "pizzarias-com-rabbitmq-recibos",
+            "pizzarias-com-rabbitmq-esperas",
+            "pizzarias-com-rabbitmq-cluster",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "pizzarias-com-rabbitmq-desempenho",
+            "pizzarias-com-rabbitmq-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   websocket: [
     {

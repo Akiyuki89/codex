@@ -99751,6 +99751,298 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "central-de-taxi-rabbitmq": {
+    title: "Um carro vem",
+    neutral: true,
+    pieces: {
+      "v": { label: "você", width: 44 },
+      "c": { label: "central", width: 66 },
+      "a": { label: "táxi 1", width: 58 },
+      "b": { label: "táxi 2", width: 58 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Você liga para a central, e não para o motorista.",
+        places: { "v": [60, 125, "lilas"], "c": [180, 125] },
+        links: [{ from: "v", to: "c", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Ela chama o carro mais perto. Ele não atende.",
+        places: { "v": [60, 125], "c": [180, 125, "lilas"], "a": [310, 50, "erro"] },
+        links: [{ from: "c", to: "a", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Passou o prazo: chama o próximo.",
+        places: { "v": [60, 125], "c": [180, 125, "lilas"], "a": [310, 50], "b": [310, 200, "verde"] },
+        links: [{ from: "c", to: "b", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Para você, é simples: um carro está vindo.",
+        places: { "v": [60, 125, "verde"], "c": [180, 125, "verde"], "b": [310, 200, "verde"] },
+        links: [{ from: "b", to: "c", tone: "verde" }, { from: "c", to: "v", tone: "verde" }],
+      },
+    ],
+  },
+  "bilhetes-na-geladeira-rabbitmq": {
+    title: "Fato ou ordem?",
+    neutral: true,
+    pieces: {
+      "f": { label: "acabou o leite", width: 120 },
+      "o": { label: "compre leite", width: 104 },
+      "a": { label: "Ana", width: 36 },
+      "b": { label: "Bia", width: 36 },
+      "r": { label: "padaria fechou", width: 120 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um fato: já aconteceu, ninguém discute.",
+        places: { "f": [100, 60, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Quem quiser se interessa por ele.",
+        places: { "f": [100, 60, "verde"], "a": [280, 60, "verde"], "b": [280, 190, "verde"] },
+        links: [{ from: "f", to: "a", tone: "verde" }, { from: "f", to: "b", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Uma ordem tem um destino só.",
+        places: { "o": [100, 60, "lilas"], "a": [280, 60] },
+        links: [{ from: "o", to: "a", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "E quem recebe pode responder que não deu.",
+        places: { "o": [100, 60], "a": [280, 60], "r": [100, 190, "erro"] },
+        links: [{ from: "a", to: "r", tone: "erro" }],
+      },
+    ],
+  },
+  "churrasco-do-predio-rabbitmq": {
+    title: "Desfazer um por um",
+    neutral: true,
+    pieces: {
+      "s": { label: "salão", width: 50 },
+      "c": { label: "carne", width: 50 },
+      "m": { label: "samba", width: 50 },
+      "x": { label: "devolver a carne", width: 134 },
+      "y": { label: "liberar o salão", width: 126 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Salão reservado, carne encomendada, falta o samba.",
+        places: { "s": [60, 60, "verde"], "c": [180, 60, "verde"], "m": [300, 60, "lilas"] },
+        links: [{ from: "s", to: "c", tone: "verde" }, { from: "c", to: "m", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "O samba cancelou. E agora?",
+        places: { "s": [60, 60, "verde"], "c": [180, 60, "verde"], "m": [300, 60, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Desfaz de trás para a frente: primeiro a carne.",
+        places: { "s": [60, 60, "verde"], "c": [180, 60], "m": [300, 60, "erro"], "x": [270, 190, "lilas"] },
+        links: [{ from: "m", to: "x", tone: "lilas" }, { from: "x", to: "c", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Depois, o salão. Ninguém fica no prejuízo.",
+        places: { "s": [60, 60], "c": [180, 60], "m": [300, 60], "x": [270, 190, "verde"], "y": [80, 190, "verde"] },
+        links: [{ from: "x", to: "y", tone: "verde" }, { from: "y", to: "s", tone: "neutro" }],
+      },
+    ],
+  },
+  "livro-da-portaria-rabbitmq": {
+    title: "Assina e anota",
+    neutral: true,
+    pieces: {
+      "e": { label: "entregador", width: 88 },
+      "p": { label: "porteiro", width: 74 },
+      "l": { label: "livro: 482", width: 88 },
+      "m": { label: "morador", width: 66 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O entregador espera a assinatura do porteiro.",
+        places: { "e": [60, 60, "lilas"], "p": [200, 60] },
+        links: [{ from: "e", to: "p", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Ele anota o número e assina. Agora, sim, pode ir.",
+        places: { "e": [60, 60, "verde"], "p": [200, 60], "l": [200, 190, "verde"] },
+        links: [{ from: "p", to: "l", tone: "verde" }, { from: "p", to: "e", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "A caneta falhou? O entregador volta com o mesmo pacote.",
+        places: { "e": [60, 60, "erro"], "p": [200, 60], "l": [200, 190] },
+        links: [{ from: "e", to: "p", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O 482 já está no livro. O morador não recebe dois.",
+        places: { "e": [60, 60], "p": [200, 60], "l": [200, 190, "verde"], "m": [320, 60, "verde"] },
+        links: [{ from: "l", to: "p", tone: "verde" }],
+      },
+    ],
+  },
+  "timer-da-cozinha-rabbitmq": {
+    title: "O timer lembra por você",
+    neutral: true,
+    pieces: {
+      "c": { label: "cozinheiro", width: 88 },
+      "b": { label: "bolo", width: 44 },
+      "t": { label: "timer", width: 50 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Bolo no forno, timer girado.",
+        places: { "c": [60, 125], "b": [230, 60, "lilas"], "t": [230, 190, "lilas"] },
+        links: [{ from: "c", to: "b", tone: "lilas" }, { from: "c", to: "t", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "O bolo ficou pronto antes. Tudo certo.",
+        places: { "c": [60, 125, "verde"], "b": [230, 60, "verde"], "t": [230, 190] },
+        links: [{ from: "b", to: "c", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O timer toca mesmo assim, e ninguém liga.",
+        places: { "c": [60, 125, "verde"], "b": [230, 60, "verde"], "t": [230, 190] },
+        links: [{ from: "t", to: "c", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Outro dia, ele se distraiu. O timer salvou o bolo.",
+        places: { "c": [60, 125], "b": [230, 60, "erro"], "t": [230, 190, "verde"] },
+        links: [{ from: "t", to: "c", tone: "verde" }, { from: "c", to: "b", tone: "lilas" }],
+      },
+    ],
+  },
+  "tres-copias-do-contrato-rabbitmq": {
+    title: "Duas batem, e vale",
+    neutral: true,
+    pieces: {
+      "a": { label: "vendedor", width: 74 },
+      "b": { label: "comprador", width: 82 },
+      "c": { label: "cartório", width: 74 },
+      "n": { label: "contrato", width: 74 },
+      "x": { label: "aceito", width: 58 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O contrato é copiado para três lugares.",
+        places: { "n": [180, 40, "lilas"], "a": [60, 150], "b": [180, 150], "c": [300, 150] },
+        links: [{ from: "n", to: "a", tone: "lilas" }, { from: "n", to: "b", tone: "lilas" }, { from: "n", to: "c", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Com duas cópias guardadas, já se dá o recibo.",
+        places: { "n": [180, 40], "a": [60, 150, "verde"], "b": [180, 150, "verde"], "c": [300, 150], "x": [120, 220, "verde"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Pegou fogo no cartório. As outras duas batem.",
+        places: { "a": [60, 150, "verde"], "b": [180, 150, "verde"], "c": [300, 150, "erro"], "x": [120, 220, "verde"] },
+        links: [{ from: "a", to: "b", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Sobrou uma só? Ela para, em vez de decidir sozinha.",
+        places: { "a": [60, 150, "lilas"], "b": [180, 150, "erro"], "c": [300, 150, "erro"] },
+        links: [],
+      },
+    ],
+  },
+  "bandeja-do-garcom-rabbitmq": {
+    title: "O tamanho da bandeja",
+    pieces: {
+      "c": { label: "copa", width: 44 },
+      "a": { label: "garçom lento", width: 104 },
+      "b": { label: "garçom rápido", width: 112 },
+      "x": { label: "40 copos", width: 74 },
+      "y": { label: "5 copos", width: 66 },
+      "z": { label: "mais 5 copos", width: 104 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O lento chega antes e leva os quarenta copos.",
+        places: { "c": [50, 125], "a": [180, 60, "erro"], "x": [310, 60, "erro"], "b": [180, 190] },
+        links: [{ from: "c", to: "a", tone: "erro" }, { from: "a", to: "x", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Ele para e conversa. O rápido olha, de mãos vazias.",
+        places: { "c": [50, 125], "a": [180, 60, "erro"], "x": [310, 60, "erro"], "b": [180, 190, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Bandeja de cinco: sobra copo para os dois.",
+        places: { "c": [50, 125], "a": [180, 60], "y": [310, 60], "b": [180, 190, "verde"], "z": [302, 190, "verde"] },
+        links: [{ from: "c", to: "a", tone: "neutro" }, { from: "c", to: "b", tone: "verde" }, { from: "a", to: "y", tone: "neutro" }, { from: "b", to: "z", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O rápido volta mais vezes, e tudo acaba antes.",
+        places: { "c": [50, 125, "verde"], "a": [180, 60], "y": [310, 60], "b": [180, 190, "verde"], "z": [302, 190, "verde"] },
+        links: [{ from: "b", to: "c", tone: "verde" }],
+      },
+    ],
+  },
+  "simulado-de-incendio-rabbitmq": {
+    title: "Numa terça, sem fogo",
+    neutral: true,
+    pieces: {
+      "c": { label: "cartaz lido", width: 96 },
+      "s": { label: "simulado", width: 74 },
+      "p": { label: "porta trava", width: 96 },
+      "r": { label: "porta trocada", width: 112 },
+      "f": { label: "fogo de verdade", width: 126 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Todos leram o cartaz com a rota de fuga.",
+        places: { "c": [70, 60, "verde"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "No simulado, a porta do terceiro andar trava.",
+        places: { "c": [70, 60], "s": [210, 60, "lilas"], "p": [210, 190, "erro"] },
+        links: [{ from: "s", to: "p", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Melhor descobrir hoje. Troca-se a porta.",
+        places: { "s": [210, 60], "p": [210, 190], "r": [70, 190, "verde"] },
+        links: [{ from: "p", to: "r", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "No dia ruim, todos descem.",
+        places: { "s": [210, 60, "verde"], "r": [70, 190, "verde"], "f": [210, 190, "verde"] },
+        links: [{ from: "r", to: "f", tone: "verde" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {
