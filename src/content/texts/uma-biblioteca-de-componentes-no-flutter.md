@@ -70,7 +70,7 @@ dependencies:
   sebinho_ui: ^1.0.0
 ```
 
-No da biblioteca, a linha que completa o par é `resolution: workspace`. Um `flutter pub get` na raiz cuida dos dois. Mais em workspaces do Dart.
+No da biblioteca, a linha que completa o par é `resolution: workspace`. Um `flutter pub get` na raiz cuida dos dois. Mais em [workspaces do Dart](/conceitos/workspaces-do-dart-e-melos).
 
 ## Uma peça da casa
 

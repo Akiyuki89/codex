@@ -66,7 +66,7 @@ No celular, você não digita nada disso. O `flutter build` chama o compilador p
 
 Ao traduzir tudo antes, o compilador sabe **exatamente** o que o programa usa. O que ninguém chama fica de fora. O nome disso é *tree shaking*: sacudir a árvore para caírem as folhas mortas.
 
-Por isso o Flutter não oferece um jeito de o programa examinar a si mesmo e chamar funções pelo nome. Se qualquer nome pudesse ser chamado, nada poderia ser jogado fora. No lugar disso, usa-se geração de código.
+Por isso o Flutter não oferece um jeito de o programa examinar a si mesmo e chamar funções pelo nome. Se qualquer nome pudesse ser chamado, nada poderia ser jogado fora. No lugar disso, usa-se [geração de código](/conceitos/geracao-de-codigo-com-build-runner-no-flutter).
 
 > [!nao] Julgar a velocidade em modo debug
 >

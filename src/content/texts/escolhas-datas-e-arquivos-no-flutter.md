@@ -148,7 +148,7 @@ Future<String?> escolherComprovante() async {
 
 Quem abre é a janela **do sistema**. Por isso não é preciso pedir permissão para ler tudo: o aplicativo recebe só o arquivo que a pessoa escolheu. Cada sistema olha um dos três campos de tipo, então preencha os três.
 
-Confira o **tamanho** antes de enviar, com `await arquivo.length()`. Para fotos, há um caminho melhor em câmera e galeria.
+Confira o **tamanho** antes de enviar, com `await arquivo.length()`. Para fotos, há um caminho melhor em [câmera e galeria](/conceitos/camera-e-galeria-no-flutter).
 
 > [!sim] Já venha com a resposta provável
 >

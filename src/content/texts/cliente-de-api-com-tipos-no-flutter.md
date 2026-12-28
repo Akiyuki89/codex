@@ -23,7 +23,7 @@ O servidor muda `itens` para `livros`, e você sai à caça. Um `'/livro'` sem o
 
 ## O Retrofit
 
-O **Retrofit** é um gerador de código. Você descreve os métodos; ele escreve o miolo, usando o Dio.
+O **Retrofit** é um [gerador de código](/conceitos/geracao-de-codigo-com-build-runner-no-flutter). Você descreve os métodos; ele escreve o miolo, usando o Dio.
 
 ```bash
 flutter pub add dio retrofit json_annotation
@@ -190,7 +190,7 @@ O teste não usou a internet. O **`httpClientAdapter`** é a peça do Dio que de
 
 Vale abrir o `api.g.dart` uma vez. Nada ali é mágico: um mapa com os parâmetros, uma chamada ao Dio e o `fromJson`. Quando algo sai estranho, **ponha um ponto de parada nele**, como em qualquer código. Só não o edite: a próxima geração apaga as mudanças.
 
-O Retrofit não trata erros. As exceções do Dio passam direto, e quem as traduz é o repositório.
+O Retrofit não trata erros. As exceções do Dio passam direto, e quem as traduz é o [repositório](/conceitos/repositorios-rede-banco-e-cache-no-flutter).
 
 ## Gerar até a descrição
 
@@ -208,7 +208,7 @@ Muitos servidores publicam um arquivo **OpenAPI**, que descreve todos os endere�
 
 > [!nao] Usar o tipo do servidor na tela
 >
-> `Livro` aqui é a forma como **o servidor** vê o livro. Se a tela depende dela, uma mudança de lá chega ao seu layout. Em aplicativos grandes, converta para o seu modelo.
+> `Livro` aqui é a forma como **o servidor** vê o livro. Se a tela depende dela, uma mudança de lá chega ao seu layout. Em aplicativos grandes, [converta para o seu modelo](/conceitos/mapear-dados-entre-camadas-no-flutter).
 
 > [!atencao] Verde aqui, vermelho lá
 >

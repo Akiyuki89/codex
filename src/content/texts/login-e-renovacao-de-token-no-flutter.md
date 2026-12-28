@@ -184,4 +184,4 @@ Para entrar com Google, Apple ou a conta da empresa, o caminho é abrir o **nave
 
 > [!atencao] Dois isolates, dois guichês
 >
-> A fila vale dentro de **um** isolate. Uma tarefa em segundo plano roda em outro, com outro Dio. As duas podem renovar juntas, e a que chegar depois invalida a sessão. Muitos servidores dão alguns segundos de tolerância ao token antigo justamente por isso. Pergunte se o seu dá.
+> A fila vale dentro de **um** isolate. Uma [tarefa em segundo plano](/conceitos/tarefas-em-segundo-plano-no-flutter) roda em outro, com outro Dio. As duas podem renovar juntas, e a que chegar depois invalida a sessão. Muitos servidores dão alguns segundos de tolerância ao token antigo justamente por isso. Pergunte se o seu dá.

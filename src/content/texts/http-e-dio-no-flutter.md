@@ -128,7 +128,7 @@ A função solta `http.get(...)` abre uma conexão e a fecha no fim. Na internet
 5 pedidos com um só Client: 1 conexão
 ```
 
-Crie o cliente uma vez, na abertura, e entregue-o a quem precisa. Com o Dio, vale igual: um `Dio` por servidor.
+Crie o cliente uma vez, na abertura, e [entregue-o a quem precisa](/conceitos/injecao-de-dependencia-no-flutter). Com o Dio, vale igual: um `Dio` por servidor.
 
 ## Dados na consulta
 

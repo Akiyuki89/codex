@@ -84,7 +84,7 @@ Gere o arquivo, e refaça quando mudar uma rota:
 dart run build_runner build
 ```
 
-Com `watch` no lugar de `build`, ele fica de olho e refaz sozinho. O processo está em geração de código.
+Com `watch` no lugar de `build`, ele fica de olho e refaz sozinho. O processo está em [geração de código](/conceitos/geracao-de-codigo-com-build-runner-no-flutter).
 
 ## O que você ganha
 

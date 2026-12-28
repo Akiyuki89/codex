@@ -123,7 +123,7 @@ void main() {
 300
 ```
 
-É comum em projetos com casos de uso: uma classe, uma ação.
+É comum em projetos com [casos de uso](/conceitos/entidades-e-casos-de-uso-no-flutter): uma classe, uma ação.
 
 ## Quais podem
 

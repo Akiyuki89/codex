@@ -164,4 +164,4 @@ São dois usos bem diferentes? Talvez sejam duas peças
 
 > [!atencao] Peça que busca os próprios dados é difícil de usar
 >
-> Se o cartão chama o servidor por conta própria, vinte cartões fazem vinte pedidos, e testar um exige internet de mentira. Deixe a busca com a tela, e o cartão só com a aparência. O limite entre os dois é assunto de telas sem regra de negócio.
+> Se o cartão chama o servidor por conta própria, vinte cartões fazem vinte pedidos, e testar um exige internet de mentira. Deixe a busca com a tela, e o cartão só com a aparência. O limite entre os dois é assunto de [telas sem regra de negócio](/conceitos/telas-sem-regra-de-negocio-no-flutter).

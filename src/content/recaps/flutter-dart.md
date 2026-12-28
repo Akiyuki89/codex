@@ -1285,3 +1285,269 @@
 - Os uniforms são os valores que o Dart entrega: tamanho, tempo, cor.
 - O arquivo é escrito em GLSL e declarado no pubspec.
 - Carregue antes de precisar, e tenha um plano sem shader.
+
+## permissoes-no-flutter
+- Toda permissão aparece em dois lugares: declarada no projeto e pedida com o aplicativo aberto.
+- Peça no toque do botão que precisa dela, nunca na abertura.
+- No iPhone, falta de texto no Info.plist fecha o aplicativo na hora do pedido.
+- No Android, só o resultado do pedido diz se a pessoa negou de vez.
+- Quem nega continua usando o resto do aplicativo.
+
+## camera-e-galeria-no-flutter
+- image_picker abre a câmera ou o seletor do sistema e devolve o arquivo pronto.
+- camera mostra a imagem dentro da sua tela, e o trabalho de cuidar dela passa a ser seu.
+- Peça a foto já reduzida: maxWidth e imageQuality.
+- A foto escolhida mora em uma pasta temporária; copie para guardar.
+- No Android, recupere a foto perdida quando o aplicativo reabrir.
+
+## localizacao-e-mapas-no-flutter
+- São dois assuntos separados: saber a posição e desenhar o mapa. Um funciona sem o outro.
+- A pessoa pode dar só a posição aproximada. O aplicativo precisa aceitar.
+- Limite o tempo da espera e tenha uma saída sem localização.
+- distanceFilter evita receber um aviso a cada passo.
+- Mapa aberto exige crédito visível e identificação do aplicativo.
+
+## notificacoes-no-flutter
+- Notificação local é criada no próprio aparelho. Push vem de um servidor.
+- Quem mostra o aviso agendado é o sistema, mesmo com o aplicativo fechado.
+- No Android, todo aviso pertence a um canal, e a pessoa controla cada canal.
+- Horário exato no Android 14 em diante precisa de autorização à parte.
+- O toque leva um payload, que diz qual tela abrir.
+
+## tarefas-em-segundo-plano-no-flutter
+- Você pede; quem decide a hora é o sistema.
+- No Android, tarefa periódica tem intervalo mínimo de 15 minutos.
+- No iPhone, o sistema pode rodar uma vez por dia, ou nenhuma.
+- A tarefa roda em outro isolate: sem telas e sem as variáveis do aplicativo.
+- Escreva a tarefa para poder ser repetida sem estrago.
+
+## audio-e-video-no-flutter
+- just_audio toca som; video_player toca vídeo. Os dois precisam de dispose.
+- Diga ao sistema que tipo de som é o seu: fala pausa, música abaixa.
+- Fone desconectado pausa. Sempre.
+- Tocar com a tela apagada pede audio_service e declarações nos dois sistemas.
+- O estado do tocador já vem em streams: a tela só mostra.
+
+## sensores-no-flutter
+- O acelerômetro sente a gravidade: parado na mesa, ele marca 9,8 e não zero.
+- Os números tremem. Filtre antes de mostrar.
+- Um gesto se reconhece por um limite e um tempo de descanso.
+- Cancele a leitura quando a tela sai: sensor ligado gasta bateria.
+- Sempre ofereça um botão que faça o mesmo.
+
+## bluetooth-no-flutter
+- BLE é o Bluetooth de baixo consumo, para mensagens curtas. Caixa de som usa o outro.
+- O aparelho se divide em serviços, e cada serviço em características.
+- O que chega são bytes: a especificação diz como ler.
+- A conexão cai, e isso é normal. Reconectar faz parte do código.
+- Leia a licença do pacote antes de escolher.
+
+## qr-code-e-codigo-de-barras-no-flutter
+- O mobile_scanner abre a câmera e entrega o texto do código pronto.
+- Limite os formatos: a leitura fica mais rápida e erra menos.
+- A câmera vê o mesmo código muitas vezes. Trate só uma.
+- Confira o dígito verificador antes de ir à internet.
+- O conteúdo de um QR é texto de estranho: nunca abra sem olhar.
+
+## biometria-no-flutter
+- O aplicativo nunca vê a digital nem o rosto: recebe só um sim ou um não.
+- Deixe a senha do aparelho como alternativa.
+- Cancelar não é erro. Não mostre alerta.
+- Biometria não substitui o login: ela protege o aparelho já conectado.
+- O sim é uma resposta do aparelho; a trava de verdade fica no cofre do sistema.
+
+## compras-no-aplicativo-no-flutter
+- Conteúdo digital é vendido pela loja. Produto físico, não.
+- A resposta da compra chega por um stream, e pode chegar em outro dia.
+- Quem decide se a compra vale é o seu servidor, perguntando à loja.
+- Só confirme a compra depois de entregar.
+- O botão Restaurar compras é obrigatório na App Store.
+
+## compartilhar-com-outros-aplicativos-no-flutter
+- A folha de compartilhar é do sistema: você entrega o conteúdo e a pessoa escolhe o destino.
+- Nenhuma permissão é necessária para enviar.
+- Compartilhe um link que abre no seu aplicativo, e não só um texto.
+- No iPad, diga de onde a folha nasce.
+- Para receber, é preciso se declarar no Android e criar uma extensão no iPhone.
+
+## widgets-da-tela-inicial-no-flutter
+- O widget da tela inicial não é um widget do Flutter: é código nativo de cada sistema.
+- Aplicativo e widget conversam por um punhado de valores guardados.
+- Quem escolhe a hora de redesenhar é o sistema, e com economia.
+- Mande textos prontos: a conta fica no Dart, uma vez só.
+- Mostre sempre de quando é a informação.
+
+## platform-channels-e-pigeon-no-flutter
+- O Dart não enxerga o Kotlin nem o Swift. Os dois trocam mensagens por um canal com nome.
+- Toda chamada volta em um Future e pode falhar.
+- Com MethodChannel, nomes e tipos são texto livre, e o erro só aparece com o aplicativo aberto.
+- O Pigeon lê um contrato em Dart e escreve os dois lados.
+- Procure um pacote pronto antes de escrever a ponte.
+
+## ffi-com-dart
+- O FFI chama uma função em C direto, sem mensagem e sem Future.
+- O coletor de lixo do Dart não enxerga a memória do C. Quem pede, devolve.
+- O gancho de build compila o C junto com o aplicativo.
+- C não é sinônimo de mais rápido. Copiar dados custa, e medimos um caso em que o Dart ganhou.
+- Um erro de memória derruba o aplicativo inteiro, sem exceção para capturar.
+
+## criar-um-plugin-no-flutter
+- Pacote é Dart. Plugin é Dart mais código nativo de cada sistema.
+- O comando de criação já monta o projeto com Pigeon e um aplicativo de exemplo.
+- Quem usa o plugin fala com uma classe. Atrás dela, uma interface que cada sistema cumpre.
+- A tela pode existir ou não, então o plugin precisa ouvir quando ela chega e vai embora.
+- Publicar é para sempre. Nem toda ponte precisa virar pacote público.
+
+## telas-nativas-dentro-do-flutter
+- O Flutter desenha tudo sozinho. Um componente nativo entra por um buraco reservado na tela.
+- No Dart são dois widgets: AndroidView e UiKitView.
+- Mapas, vídeos e navegadores embutidos costumam ser telas nativas por dentro.
+- Cada uma custa caro. Uma por tela vai bem, uma por item de lista não.
+- Os gestos são disputados pelos dois lados, e é você quem desempata.
+
+## colocar-flutter-em-um-aplicativo-que-ja-existe
+- O Flutter pode ser uma biblioteca dentro de um aplicativo nativo, e não o dono dele.
+- Cada tela Flutter precisa de um motor. Ligá-lo demora, então ligue antes.
+- Motores do mesmo grupo dividem recursos e custam pouco a mais.
+- Dois motores não dividem variáveis. O que é comum mora no lado nativo.
+- Comece por uma tela só, de ponta, com volta atrás.
+
+## escolher-bons-pacotes-no-flutter
+- Todo pacote é código que você passa a manter sem ter escrito.
+- Olhe a data, quem publica, a licença, as plataformas e os problemas abertos.
+- Pontos e curtidas ajudam a filtrar. Não decidem.
+- Deixe o pacote atrás de uma classe sua, e trocá-lo mexe em um arquivo.
+- Às vezes trinta linhas suas valem mais que um pacote.
+
+## por-que-separar-em-camadas-no-flutter
+- Uma tela que busca, guarda, decide e desenha muda por quatro motivos diferentes.
+- Separar é pôr cada motivo de mudança em um arquivo.
+- O ganho aparece no segundo pedido de mudança, e não no primeiro.
+- A regra sem Flutter se testa em menos de um milissegundo.
+- Aplicativo de duas telas não precisa de tudo isso.
+
+## dominio-aplicacao-dados-e-tela-no-flutter
+- Domínio: o que é verdade na biblioteca, com ou sem aplicativo.
+- Aplicação: os passos de uma tarefa, na ordem.
+- Dados: servidor, banco, arquivo e plugins do aparelho.
+- Tela: mostrar, ouvir e escolher as palavras.
+- Os guias usam nomes diferentes. A pergunta que separa é a mesma.
+
+## a-regra-da-dependencia-no-flutter
+- A regra cabe em uma linha: import só para dentro.
+- O centro muda pouco. A borda muda toda hora.
+- Quando o centro precisa da borda, ele declara uma interface, e a borda obedece.
+- Chamar para fora pode. Conhecer o que está fora, não.
+- Um teste de trinta linhas confere todos os imports do projeto.
+
+## entidades-e-casos-de-uso-no-flutter
+- Objeto de valor: um dado que já nasce conferido, como um ISBN ou um preço.
+- Entidade: algo com identidade, que muda e sabe o que pode mudar.
+- Caso de uso: uma tarefa da pessoa, do começo ao fim, com um nome só.
+- Estado impossível é o que o tipo não deixa escrever.
+- Caso de uso que só repassa a chamada pode ser apagado.
+
+## solid-em-dart
+- S: uma classe, um motivo para mudar.
+- O: acrescentar sem reescrever o que já funciona.
+- L: o filho cumpre o que o pai prometeu.
+- I: peça só o que você usa.
+- D: dependa do pedido, e não de quem atende.
+
+## pastas-por-funcionalidade-no-flutter
+- Pasta por tipo espalha uma mudança por cinco lugares.
+- Pasta por funcionalidade põe a mudança em um lugar só.
+- Cada funcionalidade tem uma porta: um arquivo com o que os outros podem usar.
+- A pasta comum só recebe o que três lugares já usam.
+- Se duas funcionalidades se importam nos dois sentidos, a divisão está errada.
+
+## arquitetura-em-camadas-no-flutter
+- Oito arquivos pequenos, cada um com um assunto.
+- Os dados descem por um caminho só, e as ordens sobem por outro.
+- Um lugar guarda a verdade, e todas as telas olham para ele.
+- Cada camada tem o seu teste, e um teste só atravessa todas.
+- Comece com menos. Cada arquivo aqui responde a um problema que apareceu.
+
+## injecao-de-dependencia-no-flutter
+- Injetar é receber pelo construtor. Nenhum pacote é necessário.
+- Um lugar só cria tudo. Os outros recebem.
+- O pacote serve para levar o objeto até o fundo da árvore de widgets.
+- Singleton guarda estado entre testes e esconde de quem a classe depende.
+- Escolha o pacote que você já usa para estado.
+
+## mvvm-no-flutter
+- View desenha. ViewModel guarda o que ela mostra. Model são os dados e as regras.
+- O ViewModel não conhece widget nem contexto.
+- Cada ação tem três estados: rodando, deu certo, deu errado.
+- Um Command guarda esses três estados e impede o toque duplo.
+- Aviso é um acontecimento. Mostre uma vez e apague.
+
+## repositorios-rede-banco-e-cache-no-flutter
+- Quem pede não sabe se o dado veio da memória, do banco ou da rede.
+- Mostre o guardado na hora e troque quando o novo chegar.
+- Todo dado guardado precisa de uma idade.
+- Dez pedidos iguais ao mesmo tempo viram um só.
+- No logout, o repositório esquece tudo.
+
+## mapear-dados-entre-camadas-no-flutter
+- O servidor, o banco e a tela querem formatos diferentes. Tudo bem.
+- Converta na borda, uma vez, assim que o dado chega.
+- Todo campo de fora pode faltar, mudar de tipo ou trazer um valor novo.
+- Um item torto não derruba a lista inteira.
+- Se os formatos são iguais, uma classe só basta.
+
+## telas-sem-regra-de-negocio-no-flutter
+- Um if no build pode ser de desenho ou de decisão. Só o primeiro fica.
+- Calcule antes tudo o que a tela mostra, em um objeto simples.
+- Esse objeto se testa como tabela: entrada, saída.
+- O widget recebe pronto e desenha.
+- Cada condição que sai do build é um teste de tela a menos.
+
+## erros-de-ponta-a-ponta-no-flutter
+- Capture onde dá para fazer algo a respeito. No resto, deixe passar.
+- Cada fronteira traduz o erro para as palavras de quem está dentro.
+- A causa original vai junto, para o registro.
+- A pessoa lê o que aconteceu e o que ela pode fazer.
+- Defeito de programação não vira aviso educado. Vira relatório.
+
+## projeto-em-varios-pacotes-no-flutter
+- Pasta é um combinado. Pacote tem uma lista escrita do que pode usar.
+- Um pacote em Dart puro testa sem Flutter, e mais rápido.
+- Só o que está fora de lib/src é para os outros.
+- Comece por um pacote, com as regras. O resto vem quando doer.
+- Dividir cedo demais custa mais que dividir tarde.
+
+## workspaces-do-dart-e-melos
+- O workspace é do Dart: uma lista no pubspec da raiz e uma linha em cada pacote.
+- Um pub get e um pubspec.lock para o repositório inteiro.
+- Todos os pacotes usam a mesma versão de cada dependência.
+- O Melos roda testes, análise e versões em vários pacotes, e só nos que mudaram.
+- Comece sem o Melos. Ele entra quando os comandos se repetem.
+
+## regras-de-dependencia-entre-pacotes-no-flutter
+- No workspace, um import não declarado compila. Só o analisador avisa.
+- Suba dois avisos do Dart para erro, e metade do problema some.
+- Escreva em uma tabela quem pode usar quem.
+- O Dart aceita um círculo entre pacotes. Você não deveria.
+- Pacote novo só entra com a regra dele escrita.
+
+## geracao-de-codigo-com-build-runner-no-flutter
+- Um gerador lê um arquivo seu e escreve outro ao lado.
+- O gerado não se edita. Muda-se a origem e gera-se de novo.
+- A primeira vez é lenta. As seguintes refazem só o que mudou.
+- Gerou no Git? Então confira no servidor se está em dia.
+- Um gerador seu cabe em cinquenta linhas.
+
+## feature-flags-no-flutter
+- Publicar e liberar são duas decisões, em dois momentos.
+- Toda chave tem um valor de fábrica, para quando a rede não responde.
+- A mesma pessoa vê sempre a mesma coisa.
+- Troque no começo da tela, e não no meio do uso.
+- Chave sem data de morte vira parede.
+
+## migrar-um-projeto-baguncado-aos-poucos-no-flutter
+- Reescrever do zero para tudo, e perde regras que só o código velho sabe.
+- Antes de mexer, escreva um teste do que ele faz hoje, certo ou errado.
+- Abra uma fresta: uma interface entre a tela e o código velho.
+- Rode o velho e o novo com os mesmos dados e compare.
+- Uma catraca impede a bagunça de crescer enquanto você limpa.

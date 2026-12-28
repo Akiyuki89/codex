@@ -166,4 +166,4 @@ O molde só aceita o mapa se os **dois** campos existirem e tiverem o tipo certo
 
 > [!atencao] Um objeto só para o aplicativo inteiro
 >
-> Você verá `factory` usado para devolver **sempre o mesmo objeto**, o chamado *singleton*. Funciona, mas esconde a dependência: ninguém vê, de fora, que a tela usa aquilo, e trocar por um dublê no teste fica difícil. Prefira entregar o objeto a quem precisa, como em injeção de dependência.
+> Você verá `factory` usado para devolver **sempre o mesmo objeto**, o chamado *singleton*. Funciona, mas esconde a dependência: ninguém vê, de fora, que a tela usa aquilo, e trocar por um dublê no teste fica difícil. Prefira entregar o objeto a quem precisa, como em [injeção de dependência](/conceitos/injecao-de-dependencia-no-flutter).

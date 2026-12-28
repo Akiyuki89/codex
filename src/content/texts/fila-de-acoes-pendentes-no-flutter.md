@@ -180,7 +180,7 @@ Chame `andar()` em quatro momentos, sem medo de exagerar, porque o `_rodada` pro
 1. Logo depois de anotar uma ação.
 2. Quando o aplicativo [volta para a frente](/conceitos/websocket-no-flutter).
 3. Quando a rede volta. O pacote `connectivity_plus` avisa com `onConnectivityChanged`. Ele diz que **há uma rede**, e não que ela funciona. Serve como convite para tentar.
-4. De tempos em tempos, com o aplicativo fechado, por uma tarefa em segundo plano. O sistema decide a hora, que pode ser bem depois.
+4. De tempos em tempos, com o aplicativo fechado, por uma [tarefa em segundo plano](/conceitos/tarefas-em-segundo-plano-no-flutter). O sistema decide a hora, que pode ser bem depois.
 
 ## Mostrar que falta enviar
 

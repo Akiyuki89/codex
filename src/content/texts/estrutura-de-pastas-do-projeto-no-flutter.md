@@ -72,7 +72,7 @@ lib/
     └── meus_emprestimos.dart
 ```
 
-Aqui a divisão é por **assunto**. Quando alguém pede “muda o empréstimo”, você abre uma pasta só. Para projetos grandes, veja pastas por funcionalidade.
+Aqui a divisão é por **assunto**. Quando alguém pede “muda o empréstimo”, você abre uma pasta só. Para projetos grandes, veja [pastas por funcionalidade](/conceitos/pastas-por-funcionalidade-no-flutter).
 
 Os nomes de arquivo usam minúsculas e `_`: `cartao_do_livro.dart`. É a [convenção do Dart](/conceitos/convencoes-e-analise-de-codigo-no-flutter).
 

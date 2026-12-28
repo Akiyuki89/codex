@@ -3255,6 +3255,56 @@
        "recortes-filtros-e-desfoque-no-flutter": "Recortes, filtros e desfoque no Flutter",
        "shaders-no-flutter": "Shaders no Flutter"
       }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/flutter-dart-12",
+      "articles": {
+       "permissoes-no-flutter": "Permissões no Flutter",
+       "camera-e-galeria-no-flutter": "Câmera e galeria no Flutter",
+       "localizacao-e-mapas-no-flutter": "Localização e mapas no Flutter",
+       "notificacoes-no-flutter": "Notificações no Flutter",
+       "tarefas-em-segundo-plano-no-flutter": "Tarefas em segundo plano no Flutter",
+       "audio-e-video-no-flutter": "Áudio e vídeo no Flutter",
+       "sensores-no-flutter": "Sensores no Flutter",
+       "bluetooth-no-flutter": "Bluetooth no Flutter",
+       "qr-code-e-codigo-de-barras-no-flutter": "QR code e código de barras no Flutter",
+       "biometria-no-flutter": "Biometria no Flutter",
+       "compras-no-aplicativo-no-flutter": "Compras no aplicativo no Flutter",
+       "compartilhar-com-outros-aplicativos-no-flutter": "Compartilhar com outros aplicativos no Flutter",
+       "widgets-da-tela-inicial-no-flutter": "Widgets da tela inicial no Flutter",
+       "platform-channels-e-pigeon-no-flutter": "Platform channels e Pigeon no Flutter",
+       "ffi-com-dart": "FFI com Dart",
+       "criar-um-plugin-no-flutter": "Criar um plugin no Flutter",
+       "telas-nativas-dentro-do-flutter": "Telas nativas dentro do Flutter",
+       "colocar-flutter-em-um-aplicativo-que-ja-existe": "Colocar Flutter em um aplicativo que já existe",
+       "escolher-bons-pacotes-no-flutter": "Escolher bons pacotes no Flutter"
+      }
+     },
+     {
+      "label": "Módulo XIII",
+      "href": "/modulos/flutter-dart-13",
+      "articles": {
+       "por-que-separar-em-camadas-no-flutter": "Por que separar em camadas no Flutter",
+       "dominio-aplicacao-dados-e-tela-no-flutter": "Domínio, aplicação, dados e tela no Flutter",
+       "a-regra-da-dependencia-no-flutter": "A regra da dependência no Flutter",
+       "entidades-e-casos-de-uso-no-flutter": "Entidades e casos de uso no Flutter",
+       "solid-em-dart": "SOLID em Dart",
+       "pastas-por-funcionalidade-no-flutter": "Pastas por funcionalidade no Flutter",
+       "arquitetura-em-camadas-no-flutter": "Arquitetura em camadas no Flutter",
+       "injecao-de-dependencia-no-flutter": "Injeção de dependência no Flutter",
+       "mvvm-no-flutter": "MVVM no Flutter",
+       "repositorios-rede-banco-e-cache-no-flutter": "Repositórios: rede, banco e cache no Flutter",
+       "mapear-dados-entre-camadas-no-flutter": "Mapear dados entre camadas no Flutter",
+       "telas-sem-regra-de-negocio-no-flutter": "Telas sem regra de negócio no Flutter",
+       "erros-de-ponta-a-ponta-no-flutter": "Erros de ponta a ponta no Flutter",
+       "projeto-em-varios-pacotes-no-flutter": "Projeto em vários pacotes no Flutter",
+       "workspaces-do-dart-e-melos": "Workspaces do Dart e Melos",
+       "regras-de-dependencia-entre-pacotes-no-flutter": "Regras de dependência entre pacotes no Flutter",
+       "geracao-de-codigo-com-build-runner-no-flutter": "Geração de código com build_runner no Flutter",
+       "feature-flags-no-flutter": "Feature flags no Flutter",
+       "migrar-um-projeto-baguncado-aos-poucos-no-flutter": "Migrar um projeto bagunçado aos poucos no Flutter"
+      }
      }
     ]
    }

@@ -123,7 +123,7 @@ O tamanho máximo é de 4.096 bytes. Mande o suficiente para saber **o que busca
 | No fundo | O sistema | `onMessageOpenedApp` |
 | Fechado | O sistema | `getInitialMessage()` |
 
-A primeira linha é a queixa mais comum: “a notificação não aparece com o aplicativo aberto”. É o comportamento esperado. O costume é mostrar uma faixa discreta dentro da tela, ou criar uma notificação local.
+A primeira linha é a queixa mais comum: “a notificação não aparece com o aplicativo aberto”. É o comportamento esperado. O costume é mostrar uma faixa discreta dentro da tela, ou criar uma [notificação local](/conceitos/notificacoes-no-flutter).
 
 ## Do toque à tela certa
 

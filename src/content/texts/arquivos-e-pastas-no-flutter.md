@@ -109,7 +109,7 @@ capas/7.jpg
 
 O que está nas suas pastas **não aparece** para ela no aplicativo de arquivos. Há dois jeitos de entregar:
 
-- **Compartilhar**: abre a folha do sistema, com WhatsApp, e-mail e “Salvar”. Veja compartilhar com outros aplicativos.
+- **Compartilhar**: abre a folha do sistema, com WhatsApp, e-mail e “Salvar”. Veja [compartilhar com outros aplicativos](/conceitos/compartilhar-com-outros-aplicativos-no-flutter).
 - **Janela de salvar**: a pessoa escolhe o lugar. No computador, com o `file_selector`. No Android, escrever em pastas de todos passa pelo sistema, e não por um caminho digitado no código.
 
 Tutoriais antigos pedem a permissão de armazenamento e escrevem em `/storage/emulated/0/Download`. Nas versões atuais do Android, essa permissão não dá mais esse poder. Para as **suas** pastas, nenhuma permissão é necessária.

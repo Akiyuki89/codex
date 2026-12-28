@@ -70,4 +70,4 @@ Só um sistema e recurso muito próprio: **nativo**. Time que já vive em React:
 
 > [!atencao] Não precisa ser tudo ou nada
 >
-> Dá para pôr algumas telas em Flutter dentro de um aplicativo que já existe, e também o contrário: uma tela nativa dentro do Flutter, como um mapa. Quem tem um aplicativo grande costuma começar por uma tela só.
+> Dá para pôr [algumas telas em Flutter dentro de um aplicativo que já existe](/conceitos/colocar-flutter-em-um-aplicativo-que-ja-existe), e também o contrário: [uma tela nativa dentro do Flutter](/conceitos/telas-nativas-dentro-do-flutter), como um mapa. Quem tem um aplicativo grande costuma começar por uma tela só.

@@ -59,7 +59,7 @@ O pacote carrega três classes, e quase todo tutorial mostra a mais velha.
 | **`SharedPreferencesAsync`** | Com `await`, sempre | O valor também muda fora desta parte do aplicativo |
 | **`SharedPreferencesWithCache`** | Direto, depois de criada | Ler dentro do `build`, sem espera |
 
-A diferença é o **cache**. A primeira e a terceira copiam tudo para a memória na abertura e leem da cópia. É rápido, com um risco: uma tarefa em segundo plano roda em outro isolate, com **outra cópia**. Ela muda o valor, e a tela continua vendo o antigo. A versão `Async` vai buscar toda vez.
+A diferença é o **cache**. A primeira e a terceira copiam tudo para a memória na abertura e leem da cópia. É rápido, com um risco: uma [tarefa em segundo plano](/conceitos/tarefas-em-segundo-plano-no-flutter) roda em outro isolate, com **outra cópia**. Ela muda o valor, e a tela continua vendo o antigo. A versão `Async` vai buscar toda vez.
 
 ## Uma classe para as escolhas
 

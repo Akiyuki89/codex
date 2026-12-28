@@ -217,7 +217,7 @@ Bancos que não são SQL aparecem e somem com frequência no mundo Flutter. O SQ
 
 > [!sim] O banco atrás de um repositório
 >
-> A tela recebe `Stream<List<Livro>>` e não importa o Drift. Trocar de banco, ou testar sem ele, vira assunto de um arquivo só.
+> A tela recebe `Stream<List<Livro>>` e não importa o Drift. Trocar de banco, ou testar sem ele, vira assunto de [um arquivo só](/conceitos/repositorios-rede-banco-e-cache-no-flutter).
 
 > [!nao] Abrir o banco duas vezes
 >

@@ -230,7 +230,7 @@ abstract interface class Reservas {
 }
 ```
 
-Com isso, o teste usa uma versão em memória. E, se um dia o Sebinho mudar de casa, a mudança fica em uma camada só.
+Com isso, o teste usa uma versão em memória. E, se um dia o Sebinho mudar de casa, a mudança fica [em uma camada só](/conceitos/repositorios-rede-banco-e-cache-no-flutter).
 
 > [!sim] Escreva as regras no primeiro dia
 >

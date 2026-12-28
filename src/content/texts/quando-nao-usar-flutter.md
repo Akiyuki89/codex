@@ -35,7 +35,7 @@ A própria documentação do Flutter diz que ele **não** serve para site parado
 ## O preço que ele cobra mesmo no caso certo
 
 - **O tamanho de entrada.** O motor vai junto, sempre.
-- **Pacotes de terceiros.** Se o autor do leitor de código de barras sumir, o problema passa a ser seu. Veja como escolher bons pacotes.
+- **Pacotes de terceiros.** Se o autor do leitor de código de barras sumir, o problema passa a ser seu. Veja como [escolher bons pacotes](/conceitos/escolher-bons-pacotes-no-flutter).
 - **O sistema continua lá.** Permissões, assinatura e lojas seguem as regras do Android e da Apple. O Flutter não esconde isso.
 - **Correção passa pela loja.** O Flutter não traz atualização pelo ar. Existe serviço de fora para isso, como o Shorebird.
 
@@ -43,7 +43,7 @@ A própria documentação do Flutter diz que ele **não** serve para site parado
 
 > [!nao] “Não acessa o celular de verdade”
 >
-> Acessa. Há pacotes para câmera, mapa, Bluetooth e quase tudo. O que faltar, você liga com Pigeon ou chama direto o código do sistema.
+> Acessa. Há pacotes para câmera, mapa, Bluetooth e quase tudo. O que faltar, você liga com [Pigeon](/conceitos/platform-channels-e-pigeon-no-flutter) ou chama direto o código do sistema.
 
 > [!nao] “A Apple recusa”
 >

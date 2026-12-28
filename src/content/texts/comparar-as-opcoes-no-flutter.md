@@ -44,7 +44,7 @@ As quatro bibliotecas deixam a tela ouvir **só um pedaço**, e aí empatam. Tr�
 - **Tamanho do time.** Dez pessoas escrevendo do mesmo jeito valem as linhas a mais do Bloc.
 - **Rastro.** Precisa saber qual ação levou a qual estado? O Bloc registra cada passagem em um lugar só.
 - **O que já existe.** Um projeto em Provider que funciona não precisa de reescrita.
-- **Quem mantém.** Biblioteca de estado se espalha por todas as telas. Veja como avaliar um pacote antes.
+- **Quem mantém.** Biblioteca de estado se espalha por todas as telas. Veja [como avaliar um pacote](/conceitos/escolher-bons-pacotes-no-flutter) antes.
 
 ## Um caminho sem arrependimento
 
@@ -61,7 +61,7 @@ Usar duas ao mesmo tempo não é pecado: `setState` convive com todas, e deve. R
 
 ## O que protege de verdade
 
-A troca de biblioteca só dói se a regra estiver misturada com ela. Se “no máximo três reservas” mora em uma classe Dart comum, qualquer opção da tabela só a chama. Se mora dentro de um `onPressed`, nenhuma salva. O assunto continua em telas sem regra de negócio.
+A troca de biblioteca só dói se a regra estiver misturada com ela. Se “no máximo três reservas” mora em uma classe Dart comum, qualquer opção da tabela só a chama. Se mora dentro de um `onPressed`, nenhuma salva. O assunto continua em [telas sem regra de negócio](/conceitos/telas-sem-regra-de-negocio-no-flutter).
 
 > [!nao] E o GetX?
 >

@@ -114,4 +114,4 @@ flutter pub upgrade --major-versions  # muda a faixa também
 
 > [!atencao] Cada pacote é um convidado
 >
-> Ele roda com as mesmas permissões do seu aplicativo. Antes de aceitar, olhe no pub.dev quem publica, quando foi a última versão e quais sistemas ele atende. A lista completa do que observar está em escolher bons pacotes.
+> Ele roda com as mesmas permissões do seu aplicativo. Antes de aceitar, olhe no pub.dev quem publica, quando foi a última versão e quais sistemas ele atende. A lista completa do que observar está em [escolher bons pacotes](/conceitos/escolher-bons-pacotes-no-flutter).

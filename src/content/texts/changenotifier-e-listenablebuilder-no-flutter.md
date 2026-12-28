@@ -139,7 +139,7 @@ O contrário também existe. `Listenable.merge([cesta, usuario])` junta vários 
 
 ## Onde ele se encaixa
 
-A documentação do Flutter usa essa dupla nos seus guias de arquitetura: a tela fala com uma classe que guarda o estado e as ações dela, o **ViewModel**. O caminho inteiro está em MVVM no Flutter.
+A documentação do Flutter usa essa dupla nos seus guias de arquitetura: a tela fala com uma classe que guarda o estado e as ações dela, o **ViewModel**. O caminho inteiro está em [MVVM no Flutter](/conceitos/mvvm-no-flutter).
 
 Falta uma peça: como a cesta chega a uma tela lá no fundo sem passar de mão em mão? É o assunto do [InheritedWidget](/conceitos/inheritedwidget-no-flutter).
 

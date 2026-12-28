@@ -44,7 +44,7 @@ Future<void> enviarCapa(
 - **`fromFile`** lê do disco **enquanto envia**. O irmão `fromBytes` exige o arquivo inteiro na memória.
 - **`CancelToken`** é o botão “cancelar”: `cancelar.cancel()` interrompe na hora.
 
-Fotos de celular passam fácil de 5 MB. Reduza **antes** de mandar: o `image_picker` aceita `maxWidth` e `imageQuality`. Ninguém vê capa com 4.000 pontos de largura.
+Fotos de celular passam fácil de 5 MB. Reduza **antes** de mandar: o [`image_picker`](/conceitos/camera-e-galeria-no-flutter) aceita `maxWidth` e `imageQuality`. Ninguém vê capa com 4.000 pontos de largura.
 
 ## Baixar sem recomeçar do zero
 
@@ -167,7 +167,7 @@ Por trás, ele usa o serviço de transferências do iPhone e o agendador do Andr
 | --- | --- |
 | Foto de poucos segundos, com a tela aberta | Dio |
 | Arquivo de minutos, que não pode parar | `background_downloader` |
-| Vídeo para **assistir** | Nenhum: toque aos pedaços |
+| Vídeo para **assistir** | Nenhum: [toque aos pedaços](/conceitos/audio-e-video-no-flutter) |
 
 > [!sim] Pergunte antes de gastar o plano
 >
