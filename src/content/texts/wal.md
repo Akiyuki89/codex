@@ -49,6 +49,7 @@ COMMIT;
 > [!sim] Serve para
 >
 > Contagem de cliques, registros que podem se perder. Vale por transação: o pagamento, ao lado, continua seguro.
+
 > [!nao] fsync off
 >
 > Desligar o `fsync` é outra história: numa queda, o banco pode ficar **irrecuperável**. Só num banco de testes descartável.

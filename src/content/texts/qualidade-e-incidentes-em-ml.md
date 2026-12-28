@@ -115,6 +115,7 @@ Cada linha tem um **dono**. Depois do incidente, uma conversa sem culpados respo
 > [!sim] Alarme só para o que pede ação
 >
 > Se ninguém faria nada às 3 da manhã, é item de painel ou de relatório semanal. Alarme ignorado ensina a ignorar alarmes.
+
 > [!nao] Retreinar como primeira reação
 >
 > Se a causa é uma coluna quebrada, o retreino ensina o defeito ao modelo novo, e ainda apaga a pista.

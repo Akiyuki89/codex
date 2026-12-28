@@ -141,6 +141,7 @@ Aqui, a leitura sai fácil: “entra pouco e compra pouco” (60%), “entra mui
 > [!sim] Comece pela ação
 >
 > “Temos três tipos de e-mail para mandar.” Então, três grupos bastam, mesmo que o índice prefira cinco.
+
 > [!nao] Testar se os grupos são diferentes nas pistas que os criaram
 >
 > Claro que são: foram separados por elas. O teste honesto usa algo que **não** entrou no agrupamento, como a renovação três meses depois.

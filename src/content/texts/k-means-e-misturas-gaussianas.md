@@ -158,6 +158,7 @@ O **BIC** ajuda a escolher quantas nuvens: ele premia explicar bem os dados e co
 > [!sim] Dê nome aos grupos olhando os centros
 >
 > “Entram muito e revendem pouco” é um grupo. “Cluster 2” não é nada. Se você não consegue descrever, talvez não haja o que descrever.
+
 > [!nao] Tratar o grupo como verdade
 >
 > O k-means **sempre** devolve k grupos, até em pontos sorteados ao acaso. Achar grupos não prova que eles existem.

@@ -122,6 +122,7 @@ Oi�
 > [!sim] Vale quando
 >
 > A mudança é **rara** e o texto é grande ou passa por ali muitas vezes: limpar entradas, escapar HTML, traduzir mensagens.
+
 > [!nao] Não vale quando
 >
 > Você ainda está começando o projeto, ou muda quase sempre. Devolva `String` e siga. `Cow` é otimização, e otimização se faz depois de [medir](/conceitos/profiling-em-rust).

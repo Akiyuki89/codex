@@ -84,6 +84,7 @@ Ao [enviar a compra pelo servidor](/conceitos/conversions-api-da-meta), eles vã
 > [!sim] Venda que termina longe do site
 >
 > Boleto, telefone, loja física, contrato: guarde o click ID no cadastro e devolva quando a venda fechar.
+
 > [!nao] Sem permissão
 >
 > Click ID guardado em *cookie* para publicidade depende da escolha da pessoa. Veja [LGPD](/conceitos/lgpd-no-trafego-pago) e [Consent Mode](/conceitos/consent-mode).

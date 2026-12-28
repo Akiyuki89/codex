@@ -100,6 +100,7 @@ O **`definePage`** é uma macro: acrescenta à rota o que não cabe no nome do a
 > [!sim] Projeto novo com muitas páginas
 >
 > O ganho cresce com o número de rotas.
+
 > [!nao] Cinco páginas estáveis
 >
 > A [lista](/conceitos/vue-router) cabe na tela e não esconde nada.

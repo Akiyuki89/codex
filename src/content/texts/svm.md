@@ -110,6 +110,7 @@ A nota final é uma soma sobre os vetores de suporte: “pareço com estes do si
 > [!sim] Padronize as pistas
 >
 > A margem e o RBF são feitos de distância. Uma pista em reais esmaga uma em dias.
+
 > [!nao] Tratar a saída como probabilidade
 >
 > `decision_function` diz de que lado e quão longe. Para ter chance, envolva em `CalibratedClassifierCV`. O antigo `probability=True` foi descontinuado no scikit-learn 1.10.

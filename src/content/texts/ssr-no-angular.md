@@ -113,6 +113,7 @@ Ou na variável de ambiente `NG_ALLOWED_HOSTS`, separados por vírgula. Não use
 > [!sim] Loja, blog, página de serviço
 >
 > O conteúdo é público, precisa aparecer em busca e abrir rápido.
+
 > [!nao] Painel atrás de login
 >
 > Ninguém busca, e a pessoa abre uma vez por dia. O servidor extra é custo sem ganho.

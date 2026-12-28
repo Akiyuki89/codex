@@ -73,6 +73,7 @@ Um bom `expect` escreve a **expectativa**, e não “erro!”. Quem ler a falha 
 > [!sim] Pode
 >
 > Em testes, em exemplos, em rascunhos, e quando a falha é **impossível** por construção, como converter um texto fixo do próprio código. Também na partida do programa, se sem aquela configuração ele não serve para nada.
+
 > [!nao] Não pode
 >
 > Com qualquer coisa que venha de fora: o que a pessoa digitou, arquivo, rede, banco. Isso **vai** falhar um dia, e o servidor não pode cair por causa de um CEP errado.

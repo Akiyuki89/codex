@@ -154,6 +154,7 @@ error: Campos só funciona em struct
 > [!sim] Boa hora
 >
 > Muitas structs, todas precisando do mesmo código, que depende dos **campos** de cada uma.
+
 > [!nao] Má hora
 >
 > Para três tipos, escreva à mão ou use `macro_rules!`. E veja antes se já existe: `derive_more`, `strum` e `bon` cobrem muitos casos.

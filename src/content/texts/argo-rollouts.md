@@ -97,6 +97,7 @@ O Argo CD já conhece o Rollout e sabe ler a saúde dele. `Suspended` ali não �
 > [!sim] Onde um erro custa caro
 >
 > Pagamento, login, página inicial. O trabalho de medir se paga ali.
+
 > [!nao] Em tudo
 >
 > Uma tarefa que lê uma fila não tem tráfego para dividir. E ferramentas do cluster, como o próprio Argo CD, devem seguir com o Deployment delas.

@@ -81,6 +81,7 @@ O último é comum em código antigo. Ele pede configuração extra para ter tip
 > [!sim] Vale
 >
 > Você precisa de **opções da aplicação** (moeda, endereço da API, idioma) ou publica um pacote para outros projetos.
+
 > [!nao] Exagero
 >
 > Uma função que não depende da aplicação. Exporte-a de um arquivo e importe onde usar.

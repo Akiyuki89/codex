@@ -132,6 +132,7 @@ ingênuo erra 4.33 | modelo erra 1.67 | MASE 0.38
 > [!sim] Treine e avalie com a mesma dor
 >
 > Um modelo que minimiza o quadrado prevê a **média**. Se a sua métrica é o MAE, peça a mediana, com `loss="absolute_error"`.
+
 > [!nao] Trocar a métrica depois de ver o resultado
 >
 > Com seis opções, alguma sempre favorece o seu modelo preferido. Escolha antes e escreva.

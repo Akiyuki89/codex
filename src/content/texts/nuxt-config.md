@@ -95,6 +95,7 @@ No `npm run dev`, a aba mostra `[dev]`. No build de produção, fica o título n
 > [!nao] Senha escrita no arquivo
 >
 > O `nuxt.config.ts` vai para o Git. Uma chave escrita ali fica no histórico para sempre. Declare o nome em `runtimeConfig` e passe o valor por [variável de ambiente](/conceitos/runtime-config).
+
 > [!nao] Um vite.config.ts ao lado
 >
 > O Nuxt não lê esse arquivo. Ponha as opções na chave `vite`.

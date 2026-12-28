@@ -110,6 +110,7 @@ Ela traz mais cópias do servidor e do *repo server*, e um Redis com três membr
 > [!sim] Um botão de cada vez, olhando o gráfico
 >
 > Anote o tempo de reconciliação, mude uma coisa, espere um dia. As medidas estão em [Métricas](/conceitos/metricas-do-argo-cd).
+
 > [!nao] Baixar o intervalo de 3 minutos para 10 segundos
 >
 > Você multiplica o trabalho para ganhar pressa. Configure o [webhook](/conceitos/como-o-argo-cd-percebe-mudancas): ele avisa na hora e não custa nada.

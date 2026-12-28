@@ -113,6 +113,7 @@ Nessa ordem. Desligar antes de testar tranca todo mundo do lado de fora. Se acon
 > [!sim] SSO para gente, token curto para robô
 >
 > Quando a pessoa sai da empresa, a conta central é encerrada e o acesso ao Argo CD vai junto.
+
 > [!nao] Todo mundo usando admin
 >
 > No dia em que alguém apagar produção, o registro vai dizer: foi o admin.

@@ -57,6 +57,7 @@ A saída é guardar no **Spaces** desde o começo e deixar no banco só o **ende
 > [!sim] Comece pelo Spaces
 >
 > Na dúvida, com arquivo de usuário, comece por ele. É o que menos prende você a uma máquina, e a [CDN](/conceitos/cdn-do-spaces) vem junto.
+
 > [!nao] Banco dentro de pasta compartilhada
 >
 > Rodar PostgreSQL ou MySQL com os dados em pasta de rede dividida com outros é receita de lentidão e de dado corrompido. Banco quer um disco só dele.

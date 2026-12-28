@@ -147,6 +147,7 @@ As linhas que mais ajudam são as que ninguém gosta de escrever: **não serve**
 > [!sim] Escreva a regra de decisão antes de ver os números
 >
 > “Troco se o ganho mínimo for 0,010 e nenhum grupo grande piorar.” Depois, a conversa é sobre fatos.
+
 > [!nao] Escolher pelo terceiro decimal
 >
 > Se a margem inclui zero, os modelos empataram. No empate, ganha o mais simples de manter.

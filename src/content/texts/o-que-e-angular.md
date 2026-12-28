@@ -62,6 +62,7 @@ Em outros ecossistemas, cada linha dessa tabela costuma ser uma escolha sua. Aqu
 > [!sim] Bom para
 >
 > Sistemas grandes e duradouros: painel de empresa, banco, hospital, loja com muitas telas. Também para times em que todos precisam escrever do mesmo jeito.
+
 > [!nao] Talvez não precise
 >
 > Uma página de texto vive bem só com [HTML](/tecnologias/html) e [CSS](/tecnologias/css). Para um pedacinho interativo numa página pronta, algo menor resolve.

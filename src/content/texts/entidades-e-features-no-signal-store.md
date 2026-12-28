@@ -124,6 +124,7 @@ Repare que `patchState` aceita **vários** pedaços de uma vez, e a tela muda um
 > [!sim] Um bloco usado por três stores
 >
 > Andamento, paginação, gravar no `localStorage`.
+
 > [!nao] Um bloco usado por um
 >
 > É só o mesmo código, um arquivo mais longe.

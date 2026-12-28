@@ -46,6 +46,7 @@ No montinho “Vendas” há três nomes. Qual mostrar? O banco não adivinha. C
 > [!sim] Dá certo
 >
 > `SELECT setor, count(*)`, porque o setor é o mesmo no montinho todo.
+
 > [!sim] Também dá certo
 >
 > `SELECT setor, max(nome)`, porque você disse **qual** nome quer.

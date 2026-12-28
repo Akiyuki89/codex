@@ -58,6 +58,7 @@ doctl compute cdn flush ID_DA_CDN --files imagens/banner.jpg
 > [!sim] Validade longa com nome único
 >
 > Arquivos com código no nome podem ter validade de um ano. O HTML, que aponta para eles, deve ter validade curta.
+
 > [!nao] Conteúdo privado em bucket com CDN
 >
 > Arquivo público na CDN é público para o mundo e pode continuar lá depois de você apagar o original. Separe: um bucket para o público, outro para o privado.

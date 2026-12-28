@@ -65,6 +65,7 @@ Esse arquivo contém os hashes das senhas. Guarde como segredo.
 > [!sim] Bom para
 >
 > Bancos pequenos, cópia para desenvolvimento, troca de versão, guardar uma tabela.
+
 > [!nao] Única proteção de um banco crítico
 >
 > Dump às 3h, desastre às 17h: **14 horas** de vendas perdidas.

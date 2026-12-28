@@ -77,9 +77,11 @@ Cada função é pequena, e o site mostra o código. É uma das melhores maneira
 > [!sim] O detalhe é chato de acertar
 >
 > Clique fora, visibilidade, rolagem infinita, teclado. Há casos de borda que eles já encontraram.
+
 > [!nao] Uma linha resolve
 >
 > Para trocar um booleano, `aberto = !aberto` dispensa biblioteca.
+
 > [!nao] Dados do servidor
 >
 > O `useFetch` do VueUse é básico. Para cache e atualização, veja [TanStack Query](/conceitos/tanstack-query-no-vue).

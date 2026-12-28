@@ -104,6 +104,7 @@ Se um componente faz três coisas diferentes, é sinal de que são três compone
 > [!sim] Bom motivo para criar um
 >
 > O pedaço se repete, ou tem vida própria: um formulário, um cartão, um menu.
+
 > [!nao] Motivo fraco
 >
 > Embrulhar um único parágrafo que aparece uma vez. Isso só aumenta o número de arquivos.

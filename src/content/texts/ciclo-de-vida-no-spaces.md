@@ -83,6 +83,7 @@ O Spaces não move um objeto de Standard para Cold por regra. São buckets difer
 > [!sim] Uma rotina para backup
 >
 > Diários por 30 dias, no Standard. O do primeiro dia do mês, no Cold, por um ano. É pouco dinheiro e cobre quase todo susto.
+
 > [!nao] Regra sem prefixo em bucket misto
 >
 > Uma regra de 30 dias sem `prefix` vale para o bucket inteiro. Se as fotos dos clientes estiverem lá, elas somem em um mês. Separe por bucket.

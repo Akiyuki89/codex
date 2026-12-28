@@ -114,6 +114,7 @@ O link original passou. Trocar 41 por 42 quebrou a assinatura. O `expiresIn` põ
 > [!sim] Use link assinado
 >
 > Cancelar inscrição, confirmar e-mail, baixar um arquivo por tempo limitado.
+
 > [!nao] Não é segredo
 >
 > Quem recebe o link pode encaminhá-lo, e o conteúdo dele é legível. Ele prova que **você** criou o endereço, não quem está clicando.

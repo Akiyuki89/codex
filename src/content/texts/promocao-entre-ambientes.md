@@ -113,6 +113,7 @@ Com o erro acima, ele teria parado em `producao: imagem sem digest válido`.
 > [!sim] Uma construção, muitos ambientes
 >
 > O que muda de um para outro é configuração: endereço, cópias, credenciais. A imagem é a mesma.
+
 > [!nao] Construir de novo para produção
 >
 > Mesmo código, outro dia: a imagem base mudou, uma dependência mudou. Você publicaria algo que ninguém testou.

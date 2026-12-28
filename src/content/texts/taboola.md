@@ -61,6 +61,7 @@ Quem espera lucro no terceiro dia desiste no quarto.
 > [!sim] Volume, com um texto que já vende
 >
 > Você provou a página com outro tráfego e quer mais leitores.
+
 > [!nao] Verba curta para aprender
 >
 > A rede é enorme. Pouca verba se espalha por muitos sites, e nenhum dá resposta.

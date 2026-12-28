@@ -93,9 +93,11 @@ Atribua `null`: `moeda.value = null`. O cookie é removido.
 > [!nao] O visitante pode editar
 >
 > Cookie comum é texto na máquina da pessoa. Nunca confie em algo como `admin=true`. Para login, use uma [sessão selada](/conceitos/sessoes-no-nuxt).
+
 > [!nao] Páginas em cache
 >
 > Uma página [prerenderizada ou em cache](/conceitos/route-rules) é igual para todos. O servidor não lê o cookie de cada um, e o valor só aparece no navegador.
+
 > [!atencao] Avise o visitante
 >
 > Cookies de publicidade e medição pedem consentimento pela LGPD. Os necessários ao funcionamento, como idioma, costumam só precisar constar na política de privacidade.

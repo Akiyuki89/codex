@@ -49,6 +49,7 @@ Uma **VPS** (*Virtual Private Server*) é uma máquina virtual alugada, em geral
 > [!sim] Combina com nuvem
 >
 > Movimento que varia, projeto que está começando, equipe pequena e tudo que precise crescer sem comprar equipamento.
+
 > [!nao] Pense duas vezes
 >
 > Uso alto e constante por anos pode sair mais barato em máquina própria. E dados com exigência legal de local precisam de um provedor com datacenter no lugar certo.

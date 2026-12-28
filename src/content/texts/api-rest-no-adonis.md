@@ -116,6 +116,7 @@ Criou, recusou a capacidade absurda, apagou e barrou quem não se identificou. O
 > [!sim] Mantenha o molde
 >
 > Todo método do controller na mesma ordem: validar, agir, responder. Quem abre um arquivo novo já sabe onde olhar.
+
 > [!nao] Verbo no endereço
 >
 > `POST /quartos/5/desativar` até passa, quando a ação não é um CRUD. Mas `GET /apagarQuarto?id=5` é um perigo: robôs seguem links, e apagam.

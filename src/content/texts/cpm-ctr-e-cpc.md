@@ -63,6 +63,7 @@ CPC R$ 1.00
 > [!sim] Para comparar peças
 >
 > Dois anúncios, no mesmo público e no mesmo período: o CTR mostra qual chama mais atenção.
+
 > [!nao] Para declarar vitória
 >
 > Curiosidade também clica. “Você não vai acreditar” enche a loja de gente que não quer café.

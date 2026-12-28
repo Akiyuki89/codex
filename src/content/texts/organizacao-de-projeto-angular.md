@@ -123,6 +123,7 @@ As duas últimas linhas vêm de fábrica: o pacote também confere [acessibilida
 > [!sim] Usado em três lugares, e igual nos três
 >
 > Botão, sessão, formato de data.
+
 > [!nao] Usado em um
 >
 > Fica onde está. Mudar de pasta depois custa um minuto; desfazer um “comum” inchado custa semanas.

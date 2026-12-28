@@ -82,6 +82,7 @@ Quem pôs o moedor no carrinho talvez voltasse sozinho. Se voltasse, o anúncio 
 > [!sim] Muita gente vê e poucos compram
 >
 > E a margem paga mais um clique.
+
 > [!nao] Produto íntimo ou de saúde
 >
 > Mostrar o que a pessoa viu, num computador da família, é uma indiscrição séria.

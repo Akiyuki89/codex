@@ -107,6 +107,7 @@ doctl app dev build api
 > [!sim] Imagem pequena sobe rápido
 >
 > A documentação recomenda menos de 1 GiB e avisa que acima de 2 GiB os problemas são prováveis. O build em duas etapas, como o de cima, já corta a maior parte.
+
 > [!nao] Depender do banco no build
 >
 > Com [fontes confiáveis](/conceitos/conectar-ao-banco-na-digitalocean) ligadas, o build não consegue falar com o banco. Migração vai em uma [tarefa](/conceitos/jobs-e-workers-no-app-platform), não no `build_command`.

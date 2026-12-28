@@ -137,6 +137,7 @@ E guarde a **procedência**: que modelo, que versão, que pedido, que semente e 
 > [!sim] Monte um conjunto fixo de pedidos
 >
 > Cem pedidos do seu uso real, com alguns difíceis de propósito. Rode os mesmos em toda versão, com as mesmas sementes.
+
 > [!nao] Mostre só os melhores
 >
 > Escolher as quatro melhores de cem é uma prática comum e esconde o que o usuário vai receber. Se escolheu, diga quantas descartou.

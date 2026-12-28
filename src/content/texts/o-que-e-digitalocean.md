@@ -54,6 +54,7 @@ Um selo ao lado do nome diz o quanto dá para confiar nele:
 > [!sim] Quando ela brilha
 >
 > Sites, APIs, lojas, SaaS pequeno e médio, estudo e projetos em que uma equipe curta cuida de tudo.
+
 > [!nao] Quando olhar para outro lado
 >
 > Se você precisa de datacenter no Brasil, de dezenas de serviços muito específicos ou de permissões por recurso individual, leia a [comparação](/conceitos/digitalocean-ou-outra-nuvem) antes.

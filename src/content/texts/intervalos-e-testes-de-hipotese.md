@@ -119,6 +119,7 @@ Dividir o corte pelo número de testes se chama **correção de Bonferroni**. É
 > [!sim] Combine antes
 >
 > Escreva a pergunta, a métrica, o tamanho da amostra e o corte antes de olhar os dados.
+
 > [!nao] Espiar todo dia e parar quando ficar bom
 >
 > Cada olhada é mais uma chance de achar um falso positivo. Fixe a data do fim.

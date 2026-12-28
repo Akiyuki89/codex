@@ -58,6 +58,7 @@ A enquete recebeu 4.000 votos e a campanha trouxe 6 vendas: R$ 400 por venda. Os
 > [!sim] Como apoio a um momento
 >
 > Uma semana de evento, um lançamento, um jogo.
+
 > [!nao] Como único canal de vendas de uma loja pequena
 >
 > Há caminhos mais previsíveis, como [busca](/conceitos/search-ads) e [Meta](/conceitos/meta-ads).

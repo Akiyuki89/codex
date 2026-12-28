@@ -102,6 +102,7 @@ A entrada está em `event.req`, e a saída, em `event.res`.
 > [!nao] Não confie no IP nem no host
 >
 > Com um proxy na frente, `getRequestIP` devolve o endereço do proxy. Há a opção `xForwardedFor: true`, mas ela lê um cabeçalho que qualquer cliente pode inventar. Ligue só se o seu proxy **sobrescrever** esse cabeçalho.
+
 > [!nao] Nada do que chega é seguro
 >
 > Todo dado do pedido foi escrito por alguém de fora. Antes de usar, [valide](/conceitos/validacao-no-nuxt).

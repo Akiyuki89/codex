@@ -110,6 +110,7 @@ Os números calculados ficam em `$extras`, porque não são colunas da tabela. R
 > [!sim] Lista com relação
 >
 > Vai mostrar o nome do quarto em cada linha? `preload`. Só precisa do número? `withCount`.
+
 > [!nao] Preload de tudo
 >
 > Trazer cinco relações que a tela não usa também é lento, e ocupa memória.

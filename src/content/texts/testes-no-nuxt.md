@@ -107,6 +107,7 @@ it('lista os quartos e guarda a escolha', async () => {
 > [!sim] mountSuspended
 >
 > Monta o componente e espera o `await` do `setup`. O `mount` comum devolveria uma tela vazia.
+
 > [!sim] registerEndpoint
 >
 > Responde no lugar da API. O teste não depende de servidor nem de banco.
@@ -156,12 +157,15 @@ npx vitest run
 > [!sim] Regras
 >
 > Desconto, datas, permissões. São fáceis de testar e caras de errar.
+
 > [!sim] O que já quebrou
 >
 > Todo defeito corrigido ganha um teste.
+
 > [!nao] O próprio Nuxt
 >
 > Não teste se `NuxtLink` navega. Isso já é testado por quem o faz.
+
 > [!atencao] O ambiente nuxt demora a ligar
 >
 > São alguns segundos no começo. Por isso vale manter as regras em funções puras, no grupo `unit`. O caminho inteiro da pessoa fica para os testes [de ponta a ponta](/conceitos/testes-de-ponta-a-ponta-no-nuxt).

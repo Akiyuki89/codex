@@ -96,6 +96,7 @@ E há o custo fora da execução: uma cópia por tipo deixa a **compilação mai
 > [!sim] Escreva do jeito claro
 >
 > Use iteradores, tipos pequenos e funções curtas sem culpa. A versão clara costuma ser também a rápida.
+
 > [!nao] Trocar por laço “para garantir”
 >
 > Sem medir, a troca só piora a leitura. E o laço com índice ainda pode ser pior, porque confere o limite a cada acesso.

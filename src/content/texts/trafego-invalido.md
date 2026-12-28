@@ -93,6 +93,7 @@ O quarto item é o que mais muda o resultado. Se cada robô conta como conversã
 > [!sim] Verba alta em sites e aplicativos de terceiros
 >
 > A economia pode pagar a conta. Peça um teste.
+
 > [!nao] Verba pequena, só na busca
 >
 > Exclusões e um formulário protegido bastam.

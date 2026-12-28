@@ -55,6 +55,7 @@ Prefira o primeiro. No segundo, tire um [snapshot](/conceitos/snapshots-na-digit
 > [!sim] Combine três camadas
 >
 > Backup automático do Droplet, *dump* do banco enviado ao [Spaces](/conceitos/spaces) em outra região, e a receita do servidor no Git. Cada uma cobre o buraco da outra.
+
 > [!nao] Confiar sem testar
 >
 > Marque um dia por trimestre: crie um Droplet do último backup, entre, veja se o site abre, destrua. São vinte minutos e alguns centavos.

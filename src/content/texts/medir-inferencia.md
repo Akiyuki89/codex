@@ -147,6 +147,7 @@ A mesma máquina custa cinco vezes mais quando fica parada a maior parte do dia 
 > [!sim] Meça de fora
 >
 > O tempo que vale é o do cliente, com rede e fila. O cronômetro dentro do modelo não vê a espera na porta.
+
 > [!nao] Medir só a velocidade
 >
 > Um modelo quantizado que responde na metade do tempo e erra mais pode custar mais por resposta útil.

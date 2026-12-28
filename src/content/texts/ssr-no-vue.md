@@ -87,6 +87,7 @@ export const Comentarios = defineAsyncComponent({
 > [!sim] SSR ou páginas geradas no build
 >
 > Lojas, notícias, blogs, páginas que precisam ser achadas nos buscadores.
+
 > [!nao] SSR num painel interno
 >
 > Ninguém busca no Google a tela de estoque da empresa. A SPA é mais barata de manter.

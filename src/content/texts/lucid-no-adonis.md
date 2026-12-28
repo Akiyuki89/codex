@@ -100,6 +100,7 @@ O que muda na prática: o `rawQuery` no PostgreSQL devolve um objeto, e as linha
 > [!sim] SQLite de verdade
 >
 > Serve para aprender, para testes e para sistemas pequenos num servidor só.
+
 > [!nao] Quando sair dele
 >
 > Vários servidores ao mesmo tempo ou muita escrita simultânea pedem PostgreSQL ou MySQL.

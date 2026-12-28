@@ -100,9 +100,11 @@ Quem avisa o registro sobre um erro que o `@boundary` segurou é o método **`on
 > [!sim] Peças de fora ou frágeis
 >
 > Gráficos, mapas, um bloco montado com dados que você não controla.
+
 > [!nao] Em volta de tudo
 >
 > Um erro só trocaria a página inteira por uma frase. Vários disjuntores pequenos valem mais que um geral.
+
 > [!nao] No lugar de tratar
 >
 > Se você **sabe** que pode falhar, mostre a mensagem certa, com o próximo passo.

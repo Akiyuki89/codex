@@ -75,9 +75,11 @@ A troca vale para aquela aba e se perde ao recarregar. Para lembrar a escolha, u
 > [!sim] Compensa
 >
 > Você faz sites parecidos para clientes diferentes. Com uma [layer](/conceitos/layers-do-nuxt), cada cliente troca só o seu `app.config`.
+
 > [!atencao] Talvez não precise
 >
 > Em um site só, com três valores, um arquivo comum em `shared/utils` faz o mesmo serviço.
+
 > [!nao] Uma regra
 >
 > Se você pensou "só não posso deixar isso vazar", o lugar é o [runtimeConfig](/conceitos/runtime-config).

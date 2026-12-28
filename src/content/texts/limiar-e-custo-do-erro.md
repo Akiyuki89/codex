@@ -122,6 +122,7 @@ Os casos que ele passa são mesmo os mais **difíceis**. A abstenção tem um cu
 > [!sim] Peça os custos a quem paga
 >
 > Nem precisa ser exato. “Perder um cliente dói umas dez vezes mais que ligar à toa” já dá um corte: 1 ÷ 11, perto de 0,09.
+
 > [!nao] Escolher o corte no teste
 >
 > O corte é uma decisão, como qualquer hiperparâmetro. Escolhido no teste, o custo informado sai bonito demais.

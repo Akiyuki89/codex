@@ -15,6 +15,7 @@ audiodescricao-vuejs
 > [!nao] Uma div clicável
 >
 > `<div @click="abrir">` não recebe foco, não responde ao Enter e o leitor de tela não diz que é um botão.
+
 > [!sim] Um botão
 >
 > `<button type="button" @click="abrir">` traz tudo isso pronto. Mude a aparência no CSS.

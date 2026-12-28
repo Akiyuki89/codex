@@ -150,6 +150,7 @@ Se você tirar as curvas (os `ReLU`), o autoencoder aprende praticamente a mesma
 > [!sim] Pinte o mapa com o que você já sabe
 >
 > Cor por plano, por data, por fonte do arquivo. Se os grupos do mapa seguem a **fonte**, você descobriu um defeito de coleta, e não um segmento.
+
 > [!nao] Agrupar em cima do t-SNE
 >
 > Ele separa até o que não tem grupo. Rode a clusterização nos dados, ou no PCA, e use o mapa só para mostrar.

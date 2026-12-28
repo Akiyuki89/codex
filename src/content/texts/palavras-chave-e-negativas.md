@@ -80,9 +80,11 @@ Guarde as que valem para tudo numa **lista compartilhada** e aplique em todas as
 > [!sim] Exata e frase
 >
 > Verba pequena, conta nova, mercado caro.
+
 > [!sim] Ampla
 >
 > Conta com medição certa, muitas vendas e lance automático.
+
 > [!nao] Bloquear por antipatia
 >
 > “Barato” parece ruim, e às vezes compra muito. Olhe os números antes.

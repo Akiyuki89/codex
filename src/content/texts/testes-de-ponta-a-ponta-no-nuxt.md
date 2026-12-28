@@ -128,6 +128,7 @@ npx playwright test
 > [!sim] waitUntil: 'hydration'
 >
 > A página aparece antes de responder a cliques. Um robô é rápido demais: ele clicaria no botão ainda "morto". Essa opção espera o Vue [assumir a página](/conceitos/hidratacao-no-nuxt).
+
 > [!sim] getByRole e getByLabel
 >
 > Procuram como uma pessoa procura, pelo nome visível. O teste não quebra se uma classe CSS mudar.

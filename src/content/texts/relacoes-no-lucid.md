@@ -112,6 +112,7 @@ O `hasManyThrough` atravessa uma tabela. “As avaliações de todos os quartos 
 > [!sim] Declare os dois lados
 >
 > Mesmo que hoje você só use um. Custa duas linhas, e a consulta de amanhã sai natural.
+
 > [!nao] Apagar em cascata sem pensar
 >
 > `onDelete('CASCADE')` apaga os filhos junto com o pai. Bom para itens de um pedido. Perigoso para reservas, que são histórico.

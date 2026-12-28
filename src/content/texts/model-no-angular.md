@@ -80,9 +80,11 @@ A segunda serve quando o pai quer **conferir** antes de aceitar.
 > [!sim] Componentes que editam um valor
 >
 > Seletor de quantidade, estrelas de avaliação, interruptor, abas em que o pai controla qual está aberta.
+
 > [!nao] Dado que o filho só mostra
 >
 > Use [input](/conceitos/input-no-angular). Quanto menos lugares podem trocar um valor, mais fácil é descobrir quem o trocou.
+
 > [!nao] Uma ação
 >
 > “Salvar” e “excluir” são avisos, e não valores. Use [output](/conceitos/output-no-angular).

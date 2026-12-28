@@ -148,6 +148,7 @@ O primeiro número é fantasia, por dois motivos: há cópias aproximadas dos do
 > [!sim] Avalie na proporção real
 >
 > O treino pode ser temperado. A validação e o teste, nunca: ela é o gramado de verdade.
+
 > [!nao] Usar SMOTE com texto ou categorias
 >
 > “O meio do caminho” entre dois planos ou duas palavras não existe. Há variantes, como o `SMOTENC`, e o resultado precisa ser conferido.

@@ -76,6 +76,7 @@ Repare que o teste usa o `routes` de verdade. Ele confere, de uma vez, o caminho
 > [!sim] Testar o destino
 >
 > “Quem não entrou cai no login, e volta para onde ia.” É a regra que importa.
+
 > [!nao] Chamar `logadoGuard()` à mão com objetos inventados
 >
 > Você testa a função, mas não descobre que alguém esqueceu de pô-la na rota.

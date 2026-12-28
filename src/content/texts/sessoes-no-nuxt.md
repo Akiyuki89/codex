@@ -101,6 +101,7 @@ A duração vai nas opções, em segundos: `useSession(event, { maxAge: 60 * 60 
 > [!sim] Guarde
 >
 > O id da pessoa, o nome para mostrar, o papel (`hospede` ou `equipe`).
+
 > [!nao] Não guarde
 >
 > Senha, foto, lista de reservas. O cookie tem limite de 4 KB e vai em **cada** pedido.

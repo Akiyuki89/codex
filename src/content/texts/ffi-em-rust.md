@@ -126,6 +126,7 @@ Para um projeto de verdade, há crates que cuidam dos tipos e dos erros:
 > [!sim] Boa hora
 >
 > Usar uma biblioteca madura em C, ou trocar por Rust só a parte pesada de um projeto em outra linguagem.
+
 > [!nao] Antes de escrever
 >
 > Procure no `crates.io`. As crates com nome terminado em `-sys` são pontes prontas, e quase sempre há outra, segura, por cima.

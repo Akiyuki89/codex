@@ -80,6 +80,7 @@ onErrorCaptured((e) => {
 > [!nao] Um depois do outro
 >
 > `const a = await buscarA()` e na linha seguinte `const b = await buscarB()`: a segunda só parte quando a primeira chega.
+
 > [!sim] Juntos
 >
 > `const [a, b] = await Promise.all([buscarA(), buscarB()])`. Veja [promises](/conceitos/promises-e-async-await).

@@ -98,6 +98,7 @@ Quando a prop `id` muda, a busca é refeita sozinha: a função leu `id`, e o `w
 > [!nao] useBusca(endereco)
 >
 > Prende tudo a um GET com JSON. Na primeira exceção, chegam as opções: `metodo`, `corpo`, `cabecalhos`…
+
 > [!sim] useBusca(funcao)
 >
 > Serve para `fetch`, para um cliente gerado, para duas chamadas juntas. E os tipos vêm da própria função.

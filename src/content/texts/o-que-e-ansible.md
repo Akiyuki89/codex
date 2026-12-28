@@ -89,6 +89,7 @@ No push, você vê o resultado na hora e escolhe a ordem das visitas. Em troca, 
 > [!sim] Bom para
 >
 > Servidores Linux e Windows, equipamentos de rede, tarefas repetidas e qualquer coisa que hoje mora num documento de “passo a passo”.
+
 > [!nao] Pense duas vezes
 >
 > Para **criar** a nuvem inteira, com rede e máquinas, o [Terraform](/conceitos/ansible-ou-terraform) leva vantagem. E quem só usa contêineres num [Kubernetes](/conceitos/o-que-e-kubernetes) pronto quase não configura servidor.

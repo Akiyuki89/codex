@@ -81,6 +81,7 @@ export async function cardapio(buscarNoBanco) {
 > [!sim] Um para cache, outro para fila
 >
 > O cache precisa poder apagar; a fila não pode perder nada. No mesmo Valkey, uma regra estraga a outra.
+
 > [!nao] Único lugar do dado
 >
 > Pedido e pagamento moram no banco. Se o Valkey reiniciar vazio, o site deve ficar mais lento, e não quebrado.

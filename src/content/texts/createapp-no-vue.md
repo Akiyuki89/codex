@@ -86,6 +86,7 @@ Chamar `mount` antes de `use`. A tela é desenhada na hora do `mount`, e nesse m
 > [!nao] Ordem errada
 >
 > `app.mount('#app')` e só depois `app.use(router)`.
+
 > [!sim] Ordem certa
 >
 > Instale tudo e deixe o `mount` na **última linha**.

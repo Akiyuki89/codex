@@ -88,6 +88,7 @@ Se o banco mostra 100 pedidos e o painel mostra 40, quem quebrou foi a medição
 > [!sim] Toda vez que o resultado mudar
 >
 > E também quando melhorar. Um salto sem explicação pode ser venda contada em dobro.
+
 > [!nao] Com poucos dias de campanha
 >
 > Dez cliques não têm padrão. Espere o volume combinado em [continuar, ajustar ou cortar](/conceitos/continuar-ajustar-ou-cortar).

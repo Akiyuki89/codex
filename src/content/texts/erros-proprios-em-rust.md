@@ -128,6 +128,7 @@ Erro: a porta não é um número válido
 > [!sim] Uma por decisão
 >
 > Crie uma variante quando quem chama faria algo **diferente**: tentar de novo, pedir login, mostrar o campo errado.
+
 > [!nao] Uma por linha de código
 >
 > Vinte variantes que recebem sempre o mesmo tratamento são ruído. Junte.

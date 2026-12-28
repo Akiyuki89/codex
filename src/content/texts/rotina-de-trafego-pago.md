@@ -97,6 +97,7 @@ Note a ordem: primeiro **somar**, depois **dividir**. Tirar a média dos CPAs de
 > [!sim] Mudança em dia marcado
 >
 > Junte as ideias da semana, altere uma e anote a data na planilha.
+
 > [!nao] Reagir a cada hora
 >
 > Às dez da manhã, a campanha “não vendeu nada”. Às onze da noite, foi o melhor dia do mês.

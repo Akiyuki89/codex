@@ -243,6 +243,7 @@ rede.load_state_dict(torch.load("melhor.pt", weights_only=True))
 > [!sim] Copie o roteiro, e não o resultado
 >
 > Troque a coluna, a métrica e a separação pelas do seu problema. A divisão por data deste exemplo só serve se o seu modelo prevê o futuro.
+
 > [!atencao] `eval` e `inference_mode` fazem coisas diferentes
 >
 > O primeiro muda o comportamento de dropout e BatchNorm. O segundo para de gravar as contas. Na validação, você precisa dos **dois**. Esquecer o `eval` não dá erro, só notas que mudam a cada rodada.

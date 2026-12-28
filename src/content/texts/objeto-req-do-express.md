@@ -115,6 +115,7 @@ curl http://localhost:3000/cabecalhos -H 'Accept: application/json'
 > [!nao] Confiar no que o cliente escreve
 >
 > `X-Usuario: diretora`, `?admin=true` e `"papel":"admin"` são só texto que alguém digitou. Quem usa `curl` manda o que quiser.
+
 > [!sim] Conferir
 >
 > A identidade vem de uma [sessão](/conceitos/sessoes-no-express) ou de um [token assinado](/conceitos/jwt-no-express). O resto passa pela [validação](/conceitos/validacao-no-express).

@@ -28,6 +28,7 @@ Não informamos o `id`: o banco deu o próximo número.
 > [!sim] Sempre liste as colunas
 >
 > `INSERT INTO produtos (nome, preco) VALUES (...)`. Funciona mesmo que alguém crie uma coluna nova amanhã.
+
 > [!nao] Confiar na posição
 >
 > `INSERT INTO produtos VALUES (...)`. Uma coluna a mais na tabela e o preço vai parar no estoque.

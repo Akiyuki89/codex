@@ -119,6 +119,7 @@ As saídas: tirar pistas inúteis ou comprimir com [PCA](/conceitos/pca).
 > [!sim] Mostre os vizinhos
 >
 > “Esta conta está em risco porque se parece com estas cinco, e quatro foram embora.” Poucos modelos se explicam tão bem.
+
 > [!nao] Usar com pistas categóricas viradas em número
 >
 > “Plano 3” não está a duas ruas do “plano 1”. Use one-hot ou uma distância própria para categorias.

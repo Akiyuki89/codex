@@ -93,6 +93,7 @@ O pedido foi devolvido? Emita um `refund` com o **mesmo número de pedido**. Que
 > [!sim] Um dicionário de eventos
 >
 > Uma página com nome, momento, campos e dono de cada um. Todos os times consultam a mesma.
+
 > [!nao] Um evento para cada clique
 >
 > Cem eventos sem dono viram ruído. Comece com cinco: ver produto, carrinho, início do pagamento, compra e reembolso.

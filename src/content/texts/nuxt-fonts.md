@@ -99,6 +99,7 @@ Declare no tema, e o módulo também encontra:
 > [!nao] Fonte não encontrada
 >
 > O módulo só lê CSS. Uma fonte escrita em `style=""` ou definida por JavaScript passa despercebida. Declare em um arquivo de estilo.
+
 > [!nao] Duas famílias bastam
 >
 > Uma para títulos, outra para texto. A terceira custa mais tempo de espera do que acrescenta.

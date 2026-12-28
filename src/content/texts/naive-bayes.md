@@ -123,6 +123,7 @@ E a palavra que **nunca** apareceu no treino, em tema nenhum? O `CountVectorizer
 > [!sim] Use como primeira referência em texto
 >
 > Treina em milissegundos, aceita milhares de colunas e aprende em pedaços, com `partial_fit`.
+
 > [!nao] Usar GaussianNB em contagens de palavras
 >
 > A maioria das palavras vale zero, e isso não tem nada de curva de sino. Para contagens, é `MultinomialNB`.

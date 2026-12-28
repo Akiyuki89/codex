@@ -45,9 +45,11 @@ Mesmo no caso certo, existe uma conta:
 > [!nao] “Não dá para usar recurso nativo”
 >
 > Dá. Há bibliotecas para quase tudo, e o que faltar vira um módulo seu, escrito em Kotlin e Swift, dentro do mesmo projeto.
+
 > [!nao] “É lento”
 >
 > Uma tela comum roda na mesma cadência da nativa. Quando trava, a causa costuma ser uma lista sem cuidado ou uma conta pesada na hora errada.
+
 > [!nao] “É só para protótipo”
 >
 > O Expo monta aplicativos completos para as duas lojas, com código nativo próprio se precisar.
@@ -66,6 +68,7 @@ Painel da organização da feira: site
 > [!sim] Isole a parte especial
 >
 > Escreva um módulo nativo com uma função clara, `lerPeso()`, e deixe o resto em React Native.
+
 > [!nao] Jogar tudo fora por causa de uma tela
 >
 > Trocar a tecnologia de trinta telas para acertar uma raramente compensa.

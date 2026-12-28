@@ -137,6 +137,7 @@ Ordena contas para ligação. NÃO usar para bloqueio ou preço. | {'revisar_em'
 > [!sim] Teste o pacote depois de carregar
 >
 > Salve, carregue em outro processo e compare algumas previsões. Muita coisa funciona só na sessão em que foi treinada.
+
 > [!nao] Mandar o arquivo do modelo pelo chat
 >
 > Sem versão, sem ficha e sem dono, ele vai parar em produção, e ninguém saberá de onde veio.

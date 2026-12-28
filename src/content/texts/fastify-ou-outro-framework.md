@@ -107,6 +107,7 @@ O Fastify publica medições próprias em que aparece entre os primeiros. Elas m
 > [!sim] Bons motivos para o Fastify
 >
 > Você quer schema como contrato, documentação gerada a partir dele, plugins que não se atropelam e testes que não abrem porta.
+
 > [!nao] Motivos fracos
 >
 > “Tem o número maior no gráfico” e “é mais moderno”. Trocar de framework custa tempo, e o time precisa ganhar algo com isso.

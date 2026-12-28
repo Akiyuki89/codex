@@ -109,12 +109,15 @@ Digitou “gat”, e o servidor demorou. Digitou “gato”, e respondeu rápido
 > [!sim] Mostrar que está buscando
 >
 > Um aviso discreto, com `pets.isLoading()`.
+
 > [!sim] Dizer quando não achou nada
 >
 > “Nenhum pet com esse nome” é diferente de uma tela vazia.
+
 > [!nao] Travar o campo durante a busca
 >
 > A pessoa perde o que estava digitando.
+
 > [!nao] Esperar um segundo inteiro
 >
 > A tela parece quebrada. Comece por 300 ms e ajuste.

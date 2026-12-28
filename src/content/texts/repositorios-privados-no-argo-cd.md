@@ -104,6 +104,7 @@ A GitHub App usa os campos `githubAppID`, `githubAppInstallationID` e `githubApp
 > [!sim] Uma credencial de máquina, só de leitura, com validade
 >
 > Quando uma pessoa sai da empresa, os deploys continuam. E, se a chave vazar, ninguém consegue empurrar código com ela.
+
 > [!nao] O token pessoal do líder
 >
 > Ele costuma abrir **todos** os repositórios da pessoa, inclusive para escrita. No dia em que a conta for encerrada, tudo vira `Unknown`.

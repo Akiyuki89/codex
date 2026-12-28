@@ -79,9 +79,11 @@ O **CAC por canal** tenta separar Google, Meta e indicação. Ajuda a distribuir
 > [!sim] CPA
 >
 > No dia a dia, para comparar anúncios e campanhas da mesma conta.
+
 > [!sim] CAC
 >
 > Uma vez por mês, para saber se o negócio aguenta crescer desse jeito.
+
 > [!nao] CPA de contato no lugar do CAC
 >
 > Um contato ainda não é um cliente. Chamar os R$ 20 do cadastro de “custo de aquisição” esconde os 80% que não compraram.

@@ -86,6 +86,7 @@ Em 27/12/2026: US$ 0,022 por vCPU e US$ 0,0085 por GiB de memória, por hora **r
 > [!sim] Começar já aquecida
 >
 > Um **checkpoint** guarda memória e disco. Prepare uma MicroVM com tudo carregado, tire o checkpoint e crie as próximas a partir dele.
+
 > [!nao] Site que recebe visitas o dia todo
 >
 > Se ela nunca pausa, o preço por hora passa o de um serviço no [App Platform](/conceitos/app-platform). A graça está em ficar parada.

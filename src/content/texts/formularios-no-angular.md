@@ -97,12 +97,15 @@ export class Recado {
 > [!sim] Projeto novo, na versão 22 ou mais
 >
 > [Signal Forms](/conceitos/signal-forms).
+
 > [!sim] Projeto que já usa formulários reativos
 >
 > Continue com [eles](/conceitos/formularios-reativos-no-angular). São estáveis, e a documentação os trata como boa escolha. As telas novas podem usar Signal Forms: os dois convivem.
+
 > [!sim] Dois ou três campos num projeto antigo
 >
 > [Por template](/conceitos/formularios-por-template-no-angular) resolve.
+
 > [!nao] Reescrever tudo de uma vez
 >
 > Um formulário que funciona não precisa mudar de sistema. Migre quando for mexer nele por outro motivo.

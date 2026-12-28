@@ -65,6 +65,7 @@ A cobrança é por segundo. Site estático é gratuito em até **três apps** e 
 > [!sim] Boa primeira escolha
 >
 > Site, API ou painel em uma linguagem comum, com uma pessoa ou um time pequeno cuidando. O tempo que você não gasta com servidor vale mais que a diferença de preço.
+
 > [!nao] Salvar upload no disco do app
 >
 > O disco local tem no máximo 4 GiB e volta ao zero em cada publicação. Foto e PDF vão para o [Spaces](/conceitos/spaces); dado vai para o banco.

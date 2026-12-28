@@ -17,6 +17,7 @@ Em 27 de dezembro de 2026, a versão estável é a **3.5**, sem o Vapor. Ele vem
 > [!nao] Produção já
 >
 > Use a 3.5 no que vai ao ar.
+
 > [!sim] Experimentar
 >
 > Crie um projeto à parte com `npm install vue@rc` e veja como o seu tipo de tela se comporta.

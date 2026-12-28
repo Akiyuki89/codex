@@ -98,6 +98,7 @@ Um único executável com a API e as páginas. Publicar é copiar um arquivo.
 > [!sim] Combina com
 >
 > [Modelos HTML](/conceitos/html-template-no-go), [migrações](/conceitos/migracoes-no-go) do banco, telas de administração, textos de ajuda e a lista de fusos.
+
 > [!nao] Não combina com
 >
 > Vídeos grandes, arquivos que mudam sem uma nova versão, e **segredos**: qualquer pessoa com o executável consegue ler o que há dentro.

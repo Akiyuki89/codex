@@ -78,6 +78,7 @@ Se o valor for `null` ou `undefined`, o atributo é **removido**. No exemplo, `d
 > [!sim] Colchetes
 >
 > Booleanos, números, listas, objetos e endereços inteiros.
+
 > [!nao] Os dois juntos
 >
 > `[src]="{{ foto() }}"` não monta. Escolha um.

@@ -93,6 +93,7 @@ O resultado vai para `dist/clinica/browser`: um `index.html`, o CSS e o JavaScri
 > [!sim] Use a CLI sempre
 >
 > Ela acerta a combinação de versões do Angular, do TypeScript e da montagem.
+
 > [!nao] Montar na mão
 >
 > Instalar os pacotes um a um dá trabalho e costuma terminar em versões que não se entendem.

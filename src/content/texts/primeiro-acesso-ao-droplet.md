@@ -93,6 +93,7 @@ Cada linha é um programa esperando conexão. Banco de dados em `0.0.0.0` está 
 > [!sim] Fez à mão uma vez? Escreva
 >
 > Passe estes passos para o [cloud-init](/conceitos/cloud-init-na-digitalocean) ou para o [Ansible](/conceitos/hardening-com-ansible). O segundo servidor leva um minuto, e fica igual.
+
 > [!nao] `ufw` com Docker, achando que protege
 >
 > O Docker escreve as próprias regras e publica portas **por cima** do `ufw`. O Cloud Firewall não sofre disso, porque está fora da máquina.

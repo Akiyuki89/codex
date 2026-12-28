@@ -70,6 +70,7 @@ A página guardada serve a **todos**. Por isso, numa rota com `swr`, o Nuxt mont
 > [!nao] swr na página da conta
 >
 > O nome da pessoa não aparece, ou aparece só depois. Páginas pessoais ficam sem regra de cache.
+
 > [!sim] Miolo pessoal em página pública
 >
 > Guarde a página inteira e busque o nome do visitante só no navegador, com `useFetch` e `server: false`.

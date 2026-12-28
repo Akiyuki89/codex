@@ -66,6 +66,7 @@ Se uma decisão automática negar algo importante a alguém, a LGPD garante o di
 > [!sim] Saúde, crédito, emprego, moradia, educação infantil
 >
 > Peça revisão jurídica antes. O roteiro está em [compliance publicitário](/conceitos/compliance-publicitario).
+
 > [!nao] “Todo mundo faz”
 >
 > Não é análise de risco.

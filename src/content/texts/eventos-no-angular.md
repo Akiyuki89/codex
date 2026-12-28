@@ -89,6 +89,7 @@ Para escutar algo fora do elemento, como o Esc em qualquer lugar da página, use
 > [!sim] O que faz
 >
 > `(click)="agendarConsulta()"`. Quem lê o HTML já entende.
+
 > [!nao] O que aconteceu
 >
 > `(click)="handleClick()"` ou `(click)="onClick()"`. O clique já está escrito ao lado.

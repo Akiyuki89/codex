@@ -60,6 +60,7 @@ ORDER BY total DESC;
 > [!sim] Jogue fora cedo
 >
 > `WHERE setor = 'Vendas'` descarta antes de agrupar. O banco trabalha com menos linhas.
+
 > [!nao] Jogar fora tarde
 >
 > `HAVING setor = 'Vendas'` funciona, mas agrupa **todos** os setores para depois descartar quase tudo.

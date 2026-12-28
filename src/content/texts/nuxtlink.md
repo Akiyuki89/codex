@@ -146,6 +146,7 @@ O **`<NuxtLoadingIndicator />`**, posto no `app.vue`, mostra uma barrinha no top
 > [!sim] NuxtLink
 >
 > Tudo em que a pessoa clica **para ir** a algum lugar.
+
 > [!nao] Botão com navigateTo no lugar de link
 >
 > Quem usa leitor de tela não sabe que aquilo leva a outra página, e abrir em nova aba deixa de funcionar.

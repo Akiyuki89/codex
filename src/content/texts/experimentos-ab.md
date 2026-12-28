@@ -124,6 +124,7 @@ Quem espia todo dia dá à sorte vinte chances de enganar. O alarme falso saltou
 > [!sim] Confira a divisão primeiro
 >
 > Pediu metade e metade, e vieram 5.300 e 4.700? Há um defeito no sorteio ou no registro. Conserte antes de ler qualquer resultado.
+
 > [!nao] Troque a métrica depois de ver os números
 >
 > Procurar entre trinta gráficos aquele que deu certo é espiar com outro nome.

@@ -59,6 +59,7 @@ Uma viagem ao banco no lugar de uma por item: adeus, [consultas N+1](/conceitos/
 > [!sim] JSON
 >
 > Características que variam, a resposta crua de outro sistema, preferências do usuário.
+
 > [!nao] JSON
 >
 > Preço, status, datas, o id de outra tabela. Dentro do JSON não há chave estrangeira, e o tipo não é conferido.

@@ -149,6 +149,7 @@ As faixas se **misturam**. Nenhum corte recusa todas as sem resposta e mantém t
 > [!sim] Ofereça o próximo passo
 >
 > “Não encontrei a regra para compras internacionais. Achei a de compras nacionais: quer ver?” Uma recusa boa ainda ajuda.
+
 > [!nao] Pedir “não invente” e confiar
 >
 > A instrução ajuda e não garante. O que garante a referência é o código que confere.

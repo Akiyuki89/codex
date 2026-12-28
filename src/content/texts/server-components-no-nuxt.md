@@ -95,6 +95,7 @@ Só o código do botão vai para o navegador.
 > [!sim] Bom para
 >
 > Texto em Markdown, código colorido, tabela grande, rodapé com dados do CMS. Conteúdo que não reage e depende de uma biblioteca pesada.
+
 > [!nao] Ruim para
 >
 > Qualquer coisa com clique, e páginas a que se chega navegando: cada ilha vira um pedido a mais na troca de página.

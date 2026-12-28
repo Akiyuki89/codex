@@ -109,6 +109,7 @@ Use o Terraform se o resto da infraestrutura já está nele. Escolha **um** dono
 > [!sim] Baixe antes de editar
 >
 > Alguém pode ter mudado algo pelo painel. Rode `doctl apps spec get` e compare com o arquivo do Git antes de enviar.
+
 > [!nao] Segredo em texto no arquivo
 >
 > O app spec vai para o Git. Senha escrita em `value` fica no histórico para sempre. Veja como guardar em [variáveis](/conceitos/variaveis-no-app-platform).

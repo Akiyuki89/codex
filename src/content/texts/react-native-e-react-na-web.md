@@ -88,6 +88,7 @@ E uma preocupação some: não existe **CORS** (a trava do navegador contra pedi
 > [!sim] Compartilhe a lógica
 >
 > Cálculos, validações e conversa com o servidor cabem em arquivos sem nada de tela, e servem ao site e ao aplicativo.
+
 > [!nao] Forçar a mesma tela nos dois
 >
 > Dá para rodar React Native no navegador, com o `react-native-web`. Mas uma tela larga com mouse pede outro desenho. Repita o componente quando o uso for diferente.

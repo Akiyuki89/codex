@@ -91,6 +91,7 @@ Quando uma página é montada no servidor e usa `useFetch('/api/ola')`, o Nitro 
 > [!sim] Sim
 >
 > Para o site e o que ele precisa: formulários, painel, login, integração com pagamento, leitura de banco.
+
 > [!nao] Pense melhor
 >
 > Se vários aplicativos usam a mesma API, se há processamento pesado ou uma equipe só de back-end. Aí um serviço separado, em [NestJS](/tecnologias/nestjs) ou [Go](/tecnologias/go), facilita. O Nitro ainda serve de intermediário entre o site e ele.

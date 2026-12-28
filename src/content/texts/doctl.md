@@ -96,6 +96,7 @@ doctl compute droplet list --output json | jq -r '.[].name'
 > [!sim] `--wait` em quem demora
 >
 > Criar um Droplet leva alguns segundos. Com `--wait`, o comando só termina quando ele está pronto, e a próxima linha do script não tropeça.
+
 > [!nao] `--force` no automático
 >
 > Ele pula a pergunta “tem certeza?”. Num script com a variável vazia ou o contexto errado, é assim que se apaga produção.

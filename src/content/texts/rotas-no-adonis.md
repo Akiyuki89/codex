@@ -126,6 +126,7 @@ O endereço existe, mas não com `DELETE`. Para o Adonis, isso também é um **4
 > [!sim] Endereços
 >
 > Use substantivo no plural e letras minúsculas: `/quartos`, `/reservas`. O método já diz a ação.
+
 > [!nao] Evite
 >
 > `/criarQuarto` e `/deletarQuarto`. São dois endereços para a mesma coisa.

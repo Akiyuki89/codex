@@ -136,6 +136,7 @@ npx tsc --noEmit
 > [!sim] Rode o `tsc` no servidor de integração
 >
 > Junto com os testes, a cada mudança enviada. Senão, o erro que só o seu colega viu no editor dele chega à loja.
+
 > [!nao] Resolver com `any`
 >
 > Ele tampa o buraco do brinquedo: tudo entra, e nada é conferido. Para um dado de forma desconhecida, use `unknown` e confira o formato.

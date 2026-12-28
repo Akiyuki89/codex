@@ -88,6 +88,7 @@ Na Meta, a automação já procura gente parecida sem você pedir, e um público
 > [!sim] Teste quando a semente é muito boa
 >
 > Compare com o público amplo, na mesma verba.
+
 > [!nao] Dez semelhantes quase iguais
 >
 > 1%, 2% e 3% da mesma lista disputam as mesmas pessoas.

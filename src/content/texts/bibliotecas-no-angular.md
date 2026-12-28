@@ -125,6 +125,7 @@ Publica-se a pasta **`dist`**, e não o código-fonte. Para uso interno, configu
 > [!sim] Três aplicações com o mesmo visual
 >
 > Uma correção chega às três.
+
 > [!nao] Uma aplicação só
 >
 > Uma pasta `comum` faz o mesmo, sem versão, sem publicação e sem espera.

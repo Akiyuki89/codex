@@ -145,6 +145,7 @@ Prever a razão ganhou de prever o valor, porque a árvore não precisa mais inv
 > [!sim] Comece pelo sazonal ingênuo e anote o erro
 >
 > É a frase que segura qualquer reunião: “o modelo erra 18, e copiar a semana passada erra 73”. Sem ela, 18 não quer dizer nada.
+
 > [!nao] Usar o clima de amanhã no treino
 >
 > No histórico, você tem o clima **que fez**. Na hora de prever, terá só a **previsão** do tempo. Treine com o que estará disponível de verdade.

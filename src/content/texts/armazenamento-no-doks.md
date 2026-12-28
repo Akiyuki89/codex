@@ -97,6 +97,7 @@ Só aumenta. Pode levar alguns minutos, e às vezes é preciso reiniciar o cont�
 > [!sim] Snapshot antes de mexer
 >
 > O DOKS aceita `VolumeSnapshot`, que vira um [snapshot](/conceitos/snapshots-na-digitalocean) do volume. Tire um antes de atualizar um programa com dados.
+
 > [!nao] Três réplicas, um disco
 >
 > Um Deployment com três cópias e um PVC `ReadWriteOnce` deixa duas esperando quando caem em outro nó. Use StatefulSet, que dá um disco a cada cópia, ou NFS.

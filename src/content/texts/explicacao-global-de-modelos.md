@@ -170,6 +170,7 @@ Separadas, cada uma parece valer pouco. Juntas, valem **0,216**, bem mais que a 
 > [!sim] Ponha uma pista sorteada no meio
 >
 > É a régua do “não serve para nada”. Quem ficar no nível dela não merece explicação.
+
 > [!nao] Trocar “o modelo usa” por “causa”
 >
 > O modelo usa “visitou a página de cancelamento” para prever cancelamento. Esconder a página não segura ninguém. Para causa, existem os [métodos causais](/conceitos/metodos-causais).

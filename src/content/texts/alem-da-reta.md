@@ -128,6 +128,7 @@ A linha do percentil 90 se **afasta** da mediana conforme a fila cresce, porque 
 > [!sim] Comece com poucos nós
 >
 > De 4 a 8 bastam para quase tudo. Escolha o número por validação, como qualquer configuração.
+
 > [!nao] Polinômio de grau alto
 >
 > Ele passa perto dos pontos do meio e dispara nas pontas. Se a curva precisa de tantas dobras, use spline.

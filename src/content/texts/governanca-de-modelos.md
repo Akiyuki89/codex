@@ -166,6 +166,7 @@ Atenção: mudar o apelido não troca o modelo que já está na memória do serv
 > [!sim] Ensaie a volta
 >
 > Faça um rollback de verdade, num dia calmo, com o relógio na mão. O número que importa é quanto tempo leva, e quem sabe fazer às três da manhã.
+
 > [!nao] Apagar a versão antiga para economizar
 >
 > Ela é o seu plano B. Guarde ao menos as duas últimas que funcionaram, com tudo de que precisam para rodar.

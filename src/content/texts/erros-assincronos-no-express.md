@@ -79,6 +79,7 @@ O Node encerra o programa quando uma promessa falha e ninguém cuida. Todos os o
 > [!sim] Espere
 >
 > `await buscarLivro(id)` quando a resposta depende do resultado.
+
 > [!sim] Ou cuide
 >
 > `buscarLivro(id).catch((erro) => log.error(erro))` quando ela pode seguir sozinha. Para trabalho importante, use uma [fila](/conceitos/tarefas-em-segundo-plano-no-express).

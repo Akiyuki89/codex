@@ -112,6 +112,7 @@ Aqui, conhecíamos as regras do jogo. Quase nunca é assim. Os [algoritmos de re
 > [!sim] Escreva o MDP no papel antes do código
 >
 > Estado, ações, recompensa, quando acaba. Se você não consegue preencher a tabela, o problema ainda não é de reforço.
+
 > [!nao] Use reforço para uma decisão isolada
 >
 > Se a ação de hoje não muda o estado de amanhã, um classificador com [limiar de custo](/conceitos/limiar-e-custo-do-erro) ou um teste A/B resolve com muito menos trabalho.

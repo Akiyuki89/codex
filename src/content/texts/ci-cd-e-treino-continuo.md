@@ -150,6 +150,7 @@ O gatilho manda **treinar**, e não **publicar**. O novo modelo ainda precisa ve
 > [!sim] Comece com o botão
 >
 > Um treino disparado à mão, que roda sozinho do começo ao fim, já resolve quase tudo. Automatize o gatilho depois de confiar no resto.
+
 > [!nao] Treinar todo dia porque dá
 >
 > Cada treino é uma chance de publicar um lote ruim, e gasta máquina e atenção. Se o desafiante quase nunca vence, espace mais.

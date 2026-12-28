@@ -105,6 +105,7 @@ Sem ninguém logado, toda regra responde não. Para uma regra que vale também p
 > [!sim] Muitas regras da mesma coisa
 >
 > Ver, editar, cancelar, avaliar uma reserva: passe para uma [policy](/conceitos/policies-do-adonis).
+
 > [!nao] Só esconder o botão
 >
 > A tela sem o botão “Apagar” ajuda a pessoa certa. A pessoa errada chama a rota direto. Confira nos dois lugares.

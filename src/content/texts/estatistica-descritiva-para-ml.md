@@ -117,6 +117,7 @@ com 1 ponto longe: 0.7 | Spearman: 0.16
 > [!sim] Mostre o trio
 >
 > Centro, espalhamento e **quantidade** de casos. “Mediana de 148 ms, IQR de 100, em 4.960 pedidos” diz muito mais que “média de 170”.
+
 > [!nao] Ler correlação como causa
 >
 > A venda de sorvete e a de ventilador sobem juntas. Nenhuma causa a outra: é o verão. O assunto tem um módulo inteiro em [inferência causal](/conceitos/inferencia-causal).

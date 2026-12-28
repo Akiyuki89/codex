@@ -73,6 +73,7 @@ Ao ativar a 2, só as linhas **1 e 2** redesenham. Se cada linha recebesse `:ati
 > [!nao] Função no template
 >
 > `{{ filtrar(plantas) }}` roda a cada redesenho, por qualquer motivo.
+
 > [!sim] Computed
 >
 > `filtradas` só refaz a conta quando `plantas` ou o filtro mudam. Veja [computed](/conceitos/computed-no-vue).

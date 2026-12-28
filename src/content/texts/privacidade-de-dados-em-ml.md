@@ -192,6 +192,7 @@ E as cópias de segurança? Elas voltam. Guarde uma lista de exclusões e **reap
 > [!sim] Teste a exclusão como se fosse funcionalidade
 >
 > Crie uma pessoa inventada, espalhe os dados dela, apague e procure em todos os lugares. Automatize e rode toda semana.
+
 > [!nao] Copiar a produção para o notebook
 >
 > A planilha “só para testar” é uma cópia fora da lista. Use dados sintéticos ou já cobertos.

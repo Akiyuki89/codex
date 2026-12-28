@@ -120,6 +120,7 @@ Duas ideias trabalham juntas:
 > [!nao] pool.query dentro da transação
 >
 > O `BEGIN` foi em uma conexão, e o `pool.query` pega **outra**, que não sabe de transação nenhuma. A mudança escapa do `ROLLBACK`. Lá dentro, use sempre o `cliente`.
+
 > [!nao] Esquecer o release
 >
 > A conexão não volta para o pool. Depois de dez, o servidor inteiro fica esperando.
@@ -131,6 +132,7 @@ Com o [Drizzle](/conceitos/drizzle-no-express), o mesmo cuidado vem pronto: `db.
 > [!sim] Bom para
 >
 > Mudanças que só fazem sentido juntas: baixar e registrar, debitar e creditar, criar o pedido e seus itens.
+
 > [!nao] Transação com espera de fora
 >
 > Chamar um serviço de pagamento no meio segura linhas do banco pelo tempo que **ele** demorar. Faça a chamada antes ou [depois](/conceitos/tarefas-em-segundo-plano-no-express).

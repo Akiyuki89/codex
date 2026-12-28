@@ -148,6 +148,7 @@ Existem ferramentas prontas; a mais conhecida entre as abertas é o **Feast**. E
 > [!sim] Registre o valor que foi usado
 >
 > A cada previsão, grave os atributos recebidos. Eles servem para o próximo treino e para achar diferenças entre os dois lados.
+
 > [!nao] Reescrever a conta em outra linguagem
 >
 > O treino em SQL e a produção em TypeScript parecem iguais, até o dia 29 de fevereiro. Uma regra, um lugar.

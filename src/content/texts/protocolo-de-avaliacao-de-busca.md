@@ -160,6 +160,7 @@ por pergunta: 0.89 | por cliente: 0.67 {'cliente grande': 0.94, 'cliente pequeno
 > [!sim] Escreva antes
 >
 > “Troco de modelo se o MRR no teste subir, com o intervalo acima de zero, e nenhum idioma piorar.” Uma frase evita uma semana de discussão.
+
 > [!nao] Testar trinta variações e contar a melhor
 >
 > Entre trinta, alguma ganha por sorte. Diga quantas você tentou.

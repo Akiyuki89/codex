@@ -83,6 +83,7 @@ Divida a **receita do banco** por **toda a verba** de anúncios. O nome comum é
 > [!sim] A distância mudou
 >
 > A Meta sempre mostrou uns 60% das vendas do banco. Esta semana mostra 95% ou 20%. Vá procurar.
+
 > [!nao] A distância é a de sempre
 >
 > Não gaste uma semana tentando zerar uma diferença estável.

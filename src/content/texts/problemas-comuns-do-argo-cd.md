@@ -123,6 +123,7 @@ O primeiro cuida de Git e montagem. O segundo, de comparar e aplicar. O terceiro
 > [!sim] Leia a mensagem inteira
 >
 > Ela costuma citar o recurso e o motivo. O começo é igual em quase todos os erros, e a resposta está no fim da linha.
+
 > [!nao] Reinstalar para ver se resolve
 >
 > Reinstalar não muda o que está no Git nem a sua permissão. O erro volta igual, e agora sem o histórico.

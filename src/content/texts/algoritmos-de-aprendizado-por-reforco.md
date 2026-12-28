@@ -165,6 +165,7 @@ rodada  20000: chances [0.   0.   0.99]
 > [!sim] Comece pela tabela
 >
 > Uma versão minúscula do problema, resolvida com tabela, mostra se a recompensa faz sentido. Depois, troque por rede.
+
 > [!nao] Escreva o seu PPO para produção
 >
 > Há muitos detalhes que mudam o resultado. Use uma biblioteca mantida, como a Stable-Baselines3, e gaste o seu tempo no ambiente.

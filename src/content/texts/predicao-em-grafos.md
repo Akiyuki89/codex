@@ -124,6 +124,7 @@ Na prova temporal, arestas de março não podem ajudar a prever fevereiro. Parec
 > [!sim] Tente “amigos em comum” primeiro
 >
 > É uma linha de código e um baseline difícil de vencer em muitas redes.
+
 > [!nao] Sorteie as arestas da prova ao acaso num grafo que cresce
 >
 > Você testaria o passado sabendo do futuro. Corte pela data, como em [validação temporal](/conceitos/validacao-temporal).

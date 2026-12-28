@@ -165,6 +165,7 @@ Apagar a linha é metade do trabalho. A mesma frase pode estar no **resumo** da 
 > [!sim] Dê à pessoa uma tela com o que está guardado
 >
 > Com botões de corrigir e apagar. É mais honesto, e ela corrige os erros por você.
+
 > [!nao] Guardar tudo “porque pode ser útil”
 >
 > Mais lembranças é mais texto no prompt, mais chance de usar a errada e mais dado pessoal para proteger.

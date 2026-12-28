@@ -103,6 +103,7 @@ Um método pode ser `async` e chamar `patchState` antes e depois. Para fluxos qu
 > [!sim] Três ou mais serviços com a mesma cara
 >
 > O formato igual poupa discussão, e as partes repetidas viram [features](/conceitos/entidades-e-features-no-signal-store).
+
 > [!nao] Um carrinho e uma sessão
 >
 > Um [serviço com signals](/conceitos/estado-no-angular) tem as mesmas linhas e nenhuma dependência.

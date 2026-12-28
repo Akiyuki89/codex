@@ -112,6 +112,7 @@ O Adonis escolheu o primeiro porque **cancelar** importa. O JWT faz sentido entr
 > [!sim] Um token por uso
 >
 > Um para o celular, outro para a planilha, com nomes claros. Quando um vazar, você cancela aquele.
+
 > [!nao] Token no navegador
 >
 > Guardar no `localStorage` deixa qualquer script da página ler. Se o front-end é seu e está no mesmo domínio, use a [sessão](/conceitos/login-com-sessao-no-adonis).

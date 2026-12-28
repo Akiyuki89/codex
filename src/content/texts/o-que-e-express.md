@@ -83,6 +83,7 @@ Ele se define como um framework *minimalist and unopinionated*: pequeno e **sem 
 > [!sim] Bom para
 >
 > APIs, sites montados no servidor, protótipos e serviços pequenos ou médios. Também para aprender: há muito material, e pouca coisa fica escondida.
+
 > [!nao] Pense duas vezes
 >
 > Se o time quer tudo decidido de fábrica (banco, login, estrutura), veja os [outros frameworks](/conceitos/express-ou-outro-framework) antes.

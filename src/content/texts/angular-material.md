@@ -125,6 +125,7 @@ Outra cor em tudo: troque a paleta no `mat.theme`. Peças mais baixas: `density:
 > [!sim] Sistema interno, painel, protótipo
 >
 > Fica bom logo, já com boa acessibilidade.
+
 > [!nao] A marca tem desenho próprio
 >
 > Você passará os dias desfazendo o estilo pronto. Veja o [CDK](/conceitos/angular-cdk) e o [Angular Aria](/conceitos/angular-aria): o comportamento, sem a roupa.

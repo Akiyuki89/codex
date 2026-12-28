@@ -100,6 +100,7 @@ Leia: “aplicação `vitrine`, um Deployment, no namespace `loja`, chamado `vit
 > [!sim] Um arquivo por aplicação
 >
 > Guarde as `Application` numa pasta própria do Git. Quem chega ao time abre a pasta e vê tudo o que existe.
+
 > [!nao] Criar pela tela e esquecer
 >
 > O que nasce por cliques só existe no cluster. Perdeu o cluster, perdeu a lista de aplicações.

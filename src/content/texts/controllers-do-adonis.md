@@ -123,6 +123,7 @@ Exportar um relatório não é cadastro de nada. Crie um controller com o métod
 > [!sim] Controller magro
 >
 > Ler o pedido, chamar quem sabe fazer, devolver a resposta. Se um método passa de umas 20 linhas, mova a regra para um [serviço](/conceitos/injecao-de-dependencia-no-adonis).
+
 > [!nao] Não guarde estado global
 >
 > Uma variável fora da classe é dividida entre **todos** os pedidos. Dentro da classe é seguro, porque o Adonis cria um objeto novo a cada pedido.

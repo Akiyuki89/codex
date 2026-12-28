@@ -50,6 +50,7 @@ Mesmas 100 mil linhas. `uuidv7()` vem no PostgreSQL desde a versão 18.
 > [!sim] Número
 >
 > Um sistema, um banco, ids internos. É o padrão, e está ótimo.
+
 > [!sim] UUID v7
 >
 > O celular cria o registro **sem internet**. Vários bancos que um dia se juntam. O id aparece na URL e você não quer revelar quantos pedidos tem.

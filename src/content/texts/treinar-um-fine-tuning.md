@@ -251,6 +251,7 @@ Uma diferença derruba muita gente: os modelos da biblioteca **deslocam os alvos
 > [!sim] Imprima um exemplo já mascarado
 >
 > Antes de treinar, decodifique um item do lote e marque o que será corrigido, como no primeiro quadro. Metade dos defeitos de fine-tuning aparece aí.
+
 > [!nao] Usar o passo do treino do zero
 >
 > Um `lr` grande apaga em poucos passos o que o modelo levou muito tempo para aprender. Comece pequeno e aumente só se a perda não cair.

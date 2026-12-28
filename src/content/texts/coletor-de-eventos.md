@@ -127,6 +127,7 @@ Se a porta pública aceitasse compras, qualquer curioso criaria vendas de mentir
 > [!sim] Mais de um destino
 >
 > Meta, Google, análise e armazém de dados recebem do mesmo lugar, com o mesmo formato.
+
 > [!nao] Uma loja pronta com um canal
 >
 > As plataformas de loja já têm integrações oficiais. Use-as antes de construir.

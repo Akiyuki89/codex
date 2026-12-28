@@ -100,6 +100,7 @@ Os dois devolvem uma Promise: `true` se foi, `false` se algo barrou.
 > [!sim] Vai para um endereço? É link
 >
 > Mesmo que o desenho pareça um botão.
+
 > [!nao] `<button (click)="ir()">` só para trocar de tela
 >
 > Perde a nova aba, o endereço ao passar o mouse e o anúncio correto no leitor de tela.

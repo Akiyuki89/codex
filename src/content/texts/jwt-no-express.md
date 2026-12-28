@@ -145,6 +145,7 @@ Nada de senha, documento ou dado pessoal ali dentro.
 > [!sim] Site com um back-end
 >
 > Prefira a sessão. É mais curta de escrever, e deslogar funciona.
+
 > [!nao] JWT no localStorage
 >
 > Todo script da página lê o `localStorage`, inclusive o malicioso. No navegador, o lugar é um [cookie `httpOnly`](/conceitos/cookies-no-express).

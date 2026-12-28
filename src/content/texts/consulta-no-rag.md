@@ -120,6 +120,7 @@ O valor 0,2 serve para este brinquedo. Com um modelo de verdade, o corte precisa
 > [!sim] Registre os quatro passos
 >
 > Guarde a pergunta, os identificadores dos candidatos, o contexto e a resposta. Quando algo sair errado, você verá **em que passo** a informação se perdeu.
+
 > [!nao] Mandar tudo “por garantia”
 >
 > Vinte trechos fracos encarecem a chamada e distraem o modelo. Mais contexto não é mais resposta.

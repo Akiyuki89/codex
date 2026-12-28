@@ -90,6 +90,7 @@ Um verificador de segredos no *pull request* evita a próxima vez. Veja [Segredo
 > [!sim] Escolha uma saída para a casa toda
 >
 > Duas ferramentas são dois jeitos de errar. A escolha entre elas importa menos do que todos usarem a mesma.
+
 > [!nao] Criar o Secret à mão e não contar a ninguém
 >
 > Funciona até o dia de recriar o cluster. O segredo que só existe lá dentro é o que falta na hora da emergência.

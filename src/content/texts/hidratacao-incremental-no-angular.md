@@ -97,9 +97,11 @@ Um filho não acorda sem o pai. Clicar no de dentro acorda primeiro o de fora, e
 > [!sim] Página longa e pública
 >
 > Produto com avaliações, perguntas e “veja também”. O topo acorda logo, e o resto espera.
+
 > [!sim] O que está no topo
 >
 > Aqui pode. Com a hidratação incremental, o conteúdo já está na tela, e nada pula.
+
 > [!nao] Tela que é toda interação
 >
 > Um editor vai acordar inteiro no primeiro segundo. Não há o que adiar.

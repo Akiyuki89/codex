@@ -53,6 +53,7 @@ Para juntar as contas, existe a ***organization***: ela fica **acima** dos times
 > [!sim] Dois donos, sempre
 >
 > Com um *owner* só, um celular perdido tranca a empresa do lado de fora. Tenha dois, e poucos além disso.
+
 > [!nao] Uma conta dividida por todos
 >
 > Com o mesmo login, o [histórico](/conceitos/auditoria-e-incidentes-na-digitalocean) mostra sempre a mesma pessoa. E trocar a senha derruba o time inteiro.

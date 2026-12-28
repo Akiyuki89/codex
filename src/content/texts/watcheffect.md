@@ -101,6 +101,7 @@ Mudar o `id` roda de novo. Mudar o `idioma` **não**, porque ele foi lido depois
 > [!sim] watchEffect
 >
 > Sincronizar algo de fora com o estado: o título da aba, um gráfico, um mapa.
+
 > [!nao] watchEffect comprido
 >
 > Com 40 linhas, ninguém sabe mais o que o faz disparar. Use `watch` e deixe a lista à vista.

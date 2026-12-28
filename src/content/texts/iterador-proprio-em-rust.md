@@ -145,6 +145,7 @@ fn main() {
 > [!sim] Crie um iterador
 >
 > Para ler páginas de uma API, sequências calculadas, itens de uma estrutura sua. Quem usa ganha uma interface que já conhece.
+
 > [!nao] Não precisa
 >
 > Se os dados já estão num `Vec`, devolva um [slice](/conceitos/slices-em-rust) `&[T]`. Ele já se percorre sozinho.

@@ -92,6 +92,7 @@ Durante a troca, as aplicações continuam no ar. Só as entregas esperam alguns
 > [!sim] O Argo CD cuidando de si mesmo
 >
 > Uma aplicação pode apontar para o manifesto do próprio Argo CD, no seu repositório. Atualizar vira um *pull request*. Deixe o `prune` desligado nela.
+
 > [!nao] Ficar anos sem atualizar
 >
 > Só as versões recentes recebem correção de segurança. Dez versões de atraso viram dez leituras de uma vez, com medo.

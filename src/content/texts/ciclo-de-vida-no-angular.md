@@ -87,6 +87,7 @@ Os três **não rodam no servidor**, e por isso são o lugar seguro para `window
 > [!sim] Construtor enxuto
 >
 > Injetar serviços, criar effects e registrar a limpeza.
+
 > [!nao] Lógica comprida no ngOnInit
 >
 > Crie métodos com nome, como `carregarExames()`, e chame-os de lá. “Quando” e “o quê” ficam separados.

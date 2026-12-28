@@ -173,6 +173,7 @@ Zerar os chamados não bastaria, nem com o dobro de usuários. Só os dias parad
 > [!sim] Traduza para frase
 >
 > “Parado há 50 dias, contra 30 na média, e com 3 chamados abertos.” A pessoa do atendimento não precisa saber o que é logit.
+
 > [!nao] Usar SHAP para provar que o modelo é justo
 >
 > Uma pista proibida pode agir **através** de outra, como o CEP. O SHAP mostra a pista usada, e não o que ela representa. Meça a [equidade](/conceitos/equidade-em-modelos) nos resultados.

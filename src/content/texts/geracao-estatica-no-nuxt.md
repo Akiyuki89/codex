@@ -127,6 +127,7 @@ Se o site vai morar numa subpasta, como no GitHub Pages de um projeto, diga isso
 > [!sim] Bom para
 >
 > Documentação, blog, portfólio, página de evento. Conteúdo igual para todos, que muda de vez em quando.
+
 > [!nao] Ruim para
 >
 > Preço que muda a cada hora, área logada, busca. E sites com dezenas de milhares de páginas, em que o build fica longo.

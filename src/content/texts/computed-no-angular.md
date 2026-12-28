@@ -102,6 +102,7 @@ O `preco` mudou, mas a conta não leu `preco` da última vez. Nada a refazer. As
 > [!sim] Contas
 >
 > Somar, filtrar, ordenar, juntar textos, escolher entre valores.
+
 > [!nao] Ações
 >
 > Trocar outro signal dentro de um `computed` dá erro na hora: `NG0600`. Salvar e buscar também não cabem. Para isso há o [effect](/conceitos/effect-no-angular) e o [resource](/conceitos/resource-no-angular).

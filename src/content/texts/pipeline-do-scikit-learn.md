@@ -133,6 +133,7 @@ Cinco ajustes, cada um com 800 das 1.000 linhas. As 200 de fora nunca participar
 > [!sim] Salve o pipeline inteiro
 >
 > Um arquivo só, com o preparo e o modelo. Quem só salva o modelo terá de reescrever o preparo em produção, e a cópia nunca fica igual.
+
 > [!nao] Preparar no pandas, fora do pipeline
 >
 > Contas que não aprendem nada, como dividir duas colunas, podem ficar fora. Tudo o que usa média, lista de valores ou o alvo fica **dentro**.

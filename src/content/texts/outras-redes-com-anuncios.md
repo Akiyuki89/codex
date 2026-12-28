@@ -63,6 +63,7 @@ Julgue pelo mesmo CPA e pela venda total da loja.
 > [!sim] O seu produto tem comunidade
 >
 > Plantas, teclados mecânicos, cerâmica, café especial.
+
 > [!nao] “Estar em todas”
 >
 > Cada rede a mais custa peças, respostas e atenção. A que ninguém cuida depõe contra a marca.

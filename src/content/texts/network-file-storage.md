@@ -74,6 +74,7 @@ O tráfego anda pela VPC sem cifra. Quem precisa cifrar pode montar com **TLS 1.
 > [!sim] Uma pasta por equipe
 >
 > Um ponto de acesso pode mostrar só uma subpasta, como `/projetos/equipe-a`. A equipe não enxerga nada acima dela.
+
 > [!nao] Dois programas escrevendo no mesmo arquivo
 >
 > A pasta é compartilhada, mas ninguém organiza a vez. Se dois servidores gravam no mesmo arquivo, um atropela o outro. Use um arquivo por servidor, ou um banco.

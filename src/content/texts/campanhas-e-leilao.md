@@ -85,9 +85,11 @@ Nem tudo é cobrado por clique. Na busca, quase sempre é. Nas redes sociais, o 
 > [!sim] Campanhas separadas
 >
 > Objetivos ou verbas diferentes. Vender e pedir cadastro não cabem no mesmo plano.
+
 > [!sim] Grupos separados
 >
 > Temas ou públicos que pedem mensagens diferentes.
+
 > [!nao] Um grupo para cada detalhe
 >
 > Picar demais deixa cada parte com poucos dados, e a plataforma demora a aprender.

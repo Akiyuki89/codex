@@ -31,6 +31,7 @@ Este é o tropeço número um de quem começa.
 > [!sim] Aspas simples: um texto
 >
 > `WHERE nome = 'Ana'` procura quem se chama Ana.
+
 > [!nao] Aspas duplas: um nome de coluna
 >
 > `WHERE nome = "Ana"` procura uma **coluna** chamada Ana, que não existe.

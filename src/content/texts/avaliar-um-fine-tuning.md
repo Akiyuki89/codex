@@ -157,6 +157,7 @@ Mesmo a versão boa quebrou alguns casos, quase todos em **inverter**. “Quebro
 > [!sim] Congele a lista do que não pode piorar
 >
 > Monte uma vez um conjunto com as habilidades antigas e rode-o em **toda** versão. Escreva o limite antes: “nenhuma cai mais de 2 pontos”.
+
 > [!nao] Avaliar com os próprios dados de treino
 >
 > O modelo decorou aquelas respostas. Use famílias de tarefa e clientes que ele nunca viu.

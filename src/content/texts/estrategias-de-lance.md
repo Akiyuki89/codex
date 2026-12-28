@@ -94,9 +94,11 @@ Se a conversão principal é “abriu o formulário”, a estratégia traz gente
 > [!sim] Automático na maioria dos casos
 >
 > O sistema usa sinais do momento que você não vê.
+
 > [!nao] Medição quebrada
 >
 > Lance automático com evento duplicado gasta o dobro, com toda a confiança.
+
 > [!nao] Três conversões por mês
 >
 > Pouco sinal. Use uma etapa anterior ou controle mais manual.

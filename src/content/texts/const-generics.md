@@ -166,6 +166,7 @@ Funciona com inteiros, `bool` e `char`. Ainda não dá para usar `&str`, nem faz
 > [!sim] Boa hora
 >
 > Tamanho fixo e conhecido: matrizes pequenas, chaves de criptografia, memória reservada em aparelhos sem [sistema](/conceitos/no-std).
+
 > [!nao] Má hora
 >
 > Quando o tamanho vem do usuário ou de um arquivo. Aí é `Vec`, ou uma fatia `&[T]`.

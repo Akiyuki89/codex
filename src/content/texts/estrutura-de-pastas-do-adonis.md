@@ -99,6 +99,7 @@ Por isso existe o import `#generated/controllers`. Criou um controller? Com o se
 > [!sim] Mande para o Git
 >
 > A pasta é gerada, mas o seu código **importa** dela. Sem ela, quem baixar o projeto não consegue compilar.
+
 > [!nao] Não edite
 >
 > Qualquer mudança feita ali some na próxima geração. Em conflito de merge, resolva os outros arquivos e rode `node ace codegen`.

@@ -49,6 +49,7 @@ Destruir: apaga o disco e encerra a cobrança
 > [!sim] Bom uso
 >
 > Programas que precisam de controle do sistema, servidor de jogos, VPN, ferramentas internas e o clássico [Docker com Nginx](/conceitos/lab-droplet-com-docker-e-nginx).
+
 > [!nao] O servidor de estimação
 >
 > Um Droplet montado à mão ao longo de dois anos, que ninguém sabe refazer, é uma bomba-relógio. Escreva a receita em [cloud-init](/conceitos/cloud-init-na-digitalocean), [Ansible](/conceitos/ansible-na-digitalocean) ou contêiner, e trate o servidor como substituível.

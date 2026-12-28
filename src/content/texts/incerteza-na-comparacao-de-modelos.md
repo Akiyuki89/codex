@@ -134,6 +134,7 @@ Quanto mais se procura, mais bonito é o vencedor, e ele não vale nada em dados
 > [!sim] Relate a diferença com a margem
 >
 > “B ganhou 0,007, com margem de −0,004 a +0,018” é honesto: pode ser zero.
+
 > [!nao] Repetir com sementes até o seu ganhar
 >
 > A semente não é um botão de ajuste. Rode com cinco, mostre as cinco e fique com a média.

@@ -91,6 +91,7 @@ O disco que vem no Droplet é mais rápido, porque está na própria máquina. E
 > [!sim] Separe dados de sistema
 >
 > Com os dados no volume, atualizar o servidor vira: criar um Droplet novo, desmontar, mover o volume, montar. O sistema vai para o lixo, e os dados ficam.
+
 > [!nao] Formatar o disco que já tinha dados
 >
 > `mkfs` apaga tudo sem perguntar duas vezes. Só se formata um volume **novo**. Antes, confira com `lsblk -f` se já existe um sistema de arquivos nele.

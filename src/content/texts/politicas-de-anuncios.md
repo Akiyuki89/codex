@@ -69,9 +69,11 @@ Leia **só a sua categoria**, na língua em que o texto é mais novo. Muitas vez
 > [!sim] Antes de gravar o vídeo
 >
 > Refazer uma frase no roteiro custa um minuto. Refazer a filmagem custa o dia.
+
 > [!sim] Quando a lei muda
 >
 > E nas datas em que a plataforma avisa mudança por e-mail.
+
 > [!nao] Copiar o concorrente como prova
 >
 > Ele pode estar a dois dias do bloqueio, ou ter uma licença que você não tem.

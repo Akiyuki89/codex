@@ -87,6 +87,7 @@ Quem tem acesso ao **console** do app consegue ver o valor aberto, porque o prog
 > [!sim] Falhe na partida
 >
 > No começo do programa, confira se as variáveis obrigatórias existem e pare com uma mensagem clara. É melhor a publicação falhar do que descobrir na primeira compra.
+
 > [!nao] Segredo em site estático
 >
 > Tudo o que o navegador recebe é público. Uma chave posta em variável de build de um site em React aparece no código-fonte da página. Só o serviço, no servidor, guarda segredo.

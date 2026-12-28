@@ -113,6 +113,7 @@ Passou de dois parâmetros, junte-os: `usePaginacao(lista, { porPagina: 10, inic
 > [!sim] readonly para o que é só seu
 >
 > Se o componente não deve alterar o valor, devolva `readonly(x)` e uma função para mudar.
+
 > [!nao] Devolver tudo
 >
 > Exponha só o que é usado. Um alarme interno não interessa a quem chama.

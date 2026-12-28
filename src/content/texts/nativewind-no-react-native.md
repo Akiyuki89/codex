@@ -109,12 +109,15 @@ O Tailwind **lê os arquivos como texto**, à procura de classes inteiras. Ele n
 > [!sim] O time já usa Tailwind na web
 >
 > A cartela é a mesma, e os [tokens](/conceitos/tokens-no-tailwind) também. É a maior vantagem.
+
 > [!sim] Muitas telas, poucas pessoas
 >
 > Não há nome de estilo para inventar, e você não sai do lugar para ver como a peça é.
+
 > [!nao] Primeira semana no React Native
 >
 > Aprenda antes o `StyleSheet` e o flexbox. O NativeWind é uma camada por cima, e quando algo falha é preciso saber o que há embaixo.
+
 > [!nao] Vinte classes repetidas em dez telas
 >
 > O remédio é um [componente](/conceitos/componentes-proprios-e-props-no-react-native), igual a sempre.

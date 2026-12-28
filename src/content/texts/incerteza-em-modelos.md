@@ -136,6 +136,7 @@ Com a mesma quantidade de rótulos, escolher pela dúvida acertou mais. A vantag
 > [!sim] Dê uma saída para o “não sei”
 >
 > Se a discordância passar de um limite, mande o caso para uma pessoa. O modelo pode ser útil em 80% dos casos e honesto nos outros 20%.
+
 > [!nao] Trate a probabilidade como prova de conhecimento
 >
 > Longe dos exemplos de treino, muitos modelos respondem 0,99 com a mesma tranquilidade. A nota diz o que o modelo acha, e não se ele já viu algo parecido.

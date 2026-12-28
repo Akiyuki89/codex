@@ -115,6 +115,7 @@ Regra prática: **de cima para baixo, `Rc`; de baixo para cima, `Weak`.**
 > [!sim] Bons motivos
 >
 > Grafos, árvores com volta para o pai, interfaces gráficas, um dado imutável grande usado por muitos objetos.
+
 > [!nao] Motivo fraco
 >
 > “O borrow checker reclamou.” Antes, veja se um dono claro e alguns empréstimos resolvem. Outra saída limpa: guardar tudo num `Vec` e trocar **índices** em vez de referências.

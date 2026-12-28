@@ -70,6 +70,7 @@ Entraram R$ 20.000 e saíram R$ 10.000. Parece ótimo. Ainda falta pagar o café
 > [!sim] Vale começar quando
 >
 > A oferta já vendeu para alguém sem anúncio, a página funciona no celular e você consegue saber de onde veio cada venda.
+
 > [!nao] Espere um pouco se
 >
 > O produto ainda não tem preço definido, a página quebra ou ninguém responde aos contatos. O anúncio só levaria mais gente até o problema.

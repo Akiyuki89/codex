@@ -97,12 +97,15 @@ Elas também aparecem nos [formulários reativos](/conceitos/formularios-reativo
 > [!sim] Dois ou três campos
 >
 > Contato, busca com filtro, uma preferência.
+
 > [!nao] Regras entre campos
 >
 > “A saída vem depois da entrada” exige escrever uma [diretiva](/conceitos/diretivas-no-angular) só para isso.
+
 > [!nao] Linhas que entram e saem
 >
 > Os nomes precisam ser montados à mão, um por linha.
+
 > [!nao] Testar as regras
 >
 > Elas só existem no HTML. É preciso montar a tela para conferir um `minlength`.

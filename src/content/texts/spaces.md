@@ -97,6 +97,7 @@ A saída inclui 1 TiB por mês, e depois custa US$ 0,01 por GiB. A cobrança com
 > [!sim] Bom uso
 >
 > Envio de usuário, vídeo, relatório em PDF, backup de banco e os arquivos de um site estático.
+
 > [!nao] Usar como banco de dados
 >
 > Ler e regravar um arquivo JSON a cada visita é lento e perde dados quando dois gravam juntos. Isso é trabalho de banco.

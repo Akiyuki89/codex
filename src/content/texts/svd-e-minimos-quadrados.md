@@ -130,6 +130,7 @@ Mexemos nas respostas em centésimos, e os dois últimos pesos deram saltos. Som
 > [!sim] Diante de colunas quase iguais
 >
 > Tire uma delas, junte as duas ou use [regularização](/conceitos/regularizacao-ridge-e-lasso), que calça a mesa.
+
 > [!nao] Calcular a inversa à mão
 >
 > A fórmula dos livros, `inv(X.T @ X) @ X.T @ y`, eleva o número de condição ao **quadrado**. Use `lstsq` ou a biblioteca.

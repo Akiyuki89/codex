@@ -15,6 +15,7 @@ mudanca-de-casa
 > [!nao] Uma consulta por item
 >
 > Buscar 100 pedidos e, dentro de um laço, buscar o cliente de cada um: **101** idas ao banco.
+
 > [!sim] Uma consulta para todos
 >
 > Um `JOIN`, ou `WHERE id IN (...)` com a lista: **uma** ida.

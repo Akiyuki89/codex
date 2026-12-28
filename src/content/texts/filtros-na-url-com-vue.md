@@ -75,9 +75,11 @@ O valor também pode ser uma **lista**, em `?luz=sol&luz=sombra`, ou `null`, em 
 > [!sim] Vai
 >
 > Busca, filtros, ordem, página, aba aberta: tudo o que faz sentido **mandar para alguém**.
+
 > [!nao] Não vai
 >
 > Senha, token, dado pessoal. O endereço fica no histórico, nos registros do servidor e nas mensagens de quem compartilhou.
+
 > [!nao] Não precisa
 >
 > Se o menu está aberto, o que está sendo digitado num formulário.

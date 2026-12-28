@@ -94,6 +94,7 @@ O Terraform anota o que criou num arquivo chamado `terraform.tfstate`. Ele é a 
 > [!sim] OpenTofu também serve
 >
 > O **OpenTofu** é o irmão de código aberto do Terraform. O provider é o mesmo, e os exemplos daqui usam só recursos que os dois têm.
+
 > [!nao] Misturar clique e arquivo
 >
 > Se o Terraform cria e alguém altera no painel, o próximo `apply` **desfaz** a alteração. Escolha um dono para cada recurso.

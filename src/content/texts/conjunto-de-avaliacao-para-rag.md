@@ -142,6 +142,7 @@ Todos os temas aparecem, e um bom pedaço do acervo **nunca é perguntado**. Um 
 > [!sim] Comece com 30
 >
 > Trinta perguntas honestas, escritas em uma tarde, já derrubam muita ideia ruim. Acrescente cada erro que aparecer em produção.
+
 > [!nao] Só perguntas que o sistema acerta
 >
 > Um conjunto em que tudo dá 100% não mede nada. Guarde as difíceis.

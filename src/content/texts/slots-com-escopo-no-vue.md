@@ -112,6 +112,7 @@ Só a coluna `preco` foi personalizada. A coluna `nome` ficou com o padrão do f
 > [!sim] O filho tem a lógica, e a aparência varia
 >
 > Lista com busca, tabela, carrossel, paginação, campo com sugestões.
+
 > [!nao] O filho não desenha nada
 >
 > Um componente só para emprestar a posição do mouse vira um [composable](/conceitos/composables), mais curto e sem um componente a mais na árvore.

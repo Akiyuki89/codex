@@ -66,6 +66,7 @@ Ninguém criou março. Veja como evitar em [manutenção de partições](/concei
 > [!sim] Sim
 >
 > Dezenas de milhões de linhas, consultas quase sempre **por período**, dados antigos que serão apagados. Registros, medições, eventos.
+
 > [!nao] Ainda não
 >
 > “A tabela tem 5 milhões e está lenta.” Isso é [índice](/conceitos/indices) faltando. E particionar por data uma tabela buscada por **cliente** deixa a busca mais lenta: ela abre todas as gavetas.

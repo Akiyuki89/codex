@@ -160,6 +160,7 @@ Com as notas do treino, o regente deu 4,17 de volume à floresta e quase nada ao
 > [!sim] Junte famílias diferentes
 >
 > Um linear, uma árvore e um de vizinhos erram em lugares diferentes. Três boostings com sementes trocadas erram quase iguais.
+
 > [!nao] Empilhar antes de ter um bom modelo único
 >
 > O conjunto herda os defeitos de dados de todos. Pista nova rende mais, e custa um modelo só.

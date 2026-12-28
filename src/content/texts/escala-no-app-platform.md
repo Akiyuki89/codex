@@ -75,6 +75,7 @@ Confira o banco: índice, conexões e tamanho
 > [!sim] Duas cópias em produção
 >
 > É a diferença entre “um contêiner reiniciou” e “o site caiu”. Só há alta disponibilidade com duas ou mais.
+
 > [!nao] Mais cópias contra banco lento
 >
 > Oito cópias fazem oito vezes mais perguntas a um banco que já não dava conta. Use um [pool de conexões](/conceitos/pool-de-conexoes-na-digitalocean) e olhe as consultas primeiro.

@@ -95,6 +95,7 @@ Com GitHub, GitLab ou Gitea, ele também pode abrir um *pull request* em vez de 
 > [!sim] Em teste, com regra estreita
 >
 > O ambiente de teste recebe sozinho toda correção `7.x`. A produção recebe por [promoção](/conceitos/promocao-entre-ambientes).
+
 > [!nao] `newest-build` em produção
 >
 > Alguém constrói uma imagem de experiência num sábado, e ela é a mais nova. Vai para o ar.

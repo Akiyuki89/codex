@@ -157,9 +157,11 @@ Agora comece a digitar e clique em **Voltar**. O navegador pergunta antes.
 > [!sim] O serviço não conhece tela, e a tela não conhece endereço de API
 >
 > Trocar um não mexe no outro.
+
 > [!sim] Nenhum dado é duplicado
 >
 > A lista vive no `Consultas`. O formulário marca, pede para recarregar e vai embora.
+
 > [!nao] Somar a consulta na lista à mão, sem recarregar
 >
 > É mais rápido na tela, e aí são **duas verdades**. Em telas em que a espera incomoda, veja a [atualização otimista](/conceitos/salvar-dados-no-angular).

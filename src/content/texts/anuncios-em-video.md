@@ -85,9 +85,11 @@ A comparação entre regiões é um [teste de incrementalidade](/conceitos/incre
 > [!sim] O canal que captura procura parou de crescer
 >
 > É hora de criar gente nova procurando.
+
 > [!sim] Produto que precisa ser visto funcionando
 >
 > Dez segundos valem uma página de texto.
+
 > [!nao] A loja precisa de vendas nesta semana
 >
 > Vídeo de apresentação é plantio. Use busca e *remarketing*.

@@ -175,6 +175,7 @@ Quando as tentativas passarem de algumas dezenas, vale uma ferramenta, como o [M
 > [!sim] Escreva a hipótese antes de rodar
 >
 > “Acho que a noite com fila cheia explica os erros.” Depois, anote se era verdade. É o que separa experimento de tentativa e erro.
+
 > [!nao] Olhar os erros do teste
 >
 > Se você usa os erros do teste para ter ideias, ele virou validação. Leia os da validação e deixe o teste fechado.

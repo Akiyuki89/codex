@@ -75,6 +75,7 @@ O conjunto se chama **cluster**, mesmo quando tem uma máquina só.
 > [!sim] Vale o preço quando o dado vale
 >
 > Loja, cadastro, dinheiro: use o gerenciado. Um backup testado custa mais do seu tempo do que US$ 15 por mês.
+
 > [!nao] Um cluster por projeto de teste
 >
 > Um cluster aceita vários bancos dentro. Para cinco experimentos, crie cinco bancos em um cluster, e não cinco contas de US$ 15.

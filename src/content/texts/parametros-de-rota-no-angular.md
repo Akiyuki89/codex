@@ -60,6 +60,7 @@ De `/pets/7` para `/pets/8`, a rota é a mesma. O Angular **não destrói** a fi
 > [!sim] Ligar a busca ao signal
 >
 > O `httpResource` acima lê `id()` e busca de novo sozinho.
+
 > [!nao] Buscar no `ngOnInit`
 >
 > Ele roda **uma vez**. Clicou em “Próximo”, o endereço muda, e a tela continua com o pet antigo.

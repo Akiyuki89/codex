@@ -132,6 +132,7 @@ As duas comparações de data dizem “começa antes de eu sair **e** termina de
 > [!sim] Transação curta
 >
 > Abra, grave, feche. Enquanto ela está aberta, outros esperam.
+
 > [!nao] Nada de rede lá dentro
 >
 > Chamar o serviço de pagamento no meio da transação segura o banco por segundos. E cobrança não tem rollback.

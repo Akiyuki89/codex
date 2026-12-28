@@ -96,12 +96,15 @@ curl -s -w '\n' -X POST http://localhost:3000/api/admin/limpar -H 'x-chave: test
 > [!nao] Duas máquinas, duas rondas
 >
 > Cada servidor tem o seu relógio. Com três cópias no ar, a tarefa roda três vezes. Deixe o agendamento em uma só ou faça a tarefa ser **segura de repetir**.
+
 > [!nao] O processo pode cair
 >
 > Se o servidor estiver reiniciando às três, a ronda daquele dia não acontece, e ninguém avisa. Registre o resultado de cada execução.
+
 > [!nao] Fuso horário
 >
 > O horário é o do servidor, que costuma ser UTC. Três da manhã em UTC é meia-noite em Brasília.
+
 > [!atencao] Trabalho pesado
 >
 > Enviar dez mil e-mails dentro do servidor do site o deixa lento para quem navega. Aí o caminho é uma fila, com um processo separado.

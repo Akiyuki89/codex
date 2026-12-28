@@ -111,6 +111,7 @@ Há componentes assim para Vimeo, mapas do Google, PayPal, Intercom e outros.
 > [!nao] Confiança total
 >
 > Um script de fora pode ler tudo o que está na página, inclusive o que se digita. Só use de quem você confia, e **nunca** na tela de pagamento sem necessidade. Uma [política de segurança](/conceitos/seguranca-no-nuxt) limita de onde eles vêm.
+
 > [!atencao] Pergunte se alguém usa
 >
 > Muitos sites carregam três ferramentas de medição, e a equipe olha uma. Tirar um script é a otimização mais barata que existe.

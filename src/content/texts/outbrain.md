@@ -51,9 +51,11 @@ Os anúncios em vídeo **dentro do texto** aparecem quando a pessoa rola e chega
 > [!sim] O nativo já funciona em outra rede
 >
 > A segunda rede alcança portais que a primeira não tem.
+
 > [!sim] Marca que quer portal conhecido ao redor
 >
 > Contexto de notícia, com controle de onde aparece.
+
 > [!nao] Primeiro canal de uma loja pequena
 >
 > Comece por busca ou redes sociais, onde se aprende com menos verba.

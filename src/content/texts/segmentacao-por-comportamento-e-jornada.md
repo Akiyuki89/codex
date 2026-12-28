@@ -89,6 +89,7 @@ Quem viu o moedor **ontem** e quem viu há **oito meses** fizeram a mesma coisa 
 > [!sim] Ciclos longos ou compra repetida
 >
 > A mensagem muda bastante entre as etapas.
+
 > [!nao] Produto de uma visita só, com pouca verba
 >
 > Duas etapas bastam: não comprou e comprou.

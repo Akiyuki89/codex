@@ -37,6 +37,7 @@ curl -s -w '\n' http://localhost:3000/api/visitas
 > [!sim] useStorage('data')
 >
 > A gaveta `data` já vem pronta em um servidor Node. Ela grava na pasta `.data/kv`, e o número sobrevive a um reinício. Ponha `.data` no `.gitignore`.
+
 > [!nao] useStorage() sem nome
 >
 > Vai para a memória. Some quando o servidor desliga.
@@ -118,6 +119,7 @@ A barra da pasta vira dois-pontos. Diferente de `public/`, ninguém acessa esse 
 > [!nao] Não é um banco
 >
 > Não há filtro, ordenação nem transação. Duas pessoas ao mesmo tempo no contador acima podem ler o mesmo número e perder uma visita. Para reservas e pagamentos, use um [banco de dados](/conceitos/banco-de-dados-no-nuxt).
+
 > [!nao] Várias máquinas
 >
 > O disco é de cada uma. Com mais de um servidor, ou em funções na nuvem, use um driver de rede, como o Redis.

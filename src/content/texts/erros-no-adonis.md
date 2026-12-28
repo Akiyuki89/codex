@@ -133,6 +133,7 @@ O `statusPages` do código acima liga cada status a uma tela. Ele vale para quem
 > [!nao] Não ponha a mensagem na tela
 >
 > A página recebe o `error`. O modelo do kit mostra só o código, e faz bem. Escrever `error.message` ali traria o vazamento de volta.
+
 > [!sim] Mensagem para gente, código para máquina
 >
 > `E_QUARTO_OCUPADO` não muda, e o front pode confiar nele. O texto ao lado pode ser reescrito quando você quiser. Para o código aparecer na resposta, inclua-o no `handle`.

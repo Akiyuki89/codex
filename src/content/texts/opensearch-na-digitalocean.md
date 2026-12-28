@@ -75,6 +75,7 @@ Se a lista de [fontes confiáveis](/conceitos/conectar-ao-banco-na-digitalocean)
 > [!sim] Refaça quando quiser
 >
 > Guarde o dado no banco e copie para o OpenSearch. Se o índice estragar, basta criar outro a partir do banco.
+
 > [!nao] Fonte única da verdade
 >
 > Ele aceita gravação, mas não tem as garantias de um banco de pedidos. Estoque e pagamento não moram ali.

@@ -54,6 +54,7 @@ Quem vai manter isso daqui a três anos?
 > [!sim] Teste a parte mais arriscada
 >
 > Antes de escolher, passe dois dias fazendo a tela que mais assusta: o mapa com mil pontos, o leitor de cartão, a impressora da barraca. Ela responde mais do que qualquer comparação pronta.
+
 > [!nao] Escolher por um gráfico de velocidade
 >
 > Quase todos medem uma tela vazia ou uma conta sem tela. O seu aplicativo não é nenhum dos dois.

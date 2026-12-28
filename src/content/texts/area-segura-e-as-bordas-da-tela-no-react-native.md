@@ -135,6 +135,7 @@ test.each([
 > [!sim] Olhe também deitado
 >
 > Com o celular na horizontal, o recorte da câmera vai para o **lado**. É aí que `left` e `right` deixam de ser zero. O mesmo vale para o iPhone dobrável, que põe as barras em um trilho lateral.
+
 > [!nao] Escrever 44 ou 34 à mão
 >
 > São as medidas de alguns iPhones. Em outros aparelhos, elas mudam, e mudam de novo quando a pessoa gira o celular.

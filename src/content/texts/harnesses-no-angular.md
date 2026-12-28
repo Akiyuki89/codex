@@ -121,6 +121,7 @@ Os métodos têm nome de **ação**: `avaliar`, `nota`. Amanhã, os botões pode
 > [!nao] Harness para uma tela que só existe num lugar
 >
 > É uma camada a mais para manter. Ali, procurar o elemento direto está bom.
+
 > [!nao] Devolver o elemento de dentro para o teste
 >
 > O segredo escapa, e volta tudo ao começo.

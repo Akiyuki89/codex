@@ -201,6 +201,7 @@ A última linha compara com folga: o lote levou menos de **um quinto** do tempo.
 > [!sim] Devolva a versão em toda resposta
 >
 > Quando alguém perguntar “por que a conta X recebeu aviso?”, a versão é o começo da resposta.
+
 > [!nao] Aceitar qualquer JSON e torcer
 >
 > Uma coluna a menos vira zero, e o modelo responde com segurança. Recuse na porta, com uma mensagem que diga o que falta.

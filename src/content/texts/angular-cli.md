@@ -86,6 +86,7 @@ ng config schematics.@schematics/angular:component.inlineStyle true
 > [!sim] ng add
 >
 > Para pacotes feitos para o Angular, como `@angular/material`, `@angular/ssr` e `@angular/pwa`.
+
 > [!nao] ng add em tudo
 >
 > Uma biblioteca comum de JavaScript não tem receita de instalação. Para ela, `npm install` basta.

@@ -51,6 +51,7 @@ A ordem importa: a biblioteca se constrói **antes** de quem a usa.
 > [!nao] Times que publicam em ritmos muito diferentes
 >
 > A versão do Angular é compartilhada. Um time preso à antiga segura os outros.
+
 > [!nao] Testar tudo a cada mudança
 >
 > Mexeu no texto do site, e a integração roda os testes do painel. Com dez projetos, isso vira espera.
@@ -82,6 +83,7 @@ São aplicações **publicadas em separado** que se juntam no navegador. Cada ti
 > [!nao] Dividir porque o projeto cresceu
 >
 > O que resolve tamanho é [separar por assunto](/conceitos/organizacao-de-projeto-angular) e [carregar sob demanda](/conceitos/carregamento-sob-demanda-no-angular).
+
 > [!sim] Dividir porque há **muitos times** e a fila de publicação virou o gargalo
 >
 > Aí o preço pode valer. A ferramenta mais usada no Angular atual é a Native Federation.

@@ -34,6 +34,7 @@ A chave primária faz três coisas de uma vez:
 > [!sim] Um número sem significado
 >
 > `id` gerado pelo banco. Ninguém tem motivo para mudá-lo.
+
 > [!nao] Um dado da vida real
 >
 > E-mail muda. Nome repete. Até CPF é corrigido, e estrangeiro pode não ter. Se a chave muda, tudo que aponta para ela quebra.

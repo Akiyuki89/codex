@@ -231,6 +231,7 @@ O número é a chance de o item que a pessoa pegou ficar acima de um que ela nã
 > [!sim] Misture as fontes
 >
 > Alguns dos populares, alguns do mesmo tema, alguns do item a item. Tire os repetidos e passe para a etapa de ordenar. Uma fonte cobre o buraco da outra.
+
 > [!nao] Pular para as duas torres
 >
 > Elas pedem muito dado, uma busca por vetores e gente para manter. Item a item cabe numa consulta SQL e, em catálogo pequeno, costuma ser difícil de bater.

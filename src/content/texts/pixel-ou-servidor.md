@@ -83,6 +83,7 @@ A regra completa, com prazos, está em [deduplicação](/conceitos/deduplicacao-
 > [!sim] Direto do seu back-end
 >
 > Você controla o formato, a fila e o registro. Pede código e manutenção.
+
 > [!sim] Contêiner de servidor
 >
 > O GTM de servidor recebe do navegador e distribui. Pede uma máquina ligada e alguém que cuide dela.

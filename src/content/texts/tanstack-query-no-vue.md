@@ -96,6 +96,7 @@ O autor do Pinia mantém o **Pinia Colada**, com ideias parecidas (`useQuery`, c
 > [!sim] Várias telas mostram os mesmos dados
 >
 > Painéis, lojas, qualquer sistema com listas e detalhes.
+
 > [!nao] Uma busca só no projeto
 >
 > Um [ref e um fetch](/conceitos/buscar-dados-no-vue) resolvem.

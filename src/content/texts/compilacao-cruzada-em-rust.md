@@ -114,6 +114,7 @@ O linker do PC recebeu peças de outro processador. Confira o `config.toml`.
 > [!sim] Para Windows e Mac
 >
 > Compile em cada sistema, na CI. É mais direto do que juntar as ferramentas de um no outro, e você ainda testa no lugar certo.
+
 > [!nao] Dependência com C
 >
 > Crates que embrulham uma biblioteca em C precisam também de um **compilador C** do alvo. Se puder, prefira a versão em Rust puro: `rustls` no lugar do OpenSSL.

@@ -118,9 +118,11 @@ export default defineHandler((event) => {
 > [!nao] Chamar no clique
 >
 > `useFetch` prepara dados da página e precisa estar no `setup`. Em um clique, use [$fetch](/conceitos/buscar-dados-no-nuxt).
+
 > [!nao] Mudar um item por dentro
 >
 > `data` é uma ref rasa. `quartos.value[0].preco = 1` não redesenha a tela. Troque a lista inteira ou use `deep: true`.
+
 > [!nao] Importar outro useFetch
 >
 > A biblioteca VueUse tem uma função com o mesmo nome. Se `data` vier como texto, confira se há um `import` dela.

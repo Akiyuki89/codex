@@ -71,9 +71,11 @@ Trocar de rede uma vez não costuma derrubar ninguém. Gente viaja. O que chama 
 > [!nao] Mudar de endereço para parecer outra pessoa
 >
 > Depois de uma suspensão, é [contornar a decisão](/conceitos/contingencia-castle).
+
 > [!nao] Clicar nos próprios anúncios por outros endereços
 >
 > É [tráfego inválido](/conceitos/trafego-invalido).
+
 > [!nao] Proxy residencial barato
 >
 > Muitos usam a internet de pessoas que **não sabem** que emprestaram a rede. Você vira parte do problema.

@@ -88,6 +88,7 @@ doctl kubernetes cluster node-pool delete quiosque geral
 > [!sim] Um grupo fixo pequeno e um que varia
 >
 > Mantenha ao menos um nó fixo, onde ficam os componentes do sistema, e deixe os grupos caros irem a zero.
+
 > [!nao] Apagar nó com kubectl delete
 >
 > A documentação avisa que isso deixa o cluster em estado imprevisível. Diminua o grupo ou use `doctl kubernetes cluster node-pool delete-node`.

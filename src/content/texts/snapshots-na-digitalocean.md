@@ -77,6 +77,7 @@ O snapshot de volume **não muda de região**, e cada volume guarda até 25.
 > [!sim] O hábito que salva
 >
 > Vai atualizar o sistema, trocar a versão do banco, rodar um script da internet? Foto antes, sempre com data e motivo no nome.
+
 > [!nao] Coleção infinita
 >
 > Cada snapshot é um disco inteiro, e não só a diferença. Vinte fotos de 25 GB viram uma linha fixa na fatura. Apague o que já cumpriu o papel.

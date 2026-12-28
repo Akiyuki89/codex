@@ -105,6 +105,7 @@ O `import.meta.server` e o `import.meta.client` são resolvidos **no build**. O 
 > [!sim] Ganhos
 >
 > A pessoa lê antes. Buscadores e prévias de link recebem o texto. Celular fraco trabalha menos para mostrar a primeira tela.
+
 > [!nao] Custos
 >
 > É preciso um servidor ligado, e o código tem de respeitar os dois mundos.

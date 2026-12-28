@@ -101,6 +101,7 @@ A resposta do 401 muda com o tipo de site: JSON na API, e um redirecionamento pa
 > [!sim] Comece pelo kit
 >
 > Cadastro, entrada e saída já vêm prontos e testados. Mude o visual e os campos.
+
 > [!nao] Trocar a senha pela metade
 >
 > Ao mudar a senha, encerre as outras sessões e apague os tokens. Quem roubou a conta pode ainda estar dentro.

@@ -114,6 +114,7 @@ export class Interruptor implements FormCheckboxControl {
 > [!sim] Algo que o HTML não tem
 >
 > Estrelas, seletor de cor, campo com máscara, editor de texto.
+
 > [!nao] Só mudar a aparência
 >
 > Um `<input>` com CSS mantém teclado, preenchimento automático e leitor de tela funcionando. Ao criar o seu, tudo isso vira trabalho **seu**. Muitas peças difíceis já estão prontas no [Angular Aria](/conceitos/angular-aria).

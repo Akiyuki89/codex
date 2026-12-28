@@ -90,6 +90,7 @@ Para parar numa linha sem procurar o arquivo, escreva `debugger;` no código e s
 > [!sim] Pare em vez de imprimir
 >
 > Três `console.log` para achar um valor viram um `debugger` só, com todas as variáveis à mão.
+
 > [!nao] Esquecer `console.log` dentro de uma lista
 >
 > Cada linha impressa atravessa do celular para o computador. Em uma lista de cem produtos, a rolagem engasga, e a culpa parece ser da lista.

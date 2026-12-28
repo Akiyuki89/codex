@@ -89,12 +89,15 @@ Use `withPreloading(SoAsMarcadas)` e marque a rota com `data: { adiantar: true }
 > [!sim] Áreas que pouca gente abre
 >
 > Relatórios, configurações, área da equipe.
+
 > [!sim] Telas com biblioteca pesada
 >
 > Gráficos, mapas, editor de texto.
+
 > [!nao] A primeira tela
 >
 > Ela é necessária **já**. Separá-la só acrescenta uma viagem.
+
 > [!nao] Muitos níveis de sob demanda
 >
 > Uma mãe que baixa uma filha que baixa outra vira uma fila de esperas.

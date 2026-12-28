@@ -124,9 +124,11 @@ Quem mexe no painel trabalha em `3.painel` e não esbarra no resto. Cuidado com 
 > [!sim] Layer
 >
 > Você quer reaproveitar **partes visíveis**: páginas, componentes, layout.
+
 > [!sim] Módulo
 >
 > Você quer **automatizar** a montagem, com opções. Veja [criar um módulo](/conceitos/criar-um-modulo-nuxt).
+
 > [!atencao] Uma layer pode usar módulos
 >
 > Liste-os no `nuxt.config` dela, e o projeto recebe junto.

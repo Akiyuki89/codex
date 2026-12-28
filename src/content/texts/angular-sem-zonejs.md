@@ -82,6 +82,7 @@ O `NgZone.run` e o `runOutsideAngular` podem ficar: eles continuam inofensivos.
 > [!sim] Migrar por partes
 >
 > Uma tela por vez, com testes. Componentes em `OnPush` funcionam nos dois mundos.
+
 > [!nao] Migrar só para acompanhar a moda
 >
 > Um sistema estável, prestes a ser aposentado, não ganha nada com isso.

@@ -162,6 +162,7 @@ A última linha é a tendência que a documentação descreve. No nosso teste pe
 > [!sim] Comece pelo padrão
 >
 > HNSW com `m=16` e `ef_construction=64`. Mexa primeiro no `ef_search`, que não exige recriar nada.
+
 > [!nao] Confundir os dois recalls
 >
 > Recall **aproximado** 1,00 quer dizer “igual à busca exata”. Se o modelo de embedding acha o texto errado, o índice perfeito devolve o texto errado bem depressa.

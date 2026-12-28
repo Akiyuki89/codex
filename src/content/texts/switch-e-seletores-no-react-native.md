@@ -153,6 +153,7 @@ A pessoa vê o calendário a que está acostumada, no idioma do celular. O `mini
 > [!sim] Já venha com o mais provável
 >
 > O horário mais pedido marcado, o bairro da última compra. A melhor escolha é a que a pessoa só confirma.
+
 > [!nao] Refazer o seletor em JavaScript para ficar “bonito”
 >
 > O do sistema já fala com o leitor de tela, respeita a letra grande e gira com a mão. Refazer isso custa semanas.

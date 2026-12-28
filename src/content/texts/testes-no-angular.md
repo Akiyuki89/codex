@@ -94,6 +94,7 @@ Testes
 > [!sim] Teste uma **regra**
 >
 > “Não marca dois pets na mesma hora.” Se a regra quebrar, alguém reclama.
+
 > [!nao] Teste um **detalhe**
 >
 > “O campo privado `_lista` tem três itens.” Você muda o nome, o teste cai, e nada estava errado.

@@ -71,6 +71,7 @@ O bucket fica em **outra região**, com uma [regra de limpeza](/conceitos/ciclo-
 > [!sim] Teste a volta
 >
 > Uma vez por trimestre, restaure em um cluster novo, confira uma contagem conhecida e anote quanto demorou. Esse tempo é o seu prazo real em um dia ruim.
+
 > [!nao] Clone de produção para o time
 >
 > O fork traz nome, e-mail e telefone de clientes de verdade. Para testes, apague ou troque esses dados antes de dar acesso.

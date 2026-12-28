@@ -139,6 +139,7 @@ Em previsões no **tempo**, faça a mesma quebra por **horizonte**: erro para da
 > [!sim] Mostre o viés por grupo no relatório
 >
 > Um viés de +10 num grupo e −2 no resto dá uma média perto de zero e dois problemas de verdade.
+
 > [!nao] Apagar os casos extremos para melhorar a nota
 >
 > Só remova o que você provou ser **erro de registro**. O cliente que demorou três horas existe, e vai ligar de novo.

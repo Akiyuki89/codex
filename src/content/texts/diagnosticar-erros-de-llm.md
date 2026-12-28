@@ -95,6 +95,7 @@ Leia por linha. A coluna que virou “certo” aponta a causa: faltava o **fato*
 > [!sim] Repita cada teste algumas vezes
 >
 > Um LLM sorteia palavras, e a mesma pergunta pode dar respostas diferentes. Com dez tentativas de cada lado, você separa causa de sorte.
+
 > [!nao] Dar todas as ajudas juntas
 >
 > O erro some, e você não sabe por quê. Vai acabar pagando por um conserto que não era necessário.

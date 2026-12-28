@@ -57,9 +57,11 @@ Dois relatórios podem mostrar 5% e 8% para o mesmo mês, e os dois estarem cert
 > [!sim] Para decidir a verba
 >
 > Olhe o negócio e a conversão.
+
 > [!sim] Para descobrir o que consertar
 >
 > Desça ao tráfego e à exposição.
+
 > [!nao] Para comparar com outra empresa
 >
 > O preço, a margem e o público dela são outros. Compare você com você.

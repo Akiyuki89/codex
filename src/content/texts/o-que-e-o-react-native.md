@@ -77,6 +77,7 @@ O React Native nasceu no Facebook e foi aberto em 2015. Em 2026, passou, junto c
 > [!sim] Bom para
 >
 > Aplicativos com telas, listas, formulários, câmera, avisos e login, que precisam sair no Android e no iPhone, feitos por um time que já conhece React.
+
 > [!nao] Pense duas vezes
 >
 > Jogos em 3D, ou um aplicativo que vive de um recurso muito específico de um sistema só. Há uma página sobre [quando não usar](/conceitos/quando-nao-usar-react-native).

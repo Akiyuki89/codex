@@ -69,12 +69,15 @@ Meça cada passo com [eventos](/conceitos/eventos-de-conversao): viu, tocou no b
 > [!nao] Cronômetro que recomeça
 >
 > A pessoa recarrega a página e descobre a mentira.
+
 > [!nao] “Só restam 2” inventado
 >
 > É propaganda enganosa.
+
 > [!nao] Caixa de aceite já marcada
 >
 > Não vale como permissão.
+
 > [!nao] Frete escondido até o fim
 >
 > A pessoa sai, e você já pagou o clique.
@@ -84,6 +87,7 @@ Meça cada passo com [eventos](/conceitos/eventos-de-conversao): viu, tocou no b
 > [!sim] Oferta específica ou público específico
 >
 > O kit de Natal merece a própria página.
+
 > [!nao] Uma página por palavra-chave, só trocando o título
 >
 > Dá trabalho, confunde e parece página de enchimento para os revisores.

@@ -148,6 +148,7 @@ A **modularidade** compara as ligações dentro das turmas com o que o acaso dar
 > [!sim] Comece usando o grafo como fonte de colunas
 >
 > Grau, PageRank e tamanho da ilha entram numa tabela comum, e um [boosting](/conceitos/gradient-boosting) aproveita. Muitas vezes, basta.
+
 > [!nao] Transforme tudo em grafo
 >
 > Se a resposta depende só das colunas da própria linha, as ligações acrescentam trabalho e nenhuma informação.

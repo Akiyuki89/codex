@@ -130,6 +130,7 @@ Quem costuma precisar:
 > [!sim] Calibre quando o número for usado
 >
 > Se ele entra numa conta de dinheiro, num corte pela fórmula do custo ou é mostrado a uma pessoa. Para só ordenar uma fila, não precisa.
+
 > [!nao] Calibrar com os dados do treino
 >
 > Ali o modelo é confiante demais, com razão: já viu as respostas. A tradução sai errada.

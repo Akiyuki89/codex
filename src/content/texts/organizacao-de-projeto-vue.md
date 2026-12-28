@@ -70,6 +70,7 @@ Com isso, os [testes](/conceitos/testes-no-vue) ficam curtos: cada peça se test
 > [!sim] Há um motivo
 >
 > Um trecho se repete, tem estado próprio ou você consegue dar um **nome claro** a ele.
+
 > [!nao] Só pelo tamanho
 >
 > Quinze arquivos de dez linhas, que só fazem sentido juntos, cansam mais que um de 150.

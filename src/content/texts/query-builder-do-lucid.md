@@ -135,6 +135,7 @@ O `as` dá nome ao resultado. Para números soltos assim, o `db` é mais direto 
 > [!sim] Traga só o necessário
 >
 > O `.select('id', 'nome')` evita carregar textos longos numa lista.
+
 > [!atencao] Um builder, um uso
 >
 > Os métodos **mudam** a própria consulta. Para partir da mesma base e seguir por dois caminhos, use `consulta.clone()`.

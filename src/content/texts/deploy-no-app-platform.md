@@ -74,6 +74,7 @@ São as **dez** últimas versões que deram certo. Depois de voltar, a publicaç
 > [!sim] Mudança de banco em dois passos
 >
 > Primeiro publique o que **acrescenta** a coluna; na semana seguinte, o que remove a antiga. Assim o rollback sempre encontra um banco que ele entende. Veja [migrações sem parada](/conceitos/migracoes-sem-parada).
+
 > [!nao] Publicar sem teste na branch principal
 >
 > `deploy_on_push` publica o que chegar. Proteja a branch e exija que os testes passem antes de aceitar o código.

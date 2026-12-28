@@ -98,6 +98,7 @@ Ao sair da aba, o componente é destruído, e o que estava digitado nele se perd
 > [!sim] O conteúdo vem dos dados
 >
 > Abas, passos de um cadastro, blocos de uma página montada num painel.
+
 > [!nao] São só duas opções fixas
 >
 > [v-if e v-else](/conceitos/v-if-e-v-show) deixam a intenção mais clara.

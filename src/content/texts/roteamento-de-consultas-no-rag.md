@@ -133,6 +133,7 @@ Quando o freio aciona, a resposta deve dizer o que foi procurado e que não bast
 > [!sim] Rota fixa primeiro
 >
 > Regras ou um classificador pequeno resolvem a maioria e custam quase nada. Guarde o modelo para os casos em dúvida.
+
 > [!nao] Um usuário de banco com todos os poderes
 >
 > A conexão da rota de consulta deve ser **somente leitura** e enxergar só as tabelas necessárias. Se todo o resto falhar, ela é a última porta.

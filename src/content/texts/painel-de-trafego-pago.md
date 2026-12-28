@@ -93,9 +93,11 @@ Um número sozinho não diz nada. Mostre ao lado a **meta** e o **mesmo período
 > [!sim] Planilha, no começo
 >
 > Cinco linhas atualizadas toda segunda valem mais do que um projeto de três meses.
+
 > [!sim] Automático, quando a planilha já é lida
 >
 > Aí você sabe quais números importam.
+
 > [!nao] Painel antes de conferir a medição
 >
 > Ele só deixa o erro mais bonito. Faça a [reconciliação](/conceitos/reconciliacao-de-conversoes) primeiro.

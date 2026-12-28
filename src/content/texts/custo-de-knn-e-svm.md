@@ -124,6 +124,7 @@ Os tempos são da máquina em que rodamos. Na sua, serão outros. O que se repet
 > [!sim] Acima de uns 20 mil exemplos, troque a SVM com kernel
 >
 > Use `LinearSVC`, ou o boosting. A própria documentação do scikit-learn avisa que o `SVC` fica impraticável com dezenas de milhares de amostras.
+
 > [!nao] Guardar o KNN sem pensar em privacidade
 >
 > O arquivo do modelo **contém os dados do treino**. Mandar o modelo para fora é mandar os clientes junto.

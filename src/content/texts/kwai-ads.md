@@ -65,9 +65,11 @@ Boa parte do público usa celular simples e internet contada. Confira:
 > [!sim] Produto acessível, de uso diário
 >
 > Alimentação, casa, beleza, serviços financeiros regulares, aplicativos.
+
 > [!sim] Meta e TikTok encareceram
 >
 > E você quer alcançar gente que não está neles.
+
 > [!nao] Venda para empresas ou produto muito nichado
 >
 > O público é amplo, e a segmentação por profissão não é o forte.

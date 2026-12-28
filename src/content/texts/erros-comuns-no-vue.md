@@ -72,6 +72,7 @@ Passar `filtro.busca` direto entrega o **texto daquele instante**, que não muda
 > [!nao] Copiar com watch
 >
 > `watch(plantas, () => { total.value = plantas.value.length })`. São duas verdades para manter iguais.
+
 > [!sim] Calcular
 >
 > `const total = computed(() => plantas.value.length)`.

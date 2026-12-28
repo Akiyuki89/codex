@@ -150,6 +150,7 @@ No scikit-learn, o `TargetEncoder` ataca o mesmo problema de outro jeito: calcul
 > [!sim] Compare no máximo dois
 >
 > HistGradientBoosting e **mais um**. O tempo que sobra, gaste em pistas novas: costuma render mais que a terceira biblioteca.
+
 > [!nao] Comparar bibliotecas com configurações diferentes
 >
 > Uma com 100 árvores e outra com 1.000 não é comparação. Iguale árvores, taxa e tamanho, ou dê a cada uma o mesmo número de tentativas de ajuste.

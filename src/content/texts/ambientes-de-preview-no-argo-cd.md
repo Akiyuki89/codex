@@ -135,6 +135,7 @@ Cada prévia aberta gasta de verdade: cópias, memória, disco. Uma cópia de ca
 > [!sim] Um projeto só para prévias
 >
 > Com destinos `previa-*` e sem recursos de cluster. O pior que uma prévia consegue é estragar a si mesma.
+
 > [!nao] Prévia ligada ao banco de produção
 >
 > O código dali ainda não foi revisado. Use dados inventados.

@@ -106,6 +106,7 @@ O terceiro vem desligado porque tem um custo pequeno em cada pedido. E fora de u
 > [!sim] Guarde no ctx
 >
 > O que vale para **este** pedido e vários lugares usam: a temporada, o cliente do subdomínio.
+
 > [!nao] Não guarde fora
 >
 > Uma variável no topo do arquivo é uma só para **todos** os pedidos. Dois hóspedes ao mesmo tempo, e um vê o dado do outro.

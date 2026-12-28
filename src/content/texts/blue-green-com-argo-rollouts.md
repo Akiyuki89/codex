@@ -141,6 +141,7 @@ O botão também existe na tela do Argo CD, no menu do Rollout.
 > [!sim] Quando duas versões não podem atender juntas
 >
 > Um sistema em que metade das pessoas veria uma tela e metade veria outra, ou um protocolo que mudou.
+
 > [!nao] Com o cluster já cheio
 >
 > Durante a troca você precisa do dobro. Se não couber, a versão nova fica `Pending`. O campo `previewReplicaCount: 1` sobe só uma cópia para o teste e completa antes de virar.

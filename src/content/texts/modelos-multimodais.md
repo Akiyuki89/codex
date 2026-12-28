@@ -121,6 +121,7 @@ Um **modelo visão–linguagem** (*VLM*) recebe imagem e texto e responde em tex
 > [!sim] Teste com as suas fotos
 >
 > Modelos treinados com imagens da internet vão bem em fotos comuns e podem ir mal em radiografias, telas de sistema e peças de fábrica.
+
 > [!nao] Confie em contagem e posição
 >
 > “Três xícaras à esquerda do bule” é difícil para um vetor por imagem. Monte casos assim no seu teste.

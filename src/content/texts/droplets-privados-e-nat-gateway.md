@@ -74,6 +74,7 @@ Em 27/12/2026: US$ 40 por mês em cada unidade de tamanho, de 1 a 5. Cada unidad
 > [!sim] Endereço fixo para parceiros
 >
 > O NAT gateway tem um IP público que não muda enquanto ele existir. Dez servidores saem com um número só, e é esse que você informa ao parceiro.
+
 > [!nao] Pagar NAT para um servidor só
 >
 > Para um projeto pequeno, um Droplet comum com o [Cloud Firewall](/conceitos/cloud-firewalls) bem fechado protege bem e custa US$ 40 a menos por mês.

@@ -69,9 +69,11 @@ O código **perde** quem comprou sem usá-lo e **ganha** quem o achou num site d
 > [!sim] Produto que cabe na vida do criador
 >
 > Café, fone, cadeira, jogo, comida, curso de programação.
+
 > [!nao] Você precisa controlar cada palavra
 >
 > Ao vivo ninguém controla. Compre o intervalo.
+
 > [!nao] Público infantil
 >
 > Exige cuidado legal redobrado. Na dúvida, não.

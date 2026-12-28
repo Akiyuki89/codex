@@ -82,6 +82,7 @@ O mesmo filme quatro vezes no mesmo intervalo irrita qualquer um. Acontece quand
 > [!sim] Marca regional querendo ser conhecida
 >
 > Uma rede de lojas em duas cidades compra **só aquelas duas**.
+
 > [!nao] Precisa de venda rastreada por clique
 >
 > O caminho aqui é longo. Comece por busca e redes.

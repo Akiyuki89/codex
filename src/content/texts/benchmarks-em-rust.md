@@ -109,6 +109,7 @@ Só então mude o código
 > [!nao] Medir com cargo run
 >
 > A versão de desenvolvimento pode ser **dezenas de vezes** mais lenta, e a ordem entre duas versões pode até se inverter.
+
 > [!sim] Achar o lugar primeiro
 >
 > Um benchmark compara duas versões de **um trecho**. Para descobrir **qual** trecho importa, comece por um [perfil](/conceitos/profiling-em-rust).

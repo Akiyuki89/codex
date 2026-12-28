@@ -158,6 +158,7 @@ Com o corte por data, os mais populares **de todos os tempos** acertam zero: já
 > [!sim] Leia vinte listas com os seus olhos
 >
 > Pegue vinte pessoas, ponha o histórico ao lado da recomendação e leia. Em dez minutos você acha o defeito que nenhuma média mostrou.
+
 > [!nao] Escolher só pelo recall do histórico
 >
 > O histórico foi escrito pela vitrine **antiga**. Um modelo que sugere coisas novas é punido por acertar o que ninguém teve a chance de clicar. A resposta final vem de um [teste A/B](/conceitos/experimentos-ab).

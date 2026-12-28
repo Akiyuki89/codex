@@ -74,6 +74,7 @@ doctl databases topics list ID_DO_CLUSTER
 > [!sim] Uma chave por cliente
 >
 > Kafka só garante ordem **dentro** da partição. Use o identificador do cliente como chave da mensagem, e tudo o que é dele cai na mesma, em ordem.
+
 > [!nao] Kafka para dizer que tem
 >
 > Três máquinas, partições e consumidores para vinte pedidos por hora é trabalho sem retorno. Uma tabela `eventos` no banco faz isso.

@@ -205,9 +205,11 @@ Nos rótulos, `-100` diz “não conte esta posição”: ponha no pedido e no e
 > [!sim] Monte o conjunto de perguntas antes de mexer
 >
 > Algumas dezenas de perguntas reais, com a evidência marcada e algumas sem resposta, já deixam comparar uma mudança. Com poucas, desconfie de diferença pequena.
+
 > [!nao] Trocar o modelo de embedding no mesmo índice
 >
 > Vetores de modelos diferentes não se comparam, mesmo com a mesma dimensão. A conta funciona, e o resultado é acaso. Monte um [índice novo](/conceitos/trocar-o-modelo-de-embedding).
+
 > [!atencao] Leia dez respostas erradas antes de trocar de modelo
 >
 > Em cada uma, anote se faltou o trecho, se o contexto veio confuso ou se o texto saiu errado. A contagem aponta o próximo conserto e costuma surpreender.

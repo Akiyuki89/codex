@@ -106,6 +106,7 @@ Clones também atrapalham os seus anúncios. O nome aparece em denúncias, e a r
 > [!sim] Volume alto ou reincidência
 >
 > Existem serviços que vigiam e derrubam cópias. Um advogado de propriedade intelectual cuida do resto.
+
 > [!nao] Resolver com as próprias mãos
 >
 > Atacar o site falso ou enchê-lo de dados é ilegal e destrói provas.

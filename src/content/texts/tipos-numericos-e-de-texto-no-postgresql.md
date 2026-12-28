@@ -44,6 +44,7 @@ SELECT (0.1::float8 + 0.2::float8 = 0.3::float8) AS float_acerta,
 > [!sim] Outra saída
 >
 > Guardar **centavos** em `BIGINT`: R$ 19,90 vira 1990. É exato e rápido. Só não esqueça de dividir na hora de mostrar.
+
 > [!nao] O tipo MONEY
 >
 > Ele existe, mas depende da configuração de idioma do servidor. Evite.

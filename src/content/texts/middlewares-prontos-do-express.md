@@ -83,6 +83,7 @@ A ideia por trás da ordem: o que **barra** ou **vale para todos** vem antes. O 
 > [!nao] body-parser no package.json
 >
 > Tutoriais antigos mandam instalar. O Express já traz esse pacote dentro: `express.json()` é ele.
+
 > [!nao] csurf
 >
 > O pacote de proteção CSRF do time foi **arquivado** e não recebe correções. Veja o que usar no [artigo de CSRF](/conceitos/csrf-no-express).

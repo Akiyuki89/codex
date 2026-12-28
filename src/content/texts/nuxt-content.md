@@ -159,9 +159,11 @@ Leve água: não há quiosque.
 > [!sim] Bom para
 >
 > Blog, documentação, central de ajuda. O texto fica no Git, com histórico e revisão.
+
 > [!nao] Não é para
 >
 > Conteúdo que uma pessoa sem Git precisa editar todo dia. Aí um CMS, com tela própria, serve melhor. Ele também entra no Nuxt, por [useAsyncData](/conceitos/useasyncdata).
+
 > [!atencao] Combina com site estático
 >
 > Os textos só mudam quando alguém publica. Gerar as páginas [de antemão](/conceitos/geracao-estatica-no-nuxt) é o par natural.

@@ -171,6 +171,7 @@ As permissões são as **do usuário** que pediu, e não as de um superusuário 
 > [!sim] Dado privado, texto externo e saída para fora
 >
 > O perigo grande aparece quando o mesmo agente tem os três. Tire um deles, e o estrago possível cai muito.
+
 > [!nao] Um filtro de palavras proibidas como defesa única
 >
 > O ataque muda de idioma, usa sinônimos ou se esconde em uma imagem. Filtro é uma camada a mais.

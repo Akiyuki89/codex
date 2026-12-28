@@ -50,6 +50,7 @@ Não. Aprenda **um** bem. As ideias passam para os outros: tabela, chave, junç�
 > [!sim] Bom motivo para escolher um banco
 >
 > O time já conhece, a nuvem da empresa oferece pronto e ele tem o recurso de que você precisa.
+
 > [!nao] Motivo ruim
 >
 > “Vi um teste na internet em que ele era 7% mais rápido.” Um índice bem posto muda muito mais do que a marca do banco.

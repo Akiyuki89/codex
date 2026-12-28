@@ -140,6 +140,7 @@ Com 1,0, só a relevância conta, e as três vagas repetem **o mesmo fato**. Com
 > [!sim] Meça a fusão contra cada parte
 >
 > A híbrida precisa vencer a **melhor** das duas buscas sozinhas. Às vezes, não vence.
+
 > [!nao] MMR forte demais
 >
 > Com o equilíbrio perto de 0, a lista fica variada e **fora do assunto**. Comece perto de 0,7.

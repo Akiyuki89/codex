@@ -95,6 +95,7 @@ Desde **15 de junho de 2026**, a Google Ads API não aceita novos usuários para
 > [!sim] Contato que vira venda depois
 >
 > Serviços, imóveis, cursos, vendas para empresas. É onde a devolução mais muda o resultado.
+
 > [!nao] Reenviar compras que a tag já contou
 >
 > Só faça isso na **mesma ação de conversão** e com o mesmo `transaction_id`. Em ações diferentes, o Google não percebe a repetição.

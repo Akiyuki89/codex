@@ -153,6 +153,7 @@ Os códigos acima usam a matriz inteira, para caber na página. A biblioteca **P
 > [!sim] Compare com a versão surda
 >
 > Treine a mesma rede **sem** as ligações. Se der no mesmo, o grafo não está ajudando, e você ganhou um modelo mais barato.
+
 > [!nao] Empilhe dez camadas
 >
 > Se a informação precisa vir de longe, crie atalhos no grafo ou some uma coluna calculada, como a distância.

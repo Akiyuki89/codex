@@ -83,9 +83,11 @@ Com milhares de clientes, dá para cortar em partes iguais, com `NTILE(5)` das [
 > [!sim] Os fiéis viram semente de público parecido
 >
 > Melhor do que a lista inteira, que mistura quem deu prejuízo.
+
 > [!sim] Os fiéis saem da campanha de primeira compra
 >
 > Você para de pagar por quem viria de qualquer jeito.
+
 > [!nao] Usar RFM com vinte clientes
 >
 > Ligue para eles. São vinte.

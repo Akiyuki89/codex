@@ -104,6 +104,7 @@ A quinta linha não entra em média nenhuma. Um erro perigoso reprova a resposta
 > [!sim] Avalie por afirmação
 >
 > Quebre a resposta em frases que dizem **uma** coisa. Discutir se um parágrafo inteiro é “fiel” não leva a lugar nenhum.
+
 > [!nao] Somar tudo em uma nota
 >
 > 0,75 de média pode ser “quase tudo certo” ou “tudo certo, menos o prazo, que faz a pessoa perder dinheiro”.

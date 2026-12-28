@@ -73,6 +73,7 @@ Muitas vezes o inchaço está no índice. É mais leve: `REINDEX INDEX CONCURREN
 > [!sim] Sim
 >
 > Você apagou muito e **não** vai precisar daquele espaço de novo.
+
 > [!nao] Não
 >
 > A tabela cresce e encolhe toda semana. Ela vai inchar outra vez, e o espaço livre está sendo útil.

@@ -85,6 +85,7 @@ Loja pequena não terá volume. Sem problema. Use o que cabe:
 > [!sim] Verba grande ou decisão grande
 >
 > O teste custa vendas do grupo de controle, e compensa.
+
 > [!nao] Toda semana, em tudo
 >
 > Um ou dois por trimestre já mudam as decisões.

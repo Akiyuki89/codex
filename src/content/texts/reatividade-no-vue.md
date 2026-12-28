@@ -70,6 +70,7 @@ O watch, que executa uma ação
 > [!sim] Reativo
 >
 > O que muda **enquanto** a página está aberta e aparece na tela, ou influencia algo que aparece.
+
 > [!nao] Não precisa
 >
 > Constantes, textos fixos, funções, configurações. Um `const` comum já serve.

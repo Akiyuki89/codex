@@ -89,9 +89,11 @@ A segunda linha explica muita coisa. Quem entrou por 50% de desconto costuma esp
 > [!sim] Assinatura e compra repetida
 >
 > É a base para estimar o [LTV](/conceitos/ltv-e-payback) com dados, e não com esperança.
+
 > [!sim] Depois de mudar de canal ou aumentar a verba
 >
 > Mostra se veio volume ou cliente.
+
 > [!nao] Turmas de cinco pessoas
 >
 > Uma compra muda tudo. Junte por trimestre.

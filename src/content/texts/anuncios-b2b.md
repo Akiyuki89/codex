@@ -88,6 +88,7 @@ O envio está em [conversões no Google Ads](/conceitos/conversoes-no-google-ads
 > [!sim] Contrato que vale o esforço
 >
 > Com margem de R$ 20.000 por cliente, uma oportunidade de R$ 1.000 é ótima.
+
 > [!nao] Produto de R$ 30 por mês, sem vendedor
 >
 > Trate como venda para pessoa: teste grátis, cartão e pronto.

@@ -95,6 +95,7 @@ export const cabeNoLimite = (noites: number) => noites <= MAXIMO_DE_NOITES
 > [!sim] Bom para shared
 >
 > Tipos do que a API devolve, contas, formatação de datas e preços, esquemas de [validação](/conceitos/validacao-no-nuxt).
+
 > [!nao] Não ponha aqui
 >
 > `ref`, `useRoute`, acesso ao banco, leitura de arquivos, senhas. O build recusa o import de `nuxt/server` nesta pasta.

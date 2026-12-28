@@ -71,6 +71,7 @@ Spaces e Volumes não ficam em VPC.
 > [!sim] Planeje como quem numera ruas
 >
 > Anote uma faixa diferente para cada ambiente e região: produção `10.30.0.0/20`, testes `10.31.0.0/20`. Um dia você pode querer ligar as duas.
+
 > [!nao] Confiar só na rua interna
 >
 > Estar na mesma VPC não quer dizer que todos podem tudo. Se um Droplet for invadido, ele enxerga os vizinhos. Use [Cloud Firewalls](/conceitos/cloud-firewalls) também entre os seus.

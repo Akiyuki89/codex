@@ -62,9 +62,11 @@ No React, a função **inteira roda de novo** a cada mudança. No Angular e no V
 > [!sim] Angular
 >
 > Sistema grande, de muitos anos, com times que mudam. Todo projeto Angular é **parecido**: quem chega já sabe onde está cada coisa. Um comando atualiza tudo.
+
 > [!sim] React
 >
 > O maior número de bibliotecas e de vagas, e o mesmo jeito de pensar no celular, com React Native. Bom para quem quer **escolher** cada peça.
+
 > [!sim] Vue
 >
 > A entrada mais suave, sobretudo para quem já sabe HTML. Bom para time pequeno e para melhorar **aos poucos** uma página que já existe.
@@ -74,9 +76,11 @@ No React, a função **inteira roda de novo** a cada mudança. No Angular e no V
 > [!nao] Angular
 >
 > Muitos nomes no começo: serviço, injeção, RxJS, CLI. Um site pequeno carrega conceitos de que não precisa.
+
 > [!nao] React
 >
 > Dois projetos React podem ser irreconhecíveis entre si. Alguém precisa escolher, e **manter**, o conjunto.
+
 > [!nao] Vue
 >
 > O mercado é menor que o do React em muitos lugares, e algumas bibliotecas chegam depois.

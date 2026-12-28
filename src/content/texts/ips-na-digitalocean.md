@@ -75,6 +75,7 @@ Empresas com faixa própria de IPv4 podem trazê-la para a DigitalOcean, no recu
 > [!sim] Antes de um balanceador
 >
 > Para um servidor só, aponte o DNS para o IP reservado. Trocar de máquina vira uma ação de segundos, sem esperar o DNS se espalhar.
+
 > [!nao] Chamar isso de alta disponibilidade
 >
 > O número não muda de servidor por conta própria. Sem um programa que perceba a queda e faça a troca, ele só ajuda na troca manual.

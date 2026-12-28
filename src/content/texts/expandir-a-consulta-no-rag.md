@@ -124,6 +124,7 @@ Uma proteção barata: **sempre** inclua a pergunta original entre as buscas.
 > [!sim] Expanda só quando precisa
 >
 > Se a primeira busca já veio boa, pare. Cada versão a mais é uma chamada ao modelo e uma ida ao índice.
+
 > [!nao] Reescrita criativa
 >
 > “Curió” virar “Curió Premium” muda a pergunta. Confira se os nomes e números do original continuam lá.

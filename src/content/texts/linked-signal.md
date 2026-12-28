@@ -116,6 +116,7 @@ console.log(celsius(), fahrenheit());
 > [!sim] Bons casos
 >
 > Item selecionado numa lista, quantidade que volta a 1 ao trocar de produto, rascunho de um campo que veio de uma [entrada](/conceitos/input-no-angular).
+
 > [!nao] Rascunho que não pode se perder
 >
 > Se a origem se atualiza sozinha de tempos em tempos, a digitação da pessoa seria apagada no meio. Aí, copie o valor uma vez e guarde num `signal`.

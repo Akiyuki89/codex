@@ -106,6 +106,7 @@ O `skipLocationChange` mantém o endereço que a pessoa pediu. Assim, recarregar
 > [!sim] Resolver
 >
 > A tela não faz sentido sem o dado, e ele é rápido.
+
 > [!nao] Resolver em tudo
 >
 > Os resolvers de mãe e filha rodam **um depois do outro**. As esperas se somam.

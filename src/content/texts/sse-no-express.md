@@ -106,6 +106,7 @@ Os [cookies](/conceitos/cookies-no-express) do mesmo site vão juntos, então a 
 > [!sim] Fique com o SSE
 >
 > Só o servidor tem novidades: avisos, progresso de um envio, placar, texto de uma IA chegando aos poucos.
+
 > [!nao] Vá de WebSocket
 >
 > Os dois lados falam o tempo todo: conversa, jogo, edição em conjunto. Veja o [WebSocket](/conceitos/websocket-no-express).

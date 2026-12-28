@@ -115,6 +115,7 @@ O token sai com uma única regra: sincronizar `vendas-loja`. A pipeline o recebe
 > [!sim] Comece por ver e sincronizar
 >
 > Essas duas ações resolvem o dia a dia. Mudança de verdade passa pelo Git, onde há revisão.
+
 > [!nao] Dar update e override a todos
 >
 > Quem pode editar a aplicação pode apontá-la para outro repositório. Quem tem `override` sincroniza arquivos do próprio computador. Os dois pulam o Git.

@@ -97,6 +97,7 @@ Você não escreveu nenhum `if`. A resposta 400, com o motivo, saiu do schema.
 > [!sim] Bom para
 >
 > APIs para sites e aplicativos, serviços que conversam entre si e sistemas em que os dados precisam ser conferidos na entrada.
+
 > [!nao] Talvez não precise
 >
 > Um site só de páginas prontas vive bem num servidor de arquivos. Um sistema com telas em React já tem rotas no [Next.js](/tecnologias/nextjs).

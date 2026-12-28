@@ -150,6 +150,7 @@ Para ver no que a macro virou, há o `cargo expand`, instalado à parte. O rust-
 > [!sim] Boa hora
 >
 > Repetir `impl` para vários tipos, aceitar argumentos à vontade, ou capturar o texto do código, como faz o `assert!`.
+
 > [!nao] Má hora
 >
 > Quando uma função ou um [generic](/conceitos/generics-em-rust) resolve. Erro dentro de macro é mais difícil de ler, e o editor ajuda menos.

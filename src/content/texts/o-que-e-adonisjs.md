@@ -68,6 +68,7 @@ Esse desenho se chama [MVC](/conceitos/introducao-a-arquitetura-mvc): *model* cu
 > [!sim] Boa escolha
 >
 > Sistemas com cadastro, login, banco e várias telas ou uma API. Equipes que querem todo projeto com a mesma cara. Quem gosta do jeito do Laravel, do Rails ou do Django e trabalha com TypeScript.
+
 > [!nao] Talvez não
 >
 > Uma função minúscula que só repassa um dado, ou um projeto em que você quer escolher cada peça. Nesse caso, um framework mínimo pesa menos na cabeça.

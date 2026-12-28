@@ -59,12 +59,15 @@ E não os imite, mesmo que pareçam funcionar. Eles rodam até serem pegos, e qu
 > [!sim] Texto e oferta que já vendem em outra rede
 >
 > Você leva algo testado e só precisa achar os sites.
+
 > [!sim] Produto de margem folgada
 >
 > Ela paga a fase de seleção.
+
 > [!nao] Quem não tem tempo de revisar
 >
 > Sem a rotina semanal, a verba vai para os piores sites.
+
 > [!nao] Marca que não pode errar de vizinhança
 >
 > Prefira compra direta em portais escolhidos.

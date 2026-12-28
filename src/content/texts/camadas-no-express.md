@@ -134,6 +134,7 @@ Em um projeto maior, essa tradução de erro vai para o [tratador central](/conc
 > [!sim] Vale a pena
 >
 > Quando há **regra** além de “leia e grave”, mais de uma pessoa no projeto, ou testes.
+
 > [!nao] Camada por obrigação
 >
 > Um serviço que só repassa a chamada para o repositório não protege nada. Num projeto de cinco rotas, a rota pode falar com o repositório, e tudo bem.

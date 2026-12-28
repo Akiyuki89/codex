@@ -74,9 +74,11 @@ O kit com caneca **aumenta o ticket e diminui o limite**. A caneca custa quase o
 > [!sim] Por produto ou categoria
 >
 > Um limite único para café e cafeteira erra nos dois: folgado demais em um, apertado demais no outro.
+
 > [!sim] Antes de escolher o lance
 >
 > O [CPA desejado](/conceitos/estrategias-de-lance) que você informa à plataforma sai desta conta.
+
 > [!nao] Quando o cliente volta muito
 >
 > Se a maioria compra de novo todo mês, a primeira compra pode até dar prejuízo, de propósito. A conta passa a ser a de [LTV e payback](/conceitos/ltv-e-payback).

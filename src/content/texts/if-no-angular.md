@@ -77,6 +77,7 @@ Dentro do bloco, `t` é um `Tutor` garantido, sem interrogação e sem erro de t
 > [!sim] @if
 >
 > Quase sempre. O que não aparece não custa.
+
 > [!sim] Esconder
 >
 > Uma aba que a pessoa abre e fecha toda hora, com um formulário meio preenchido.

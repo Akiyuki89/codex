@@ -141,6 +141,7 @@ Um segundo teste: **apague o futuro** e recalcule. Se o atributo do dia 15 muda 
 > [!sim] Rode em sombra antes de ligar
 >
 > Deixe o modelo novo receber os pedidos reais **sem** agir. Em alguns dias, você terá atributos de produção para comparar com os do treino.
+
 > [!nao] Culpar o modelo primeiro
 >
 > Nota ruim no ar e boa no teste? Antes de treinar de novo, compare **os atributos** de cem pedidos. É mais rápido e, muitas vezes, é a causa.

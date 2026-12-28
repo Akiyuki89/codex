@@ -107,6 +107,7 @@ O kit marca os cookies com `httpOnly`, que esconde do JavaScript da página, e c
 > [!sim] O que vai na sessão
 >
 > Quem está logado, a página para onde voltar, o passo de um cadastro em etapas.
+
 > [!nao] O que não vai
 >
 > Dados que precisam sobreviver. A sessão do kit expira em duas horas sem uso.

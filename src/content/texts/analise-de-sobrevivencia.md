@@ -146,6 +146,7 @@ A concordância só fala da **ordem**. Para um prazo (o **horizonte**), confira 
 > [!sim] Escolha o horizonte pela ação
 >
 > “Quem vai cancelar em 30 dias” serve para uma ligação esta semana. A curva inteira serve para o orçamento do ano. Diga qual é o prazo antes de treinar.
+
 > [!nao] Prever além do que você viu
 >
 > Se a pesquisa durou 180 dias, ninguém foi observado no dia 300. A curva pode até ser esticada, e ali ela é palpite, e não dado.

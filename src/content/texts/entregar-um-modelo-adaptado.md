@@ -232,6 +232,7 @@ Com modelos do Hugging Face, fixe a **revisão** (o código do commit), e não s
 > [!sim] Rode o teste no arquivo que vai para produção
 >
 > Fundiu, quantizou, converteu? É outro artefato. A nota do treino não vale para ele até você medir.
+
 > [!nao] Guardar só o adaptador
 >
 > Sem a base e a revisão exatas, ele é um arquivo inútil. Registre as três coisas juntas.

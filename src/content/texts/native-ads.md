@@ -90,6 +90,7 @@ As redes [Taboola](/conceitos/taboola), [Outbrain](/conceitos/outbrain) e [MGID]
 > [!sim] Produto que pede explicação
 >
 > Finanças pessoais, saúde regulada, educação, casa.
+
 > [!nao] Compra de emergência ou por catálogo
 >
 > [Busca](/conceitos/search-ads) e Shopping fazem isso melhor.

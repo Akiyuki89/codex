@@ -119,6 +119,7 @@ A verdade é 50%. A primeira linha chega perto **por acidente**: a posição aju
 > [!sim] Peça o motivo em uma linha
 >
 > “Mais completa”, “a outra errou o prazo”. Os motivos mostram o viés, e viram a próxima versão da rubrica.
+
 > [!nao] Mostrar o nome do modelo
 >
 > Quem lê “versão nova” já está torcendo. Esconda a origem até o fim da contagem.

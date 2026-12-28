@@ -59,6 +59,7 @@ O método completo está em [diagnóstico de campanha](/conceitos/diagnostico-de
 > [!sim] Desenhe o funil
 >
 > Antes de anunciar. Cada etapa vira um [evento](/conceitos/eventos-de-conversao) que o site precisa registrar.
+
 > [!nao] Um funil com quinze etapas
 >
 > Se ninguém toma decisão com aquela etapa, ela só enfeita o relatório.

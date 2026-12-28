@@ -131,6 +131,7 @@ export function Etiquetas({ nomes }: { nomes: string[] }) {
 > [!sim] Pinte para enxergar
 >
 > Perdido? Ponha `backgroundColor: 'tomato'` na caixa suspeita. Em cinco segundos você vê se ela é menor do que imaginava. O inspetor do [menu de desenvolvimento](/conceitos/fast-refresh-e-o-menu-de-desenvolvimento-no-react-native) mostra o mesmo com números.
+
 > [!nao] Posição absoluta para arrumar a tela
 >
 > Fica certo no seu celular e errado nos outros. Reserve `position: 'absolute'` para o que **flutua**: um selo no canto da foto, um botão redondo sobre a lista.

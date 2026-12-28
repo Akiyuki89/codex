@@ -130,6 +130,7 @@ Agora a contagem **sobrevive** a um reinício. Com muito acesso, o [Redis](/conc
 > [!sim] Bom para
 >
 > Sites e painéis em que o navegador e o servidor são do mesmo dono. Deslogar é imediato, e nada sensível sai do servidor.
+
 > [!nao] Talvez não
 >
 > API usada por outros programas, que não guardam cookies. Aí entram os [tokens](/conceitos/jwt-no-express).

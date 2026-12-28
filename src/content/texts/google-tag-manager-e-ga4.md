@@ -107,6 +107,7 @@ Quem tem permissão de publicar no GTM consegue rodar **qualquer script** na pá
 > [!sim] Um dataLayer mesmo sem GTM
 >
 > Um lugar único para anunciar fatos ajuda em qualquer ferramenta.
+
 > [!nao] Ler dados da tela
 >
 > Pegar o valor da compra do texto “R$ 200,00” quebra no dia em que o designer mudar a frase.

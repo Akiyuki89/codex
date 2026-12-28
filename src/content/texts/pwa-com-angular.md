@@ -119,9 +119,11 @@ export class NovaVersao {
 > [!sim] Uso em campo, com sinal ruim
 >
 > Uma veterinária que atende na fazenda.
+
 > [!sim] Uso diário
 >
 > O ícone na tela inicial e a abertura instantânea.
+
 > [!nao] Site visitado uma vez
 >
 > Ninguém instala, e você ganhou uma camada de cache para explicar.

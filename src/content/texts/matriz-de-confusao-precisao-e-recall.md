@@ -135,6 +135,7 @@ Nenhuma é “a certa”. Se o técnico é raro e importante, use a macro **e** 
 > [!sim] Diga sempre os dois, com os números crus
 >
 > “Dos 50 avisos, 16 eram. Dos 20 casos, achamos 16.” Qualquer pessoa entende, e ninguém confunde um com o outro.
+
 > [!nao] Anunciar F1 sem dizer de quem
 >
 > F1 da classe rara, macro ou ponderado dão números bem diferentes para o mesmo modelo. Escreva qual é.

@@ -71,6 +71,7 @@ Você não instala nem liga essas peças uma a uma. O [Nitro](/conceitos/nitro) 
 > [!sim] Bom para
 >
 > Site com conteúdo que precisa ser achado, loja, blog, portal, painel com área pública, aplicativo com API própria.
+
 > [!nao] Talvez não precise
 >
 > Um pedacinho interativo numa página que já existe. Para isso, o Vue puro basta.

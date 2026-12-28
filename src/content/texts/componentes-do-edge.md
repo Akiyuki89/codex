@@ -120,6 +120,7 @@ Já o conteúdo do slot enxerga, porque foi escrito na página. Repare no `quart
 > [!sim] Quando criar
 >
 > O mesmo trecho apareceu na terceira página, ou tem um detalhe fácil de esquecer, como o atributo de acessibilidade.
+
 > [!nao] Quando não criar
 >
 > Um componente com quinze props para cobrir todos os casos. Dois componentes menores leem melhor.

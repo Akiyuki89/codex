@@ -99,9 +99,11 @@ O build entrega só a pasta `browser`, e qualquer [hospedagem de arquivos](/conc
 > [!nao] `Prerender` em página com dado que muda
 >
 > O preço fica congelado no dia do build. Publique de novo a cada mudança, ou use `Server`.
+
 > [!nao] `Prerender` em página de pessoa logada
 >
 > No build não existe “quem está logado”. Use `Client`.
+
 > [!nao] Dez mil páginas no build
 >
 > O `ng build` passa a demorar muito. Gere as mais visitadas e deixe o resto para o `fallback`.

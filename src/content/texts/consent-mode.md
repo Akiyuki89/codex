@@ -81,9 +81,11 @@ Qual usar é decisão de **privacidade**, tomada com o jurídico. Na dúvida, o 
 > [!sim] Site com tags do Google e banner
 >
 > Sem o sinal, o Google não sabe o que pode fazer. Em parte da Europa, ele exige o sinal para anúncios personalizados.
+
 > [!nao] No lugar do banner
 >
 > O modo não coleta escolha nenhuma. Sozinho, ele só repete o padrão.
+
 > [!nao] Para as outras plataformas
 >
 > Meta, TikTok e LinkedIn têm controles próprios. A escolha da pessoa vale para **todas**.

@@ -90,6 +90,7 @@ A DigitalOcean mantém servidores **MCP**, o padrão que liga assistentes de IA 
 > [!sim] Peça por páginas
 >
 > As listas vêm em pedaços. Leia o campo `links.pages.next` até ele sumir. Quem lê só a primeira página jura que o vigésimo primeiro servidor não existe.
+
 > [!nao] Laço apertado perguntando “já terminou?”
 >
 > São 250 pedidos por minuto. Espere alguns segundos entre as perguntas, e aumente a espera a cada volta.

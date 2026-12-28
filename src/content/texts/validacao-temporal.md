@@ -149,6 +149,7 @@ O último corte de treino é de três semanas antes. **Essa defasagem existe em 
 > [!sim] Mostre a nota de cada período
 >
 > A média de oito rodadas esconde a de dezembro, que foi péssima. Imprima todas e procure tendência: se a nota cai a cada rodada, o mundo está mudando.
+
 > [!nao] Testar numa semana só
 >
 > Uma semana boa é sorte ou feriado. Use várias datas de corte.

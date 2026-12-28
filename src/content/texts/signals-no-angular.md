@@ -82,6 +82,7 @@ A tela fica em **0 segundos**. O número cresce, mas ninguém avisou o Angular. 
 > [!sim] Signal
 >
 > Tudo o que muda enquanto a página está aberta e aparece nela.
+
 > [!nao] Signal em tudo
 >
 > Um texto fixo, uma configuração ou uma função ficam bem como `readonly` comum.

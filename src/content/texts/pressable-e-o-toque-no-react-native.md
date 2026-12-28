@@ -125,6 +125,7 @@ Você vai encontrá-lo em muito código. Ele ainda funciona, e faz uma coisa só
 > [!sim] Responda em até um décimo de segundo
 >
 > Mesmo que o servidor demore, algo precisa mudar na hora: a cor, o texto, uma vibração curta.
+
 > [!nao] Um Pressable dentro de outro
 >
 > O de dentro ganha o toque, e a pessoa que errou por pouco abre a tela em vez de favoritar. Separe os alvos ou deixe distância.

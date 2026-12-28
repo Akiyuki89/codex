@@ -83,6 +83,7 @@ Os dois módulos conversam: o endereço do sitemap entrou sozinho.
 > [!nao] robots.txt não esconde
 >
 > O arquivo é público e, na prática, **anuncia** o que você não queria mostrar. Quem protege o painel é o [login](/conceitos/proteger-rotas-no-nuxt).
+
 > [!nao] Disallow não tira do Google
 >
 > Uma página bloqueada ainda pode aparecer no resultado, sem descrição, se outro site apontar para ela. Para tirar, use [`noindex`](/conceitos/meta-tags-no-nuxt) e **deixe** o robô entrar para ler o aviso.

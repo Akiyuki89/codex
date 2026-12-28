@@ -79,6 +79,7 @@ A cada 10 segundos ele visita `/saude`. Três falhas seguidas, e o servidor sai 
 > [!sim] Feche a porta dos fundos
 >
 > Com o balanceador na frente, os Droplets não precisam aceitar visita do mundo. No firewall deles, troque `source_addresses` por `source_load_balancer_uids`.
+
 > [!nao] Teste de saúde que consulta o banco
 >
 > Se o banco ficar lento, todos os servidores falham juntos, e o balanceador tira todos da roda. Uma lentidão vira queda total.

@@ -103,6 +103,7 @@ O Express percorre a fila de cima para baixo. Um posto colocado **depois** do av
 > [!nao] Proteção depois da rota
 >
 > `app.get('/admin', …)` na linha 10 e `app.use(exigirLogin)` na linha 20. A rota responde antes, e a conferência nunca acontece. Não aparece erro nenhum.
+
 > [!sim] Do geral para o particular
 >
 > Segurança e log primeiro. Depois a leitura do corpo. Depois o login. Depois as rotas. Por último, o [404 e os erros](/conceitos/erros-no-express).

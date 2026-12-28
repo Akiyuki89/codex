@@ -108,6 +108,7 @@ Os nomes que você verá: a taxa-base é a ***prior***, o que se achava **antes*
 > [!sim] Troque porcentagens por pessoas
 >
 > “1% de 10.000” é mais claro que “0,01 × 0,9”. Desenhe a contagem antes de usar a fórmula.
+
 > [!nao] Ignorar a taxa-base
 >
 > “Acerta 90% das fraudes” não diz quantos dos avisos são fraude. Pergunte sempre: qual é a proporção no mundo real?

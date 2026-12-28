@@ -116,6 +116,7 @@ const estilos = StyleSheet.create({
 > [!sim] Estilo perto da peça
 >
 > Um arquivo gigante `estilos.ts` com a aparência de vinte telas vira um lugar que ninguém limpa. O que se divide entre telas são [cores e medidas](/conceitos/tokens-de-design-no-react-native), e não estilos inteiros.
+
 > [!nao] Copiar CSS e esperar igual
 >
 > `display: 'block'`, `float` e margem automática de texto não existem. Pense em caixas flexíveis desde o começo.

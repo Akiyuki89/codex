@@ -84,6 +84,7 @@ Running 1 test using 1 worker
 > [!sim] Entrar, marcar consulta, pagar
 >
 > Se quebrar, a clínica para. Merece um teste.
+
 > [!nao] Cada mensagem de erro de cada campo
 >
 > Trinta testes de meio minuto. Isso é trabalho de [teste de componente](/conceitos/testar-componentes-no-angular), que faz em milissegundos.

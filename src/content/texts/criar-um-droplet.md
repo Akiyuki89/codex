@@ -86,6 +86,7 @@ A hora da política é em **UTC**: 8 significa 5 da manhã em Brasília. Os valo
 > [!sim] Confira antes de seguir
 >
 > Entrou por SSH? O gráfico apareceu no painel? O servidor está no firewall? Três olhadas de um minuto poupam uma tarde.
+
 > [!nao] Nome `ubuntu-s-1vcpu-1gb-nyc3-01`
 >
 > É a sugestão do painel, e não conta para que ele serve. Daqui a um ano, com quinze servidores, ninguém terá coragem de apagar nenhum.

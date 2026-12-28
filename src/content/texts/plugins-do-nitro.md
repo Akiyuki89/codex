@@ -95,6 +95,7 @@ export default defineNitroPlugin((nitro) => {
 > [!nao] Não há espera
 >
 > Se a função for `async`, o Nitro **não aguarda**. O primeiro pedido pode chegar antes de a conexão abrir. Guarde a promessa e espere por ela dentro da rota, ou abra a conexão no primeiro uso.
+
 > [!nao] Em funções na nuvem
 >
 > O servidor liga e desliga muitas vezes ao dia, e o plugin roda em cada uma. Não ponha ali trabalho demorado, nem algo que só pode acontecer uma vez.

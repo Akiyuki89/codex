@@ -53,6 +53,7 @@ Conta nova passa por uma verificação contra fraude. Cartão virtual, VPN e dad
 > [!sim] Comece pequeno e apague
 >
 > Crie um Droplet do menor tamanho, brinque uma hora e destrua. O gasto fica em centavos, e você vê o ciclo inteiro.
+
 > [!nao] Usar a conta pessoal para o trabalho
 >
 > A empresa precisa de um [time](/conceitos/times-e-papeis-na-digitalocean) próprio, com o cartão dela. Senão, no dia em que você sair, os servidores saem junto.

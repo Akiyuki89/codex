@@ -128,6 +128,7 @@ Uma [fatia](/conceitos/slices-em-rust) leva o endereço **e o tamanho**. Um [`dy
 > [!sim] Milhões de itens
 >
 > Economizar 8 bytes em 10 milhões de itens são 80 MB. E, com itens menores, cabem mais de cada vez na memória rápida do processador.
+
 > [!nao] Uma struct de configuração
 >
 > Existe uma só. Ordene os campos para quem lê.

@@ -107,9 +107,11 @@ Menos do que se precisava. Com os [signals](/conceitos/signals-no-angular), o es
 > [!sim] Acontecimentos no tempo
 >
 > Esperar a pessoa parar de digitar, juntar várias fontes, reconectar um canal ao vivo.
+
 > [!sim] Peças do Angular que devolvem fluxo
 >
 > O [HttpClient](/conceitos/httpclient-no-angular) e os eventos do roteador.
+
 > [!nao] Um valor que a tela mostra
 >
 > Um signal é mais curto e não pede assinatura nem cancelamento.

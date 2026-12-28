@@ -95,9 +95,11 @@ A unidade vai no nome: **`.px`**, **`.%`**, **`.rem`**. O valor continua sendo u
 > [!sim] Classe
 >
 > Sempre que os valores possíveis são **conhecidos**: urgente, ativo, vencido. O visual fica no CSS, junto do resto.
+
 > [!sim] Estilo
 >
 > Quando o valor **nasce do dado**: a largura de uma barra, a posição de um marcador.
+
 > [!nao] Cores no TypeScript
 >
 > `[style.color]="urgente() ? 'red' : 'black'"` esconde o visual na lógica. Amanhã alguém muda o tema e não acha essa linha.

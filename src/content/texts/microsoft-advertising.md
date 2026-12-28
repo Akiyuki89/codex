@@ -49,9 +49,11 @@ O item da UTM é o mais esquecido. Sem ele, as vendas da Microsoft entram no rel
 > [!sim] A busca do Google já dá lucro
 >
 > Você leva o que aprendeu para um lugar com menos disputa.
+
 > [!sim] Público que usa computador no trabalho
 >
 > O navegador da empresa muitas vezes é o Edge, com o Bing.
+
 > [!nao] Primeiro teste da vida
 >
 > Com pouco volume, as respostas demoram. Aprenda onde há mais gente.

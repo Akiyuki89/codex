@@ -88,6 +88,7 @@ O `httpResource` responde a essas três. Copiar o resultado para um signal seu j
 > [!sim] Comece sem
 >
 > Adicionar depois é fácil, porque os componentes já falam com um serviço. O que muda é o que há **dentro** dele.
+
 > [!nao] Escolher pelo tamanho do futuro
 >
 > “Vamos crescer” não é motivo. Uma biblioteca de estado cobra em arquivos e em gente nova para treinar.

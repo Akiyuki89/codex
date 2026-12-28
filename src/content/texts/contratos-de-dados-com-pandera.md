@@ -165,6 +165,7 @@ lote recusado, confira: canal
 > [!sim] Guarde o contrato junto do código
 >
 > Ele é um arquivo Python, vai para o Git e tem histórico. Quando a regra mudar, a revisão mostra quem mudou e por quê.
+
 > [!nao] Escrever cinquenta regras no primeiro dia
 >
 > Comece com as que já doeram: chave única, colunas obrigatórias, faixas impossíveis. Um contrato que apita à toa é desligado na segunda semana.

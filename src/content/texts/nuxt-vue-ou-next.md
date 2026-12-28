@@ -72,9 +72,11 @@ No fim, quem visita recebe a mesma lista em HTML.
 > [!sim] Fique com o que a equipe conhece
 >
 > Quem já escreve Vue rende muito mais no Nuxt na primeira semana. O mesmo vale para React e Next.
+
 > [!sim] Olhe as bibliotecas de que você precisa
 >
 > Um editor de texto, um mapa ou um kit de componentes pode existir só para um dos lados. Confira antes.
+
 > [!nao] Não escolha por ranking
 >
 > Popularidade e testes de velocidade mudam todo ano. O projeto fica com você por muito mais tempo.

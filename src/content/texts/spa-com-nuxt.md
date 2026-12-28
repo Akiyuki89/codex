@@ -67,9 +67,11 @@ O resto continua com o conteúdo pronto. As outras opções estão em [routeRule
 > [!sim] Bom para
 >
 > Painel interno, ferramenta de edição, tela em que tudo depende de quem entrou. Ninguém busca essas páginas no Google.
+
 > [!sim] Você ganha
 >
 > Código mais livre: `window` e `localStorage` funcionam no `setup`, porque nada roda no servidor.
+
 > [!nao] Ruim para
 >
 > Loja, blog, página de venda. Quem visita vê uma tela de espera, e a prévia do link no WhatsApp sai em branco.

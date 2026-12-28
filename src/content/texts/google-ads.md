@@ -64,6 +64,7 @@ Ligue quando a medição estiver certa e houver vendas suficientes para ensinar 
 > [!sim] Já existe procura
 >
 > E a sua página responde a ela.
+
 > [!nao] Verba muito pequena num mercado caro
 >
 > Se o clique custa R$ 20 e a verba é R$ 30 por dia, você compra um clique e meio. Estreite a região e o assunto, ou escolha outro canal.

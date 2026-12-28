@@ -110,6 +110,7 @@ A opção `equal` existe em `signal`, `computed`, `linkedSignal` e `resource`.
 > [!sim] Vale a pena
 >
 > Quando a repetição é comum e o que depende do valor é caro, como um gráfico.
+
 > [!nao] Comparar tudo por precaução
 >
 > Conferir objetos grandes, campo a campo, a cada troca pode custar mais do que atualizar a tela.

@@ -124,9 +124,11 @@ Uso: `<li *appRepetir="3; let n">Dose {{ n }}</li>`. A função estática **`ngT
 > [!sim] Uma regra que se repete no projeto inteiro
 >
 > Permissão, recurso liberado por plano, tamanho de tela.
+
 > [!nao] Condição ou lista comum
 >
 > Use [@if](/conceitos/if-no-angular) e [@for](/conceitos/for-e-track-no-angular). São mais curtos, têm `@else` e `@empty`, e não pedem `imports`.
+
 > [!nao] Duas no mesmo elemento
 >
 > Só cabe **um** asterisco por elemento. Para duas, envolva com `<ng-container>`.

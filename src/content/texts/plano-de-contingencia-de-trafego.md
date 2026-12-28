@@ -98,6 +98,7 @@ Escolha uma manhã calma e uma pergunta: “a página de vendas caiu, e agora?�
 > [!sim] Qualquer negócio que pare se um canal parar
 >
 > Uma página de papel já ajuda.
+
 > [!nao] Triplicar tudo numa loja iniciante
 >
 > Comece por três: pedidos com origem no banco, dois administradores e lista de e-mails exportada.

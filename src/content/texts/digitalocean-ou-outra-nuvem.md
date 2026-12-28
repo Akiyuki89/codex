@@ -45,6 +45,7 @@ mercadinho-ou-hiper-digitalocean
 > [!sim] Combine sem culpa
 >
 > Aplicação na DigitalOcean, e-mail num serviço especializado e DNS em outro lugar é um desenho comum. Nuvem não é time de futebol.
+
 > [!nao] Escolher pela planilha de preço do servidor
 >
 > O servidor é a parte barata. Some o tempo de quem cuida, o banco, o backup e o tráfego antes de comparar.

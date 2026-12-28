@@ -56,9 +56,11 @@ As pastas viram **resultado**, como o bolo que sai da receita. Estragou? Apague 
 > [!nao] “O Expo não aceita código nativo”
 >
 > Aceita: bibliotecas de terceiros e código seu, em Kotlin e Swift. O que não aceita é o **Expo Go**, um aplicativo de aprendizado. A confusão entre os dois criou a fama. Veja [a diferença](/conceitos/expo-go-e-development-build).
+
 > [!nao] “Depois é preciso ejetar”
 >
 > O comando `eject` foi removido em 2022. Hoje existe o `prebuild`, que você pode rodar e desfazer quantas vezes quiser.
+
 > [!nao] “É pago”
 >
 > O framework é livre. Pagos, a partir de certo uso, são os serviços na nuvem, e você pode montar tudo no seu computador.

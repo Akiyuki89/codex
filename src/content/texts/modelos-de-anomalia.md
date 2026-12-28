@@ -134,6 +134,7 @@ Duas lições. A régua coluna por coluna é cega aqui, como planejamos. E o **I
 > [!sim] Teste com estranhos inventados por você
 >
 > Sem rótulos, fabrique anomalias parecidas com as que teme e veja quem as encontra. É pouco, e é bem melhor que confiar no nome do modelo.
+
 > [!nao] Ler contamination como descoberta
 >
 > `contamination=0.01` não acha 1% de anomalias. Você **mandou** marcar 1%. Ele marca 1% até num conjunto perfeito.

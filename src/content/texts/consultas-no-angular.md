@@ -102,6 +102,7 @@ Nenhuma delas **atravessa** componentes. Você alcança o filho, e nunca o que e
 > [!nao] Mandar no filho
 >
 > Chamar `filho.abrir()`, `filho.fechar()` e `filho.mudarCor()` deixa os dois grudados. Passe um dado por [entrada](/conceitos/input-no-angular): `[aberto]="aberto()"`.
+
 > [!sim] O que não é dado
 >
 > Dar foco, medir um tamanho, rolar até um ponto, entregar um elemento a uma biblioteca de gráficos.

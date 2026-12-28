@@ -116,6 +116,7 @@ A paisagem inteira é construída antes de o trem sair. Com dez blocos, ninguém
 > [!sim] ScrollView
 >
 > Tela de detalhe, formulário, configurações: conteúdo **variado** e de tamanho conhecido.
+
 > [!nao] ScrollView com .map() de uma lista do servidor
 >
 > Hoje são 12 produtos. No ano que vem, 400. Para qualquer coisa que cresça, use a `FlatList`, que só constrói o que está perto da janela.

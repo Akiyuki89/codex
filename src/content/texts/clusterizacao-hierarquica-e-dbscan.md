@@ -125,6 +125,7 @@ O raio pequeno jogou a roda folgada inteira no ruído (155 sem grupo). O grande 
 > [!sim] Olhe quantos ficaram sem grupo
 >
 > 5% de ruído é normal. 60% quer dizer que o raio está pequeno, ou que os grupos não existem.
+
 > [!nao] Usar densidade com dezenas de pistas
 >
 > Em muitas dimensões, todos ficam [quase à mesma distância](/conceitos/knn), e não há região “apertada”. Reduza antes.

@@ -169,6 +169,7 @@ Esquecer a divisão deixa o passo quatro vezes maior. E, em texto, os lotes têm
 > [!sim] Meça antes de cortar
 >
 > Rode um passo e olhe o pico. Muitas vezes, o vilão é um único texto de 8 mil tokens no meio de textos de 200.
+
 > [!nao] Quantizar porque todo mundo quantiza
 >
 > Se a base cabe em 16 bits, LoRA comum evita o erro do arredondamento e costuma treinar mais rápido.

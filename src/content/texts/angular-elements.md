@@ -84,15 +84,19 @@ O Angular viaja junto. Um componente pequeno como esse leva dezenas de kB, compr
 > [!sim] Site em WordPress ou em outra tecnologia
 >
 > A agenda da clínica entra na página pronta com uma linha.
+
 > [!sim] Trocar um sistema antigo aos poucos
 >
 > Uma tela de cada vez, sem parar tudo.
+
 > [!sim] Conteúdo que vem de um editor
 >
 > O redator escreve `<bicho-vagas>` no meio do texto, e a peça funciona.
+
 > [!nao] Dentro de outra aplicação Angular
 >
 > Importe o componente direto. É menor, e o compilador confere os tipos.
+
 > [!nao] Um botão bonito para todo mundo
 >
 > O Angular inteiro por um botão não compensa. Uma etiqueta escrita sem framework, ou com uma biblioteca mínima, é bem menor.

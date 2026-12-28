@@ -88,9 +88,11 @@ O objetivo é uma medida **estável e conhecida**. Se todo mês você enxerga ce
 > [!sim] Antes da primeira campanha
 >
 > Dias sem medição não voltam. Faça uma compra de teste e siga o rastro até o relatório.
+
 > [!sim] Em todo link que você controla
 >
 > E-mail, perfil em rede social e parceiros também ganham com a origem marcada.
+
 > [!nao] Coletar tudo “porque pode ser útil”
 >
 > Cada dado guardado é responsabilidade. No Brasil, a [LGPD](/conceitos/lgpd-no-trafego-pago) exige motivo e informação clara.

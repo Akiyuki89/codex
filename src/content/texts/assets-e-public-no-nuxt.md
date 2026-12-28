@@ -49,6 +49,7 @@ O caminho de `public` não leva a palavra "public". O de `assets` começa com `~
 > [!sim] Para que serve o código no nome
 >
 > Se o arquivo mudar, o nome muda. O navegador pode guardar o antigo para sempre, sem risco de mostrar a versão velha.
+
 > [!sim] Arquivo pequeno
 >
 > Até 4 KB, o Vite costuma embutir o conteúdo no próprio código, e não há um pedido a mais.
@@ -97,6 +98,7 @@ Que arquivo é?
 > [!nao] public é público
 >
 > Tudo o que está ali pode ser aberto por qualquer pessoa que descubra o endereço. Planilha de clientes e cópia de banco não entram.
+
 > [!atencao] Fotos grandes
 >
 > Para reduzir e converter, use o [Nuxt Image](/conceitos/nuxt-image), que lê de `public`.

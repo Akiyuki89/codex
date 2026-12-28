@@ -114,6 +114,7 @@ Na segunda mudança, foram copiados **dois níveis**: a ficha e o tutor. Copie c
 > [!sim] Vários signals
 >
 > Valores que mudam separados: o texto da busca, a página atual, a aba aberta.
+
 > [!sim] Um objeto só
 >
 > Valores que mudam juntos ou viajam juntos, como uma ficha que vai inteira para o servidor.

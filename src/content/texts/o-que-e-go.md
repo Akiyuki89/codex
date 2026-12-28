@@ -54,6 +54,7 @@ Não se preocupe em entender cada linha agora. Repare em uma coisa: há poucos s
 > [!sim] Combina com
 >
 > APIs e serviços de rede, ferramentas de linha de comando, robôs que processam filas, programas que precisam ser copiados para muitas máquinas.
+
 > [!nao] Pense duas vezes
 >
 > Telas de celular, jogos e análise de dados com gráficos. Dá para fazer, mas outras linguagens têm muito mais peças prontas para isso.

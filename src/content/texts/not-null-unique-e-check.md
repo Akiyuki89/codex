@@ -80,6 +80,7 @@ DETAIL: Key (cliente_id, produto_id)=(1, 1) already exists.
 > [!sim] No programa
 >
 > Mostra “o e-mail precisa ter @” ao lado do campo, antes de enviar. É gentileza com a pessoa.
+
 > [!sim] No banco
 >
 > Garante que o erro não entra nem pelo script das 3 da manhã. É proteção do dado.

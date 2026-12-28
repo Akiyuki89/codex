@@ -130,6 +130,7 @@ exec: "/bin/sh": stat /bin/sh: no such file or directory
 > [!sim] Meio-termo confortável
 >
 > `gcr.io/distroless/static-debian13` já traz certificados, fusos e um usuário comum, e ainda é pequena. É uma ótima escolha se você não quer pensar na tabela acima.
+
 > [!nao] Alpine por hábito
 >
 > Funciona, mas para um programa que já leva tudo dentro ela só acrescenta um sistema a manter atualizado.

@@ -133,6 +133,7 @@ println!("{}", placar.borrow());
 > [!sim] Bons usos
 >
 > Um contador ou cache escondido atrás de um método que, para quem usa, só lê. Objetos de teste que anotam o que receberam.
+
 > [!nao] Espalhar por tudo
 >
 > Se metade dos campos é `RefCell`, o programa voltou a ter os problemas que Rust evita, agora com hora marcada para a pessoa usuária ver.

@@ -133,6 +133,7 @@ O scikit-learn usa a softmax por padrão. Prefira-a quando as classes se **exclu
 > [!sim] Comece por ela em classificação
 >
 > É rápida, dá probabilidades razoáveis e mostra os pesos. Padronize as pistas, porque há regularização ligada por padrão.
+
 > [!nao] Comparar pesos em escalas diferentes
 >
 > Um peso de 0,2 por dia e um de 0,001 por real gasto não dizem qual pista importa mais. Padronize antes de comparar.

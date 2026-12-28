@@ -124,6 +124,7 @@ O quarto 2 pode continuar Ipê. O quarto 1 não pode virar Ipê. No controller, 
 > [!sim] Barato primeiro
 >
 > Ponha as regras de formato antes de `unique` e `exists`. Se o formato falha, a consulta ao banco nem acontece.
+
 > [!nao] unique não substitui o banco
 >
 > Dois pedidos no mesmo instante passam pelos dois `unique`. Quem garante de verdade é o índice único da [migration](/conceitos/migrations-no-adonis).

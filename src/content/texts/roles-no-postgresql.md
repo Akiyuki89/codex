@@ -57,6 +57,7 @@ No `psql`, use `\password app_loja`. Ele pede a senha e a envia **já embaralhad
 > [!nao] A aplicação como postgres
 >
 > Funciona no primeiro dia. E, no dia da invasão, o invasor pode apagar bancos, ler arquivos do servidor e executar programas.
+
 > [!sim] Um role por papel
 >
 > `dono` cria as tabelas nas migrações, `app` grava e lê, `leitura` só lê.

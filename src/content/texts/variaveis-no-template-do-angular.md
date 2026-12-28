@@ -81,9 +81,11 @@ Os dois só existem **no bloco em que nasceram** e nos de dentro dele. Um apelid
 > [!sim] @let
 >
 > Um caminho longo repetido, ou um signal lido várias vezes que pode ser nulo. O TypeScript entende o `@if (pet) { … }` quando `pet` é um `@let`.
+
 > [!sim] "#nome"
 >
 > Focar um campo, ler um valor solto, chamar um método de um componente vizinho.
+
 > [!nao] Lógica inteira em @let
 >
 > Cinco linhas de conta no HTML pedem um [computed](/conceitos/computed-no-angular): ele guarda o resultado e pode ser testado.

@@ -84,6 +84,7 @@ O formato muda, e o navegador da pessoa ainda tem o **antigo**. Um carrinho salv
 > [!sim] Pode
 >
 > Tema, idioma, carrinho de quem não entrou, rascunho de texto.
+
 > [!nao] Não pode
 >
 > Senha, token de acesso, dados pessoais. Qualquer script da página lê o `localStorage`. Veja [segurança](/conceitos/seguranca-no-vue).

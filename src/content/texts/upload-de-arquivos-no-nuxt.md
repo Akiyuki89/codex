@@ -97,12 +97,15 @@ O segundo arquivo se chama `.png`, mas não é. A rota olhou os **primeiros byte
 > [!sim] Tamanho
 >
 > Um arquivo de 5 GB enche a memória. Ponha também um limite no proxy, que barra antes de chegar ao Node.
+
 > [!sim] Tipo real
 >
 > A extensão e o `type` são ditos por quem envia. Os bytes não mentem com a mesma facilidade.
+
 > [!sim] Nome novo
 >
 > Um nome como `../../server.js` poderia escrever fora da pasta. Um código aleatório resolve.
+
 > [!sim] Quem envia
 >
 > Exija [login](/conceitos/proteger-rotas-no-nuxt). Upload aberto vira depósito de arquivos de estranhos.
@@ -112,6 +115,7 @@ O segundo arquivo se chama `.png`, mas não é. A rota olhou os **primeiros byte
 > [!nao] Não em public
 >
 > Depois do build, o Nuxt só serve o que já estava lá. Arquivos novos podem não aparecer.
+
 > [!nao] Nem sempre no disco
 >
 > Em funções na nuvem, o disco some. Com duas máquinas, a foto fica em uma só.

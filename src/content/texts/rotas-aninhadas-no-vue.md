@@ -108,6 +108,7 @@ export const routes: RouteRecordRaw[] = [
 > [!sim] Rota
 >
 > A parte de dentro merece **endereço próprio**: dá para mandar o link, favoritar e voltar.
+
 > [!nao] Rota
 >
 > Uma aba pequena que ninguém vai compartilhar. Um [componente dinâmico](/conceitos/componentes-dinamicos-no-vue) já resolve.

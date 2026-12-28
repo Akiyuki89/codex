@@ -92,6 +92,7 @@ A linha não sabe o que é “sala 2”. Amanhã, outra tela usa a mesma linha p
 > [!sim] Diga o que aconteceu
 >
 > `chamado`, `salvo`, `dataEscolhida`.
+
 > [!nao] Repita o navegador
 >
 > `click` e `change` confundem: a pessoa não sabe se é o evento do HTML ou o seu. E dispense o “on”: `(onSalvo)` soa como “quando ao salvo”.

@@ -95,6 +95,7 @@ Comece com **um** repositório de entregas para a empresa. É mais fácil de pro
 > [!sim] A `base` sem versão de ambiente
 >
 > Nela fica o que vale para todos. Imagem, cópias e endereço ficam na pasta de cada um.
+
 > [!nao] Copiar a base inteira para cada ambiente
 >
 > Três cópias começam iguais e terminam com três comportamentos. Ninguém lembra qual diferença foi de propósito.

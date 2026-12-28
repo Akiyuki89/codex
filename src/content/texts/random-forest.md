@@ -127,6 +127,7 @@ A **permutação** embaralha uma coluna na validação e vê quanto a nota cai. 
 > [!sim] Use como segundo modelo de qualquer tabela
 >
 > Não pede escala, aguenta pistas inúteis e quase não precisa de ajuste. É difícil errar feio com ela.
+
 > [!nao] Prever além do que foi visto
 >
 > A folha responde a **média** de exemplos do treino. Se o maior valor visto foi 100, ela nunca dirá 130, mesmo com a tendência subindo.

@@ -75,6 +75,7 @@ Se 40% das propostas viram vendas de R$ 1.000 de margem, cada proposta vale, em 
 > [!sim] Quando houver volume no degrau de baixo
 >
 > Passou a vender bastante? Troque o cadastro pela compra.
+
 > [!nao] No meio de um teste
 >
 > Trocar o objetivo reinicia o aprendizado, e os dois períodos deixam de ser comparáveis.

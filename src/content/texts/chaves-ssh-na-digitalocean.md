@@ -67,6 +67,7 @@ O comando acrescenta uma linha ao arquivo `~/.ssh/authorized_keys` do servidor. 
 > [!sim] Uma chave por aparelho
 >
 > Notebook de casa e do trabalho têm chaves diferentes. Perdeu um, apaga a linha de um.
+
 > [!nao] Senha no lugar de chave
 >
 > Um servidor novo recebe tentativas de senha em poucos minutos, feitas por robôs. Com chave, elas não têm o que adivinhar.

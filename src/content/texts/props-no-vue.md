@@ -72,6 +72,7 @@ O dado desce e **não sobe**. Tentar mudar uma prop dentro do filho não funcion
 > [!nao] Mudar a prop
 >
 > `preco = preco - 5` dentro do filho. Quem é dono do preço é o pai.
+
 > [!sim] Avisar o dono
 >
 > Envie um [evento](/conceitos/emits-no-vue), e o pai decide. Ou calcule um valor novo com [computed](/conceitos/computed-no-vue).

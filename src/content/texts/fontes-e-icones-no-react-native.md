@@ -148,6 +148,7 @@ Muitos tutoriais usam `@expo/vector-icons`. Ele ainda funciona, mas a documenta�
 > [!sim] Ícone com palavra
 >
 > Na barra de abas, “Sacola” embaixo do desenho evita a dúvida. Sozinhos, só os muito conhecidos: voltar, fechar, buscar.
+
 > [!nao] Emoji como ícone
 >
 > Cada fabricante desenha o seu, a cor não muda com o tema, e o leitor de tela lê “rosto sorridente com olhos de coração” no meio da frase.

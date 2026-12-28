@@ -98,6 +98,7 @@ Repita a ação que derruba o aplicativo e procure a palavra **`FATAL EXCEPTION`
 > [!sim] Uma rede para as telas
 >
 > Um error boundary mostra “algo deu errado, tente de novo” no lugar da tela branca. No Expo Router, basta exportar um `ErrorBoundary` no arquivo da rota.
+
 > [!nao] Calar o aviso
 >
 > `LogBox.ignoreAllLogs()` esconde a luz do painel. O problema continua, e agora só o cliente vai ver.

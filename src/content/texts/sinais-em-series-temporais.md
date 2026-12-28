@@ -121,6 +121,7 @@ No primeiro caso, a ACF cai devagar (0,77, 0,60, 0,45…), embora só **ontem** 
 > [!sim] Desenhe antes de modelar
 >
 > Um gráfico da série, um por dia da semana e um do resto respondem à maioria das perguntas: há subida? Qual é o ciclo? Houve um degrau?
+
 > [!nao] Diferenciar por hábito
 >
 > Cada diferença a mais acrescenta ruído. Se a série já é estacionária, pare. E desfaça a conta antes de mostrar a previsão a alguém.

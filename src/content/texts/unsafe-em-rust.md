@@ -111,6 +111,7 @@ Uma boa escolha para APIs e programas de terminal.
 > [!sim] Quando faz sentido
 >
 > Chamar código [em C](/conceitos/ffi-em-rust), falar direto com um aparelho, ou uma estrutura de dados que o perfil mostrou ser necessária.
+
 > [!nao] Quando não faz
 >
 > Para “calar” o [borrow checker](/conceitos/borrow-checker). Se ele reclama, quase sempre viu um problema de verdade. `unsafe` nem resolve: as regras dele continuam ali.

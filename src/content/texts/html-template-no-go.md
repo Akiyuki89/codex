@@ -155,6 +155,7 @@ curl localhost:8080
 > [!sim] Combina com
 >
 > Painéis internos, páginas simples, e-mails, e sites que atualizam pedaços com bibliotecas como o htmx. Para gerar texto que não é HTML, use o [text/template](/conceitos/text-template-no-go).
+
 > [!nao] Pense em outra coisa
 >
 > Telas cheias de interação, com muito estado no navegador. Aí, Go faz a API, e um framework de interface faz a tela.

@@ -62,6 +62,7 @@ Guardar custa US$ 0,06 por GB por mês (dezembro de 2026). Não valem: Windows, 
 > [!sim] Imagem limpa e receita escrita
 >
 > Ubuntu LTS mais um [cloud-init](/conceitos/cloud-init-na-digitalocean) de vinte linhas é mais fácil de manter do que uma imagem personalizada que envelhece no armário.
+
 > [!nao] Imagem velha
 >
 > Uma versão que perdeu suporte deixa de receber correção, e a DigitalOcean a retira da lista. Os Droplets antigos continuam ligados, **sem atualização de segurança**.

@@ -104,6 +104,7 @@ Repare no segundo livro: `<Secas>` saiu como `&lt;Secas&gt;`. O navegador mostra
 > [!nao] O sinal de menos com dado de alguém
 >
 > `<%- comentario %>` deixa um `<script>` escrito por um visitante **rodar** no navegador dos outros. É o ataque [XSS](/conceitos/injecoes-no-express). Use `<%-` só com o `include` e com HTML seu.
+
 > [!nao] Entregar o pedido inteiro
 >
 > `res.render('livros', req.query)` deixa o cliente escolher **opções do motor**. Monte o objeto campo por campo.
@@ -140,6 +141,7 @@ app.post('/livros', (req, res) => {
 > [!sim] Bom para
 >
 > Painéis internos, blogs, sites de conteúdo e formulários. Uma linguagem só, um deploy só, e a página chega pronta.
+
 > [!nao] Talvez não
 >
 > Telas com muita interação, como um editor. Aí a API responde JSON e o [React](/tecnologias/react) ou o [Vue](/tecnologias/vuejs) monta a tela.

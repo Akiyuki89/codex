@@ -57,6 +57,7 @@ doctl compute size list --format Slug,Memory,VCPUs,Disk,PriceMonthly
 > [!sim] Memória acaba antes
 >
 > Em sites comuns, o que falta primeiro quase sempre é **memória**, e não processador. Na dúvida entre as duas, escolha a memória.
+
 > [!nao] Pagar por medo
 >
 > Um servidor com 5% de uso não fica mais seguro, só mais caro. [Aumentar](/conceitos/redimensionar-droplets) leva minutos.

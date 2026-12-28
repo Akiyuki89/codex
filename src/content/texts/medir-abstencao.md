@@ -115,6 +115,7 @@ O limiar foi escolhido e medido nas mesmas 40 perguntas, só para mostrar a cont
 > [!sim] Acompanhe a taxa de recusa em produção
 >
 > Um salto de 10% para 30% em um dia costuma ser um conector quebrado, e não uma mudança nos usuários.
+
 > [!nao] Comemorar 100% de acerto
 >
 > Pergunte logo: com que cobertura?

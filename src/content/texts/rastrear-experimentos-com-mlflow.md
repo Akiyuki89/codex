@@ -172,6 +172,7 @@ A duração serve para planejar: se o treino passou de 5 para 50 minutos sem nin
 > [!sim] Anote por código, nunca à mão
 >
 > Se depende de alguém lembrar, vai faltar justo na execução que importa. Ponha a função no caminho de todo treino.
+
 > [!nao] Anotar dado pessoal ou senha
 >
 > O registro costuma ser lido por muita gente e viver por anos. Guarde a digital dos dados, e não os dados.

@@ -141,6 +141,7 @@ Ele precisa ser ligado (`applicationsetcontroller.enable.progressive.syncs: "tru
 > [!sim] Quando as aplicações são irmãs
 >
 > Muitos serviços com a mesma forma, ou o mesmo serviço em vários lugares.
+
 > [!nao] Um molde cheio de `if`
 >
 > Se cada item é uma exceção, o molde vira um quebra-cabeça. Fichas separadas, com [app of apps](/conceitos/app-of-apps), são mais honestas.

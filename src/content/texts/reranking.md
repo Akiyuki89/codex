@@ -145,6 +145,7 @@ O usuário recebeu resposta nos dois casos. Registre quantas vezes o plano B ent
 > [!sim] Reranker também passa pelo filtro
 >
 > Só entregue a ele trechos que a pessoa pode ler. Se o serviço for externo, os textos **saem** da sua casa a cada pergunta.
+
 > [!nao] Usar a nota como certeza
 >
 > A nota do cross-encoder ordena. Se 3,2 é “bom” ou “ruim”, só os seus exemplos dizem.

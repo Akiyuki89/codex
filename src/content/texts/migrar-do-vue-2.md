@@ -71,6 +71,7 @@ O Vuex 4 funciona no Vue 3. Então a troca pelo Pinia pode ficar para **depois**
 > [!sim] Trecho por trecho
 >
 > Ponha o Vue 3 em páginas novas e o 2 nas antigas, cada um no seu endereço, até o antigo acabar.
+
 > [!nao] Reescrever tudo em segredo
 >
 > Meses sem entregar nada, e o sistema antigo continua mudando enquanto isso.

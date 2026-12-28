@@ -125,6 +125,7 @@ Uma relação dentro de outra só sai até **um** nível. É uma proteção cont
 > [!sim] Sempre em API
 >
 > Mesmo que o transformer só repita três campos. No dia em que a tabela mudar, a sua resposta não muda junto.
+
 > [!nao] Pode dispensar
 >
 > Em páginas montadas no servidor com Edge, o objeto não sai do servidor. Ali, o model basta.

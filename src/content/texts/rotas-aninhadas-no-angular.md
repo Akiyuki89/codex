@@ -103,6 +103,7 @@ Um `<router-outlet name="lateral" />` cria uma segunda área, com rotas marcadas
 > [!sim] A pessoa quer voltar, recarregar ou mandar o link daquela parte
 >
 > Rota filha.
+
 > [!nao] Uma dica que abre e fecha
 >
 > Um signal e um `@if` bastam.

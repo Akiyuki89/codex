@@ -71,6 +71,7 @@ Durante a coleta, o registry fica **só para leitura**: não aceita envios. Uma 
 > [!sim] Rode a limpeza em horário calmo
 >
 > Agende uma vez por semana, de madrugada, guardando as dez últimas versões. A fatura para de crescer sozinha.
+
 > [!nao] Senha dentro da imagem
 >
 > Quem baixa a imagem lê tudo o que há nela, inclusive o que foi apagado em uma camada seguinte. Segredo entra na hora de rodar, por variável.

@@ -87,9 +87,11 @@ Diga sempre **o que entrou** no lucro. Aqui os R$ 5.000 de equipe e ferramentas 
 > [!sim] ROAS
 >
 > Para comparar campanhas que vendem produtos com margem parecida.
+
 > [!sim] ROI
 >
 > Para decidir se o dinheiro fica no anúncio ou vai para outra coisa.
+
 > [!nao] ROAS entre produtos de margens diferentes
 >
 > ROAS 3 num café de margem 60% rende mais do que ROAS 5 numa cafeteira de margem 15%.

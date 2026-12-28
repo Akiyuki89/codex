@@ -69,6 +69,7 @@ Antes de publicar: um Android barato, em modo de produção
 > [!sim] Tenha um Android simples
 >
 > Com 3 ou 4 GB de memória e alguns anos de uso. Se a lista de produtos desliza bem nele, desliza em qualquer lugar.
+
 > [!nao] Testar só no seu celular
 >
 > Quem desenvolve costuma ter um aparelho bom. Quem compra na Feirinha talvez não. O que é instantâneo no seu pode levar segundos no outro.

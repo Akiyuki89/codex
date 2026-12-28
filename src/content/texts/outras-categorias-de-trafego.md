@@ -23,6 +23,7 @@ A métrica da casa é o **ACOS** (*advertising cost of sales*): verba ÷ vendas 
 > [!sim] Produto com estoque, avaliação e foto boas
 >
 > O anúncio leva à página, e ela precisa vender.
+
 > [!nao] Construir base de clientes
 >
 > O cadastro costuma ser do marketplace. Você ganha a venda, e não o contato.

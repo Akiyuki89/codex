@@ -91,6 +91,7 @@ Erra, e não é raro. Farmácia legítima, curso sobre dívidas, loja de facas d
 > [!nao] Tentar descobrir “o gatilho” com contas novas
 >
 > Cada tentativa vira mais uma ligação no histórico, e agora com cara de fuga.
+
 > [!nao] Culpar o concorrente
 >
 > Denúncia chama a atenção. Quem decide é o que a revisão encontra.

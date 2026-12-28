@@ -94,6 +94,7 @@ O `HEAD` aparece junto porque o Fastify cria um para cada `GET`. É o [mesmo ped
 > [!sim] Use quando
 >
 > O projeto vai crescer e o time quer uma divisão conhecida, ou quando você quer um ponto de partida com testes.
+
 > [!nao] Dispense quando
 >
 > É um serviço pequeno ou um estudo. Um `servidor.ts` com `listen` é um projeto completo.

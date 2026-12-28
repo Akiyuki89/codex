@@ -130,6 +130,7 @@ As opções **se somam**. É comum ajustar o modelo para o formato e usar RAG pa
 > [!sim] Suba um degrau por vez
 >
 > Meça com o prompt. Se faltar, some o RAG. Só então pense em treinar, com o erro que restou como justificativa.
+
 > [!nao] Treinar para o modelo “saber” a tabela de preços
 >
 > O preço muda na semana seguinte, e o modelo continua seguro do valor velho. Fato que muda mora em documento ou em banco de dados.

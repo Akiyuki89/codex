@@ -158,6 +158,7 @@ Existem bibliotecas prontas para isso, chamadas de *execução durável*. A idei
 > [!sim] Comece pelo fluxo e meça onde ele falha
 >
 > Só troque por agente o trecho em que o caminho muda de caso para caso. O resto continua fixo.
+
 > [!nao] Vários agentes conversando entre si, logo de cara
 >
 > Cada conversa soma custo, espera e chance de mal-entendido. Um agente com boas ferramentas costuma chegar antes.

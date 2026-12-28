@@ -74,6 +74,7 @@ Usar o nome do concorrente no texto do anúncio pode violar regra e marca regist
 > [!sim] Produto que as pessoas já conhecem e procuram
 >
 > Conserto, curso, remédio para a dor de hoje, peça de reposição.
+
 > [!nao] Invenção que ninguém sabe que existe
 >
 > Não há busca para capturar. Apresente primeiro nas [redes sociais](/conceitos/social-ads) ou em [vídeo](/conceitos/anuncios-em-video).

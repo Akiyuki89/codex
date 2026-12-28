@@ -105,6 +105,7 @@ Já trabalha com backend e SQL? Vá direto ao [laboratório de classificação](
 > [!sim] Mude um número antes de seguir
 >
 > Em todo código da trilha, troque a semente, o tamanho ou a taxa e tente **adivinhar** o que vai acontecer. O susto é onde se aprende.
+
 > [!nao] Espere “terminar a matemática”
 >
 > A etapa 2 ajuda muito e não é um portão. Volte a ela quando um modelo fizer algo que você não entende.

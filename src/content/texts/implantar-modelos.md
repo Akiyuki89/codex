@@ -146,6 +146,7 @@ A última linha é a armadilha: alguém economizou espaço e apagou o caminho de
 > [!sim] Deixe a volta mais fácil que a ida
 >
 > De madrugada, quem está de plantão precisa de um comando, e não de uma reunião.
+
 > [!nao] Trocar modelo, prompt e índice em três deploys soltos
 >
 > Entre um e outro, o serviço roda uma combinação que ninguém testou.

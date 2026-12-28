@@ -41,6 +41,7 @@ O artigo do [primeiro acesso](/conceitos/primeiro-acesso-ao-droplet) faz os trê
 > [!sim] Escolha pelo tempo que você tem
 >
 > Equipe pequena, sem ninguém de infraestrutura? Prefira o que é gerenciado. Você paga um pouco mais e devolve as madrugadas para dormir.
+
 > [!nao] “Está na nuvem, então está seguro”
 >
 > A nuvem não sabe que a senha do seu painel é `123456`. Senha fraca, porta aberta e chave publicada no GitHub ficam do seu lado da linha.

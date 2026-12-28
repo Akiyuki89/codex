@@ -63,6 +63,7 @@ curl -s http://localhost:3000/ | grep -o '<p>[^<]*</p>'
 > [!sim] Promise.all
 >
 > Os dois pedidos correm juntos. Dois `await useFetch` seguidos fariam fila: o segundo só começa quando o primeiro termina.
+
 > [!sim] signal
 >
 > É o aviso de cancelamento. Se a pessoa sair da página ou houver um `refresh`, o Nuxt cancela os pedidos antigos.

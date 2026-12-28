@@ -58,6 +58,7 @@ print(np.clip(esperas, 100, 1000))        # segura dentro de um mínimo e um má
 > [!sim] Vetorize quando a conta é a mesma para todos
 >
 > Somar, multiplicar, comparar, filtrar.
+
 > [!nao] Vetorizar a qualquer preço
 >
 > Se cada passo depende do anterior, ou se a lista tem dez itens, o `for` é mais claro, e ninguém nota a diferença. O `np.vectorize` não ajuda: por dentro, ele é um laço.

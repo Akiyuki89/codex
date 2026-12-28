@@ -102,9 +102,11 @@ O `<p>` está desenhado dentro da `Janela`, mas foi escrito na `Confirmacao`. Po
 > [!sim] Entrada
 >
 > Um texto curto, um número, uma escolha: `titulo="Aviso"`.
+
 > [!sim] Conteúdo
 >
 > Quem usa precisa de HTML livre: um ícone, um link no meio da frase, um botão.
+
 > [!nao] Dez entradas para montar um cartão
 >
 > `icone`, `iconeCor`, `rodape`, `rodapeLink`… Isso é HTML disfarçado. Abra espaços.

@@ -161,6 +161,7 @@ Para conferir só o formato, `assert!(matches!(r, Err(Erro::SemSaldo { .. })))`.
 > [!sim] Bons candidatos
 >
 > Regras com números, limites (0, 1, o máximo), entradas tortas, e todo defeito que já apareceu: primeiro o teste que falha, depois o conserto.
+
 > [!nao] Pouco proveito
 >
 > Testar se o `Vec` guarda itens, ou repetir a conta da função dentro do teste. O compilador já cuida de tipos e de valores ausentes.

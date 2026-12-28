@@ -15,6 +15,7 @@ rampa-na-entrada-angular
 > [!nao] `<div (click)="salvar()">Salvar</div>`
 >
 > Não recebe foco, não responde ao Enter e o leitor de tela não diz que é clicável.
+
 > [!sim] `<button type="button" (click)="salvar()">Salvar</button>`
 >
 > Ganha tudo isso sem uma linha a mais.

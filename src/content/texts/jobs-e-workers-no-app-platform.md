@@ -95,6 +95,7 @@ Precisa responder a uma visita?
 > [!sim] Tarefa que pode rodar duas vezes
 >
 > Uma tarefa pode falhar no meio e ser repetida. Escreva de um jeito que repetir não estrague: antes de cobrar, confira se já cobrou. Isso se chama [idempotência](/conceitos/idempotencia).
+
 > [!nao] Cron dentro do serviço
 >
 > Com três cópias do serviço, o `setInterval` roda três vezes, e o cliente recebe três e-mails. Agende em **um** lugar: um job.

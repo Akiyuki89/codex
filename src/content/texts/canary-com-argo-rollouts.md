@@ -139,6 +139,7 @@ As cópias novas saem e o tráfego volta para a versão estável. O Git ainda pe
 > [!sim] Quando há muita gente acessando
 >
 > O canário precisa de volume para mostrar um erro. Um site com mil acessos por minuto responde em instantes.
+
 > [!nao] Quando a nova quebra a conversa com a antiga
 >
 > As duas atendem juntas. Se uma grava um formato que a outra não lê, metade das pessoas vê erro. Nesse caso, prefira [blue/green](/conceitos/blue-green-com-argo-rollouts).

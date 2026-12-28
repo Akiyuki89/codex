@@ -87,6 +87,7 @@ A **tag** `web` faz a ligação: o Droplet nasce com ela, e o [balanceador](/con
 > [!sim] Quando usar
 >
 > Aplicação sem estado, em Droplet, com movimento que varia. Se ela já está em contêiner, compare com a [escala do App Platform](/conceitos/escala-no-app-platform) e com o [DOKS](/conceitos/node-pools-no-doks).
+
 > [!nao] Escalar o banco assim
 >
 > Dois bancos vazios iguais não dividem o mesmo dado. Banco cresce com [réplicas](/conceitos/standby-e-replicas-na-digitalocean) e máquina maior.

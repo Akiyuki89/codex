@@ -81,9 +81,11 @@ SELECT nome FROM projetos;
 > [!sim] Compartilhado
 >
 > Muitos clientes pequenos, preço baixo. É o caso da maioria.
+
 > [!sim] Banco por cliente
 >
 > Poucos clientes grandes, contrato que **exige** separação, ou dados em países diferentes.
+
 > [!sim] Misto
 >
 > Todos no compartilhado, e o gigante ganha o próprio banco.

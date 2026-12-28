@@ -121,6 +121,7 @@ A conta também pode rodar **no fundo**, durante todas as etapas, em `strategy.c
 > [!sim] Ensaie antes de dar poder a ela
 >
 > O campo `dryRun` mede e registra sem reprovar ninguém. Deixe assim por umas semanas, ajuste o limite e só então confie.
+
 > [!nao] Um limite que a versão atual não cumpre
 >
 > Se hoje você acerta 94%, exigir 95% reprova toda publicação. Meça o normal primeiro.

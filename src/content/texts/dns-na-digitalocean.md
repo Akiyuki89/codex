@@ -85,6 +85,7 @@ dig +short NS example.com
 > [!sim] Vantagem de deixar o DNS aqui
 >
 > A DigitalOcean consegue emitir e renovar [certificados](/conceitos/certificados-na-digitalocean) sozinha para o balanceador e para a CDN, e o App Platform cria o registro para você.
+
 > [!nao] Trocar os servidores de nomes e esquecer o e-mail
 >
 > Ao mudar os servidores de nomes, valem só os registros da agenda nova. Se os `MX` e `TXT` do e-mail não foram copiados antes, as mensagens param de chegar.

@@ -17,6 +17,7 @@ Na maioria das linguagens você escreve o passo a passo. Em SQL você descreve o
 > [!sim] Em SQL, você descreve
 >
 > “Quero o nome e o preço dos produtos que custam menos de 30.”
+
 > [!nao] Em outra linguagem, você ensina o caminho
 >
 > “Abra o arquivo. Leia a primeira linha. Olhe o preço. Se for menor que 30, guarde. Vá para a próxima. Repita até acabar.”

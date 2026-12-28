@@ -56,6 +56,7 @@ try {
 > [!nao] Esquecer o release
 >
 > Funciona nos testes. Em produção, a cada erro um carrinho some. Depois de dez erros, todos os pedidos ficam esperando, e o banco está **ocioso**.
+
 > [!nao] Um pool por requisição
 >
 > `new Pool()` dentro da função que atende o pedido. Crie **um**, na inicialização.

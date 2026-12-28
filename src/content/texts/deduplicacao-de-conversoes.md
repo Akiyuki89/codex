@@ -115,6 +115,7 @@ Essa ideia, a de repetir sem mudar o resultado, tem nome: [idempotência](/conce
 > [!sim] Vendas do painel perto do dobro
 >
 > Compare com o banco. Uma razão quase exata de 2 é repetição, e não sucesso.
+
 > [!nao] Deduplicar por e-mail e valor
 >
 > A mesma pessoa pode comprar dois cafés iguais no mesmo dia. São duas vendas.

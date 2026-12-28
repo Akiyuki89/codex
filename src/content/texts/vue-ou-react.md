@@ -74,9 +74,11 @@ O React ganhou um **compilador** que guarda contas repetidas sozinho. Com ele, p
 > [!sim] Vue
 >
 > O time vem de HTML e CSS, quer um caminho oficial para cada peça ou mantém um projeto que já usa Vue.
+
 > [!sim] React
 >
 > Você precisa de uma biblioteca que só existe lá, quer React Native ou a sua região contrata mais para ele.
+
 > [!nao] Escolher por teste de velocidade
 >
 > Em telas comuns, os dois são rápidos. A lentidão costuma vir das imagens, da rede e do código do projeto.

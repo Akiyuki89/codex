@@ -110,6 +110,7 @@ O pacote `expo-linear-gradient`, que aparece em muitos projetos, continua funcio
 > [!sim] No tema escuro, troque a sombra por luz
 >
 > Sombra preta sobre fundo quase preto não aparece. Use um fundo um pouco **mais claro** no cartão, ou uma borda fina. O tema [já tem a cor](/conceitos/tema-claro-e-escuro-no-react-native).
+
 > [!nao] Uma sombra em cada linha da lista
 >
 > Sombras borradas custam para desenhar. Em uma lista longa, no celular barato, a rolagem engasga. Uma divisória fina faz o mesmo serviço.

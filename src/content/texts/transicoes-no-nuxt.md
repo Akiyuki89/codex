@@ -104,9 +104,11 @@ O nome precisa ser único na tela. Não misture com `pageTransition`: escolha um
 > [!nao] Mais de um elemento raiz
 >
 > Um `<template>` com dois elementos soltos não pode ser animado. Envolva em um `<main>`.
+
 > [!nao] Lento demais
 >
 > Passou de 300 milissegundos, a pessoa sente que está esperando. A transição não deve atrasar quem tem pressa.
+
 > [!atencao] Primeira visita
 >
 > A transição vale para a navegação dentro do site. A primeira página aparece pronta, sem efeito.

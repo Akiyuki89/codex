@@ -135,6 +135,7 @@ Sem limite, ela abriu 138 folhas para copiar o **acaso** do treino, e perdeu na 
 > [!sim] Mostre a árvore a quem entende do assunto
 >
 > Três perguntas cabem numa folha de papel. O especialista confere em um minuto, e às vezes a árvore vira a própria [regra do produto](/conceitos/baseline-em-ml).
+
 > [!nao] Confiar numa árvore só para casos parecidos
 >
 > Os cortes são degraus. Parado há 20 dias dá 10% de risco, e há 21 dias, 85%. Ninguém muda tanto em um dia.

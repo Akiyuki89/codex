@@ -55,6 +55,7 @@ Zero é o ideal. Número alto quer dizer que ele teve de conferir na tabela, e o
 > [!sim] Consulta muito frequente e estreita
 >
 > “Preço e estoque pelo código”, mil vezes por segundo. Uma ou duas colunas de carona.
+
 > [!nao] INCLUDE com seis colunas
 >
 > O índice fica quase do tamanho da tabela, e cada `UPDATE` em qualquer uma delas tem de mexer nele.

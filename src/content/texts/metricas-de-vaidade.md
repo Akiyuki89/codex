@@ -58,9 +58,11 @@ Troque totais por **taxas e períodos**: “seguidores novos nesta semana” inf
 > [!sim] Números de aplauso
 >
 > Para escolher entre duas peças, achar um tema que interessa, perceber cansaço do público.
+
 > [!sim] Campanha de lembrança de marca
 >
 > Alcance e visualização são legítimos ali, desde que alguém também acompanhe [as buscas pela marca](/conceitos/anuncios-em-video) depois.
+
 > [!nao] Meta da equipe
 >
 > “Dobrar as curtidas” se cumpre com sorteio de celular. Os novos seguidores querem o próximo sorteio.

@@ -96,9 +96,11 @@ Cem por cento não existe, porque pessoas recusam a medição. O que interessa �
 > [!sim] Todo dia, automático
 >
 > A consulta roda de manhã e avisa se houver pedido pago sem evento.
+
 > [!sim] Antes de aumentar a verba
 >
 > Dobrar o gasto com medição errada dobra o erro.
+
 > [!nao] Como fechamento financeiro
 >
 > Quem fecha o mês é o banco e a contabilidade. Eventos não são nota fiscal.

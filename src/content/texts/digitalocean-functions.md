@@ -56,6 +56,7 @@ Agendar uma função está em **prévia privada**. Para tarefa com hora marcada,
 > [!sim] A cola entre dois sistemas
 >
 > O serviço de pagamento avisa, a função confere a assinatura e grava no banco. São vinte linhas, sem servidor ligado para receber três avisos por dia.
+
 > [!nao] Uma API inteira em cinquenta funções
 >
 > Fica difícil testar, e o custo do movimento constante passa o de um serviço de US$ 5. Para API de verdade, use um serviço no [App Platform](/conceitos/app-platform).

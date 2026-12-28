@@ -125,6 +125,7 @@ A escolha depende de um texto que só existe na execução. Aqui, `impl Canal` n
 > [!sim] Conjunto fechado
 >
 > Se você conhece **todas** as opções, um [enum](/conceitos/enums-em-rust) com `match` é mais direto, e o compilador cobra os casos esquecidos.
+
 > [!sim] Conjunto aberto
 >
 > Se outras pessoas vão criar novas opções, como plugins e adaptadores, use `dyn`. É a base do padrão [Strategy](/conceitos/strategy).

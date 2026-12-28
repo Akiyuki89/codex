@@ -58,9 +58,11 @@ R$ 25 por clique assusta. R$ 5.000 por um contrato de R$ 20.000 de margem é bom
 > [!sim] Você sabe o cargo de quem decide
 >
 > E o contrato paga o clique caro.
+
 > [!sim] Lista curta de empresas desejadas
 >
 > Marketing e vendas falam com as mesmas 80.
+
 > [!nao] Produto barato ou para o público geral
 >
 > Há cliques muito mais em conta em outras redes.

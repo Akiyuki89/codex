@@ -70,6 +70,7 @@ SELECT extname, extversion FROM pg_extension;
 > [!sim] Comece com 1 GiB e um pool
 >
 > Para um projeto novo, o menor plano e um [pool de conexões](/conceitos/pool-de-conexoes-na-digitalocean) aguentam mais do que parece. Aumentar depois é uma mudança de plano.
+
 > [!nao] Ficar em versão velha
 >
 > O PostgreSQL 14 saiu de suporte em 12 de novembro de 2026. Suba de versão com um [fork](/conceitos/backup-de-banco-na-digitalocean) para ensaiar antes.

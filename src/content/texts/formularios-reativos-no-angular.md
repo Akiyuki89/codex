@@ -125,9 +125,11 @@ No HTML, use `formArrayName` e um `@for` em `telefones.controls`, com `[formCont
 > [!sim] Vai trabalhar num projeto que já existe
 >
 > Quase certo que ele usa isto.
+
 > [!sim] Migrar aos poucos
 >
 > Signal Forms tem uma ponte, `compatForm`, que aceita um `FormControl` no meio dos dados. As duas formas convivem na mesma tela.
+
 > [!nao] Projeto novo na versão 22
 >
 > Prefira [Signal Forms](/conceitos/signal-forms): menos peças e tipos sem esforço.

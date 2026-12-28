@@ -206,6 +206,7 @@ Num modelo da biblioteca Transformers, os nomes mudam (`q_proj`, `v_proj`…). I
 > [!sim] Suba o rank só com evidência
 >
 > Comece com 8. Dobre, compare no mesmo conjunto e pare quando a nota parar de subir.
+
 > [!nao] Comparar ranks mudando o alpha sem perceber
 >
 > Com alpha fixo, dobrar o rank corta a força pela metade. Mude os dois juntos, ou anote que mudou os dois efeitos.

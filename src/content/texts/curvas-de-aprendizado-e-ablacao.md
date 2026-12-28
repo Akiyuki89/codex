@@ -168,6 +168,7 @@ Pela média, o primeiro modelo ganha: 0,73 contra 0,71. Só que ele cai para 0,5
 > [!sim] Faça a curva de aprendizado antes de pedir mais dados
 >
 > Rotular custa caro. Se a validação já está plana, o dinheiro vai render mais em outro lugar.
+
 > [!nao] Tirar conclusões do ponto mais alto da curva
 >
 > Num sobe e desce de milésimos, o pico é acaso. Procure a **forma**, e não o vencedor.

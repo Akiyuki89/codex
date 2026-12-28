@@ -86,6 +86,7 @@ Não: é o mesmo público, com nome novo.
 > [!sim] Exclusões, sempre
 >
 > Quem já comprou sai da campanha de primeira compra. Costuma render mais do que qualquer filtro de interesse.
+
 > [!nao] Um conjunto para cada detalhe
 >
 > Dez públicos de cem reais aprendem menos do que dois de quinhentos.

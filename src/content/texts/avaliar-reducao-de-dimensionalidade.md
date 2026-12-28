@@ -140,6 +140,7 @@ Com outra semente, o desenho do t-SNE muda **muito** (0,6 numa escala em que 1 �
 > [!sim] Avalie pela tarefa seguinte
 >
 > Se a redução serve a um classificador, a nota é a **do classificador**. Se serve a uma pessoa olhando um mapa, a nota é a vizinhança.
+
 > [!nao] Escolher o mapa mais bonito entre vinte
 >
 > É a mesma armadilha de [tentar muitas vezes](/conceitos/incerteza-na-comparacao-de-modelos). Mostre um e diga o que se repetiu nos outros.

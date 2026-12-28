@@ -114,6 +114,7 @@ Não é um panic: não dá para tratar. Troque a recursão por um laço, ou guar
 > [!sim] Deixe na pilha
 >
 > É o normal em Rust. Structs e números já ficam lá sem você pedir.
+
 > [!nao] `Box` por hábito
 >
 > Quem vem de Java ou C# às vezes embrulha tudo em `Box`. Use quando precisa: tipo recursivo, `dyn Trait` ou algo muito grande.

@@ -126,6 +126,7 @@ O MSW (*Mock Service Worker*) é uma boa escolha quando você quer conferir ende
 > [!nao] Trocar useRoute por um falso
 >
 > Funciona até o componente usar algo que você esqueceu de imitar.
+
 > [!sim] createRouter com createMemoryHistory
 >
 > É o Router real, sem a barra de endereço. Crie um **novo** em cada teste.

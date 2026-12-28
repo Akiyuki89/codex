@@ -104,6 +104,7 @@ Uma linha de `if`, sem treino, sem servidor e que qualquer pessoa entende. O mod
 > [!sim] Meça as referências antes de treinar
 >
 > Boneco e regra, na mesma validação e com a mesma métrica do modelo. Anote os dois números no topo do caderno.
+
 > [!nao] Escolher um boneco fraco de propósito
 >
 > Comparar com o sorteio quando a equipe já tem uma regra boa é ganhar do time reserva.

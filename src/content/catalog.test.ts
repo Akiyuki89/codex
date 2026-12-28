@@ -54,6 +54,11 @@ describe("integridade do catálogo", () => {
     expect(textSlugs().sort()).toEqual(authored.sort());
   });
 
+  it("separa avisos seguidos com uma linha em branco, senão o segundo aparece como texto", () => {
+    const glued = textSlugs().filter((slug) => /^>.*\n> \[!/m.test(readText(slug).replace(/^```[\s\S]*?^```/gm, "")));
+    expect(glued).toEqual([]);
+  });
+
   it("tem um resumo curto para cada artigo, usado no fim do módulo", () => {
     const recaps = readRecaps();
     expect(recaps.map(([slug]) => slug).sort()).toEqual(allConcepts.map((concept) => concept.slug).sort());

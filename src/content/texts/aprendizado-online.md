@@ -122,6 +122,7 @@ Quem avalia como se a resposta fosse imediata promete um modelo que não terá. 
 > [!sim] Guarde uma cópia boa
 >
 > Salve o modelo a cada dia. Se um lote defeituoso entrar, volte à cópia de ontem em vez de esperar que ele desaprenda.
+
 > [!nao] Comece por aqui
 >
 > Re-treinar toda noite com os últimos 90 dias resolve a maioria dos casos e é bem mais fácil de testar.

@@ -178,6 +178,7 @@ For more information, try '--help'.
 > [!sim] Resultado numa saída, aviso na outra
 >
 > O resultado vai para a saída normal (`println!`). Avisos e progresso vão para a de erros (`eprintln!`). Assim, `sua-ferramenta > arquivo.txt` grava só o que interessa.
+
 > [!sim] Código de saída
 >
 > Devolva `Err` da `main` quando falhar. Quem chama por um script precisa saber.

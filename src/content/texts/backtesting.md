@@ -148,6 +148,7 @@ A margem também cresce: ±14 amanhã, ±46 em duas semanas. Ela cobriu 99% das 
 > [!sim] Copie a rotina de verdade
 >
 > Se os dados de ontem só chegam às 10h e a previsão sai às 6h, o backtest também não pode ver ontem. Se o modelo só é refeito uma vez por mês, ensaie assim.
+
 > [!nao] Embaralhar os dias na validação cruzada
 >
 > O `KFold(shuffle=True)` treina com sexta para prever quinta. O erro fica lindo e é mentira. Use `TimeSeriesSplit` ou o laço deste artigo.

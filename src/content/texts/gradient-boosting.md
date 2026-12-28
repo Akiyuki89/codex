@@ -124,6 +124,7 @@ O acerto fica igual, e o tempo despenca. Perder um pouco de precisão no corte n
 > [!sim] Pense nele para tabelas
 >
 > Em dados de linhas e colunas, de tamanho médio, o boosting está quase sempre entre os melhores. É o candidato natural depois da regressão logística.
+
 > [!nao] Pôr árvores fundas
 >
 > Cada peça deve ser **fraca**. Quem faz o trabalho é a fila. Árvores fundas decoram na primeira tacada, e não sobra o que corrigir.

@@ -142,6 +142,7 @@ Como o agente varia de uma execução para outra, rode cada caso várias vezes e
 > [!sim] Grave a trajetória inteira
 >
 > Ferramenta, argumentos, resultado, tokens e duração de cada passo. É o que permite entender o erro de ontem, e vira [trace](/conceitos/drift-e-observabilidade-de-modelos) no painel.
+
 > [!nao] Aumentar o limite quando ele estoura
 >
 > Primeiro, veja o que o agente fazia. Na maioria das vezes, os passos a mais seriam só mais voltas na cadeira.

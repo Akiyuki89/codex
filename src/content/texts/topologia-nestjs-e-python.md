@@ -229,6 +229,7 @@ O `r1` chegou duas vezes e foi feito **uma**: a fila padrão do SQS pode repetir
 > [!sim] Um alarme na DLQ
 >
 > Qualquer mensagem ali é um pedido de alguém que não foi atendido. A fila de problemas que ninguém olha é uma lixeira.
+
 > [!nao] Separar em serviços sem precisar
 >
 > Um produto só em Python, com um modelo leve, pode ter tudo no mesmo processo. Cada fronteira soma rede, deploy e um jeito novo de falhar.

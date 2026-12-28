@@ -92,6 +92,7 @@ Se a `Application` também estiver no Git, a pausa será desfeita por quem cuida
 > [!sim] Ligue em produção também
 >
 > É onde ele mais vale: garante que o que foi revisado é o que está rodando.
+
 > [!nao] Usar o self-heal como tranca
 >
 > Ele desfaz, mas não impede. Por alguns segundos, a mudança valeu. Quem não deve mexer precisa ficar sem [permissão no cluster](/conceitos/rbac-no-kubernetes).

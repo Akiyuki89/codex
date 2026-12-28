@@ -109,6 +109,7 @@ Se o filho tem dois elementos no topo, o Vue não sabe em qual pôr os atributos
 > [!sim] Componentes que embrulham um elemento
 >
 > Botão, campo, link. Quem usa continua podendo passar tudo o que o HTML aceita, sem você declarar vinte props.
+
 > [!nao] Depender disso para dados
 >
 > Se o componente **usa** o valor na lógica, declare uma [prop](/conceitos/props-no-vue). Atributo herdado é só para passar adiante.

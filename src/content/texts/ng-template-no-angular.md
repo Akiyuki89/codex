@@ -100,6 +100,7 @@ A lista cuida de repetir. Quem usa cuida da aparência. Nenhum dos dois invade o
 > [!sim] ng-template
 >
 > Lista ou tabela com células personalizadas, menus, janelas que só nascem ao abrir.
+
 > [!nao] Só para esconder algo
 >
 > Para mostrar ou não, o [@if](/conceitos/if-no-angular) é mais curto e mais claro.

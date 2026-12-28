@@ -62,6 +62,7 @@ Quer trocar sem parar? Use dois servidores atrás de um [balanceador](/conceitos
 > [!sim] Suba com um número na mão
 >
 > Antes, anote memória e CPU no pico. Depois, compare. Se nada mudou, o gargalo era outro, como uma consulta lenta no banco, e você pode descer de volta.
+
 > [!nao] Escalar para esconder um defeito
 >
 > Um programa que vaza memória enche 1 GB em um dia e 16 GB em duas semanas. O servidor maior só adia a ligação de madrugada.

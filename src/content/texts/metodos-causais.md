@@ -131,6 +131,7 @@ Um modelo de risco mandaria ligar para os **antigos**, que saem mais. A ligaçã
 > [!sim] Tente derrubar o próprio resultado
 >
 > Repita a conta num mês em que **nada** mudou, ou numa medida que a ação não pode afetar. Se aparecer efeito, o método está enganando você.
+
 > [!nao] Escolha o método pelo número que agrada
 >
 > Se duas contas honestas discordam, mostre as duas. A discordância é informação.

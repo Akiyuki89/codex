@@ -156,6 +156,7 @@ Nenhuma leitura do trecho é estranha: 100 é o valor mais comum da série. O es
 > [!sim] Guarde a régua junto do alerta
 >
 > “1300 requisições; às 4h, o normal é até 300” deixa a pessoa decidir em segundos. Só “anomalia detectada” não ajuda ninguém.
+
 > [!nao] Apagar do banco tudo o que passar de 3 desvios
 >
 > Estranho não é errado. Pode ser o seu melhor cliente ou a fraude que você procurava. Investigue antes de jogar fora.

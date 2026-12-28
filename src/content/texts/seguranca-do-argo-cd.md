@@ -125,6 +125,7 @@ Esse segundo erro vem de uma pegadinha: com a opção `CreateNamespace=true`, a 
 > [!sim] Fechar nessa ordem
 >
 > Tela e repositório primeiro, porque são as portas que alguém de fora alcança. A impersonation vem por último, quando os projetos já estão separados.
+
 > [!nao] Confiar que ninguém conhece o endereço
 >
 > Endereço escondido não é tranca. Há robôs varrendo a internet em busca de painéis abertos.

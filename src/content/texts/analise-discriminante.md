@@ -134,6 +134,7 @@ Quando as hipóteses valem, o resultado é ótimo com **poucos dados**: o modelo
 > [!sim] Use a LDA também como lente
 >
 > Ela acha as direções que mais **separam** as classes. `LDA(n_components=2).fit_transform(X, y)` faz um mapa 2D com rótulos. O [PCA](/conceitos/pca) olha só o espalhamento e ignora as classes.
+
 > [!nao] QDA com poucos exemplos por classe
 >
 > Se houver menos exemplos que pistas em alguma classe, a forma da nuvem nem pode ser calculada direito.

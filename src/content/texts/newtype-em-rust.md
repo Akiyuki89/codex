@@ -166,6 +166,7 @@ O embrulho não herda nada do que está dentro. Peça só o necessário:
 > [!nao] Implementar `Deref` para “herdar tudo”
 >
 > Funciona, e joga fora metade da proteção: o `Email` volta a se comportar como texto em qualquer lugar.
+
 > [!sim] Onde compensa mais
 >
 > Ids, dinheiro em centavos, e-mail, CPF, medidas com unidade, senhas que não podem ir para o log.

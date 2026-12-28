@@ -102,6 +102,7 @@ O projeto do Argo CD publica um painel pronto para o Grafana. É um bom começo:
 > [!sim] Notificação para quem publicou, alerta para quem opera
 >
 > A [notificação](/conceitos/notificacoes-do-argo-cd) conta um **acontecimento**: falhou agora. O alerta conta uma **situação que dura**: está assim há meia hora.
+
 > [!nao] Alertar toda aplicação de teste
 >
 > O time de plantão acorda porque alguém brincava num ambiente de prévia. Filtre pelo projeto: a etiqueta `project` está na métrica.

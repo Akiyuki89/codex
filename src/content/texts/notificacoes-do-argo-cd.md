@@ -114,6 +114,7 @@ Dá para pôr a anotação no [AppProject](/conceitos/appproject): vale para tod
 > [!sim] Falha no canal do time, com o link
 >
 > A mensagem deve dizer qual aplicação, em qual ambiente, e trazer o endereço da tela. Quem lê já clica.
+
 > [!nao] Um canal com tudo de todos
 >
 > Trezentas mensagens de sucesso por dia escondem a única de falha.

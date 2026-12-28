@@ -69,6 +69,7 @@ A regra de até 4 GiB para clusters novos na Standard também vale aqui. Os deta
 > [!sim] Traga com a ferramenta de importação
 >
 > Para mudar de outro provedor com pouca parada, o painel copia os dados e segue acompanhando as mudanças até você virar a chave. Veja [migração](/conceitos/migrar-para-a-digitalocean).
+
 > [!nao] Desligar regras para o sistema antigo passar
 >
 > Dá para afrouxar o *SQL mode* e aceitar data inválida ou texto cortado. O erro some da tela e aparece meses depois, no relatório. Prefira corrigir a consulta.

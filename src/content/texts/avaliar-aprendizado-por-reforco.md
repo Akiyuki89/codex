@@ -141,6 +141,7 @@ O primeiro agente é **ótimo** segundo a recompensa e inútil segundo você. O 
 > [!sim] Assista a algumas partidas
 >
 > Grave cinco episódios e veja o que o agente faz. A curva de recompensa subindo não mostra o atalho.
+
 > [!nao] Remende a recompensa sem parar
 >
 > Cada multa nova abre outro atalho. Volte à pergunta “o que eu quero ver no final?” e pague por isso.

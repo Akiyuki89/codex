@@ -149,6 +149,7 @@ As duas versões da recência **se revezam**. Se você ler só uma rodada, dirá
 > [!sim] Prefira tirar grupos
 >
 > “Tudo o que vem do sistema de cobrança” é uma decisão real: vale a pena manter essa integração? Coluna por coluna, a pergunta se perde. A [prática](/conceitos/pratica-ablacao-de-atributos) faz isso.
+
 > [!nao] Selecionar antes de separar
 >
 > A escolha também aprende com o alvo. Feita com todos os dados, ela [vaza](/conceitos/vazamento-de-dados-em-ml). Coloque o seletor dentro do pipeline.

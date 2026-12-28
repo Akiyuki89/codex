@@ -114,6 +114,7 @@ O sorteio dos [experimentos A/B](/conceitos/experimentos-ab) garante as duas pri
 > [!sim] Desenhe antes de calcular
 >
 > Cinco minutos com papel e setas, junto de quem conhece a operação, revelam mais que trocar de algoritmo.
+
 > [!nao] Leia importância de atributo como causa
 >
 > O modelo pode dar peso alto a “abriu chamado”. Proibir chamados não segura cliente nenhum.

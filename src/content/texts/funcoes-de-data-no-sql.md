@@ -89,6 +89,7 @@ SELECT * FROM pedidos WHERE criado_em >= CURRENT_DATE - 30;
 > [!nao] Função na coluna
 >
 > `WHERE extract(year FROM criado_em) = 2026`. O banco precisa calcular o ano de **cada linha** da tabela.
+
 > [!sim] Intervalo
 >
 > `WHERE criado_em >= '2026-01-01' AND criado_em < '2027-01-01'`. O índice da coluna vai direto ao trecho.

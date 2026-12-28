@@ -118,6 +118,7 @@ Mova as aplicações antes. As que ficarem ali param de sincronizar.
 > [!sim] Um projeto por time ou por área
 >
 > O cercado acompanha quem é dono. Produção e teste do mesmo time podem ter projetos separados, com [janelas](/conceitos/janelas-de-sync) diferentes.
+
 > [!nao] Um projeto por aplicação
 >
 > Vira burocracia: cada aplicação nova pede uma cerca nova, e alguém acaba copiando a mais larga.

@@ -94,6 +94,7 @@ Não. Ele é **visível**, e essa é a graça. Para quem está aprendendo, um `.
 > [!sim] Use quando
 >
 > Você precisa mesmo de duas cópias independentes, o dado é pequeno, ou é a configuração lida uma vez na partida do programa.
+
 > [!nao] Evite quando
 >
 > Está dentro de um laço quente, ou só serve para calar o compilador. Antes, tente [emprestar](/conceitos/emprestimos-em-rust).

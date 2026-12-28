@@ -82,6 +82,7 @@ O segundo `UPDATE` não mudou nada, e o `WHEN` impediu um registro inútil.
 > [!sim] Bons usos
 >
 > Data de alteração, histórico, uma contagem que precisa estar sempre certa.
+
 > [!nao] Maus usos
 >
 > Enviar e-mail, chamar outro sistema, esconder regra de negócio importante. Se o gatilho demora, a gravação demora.

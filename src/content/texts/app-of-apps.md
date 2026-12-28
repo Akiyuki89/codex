@@ -139,6 +139,7 @@ Sem o `finalizer`, some a ficha e os recursos ficam rodando sem dono. Veja [Apag
 > [!sim] Para montar um cluster do zero
 >
 > Aplicações diferentes entre si, cada uma com seu jeito, e uma ordem entre elas: primeiro o que é base, depois os serviços.
+
 > [!nao] Para trinta fichas iguais
 >
 > Se só muda o nome, você está copiando e colando. O [ApplicationSet](/conceitos/applicationset) gera as fichas a partir de um molde.

@@ -55,9 +55,11 @@ O navegador que abre dentro do aplicativo atrapalha o caminho: a pessoa não est
 > [!sim] Produto que se demonstra
 >
 > Cozinha, beleza, limpeza, moda, ferramentas, curiosidades.
+
 > [!sim] Você consegue gravar toda semana
 >
 > As ideias se gastam rápido.
+
 > [!nao] Só um banner pronto
 >
 > Uma foto parada com texto perde para qualquer pessoa falando.

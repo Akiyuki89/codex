@@ -71,6 +71,7 @@ Os números são de exemplo. O que importa é que sejam **seus** e estejam escri
 > [!sim] Abandonar é um resultado
 >
 > “Testamos em três semanas, e a regra empatou” é uma ótima entrega. Você economizou a manutenção de um sistema para sempre.
+
 > [!nao] Insistir porque já gastou
 >
 > O tempo gasto não volta, qualquer que seja a escolha. Decida olhando só para a frente.

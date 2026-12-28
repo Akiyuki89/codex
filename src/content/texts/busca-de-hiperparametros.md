@@ -161,6 +161,7 @@ O perigo da poda é cortar quem começa **devagar** e termina bem, como as taxas
 > [!sim] Faça em duas voltas
 >
 > Primeiro, faixas largas e poucas tentativas. Olhe os melhores. Se eles estão na **borda** da faixa, alargue. Depois, aperte em volta.
+
 > [!nao] Buscar vinte botões de uma vez
 >
 > Dois ou três costumam responder por quase todo o ganho. No boosting, taxa, tamanho da árvore e número de árvores.

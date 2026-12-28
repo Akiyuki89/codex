@@ -103,6 +103,7 @@ A primeira tela aparece, já com o nome certo
 > [!sim] Vale esperar
 >
 > Uma configuração sem a qual nenhuma tela funciona, ou o conferir de um login já feito.
+
 > [!nao] Não vale
 >
 > Buscar a lista de pets. Isso é assunto da página que a mostra: ali cabe um aviso de carregando. Quem segura a abertura deixa a pessoa olhando para uma **tela em branco**.

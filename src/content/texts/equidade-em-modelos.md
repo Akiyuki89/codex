@@ -136,6 +136,7 @@ O último passo é o caminho de volta. O art. 20 da [LGPD](https://www.planalto.
 > [!sim] Chame quem será afetado antes de lançar
 >
 > Uma conversa com poucas pessoas do grupo pequeno mostra problemas que mil linhas de métrica não mostram.
+
 > [!nao] Reduzir tudo a “o modelo é justo”
 >
 > Existem várias medidas, e elas podem discordar. Diga qual você mediu, em quem, e o que ficou de fora.

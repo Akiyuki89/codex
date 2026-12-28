@@ -160,6 +160,7 @@ Dentro de `src/ui`, a regra não vale: alguém precisa usar a peça crua.
 > [!sim] Embrulhe bibliotecas de fora
 >
 > Se o calendário é de terceiros, exponha o **seu** `Calendario`. No dia de trocar, muda um arquivo, e não quarenta telas.
+
 > [!nao] Separar em um pacote no primeiro mês
 >
 > Publicar, dar número de versão e atualizar custa caro com um aplicativo só. A pasta basta. O pacote faz sentido quando houver dois, em um monorepo.

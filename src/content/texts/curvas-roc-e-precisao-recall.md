@@ -147,6 +147,7 @@ Leia a linha do topo 5.000: olhando **10%** da base, você acha a maioria dos po
 > [!sim] Escolha pela pergunta
 >
 > Fila com espaço limitado: precisão no topo. Classe rara, sem corte definido: AP. Comparar ordenação com classes equilibradas: ROC-AUC.
+
 > [!nao] Comparar AP de bases diferentes
 >
 > A AP sobe com a prevalência. 0,30 numa base com 1% de positivos é melhor que 0,60 numa com 50%.

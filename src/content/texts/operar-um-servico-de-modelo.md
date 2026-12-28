@@ -196,6 +196,7 @@ Nem todo caso aceita reserva. Se uma decisão errada custa caro, a resposta cert
 > [!sim] Meça quanto tempo o plano B ficou ligado
 >
 > Um fallback silencioso pode virar o modelo de fato por semanas, sem ninguém notar. Conte as respostas por `origem`.
+
 > [!nao] Pôr o modelo na pergunta “vivo?”
 >
 > Se a previsão demora sob carga, o orquestrador acha que travou, reinicia, e a carga vai para os outros, que também “travam”.

@@ -115,6 +115,7 @@ Quando não dá para desempatar, conte: “há duas regras publicadas, uma de 7 
 > [!sim] Deixe a citação clicável
 >
 > Mostre o título, a data e um link que abre **no trecho**. Uma citação que ninguém consegue abrir é enfeite.
+
 > [!nao] Citar o documento inteiro
 >
 > “Fonte: manual da loja (84 páginas)” não ajuda ninguém a conferir nada.

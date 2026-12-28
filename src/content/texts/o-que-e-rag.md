@@ -108,6 +108,7 @@ Esse texto é o que o modelo recebe. Aqui paramos antes da geração, porque nen
 > [!sim] Comece pela busca
 >
 > Monte só a etapa de buscar e olhe os trechos que voltam. Se eles não respondem à pergunta, nenhum modelo vai salvar a resposta.
+
 > [!nao] RAG para tudo
 >
 > Pôr um modelo de linguagem no meio de “quantos pedidos hoje?” troca uma consulta exata por um palpite mais lento e mais caro.

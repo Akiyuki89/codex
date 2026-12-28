@@ -111,6 +111,7 @@ Lê-se da esquerda para a direita: `DOMINGO`.
 > [!sim] Aparência do valor
 >
 > Data, dinheiro, número, maiúsculas.
+
 > [!nao] Filtrar e ordenar listas
 >
 > Faça num [computed](/conceitos/computed-no-angular): ele guarda o resultado, e você consegue testar.

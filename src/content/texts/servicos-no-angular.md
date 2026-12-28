@@ -84,12 +84,15 @@ Os dois não se conhecem. Um clique na vitrine muda o topo, porque ambos leem a 
 > [!sim] Dados de mais de uma tela
 >
 > Carrinho, pessoa logada, preferências.
+
 > [!sim] Conversa com o servidor
 >
 > Um serviço por assunto: pets, consultas, pagamentos.
+
 > [!nao] O que é só daquela tela
 >
 > Uma aba aberta ou um texto digitado fica no [componente](/conceitos/signals-no-angular).
+
 > [!nao] Uma função pura
 >
 > `calcularIdade(data)` não guarda nada. Uma função exportada basta.

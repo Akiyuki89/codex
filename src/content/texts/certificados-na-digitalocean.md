@@ -69,6 +69,7 @@ O último comando ensaia a renovação sem trocar nada. O [Caddy](https://caddys
 > [!sim] Vigie o vencimento
 >
 > Renovação automática também falha. O [Uptime](/conceitos/uptime-na-digitalocean) avisa por e-mail quando o certificado está perto de vencer.
+
 > [!nao] Desligar a conferência no código
 >
 > Trocar “verificar certificado” por falso, para sumir com um erro, equivale a aceitar qualquer crachá. Corrija a causa: nome errado, cadeia incompleta ou relógio atrasado.

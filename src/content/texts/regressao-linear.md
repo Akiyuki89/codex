@@ -120,6 +120,7 @@ Os pesos dão saltos enormes de uma amostra para outra e trocam até de sinal. A
 > [!sim] Use a reta como primeiro modelo
 >
 > Ela treina num piscar, mostra os pesos e serve de régua. Um modelo mais complicado precisa ganhar dela.
+
 > [!nao] Prever fora do que foi visto
 >
 > O treino tinha filas de 0 a 50. Para 500, a reta responde com a mesma confiança, e ninguém sabe se ela ainda vale.

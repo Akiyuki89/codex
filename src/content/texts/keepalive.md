@@ -96,6 +96,7 @@ Para manter uma lista enquanto a pessoa vê o detalhe e volta:
 > [!sim] Voltar precisa ser igual
 >
 > Formulário em etapas, abas com texto, lista com filtros escolhidos.
+
 > [!nao] O dado precisa estar fresco
 >
 > Um saldo guardado há dez minutos engana. Atualize no `onActivated`.

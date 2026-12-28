@@ -163,6 +163,7 @@ Um link **pré-assinado** de armazenamento foge dessa regra: quem tem o endereç
 > [!sim] Liste todas as cópias
 >
 > Índice, cache, histórico, log, fila, cópia de segurança, painel de análise. Para cada uma: tem o cliente na chave? Quando é apagada?
+
 > [!nao] Confiar no identificador difícil de adivinhar
 >
 > Um id longo e aleatório ajuda e não substitui a conferência. Links são encaminhados, e telas são fotografadas.

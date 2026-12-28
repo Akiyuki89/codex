@@ -93,6 +93,7 @@ Um Droplet pode ter vários firewalls, e as permissões se somam. Também dá pa
 > [!sim] O porteiro e a tranca
 >
 > Use o Cloud Firewall como barreira principal e deixe o `ufw` como segunda. Atenção ao Docker, que publica portas por cima do `ufw`: o Cloud Firewall barra mesmo assim, porque está fora do servidor.
+
 > [!nao] Abrir a porta do banco para o mundo
 >
 > Portas como 5432, 3306, 6379 e 27017 abertas são encontradas por robôs em pouco tempo. Banco fala só pela rede interna.

@@ -73,6 +73,7 @@ export const EditorDeFotos = defineAsyncComponent({
 > [!sim] Vale
 >
 > Páginas inteiras, editor de texto, mapa, gráfico, janela de configurações, tudo o que é pesado **e** nem sempre aparece.
+
 > [!nao] Não vale
 >
 > Botões, ícones, cartões. Cada arquivo a mais é um pedido a mais, e dez pedidos pequenos demoram mais que um médio.

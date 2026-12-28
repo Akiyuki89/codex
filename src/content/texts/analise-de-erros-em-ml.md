@@ -142,6 +142,7 @@ Um modelo dedicado não melhorou nada, e os dois mal ganham do chute. As pistas 
 > [!sim] Vá para a mais frequente **que dá para consertar**
 >
 > Se 60% dos erros são ruído, eles não vão embora. Os 25% de rótulo errado vão.
+
 > [!nao] Criar uma regra para cada erro que você viu
 >
 > Vinte casos lidos, vinte remendos, e o modelo decora a validação pela sua mão. Procure o **grupo**, conserte o grupo e confirme em casos novos.

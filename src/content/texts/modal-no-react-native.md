@@ -125,6 +125,7 @@ export function Filtros({ aberta, aoFechar }: Props) {
 > [!sim] Desfazer é melhor do que confirmar
 >
 > “Item removido. Desfazer” não para ninguém e perdoa o engano. Guarde o modal para o que não tem volta.
+
 > [!nao] Modal ao abrir o aplicativo
 >
 > Pedido de nota, promoção e novidades, antes de a pessoa fazer qualquer coisa. Ela fecha sem ler, e aprende a fechar todos.

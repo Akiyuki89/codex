@@ -69,6 +69,7 @@ A pessoa pode aumentar a letra nas configurações do celular. O `fontSize: 16` 
 > [!nao] Prender a altura do que tem texto
 >
 > Um botão com `height: 44` corta a letra grande ao meio. Use `minHeight: 44` com um recheio, e ele cresce.
+
 > [!nao] Desligar o aumento
 >
 > `allowFontScaling={false}` resolve o seu layout e tira o aplicativo de quem não enxerga bem. Se um número gigante quebra tudo, limite com `maxFontSizeMultiplier={1.6}`.

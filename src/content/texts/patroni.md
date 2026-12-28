@@ -85,6 +85,7 @@ E se o principal está vivo, mas **isolado**? Ele não consegue renovar e se **r
 > [!sim] Sim
 >
 > Você **precisa** operar o próprio banco e aguenta cuidar de mais um sistema, o etcd.
+
 > [!sim] Talvez outra coisa
 >
 > Na nuvem, o [serviço gerenciado](/conceitos/rds-e-aurora-postgresql) já traz isso. No [Kubernetes](/tecnologias/kubernetes), operadores como o CloudNativePG usam o próprio cluster como cofre.

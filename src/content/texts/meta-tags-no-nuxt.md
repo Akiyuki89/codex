@@ -122,9 +122,11 @@ useHead({
 > [!nao] O replace no fim
 >
 > Se um dos valores vier de um formulário e contiver `</script>`, ele fecharia a etiqueta e abriria espaço para um ataque. Trocar o sinal de menor evita isso.
+
 > [!nao] SEO não é só etiqueta
 >
 > Conteúdo útil, página rápida e links entre as páginas pesam mais. As etiquetas ajudam a apresentar o que já é bom.
+
 > [!atencao] Conferir a prévia
 >
 > WhatsApp e redes sociais guardam a prévia antiga por um tempo. Elas têm ferramentas de "depurar link", que pedem uma leitura nova.

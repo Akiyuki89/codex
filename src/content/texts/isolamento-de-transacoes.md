@@ -96,6 +96,7 @@ Continua 5. Para a sessão A, o mundo parou no começo da transação.
 > [!nao] Ler, calcular e gravar
 >
 > O programa lê 1, calcula 0 e grava `SET estoque = 0`. Dois fazem isso ao mesmo tempo e os dois “vendem”.
+
 > [!sim] Deixar a conta para o banco
 >
 > `UPDATE produtos SET estoque = estoque - 1 WHERE id = 1 AND estoque > 0`. O segundo espera o primeiro, vê o valor novo e não encontra estoque. O programa confere: **zero linhas** alteradas, sem venda.

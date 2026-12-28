@@ -149,6 +149,7 @@ Os iguais: fique com um e guarde o endereço dos dois. Os **parecidos** são o c
 > [!sim] Compare antes e depois
 >
 > Guarde o texto bruto ao lado do limpo e leia dez pares a cada mudança de regra.
+
 > [!nao] Limpar demais
 >
 > Tirar acentos, números e pontuação do texto exibido estraga a citação. Faça isso só na cópia usada para comparar.

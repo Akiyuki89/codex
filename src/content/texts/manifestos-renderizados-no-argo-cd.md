@@ -121,6 +121,7 @@ Não quer essa parada? Tire o bloco `hydrateTo`, e ele escreve direto no ramo fi
 > [!sim] Quando vale
 >
 > Charts grandes, produção regulada, muitos times mexendo na mesma base.
+
 > [!nao] Quando é demais
 >
 > Três serviços em YAML puro. O que você escreve já é o resultado.

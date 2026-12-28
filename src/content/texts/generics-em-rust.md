@@ -121,6 +121,7 @@ O preço é outro: mais tempo de compilação e um executável um pouco maior.
 > [!sim] Use quando
 >
 > O código é **idêntico** para vários tipos: coleções, caches, funções de busca, respostas de API com um miolo variável.
+
 > [!nao] Espere quando
 >
 > Só existe um tipo hoje. Escreva o concreto. Transformar em genérico depois é um passo curto, e desfazer um genérico inútil é chato.

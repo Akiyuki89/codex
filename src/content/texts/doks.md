@@ -63,6 +63,7 @@ Outros bons motivos: usar um programa que só é distribuído para Kubernetes, p
 > [!sim] Comece no App Platform
 >
 > Se o contêiner é bem feito, ir do [App Platform](/conceitos/app-platform) para o DOKS depois é escrever manifestos, e não refazer o programa.
+
 > [!nao] Kubernetes para um site
 >
 > Um blog em um cluster tem um custo fixo dez vezes maior e muito mais peças para quebrar.

@@ -109,6 +109,7 @@ recusado: parece dado pessoal
 > [!sim] Todo link que sai de casa
 >
 > Anúncio, e-mail, parceiro, código QR em cartaz, link da biografia.
+
 > [!nao] Links dentro do próprio site
 >
 > Um banner interno com UTM **apaga** a origem real: a visita do Google vira “visita do banner”.

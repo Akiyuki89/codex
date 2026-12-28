@@ -125,6 +125,7 @@ Um executável precisa ainda de três coisas que o sistema dava de graça: por o
 > [!sim] Também serve a bibliotecas
 >
 > Um leitor de formato que não abre arquivos pode ser `no_std` e funcionar em chips, em [WebAssembly](/conceitos/rust-no-webassembly) e no servidor. É comum ter `std` como uma [feature](/conceitos/features-do-cargo) ligada por padrão.
+
 > [!nao] Raspberry Pi comum
 >
 > O modelo com Linux tem sistema operacional. Ali é Rust normal, com `std`. Quem não tem é o **Pico**.

@@ -71,6 +71,7 @@ Um [firewall](/conceitos/cloud-firewalls) ligado à tag `web` protege **todo** D
 > [!sim] Combine nomes curtos
 >
 > Três tipos de etiqueta resolvem quase tudo: a **função** (`web`), o **ambiente** (`producao`) e o **dono** (`time-pagamentos`). Escreva a lista num lugar que o time leia.
+
 > [!nao] Projeto como cofre
 >
 > Quem é membro do time vê e mexe em **todos** os projetos. E dois Droplets em projetos diferentes podem estar na mesma rede. Para separar de verdade, use outro [time](/conceitos/times-e-papeis-na-digitalocean).

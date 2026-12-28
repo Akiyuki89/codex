@@ -80,6 +80,7 @@ Separe por vírgula, como numa [função genérica](/conceitos/generics): `gener
 > [!sim] O tipo volta
 >
 > Listas, tabelas, seletores, campos de busca: o item que entra reaparece num evento, num modelo ou num slot.
+
 > [!nao] O tipo só entra
 >
 > Se o componente mostra `item.nome` e pronto, peça `{ nome: string }`. O genérico não acrescenta nada.

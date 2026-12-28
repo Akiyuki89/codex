@@ -136,6 +136,7 @@ A **inferência variacional** troca o passeio por um ajuste: escolha uma forma s
 > [!sim] Rode várias cadeias
 >
 > Comece o passeio em quatro lugares. Se todos chegam à mesma região (a medida chamada `r_hat` fica perto de 1), dá para confiar. Se cada um fica num canto, não.
+
 > [!nao] Esconda o prior
 >
 > Escreva qual foi e mostre o resultado com outro. Se a conclusão muda, faltam dados, e o leitor precisa saber.

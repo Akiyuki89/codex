@@ -73,6 +73,7 @@ O endereço de conexão começa com `mongodb+srv://`.
 > [!sim] Desenhe pela leitura
 >
 > Guarde junto o que a tela mostra junto. Se toda página de produto exige quatro buscas, o formato do documento está errado.
+
 > [!nao] Coleção sem índice
 >
 > Funciona com mil documentos e trava com um milhão. Rode `explain()` nas consultas principais e procure por `COLLSCAN`, que quer dizer “li tudo”.

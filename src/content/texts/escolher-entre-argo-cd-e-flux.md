@@ -66,6 +66,7 @@ O último passo é o perigoso. No Argo CD, apagar a Application com o *finalizer
 > [!sim] Teste os dois com uma aplicação real
 >
 > Uma semana em cada um, com o seu Helm, os seus segredos e o seu time. Vale mais do que qualquer tabela, inclusive esta.
+
 > [!nao] Os dois cuidando da mesma aplicação
 >
 > Cada um vê a mudança do outro como erro e desfaz. Em clusters grandes há quem use Flux para a base e Argo CD para as aplicações. Funciona com uma condição: **cada recurso tem um dono só**.

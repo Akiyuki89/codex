@@ -88,6 +88,7 @@ Alguns times servem as *tags* de medição pelo próprio domínio, com um contê
 > [!sim] Dois ou mais sistemas atrás de um domínio
 >
 > Loja, blog, páginas de campanha.
+
 > [!nao] Um site só, em hospedagem pronta
 >
 > A plataforma já tem um na frente. Outro seria mais uma coisa para quebrar.

@@ -139,6 +139,7 @@ O detector acima é grosseiro. “Ela” pode apontar para algo da **própria** 
 > [!sim] Mostre o que entendeu
 >
 > “Procurei por *reembolsos, loja Praia, 14 a 20 de dezembro*.” Se estiver errado, a pessoa corrige em dois segundos.
+
 > [!nao] Interrogatório
 >
 > Três perguntas seguidas antes de qualquer resposta espantam. Pergunte **uma** vez e, na dúvida, responda dizendo o que você supôs.

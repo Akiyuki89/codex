@@ -65,6 +65,7 @@ O último é o que o painel não mostra. Quem conhece a loja no vídeo muitas ve
 > [!sim] Produto que se explica pela imagem
 >
 > Antes e depois, uso, surpresa, beleza.
+
 > [!nao] Emergência
 >
 > Ninguém guarda na memória o anúncio do encanador para quando o cano estourar. Isso é [busca](/conceitos/search-ads).

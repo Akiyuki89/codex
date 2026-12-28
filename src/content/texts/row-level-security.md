@@ -67,6 +67,7 @@ E se ninguém informou o usuário? `current_setting(..., true)` devolve vazio, a
 > [!nao] Testar como dono
 >
 > Superusuário e quem tem `BYPASSRLS` **ignoram** as políticas. O dono da tabela também, sem o `FORCE`. Você testa, vê tudo, e acha que não funciona. Ou não testa, e a aplicação entra como dona.
+
 > [!nao] SET sem LOCAL
 >
 > Com um [pool de conexões](/conceitos/pgbouncer), a conexão volta para a fila ainda dizendo “sou a Ana”. O próximo da fila **vira** a Ana. Use `SET LOCAL` ou o `true` do `set_config`, que acabam junto com a transação.

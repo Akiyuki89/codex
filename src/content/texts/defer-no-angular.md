@@ -98,9 +98,11 @@ Com `prefetch on idle`, o arquivo desce enquanto a pessoa lê, e o clique abre n
 > [!nao] Usar o componente também **fora** do bloco
 >
 > Se ele aparece em outro ponto do mesmo arquivo, ou num `viewChild`, já veio junto.
+
 > [!nao] Importar por um `index.ts` que reexporta tudo
 >
 > O empacotador trata o arquivo como uma peça só. Importe direto de `./calendario`.
+
 > [!nao] Componente declarado em NgModule
 >
 > Só os standalone são adiados.

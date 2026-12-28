@@ -38,6 +38,7 @@ porteiro-e-gerente
 > [!nao] Tudo no banco
 >
 > 400 procedures que chamam procedures. Ninguém mexe, porque ninguém sabe o que quebra.
+
 > [!nao] Nada no banco
 >
 > Tabelas sem chave estrangeira, “porque o código cuida”. Um script de importação passa por fora do código, e nasce o pedido sem cliente.

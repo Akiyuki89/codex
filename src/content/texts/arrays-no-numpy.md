@@ -150,6 +150,7 @@ O padrão do NumPy guarda **linha após linha** (ordem C). Percorrer na ordem em
 > [!sim] Confira o shape o tempo todo
 >
 > Um `print(x.shape)` antes e depois de cada passo acha a maioria dos erros. Muitos defeitos em ML são um array de `(100,)` onde se esperava `(100, 1)`.
+
 > [!nao] Alterar um array que veio de fora
 >
 > Se a sua função vai mudar os valores, comece com `x = x.copy()`. Quem chamou agradece.

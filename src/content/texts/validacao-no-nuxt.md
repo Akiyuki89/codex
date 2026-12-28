@@ -130,6 +130,7 @@ curl -s -o /dev/null -w '%{http_code}\n' 'http://localhost:3000/api/quartos?orde
 > [!atencao] Outras bibliotecas
 >
 > Valibot, ArkType e outras que seguem o padrão *Standard Schema* entram no mesmo lugar.
+
 > [!nao] Forma certa não é permissão
 >
 > O esquema diz que `id` é um número. Não diz se aquela reserva é de quem está pedindo. Isso é [autorização](/conceitos/proteger-rotas-no-nuxt).

@@ -102,6 +102,7 @@ export class UsoDoBotao {}
 > [!sim] Atributo sobre o elemento nativo
 >
 > O `<button>` continua sendo um botão de verdade: foco, teclado, `disabled` e envio de formulário funcionam de graça.
+
 > [!nao] Um `<app-botao>` com um botão dentro
 >
 > Quem usa teria de repassar `type`, `disabled` e tudo o mais, um por um.

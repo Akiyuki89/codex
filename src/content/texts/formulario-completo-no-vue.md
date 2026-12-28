@@ -93,6 +93,7 @@ A resposta chega: enviado ou erro
 > [!nao] enviando, enviado e deuErro separados
 >
 > Três booleanos permitem combinações impossíveis, como “enviando” **e** “deu erro” ao mesmo tempo. Um dia alguém esquece de desligar um.
+
 > [!sim] Um ref com nomes
 >
 > `'parado' | 'enviando' | 'enviado' | 'erro'` só pode ser uma coisa por vez.

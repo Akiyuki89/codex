@@ -83,6 +83,7 @@ Em listas, as setas não bastam: itens mudam de lugar. A [`key`](/conceitos/v-fo
 > [!sim] Entender um comportamento estranho
 >
 > Por que um campo perdeu o foco? A `key` mudou, e o Vue criou outro elemento.
+
 > [!nao] Otimizar por intuição
 >
 > O compilador já faz o trabalho fino. [Meça](/conceitos/desempenho-no-vue) antes de mudar o código por causa disso.

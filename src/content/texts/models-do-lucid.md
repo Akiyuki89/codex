@@ -103,6 +103,7 @@ E veja a classe gerada: `AvaliacoeSchema`, o “singular inglês” de `avaliaco
 > [!sim] Regra perto do dado
 >
 > Cálculo que usa só as colunas do quarto mora no `Quarto`.
+
 > [!nao] Model não faz tudo
 >
 > Mandar e-mail, cobrar, falar com outro sistema: isso vai para um serviço. Um model de 800 linhas ninguém entende.

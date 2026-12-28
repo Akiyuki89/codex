@@ -135,6 +135,7 @@ Agora sim. Com frases ambíguas, até o grupo erra por uma ou duas posições. E
 > [!sim] Leia trinta pedaços
 >
 > Sorteie trinta, imprima e leia. Se você não entende o pedaço sozinho, a busca também não vai entender.
+
 > [!nao] Contar letras no lugar de tokens
 >
 > O limite do modelo é em tokens. Em português, uma palavra comprida pode virar três ou quatro, e o fim do pedaço é cortado **sem aviso**.

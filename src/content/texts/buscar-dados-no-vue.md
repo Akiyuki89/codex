@@ -121,6 +121,7 @@ O `AbortController` **cancela** a busca anterior quando uma nova começa. Respos
 > [!sim] Um arquivo de API
 >
 > `buscarPlantas()` em `src/api/plantas.ts`. O componente não sabe endereço nem formato, e o teste troca o arquivo inteiro.
+
 > [!nao] fetch espalhado
 >
 > O mesmo endereço em oito componentes. Um dia ele muda.

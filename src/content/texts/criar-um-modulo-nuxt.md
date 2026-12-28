@@ -95,12 +95,15 @@ curl -s -w '\n' http://localhost:3000/api/_aviso
 > [!sim] meta.configKey
 >
 > O nome da chave no `nuxt.config`.
+
 > [!sim] defaults
 >
 > Valores usados quando a pessoa não diz nada.
+
 > [!sim] setup
 >
 > Roda uma vez, na montagem. Recebe as opções já juntas com os padrões e o próprio Nuxt.
+
 > [!sim] createResolver
 >
 > Transforma `./runtime/...` em caminho completo. Sem ele, o caminho seria procurado no projeto de quem usa.

@@ -62,6 +62,7 @@ Cada passo fala só com quem passou pelo anterior. O público diminui e **esquen
 > [!sim] Você explica bem em voz alta
 >
 > Demonstração, aula curta, comparação honesta.
+
 > [!nao] Só tem o comercial da TV
 >
 > Corte outra versão, com a ideia nos primeiros cinco segundos.

@@ -160,9 +160,11 @@ hreflang="en-US"
 > [!sim] Idioma no endereço
 >
 > `/en/quartos` pode ser compartilhado e aparece no Google. Um idioma guardado só em cookie, não.
+
 > [!sim] Frases inteiras
 >
 > Uma chave por frase. Montar pedaços (`$t('nos') + $t('quartos')`) quebra em outros idiomas, em que a ordem muda.
+
 > [!nao] Não troque o idioma à força
 >
 > O módulo pode detectar o idioma do navegador na primeira visita. Sempre deixe um seletor à vista, e lembre a escolha.

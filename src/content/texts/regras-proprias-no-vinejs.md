@@ -132,6 +132,7 @@ Se o arquivo não existir no seu projeto, crie com `node ace make:preload valida
 > [!sim] Regra reutilizável
 >
 > Crie uma quando a mesma checagem aparecer em dois validadores, como CPF ou placa de carro.
+
 > [!nao] Não ponha o negócio todo aqui
 >
 > Conferir se o quarto está livre naquelas datas precisa de uma [transação](/conceitos/transacoes-no-lucid). Entre a validação e a gravação, outra pessoa pode reservar.

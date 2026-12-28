@@ -86,6 +86,7 @@ Um parceiro só aceita chamadas de um IP conhecido? O app pode ter **IPs de saí
 > [!sim] Teste no endereço provisório
 >
 > Confira tudo em `ondigitalocean.app` e só depois aponte o domínio. A troca vira uma mudança de DNS, sem pressa.
+
 > [!nao] Contar com IPv6 para fora
 >
 > O app não consegue ligar para um endereço só IPv6. Se aparecer `ETIMEDOUT` em uma chamada que funciona no seu computador, force IPv4.

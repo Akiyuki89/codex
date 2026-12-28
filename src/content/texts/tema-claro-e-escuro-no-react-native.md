@@ -114,6 +114,7 @@ O `aoEscolher` serve para **guardar** a decisão no aparelho. Na abertura seguin
 > [!sim] Cinza muito escuro no lugar do preto
 >
 > O preto puro com letra branca cansa e deixa rastro ao rolar em telas OLED. Um `#101612` resolve.
+
 > [!nao] Inverter as cores
 >
 > Trocar cada cor pela oposta estraga a foto do morango e deixa o vermelho de erro azulado. São duas tabelas, pensadas uma a uma.

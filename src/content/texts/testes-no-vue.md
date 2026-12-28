@@ -105,6 +105,7 @@ O Vitest fica de olho e roda de novo os testes afetados a cada vez que você sal
 > [!sim] Comece pelo que dói
 >
 > A conta do frete, a regra do cupom, o defeito que acabou de aparecer. Escreva um teste que **falha** com o defeito, conserte, e ele nunca mais volta calado.
+
 > [!nao] Testar o Vue
 >
 > Não confira se o `ref` funciona ou se o `v-if` esconde. A equipe do Vue já faz isso.

@@ -74,6 +74,7 @@ A primeira metade é a **integração contínua** (CI). A segunda é a **entrega
 > [!sim] Vale a pena
 >
 > Você já usa Kubernetes, tem mais de uma aplicação ou mais de um ambiente e quer saber quem publicou o quê.
+
 > [!nao] Ainda não
 >
 > Você não usa Kubernetes. O Argo CD só fala com clusters. Para um site num servidor só, um [deploy com GitHub Actions](/conceitos/deploy-com-github-actions) basta.

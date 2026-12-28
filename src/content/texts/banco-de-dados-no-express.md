@@ -124,6 +124,7 @@ O `?` marca um lugar. O valor segue **separado** do texto, e o banco nunca o con
 > [!nao] Colar o valor no texto
 >
 > Escrever a consulta com `${titulo}` no meio deixa quem digita `' OR 1=1 --` mudar o sentido do seu SQL. É a [injeção de SQL](/conceitos/sql-injection), uma das falhas mais antigas da internet.
+
 > [!sim] Sempre com parâmetro
 >
 > `prepare('… WHERE titulo = ?')` e o valor à parte. Vale para todo banco e toda biblioteca.

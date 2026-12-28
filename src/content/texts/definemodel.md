@@ -93,6 +93,7 @@ O `v-model` do pai é o par **prop `modelValue`** e **evento `update:modelValue`
 > [!sim] Campos e controles
 >
 > Caixa de texto, seletor de data, estrelas de avaliação, uma janela que abre e fecha.
+
 > [!nao] Toda conversa entre pai e filho
 >
 > Se é um acontecimento (“comprar”, “remover”), use um [evento](/conceitos/emits-no-vue) com nome.

@@ -69,6 +69,7 @@ A cópia leva um instante para chegar. O usuário salva o perfil, a página segu
 > [!sim] Ensaie a queda
 >
 > Em um cluster de testes, veja se o seu programa volta sozinho depois de uma troca. Quase sempre falta a nova tentativa de conexão.
+
 > [!nao] Réplica para consulta sem índice
 >
 > Uma consulta que lê a tabela inteira é lenta em qualquer máquina. Crie o [índice](/conceitos/indices) antes de pagar por outra.

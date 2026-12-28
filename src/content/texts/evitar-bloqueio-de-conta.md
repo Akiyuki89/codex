@@ -91,12 +91,15 @@ O kit subiu de preço e ninguém mudou o anúncio. A página do Natal saiu do ar
 > [!sim] Mudou o site, revise os anúncios no mesmo dia
 >
 > Preço, estoque, link e promessa.
+
 > [!sim] Pague em dia, com um cartão reserva da empresa
 >
 > Cobrança recusada é um dos motivos de pausa.
+
 > [!nao] Muitas mudanças bruscas de uma vez
 >
 > Cartão novo, administrador novo e verba dez vezes maior, na mesma tarde, parecem invasão.
+
 > [!nao] Conta “pronta” comprada de alguém
 >
 > O histórico é de outra pessoa, e a punição será sua.

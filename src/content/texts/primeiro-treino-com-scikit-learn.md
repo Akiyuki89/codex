@@ -124,6 +124,7 @@ Com o corte menor, a última conta, que escapava, passou a ser avisada. Baixar o
 > [!sim] Guarde a nota, decida depois
 >
 > Salve a probabilidade, e não só o 0 ou 1. O corte pode mudar na semana que vem, sem treinar de novo.
+
 > [!nao] Chamar de probabilidade o que é só uma nota
 >
 > Um 0,8 só quer dizer “8 em cada 10” se o modelo for [calibrado](/conceitos/calibracao-de-probabilidades). Antes de medir, trate como nota de ordenação.

@@ -117,6 +117,7 @@ Se duas crates do projeto usam `tokio`, uma com `net` e outra com `time`, ele é
 > [!sim] Feature acrescenta
 >
 > `json`, `postgres`, `tls`: cada uma traz algo a mais, e todas podem conviver.
+
 > [!nao] Feature que tira ou troca
 >
 > Uma feature `sem-seguranca` ou um par que não pode ser ligado junto quebra o projeto de quem, sem saber, recebeu as duas.

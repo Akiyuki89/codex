@@ -133,6 +133,7 @@ curl http://localhost:3333/quartos/-1
 > [!sim] Na porta
 >
 > Valide na primeira linha do controller. Daí para dentro, o resto do código pode confiar.
+
 > [!nao] Só no navegador não vale
 >
 > A checagem na tela ajuda a pessoa, mas qualquer um chama a sua API sem passar pela tela.

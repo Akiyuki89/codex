@@ -135,6 +135,7 @@ Arquivos que não passam pelo Vite, como `robots.txt`, ficam em `public/`.
 > [!sim] Edge resolve
 >
 > Sites, blogs, painéis, sistemas de cadastro. Menos código, página rápida, funciona sem JavaScript.
+
 > [!nao] Edge não resolve
 >
 > Uma tela com muito arrastar, desenhar e atualizar na hora. Aí entra o [Inertia](/conceitos/inertia-no-adonis).

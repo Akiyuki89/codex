@@ -119,9 +119,11 @@ O `??=` abre a conexão **uma vez** e reaproveita. Abrir uma por pedido esgota o
 > [!nao] O useDatabase é experimental
 >
 > O formato pode mudar entre versões. Os dados não: são SQLite comum.
+
 > [!nao] SQLite em funções na nuvem
 >
 > Ali o disco é apagado a cada execução. Use um banco com endereço próprio.
+
 > [!atencao] O endereço do banco é segredo
 >
 > Guarde em [runtimeConfig](/conceitos/runtime-config), fora da parte `public`.

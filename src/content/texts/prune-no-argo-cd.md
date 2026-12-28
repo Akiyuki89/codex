@@ -103,6 +103,7 @@ Bom para discos com dados. Também existe `Prune=confirm`, que espera um “sim�
 > [!sim] Ligar aos poucos
 >
 > Primeiro no ambiente de teste. Depois numa aplicação de produção sem dados. Os discos por último, e com proteção.
+
 > [!nao] Nunca ligar
 >
 > O lixo se acumula: Services sem dono, tarefas agendadas que ninguém lembra e que continuam rodando toda noite.

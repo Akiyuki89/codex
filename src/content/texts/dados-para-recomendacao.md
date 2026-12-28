@@ -132,6 +132,7 @@ Com um clique só, a Bia ainda recebe o popular. O `minimo` é uma escolha: baix
 > [!sim] Comece a guardar a exposição hoje
 >
 > É uma linha por item mostrado: quem, o quê, posição, hora. Não dá para recuperar depois, e quase toda melhoria futura vai pedir.
+
 > [!nao] Tratar todo “não clicou” como “não gostou”
 >
 > O item da posição 40 não foi rejeitado. Ele não foi **visto**. Só conte como negativo o que passou pela tela.

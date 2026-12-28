@@ -111,6 +111,7 @@ rodada 2
 > [!sim] Venda que alimenta lances
 >
 > Cada aviso perdido ensina errado.
+
 > [!nao] Eventos baratos e numerosos
 >
 > Rolagem de página não merece transação. Se perder 1%, nada acontece.

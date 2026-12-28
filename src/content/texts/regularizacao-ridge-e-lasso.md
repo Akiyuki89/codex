@@ -121,6 +121,7 @@ Elastic Net: [1.25 1.26 0.04]
 > [!sim] Padronize antes
 >
 > A multa olha o tamanho do peso. Uma pista em reais tem peso mil vezes maior que a mesma em milhares de reais, e pagaria mais só pela unidade. Ponha o `StandardScaler` na mesma [pipeline](/conceitos/pipeline-do-scikit-learn).
+
 > [!nao] Ler o Lasso como lista do que causa
 >
 > Ele escolheu pistas que **ajudam a prever nesta amostra**. Com outra amostra, pode escolher outras.

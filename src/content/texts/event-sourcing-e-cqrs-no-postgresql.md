@@ -87,6 +87,7 @@ CQRS não exige event sourcing. Uma [view materializada](/conceitos/views-materi
 > [!sim] Vale a pena
 >
 > Dinheiro, processos com muitas etapas, exigência de provar **como** se chegou ali.
+
 > [!nao] Não vale
 >
 > Um cadastro de produtos. Você terá versões de eventos, projeções e reprocessamento para trocar o nome de uma caneta. Uma [tabela de histórico](/conceitos/auditoria-e-exclusao-logica) resolve.

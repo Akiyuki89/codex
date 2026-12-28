@@ -41,6 +41,7 @@ O tipo vem sozinho: o editor sabe que é um `HTMLInputElement`.
 > [!sim] Coisas que só o elemento faz
 >
 > Dar foco, selecionar o texto, medir largura e altura, rolar até um ponto, tocar ou pausar um vídeo, abrir um [dialog](/conceitos/elemento-dialog), entregar o elemento a uma biblioteca de gráficos.
+
 > [!nao] Coisas que os dados fazem
 >
 > Mudar texto, cor ou visibilidade. Se você escreve `elemento.textContent = …`, o Vue pode apagar sua mudança no próximo redesenho.

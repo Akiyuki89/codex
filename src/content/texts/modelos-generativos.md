@@ -172,6 +172,7 @@ Na prática, elas se misturam. Vários geradores de imagem fazem a difusão no *
 > [!sim] Olhe cem saídas, e não uma
 >
 > A melhor imagem mostra o que o modelo **consegue** fazer. As cem mostram o que ele **costuma** fazer.
+
 > [!nao] Treine um gerador de imagens do zero
 >
 > Para um projeto real, parta de um modelo pronto e com licença adequada, e ajuste.

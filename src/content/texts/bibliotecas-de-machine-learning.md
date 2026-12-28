@@ -102,6 +102,7 @@ Faça três perguntas:
 > [!sim] Escreva a primeira versão à mão
 >
 > Um RAG mínimo cabe em poucas dezenas de linhas, como em [consulta no RAG](/conceitos/consulta-no-rag). Depois de escrevê-lo, você entende o que o *framework* esconde e sabe dizer se precisa dele.
+
 > [!nao] Instale tudo no Python do sistema
 >
 > Dois projetos vão pedir versões diferentes da mesma biblioteca, e um deles vai parar. Um ambiente por projeto evita isso.

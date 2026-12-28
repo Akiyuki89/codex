@@ -142,6 +142,7 @@ Use esta peça dentro de <Quantidade>.
 > [!sim] Use nos blocos que toda tela remonta
 >
 > Cartão, linha de lista, campo com rótulo e erro, abas.
+
 > [!nao] Compor tudo
 >
 > Um botão em quatro peças obriga cada tela a escrever quatro linhas e a lembrar da ordem certa. Quando só existe uma ordem boa, entregue-a pronta.

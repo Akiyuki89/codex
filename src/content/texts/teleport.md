@@ -89,6 +89,7 @@ O navegador já tem o [elemento dialog](/conceitos/elemento-dialog). Com `showMo
 > [!sim] dialog
 >
 > Janelas que param a tela: confirmar, preencher, escolher.
+
 > [!sim] Teleport
 >
 > Avisos no canto, painéis presos a um destino, ou conteúdo que vai para um elemento fora do Vue.

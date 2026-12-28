@@ -159,9 +159,11 @@ painel: 403
 > [!sim] Toda rota nova
 >
 > Pergunte: precisa de login? De quem é o dado? Qual papel pode?
+
 > [!nao] Página privada em cache
 >
 > `swr` ou `prerender` em `/reservas` guardaria a página da Ana e a entregaria ao Beto. Deixe as áreas privadas fora das [routeRules](/conceitos/route-rules) de cache.
+
 > [!nao] Esconder o botão não basta
 >
 > Um `v-if="user.papel === 'equipe'"` arruma a tela. A rota por trás do botão continua lá, para quem souber o endereço.

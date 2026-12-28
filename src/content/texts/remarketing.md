@@ -68,9 +68,11 @@ O relatório do remarketing costuma ser o mais bonito da conta. Desconfie: quem 
 > [!sim] Decisão que leva dias e tráfego suficiente
 >
 > O público precisa ter volume para rodar.
+
 > [!nao] Assunto delicado
 >
 > Saúde, dívida, relacionamento. O anúncio aparece na tela da família, no computador do trabalho. Veja [os limites](/conceitos/segmentacao-responsavel).
+
 > [!nao] Site novo, com vinte visitas por dia
 >
 > Primeiro traga gente.

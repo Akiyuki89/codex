@@ -93,6 +93,7 @@ O método devolve `&'a str`, e não `&str`: a palavra vem do **livro**, e contin
 > [!sim] Vale a pena
 >
 > Uma struct **passageira**, que lê um texto grande sem copiar: analisadores, iteradores, vistas de um dado.
+
 > [!nao] Evite
 >
 > Em cadastros, configurações e tudo o que vai ser guardado por muito tempo. Use `String`. A etiqueta `'a` se espalha por todo tipo que contém a struct, e o custo em clareza é maior que o ganho.

@@ -111,6 +111,7 @@ A palavra `novos` caiu na lacuna do `:id`. Duas saídas: escrever a fixa **antes
 > [!sim] Parâmetro
 >
 > Para dizer **qual** coisa: o quarto 2, a reserva 7.
+
 > [!nao] Não use para filtros
 >
 > Página, ordenação e busca vão depois do `?`, como em `/quartos?pagina=2`. Veja [request](/conceitos/request-do-adonis).

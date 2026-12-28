@@ -113,6 +113,7 @@ Os dois últimos cortes **não podem** entrar no treino. Quem os inclui marca co
 > [!sim] Desenhe a linha do tempo antes do código
 >
 > Uma seta no papel, com corte, janelas e datas de verdade. É o desenho mais barato do projeto e o que mais evita retrabalho.
+
 > [!nao] Escolher o horizonte porque deu melhor nota
 >
 > Prever “vai parar em 1 dia” pode dar uma métrica linda e nenhuma utilidade. O horizonte vem da operação.

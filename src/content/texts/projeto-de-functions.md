@@ -82,6 +82,7 @@ A função também pode ser um **componente** do [App Platform](/conceitos/compo
 > [!sim] Confira o que chega
 >
 > O pedido pode vir de qualquer um. Antes de usar, verifique tamanho e formato de cada campo, e nunca monte SQL juntando texto.
+
 > [!nao] Pacotes demais
 >
 > A função pronta tem limite de 48 MB, e quanto maior, mais lenta a partida. Traga só a biblioteca que usa.

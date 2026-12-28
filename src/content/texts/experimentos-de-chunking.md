@@ -139,6 +139,7 @@ A mesma anotação julgou os dois cortes. O `coberto` também aceita **vários**
 > [!sim] Fixe o orçamento, não o K
 >
 > Cinco pedaços de 512 tokens levam o dobro de texto de cinco de 256. Compare com o **mesmo total de tokens** no contexto, ou o maior sempre parecerá melhor.
+
 > [!nao] Copiar o número de um artigo
 >
 > “512 com 10% de sobra” funcionou no acervo de alguém. O seu tem outras frases, outro idioma e outras perguntas.

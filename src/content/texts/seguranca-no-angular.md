@@ -83,9 +83,11 @@ O domínio é **fixo**, e o pedaço de fora passa pelo `encodeURIComponent`.
 > [!nao] Chave secreta no `environment.ts`
 >
 > O arquivo vai para o navegador. Qualquer pessoa abre e lê. Segredo mora no **servidor**.
+
 > [!nao] Esconder o botão de excluir
 >
 > Quem quiser chama a API direto. A tela esconde por educação; quem **barra** é o servidor.
+
 > [!nao] Validar só no formulário
 >
 > O pedido pode vir sem formulário nenhum. Valide de novo do outro lado.

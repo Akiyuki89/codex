@@ -136,6 +136,7 @@ Agora, 23h é a mais próxima da meia-noite, e o meio-dia é o ponto oposto. Sã
 > [!sim] Comece com a pergunta do especialista
 >
 > “O que faz você achar que esta conta vai embora?” A resposta de quem atende o cliente vira três ou quatro atributos melhores que cem combinações automáticas.
+
 > [!nao] Usar a janela que inclui o dia do rótulo
 >
 > “Usos nos últimos 7 dias”, calculado **hoje** para um corte de março, é o futuro. Todo atributo recebe a data de corte como entrada.

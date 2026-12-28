@@ -83,6 +83,7 @@ REVOKE SELECT ON pedidos FROM relatorios;
 > [!sim] Três usuários por sistema
 >
 > Um que **cria** tabelas, só nas migrações. Um que **grava**, o do programa. Um que **lê**, o dos relatórios.
+
 > [!nao] Um só para tudo
 >
 > O site inteiro entra como `postgres`. Uma [injeção de SQL](/conceitos/sql-injection) e o invasor é dono do servidor.

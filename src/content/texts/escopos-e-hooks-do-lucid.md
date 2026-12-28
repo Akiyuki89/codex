@@ -123,6 +123,7 @@ O **soft delete** marca a linha com `deletado_em` em vez de remover. O Lucid nã
 > [!sim] Hook curto e local
 >
 > Arrumar um texto, preencher um código, impedir uma exclusão.
+
 > [!nao] Hook que manda e-mail
 >
 > O `afterSave` roda **antes** de a [transação](/conceitos/transacoes-no-lucid) terminar. Se ela for desfeita, o e-mail já foi. Use um [evento](/conceitos/eventos-no-adonis) depois de gravar.

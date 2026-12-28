@@ -129,6 +129,7 @@ O **WASI** é um conjunto de permissões combinadas para o Wasm em servidores: a
 > [!sim] Boa hora
 >
 > Imagem, áudio, compressão, criptografia, planilhas, jogos. Ou para usar **a mesma regra** no servidor e na tela.
+
 > [!nao] Má hora
 >
 > Para mudar texto e botões da página. O JavaScript já faz isso bem, e o Wasm precisaria chamá-lo de qualquer jeito.

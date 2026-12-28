@@ -180,6 +180,7 @@ primeira palavra | lendo tudo: 1248 ms | com o prefixo guardado: 46 ms | texto i
 > [!sim] Ponha o que é fixo no começo do prompt
 >
 > O reaproveitamento vale do início até a primeira diferença. Uma data ou um nome na primeira linha joga fora o cache de tudo o que vem depois.
+
 > [!nao] Um cache para todos os clientes
 >
 > O tempo de resposta pode revelar que alguém já enviou aquele texto. Separe o cache por cliente quando o prefixo tiver dado privado; veja [isolamento de cache](/conceitos/isolamento-de-cache-e-historico-no-rag).

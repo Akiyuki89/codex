@@ -166,6 +166,7 @@ Neste exemplo, a chave sai dos argumentos. Para permitir dois estornos iguais e 
 > [!sim] Mostre à pessoa o que será feito
 >
 > “Estornar R$ 40 para C-17”, com os valores reais que irão para a função. Aprovar um resumo escrito pelo modelo é assinar sem ler.
+
 > [!nao] Colocar a regra no prompt
 >
 > “Nunca acesse dados de outro cliente” é um pedido, e o modelo pode ser convencido do contrário. Permissão mora no código.

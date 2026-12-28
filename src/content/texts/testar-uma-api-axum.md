@@ -181,6 +181,7 @@ test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 > [!sim] Quase sempre, oneshot
 >
 > É rápido, e nenhum teste briga por porta. Os middlewares do `Router` rodam também.
+
 > [!sim] Às vezes, um servidor real
 >
 > Para WebSocket, streaming ou para testar com um [cliente HTTP](/conceitos/cliente-http-em-rust). Use a porta `0`, e o sistema escolhe uma livre.

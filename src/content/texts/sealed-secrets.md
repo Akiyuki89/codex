@@ -120,6 +120,7 @@ O programa cria uma chave nova a cada 30 dias e continua guardando as antigas pa
 > [!sim] Um segredo por namespace, lacrado por quem o conhece
 >
 > A pessoa que tem a senha lacra e abre o *pull request*. Quem revisa não precisa ver o valor.
+
 > [!nao] Achar que a chave nova trocou a senha
 >
 > Renovar a chave do lacre não muda o que está dentro. Se uma senha vazou, troque a **senha** e lacre de novo.

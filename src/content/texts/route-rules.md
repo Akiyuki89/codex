@@ -107,6 +107,7 @@ Está atrás de login e não precisa de busca? ssr false
 > [!nao] Proteger uma área
 >
 > Uma regra não verifica quem é a pessoa. E `redirect` e `proxy` são aplicados **antes** do seu [middleware de servidor](/conceitos/middleware-de-servidor-no-nuxt). Não os use em endereços que precisam de login.
+
 > [!nao] Funcionar no nuxt generate
 >
 > Sem servidor, não há quem aplique cache ou redirecionamento. Use `nuxt build`.

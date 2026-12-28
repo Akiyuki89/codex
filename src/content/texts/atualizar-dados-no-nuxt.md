@@ -141,6 +141,7 @@ async function reservarQuarto() {
 > [!sim] Bom para
 >
 > Curtir, marcar como lido, reordenar uma lista: quase sempre dá certo, e errar custa pouco.
+
 > [!nao] Evite em
 >
 > Pagamento e reserva da última vaga. Não diga "reservado" antes de o servidor confirmar.

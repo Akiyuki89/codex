@@ -145,6 +145,7 @@ Ela custa caro: aqui, 5 × 25 × 5 treinos. Vale a pena com **poucos dados**. Co
 > [!sim] Ponha todo o preparo dentro da pipeline
 >
 > A escala, o preenchimento e a seleção de pistas precisam ser refeitos **em cada dobra**. Fora dela, viram [vazamento](/conceitos/vazamento-de-dados-em-ml).
+
 > [!nao] Relatar só a média
 >
 > “0,78, com dobras de 0,65 a 0,88” é outra informação. Mostre as cinco notas.

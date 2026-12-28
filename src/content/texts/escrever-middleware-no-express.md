@@ -121,6 +121,7 @@ Um middleware pode ser `async`. Se a promessa falhar, o Express 5 leva o erro ao
 > [!sim] Um middleware, uma tarefa
 >
 > Um confere o login, outro mede o tempo, outro põe cabeçalhos. Pequenos, eles se combinam em qualquer ordem e se testam sozinhos.
+
 > [!nao] O middleware que faz tudo
 >
 > Autentica, busca o usuário, calcula a multa e grava o log. Ninguém consegue usar só uma parte.

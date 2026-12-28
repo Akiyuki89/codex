@@ -133,6 +133,7 @@ Um dado lento não precisa segurar a tela. Com `resumo: inertia.defer(async () =
 > [!sim] Bom para
 >
 > Sistemas ricos em que a mesma equipe cuida do servidor e da tela.
+
 > [!nao] Tudo que está nas props é público
 >
 > As props vão para o navegador, mesmo as que a tela não mostra. Passe pelo transformer, nunca o model inteiro.

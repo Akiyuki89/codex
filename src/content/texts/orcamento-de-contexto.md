@@ -135,6 +135,7 @@ O limite de semelhança (0,93) foi escolhido olhando este exemplo. Alto demais, 
 > [!sim] Corte pela nota, e não só pelo espaço
 >
 > Se o quarto trecho não ajuda, deixe de fora mesmo cabendo. Você paga por ele em cada pergunta.
+
 > [!nao] Cortar o trecho pelo meio para caber
 >
 > “Cartas autografadas não têm” é pior que nada. Remova frases inteiras ou o trecho inteiro.

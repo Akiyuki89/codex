@@ -118,6 +118,7 @@ O operador precisa existir antes do primeiro `ExternalSecret`. Numa [app of apps
 > [!sim] Um caminho por time no cofre
 >
 > `vendas/*` só para o namespace de vendas, com um `SecretStore` próprio. Um `ClusterSecretStore` com acesso a tudo deixa qualquer namespace pedir qualquer segredo.
+
 > [!nao] Intervalo de um segundo
 >
 > Cada leitura é uma chamada ao cofre, que cobra ou limita. Uma hora costuma bastar.

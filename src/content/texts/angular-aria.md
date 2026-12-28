@@ -87,12 +87,15 @@ Cada um tem um guia na documentação, com exemplos prontos para copiar o HTML.
 > [!sim] O desenho é seu, e o comportamento é um desses
 >
 > É o caso perfeito.
+
 > [!nao] Um botão, um link, um campo
 >
 > O HTML já sabe fazer. Um `<button>` não precisa de biblioteca.
+
 > [!nao] Uma sanfona comum
 >
 > [`<details>`](/conceitos/details-e-acordeoes) resolve sem JavaScript.
+
 > [!nao] Abas que mudam o endereço
 >
 > Se cada aba é uma página, com link próprio, isso é navegação. Use [rotas aninhadas](/conceitos/rotas-aninhadas-no-angular).

@@ -56,6 +56,7 @@ A plataforma aceita qualquer valor. O que manda é **quantas conversões** a ver
 > [!sim] O primeiro paga a conta e parou de crescer
 >
 > Você já alcança quase todos os que procuram, e aumentar a verba só encarece.
+
 > [!nao] O primeiro não funciona
 >
 > Uma oferta que não vende na busca, para quem **já queria**, raramente vende no TikTok. Conserte a oferta ou a [página](/conceitos/pagina-de-destino).

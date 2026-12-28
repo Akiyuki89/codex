@@ -60,12 +60,15 @@ Seis linhas. Sem elogio, sem ameaça, sem “sou pai de família”. Se a causa 
 > [!sim] Continue vendendo pelos outros caminhos
 >
 > E-mail para clientes, busca orgânica, outro canal que **já existia**, atendimento.
+
 > [!sim] Avise quem depende
 >
 > Clientes da agência, time de vendas, financeiro.
+
 > [!nao] Abrir outra conta para os mesmos anúncios
 >
 > Transforma um engano recorrível em tentativa de contornar o sistema.
+
 > [!nao] Mandar o recurso dez vezes
 >
 > Cada envio igual volta ao fim da fila e mostra que nada mudou.

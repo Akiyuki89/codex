@@ -158,6 +158,7 @@ As duas formas usam os três núcleos e passam longe de uma cópia com um. A dif
 > [!sim] Comece pelo mais simples que atende
 >
 > Um modelo de tabela no mesmo processo da API atende muita gente. Um motor especializado entra quando a medição pedir.
+
 > [!nao] Somar núcleos sem configurar
 >
 > Cada cópia tenta usar **todos** os núcleos por padrão. Quatro cópias em quatro núcleos criam dezesseis linhas de trabalho brigando, e tudo fica mais lento.

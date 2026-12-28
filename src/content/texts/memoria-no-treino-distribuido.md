@@ -124,6 +124,7 @@ A rede foi cortada em três trechos, e os dois primeiros guardam só a entrada. 
 > [!sim] Meça o pico, e não a média
 >
 > Na GPU, `torch.cuda.max_memory_allocated()` dá o maior valor desde o início. É o pico que derruba o treino.
+
 > [!nao] Descubra o limite com o treino inteiro
 >
 > Antes, rode **três** passos com o maior lote e a maior entrada possíveis. Se eles passam, os outros devem passar.

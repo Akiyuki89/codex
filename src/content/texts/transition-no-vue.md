@@ -102,6 +102,7 @@ Ele também serve para [componentes dinâmicos](/conceitos/componentes-dinamicos
 > [!sim] Curto e discreto
 >
 > Entre 150 e 300 ms, com `opacity` e `transform`, que o navegador anima com pouco esforço.
+
 > [!nao] Animar height e top
 >
 > Obrigam a página a recalcular a posição de tudo a cada quadro.

@@ -104,6 +104,7 @@ export class Ping {
 > [!sim] O que vale para todas
 >
 > Token, idioma, registro de tempo, [nova tentativa](/conceitos/erros-de-http-no-angular), sessão vencida.
+
 > [!nao] Regra de uma tela só
 >
 > Fica no serviço daquela tela. Interceptador cheio de `if (pedido.url…)` vira um quarto de bagunça.

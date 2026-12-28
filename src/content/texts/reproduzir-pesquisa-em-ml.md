@@ -104,6 +104,7 @@ Aqui, **cada GPU recebe o próprio lote cheio**, e o lote total cresce (*weak sc
 > [!sim] Comece pelo código dos autores
 >
 > Rode como veio, antes de mudar qualquer coisa. Se nem assim o número aparece, você já aprendeu algo importante.
+
 > [!nao] Conclua que o artigo está errado na primeira tentativa
 >
 > Quase sempre falta um detalhe: a normalização, a inicialização, a ordem dos dados. Procure as *issues* do repositório.

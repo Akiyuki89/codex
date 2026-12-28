@@ -55,6 +55,7 @@ Leia assim: “crie uma lista de livros e, para cada livro, mostre uma linha”.
 > [!sim] Bom para
 >
 > Programas que precisam de velocidade, pouca memória e poucas surpresas: servidores, ferramentas de terminal, jogos, dispositivos pequenos, partes pesadas de outro sistema.
+
 > [!nao] Pense duas vezes
 >
 > Um roteiro de vinte linhas para renomear arquivos sai mais rápido em Python ou Bash. E uma equipe que nunca viu Rust precisa de tempo para aprender antes do prazo.

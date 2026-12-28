@@ -118,6 +118,7 @@ A linha **não sabe** o que é “tirar”. Ela avisa. Quem a usa decide se remo
 > [!sim] O mesmo significado, três vezes
 >
 > Três cartões de produto são a mesma coisa. Mudou a regra do preço, muda em um lugar.
+
 > [!nao] A mesma aparência, por acaso
 >
 > O cartão do produto e o do aviso têm hoje a mesma borda. Amanhã, um ganha foto, o outro ganha data, e o componente “genérico” vira um amontoado de condições. Copiar duas vezes é mais barato do que juntar errado.

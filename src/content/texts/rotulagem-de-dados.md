@@ -113,6 +113,7 @@ Não há corte universal para “kappa bom”. Use para **comparar** versões do
 > [!sim] Reserve casos com gabarito
 >
 > Misture alguns itens já resolvidos por um especialista. Eles mostram, cedo, quem entendeu o guia e quem precisa de ajuda.
+
 > [!nao] Resolver discordância no grito
 >
 > Se a pessoa mais antiga sempre vence, você perde o aviso de que o guia é ambíguo.

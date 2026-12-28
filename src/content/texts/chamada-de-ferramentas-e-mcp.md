@@ -163,6 +163,7 @@ Muito material na internet mostra a conversa começando com um pedido `initializ
 > [!sim] Poucas ferramentas, bem descritas
 >
 > O modelo escolhe pelo texto. Dez ferramentas com nomes parecidos confundem mais do que ajudam. Diga também quando **não** usar.
+
 > [!nao] Uma ferramenta que executa qualquer SQL
 >
 > É cômoda e entrega o banco inteiro. Prefira operações pequenas e com nome: `consultar_job`, `listar_falhas`.

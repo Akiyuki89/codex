@@ -112,6 +112,7 @@ Antes de dar uma tela por pronta:
 > [!sim] Comece pelo estreito
 >
 > Se cabe em 320 com letra grande, os outros são só mais espaço.
+
 > [!nao] Um arquivo por aparelho
 >
 > `TelaPequena.tsx` e `TelaGrande.tsx` começam iguais e, em dois meses, cada um tem um defeito que o outro não tem.

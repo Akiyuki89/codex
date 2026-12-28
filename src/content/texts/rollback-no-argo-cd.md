@@ -118,6 +118,7 @@ Treine o `revert` antes de precisar. Com o hábito, ele leva menos de um minuto.
 > [!sim] Combine o rollback na hora do deploy
 >
 > Antes de publicar, responda: se der errado, qual commit eu reverto? E a versão antiga funciona com o banco novo?
+
 > [!nao] Voltar com `kubectl rollout undo`
 >
 > Com self-heal ligado, o Argo CD refaz a mudança em segundos. Sem ele, o cluster fica diferente do Git sem ninguém perceber.

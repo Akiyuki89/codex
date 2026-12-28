@@ -122,6 +122,7 @@ O boosting separado **erra menos** em cada saída. Mas as partes não fecham com
 > [!sim] Olhe quais etiquetas aparecem juntas
 >
 > Uma tabela de “quando há A, quantas vezes há B?” custa uma linha e diz se vale a pena usar cadeia.
+
 > [!nao] Usar softmax em multirrótulo
 >
 > O softmax faz as chances **somarem 1**, como se só uma pudesse vencer. Em multirrótulo, cada etiqueta tem a sua sigmoide.

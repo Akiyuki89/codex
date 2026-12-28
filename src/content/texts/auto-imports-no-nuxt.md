@@ -127,6 +127,7 @@ export function useApi() {
 > [!sim] Lugares certos
 >
 > `<script setup>`, plugins, middlewares de rota e composables chamados a partir deles.
+
 > [!nao] Lugares errados
 >
 > O topo de um arquivo `.ts`, um `setTimeout`, ou depois de um `await` dentro de uma função comum.

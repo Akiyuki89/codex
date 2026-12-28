@@ -153,12 +153,15 @@ Tudo fica no `onMounted`, porque no servidor não existe conexão de longa dura�
 > [!nao] O middleware não vigia aqui
 >
 > O [middleware de servidor](/conceitos/middleware-de-servidor-no-nuxt) não roda na abertura do WebSocket. A conferência de quem é a pessoa vai no `upgrade`.
+
 > [!nao] A conexão cai
 >
 > Celular troca de rede, servidor reinicia. O navegador não reabre um WebSocket sozinho: veja [reconexão](/conceitos/reconexao-do-websocket).
+
 > [!nao] Duas máquinas não se ouvem
 >
 > `publish` alcança quem está ligado **naquele processo**. Com mais de um, é preciso um intermediário, como em [WebSocket em vários servidores](/conceitos/websocket-em-varios-servidores).
+
 > [!atencao] Nem toda hospedagem aceita
 >
 > Funções na nuvem encerram em segundos ou minutos. Conexões longas pedem um servidor Node ou uma plataforma que as suporte.

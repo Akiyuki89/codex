@@ -79,6 +79,7 @@ curl -s http://localhost:3000/ | grep -o '<p>[^<]*</p>'
 > [!sim] storeToRefs
 >
 > Tira os valores da loja sem perder a reatividade. As ações saem direto: `const { carregarDiaria } = reserva`.
+
 > [!sim] callOnce
 >
 > Preenche a loja uma vez, no servidor. Sem ele, o navegador repetiria o pedido.
@@ -109,9 +110,11 @@ No topo do arquivo, a loja seria criada uma vez para todos os visitantes, ou dar
 > [!sim] Sim
 >
 > Carrinho, reserva em etapas, editor: vários valores ligados, com regras, usados em muitas telas.
+
 > [!nao] Não
 >
 > Guardar a lista que veio da API para mostrar em uma página. O [useFetch](/conceitos/usefetch) já guarda, compartilha por chave e sabe atualizar.
+
 > [!atencao] No meio do caminho
 >
 > Um ou dois valores soltos cabem em [useState](/conceitos/usestate-no-nuxt). Comece por ele e mude quando incomodar.

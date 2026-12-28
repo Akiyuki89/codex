@@ -119,9 +119,11 @@ A segunda espera a primeira. Se a primeira falhar, a segunda também mostra erro
 > [!sim] Ler dados para a tela
 >
 > De um `fetch`, de um banco no navegador, de qualquer função que devolva Promise.
+
 > [!nao] Gravar
 >
 > Um `resource` **cancela** o que está no meio. Um pagamento não pode ser cancelado assim. Para gravar, veja [salvar dados](/conceitos/salvar-dados-no-angular).
+
 > [!nao] Guardar em cache entre telas
 >
 > Ele vive com o componente. Ponha-o num serviço, ou use o [TanStack Query](/conceitos/tanstack-query), que tem versão para Angular.

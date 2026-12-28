@@ -89,6 +89,7 @@ curl -s http://169.254.169.254/metadata/v1/interfaces/public/0/ipv4/address
 > [!sim] Pouco e certo
 >
 > Deixe o cloud-init com usuário, segurança e o mínimo para a próxima ferramenta entrar. O resto, que muda toda semana, fica melhor em [Ansible](/conceitos/ansible-na-digitalocean) ou contêiner.
+
 > [!nao] Senha no user data
 >
 > O texto fica disponível em `/metadata/v1/user-data` para **qualquer processo** do servidor. Busque segredos no [Secrets Manager](/conceitos/secrets-manager-da-digitalocean) depois de ligar.

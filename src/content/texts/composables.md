@@ -109,6 +109,7 @@ Cada um recebe o resultado do anterior, como canos encaixados.
 > [!sim] Composable
 >
 > Usa `ref`, `computed`, `watch` ou o ciclo de vida.
+
 > [!nao] Só uma conta
 >
 > `formatarPreco(35)` não tem estado. É uma função comum e não precisa do `use`.

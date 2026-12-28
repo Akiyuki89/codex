@@ -78,6 +78,7 @@ A CVR costuma render mais, por dois motivos: ela vale para **todos** os anúncio
 > [!sim] Antes de prometer uma meta
 >
 > Se a meta é vender a R$ 50, a conta mostra o que precisaria mudar. De CVR 1% para 2% resolve. É possível? Aí começa a conversa séria.
+
 > [!nao] Como previsão exata
 >
 > Quando você muda uma peça, as outras também se mexem. A fórmula mostra a direção.

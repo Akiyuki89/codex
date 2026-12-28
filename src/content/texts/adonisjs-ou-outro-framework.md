@@ -83,6 +83,7 @@ A equipe já domina PHP -> Laravel
 > [!sim] Combine com a equipe
 >
 > O melhor framework é o que as pessoas do projeto conseguem manter daqui a dois anos.
+
 > [!nao] Não troque por moda
 >
 > Reescrever um sistema que funciona custa caro e raramente entrega algo que o usuário perceba.

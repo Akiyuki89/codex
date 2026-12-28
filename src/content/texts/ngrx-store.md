@@ -121,6 +121,7 @@ As **ferramentas do Redux**, no navegador, mostram a lista de acontecimentos e d
 > [!sim] Um acontecimento, várias reações
 >
 > “Consulta marcada” muda a agenda, o financeiro e o aviso, cada um no seu arquivo.
+
 > [!nao] Projeto pequeno
 >
 > São quatro arquivos para uma lista. O [SignalStore](/conceitos/signal-store) faz isso em um.

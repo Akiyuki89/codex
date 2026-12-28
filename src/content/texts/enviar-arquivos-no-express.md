@@ -59,6 +59,7 @@ O cabeçalho `X-Leitor` só ilustra. A identidade de verdade vem da [sessão](/c
 > [!nao] Montar o caminho com o que veio
 >
 > `res.sendFile(path.join('/dados', req.query.arquivo))`. Alguém pede `../../etc/passwd` e recebe um arquivo do sistema.
+
 > [!sim] Buscar pelo número
 >
 > O cliente manda `15`. O banco diz qual é o arquivo e de quem ele é. O **`root`** é a segunda barreira: o Express recusa qualquer caminho que saia daquela pasta.

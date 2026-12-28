@@ -109,6 +109,7 @@ Se o visitante abre esse endereço direto, parece tudo certo. Quando chega por u
 > [!sim] Use páginas
 >
 > Sempre que a tela merece um endereço que alguém possa salvar, compartilhar ou achar na busca.
+
 > [!nao] Página para cada janelinha
 >
 > Um aviso que abre por cima da tela é um componente. Ele não precisa de rota.

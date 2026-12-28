@@ -65,6 +65,7 @@ Os consertos estão em [página de destino](/conceitos/pagina-de-destino).
 > [!sim] Escolha a ação mais perto do dinheiro
 >
 > Desde que ela aconteça com frequência suficiente para medir. A escolha tem nome: [conversão primária](/conceitos/conversoes-primarias-e-secundarias).
+
 > [!nao] Contar clique no botão como compra
 >
 > A pessoa clicou, viu o frete e foi embora. A laranjinha caiu do pé.

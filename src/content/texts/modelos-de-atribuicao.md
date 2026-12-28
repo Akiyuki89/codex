@@ -77,9 +77,11 @@ Assim você troca de modelo sem perder o passado. Como gravar está em [identifi
 > [!sim] Dia a dia, dentro de um canal
 >
 > O modelo da própria plataforma serve para comparar duas campanhas **dela**.
+
 > [!sim] Entre canais
 >
 > Uma regra sua, igual para todos, sobre os pedidos do banco.
+
 > [!nao] Decidir cortar um canal
 >
 > A atribuição não diz o que aconteceria **sem** ele. Isso é [incrementalidade](/conceitos/incrementalidade).

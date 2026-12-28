@@ -126,6 +126,7 @@ doctl kubernetes cluster update quiosque \
 > [!sim] Cluster descartável
 >
 > Guarde tudo o que existe nele em Git. Se der para apagar o cluster e refazer em uma hora, a próxima troca de versão deixa de assustar.
+
 > [!nao] Instalar pelo Terraform no mesmo projeto
 >
 > Criar o cluster e, na mesma execução, instalar coisas dentro dele causa erros de ordem. Separe em dois projetos, ou use [Argo CD](/conceitos/o-que-e-argo-cd).

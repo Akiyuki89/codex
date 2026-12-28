@@ -175,6 +175,7 @@ No mundo real, as três vêm misturadas. E o data drift só é inofensivo se o m
 > [!sim] Monitore primeiro o que quebra mais
 >
 > Coluna vazia, unidade trocada e categoria nova derrubam mais modelos que mudanças sutis. Conte nulos e valores desconhecidos antes de pensar em PSI.
+
 > [!nao] Um alarme por coluna
 >
 > Com 200 colunas, sempre haverá alguma “fora do normal”. Dê alarme ao que é importante para o modelo, e deixe o resto no painel.

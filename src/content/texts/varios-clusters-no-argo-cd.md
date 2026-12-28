@@ -79,6 +79,7 @@ Um meio-termo comum: um central para teste, e outro separado para produção.
 > [!sim] Comece com um só
 >
 > Poucos clusters e um time: um central resolve. Separe quando a segurança ou a rede pedir.
+
 > [!nao] Reusar a chave do seu usuário
 >
 > O cadastro deve ter conta própria. Se for a sua, o dia em que você trocar de senha derruba os deploys.

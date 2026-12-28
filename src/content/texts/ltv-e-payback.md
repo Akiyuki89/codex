@@ -74,9 +74,11 @@ A **razão LTV:CAC** divide um pelo outro. Na loja, 600 ÷ 150 = 4. Você vai le
 > [!sim] Assinatura e recompra
 >
 > Café, ração, software, academia: o anúncio pode custar mais do que a primeira venda deixa.
+
 > [!nao] Produto de compra única
 >
 > Um vestido de noiva não tem segundo mês. Use o [CPA máximo](/conceitos/ticket-medio-e-cpa-maximo).
+
 > [!nao] Negócio novo
 >
 > Com dois meses de vida, ninguém sabe se o cliente fica oito. Trabalhe com o que já aconteceu.

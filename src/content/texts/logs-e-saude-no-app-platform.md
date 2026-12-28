@@ -95,6 +95,7 @@ O aviso vai por e-mail e, se você ligar, pelo Slack.
 > [!sim] Reinício é pista, não solução
 >
 > Se `RESTART_COUNT` sobe toda madrugada, algo cresce até estourar a memória. A plataforma esconde o sintoma, e o gráfico mostra a causa.
+
 > [!nao] Conferir o banco no teste de vida
 >
 > O banco ficou fora por um minuto, e o teste de vida reinicia **todos** os contêineres, que não tinham defeito. Banco, quando muito, entra na prontidão.

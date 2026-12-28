@@ -94,6 +94,7 @@ A ordem das regras importa: a **vontade da pessoa** vem primeiro.
 > [!sim] Decisão demorada ou compra que se repete
 >
 > Curso, serviço, café, ração.
+
 > [!nao] Lista comprada, “emprestada” ou raspada de sites
 >
 > É contra a [LGPD](/conceitos/lgpd-no-trafego-pago), irrita e derruba a reputação do domínio.

@@ -121,6 +121,7 @@ Os limites dele:
 > [!sim] Use o OOB para checagens rápidas
 >
 > Ele sai de graça no `fit`. A decisão final fica com uma validação feita do jeito que o modelo será usado.
+
 > [!nao] Fazer bagging de modelo estável
 >
 > A média de cem regressões lineares é quase a mesma regressão linear. Só ganha quem muda muito de um sorteio para outro.

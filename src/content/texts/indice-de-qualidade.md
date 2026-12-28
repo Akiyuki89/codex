@@ -58,12 +58,15 @@ Espere juntar cliques e olhe as três partes de novo.
 > [!sim] Palavras que gastam muito
 >
 > Ordene pelo custo e veja as notas das dez primeiras.
+
 > [!sim] Custo por clique subindo sem motivo
 >
 > Uma parte abaixo da média costuma explicar.
+
 > [!nao] Palavra com quase nenhuma busca
 >
 > Sem dados, o Google mostra um traço no lugar da nota, e ela não quer dizer nada.
+
 > [!nao] Fora da busca
 >
 > Redes sociais e outras plataformas têm diagnósticos próprios, com outros nomes.

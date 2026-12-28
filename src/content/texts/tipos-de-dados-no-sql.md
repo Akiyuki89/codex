@@ -46,6 +46,7 @@ Pergunte: **faz sentido somar?** Se não faz, é texto.
 > [!sim] Texto
 >
 > CPF, CEP, telefone, número do cartão, código de barras. O CEP `01310-100` começa com zero.
+
 > [!nao] Inteiro
 >
 > Guardado como número, o CEP vira `1310100` e o zero some para sempre.

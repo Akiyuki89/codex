@@ -132,6 +132,7 @@ O segundo intervalo é bem mais largo, e é o honesto.
 > [!sim] Leia as vinte respostas de maior nota
 >
 > É onde o atalho aparece. Se elas têm um cacoete em comum, o modelo achou o ponto fraco do avaliador.
+
 > [!nao] Usar o mesmo avaliador para treinar e para medir
 >
 > Ele vai aprovar com louvor o defeito que ele próprio ensinou.

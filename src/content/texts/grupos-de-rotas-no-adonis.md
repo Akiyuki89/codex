@@ -113,6 +113,7 @@ O `.domain('admin.pousada.com')` faz o grupo atender só aquele endereço. Com `
 > [!sim] Um grupo por público
 >
 > Rotas abertas num grupo, rotas de hóspede em outro, rotas da gerência em um terceiro. Assim, dá para ler o arquivo e saber quem entra onde.
+
 > [!nao] Não aninhe demais
 >
 > Com três ou quatro níveis, ninguém descobre o endereço final só olhando. Use `node ace list:routes` ou separe em arquivos.

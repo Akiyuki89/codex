@@ -152,6 +152,7 @@ Com o número direto, o modelo linear só sabe dizer “quanto mais, pior” ou 
 > [!sim] Aprenda no treino, aplique em todos
 >
 > Média, mediana, teto e faixas saem do `fit` no treino. Validação, teste e produção só usam o `transform`.
+
 > [!nao] Escalar o alvo e esquecer de voltar
 >
 > Se você treinou com o log do preço, a previsão também está em log. Desfaça antes de mostrar. O `TransformedTargetRegressor` faz isso sozinho.

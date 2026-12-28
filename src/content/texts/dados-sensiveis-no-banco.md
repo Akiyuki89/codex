@@ -25,6 +25,7 @@ triturador-e-cofre
 > [!sim] Hash
 >
 > Só **vai**. Serve para **conferir**: a senha digitada, triturada, dá o mesmo resultado?
+
 > [!sim] Criptografia
 >
 > **Vai e volta**, com uma chave. Serve para o que você precisa **ler** depois.

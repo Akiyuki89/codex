@@ -136,6 +136,7 @@ Com cliques crus, a fama virou a pista **mais forte** (1,45), só porque a vitri
 > [!sim] Meça a chance de olhar
 >
 > Troque de lugar, ao acaso, dois itens vizinhos para uma fatia pequena das visitas. A diferença de cliques no mesmo item, em posições diferentes, mostra quanto vale cada lugar.
+
 > [!nao] Embaralhar as linhas antes do treino
 >
 > O `group` do LightGBM só diz **quantas** linhas tem cada busca, na ordem. Embaralhou, misturou as buscas, e nenhum erro aparece.

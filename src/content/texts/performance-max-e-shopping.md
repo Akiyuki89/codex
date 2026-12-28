@@ -76,9 +76,11 @@ Ela já foi uma caixa-preta fechada. Em 27/12/2026, oferece:
 > [!sim] Loja com catálogo, vendas constantes e medição certa
 >
 > A automação tem com quem aprender.
+
 > [!nao] Conta nova, com cinco vendas por mês
 >
 > Comece pela Pesquisa ou pelo Shopping padrão.
+
 > [!nao] Conversão marcada como “visita à página”
 >
 > Ela vai trazer milhares de visitas, e nenhuma compra. O sistema fez o que você [pediu](/conceitos/conversoes-primarias-e-secundarias).

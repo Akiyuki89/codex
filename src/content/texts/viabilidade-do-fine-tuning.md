@@ -94,6 +94,7 @@ O outro lado é a **regressão**: melhorar na sua tarefa e piorar em outra que j
 > [!sim] Escreva a frase de decisão
 >
 > “Treinamos se a extração passar de 80% para 88% em 500 casos, sem queda maior que 2 pontos no resto, a um custo de até X por mês.” Quem não consegue preenchê-la ainda não está pronto para treinar.
+
 > [!nao] Começar pelo treino porque é interessante
 >
 > O treino é a parte divertida e a menor do trabalho. Dados, avaliação e manutenção levam a maior parte do tempo.

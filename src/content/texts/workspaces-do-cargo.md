@@ -127,6 +127,7 @@ total: 2240
 > [!sim] Divida quando
 >
 > Duas partes têm **ciclos diferentes**: uma API e uma ferramenta de terminal que usam as mesmas regras. Ou quando uma parte pesada quase não muda: ela fica compilada, e o resto anda mais rápido.
+
 > [!nao] Não divida cedo demais
 >
 > Um projeto de duas mil linhas com nove crates dá mais trabalho que benefício. Comece com [módulos](/conceitos/modulos-em-rust). Transformar um módulo em crate depois é tranquilo.

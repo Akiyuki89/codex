@@ -142,6 +142,7 @@ const estilos = StyleSheet.create((tema, aparelho) => ({
 > [!sim] Muitos temas ou troca frequente
 >
 > Um aplicativo que veste a marca de cada cliente, por exemplo. É onde ele brilha.
+
 > [!nao] Só para ter modo escuro
 >
 > Para um tema claro e um escuro, um hook de sete linhas resolve sem dependência nativa.

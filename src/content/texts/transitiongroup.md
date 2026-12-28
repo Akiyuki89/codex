@@ -89,6 +89,7 @@ Não há nada a mais para fazer: se a lista vem de um [computed](/conceitos/comp
 > [!sim] Listas curtas
 >
 > Tarefas, carrinho, avisos no canto da tela.
+
 > [!nao] Centenas de itens
 >
 > Medir e animar cada um trava a página. Anime só quem entrou, ou nada.

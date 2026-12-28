@@ -93,9 +93,11 @@ Os papéis continuam, e os valores mudam. Dois objetos com as **mesmas chaves**,
 > [!sim] Cresça por necessidade
 >
 > Comece com as cores e os espaços que já existem. Um token novo entra quando a **terceira** tela precisar dele.
+
 > [!nao] Um token por componente
 >
 > `botaoSecundarioBordaHover` e mais duzentos irmãos. Ninguém decora, e todos voltam a digitar a cor na mão.
+
 > [!nao] Nome pela aparência
 >
 > `cor.cinzaClaro` no tema escuro é um cinza escuro. Pergunte **para que serve**, e o nome aparece.

@@ -79,6 +79,7 @@ Com isso, quem seleciona o público é cada vez mais o **criativo**. Um vídeo q
 > [!sim] Produto visual, compra por impulso ou descoberta
 >
 > E lojas que podem mostrar o uso.
+
 > [!nao] Produto que quase ninguém pode ter
 >
 > Um equipamento de R$ 400.000 para hospitais se perde num público de milhões.

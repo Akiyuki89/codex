@@ -125,6 +125,7 @@ Ele teme um caso: dentro de um `@if`, o TypeScript sabe que `pet` existe, e perd
 > [!nao] `BehaviorSubject` em toda parte
 >
 > Funciona, e pode ficar. Troque por [signal](/conceitos/estado-no-angular) quando mexer no arquivo, ou faça a ponte com [`toSignal`](/conceitos/rxjs-com-signals-no-angular).
+
 > [!nao] `ngOnInit` com cinco `subscribe`
 >
 > É caso a caso. Muitos viram um [`httpResource`](/conceitos/http-resource-no-angular).

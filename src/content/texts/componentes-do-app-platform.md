@@ -97,6 +97,7 @@ Trabalhador e tarefa só **chamam** outros. Ninguém consegue chamá-los.
 > [!sim] Separe pelo motivo de crescer
 >
 > Se a API precisa de quatro cópias na sexta à noite e o envio de e-mails não, são dois componentes. Cada um cresce no próprio ritmo.
+
 > [!nao] Um componente por tela
 >
 > Vinte microsserviços para um projeto de uma pessoa são vinte contas de US$ 5 e vinte coisas para vigiar. Comece com um serviço e um site.

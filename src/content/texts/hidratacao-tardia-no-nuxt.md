@@ -81,6 +81,7 @@ O arquivo de JavaScript delas só é usado quando a seção entra na tela. Nesse
 > [!nao] No topo da página
 >
 > O botão de reserva deve funcionar já. Adiar o que a pessoa vê primeiro só cria um botão morto.
+
 > [!nao] hydrate-never com botão dentro
 >
 > O botão aparece, e nada acontece no clique. Ninguém avisa.

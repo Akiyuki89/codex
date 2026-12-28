@@ -165,6 +165,7 @@ Uma `Caixa` com algo que não se clona tem `abrir`, e não tem `espiar`.
 > [!sim] Exija o mínimo
 >
 > Se você só mostra o valor, peça `Display`, e não `Display + Clone + Default`. Cada exigência a mais fecha a porta para alguém.
+
 > [!nao] Exigência na struct
 >
 > Em geral, não escreva `struct Caixa<T: Clone>`. Ponha a exigência no `impl` que precisa dela. Na struct, ela se espalha por todo lugar que menciona o tipo.

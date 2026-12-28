@@ -131,6 +131,7 @@ O campo muda de lugar na árvore, e o React cria outro. Mantenha **a mesma estru
 > [!sim] Aproveite o que só o tablet tem
 >
 > Teclado físico, caneta e ponteiro. Um campo que aceita a tecla Enter e itens que respondem ao passar do mouse já fazem diferença.
+
 > [!nao] Esticar a tela do celular
 >
 > Um botão de 900 pontos de largura e uma linha de texto que atravessa a mesa. Se você ainda não vai desenhar para tablet, ao menos [limite a largura](/conceitos/telas-de-tamanhos-diferentes-no-react-native).

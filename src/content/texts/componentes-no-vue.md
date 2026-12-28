@@ -64,6 +64,7 @@ A conversa segue duas mãos:
 > [!sim] Separe
 >
 > Quando ele se **repete**, quando tem um nome óbvio (“cartão da planta”) ou quando o arquivo ficou grande demais para caber na cabeça.
+
 > [!nao] Não separe ainda
 >
 > Um parágrafo usado uma vez só, que precisaria de oito props para funcionar. Dividir cedo demais também atrapalha.

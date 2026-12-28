@@ -124,6 +124,7 @@ A função `setPageLayout('painel')` muda a moldura na hora, por exemplo ao entr
 > [!nao] Raiz com dois elementos
 >
 > O layout precisa de **um elemento só** no topo, e ele não pode ser o próprio `<slot />`. Sem isso, a troca de moldura falha.
+
 > [!nao] Esquecer o NuxtLayout
 >
 > O arquivo existe em `app/layouts`, mas nada acontece. Quase sempre falta o `<NuxtLayout>` no `app.vue`.

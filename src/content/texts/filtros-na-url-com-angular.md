@@ -92,9 +92,11 @@ Num campo de texto, combine com a [espera](/conceitos/busca-com-espera-no-angula
 > [!sim] O que a pessoa gostaria de reencontrar
 >
 > Filtro, ordem, página, aba, texto da busca.
+
 > [!nao] Dado sensível
 >
 > O endereço fica no histórico, nos registros do servidor e em quem estiver olhando a tela.
+
 > [!nao] Estado passageiro
 >
 > Um menu aberto ou um formulário pela metade.

@@ -43,6 +43,7 @@ SHOW server_version_num;
 > [!sim] Bom para
 >
 > Quase todo sistema: loja, banco, escola, aplicativo. Na dúvida, comece por ele.
+
 > [!nao] Pense duas vezes
 >
 > Um aplicativo de celular que guarda dados **no próprio aparelho** pede SQLite. Um cache de milissegundos pede [Redis](/tecnologias/redis).

@@ -110,6 +110,7 @@ No servidor, em geral não há `.env`. A plataforma injeta as variáveis, e elas
 > [!sim] Leia de config
 >
 > No resto do código, importe de `config/`. Assim, um só lugar conhece o `.env`.
+
 > [!nao] process.env direto
 >
 > Vem sempre texto, sem conferência e sem tipo. `process.env.LIMITE > 9` funciona por sorte.

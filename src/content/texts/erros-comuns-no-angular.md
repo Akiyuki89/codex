@@ -63,15 +63,19 @@ Chame `depois()`, e a tela continua em `0 e 0` para sempre.
 > [!nao] Aparece `[object Object]`
 >
 > Você mostrou o objeto. Mostre um campo dele, ou use `| json` para espiar.
+
 > [!nao] Aparece `function` ou `() =>` na tela
 >
 > Faltaram os parênteses do signal: `{{ nome() }}`. O compilador também avisa.
+
 > [!nao] O `subscribe` roda e nada acontece
 >
 > O pedido HTTP só sai [quando alguém assina](/conceitos/httpclient-no-angular). Um `get` sozinho não faz nada.
+
 > [!nao] O clique em `Enviar` recarrega a página
 >
 > O `<form>` fez o papel de sempre. Use o [envio do formulário](/conceitos/envio-com-signal-forms) do Angular.
+
 > [!nao] A rota existe e abre a página errada
 >
 > A ordem importa. O `**` precisa ser a **última**.

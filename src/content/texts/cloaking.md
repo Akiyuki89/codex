@@ -72,9 +72,11 @@ Quem vende a ferramenta diz isso, e ganha **mesmo quando a sua conta cai**. O ne
 > [!sim] O produto é legal e a categoria é restrita
 >
 > Peça a [verificação](/conceitos/compliance-publicitario) e mude o texto.
+
 > [!sim] A página é reprovada sempre
 >
 > Leia a política citada. Quase sempre é uma promessa sem prova ou falta de dados da empresa.
+
 > [!nao] O produto não pode ser anunciado
 >
 > Nenhuma técnica o torna permitido. Procure outra oferta.

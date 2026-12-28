@@ -107,6 +107,7 @@ Um *mixin* injeta `data` e `methods` prontos em vários componentes. O problema:
 > [!sim] Conviver
 >
 > Os dois estilos funcionam lado a lado. Converta quando for mexer num componente por outro motivo.
+
 > [!nao] Parar o projeto para reescrever
 >
 > Um componente antigo que funciona não atrapalha ninguém.

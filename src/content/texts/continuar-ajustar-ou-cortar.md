@@ -83,6 +83,7 @@ Cada mudança grande faz o sistema de lances reaprender. Mexer todo dia mantém 
 > [!sim] Corte na hora, sem esperar dados
 >
 > Página fora do ar, preço errado, anúncio enganoso, produto sem estoque, verba saindo muito acima do combinado.
+
 > [!nao] Cortar por um dia ruim
 >
 > Segunda-feira chuvosa existe. Julgue pela janela inteira.

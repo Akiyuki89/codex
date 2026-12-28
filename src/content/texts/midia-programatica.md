@@ -93,6 +93,7 @@ De cada R$ 100, uma parte paga a DSP, outra os dados, outra a verificação, out
 > [!sim] Verba grande, vários formatos, alguém dedicado
 >
 > Controlar frequência entre sites, vídeo e TV num lugar só.
+
 > [!nao] Loja com R$ 5.000 por mês
 >
 > A Rede de Display do Google já é programática e está na sua conta.

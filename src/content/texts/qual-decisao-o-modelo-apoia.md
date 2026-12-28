@@ -74,6 +74,7 @@ O código está em Python, a linguagem mais usada na área. Se ela é nova para 
 > [!sim] Escreva a ficha da decisão
 >
 > Cinco linhas bastam: quem usa, quando a previsão sai, o que já se sabe nesse momento, qual ação ela permite e quanto custa cada tipo de erro.
+
 > [!nao] Comece pelo algoritmo
 >
 > “Vamos usar uma rede neural” não é um problema. “Atender primeiro os chamados que derrubam o sistema do cliente” é.

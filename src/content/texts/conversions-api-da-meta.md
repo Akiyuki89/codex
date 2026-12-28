@@ -122,6 +122,7 @@ No segundo lote, **um** evento velho derrubou os dois. Separe os atrasados antes
 > [!sim] Vendas confirmadas depois
 >
 > Pix, boleto, análise de fraude, assinatura renovada.
+
 > [!nao] Sem permissão da pessoa
 >
 > Hash **não anonimiza**. O dado continua pessoal, e o motivo está em [LGPD no tráfego pago](/conceitos/lgpd-no-trafego-pago).

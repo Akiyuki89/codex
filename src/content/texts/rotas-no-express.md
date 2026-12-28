@@ -80,6 +80,7 @@ O pedido fica **aberto** até alguém responder. Uma função que não responde 
 > [!nao] Esquecer de responder
 >
 > `app.get('/livros', (req, res) => { buscarLivros() })`. A busca acontece, ninguém envia o resultado, e a página gira sem parar.
+
 > [!sim] Responder uma vez, e só uma
 >
 > Um `res.json`, `res.send`, `res.render` ou `res.end` em cada caminho do código. Depois de um `if` que responde, use `return` para a função não seguir adiante.

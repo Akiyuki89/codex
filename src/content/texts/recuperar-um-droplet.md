@@ -76,6 +76,7 @@ sudo journalctl --vacuum-size=200M
 > [!sim] A quarta porta
 >
 > Se o servidor nasceu de uma receita, crie outro e destrua o doente. Recuperar é para quem não tem receita.
+
 > [!nao] Reiniciar cinco vezes seguidas
 >
 > Se o disco está com defeito, cada reinício pode piorar. Reinicie uma vez. Não voltou? Console.

@@ -270,6 +270,7 @@ Dois passos não ensinam nada. Servem para conferir que os dados estão no forma
 > [!sim] Faça o ajuste supervisionado antes
 >
 > Preferência refina quem já responde razoavelmente. Se nenhuma das duas respostas do par presta, o modelo aprende a escolher a menos ruim.
+
 > [!nao] Começar pelo RLHF completo
 >
 > São mais modelos, mais botões e mais jeitos de dar errado. Para a maioria das equipes, DPO sobre um LoRA é o primeiro experimento.

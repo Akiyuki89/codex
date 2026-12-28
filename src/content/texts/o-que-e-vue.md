@@ -81,6 +81,7 @@ O Vue se apresenta como *the progressive framework*. A ideia é usar **só o que
 > [!sim] Bom para
 >
 > Telas em que as coisas mudam: painel, loja, formulário, chat, aplicativo inteiro.
+
 > [!nao] Talvez não precise
 >
 > Uma página de texto que nunca muda vive bem só com [HTML](/tecnologias/html) e [CSS](/tecnologias/css).

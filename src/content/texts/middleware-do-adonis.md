@@ -121,6 +121,7 @@ A ordem importa: primeiro `auth` descobre quem é, depois `cargo` confere. Para 
 > [!sim] Middleware
 >
 > Para o que se repete em muitas rotas: medir, conferir login, limitar tentativas.
+
 > [!nao] Não é lugar de regra de negócio
 >
 > “O quarto está livre?” pertence ao controller ou a um serviço. Um middleware escondido que mexe em reservas é difícil de achar.

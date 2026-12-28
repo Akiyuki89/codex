@@ -152,6 +152,7 @@ Cada parte é um tema, sem ninguém ter dado os rótulos. O texto misturado tinh
 > [!sim] Ajuste no treino, aplique no resto
 >
 > O PCA **aprende** a mistura. Dentro da [pipeline](/conceitos/pipeline-do-scikit-learn), ele é refeito em cada dobra, sem espiar a validação.
+
 > [!nao] Usar PCA para escolher pistas
 >
 > Cada componente usa **todas** as colunas antigas. Você continua tendo de coletar as cinco. Para largar colunas, faça [seleção](/conceitos/selecao-de-atributos).

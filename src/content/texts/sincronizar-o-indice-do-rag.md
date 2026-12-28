@@ -174,6 +174,7 @@ E a volta tem uma pegadinha. Entre a troca e o arrependimento, houve **revogaç�
 > [!sim] Uma varredura por dia
 >
 > Mesmo com avisos a cada mudança, compare a fonte e o índice por inteiro, uma vez por dia. Avisos se perdem.
+
 > [!nao] Apagar e recriar tudo toda noite
 >
 > Paga todos os vetores de novo, deixa a busca vazia no meio do caminho e esconde o que realmente mudou.

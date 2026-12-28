@@ -190,6 +190,7 @@ O Rust exige que todo tipo declarado seja usado. `PhantomData` diz “uso, só q
 > [!sim] Boa hora
 >
 > Uma sequência curta e fixa, usada por muita gente: abrir, configurar e só então enviar. Conexões, transações, pinos de um chip.
+
 > [!nao] Má hora
 >
 > Um pedido que é lido do banco e mostrado numa tela. O estado só se sabe ao ler, e um enum conta melhor essa história.

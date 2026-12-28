@@ -101,6 +101,7 @@ Qual é o erro?
 > [!sim] Uma tag, e nada de IP
 >
 > Libere a tag dos servidores. IP muda, e a pessoa que sabia de quem era o número já saiu da empresa.
+
 > [!nao] Desligar a verificação do certificado
 >
 > `rejectUnauthorized: false` aparece em muito tutorial. Ele aceita qualquer um que se passe pelo banco. Passe o certificado da autoridade no lugar.

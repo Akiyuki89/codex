@@ -148,6 +148,7 @@ CQR, geral                   cobertura 89.7% | largura média 24.6 min
 > [!sim] Informe cobertura e largura juntas
 >
 > “92% de cobertura” com faixa de zero a infinito é fácil. Entre dois métodos com a mesma cobertura, ganha o mais **estreito**.
+
 > [!nao] Calibrar com os dados do treino
 >
 > Ali os erros são pequenos demais, e a folga também. É o defeito que vimos nos quantis. A calibração precisa de casos que o modelo nunca viu.

@@ -119,6 +119,7 @@ Guarde a resposta de quem atendeu: “útil” ou “não era nada”. É o úni
 > [!sim] Faça uma faxina por mês
 >
 > Liste os alertas que ninguém abriu. Cada um deve ser consertado, virar relatório ou ser **apagado**. Alerta ignorado ensina a ignorar os outros.
+
 > [!nao] Medir com acurácia
 >
 > Se 99,9% dos minutos são normais, um detector desligado acerta 99,9%. Conte avisos úteis e incidentes vistos, como em [precision e recall](/conceitos/matriz-de-confusao-precisao-e-recall).

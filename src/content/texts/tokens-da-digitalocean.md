@@ -62,6 +62,7 @@ No servidor de integração, use o cofre dele, como os [segredos do GitHub Actio
 > [!sim] Um token por morador
 >
 > O Terraform tem o dele, o deploy tem o dele, o seu notebook tem o dele. Quando um vaza, você cancela um e o resto continua.
+
 > [!nao] Token no código, “só por enquanto”
 >
 > Há robôs que leem cada envio público do GitHub em segundos. E apagar a linha não resolve, porque o histórico do Git guarda. Vazou? **Apague o token no painel primeiro**, investigue depois.

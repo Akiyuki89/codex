@@ -108,6 +108,7 @@ Ligue só se precisar. Com ele, um valor que você esperava como texto pode cheg
 > [!sim] Bom para
 >
 > Filtro, ordenação, [página](/conceitos/paginacao-no-express) e busca. O endereço pode ser salvo e compartilhado, e abre igual.
+
 > [!nao] Nunca para segredo
 >
 > Senha e token na query vão parar no histórico do navegador, nos logs e nos relatórios de acesso.

@@ -126,6 +126,7 @@ Se você faz isso toda hora, é sinal de que precisa de um enum com [thiserror](
 > [!sim] Lugar certo
 >
 > Na `main`, em ferramentas de terminal, em tarefas agendadas: onde o erro vai ser **lido por gente**.
+
 > [!nao] Lugar errado
 >
 > Na interface pública de uma biblioteca. Quem usa ficaria sem saber que falhas esperar.

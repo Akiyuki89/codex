@@ -140,6 +140,7 @@ O irmão dele, o `merge`, não cruza: ele **completa**. Uma lista dá os valores
 > [!sim] O nome da aplicação tem de ser único
 >
 > Ponha no nome tudo o que varia: serviço **e** cluster. Se duas combinações derem o mesmo nome, o conjunto dá erro.
+
 > [!nao] Matrix dentro de matrix
 >
 > Funciona até o dia em que alguém pergunta por que aquela aplicação existe. Dois ApplicationSets pequenos se leem melhor.

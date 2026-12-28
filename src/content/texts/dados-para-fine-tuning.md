@@ -125,6 +125,7 @@ No sorteio, **todo** o teste usa moldes que o modelo já viu. A nota sairia óti
 > [!sim] Leia cem exemplos em voz alta
 >
 > Antes de treinar, sorteie cem e leia. É o melhor uso de uma hora no projeto inteiro. Resposta errada, truncada ou com dado pessoal aparece rápido.
+
 > [!nao] Juntar datasets da internet sem olhar
 >
 > Cada um tem licença, idioma, formato e qualidade diferentes. Some o que não dá para rastrear, e você não saberá explicar o que o modelo aprendeu.

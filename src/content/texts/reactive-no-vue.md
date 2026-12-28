@@ -92,9 +92,11 @@ Se precisar separar, use [toRefs](/conceitos/torefs-e-tovalue).
 > [!sim] ref por padrão
 >
 > Vale para tudo, e o `.value` deixa claro que aquilo é reativo. É o que a documentação do Vue recomenda.
+
 > [!sim] reactive num grupo fechado
 >
 > Campos de um [formulário](/conceitos/formulario-completo-no-vue) que nascem juntos e nunca são trocados de uma vez.
+
 > [!nao] Misturar sem critério
 >
 > Metade do projeto com `.value` e metade sem confunde quem lê. Combine uma regra com o time.

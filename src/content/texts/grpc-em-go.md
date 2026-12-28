@@ -137,6 +137,7 @@ NotFound - peça "serrote" não existe
 > [!sim] Combina com
 >
 > Conversa entre os seus serviços, contratos firmes, várias linguagens, fluxo contínuo de dados.
+
 > [!nao] Pense em REST
 >
 > API pública e páginas web. O navegador não fala gRPC direto. Compare em [gRPC ou REST](/conceitos/grpc-ou-rest).

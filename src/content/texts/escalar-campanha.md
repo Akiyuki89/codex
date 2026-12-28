@@ -95,9 +95,11 @@ Vender mais do que se consegue entregar vira atraso, reclamação e, às vezes, 
 > [!sim] Lucro estável por algumas semanas, com volume
 >
 > O aumento tem base.
+
 > [!nao] Três dias ótimos
 >
 > Pode ser sorte, feriado ou influenciador.
+
 > [!nao] CPA ruim, “porque com mais verba o sistema aprende”
 >
 > Verba acelera o que já existe. Inclusive o prejuízo.

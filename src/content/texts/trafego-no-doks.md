@@ -101,6 +101,7 @@ Desde a versão 1.33.1, o padrão é o balanceador **de rede** (`REGIONAL_NETWOR
 > [!sim] Um Gateway, muitos domínios
 >
 > O mesmo Gateway atende vários nomes e serviços. Cada time escreve a própria `HTTPRoute`, sem mexer na entrada.
+
 > [!nao] Editar o balanceador no painel
 >
 > O Kubernetes confere e desfaz. Tamanho, protocolo e nome mudam nas anotações do arquivo.

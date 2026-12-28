@@ -54,6 +54,7 @@ Um índice em `(cliente_id, dia)` torna desnecessário outro só em `(cliente_id
 > [!sim] Igualdade, depois intervalo
 >
 > `(cliente_id, dia)` para `cliente_id = 42 AND dia > X`. Vai ao cliente e lê um trecho contínuo.
+
 > [!nao] Intervalo primeiro
 >
 > `(dia, cliente_id)`. Lê **todos** os clientes daquele período e descarta quase tudo.

@@ -74,6 +74,7 @@ O esvaziamento tem prazo. Depois de 15 minutos tentando, a plataforma apaga o co
 > [!sim] Automático para correções
 >
 > Ligue `auto_upgrade` com uma janela em horário calmo. São correções de segurança, e deixar para depois costuma virar “nunca”.
+
 > [!nao] Orçamento impossível
 >
 > Uma réplica só, com `minAvailable: 1`, proíbe qualquer saída. A troca espera até estourar o prazo, e aí o contêiner cai de uma vez.

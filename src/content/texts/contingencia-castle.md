@@ -90,6 +90,7 @@ O passo a passo dessa coluna está em [plano de contingência](/conceitos/plano-
 > [!sim] Pergunte em nome de quem ficam as contas
 >
 > E o que acontece com os dados dos clientes no fim do contrato.
+
 > [!nao] Aceitar “estrutura pronta, já aquecida”
 >
 > Você está comprando o histórico de outra pessoa, com os problemas dela.

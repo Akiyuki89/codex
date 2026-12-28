@@ -133,6 +133,7 @@ Marcou um item? Pare e leia [vazamento de dados](/conceitos/vazamento-de-dados-e
 > [!sim] Escreva a métrica e a margem antes de treinar
 >
 > Uma linha basta: “troco se a precisão nos 20 primeiros subir 3 pontos em três meses seguidos”. Depois de ver os números, todo mundo acha um motivo.
+
 > [!atencao] O que mais rende, em ordem
 >
 > Entender a pergunta, arrumar o rótulo, criar bons atributos, avaliar direito, e só então trocar de modelo. A ordem não é uma lei. Quando um projeto empacar, volte ao item anterior desta fila.

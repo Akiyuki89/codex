@@ -139,6 +139,7 @@ Um arquivo sozinho pode fugir da regra: `export const autoPrefix = '/outro'` mud
 > [!sim] Bom quando
 >
 > Há muitos grupos de rotas e várias pessoas mexendo. Ninguém disputa o mesmo arquivo de registros.
+
 > [!nao] Dispensável quando
 >
 > São cinco arquivos. Cinco linhas de `register` são mais claras, e o editor consegue seguir cada uma.

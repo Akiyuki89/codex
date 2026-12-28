@@ -168,6 +168,7 @@ Repare no comentário: entre tarefas passam **endereços**. O dado fica no armaz
 > [!sim] Escreva as etapas sem o orquestrador
 >
 > Funções comuns, que rodam e são testadas no seu computador. O orquestrador só as chama. Trocar de ferramenta depois vira trabalho de um dia.
+
 > [!nao] Uma etapa única que faz tudo
 >
 > Se o treino falha após duas horas de preparo, você repete as duas horas. Separe onde faz sentido recomeçar.

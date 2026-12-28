@@ -128,6 +128,7 @@ Isso **ganha** do que está na pasta. Parece prático, e cria dois lugares onde 
 > [!sim] Ambientes como pastas
 >
 > Todos no mesmo ramo, lado a lado. Um `diff` entre `teste` e `producao` mostra a distância entre eles.
+
 > [!nao] Ambientes como ramos
 >
 > Um ramo por ambiente parece natural e vira briga: correções copiadas à mão e ramos que se afastam. O motivo está em [Estrutura de repositórios](/conceitos/estrutura-de-repositorios-gitops).

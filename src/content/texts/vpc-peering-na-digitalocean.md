@@ -69,6 +69,7 @@ Também existe a versão gratuita com trabalho seu: um Droplet com **WireGuard**
 > [!sim] Um uso clássico
 >
 > Deixar uma réplica do banco em outra região, alimentada pela ponte. É a base da [recuperação de desastre](/conceitos/recuperacao-de-desastre-na-digitalocean).
+
 > [!nao] Juntar testes e produção
 >
 > Se as duas redes foram separadas de propósito, a ponte desfaz a proteção. Copie dados de produção para testes por arquivo, já sem dados pessoais.

@@ -114,6 +114,7 @@ A separação por tempo tem [artigo próprio](/conceitos/validacao-temporal). E 
 > [!sim] Separe antes de qualquer outra coisa
 >
 > Antes de preencher vazios, de escolher atributos, de olhar gráficos. Guarde a lista de identificadores do teste num arquivo.
+
 > [!nao] Melhorar o modelo depois de ver o teste
 >
 > Olhou, não gostou, ajustou e olhou de novo? O teste virou validação. Será preciso arranjar outro.

@@ -140,6 +140,7 @@ A validação que mandou parar foi **usada numa decisão**. A nota dela sai um p
 > [!sim] Ajuste nesta ordem
 >
 > Parada antecipada ligada, depois o tamanho da árvore, depois a menor folha, depois a subamostragem. A taxa fica por último.
+
 > [!nao] Usar o teste para decidir quando parar
 >
 > É o jeito mais comum de vazar o teste sem perceber, porque muitos exemplos da internet passam justamente ele para a parada antecipada.

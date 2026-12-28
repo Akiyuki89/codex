@@ -94,6 +94,7 @@ describe('SeletorDeMudas', () => {
 > [!nao] Espiar por dentro
 >
 > `expect(tela.vm.quantidade).toBe(3)`. Se você renomear a variável, o teste quebra e a tela continua certa.
+
 > [!sim] O que a pessoa percebe
 >
 > Textos, campos, botões ligados ou não, avisos emitidos.

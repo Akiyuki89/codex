@@ -62,6 +62,7 @@ As plataformas **querem** isso. O gestor de várias contas do Google e o portfó
 > [!sim] Pergunte à agência com que ferramenta ela acessa as suas contas
 >
 > A resposta boa cabe numa frase: “pelo acesso de parceiro”.
+
 > [!nao] Fornecedor que pede login e senha
 >
 > Ele deveria pedir **convite**. Com a senha, você não sabe quem entra nem de onde.

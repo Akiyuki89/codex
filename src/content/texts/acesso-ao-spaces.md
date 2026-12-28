@@ -102,6 +102,7 @@ resource "digitalocean_spaces_bucket_cors_configuration" "fotos" {
 > [!sim] Uma chave por programa
 >
 > Se a chave do site vazar, você troca só ela, e o backup continua rodando. Dê um nome que diga quem usa.
+
 > [!nao] Chave no código do navegador
 >
 > Tudo o que vai para o navegador é público. Uma chave `readwrite` ali deixa qualquer pessoa apagar o seu bucket. No navegador só vai link assinado.

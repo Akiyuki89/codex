@@ -137,6 +137,7 @@ Como descobrir a prevalência nova antes de os rótulos chegarem? Uma pista é a
 > [!sim] Anote a prevalência do treino junto do modelo
 >
 > Sem ela, ninguém consegue corrigir depois. Ela é parte do modelo, como a versão.
+
 > [!nao] Comparar precisão de meses com prevalências diferentes
 >
 > A precisão sobe só porque há mais fraude. Compare o recall e a taxa de alarme falso, que são do modelo.

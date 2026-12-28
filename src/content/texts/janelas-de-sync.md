@@ -87,6 +87,7 @@ O sync começou às 17h59 e a janela fecha às 18h. Por padrão, ele é interrom
 > [!sim] Escreva o motivo
 >
 > O campo `description` da janela aparece para quem encontra a porta fechada. “Fechamento contábil, falar com a Ana” poupa uma investigação.
+
 > [!nao] Usar a janela no lugar de confiança
 >
 > Se publicar na sexta dá medo, o problema costuma ser a falta de testes, de [canary](/conceitos/canary-com-argo-rollouts) ou de volta rápida. A janela só adia o susto para segunda.

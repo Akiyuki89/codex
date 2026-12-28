@@ -72,6 +72,7 @@ envs:
 > [!sim] Migração por fora
 >
 > Ferramentas de migração usam travas de sessão. Aponte-as para o banco direto, na porta 25060, e o programa para o pool.
+
 > [!nao] Pool grande no programa e outro no servidor
 >
 > Se o código abre 50 conexões por cópia, metade fica parada segurando lugar. Com o PgBouncer, 5 a 10 por cópia bastam.

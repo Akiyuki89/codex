@@ -38,6 +38,7 @@ Ativar só muda **este terminal**: a palavra `python` passa a apontar para a pas
 > [!sim] Prefira python -m pip
 >
 > Escrever só `pip` pode chamar o instalador de **outro** Python. Com `python -m pip`, a biblioteca vai para o Python que você está usando.
+
 > [!nao] Instalar com sudo
 >
 > `sudo pip install` mexe no Python do sistema, do qual outros programas dependem. Em sistemas atuais, o próprio pip recusa e avisa que o ambiente é gerenciado de fora.

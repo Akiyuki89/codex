@@ -174,6 +174,7 @@ for m in (1, 4, 16):
 > [!sim] Esgote uma GPU antes
 >
 > Precisão mista, lote bem escolhido e leitura de dados rápida podem dobrar a velocidade sem nenhuma máquina a mais.
+
 > [!nao] Salve o checkpoint em todos os processos ao mesmo arquivo
 >
 > Com DDP, só o processo 0 grava. Com FSDP, use as funções próprias para juntar os pedaços.

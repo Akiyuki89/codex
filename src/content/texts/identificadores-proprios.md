@@ -86,6 +86,7 @@ No momento da compra, **copie** a origem para dentro do pedido. Assim o relatór
 > [!sim] Loja, assinatura e qualquer venda com cadastro
 >
 > O login é a ligação mais segura e a mais honesta.
+
 > [!nao] Adivinhar quem é a pessoa
 >
 > Juntar aparelhos por endereço de rede, fonte instalada e tamanho de tela é *fingerprinting*. A pessoa não vê, não autoriza e não consegue apagar.

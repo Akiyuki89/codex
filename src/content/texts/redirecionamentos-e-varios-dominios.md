@@ -86,6 +86,7 @@ O código não carrega e-mail nem número de cliente. Quem o copiar depois encon
 > [!sim] Pagamento hospedado por terceiros
 >
 > Guarde a origem **no pedido**, antes de mandar a pessoa pagar. Na volta, o número do pedido basta.
+
 > [!nao] Cadeia de redirecionamentos
 >
 > Cada salto custa tempo, e gente desiste. Dois já é muito.
