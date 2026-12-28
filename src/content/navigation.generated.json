@@ -2208,6 +2208,20 @@
        "cheat-sheet-de-express": "Cheat sheet de Express",
        "cheat-sheet-de-express-em-producao": "Cheat sheet de Express em produção"
       }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/express-17",
+      "articles": {
+       "cobrancas-com-express": "Cobranças que nunca se repetem: o desafio",
+       "cobrancas-com-express-arquitetura": "Cobranças: arquitetura limpa",
+       "cobrancas-com-express-idempotencia": "Cobranças: a chave que evita o dobro",
+       "cobrancas-com-express-caixa-de-saida": "Cobranças: a caixa de saída",
+       "cobrancas-com-express-webhooks": "Cobranças: webhooks que provam quem são",
+       "cobrancas-com-express-livro-razao": "Cobranças: livro-razão e conciliação",
+       "cobrancas-com-express-desempenho": "Cobranças: desempenho medido",
+       "cobrancas-com-express-testes-e-entrega": "Cobranças: testes e entrega"
+      }
      }
     ]
    },
@@ -3084,6 +3098,20 @@
        "cache-de-queries-com-redis": "Cache de queries com TypeORM e Prisma",
        "filas-com-bull-e-redis": "Filas com Bull e Redis",
        "cache-do-django-com-redis": "Cache do Django com Redis"
+      }
+     },
+     {
+      "label": "Módulo X",
+      "href": "/modulos/redis-10",
+      "articles": {
+       "leilao-com-redis": "Leilão ao vivo: o desafio",
+       "leilao-com-redis-arquitetura": "Leilão: arquitetura limpa",
+       "leilao-com-redis-lances": "Leilão: um lance por vez",
+       "leilao-com-redis-cronometro": "Leilão: o cronômetro que se estende",
+       "leilao-com-redis-vendas": "Leilão: a venda que não se perde",
+       "leilao-com-redis-vitrine": "Leilão: a vitrine que não desaba",
+       "leilao-com-redis-desempenho": "Leilão: desempenho medido",
+       "leilao-com-redis-testes-e-entrega": "Leilão: testes e entrega"
       }
      }
     ]

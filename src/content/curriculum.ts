@@ -3045,6 +3045,34 @@ export const curriculum = {
         { title: "Cheat sheet", topics: ["cheat-sheet-de-express", "cheat-sheet-de-express-em-producao"] },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "cobrancas-com-express",
+            "cobrancas-com-express-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "cobrancas-com-express-idempotencia",
+            "cobrancas-com-express-caixa-de-saida",
+            "cobrancas-com-express-webhooks",
+            "cobrancas-com-express-livro-razao",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "cobrancas-com-express-desempenho",
+            "cobrancas-com-express-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   fastify: [
     {
@@ -4229,6 +4257,34 @@ export const curriculum = {
             { planned: "Como escolher" },
             { planned: "Perguntas comuns em entrevistas" },
             { planned: "Cheat sheet do Redis" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "leilao-com-redis",
+            "leilao-com-redis-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "leilao-com-redis-lances",
+            "leilao-com-redis-cronometro",
+            "leilao-com-redis-vendas",
+            "leilao-com-redis-vitrine",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "leilao-com-redis-desempenho",
+            "leilao-com-redis-testes-e-entrega",
           ],
         },
       ],

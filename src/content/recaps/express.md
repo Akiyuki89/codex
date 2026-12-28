@@ -540,3 +540,51 @@
 - Cada item da lista tem um artigo que explica.
 - Prefira pacotes mantidos e confira a data da última versão.
 - Revise a lista a cada publicação grande.
+
+## cobrancas-com-express
+- O projeto recebe cobranças de várias lojas, fala com uma operadora de cartão e avisa a loja do resultado.
+- Cinco perigos guiam o desenho: pedido repetido, queda no meio, aviso falso, conta que não fecha e aviso perdido.
+- O pedido da loja só grava uma intenção. Quem fala com o mundo de fora é um entregador, em segundo plano.
+- Na medição final, a API passou de cerca de 2 mil para cerca de 17 mil cobranças por segundo na mesma máquina.
+
+## cobrancas-com-express-arquitetura
+- O domínio só tem funções puras: recebe uma cobrança e devolve outra, ou um erro com motivo.
+- A porta Cofre promete que tudo o que acontece dentro dela é gravado junto, ou nada é.
+- O caso de uso deixa recados na caixa de saída, sem saber quem vai entregar.
+- O Express aparece em um arquivo só, e a regra continua igual sem ele.
+
+## cobrancas-com-express-idempotencia
+- A loja manda uma chave por intenção de compra e repete a mesma chave quando insiste.
+- A chave, a cobrança e o recado entram na mesma transação, então nunca existe um sem os outros.
+- Vários pedidos dividem um COMMIT, e cada um tem o seu SAVEPOINT para falhar sozinho.
+- A mesma chave com outro valor recebe 422, porque é um defeito da loja.
+
+## cobrancas-com-express-caixa-de-saida
+- O recado é gravado na mesma transação da cobrança, então a queda do servidor não o perde.
+- O entregador pega recados emprestados: se morrer no caminho, o empréstimo vence e outro assume.
+- Cada destino tem no máximo dezesseis entregas ao mesmo tempo, e uma loja lenta só atrasa a si mesma.
+- Um recado pode ser entregue duas vezes, e quem recebe precisa saber ignorar a repetição.
+
+## cobrancas-com-express-webhooks
+- A assinatura cobre o corpo e a hora, então um aviso antigo não pode ser reenviado por outra pessoa.
+- A conferência usa os bytes que chegaram, antes de o JSON virar objeto.
+- No banco fica só o resumo da chave de acesso da loja, e não a chave.
+- O arquivo montar.ts é o único que conhece todas as peças.
+
+## cobrancas-com-express-livro-razao
+- Cada movimento soma zero, então dinheiro que some ou aparece vira erro na hora.
+- O livro só cresce: um engano se corrige com o lançamento contrário, e nunca apagando.
+- A conciliação compara duas listas ordenadas andando pelas duas ao mesmo tempo, com pouca memória.
+- O aviso perdido é corrigido sozinho. As outras diferenças vão para uma pessoa.
+
+## cobrancas-com-express-desempenho
+- O COMMIT em grupo rende muito com cem lojas pedindo juntas e nada com uma só.
+- Entregar em paralelo multiplica os avisos por segundo, porque o tempo era quase todo de espera.
+- O saldo pronto troca a leitura do livro inteiro por uma linha.
+- A conciliação linha a linha ganhou um pouco em tempo e muito em memória.
+
+## cobrancas-com-express-testes-e-entrega
+- Cada perigo do primeiro artigo tem um teste que o provoca.
+- Um dos testes mata o programa de verdade, com SIGKILL, e confere que nenhuma cobrança sumiu.
+- O relógio é uma porta, então dois minutos de empréstimo passam sem esperar.
+- Antes de ir ao ar, há uma lista de verificação com segredos, cópias e alertas.
