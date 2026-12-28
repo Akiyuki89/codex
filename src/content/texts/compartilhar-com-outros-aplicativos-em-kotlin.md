@@ -66,7 +66,7 @@ Primeiro, declare-o no manifesto:
     <application>
         <provider
             android:name="androidx.core.content.FileProvider"
-            android:authorities="exemplo.passeador.arquivos"
+            android:authorities="br.com.passeador.arquivos"
             android:exported="false"
             android:grantUriPermissions="true">
             <meta-data
@@ -100,7 +100,7 @@ suspend fun Context.compartilharFoto(original: File) {
     val copia = withContext(Dispatchers.IO) {
         original.copyTo(File(cacheDir, "compartilhar/${original.name}"), overwrite = true)
     }
-    val uri = FileProvider.getUriForFile(this, "exemplo.passeador.arquivos", copia)
+    val uri = FileProvider.getUriForFile(this, "br.com.passeador.arquivos", copia)
     val envio = Intent(Intent.ACTION_SEND).apply {
         type = "image/jpeg"
         putExtra(Intent.EXTRA_STREAM, uri)
@@ -111,7 +111,7 @@ suspend fun Context.compartilharFoto(original: File) {
 }
 ```
 
-- O endereço fica assim: `content://exemplo.passeador.arquivos/fotos/rex.jpg`. O caminho verdadeiro não aparece.
+- O endereço fica assim: `content://br.com.passeador.arquivos/fotos/rex.jpg`. O caminho verdadeiro não aparece.
 - **`FLAG_GRANT_READ_URI_PERMISSION`** é o empréstimo: só leitura, só este arquivo, só para quem a pessoa escolher.
 - **`clipData`** faz a permissão valer também para a prévia da própria janela.
 

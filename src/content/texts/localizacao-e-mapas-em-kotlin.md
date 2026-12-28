@@ -199,7 +199,7 @@ fun MapaDaRota(rota: List<LatLng>) {
 }
 ```
 
-A chave fica no manifesto, e quem abre o APK consegue lê-la. Restrinja-a no painel do Google ao nome do seu pacote e à sua assinatura. Veja chaves que não podem ir no aplicativo.
+A chave fica no manifesto, e quem abre o APK consegue lê-la. Restrinja-a no painel do Google ao nome do seu pacote e à sua assinatura. Veja [chaves que não podem ir no aplicativo](/conceitos/chaves-que-nao-podem-ir-no-aplicativo-em-kotlin).
 
 ## O botão de localização do Android 17
 

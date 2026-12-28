@@ -69,7 +69,7 @@ fun Formas() {
 
 A segunda é a mais usada. O **`by`** é uma [propriedade delegada](/conceitos/propriedades-delegadas-em-kotlin): ler `b` lê o `value`, e gravar em `b` grava nele. Ela precisa dos imports `getValue` e `setValue`, que o editor às vezes esquece de sugerir. Aqui, o `runtime.*` já traz os dois.
 
-Para números, use `mutableIntStateOf`, `mutableLongStateOf` e `mutableFloatStateOf`. São o mesmo, sem empacotar o número num objeto.
+Para números, use `mutableIntStateOf`, `mutableLongStateOf` e `mutableFloatStateOf`. São o mesmo, sem [empacotar o número](/conceitos/alocacoes-e-coletor-de-lixo-em-kotlin) num objeto.
 
 ## A lista que não atualiza
 

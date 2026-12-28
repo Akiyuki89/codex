@@ -78,7 +78,7 @@ fun main() {
 10500
 ```
 
-Ela **capturou** a variável `total`, que está fora das chaves. Isso se chama *closure*, e tem um custo a lembrar: enquanto a lambda existir, o que ela capturou continua na memória. Uma lambda guardada por muito tempo que captura uma tela inteira é a origem clássica de vazamento no Android.
+Ela **capturou** a variável `total`, que está fora das chaves. Isso se chama *closure*, e tem um custo a lembrar: enquanto a lambda existir, o que ela capturou continua na memória. Uma lambda guardada por muito tempo que captura uma tela inteira é a origem clássica de [vazamento no Android](/conceitos/vazamentos-com-leakcanary-em-kotlin).
 
 ## Devolver uma função
 

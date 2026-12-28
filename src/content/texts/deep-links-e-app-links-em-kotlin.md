@@ -61,7 +61,7 @@ A prova é um arquivo público, em `https://passeador.exemplo/.well-known/assetl
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "exemplo.passeador",
+      "package_name": "br.com.passeador",
       "sha256_cert_fingerprints": ["AB:CD:EF:01:23:45:67:89"]
     }
   }
@@ -163,8 +163,8 @@ class MainActivity : ComponentActivity() {
 ## Conferir
 
 ```bash Terminal
-adb shell pm verify-app-links --re-verify exemplo.passeador
-adb shell pm get-app-links exemplo.passeador
+adb shell pm verify-app-links --re-verify br.com.passeador
+adb shell pm get-app-links br.com.passeador
 adb shell am start -W -a android.intent.action.VIEW -d "https://passeador.exemplo/passeio/7"
 ```
 

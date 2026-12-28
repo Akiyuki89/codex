@@ -37,7 +37,7 @@ class Gps {
 }
 ```
 
-O perigo é o `retirar`. Se a tela fecha e ninguém o chama, o GPS segue ligado e segura a tela na memória.
+O perigo é o `retirar`. Se a tela fecha e ninguém o chama, o GPS segue ligado e segura a tela [na memória](/conceitos/vazamentos-com-leakcanary-em-kotlin).
 
 ## Com callbackFlow
 

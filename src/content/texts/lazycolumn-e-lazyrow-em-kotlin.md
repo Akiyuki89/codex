@@ -153,4 +153,4 @@ O `computedStateOf` evita redesenhar a cada pixel rolado. O motivo está em [der
 
 > [!atencao] Filtre antes de entregar
 >
-> `items(caes.filter { it.ativo })` refaz o filtro toda vez que a tela é redesenhada. Com poucos itens, ninguém nota. Com milhares, a rolagem engasga. Deixe a conta no [ViewModel](/conceitos/viewmodel-em-kotlin) e entregue a lista pronta. Mais cuidados em listas fluidas.
+> `items(caes.filter { it.ativo })` refaz o filtro toda vez que a tela é redesenhada. Com poucos itens, ninguém nota. Com milhares, a rolagem engasga. Deixe a conta no [ViewModel](/conceitos/viewmodel-em-kotlin) e entregue a lista pronta. Mais cuidados em [listas fluidas](/conceitos/listas-fluidas-no-compose).

@@ -2662,6 +2662,48 @@
        "kotlin-para-a-web": "Kotlin para a web",
        "o-que-compartilhar-e-o-que-nao-em-kotlin": "O que compartilhar e o que não"
       }
+     },
+     {
+      "label": "Módulo XIV",
+      "href": "/modulos/kotlin-14",
+      "articles": {
+       "os-16-milissegundos-de-cada-quadro-em-kotlin": "Os 16 milissegundos de cada quadro no Android",
+       "medir-em-aparelho-fraco-e-em-modo-release-em-kotlin": "Medir em aparelho fraco e em modo release",
+       "android-studio-profiler": "Android Studio Profiler",
+       "macrobenchmark-e-microbenchmark-em-kotlin": "Macrobenchmark e Microbenchmark",
+       "perfetto-em-kotlin": "Perfetto",
+       "recomposicoes-desnecessarias-em-kotlin": "Recomposições desnecessárias",
+       "tempo-de-abertura-em-kotlin": "Tempo de abertura do aplicativo Android",
+       "baseline-profiles-em-kotlin": "Baseline Profiles",
+       "listas-fluidas-no-compose": "Listas fluidas no Compose",
+       "imagens-e-memoria-em-kotlin": "Imagens e memória no Android",
+       "vazamentos-com-leakcanary-em-kotlin": "Vazamentos com LeakCanary",
+       "anr-quando-o-aplicativo-trava-em-kotlin": "ANR: quando o aplicativo trava",
+       "alocacoes-e-coletor-de-lixo-em-kotlin": "Alocações e coletor de lixo no Android",
+       "coroutines-e-dispatchers-na-medida-em-kotlin": "Coroutines e Dispatchers na medida",
+       "consultas-lentas-no-room": "Consultas lentas no Room",
+       "rede-bateria-e-segundo-plano-em-kotlin": "Rede, bateria e segundo plano",
+       "r8-e-reducao-do-aplicativo-em-kotlin": "R8 e redução do aplicativo",
+       "android-vitals": "Android vitals",
+       "orcamento-de-performance-no-android": "Orçamento de performance no Android",
+       "tempo-de-build-do-gradle-em-kotlin": "Tempo de build do Gradle"
+      }
+     },
+     {
+      "label": "Módulo XV",
+      "href": "/modulos/kotlin-15",
+      "articles": {
+       "android-keystore": "Android Keystore",
+       "armazenamento-seguro-em-kotlin": "Armazenamento seguro no Android",
+       "https-e-certificate-pinning-em-kotlin": "HTTPS e certificate pinning",
+       "chaves-que-nao-podem-ir-no-aplicativo-em-kotlin": "Chaves que não podem ir no aplicativo",
+       "play-integrity-em-kotlin": "Play Integrity",
+       "permissoes-e-privacidade-em-kotlin": "Permissões e privacidade no Android",
+       "componentes-exportados-sem-querer-em-kotlin": "Componentes exportados sem querer",
+       "talkback-e-semantica-no-compose": "TalkBack e semântica no Compose",
+       "tamanho-de-fonte-e-contraste-em-kotlin": "Tamanho de fonte e contraste",
+       "traducao-e-formatos-regionais-em-kotlin": "Tradução e formatos regionais no Android"
+      }
      }
     ]
    },

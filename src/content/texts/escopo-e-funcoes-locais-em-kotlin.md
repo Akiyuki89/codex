@@ -120,4 +120,4 @@ São **duas** variáveis com o mesmo nome, e a de dentro **esconde** a de fora. 
 
 > [!atencao] O que a função local captura continua vivo
 >
-> Uma lambda ou função local que usa uma variável de fora **segura** essa variável na memória enquanto ela mesma existir. Dentro de uma função comum isso some no fim. Mas se você entregar a lambda a algo que dura muito, como um ouvinte de localização, tudo o que ela enxerga fica preso junto. É uma origem clássica de vazamento de memória no Android.
+> Uma lambda ou função local que usa uma variável de fora **segura** essa variável na memória enquanto ela mesma existir. Dentro de uma função comum isso some no fim. Mas se você entregar a lambda a algo que dura muito, como um ouvinte de localização, tudo o que ela enxerga fica preso junto. É uma origem clássica de [vazamento de memória](/conceitos/vazamentos-com-leakcanary-em-kotlin) no Android.

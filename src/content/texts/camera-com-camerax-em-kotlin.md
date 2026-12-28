@@ -216,4 +216,4 @@ Ele entra na lista da sessão: `SessionConfig(listOf(espelho, botao, sensor))`.
 
 > [!atencao] Peça menos imagem
 >
-> Uma foto de câmera moderna tem dezenas de milhões de pontos, e vai aparecer num quadradinho da agenda. Diga o tamanho que quer com `setResolutionSelector`, no `ImageCapture.Builder`. O arquivo fica menor, sobe mais rápido e ocupa menos memória quando for mostrado.
+> Uma foto de câmera moderna tem dezenas de milhões de pontos, e vai aparecer num quadradinho da agenda. Diga o tamanho que quer com `setResolutionSelector`, no `ImageCapture.Builder`. O arquivo fica menor, sobe mais rápido e ocupa menos [memória](/conceitos/imagens-e-memoria-em-kotlin) quando for mostrado.

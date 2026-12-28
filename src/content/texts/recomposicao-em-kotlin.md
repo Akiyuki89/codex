@@ -137,7 +137,7 @@ Ao recompor um pai, o Compose olha cada filho: se os parâmetros são **iguais**
 
 > [!nao] Contar recomposições como se fosse defeito
 >
-> Recompor é o funcionamento **normal**, e quase sempre é barato. Só vira problema quando uma tela engasga. Meça primeiro, com o caminho de recomposições desnecessárias.
+> Recompor é o funcionamento **normal**, e quase sempre é barato. Só vira problema quando uma tela engasga. Meça primeiro, com o caminho de [recomposições desnecessárias](/conceitos/recomposicoes-desnecessarias-em-kotlin).
 
 > [!atencao] Não conte com a ordem
 >

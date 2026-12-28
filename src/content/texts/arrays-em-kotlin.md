@@ -111,7 +111,7 @@ O primeiro `false` engana muita gente. As duas caixas têm os mesmos ovos, e sã
 
 ## `Array<Int>` não é `IntArray`
 
-Os nomes parecem iguais. `IntArray` guarda os números **colados** um no outro, 4 bytes cada. `Array<Int>` guarda **endereços** de objetos espalhados pela memória. Para um milhão de leituras de um sensor de passos, essa diferença aparece no consumo de memória e no trabalho do coletor de lixo.
+Os nomes parecem iguais. `IntArray` guarda os números **colados** um no outro, 4 bytes cada. `Array<Int>` guarda **endereços** de objetos espalhados pela memória. Para um milhão de leituras de um sensor de passos, essa diferença aparece no consumo de memória e no trabalho do [coletor de lixo](/conceitos/alocacoes-e-coletor-de-lixo-em-kotlin).
 
 > [!atencao] Array dentro de data class dá trabalho
 >

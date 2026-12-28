@@ -157,7 +157,7 @@ Exemplos antigos usam a classe `BiometricPrompt` direto, com um `AuthenticationC
 
 No código acima, a proteção é um `if`. Num aparelho adulterado, alguém troca o resultado e passa. Para um lembrete de onde fica a chave, está de bom tamanho.
 
-Para algo sério, não confie no `if`: **cifre** o dado com uma chave do Android Keystore que só funciona depois da digital. Aí não há o que pular: sem o dedo, o dado é um monte de bytes sem sentido. O pedido leva a chave dentro de um `CryptoObject`, e o resultado a devolve destravada.
+Para algo sério, não confie no `if`: **cifre** o dado com uma chave do [Android Keystore](/conceitos/android-keystore) que só funciona depois da digital. Aí não há o que pular: sem o dedo, o dado é um monte de bytes sem sentido. O pedido leva a chave dentro de um `CryptoObject`, e o resultado a devolve destravada.
 
 | Classe | Exemplos | Serve para destravar chave? |
 | --- | --- | --- |

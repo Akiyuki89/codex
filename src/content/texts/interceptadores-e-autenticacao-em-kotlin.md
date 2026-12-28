@@ -162,4 +162,4 @@ fun cliente(ler: suspend () -> BearerTokens?, renovar: suspend (String?) -> Bear
 
 > [!atencao] Mandar o token para o endereço errado
 >
-> O interceptador atende **todo** pedido daquele cliente. Se o mesmo cliente baixa fotos de outro site, o seu token vai junto para lá. Confira `pedido.url.host` antes de pôr o cabeçalho, ou use um cliente para cada destino. E guarde o token como explica armazenamento seguro.
+> O interceptador atende **todo** pedido daquele cliente. Se o mesmo cliente baixa fotos de outro site, o seu token vai junto para lá. Confira `pedido.url.host` antes de pôr o cabeçalho, ou use um cliente para cada destino. E guarde o token como explica [armazenamento seguro](/conceitos/armazenamento-seguro-em-kotlin).

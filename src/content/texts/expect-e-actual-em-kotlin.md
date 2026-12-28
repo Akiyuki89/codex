@@ -112,7 +112,7 @@ class Sessao(private val cofre: Cofre) {
 }
 ```
 
-O Android entrega uma versão com o Keystore, e o iPhone, uma com o Keychain. E o teste entrega uma de mentira, coisa que o `expect` não deixa fazer:
+O Android entrega uma versão com o [Keystore](/conceitos/android-keystore), e o iPhone, uma com o Keychain. E o teste entrega uma de mentira, coisa que o `expect` não deixa fazer:
 
 ```kotlin Teste.kt
 class CofreDeMentira : Cofre {

@@ -192,12 +192,12 @@ Para trazer o que já existe, passe `produceMigrations = { listOf(SharedPreferen
 | Tema, idioma, “já viu o aviso” | DataStore |
 | Cães, passeios, mensagens | [Room](/conceitos/room) |
 | Foto, PDF | [Arquivo](/conceitos/arquivos-e-armazenamento-compartilhado-em-kotlin) |
-| Token, senha | Armazenamento seguro |
+| Token, senha | [Armazenamento seguro](/conceitos/armazenamento-seguro-em-kotlin) |
 | Texto digitado pela metade | [`SavedStateHandle`](/conceitos/viewmodel-em-kotlin) |
 
 > [!nao] runBlocking para ler o tema
 >
-> O `Flow` obriga a esperar, e vem a tentação de escrever `runBlocking { dados.data.first() }` ao abrir. É trazer de volta a trava que ele veio tirar. Segure a tela de abertura até o primeiro valor chegar.
+> O `Flow` obriga a esperar, e vem a tentação de escrever `runBlocking { dados.data.first() }` ao abrir. É trazer de volta a trava que ele veio tirar. Segure a [tela de abertura](/conceitos/tempo-de-abertura-em-kotlin) até o primeiro valor chegar.
 
 > [!atencao] Uma lista em JSON, aqui não
 >

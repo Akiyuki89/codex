@@ -164,7 +164,7 @@ raiva, em WEDNESDAY
 
 ## Por que não o Gson
 
-O **Gson** está em muito projeto antigo. Ele é de Java e não conhece as regras do Kotlin: com o JSON `{"id":7}`, cria um `Cao` com `nome` **nulo**, num campo que o tipo jura que não é. O erro estoura longe dali. A biblioteca do Kotlin recusa na porta, com o nome do campo. E, como o código é gerado, não há busca por nomes ao rodar, o que ajuda quando o R8 os encurta.
+O **Gson** está em muito projeto antigo. Ele é de Java e não conhece as regras do Kotlin: com o JSON `{"id":7}`, cria um `Cao` com `nome` **nulo**, num campo que o tipo jura que não é. O erro estoura longe dali. A biblioteca do Kotlin recusa na porta, com o nome do campo. E, como o código é gerado, não há busca por nomes ao rodar, o que ajuda quando o [R8](/conceitos/r8-e-reducao-do-aplicativo-em-kotlin) os encurta.
 
 > [!nao] Um Json em cada arquivo
 >

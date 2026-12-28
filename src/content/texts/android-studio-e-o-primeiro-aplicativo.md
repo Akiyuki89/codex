@@ -107,4 +107,4 @@ No celular, abra as configurações, ache **Número da versão** e toque nele **
 
 > [!atencao] O aplicativo do botão Run é o lento
 >
-> O Run instala a versão de **depuração**: sem otimização, com ferramentas de inspeção ligadas. Uma lista que engasga ali pode rolar bem na versão final. Só julgue a velocidade em modo release e num aparelho simples.
+> O Run instala a versão de **depuração**: sem otimização, com ferramentas de inspeção ligadas. Uma lista que engasga ali pode rolar bem na versão final. Só julgue a velocidade [em modo release e num aparelho simples](/conceitos/medir-em-aparelho-fraco-e-em-modo-release-em-kotlin).

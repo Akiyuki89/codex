@@ -113,7 +113,7 @@ O **`intent-filter`** é a placa na porta: “aceito imagens que alguém queira 
 
 > [!nao] Confiar no que chega
 >
-> Uma tela com `exported="true"` recebe pedidos de **qualquer** aplicativo, com qualquer coisa nos extras. Confira tudo, como se fosse um formulário preenchido por um estranho. Veja componentes exportados sem querer.
+> Uma tela com `exported="true"` recebe pedidos de **qualquer** aplicativo, com qualquer coisa nos extras. Confira tudo, como se fosse um formulário preenchido por um estranho. Veja [componentes exportados sem querer](/conceitos/componentes-exportados-sem-querer-em-kotlin).
 
 ## Pedir para depois: PendingIntent
 

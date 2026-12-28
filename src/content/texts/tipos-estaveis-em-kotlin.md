@@ -105,7 +105,7 @@ Outra opção é a `ImmutableList`, da biblioteca `kotlinx.collections.immutable
 
 ## Quando se preocupar
 
-Quase nunca. A ordem é: a tela **engasgou**, você **mediu** com as ferramentas de recomposições desnecessárias, e a culpada é uma função que roda sem precisar. Aí, sim:
+Quase nunca. A ordem é: a tela **engasgou**, você **mediu** com as ferramentas de [recomposições desnecessárias](/conceitos/recomposicoes-desnecessarias-em-kotlin), e a culpada é uma função que roda sem precisar. Aí, sim:
 
 1. Troque `var` por `val`.
 2. Pare de criar o objeto dentro do composable. Crie no [ViewModel](/conceitos/viewmodel-em-kotlin), ou use `remember`.

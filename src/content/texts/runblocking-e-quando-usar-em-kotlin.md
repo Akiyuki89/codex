@@ -83,7 +83,7 @@ suspendendo: toque atendido na hora? true
 com runBlocking: toque atendido na hora? false
 ```
 
-Com `runBlocking`, o toque ficou na fila até a busca acabar. No celular, é a tela **congelada**. Alguns segundos assim, e aparece o aviso de aplicativo que não responde.
+Com `runBlocking`, o toque ficou na fila até a busca acabar. No celular, é a tela **congelada**. Alguns segundos assim, e aparece o aviso de [aplicativo que não responde](/conceitos/anr-quando-o-aplicativo-trava-em-kotlin).
 
 ## Onde usar o quê
 

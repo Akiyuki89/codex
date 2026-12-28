@@ -125,4 +125,4 @@ A seta conta a decisão: alguém pediu a 2.2.20, e o Gradle ficou com a **mais n
 
 > [!atencao] Montagem lenta não é destino
 >
-> O Gradle deixa um processo ligado, o *daemon*, para a próxima montagem começar quente. Desligar isso para “economizar memória” costuma piorar a espera. Em projeto grande, o ganho vem do cache e da divisão em módulos: veja tempo de build do Gradle.
+> O Gradle deixa um processo ligado, o *daemon*, para a próxima montagem começar quente. Desligar isso para “economizar memória” costuma piorar a espera. Em projeto grande, o ganho vem do cache e da divisão em módulos: veja [tempo de build do Gradle](/conceitos/tempo-de-build-do-gradle-em-kotlin).

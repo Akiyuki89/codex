@@ -161,7 +161,7 @@ O Google prepara um formato novo de envio, o `AndroidConfigV2`, em que você diz
 
 > [!nao] A chave do servidor no aplicativo
 >
-> Enviar mensagens exige uma credencial. Colocada no aplicativo, qualquer pessoa a extrai do APK e manda push para **todos** os seus usuários. Quem envia é o servidor, sempre. Veja chaves que não podem ir no aplicativo.
+> Enviar mensagens exige uma credencial. Colocada no aplicativo, qualquer pessoa a extrai do APK e manda push para **todos** os seus usuários. Quem envia é o servidor, sempre. Veja [chaves que não podem ir no aplicativo](/conceitos/chaves-que-nao-podem-ir-no-aplicativo-em-kotlin).
 
 > [!atencao] O push é um palpite, e não um recibo
 >

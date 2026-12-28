@@ -111,7 +111,7 @@ Peso em kg: 12.0
 
 > [!nao] Reflexão no celular
 >
-> Ela é lenta, aumenta o aplicativo e quebra quando o R8 renomeia as classes. No Android, prefira o que **gera código** na montagem.
+> Ela é lenta, aumenta o aplicativo e quebra quando o [R8](/conceitos/r8-e-reducao-do-aplicativo-em-kotlin) renomeia as classes. No Android, prefira o que **gera código** na montagem.
 
 ## Em que parte ela gruda
 

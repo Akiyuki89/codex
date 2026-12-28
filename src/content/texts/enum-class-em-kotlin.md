@@ -137,4 +137,4 @@ Isso importa muito em aplicativo: o celular da pessoa pode ficar **meses** sem a
 
 > [!atencao] O nome também pode mudar
 >
-> O R8, que encolhe o aplicativo de Android, troca nomes de classes e campos. As regras de fábrica preservam o básico dos enums. Mesmo assim, se o texto vai para um servidor ou um banco, não dependa do nome da opção: dê a cada uma um campo `codigo` seu. Aí você renomeia à vontade.
+> O [R8](/conceitos/r8-e-reducao-do-aplicativo-em-kotlin), que encolhe o aplicativo de Android, troca nomes de classes e campos. As regras de fábrica preservam o básico dos enums. Mesmo assim, se o texto vai para um servidor ou um banco, não dependa do nome da opção: dê a cada uma um campo `codigo` seu. Aí você renomeia à vontade.

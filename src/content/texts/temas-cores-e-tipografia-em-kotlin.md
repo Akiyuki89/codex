@@ -112,7 +112,7 @@ val LetrasDoPasseador = Typography(
 
 Entregue com `MaterialTheme(typography = LetrasDoPasseador, ...)`. Os que você não mudar continuam no padrão. Para uma fonte sua, ponha o arquivo em `res/font` e use `FontFamily(Font(R.font.nome))`.
 
-O tamanho sempre em **`sp`**: ele cresce com a preferência da pessoa.
+O tamanho sempre em **`sp`**: ele cresce com a [preferência da pessoa](/conceitos/tamanho-de-fonte-e-contraste-em-kotlin).
 
 ## Formas
 

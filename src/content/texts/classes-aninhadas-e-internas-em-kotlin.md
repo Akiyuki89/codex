@@ -97,7 +97,7 @@ A última linha engana quem vem do Java. Lá, a classe de dentro é ligada por p
 
 Essa corda entre as duas tem consequência. Enquanto alguém guardar a **baia**, o **canil** inteiro não pode ser apagado da memória, porque a baia aponta para ele.
 
-No Android, isso é caso clássico. Uma classe `inner` dentro de uma tela é entregue a um serviço de localização. A pessoa fecha a tela. O serviço ainda guarda o ouvinte, o ouvinte guarda a tela, e a tela guarda todas as imagens. A memória nunca volta. Isso se chama vazamento.
+No Android, isso é caso clássico. Uma classe `inner` dentro de uma tela é entregue a um serviço de localização. A pessoa fecha a tela. O serviço ainda guarda o ouvinte, o ouvinte guarda a tela, e a tela guarda todas as imagens. A memória nunca volta. Isso se chama [vazamento](/conceitos/vazamentos-com-leakcanary-em-kotlin).
 
 > [!sim] Prefira aninhada
 >

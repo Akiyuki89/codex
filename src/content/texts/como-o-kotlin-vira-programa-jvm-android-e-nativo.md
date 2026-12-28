@@ -65,7 +65,7 @@ Aplicativo assinado
 ART
 ```
 
-**D8** é a ferramenta que converte bytecode em DEX. **R8** faz o mesmo e ainda encolhe o aplicativo, jogando fora o que ninguém usa. Você não chama nenhuma das duas: o Gradle, que monta o projeto, chama por você.
+**D8** é a ferramenta que converte bytecode em DEX. **R8** faz o mesmo e ainda [encolhe o aplicativo](/conceitos/r8-e-reducao-do-aplicativo-em-kotlin), jogando fora o que ninguém usa. Você não chama nenhuma das duas: o Gradle, que monta o projeto, chama por você.
 
 ## Sem máquina virtual
 
@@ -85,7 +85,7 @@ O **WebAssembly** é um formato binário que os navegadores executam. A versão 
 
 A JVM começa **interpretando** o bytecode, passo a passo. Quando percebe que um trecho roda muito, ela o compila para código de máquina ali na hora. Isso se chama **JIT** (*just in time*, na hora certa). O ART faz parecido e ainda guarda o resultado para a próxima vez.
 
-A consequência aparece no celular: a **primeira** abertura de um aplicativo recém-instalado tende a ser mais lenta, porque pouca coisa foi compilada. Existe remédio, os Baseline Profiles, e ele aparece no módulo de performance.
+A consequência aparece no celular: a **primeira** abertura de um aplicativo recém-instalado tende a ser mais lenta, porque pouca coisa foi compilada. Existe remédio, os [Baseline Profiles](/conceitos/baseline-profiles-em-kotlin), e ele aparece no módulo de performance.
 
 > [!atencao] Uma biblioteca não serve em qualquer forma
 >

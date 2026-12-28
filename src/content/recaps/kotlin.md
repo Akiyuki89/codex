@@ -1350,3 +1350,213 @@
 - Compartilhar tem custo: um time espera pelo outro.
 - A pergunta que decide: se isto mudar, muda nos dois?
 - Duplicar uma tela simples sai mais barato que uma abstração ruim.
+
+## os-16-milissegundos-de-cada-quadro-em-kotlin
+- A 60 quadros por segundo, cada quadro tem 16,7 ms. A 120, só 8,3 ms.
+- Atrasou um pouco, o quadro inteiro se perde. Não existe quadro pela metade.
+- Tudo o que roda na thread principal gasta desse tempo.
+- Média boa esconde engasgo. Olhe os piores quadros.
+- Acima de 700 ms, o quadro é chamado de congelado.
+
+## medir-em-aparelho-fraco-e-em-modo-release-em-kotlin
+- A versão de depuração é mais lenta de propósito. Não a meça.
+- Use um aparelho parecido com o de quem reclama, e não o seu.
+- Meça muitas vezes e fique com a mediana e os piores casos.
+- Mude uma coisa por vez, e meça antes e depois.
+- Emulador serve para testar função, e não velocidade.
+
+## android-studio-profiler
+- Parta do sintoma e escolha a tarefa certa. Não ligue tudo.
+- Para tempo, use a versão profileable. Para memória, a debuggable.
+- No gráfico de chamas, barra larga é o que mais demorou.
+- Tempo próprio é o da função. Tempo total inclui quem ela chamou.
+- Marque trechos seus com trace, para achá-los no meio de tudo.
+
+## macrobenchmark-e-microbenchmark-em-kotlin
+- Macro mede o que a pessoa sente: abrir, rolar, trocar de tela.
+- Micro mede uma função pequena que roda milhares de vezes.
+- Comece pelo macro. Quase sempre ele basta.
+- Aparelho físico, versão final, várias repetições.
+- O resultado sai em JSON e em gravações para investigar.
+
+## perfetto-em-kotlin
+- Grava o aparelho inteiro: o seu aplicativo, os outros e o sistema.
+- Cada linha é uma thread. Cada barra é um trecho com nome.
+- O gráfico abre no navegador, em ui.perfetto.dev.
+- Dá para perguntar em SQL, em vez de procurar com os olhos.
+- Só aparece o que foi marcado. Marque os seus trechos com trace.
+
+## recomposicoes-desnecessarias-em-kotlin
+- Recompor é normal. Problema é recompor à toa, muitas vezes por segundo.
+- Causa 1: ler o valor alto demais na tela.
+- Causa 2: criar um objeto novo a cada desenho.
+- Causa 3: fazer conta pesada no corpo da função.
+- Conte antes e depois. Se nada mudou, desfaça.
+
+## tempo-de-abertura-em-kotlin
+- A frio, tudo começa do zero. É o caso que vale medir.
+- Há dois tempos: o primeiro desenho e a tela pronta para usar.
+- O maior ladrão é o que se prepara antes de precisar.
+- Mostre a estrutura da tela já, e os dados quando chegarem.
+- Menos de meio segundo a frio é a meta do Google.
+
+## baseline-profiles-em-kotlin
+- Recém-instalado, o aplicativo roda interpretado, e por isso é mais lento.
+- O perfil diz quais funções compilar já na instalação.
+- Um teste percorre o aplicativo e escreve a lista por você.
+- As bibliotecas já trazem os delas. Falta o do seu código.
+- Gere de novo a cada versão importante.
+
+## listas-fluidas-no-compose
+- Meça na versão final. Em debug, toda lista parece lenta.
+- Dê uma key a cada item, estável e única.
+- Diga o contentType quando houver itens de formatos diferentes.
+- O item deve chegar pronto: sem conta, sem data para formatar.
+- Item leve vale mais que qualquer ajuste da lista.
+
+## imagens-e-memoria-em-kotlin
+- O arquivo é comprimido. Aberta, a foto ocupa largura vezes altura vezes 4.
+- Peça a imagem no tamanho em que ela aparece.
+- Um carregador só, com um limite de memória.
+- Com a tela escondida, devolva as imagens.
+- Uma figura na pasta errada pode ocupar nove vezes a memória.
+
+## vazamentos-com-leakcanary-em-kotlin
+- Vazou quem já não serve para nada e continua sendo segurado.
+- O coletor só recolhe o que ninguém alcança.
+- O LeakCanary vigia as telas fechadas e mostra a corrente que as prende.
+- Leia a corrente de cima para baixo e pare no trecho sublinhado.
+- Quem se inscreve precisa se desinscrever, no mesmo lugar do código.
+
+## anr-quando-o-aplicativo-trava-em-kotlin
+- ANR é um toque que ficou cinco segundos sem resposta.
+- A thread principal atende um pedido por vez, em fila.
+- Ela trava trabalhando, ou parada esperando outra.
+- StrictMode acusa o disco e a rede enquanto você desenvolve.
+- No aparelho das pessoas, o Android guarda o motivo e as pilhas.
+
+## alocacoes-e-coletor-de-lixo-em-kotlin
+- Alocar é reservar memória para um objeto novo.
+- Criar é barato. O custo vem depois, quando o coletor passa.
+- O problema é criar muito dentro do que roda a cada quadro.
+- Tipos simples numa List viram objetos. Num IntArray, não.
+- Meça antes: fora do caminho quente, prefira o código claro.
+
+## coroutines-e-dispatchers-na-medida-em-kotlin
+- Conta de processador não melhora com mais tarefas do que núcleos.
+- Espera melhora, porque quem espera não usa o processador.
+- Trocar de dispatcher custa pouco, mas custa toda vez.
+- Troque em volta do trabalho inteiro, não de cada item.
+- Coroutine não deixa o código mais rápido. Deixa a tela livre.
+
+## consultas-lentas-no-room
+- A consulta era rápida com dez linhas. O problema aparece com cem mil.
+- SCAN é ler a tabela toda. SEARCH é ir direto ao lugar.
+- Crie o índice na ordem da consulta: primeiro o filtro, depois a ordenação.
+- Peça só as colunas e as linhas que a tela mostra.
+- Muitas gravações juntas pedem uma transação só.
+
+## rede-bateria-e-segundo-plano-em-kotlin
+- O rádio continua ligado por um tempo depois de cada pedido.
+- Juntar os envios economiza mais que encolher cada um.
+- Diga ao WorkManager do que o trabalho precisa. Ele escolhe a hora.
+- Com o aparelho parado, o Doze adia rede e tarefas.
+- Só segure o aparelho acordado se a pessoa ganhar com isso.
+
+## r8-e-reducao-do-aplicativo-em-kotlin
+- O R8 parte da entrada e fica só com o que dá para alcançar.
+- Ele também renomeia, junta classes e resolve contas prontas.
+- O que é achado pelo nome, em texto, ele não enxerga.
+- Uma keep rule diz o que não pode ser tirado. Faça a menor possível.
+- Teste sempre a versão que passou pelo R8.
+
+## android-vitals
+- São medidas de aparelhos reais, de quem aceitou compartilhar.
+- Algumas são essenciais e afetam a posição na loja.
+- Há um limite geral e outro por modelo de aparelho.
+- A conta usa os últimos 28 dias, então a melhora demora a aparecer.
+- Comece pelo grupo de falhas que atinge mais gente.
+
+## orcamento-de-performance-no-android
+- Orçamento é um limite combinado antes, com número e aparelho.
+- Ninguém deixa lento de uma vez. É um pouco por semana.
+- Compare com o limite e também com a última medida.
+- Dê folga para o ruído, ou ninguém vai acreditar no aviso.
+- Estourou: conserte, corte outra coisa, ou aumente de propósito.
+
+## tempo-de-build-do-gradle-em-kotlin
+- O Gradle só refaz a tarefa cuja entrada mudou.
+- Mudar o corpo de uma função recompila um módulo só.
+- Mudar a assinatura recompila quem depende dela.
+- Dois caches: um guarda as respostas, o outro guarda o plano.
+- Meça com o Build Analyzer antes de mexer.
+
+## android-keystore
+- A chave nasce dentro do Keystore e não sai de lá.
+- O aplicativo manda o texto e recebe o resultado pronto.
+- AES com GCM esconde o conteúdo e denuncia qualquer alteração.
+- A chave pode sumir: reinstalação, aparelho novo, digital nova.
+- Ele protege a chave, e não o dado que já está aberto na tela.
+
+## armazenamento-seguro-em-kotlin
+- O dado mais seguro é o que não foi guardado.
+- A pasta do aplicativo já é fechada para os outros aplicativos.
+- Cifre o que dá acesso a algo: tokens, códigos, chaves.
+- O dado escapa pelo backup, pelo log e pela foto da tela.
+- EncryptedSharedPreferences está descontinuado.
+
+## https-e-certificate-pinning-em-kotlin
+- HTTPS esconde a conversa e confirma quem está do outro lado.
+- Um certificado vale porque alguém em quem o aparelho confia assinou.
+- O Android já bloqueia HTTP sem proteção.
+- Pinning aceita só as chaves que você anotou.
+- O Google desaconselha o pinning para a maioria dos aplicativos.
+
+## chaves-que-nao-podem-ir-no-aplicativo-em-kotlin
+- O APK é um arquivo zip. Qualquer pessoa abre.
+- Ofuscar, partir em pedaços ou cifrar com chave junto não resolve.
+- Chave que gasta dinheiro ou abre dados fica no servidor.
+- Algumas chaves são públicas por natureza, e se protegem com restrição.
+- Vazou? Troque a chave primeiro. Depois procure o culpado.
+
+## play-integrity-em-kotlin
+- O aplicativo pede o atestado. Quem lê é o servidor.
+- Ele fala do aplicativo, do aparelho e da licença na loja.
+- Amarre cada atestado ao pedido, com um resumo dele.
+- Peça só nas ações que valem algo. Há limite por dia.
+- Sem atestado bom, reduza o que a pessoa pode fazer. Não expulse.
+
+## permissoes-e-privacidade-em-kotlin
+- Antes da permissão, procure um seletor do sistema que dispense o pedido.
+- Peça na hora do uso, e deixe o resto funcionar sem ela.
+- Bibliotecas também trazem permissões. Confira o manifesto final.
+- O dado que não foi coletado não vaza.
+- Quem cria conta no aplicativo precisa poder apagá-la.
+
+## componentes-exportados-sem-querer-em-kotlin
+- Exportado quer dizer: outro aplicativo pode abrir.
+- Só a tela inicial e as portas de propósito precisam disso.
+- O que chega por uma porta aberta é texto de um desconhecido.
+- Um PendingIntent leva a sua assinatura. Trave-o.
+- Leia o manifesto final, com as bibliotecas dentro.
+
+## talkback-e-semantica-no-compose
+- O leitor não vê a tela. Ele lê uma árvore com o significado dela.
+- Os componentes do Material já trazem quase tudo pronto.
+- Junte numa parada só o que se lê junto.
+- Diga o estado e a ação, e não a aparência.
+- Feche os olhos e use o aplicativo: é o melhor teste.
+
+## tamanho-de-fonte-e-contraste-em-kotlin
+- Letra em sp, sempre. A pessoa escolhe o tamanho, não você.
+- Altura fixa corta texto. Use altura mínima.
+- Contraste é uma conta: 4,5 para texto comum, 3 para texto grande.
+- Um alvo de toque precisa de 48dp, mesmo que o desenho seja menor.
+- Cor nunca é a única pista.
+
+## traducao-e-formatos-regionais-em-kotlin
+- Traduzir é trocar as palavras. Regionalizar é trocar também os formatos.
+- Quem formata data e dinheiro é a biblioteca, e não você.
+- A moeda é do preço. O formato é da pessoa.
+- Nunca monte frase juntando pedaços traduzidos.
+- Para falar com o servidor, use um formato fixo, sem região.

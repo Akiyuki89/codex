@@ -110,7 +110,7 @@ null
 
 `toInt()` com um texto inválido **derruba** o programa. `toIntOrNull()` devolve `null`, que significa “não deu”. O `?: 0` diz o que usar nesse caso.
 
-A quarta linha é um tombo brasileiro clássico: a vírgula decimal não é aceita. Troque-a antes ou, melhor, use um formatador do idioma, assunto de formatos regionais.
+A quarta linha é um tombo brasileiro clássico: a vírgula decimal não é aceita. Troque-a antes ou, melhor, use um formatador do idioma, assunto de [formatos regionais](/conceitos/traducao-e-formatos-regionais-em-kotlin).
 
 ## Verdadeiro ou falso
 

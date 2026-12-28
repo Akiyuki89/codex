@@ -115,7 +115,7 @@ fun Rota(pontos: List<Offset>, cor: Color, modifier: Modifier = Modifier) {
 }
 ```
 
-**`drawWithCache`** monta o caminho uma vez, e só o refaz se o tamanho ou um estado lido ali mudar. Desenhar acontece até 120 vezes por segundo, e **criar objetos** a cada vez dá trabalho ao coletor de lixo.
+**`drawWithCache`** monta o caminho uma vez, e só o refaz se o tamanho ou um estado lido ali mudar. Desenhar acontece até 120 vezes por segundo, e **criar objetos** a cada vez dá trabalho ao [coletor de lixo](/conceitos/alocacoes-e-coletor-de-lixo-em-kotlin).
 
 ## Atrás e na frente de outra peça
 
