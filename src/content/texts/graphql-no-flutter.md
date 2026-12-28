@@ -132,7 +132,7 @@ Para a fila, que muda o tempo todo, `cacheFirst` mostraria um número velho. Par
 
 ## Tipos gerados
 
-O `r.data` é um mapa sem tipo, com os mesmos perigos do [JSON à mão](/conceitos/json-e-geracao-de-codigo-no-flutter). O servidor publica o esquema, então um gerador consegue criar as classes de cada pergunta. O **`graphql_codegen`** faz isso para o `graphql_flutter`. O **`ferry`** é outro cliente, que já nasce com a geração. Ele está sem versão nova desde janeiro de 2025, então prefira o primeiro em um projeto que começa hoje. Com mais de meia dúzia de perguntas, gere: escrever `titullo` passa a ser erro de compilação.
+O `r.data` é um mapa sem tipo, com os mesmos perigos do [JSON à mão](/conceitos/json-e-geracao-de-codigo-no-flutter). O servidor publica o esquema, então um gerador consegue criar as classes de cada pergunta. O **`graphql_codegen`** faz isso para o `graphql_flutter`. O **`ferry`** é outro cliente, que já nasce com a geração. Ele está sem versão estável nova desde janeiro de 2025, então prefira o primeiro em um projeto que começa hoje. Com mais de meia dúzia de perguntas, gere: escrever `titullo` passa a ser erro de compilação.
 
 > [!sim] Uma pergunta por tela, com partes por componente
 >
