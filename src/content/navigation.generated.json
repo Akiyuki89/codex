@@ -5798,6 +5798,20 @@
        "cheat-sheet-terraform-gcp": "Cheat sheet: Terraform no Google Cloud",
        "gcp-para-quem-vem-da-aws": "Google Cloud para quem vem da AWS"
       }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/gcp-17",
+      "articles": {
+       "lanche-no-estadio-com-gcp": "Lanche no estádio: o desafio",
+       "lanche-no-estadio-com-gcp-arquitetura": "Lanche no estádio: arquitetura limpa",
+       "lanche-no-estadio-com-gcp-pedido-e-aviso": "Lanche no estádio: pedido e aviso no mesmo gesto",
+       "lanche-no-estadio-com-gcp-painel": "Lanche no estádio: o painel que não se confunde",
+       "lanche-no-estadio-com-gcp-cobranca": "Lanche no estádio: a cobrança no ritmo do outro",
+       "lanche-no-estadio-com-gcp-medicao": "Lanche no estádio: o intervalo, medido",
+       "lanche-no-estadio-com-gcp-infraestrutura": "Lanche no estádio: a infraestrutura em código",
+       "lanche-no-estadio-com-gcp-testes-e-entrega": "Lanche no estádio: derrubar, testar e entregar"
+      }
      }
     ]
    },
@@ -6059,6 +6073,20 @@
        "cheat-sheet-azure-cli": "Cheat sheet: Azure CLI",
        "cheat-sheet-terraform-azure": "Cheat sheet: Terraform no Azure",
        "azure-para-quem-vem-da-aws": "Azure para quem vem da AWS"
+      }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/azure-17",
+      "articles": {
+       "reservas-corporativas-no-azure": "Reservas corporativas: o desafio",
+       "reservas-corporativas-no-azure-arquitetura": "Reservas corporativas: arquitetura limpa",
+       "reservas-corporativas-no-azure-disputa": "Reservas corporativas: uma sala, uma reunião",
+       "reservas-corporativas-no-azure-maestro": "Reservas corporativas: o maestro que sabe esperar",
+       "reservas-corporativas-no-azure-cracha": "Reservas corporativas: o crachá na porta",
+       "reservas-corporativas-no-azure-medicao": "Reservas corporativas: a segunda-feira medida",
+       "reservas-corporativas-no-azure-infraestrutura": "Reservas corporativas: um Azure sem senhas",
+       "reservas-corporativas-no-azure-testes-e-entrega": "Reservas corporativas: derrubar, testar e entregar"
       }
      }
     ]

@@ -11073,6 +11073,34 @@ export const curriculum = {
         { topics: ["cheat-sheet-gcloud", "cheat-sheet-terraform-gcp", "gcp-para-quem-vem-da-aws"] },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "lanche-no-estadio-com-gcp",
+            "lanche-no-estadio-com-gcp-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "lanche-no-estadio-com-gcp-pedido-e-aviso",
+            "lanche-no-estadio-com-gcp-painel",
+            "lanche-no-estadio-com-gcp-cobranca",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "lanche-no-estadio-com-gcp-medicao",
+            "lanche-no-estadio-com-gcp-infraestrutura",
+            "lanche-no-estadio-com-gcp-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   azure: [
     {
@@ -11199,6 +11227,34 @@ export const curriculum = {
       title: "Cheat sheet",
       sections: [
         { topics: ["cheat-sheet-azure-cli", "cheat-sheet-terraform-azure", "azure-para-quem-vem-da-aws"] },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "reservas-corporativas-no-azure",
+            "reservas-corporativas-no-azure-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "reservas-corporativas-no-azure-disputa",
+            "reservas-corporativas-no-azure-maestro",
+            "reservas-corporativas-no-azure-cracha",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "reservas-corporativas-no-azure-medicao",
+            "reservas-corporativas-no-azure-infraestrutura",
+            "reservas-corporativas-no-azure-testes-e-entrega",
+          ],
+        },
       ],
     },
   ],

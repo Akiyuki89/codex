@@ -957,3 +957,51 @@
 - Conta da AWS se parece com assinatura, mas há o grupo de recursos no meio.
 - Permissão no Azure é papel mais escopo, e desce pela hierarquia.
 - NSG vale na sub-rede e na placa, e tem regra de negar.
+
+## reservas-corporativas-no-azure
+- Duas pessoas nunca ficam com a mesma sala no mesmo horário, nem quando clicam juntas.
+- Cada reserva é acompanhada por horas ou dias, mesmo que os servidores sejam trocados no caminho.
+- Só entra quem tem o crachá da empresa, e o sistema não guarda nenhuma senha.
+- Tudo roda no seu computador, sem conta no Azure e sem gastar nada.
+
+## reservas-corporativas-no-azure-arquitetura
+- O domínio decide o que é uma reserva válida, sem importar nada.
+- Agenda, maestro, calendário e portaria são portas: dizem o que prometem, e não como fazem.
+- As regras recebem a hora e os prazos de fora, e por isso um teste vive um dia em um instante.
+- Um teste reprova quem trouxer o Azure ou o banco para dentro das regras.
+
+## reservas-corporativas-no-azure-disputa
+- Perguntar “está livre?” e depois gravar deixa passar reservas em dobro.
+- Uma restrição de exclusão faz o banco recusar períodos que se cruzam na mesma sala.
+- Com `on conflict do nothing`, quem perde recebe a resposta sem travar os outros.
+- A reserva cancelada continua guardada, e deixa o horário livre.
+
+## reservas-corporativas-no-azure-maestro
+- O maestro escreve cada passo em um diário, e outro servidor continua de onde ele parou.
+- Enquanto espera, ele não ocupa memória nem servidor.
+- O aviso só acorda o maestro. Quem diz a verdade é sempre o banco.
+- Um vigia procura, todo minuto, reservas que ficaram sem maestro.
+
+## reservas-corporativas-no-azure-cracha
+- O crachá é conferido sem ligar para o Entra ID a cada pedido.
+- Assinatura, validade, destino e empresa: se um falhar, a resposta é sempre a mesma.
+- Aprovar é um papel dado no Entra ID, e não um campo que a tela manda.
+- A aplicação também tem crachá, e com ele abre o banco e o calendário.
+
+## reservas-corporativas-no-azure-medicao
+- Perguntar e depois gravar deixou mais de 550 pares de reservas em dobro por rodada.
+- Buscar todas as salas em uma pergunta atendeu cerca de cinco vezes mais buscas.
+- Seiscentas telas pedindo a grade viraram três consultas ao banco.
+- A rede, o Azure e o maestro ficaram fora destas medições.
+
+## reservas-corporativas-no-azure-infraestrutura
+- O banco não tem endereço público nem senha: só atende a rede interna e identidades conhecidas.
+- O número de cópias da aplicação é limitado pela conta das conexões do banco.
+- Quatro testes conferem as decisões sem criar nada no Azure.
+- A conta fixa do mês dá perto de US$ 484, e o texto mostra de onde ela vem.
+
+## reservas-corporativas-no-azure-testes-e-entrega
+- Catorze testes conferem regras, crachá e banco, quase todos em milésimos.
+- Cinco testes usam o Azure Functions de verdade, com os prazos em miniatura.
+- Um deles mata o servidor com uma reserva dormindo e outra esquecida, e as duas são cuidadas.
+- A lista do fim separa o que testamos do que você precisa conferir no Azure.

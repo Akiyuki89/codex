@@ -1015,3 +1015,51 @@
 - A VPC é global, e a sub-rede é da região, e não da zona.
 - Permissão se dá no recurso ou acima dele, e desce.
 - A conta de serviço é a role, e também um usuário.
+
+## lanche-no-estadio-com-gcp
+- O intervalo do jogo dura quinze minutos, e quase todo o movimento do dia cabe nele.
+- O pedido é anotado em poucos milésimos. Cobrar e avisar o balcão acontecem depois.
+- Na mesma carga, a versão ingênua recusou mais de um quarto dos pedidos, e a do projeto, nenhum.
+- Tudo roda no seu computador, sem conta no Google Cloud e sem gastar nada.
+
+## lanche-no-estadio-com-gcp-arquitetura
+- O domínio diz quais mudanças um pedido aceita, e não importa nada de fora.
+- Cada mudança gera um evento numerado, e esse número resolve metade dos problemas.
+- A mesma imagem vira API, trabalhador ou painel conforme uma variável.
+- Um teste reprova quem trouxer o Google Cloud para dentro das regras.
+
+## lanche-no-estadio-com-gcp-pedido-e-aviso
+- O celular sorteia o número do pedido, e por isso pode repetir o envio sem medo.
+- O pedido e o evento entram no banco juntos, ou não entra nenhum.
+- O Eventarc percebe o evento novo e chama o trabalhador, sem ninguém ficar perguntando.
+- Três índices desligados evitam um limite escondido de 500 gravações por segundo.
+
+## lanche-no-estadio-com-gcp-painel
+- A versão do pedido diz se a notícia é nova, repetida ou atrasada.
+- Pedido entregue deixa uma marca, para não voltar à tela como fantasma.
+- As novidades de meio segundo viram uma gravação só.
+- A mensagem só é confirmada depois que o lote dela foi gravado.
+
+## lanche-no-estadio-com-gcp-cobranca
+- A fila guarda o acumulado e solta as cobranças no ritmo que o parceiro aceita.
+- Cada cobrança leva o número do pedido como chave, e repetir não cobra de novo.
+- Depois da última tentativa, o pedido fica em dúvida, e uma pessoa decide.
+- O mesmo cliente do Google fala com a fila de verdade e com a do laboratório.
+
+## lanche-no-estadio-com-gcp-medicao
+- A versão ingênua recusou 27 em cada 100 pedidos. A do projeto aceitou todos.
+- A resposta caiu de 129 para 3 a 5 milésimos, porque deixou de esperar a cobrança.
+- Os lotes reduziram as gravações do painel a menos de um terço, e atrasaram a tela em 300 milésimos.
+- Pela tabela de preços, um jogo inteiro custa poucos dólares, e a conta está aberta no texto.
+
+## lanche-no-estadio-com-gcp-infraestrutura
+- Um arquivo descreve os dois serviços e o painel, e outro, as permissões.
+- Fora dos dias de jogo, nenhuma cópia fica ligada.
+- Cada programa tem a própria conta, e só o trabalhador pode criar cobranças.
+- Os testes usam um provedor simulado e não criam nada no Google Cloud.
+
+## lanche-no-estadio-com-gcp-testes-e-entrega
+- Doze testes de regra rodam em menos de um segundo, sem emulador.
+- Dois testes usam os emuladores, e um deles mata o trabalhador e o painel no meio.
+- Sessenta pedidos entraram durante a queda, e as cobranças foram sessenta.
+- A versão nova recebe uma parte pequena do público antes de receber todo mundo.
