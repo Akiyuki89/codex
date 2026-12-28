@@ -110,7 +110,7 @@ E a terceira opção, que costuma ser a melhor: **receber no construtor**. `clas
 
 ## O custo escondido do `lazy`
 
-A primeira leitura pode cair num mau momento. Se `resumo` lê um arquivo grande e a primeira leitura acontece ao desenhar a tela, a tela **trava** ali. Preguiça não some com o trabalho, só muda a hora dele. Trabalho pesado vai para uma coroutine.
+A primeira leitura pode cair num mau momento. Se `resumo` lê um arquivo grande e a primeira leitura acontece ao desenhar a tela, a tela **trava** ali. Preguiça não some com o trabalho, só muda a hora dele. Trabalho pesado vai para uma [coroutine](/conceitos/o-que-sao-coroutines-em-kotlin).
 
 > [!atencao] O lazy tem um cadeado
 >

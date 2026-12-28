@@ -141,7 +141,7 @@ Por isso, em Kotlin, uma falha **esperada** costuma ir no tipo de retorno: `null
 
 > [!nao] O catch que engole
 >
-> `catch (e: Exception) { }`, vazio, esconde o defeito e deixa o aplicativo num estado estranho. Pior: em coroutines, o cancelamento também é uma exceção, e engoli-la impede o trabalho de parar.
+> `catch (e: Exception) { }`, vazio, esconde o defeito e deixa o aplicativo num estado estranho. Pior: em [coroutines](/conceitos/cancelamento-e-tempo-limite-em-kotlin), o cancelamento também é uma exceção, e engoli-la impede o trabalho de parar.
 
 > [!atencao] Exception e Error
 >

@@ -103,7 +103,7 @@ Ele captura **`Throwable`**: o erro que você esperava, o defeito que você não
 
 > [!nao] Dentro de coroutines
 >
-> O cancelamento de uma coroutine viaja como `CancellationException`. O `runCatching` a engole, e o trabalho cancelado continua como se nada fosse. Em função `suspend`, prefira `try` com o tipo certo. Se usar `runCatching`, relance: `.onFailure { if (it is CancellationException) throw it }`.
+> O cancelamento de uma [coroutine](/conceitos/cancelamento-e-tempo-limite-em-kotlin) viaja como `CancellationException`. O `runCatching` a engole, e o trabalho cancelado continua como se nada fosse. Em função `suspend`, prefira `try` com o tipo certo. Se usar `runCatching`, relance: `.onFailure { if (it is CancellationException) throw it }`.
 
 ## Result ou sealed class?
 

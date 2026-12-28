@@ -71,7 +71,7 @@ Repare em `antigo.nome`. O Java só tem o método `getNome()`, e o Kotlin deixa 
 | Comparar conteúdo | `a.equals(b)` | `a == b` |
 | Função solta | Só dentro de classe | Pode ficar fora de classe |
 | Exceção verificada | O compilador obriga a tratar | Não existe |
-| Tarefas simultâneas | Threads e threads virtuais | Coroutines e as mesmas threads |
+| Tarefas simultâneas | Threads e threads virtuais | [Coroutines](/conceitos/o-que-sao-coroutines-em-kotlin) e as mesmas threads |
 
 A linha do `null` é a que mais evita quedas de aplicativo. Ela tem um [módulo inteiro](/conceitos/tipos-que-aceitam-null-em-kotlin) nesta trilha.
 

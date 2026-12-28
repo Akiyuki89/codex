@@ -31,7 +31,7 @@ O que o Playground oferece:
 
 - escolher a **versão** do Kotlin, inclusive as de teste;
 - escolher o destino, como JVM ou JavaScript;
-- usar a biblioteca padrão e as coroutines sem configurar nada;
+- usar a biblioteca padrão e as [coroutines](/conceitos/o-que-sao-coroutines-em-kotlin) sem configurar nada;
 - **Copy link**, que cria um endereço com o seu código, ótimo para pedir ajuda.
 
 ## Num arquivo só

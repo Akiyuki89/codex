@@ -98,7 +98,7 @@ fun main() {
 [11:00, 11:30, 12:00, 13:00, 13:30]
 ```
 
-Uma função que para e continua depois é a mesma ideia das coroutines, e por baixo é o mesmo mecanismo.
+Uma função que para e continua depois é a mesma ideia das [coroutines](/conceitos/o-que-sao-coroutines-em-kotlin), e por baixo é o mesmo mecanismo.
 
 ## Quando compensa
 
@@ -141,4 +141,4 @@ fun main() {
 
 > [!atencao] Uma vez só, às vezes
 >
-> Algumas sequences só podem ser percorridas **uma** vez, como a do `useLines` e as criadas com `constrainOnce`. A segunda tentativa lança `IllegalStateException`. Se precisa do resultado duas vezes, guarde o `toList()`. E se cada item **demora** a chegar, como pela internet, o certo é um Flow, que espera sem travar a tela.
+> Algumas sequences só podem ser percorridas **uma** vez, como a do `useLines` e as criadas com `constrainOnce`. A segunda tentativa lança `IllegalStateException`. Se precisa do resultado duas vezes, guarde o `toList()`. E se cada item **demora** a chegar, como pela internet, o certo é um [Flow](/conceitos/flow-em-kotlin), que espera sem travar a tela.

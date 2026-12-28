@@ -475,3 +475,157 @@
 - Passe a mensagem numa lambda. Ela só é montada se for usada.
 - Ao registrar um erro, entregue a exceção inteira.
 - Nunca registre senha, token, documento nem endereço.
+
+## o-que-sao-coroutines-em-kotlin
+- Coroutine é um trabalho que sabe pausar e continuar depois.
+- Enquanto ela pausa, a thread fica livre para outro trabalho.
+- O código continua escrito de cima para baixo, sem callbacks.
+- Elas vêm numa biblioteca à parte, a kotlinx.coroutines.
+- No Android, é o jeito recomendado de buscar dados sem travar a tela.
+
+## coroutine-ou-thread-em-kotlin
+- Thread é um trabalhador do sistema operacional. Custa caro e há poucos.
+- Coroutine é uma tarefa. Custa pouco, e cabem milhares.
+- Uma thread atende muitas coroutines, uma de cada vez.
+- A coroutine pode começar numa thread e continuar em outra.
+- Quem espera deve ser a coroutine, e nunca a thread.
+
+## funcoes-suspend-em-kotlin
+- suspend marca uma função que pode pausar.
+- Só outra função suspend, ou uma coroutine, pode chamá-la.
+- Uma depois da outra, elas rodam em sequência, como código comum.
+- A palavra não muda de thread nem roda nada em paralelo.
+- O compilador guarda o ponto da pausa e as variáveis para continuar.
+
+## coroutinescope-e-contexto-em-kotlin
+- Toda coroutine nasce dentro de um escopo.
+- Cancelar o escopo cancela tudo o que nasceu nele.
+- O contexto é o conjunto de configurações: thread, nome, Job.
+- A coroutine filha herda o contexto e pode trocar uma parte.
+- GlobalScope não tem dono, e por isso quase nunca serve.
+
+## launch-async-e-await-em-kotlin
+- launch começa um trabalho e devolve um Job.
+- async começa um trabalho e promete um resultado, o Deferred.
+- await espera o resultado sem prender a thread.
+- async seguido logo de await não ganha nada.
+- awaitAll espera uma lista inteira.
+
+## dispatchers-em-kotlin
+- Dispatcher é quem distribui as coroutines pelas threads.
+- Main é a tela. IO é para esperar. Default é para calcular.
+- withContext troca de dispatcher e volta no fim.
+- Receba o dispatcher pelo construtor, para poder testar.
+- Função que já pausa sozinha não precisa de IO.
+
+## runblocking-e-quando-usar-em-kotlin
+- runBlocking começa coroutines e prende a thread até elas acabarem.
+- Serve na main de um programa de terminal e em pontes raras.
+- Em aplicativo Android, na thread da tela, ele trava tudo.
+- Em teste, use runTest.
+- Dentro de função suspend, use coroutineScope.
+
+## concorrencia-estruturada-em-kotlin
+- Toda coroutine tem um pai, menos a primeira.
+- O pai só termina depois das filhas.
+- Cancelar o pai cancela as filhas.
+- Se uma filha falha, as irmãs são canceladas e o erro sobe.
+- coroutineScope aplica essas regras dentro de uma função suspend.
+
+## cancelamento-e-tempo-limite-em-kotlin
+- cancel pede para parar. A coroutine para na próxima pausa.
+- Um cálculo sem pausas precisa conferir com ensureActive.
+- O cancelamento viaja como uma CancellationException. Não a engula.
+- finally é o lugar de arrumar a casa ao ser cancelado.
+- withTimeoutOrNull devolve null quando o tempo acaba.
+
+## erros-em-coroutines-em-kotlin
+- Um try em volta do launch não pega nada.
+- O try fica dentro da coroutine, ou em volta de coroutineScope.
+- No async, a falha sobe para o pai mesmo sem await.
+- CoroutineExceptionHandler é a última rede, para registrar.
+- Trate perto de quem sabe o que mostrar.
+
+## channels-em-kotlin
+- Channel é uma fila entre coroutines.
+- send espera se a fila encheu. receive espera se está vazia.
+- Cada item vai para um só consumidor.
+- Feche o canal quando não houver mais nada a enviar.
+- Para observar valores, prefira Flow. Para repartir trabalho, channel.
+
+## supervisorscope-em-kotlin
+- Em coroutineScope, uma falha cancela as irmãs.
+- Em supervisorScope, cada filha cai sozinha.
+- O cancelamento de fora continua valendo para todas.
+- Cada launch precisa tratar o próprio erro.
+- viewModelScope já funciona assim.
+
+## mutex-e-estado-compartilhado-em-kotlin
+- Ler, mudar e gravar são três passos, e outro pode entrar no meio.
+- O defeito aparece às vezes, e quase nunca no seu computador.
+- Mutex deixa entrar um por vez, e quem espera não prende a thread.
+- Para um número, use AtomicInteger. Para estado de tela, StateFlow com update.
+- A melhor saída é não compartilhar.
+
+## limitar-trabalhos-simultaneos-em-kotlin
+- Coroutine é barata. O que ela pede, não.
+- Um Semaphore deixa passar só um número de cada vez.
+- withPermit pega a vaga e devolve no fim, até com erro.
+- Com Flow, flatMapMerge recebe o limite pronto.
+- limitedParallelism limita threads, e não pedidos em andamento.
+
+## select-em-kotlin
+- select espera várias fontes e fica com a primeira.
+- Só uma das opções é executada.
+- Quem perdeu a corrida continua rodando. Cancele.
+- Com empate, ganha a que foi escrita antes.
+- No dia a dia, um operador de Flow costuma bastar.
+
+## flow-em-kotlin
+- Uma função suspend devolve um valor. Um Flow entrega vários, com o tempo.
+- emit envia, e collect recebe.
+- Nada acontece até alguém coletar.
+- Cancelar a coroutine que coleta desliga o fluxo.
+- flowOn muda a thread de quem produz, e não a de quem recebe.
+
+## operadores-de-flow-em-kotlin
+- Um operador recebe um fluxo e devolve outro.
+- Intermediário só monta o caminho. Terminal abre a torneira.
+- Dentro de map e filter dá para chamar funções suspend.
+- debounce espera a pessoa parar de digitar.
+- distinctUntilChanged deixa passar só o que mudou.
+
+## flow-frio-e-quente-em-kotlin
+- Fluxo frio roda de novo para cada coletor.
+- Fluxo quente é um só, e todos ouvem o mesmo.
+- flow é frio. StateFlow e SharedFlow são quentes.
+- stateIn e shareIn esquentam um fluxo frio.
+- WhileSubscribed(5000) desliga cinco segundos depois do último ouvinte.
+
+## stateflow-e-sharedflow-em-kotlin
+- StateFlow sempre tem um valor, e quem chega recebe o atual.
+- Valor igual ao anterior não é emitido.
+- Mude com update, e com uma cópia nova do objeto.
+- SharedFlow anuncia eventos. Quem não estava ouvindo perdeu.
+- Mostre a versão só de leitura para fora da classe.
+
+## contrapressao-buffer-e-conflate-em-kotlin
+- Sem nada, o produtor espera o consumidor. Nenhum valor se perde.
+- buffer deixa os dois trabalharem ao mesmo tempo.
+- conflate pula os do meio e entrega o mais novo.
+- collectLatest larga o trabalho atual quando chega outro.
+- A escolha depende de poder ou não perder valores.
+
+## callbackflow-em-kotlin
+- callbackFlow liga um ouvinte de biblioteca a um Flow.
+- trySend entrega o valor de dentro do ouvinte.
+- awaitClose é obrigatório, e é onde o ouvinte é retirado.
+- O fluxo é frio: cada coletor registra um ouvinte.
+- Para uma resposta só, use suspendCancellableCoroutine.
+
+## combine-zip-e-flatmaplatest-em-kotlin
+- combine recalcula com o último valor de cada fluxo.
+- zip casa o primeiro com o primeiro, o segundo com o segundo.
+- flatMapLatest troca de fluxo e larga o anterior.
+- merge mistura fluxos do mesmo tipo, na ordem de chegada.
+- Em tela, combine é o mais usado.

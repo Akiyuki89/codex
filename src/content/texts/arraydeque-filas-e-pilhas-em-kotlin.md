@@ -121,7 +121,7 @@ Troque `removeLast` por `removeFirst` e a visita passa a ser **por níveis**: pr
 
 > [!nao] Não é para várias tarefas ao mesmo tempo
 >
-> O `ArrayDeque` não tem trava. Se uma coroutine põe e outra tira em threads diferentes, itens podem sumir. Para isso existem os channels, que são filas feitas para isso, e ainda sabem **esperar**.
+> O `ArrayDeque` não tem trava. Se uma [coroutine](/conceitos/o-que-sao-coroutines-em-kotlin) põe e outra tira em threads diferentes, itens podem sumir. Para isso existem os [channels](/conceitos/channels-em-kotlin), que são filas feitas para isso, e ainda sabem **esperar**.
 
 > [!atencao] Há dois com o mesmo nome
 >

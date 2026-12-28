@@ -2248,6 +2248,34 @@
        "validacao-de-dados-em-kotlin": "Validação de dados em Kotlin",
        "registro-de-logs-em-kotlin": "Registro de logs em Kotlin"
       }
+     },
+     {
+      "label": "Módulo VII",
+      "href": "/modulos/kotlin-7",
+      "articles": {
+       "o-que-sao-coroutines-em-kotlin": "O que são coroutines em Kotlin",
+       "coroutine-ou-thread-em-kotlin": "Coroutine ou thread em Kotlin",
+       "funcoes-suspend-em-kotlin": "Funções suspend em Kotlin",
+       "coroutinescope-e-contexto-em-kotlin": "CoroutineScope e contexto em Kotlin",
+       "launch-async-e-await-em-kotlin": "launch, async e await em Kotlin",
+       "dispatchers-em-kotlin": "Dispatchers em Kotlin",
+       "runblocking-e-quando-usar-em-kotlin": "runBlocking e quando usar em Kotlin",
+       "concorrencia-estruturada-em-kotlin": "Concorrência estruturada em Kotlin",
+       "cancelamento-e-tempo-limite-em-kotlin": "Cancelamento e tempo limite em Kotlin",
+       "erros-em-coroutines-em-kotlin": "Erros em coroutines em Kotlin",
+       "channels-em-kotlin": "Channels em Kotlin",
+       "supervisorscope-em-kotlin": "supervisorScope em Kotlin",
+       "mutex-e-estado-compartilhado-em-kotlin": "Mutex e estado compartilhado em Kotlin",
+       "limitar-trabalhos-simultaneos-em-kotlin": "Limitar trabalhos simultâneos em Kotlin",
+       "select-em-kotlin": "O select em Kotlin",
+       "flow-em-kotlin": "Flow em Kotlin",
+       "operadores-de-flow-em-kotlin": "Operadores de Flow em Kotlin",
+       "flow-frio-e-quente-em-kotlin": "Flow frio e quente em Kotlin",
+       "stateflow-e-sharedflow-em-kotlin": "StateFlow e SharedFlow em Kotlin",
+       "contrapressao-buffer-e-conflate-em-kotlin": "Contrapressão, buffer e conflate em Kotlin",
+       "callbackflow-em-kotlin": "callbackFlow em Kotlin",
+       "combine-zip-e-flatmaplatest-em-kotlin": "combine, zip e flatMapLatest em Kotlin"
+      }
      }
     ]
    },

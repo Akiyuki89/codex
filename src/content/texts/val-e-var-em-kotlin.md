@@ -49,7 +49,7 @@ Main.kt:3:5: error: 'val' cannot be reassigned.
 
 Quando você lê `val`, pode parar de se preocupar. Aquele nome vale a mesma coisa até o fim. Com `var`, é preciso procurar **todos os lugares** que mexem nele para saber quanto vale na linha 80.
 
-Isso fica sério quando há várias tarefas ao mesmo tempo. Dois pedaços do aplicativo mudando a mesma `var` podem perder uma contagem, assunto de estado compartilhado.
+Isso fica sério quando há várias tarefas ao mesmo tempo. Dois pedaços do aplicativo mudando a mesma `var` podem perder uma contagem, assunto de [estado compartilhado](/conceitos/mutex-e-estado-compartilhado-em-kotlin).
 
 | Situação | Use |
 | --- | --- |
