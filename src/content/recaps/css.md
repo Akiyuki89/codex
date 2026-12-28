@@ -462,3 +462,51 @@
 - `content-visibility: auto` pula o desenho do que está fora da tela.
 - Reserve a altura com `contain-intrinsic-size`, para a barra de rolagem não pular.
 - Meça antes de otimizar. CSS demais e fontes pesam mais que seletores lentos.
+
+## muitos-temas-em-css
+- O projeto veste o painel de uma estufa com dois temas, duas marcas e contraste reforçado.
+- Cinco perigos guiam o desenho: briga de seletores, tema repetido, peça presa à página, movimento que incomoda e lista pesada.
+- As regras de quem pode usar o quê são conferidas por um programa.
+- Na medição final, trocar o tema de três mil vasos caiu de mais de 8 segundos para cerca de um quarto de segundo.
+
+## muitos-temas-em-css-arquitetura
+- O CSS não tem funções nem imports de código, mas tem quem pode conhecer quem.
+- A ordem das camadas vale mais que a força do seletor.
+- Componente usa decisão, decisão usa tinta, e ninguém pula um degrau.
+- Um conferente de quarenta linhas transforma o combinado em teste.
+
+## muitos-temas-em-css-cores
+- A paleta diz quais tintas existem, e os temas dizem para que cada uma serve.
+- A função light-dark guarda as duas versões na mesma linha.
+- Trocar de marca muda dois ou três valores, e todas as peças acompanham.
+- O contraste reforçado é mais um conjunto de decisões, e não outro desenho.
+
+## muitos-temas-em-css-espaco
+- As peças de leiaute só arrumam, e não têm cor nem borda.
+- A grade cria quantas colunas couberem, sem perguntar o tamanho da tela.
+- O vaso muda de forma conforme o espaço que recebeu.
+- Um elemento não pode responder à pergunta feita sobre ele mesmo.
+
+## muitos-temas-em-css-componentes
+- Uma peça aceita regulagens com o próprio nome, e só elas.
+- O estado vem de atributos do HTML, que o leitor de tela também entende.
+- A peça não define onde fica nem quanto espaço há em volta.
+- O campo muda sozinho quando o que está dentro dele está errado.
+
+## muitos-temas-em-css-movimento
+- Transform e opacity se movem sem recalcular a posição dos vizinhos.
+- As durações são decisões, então um lugar só desliga todo o movimento.
+- A janela entra e sai com transição, usando apenas CSS.
+- O movimento explica uma mudança, e não enfeita a espera.
+
+## muitos-temas-em-css-desempenho
+- O navegador conta quanto tempo gastou com estilo e com posição, e é isso que comparamos.
+- Organizar em camadas deixou a troca de tema rápida e a abertura mais lenta.
+- Pular o que está fora da vista resolveu os dois casos.
+- O lugar em que se escreve content-visibility também muda o resultado.
+
+## muitos-temas-em-css-testes-e-entrega
+- CSS também se testa: o navegador diz que valor cada elemento recebeu.
+- Os testes conferem a promessa do sistema, e não o pixel exato.
+- Os arquivos separados viram um só, com as camadas preservadas.
+- Um teste prova que o arquivo juntado pinta igual aos separados.

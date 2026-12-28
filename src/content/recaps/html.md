@@ -315,3 +315,51 @@
 - O navegador corrige erros em silêncio. O validador do W3C os mostra.
 - Os erros mais comuns são tag sem fechar, `id` repetido e elemento no lugar errado.
 - Antes de publicar, confira título, idioma, viewport, `alt`, rótulos e teclado.
+
+## portal-de-noticias-em-html
+- O portal tem capa, notícia, busca e comentários, e tudo funciona sem JavaScript.
+- Cinco perigos guiam o desenho: página muda, peso das fotos, tela que pula, formulário que perde texto e código no comentário.
+- O HTML fica em arquivos próprios, com lacunas que o servidor preenche.
+- Na medição final, a capa foi de 32 segundos para pouco mais de 1 segundo numa rede ruim.
+
+## portal-de-noticias-em-html-arquitetura
+- O princípio vale para HTML: o de dentro não conhece o de fora.
+- O conteúdo não sabe que existe HTML, e o HTML não depende de estilo nem de script.
+- Um preenchedor de sessenta linhas junta dados e moldes.
+- Todo texto é escapado por padrão, e a exceção fica visível no molde.
+
+## portal-de-noticias-em-html-estrutura
+- Os marcos da página formam um mapa, e o leitor de tela pula de um para outro.
+- Os títulos formam um sumário, sem saltar níveis.
+- O primeiro Tab da página oferece pular o menu.
+- O link fica no título do cartão, e não no cartão inteiro.
+
+## portal-de-noticias-em-html-noticia
+- Cada tipo de bloco do texto tem uma etiqueta que diz o que ele é.
+- A tabela liga cada valor ao nome da linha e da coluna.
+- O botão de compartilhar abre e fecha uma janela sem nenhum script.
+- Os dados estruturados contam ao buscador quem escreveu, quando e sobre o quê.
+
+## portal-de-noticias-em-html-imagens
+- O navegador escolhe o arquivo sozinho, conforme a tela e os formatos que conhece.
+- Largura e altura no HTML reservam o espaço antes de a foto chegar.
+- A foto principal tem prioridade alta, e as outras esperam a rolagem.
+- O programa que gera as versões roda uma vez, antes de publicar.
+
+## portal-de-noticias-em-html-comentarios
+- Todo campo tem um rótulo visível, que também aumenta a área de toque.
+- Quando algo falha, a página volta preenchida, com o foco no resumo dos erros.
+- O erro fica ligado ao campo, e o leitor de tela lê os dois juntos.
+- Depois de publicar, o servidor redireciona, e recarregar a página não envia de novo.
+
+## portal-de-noticias-em-html-sem-javascript
+- O básico é feito com link, formulário e popover, que o navegador já sabe usar.
+- O script só acrescenta, e nada quebra quando ele não chega.
+- O servidor entrega a página pronta, e o texto aparece antes de qualquer arquivo extra.
+- Uma política de segurança diz ao navegador para não executar o que não é nosso.
+
+## portal-de-noticias-em-html-desempenho-e-entrega
+- A mesma capa foi medida nas duas versões, com rede e processador lentos de propósito.
+- O peso caiu de 8,3 MB para 174 KB, quase tudo por causa das fotos.
+- Os testes navegam sem JavaScript, sem mouse e com um comentário malicioso.
+- O verificador automático acha parte das falhas, e o resto exige uma pessoa usando a página.

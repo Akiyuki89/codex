@@ -652,6 +652,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "portal-de-noticias-em-html",
+            "portal-de-noticias-em-html-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "portal-de-noticias-em-html-estrutura",
+            "portal-de-noticias-em-html-noticia",
+            "portal-de-noticias-em-html-imagens",
+            "portal-de-noticias-em-html-comentarios",
+            "portal-de-noticias-em-html-sem-javascript",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "portal-de-noticias-em-html-desempenho-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   css: [
     {
@@ -870,6 +898,34 @@ export const curriculum = {
             "css-no-devtools",
             "compatibilidade-no-css",
             "desempenho-de-renderizacao",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "muitos-temas-em-css",
+            "muitos-temas-em-css-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "muitos-temas-em-css-cores",
+            "muitos-temas-em-css-espaco",
+            "muitos-temas-em-css-componentes",
+            "muitos-temas-em-css-movimento",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "muitos-temas-em-css-desempenho",
+            "muitos-temas-em-css-testes-e-entrega",
           ],
         },
       ],

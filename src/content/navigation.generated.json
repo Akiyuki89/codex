@@ -487,6 +487,20 @@
        "seo-e-open-graph": "SEO e Open Graph",
        "validador-de-html": "Validação do código e boas práticas"
       }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/html-12",
+      "articles": {
+       "portal-de-noticias-em-html": "Portal de notícias para todo mundo: o desafio",
+       "portal-de-noticias-em-html-arquitetura": "Portal: arquitetura limpa com HTML",
+       "portal-de-noticias-em-html-estrutura": "Portal: um mapa para quem não vê a tela",
+       "portal-de-noticias-em-html-noticia": "Portal: a página da notícia",
+       "portal-de-noticias-em-html-imagens": "Portal: a foto do tamanho da tela",
+       "portal-de-noticias-em-html-comentarios": "Portal: um formulário que não faz raiva",
+       "portal-de-noticias-em-html-sem-javascript": "Portal: o JavaScript que pode faltar",
+       "portal-de-noticias-em-html-desempenho-e-entrega": "Portal: desempenho, testes e entrega"
+      }
      }
     ]
    },
@@ -620,6 +634,20 @@
        "css-no-devtools": "CSS no DevTools",
        "compatibilidade-no-css": "Compatibilidade: Baseline e @supports",
        "desempenho-de-renderizacao": "Desempenho de renderização: content-visibility"
+      }
+     },
+     {
+      "label": "Módulo VIII",
+      "href": "/modulos/css-8",
+      "articles": {
+       "muitos-temas-em-css": "Um design, muitos temas: o desafio",
+       "muitos-temas-em-css-arquitetura": "Estufa: arquitetura em camadas",
+       "muitos-temas-em-css-cores": "Estufa: tintas, decisões e temas",
+       "muitos-temas-em-css-espaco": "Estufa: peças que olham para o próprio espaço",
+       "muitos-temas-em-css-componentes": "Estufa: componentes com botões de regulagem",
+       "muitos-temas-em-css-movimento": "Estufa: movimento que não cansa",
+       "muitos-temas-em-css-desempenho": "Estufa: quanto custa pintar três mil vasos",
+       "muitos-temas-em-css-testes-e-entrega": "Estufa: testes e entrega"
       }
      }
     ]
