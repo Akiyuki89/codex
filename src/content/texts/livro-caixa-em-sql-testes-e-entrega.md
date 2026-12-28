@@ -57,6 +57,10 @@ barra 'o caixa não escolhe a data' 'permission denied' -c 'SET ROLE caixa' \
 sql -c "UPDATE movimentos SET dia = date_trunc('month', CURRENT_DATE) - INTERVAL '1 day' WHERE operacao_id = 1"
 sql -v ate="$(date +%Y-%m-01)" -f operacoes/fechar-mes.sql >/dev/null
 igual 'o fechamento guarda o saldo do fim do mês passado' '100000' 'SELECT saldo FROM fechamentos WHERE conta_id = 1001'
+sql -c 'UPDATE fechamentos SET saldo = saldo + 1 WHERE conta_id = 1001' # um centavo inventado na foto
+barra 'um centavo sobrando cancela o fechamento seguinte' 'division by zero' \
+  -v ate="$(sql -c "SELECT (date_trunc('month', CURRENT_DATE) + INTERVAL '1 month')::date")" -f operacoes/fechar-mes.sql
+sql -c 'UPDATE fechamentos SET saldo = saldo - 1 WHERE conta_id = 1001'
 enviar 1001 1002 25000 0 pix-3
 confere 'o extrato do mês parte da foto e termina no saldo da conta' '750.00' \
   "$(sql -v conta=1001 -v desde="$(date +%Y-%m-01)" -v ate=2999-01-01 -f operacoes/extrato.sql | tail -1 | cut -d'|' -f5)"
@@ -87,6 +91,7 @@ ok     ninguém estorna duas vezes
 ok     o caixa não apaga o livro
 ok     o caixa não escolhe a data
 ok     o fechamento guarda o saldo do fim do mês passado
+ok     um centavo sobrando cancela o fechamento seguinte
 ok     o extrato do mês parte da foto e termina no saldo da conta
 ok     nenhum abraço mortal em dois mil envios cruzados
 ok     nada some, ninguém deve, livro e contas concordam
