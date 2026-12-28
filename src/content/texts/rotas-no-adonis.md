@@ -98,7 +98,7 @@ O Adonis olha para o valor e escolhe o tipo da resposta. Os detalhes estão em [
 node ace list:routes
 ```
 
-```text Saída
+```text Saída (parte)
 METHOD ROUTE .................................................................... HANDLER MIDDLEWARE
 GET    /quartos ................................................................. closure
 POST   /quartos ................................................................. closure

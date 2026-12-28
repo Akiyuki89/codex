@@ -211,7 +211,7 @@ curl -X DELETE $API/reservas/1 -H "authorization: Bearer $CAIO" \
   -o /dev/null -w '%{http_code}'
 ```
 
-```text Bia reserva, Caio não consegue, sobra o Ipê, e Caio não cancela o da Bia
+```text Bia reserva, Caio não consegue, sobra o Ipê, e Caio não cancela a da Bia
 {"userId":1,"quartoId":1,"entrada":"2030-05-10","saida":"2030-05-12","totalCentavos":48000,"createdAt":"2026-12-28T01:18:54.753+00:00","id":1} 201
 409
 [{"id":2,"nome":"Ipê","diariaCentavos":38000}]

@@ -62,7 +62,7 @@ O `LOG_LEVEL` do `.env` é o piso. Com `info`, o que é `debug` nem aparece. Par
 curl http://localhost:3333/quartos/99
 ```
 
-```json Uma linha por fato
+```json Uma linha por fato (aqui, a segunda)
 {"level":40,"time":1798410022357,"pid":423963,"hostname":"pousada","request_id":"vq8k…","quarto":"99","msg":"quarto não existe"}
 ```
 

@@ -1,6 +1,6 @@
 > [!definicao]
 >
-> **Reduzir dimensões** é trocar muitas colunas por poucas, perdendo o mínimo. O **PCA** (análise de componentes principais) cria **colunas novas**, cada uma uma mistura das antigas, começando pela que guarda **mais espalhamento**.
+> **Reduzir dimensões** é trocar muitas colunas por poucas, perdendo o mínimo. O **PCA** (análise de componentes principais) cria **colunas novas**. Cada uma é uma mistura das antigas, começando pela que guarda **mais espalhamento**.
 
 > [!analogia] O saco a vácuo
 >

@@ -153,9 +153,7 @@ O editor risca o nome antigo, e quem usa sabe para onde ir. O código de quem n�
 
 > [!nao] Repetir o código em português
 >
-> `i++
->
-> soma 1 em i` não ajuda ninguém. E, quando o código mudar, o comentário vai mentir.
+> `i++ // soma 1 em i` não ajuda ninguém. E, quando o código mudar, o comentário vai mentir.
 
 > [!atencao] Só o que tem letra maiúscula vai para o manual
 >

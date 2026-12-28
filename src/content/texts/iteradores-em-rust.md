@@ -134,6 +134,6 @@ O `_` quer dizer “descubra você”.
 >
 > Para **fazer** algo com cada item, `for` é claro. Para **transformar** uma lista em outra ou em um número, a corrente de [adaptadores](/conceitos/adaptadores-de-iteradores) diz mais com menos.
 
-> [!atencao] Os asteriscos em **n
+> [!atencao] Os dois asteriscos do `find`
 >
 > `iter()` entrega `&i32`, e o `find` empresta de novo: `&&i32`. Daí os dois asteriscos. Para fugir deles, escreva o molde no parâmetro, `|&&n| n > 8`, ou use `.iter().copied()` com números.

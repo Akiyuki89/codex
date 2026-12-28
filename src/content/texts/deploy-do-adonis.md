@@ -91,7 +91,7 @@ A primeira parte é a cozinha. A última recebe só a marmita. Ponha `node_modul
 Quase sempre há um Nginx ou um balanceador na frente, que cuida do https. Dois ajustes em `config/app.ts`:
 
 - `trustProxy`: diga o endereço do proxy, para o [IP do visitante](/conceitos/request-do-adonis) ser o certo.
-- `keepAliveTimeout: 55000`: o Node fecha uma conexão parada em 5 segundos. O proxy a reutiliza depois disso e leva um **502** que aparece às vezes, sem explicação. O seu tempo deve ser maior que o dele.
+- `keepAliveTimeout: 65000`: o Node fecha uma conexão parada em 5 segundos. O proxy a reutiliza depois disso e leva um **502** que aparece às vezes, sem explicação. O seu tempo deve ser maior que o dele, e o do Nginx é de 60 segundos por padrão.
 
 ## Atualizar sem cair
 

@@ -71,7 +71,7 @@ oat_Mg.TjA2O…
 {"errors":[{"message":"Unauthorized access"}]}
 ```
 
-A chave da planilha lê e não apaga. Um código inventado não entra. O começo `oat_` existe para programas que procuram segredos vazados: se alguém publicar a chave no GitHub, ela é reconhecida.
+A chave da planilha lê e não apaga. Um código inventado não entra. O começo `oat_` existe para programas que procuram segredos vazados: se alguém publicar a chave no GitHub, fica fácil reconhecê-la.
 
 ## O que fica no banco
 

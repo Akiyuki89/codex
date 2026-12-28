@@ -146,9 +146,7 @@ Está tudo num arquivo pronto em [integração contínua](/conceitos/ci-para-pro
 
 > [!nao] Calar sem explicar
 >
-> O comentário `//nolint` sem motivo vira paisagem. Escreva qual linter e por quê: `//nolint:gosec
->
-> nome do arquivo é fixo`.
+> O comentário `//nolint` sem motivo vira paisagem. Escreva qual linter e por quê: `//nolint:gosec // nome do arquivo é fixo`.
 
 > [!atencao] Fixe a versão das ferramentas
 >

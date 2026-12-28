@@ -70,11 +70,17 @@ curl http://localhost:3000/tortas
 Os três têm a mesma cara. O endereço do banco sumiu da resposta, mas não se perdeu. No diário:
 
 ```json
+{
   "level": 50,
   "reqId": "req-1",
-    "message": "conexão com 10.0.0.12:5432 recusada",
+  "err": {
+    "message": "conexão com 10.0.0.12:5432 recusada"
+  },
   "msg": "falha inesperada"
+}
 ```
+
+(Só os campos que interessam aqui. O original vem numa linha só e traz também o horário e a pilha do erro.)
 
 A pessoa informa o `pedido`, e você acha a linha exata pelo `reqId`. É a ponte entre a tela e o diário.
 

@@ -58,4 +58,4 @@ const PARA_HTTP: Partial<Record<grpc.status, number>> = {
 
 > [!nao] Regra de negócio no gateway
 >
-> Ele traduz, junta e protege. Se começar a **decidir**, vira um monolito na porta.
+> Ele traduz, junta e protege. Se começar a **decidir**, vira um monólito na porta.
