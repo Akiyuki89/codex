@@ -24,7 +24,7 @@ VStack(alignment: .leading) {
 }
 ```
 
-- `.font(.title2)` usa um **estilo**, e não um tamanho fixo. A letra cresce se a pessoa aumentou o texto no aparelho.
+- `.font(.title2)` usa um **estilo**, e não um tamanho fixo. A letra cresce se a pessoa [aumentou o texto](/conceitos/dynamic-type-e-contraste-em-swift) no aparelho.
 - Um texto escrito direto no código aceita Markdown: o `**` vira negrito.
 - `monospacedDigit` dá a mesma largura a todos os números. Sem ele, um contador treme ao mudar.
 
@@ -109,4 +109,4 @@ A segunda forma aceita **qualquer view** no `label`. O `role` diz a **função**
 
 > [!atencao] Texto de variável não é traduzido
 >
-> `Text("Regar")` procura a tradução. `Text(nome)`, com uma `String` sua, mostra o texto **como está**, e nem o `**` vira negrito. É o certo para dados. Se o conteúdo é da interface, veja String Catalogs.
+> `Text("Regar")` procura a tradução. `Text(nome)`, com uma `String` sua, mostra o texto **como está**, e nem o `**` vira negrito. É o certo para dados. Se o conteúdo é da interface, veja [String Catalogs](/conceitos/traducao-com-string-catalogs-em-swift).

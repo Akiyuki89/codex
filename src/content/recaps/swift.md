@@ -1474,3 +1474,241 @@
 - Ponha uma porta na frente do código velho, e troque o que há atrás dela.
 - Rode o velho e o novo lado a lado e compare antes de trocar.
 - Cada passo vai para a loja. Se der errado, volta com uma chave.
+
+## os-8-milissegundos-de-cada-quadro-em-swift
+- Numa tela de 120 por segundo, cada quadro tem 8,3 ms. Na de 60, 16,7 ms.
+- Quadro atrasado espera a próxima vez da tela. Atrasar 1 ms custa um intervalo inteiro.
+- Engasgo é movimento que tropeça. Travamento é toque sem resposta.
+- A Apple sugere menos de 5 ms por quadro na thread principal.
+- O Xcode mede o engasgo em milissegundos de atraso por segundo de movimento.
+
+## medir-em-aparelho-antigo-e-em-modo-release-em-swift
+- Meça a versão Release: é a que a pessoa instala.
+- O simulador usa o processador do Mac, e o número dele não serve.
+- Escolha o aparelho mais antigo que o seu aplicativo aceita.
+- Uma medida só é sorte. Repita, e olhe a mediana e os piores casos.
+- Aparelho quente ou no modo de pouca energia trabalha mais devagar.
+
+## instruments-em-swift
+- Instruments grava o aplicativo rodando e mostra tudo numa linha do tempo.
+- Cada instrumento responde a uma pergunta. Comece pela pergunta.
+- Thread principal ocupada pede menos trabalho; presa pede achar quem a prende.
+- Selecione o trecho ruim antes de ler as tabelas.
+- Grave antes e depois, no mesmo documento, e compare.
+
+## time-profiler-e-allocations-em-swift
+- O Time Profiler tira fotos do programa e conta quem aparece nelas.
+- Peso total inclui as funções chamadas; peso próprio é só dela.
+- Ele não sabe quantas vezes uma função foi chamada.
+- O Allocations mostra a memória pedida e quem a pediu.
+- Marque gerações para ver o que sobrou de cada ida e volta.
+
+## instrumento-do-swiftui
+- O modelo SwiftUI do Instruments mostra cada atualização de view.
+- Body acima de 0,5 ms sai em laranja; acima de 1 ms, em vermelho.
+- Há dois defeitos diferentes: o body demorado e o body repetido demais.
+- O gráfico de causa e efeito diz qual mudança provocou a atualização.
+- Dentro do body, só leia o que já está pronto.
+
+## os-signpost-e-trechos-proprios-em-swift
+- Um signpost marca no tempo onde um trecho seu começou e acabou.
+- O Instruments mostra cada trecho com o nome que você deu.
+- Trechos que correm juntos precisam de identificadores diferentes.
+- Feche o trecho em toda saída, inclusive quando há erro.
+- O mesmo nome serve depois em testes de performance.
+
+## views-redesenhadas-a-toa-em-swift
+- O SwiftUI refaz a view quando muda algo que o body dela leu.
+- Ler uma coleção inteira para saber de um item liga a linha a todos os itens.
+- Entregue à linha o valor pronto, e não o objeto de onde tirar o valor.
+- O que muda depressa fica numa view pequena, só dele.
+- Avise só quando a mudança importa, e não a cada ponto da rolagem.
+
+## listas-longas-e-lazyvstack-em-swift
+- VStack monta todas as linhas de uma vez; List e LazyVStack, só as que vão aparecer.
+- List reaproveita linhas; é a primeira escolha para muitas linhas parecidas.
+- Id novo a cada desenho faz a lista jogar tudo fora.
+- Ordenar e agrupar acontece quando os dados mudam, e não no body.
+- Peça a próxima página antes do fim, e uma de cada vez.
+
+## imagens-no-tamanho-certo-em-swift
+- Aberta, uma foto gasta 4 bytes por ponto, seja qual for o arquivo.
+- O tamanho certo é o da moldura em pontos vezes a escala da tela.
+- Diminua ao abrir, com ImageIO, e nunca abra inteira para depois reduzir.
+- Faça isso fora da thread principal e guarde o resultado.
+- resizable e frame mudam o desenho, e não a memória.
+
+## trabalho-pesado-fora-da-thread-principal-em-swift
+- A thread principal cuida dos toques e da tela. Ocupada, ela congela tudo.
+- Task sozinha não muda de thread; quem muda é a função marcada com @concurrent.
+- Passe valores para lá e traga valores de volta.
+- Trabalho longo avisa o progresso e pergunta se foi cancelado.
+- Trabalho de poucos microssegundos fica onde está.
+
+## tempo-de-abertura-em-swift
+- A abertura vai do toque no ícone ao primeiro quadro seu na tela.
+- Abertura fria carrega tudo do disco; retomada só acorda quem já estava vivo.
+- Antes da primeira tela, faça só o que ela mostra.
+- Mostre os dados de ontem e atualize depois.
+- Se demorar demais, o iOS encerra o aplicativo.
+
+## vazamentos-de-memoria-em-swift
+- Vazou o objeto que não serve mais e continua na memória.
+- O sinal mais barato é um deinit que nunca aparece.
+- O grafo de memória do Xcode mostra as setas de quem segura quem.
+- Uma Task com laço infinito segura tudo o que ela usa.
+- Um teste com referência weak impede o vazamento de voltar.
+
+## struct-classe-e-custo-de-copia-em-swift
+- Copiar uma struct de números é copiar bytes: quase nada.
+- Cada texto, lista ou objeto dentro dela soma uma contagem de referência por cópia.
+- Criar objeto pede memória ao sistema; criar struct, quase nunca.
+- Structs em sequência na memória são lidas mais depressa que objetos espalhados.
+- Para mover muito, mova as posições, e não as fichas.
+
+## despacho-estatico-e-dinamico-em-swift
+- No despacho estático, o compilador já sabe qual função chamar.
+- No dinâmico, o programa consulta uma tabela enquanto roda.
+- O maior ganho do estático é poder copiar a função para dentro de quem chama.
+- Structs, generics e final class dão o estático; herança e any, o dinâmico.
+- Só importa em laços muito quentes. No resto, escolha o código mais claro.
+
+## consultas-lentas-no-swiftdata
+- Sem índice, o banco lê a tabela inteira para achar dez linhas.
+- Quem conta com fetch e count traz tudo para jogar fora.
+- Ler a relação dentro de um laço faz uma consulta por volta.
+- Traga só as linhas e os campos que a tela mostra.
+- Peça para ver o SQL antes de mudar qualquer coisa.
+
+## bateria-e-rede-em-swift
+- Rede, localização, tela e processador são os grandes gastadores.
+- Dez pedidos juntos gastam menos que dez pedidos espalhados.
+- O que não tem pressa espera o Wi-Fi e a tomada.
+- Respeite o modo de pouca energia e o modo de poucos dados.
+- Meça com o Power Profiler, sempre no mesmo aparelho.
+
+## tamanho-do-aplicativo-em-swift
+- Há dois tamanhos: o que se baixa e o que fica instalado.
+- O arquivo que você envia não é o que a pessoa recebe.
+- Fotos, vídeos e sons pesam muito mais que código.
+- O relatório de afinamento do Xcode mostra o tamanho por aparelho.
+- O que poucos usam pode ser baixado depois, com Background Assets.
+
+## testes-de-performance-com-xctest-em-swift
+- O bloco measure roda dez vezes e guarda a média e a variação.
+- A linha de base é o número combinado; piorou além da folga, o teste falha.
+- Tempo, memória, disco, abertura e engasgos têm uma métrica cada.
+- Prepare os dados fora do trecho medido.
+- Rode em Release, no mesmo aparelho, sem cobertura de código.
+
+## metrickit-e-xcode-organizer
+- O Organizer mostra, no Xcode, os números de quem usa a versão da loja.
+- O MetricKit entrega os números ao seu código, uma vez por dia.
+- Diagnósticos de queda e travamento chegam logo depois do problema.
+- Olhe a mediana e os 10% piores, versão contra versão.
+- No iOS 27, MetricManager substituiu o MXMetricManager.
+
+## orcamento-de-performance-no-iphone-em-swift
+- Orçamento é um limite escrito, com dono e com consequência.
+- Escolha poucas medidas, todas que a pessoa sente.
+- O limite vale num aparelho e numa situação definidos.
+- Uma máquina confere a cada mudança; ninguém precisa lembrar.
+- Estourou: corta-se algo, ou muda-se o limite em voz alta.
+
+## tempo-de-compilacao-em-swift
+- Meça antes, com o resumo de tempos do Xcode.
+- A compilação que importa no dia a dia é a segunda, depois de uma mudança pequena.
+- Uma expressão com muitos números e sinais pode custar segundos.
+- Escrever o tipo e quebrar a conta em partes resolve quase sempre.
+- Módulos ajudam muito em Release e podem atrasar a compilação do zero.
+
+## app-transport-security-em-swift
+- O iOS bloqueia endereços http e aceita só https bem configurado.
+- A regra vale para o URLSession e para o que usa ele por baixo.
+- O primeiro conserto é no servidor, e não no aplicativo.
+- Exceção, só para um domínio, e nunca para todos.
+- Várias exceções pedem justificativa na hora de enviar à loja.
+
+## dados-sensiveis-no-aparelho-em-swift
+- O dado mais seguro é o que você não guardou.
+- Segredos na Keychain, arquivos com proteção completa, preferências no UserDefaults.
+- A proteção de arquivo amarra a leitura ao aparelho desbloqueado.
+- Logs, área de transferência, foto do seletor e backup são frestas comuns.
+- Um tipo que se recusa a ser impresso evita vazamento por descuido.
+
+## cryptokit-em-swift
+- Um hash é a impressão digital de um dado, sem volta.
+- AES.GCM cifra e, ao abrir, acusa se alguém mexeu.
+- HMAC e assinatura provam quem escreveu.
+- A chave vai na Keychain, nunca no código.
+- Para senhas de pessoas, hash comum não serve.
+
+## certificate-pinning-em-swift
+- O iOS já confere certificados; o pinning só aperta mais.
+- A Apple diz que, na maioria dos casos, ele deve ser evitado.
+- Fixe a chave pública, nunca o arquivo do certificado.
+- Tenha sempre uma chave reserva já fixada.
+- O caminho atual é declarar no Info.plist, sem código.
+
+## chaves-que-nao-podem-ir-no-aplicativo-em-swift
+- O que vai no aplicativo está na mão de quem o instalou.
+- xcconfig, Info.plist e texto embaralhado não escondem nada.
+- O segredo fica no seu servidor, que faz o pedido no lugar do aplicativo.
+- Algumas chaves são feitas para serem públicas, com limites do outro lado.
+- Vazou? Troque a chave; apagar o código não resolve.
+
+## app-attest-em-swift
+- O aplicativo não pode atestar a si mesmo; quem confere é o servidor.
+- A chave nasce no Secure Enclave e a Apple confirma de quem ela é.
+- Depois disso, cada pedido importante vai assinado.
+- O desafio de uso único e o contador impedem a repetição.
+- Prepare um caminho para os aparelhos em que o serviço não existe.
+
+## manifesto-de-privacidade-em-swift
+- O arquivo se chama PrivacyInfo.xcprivacy e vai dentro do aplicativo.
+- Ele responde a quatro perguntas, sobre rastreio, domínios, dados e APIs.
+- Algumas funções comuns, como UserDefaults, exigem um motivo da lista.
+- Bibliotecas de terceiros trazem o seu próprio manifesto.
+- Sem o motivo declarado, a loja não aceita o envio.
+
+## autorizacao-de-rastreamento-em-swift
+- Rastrear é juntar dados do seu aplicativo com dados de outras empresas, para publicidade.
+- Medir o uso só para você não é rastrear.
+- Quem rastreia precisa pedir, e a resposta vale para tudo.
+- O pedido só aparece com o aplicativo ativo, e uma vez.
+- Não vale dar prêmio nem travar tela para conseguir o sim.
+
+## acessibilidade-e-voiceover-em-swift
+- O VoiceOver lê em voz alta o que está na tela, um elemento por vez.
+- Rótulo diz o que é, valor diz como está, dica diz o que acontece.
+- Junte num elemento só o que se lê junto.
+- Todo gesto escondido precisa de um caminho alternativo.
+- Feche os olhos e use o seu aplicativo por cinco minutos.
+
+## dynamic-type-e-contraste-em-swift
+- A pessoa escolhe o tamanho da letra nos Ajustes, e o aplicativo obedece.
+- Use os estilos do sistema, como body e title, e não tamanhos fixos.
+- Quando a linha não cabe deitada, ponha em pé.
+- Texto comum pede contraste de 4,5 para 1.
+- Cor sozinha não informa nada; junte uma forma ou uma palavra.
+
+## reduzir-movimento-em-swift
+- Zoom, giro e camadas em velocidades diferentes causam enjoo real.
+- A pessoa liga Reduzir Movimento, e o aplicativo lê esse ajuste.
+- Troque o deslizar por um esmaecer, em vez de tirar tudo.
+- Movimento que não para precisa de um botão de parar.
+- Concentre a decisão em um lugar só.
+
+## traducao-com-string-catalogs-em-swift
+- O Xcode acha as frases do código e as reúne no catálogo.
+- Traduza a frase inteira, nunca pedaços colados.
+- Plural é regra de cada língua, e não um s no fim.
+- Data, número e moeda se formatam pela região, e não por tradução.
+- Teste com a língua falsa que dobra o tamanho do texto.
+
+## auditoria-de-acessibilidade-em-swift
+- Uma linha no teste de tela audita a tela atual.
+- Ela acha contraste baixo, texto cortado, alvo pequeno e botão sem nome.
+- Ela não sabe se o nome faz sentido.
+- Exceção tem motivo escrito e prazo.
+- A loja mostra o que o seu aplicativo atende, tarefa por tarefa.

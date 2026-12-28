@@ -118,4 +118,4 @@ Funciona. E quem abre o arquivo amanhã vai procurar no código o que é `~=~`, 
 
 > [!atencao] O compilador paga a conta
 >
-> Cada versão nova do `+` é mais uma possibilidade a testar em **toda** soma do projeto. Projetos com muitas versões próprias, e expressões longas, são o caminho mais curto para o `unable to type-check this expression in reasonable time`. Veja tempo de compilação.
+> Cada versão nova do `+` é mais uma possibilidade a testar em **toda** soma do projeto. Projetos com muitas versões próprias, e expressões longas, são o caminho mais curto para o `unable to type-check this expression in reasonable time`. Veja [tempo de compilação](/conceitos/tempo-de-compilacao-em-swift).

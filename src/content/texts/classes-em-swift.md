@@ -132,7 +132,7 @@ Você nunca chama o `deinit`. Ele serve para soltar o que o objeto segurava, com
 
 > [!sim] Escreva final
 >
-> `final class` diz que ninguém vai herdar dela. É o caso de quase todas. O código fica mais simples de entender, e o compilador pode chamar os métodos direto.
+> `final class` diz que ninguém vai herdar dela. É o caso de quase todas. O código fica mais simples de entender, e o compilador pode [chamar os métodos direto](/conceitos/despacho-estatico-e-dinamico-em-swift).
 
 > [!nao] Não use classe só para poder mudar
 >

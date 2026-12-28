@@ -161,4 +161,4 @@ Num enum, a ordem é a dos casos no código. Numa struct, você escreve **só o 
 
 > [!atencao] O hash muda a cada execução
 >
-> `"Salsa".hashValue` dá um número hoje e outro na próxima vez que o programa abrir. É proteção contra ataque, e não defeito. Nunca salve esse número em arquivo nem o envie a um servidor. Para uma impressão digital que não muda, existe o CryptoKit.
+> `"Salsa".hashValue` dá um número hoje e outro na próxima vez que o programa abrir. É proteção contra ataque, e não defeito. Nunca salve esse número em arquivo nem o envie a um servidor. Para uma impressão digital que não muda, existe o [CryptoKit](/conceitos/cryptokit-em-swift).

@@ -124,7 +124,7 @@ Existe **uma** `Horta`, e todas as telas veem a mesma. As plantas são valores: 
 
 > [!nao] Não decida por velocidade
 >
-> “Struct é rápida, classe é lenta” é meia verdade. Uma struct com vinte campos de texto custa mais para copiar do que um endereço. Escolha pelo **significado** e, se houver lentidão, meça.
+> “Struct é rápida, classe é lenta” é meia verdade. Uma struct com vinte campos de texto custa mais para copiar do que um endereço. Escolha pelo **significado** e, se houver lentidão, [meça](/conceitos/struct-classe-e-custo-de-copia-em-swift).
 
 > [!atencao] Struct com classe dentro
 >

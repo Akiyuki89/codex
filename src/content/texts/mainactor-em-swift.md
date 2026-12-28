@@ -130,11 +130,11 @@ Prefira **marcar a função** que mexe na tela. Assim, ninguém a chama do lugar
 
 ## O aplicativo congelado
 
-O `MainActor` também atende **um por vez**. Se o seu código ocupa a vez por meio segundo, nenhum toque é ouvido nesse meio segundo. Um `await` de rede não ocupa: ele espera do lado de fora. O que ocupa é **conta**: decodificar uma foto grande, ordenar cinquenta mil itens, ler um JSON enorme. O orçamento de cada quadro está em Os 8 milissegundos.
+O `MainActor` também atende **um por vez**. Se o seu código ocupa a vez por meio segundo, nenhum toque é ouvido nesse meio segundo. Um `await` de rede não ocupa: ele espera do lado de fora. O que ocupa é **conta**: decodificar uma foto grande, ordenar cinquenta mil itens, ler um JSON enorme. O orçamento de cada quadro está em [Os 8 milissegundos](/conceitos/os-8-milissegundos-de-cada-quadro-em-swift).
 
 > [!sim] Meça antes de mandar embora
 >
-> Ler um JSON pequeno leva menos tempo do que o vaivém entre threads. Comece tudo no `MainActor` e tire de lá o que o Instruments apontar.
+> Ler um JSON pequeno leva menos tempo do que o vaivém entre threads. Comece tudo no `MainActor` e tire de lá o que o [Instruments](/conceitos/instruments-em-swift) apontar.
 
 > [!nao] Não ache que Task { } foi para o fundo
 >

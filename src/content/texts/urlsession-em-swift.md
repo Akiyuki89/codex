@@ -157,4 +157,4 @@ A sessão guarda as conexões abertas. O segundo pedido ao mesmo servidor aprove
 
 > [!atencao] Só https, por padrão
 >
-> O iPhone recusa endereços `http://` comuns. A regra se chama App Transport Security. Se a API só funciona no simulador com um ajuste no Info.plist, conserte o servidor, e não o aplicativo.
+> O iPhone recusa endereços `http://` comuns. A regra se chama [App Transport Security](/conceitos/app-transport-security-em-swift). Se a API só funciona no simulador com um ajuste no Info.plist, conserte o servidor, e não o aplicativo.

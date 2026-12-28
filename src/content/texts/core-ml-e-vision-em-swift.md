@@ -138,7 +138,7 @@ O iOS 27 trouxe outro framework, o **Core AI**, para rodar redes neurais das arq
 
 > [!sim] Reduza antes de examinar
 >
-> O modelo olha uma imagem pequena, muitas vezes com 300 e poucos pontos de lado. O Vision ajusta o tamanho sozinho, mas abrir uma foto de 48 megapixels só para isso gasta memória. Carregue uma versão no tamanho certo.
+> O modelo olha uma imagem pequena, muitas vezes com 300 e poucos pontos de lado. O Vision ajusta o tamanho sozinho, mas abrir uma foto de 48 megapixels só para isso gasta memória. Carregue uma versão [no tamanho certo](/conceitos/imagens-no-tamanho-certo-em-swift).
 
 > [!nao] Diga que é um palpite
 >

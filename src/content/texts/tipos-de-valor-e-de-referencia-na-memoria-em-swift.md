@@ -106,7 +106,7 @@ Os mesmos três campos. Na primeira, o `Int` precisa começar num múltiplo de 8
 
 > [!sim] Escolha pelo significado, confira com o instrumento
 >
-> Decida entre struct e classe pela [pergunta da cópia](/conceitos/struct-ou-classe-em-swift). Se uma tela engasgar, abra o Instruments e veja se o tempo está mesmo em reservar memória.
+> Decida entre struct e classe pela [pergunta da cópia](/conceitos/struct-ou-classe-em-swift). Se uma tela engasgar, abra o [Instruments](/conceitos/instruments-em-swift) e veja se o tempo está mesmo em reservar memória.
 
 > [!nao] Não decore “struct vai na pilha, classe vai no heap”
 >

@@ -117,7 +117,7 @@ final class FotosProntas {
 }
 ```
 
-`preparingForDisplay()` descomprime a figura, e `@concurrent` faz isso longe da thread que desenha a tela. O **peso** é a conta que importa: uma imagem aberta gasta 4 bytes por ponto, seja qual for o tamanho do arquivo.
+`preparingForDisplay()` descomprime a figura, e [`@concurrent`](/conceitos/trabalho-pesado-fora-da-thread-principal-em-swift) faz isso longe da thread que desenha a tela. O **peso** é a conta que importa: uma imagem aberta gasta 4 bytes por ponto, seja qual for o tamanho do arquivo.
 
 ```swift main.swift
 func megas(_ largura: Int, _ altura: Int) -> Double {
@@ -132,7 +132,7 @@ foto de 4032 x 3024 aberta: 47.0 MB
 miniatura de 300 x 300: 0.34 MB
 ```
 
-Um arquivo de 3 MB no disco vira 47 MB na memória. Por isso, antes de guardar muitas fotos, guarde fotos do tamanho certo.
+Um arquivo de 3 MB no disco vira 47 MB na memória. Por isso, antes de guardar muitas fotos, guarde fotos [do tamanho certo](/conceitos/imagens-no-tamanho-certo-em-swift).
 
 ## Duas perguntas ao mesmo tempo
 

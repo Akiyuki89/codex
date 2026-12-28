@@ -140,4 +140,4 @@ struct ResumoDaHorta: View {
 
 > [!atencao] Você precisa declarar o uso
 >
-> O `UserDefaults` está entre as APIs de **motivo obrigatório**. O arquivo de manifesto de privacidade do projeto precisa dizer por que você o usa, ou a loja avisa e pode recusar o envio.
+> O `UserDefaults` está entre as APIs de **motivo obrigatório**. O arquivo de [manifesto de privacidade](/conceitos/manifesto-de-privacidade-em-swift) do projeto precisa dizer por que você o usa, ou a loja avisa e pode recusar o envio.

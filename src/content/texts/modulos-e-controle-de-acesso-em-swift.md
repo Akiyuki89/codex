@@ -124,7 +124,7 @@ Separar o aplicativo em módulos faz o `internal` virar uma parede de verdade, e
 
 > [!nao] Não esconda para dificultar a vida
 >
-> `private` não é segurança. O código continua dentro do aplicativo, e chaves de API escondidas assim podem ser lidas. Ele serve para organizar, e não para trancar.
+> `private` não é segurança. O código continua dentro do aplicativo, e chaves de API escondidas assim [podem ser lidas](/conceitos/chaves-que-nao-podem-ir-no-aplicativo-em-swift). Ele serve para organizar, e não para trancar.
 
 > [!atencao] Testes enxergam o internal
 >

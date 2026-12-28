@@ -133,4 +133,4 @@ sol meiaSombra
 
 > [!atencao] Conta comprida demora a compilar
 >
-> Para deduzir, o compilador testa combinações. Uma linha com dez números, textos e operadores misturados pode levar segundos, ou terminar em `unable to type-check this expression in reasonable time`. Quebrar em duas ou três constantes **com tipo escrito** resolve. É uma das primeiras coisas a olhar quando o projeto demora a compilar.
+> Para deduzir, o compilador testa combinações. Uma linha com dez números, textos e operadores misturados pode levar segundos, ou terminar em `unable to type-check this expression in reasonable time`. Quebrar em duas ou três constantes **com tipo escrito** resolve. É uma das primeiras coisas a olhar quando o projeto [demora a compilar](/conceitos/tempo-de-compilacao-em-swift).

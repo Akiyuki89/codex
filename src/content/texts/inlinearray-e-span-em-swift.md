@@ -140,7 +140,7 @@ Antes dele, a ferramenta era o `withUnsafeBufferPointer`, com “inseguro” no 
 
 > [!sim] Meça antes
 >
-> Troque depois que o Time Profiler mostrar tempo em reservar memória. Antes disso, `Array` é mais simples e tem todos os métodos.
+> Troque depois que o [Time Profiler](/conceitos/time-profiler-e-allocations-em-swift) mostrar tempo em reservar memória. Antes disso, `Array` é mais simples e tem todos os métodos.
 
 > [!atencao] Fora do limite ainda derruba
 >

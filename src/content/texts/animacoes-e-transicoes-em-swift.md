@@ -132,7 +132,7 @@ Text("Rega registrada")
     .transition(menosMovimento ? .opacity : .move(edge: .bottom).combined(with: .opacity))
 ```
 
-Troque deslocamento por uma mudança de opacidade. A informação continua, e o balanço some. O assunto segue em Reduzir movimento.
+Troque deslocamento por uma mudança de opacidade. A informação continua, e o balanço some. O assunto segue em [Reduzir movimento](/conceitos/reduzir-movimento-em-swift).
 
 > [!sim] Anime a causa
 >

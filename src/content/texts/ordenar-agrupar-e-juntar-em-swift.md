@@ -128,7 +128,7 @@ Para unir listas em sequência, `a + b`, ou `a.append(contentsOf: b)`.
 
 > [!nao] Não ordene dentro da tela
 >
-> Se o `body` de uma tela do SwiftUI chama `sorted`, a lista é ordenada **a cada redesenho**. Ordene quando os dados mudarem, e guarde o resultado. O estrago aparece em listas longas.
+> Se o `body` de uma tela do SwiftUI chama `sorted`, a lista é ordenada **a cada redesenho**. Ordene quando os dados mudarem, e guarde o resultado. O estrago aparece em [listas longas](/conceitos/listas-longas-e-lazyvstack-em-swift).
 
 > [!atencao] A pergunta precisa ser justa
 >

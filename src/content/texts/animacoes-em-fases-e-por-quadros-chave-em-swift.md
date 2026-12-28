@@ -155,4 +155,4 @@ Há uma diferença de fundo. Uma animação comum pode mudar de rumo no meio: a 
 
 > [!atencao] Cada quadro chama o seu bloco
 >
-> A Apple avisa: o bloco do `keyframeAnimator` roda a cada quadro. Conta pesada ali dentro trava justamente a animação. E, com Reduzir Movimento ligado, pule a coreografia e mostre só o resultado.
+> A Apple avisa: o bloco do `keyframeAnimator` roda a cada quadro. Conta pesada ali dentro trava justamente a animação. E, com [Reduzir Movimento](/conceitos/reduzir-movimento-em-swift) ligado, pule a coreografia e mostre só o resultado.

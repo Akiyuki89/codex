@@ -124,7 +124,7 @@ Com três vasos, tanto faz. Com três mil e uma [animação](/conceitos/animacoe
 
 ## Descobrir por que rodou
 
-Para uma investigação rápida, a primeira linha do `body` pode ser `let _ = Self._printChanges()`. Ela escreve no console **o que mudou**. O sublinhado no nome avisa: é ferramenta de investigação, e deve sair antes de publicar. Para medir tempo, use o Instruments.
+Para uma investigação rápida, a primeira linha do `body` pode ser `let _ = Self._printChanges()`. Ela escreve no console **o que mudou**. O sublinhado no nome avisa: é ferramenta de investigação, e deve sair antes de publicar. Para medir tempo, use o [Instruments](/conceitos/instruments-em-swift).
 
 > [!sim] Quebre a view para refazer menos
 >

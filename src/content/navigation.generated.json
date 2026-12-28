@@ -3032,6 +3032,52 @@
        "targets-schemes-e-configuracoes-em-swift": "Targets, schemes e configurações no Xcode",
        "migrar-um-projeto-antigo-aos-poucos-em-swift": "Migrar um projeto antigo aos poucos em Swift"
       }
+     },
+     {
+      "label": "Módulo XIV",
+      "href": "/modulos/swift-14",
+      "articles": {
+       "os-8-milissegundos-de-cada-quadro-em-swift": "Os 8 milissegundos de cada quadro no iPhone",
+       "medir-em-aparelho-antigo-e-em-modo-release-em-swift": "Medir em aparelho antigo e em modo release em Swift",
+       "instruments-em-swift": "Instruments em Swift",
+       "time-profiler-e-allocations-em-swift": "Time Profiler e Allocations em Swift",
+       "instrumento-do-swiftui": "O instrumento do SwiftUI",
+       "os-signpost-e-trechos-proprios-em-swift": "os_signpost e trechos próprios em Swift",
+       "views-redesenhadas-a-toa-em-swift": "Views redesenhadas à toa no SwiftUI",
+       "listas-longas-e-lazyvstack-em-swift": "Listas longas e LazyVStack em Swift",
+       "imagens-no-tamanho-certo-em-swift": "Imagens no tamanho certo em Swift",
+       "trabalho-pesado-fora-da-thread-principal-em-swift": "Trabalho pesado fora da thread principal em Swift",
+       "tempo-de-abertura-em-swift": "Tempo de abertura do aplicativo em Swift",
+       "vazamentos-de-memoria-em-swift": "Vazamentos de memória em Swift",
+       "struct-classe-e-custo-de-copia-em-swift": "Struct, classe e custo de cópia em Swift",
+       "despacho-estatico-e-dinamico-em-swift": "Despacho estático e dinâmico em Swift",
+       "consultas-lentas-no-swiftdata": "Consultas lentas no SwiftData",
+       "bateria-e-rede-em-swift": "Bateria e rede em Swift",
+       "tamanho-do-aplicativo-em-swift": "Tamanho do aplicativo em Swift",
+       "testes-de-performance-com-xctest-em-swift": "Testes de performance com XCTest em Swift",
+       "metrickit-e-xcode-organizer": "MetricKit e Xcode Organizer",
+       "orcamento-de-performance-no-iphone-em-swift": "Orçamento de performance no iPhone",
+       "tempo-de-compilacao-em-swift": "Tempo de compilação em Swift"
+      }
+     },
+     {
+      "label": "Módulo XV",
+      "href": "/modulos/swift-15",
+      "articles": {
+       "app-transport-security-em-swift": "App Transport Security em Swift",
+       "dados-sensiveis-no-aparelho-em-swift": "Dados sensíveis no aparelho em Swift",
+       "cryptokit-em-swift": "CryptoKit em Swift",
+       "certificate-pinning-em-swift": "Certificate pinning em Swift",
+       "chaves-que-nao-podem-ir-no-aplicativo-em-swift": "Chaves que não podem ir no aplicativo em Swift",
+       "app-attest-em-swift": "App Attest em Swift",
+       "manifesto-de-privacidade-em-swift": "Manifesto de privacidade em Swift",
+       "autorizacao-de-rastreamento-em-swift": "Autorização de rastreamento em Swift",
+       "acessibilidade-e-voiceover-em-swift": "Acessibilidade e VoiceOver em Swift",
+       "dynamic-type-e-contraste-em-swift": "Dynamic Type e contraste em Swift",
+       "reduzir-movimento-em-swift": "Reduzir movimento em Swift",
+       "traducao-com-string-catalogs-em-swift": "Tradução com String Catalogs em Swift",
+       "auditoria-de-acessibilidade-em-swift": "Auditoria de acessibilidade em Swift"
+      }
      }
     ]
    },

@@ -102,7 +102,7 @@ main.swift:5:7: error: inheritance from a final class 'Cacto'
 `final` pode ir na classe inteira ou em um método só. Dois motivos para usar:
 
 - **Clareza.** Quem lê sabe que não precisa procurar filhas espalhadas pelo projeto.
-- **Velocidade.** Sem filhas, o compilador sabe **qual** função chamar e pode ir direto. Veja despacho estático e dinâmico.
+- **Velocidade.** Sem filhas, o compilador sabe **qual** função chamar e pode ir direto. Veja [despacho estático e dinâmico](/conceitos/despacho-estatico-e-dinamico-em-swift).
 
 ## Onde a herança aperta
 

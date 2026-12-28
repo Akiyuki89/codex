@@ -157,7 +157,7 @@ for foto in [Tamanho(largura: 4032, altura: 3024), Tamanho(largura: 3024, altura
 800x600 -> 800x600
 ```
 
-A última não cresceu. Aumentar uma foto pequena só gasta espaço. Para reduzir no aparelho, prefira a biblioteca ImageIO, que lê o arquivo **já no tamanho menor**. Veja Imagens no tamanho certo.
+A última não cresceu. Aumentar uma foto pequena só gasta espaço. Para reduzir no aparelho, prefira a biblioteca ImageIO, que lê o arquivo **já no tamanho menor**. Veja [Imagens no tamanho certo](/conceitos/imagens-no-tamanho-certo-em-swift).
 
 > [!sim] Dê os dois caminhos
 >

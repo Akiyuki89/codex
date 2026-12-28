@@ -93,11 +93,11 @@ Pediu duas vezes, calculou duas vezes. O `Array(…)` trabalha nos três itens e
 
 > [!nao] Não espalhe lazy para “acelerar”
 >
-> Em listas pequenas, ele não ajuda, e às vezes atrapalha. O texto fica mais difícil, e o tipo resultante é comprido: `LazyMapSequence<LazyFilterSequence<…>>`. Meça antes, no modo release.
+> Em listas pequenas, ele não ajuda, e às vezes atrapalha. O texto fica mais difícil, e o tipo resultante é comprido: `LazyMapSequence<LazyFilterSequence<…>>`. Meça antes, no [modo release](/conceitos/medir-em-aparelho-antigo-e-em-modo-release-em-swift).
 
 ## Outros preguiçosos
 
-A mesma ideia aparece com outros nomes. `lazy var` é uma [propriedade](/conceitos/propriedades-e-observadores-em-swift) calculada no primeiro uso, e **essa** fica guardada. `LazyVStack`, no SwiftUI, só monta as linhas que estão perto de aparecer na tela.
+A mesma ideia aparece com outros nomes. `lazy var` é uma [propriedade](/conceitos/propriedades-e-observadores-em-swift) calculada no primeiro uso, e **essa** fica guardada. `LazyVStack`, no SwiftUI, só monta as linhas que estão perto de aparecer na [tela](/conceitos/listas-longas-e-lazyvstack-em-swift).
 
 > [!sim] Feche com Array ao guardar
 >

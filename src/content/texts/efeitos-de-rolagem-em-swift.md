@@ -163,4 +163,4 @@ Cada mudança de estado refaz a tela que o leu. Com a posição exata em um `@St
 
 > [!atencao] Efeito é tempero
 >
-> Uma lista em que as linhas giram, encolhem e esmaecem é difícil de **ler**. Respeite também Reduzir Movimento: o deslocamento em velocidades diferentes é dos efeitos que mais causam enjoo.
+> Uma lista em que as linhas giram, encolhem e esmaecem é difícil de **ler**. Respeite também [Reduzir Movimento](/conceitos/reduzir-movimento-em-swift): o deslocamento em velocidades diferentes é dos efeitos que mais causam enjoo.

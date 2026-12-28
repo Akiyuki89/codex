@@ -185,7 +185,7 @@ Em **Edit Scheme**, a ação Run guarda coisas que só valem ao rodar pelo Xcode
 
 > [!nao] Não é lugar de segredo
 >
-> Tudo do `Info.plist` vai para dentro do aplicativo, e qualquer um abre e lê. Endereço do servidor pode. Chave de pagamento, não pode.
+> Tudo do `Info.plist` vai para dentro do aplicativo, e qualquer um abre e lê. Endereço do servidor pode. Chave de pagamento, [não pode](/conceitos/chaves-que-nao-podem-ir-no-aplicativo-em-swift).
 
 > [!atencao] Compile a configuração da loja toda semana
 >

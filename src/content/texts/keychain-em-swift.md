@@ -147,7 +147,7 @@ Para pedir o rosto ou a digital na hora de ler, há o `SecAccessControlCreateWit
 
 > [!nao] Não escreva segredos seus no aplicativo
 >
-> A Keychain protege o que **chega** ao aparelho. Uma chave de API digitada no código vai dentro do aplicativo, e qualquer um a extrai. O lugar dela é o servidor.
+> A Keychain protege o que **chega** ao aparelho. Uma chave de API digitada no código vai dentro do aplicativo, e qualquer um a extrai. O lugar dela é [o servidor](/conceitos/chaves-que-nao-podem-ir-no-aplicativo-em-swift).
 
 > [!atencao] O item pode sobreviver ao aplicativo
 >

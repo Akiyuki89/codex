@@ -132,4 +132,4 @@ struct Carrossel: View {
 
 > [!atencao] Preguiçosa não quer dizer que esquece
 >
-> Você pode notar que peças que saíram da tela continuam na memória. A promessa é criar **quando precisar**, e não apagar logo em seguida. Com fotos grandes, o que pesa é a imagem: guarde miniaturas no tamanho certo.
+> Você pode notar que peças que saíram da tela continuam na memória. A promessa é criar **quando precisar**, e não apagar logo em seguida. Com fotos grandes, o que pesa é a imagem: guarde [miniaturas no tamanho certo](/conceitos/imagens-no-tamanho-certo-em-swift).

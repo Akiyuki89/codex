@@ -86,7 +86,7 @@ O Xcode troca de um para o outro sozinho: o botão de rodar usa o primeiro, e o 
 
 > [!nao] Não meça velocidade no modo de desenvolvimento
 >
-> O número sai pior do que o real, e às vezes por muito. Veja medir em modo release.
+> O número sai pior do que o real, e às vezes por muito. Veja [medir em modo release](/conceitos/medir-em-aparelho-antigo-e-em-modo-release-em-swift).
 
 ## O que muda no iPhone
 

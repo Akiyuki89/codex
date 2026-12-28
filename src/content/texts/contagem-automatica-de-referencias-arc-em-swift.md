@@ -125,4 +125,4 @@ Três cópias da struct, **uma** imagem, três barbantes. Ela só saiu com a úl
 
 > [!atencao] Contar também custa
 >
-> Cada soma precisa funcionar com várias tarefas ao mesmo tempo, e isso é mais caro do que uma soma comum. Num laço de milhões de voltas que passa objetos de mão em mão, a contagem aparece no Instruments com os nomes `swift_retain` e `swift_release`. Trocar por structs simples costuma sumir com ela.
+> Cada soma precisa funcionar com várias tarefas ao mesmo tempo, e isso é mais caro do que uma soma comum. Num laço de milhões de voltas que passa objetos de mão em mão, a contagem aparece no [Instruments](/conceitos/time-profiler-e-allocations-em-swift) com os nomes `swift_retain` e `swift_release`. Trocar por structs simples costuma sumir com ela.
