@@ -214,6 +214,41 @@ export const curriculum = {
       ],
     },
     {
+      title: "WSL: problemas e soluções",
+      sections: [
+        {
+          title: "Descobrir e abrir",
+          topics: [
+            "por-onde-comecar-quando-o-wsl-falha",
+            "wsl-que-nao-instala-ou-nao-abre",
+            "exec-format-error-no-wsl",
+          ],
+        },
+        {
+          title: "Rede",
+          topics: [
+            "internet-dns-e-vpn-no-wsl",
+            "localhost-e-portas-no-wsl",
+          ],
+        },
+        {
+          title: "Disco, memória e arquivos",
+          topics: [
+            "disco-cheio-no-wsl",
+            "memoria-e-quedas-do-wsl",
+            "arquivos-entre-windows-e-linux-no-wsl",
+          ],
+        },
+        {
+          title: "Ferramentas e consulta",
+          topics: [
+            "docker-vs-code-e-systemd-no-wsl",
+            "erros-do-wsl-e-solucoes",
+          ],
+        },
+      ],
+    },
+    {
       title: "High availability e disaster recovery",
       sections: [
         {

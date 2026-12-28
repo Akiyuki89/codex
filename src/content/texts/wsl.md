@@ -73,3 +73,7 @@ Prefira uma VM quando precisar de snapshots, rede própria, boot isolado ou de u
 > [!atencao] WSL não é produção
 >
 > Ele é um ambiente de desenvolvimento. Valide a aplicação na plataforma em que ela vai rodar de verdade.
+
+## Quando algo quebra
+
+O módulo **WSL: problemas e soluções** cobre os erros mais comuns. Comece por [descobrir em que camada está o defeito](/conceitos/por-onde-comecar-quando-o-wsl-falha), ou vá direto à [tabela de erros e soluções](/conceitos/erros-do-wsl-e-solucoes).

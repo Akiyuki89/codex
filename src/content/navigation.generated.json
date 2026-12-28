@@ -141,6 +141,22 @@
       "label": "Módulo XI",
       "href": "/modulos/linux-11",
       "articles": {
+       "por-onde-comecar-quando-o-wsl-falha": "WSL com problema: por onde começar",
+       "wsl-que-nao-instala-ou-nao-abre": "WSL que não instala ou não abre",
+       "exec-format-error-no-wsl": "Exec format error no WSL: o Windows parou de atender",
+       "internet-dns-e-vpn-no-wsl": "Internet, DNS e VPN no WSL",
+       "localhost-e-portas-no-wsl": "localhost e portas no WSL",
+       "disco-cheio-no-wsl": "Disco cheio no WSL: por que o espaço não volta",
+       "memoria-e-quedas-do-wsl": "Memória do WSL: vmmem, lentidão e quedas",
+       "arquivos-entre-windows-e-linux-no-wsl": "Arquivos entre Windows e Linux no WSL",
+       "docker-vs-code-e-systemd-no-wsl": "Docker, VS Code e systemd no WSL",
+       "erros-do-wsl-e-solucoes": "Erros do WSL e soluções"
+      }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/linux-12",
+      "articles": {
        "backup-e-restore": "Backup e restore",
        "ferramentas-de-backup": "Backup na prática com restic",
        "alta-disponibilidade": "Alta disponibilidade",
@@ -150,8 +166,8 @@
       }
      },
      {
-      "label": "Módulo XII",
-      "href": "/modulos/linux-12",
+      "label": "Módulo XIII",
+      "href": "/modulos/linux-13",
       "articles": {
        "linux-na-nuvem": "Linux na nuvem",
        "provisionando-um-servidor": "Provisionando um servidor",
@@ -160,8 +176,8 @@
       }
      },
      {
-      "label": "Módulo XIII",
-      "href": "/modulos/linux-13",
+      "label": "Módulo XIV",
+      "href": "/modulos/linux-14",
       "articles": {
        "linux-para-back-end": "Linux para back-end",
        "linux-para-devops-e-sre": "Linux para DevOps e SRE",
@@ -172,15 +188,15 @@
       }
      },
      {
-      "label": "Módulo XIV",
-      "href": "/modulos/linux-14",
+      "label": "Módulo XV",
+      "href": "/modulos/linux-15",
       "articles": {
        "cheat-sheet-de-comandos-linux": "Cheat sheet de comandos"
       }
      },
      {
-      "label": "Módulo XV",
-      "href": "/modulos/linux-15",
+      "label": "Módulo XVI",
+      "href": "/modulos/linux-16",
       "articles": {
        "zelador-com-linux": "Servidor que se cuida: o desafio",
        "zelador-com-linux-arquitetura": "Servidor que se cuida: arquitetura limpa",

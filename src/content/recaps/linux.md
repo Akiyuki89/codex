@@ -407,6 +407,76 @@
 - O eixo horizontal não é a passagem do tempo, e a cor não tem significado no modelo clássico.
 - Se a CPU está baixa, o problema é espera. Use traces em vez do `perf`.
 
+## por-onde-comecar-quando-o-wsl-falha
+- O WSL tem camadas: Windows, máquina virtual, distribuição e programa. Descubra qual falhou antes de consertar.
+- `wsl --version`, `wsl --status` e `wsl -l -v` respondem quase tudo, e não mudam nada.
+- `wsl --terminate` reinicia uma distribuição. `wsl --shutdown` derruba todas, com o Docker junto.
+- Antes de um conserto arriscado, faça uma cópia com `wsl --export`.
+- `wsl --unregister` apaga a distribuição e todos os seus arquivos.
+
+## wsl-que-nao-instala-ou-nao-abre
+- O WSL 2 precisa de três coisas ligadas: a virtualização do processador, a Plataforma da Máquina Virtual e o próprio WSL.
+- `0x80370102` quase sempre é virtualização desligada na placa-mãe.
+- `0x8007019e` e `0x80040154` são o recurso do WSL desligado no Windows.
+- Depois de ligar um recurso do Windows, reinicie o computador.
+- Disco montado como somente leitura pede reparo, e não reinstalação.
+
+## exec-format-error-no-wsl
+- O Linux não sabe abrir um `.exe`. Uma regra no kernel, a WSLInterop, manda esse arquivo para o Windows.
+- Sem a regra, aparece `Exec format error`.
+- Com systemd, `sudo systemctl restart systemd-binfmt` devolve a regra na hora. Sem ele, `wsl --shutdown` resolve.
+- `command not found` é outro defeito: o caminho do Windows sumiu do `PATH`.
+- Contêiner com systemd e `--privileged` pode apagar a regra, porque o kernel é um só.
+
+## internet-dns-e-vpn-no-wsl
+- Teste o número e o nome. Se o número responde e o nome não, o defeito é só de DNS.
+- `Could not resolve host` e `Temporary failure in name resolution` falam de nome, não de velocidade nem de senha.
+- Com VPN, deixe `dnsTunneling=true` e experimente `networkingMode=mirrored`.
+- Fixar o DNS à mão exige desligar o `generateResolvConf`, ou o WSL desfaz.
+- Antivírus e regra de empresa também bloqueiam o WSL com o Windows navegando bem.
+
+## localhost-e-portas-no-wsl
+- Do Windows para o Linux, `localhost` funciona. Do Linux para o Windows, no modo padrão, não.
+- Servidor em `127.0.0.1` só atende quem está dentro. Para ser visto de fora, ele precisa ouvir em `0.0.0.0`.
+- Para o celular acessar, use o modo espelhado ou um encaminhamento de porta no Windows.
+- `EADDRINUSE` é porta ocupada: ache o dono com `ss -tlnp` no Linux e `netstat -ano` no Windows.
+- O Windows reserva faixas de portas, e nelas ninguém abre servidor.
+
+## disco-cheio-no-wsl
+- O Linux inteiro mora em um arquivo, o `ext4.vhdx`. Ele cresce sozinho e não encolhe sozinho.
+- O `df` do Linux mostra o limite de 1 TB, e não o espaço real do Windows.
+- Primeiro apague dentro do Linux. Depois compacte com `wsl --manage Ubuntu --compact`.
+- O Docker Desktop tem um disco separado, com a sua própria limpeza.
+- Disco do Windows zerado pode deixar o Linux em somente leitura.
+
+## memoria-e-quedas-do-wsl
+- O processo vmmem do Windows é o WSL inteiro: todas as distribuições e o Docker somados.
+- O padrão é usar até metade da memória do computador.
+- O teto fica no `.wslconfig`, na sua pasta do Windows, e vale depois de `wsl --shutdown`.
+- Memória em cache não é memória perdida: olhe a coluna `available`.
+- `Killed` e saída 137 indicam programa encerrado, em geral por falta de memória.
+
+## arquivos-entre-windows-e-linux-no-wsl
+- Projeto de Linux mora no Linux, em `~/projetos`. Em `/mnt/c`, cada arquivo atravessa uma ponte.
+- `^M` ou `\r` na mensagem é fim de linha do Windows. Conserte com `sed -i 's/\r$//'`.
+- Em `/mnt/c`, o `chmod` diz que deu certo e não muda nada, a não ser com a opção metadata.
+- A recarga automática não percebe o que o Windows muda em `/mnt/c`.
+- Pelo Explorador, os arquivos do Linux estão em `\\wsl.localhost\Ubuntu`.
+
+## docker-vs-code-e-systemd-no-wsl
+- O Docker Desktop roda em outra distribuição. A sua precisa da integração ligada nas configurações.
+- Não instale o Docker Engine dentro do Ubuntu e o Docker Desktop ao mesmo tempo.
+- `System has not been booted with systemd` se resolve com `systemd=true` no `/etc/wsl.conf` e um `wsl --shutdown`.
+- O `code .` depende da ponte com o Windows e do `PATH`.
+- Relógio atrasado quebra certificados, tokens e o apt.
+
+## erros-do-wsl-e-solucoes
+- Procure pela mensagem, e não pelo sintoma: ela já diz a camada.
+- Tente primeiro o que não apaga nada: `wsl --update`, `wsl --terminate` e `wsl --shutdown`.
+- `.wslconfig` fica no Windows e vale para todas. `/etc/wsl.conf` fica no Linux e vale para uma.
+- Mudou qualquer um dos dois, rode `wsl --shutdown`.
+- Copie com `wsl --export` antes de reparar, mover ou reinstalar.
+
 ## backup-e-restore
 - RPO é quanto dado se pode perder. RTO é quanto tempo se pode ficar fora.
 - Regra 3-2-1: três cópias, dois tipos de armazenamento e uma fora do local.
