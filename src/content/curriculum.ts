@@ -879,58 +879,336 @@ export const curriculum = {
     {
       title: "Explorando a Ilha dos Fundamentos",
       sections: [
-        { title: "Introdução ao JavaScript", topics: [] },
-        { title: "Tipos de Dados e Variáveis", topics: ["variaveis-e-tipos"] },
-        { title: "Operadores e Expressões", topics: [] },
-        { title: "Controle de Fluxo", topics: ["condicionais", "lacos-de-repeticao"] },
+        {
+          title: "Introdução ao JavaScript",
+          topics: [
+            { planned: "O que é JavaScript e onde ele roda" },
+            { planned: "História e versões: ECMAScript e TC39" },
+            { planned: "Seu primeiro programa: console, navegador e Node.js" },
+            { planned: "A tag script: defer, async e type=\"module\"" },
+            { planned: "Sintaxe: instruções, blocos e ponto e vírgula" },
+            { planned: "Comentários e strict mode" },
+          ],
+        },
+        {
+          title: "Tipos de Dados e Variáveis",
+          topics: [
+            "variaveis-e-tipos",
+            { planned: "var, let e const: qual usar" },
+            { planned: "Strings e template literals" },
+            { planned: "Métodos de string mais usados" },
+            { planned: "Números, NaN, Infinity e BigInt" },
+            { planned: "null e undefined" },
+            { planned: "typeof e checagem de tipos" },
+            { planned: "Conversão e coerção de tipos" },
+            { planned: "Valor e referência" },
+          ],
+        },
+        {
+          title: "Operadores e Expressões",
+          topics: [
+            { planned: "Operadores aritméticos e de atribuição" },
+            { planned: "Comparação: == e ===" },
+            { planned: "Operadores lógicos e curto-circuito" },
+            { planned: "Truthy e falsy" },
+            { planned: "Operador ternário" },
+            { planned: "Nullish coalescing (??) e optional chaining (?.)" },
+            { planned: "Spread e rest (...)" },
+            { planned: "Precedência de operadores" },
+          ],
+        },
+        {
+          title: "Controle de Fluxo",
+          topics: [
+            "condicionais",
+            { planned: "switch" },
+            "lacos-de-repeticao",
+            { planned: "for...of e for...in" },
+            { planned: "break, continue e labels" },
+            { planned: "Retorno antecipado (early return)" },
+          ],
+        },
       ],
     },
     {
       title: "Erguendo os Pilares da Programação",
       sections: [
-        { title: "Funções em Profundidade", topics: ["funcoes", "escopo-e-closures"] },
-        { title: "Arrays e Objetos", topics: ["arrays-e-objetos"] },
-        { title: "Módulos e Organização", topics: ["modulos-es"] },
+        {
+          title: "Funções em Profundidade",
+          topics: [
+            "funcoes",
+            { planned: "Arrow functions e function: as diferenças" },
+            { planned: "Parâmetros padrão, rest e desestruturados" },
+            "escopo-e-closures",
+            { planned: "Hoisting e zona morta temporal" },
+            { planned: "Funções de ordem superior" },
+            { planned: "IIFE" },
+            { planned: "O valor de this em cada tipo de função" },
+            { planned: "call, apply e bind" },
+          ],
+        },
+        {
+          title: "Arrays e Objetos",
+          topics: [
+            "arrays-e-objetos",
+            { planned: "Adicionar e remover itens: push, pop, shift, unshift e splice" },
+            { planned: "map, filter e reduce" },
+            { planned: "find, some, every e includes" },
+            { planned: "Ordenar com sort e toSorted" },
+            { planned: "Métodos que não alteram o array: toSpliced, toReversed e with" },
+            { planned: "Desestruturação de arrays e objetos" },
+            { planned: "Object.keys, values, entries e fromEntries" },
+            { planned: "Cópia rasa e cópia profunda: spread e structuredClone" },
+            { planned: "Map e Set" },
+            { planned: "WeakMap e WeakSet" },
+            { planned: "JSON: parse e stringify" },
+            { planned: "Datas: Date, Intl e Temporal" },
+            { planned: "Expressões regulares" },
+          ],
+        },
+        {
+          title: "Módulos e Organização",
+          topics: [
+            "modulos-es",
+            { planned: "Exportação nomeada e exportação padrão" },
+            { planned: "import() dinâmico" },
+            { planned: "CommonJS e ES Modules" },
+            { planned: "npm e package.json" },
+            { planned: "Bundlers: Vite, Rollup e esbuild" },
+            { planned: "Como organizar pastas e arquivos" },
+          ],
+        },
       ],
     },
     {
       title: "Domando a Magia da Orientação a Objetos",
       sections: [
-        { title: "Fundamentos de POO", topics: [] },
-        { title: "Objetos no JavaScript", topics: [] },
-        { title: "Prototype", topics: [] },
-        { title: "Classes", topics: [] },
-        { title: "Herança e Polimorfismo", topics: [] },
-        { title: "Composição", topics: [] },
-        { title: "Boas Práticas", topics: [] },
+        {
+          title: "Fundamentos de POO",
+          topics: [
+            { planned: "Por que orientar a objetos" },
+            { planned: "Abstração" },
+            { planned: "Encapsulamento" },
+            { planned: "Herança" },
+            { planned: "Polimorfismo" },
+          ],
+        },
+        {
+          title: "Objetos no JavaScript",
+          topics: [
+            { planned: "Criar objetos: literal, função fábrica e Object.create" },
+            { planned: "Propriedades, métodos e this" },
+            { planned: "Getters e setters" },
+            { planned: "Descritores de propriedade" },
+            { planned: "Object.freeze, seal e preventExtensions" },
+          ],
+        },
+        {
+          title: "Prototype",
+          topics: [
+            { planned: "O que é o prototype" },
+            { planned: "A cadeia de protótipos" },
+            { planned: "Funções construtoras e new" },
+            { planned: "Propriedade própria e herdada: Object.hasOwn" },
+            { planned: "Por que não alterar protótipos nativos" },
+          ],
+        },
+        {
+          title: "Classes",
+          topics: [
+            { planned: "class e constructor" },
+            { planned: "Campos públicos e campos privados (#)" },
+            { planned: "Métodos e campos estáticos" },
+            { planned: "Getters e setters em classes" },
+            { planned: "Classes por baixo dos panos" },
+          ],
+        },
+        {
+          title: "Herança e Polimorfismo",
+          topics: [
+            { planned: "extends e super" },
+            { planned: "Sobrescrita de métodos" },
+            { planned: "instanceof" },
+            { planned: "Classes abstratas em JavaScript" },
+            { planned: "Duck typing" },
+          ],
+        },
+        {
+          title: "Composição",
+          topics: [
+            { planned: "Composição no lugar da herança" },
+            { planned: "Mixins" },
+            { planned: "Delegação" },
+            { planned: "Injeção de dependência sem framework" },
+          ],
+        },
+        {
+          title: "Boas Práticas",
+          topics: [
+            { planned: "Responsabilidade única em classes" },
+            { planned: "Quando uma função basta" },
+            { planned: "Sinais de alerta: classe-deus e herança profunda" },
+            { planned: "SOLID no JavaScript" },
+          ],
+        },
       ],
     },
     {
       title: "A Vida Selvagem do Navegador",
       sections: [
-        { title: "DOM (Document Object Model)", topics: [] },
-        { title: "Eventos", topics: [] },
-        { title: "Web APIs Essenciais", topics: [] },
+        {
+          title: "DOM (Document Object Model)",
+          topics: [
+            { planned: "O que é o DOM" },
+            { planned: "Selecionar elementos: querySelector e querySelectorAll" },
+            { planned: "Alterar texto, atributos, classes e estilos" },
+            { planned: "Criar, inserir e remover elementos" },
+            { planned: "Percorrer a árvore: pais, filhos e irmãos" },
+            { planned: "textContent, innerHTML e o risco de XSS" },
+            { planned: "Atributos data-* e dataset" },
+            { planned: "A tag template e o DocumentFragment" },
+          ],
+        },
+        {
+          title: "Eventos",
+          topics: [
+            { planned: "addEventListener e o objeto do evento" },
+            { planned: "Propagação: captura e bubbling" },
+            { planned: "Delegação de eventos" },
+            { planned: "preventDefault e stopPropagation" },
+            { planned: "Eventos de mouse, teclado, toque e ponteiro" },
+            { planned: "Formulários: submit, input, change e FormData" },
+            { planned: "Eventos personalizados com CustomEvent" },
+            { planned: "Carregamento da página: DOMContentLoaded e load" },
+          ],
+        },
+        {
+          title: "Web APIs Essenciais",
+          topics: [
+            { planned: "localStorage e sessionStorage" },
+            { planned: "IndexedDB" },
+            { planned: "Cookies no navegador" },
+            { planned: "URL e URLSearchParams" },
+            { planned: "History API" },
+            { planned: "IntersectionObserver, ResizeObserver e MutationObserver" },
+            { planned: "Clipboard, Geolocation e Notifications" },
+            { planned: "Canvas: o básico" },
+            { planned: "Service Workers e PWA" },
+          ],
+        },
       ],
     },
     {
       title: "Navegando pelos Mares da Assincronia",
       sections: [
-        { title: "Paralelismo e Concorrência", topics: ["event-loop"] },
-        { title: "Callbacks", topics: [] },
-        { title: "Promises", topics: ["promises-e-async-await"] },
-        { title: "Async/Await", topics: [] },
-        { title: "Requisições entre Front e Back", topics: [] },
+        {
+          title: "Paralelismo e Concorrência",
+          topics: [
+            { planned: "Síncrono e assíncrono" },
+            { planned: "Concorrência e paralelismo: a diferença" },
+            { planned: "A call stack" },
+            "event-loop",
+            { planned: "Microtarefas e macrotarefas" },
+            { planned: "setTimeout, setInterval e queueMicrotask" },
+          ],
+        },
+        {
+          title: "Callbacks",
+          topics: [
+            { planned: "O que é um callback" },
+            { planned: "O padrão erro primeiro (error-first)" },
+            { planned: "Callback hell e como sair dele" },
+            { planned: "Transformar callback em Promise" },
+          ],
+        },
+        {
+          title: "Promises",
+          topics: [
+            "promises-e-async-await",
+            { planned: "Os três estados de uma Promise" },
+            { planned: "Encadear com then, catch e finally" },
+            { planned: "Promise.all e Promise.allSettled" },
+            { planned: "Promise.race e Promise.any" },
+            { planned: "Criar Promises: new Promise e Promise.withResolvers" },
+          ],
+        },
+        {
+          title: "Async/Await",
+          topics: [
+            { planned: "async e await na prática" },
+            { planned: "Tratar erros com try/catch" },
+            { planned: "Em sequência ou ao mesmo tempo" },
+            { planned: "await dentro de laços" },
+            { planned: "await no topo do módulo" },
+            { planned: "for await...of" },
+          ],
+        },
+        {
+          title: "Requisições entre Front e Back",
+          topics: [
+            { planned: "fetch: a primeira requisição" },
+            { planned: "Enviar JSON, formulários e arquivos" },
+            { planned: "Status, cabeçalhos e erros HTTP" },
+            { planned: "Cancelar com AbortController e definir tempo limite" },
+            { planned: "Repetir a requisição com espera crescente" },
+            { planned: "CORS visto pelo navegador" },
+            { planned: "Autenticação: cookies e tokens" },
+            { planned: "Tempo real: WebSocket e Server-Sent Events" },
+          ],
+        },
       ],
     },
     {
       title: "Tratamento de Erros e Debugging",
       sections: [
-        { title: "try / catch / finally", topics: [] },
-        { title: "Erros personalizados (Error, TypeError, RangeError etc.)", topics: [] },
-        { title: "throw", topics: [] },
-        { title: "Uso de console e debugger", topics: [] },
-        { title: "DevTools no navegador", topics: [] },
+        {
+          title: "try / catch / finally",
+          topics: [
+            { planned: "Como o try/catch funciona" },
+            { planned: "O papel do finally" },
+            { planned: "catch em código assíncrono" },
+            { planned: "Erros não tratados: window.onerror e unhandledrejection" },
+          ],
+        },
+        {
+          title: "Erros personalizados (Error, TypeError, RangeError etc.)",
+          topics: [
+            { planned: "O objeto Error: name, message e stack" },
+            { planned: "Os tipos de erro nativos" },
+            { planned: "Criar a sua própria classe de erro" },
+            { planned: "Encadear erros com cause" },
+            { planned: "AggregateError" },
+          ],
+        },
+        {
+          title: "throw",
+          topics: [
+            { planned: "Quando lançar um erro" },
+            { planned: "O que lançar, e o que nunca lançar" },
+            { planned: "Relançar um erro" },
+            { planned: "Lançar erro ou devolver um resultado" },
+          ],
+        },
+        {
+          title: "Uso de console e debugger",
+          topics: [
+            { planned: "console além do log: table, group, time e trace" },
+            { planned: "A instrução debugger" },
+            { planned: "Pontos de parada condicionais" },
+            { planned: "Ler uma stack trace" },
+          ],
+        },
+        {
+          title: "DevTools no navegador",
+          topics: [
+            { planned: "Elements: inspecionar HTML e CSS" },
+            { planned: "Console e Sources" },
+            { planned: "Network: acompanhar requisições" },
+            { planned: "Performance e Memory" },
+            { planned: "Application: armazenamento e service workers" },
+            { planned: "Source maps" },
+          ],
+        },
       ],
     },
     {
@@ -939,9 +1217,13 @@ export const curriculum = {
         {
           title: "Testes Automatizados",
           topics: [
+            { planned: "Por que testar, e a pirâmide de testes" },
             { planned: "Testes unitários: Jest, Vitest, Mocha, Chai" },
             { planned: "Testes de integração e mocks" },
             { planned: "Testes E2E com Cypress ou Playwright" },
+            { planned: "Testar código assíncrono" },
+            { planned: "Cobertura de testes" },
+            { planned: "TDD: teste primeiro" },
           ],
         },
         {
@@ -951,6 +1233,8 @@ export const curriculum = {
             { planned: "Prettier para formatação" },
             { planned: "Husky, lint-staged, commitlint" },
             { planned: "Convenções de código (Airbnb, Standard)" },
+            { planned: "Tipos com JSDoc" },
+            { planned: "Refatorar com segurança" },
           ],
         },
       ],
@@ -958,29 +1242,135 @@ export const curriculum = {
     {
       title: "Otimização e Performance",
       sections: [
-        { title: "Gerenciamento de Memória", topics: [] },
-        { title: "Debounce, Throttle", topics: [] },
-        { title: "Lazy loading, prefetch e preconnect", topics: [] },
-        { title: "Memoização", topics: [] },
-        { title: "Renderização e reflow/repaint", topics: [] },
-        { title: "Uso de memória", topics: [] },
-        { title: "Web Workers", topics: [] },
+        {
+          title: "Gerenciamento de Memória",
+          topics: [
+            { planned: "Stack e heap" },
+            { planned: "Como o garbage collector trabalha" },
+            { planned: "Vazamentos de memória comuns" },
+            { planned: "WeakRef e FinalizationRegistry" },
+          ],
+        },
+        {
+          title: "Debounce, Throttle",
+          topics: [
+            { planned: "Debounce: esperar parar" },
+            { planned: "Throttle: limitar o ritmo" },
+            { planned: "Qual usar em busca, rolagem e redimensionamento" },
+          ],
+        },
+        {
+          title: "Lazy loading, prefetch e preconnect",
+          topics: [
+            { planned: "Lazy loading de imagens e iframes" },
+            { planned: "Dividir o código com import()" },
+            { planned: "preload, prefetch e preconnect" },
+            { planned: "Prioridade de carregamento: fetchpriority" },
+          ],
+        },
+        {
+          title: "Memoização",
+          topics: [
+            { planned: "O que é memoização" },
+            { planned: "Uma função memoize" },
+            { planned: "Limites do cache e quando limpar" },
+          ],
+        },
+        {
+          title: "Renderização e reflow/repaint",
+          topics: [
+            { planned: "Do HTML à tela: o caminho da renderização" },
+            { planned: "Reflow e repaint" },
+            { planned: "Layout thrashing: ler e escrever na hora errada" },
+            { planned: "requestAnimationFrame" },
+            { planned: "Animações com transform e opacity" },
+            { planned: "Core Web Vitals: LCP, INP e CLS" },
+          ],
+        },
+        {
+          title: "Uso de memória",
+          topics: [
+            { planned: "Medir com o painel Memory" },
+            { planned: "Comparar heap snapshots" },
+            { planned: "Listas grandes: paginação e virtualização" },
+          ],
+        },
+        {
+          title: "Web Workers",
+          topics: [
+            { planned: "Tirar trabalho pesado da tela" },
+            { planned: "Trocar mensagens com postMessage" },
+            { planned: "Objetos transferíveis e SharedArrayBuffer" },
+            { planned: "Dedicated, Shared e Service Workers" },
+          ],
+        },
       ],
     },
     {
       title: "Conceitos Avançados e Reflexivos",
       sections: [
-        { title: "Currying e composição de funções", topics: [] },
-        { title: "Imutabilidade e programação funcional", topics: [] },
-        { title: "Generators e Iterators", topics: [] },
-        { title: "Proxy e Reflect", topics: [] },
-        { title: "Symbol e metadata", topics: [] },
+        {
+          title: "Currying e composição de funções",
+          topics: [
+            { planned: "Currying" },
+            { planned: "Aplicação parcial" },
+            { planned: "Composição: compose e pipe" },
+            { planned: "Point-free: quando ajuda e quando atrapalha" },
+          ],
+        },
+        {
+          title: "Imutabilidade e programação funcional",
+          topics: [
+            { planned: "Funções puras e efeitos colaterais" },
+            { planned: "Atualizar sem mutar" },
+            { planned: "Dados aninhados e a ideia do Immer" },
+            { planned: "Programação declarativa e imperativa" },
+          ],
+        },
+        {
+          title: "Generators e Iterators",
+          topics: [
+            { planned: "O protocolo de iteração" },
+            { planned: "Criar um iterável com Symbol.iterator" },
+            { planned: "Generators e yield" },
+            { planned: "Sequências infinitas e avaliação preguiçosa" },
+            { planned: "Métodos de iterador: map, filter e take" },
+            { planned: "Generators assíncronos" },
+          ],
+        },
+        {
+          title: "Proxy e Reflect",
+          topics: [
+            { planned: "Proxy: interceptar operações" },
+            { planned: "Validar e observar objetos" },
+            { planned: "Reflect" },
+            { planned: "Como frameworks usam Proxy na reatividade" },
+          ],
+        },
+        {
+          title: "Symbol e metadata",
+          topics: [
+            { planned: "O que é um Symbol" },
+            { planned: "Symbols conhecidos: iterator, toPrimitive e toStringTag" },
+            { planned: "Symbol.for e o registro global" },
+            { planned: "Decorators e metadata" },
+          ],
+        },
       ],
     },
     {
       title: "Estruturas de dados complexas",
       sections: [
-        { title: "Notação Big-O", topics: [] },
+        {
+          title: "Notação Big-O",
+          topics: [
+            { reference: "complexidade-big-o", title: "O que é a notação Big O" },
+            { planned: "Tempo e espaço" },
+            { planned: "As classes mais comuns, de O(1) a O(2ⁿ)" },
+            { planned: "Calcular o Big O do seu código" },
+            { planned: "O custo dos métodos nativos de array" },
+          ],
+        },
         {
           title: "Algoritmos de Ordenação",
           topics: [
@@ -990,17 +1380,100 @@ export const curriculum = {
             "shell-sort",
             "merge-sort",
             "quick-sort",
+            { planned: "Heap Sort" },
+            { planned: "Counting Sort e Radix Sort" },
+            { planned: "Comparação: qual algoritmo escolher" },
           ],
         },
-        { title: "Vetores", topics: [] },
-        { title: "Recursão", topics: [] },
-        { title: "Filas", topics: [] },
-        { title: "Filas de Prioridade", topics: [] },
-        { title: "Pilhas", topics: [] },
-        { title: "Deques", topics: [] },
-        { title: "Listas Encadeadas", topics: [] },
-        { title: "Árvores Binárias", topics: [] },
-        { title: "Grafos", topics: [] },
+        {
+          title: "Vetores",
+          topics: [
+            { planned: "Arrays por dentro" },
+            { planned: "Matrizes" },
+            { planned: "Dois ponteiros" },
+            { planned: "Janela deslizante" },
+            { planned: "Soma de prefixos" },
+            { reference: "busca-binaria", title: "Busca binária" },
+            { planned: "Typed Arrays" },
+          ],
+        },
+        {
+          title: "Recursão",
+          topics: [
+            { planned: "Caso base e caso recursivo" },
+            { planned: "A pilha de chamadas e o estouro" },
+            { planned: "Recursão ou laço" },
+            { planned: "Backtracking" },
+            { planned: "Programação dinâmica: a primeira ideia" },
+          ],
+        },
+        {
+          title: "Filas",
+          topics: [
+            { planned: "O que é uma fila (FIFO)" },
+            { planned: "Implementar uma fila eficiente" },
+            { planned: "Fila circular" },
+            { planned: "Filas no dia a dia: tarefas e impressão" },
+          ],
+        },
+        {
+          title: "Filas de Prioridade",
+          topics: [
+            { planned: "O que é uma fila de prioridade" },
+            { planned: "Heap binário" },
+            { planned: "Inserir e remover do heap" },
+            { planned: "Top K e agendamento de tarefas" },
+          ],
+        },
+        {
+          title: "Pilhas",
+          topics: [
+            { planned: "O que é uma pilha (LIFO)" },
+            { planned: "Implementar uma pilha" },
+            { planned: "Parênteses balanceados" },
+            { planned: "Desfazer e refazer" },
+          ],
+        },
+        {
+          title: "Deques",
+          topics: [
+            { planned: "O que é um deque" },
+            { planned: "Implementar um deque" },
+            { planned: "Janela deslizante com deque" },
+          ],
+        },
+        {
+          title: "Listas Encadeadas",
+          topics: [
+            { reference: "listas-encadeadas", title: "O que é uma lista encadeada" },
+            { planned: "Implementar: inserir, buscar e remover" },
+            { planned: "Lista duplamente encadeada" },
+            { planned: "Inverter uma lista" },
+            { planned: "Detectar ciclos" },
+            { planned: "LRU Cache" },
+          ],
+        },
+        {
+          title: "Árvores Binárias",
+          topics: [
+            { planned: "O que é uma árvore binária" },
+            { planned: "Percursos: pré-ordem, em ordem, pós-ordem e por nível" },
+            { reference: "arvores-binarias-de-busca", title: "Árvore binária de busca" },
+            { planned: "Árvores balanceadas: AVL e rubro-negra" },
+            { planned: "Trie: árvore de prefixos" },
+          ],
+        },
+        {
+          title: "Grafos",
+          topics: [
+            { planned: "O que é um grafo" },
+            { planned: "Representar: lista e matriz de adjacência" },
+            { planned: "Busca em largura (BFS)" },
+            { planned: "Busca em profundidade (DFS)" },
+            { planned: "Menor caminho: Dijkstra" },
+            { planned: "Ordenação topológica" },
+          ],
+        },
       ],
     },
   ],
@@ -1008,77 +1481,374 @@ export const curriculum = {
     {
       title: "Comece pelo Começo: O que é TypeScript?",
       sections: [
-        { title: "Por que TypeScript?", topics: [] },
-        { title: "Diferença entre JavaScript e TypeScript", topics: [] },
-        { title: "Instalação do TypeScript na prática", topics: [] },
-        { title: "Compilando seu primeiro código (tsc)", topics: [] },
+        {
+          title: "Por que TypeScript?",
+          topics: [
+            { planned: "O que é TypeScript" },
+            { planned: "Os erros que ele pega antes de rodar" },
+            { planned: "Autocompletar e refatorar com segurança" },
+            { planned: "Quando vale a pena, e quando não" },
+          ],
+        },
+        {
+          title: "Diferença entre JavaScript e TypeScript",
+          topics: [
+            { planned: "Todo JavaScript é TypeScript?" },
+            { planned: "Os tipos somem na compilação" },
+            { planned: "Erro de tipo e erro de execução" },
+            { planned: "O que o TypeScript não protege" },
+          ],
+        },
+        {
+          title: "Instalação do TypeScript na prática",
+          topics: [
+            { planned: "Instalar com npm e criar o projeto" },
+            { planned: "Preparar o editor" },
+            { planned: "O arquivo tsconfig.json" },
+            { planned: "strict: por que ligar" },
+            { planned: "O TypeScript Playground" },
+          ],
+        },
+        {
+          title: "Compilando seu primeiro código (tsc)",
+          topics: [
+            { planned: "O primeiro arquivo .ts" },
+            { planned: "Rodar o tsc e ler o resultado" },
+            { planned: "Modo watch" },
+            { planned: "Checar sem gerar arquivos: noEmit" },
+            { planned: "target, module e lib" },
+            { planned: "Rodar TypeScript direto no Node.js" },
+            { planned: "Como ler uma mensagem de erro" },
+          ],
+        },
       ],
     },
     {
       title: "Fundamentos Sólidos: Tipos em TypeScript",
       sections: [
-        { title: "Tipos primitivos (string, number, boolean, null, undefined)", topics: ["tipos-basicos"] },
-        { title: "Tipagem de arrays e objetos", topics: [] },
-        { title: "Tipos literais e enums", topics: [] },
-        { title: "Union e Intersection Types", topics: [] },
-        { title: "Type Aliases vs Interfaces", topics: ["tipagem-estrutural"] },
-        { title: "any, unknown, never, void: o que significam?", topics: [] },
+        {
+          title: "Tipos primitivos (string, number, boolean, null, undefined)",
+          topics: [
+            "tipos-basicos",
+            { planned: "Inferência: quando não anotar" },
+            { planned: "null, undefined e strictNullChecks" },
+            { planned: "bigint e symbol" },
+            { planned: "const e let: o tipo muda" },
+          ],
+        },
+        {
+          title: "Tipagem de arrays e objetos",
+          topics: [
+            { planned: "Arrays e readonly arrays" },
+            { planned: "Tuplas" },
+            { planned: "Objetos: propriedades opcionais e readonly" },
+            { planned: "Assinaturas de índice" },
+            { planned: "Objetos aninhados" },
+            { planned: "noUncheckedIndexedAccess" },
+            { planned: "Checagem de propriedades a mais" },
+          ],
+        },
+        {
+          title: "Tipos literais e enums",
+          topics: [
+            { planned: "Tipos literais" },
+            { planned: "as const" },
+            { planned: "Enums numéricos e de texto" },
+            { planned: "Enum ou união de literais" },
+          ],
+        },
+        {
+          title: "Union e Intersection Types",
+          topics: [
+            { planned: "União: um ou outro" },
+            { planned: "Interseção: os dois ao mesmo tempo" },
+            { planned: "Conflitos em interseções" },
+            { planned: "Uniões com null e undefined" },
+          ],
+        },
+        {
+          title: "Type Aliases vs Interfaces",
+          topics: [
+            { planned: "Type alias" },
+            { planned: "Interface" },
+            { planned: "Diferenças, e qual escolher" },
+            { planned: "Junção de declarações (declaration merging)" },
+            "tipagem-estrutural",
+          ],
+        },
+        {
+          title: "any, unknown, never, void: o que significam?",
+          topics: [
+            { planned: "any: a porta sem tranca" },
+            { planned: "unknown: confira antes de usar" },
+            { planned: "never: o que não acontece" },
+            { planned: "void e undefined" },
+            { planned: "object, {} e Object" },
+            { planned: "Afirmações de tipo: as e !" },
+            { planned: "satisfies" },
+          ],
+        },
       ],
     },
     {
       title: "Mão na Massa: Funções com Tipos",
       sections: [
-        { title: "Declarando funções com tipos", topics: [] },
-        { title: "Tipando parâmetros e retorno", topics: [] },
-        { title: "Funções anônimas e arrow functions", topics: [] },
-        { title: "Parâmetros opcionais e default", topics: [] },
-        { title: "Overloads de função", topics: [] },
+        {
+          title: "Declarando funções com tipos",
+          topics: [
+            { planned: "Anatomia de uma função tipada" },
+            { planned: "Tipo de função com type" },
+            { planned: "Assinaturas de chamada e de construtor" },
+            { planned: "Funções como parâmetro" },
+          ],
+        },
+        {
+          title: "Tipando parâmetros e retorno",
+          topics: [
+            { planned: "Anotar ou inferir o retorno" },
+            { planned: "Parâmetros desestruturados" },
+            { planned: "Parâmetros rest" },
+            { planned: "Funções assíncronas e Promise<T>" },
+            { planned: "O tipo de this" },
+          ],
+        },
+        {
+          title: "Funções anônimas e arrow functions",
+          topics: [
+            { planned: "Tipagem pelo contexto" },
+            { planned: "Callbacks de map, filter e reduce" },
+            { planned: "Arrow functions em arquivos .tsx" },
+          ],
+        },
+        {
+          title: "Parâmetros opcionais e default",
+          topics: [
+            { planned: "Parâmetros opcionais (?)" },
+            { planned: "Valores padrão" },
+            { planned: "Opcional ou união com undefined" },
+            { planned: "Objeto de opções" },
+          ],
+        },
+        {
+          title: "Overloads de função",
+          topics: [
+            { planned: "O que é sobrecarga" },
+            { planned: "Escrever assinaturas e implementação" },
+            { planned: "Quando uma união resolve melhor" },
+          ],
+        },
       ],
     },
     {
       title: "Dominando Objetos e Classes",
       sections: [
-        { title: "Classes e Construtores", topics: [] },
-        { title: "Modificadores de acesso (public, private, protected)", topics: [] },
-        { title: "Herança e Polimorfismo", topics: [] },
-        { title: "implements e extends", topics: [] },
-        { title: "Interfaces com classes", topics: [] },
+        {
+          title: "Classes e Construtores",
+          topics: [
+            { planned: "Campos e construtor tipados" },
+            { planned: "Propriedades declaradas no construtor" },
+            { planned: "strictPropertyInitialization" },
+            { planned: "Membros estáticos" },
+            { planned: "Getters e setters" },
+          ],
+        },
+        {
+          title: "Modificadores de acesso (public, private, protected)",
+          topics: [
+            { planned: "public, private e protected" },
+            { planned: "private e #privado: a diferença" },
+            { planned: "readonly em classes" },
+          ],
+        },
+        {
+          title: "Herança e Polimorfismo",
+          topics: [
+            { planned: "extends e super em TypeScript" },
+            { planned: "A palavra override" },
+            { planned: "Classes abstratas" },
+            { planned: "Polimorfismo com tipos" },
+          ],
+        },
+        {
+          title: "implements e extends",
+          topics: [
+            { planned: "implements: cumprir um contrato" },
+            { planned: "extends em classes e em interfaces" },
+            { planned: "Implementar várias interfaces" },
+          ],
+        },
+        {
+          title: "Interfaces com classes",
+          topics: [
+            { planned: "A classe como tipo" },
+            { planned: "Programar para a interface" },
+            { planned: "Injeção de dependência com interfaces" },
+            { planned: "Interface ou classe abstrata" },
+          ],
+        },
       ],
     },
     {
       title: "Genéricos: Escreva Código Reutilizável",
       sections: [
-        { title: "O que são Generics?", topics: ["generics"] },
-        { title: "Funções genéricas", topics: [] },
-        { title: "Interfaces e classes genéricas", topics: [] },
-        { title: "Constraints: limitando generics", topics: [] },
+        {
+          title: "O que são Generics?",
+          topics: [
+            "generics",
+            { planned: "O problema que os generics resolvem" },
+            { planned: "Generics que você já usa: Array, Promise e Map" },
+          ],
+        },
+        {
+          title: "Funções genéricas",
+          topics: [
+            { planned: "A primeira função genérica" },
+            { planned: "Inferência do parâmetro de tipo" },
+            { planned: "Vários parâmetros de tipo" },
+            { planned: "Parâmetros de tipo const" },
+          ],
+        },
+        {
+          title: "Interfaces e classes genéricas",
+          topics: [
+            { planned: "Interface genérica: resposta de API" },
+            { planned: "Classe genérica: repositório" },
+            { planned: "Valor padrão para o tipo" },
+          ],
+        },
+        {
+          title: "Constraints: limitando generics",
+          topics: [
+            { planned: "extends em generics" },
+            { planned: "keyof e acesso indexado" },
+            { planned: "typeof em tipos" },
+            { planned: "Generics demais: quando parar" },
+            { planned: "Covariância e contravariância" },
+          ],
+        },
       ],
     },
     {
       title: "Segurança no Código com Type Narrowing",
       sections: [
-        { title: "Type Guards", topics: [] },
-        { title: "in, instanceof, typeof", topics: [] },
-        { title: "Uniões Discriminadas (Discriminated Unions)", topics: ["unioes-discriminadas"] },
+        {
+          title: "Type Guards",
+          topics: [
+            { planned: "O que é estreitamento (narrowing)" },
+            { planned: "Funções guarda com is" },
+            { planned: "Funções de afirmação com asserts" },
+            { planned: "Validar dados de fora com Zod" },
+          ],
+        },
+        {
+          title: "in, instanceof, typeof",
+          topics: [
+            { planned: "typeof" },
+            { planned: "instanceof" },
+            { planned: "in" },
+            { planned: "Igualdade e verdade (truthiness)" },
+            { planned: "Quando o estreitamento se perde" },
+          ],
+        },
+        {
+          title: "Uniões Discriminadas (Discriminated Unions)",
+          topics: [
+            "unioes-discriminadas",
+            { planned: "Checagem de exaustividade com never" },
+            { planned: "Estados de tela: carregando, erro e sucesso" },
+            { planned: "O tipo Result: sucesso ou falha" },
+          ],
+        },
       ],
     },
     {
       title: "Interoperabilidade: Integrando com JavaScript",
       sections: [
-        { title: "Usando bibliotecas JS em projetos TS", topics: [] },
-        { title: "Arquivos .d.ts e tipos de terceiros", topics: [] },
-        { title: "Instalação de tipos com @types", topics: [] },
+        {
+          title: "Usando bibliotecas JS em projetos TS",
+          topics: [
+            { planned: "allowJs e checkJs" },
+            { planned: "Biblioteca sem tipos: o que fazer" },
+            { planned: "JSDoc: tipos dentro do JavaScript" },
+            { planned: "Migrar um projeto aos poucos" },
+            { planned: "ES Modules, CommonJS e esModuleInterop" },
+          ],
+        },
+        {
+          title: "Arquivos .d.ts e tipos de terceiros",
+          topics: [
+            { planned: "O que é um arquivo .d.ts" },
+            { planned: "declare module e declare global" },
+            { planned: "Estender tipos de uma biblioteca" },
+            { planned: "Publicar uma biblioteca com tipos" },
+          ],
+        },
+        {
+          title: "Instalação de tipos com @types",
+          topics: [
+            { planned: "DefinitelyTyped e @types" },
+            { planned: "Quando a biblioteca já traz os tipos" },
+            { planned: "Versões que não combinam" },
+            { planned: "skipLibCheck" },
+          ],
+        },
       ],
     },
     {
       title: "Subindo de Nível: Conceitos Avançados",
       sections: [
-        { title: "Mapped Types", topics: [] },
-        { title: "Conditional Types (T extends U ? X : Y)", topics: [] },
-        { title: "Utility Types (Partial, Pick, Omit, Record)", topics: [] },
-        { title: "Inferência avançada com infer", topics: [] },
-        { title: "Template Literal Types", topics: [] },
-        { title: "Decoradores", topics: [] },
+        {
+          title: "Mapped Types",
+          topics: [
+            { planned: "O que é um tipo mapeado" },
+            { planned: "Pôr e tirar readonly e ?" },
+            { planned: "Renomear chaves com as" },
+          ],
+        },
+        {
+          title: "Conditional Types (T extends U ? X : Y)",
+          topics: [
+            { planned: "O primeiro tipo condicional" },
+            { planned: "Distribuição sobre uniões" },
+            { planned: "Filtrar tipos: Exclude e Extract" },
+          ],
+        },
+        {
+          title: "Utility Types (Partial, Pick, Omit, Record)",
+          topics: [
+            { planned: "Partial e Required" },
+            { planned: "Pick e Omit" },
+            { planned: "Record" },
+            { planned: "Readonly" },
+            { planned: "Exclude, Extract e NonNullable" },
+            { planned: "ReturnType, Parameters e Awaited" },
+          ],
+        },
+        {
+          title: "Inferência avançada com infer",
+          topics: [
+            { planned: "O que o infer faz" },
+            { planned: "Extrair o tipo de uma Promise ou de um array" },
+            { planned: "Tipos recursivos" },
+          ],
+        },
+        {
+          title: "Template Literal Types",
+          topics: [
+            { planned: "Montar textos no nível dos tipos" },
+            { planned: "Nomes de eventos e rotas tipadas" },
+            { planned: "Uppercase, Lowercase e Capitalize" },
+          ],
+        },
+        {
+          title: "Decoradores",
+          topics: [
+            { planned: "O que é um decorador" },
+            { planned: "Decoradores de classe e de método" },
+            { planned: "Decoradores padrão e os antigos (experimentalDecorators)" },
+            { planned: "Onde aparecem: NestJS e Angular" },
+          ],
+        },
       ],
     },
   ],
@@ -6969,163 +7739,948 @@ export const curriculum = {
     {
       title: "Primeiros passos",
       sections: [
-        { title: "Instalação e ambiente", topics: [] },
-        { title: "Editor e ferramentas", topics: [] },
-        { title: "Execução de programas", topics: [] },
-        { title: "Conceitos iniciais importantes", topics: [] },
+        {
+          title: "Instalação e ambiente",
+          topics: [
+            { planned: "O que é Python e onde ele é usado" },
+            { planned: "Instalar no Windows, macOS e Linux" },
+            { planned: "Versões do Python" },
+            { planned: "Ambientes virtuais com venv" },
+            { planned: "Instalar pacotes com pip" },
+            { planned: "uv: projeto e pacotes em uma ferramenta só" },
+          ],
+        },
+        {
+          title: "Editor e ferramentas",
+          topics: [
+            { planned: "VS Code para Python" },
+            { planned: "PyCharm" },
+            { planned: "Jupyter Notebook" },
+            { planned: "O terminal interativo (REPL)" },
+          ],
+        },
+        {
+          title: "Execução de programas",
+          topics: [
+            { planned: "Rodar um arquivo .py" },
+            { planned: "Argumentos da linha de comando" },
+            { planned: "Rodar um módulo com -m" },
+            { planned: "O que acontece por dentro: bytecode e interpretador" },
+          ],
+        },
+        {
+          title: "Conceitos iniciais importantes",
+          topics: [
+            { planned: "Indentação faz parte da linguagem" },
+            { planned: "Comentários" },
+            { planned: "Tudo é objeto" },
+            { planned: "Ler uma mensagem de erro" },
+            { planned: "O Zen do Python" },
+          ],
+        },
       ],
     },
     {
       title: "Fundamentos da linguagem",
       sections: [
-        { title: "Sintaxe básica", topics: ["sintaxe-do-python"] },
-        { title: "Variáveis e atribuição", topics: [] },
-        { title: "Tipos primitivos", topics: [] },
-        { title: "Operadores", topics: [] },
-        { title: "Entrada e saída", topics: [] },
-        { title: "Conversão de tipos", topics: [] },
-        { title: "Strings no básico", topics: [] },
+        {
+          title: "Sintaxe básica",
+          topics: [
+            "sintaxe-do-python",
+            { planned: "Blocos e dois-pontos" },
+            { planned: "Linhas longas e quebra de linha" },
+            { planned: "Palavras reservadas" },
+          ],
+        },
+        {
+          title: "Variáveis e atribuição",
+          topics: [
+            { planned: "Criar e trocar variáveis" },
+            { planned: "Nomes: snake_case e boas escolhas" },
+            { planned: "Atribuição múltipla e troca de valores" },
+            { planned: "Constantes por convenção" },
+            { planned: "Nomes apontam para objetos" },
+            { planned: "O operador walrus (:=)" },
+          ],
+        },
+        {
+          title: "Tipos primitivos",
+          topics: [
+            { planned: "int e float" },
+            { planned: "bool" },
+            { planned: "str" },
+            { planned: "None" },
+            { planned: "complex e bytes" },
+            { planned: "type e isinstance" },
+          ],
+        },
+        {
+          title: "Operadores",
+          topics: [
+            { planned: "Aritméticos, com divisão inteira e resto" },
+            { planned: "Comparação e comparação encadeada" },
+            { planned: "Lógicos: and, or e not" },
+            { planned: "is e ==" },
+            { planned: "in e not in" },
+            { planned: "Operadores de bits" },
+            { planned: "Precedência" },
+          ],
+        },
+        {
+          title: "Entrada e saída",
+          topics: [
+            { planned: "print: sep e end" },
+            { planned: "input" },
+            { planned: "f-strings" },
+            { planned: "Formatar números, datas e colunas" },
+          ],
+        },
+        {
+          title: "Conversão de tipos",
+          topics: [
+            { planned: "int, float, str e bool" },
+            { planned: "Quando a conversão falha" },
+            { planned: "Arredondamento e o erro do ponto flutuante" },
+            { planned: "Decimal para dinheiro" },
+          ],
+        },
+        {
+          title: "Strings no básico",
+          topics: [
+            { planned: "Aspas, escapes e strings brutas" },
+            { planned: "Índices e fatias" },
+            { planned: "Juntar e repetir" },
+            { planned: "Métodos mais usados" },
+          ],
+        },
       ],
     },
     {
       title: "Controle de fluxo",
       sections: [
-        { title: "Condicionais", topics: [] },
-        { title: "Verdadeiro e falso em Python", topics: [] },
-        { title: "Laços de repetição", topics: [] },
-        { title: "Controle de laços", topics: [] },
-        { title: "Boas práticas de lógica", topics: [] },
+        {
+          title: "Condicionais",
+          topics: [
+            { planned: "if, elif e else" },
+            { planned: "Expressão condicional em uma linha" },
+            { planned: "match e case" },
+            { planned: "Condições aninhadas e retorno antecipado" },
+          ],
+        },
+        {
+          title: "Verdadeiro e falso em Python",
+          topics: [
+            { planned: "Valores que contam como falso" },
+            { planned: "Curto-circuito com and e or" },
+            { planned: "any e all" },
+            { planned: "Testar None do jeito certo" },
+          ],
+        },
+        {
+          title: "Laços de repetição",
+          topics: [
+            { planned: "for" },
+            { planned: "range" },
+            { planned: "while" },
+            { planned: "enumerate" },
+            { planned: "zip" },
+          ],
+        },
+        {
+          title: "Controle de laços",
+          topics: [
+            { planned: "break" },
+            { planned: "continue" },
+            { planned: "else em laços" },
+            { planned: "pass" },
+            { planned: "Laços aninhados" },
+          ],
+        },
+        {
+          title: "Boas práticas de lógica",
+          topics: [
+            { planned: "Simplificar condições" },
+            { planned: "Evitar repetição" },
+            { planned: "Trocar ifs por dicionário" },
+            { planned: "Teste de mesa" },
+          ],
+        },
       ],
     },
     {
       title: "Estruturas de dados",
       sections: [
-        { title: "Listas", topics: ["listas-e-dicionarios"] },
-        { title: "Tuplas", topics: [] },
-        { title: "Dicionários", topics: [] },
-        { title: "Conjuntos", topics: [] },
-        { title: "Strings em profundidade", topics: [] },
-        { title: "Estruturas aninhadas", topics: [] },
-        { title: "Iteração: avançando um pouco", topics: [] },
+        {
+          title: "Listas",
+          topics: [
+            "listas-e-dicionarios",
+            { planned: "Criar, acessar e fatiar" },
+            { planned: "Adicionar, inserir e remover" },
+            { planned: "Ordenar: sort e sorted" },
+            { planned: "Copiar sem armadilha" },
+            { planned: "Lista como pilha e como fila" },
+          ],
+        },
+        {
+          title: "Tuplas",
+          topics: [
+            { planned: "O que é uma tupla" },
+            { planned: "Tupla ou lista" },
+            { planned: "Devolver mais de um valor" },
+            { planned: "namedtuple" },
+          ],
+        },
+        {
+          title: "Dicionários",
+          topics: [
+            { planned: "Criar, ler e alterar" },
+            { planned: "get, setdefault e pop" },
+            { planned: "Percorrer chaves, valores e itens" },
+            { planned: "Juntar dicionários" },
+            { planned: "O que pode ser chave" },
+          ],
+        },
+        {
+          title: "Conjuntos",
+          topics: [
+            { planned: "Criar e tirar repetidos" },
+            { planned: "União, interseção e diferença" },
+            { planned: "frozenset" },
+            { planned: "Por que a busca é rápida" },
+          ],
+        },
+        {
+          title: "Strings em profundidade",
+          topics: [
+            { planned: "split e join" },
+            { planned: "strip, replace e find" },
+            { planned: "Unicode, encode e decode" },
+            { planned: "Texto em várias linhas e textwrap" },
+            { planned: "Template strings (t-strings)" },
+          ],
+        },
+        {
+          title: "Estruturas aninhadas",
+          topics: [
+            { planned: "Lista de dicionários" },
+            { planned: "Dicionário de listas" },
+            { planned: "Percorrer dados aninhados" },
+            { planned: "Cópia rasa e deepcopy" },
+          ],
+        },
+        {
+          title: "Iteração: avançando um pouco",
+          topics: [
+            { planned: "Percorrer de trás para a frente" },
+            { planned: "Percorrer em pares e em blocos" },
+            { planned: "Alterar a lista durante o laço" },
+            { planned: "Escolher a estrutura certa" },
+          ],
+        },
       ],
     },
     {
       title: "Funções e modularização",
       sections: [
-        { title: "Funções", topics: [] },
-        { title: "Tipos de argumentos", topics: [] },
-        { title: "Escopo", topics: [] },
-        { title: "Funções como bloco de reutilização", topics: [] },
-        { title: "Documentação básica", topics: [] },
-        { title: "Módulos", topics: [] },
-        { title: "Pacotes", topics: [] },
+        {
+          title: "Funções",
+          topics: [
+            { planned: "Definir e chamar" },
+            { planned: "return" },
+            { planned: "Parâmetro e argumento" },
+            { planned: "Funções são valores" },
+          ],
+        },
+        {
+          title: "Tipos de argumentos",
+          topics: [
+            { planned: "Posicionais e nomeados" },
+            { planned: "Valores padrão e a armadilha da lista" },
+            { planned: "*args" },
+            { planned: "**kwargs" },
+            { planned: "Só por posição (/) e só por nome (*)" },
+          ],
+        },
+        {
+          title: "Escopo",
+          topics: [
+            { planned: "Local e global" },
+            { planned: "A regra LEGB" },
+            { planned: "global e nonlocal" },
+          ],
+        },
+        {
+          title: "Funções como bloco de reutilização",
+          topics: [
+            { planned: "Uma função, uma tarefa" },
+            { planned: "Funções puras" },
+            { planned: "Dividir um programa em funções" },
+            { planned: "Funções que recebem funções" },
+          ],
+        },
+        {
+          title: "Documentação básica",
+          topics: [
+            { planned: "Docstrings" },
+            { planned: "help" },
+            { planned: "Anotações de tipo: o primeiro contato" },
+            { planned: "Um bom README" },
+          ],
+        },
+        {
+          title: "Módulos",
+          topics: [
+            { planned: "import e from" },
+            { planned: "Criar o seu módulo" },
+            { planned: "if __name__ == \"__main__\"" },
+            { planned: "Onde o Python procura módulos" },
+          ],
+        },
+        {
+          title: "Pacotes",
+          topics: [
+            { planned: "O arquivo __init__.py" },
+            { planned: "Importação absoluta e relativa" },
+            { planned: "Importação circular" },
+            { planned: "Estrutura de um projeto" },
+          ],
+        },
       ],
     },
     {
       title: "Arquivos e tratamento de erros",
       sections: [
-        { title: "Arquivos", topics: [] },
-        { title: "Leitura e escrita", topics: [] },
-        { title: "Formatos comuns", topics: [] },
-        { title: "Tratamento de exceções", topics: [] },
-        { title: "Erros comuns", topics: [] },
-        { title: "Validação de dados", topics: [] },
+        {
+          title: "Arquivos",
+          topics: [
+            { planned: "Abrir e fechar arquivos" },
+            { planned: "with: fechar sem esquecer" },
+            { planned: "Modos de abertura" },
+            { planned: "Caminhos relativos e absolutos" },
+            { planned: "Codificação: use UTF-8" },
+          ],
+        },
+        {
+          title: "Leitura e escrita",
+          topics: [
+            { planned: "Ler tudo ou linha por linha" },
+            { planned: "Escrever e acrescentar" },
+            { planned: "Arquivos grandes" },
+            { planned: "Arquivos binários" },
+            { planned: "Arquivos temporários" },
+          ],
+        },
+        {
+          title: "Formatos comuns",
+          topics: [
+            { planned: "JSON" },
+            { planned: "CSV" },
+            { planned: "TOML e YAML" },
+            { planned: "XML" },
+            { planned: "ZIP" },
+          ],
+        },
+        {
+          title: "Tratamento de exceções",
+          topics: [
+            { planned: "try e except" },
+            { planned: "else e finally" },
+            { planned: "raise" },
+            { planned: "Criar exceções próprias" },
+            { planned: "raise from: guardar a causa" },
+            { planned: "Grupos de exceções e except*" },
+            { planned: "Gerenciadores de contexto próprios" },
+          ],
+        },
+        {
+          title: "Erros comuns",
+          topics: [
+            { planned: "SyntaxError e IndentationError" },
+            { planned: "NameError e AttributeError" },
+            { planned: "TypeError e ValueError" },
+            { planned: "KeyError e IndexError" },
+            { planned: "ModuleNotFoundError" },
+            { planned: "Como ler um traceback" },
+          ],
+        },
+        {
+          title: "Validação de dados",
+          topics: [
+            { planned: "Validar a entrada do usuário" },
+            { planned: "Pedir desculpa ou pedir licença (EAFP e LBYL)" },
+            { planned: "assert: para que serve" },
+            { planned: "Pydantic" },
+          ],
+        },
       ],
     },
     {
       title: "Orientação a objetos",
       sections: [
-        { title: "Conceitos de OOP", topics: [] },
-        { title: "Construção de classes", topics: [] },
-        { title: "Encapsulamento", topics: [] },
-        { title: "Herança", topics: [] },
-        { title: "Polimorfismo", topics: [] },
-        { title: "Métodos especiais", topics: [] },
-        { title: "Composição vs herança", topics: [] },
-        { title: "Dataclasses", topics: [] },
+        {
+          title: "Conceitos de OOP",
+          topics: [
+            { planned: "Classe e objeto" },
+            { planned: "Atributos e métodos" },
+            { planned: "Quando usar classes" },
+            { planned: "Estado e comportamento" },
+          ],
+        },
+        {
+          title: "Construção de classes",
+          topics: [
+            { planned: "__init__ e self" },
+            { planned: "Atributos de instância e de classe" },
+            { planned: "Métodos de classe e métodos estáticos" },
+            { planned: "Construtores alternativos" },
+          ],
+        },
+        {
+          title: "Encapsulamento",
+          topics: [
+            { planned: "Público, _protegido e __privado" },
+            { planned: "property" },
+            { planned: "Setter com validação" },
+          ],
+        },
+        {
+          title: "Herança",
+          topics: [
+            { planned: "Herdar e estender" },
+            { planned: "super" },
+            { planned: "Herança múltipla e MRO" },
+            { planned: "Classes abstratas (ABC)" },
+            { planned: "Mixins" },
+          ],
+        },
+        {
+          title: "Polimorfismo",
+          topics: [
+            { planned: "Sobrescrever métodos" },
+            { planned: "Duck typing" },
+            { planned: "Protocol" },
+          ],
+        },
+        {
+          title: "Métodos especiais",
+          topics: [
+            { planned: "__str__ e __repr__" },
+            { planned: "__eq__ e __hash__" },
+            { planned: "__len__, __getitem__ e __contains__" },
+            { planned: "Operadores: __add__ e __lt__" },
+            { planned: "__call__" },
+            { planned: "__enter__ e __exit__" },
+          ],
+        },
+        {
+          title: "Composição vs herança",
+          topics: [
+            { planned: "\"É um\" e \"tem um\"" },
+            { planned: "Trocar herança por composição" },
+            { planned: "Injeção de dependência" },
+          ],
+        },
+        {
+          title: "Dataclasses",
+          topics: [
+            { planned: "A primeira dataclass" },
+            { planned: "Valores padrão e field" },
+            { planned: "frozen, slots e kw_only" },
+            { planned: "Dataclass, namedtuple ou Pydantic" },
+            { planned: "Enum" },
+          ],
+        },
       ],
     },
     {
       title: "Recursos da linguagem",
       sections: [
-        { title: "Compreensões", topics: [] },
-        { title: "Funções lambda", topics: [] },
-        { title: "Iteradores e iteráveis", topics: [] },
-        { title: "Geradores", topics: ["geradores-em-python"] },
-        { title: "Desempacotamento", topics: [] },
-        { title: "Decorators", topics: [] },
-        { title: "Closures", topics: [] },
-        { title: "Recursão", topics: [] },
-        { title: "Ordenação e chave customizada", topics: [] },
-        { title: "Tipagem em Python", topics: [] },
-        { title: "Boas práticas de escrita", topics: [] },
+        {
+          title: "Compreensões",
+          topics: [
+            { planned: "Compreensão de lista" },
+            { planned: "Compreensão com condição" },
+            { planned: "Dicionário e conjunto" },
+            { planned: "Quando um for é melhor" },
+          ],
+        },
+        {
+          title: "Funções lambda",
+          topics: [
+            { planned: "O que é uma lambda" },
+            { planned: "lambda com sorted, map e filter" },
+            { planned: "Quando dar nome à função" },
+          ],
+        },
+        {
+          title: "Iteradores e iteráveis",
+          topics: [
+            { planned: "iter e next" },
+            { planned: "Criar o seu iterador" },
+            { planned: "Iterador se gasta" },
+          ],
+        },
+        {
+          title: "Geradores",
+          topics: [
+            "geradores-em-python",
+            { planned: "yield e yield from" },
+            { planned: "Expressões geradoras" },
+            { planned: "Processar arquivos enormes" },
+            { planned: "send e close" },
+          ],
+        },
+        {
+          title: "Desempacotamento",
+          topics: [
+            { planned: "Listas e tuplas" },
+            { planned: "Asterisco no meio" },
+            { planned: "Dicionários com **" },
+            { planned: "Desempacotar em laços" },
+          ],
+        },
+        {
+          title: "Decorators",
+          topics: [
+            { planned: "O que é um decorator" },
+            { planned: "Escrever o primeiro" },
+            { planned: "functools.wraps" },
+            { planned: "Decorator com argumentos" },
+            { planned: "Decorators de classe" },
+          ],
+        },
+        {
+          title: "Closures",
+          topics: [
+            { planned: "Função dentro de função" },
+            { planned: "Guardar estado" },
+            { planned: "A armadilha do laço" },
+          ],
+        },
+        {
+          title: "Recursão",
+          topics: [
+            { planned: "Caso base e caso recursivo" },
+            { planned: "O limite de recursão" },
+            { planned: "Memoização com cache" },
+            { planned: "Recursão ou laço" },
+          ],
+        },
+        {
+          title: "Ordenação e chave customizada",
+          topics: [
+            { planned: "O parâmetro key" },
+            { planned: "Ordenar por vários critérios" },
+            { planned: "itemgetter e attrgetter" },
+            { planned: "min, max e heapq" },
+          ],
+        },
+        {
+          title: "Tipagem em Python",
+          topics: [
+            { planned: "Anotar variáveis e funções" },
+            { planned: "Listas, dicionários e tuplas tipadas" },
+            { planned: "Optional e união com |" },
+            { planned: "mypy e Pyright" },
+            { planned: "O que a tipagem não faz" },
+          ],
+        },
+        {
+          title: "Boas práticas de escrita",
+          topics: [
+            { planned: "PEP 8" },
+            { planned: "Nomes que explicam" },
+            { planned: "Código pythônico" },
+            { planned: "Evitar números mágicos" },
+          ],
+        },
       ],
     },
     {
       title: "Biblioteca padrão",
       sections: [
-        { title: "os e pathlib", topics: [] },
-        { title: "sys", topics: [] },
-        { title: "datetime", topics: [] },
-        { title: "math e statistics", topics: [] },
-        { title: "random", topics: [] },
-        { title: "collections", topics: [] },
-        { title: "itertools", topics: [] },
-        { title: "functools", topics: [] },
-        { title: "json, csv, re", topics: [] },
-        { title: "subprocess", topics: [] },
+        {
+          title: "os e pathlib",
+          topics: [
+            { planned: "Path: caminhos sem dor" },
+            { planned: "Listar, criar e apagar" },
+            { planned: "glob: achar arquivos" },
+            { planned: "Variáveis de ambiente" },
+            { planned: "shutil: copiar e mover" },
+          ],
+        },
+        {
+          title: "sys",
+          topics: [
+            { planned: "sys.argv e sys.exit" },
+            { planned: "stdin, stdout e stderr" },
+            { planned: "sys.path" },
+            { planned: "argparse: um programa de terminal" },
+          ],
+        },
+        {
+          title: "datetime",
+          topics: [
+            { planned: "date, time e datetime" },
+            { planned: "timedelta: somar e subtrair" },
+            { planned: "Formatar e ler datas" },
+            { planned: "Fusos horários com zoneinfo" },
+          ],
+        },
+        {
+          title: "math e statistics",
+          topics: [
+            { planned: "Funções do math" },
+            { planned: "Média, mediana e desvio padrão" },
+            { planned: "fractions" },
+          ],
+        },
+        {
+          title: "random",
+          topics: [
+            { planned: "Números aleatórios" },
+            { planned: "Sortear e embaralhar" },
+            { planned: "seed: repetir o resultado" },
+            { planned: "secrets: quando precisa ser seguro" },
+          ],
+        },
+        {
+          title: "collections",
+          topics: [
+            { planned: "Counter" },
+            { planned: "defaultdict" },
+            { planned: "deque" },
+            { planned: "ChainMap e OrderedDict" },
+          ],
+        },
+        {
+          title: "itertools",
+          topics: [
+            { planned: "chain e islice" },
+            { planned: "product, permutations e combinations" },
+            { planned: "groupby" },
+            { planned: "count, cycle e repeat" },
+            { planned: "batched e pairwise" },
+          ],
+        },
+        {
+          title: "functools",
+          topics: [
+            { planned: "partial" },
+            { planned: "reduce" },
+            { planned: "lru_cache e cache" },
+            { planned: "singledispatch" },
+          ],
+        },
+        {
+          title: "json, csv, re",
+          topics: [
+            { planned: "Ler e gravar JSON" },
+            { planned: "Ler e gravar CSV" },
+            { planned: "Expressões regulares: o primeiro padrão" },
+            { planned: "Grupos e substituição" },
+          ],
+        },
+        {
+          title: "subprocess",
+          topics: [
+            { planned: "Rodar outro programa" },
+            { planned: "Capturar a saída" },
+            { planned: "Tempo limite e erros" },
+            { planned: "Por que evitar shell=True" },
+          ],
+        },
       ],
     },
     {
       title: "Testes e qualidade",
       sections: [
-        { title: "Testes automatizados", topics: [] },
-        { title: "Ferramentas de teste", topics: [] },
-        { title: "Qualidade de código", topics: [] },
-        { title: "Ferramentas úteis", topics: [] },
-        { title: "Design de código", topics: [] },
-        { title: "Logging", topics: [] },
-        { title: "Configuração e ambiente", topics: [] },
+        {
+          title: "Testes automatizados",
+          topics: [
+            { planned: "Por que testar" },
+            { planned: "Anatomia de um teste" },
+            { planned: "Teste de unidade e de integração" },
+            { planned: "TDD" },
+          ],
+        },
+        {
+          title: "Ferramentas de teste",
+          topics: [
+            { planned: "pytest" },
+            { planned: "Fixtures" },
+            { planned: "Parametrização" },
+            { planned: "Mock e monkeypatch" },
+            { planned: "Cobertura" },
+            { planned: "unittest e doctest" },
+            { planned: "Hypothesis: testes por propriedade" },
+          ],
+        },
+        {
+          title: "Qualidade de código",
+          topics: [
+            { planned: "Ruff: lint e formatação" },
+            { planned: "Black e isort" },
+            { planned: "mypy no dia a dia" },
+            { planned: "pre-commit" },
+          ],
+        },
+        {
+          title: "Ferramentas úteis",
+          topics: [
+            { planned: "O depurador pdb e breakpoint" },
+            { planned: "rich: saída bonita no terminal" },
+            { planned: "Typer e Click" },
+            { planned: "tox e nox" },
+          ],
+        },
+        {
+          title: "Design de código",
+          topics: [
+            { planned: "SOLID em Python" },
+            { planned: "Acoplamento e coesão" },
+            { planned: "Padrões de projeto do jeito Python" },
+            { planned: "Camadas em uma aplicação" },
+          ],
+        },
+        {
+          title: "Logging",
+          topics: [
+            { planned: "Por que não usar print" },
+            { planned: "Níveis de log" },
+            { planned: "Configurar formato e destino" },
+            { planned: "Registrar exceções" },
+            { planned: "Logs estruturados" },
+          ],
+        },
+        {
+          title: "Configuração e ambiente",
+          topics: [
+            { planned: "Variáveis de ambiente e .env" },
+            { planned: "pydantic-settings" },
+            { planned: "Segredos fora do código" },
+            { planned: "Configuração por ambiente" },
+          ],
+        },
       ],
     },
     {
       title: "Banco de dados e web",
       sections: [
-        { title: "Integração com banco", topics: [] },
-        { title: "Bibliotecas", topics: [] },
-        { title: "ORM", topics: [] },
-        { title: "Modelagem de dados", topics: [] },
-        { title: "Flask", topics: [] },
+        {
+          title: "Integração com banco",
+          topics: [
+            { planned: "SQLite na biblioteca padrão" },
+            { planned: "Conectar ao PostgreSQL" },
+            { planned: "Parâmetros e SQL injection" },
+            { planned: "Transações" },
+            { planned: "Pool de conexões" },
+          ],
+        },
+        {
+          title: "Bibliotecas",
+          topics: [
+            { planned: "psycopg" },
+            { planned: "PyMongo" },
+            { planned: "redis-py" },
+            { planned: "Requests e HTTPX" },
+          ],
+        },
+        {
+          title: "ORM",
+          topics: [
+            { planned: "O que é um ORM" },
+            { planned: "SQLAlchemy: modelos e sessão" },
+            { planned: "Consultas" },
+            { planned: "Relacionamentos e o problema N+1" },
+            { planned: "Migrações com Alembic" },
+            { planned: "SQLModel e Django ORM" },
+          ],
+        },
+        {
+          title: "Modelagem de dados",
+          topics: [
+            { planned: "Tabelas e chaves" },
+            { planned: "Um para muitos e muitos para muitos" },
+            { planned: "Índices" },
+            { planned: "Modelo do banco e modelo da API" },
+          ],
+        },
+        {
+          title: "Flask",
+          topics: [
+            { planned: "A primeira rota" },
+            { planned: "Templates com Jinja" },
+            { planned: "Formulários e validação" },
+            { planned: "Blueprints" },
+            { planned: "API REST com Flask" },
+            { planned: "Autenticação" },
+            { planned: "Flask, FastAPI ou Django" },
+          ],
+        },
       ],
     },
     {
       title: "Concorrência e assincronia",
       sections: [
-        { title: "Processos vs threads", topics: [] },
-        { title: "threading", topics: [] },
-        { title: "multiprocessing", topics: [] },
-        { title: "Programação assíncrona", topics: [] },
-        { title: "asyncio", topics: [] },
+        {
+          title: "Processos vs threads",
+          topics: [
+            { planned: "Processo e thread" },
+            { planned: "O GIL" },
+            { planned: "Python sem GIL (free-threaded)" },
+            { planned: "CPU ou espera: como escolher" },
+          ],
+        },
+        {
+          title: "threading",
+          topics: [
+            { planned: "Criar threads" },
+            { planned: "Lock e condição de corrida" },
+            { planned: "Queue" },
+            { planned: "ThreadPoolExecutor" },
+          ],
+        },
+        {
+          title: "multiprocessing",
+          topics: [
+            { planned: "Criar processos" },
+            { planned: "Pool e ProcessPoolExecutor" },
+            { planned: "Trocar dados entre processos" },
+            { planned: "Subinterpretadores" },
+          ],
+        },
+        {
+          title: "Programação assíncrona",
+          topics: [
+            { planned: "A ideia por trás do async" },
+            { planned: "async def e await" },
+            { planned: "Quando não ajuda" },
+            { planned: "Código que trava o loop" },
+          ],
+        },
+        {
+          title: "asyncio",
+          topics: [
+            { planned: "O event loop" },
+            { planned: "gather e TaskGroup" },
+            { planned: "Tempo limite e cancelamento" },
+            { planned: "Semáforos e filas" },
+            { planned: "HTTP assíncrono" },
+            { planned: "Async for e async with" },
+          ],
+        },
       ],
     },
     {
       title: "Python em produção",
       sections: [
-        { title: "Refatoração", topics: [] },
-        { title: "Performance", topics: [] },
-        { title: "Segurança", topics: [] },
-        { title: "Deploy e operação", topics: [] },
+        {
+          title: "Refatoração",
+          topics: [
+            { planned: "Sinais de que é hora" },
+            { planned: "Extrair funções e classes" },
+            { planned: "Refatorar com testes" },
+            { planned: "Trocar condicionais por polimorfismo" },
+          ],
+        },
+        {
+          title: "Performance",
+          topics: [
+            { planned: "Medir antes: timeit e cProfile" },
+            { planned: "Estruturas que aceleram" },
+            { planned: "Vetorizar com NumPy" },
+            { planned: "Cython, Numba e Rust" },
+            { planned: "O JIT do CPython" },
+          ],
+        },
+        {
+          title: "Segurança",
+          topics: [
+            { planned: "Validar toda entrada" },
+            { planned: "pickle, eval e exec: os perigos" },
+            { planned: "Dependências vulneráveis: pip-audit" },
+            { planned: "Guardar senhas" },
+          ],
+        },
+        {
+          title: "Deploy e operação",
+          topics: [
+            { planned: "Dependências travadas" },
+            { planned: "Python no Docker" },
+            { planned: "Gunicorn e Uvicorn" },
+            { planned: "Integração contínua" },
+            { planned: "Tarefas em segundo plano com Celery" },
+            { planned: "Monitoramento e health check" },
+          ],
+        },
       ],
     },
     {
       title: "Python avançado",
       sections: [
-        { title: "Internals do Python", topics: [] },
-        { title: "Gerenciamento de memória", topics: [] },
-        { title: "Data model do Python", topics: [] },
-        { title: "Metaprogramação", topics: [] },
-        { title: "Tipagem avançada", topics: [] },
-        { title: "Empacotamento profissional", topics: [] },
+        {
+          title: "Internals do Python",
+          topics: [
+            { planned: "Do código ao bytecode: dis" },
+            { planned: "A máquina virtual do CPython" },
+            { planned: "Objetos e PyObject" },
+            { planned: "Internamento de números e textos" },
+            { planned: "Outras implementações: PyPy e MicroPython" },
+          ],
+        },
+        {
+          title: "Gerenciamento de memória",
+          topics: [
+            { planned: "Contagem de referências" },
+            { planned: "Coletor de ciclos" },
+            { planned: "__slots__" },
+            { planned: "Referências fracas" },
+            { planned: "Achar vazamentos com tracemalloc" },
+          ],
+        },
+        {
+          title: "Data model do Python",
+          topics: [
+            { planned: "Protocolos e métodos especiais" },
+            { planned: "Descritores" },
+            { planned: "__getattr__ e __getattribute__" },
+            { planned: "__new__ e __init__" },
+          ],
+        },
+        {
+          title: "Metaprogramação",
+          topics: [
+            { planned: "type cria classes" },
+            { planned: "Metaclasses" },
+            { planned: "__init_subclass__" },
+            { planned: "inspect" },
+            { planned: "Gerar código com ast" },
+          ],
+        },
+        {
+          title: "Tipagem avançada",
+          topics: [
+            { planned: "Generics e TypeVar" },
+            { planned: "Sintaxe nova: type e [T]" },
+            { planned: "TypedDict e Literal" },
+            { planned: "ParamSpec e decorators tipados" },
+            { planned: "overload" },
+            { planned: "TypeGuard e TypeIs" },
+            { planned: "Self e Never" },
+          ],
+        },
+        {
+          title: "Empacotamento profissional",
+          topics: [
+            { planned: "pyproject.toml" },
+            { planned: "Wheel e sdist" },
+            { planned: "Publicar no PyPI" },
+            { planned: "Versionamento e changelog" },
+            { planned: "Documentação com MkDocs e Sphinx" },
+            { planned: "Extensões em C e Rust" },
+          ],
+        },
       ],
     },
   ],
