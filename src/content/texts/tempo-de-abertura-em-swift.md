@@ -155,7 +155,7 @@ func abrir(_ medidor: MetricManager, _ horta: HortaViewModel) async {
 
 > [!nao] Não encha a tela de lançamento de recados
 >
-> Ela deve parecer a primeira tela vazia. Logotipo com frase de efeito só deixa a espera mais evidente. Os detalhes estão em ícone e tela de abertura.
+> Ela deve parecer a primeira tela vazia. Logotipo com frase de efeito só deixa a espera mais evidente. Os detalhes estão em [ícone e tela de abertura](/conceitos/icone-tela-de-abertura-e-identidade-em-swift).
 
 > [!atencao] O iOS tem um cronômetro próprio
 >

@@ -91,7 +91,7 @@ Cuidado com a `NSAllowsArbitraryLoads`. Ela aparece em muita resposta de fórum,
 
 ## Um fiscal para o Info.plist
 
-Essas chaves entram “só para testar” e ficam. Um programa pequeno na integração contínua lê o arquivo e avisa:
+Essas chaves entram “só para testar” e ficam. Um programa pequeno na [integração contínua](/conceitos/ci-cd-com-xcode-cloud) lê o arquivo e avisa:
 
 ```swift Fiscal.swift
 import Foundation

@@ -123,7 +123,7 @@ O último é um bom sinal disfarçado. Se a tela só funciona com o banco, a red
 
 > [!nao] Não troque o teste pelo olho
 >
-> A prévia mostra o **desenho**. Se a conta de dias sem rega está errada, a tela fica linda com o número errado. Conta se testa com Swift Testing.
+> A prévia mostra o **desenho**. Se a conta de dias sem rega está errada, a tela fica linda com o número errado. Conta se testa com [Swift Testing](/conceitos/swift-testing).
 
 > [!atencao] Ela não é o iPhone
 >

@@ -151,7 +151,7 @@ Num [pacote](/conceitos/swift-package-manager) seu, o Xcode não inclui o arquiv
 
 Em **Product > Archive**, clique com o botão direito no arquivo e escolha **Generate Privacy Report**. Sai um PDF com a soma de todos os manifestos.
 
-Ele ajuda a preencher as **etiquetas de privacidade** da página da loja. São duas declarações separadas: o manifesto vai no aplicativo, e as etiquetas se preenchem no App Store Connect. As duas precisam contar a mesma história.
+Ele ajuda a preencher as **etiquetas de privacidade** da página da loja. São duas declarações separadas: o manifesto vai no aplicativo, e as etiquetas se preenchem no [App Store Connect](/conceitos/app-store-connect-e-a-revisao-em-swift). As duas precisam contar a mesma história.
 
 > [!sim] Crie o arquivo no primeiro dia
 >

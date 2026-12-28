@@ -111,7 +111,7 @@ main/main.swift:4: Fatal error: A lista de lugares vem do aplicativo e deveria t
 
 > [!sim] Troque uma por dia
 >
-> Num projeto cheio de exclamações, procure por `!` nas telas que mais aparecem no relatório de falhas. Comece pelas que tratam dado de fora: servidor, arquivo, digitação.
+> Num projeto cheio de exclamações, procure por `!` nas telas que mais aparecem no [relatório de falhas](/conceitos/relatorio-de-falhas-em-producao-em-swift). Comece pelas que tratam dado de fora: servidor, arquivo, digitação.
 
 > [!nao] Não troque ! por ?? "" no automático
 >
@@ -119,4 +119,4 @@ main/main.swift:4: Fatal error: A lista de lugares vem do aplicativo e deveria t
 
 > [!atencao] Dá para proibir
 >
-> O SwiftLint, um programa que confere o estilo do código, tem a regra `force_unwrapping`, que vem desligada. Ligue-a em projeto novo e abra exceção por escrito onde fizer sentido. Veja SwiftLint e formatação.
+> O SwiftLint, um programa que confere o estilo do código, tem a regra `force_unwrapping`, que vem desligada. Ligue-a em projeto novo e abra exceção por escrito onde fizer sentido. Veja [SwiftLint e formatação](/conceitos/swiftlint-e-formatacao-em-swift).

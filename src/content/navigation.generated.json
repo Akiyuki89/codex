@@ -3078,6 +3078,40 @@
        "traducao-com-string-catalogs-em-swift": "Tradução com String Catalogs em Swift",
        "auditoria-de-acessibilidade-em-swift": "Auditoria de acessibilidade em Swift"
       }
+     },
+     {
+      "label": "Módulo XVI",
+      "href": "/modulos/swift-16",
+      "articles": {
+       "o-que-testar-em-cada-camada-em-swift": "O que testar em cada camada do aplicativo iOS",
+       "swift-testing": "Swift Testing",
+       "testes-de-tela-com-xctest-em-swift": "Testes de tela com XCTest no iOS",
+       "testes-parametrizados-em-swift": "Testes parametrizados em Swift",
+       "dubles-com-protocolos-em-swift": "Dublês com protocolos em Swift",
+       "testar-codigo-assincrono-em-swift": "Testar código assíncrono em Swift",
+       "testes-de-imagem-da-tela-em-swift": "Testes de imagem da tela no iOS",
+       "planos-de-teste-e-cobertura-em-swift": "Planos de teste e cobertura no Xcode",
+       "swiftlint-e-formatacao-em-swift": "SwiftLint e formatação",
+       "icone-tela-de-abertura-e-identidade-em-swift": "Ícone, tela de abertura e identidade no iOS",
+       "versoes-e-numeros-de-build-em-swift": "Versões e números de build no iOS",
+       "ambientes-e-arquivos-de-configuracao-em-swift": "Ambientes e arquivos de configuração no iOS",
+       "certificados-e-perfis-em-swift": "Certificados e perfis no iOS",
+       "testflight-em-swift": "TestFlight",
+       "app-store-connect-e-a-revisao-em-swift": "App Store Connect e a revisão",
+       "motivos-comuns-de-recusa-em-swift": "Motivos comuns de recusa na App Store",
+       "liberacao-em-fases-em-swift": "Liberação em fases na App Store",
+       "ci-cd-com-xcode-cloud": "CI/CD com Xcode Cloud",
+       "relatorio-de-falhas-em-producao-em-swift": "Relatório de falhas em produção no iOS",
+       "fastlane-em-swift": "fastlane para iOS"
+      }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/swift-17",
+      "articles": {
+       "cheat-sheet-de-swift": "Cheat sheet de Swift",
+       "cheat-sheet-de-swiftui": "Cheat sheet de SwiftUI"
+      }
      }
     ]
    },

@@ -166,7 +166,7 @@ quem está na 3: ["3 → 4: criar o campo local"]
 
 > [!nao] Não apague o banco quando a abertura falhar
 >
-> “Se der erro, começo do zero” resolve no seu simulador e **apaga o diário** de alguém. Mostre um aviso, preserve o arquivo e registre a falha.
+> “Se der erro, começo do zero” resolve no seu simulador e **apaga o diário** de alguém. Mostre um aviso, preserve o arquivo e [registre a falha](/conceitos/relatorio-de-falhas-em-producao-em-swift).
 
 > [!atencao] Com iCloud, só dá para acrescentar
 >

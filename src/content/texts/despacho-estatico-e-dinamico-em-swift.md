@@ -126,7 +126,7 @@ final class Agenda {
 | --- | --- |
 | Um tipo só por vez, conhecido por quem chama | `some`, ou o tipo concreto |
 | Lista com tipos misturados | `any` |
-| Trocar a implementação no teste | `any`: é uma chamada por toque |
+| Trocar a implementação no [teste](/conceitos/dubles-com-protocolos-em-swift) | `any`: é uma chamada por toque |
 | Conjunto pequeno e fechado de variações | `enum` com `switch`, que é estático |
 
 > [!sim] Procure no lugar certo

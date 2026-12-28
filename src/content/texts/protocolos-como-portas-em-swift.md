@@ -164,7 +164,7 @@ func nomes() throws -> [String] { try FileManager.default.contentsOfDirectory(at
 ```
 
 
-Com o Swift Testing, esse contrato vira um teste parametrizado, com a lista de adaptadores como argumento.
+Com o [Swift Testing](/conceitos/swift-testing), esse contrato vira um [teste parametrizado](/conceitos/testes-parametrizados-em-swift), com a lista de adaptadores como argumento.
 
 ## A biblioteca de terceiros
 

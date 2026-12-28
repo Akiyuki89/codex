@@ -1712,3 +1712,157 @@
 - Ela não sabe se o nome faz sentido.
 - Exceção tem motivo escrito e prazo.
 - A loja mostra o que o seu aplicativo atende, tarefa por tarefa.
+
+## o-que-testar-em-cada-camada-em-swift
+- Teste cada regra no lugar mais barato em que ela pode falhar.
+- Os defeitos moram nas beiradas: zero, um, o limite e um a mais.
+- Regra se testa sozinha; tradução de dados, com o arquivo de verdade.
+- Teste de tela é caro: guarde-o para os poucos caminhos que não podem quebrar.
+- Todo defeito corrigido deixa um teste para trás.
+
+## swift-testing
+- `@Test` marca a função, e `#expect` confere uma condição.
+- `#require` confere e para o teste ali, se não valer.
+- Cada teste ganha uma cópia nova da suíte, e eles rodam ao mesmo tempo.
+- Características, como tag e tempo máximo, vão dentro dos parênteses.
+- Swift Testing e XCTest convivem no mesmo alvo: migre aos poucos.
+
+## testes-de-tela-com-xctest-em-swift
+- O teste mora fora do aplicativo e só enxerga o que a acessibilidade mostra.
+- Procure pelo identificador, e não pela posição nem pelo texto traduzido.
+- Espere o elemento aparecer; nunca durma um tempo fixo.
+- Abra o aplicativo num estado conhecido, com argumentos de partida.
+- Guarde esse teste para os poucos caminhos que não podem quebrar.
+
+## testes-parametrizados-em-swift
+- Um teste, uma lista de valores, um resultado para cada valor.
+- O `for` dentro do teste para de ser necessário, e a falha diz qual valor.
+- Duas listas dão todas as combinações; com `zip`, dão os pares.
+- Dê um nome curto a cada caso, para a falha se explicar.
+- O esperado vai escrito à mão, e não calculado pela mesma regra.
+
+## dubles-com-protocolos-em-swift
+- O dublê cumpre o mesmo protocolo da peça de verdade.
+- O fixo responde, o de memória funciona, o espião anota, o que falha falha.
+- Prefira conferir o resultado; conte chamadas só quando a chamada é o resultado.
+- Um dublê pequeno escrito à mão resolve quase tudo em Swift.
+- O dublê também mente: rode nele os mesmos testes da peça real.
+
+## testar-codigo-assincrono-em-swift
+- Função `async` se testa com um teste `async` e um `await`.
+- Tarefa solta não dá para esperar: guarde-a e espere o valor dela.
+- Para um evento, use `confirmation` e diga quantas vezes ele deve vir.
+- Troque o relógio por um que anda quando o teste manda.
+- Dormir no teste é lento e, ainda assim, falha às vezes.
+
+## testes-de-imagem-da-tela-em-swift
+- A primeira rodada grava a foto; as seguintes comparam com ela.
+- A foto aprovada vai para o Git e é revista como código.
+- Fotografe o que quebra calado: letra grande, tema escuro, texto comprido.
+- Grave e compare sempre no mesmo simulador.
+- Data, rede e sorteio ficam de fora: a foto tem de sair sempre igual.
+
+## planos-de-teste-e-cobertura-em-swift
+- O plano de teste é um arquivo do projeto: quais testes, em que condições.
+- Tenha ao menos dois: um rápido, de toda hora, e um completo.
+- Cada configuração roda a bateria outra vez, com outro idioma ou outro vigia.
+- Cobertura mostra a linha que nenhum teste executou.
+- Cem por cento de cobertura não prova que o resultado está certo.
+
+## swiftlint-e-formatacao-em-swift
+- O formatador muda o desenho: espaço, linha, recuo. O sentido não muda.
+- O lint lê o código e aponta o que costuma dar errado.
+- O swift-format já vem com o Swift; o SwiftLint se instala à parte.
+- Num projeto antigo, comece com a linha de base e cobre só o que é novo.
+- Regra que só irrita, desligue; mas por escrito, no arquivo do projeto.
+
+## icone-tela-de-abertura-e-identidade-em-swift
+- Um ícone só, quadrado e em camadas: o sistema arredonda e ilumina.
+- Ele aparece claro, escuro, transparente e tingido, e precisa ser reconhecido em todos.
+- A tela de abertura imita a primeira tela; não é lugar de logotipo.
+- Uma cor de destaque no catálogo pinta botões, abas e links.
+- Ícone sem texto miúdo, sem foto e sem borda arredondada à mão.
+
+## versoes-e-numeros-de-build-em-swift
+- Versão é para gente: 2.4.0. Build é para máquina: 57.
+- Vários builds podem ter a mesma versão; o par precisa ser único.
+- No iOS, o build pode voltar para 1 quando a versão muda.
+- Compare por partes numéricas: 1.10 vem depois de 1.9.
+- Anote o par em todo relatório de falha e em toda mensagem ao suporte.
+
+## ambientes-e-arquivos-de-configuracao-em-swift
+- O código é um só; o que muda entre ambientes cabe num arquivo.
+- Cada ambiente é outro aplicativo no aparelho: outro identificador, outros dados.
+- Confira a configuração na abertura, e pare ali se faltar algo.
+- Nada de `if` de ambiente espalhado: um tipo só responde.
+- O arquivo separa ambientes, e não esconde segredo.
+
+## certificados-e-perfis-em-swift
+- O iPhone só abre aplicativo autorizado, e a autorização é um arquivo assinado.
+- O certificado diz quem assinou; a chave privada prova.
+- O perfil junta quem, o quê, onde, quando e com quais permissões.
+- Deixe o Xcode cuidar da assinatura até ter um motivo para não deixar.
+- A chave privada não vai para o Git nem para o grupo do time.
+
+## testflight-em-swift
+- Interno é gente da sua conta: até 100 pessoas, sem revisão.
+- Externo é qualquer pessoa: até 10 mil, e o primeiro build passa por revisão.
+- Cada build dura 90 dias, e depois para de abrir.
+- Diga o que testar. “Testem aí” não produz resposta.
+- O build aprovado no teste é o mesmo que vai para a loja.
+
+## app-store-connect-e-a-revisao-em-swift
+- O App Store Connect é o painel: ficha, preço, builds, revisão e números.
+- A ficha tem limites de letras, e alguns são contados em bytes.
+- Quem revisa é uma pessoa sem contexto: escreva para ela.
+- A maioria das revisões termina em um ou dois dias; não conte com horas.
+- Aprovado não é publicado: você escolhe quando soltar.
+
+## motivos-comuns-de-recusa-em-swift
+- A campeã é a 2.1: aplicativo que falha, incompleto ou que não dá para testar.
+- O texto do pedido de permissão precisa dizer para quê, com exemplo.
+- Conteúdo digital se vende pela compra da Apple, com o botão de restaurar.
+- Quem cria conta no aplicativo precisa poder apagá-la nele.
+- A recusa é uma conversa: leia o número da regra, responda ou corrija.
+
+## liberacao-em-fases-em-swift
+- Em sete dias, a versão vai de 1% a 100% dos aparelhos.
+- Vale para quem tem atualização automática; à mão, qualquer um baixa.
+- Dá para pausar por até 30 dias, somando todas as pausas.
+- Não existe voltar atrás: o conserto é uma versão nova.
+- Combine antes o número que faz pausar.
+
+## ci-cd-com-xcode-cloud
+- A cada mudança, um computador limpo monta e testa o aplicativo.
+- O fluxo tem três partes: quando começa, o que faz e o que entrega.
+- A assinatura é automática: ninguém copia certificado.
+- Três scripts, com nomes fixos, na pasta ci_scripts.
+- São 25 horas de computação por mês incluídas; teste demorado gasta depressa.
+
+## relatorio-de-falhas-em-producao-em-swift
+- O relatório traz endereços; o arquivo dSYM os transforma em função e linha.
+- Cada build tem o seu dSYM, e só ele serve: guarde todos.
+- Comece pelo tipo da falha e pela primeira linha que é sua.
+- 0x8badf00d não é defeito de memória: a tela ficou parada demais.
+- Conserte primeiro o que derruba mais gente, e não o mais recente.
+
+## fastlane-em-swift
+- O fastlane junta em uma receita os passos que você faz à mão.
+- A receita se chama lane e mora no arquivo Fastfile.
+- O match guarda certificados e perfis num cofre do time, cifrados.
+- Use a chave da API da App Store, e não a senha de alguém.
+- Trave a versão no Gemfile, como qualquer dependência.
+
+## cheat-sheet-de-swift
+- É página de consulta: ache a linha, copie e volte ao trabalho.
+- Vale para o Swift 6.4, no modo de linguagem 6.
+- A coluna da direita é a saída real de cada expressão.
+- Cada tabela termina com os artigos que explicam com calma.
+- No fim: as mensagens do compilador que mais assustam.
+
+## cheat-sheet-de-swiftui
+- É página de consulta: ache a linha, copie e volte à tela.
+- Onde não há versão escrita, a linha vale do iOS 17 em diante.
+- Uma tela inteira abre a página: serve de molde.
+- A ordem dos modificadores muda o resultado.
+- Escolha o estado por uma pergunta: quem é o dono deste valor?

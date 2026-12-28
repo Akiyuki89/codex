@@ -57,7 +57,7 @@ O `assert` **sumiu**. Nem a pergunta foi feita, e a comporta aceitou -5. Este é
 | Mensagem do `precondition` | Aparece | **Não** aparece |
 | Mensagem do `fatalError` | Aparece | Aparece |
 
-A linha da mensagem costuma surpreender. No ensaio com o Swift 6.4.4 em modo de publicação, a queda do `precondition` só dizia `precondition failure`, sem o texto. Se a frase precisa chegar ao relatório de falhas, use `guard` com `fatalError`.
+A linha da mensagem costuma surpreender. No ensaio com o Swift 6.4.4 em modo de publicação, a queda do `precondition` só dizia `precondition failure`, sem o texto. Se a frase precisa chegar ao [relatório de falhas](/conceitos/relatorio-de-falhas-em-producao-em-swift), use `guard` com `fatalError`.
 
 ## Qual é o caso
 

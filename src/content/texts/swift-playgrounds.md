@@ -62,4 +62,4 @@ A vantagem sobre um arquivo separado é que ele enxerga as **suas** funções e 
 
 > [!atencao] Olhar não é testar
 >
-> O parquinho mostra o valor, e quem confere é o seu olho. Amanhã, ninguém vai olhar de novo. Quando descobrir um caso que importa, transforme em um teste, que confere sozinho toda vez.
+> O parquinho mostra o valor, e quem confere é o seu olho. Amanhã, ninguém vai olhar de novo. Quando descobrir um caso que importa, transforme em um [teste](/conceitos/swift-testing), que confere sozinho toda vez.

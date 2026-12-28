@@ -18,7 +18,7 @@ Com pinning, nos dois casos a conexão é **recusada**.
 
 ## E o que ele custa
 
-A orientação da Apple é direta: na maioria dos casos, pinning **não é necessário e deve ser evitado**. O motivo é o dia da troca. O certificado vence, alguém do time de infraestrutura renova com uma chave nova, e **todos** os aplicativos instalados param de conectar. A correção depende de uma versão nova na loja, e de cada pessoa atualizar.
+A orientação da Apple é direta: na maioria dos casos, pinning **não é necessário e deve ser evitado**. O motivo é o dia da troca. O certificado vence, alguém do time de infraestrutura renova com uma chave nova, e **todos** os aplicativos instalados param de conectar. A correção depende de uma [versão nova na loja](/conceitos/liberacao-em-fases-em-swift), e de cada pessoa atualizar.
 
 | Vale considerar | Melhor não |
 | --- | --- |

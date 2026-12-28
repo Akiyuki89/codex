@@ -61,7 +61,7 @@ let fonteDaFoto = "câmera"
 4. **Ligue o Modo de Desenvolvedor.** No iPhone, em **Ajustes > Privacidade e Segurança**. O aparelho reinicia e pede confirmação. Essa opção **só aparece** depois que o pareamento com o Mac começou.
 5. **Rode.** Escolha o seu iPhone na lista de destinos e aperte `⌘R`.
 
-O nome do passo 2 é **assinatura**: o Xcode põe no aplicativo uma marca que diz quem o fez. Sem ela, o iPhone não instala. O assunto inteiro está em certificados e perfis.
+O nome do passo 2 é **assinatura**: o Xcode põe no aplicativo uma marca que diz quem o fez. Sem ela, o iPhone não instala. O assunto inteiro está em [certificados e perfis](/conceitos/certificados-e-perfis-em-swift).
 
 ## Não rodou?
 

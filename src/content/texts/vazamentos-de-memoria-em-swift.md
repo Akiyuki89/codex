@@ -168,7 +168,7 @@ diário, sumiu?
   true
 ```
 
-Em Swift Testing, a última linha vira `#expect(await sumiuDepois { … })`. Ponha um desses para cada view model que tem tarefa, relógio ou assinatura.
+Em [Swift Testing](/conceitos/swift-testing), a última linha vira `#expect(await sumiuDepois { … })`. Ponha um desses para cada view model que tem tarefa, relógio ou assinatura.
 
 > [!sim] Tenha um deinit durante o desenvolvimento
 >

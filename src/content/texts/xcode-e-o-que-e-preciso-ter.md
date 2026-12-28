@@ -63,7 +63,7 @@ Três atalhos bastam no começo: `⌘R` roda, `⌘.` para, `⌘B` só compila.
 
 Com a sua conta Apple comum, o Xcode cria um **time pessoal** (*personal team*). Ele deixa instalar o aplicativo no **seu** aparelho, com limites: até três aplicativos por aparelho, até três aparelhos, e tudo vence em **sete dias**. Venceu, você conecta e instala de novo.
 
-A conta paga tira esses limites, libera recursos como avisos enviados por servidor e dá acesso ao TestFlight e à loja.
+A conta paga tira esses limites, libera recursos como avisos enviados por servidor e dá acesso ao [TestFlight](/conceitos/testflight-em-swift) e à loja.
 
 > [!sim] Assine só quando for publicar
 >

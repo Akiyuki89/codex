@@ -103,7 +103,7 @@ Dá para adiantar **muito**, e não dá para terminar:
 
 1. Escreva as regras em um [pacote](/conceitos/swift-package-manager): plantas, datas, contas, conversas com o servidor.
 2. Teste tudo no Linux ou no Windows.
-3. A tela, a assinatura e o envio precisam de um Mac. Ele pode ser **alugado**: há serviços de Mac na nuvem e de montagem automática, como o Xcode Cloud, que faz parte da conta paga.
+3. A tela, a assinatura e o envio precisam de um Mac. Ele pode ser **alugado**: há serviços de Mac na nuvem e de montagem automática, como o [Xcode Cloud](/conceitos/ci-cd-com-xcode-cloud), que faz parte da conta paga.
 
 > [!sim] Mantenha a regra longe da tela
 >

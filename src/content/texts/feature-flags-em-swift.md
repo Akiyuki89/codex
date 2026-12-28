@@ -189,7 +189,7 @@ A instalação ganha um `UUID` guardado no [UserDefaults](/conceitos/userdefault
 - **Não pode** baixar código que cria funções novas. É a regra 2.5.2.
 - **Não pode** esconder da revisão um recurso adormecido. As regras 2.3.1 e 2.5.19 pedem que tudo seja descrito e acessível a quem revisa. Conte nas notas da revisão o que está atrás de chave e como ligar.
 
-Isso é diferente da liberação em fases da loja, que espalha a **versão** aos poucos. As duas combinam: a loja entrega a versão, e a chave liga o recurso.
+Isso é diferente da [liberação em fases](/conceitos/liberacao-em-fases-em-swift) da loja, que espalha a **versão** aos poucos. As duas combinam: a loja entrega a versão, e a chave liga o recurso.
 
 ## Chave vencida
 

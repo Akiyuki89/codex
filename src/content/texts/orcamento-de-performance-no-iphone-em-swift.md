@@ -116,7 +116,7 @@ download-mb: ESTOUROU em 7%, fale com Rui
 
 As medidas do exemplo são inventadas. Repare na terceira linha: **não ter** a medida também bloqueia. Senão, basta o teste quebrar em silêncio para o orçamento estar sempre em dia.
 
-Na integração contínua, o programa termina com `exit(1)` quando algo bloqueia, e a mudança não entra.
+Na [integração contínua](/conceitos/ci-cd-com-xcode-cloud), o programa termina com `exit(1)` quando algo bloqueia, e a mudança não entra.
 
 ## Estourou. E agora?
 

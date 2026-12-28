@@ -31,7 +31,7 @@ final class AuditoriaTests: XCTestCase {
 }
 ```
 
-O **`performAccessibilityAudit()`** olha a tela **que está aberta** e faz o teste falhar em cada defeito. Ele existe desde o iOS 17. Não navega sozinho: quem abre as telas é o teste de tela. Com `continueAfterFailure`, um defeito na Horta não esconde os do Diário.
+O **`performAccessibilityAudit()`** olha a tela **que está aberta** e faz o teste falhar em cada defeito. Ele existe desde o iOS 17. Não navega sozinho: quem abre as telas é o [teste de tela](/conceitos/testes-de-tela-com-xctest-em-swift). Com `continueAfterFailure`, um defeito na Horta não esconde os do Diário.
 
 ## O que ele procura
 

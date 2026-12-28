@@ -120,7 +120,7 @@ final class ImportacaoTests: XCTestCase {
 
 ## Abertura e rolagem
 
-As duas medidas que a pessoa mais sente pedem um teste de tela, que abre o aplicativo de verdade:
+As duas medidas que a pessoa mais sente pedem um [teste de tela](/conceitos/testes-de-tela-com-xctest-em-swift), que abre o aplicativo de verdade:
 
 ```swift Sentidas.swift
 import XCTest
@@ -163,7 +163,7 @@ final class DesempenhoSentidoTests: XCTestCase {
 | Configuração **Release** no Test | É a versão que a pessoa usa |
 | Desmarcar **Debug executable** | O depurador pesa |
 | Desligar cobertura de código e *sanitizers* | Eles acrescentam conferências ao seu código |
-| Um plano de teste só para desempenho | Os outros testes continuam rápidos |
+| Um [plano de teste](/conceitos/planos-de-teste-e-cobertura-em-swift) só para desempenho | Os outros testes continuam rápidos |
 | Sempre o mesmo aparelho | A linha de base é por modelo |
 
 > [!sim] Poucos, e nos lugares certos
