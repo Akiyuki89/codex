@@ -543,3 +543,53 @@
 - A migration cria a tabela, e o schema gerado cria as colunas do model.
 - No model, os nomes são em camelCase. No banco, em snake_case.
 - Cada título leva para a página que explica o assunto.
+
+## clinicas-com-adonis
+- Muitas clínicas usam o mesmo programa e o mesmo banco, e cada uma só enxerga o que é seu.
+- Cinco perigos guiam o desenho: vazamento, choque de horário, lembrete perdido, vizinho barulhento e servidor travado.
+- As regras ficam no centro, sem conhecer o Adonis nem o banco.
+- O relatório de um ano inteiro roda ao lado, enquanto a recepção continua trabalhando.
+
+## clinicas-com-adonis-arquitetura
+- Uma porta é uma classe abstrata que diz o que precisa existir, sem dizer como.
+- O provider é o único lugar que sabe qual peça atende cada porta.
+- Um erro de regra não conhece HTTP. O tratador de erros traduz motivo em código de resposta.
+- Um teste lê os arquivos e acusa quem importou o que não devia.
+
+## clinicas-com-adonis-isolamento
+- A clínica vem do token de quem entrou, e nunca de um campo enviado pelo navegador.
+- O model filtra toda busca pela clínica do contexto. Sem contexto, ele dá erro.
+- Um “ou” solto escapa do filtro. Nós vimos vazar, e agora ele é proibido.
+- A chave estrangeira de duas colunas impede ligar uma consulta ao pet do vizinho.
+- Um teste percorre as rotas com o token de outra clínica e espera 404 em todas.
+
+## clinicas-com-adonis-agenda
+- Uma consulta de 45 minutos às 14:30 ocupa os quartos 58, 59 e 60 do dia.
+- A chave primária por clínica, veterinário, dia e quarto torna o choque impossível.
+- Consulta, horários, lembrete e auditoria são gravados juntos, ou nada é.
+- Gatilhos do banco impedem mudar ou apagar uma anotação da auditoria.
+
+## clinicas-com-adonis-lembretes
+- O lembrete é uma linha gravada na mesma transação da consulta. Cancelou uma, cancelou o outro.
+- Pegar um lote e marcá-lo como “em viagem” é um comando só, então dois carteiros não se atrapalham.
+- Se o carteiro morre no caminho, o lembrete volta para a fila em dois minutos.
+- A fila serve até cinco de cada clínica por volta, e a pequena não espera a grande.
+
+## clinicas-com-adonis-relatorio
+- O Node atende todos em uma linha de trabalho só. Uma conta longa ali para todo mundo.
+- O pedido vira uma linha no banco, e a resposta sai com o número para acompanhar.
+- O ajudante lê uma consulta por vez e grava o arquivo aos pedaços.
+- Há no máximo dois relatórios por vez, e um por clínica.
+- Se o ajudante quebra, só aquele relatório falha.
+
+## clinicas-com-adonis-desempenho
+- Direto na rota, o relatório parou o servidor por 651 ms. Na oficina, a maior parada foi de 19 ms.
+- O relatório em si demorou mais: 2,8 segundos, contra 0,7.
+- Para uma clínica pequena, a oficina quase não ajuda, e o relatório também demora mais.
+- Uma parada rara de 200 ms veio de onde ninguém olhava: o registro de último uso do token.
+
+## clinicas-com-adonis-testes-e-entrega
+- O teste de isolamento pergunta ao roteador quais rotas existem. Rota nova entra na lista sozinha.
+- Quarenta pedidos ao mesmo tempo, uma consulta marcada.
+- Um teste guarda o jeito errado, para lembrar por que a trava existe.
+- Cada teste cria a própria clínica, então o banco não precisa ser limpo.

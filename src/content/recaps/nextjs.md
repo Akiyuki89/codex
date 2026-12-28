@@ -881,3 +881,51 @@
 - Vale para o Next.js 16 com cacheComponents ligado.
 - Nada fica em cache até você escrever use cache.
 - Etiqueta serve para renovar; prazo serve para quando ninguém avisa.
+
+## guia-de-restaurantes-com-nextjs
+- O guia tem dois mil restaurantes e cento e vinte mil avaliações.
+- Cinco perigos guiam o desenho: movimento, nota velha, parceiro que some, abuso e tela que pula.
+- A parte igual para todos fica pronta, e a parte de cada um chega logo depois na mesma página.
+- Na medição final, o primeiro byte caiu de cerca de 230 ms para 30 ms com cinquenta pessoas ao mesmo tempo.
+
+## guia-de-restaurantes-com-nextjs-arquitetura
+- O domínio não importa o Next.js, e por isso é testado sem ligar um servidor.
+- O cache é tratado como uma porta: a regra diz o que mudou, e outro arquivo decide o que jogar fora.
+- Os filtros são limpos num lugar só, o que protege o banco e faz o cache render mais.
+- O montar.ts é o único arquivo que conhece todas as peças.
+
+## guia-de-restaurantes-com-nextjs-dados
+- A soma e a quantidade de votos ficam na linha do restaurante, e a nota sai delas.
+- Avaliação e soma mudam na mesma transação: ou as duas, ou nenhuma.
+- A chave da tabela garante uma avaliação por pessoa em cada restaurante.
+- As linhas do SQLite viram objetos comuns antes de sair do arquivo do banco.
+
+## guia-de-restaurantes-com-nextjs-pagina
+- O nome, a foto e as avaliações ficam prontos no build ou na primeira visita.
+- O parceiro tem um segundo e meio para responder e nunca segura a página.
+- Uma resposta do parceiro serve a todos os visitantes por trinta segundos.
+- O erro é tratado fora do trecho com cache, então uma falha nunca fica guardada.
+
+## guia-de-restaurantes-com-nextjs-busca
+- O endereço guarda os filtros, e por isso dá para copiar, voltar e marcar como favorito.
+- Filtros limpos viram poucas chaves de cache, e cada uma serve a muita gente.
+- Texto livre não é guardado, porque quase ninguém repete a mesma palavra.
+- O formulário é do servidor e não precisa de estado no navegador.
+
+## guia-de-restaurantes-com-nextjs-avaliacoes
+- Uma Server Action é um endereço público, e tudo o que chega nela é conferido.
+- O updateTag derruba a cópia na hora, para a pessoa ver a própria avaliação.
+- O revalidateTag deixa a cópia antiga servir enquanto a nova é preparada.
+- Erro de regra vira recado na tela; defeito do programa vai para o registro.
+
+## guia-de-restaurantes-com-nextjs-painel
+- O cookie leva quem é a pessoa e uma assinatura que só o servidor sabe fazer.
+- O proxy é uma cortesia; quem protege é a página, e quem decide é o caso de uso.
+- A senha é guardada embaralhada com scrypt e nunca como foi digitada.
+- Cinco tentativas por minuto tiram o sentido de adivinhar senhas.
+
+## guia-de-restaurantes-com-nextjs-desempenho-e-entrega
+- O primeiro byte ficou cerca de oito vezes mais rápido, porque não espera mais o parceiro.
+- A foto no celular passou de 4,1 s para 1,1 s, com um terço dos dados baixados.
+- O total de páginas por segundo quase não mudou: o limite agora é o processador.
+- Os testes emudecem o parceiro e adulteram o formulário de propósito.

@@ -1236,6 +1236,20 @@
        "cheat-sheet-de-nextjs": "Cheat sheet de Next.js",
        "cheat-sheet-de-cache-no-nextjs": "Cheat sheet de cache no Next.js"
       }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/nextjs-17",
+      "articles": {
+       "guia-de-restaurantes-com-nextjs": "Guia de restaurantes: o desafio",
+       "guia-de-restaurantes-com-nextjs-arquitetura": "Guia de restaurantes: arquitetura limpa",
+       "guia-de-restaurantes-com-nextjs-dados": "Guia de restaurantes: a nota sempre pronta",
+       "guia-de-restaurantes-com-nextjs-pagina": "Guia de restaurantes: a página que chega em partes",
+       "guia-de-restaurantes-com-nextjs-busca": "Guia de restaurantes: a busca que cabe num link",
+       "guia-de-restaurantes-com-nextjs-avaliacoes": "Guia de restaurantes: avaliar e ver na hora",
+       "guia-de-restaurantes-com-nextjs-painel": "Guia de restaurantes: o painel do dono",
+       "guia-de-restaurantes-com-nextjs-desempenho-e-entrega": "Guia de restaurantes: desempenho, testes e entrega"
+      }
      }
     ]
    },
@@ -2760,6 +2774,20 @@
        "cheat-sheet-do-adonis": "Cheat sheet do AdonisJS",
        "cheat-sheet-do-lucid": "Cheat sheet do Lucid"
       }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/adonisjs-17",
+      "articles": {
+       "clinicas-com-adonis": "Clínicas veterinárias: o desafio",
+       "clinicas-com-adonis-arquitetura": "Clínicas veterinárias: arquitetura",
+       "clinicas-com-adonis-isolamento": "Clínicas veterinárias: cada uma no seu espaço",
+       "clinicas-com-adonis-agenda": "Clínicas veterinárias: a agenda sem choque",
+       "clinicas-com-adonis-lembretes": "Clínicas veterinárias: o carteiro dos lembretes",
+       "clinicas-com-adonis-relatorio": "Clínicas veterinárias: o relatório na oficina",
+       "clinicas-com-adonis-desempenho": "Clínicas veterinárias: desempenho medido",
+       "clinicas-com-adonis-testes-e-entrega": "Clínicas veterinárias: testes e entrega"
+      }
      }
     ]
    }
@@ -3870,6 +3898,20 @@
       "articles": {
        "cheat-sheet-de-funcoes-sql": "Cheat sheet: funções do SQL",
        "cheat-sheet-de-sql": "Cheat sheet: comandos do SQL"
+      }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/sql-17",
+      "articles": {
+       "livro-caixa-em-sql": "Livro-caixa de um banco: o desafio",
+       "livro-caixa-em-sql-arquitetura": "Livro-caixa: arquitetura limpa em SQL",
+       "livro-caixa-em-sql-partidas-dobradas": "Livro-caixa: partidas dobradas",
+       "livro-caixa-em-sql-transferencias": "Livro-caixa: transferir sem inventar dinheiro",
+       "livro-caixa-em-sql-extrato": "Livro-caixa: extrato e fechamento do mês",
+       "livro-caixa-em-sql-suspeitas": "Livro-caixa: encontrar o que é estranho",
+       "livro-caixa-em-sql-desempenho": "Livro-caixa: desempenho medido",
+       "livro-caixa-em-sql-testes-e-entrega": "Livro-caixa: testes e entrega"
       }
      }
     ]

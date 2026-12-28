@@ -415,3 +415,51 @@
 - Consulta, gravação, estrutura, regras, transações e permissões.
 - Os moldes prontos cobrem os pedidos mais comuns.
 - A lista do fim é para reler antes de gravar em produção.
+
+## livro-caixa-em-sql
+- O projeto transfere, estorna, tira extrato, fecha o mês e aponta movimentos estranhos.
+- Cinco perigos guiam o desenho: dinheiro inventado, pedido repetido, fila na mesma linha, soma sem fim e erro escondido.
+- Tudo é SQL, quase todo no padrão que outros bancos de dados também entendem.
+- Medimos com dois milhões de movimentos, e a prova final é uma conta que precisa dar zero.
+
+## livro-caixa-em-sql-arquitetura
+- As tabelas guardam fatos e as regras que nenhum programa pode quebrar.
+- As views dão nomes do dia a dia aos dados, e os relatórios só falam com elas.
+- As dependências andam num sentido só: o relatório conhece a tabela, e a tabela não conhece o relatório.
+- As permissões transformam o combinado em regra: o caixa anota, e não apaga.
+
+## livro-caixa-em-sql-partidas-dobradas
+- Todo dinheiro que entra numa conta saiu de outra, inclusive o depósito.
+- Uma linha com os dois lados torna impossível gravar só a metade.
+- Dinheiro fica em centavos, com número inteiro.
+- O saldo guardado na conta é uma cópia para consulta rápida, e o livro é a verdade.
+
+## livro-caixa-em-sql-transferencias
+- Olhar o saldo e depois gastar abre uma brecha, em que dois envios gastam o mesmo dinheiro.
+- A conta é travada antes de ser olhada, e quem chega depois espera.
+- Travar sempre do menor número para o maior evita que dois envios cruzados se prendam.
+- Uma conta que recebe todas as tarifas vira fila, e dividi-la em dezesseis desfaz a fila.
+
+## livro-caixa-em-sql-extrato
+- A função de janela calcula o saldo de cada linha numa passada só.
+- O fechamento guarda o saldo de cada conta no primeiro dia do mês.
+- O extrato parte da última foto e soma só o que veio depois.
+- O fechamento confere se o banco inteiro soma zero e se cancela sozinho se não somar.
+
+## livro-caixa-em-sql-suspeitas
+- Rajada é quando a quinta saída vem menos de dez minutos depois da primeira.
+- Valor fora do costume se mede contra a própria pessoa, e não contra todo mundo.
+- Picadinho são vários envios logo abaixo de um limite, para o mesmo destino.
+- Suspeita não é culpa: a consulta aponta, e uma pessoa decide.
+
+## livro-caixa-em-sql-desempenho
+- O extrato caiu de segundos para cerca de 17 milésimos, em dois passos.
+- Dividir a conta de tarifas fez cerca de seis vezes mais envios por segundo.
+- A versão sem travas é tão rápida quanto a nossa, e deixa contas devendo.
+- Fechar um mês de vinte mil contas leva menos de um segundo.
+
+## livro-caixa-em-sql-testes-e-entrega
+- Cada teste provoca um perigo e confere se o banco disse não pelo motivo certo.
+- Cinquenta caixas transferem ao mesmo tempo, e a auditoria precisa dar zero.
+- A maior parte do código é SQL padrão, e uma tabela mostra o que trocar em cada banco.
+- A auditoria diária é o alarme mais valioso deste sistema.

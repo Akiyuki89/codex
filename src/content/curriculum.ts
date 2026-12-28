@@ -2380,6 +2380,34 @@ export const curriculum = {
         { topics: ["cheat-sheet-de-nextjs", "cheat-sheet-de-cache-no-nextjs"] },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "guia-de-restaurantes-com-nextjs",
+            "guia-de-restaurantes-com-nextjs-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "guia-de-restaurantes-com-nextjs-dados",
+            "guia-de-restaurantes-com-nextjs-pagina",
+            "guia-de-restaurantes-com-nextjs-busca",
+            "guia-de-restaurantes-com-nextjs-avaliacoes",
+            "guia-de-restaurantes-com-nextjs-painel",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "guia-de-restaurantes-com-nextjs-desempenho-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   vuejs: [
     {
@@ -3542,6 +3570,34 @@ export const curriculum = {
         { title: "Mudar de versão", topics: ["migrar-do-adonis-6", "erros-comuns-no-adonis"] },
         { title: "Projetos guiados", topics: ["projeto-reservas-da-pousada-com-adonis", "projeto-reservas-da-pousada-testes-e-deploy"] },
         { title: "Cheat sheet", topics: ["cheat-sheet-do-adonis", "cheat-sheet-do-lucid"] },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "clinicas-com-adonis",
+            "clinicas-com-adonis-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "clinicas-com-adonis-isolamento",
+            "clinicas-com-adonis-agenda",
+            "clinicas-com-adonis-lembretes",
+            "clinicas-com-adonis-relatorio",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "clinicas-com-adonis-desempenho",
+            "clinicas-com-adonis-testes-e-entrega",
+          ],
+        },
       ],
     },
   ],
@@ -5246,6 +5302,34 @@ export const curriculum = {
       title: "Cheat sheet",
       sections: [
         { topics: ["cheat-sheet-de-funcoes-sql", "cheat-sheet-de-sql"] },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "livro-caixa-em-sql",
+            "livro-caixa-em-sql-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "livro-caixa-em-sql-partidas-dobradas",
+            "livro-caixa-em-sql-transferencias",
+            "livro-caixa-em-sql-extrato",
+            "livro-caixa-em-sql-suspeitas",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "livro-caixa-em-sql-desempenho",
+            "livro-caixa-em-sql-testes-e-entrega",
+          ],
+        },
       ],
     },
   ],
