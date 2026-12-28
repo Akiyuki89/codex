@@ -11574,6 +11574,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "gastos-em-python",
+            "gastos-em-python-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "gastos-em-python-limpeza",
+            "gastos-em-python-suspeitas",
+            "gastos-em-python-busca",
+            "gastos-em-python-processos",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "gastos-em-python-desempenho",
+            "gastos-em-python-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   cpp: [
     {

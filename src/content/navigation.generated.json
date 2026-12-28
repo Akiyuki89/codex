@@ -6513,6 +6513,20 @@
       "articles": {
        "geradores-em-python": "Geradores em Python"
       }
+     },
+     {
+      "label": "Módulo XV",
+      "href": "/modulos/python-15",
+      "articles": {
+       "gastos-em-python": "Caçador de gastos estranhos: o desafio",
+       "gastos-em-python-arquitetura": "Caçador de gastos: arquitetura limpa",
+       "gastos-em-python-limpeza": "Caçador de gastos: ler e limpar em fluxo",
+       "gastos-em-python-suspeitas": "Caçador de gastos: o que é estranho",
+       "gastos-em-python-busca": "Caçador de gastos: baixar e mostrar",
+       "gastos-em-python-processos": "Caçador de gastos: gavetas e processos",
+       "gastos-em-python-desempenho": "Caçador de gastos: desempenho medido",
+       "gastos-em-python-testes-e-entrega": "Caçador de gastos: testes e entrega"
+      }
      }
     ]
    },
