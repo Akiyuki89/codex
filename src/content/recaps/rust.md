@@ -679,3 +679,51 @@
 - Comandos do dia a dia, de dependências e de publicação.
 - Um Cargo.toml comentado com as partes mais comuns.
 - Uma lista de crates conhecidas para cada necessidade.
+
+## banco-chave-valor-em-rust
+- O banco guarda pares de chave e valor em arquivos que só crescem no fim.
+- Um índice na memória diz em que arquivo e em que byte está o valor de cada chave.
+- Cinco perigos guiam o desenho: queda no meio, disco lento, trava única, disco cheio de lixo e cliente estranho.
+- O redis-cli conversa com ele, porque o servidor fala a mesma língua do Redis.
+
+## banco-chave-valor-em-rust-arquitetura
+- O trait Motor é a porta: o servidor não sabe qual banco está do outro lado.
+- O módulo registro só conhece bytes, e por isso é testado sem arquivo.
+- Option separa o valor vazio da chave apagada, que são coisas diferentes.
+- O main tem vinte linhas e é o único que conhece todas as peças.
+
+## banco-chave-valor-em-rust-segmentos
+- Escrever só no fim é o jeito mais rápido e mais seguro de usar um disco.
+- A visita aos registros para no primeiro que não confere e devolve até onde estava bom.
+- read_at lê de uma posição sem mexer no arquivo, e várias threads leem juntas.
+- O nome do arquivo conta a história: seg recebe, tmp está sendo feito, base resume os anteriores.
+
+## banco-chave-valor-em-rust-indice
+- O índice guarda onde está o valor, e não o valor.
+- Todos os pedidos de gravação passam por uma fila e por uma thread só.
+- A trava de leitura dura o tempo de copiar um endereço, e o disco é lido depois de soltá-la.
+- Se o disco falha ao confirmar, o banco para de gravar, em vez de tentar de novo.
+
+## banco-chave-valor-em-rust-compactacao
+- Um registro só vale se o índice ainda aponta exatamente para ele.
+- As chaves mudam de endereço aos poucos, em blocos, com a trava fechada por instantes.
+- A troca de nome é o momento em que a limpeza passa a valer, e ela acontece de uma vez.
+- Se a queda vier antes da troca, os arquivos antigos ainda estão todos lá.
+
+## banco-chave-valor-em-rust-servidor
+- O protocolo é texto com tamanhos, e cada tamanho é conferido antes de reservar memória.
+- Cada cliente tem uma thread com pilha pequena, e o número de clientes tem teto.
+- A vaga é devolvida pelo Drop, mesmo que a conversa acabe em pânico.
+- Pedidos que chegam juntos recebem as respostas juntas, numa ida só à rede.
+
+## banco-chave-valor-em-rust-desempenho
+- Com muitos gravando, juntar as idas ao disco rendeu mais de vinte vezes.
+- Com uma thread só gravando, não houve ganho: o disco manda.
+- Na versão ingênua, uma leitura chegou a esperar quatro segundos por causa de quem gravava.
+- Pela rede, quem limita é a viagem do pedido, e não o banco.
+
+## banco-chave-valor-em-rust-testes-e-entrega
+- Um teste corta o arquivo em todos os bytes possíveis e exige sempre um começo da história.
+- O proptest inventa sequências de passos e compara o banco com um HashMap.
+- Outro teste mata o servidor com dezesseis clientes gravando e procura cada chave confirmada.
+- A entrega é um binário de menos de 1 MB.

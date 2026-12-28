@@ -31,6 +31,7 @@ const languages: Record<string, CodeLanguage> = {
   nginx: "Nginx",
   ini: "INI",
   c: "C",
+  cpp: "C++",
   go: "Go",
   rust: "Rust",
   lua: "Lua",

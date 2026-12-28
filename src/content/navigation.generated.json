@@ -6392,6 +6392,20 @@
       "articles": {
        "probabilidade": "Probabilidade"
       }
+     },
+     {
+      "label": "Módulo V",
+      "href": "/modulos/matematica-5",
+      "articles": {
+       "arremesso-previsto": "Do ponto na tela à previsão: o desafio",
+       "arremesso-previsto-vetores-e-matrizes": "Do ponto na tela à previsão: vetores e matrizes",
+       "arremesso-previsto-camera": "Do ponto na tela à previsão: a câmera",
+       "arremesso-previsto-desenho": "Do ponto na tela à previsão: pintar triângulos",
+       "arremesso-previsto-derivadas-e-descida": "Do ponto na tela à previsão: derivadas e descida",
+       "arremesso-previsto-chance": "Do ponto na tela à previsão: a chance honesta",
+       "arremesso-previsto-desempenho": "Do ponto na tela à previsão: a mesma conta, mais depressa",
+       "arremesso-previsto-testes-e-entrega": "Do ponto na tela à previsão: testes e entrega"
+      }
      }
     ]
    },
@@ -6589,6 +6603,20 @@
       "articles": {
        "referencias-e-ponteiros": "Referências e ponteiros",
        "raii-em-cpp": "RAII e ponteiros inteligentes"
+      }
+     },
+     {
+      "label": "Módulo XXVII",
+      "href": "/modulos/cpp-27",
+      "articles": {
+       "particulas-em-cpp": "Um milhão de partículas: o desafio",
+       "particulas-em-cpp-arquitetura": "Partículas: a arquitetura",
+       "particulas-em-cpp-tabela": "Partículas: uma coluna por dado",
+       "particulas-em-cpp-grade": "Partículas: a grade de vizinhas",
+       "particulas-em-cpp-equipe": "Partículas: a equipe de threads",
+       "particulas-em-cpp-oito-por-vez": "Partículas: oito contas por vez",
+       "particulas-em-cpp-desempenho": "Partículas: medir a memória, o SIMD e as threads",
+       "particulas-em-cpp-testes-e-entrega": "Partículas: testes e entrega"
       }
      }
     ]
@@ -6808,6 +6836,20 @@
        "cheat-sheet-de-lua": "Cheat sheet: a linguagem Lua",
        "cheat-sheet-da-biblioteca-em-lua": "Cheat sheet: a biblioteca padrão da Lua",
        "cheat-sheet-de-padroes-em-lua": "Cheat sheet: padrões da Lua"
+      }
+     },
+     {
+      "label": "Módulo XVI",
+      "href": "/modulos/lua-16",
+      "articles": {
+       "motor-de-missoes-em-lua": "Motor de missões: o desafio",
+       "motor-de-missoes-em-lua-arquitetura": "Motor de missões: a arquitetura",
+       "motor-de-missoes-em-lua-roteiros": "Motor de missões: roteiros que esperam",
+       "motor-de-missoes-em-lua-agenda": "Motor de missões: a agenda e o tique",
+       "motor-de-missoes-em-lua-cercado": "Motor de missões: o cercado e a troca com o jogo aberto",
+       "motor-de-missoes-em-lua-salvar": "Motor de missões: salvar e carregar",
+       "motor-de-missoes-em-lua-desempenho": "Motor de missões: medir com 80 mil missões",
+       "motor-de-missoes-em-lua-testes-e-entrega": "Motor de missões: testes e entrega"
       }
      }
     ]
@@ -7339,6 +7381,20 @@
        "cheat-sheet-de-rust": "Cheat sheet de Rust",
        "cheat-sheet-do-cargo": "Cheat sheet do Cargo"
       }
+     },
+     {
+      "label": "Módulo XIX",
+      "href": "/modulos/rust-19",
+      "articles": {
+       "banco-chave-valor-em-rust": "Banco chave-valor: o desafio",
+       "banco-chave-valor-em-rust-arquitetura": "Banco chave-valor: arquitetura limpa",
+       "banco-chave-valor-em-rust-segmentos": "Banco chave-valor: arquivos que só crescem",
+       "banco-chave-valor-em-rust-indice": "Banco chave-valor: o índice e o escrivão",
+       "banco-chave-valor-em-rust-compactacao": "Banco chave-valor: jogar fora sem parar",
+       "banco-chave-valor-em-rust-servidor": "Banco chave-valor: a conversa pela rede",
+       "banco-chave-valor-em-rust-desempenho": "Banco chave-valor: desempenho medido",
+       "banco-chave-valor-em-rust-testes-e-entrega": "Banco chave-valor: testes e entrega"
+      }
      }
     ]
    },
@@ -7762,6 +7818,20 @@
        "cheat-sheet-de-machine-learning": "Cheat sheet: escolher, medir e desconfiar",
        "cheat-sheet-de-scikit-learn-e-pytorch": "Cheat sheet: scikit-learn e PyTorch",
        "cheat-sheet-de-llms-e-rag": "Cheat sheet: LLMs, RAG e produção"
+      }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/machine-learning-17",
+      "articles": {
+       "detector-de-fraude": "Detector de fraude: o desafio",
+       "detector-de-fraude-dados": "Detector de fraude: inventar os dados",
+       "detector-de-fraude-atributos": "Detector de fraude: atributos com um código só",
+       "detector-de-fraude-treino": "Detector de fraude: treinar e comparar sem espiar o futuro",
+       "detector-de-fraude-limiar": "Detector de fraude: o corte que custa menos",
+       "detector-de-fraude-servico": "Detector de fraude: responder na hora",
+       "detector-de-fraude-vigia": "Detector de fraude: vigiar o mundo que muda",
+       "detector-de-fraude-testes-e-entrega": "Detector de fraude: testes e entrega"
       }
      }
     ]

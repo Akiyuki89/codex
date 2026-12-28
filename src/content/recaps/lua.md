@@ -729,3 +729,51 @@
 - Só dois arquivos mudam: init.lua e bindings.lua. As regras ficam iguais.
 - Os eventos onInit, onUpdate e as teclas ligam o jogo ao controller.
 - O que falta é achar o método do jogo que avisa sobre um crime de verdade.
+
+## motor-de-missoes-em-lua
+- Cada missão é um arquivo com dados e, onde precisa, uma conversa escrita como código comum.
+- O motor é Lua puro, sem engine, e serve a qualquer jogo que saiba contar o que aconteceu.
+- Cinco perigos guiam o desenho: jogo travado, missão mal escrita, salvo no meio da conversa, troca com gente dentro e quadro lento.
+- Com 80 mil missões abertas, o motor gasta em média 0,3 ms por quadro, contra 11 ms da versão ingênua.
+
+## motor-de-missoes-em-lua-arquitetura
+- O jogo conta ao motor o que aconteceu, e o motor responde por três funções de tela.
+- O tempo também vem de fora: o motor só anda quando alguém chama `tique`.
+- Toda missão é conferida inteira antes de entrar, e a lista de erros sai completa.
+- Trocar o jogo de texto por um jogo de verdade é escrever outra tela.
+
+## motor-de-missoes-em-lua-roteiros
+- O roteiro pede e para. O motor anota o que ele espera e segue com o resto do jogo.
+- Prêmio e mudança de etapa acontecem juntos, só no fim da etapa.
+- Um número de vez impede que um aviso atrasado acorde a etapa errada.
+- As etapas passam por uma fila, para uma não chamar a outra sem fim.
+
+## motor-de-missoes-em-lua-agenda
+- Quem espera por um acontecimento fica numa lista com o nome dele.
+- Quem espera por tempo fica numa agenda em que o próximo está sempre no topo.
+- Um tique faz no máximo mil tarefas, e o resto fica para o próximo.
+- Uma missão que dá erro para sozinha, e as outras nem percebem.
+
+## motor-de-missoes-em-lua-cercado
+- A missão só enxerga o que foi posto na mesa: nada de disco, rede ou comandos do sistema.
+- Um vigia olha a cada cem instruções e interrompe quem passou do limite.
+- Os métodos de texto entram pela porta dos fundos, e precisam de um cuidado à parte.
+- A versão nova de uma missão só entra se nenhum jogador ficar sem chão.
+
+## motor-de-missoes-em-lua-salvar
+- Uma corrotina não vai para o disco, então o salvo guarda a etapa, e ela recomeça.
+- O formato é só dado: ler um salvo nunca executa código.
+- A gravação vai para um arquivo ao lado e troca de nome no fim.
+- O salvo anterior fica guardado, para o caso de o novo se estragar.
+
+## motor-de-missoes-em-lua-desempenho
+- Na versão ingênua, o custo cresce com as missões abertas. No projeto, com o que acontece no quadro.
+- Com 80 mil missões, a média cai de 11 para 0,3 ms por quadro.
+- Em jogo, o pior quadro importa mais que a média, porque é ele que a pessoa sente.
+- Com poucas missões, a versão ingênua também serve.
+
+## motor-de-missoes-em-lua-testes-e-entrega
+- Um teste fecha e reabre o jogo em cada ponto da missão, e o prêmio tem de ser o mesmo.
+- Uma lista de ataques cresce a cada ideia nova de fuga.
+- O arquivo salvo é estragado byte por byte, e nenhum estrago pode passar.
+- Os testes também foram testados: tiramos proteções para ver se eles reclamavam.

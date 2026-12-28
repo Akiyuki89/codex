@@ -1972,3 +1972,51 @@
 - No RAG, meça a busca antes da resposta, porque trecho não achado ninguém conserta depois.
 - Permissão se confere no servidor e no banco, nunca no prompt.
 - Modelo, prompt, índice e esquema são publicados e desfeitos juntos.
+
+## detector-de-fraude
+- O sistema recebe uma compra de cartão e responde se ela deve ser segurada para confirmação.
+- Os dados são inventados por um programa. Os resultados não valem para banco nenhum.
+- Cinco perigos guiam o desenho: raridade, futuro que vaza, contas diferentes, corte no chute e mundo que muda.
+- No mês de teste, o prejuízo inventado cai de R$ 294 mil para R$ 105 mil, com menos da metade das fraudes pegas.
+
+## detector-de-fraude-dados
+- Dados fáceis demais fazem qualquer modelo parecer bom.
+- Viagens e dias de compras criam gente honesta com cara de golpe.
+- Um golpe discreto imita o dono, e um golpe novo só aparece no último mês.
+- A semente fixa faz todo mundo obter os mesmos dados.
+
+## detector-de-fraude-atributos
+- O valor sozinho diz pouco. O que importa é o valor perto do costume daquele cartão.
+- O mesmo código calcula os atributos no treino e no serviço, e por isso eles não divergem.
+- Primeiro se olha, depois se guarda. Trocar a ordem deixa a compra se comparar com ela mesma.
+- A memória de cada cartão é pequena e não cresce com o número de compras.
+
+## detector-de-fraude-treino
+- A divisão é por data: treina no passado, escolhe no meio e confere no fim.
+- Sete dias ficam de fora entre um pedaço e outro, porque a resposta da fraude demora a chegar.
+- A divisão sorteada dá nota 0,65 a 0,69. A divisão por data dá 0,53, que é a verdadeira.
+- O modelo simples vem primeiro, para saber quanto o outro acrescenta.
+
+## detector-de-fraude-limiar
+- O modelo dá uma nota. Quem decide é uma regra, e ela precisa saber quanto custa errar.
+- Deixar passar custa o valor da compra. Segurar uma compra honesta custa R$ 12, no nosso exemplo.
+- O corte escolhido na validação foi 0,048, dez vezes menor que o 0,5 de costume.
+- A decisão que olha o valor da compra empatou com o corte fixo neste teste.
+
+## detector-de-fraude-servico
+- A versão óbvia procura o histórico a cada compra e leva de 2 a 7 ms. A do projeto leva 0,03 ms.
+- Um pedido repetido recebe a mesma resposta e não conta duas vezes.
+- Se o modelo falhar, uma regra simples decide, e a resposta avisa que foi ela.
+- Um modelo treinado com outros atributos nem chega a subir.
+
+## detector-de-fraude-vigia
+- O PSI compara a distribuição de hoje com a de quando o modelo aprendeu.
+- Ele acusou na hora um sistema que passou a mandar o valor em centavos.
+- Ele não viu o golpe novo, que caiu de 74% para 40% de acerto sem mexer nas entradas.
+- Treinar de novo com os dados recentes recuperou só uma parte.
+
+## detector-de-fraude-testes-e-entrega
+- Os testes não conferem se o modelo é bom. Conferem se o sistema em volta dele não mente.
+- Apagar o futuro não pode mudar o passado: esse teste acha vazamento.
+- O modelo entra no ar calado, só anotando, antes de segurar a primeira compra.
+- Toda decisão contra uma pessoa precisa de um caminho para ela reclamar.

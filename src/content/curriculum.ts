@@ -10648,6 +10648,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "arremesso-previsto",
+            "arremesso-previsto-vetores-e-matrizes",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "arremesso-previsto-camera",
+            "arremesso-previsto-desenho",
+            "arremesso-previsto-derivadas-e-descida",
+            "arremesso-previsto-chance",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "arremesso-previsto-desempenho",
+            "arremesso-previsto-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   "trafego-pago": [
     {
@@ -12247,6 +12275,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "particulas-em-cpp",
+            "particulas-em-cpp-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "particulas-em-cpp-tabela",
+            "particulas-em-cpp-grade",
+            "particulas-em-cpp-equipe",
+            "particulas-em-cpp-oito-por-vez",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "particulas-em-cpp-desempenho",
+            "particulas-em-cpp-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   lua: [
     {
@@ -12357,6 +12413,34 @@ export const curriculum = {
         { title: "Projetos 1 a 4", topics: ["projeto-lista-de-tarefas-em-lua", "projeto-analisador-de-log-em-lua", "projeto-jogo-em-lua", "projeto-configuracao-segura-em-lua"] },
         { title: "Projeto 5: mod com Lua e arquitetura limpa", topics: ["mod-em-lua-com-arquitetura-limpa", "dominio-do-mod-em-lua", "casos-de-uso-do-mod-em-lua", "adaptadores-do-mod-em-lua", "montagem-do-mod-em-lua", "testes-do-mod-em-lua", "levar-o-mod-para-o-jogo"] },
         { title: "Cheat sheet", topics: ["cheat-sheet-de-lua", "cheat-sheet-da-biblioteca-em-lua", "cheat-sheet-de-padroes-em-lua"] },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "motor-de-missoes-em-lua",
+            "motor-de-missoes-em-lua-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "motor-de-missoes-em-lua-roteiros",
+            "motor-de-missoes-em-lua-agenda",
+            "motor-de-missoes-em-lua-cercado",
+            "motor-de-missoes-em-lua-salvar",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "motor-de-missoes-em-lua-desempenho",
+            "motor-de-missoes-em-lua-testes-e-entrega",
+          ],
+        },
       ],
     },
   ],
@@ -12641,6 +12725,34 @@ export const curriculum = {
         { title: "Cheat sheet", topics: ["cheat-sheet-de-rust", "cheat-sheet-do-cargo"] },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "banco-chave-valor-em-rust",
+            "banco-chave-valor-em-rust-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "banco-chave-valor-em-rust-segmentos",
+            "banco-chave-valor-em-rust-indice",
+            "banco-chave-valor-em-rust-compactacao",
+            "banco-chave-valor-em-rust-servidor",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "banco-chave-valor-em-rust-desempenho",
+            "banco-chave-valor-em-rust-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   "machine-learning": [
     {
@@ -12802,6 +12914,34 @@ export const curriculum = {
       title: "Cheat sheet",
       sections: [
         { topics: ["cheat-sheet-de-machine-learning", "cheat-sheet-de-scikit-learn-e-pytorch", "cheat-sheet-de-llms-e-rag"] },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "detector-de-fraude",
+            "detector-de-fraude-dados",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "detector-de-fraude-atributos",
+            "detector-de-fraude-treino",
+            "detector-de-fraude-limiar",
+            "detector-de-fraude-servico",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "detector-de-fraude-vigia",
+            "detector-de-fraude-testes-e-entrega",
+          ],
+        },
       ],
     },
   ],
