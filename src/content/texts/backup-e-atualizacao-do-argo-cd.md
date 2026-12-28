@@ -19,6 +19,7 @@ mala-de-emergencia-argocd
 | `argocd-cm`, `argocd-rbac-cm` | deveria | sim |
 | Credenciais de repositórios e clusters | não | **não** |
 | Chave do Sealed Secrets | não | **não** |
+| Token das notificações (`argocd-notifications-secret`) | não | **não** |
 | Cache do Redis | não | sim, sozinho |
 
 Quanto mais coisas na coluna do sim, menor a mala.
@@ -31,7 +32,9 @@ argocd admin export -n argocd > argocd-backup.yaml
 
 O arquivo tem ConfigMaps, Secrets, projetos e aplicações, em YAML comum. **As senhas estão ali em base64.** Cifre o arquivo e guarde fora do cluster, nunca no Git.
 
-O `-n argocd` importa. No namespace errado, o comando não reclama: ele gera uma cópia vazia.
+Três peças ficam **fora** desta cópia: os textos e o token das [notificações](/conceitos/notificacoes-do-argo-cd) (`argocd-notifications-cm` e `argocd-notifications-secret`) e os ajustes de `argocd-cmd-params-cm`. Guarde-as à parte.
+
+O `-n argocd` importa. No namespace errado, o comando para com erro, e o `>` deixa um arquivo **vazio** no lugar. Num script que não confere erros, você só descobre no dia da volta.
 
 Para levar só as fichas a outro cluster, sem o estado atual, acrescente `--strip-status`.
 

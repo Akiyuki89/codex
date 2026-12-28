@@ -42,9 +42,9 @@ spec:
         prometheus:
           address: http://prometheus.canario.svc:9090
           query: |
-            sum(rate(http_requests_total{versao="{{args.versao}}",status!~"5.."}[30s]))
+            sum(rate(http_request_duration_seconds_count{versao="{{args.versao}}",path!~"healthz|readyz|metrics",status!~"5.."}[30s]))
             /
-            sum(rate(http_requests_total{versao="{{args.versao}}"}[30s]))
+            sum(rate(http_request_duration_seconds_count{versao="{{args.versao}}",path!~"healthz|readyz|metrics"}[30s]))
 ```
 
 | Campo | Diz |
@@ -54,7 +54,9 @@ spec:
 | `successCondition` | cada medida precisa dar 95% ou mais |
 | `failureLimit: 1` | tolera uma medida ruim; a segunda reprova |
 
-A consulta divide as respostas boas pelo total, **só da versão pedida**. A etiqueta `versao` não existe sozinha. Ela é criada na coleta do Prometheus, a partir do rótulo `rollouts-pod-template-hash`, que o Argo Rollouts põe em cada pod:
+A consulta divide as respostas boas pelo total, **só da versão pedida**. O `path!~` tira da conta as checagens que o próprio Kubernetes faz. Sem ele, uma versão que nenhum cliente visitou seria aprovada com 100%.
+
+A etiqueta `versao` não existe sozinha. Ela é criada na coleta do Prometheus, a partir do rótulo `rollouts-pod-template-hash`, que o Argo Rollouts põe em cada pod:
 
 ```yaml prometheus.yaml
 relabel_configs:
@@ -128,4 +130,4 @@ A conta também pode rodar **no fundo**, durante todas as etapas, em `strategy.c
 
 > [!atencao] Sem acessos, a conta não tem resposta
 >
-> Zero dividido por zero não é um número, e a medida sai como erro ou inconclusiva. Num horário vazio, uma versão perfeita pode ser barrada. Garanta tráfego de teste durante a publicação, ou publique quando há gente.
+> Sem visita de cliente, a consulta volta **vazia**, e cada medida sai como erro. Depois de cinco erros seguidos, o Rollout aborta: num horário vazio, uma versão perfeita é barrada. Garanta tráfego de teste durante a publicação, ou publique quando há gente.

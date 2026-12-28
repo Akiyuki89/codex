@@ -203,6 +203,8 @@ kubectl delete namespace loja-teste loja-producao
 
 A ordem importa. A `raiz` tem `selfHeal`: se o molde sair primeiro, ela o recria. E o projeto sai depois das aplicações, porque elas precisam dele para fazer a limpeza.
 
+Apagar o molde **apaga a loja junto**. Aqui é o que queremos. Num ambiente de verdade, ponha `preserveResourcesOnDeletion: true` no `syncPolicy` do ApplicationSet: o molde some, e os programas continuam no ar.
+
 Não sobrou nada. Agora o manual:
 
 ```bash
