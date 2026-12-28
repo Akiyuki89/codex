@@ -2076,7 +2076,65 @@
    {
     "label": "React Native",
     "href": "/tecnologias/react-native",
-    "modules": []
+    "modules": [
+     {
+      "label": "Módulo I",
+      "href": "/modulos/react-native-1",
+      "articles": {
+       "o-que-e-o-react-native": "O que é o React Native",
+       "react-native-e-react-na-web": "React Native e React na web: o que muda",
+       "como-o-javascript-vira-aplicativo-no-react-native": "Como o JavaScript vira aplicativo",
+       "react-native-flutter-ou-nativo": "React Native, Flutter ou nativo",
+       "quando-nao-usar-react-native": "Quando não usar React Native",
+       "expo-ou-react-native-puro": "Expo ou React Native puro",
+       "expo-e-o-primeiro-projeto": "Expo e o primeiro projeto",
+       "emulador-simulador-e-celular-de-verdade-no-react-native": "Emulador, simulador e celular de verdade",
+       "expo-go-e-development-build": "Expo Go e development build",
+       "estrutura-de-pastas-do-projeto-no-react-native": "Estrutura de pastas do projeto em React Native",
+       "fast-refresh-e-o-menu-de-desenvolvimento-no-react-native": "Fast Refresh e o menu de desenvolvimento",
+       "typescript-no-react-native": "TypeScript no React Native",
+       "metro-o-empacotador-no-react-native": "Metro, o empacotador",
+       "ler-as-mensagens-de-erro-no-react-native": "Ler as mensagens de erro do React Native"
+      }
+     },
+     {
+      "label": "Módulo II",
+      "href": "/modulos/react-native-2",
+      "articles": {
+       "view-e-text-no-react-native": "View e Text",
+       "image-e-imagebackground-no-react-native": "Image e ImageBackground",
+       "pressable-e-o-toque-no-react-native": "Pressable e o toque",
+       "textinput-no-react-native": "TextInput",
+       "keyboardavoidingview-e-o-teclado-no-react-native": "KeyboardAvoidingView e o teclado",
+       "switch-e-seletores-no-react-native": "Switch e seletores",
+       "scrollview-no-react-native": "ScrollView",
+       "activityindicator-e-telas-de-espera-no-react-native": "ActivityIndicator e telas de espera",
+       "modal-no-react-native": "Modal",
+       "statusbar-no-react-native": "StatusBar",
+       "area-segura-e-as-bordas-da-tela-no-react-native": "Área segura e as bordas da tela",
+       "componentes-proprios-e-props-no-react-native": "Componentes próprios e props no React Native",
+       "componentes-compostos-no-react-native": "Componentes compostos no React Native",
+       "uma-biblioteca-de-componentes-da-equipe-no-react-native": "Uma biblioteca de componentes da equipe"
+      }
+     },
+     {
+      "label": "Módulo III",
+      "href": "/modulos/react-native-3",
+      "articles": {
+       "stylesheet-no-react-native": "StyleSheet",
+       "flexbox-no-celular-no-react-native": "Flexbox no celular",
+       "unidades-e-densidade-de-pixels-no-react-native": "Unidades e densidade de pixels",
+       "telas-de-tamanhos-diferentes-no-react-native": "Telas de tamanhos diferentes",
+       "tema-claro-e-escuro-no-react-native": "Tema claro e escuro",
+       "fontes-e-icones-no-react-native": "Fontes e ícones",
+       "sombras-bordas-e-gradientes-no-react-native": "Sombras, bordas e gradientes",
+       "orientacao-da-tela-e-tablets-no-react-native": "Orientação da tela e tablets",
+       "nativewind-no-react-native": "NativeWind",
+       "tokens-de-design-no-react-native": "Tokens de design no React Native",
+       "unistyles-e-estilos-por-tema-no-react-native": "Unistyles e estilos por tema"
+      }
+     }
+    ]
    },
    {
     "label": "Kotlin",
