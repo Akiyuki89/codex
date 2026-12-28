@@ -2511,6 +2511,187 @@
       }
      }
     ]
+   },
+   {
+    "label": "AdonisJS",
+    "href": "/tecnologias/adonisjs",
+    "modules": [
+     {
+      "label": "Módulo I",
+      "href": "/modulos/adonisjs-1",
+      "articles": {
+       "o-que-e-adonisjs": "O que é o AdonisJS",
+       "adonisjs-ou-outro-framework": "AdonisJS, Express, Fastify, NestJS ou Laravel",
+       "criar-projeto-adonisjs": "Criar o primeiro projeto",
+       "estrutura-de-pastas-do-adonis": "A estrutura de pastas",
+       "ace-do-adonis": "Ace: os comandos do terminal"
+      }
+     },
+     {
+      "label": "Módulo II",
+      "href": "/modulos/adonisjs-2",
+      "articles": {
+       "rotas-no-adonis": "Rotas no AdonisJS",
+       "parametros-de-rota-no-adonis": "Parâmetros de rota",
+       "grupos-de-rotas-no-adonis": "Grupos de rotas",
+       "rotas-nomeadas-no-adonis": "Rotas com nome e links assinados",
+       "controllers-do-adonis": "Controllers no AdonisJS"
+      }
+     },
+     {
+      "label": "Módulo III",
+      "href": "/modulos/adonisjs-3",
+      "articles": {
+       "contexto-http-no-adonis": "Contexto HTTP no AdonisJS",
+       "request-do-adonis": "Request no AdonisJS",
+       "response-do-adonis": "Response no AdonisJS",
+       "corpo-da-requisicao-no-adonis": "Corpo da requisição no AdonisJS",
+       "middleware-do-adonis": "Middleware no AdonisJS"
+      }
+     },
+     {
+      "label": "Módulo IV",
+      "href": "/modulos/adonisjs-4",
+      "articles": {
+       "validacao-no-adonis": "Validação no AdonisJS",
+       "regras-do-vinejs": "Tipos e regras do VineJS",
+       "regras-proprias-no-vinejs": "Regras e mensagens próprias no VineJS",
+       "configuracao-no-adonis": "Configuração e variáveis de ambiente no AdonisJS"
+      }
+     },
+     {
+      "label": "Módulo V",
+      "href": "/modulos/adonisjs-5",
+      "articles": {
+       "lucid-no-adonis": "Lucid, o banco de dados do AdonisJS",
+       "migrations-no-adonis": "Migrations no AdonisJS",
+       "models-do-lucid": "Models do Lucid",
+       "crud-no-lucid": "Criar, ler, editar e apagar com o Lucid",
+       "query-builder-do-lucid": "Consultas com o query builder do Lucid",
+       "paginacao-no-lucid": "Paginação no Lucid"
+      }
+     },
+     {
+      "label": "Módulo VI",
+      "href": "/modulos/adonisjs-6",
+      "articles": {
+       "relacoes-no-lucid": "Relações no Lucid",
+       "muitos-para-muitos-no-lucid": "Muitos para muitos no Lucid",
+       "preload-no-lucid": "Preload e o problema N+1 no Lucid",
+       "escopos-e-hooks-do-lucid": "Escopos e hooks do Lucid",
+       "transacoes-no-lucid": "Transações no Lucid",
+       "factories-e-seeders-no-adonis": "Factories e seeders no AdonisJS"
+      }
+     },
+     {
+      "label": "Módulo VII",
+      "href": "/modulos/adonisjs-7",
+      "articles": {
+       "transformers-no-adonis": "Transformers no AdonisJS",
+       "api-rest-no-adonis": "Uma API REST completa com AdonisJS",
+       "cliente-tipado-do-adonis": "Cliente tipado com Tuyau"
+      }
+     },
+     {
+      "label": "Módulo VIII",
+      "href": "/modulos/adonisjs-8",
+      "articles": {
+       "edge-no-adonis": "Edge, as páginas do AdonisJS",
+       "componentes-do-edge": "Componentes e layouts do Edge",
+       "sessao-no-adonis": "Sessão, mensagens flash e cookies no AdonisJS",
+       "formularios-no-adonis": "Formulários no AdonisJS",
+       "inertia-no-adonis": "Inertia no AdonisJS"
+      }
+     },
+     {
+      "label": "Módulo IX",
+      "href": "/modulos/adonisjs-9",
+      "articles": {
+       "autenticacao-no-adonis": "Autenticação no AdonisJS",
+       "login-com-sessao-no-adonis": "Login com sessão no AdonisJS",
+       "tokens-de-acesso-no-adonis": "Tokens de acesso no AdonisJS",
+       "login-social-no-adonis": "Login social com Ally",
+       "bouncer-no-adonis": "Autorização com Bouncer",
+       "policies-do-adonis": "Policies do Bouncer"
+      }
+     },
+     {
+      "label": "Módulo X",
+      "href": "/modulos/adonisjs-10",
+      "articles": {
+       "hash-e-criptografia-no-adonis": "Hash e criptografia no AdonisJS",
+       "shield-no-adonis": "Shield, a proteção das páginas",
+       "cors-no-adonis": "CORS no AdonisJS",
+       "limite-de-requisicoes-no-adonis": "Limite de requisições no AdonisJS"
+      }
+     },
+     {
+      "label": "Módulo XI",
+      "href": "/modulos/adonisjs-11",
+      "articles": {
+       "erros-no-adonis": "Erros no AdonisJS",
+       "logs-no-adonis": "Logs no AdonisJS",
+       "health-checks-no-adonis": "Health checks no AdonisJS"
+      }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/adonisjs-12",
+      "articles": {
+       "upload-no-adonis": "Upload de arquivos no AdonisJS",
+       "drive-no-adonis": "Drive, os arquivos no AdonisJS",
+       "email-no-adonis": "E-mail no AdonisJS",
+       "eventos-no-adonis": "Eventos no AdonisJS",
+       "filas-no-adonis": "Filas no AdonisJS",
+       "tarefas-agendadas-no-adonis": "Tarefas agendadas no AdonisJS"
+      }
+     },
+     {
+      "label": "Módulo XIII",
+      "href": "/modulos/adonisjs-13",
+      "articles": {
+       "cache-no-adonis": "Cache no AdonisJS",
+       "redis-no-adonis": "Redis e travas no AdonisJS",
+       "tempo-real-no-adonis": "Tempo real no AdonisJS com Transmit",
+       "i18n-no-adonis": "Vários idiomas no AdonisJS"
+      }
+     },
+     {
+      "label": "Módulo XIV",
+      "href": "/modulos/adonisjs-14",
+      "articles": {
+       "testes-no-adonis": "Testes no AdonisJS com Japa",
+       "testes-http-no-adonis": "Testes HTTP no AdonisJS",
+       "testes-com-banco-no-adonis": "Testes com banco de dados no AdonisJS",
+       "fakes-no-adonis": "Fakes nos testes do AdonisJS",
+       "testes-de-navegador-no-adonis": "Testes de navegador no AdonisJS"
+      }
+     },
+     {
+      "label": "Módulo XV",
+      "href": "/modulos/adonisjs-15",
+      "articles": {
+       "injecao-de-dependencia-no-adonis": "Injeção de dependência no AdonisJS",
+       "providers-do-adonis": "Providers do AdonisJS",
+       "ciclo-de-vida-do-adonis": "Ciclo de vida da aplicação AdonisJS",
+       "comandos-ace-proprios": "Criar seus próprios comandos Ace"
+      }
+     },
+     {
+      "label": "Módulo XVI",
+      "href": "/modulos/adonisjs-16",
+      "articles": {
+       "deploy-do-adonis": "Colocar o AdonisJS no ar",
+       "desempenho-no-adonis": "Desempenho no AdonisJS",
+       "migrar-do-adonis-6": "Migrar do AdonisJS 6 para o 7",
+       "erros-comuns-no-adonis": "Erros comuns no AdonisJS",
+       "projeto-reservas-da-pousada-com-adonis": "Projeto: API de reservas com AdonisJS",
+       "projeto-reservas-da-pousada-testes-e-deploy": "Projeto: testar e publicar a API de reservas",
+       "cheat-sheet-do-adonis": "Cheat sheet do AdonisJS",
+       "cheat-sheet-do-lucid": "Cheat sheet do Lucid"
+      }
+     }
+    ]
    }
   ],
   "modules": [

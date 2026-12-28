@@ -18,7 +18,7 @@ veiculo-da-viagem-fastify
 | **Fastify** | Rotas, validação, logs, plugins isolados, testes | Banco, login, desenho das pastas | Carro |
 | Hono | Rotas e padrões da web, em pacote bem pequeno | Quase todo o resto | Bicicleta dobrável |
 | [NestJS](/tecnologias/nestjs) | Arquitetura com módulos, classes e injeção de dependência | Banco e detalhes | Ônibus fretado |
-| AdonisJS | Banco, login, validação, telas, linha de comando | Pouca coisa | Motorhome |
+| [AdonisJS](/tecnologias/adonisjs) | Banco, login, validação, telas, linha de comando | Pouca coisa | Motorhome |
 
 ## A mesma rota em três deles
 

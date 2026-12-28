@@ -167,6 +167,17 @@ export const tracks: Record<TrackSlug, Track> = {
     aliases: ["Nest", "Nest.js"],
     keywords: ["injeção de dependência", "controladores", "API"],
   },
+  adonisjs: {
+    slug: "adonisjs",
+    title: "AdonisJS",
+    domain: "back-end",
+    description: "Framework completo para Node.js: rotas, banco, login, validação e telas no mesmo lugar.",
+    intro:
+      "O Adonis entrega a casa mobiliada: banco de dados, autenticação, validação e testes já combinam entre si. Aqui você começa criando o projeto e termina com uma aplicação completa no ar.",
+    prerequisites: ["nodejs", "typescript", "http", "sql"],
+    aliases: ["Adonis", "Adonis.js", "Adonis 7"],
+    keywords: ["Lucid", "VineJS", "Edge", "MVC", "TypeScript"],
+  },
   sass: {
     slug: "sass",
     title: "Sass/SCSS",

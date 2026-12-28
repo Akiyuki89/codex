@@ -2524,6 +2524,117 @@ export const curriculum = {
       ],
     },
   ],
+  adonisjs: [
+    {
+      title: "Primeiros passos",
+      sections: [
+        { title: "O básico", topics: ["o-que-e-adonisjs", "adonisjs-ou-outro-framework", "criar-projeto-adonisjs"] },
+        { title: "Conhecer a casa", topics: ["estrutura-de-pastas-do-adonis", "ace-do-adonis"] },
+      ],
+    },
+    {
+      title: "Rotas e controllers",
+      sections: [
+        { title: "Endereços", topics: ["rotas-no-adonis", "parametros-de-rota-no-adonis", "grupos-de-rotas-no-adonis", "rotas-nomeadas-no-adonis"] },
+        { title: "Quem atende", topics: ["controllers-do-adonis"] },
+      ],
+    },
+    {
+      title: "Pedido, resposta e middleware",
+      sections: [
+        { topics: ["contexto-http-no-adonis", "request-do-adonis", "response-do-adonis", "corpo-da-requisicao-no-adonis", "middleware-do-adonis"] },
+      ],
+    },
+    {
+      title: "Validação e configuração",
+      sections: [
+        { title: "Conferir os dados", topics: ["validacao-no-adonis", "regras-do-vinejs", "regras-proprias-no-vinejs"] },
+        { title: "Ajustar a casa", topics: ["configuracao-no-adonis"] },
+      ],
+    },
+    {
+      title: "Banco de dados com Lucid",
+      sections: [
+        { title: "Preparar", topics: ["lucid-no-adonis", "migrations-no-adonis"] },
+        { title: "Usar", topics: ["models-do-lucid", "crud-no-lucid", "query-builder-do-lucid", "paginacao-no-lucid"] },
+      ],
+    },
+    {
+      title: "Relações e dados no dia a dia",
+      sections: [
+        { title: "Ligar tabelas", topics: ["relacoes-no-lucid", "muitos-para-muitos-no-lucid", "preload-no-lucid"] },
+        { title: "Ir além", topics: ["escopos-e-hooks-do-lucid", "transacoes-no-lucid", "factories-e-seeders-no-adonis"] },
+      ],
+    },
+    {
+      title: "API e tipos de ponta a ponta",
+      sections: [
+        { topics: ["transformers-no-adonis", "api-rest-no-adonis", "cliente-tipado-do-adonis"] },
+      ],
+    },
+    {
+      title: "Telas",
+      sections: [
+        { title: "Páginas no servidor", topics: ["edge-no-adonis", "componentes-do-edge", "sessao-no-adonis", "formularios-no-adonis"] },
+        { title: "Telas com Vue ou React", topics: ["inertia-no-adonis"] },
+      ],
+    },
+    {
+      title: "Autenticação e autorização",
+      sections: [
+        { title: "Quem é você", topics: ["autenticacao-no-adonis", "login-com-sessao-no-adonis", "tokens-de-acesso-no-adonis", "login-social-no-adonis"] },
+        { title: "O que você pode", topics: ["bouncer-no-adonis", "policies-do-adonis"] },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        { topics: ["hash-e-criptografia-no-adonis", "shield-no-adonis", "cors-no-adonis", "limite-de-requisicoes-no-adonis"] },
+      ],
+    },
+    {
+      title: "Erros e observação",
+      sections: [
+        { topics: ["erros-no-adonis", "logs-no-adonis", "health-checks-no-adonis"] },
+      ],
+    },
+    {
+      title: "Arquivos, e-mail e tarefas",
+      sections: [
+        { title: "Arquivos", topics: ["upload-no-adonis", "drive-no-adonis"] },
+        { title: "Avisos", topics: ["email-no-adonis", "eventos-no-adonis"] },
+        { title: "Trabalho nos bastidores", topics: ["filas-no-adonis", "tarefas-agendadas-no-adonis"] },
+      ],
+    },
+    {
+      title: "Cache, tempo real e idiomas",
+      sections: [
+        { topics: ["cache-no-adonis", "redis-no-adonis", "tempo-real-no-adonis", "i18n-no-adonis"] },
+      ],
+    },
+    {
+      title: "Testes",
+      sections: [
+        { topics: ["testes-no-adonis", "testes-http-no-adonis", "testes-com-banco-no-adonis", "fakes-no-adonis", "testes-de-navegador-no-adonis"] },
+      ],
+    },
+    {
+      title: "Por dentro da casa",
+      sections: [
+        { title: "O contêiner", topics: ["injecao-de-dependencia-no-adonis", "providers-do-adonis", "ciclo-de-vida-do-adonis"] },
+        { title: "Ferramentas suas", topics: ["comandos-ace-proprios"] },
+      ],
+    },
+    {
+      title: "Produção, migração e projetos",
+      sections: [
+        { title: "Ir para o ar", topics: ["deploy-do-adonis", "desempenho-no-adonis"] },
+        { title: "Mudar de versão", topics: ["migrar-do-adonis-6", "erros-comuns-no-adonis"] },
+        { title: "Projetos guiados", topics: ["projeto-reservas-da-pousada-com-adonis", "projeto-reservas-da-pousada-testes-e-deploy"] },
+        { title: "Cheat sheet", topics: ["cheat-sheet-do-adonis", "cheat-sheet-do-lucid"] },
+      ],
+    },
+  ],
 
   // Bibliotecas e Complementos
   sass: [
