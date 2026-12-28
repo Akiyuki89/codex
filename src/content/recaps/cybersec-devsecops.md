@@ -144,6 +144,137 @@
 - O SIP protege os arquivos do sistema até do administrador.
 - FileVault, firewall e atualizações automáticas merecem uma conferência sua.
 
+## modelos-osi-e-tcp-ip
+- Cada camada embrulha a de cima e acrescenta um endereço ou um controle.
+- O OSI tem sete camadas e serve para conversar; o TCP/IP tem quatro e é o que a internet usa.
+- Camada 2 é a placa, camada 3 é o IP, camada 4 é a porta e camada 7 é o programa.
+- Cada proteção enxerga só até certa camada, e por isso se usa mais de uma.
+
+## enderecos-ip-mascaras-e-sub-redes
+- O IPv4 tem 32 bits; a máscara diz quantos deles são o nome da rede.
+- Quanto maior o número depois da barra, menor é a rede.
+- Máquinas da mesma sub-rede falam direto; as outras passam pelo roteador.
+- Endereço privado não circula na internet, mas isso não é uma proteção.
+- Em log e regra de firewall, uma barra errada muda o alcance de tudo.
+
+## ipv6-para-quem-defende
+- Todo sistema atual liga o IPv6 sozinho, com um endereço fe80.
+- Uma regra que só vale para IPv4 não protege o IPv6.
+- Um anúncio de roteador dá endereço e saída a todas as máquinas da rede.
+- No switch, o RA Guard só aceita anúncio vindo da porta do roteador.
+- O IPv6 precisa de algumas mensagens ICMPv6: bloquear todas quebra a rede.
+
+## portas-e-protocolos
+- A porta é um número de 0 a 65535 que leva a conexão até um programa.
+- Porta aberta tem programa ouvindo; fechada responde que não; filtrada não responde.
+- O número é um costume, e não prova qual programa está ali.
+- Serviço em 127.0.0.1 só atende a própria máquina.
+- Compare as portas abertas com uma lista do que deveria estar aberto.
+
+## tcp-e-udp
+- O TCP combina antes de falar, numera tudo e confirma o que chegou.
+- O UDP envia e segue: é rápido e não guarda memória da conversa.
+- Muitas conexões que nunca se completam apontam para excesso de SYN.
+- Serviço UDP aberto na internet pode ser usado para atacar terceiros.
+- Os contadores do sistema mostram o problema antes de o site cair.
+
+## dns
+- Quase toda conexão começa com uma pergunta ao DNS, e por isso o registro dele vale ouro.
+- O DNS comum não confere quem respondeu.
+- O DNSSEC prova que a resposta é a verdadeira, mas não esconde a pergunta.
+- DoT e DoH escondem a pergunta no caminho, mas não provam a resposta.
+- Muitos nomes que não existem, vindos de uma máquina só, merecem investigação.
+
+## dhcp-e-arp
+- O DHCP dá endereço, saída e DNS a quem chega na rede.
+- O ARP pergunta em voz alta quem tem um IP e acredita na resposta.
+- Dois MACs para o mesmo IP, em pouco tempo, é um sinal a investigar.
+- DHCP snooping e inspeção de ARP fazem o switch conferir as respostas.
+- Criptografia de ponta a ponta reduz o estrago quando tudo isso falha.
+
+## nat
+- O roteador troca o endereço interno pelo público e anota a troca em uma tabela.
+- De fora, todas as máquinas parecem uma só.
+- Sem guardar IP, porta e hora, ninguém descobre qual máquina fez o acesso.
+- O NAT não analisa nada: quem decide o que passa é o firewall.
+- Cada redirecionamento de porta é uma máquina interna exposta à internet.
+
+## roteadores-switches-e-vlans
+- O switch entrega pelo MAC, dentro da rede; o roteador entrega pelo IP, entre redes.
+- A VLAN separa aparelhos que estão no mesmo switch.
+- Porta de acesso serve um aparelho; porta tronco leva várias VLANs.
+- Separar não basta: a regra entre as VLANs fica no roteador ou firewall.
+- Porta fixa em modo de acesso e VLAN nativa sem uso evitam o pulo entre VLANs.
+
+## firewall
+- Comece negando tudo e libere só o que tem motivo.
+- O firewall com estado lembra a conversa e deixa a resposta voltar.
+- A ordem importa: a primeira regra que decide encerra a leitura.
+- Controle também a saída, porque um invasor precisa falar com o lado de fora.
+- O que foi negado precisa ir para um log que alguém lê.
+
+## proxy-proxy-reverso-e-waf
+- O proxy fica do lado do usuário; o proxy reverso, do lado do servidor.
+- O programa ouve só na própria máquina, e o proxy reverso é a única entrada.
+- Quem escreve o X-Forwarded-For precisa ser o seu proxy, e não o visitante.
+- O WAF compra tempo, mas não conserta a falha do código.
+- Ligue o WAF primeiro em modo de detecção e estude os alarmes falsos.
+
+## vpn
+- A VPN cria um caminho cifrado entre duas pontas, por cima da internet.
+- Quem olha o caminho vê que há uma VPN, mas não vê o conteúdo.
+- Entrar na VPN não deve dar acesso à rede inteira.
+- O equipamento de VPN fica exposto na internet, e precisa de correção rápida.
+- Dois fatores e chave por aparelho limitam o estrago de uma senha vazada.
+
+## wi-fi-wpa2-e-wpa3
+- O sinal atravessa a parede: a cifra é a única porta.
+- No WPA2 com senha, uma senha fraca pode ser adivinhada longe da rede.
+- No WPA3, cada palpite precisa ser feito diante do roteador.
+- Empresas devem usar uma conta por pessoa, e não uma senha para todos.
+- Visitantes e aparelhos de casa inteligente ficam em uma rede separada.
+
+## segmentacao-de-rede
+- Em uma rede plana, uma máquina invadida alcança todas as outras.
+- Separe por risco e por função, e escreva quem precisa falar com quem.
+- A tabela de quem fala com quem vira regra de firewall e vira teste.
+- Backup, administração e equipamentos antigos vêm primeiro.
+- Estar na rede certa não é prova de confiança: continue exigindo identidade.
+
+## capturar-pacotes-com-wireshark
+- O Wireshark mostra o que passou de verdade, e não o que o programa diz que fez.
+- Capture em pouco tempo, com filtro, e analise depois.
+- Filtro de captura decide o que é gravado; filtro de exibição, o que aparece.
+- Uma captura pode conter senhas e dados pessoais: trate como documento sigiloso.
+- Só capture em redes suas ou com autorização escrita.
+
+## tcpdump-capturar-pelo-terminal
+- O tcpdump já vem em muitos servidores, e o arquivo dele abre no Wireshark.
+- Use sempre -n, para não gerar consultas de DNS durante a captura.
+- Dê um limite: quantidade de pacotes, tempo ou arquivos em rodízio.
+- Guarde o resumo do arquivo se ele puder virar prova.
+
+## ler-uma-conversa-tcp
+- S abre, ponto confirma, P entrega dados, F encerra e R corta.
+- O ACK diz qual é o próximo byte esperado.
+- RST logo depois do SYN quer dizer que ninguém atende naquela porta.
+- SYN repetido sem resposta quer dizer que algo descartou no caminho.
+- Compare com uma conversa boa: o defeito aparece na diferença.
+
+## o-que-o-trafego-cifrado-ainda-revela
+- O TLS protege o conteúdo, e não a existência da conversa.
+- O nome do site costuma aparecer no DNS e no início do TLS.
+- Tamanho e ritmo permitem distinguir tipos de uso sem ler nada.
+- A defesa procura a mudança de padrão, em vez de abrir a conversa.
+- O ECH esconde o nome do site quando os dois lados o adotam.
+
+## netflow-a-conta-de-telefone-da-rede
+- Um fluxo resume uma conversa inteira em uma linha.
+- Não há conteúdo, e por isso o registro é pequeno e dura meses.
+- Ele responde quem falou, com quem, quando e quanto.
+- Intervalos muito regulares e envios fora do comum são os primeiros sinais a procurar.
+- Coletar antes do NAT mantém o endereço verdadeiro de cada máquina.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.

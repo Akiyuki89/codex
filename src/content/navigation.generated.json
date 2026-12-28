@@ -9740,6 +9740,31 @@
     }
    },
    {
+    "label": "Módulo III",
+    "href": "/modulos/cybersec-devsecops-3",
+    "articles": {
+     "modelos-osi-e-tcp-ip": "Modelos OSI e TCP/IP",
+     "enderecos-ip-mascaras-e-sub-redes": "Endereços IP, máscaras e sub-redes",
+     "ipv6-para-quem-defende": "IPv6 para quem defende",
+     "portas-e-protocolos": "Portas e protocolos",
+     "tcp-e-udp": "TCP e UDP",
+     "dns": "DNS",
+     "dhcp-e-arp": "DHCP e ARP",
+     "nat": "NAT",
+     "roteadores-switches-e-vlans": "Roteadores, switches e VLANs",
+     "firewall": "Firewall",
+     "proxy-proxy-reverso-e-waf": "Proxy, proxy reverso e WAF",
+     "vpn": "VPN",
+     "wi-fi-wpa2-e-wpa3": "Wi-Fi: WPA2 e WPA3",
+     "segmentacao-de-rede": "Segmentação de rede",
+     "capturar-pacotes-com-wireshark": "Capturar pacotes com Wireshark",
+     "tcpdump-capturar-pelo-terminal": "tcpdump: capturar pelo terminal",
+     "ler-uma-conversa-tcp": "Ler uma conversa TCP, pacote por pacote",
+     "o-que-o-trafego-cifrado-ainda-revela": "O que o tráfego cifrado ainda revela",
+     "netflow-a-conta-de-telefone-da-rede": "NetFlow: a conta de telefone da rede"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {
