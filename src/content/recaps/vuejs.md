@@ -579,3 +579,51 @@
 - Ao desmontar uma store, use storeToRefs para o estado.
 - Nos testes, espere: await no clique e flushPromises na rede.
 - Vale para Vue Router 5 e Pinia 4.
+
+## salao-de-festas-com-vuejs
+- O projeto desenha a planta de uma festa e cuida de quem senta com quem.
+- Cinco perigos guiam o desenho: volume, conta demorada, resposta velha, duas abas e arrependimento.
+- A conta dos lugares roda fora da tela, em outra thread, e pode ser cancelada.
+- Na medição final, cada movimento do mouse caiu de cerca de 135 ms para 8 ms num processador lento.
+
+## salao-de-festas-com-vuejs-arquitetura
+- Mesas, lugares e pedidos são descritos sem Vue, sem navegador e sem worker.
+- Toda mudança guarda o valor de antes e o de depois, e desfazer é inverter os dois.
+- A aplicação recebe mapas comuns; o main.ts entrega mapas reativos, e ela não percebe.
+- As portas dizem o que é preciso, e a pasta infra diz com que ferramenta.
+
+## salao-de-festas-com-vuejs-reatividade
+- O Vue anota quem leu cada valor e só acorda esses leitores.
+- Num componente único, qualquer mudança refaz o desenho das duzentas mesas.
+- Um Map com shallowReactive avisa por chave: mudar a mesa 3 acorda só quem leu a mesa 3.
+- Cada mesa é um componente que recebe só o id e busca o resto sozinha.
+
+## salao-de-festas-com-vuejs-camera
+- A câmera são três números: um deslocamento em x, outro em y e o aumento.
+- Só entram no HTML as mesas que aparecem na tela, e os nomes só de perto.
+- A mesa arrastada vai para uma camada própria, e o salão não é repintado.
+- O salão só muda ao soltar, então um arrasto longo é um passo só no histórico.
+
+## salao-de-festas-com-vuejs-arrumacao
+- Testar todas as arrumações é impossível; trocar cadeiras ao acaso e guardar o que melhora funciona.
+- No começo a conta aceita algumas trocas ruins, para não ficar presa cedo demais.
+- Cada troca recalcula só os conhecidos das duas pessoas, e não a festa inteira.
+- Os dados viram listas de inteiros, rápidas de percorrer e baratas de enviar a outra thread.
+
+## salao-de-festas-com-vuejs-historico
+- O worker calcula em outra thread, e a tela segue desenhando durante a conta.
+- As listas são transferidas, e não copiadas: mudam de dono.
+- Um número de edição diz se o salão mudou durante a conta; se mudou, o resultado é descartado.
+- Desfazer só mexe no que ainda está como deixamos.
+
+## salao-de-festas-com-vuejs-abas
+- Cada mudança leva um carimbo: um contador e o nome da aba. O mais novo vence.
+- As notícias podem chegar repetidas ou fora de ordem, e o resultado é o mesmo.
+- Se duas pessoas ganham a mesma cadeira, a marcação mais nova fica e a outra aparece em pé.
+- A aba que abre pergunta às outras o que elas sabem.
+
+## salao-de-festas-com-vuejs-desempenho-e-entrega
+- As duas versões recebem a mesma festa e o mesmo roteiro, com o processador quatro vezes mais lento.
+- O arrasto ficou cerca de 17 vezes mais leve, e a tela não para durante a conta.
+- O zoom melhorou menos, porque o navegador ainda repinta tudo o que está à vista.
+- Quinze testes provocam os perigos, sete deles num navegador de verdade.

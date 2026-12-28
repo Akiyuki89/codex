@@ -1465,6 +1465,20 @@
        "cheat-sheet-de-vue": "Cheat sheet de Vue",
        "cheat-sheet-de-vue-router-e-pinia": "Cheat sheet de Vue Router, Pinia e testes"
       }
+     },
+     {
+      "label": "Módulo XX",
+      "href": "/modulos/vuejs-20",
+      "articles": {
+       "salao-de-festas-com-vuejs": "Salão de festas: o desafio",
+       "salao-de-festas-com-vuejs-arquitetura": "Salão de festas: arquitetura limpa",
+       "salao-de-festas-com-vuejs-reatividade": "Salão de festas: cada mesa escuta só a si mesma",
+       "salao-de-festas-com-vuejs-camera": "Salão de festas: arrastar, aproximar e desenhar pouco",
+       "salao-de-festas-com-vuejs-arrumacao": "Salão de festas: sentar todo mundo com um botão",
+       "salao-de-festas-com-vuejs-historico": "Salão de festas: conta em segundo plano e desfazer",
+       "salao-de-festas-com-vuejs-abas": "Salão de festas: duas abas, a mesma festa",
+       "salao-de-festas-com-vuejs-desempenho-e-entrega": "Salão de festas: desempenho, testes e entrega"
+      }
      }
     ]
    },
@@ -4200,6 +4214,20 @@
       "articles": {
        "pipeline-de-agregacao": "Pipeline de agregação",
        "replica-set": "Replica set"
+      }
+     },
+     {
+      "label": "Módulo III",
+      "href": "/modulos/mongodb-3",
+      "articles": {
+       "loja-com-mongodb": "Loja de tudo: o desafio",
+       "loja-com-mongodb-arquitetura": "Loja de tudo: a arquitetura",
+       "loja-com-mongodb-fichas": "Loja de tudo: as fichas",
+       "loja-com-mongodb-busca": "Loja de tudo: a busca com filtros",
+       "loja-com-mongodb-estoque": "Loja de tudo: o estoque reservado",
+       "loja-com-mongodb-ao-vivo": "Loja de tudo: mudanças ao vivo",
+       "loja-com-mongodb-desempenho": "Loja de tudo: medir antes e depois",
+       "loja-com-mongodb-testes-e-entrega": "Loja de tudo: testes e entrega"
       }
      }
     ]

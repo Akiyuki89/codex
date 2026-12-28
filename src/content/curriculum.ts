@@ -2534,6 +2534,34 @@ export const curriculum = {
         { topics: ["cheat-sheet-de-vue", "cheat-sheet-de-vue-router-e-pinia"] },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "salao-de-festas-com-vuejs",
+            "salao-de-festas-com-vuejs-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "salao-de-festas-com-vuejs-reatividade",
+            "salao-de-festas-com-vuejs-camera",
+            "salao-de-festas-com-vuejs-arrumacao",
+            "salao-de-festas-com-vuejs-historico",
+            "salao-de-festas-com-vuejs-abas",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "salao-de-festas-com-vuejs-desempenho-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   nuxtjs: [
     {
@@ -5591,6 +5619,34 @@ export const curriculum = {
             { planned: "Monitorar: mongostat, profiler e métricas" },
             { planned: "MongoDB Atlas" },
             { planned: "Cheat sheet do MongoDB" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "loja-com-mongodb",
+            "loja-com-mongodb-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "loja-com-mongodb-fichas",
+            "loja-com-mongodb-busca",
+            "loja-com-mongodb-estoque",
+            "loja-com-mongodb-ao-vivo",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "loja-com-mongodb-desempenho",
+            "loja-com-mongodb-testes-e-entrega",
           ],
         },
       ],
