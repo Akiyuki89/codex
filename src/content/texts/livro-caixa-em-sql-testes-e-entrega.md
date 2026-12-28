@@ -110,6 +110,18 @@ Escolhemos o SQL padrão sempre que deu. Executamos tudo no PostgreSQL. Nos outr
 
 As funções de janela, as CTEs, as views e os `CHECK` existem nos três. A permissão de `INSERT` por coluna existe no MySQL. No SQL Server, dê a permissão sobre uma view que não mostre a coluna `dia`.
 
+### O perigo não está na escrita
+
+Trocar palavras é a parte fácil. Três comportamentos mudam **em silêncio**:
+
+| No PostgreSQL | Nos outros | O que fazer |
+| --- | --- | --- |
+| Um erro condena a transação inteira | O MySQL desfaz só o comando que falhou. O SQL Server, no modo comum, pode fazer o mesmo. Um `COMMIT` depois disso grava **meia transferência** | No SQL Server, `SET XACT_ABORT ON`. No MySQL, o programa manda `ROLLBACK` em qualquer erro |
+| `1 / 0` num `SELECT` é erro e cancela o fechamento | No MySQL, devolve `NULL` e segue em frente | O programa lê a soma e só confirma se ela for zero |
+| `estorna UNIQUE` aceita muitas linhas vazias | No SQL Server, aceita **uma** só, e a segunda transferência seria recusada | Um índice único com `WHERE estorna IS NOT NULL` |
+
+Por isso, leve os testes junto. Eles acusam essas diferenças, e a leitura do código não.
+
 Ficam de fora do padrão as linhas que começam com barra invertida, que são do `psql`, e o arquivo que semeia os dados, que usa `generate_series`.
 
 ## Antes de abrir o banco

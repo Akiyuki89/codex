@@ -77,7 +77,7 @@ Ele não recomeça do zero. Pega a foto **anterior** e soma só o mês que passo
 As duas últimas partes são a segurança:
 
 - **`REPEATABLE READ`** faz o fechamento enxergar o banco parado num instante, mesmo com gente transferindo.
-- **A divisão por zero** é um truque portátil para dizer “se não bater, cancele”. Se a soma de todas as contas não for zero, a conta `1 / 0` falha, e nada é gravado.
+- **A divisão por zero** é um truque para dizer “se não bater, cancele” sem sair do SQL. Se a soma de todas as contas não for zero, a conta `1 / 0` falha, e nada é gravado.
 
 ```bash
 ./livro.sh -v ate=2026-12-01 -f operacoes/fechar-mes.sql
