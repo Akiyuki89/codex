@@ -9713,6 +9713,33 @@
   "items": [],
   "modules": [
    {
+    "label": "Módulo II",
+    "href": "/modulos/cybersec-devsecops-2",
+    "articles": {
+     "o-que-um-sistema-operacional-protege": "O que um sistema operacional protege",
+     "modo-usuario-e-modo-kernel": "Modo usuário e modo kernel",
+     "memoria-processos-e-isolamento": "Memória, processos e isolamento",
+     "atualizacoes-e-correcoes": "Atualizações e correções",
+     "usuarios-e-permissoes-para-defesa": "Usuários, grupos e permissões no Linux",
+     "sudo-e-menor-privilegio": "sudo e menor privilégio",
+     "processos-e-servicos-para-defesa": "Processos e serviços",
+     "logs-do-linux-para-defesa": "Logs do Linux",
+     "selinux-e-apparmor-para-defesa": "SELinux e AppArmor: um perfil por programa",
+     "contas-e-permissoes-no-windows": "Contas e permissões no Windows",
+     "registro-do-windows": "Registro do Windows",
+     "visualizador-de-eventos": "Visualizador de eventos",
+     "servicos-e-tarefas-agendadas-no-windows": "Serviços e tarefas agendadas no Windows",
+     "uac-defender-e-smartscreen": "UAC, Defender e SmartScreen",
+     "powershell-para-defesa": "PowerShell para defesa",
+     "active-directory-a-base": "Active Directory: a base",
+     "reforcar-a-configuracao-hardening": "Reforçar a configuração (hardening)",
+     "cis-benchmarks": "Guias prontos: CIS Benchmarks",
+     "criptografia-de-disco": "Criptografia de disco",
+     "secure-boot-e-tpm": "Secure Boot e TPM",
+     "protecoes-do-macos": "macOS: as proteções de fábrica"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {

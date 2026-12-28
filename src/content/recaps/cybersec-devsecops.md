@@ -1,3 +1,149 @@
+## o-que-um-sistema-operacional-protege
+- O sistema operacional fica entre os programas e a máquina, e decide cada pedido.
+- Ele protege quatro coisas: memória, arquivos, aparelhos e rede.
+- Cada decisão responde a três perguntas: quem pede, o que quer e se pode.
+- Se o próprio sistema for dominado, nenhuma proteção acima dele é confiável.
+
+## modo-usuario-e-modo-kernel
+- O kernel é o núcleo do sistema, e só ele roda no modo que pode tudo.
+- Os programas rodam no modo usuário e pedem ao kernel o que precisam.
+- Esse pedido se chama chamada de sistema, ou syscall.
+- Um defeito no kernel ou em um driver vale por todas as proteções de cima.
+- Menos drivers e sistema atualizado reduzem esse risco.
+
+## memoria-processos-e-isolamento
+- Um processo é um programa em execução, com memória, dono e arquivos próprios.
+- O mesmo endereço em dois processos aponta para lugares diferentes da memória real.
+- O ASLR sorteia os endereços a cada execução, para que ninguém possa contar com eles.
+- Dados não devem ser executados como código: é a proteção chamada NX ou DEP.
+- Sandbox é colocar um programa em um mundo ainda menor, com só o necessário.
+
+## atualizacoes-e-correcoes
+- Quando a correção sai, o defeito fica conhecido por todos, inclusive por quem ataca.
+- Comece pelo que está exposto à internet e pelo que já está sendo atacado.
+- Teste em poucas máquinas, espalhe aos poucos e confira se foi instalado.
+- Sistema sem suporte não recebe correção: troque ou isole.
+- Atualização baixada e sem reiniciar não protege o kernel.
+
+## usuarios-e-permissoes-para-defesa
+- Para o Linux, quem conta é o número do usuário, o UID, e não o nome.
+- Dê acesso a grupos, e ponha as pessoas nos grupos.
+- Procure arquivos que qualquer um pode escrever e programas com SUID.
+- Só o root deve ter o UID 0.
+- A umask decide como nascem os arquivos novos.
+
+## sudo-e-menor-privilegio
+- Ninguém trabalha como root: usa a conta comum e pede o poder quando precisa.
+- A regra do sudo diz quem, em qual máquina, como quem e qual comando.
+- Edite sempre com o visudo, que confere o texto antes de gravar.
+- Cada uso e cada recusa ficam registrados com o nome da pessoa.
+- Cuidado com comandos que abrem outros programas: eles entregam o poder todo.
+
+## processos-e-servicos-para-defesa
+- Pergunte a cada processo quem é o dono, quem é o pai e de onde veio o arquivo.
+- Programa rodando a partir do /tmp, ou de um arquivo já apagado, pede investigação.
+- Conheça a lista normal da sua máquina antes de precisar dela.
+- Liste também o que inicia sozinho: serviços, timers e cron.
+- O systemd tira poderes de um serviço com poucas linhas.
+
+## logs-do-linux-para-defesa
+- O journalctl reúne os registros, e o auth.log guarda os de acesso.
+- Falhas de login são comuns. O que assusta é um acerto depois de muitas falhas.
+- Log que só existe na máquina invadida pode ser apagado: mande cópia para fora.
+- Relógio certo em todas as máquinas permite montar a linha do tempo.
+- Segredo não entra em log.
+
+## selinux-e-apparmor-para-defesa
+- As permissões comuns olham a pessoa. Esta trava olha também o programa.
+- Ela vale até para o root.
+- O AppArmor usa o caminho dos arquivos, e o SELinux usa etiquetas.
+- Existe um modo que só avisa, bom para testar antes de barrar.
+- Recusa estranha com permissão certa? Procure a trava no log antes de desligá-la.
+
+## contas-e-permissoes-no-windows
+- No Windows, a identidade é um código chamado SID, e não o nome.
+- Ao entrar, você recebe um token, que acompanha cada programa aberto.
+- Cada arquivo tem uma lista de quem pode o quê, a ACL.
+- Uma negação escrita na lista vence a permissão escrita no mesmo nível.
+- SYSTEM pode mais que o administrador, e poucos serviços deveriam usá-la.
+
+## registro-do-windows
+- O registro guarda os ajustes do Windows e dos programas em chaves e valores.
+- HKLM vale para a máquina toda, e HKCU, para a pessoa que entrou.
+- As chaves Run e RunOnce fazem programas abrirem na entrada.
+- Compare com uma cópia antiga: o que é novo aparece sozinho.
+- Exporte a chave antes de mudar qualquer coisa.
+
+## visualizador-de-eventos
+- Cada acontecimento tem um número, o Event ID.
+- 4624 é entrada, 4625 é falha, e 1102 é log apagado.
+- O tipo de logon diz como a pessoa entrou: teclado, rede ou acesso remoto.
+- Vários registros importantes vêm desligados de fábrica: ligue-os antes.
+- Aumente o espaço do log e mande cópia para outra máquina.
+
+## servicos-e-tarefas-agendadas-no-windows
+- Um serviço fica ligado o tempo todo. Uma tarefa roda quando chega a hora ou o gatilho.
+- Os dois rodam sem ninguém entrar, e por isso interessam a quem quer ficar escondido.
+- Olhe a conta usada, o caminho do arquivo e quem criou.
+- A pasta do programa não pode ser alterada por pessoas comuns.
+- Os eventos 4697 e 4698 avisam quando algo novo é criado.
+
+## uac-defender-e-smartscreen
+- O SmartScreen pergunta de onde veio o arquivo e se ele é conhecido.
+- O Defender olha o conteúdo e o comportamento do programa.
+- O UAC pede confirmação antes de um programa usar o poder de administrador.
+- Uma janela do UAC que você não esperava merece um Não.
+- Acesso controlado a pastas ajuda contra programas que sequestram arquivos.
+
+## powershell-para-defesa
+- O PowerShell devolve objetos, e por isso filtrar e ordenar é direto.
+- Ele já está em todo Windows, e quem ataca também sabe disso.
+- Com o registro de blocos ligado, o conteúdo dos scripts vai para o evento 4104.
+- A política de execução evita acidentes, e não ataques.
+- Não o proíba: anote, limite e vigie.
+
+## active-directory-a-base
+- O domínio é um conjunto de máquinas e pessoas que confiam na mesma lista.
+- O controlador de domínio guarda a lista e confere as senhas.
+- Quem domina o controlador domina todas as máquinas.
+- A conta de administrador do domínio só entra em controladores de domínio.
+- LAPS dá uma senha diferente ao administrador local de cada máquina.
+
+## reforcar-a-configuracao-hardening
+- Hardening é diminuir os lugares por onde alguém pode entrar.
+- A ordem é tirar, fechar, limitar, anotar e conferir.
+- Mude pouco por vez, teste e saiba voltar.
+- Meça antes e depois com uma ferramenta, e não persiga nota.
+- Escreva a configuração como código, para ela não se desfazer com o tempo.
+
+## cis-benchmarks
+- Um CIS Benchmark é um guia gratuito de configuração segura para um produto.
+- O nível 1 quase não atrapalha. O nível 2 é para ambientes mais sensíveis.
+- Cada item diz o motivo, como conferir e como corrigir.
+- Exceção é permitida, desde que escrita, com dono e prazo.
+- A Microsoft tem as próprias listas, chamadas security baselines.
+
+## criptografia-de-disco
+- Sem criptografia, quem tira o disco lê tudo, mesmo sem saber a sua senha.
+- Ela protege o aparelho desligado. Ligado e aberto, os dados estão à vista.
+- BitLocker, FileVault e LUKS são os nomes no Windows, no Mac e no Linux.
+- Guarde a chave de recuperação fora do aparelho, antes de precisar.
+- Criptografia não substitui backup.
+
+## secure-boot-e-tpm
+- O perigo antes do sistema ligar é que nenhum antivírus está acordado.
+- O Secure Boot só deixa rodar peças assinadas por quem a placa confia.
+- O TPM é um chip que guarda chaves e registra como foi a partida.
+- Juntos, eles fazem o disco só abrir em uma máquina que ligou como devia.
+- Os certificados de 2011 começaram a vencer em junho de 2026: mantenha o sistema em dia.
+
+## protecoes-do-macos
+- Mac também é atacado, e a maioria dos casos começa com a pessoa autorizando.
+- O Gatekeeper confere quem fez o programa e se a Apple já o examinou.
+- O XProtect é o antivírus de fábrica e se atualiza sozinho.
+- O SIP protege os arquivos do sistema até do administrador.
+- FileVault, firewall e atualizações automáticas merecem uma conferência sua.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.
