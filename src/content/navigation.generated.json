@@ -5323,6 +5323,20 @@
       "articles": {
        "estado-do-terraform": "Estado do Terraform"
       }
+     },
+     {
+      "label": "Módulo XIV",
+      "href": "/modulos/terraform-14",
+      "articles": {
+       "fundacao-com-terraform": "Fundação em camadas: o desafio",
+       "fundacao-com-terraform-arquitetura": "Fundação em camadas: arquitetura limpa",
+       "fundacao-com-terraform-rede": "Fundação em camadas: a rede",
+       "fundacao-com-terraform-dados": "Fundação em camadas: os dados",
+       "fundacao-com-terraform-aplicacao": "Fundação em camadas: a aplicação",
+       "fundacao-com-terraform-mudancas": "Fundação em camadas: mudar sem perder",
+       "fundacao-com-terraform-desempenho": "Fundação em camadas: o tempo do plano",
+       "fundacao-com-terraform-testes-e-entrega": "Fundação em camadas: testes e entrega"
+      }
      }
     ]
    },
@@ -6458,6 +6472,18 @@
       "articles": {
        "quality-gate": "Quality gate"
       }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/sonarqube-12",
+      "articles": {
+       "marcenaria-com-sonarqube": "A dívida que não cresce: o desafio",
+       "marcenaria-com-sonarqube-arquitetura": "A dívida que não cresce: quem faz o quê",
+       "marcenaria-com-sonarqube-portao": "A dívida que não cresce: o portão no código novo",
+       "marcenaria-com-sonarqube-regra-da-casa": "A dívida que não cresce: uma regra da casa",
+       "marcenaria-com-sonarqube-o-que-ela-erra": "A dívida que não cresce: o que ela não vê",
+       "marcenaria-com-sonarqube-entrega": "A dívida que não cresce: entrega"
+      }
      }
     ]
    }
@@ -6468,6 +6494,19 @@
     "href": "/modulos/observabilidade-e-qualidade-1",
     "articles": {
      "logs-metricas-e-traces": "Logs, métricas e traces"
+    }
+   },
+   {
+    "label": "Módulo II",
+    "href": "/modulos/observabilidade-e-qualidade-2",
+    "articles": {
+     "posto-com-observabilidade": "Descobrir antes do cliente: o desafio",
+     "posto-com-observabilidade-arquitetura": "Descobrir antes do cliente: arquitetura para testar",
+     "posto-com-observabilidade-piramide": "Descobrir antes do cliente: a pirâmide de testes",
+     "posto-com-observabilidade-contrato": "Descobrir antes do cliente: o contrato entre equipes",
+     "posto-com-observabilidade-carga": "Descobrir antes do cliente: carga e promessa",
+     "posto-com-observabilidade-incidente": "Descobrir antes do cliente: o incidente",
+     "posto-com-observabilidade-relatorio-e-entrega": "Descobrir antes do cliente: relatório e entrega"
     }
    }
   ]
@@ -8111,7 +8150,22 @@
   "itemsLabel": "Tecnologias",
   "href": "/dominios/cybersec-devsecops",
   "items": [],
-  "modules": []
+  "modules": [
+   {
+    "label": "Módulo XI",
+    "href": "/modulos/cybersec-devsecops-11",
+    "articles": {
+     "loja-com-devsecops": "Uma loja sob ataque: o desafio",
+     "loja-com-devsecops-ameacas": "Uma loja sob ataque: o modelo de ameaças",
+     "loja-com-devsecops-entrada": "Uma loja sob ataque: o que vem de fora",
+     "loja-com-devsecops-identidade": "Uma loja sob ataque: quem é, e o que pode",
+     "loja-com-devsecops-esteira": "Uma loja sob ataque: a esteira que confere",
+     "loja-com-devsecops-imagem": "Uma loja sob ataque: a imagem assinada",
+     "loja-com-devsecops-incidente": "Uma loja sob ataque: o dia do vazamento",
+     "loja-com-devsecops-testes-e-entrega": "Uma loja sob ataque: testes e entrega"
+    }
+   }
+  ]
  },
  {
   "slug": "manual-da-idempotencia-do-rei",

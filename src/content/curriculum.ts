@@ -9863,6 +9863,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "fundacao-com-terraform",
+            "fundacao-com-terraform-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "fundacao-com-terraform-rede",
+            "fundacao-com-terraform-dados",
+            "fundacao-com-terraform-aplicacao",
+            "fundacao-com-terraform-mudancas",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "fundacao-com-terraform-desempenho",
+            "fundacao-com-terraform-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   ansible: [
     {
@@ -11263,6 +11291,33 @@ export const curriculum = {
         { title: "Sinais", topics: ["logs-metricas-e-traces"] },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "posto-com-observabilidade",
+            "posto-com-observabilidade-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "posto-com-observabilidade-piramide",
+            "posto-com-observabilidade-contrato",
+            "posto-com-observabilidade-carga",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "posto-com-observabilidade-incidente",
+            "posto-com-observabilidade-relatorio-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   opentelemetry: [
     {
@@ -11896,6 +11951,32 @@ export const curriculum = {
             { planned: "Caso: API em NestJS do zero ao quality gate" },
             { planned: "Caso: reduzir a dívida de um projeto antigo" },
             { planned: "Cheat sheet do SonarQube" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "marcenaria-com-sonarqube",
+            "marcenaria-com-sonarqube-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "marcenaria-com-sonarqube-portao",
+            "marcenaria-com-sonarqube-regra-da-casa",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "marcenaria-com-sonarqube-o-que-ela-erra",
+            "marcenaria-com-sonarqube-entrega",
           ],
         },
       ],
@@ -15801,6 +15882,34 @@ export const curriculum = {
             { planned: "Bibliotecas de consulta: CVE, NVD e Exploit-DB" },
             { planned: "Montar o seu kit de estudos" },
             { planned: "Cheat sheet de segurança" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "loja-com-devsecops",
+            "loja-com-devsecops-ameacas",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "loja-com-devsecops-entrada",
+            "loja-com-devsecops-identidade",
+            "loja-com-devsecops-esteira",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "loja-com-devsecops-imagem",
+            "loja-com-devsecops-incidente",
+            "loja-com-devsecops-testes-e-entrega",
           ],
         },
       ],
