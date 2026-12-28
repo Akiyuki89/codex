@@ -6571,6 +6571,20 @@
     "articles": {
      "cache": "Cache"
     }
+   },
+   {
+    "label": "Módulo XXIX",
+    "href": "/modulos/engenharia-de-performance-29",
+    "articles": {
+     "loja-em-8-segundos": "Loja em 8 segundos: o desafio",
+     "loja-em-8-segundos-metodo": "Loja em 8 segundos: medir antes de mexer",
+     "loja-em-8-segundos-banco": "Loja em 8 segundos: o banco",
+     "loja-em-8-segundos-servidor": "Loja em 8 segundos: o servidor",
+     "loja-em-8-segundos-rede": "Loja em 8 segundos: a rede",
+     "loja-em-8-segundos-navegador": "Loja em 8 segundos: o navegador",
+     "loja-em-8-segundos-resultado": "Loja em 8 segundos: a soma das camadas",
+     "loja-em-8-segundos-orcamento": "Loja em 8 segundos: o orçamento"
+    }
    }
   ]
  },
@@ -6748,6 +6762,20 @@
       "articles": {
        "cheat-sheet-de-trafego-pago": "Cheat sheet de tráfego pago",
        "cheat-sheet-de-tracking": "Cheat sheet de tracking"
+      }
+     },
+     {
+      "label": "Módulo VII",
+      "href": "/modulos/trafego-pago-7",
+      "articles": {
+       "turma-cheia-no-trafego-pago": "Turma cheia: o desafio",
+       "turma-cheia-no-trafego-pago-conta-do-aluno": "Turma cheia: quanto vale um aluno",
+       "turma-cheia-no-trafego-pago-plano": "Turma cheia: o plano da verba",
+       "turma-cheia-no-trafego-pago-pagina": "Turma cheia: a página e o contato",
+       "turma-cheia-no-trafego-pago-medicao": "Turma cheia: do contato ao pagamento",
+       "turma-cheia-no-trafego-pago-decisao": "Turma cheia: a decisão da semana",
+       "turma-cheia-no-trafego-pago-resultado": "Turma cheia: mil lançamentos",
+       "turma-cheia-no-trafego-pago-testes-e-entrega": "Turma cheia: testes e entrega"
       }
      }
     ]
@@ -8242,6 +8270,20 @@
      "bpm": "BPM",
      "estudos-de-caso-de-tecnologia": "Estudos de Caso de Empresas de Tecnologia",
      "da-startup-a-grande-empresa": "Da Startup à Grande Empresa"
+    }
+   },
+   {
+    "label": "Módulo VII",
+    "href": "/modulos/manual-da-idempotencia-do-rei-7",
+    "articles": {
+     "noventa-dias-de-lideranca": "Noventa dias: o desafio",
+     "noventa-dias-de-lideranca-arquitetura": "Noventa dias: do fato à decisão",
+     "noventa-dias-de-lideranca-diagnostico": "Noventa dias: a escuta e o diagnóstico",
+     "noventa-dias-de-lideranca-prioridades": "Noventa dias: a fila de prioridades",
+     "noventa-dias-de-lideranca-pessoas": "Noventa dias: as pessoas",
+     "noventa-dias-de-lideranca-custo-e-risco": "Noventa dias: custo e risco",
+     "noventa-dias-de-lideranca-diretoria": "Noventa dias: a conversa com a diretoria",
+     "noventa-dias-de-lideranca-revisao-e-entrega": "Noventa dias: revisão e entrega"
     }
    }
   ]

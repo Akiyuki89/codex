@@ -10629,6 +10629,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "loja-em-8-segundos",
+            "loja-em-8-segundos-metodo",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "loja-em-8-segundos-banco",
+            "loja-em-8-segundos-servidor",
+            "loja-em-8-segundos-rede",
+            "loja-em-8-segundos-navegador",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "loja-em-8-segundos-resultado",
+            "loja-em-8-segundos-orcamento",
+          ],
+        },
+      ],
+    },
   ],
 
   // Variantes do Programador
@@ -11152,6 +11180,34 @@ export const curriculum = {
       title: "Cheat sheet",
       sections: [
         { topics: ["cheat-sheet-de-trafego-pago", "cheat-sheet-de-tracking"] },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "turma-cheia-no-trafego-pago",
+            "turma-cheia-no-trafego-pago-conta-do-aluno",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "turma-cheia-no-trafego-pago-plano",
+            "turma-cheia-no-trafego-pago-pagina",
+            "turma-cheia-no-trafego-pago-medicao",
+            "turma-cheia-no-trafego-pago-decisao",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "turma-cheia-no-trafego-pago-resultado",
+            "turma-cheia-no-trafego-pago-testes-e-entrega",
+          ],
+        },
       ],
     },
   ],
@@ -13831,6 +13887,34 @@ export const curriculum = {
           title: "From Startup to Enterprise",
           subtitle: "Aplicabilidade por estágio da empresa",
           topics: ["da-startup-a-grande-empresa"],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "noventa-dias-de-lideranca",
+            "noventa-dias-de-lideranca-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "noventa-dias-de-lideranca-diagnostico",
+            "noventa-dias-de-lideranca-prioridades",
+            "noventa-dias-de-lideranca-pessoas",
+            "noventa-dias-de-lideranca-custo-e-risco",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "noventa-dias-de-lideranca-diretoria",
+            "noventa-dias-de-lideranca-revisao-e-entrega",
+          ],
         },
       ],
     },

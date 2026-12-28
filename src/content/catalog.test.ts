@@ -96,7 +96,7 @@ describe("integridade do catálogo", () => {
       "Módulo IX",
       "Módulo X",
     ]);
-    expect(performance.at(-1)!.label).toBe("Módulo XXVIII");
+    expect(performance.at(-1)!.label).toBe("Módulo XXIX");
     // As seções continuam de um módulo para o outro, e os tópicos recomeçam.
     expect(performance[1].sections.map((section) => section.number)).toEqual([5, 6, 7, 8]);
     const [opening, latency] = performance[0].sections[0].topics;

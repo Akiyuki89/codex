@@ -586,3 +586,51 @@
 ## da-startup-a-grande-empresa
 - Cada estágio pede práticas diferentes. Kanban, DRI e ADR valem desde o começo.
 - Adote o que resolve um problema de hoje, adapte com o tempo e abandone o que só dá trabalho.
+
+## noventa-dias-de-lideranca
+- A empresa, as pessoas, os valores e os resultados deste projeto são inventados.
+- No primeiro mês se entende, no segundo se escolhe e no terceiro se firma.
+- São sete modelos de documento prontos para copiar e cinco programas que fazem as contas.
+- A mesma lista de projetos, em outra ordem, custa R$ 1.612.375 ou R$ 820.875 de espera.
+
+## noventa-dias-de-lideranca-arquitetura
+- Os fatos ficam em um lugar só, e os documentos são montados a partir deles.
+- Um número no relato aponta para uma conta, e a conta aponta para um dado.
+- Fato, relato e opinião são anotados com etiquetas diferentes.
+- Um documento que pede um número que ninguém calculou é recusado.
+
+## noventa-dias-de-lideranca-diagnostico
+- Todo mundo ouve a mesma explicação, responde às mesmas perguntas e pode não responder.
+- Quatro medidas das entregas mostram o ponto de partida, por equipe e nunca por pessoa.
+- Metade das mudanças levava mais de 129 horas do pronto ao ar.
+- O diagnóstico é lido e corrigido por quem faz o trabalho antes de subir.
+
+## noventa-dias-de-lideranca-prioridades
+- De 364 semanas de pessoa no papel, sobram 208 para trabalho planejado.
+- Atender na ordem em que pediram custaria R$ 1.612.375 de espera.
+- Dividir a perda pelas semanas de trabalho reduz esse custo para R$ 820.875.
+- Nenhuma das 40.320 ordens possíveis é melhor do que essa.
+
+## noventa-dias-de-lideranca-pessoas
+- Dois dos sete sistemas são conhecidos por uma pessoa só, e é a mesma.
+- O mapa fala dos sistemas e nunca serve de nota para alguém.
+- A conversa individual tem pauta da pessoa, com hora fixa e memória do combinado.
+- Elogio e correção usam um fato, perto do dia em que aconteceu.
+
+## noventa-dias-de-lideranca-custo-e-risco
+- A área custa R$ 177 mil por mês, ou R$ 4,32 por pedido.
+- R$ 28.824 por mês podem sair sem mexer no que funciona, e cada corte tem uma prova.
+- Duas respostas a riscos se pagam, uma quase, e outra custa oito vezes o que evita.
+- Um ano ruim em cada vinte cairia de R$ 845.669 para R$ 311.992 de prejuízo.
+
+## noventa-dias-de-lideranca-diretoria
+- O relato cabe em uma página e termina com um pedido claro.
+- Nenhum número é digitado: um programa calcula e preenche o modelo.
+- O tempo até o ar caiu de 129 para 60 horas, e isso não parece sorte.
+- A queda nos problemas, de 19% para 14%, ainda pode ser, e o relato diz.
+
+## noventa-dias-de-lideranca-revisao-e-entrega
+- A fila é comparada com todas as ordens possíveis, e o risco, com a conta no papel.
+- Um teste reprova documento com nome de pessoa ou campo sem número.
+- A revisão pergunta o que prometemos e não cumprimos.
+- O trabalho está entregue quando continua andando nas suas férias.

@@ -588,3 +588,51 @@
 - O servidor confirma a compra. O navegador conta o comportamento.
 - Sem permissão, o evento não sai para publicidade.
 - Confira contra o banco toda semana.
+
+## turma-cheia-no-trafego-pago
+- A escola, o mercado e todos os números de campanha deste projeto são inventados.
+- O objetivo é encher 72 vagas com aluno que paga, e não juntar telefones.
+- Uma página, um caderno de contatos e uma regra de decisão escrita antes de começar.
+- Em mil lançamentos simulados, seguir o contato barato rendeu 31 matrículas, e seguir a aula, 55.
+
+## turma-cheia-no-trafego-pago-conta-do-aluno
+- O aluno inventado deixa R$ 164,10 por mês depois dos custos que ele mesmo causa.
+- Como uma parte sai a cada mês, um curso de 12 meses rende 7,9 mensalidades em média.
+- A escola aceita gastar 35% dessa sobra para trazer alguém: R$ 453,98.
+- Esse dinheiro só volta no quarto mês, e o caixa precisa aguentar até lá.
+
+## turma-cheia-no-trafego-pago-plano
+- O custo de cada etapa é o da etapa anterior dividido pela parte que passa.
+- O contato do portal custa um quinto do da busca, e a matrícula, cinco vezes mais.
+- Cada canal é testado em três cenários, e só a busca cabe no teto em todos.
+- O tempo de quem atende o telefone também é custo do contato.
+
+## turma-cheia-no-trafego-pago-pagina
+- A página promete o mesmo que o anúncio e mostra o preço antes de pedir o telefone.
+- O mesmo contato enviado duas vezes, ou por dois anúncios, vira um só.
+- O telefone fica separado dos relatórios e é apagado em 180 dias.
+- Etiqueta de anúncio escrita errada aparece como desconhecida, e não como visita direta.
+
+## turma-cheia-no-trafego-pago-medicao
+- O caderno guarda três marcos: foi à aula, matriculou-se e pagou.
+- Cada marco só pode existir uma vez por contato, e quem garante isso é o banco.
+- A plataforma do anúncio só recebe a notícia com o consentimento da pessoa.
+- A resposta por canal sai do caderno da escola, e não do painel da plataforma.
+
+## turma-cheia-no-trafego-pago-decisao
+- Só entram na leitura os contatos que já tiveram tempo de decidir.
+- A regra usa a faixa de valores possíveis, e não a média observada.
+- Há quatro respostas: aumentar, manter, diminuir e esperar.
+- A verba muda aos poucos, e nenhum canal é zerado por uma semana ruim.
+
+## turma-cheia-no-trafego-pago-resultado
+- Seguir o contato barato trouxe mais que o dobro de contatos e 31 matrículas, no meio dos casos.
+- Dividir a verba por igual, sem decidir nada, rendeu 49.
+- Decidir pelo pagamento quase não mudou o resultado: a certeza chegou tarde.
+- Decidir pela aula rendeu 55, e atrapalhou um pouco quando os canais eram iguais.
+
+## turma-cheia-no-trafego-pago-testes-e-entrega
+- A conta do aluno é refeita por fórmula e por sorteio, e os dois caminhos concordam.
+- Um contato repetido, um telefone torto e uma plataforma fora do ar são provocados de propósito.
+- Antes do primeiro real, um contato de teste percorre o caminho inteiro.
+- O relatório final mostra a faixa, o que não se sabe e a próxima decisão.
