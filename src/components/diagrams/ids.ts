@@ -26,6 +26,7 @@ export type VisualId =
   | "conteineres"
   | "indice"
   | "componentes"
+  | "celular"
   | "servidor"
   | "complementos"
   | "variantes"

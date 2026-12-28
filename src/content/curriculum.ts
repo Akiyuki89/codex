@@ -3088,6 +3088,1368 @@ export const curriculum = {
       ],
     },
   ],
+  "react-native": [
+    {
+      title: "Primeiros passos",
+      sections: [
+        {
+          title: "O básico",
+          topics: [
+            { planned: "O que é o React Native" },
+            { planned: "React Native, Flutter ou nativo" },
+            { planned: "React Native e React na web" },
+          ],
+        },
+        {
+          title: "O ambiente",
+          topics: [
+            { planned: "Expo e o primeiro projeto" },
+            { planned: "Emulador, simulador e celular de verdade" },
+            { planned: "Estrutura de pastas do projeto" },
+            { planned: "Fast Refresh e o menu de desenvolvimento" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Componentes da tela",
+      sections: [
+        {
+          title: "As peças básicas",
+          topics: [
+            { planned: "View e Text" },
+            { planned: "Image e ImageBackground" },
+            { planned: "Pressable e o toque" },
+            { planned: "TextInput" },
+            { planned: "ScrollView" },
+            { planned: "SafeAreaView e as bordas da tela" },
+            { planned: "Modal" },
+            { planned: "StatusBar" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Estilos e layout",
+      sections: [
+        {
+          title: "Estilizar",
+          topics: [
+            { planned: "StyleSheet" },
+            { planned: "Flexbox no celular" },
+            { planned: "Unidades e densidade de pixels" },
+            { planned: "Telas de tamanhos diferentes" },
+            { planned: "Tema claro e escuro" },
+            { planned: "Fontes e ícones" },
+          ],
+        },
+        {
+          title: "Ferramentas",
+          topics: [
+            { planned: "NativeWind" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Listas",
+      sections: [
+        {
+          title: "Mostrar muitos itens",
+          topics: [
+            { planned: "FlatList" },
+            { planned: "SectionList" },
+            { planned: "Puxar para atualizar e rolagem infinita" },
+            { planned: "FlashList" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Navegação",
+      sections: [
+        {
+          title: "Entre telas",
+          topics: [
+            { planned: "Expo Router" },
+            { planned: "Pilha, abas e gaveta" },
+            { planned: "Parâmetros entre telas" },
+            { planned: "React Navigation" },
+          ],
+        },
+        {
+          title: "Entrar por fora",
+          topics: [
+            { planned: "Deep links e links universais" },
+            { planned: "Rotas protegidas por login" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Estado e dados",
+      sections: [
+        {
+          title: "Estado",
+          topics: [
+            { planned: "Estado local e Context" },
+            { planned: "Zustand no React Native" },
+          ],
+        },
+        {
+          title: "Buscar dados",
+          topics: [
+            { planned: "fetch no celular" },
+            { planned: "TanStack Query no React Native" },
+            { planned: "Formulários e validação" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Guardar no aparelho",
+      sections: [
+        {
+          title: "Armazenamento",
+          topics: [
+            { planned: "AsyncStorage e MMKV" },
+            { planned: "Dados sensíveis com SecureStore" },
+            { planned: "SQLite no Expo" },
+          ],
+        },
+        {
+          title: "Sem internet",
+          topics: [
+            { planned: "Aplicativo offline primeiro" },
+            { planned: "Sincronização e conflitos" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Recursos do aparelho",
+      sections: [
+        {
+          title: "Permissões e sensores",
+          topics: [
+            { planned: "Permissões" },
+            { planned: "Câmera e galeria" },
+            { planned: "Localização e mapas" },
+            { planned: "Biometria" },
+            { planned: "Arquivos e compartilhamento" },
+          ],
+        },
+        {
+          title: "Avisos e segundo plano",
+          topics: [
+            { planned: "Notificações locais e push" },
+            { planned: "Tarefas em segundo plano" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Gestos e animações",
+      sections: [
+        {
+          title: "Movimento",
+          topics: [
+            { planned: "Animated" },
+            { planned: "Reanimated e worklets" },
+            { planned: "Gesture Handler" },
+            { planned: "Transições entre telas" },
+            { planned: "Skia no React Native" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Por dentro do React Native",
+      sections: [
+        {
+          title: "A nova arquitetura",
+          topics: [
+            { planned: "Hermes" },
+            { planned: "JSI" },
+            { planned: "Fabric" },
+            { planned: "TurboModules e Codegen" },
+            { planned: "As threads do aplicativo" },
+          ],
+        },
+        {
+          title: "Código nativo",
+          topics: [
+            { planned: "Código por plataforma" },
+            { planned: "Módulos nativos com Expo Modules" },
+            { planned: "Config plugins e prebuild" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Performance",
+      sections: [
+        {
+          title: "Medir e corrigir",
+          topics: [
+            { planned: "Medir com o React Native DevTools" },
+            { planned: "Renderizações desnecessárias" },
+            { planned: "Listas que não travam" },
+            { planned: "Tempo de abertura" },
+            { planned: "Tamanho do aplicativo" },
+            { planned: "Vazamento de memória" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança e acessibilidade",
+      sections: [
+        {
+          title: "Cuidar de quem usa",
+          topics: [
+            { planned: "Login com OAuth e PKCE" },
+            { planned: "Chaves que não podem ir no aplicativo" },
+            { planned: "Acessibilidade no React Native" },
+            { planned: "Tradução e formatos regionais" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Testes",
+      sections: [
+        {
+          title: "Do pequeno ao completo",
+          topics: [
+            { planned: "Jest e React Native Testing Library" },
+            { planned: "Testes de ponta a ponta com Maestro" },
+            { planned: "Relatório de falhas em produção" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Publicação",
+      sections: [
+        {
+          title: "Chegar às lojas",
+          topics: [
+            { planned: "Builds com EAS Build" },
+            { planned: "Assinatura do aplicativo" },
+            { planned: "Google Play e App Store" },
+            { planned: "Atualizações pelo ar com EAS Update" },
+            { planned: "CI/CD para React Native" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            { planned: "Cheat sheet de React Native" },
+            { planned: "Cheat sheet do Expo e da EAS" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            { planned: "O desafio" },
+            { planned: "Arquitetura limpa" },
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            { planned: "Dados offline e sincronização" },
+            { planned: "Listas e animações a 120 quadros" },
+            { planned: "Módulo nativo próprio" },
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            { planned: "Desempenho medido" },
+            { planned: "Testes e entrega" },
+          ],
+        },
+      ],
+    },
+  ],
+  kotlin: [
+    {
+      title: "Primeiros passos",
+      sections: [
+        {
+          title: "O básico",
+          topics: [
+            { planned: "O que é o Kotlin" },
+            { planned: "Kotlin e Java" },
+            { planned: "Como o Kotlin vira programa: JVM, Android e nativo" },
+          ],
+        },
+        {
+          title: "O ambiente",
+          topics: [
+            { planned: "Instalar o Kotlin e o IntelliJ IDEA" },
+            { planned: "O primeiro programa" },
+            { planned: "Gradle em poucas palavras" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Fundamentos da linguagem",
+      sections: [
+        {
+          title: "Valores",
+          topics: [
+            { planned: "val e var" },
+            { planned: "Tipos básicos e conversões" },
+            { planned: "Textos e modelos de string" },
+          ],
+        },
+        {
+          title: "Decidir e repetir",
+          topics: [
+            { planned: "if e when como expressões" },
+            { planned: "Repetições e intervalos" },
+          ],
+        },
+        {
+          title: "Funções",
+          topics: [
+            { planned: "Funções e parâmetros com nome" },
+            { planned: "Funções de extensão" },
+            { planned: "Funções infix e operadores" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança contra null",
+      sections: [
+        {
+          title: "O erro de um bilhão de dólares",
+          topics: [
+            { planned: "Tipos que aceitam null" },
+            { planned: "Chamada segura e operador Elvis" },
+            { planned: "let, run, with, apply e also" },
+            { planned: "lateinit e lazy" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Classes e objetos",
+      sections: [
+        {
+          title: "Criar tipos",
+          topics: [
+            { planned: "Classes e construtores" },
+            { planned: "Propriedades, get e set" },
+            { planned: "Data class" },
+            { planned: "Enum class" },
+            { planned: "Sealed class e sealed interface" },
+            { planned: "Object e companion object" },
+            { planned: "Value class" },
+          ],
+        },
+        {
+          title: "Reaproveitar",
+          topics: [
+            { planned: "Herança e interfaces" },
+            { planned: "Delegação com by" },
+            { planned: "Generics, in e out" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Coleções e lambdas",
+      sections: [
+        {
+          title: "Coleções",
+          topics: [
+            { planned: "List, Set e Map" },
+            { planned: "Coleções mutáveis e somente leitura" },
+          ],
+        },
+        {
+          title: "Transformar",
+          topics: [
+            { planned: "Lambdas e funções de ordem superior" },
+            { planned: "map, filter e fold" },
+            { planned: "Sequences" },
+            { planned: "Inline e reified" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Erros e recursos",
+      sections: [
+        {
+          title: "Quando algo falha",
+          topics: [
+            { planned: "Exceções" },
+            { planned: "runCatching e Result" },
+            { planned: "use e o fechamento de recursos" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Coroutines",
+      sections: [
+        {
+          title: "O básico",
+          topics: [
+            { planned: "O que são coroutines" },
+            { planned: "Funções suspend" },
+            { planned: "launch, async e await" },
+            { planned: "Dispatchers" },
+          ],
+        },
+        {
+          title: "Com segurança",
+          topics: [
+            { planned: "Concorrência estruturada" },
+            { planned: "Cancelamento e tempo limite" },
+            { planned: "Erros em coroutines" },
+            { planned: "Channels" },
+          ],
+        },
+        {
+          title: "Fluxos",
+          topics: [
+            { planned: "Flow" },
+            { planned: "StateFlow e SharedFlow" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Android: a base",
+      sections: [
+        {
+          title: "O aplicativo",
+          topics: [
+            { planned: "Android Studio e o primeiro aplicativo" },
+            { planned: "Estrutura do projeto Android" },
+            { planned: "Activity e ciclo de vida" },
+            { planned: "Manifesto e permissões" },
+            { planned: "Recursos, telas e idiomas" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Jetpack Compose",
+      sections: [
+        {
+          title: "Montar a tela",
+          topics: [
+            { planned: "Funções composable" },
+            { planned: "Column, Row e Box" },
+            { planned: "Modifier" },
+            { planned: "Material 3" },
+            { planned: "LazyColumn e LazyRow" },
+          ],
+        },
+        {
+          title: "Estado",
+          topics: [
+            { planned: "remember e mutableStateOf" },
+            { planned: "Elevação de estado" },
+            { planned: "Recomposição" },
+            { planned: "Efeitos colaterais no Compose" },
+          ],
+        },
+        {
+          title: "Movimento e navegação",
+          topics: [
+            { planned: "Navegação no Compose" },
+            { planned: "Animações no Compose" },
+            { planned: "Telas grandes e dobráveis" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Arquitetura no Android",
+      sections: [
+        {
+          title: "Organizar",
+          topics: [
+            { planned: "ViewModel" },
+            { planned: "MVVM e fluxo de dados em um sentido" },
+            { planned: "Camadas de dados, domínio e tela" },
+            { planned: "Injeção de dependência com Hilt" },
+            { planned: "Projeto em vários módulos" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Dados no Android",
+      sections: [
+        {
+          title: "Rede",
+          topics: [
+            { planned: "Retrofit e OkHttp" },
+            { planned: "Ktor Client" },
+            { planned: "kotlinx.serialization" },
+          ],
+        },
+        {
+          title: "No aparelho",
+          topics: [
+            { planned: "Room" },
+            { planned: "DataStore" },
+            { planned: "Paging" },
+            { planned: "Aplicativo offline primeiro" },
+            { planned: "WorkManager" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Recursos do Android",
+      sections: [
+        {
+          title: "O aparelho",
+          topics: [
+            { planned: "Câmera com CameraX" },
+            { planned: "Localização e mapas" },
+            { planned: "Notificações" },
+            { planned: "Serviços em primeiro plano" },
+            { planned: "Biometria e Credential Manager" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Kotlin além do Android",
+      sections: [
+        {
+          title: "No servidor",
+          topics: [
+            { planned: "Ktor" },
+            { planned: "Spring Boot com Kotlin" },
+          ],
+        },
+        {
+          title: "Em várias plataformas",
+          topics: [
+            { planned: "Kotlin Multiplatform" },
+            { planned: "Compose Multiplatform" },
+            { planned: "expect e actual" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Performance e segurança",
+      sections: [
+        {
+          title: "Medir",
+          topics: [
+            { planned: "Android Studio Profiler" },
+            { planned: "Baseline Profiles" },
+            { planned: "Recomposições desnecessárias" },
+            { planned: "Vazamentos com LeakCanary" },
+          ],
+        },
+        {
+          title: "Proteger",
+          topics: [
+            { planned: "R8 e redução do aplicativo" },
+            { planned: "Android Keystore" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Testes e publicação",
+      sections: [
+        {
+          title: "Testar",
+          topics: [
+            { planned: "Testes de unidade com JUnit e MockK" },
+            { planned: "Testes de coroutines e Flow" },
+            { planned: "Testes de tela no Compose" },
+          ],
+        },
+        {
+          title: "Publicar",
+          topics: [
+            { planned: "Assinatura e Android App Bundle" },
+            { planned: "Google Play Console" },
+            { planned: "CI/CD para Android" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            { planned: "Cheat sheet de Kotlin" },
+            { planned: "Cheat sheet de Jetpack Compose" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            { planned: "O desafio" },
+            { planned: "Arquitetura limpa em módulos" },
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            { planned: "Dados offline com Room e WorkManager" },
+            { planned: "Fluxos em tempo real com Flow" },
+            { planned: "Telas com Compose" },
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            { planned: "Desempenho medido" },
+            { planned: "Testes e entrega" },
+          ],
+        },
+      ],
+    },
+  ],
+  swift: [
+    {
+      title: "Primeiros passos",
+      sections: [
+        {
+          title: "O básico",
+          topics: [
+            { planned: "O que é o Swift" },
+            { planned: "Swift e Objective-C" },
+          ],
+        },
+        {
+          title: "O ambiente",
+          topics: [
+            { planned: "Xcode e o que é preciso ter" },
+            { planned: "Swift Playgrounds" },
+            { planned: "O primeiro programa" },
+            { planned: "Swift fora do Mac" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Fundamentos da linguagem",
+      sections: [
+        {
+          title: "Valores",
+          topics: [
+            { planned: "let e var" },
+            { planned: "Tipos básicos e conversões" },
+            { planned: "Strings e caracteres" },
+            { planned: "Tuplas" },
+          ],
+        },
+        {
+          title: "Decidir e repetir",
+          topics: [
+            { planned: "if, guard e switch" },
+            { planned: "Repetições e intervalos" },
+          ],
+        },
+        {
+          title: "Funções",
+          topics: [
+            { planned: "Funções e rótulos de argumento" },
+            { planned: "Closures" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Optionals",
+      sections: [
+        {
+          title: "Quando pode não haver valor",
+          topics: [
+            { planned: "O que é um optional" },
+            { planned: "if let e guard let" },
+            { planned: "Encadeamento opcional e valor padrão" },
+            { planned: "O perigo da exclamação" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Coleções",
+      sections: [
+        {
+          title: "Guardar e transformar",
+          topics: [
+            { planned: "Array, Set e Dictionary" },
+            { planned: "map, filter e reduce" },
+            { planned: "Coleções preguiçosas" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Tipos próprios",
+      sections: [
+        {
+          title: "Modelar",
+          topics: [
+            { planned: "Structs" },
+            { planned: "Classes" },
+            { planned: "Struct ou classe" },
+            { planned: "Enums com valores associados" },
+            { planned: "Propriedades e observadores" },
+            { planned: "Extensions" },
+          ],
+        },
+        {
+          title: "Combinar",
+          topics: [
+            { planned: "Protocolos" },
+            { planned: "Programação orientada a protocolos" },
+            { planned: "Generics" },
+            { planned: "some e any" },
+            { planned: "Property wrappers" },
+            { planned: "Macros" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Erros e memória",
+      sections: [
+        {
+          title: "Falhas",
+          topics: [
+            { planned: "throws, try e catch" },
+            { planned: "Result" },
+          ],
+        },
+        {
+          title: "Memória",
+          topics: [
+            { planned: "Contagem automática de referências (ARC)" },
+            { planned: "weak, unowned e ciclos de referência" },
+            { planned: "Cópia só quando muda" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Concorrência",
+      sections: [
+        {
+          title: "async e await",
+          topics: [
+            { planned: "Funções assíncronas" },
+            { planned: "Task e cancelamento" },
+            { planned: "async let e TaskGroup" },
+            { planned: "AsyncSequence" },
+          ],
+        },
+        {
+          title: "Dados sem corrida",
+          topics: [
+            { planned: "Actors" },
+            { planned: "MainActor" },
+            { planned: "Sendable e a verificação do Swift 6" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "SwiftUI: a tela",
+      sections: [
+        {
+          title: "Montar",
+          topics: [
+            { planned: "O que é o SwiftUI" },
+            { planned: "Text, Image e Button" },
+            { planned: "VStack, HStack e ZStack" },
+            { planned: "Modificadores" },
+            { planned: "List e Form" },
+            { planned: "Grades e ScrollView" },
+            { planned: "Liquid Glass e o visual do sistema" },
+          ],
+        },
+        {
+          title: "Estado",
+          topics: [
+            { planned: "State e Binding" },
+            { planned: "Observable e Environment" },
+            { planned: "Ciclo de vida de uma view" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "SwiftUI: navegação e movimento",
+      sections: [
+        {
+          title: "Entre telas",
+          topics: [
+            { planned: "NavigationStack" },
+            { planned: "Sheets e alertas" },
+            { planned: "TabView" },
+            { planned: "Links universais" },
+          ],
+        },
+        {
+          title: "Movimento",
+          topics: [
+            { planned: "Animações e transições" },
+            { planned: "Gestos" },
+            { planned: "Canvas e desenhos próprios" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "UIKit",
+      sections: [
+        {
+          title: "O que ainda aparece",
+          topics: [
+            { planned: "UIViewController e ciclo de vida" },
+            { planned: "Auto Layout" },
+            { planned: "UICollectionView" },
+            { planned: "UIKit e SwiftUI juntos" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Dados e rede",
+      sections: [
+        {
+          title: "Rede",
+          topics: [
+            { planned: "URLSession" },
+            { planned: "Codable" },
+          ],
+        },
+        {
+          title: "No aparelho",
+          topics: [
+            { planned: "UserDefaults" },
+            { planned: "SwiftData" },
+            { planned: "Core Data" },
+            { planned: "Keychain" },
+            { planned: "Aplicativo offline primeiro" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Recursos da Apple",
+      sections: [
+        {
+          title: "O aparelho",
+          topics: [
+            { planned: "Permissões e privacidade" },
+            { planned: "Câmera e fotos" },
+            { planned: "Localização e MapKit" },
+            { planned: "Notificações" },
+            { planned: "Tarefas em segundo plano" },
+            { planned: "Face ID e Touch ID" },
+          ],
+        },
+        {
+          title: "Além do aplicativo",
+          topics: [
+            { planned: "Widgets e Live Activities" },
+            { planned: "App Intents e Siri" },
+            { planned: "Compras no aplicativo com StoreKit" },
+            { planned: "Apple Watch" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Arquitetura",
+      sections: [
+        {
+          title: "Organizar",
+          topics: [
+            { planned: "MVVM com SwiftUI" },
+            { planned: "Injeção de dependência em Swift" },
+            { planned: "Swift Package Manager" },
+            { planned: "Aplicativo dividido em pacotes" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Performance e segurança",
+      sections: [
+        {
+          title: "Medir",
+          topics: [
+            { planned: "Instruments" },
+            { planned: "Views redesenhadas à toa" },
+            { planned: "Tempo de abertura" },
+            { planned: "Vazamentos de memória" },
+          ],
+        },
+        {
+          title: "Proteger",
+          topics: [
+            { planned: "App Transport Security" },
+            { planned: "Dados sensíveis no aparelho" },
+            { planned: "Acessibilidade e VoiceOver" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Testes e publicação",
+      sections: [
+        {
+          title: "Testar",
+          topics: [
+            { planned: "Swift Testing" },
+            { planned: "Testes de tela com XCTest" },
+          ],
+        },
+        {
+          title: "Publicar",
+          topics: [
+            { planned: "Certificados e perfis" },
+            { planned: "TestFlight" },
+            { planned: "App Store Connect e a revisão" },
+            { planned: "CI/CD com Xcode Cloud" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            { planned: "Cheat sheet de Swift" },
+            { planned: "Cheat sheet de SwiftUI" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            { planned: "O desafio" },
+            { planned: "Arquitetura limpa em pacotes" },
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            { planned: "Dados com SwiftData e sincronização" },
+            { planned: "Concorrência com actors" },
+            { planned: "Telas com SwiftUI" },
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            { planned: "Desempenho medido" },
+            { planned: "Testes e entrega" },
+          ],
+        },
+      ],
+    },
+  ],
+  "flutter-dart": [
+    {
+      title: "Primeiros passos",
+      sections: [
+        {
+          title: "O básico",
+          topics: [
+            { planned: "O que são o Flutter e o Dart" },
+            { planned: "Flutter, React Native ou nativo" },
+            { planned: "Como o Flutter desenha a tela" },
+          ],
+        },
+        {
+          title: "O ambiente",
+          topics: [
+            { planned: "Instalar o Flutter" },
+            { planned: "O primeiro aplicativo" },
+            { planned: "Hot reload e hot restart" },
+            { planned: "Estrutura de pastas do projeto" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Dart: fundamentos",
+      sections: [
+        {
+          title: "Valores",
+          topics: [
+            { planned: "Variáveis, final e const" },
+            { planned: "Tipos básicos" },
+            { planned: "Textos e interpolação" },
+            { planned: "Null safety" },
+          ],
+        },
+        {
+          title: "Decidir e repetir",
+          topics: [
+            { planned: "Condições e switch como expressão" },
+            { planned: "Repetições" },
+          ],
+        },
+        {
+          title: "Funções",
+          topics: [
+            { planned: "Funções e parâmetros nomeados" },
+            { planned: "Funções anônimas e closures" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Dart: coleções e tipos",
+      sections: [
+        {
+          title: "Coleções",
+          topics: [
+            { planned: "List, Set e Map" },
+            { planned: "Spread, if e for dentro de coleções" },
+            { planned: "Iterable e transformações" },
+          ],
+        },
+        {
+          title: "Tipos próprios",
+          topics: [
+            { planned: "Classes e construtores" },
+            { planned: "Herança, interfaces e mixins" },
+            { planned: "Enums" },
+            { planned: "Records" },
+            { planned: "Padrões e desestruturação" },
+            { planned: "Classes sealed" },
+            { planned: "Extensions e extension types" },
+            { planned: "Generics" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Dart: tempo e erros",
+      sections: [
+        {
+          title: "Esperar",
+          topics: [
+            { planned: "Future, async e await" },
+            { planned: "Streams" },
+            { planned: "Isolates" },
+            { planned: "O event loop do Dart" },
+          ],
+        },
+        {
+          title: "Falhar",
+          topics: [
+            { planned: "Exceções" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Widgets",
+      sections: [
+        {
+          title: "A ideia central",
+          topics: [
+            { planned: "Tudo é widget" },
+            { planned: "StatelessWidget e StatefulWidget" },
+            { planned: "Ciclo de vida do State" },
+            { planned: "BuildContext" },
+            { planned: "Keys" },
+            { planned: "As três árvores do Flutter" },
+          ],
+        },
+        {
+          title: "As peças básicas",
+          topics: [
+            { planned: "Text, Image e Icon" },
+            { planned: "Botões e toques" },
+            { planned: "Scaffold e AppBar" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Layout e tema",
+      sections: [
+        {
+          title: "Organizar a tela",
+          topics: [
+            { planned: "Row, Column e Expanded" },
+            { planned: "Stack e Positioned" },
+            { planned: "Como as restrições funcionam" },
+            { planned: "SafeArea e telas diferentes" },
+            { planned: "Layout responsivo e adaptativo" },
+          ],
+        },
+        {
+          title: "Aparência",
+          topics: [
+            { planned: "Material 3 e ThemeData" },
+            { planned: "Cupertino" },
+            { planned: "Fontes, imagens e recursos" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Listas e formulários",
+      sections: [
+        {
+          title: "Muitos itens",
+          topics: [
+            { planned: "ListView e GridView" },
+            { planned: "Slivers" },
+            { planned: "Rolagem infinita" },
+          ],
+        },
+        {
+          title: "Entrada de dados",
+          topics: [
+            { planned: "TextField e controladores" },
+            { planned: "Formulários e validação" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Navegação",
+      sections: [
+        {
+          title: "Entre telas",
+          topics: [
+            { planned: "Navigator" },
+            { planned: "go_router" },
+            { planned: "Abas e rotas aninhadas" },
+            { planned: "Deep links" },
+            { planned: "Rotas protegidas por login" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Estado",
+      sections: [
+        {
+          title: "Escolher",
+          topics: [
+            { planned: "Estado da tela e estado do aplicativo" },
+            { planned: "setState e ValueNotifier" },
+            { planned: "InheritedWidget" },
+          ],
+        },
+        {
+          title: "Bibliotecas",
+          topics: [
+            { planned: "Provider" },
+            { planned: "Riverpod" },
+            { planned: "Bloc e Cubit" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Dados e rede",
+      sections: [
+        {
+          title: "Rede",
+          topics: [
+            { planned: "http e Dio" },
+            { planned: "JSON e geração de código" },
+            { planned: "WebSocket no Flutter" },
+          ],
+        },
+        {
+          title: "No aparelho",
+          topics: [
+            { planned: "shared_preferences" },
+            { planned: "Dados sensíveis no Flutter" },
+            { planned: "Banco local com Drift" },
+            { planned: "Aplicativo offline primeiro" },
+          ],
+        },
+        {
+          title: "Serviços",
+          topics: [
+            { planned: "Firebase no Flutter" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Animações e desenho",
+      sections: [
+        {
+          title: "Movimento",
+          topics: [
+            { planned: "Animações implícitas" },
+            { planned: "AnimationController" },
+            { planned: "Hero" },
+            { planned: "CustomPainter" },
+            { planned: "Shaders" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Recursos do aparelho",
+      sections: [
+        {
+          title: "Usar o celular",
+          topics: [
+            { planned: "Permissões" },
+            { planned: "Câmera e galeria" },
+            { planned: "Localização e mapas" },
+            { planned: "Notificações" },
+            { planned: "Tarefas em segundo plano" },
+          ],
+        },
+        {
+          title: "Código nativo",
+          topics: [
+            { planned: "Platform channels e Pigeon" },
+            { planned: "FFI com Dart" },
+            { planned: "Criar um plugin" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Arquitetura e performance",
+      sections: [
+        {
+          title: "Organizar",
+          topics: [
+            { planned: "Arquitetura em camadas no Flutter" },
+            { planned: "Injeção de dependência no Flutter" },
+            { planned: "Projeto em vários pacotes" },
+          ],
+        },
+        {
+          title: "Medir e corrigir",
+          topics: [
+            { planned: "Flutter DevTools" },
+            { planned: "Reconstruções desnecessárias" },
+            { planned: "Impeller e os quadros perdidos" },
+            { planned: "Tamanho do aplicativo" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Outras plataformas",
+      sections: [
+        {
+          title: "Além do celular",
+          topics: [
+            { planned: "Flutter na web" },
+            { planned: "Flutter no computador" },
+            { planned: "Dart no servidor" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Testes e publicação",
+      sections: [
+        {
+          title: "Testar",
+          topics: [
+            { planned: "Testes de unidade e de widget" },
+            { planned: "Testes de integração" },
+            { planned: "Golden tests" },
+          ],
+        },
+        {
+          title: "Publicar",
+          topics: [
+            { planned: "Flavors e ambientes" },
+            { planned: "Assinatura para Android e iOS" },
+            { planned: "Google Play e App Store" },
+            { planned: "CI/CD para Flutter" },
+            { planned: "Acessibilidade e tradução" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          topics: [
+            { planned: "Cheat sheet de Dart" },
+            { planned: "Cheat sheet de Flutter" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            { planned: "O desafio" },
+            { planned: "Arquitetura limpa em pacotes" },
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            { planned: "Dados offline com Drift" },
+            { planned: "Isolates para o trabalho pesado" },
+            { planned: "Animações e desenho próprio" },
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            { planned: "Desempenho medido" },
+            { planned: "Testes e entrega" },
+          ],
+        },
+      ],
+    },
+  ],
 
   // Back-End
   "back-end": [

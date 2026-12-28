@@ -2067,6 +2067,36 @@
   "modules": []
  },
  {
+  "slug": "desenvolvimento-mobile",
+  "title": "Desenvolvimento Mobile",
+  "label": "Desenvolvimento Mobile",
+  "itemsLabel": "Tecnologias",
+  "href": "/dominios/desenvolvimento-mobile",
+  "items": [
+   {
+    "label": "React Native",
+    "href": "/tecnologias/react-native",
+    "modules": []
+   },
+   {
+    "label": "Kotlin",
+    "href": "/tecnologias/kotlin",
+    "modules": []
+   },
+   {
+    "label": "Swift",
+    "href": "/tecnologias/swift",
+    "modules": []
+   },
+   {
+    "label": "Flutter & Dart",
+    "href": "/tecnologias/flutter-dart",
+    "modules": []
+   }
+  ],
+  "modules": []
+ },
+ {
   "slug": "back-end",
   "title": "Back-End",
   "label": "Back-End",

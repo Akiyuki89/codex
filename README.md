@@ -1,6 +1,6 @@
 # CODEX — Atlas da Programação
 
-Enciclopédia navegável de programação em português do Brasil, organizada em treze áreas. O conteúdo é local e tipado, e todas as páginas são geradas no build. Não há backend, banco de dados nem serviços externos.
+Enciclopédia navegável de programação em português do Brasil, organizada em catorze áreas. O conteúdo é local e tipado, e todas as páginas são geradas no build. Não há backend, banco de dados nem serviços externos.
 
 Next.js 16 (App Router), React 19, TypeScript estrito, Tailwind CSS 4, Lucide React e Vitest.
 

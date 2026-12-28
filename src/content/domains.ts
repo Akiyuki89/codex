@@ -27,6 +27,18 @@ export const domains: Record<DomainSlug, Domain> = {
     aliases: ["Frontend"],
     keywords: ["interface", "navegador", "componentes", "UI"],
   },
+  "desenvolvimento-mobile": {
+    slug: "desenvolvimento-mobile",
+    title: "Desenvolvimento Mobile",
+    description: "Como criar aplicativos para celular.",
+    intro: [
+      "Um aplicativo mora no bolso da pessoa: a internet cai, a bateria acaba, a tela é pequena e o sistema pode encerrá-lo a qualquer momento. Criar para o celular é lidar bem com tudo isso.",
+      "Há dois caminhos. O nativo usa a linguagem de cada sistema: Kotlin no Android e Swift no iPhone. O multiplataforma escreve uma vez para os dois, com React Native ou Flutter.",
+    ],
+    visual: "celular",
+    aliases: ["Mobile", "Aplicativos"],
+    keywords: ["celular", "aplicativo", "Android", "iOS", "iPhone", "nativo", "multiplataforma"],
+  },
   "back-end": {
     slug: "back-end",
     title: "Back-End",

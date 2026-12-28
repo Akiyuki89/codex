@@ -24,6 +24,7 @@ import {
   RelatedTables,
   SearchComparison,
   ServerFlow,
+  MobilePaths,
   Variants,
 } from "./area-diagrams";
 import {
@@ -78,6 +79,7 @@ export const visuals: Record<VisualId, Visual> = {
   indice: { Component: IndexLookup },
   componentes: { Component: ComponentScreen, compact: true },
   servidor: { Component: ServerFlow, compact: true },
+  celular: { Component: MobilePaths, compact: true },
   variantes: { Component: Variants, compact: true },
   defesa: { Component: Defense, compact: true },
   lideranca: { Component: Leadership, compact: true },

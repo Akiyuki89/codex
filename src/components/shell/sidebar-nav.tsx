@@ -17,6 +17,7 @@ import {
   Server,
   Shapes,
   ShieldCheck,
+  Smartphone,
   Workflow,
 } from "lucide-react";
 import Link from "next/link";
@@ -30,6 +31,7 @@ import { LogoMark } from "./logo";
 const icons: Record<DomainSlug, LucideIcon> = {
   "fundamentos-da-programacao": Braces,
   "front-end": AppWindow,
+  "desenvolvimento-mobile": Smartphone,
   "back-end": Server,
   "bibliotecas-e-complementos": Blocks,
   "banco-de-dados": Database,

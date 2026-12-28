@@ -66,6 +66,37 @@ export function AddOns() {
   );
 }
 
+const phones = [
+  { x: 136, name: "Android", native: "Kotlin", tone: "verde" as const },
+  { x: 182, name: "iPhone", native: "Swift", tone: "lilas" as const },
+];
+
+export function MobilePaths() {
+  return (
+    <Diagram
+      width={206}
+      height={150}
+      label="Dois caminhos para criar aplicativos: React Native e Flutter usam um código para Android e iPhone; Kotlin cria para Android, e Swift, para iPhone."
+    >
+      <Label x={40} y={14} size={10} muted>Um código</Label>
+      <Node x={40} y={38} w={76} h={22} lines={["React Native"]} />
+      <Node x={40} y={66} w={76} h={22} lines={["Flutter"]} />
+      <Arrow points={[[80, 52], [108, 52]]} />
+      {phones.map(({ x, name, native, tone }) => (
+        <g key={name}>
+          <rect x={x - 21} y={8} width={42} height={74} rx={6} fill="var(--superficie-2)" stroke={strokeOf(tone)} strokeWidth={1.4} />
+          <path d={`M${x - 5} 15h10`} stroke={strokeOf(tone)} strokeWidth={1.6} strokeLinecap="round" />
+          <Arrow points={[[x, 116], [x, 87]]} />
+          <Node x={x} y={128} w={42} h={20} tone={tone} lines={[native]} />
+        </g>
+      ))}
+      <Label x={136} y={52} size={10}>Android</Label>
+      <Label x={182} y={52} size={10}>iPhone</Label>
+      <Label x={58} y={128} size={10} muted>Um para cada</Label>
+    </Diagram>
+  );
+}
+
 export function Variants() {
   const subjects = ["Matemática", "Tráfego", "Python", "C++", "Lua", "Go"];
   return (

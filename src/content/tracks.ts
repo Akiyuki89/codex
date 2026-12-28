@@ -123,6 +123,50 @@ export const tracks: Record<TrackSlug, Track> = {
     aliases: ["Angular 22", "Angular CLI", "Angular 2+"],
     keywords: ["componentes", "signals", "injeção de dependência", "RxJS", "TypeScript"],
   },
+  "react-native": {
+    slug: "react-native",
+    title: "React Native",
+    domain: "desenvolvimento-mobile",
+    description: "Aplicativos para Android e iPhone com React e JavaScript.",
+    intro:
+      "Com o React Native, um mesmo projeto em JavaScript ou TypeScript vira aplicativo de Android e de iPhone. Os botões, textos e listas são os do próprio sistema, e não uma página da web dentro de uma janela. Quem já conhece React aproveita quase tudo o que sabe.",
+    prerequisites: ["javascript", "typescript", "react"],
+    aliases: ["ReactNative", "RN", "Expo"],
+    keywords: ["aplicativo", "celular", "Android", "iOS", "multiplataforma", "Expo", "Hermes"],
+  },
+  kotlin: {
+    slug: "kotlin",
+    title: "Kotlin",
+    domain: "desenvolvimento-mobile",
+    description: "A linguagem recomendada pelo Google para criar aplicativos Android.",
+    intro:
+      "O Kotlin diz muito com pouco código e evita erros comuns antes de o programa rodar. É a linguagem principal do Android, com o Jetpack Compose para montar as telas, e também funciona no servidor e em projetos para várias plataformas.",
+    prerequisites: [],
+    aliases: ["Kotlin Android", "Jetpack Compose", "KMP"],
+    keywords: ["aplicativo", "celular", "Android", "JVM", "coroutines", "Compose", "Google Play"],
+  },
+  swift: {
+    slug: "swift",
+    title: "Swift",
+    domain: "desenvolvimento-mobile",
+    description: "A linguagem da Apple para iPhone, iPad, Mac e Apple Watch.",
+    intro:
+      "O Swift foi criado pela Apple para ser rápido e seguro, com regras que barram muitos erros enquanto você escreve. Com o SwiftUI, a tela é descrita em código, e o mesmo conhecimento serve para o iPhone, o iPad, o Mac e o relógio.",
+    prerequisites: [],
+    aliases: ["SwiftUI", "iOS", "Swift iOS"],
+    keywords: ["aplicativo", "celular", "iPhone", "iPad", "Apple", "Xcode", "App Store"],
+  },
+  "flutter-dart": {
+    slug: "flutter-dart",
+    title: "Flutter & Dart",
+    domain: "desenvolvimento-mobile",
+    description: "Um código para Android, iPhone, web e computador, com desenho próprio.",
+    intro:
+      "O Flutter desenha cada ponto da tela por conta própria, e por isso o aplicativo fica igual em qualquer aparelho. O Dart é a linguagem por trás dele: simples de aprender e rápida depois de compilada. A trilha começa pelo Dart e segue até a publicação nas lojas.",
+    prerequisites: [],
+    aliases: ["Flutter", "Dart"],
+    keywords: ["aplicativo", "celular", "Android", "iOS", "multiplataforma", "widgets", "Google"],
+  },
   nodejs: {
     slug: "nodejs",
     title: "Node.js",

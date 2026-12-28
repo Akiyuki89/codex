@@ -5,6 +5,7 @@ import type { curriculum } from "./curriculum";
 export const domainSlugs = [
   "fundamentos-da-programacao",
   "front-end",
+  "desenvolvimento-mobile",
   "back-end",
   "bibliotecas-e-complementos",
   "banco-de-dados",
@@ -30,6 +31,10 @@ export const trackSlugs = [
   "vuejs",
   "nuxtjs",
   "angular",
+  "react-native",
+  "kotlin",
+  "swift",
+  "flutter-dart",
   "nodejs",
   "express",
   "fastify",
