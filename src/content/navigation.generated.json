@@ -2511,7 +2511,101 @@
    {
     "label": "Flutter & Dart",
     "href": "/tecnologias/flutter-dart",
-    "modules": []
+    "modules": [
+     {
+      "label": "Módulo I",
+      "href": "/modulos/flutter-dart-1",
+      "articles": {
+       "o-que-sao-o-flutter-e-o-dart": "O que são o Flutter e o Dart",
+       "flutter-react-native-ou-nativo": "Flutter, React Native ou nativo",
+       "como-o-flutter-desenha-a-tela": "Como o Flutter desenha a tela",
+       "quando-nao-usar-flutter": "Quando não usar Flutter",
+       "como-o-dart-e-compilado": "Como o Dart é compilado",
+       "dartpad-no-flutter": "DartPad",
+       "instalar-o-flutter": "Instalar o Flutter",
+       "o-primeiro-aplicativo-no-flutter": "O primeiro aplicativo em Flutter",
+       "emulador-simulador-e-celular-de-verdade-no-flutter": "Emulador, simulador e celular de verdade no Flutter",
+       "hot-reload-e-hot-restart-no-flutter": "Hot reload e hot restart",
+       "estrutura-de-pastas-do-projeto-no-flutter": "Estrutura de pastas do projeto em Flutter",
+       "pubspec-yaml-e-os-pacotes-no-flutter": "pubspec.yaml e os pacotes",
+       "ler-as-mensagens-de-erro-no-flutter": "Ler as mensagens de erro do Flutter",
+       "convencoes-e-analise-de-codigo-no-flutter": "Convenções e análise de código em Dart e Flutter"
+      }
+     },
+     {
+      "label": "Módulo II",
+      "href": "/modulos/flutter-dart-2",
+      "articles": {
+       "variaveis-final-e-const-em-dart": "Variáveis, final e const em Dart",
+       "tipos-basicos-em-dart": "Tipos básicos em Dart",
+       "textos-e-interpolacao-em-dart": "Textos e interpolação em Dart",
+       "null-safety-em-dart": "Null safety em Dart",
+       "late-e-inicializacao-tardia-em-dart": "late e inicialização tardia em Dart",
+       "dynamic-object-e-var-em-dart": "dynamic, Object e var em Dart",
+       "numeros-dinheiro-e-datas-em-dart": "Números, dinheiro e datas em Dart",
+       "expressoes-regulares-em-dart": "Expressões regulares em Dart",
+       "condicoes-e-switch-como-expressao-em-dart": "Condições e switch como expressão em Dart",
+       "repeticoes-em-dart": "Repetições em Dart",
+       "operadores-que-tratam-null-em-dart": "Operadores que tratam null em Dart",
+       "assert-em-dart": "assert em Dart",
+       "funcoes-e-parametros-nomeados-em-dart": "Funções e parâmetros nomeados em Dart",
+       "escopo-em-dart": "Escopo em Dart",
+       "funcoes-anonimas-e-closures-em-dart": "Funções anônimas e closures em Dart",
+       "funcoes-que-recebem-funcoes-em-dart": "Funções que recebem funções em Dart",
+       "typedef-em-dart": "typedef em Dart",
+       "bibliotecas-imports-e-visibilidade-em-dart": "Bibliotecas, imports e visibilidade em Dart",
+       "geradores-com-sync-e-async-em-dart": "Geradores com sync e async em Dart"
+      }
+     },
+     {
+      "label": "Módulo III",
+      "href": "/modulos/flutter-dart-3",
+      "articles": {
+       "list-set-e-map-em-dart": "List, Set e Map em Dart",
+       "spread-if-e-for-dentro-de-colecoes-em-dart": "Spread, if e for dentro de coleções em Dart",
+       "iterable-e-transformacoes-em-dart": "Iterable e transformações em Dart",
+       "ordenar-agrupar-e-juntar-em-dart": "Ordenar, agrupar e juntar em Dart",
+       "filas-e-pilhas-em-dart": "Filas e pilhas em Dart",
+       "colecoes-que-nao-mudam-em-dart": "Coleções que não mudam em Dart",
+       "operacoes-preguicosas-em-dart": "Operações preguiçosas em Dart",
+       "classes-e-construtores-em-dart": "Classes e construtores em Dart",
+       "construtores-nomeados-const-e-factory-em-dart": "Construtores nomeados, const e factory em Dart",
+       "getters-setters-e-cascata-em-dart": "Getters, setters e cascata em Dart",
+       "igualdade-e-hashcode-em-dart": "Igualdade e hashCode em Dart",
+       "heranca-interfaces-e-mixins-em-dart": "Herança, interfaces e mixins em Dart",
+       "enums-em-dart": "Enums em Dart",
+       "records-em-dart": "Records em Dart",
+       "padroes-e-desestruturacao-em-dart": "Padrões e desestruturação em Dart",
+       "classes-sealed-em-dart": "Classes sealed em Dart",
+       "extensions-e-extension-types-em-dart": "Extensions e extension types em Dart",
+       "generics-em-dart": "Generics em Dart",
+       "classes-base-final-e-interface-em-dart": "Classes base, final e interface em Dart",
+       "sobrecarga-de-operadores-em-dart": "Sobrecarga de operadores em Dart",
+       "composicao-no-lugar-de-heranca-em-dart": "Composição no lugar de herança em Dart"
+      }
+     },
+     {
+      "label": "Módulo IV",
+      "href": "/modulos/flutter-dart-4",
+      "articles": {
+       "future-async-e-await-em-dart": "Future, async e await em Dart",
+       "o-event-loop-do-dart": "O event loop do Dart",
+       "varios-futures-ao-mesmo-tempo-em-dart": "Vários Futures ao mesmo tempo em Dart",
+       "streams-em-dart": "Streams em Dart",
+       "streamcontroller-e-transformacoes-em-dart": "StreamController e transformações em Dart",
+       "async-com-geradores-em-dart": "async* com geradores em Dart",
+       "isolates-em-dart": "Isolates em Dart",
+       "isolate-run-e-trabalho-longo-em-dart": "Isolate.run e trabalho longo em Dart",
+       "cancelar-e-limitar-o-tempo-em-dart": "Cancelar e limitar o tempo em Dart",
+       "zones-em-dart": "Zones em Dart",
+       "excecoes-em-dart": "Exceções em Dart",
+       "erros-proprios-em-dart": "Erros próprios em Dart",
+       "error-e-exception-em-dart": "Error e Exception em Dart",
+       "erros-como-valores-em-dart": "Erros como valores em Dart",
+       "registro-de-logs-em-dart": "Registro de logs em Dart"
+      }
+     }
+    ]
    }
   ],
   "modules": []

@@ -64,6 +64,7 @@ import { typescript } from "./concepts/typescript";
 import { reactNative } from "./concepts/react-native";
 import { kotlin } from "./concepts/kotlin";
 import { swift } from "./concepts/swift";
+import { flutterDart } from "./concepts/flutter-dart";
 import { projetosIntegradores } from "./concepts/projetos-integradores";
 import { condicionais, lacos } from "./concepts/logica";
 import { funcional, poo } from "./concepts/paradigmas";
@@ -155,6 +156,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...reactNative,
   ...kotlin,
   ...swift,
+  ...flutterDart,
   ...projetosIntegradores,
 };
 

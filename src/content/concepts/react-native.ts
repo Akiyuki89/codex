@@ -44,7 +44,7 @@ export const reactNative = {
     keywords: ["react native ou flutter qual escolher", "vale a pena fazer app nativo", "diferença entre nativo e multiplataforma", "melhor tecnologia para app"],
     summary: "Quatro caminhos para fazer um aplicativo, o que cada um cobra e uma ordem de perguntas para escolher.",
     authored: true,
-    related: ["quando-nao-usar-react-native", "o-que-e-o-react-native"],
+    related: ["quando-nao-usar-react-native", "o-que-e-o-react-native", "flutter-react-native-ou-nativo"],
   },
   "quando-nao-usar-react-native": {
     slug: "quando-nao-usar-react-native",
