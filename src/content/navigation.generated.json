@@ -2753,6 +2753,20 @@
        "cheat-sheet-de-kotlin": "Cheat sheet de Kotlin",
        "cheat-sheet-de-jetpack-compose": "Cheat sheet de Jetpack Compose"
       }
+     },
+     {
+      "label": "Módulo XVIII",
+      "href": "/modulos/kotlin-18",
+      "articles": {
+       "pegadas-com-kotlin": "Pegadas: o desafio",
+       "pegadas-com-kotlin-arquitetura": "Pegadas: arquitetura limpa em módulos",
+       "pegadas-com-kotlin-regras": "Pegadas: as regras em Kotlin puro",
+       "pegadas-com-kotlin-diario": "Pegadas: o diário que sobrevive",
+       "pegadas-com-kotlin-sincronizacao": "Pegadas: entregar sem perder nem repetir",
+       "pegadas-com-kotlin-seguranca": "Pegadas: login e segredos",
+       "pegadas-com-kotlin-tela": "Pegadas: serviço, tela e desenho",
+       "pegadas-com-kotlin-desempenho-e-entrega": "Pegadas: caos, medida e entrega"
+      }
      }
     ]
    },

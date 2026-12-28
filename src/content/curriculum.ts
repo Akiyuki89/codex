@@ -4101,24 +4101,24 @@ export const curriculum = {
         {
           title: "O projeto",
           topics: [
-            { planned: "O desafio" },
-            { planned: "Arquitetura limpa em módulos" },
+            "pegadas-com-kotlin",
+            "pegadas-com-kotlin-arquitetura",
           ],
         },
         {
           title: "A construção",
           topics: [
-            { planned: "Dados offline com Room e WorkManager" },
-            { planned: "Fluxos em tempo real com Flow" },
-            { planned: "Telas com Compose" },
-            { planned: "Segurança e login" },
+            "pegadas-com-kotlin-regras",
+            "pegadas-com-kotlin-diario",
+            "pegadas-com-kotlin-sincronizacao",
+            "pegadas-com-kotlin-seguranca",
+            "pegadas-com-kotlin-tela",
           ],
         },
         {
           title: "Pronto para o mundo",
           topics: [
-            { planned: "Desempenho medido" },
-            { planned: "Testes e entrega" },
+            "pegadas-com-kotlin-desempenho-e-entrega",
           ],
         },
       ],

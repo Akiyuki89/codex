@@ -1707,3 +1707,51 @@
 - Lista grande pede `LazyColumn`, sempre com `key`.
 - Efeito tem chave: quando ela muda, ele recomeça.
 - Ouça o ViewModel com `collectAsStateWithLifecycle`.
+
+## pegadas-com-kotlin
+- Um passeio de duas horas tem 7.200 pontos de GPS, e o aplicativo pode morrer em qualquer um.
+- Cinco perigos guiam o desenho: morte no meio, GPS que erra, resposta perdida, conta dupla e volume.
+- As regras são escritas uma vez, em Kotlin puro, e rodam no celular e no servidor.
+- Quase tudo roda e é testado no seu computador, sem celular.
+
+## pegadas-com-kotlin-arquitetura
+- As regras não conhecem Android, Room nem Ktor, e por isso servem ao celular e ao servidor.
+- As portas dizem o que a aplicação precisa, com as garantias escritas.
+- Quem vigia as camadas é o Gradle: a importação errada nem compila.
+- Uma classe só, a Montagem, escolhe as peças de verdade.
+
+## pegadas-com-kotlin-regras
+- Um ponto de GPS é um palpite, com uma margem de erro ao lado.
+- Passo menor que cinco metros é tremor, e salto impossível é recusado.
+- A conta vai se somando: cada ponto novo custa o mesmo, do primeiro ao último.
+- Posição em números inteiros dá o mesmo resultado no celular e no servidor.
+
+## pegadas-com-kotlin-diario
+- Só vale o ponto que está no disco. A tela mostra depois.
+- Um lote de cinco pontos entra inteiro ou não entra.
+- Depois da morte, o gravador relê os pontos e refaz a conta.
+- Guardamos os pontos crus, e nunca o resultado pela metade.
+
+## pegadas-com-kotlin-sincronizacao
+- Cada ponto tem um número, e o recibo diz qual é o próximo.
+- Quem manda na posição é o servidor, e não a lembrança do celular.
+- Mandar de novo é sempre seguro, então na dúvida mandamos.
+- O servidor refaz a conta com a mesma regra e não aceita o preço pronto.
+
+## pegadas-com-kotlin-seguranca
+- O trajeto mostra onde a pessoa anda e a que horas: é dado para proteger.
+- A ficha de acesso dura quinze minutos, e a de renovação troca a cada uso.
+- Se a troca se perder na rede, a ficha velha ainda vale uma vez mais.
+- O servidor guarda resumos, e quem roubar o banco não leva fichas prontas.
+
+## pegadas-com-kotlin-tela
+- O passeio vive no gravador, e a tela só olha para ele.
+- O serviço mantém o GPS ligado com o celular no bolso.
+- Se o Android o recria sem deixar usar a localização, ele avisa em vez de cair.
+- O caminho só é redesenhado quando chegam pontos novos.
+
+## pegadas-com-kotlin-desempenho-e-entrega
+- O caos mata o aplicativo e corta a rede em momentos sorteados, com semente fixa.
+- Um teste só merece confiança depois de pegar um defeito plantado.
+- O maior ganho veio de juntar: lotes no disco, lotes na rede.
+- Medir mostrou o que ninguém via: cada pedido ia duas vezes.
