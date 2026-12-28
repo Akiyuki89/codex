@@ -160,7 +160,7 @@ Prefira um `width` de até 360 com texto a partir de 11 ou 12 unidades, para que
 O site na Netlify pede e-mail e senha. Quem barra é uma *edge function*, antes de cada página: sem sessão, ninguém recebe texto, navegação nem busca. No computador (`npm run dev`) não há login.
 
 - `netlify/edge-functions/portaria.ts` confere a sessão e mostra a tela de login. `/sair` encerra a sessão.
-- `netlify/edge-functions/entrar.ts` recebe o formulário. São 5 tentativas a cada 3 minutos por endereço IP, contadas pela Netlify e pela própria função.
+- `netlify/edge-functions/entrar.ts` recebe o formulário. São 5 tentativas a cada 3 minutos por endereço IP, contadas pela Netlify e pela própria função. A contagem da Netlify leva até 10 segundos para começar a bloquear, então use sempre uma senha longa.
 - `netlify/porta/` guarda as regras, a página e os testes.
 
 As credenciais ficam nas variáveis secretas `CODEX_EMAIL`, `CODEX_SENHA` e `CODEX_SEGREDO` da Netlify, **nunca no repositório**. A sessão dura 7 dias. Para trocar a senha, rode o comando abaixo e publique de novo; as sessões abertas caem.
