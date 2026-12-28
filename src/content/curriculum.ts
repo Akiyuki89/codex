@@ -4647,24 +4647,24 @@ export const curriculum = {
         {
           title: "O projeto",
           topics: [
-            { planned: "O desafio" },
-            { planned: "Arquitetura limpa em pacotes" },
+            "horta-da-vila-com-swift",
+            "horta-da-vila-com-swift-arquitetura",
           ],
         },
         {
           title: "A construção",
           topics: [
-            { planned: "Dados com SwiftData e sincronização" },
-            { planned: "Concorrência com actors" },
-            { planned: "Telas com SwiftUI" },
-            { planned: "Segurança e login" },
+            "horta-da-vila-com-swift-regras",
+            "horta-da-vila-com-swift-caderno",
+            "horta-da-vila-com-swift-cofre",
+            "horta-da-vila-com-swift-correio",
+            "horta-da-vila-com-swift-tela",
           ],
         },
         {
           title: "Pronto para o mundo",
           topics: [
-            { planned: "Desempenho medido" },
-            { planned: "Testes e entrega" },
+            "horta-da-vila-com-swift-desempenho-e-entrega",
           ],
         },
       ],

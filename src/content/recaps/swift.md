@@ -1866,3 +1866,51 @@
 - Uma tela inteira abre a página: serve de molde.
 - A ordem dos modificadores muda o resultado.
 - Escolha o estado por uma pergunta: quem é o dono deste valor?
+
+## horta-da-vila-com-swift
+- Vizinhos cuidam dos mesmos vasos, e cada celular funciona sozinho, sem sinal.
+- Cinco perigos guiam o desenho: duas mãos no mesmo vaso, carta perdida, servidor curioso, morte no meio e volume.
+- O servidor guarda e entrega cartas fechadas. Ele não sabe o que é uma planta.
+- O núcleo é um pacote Swift que compila, roda e é testado fora do Mac.
+
+## horta-da-vila-com-swift-arquitetura
+- As regras não conhecem banco, rede, criptografia nem tela.
+- As portas dizem o que a aplicação precisa, com as garantias escritas.
+- Trocar o correio de verdade por um que perde cartas é trocar uma linha.
+- Um teste lê os imports e reprova quem furar a regra.
+
+## horta-da-vila-com-swift-regras
+- Cada aparelho escreve só no próprio caderno, com páginas numeradas de 1 em diante.
+- Um contador, e não a hora do celular, diz o que veio depois do quê.
+- Rega que ninguém viu segura o vaso arrancado; no nome, vence o último, com desempate fixo.
+- O teste embaralha a mesma história de vinte jeitos e exige a mesma horta.
+
+## horta-da-vila-com-swift-caderno
+- Um ator é o único que escreve, e não espera ninguém entre escolher o número e gravar.
+- Páginas e posição no correio são gravadas juntas, ou nenhuma das duas.
+- Um retrato a cada 500 páginas faz a horta abrir rápido.
+- Matamos o programa dez vezes com kill -9, e nenhuma página garantida sumiu.
+
+## horta-da-vila-com-swift-cofre
+- O servidor guarda bytes: não lê a horta e não consegue mudar uma letra dela.
+- Uma chave da vila fecha as cartas, e a assinatura de cada um diz quem escreveu.
+- Quando alguém entra ou sai, a zeladora cria uma chave nova e a entrega trancada para cada pessoa.
+- As chaves privadas nascem no iPhone, moram no Keychain e nunca saem.
+
+## horta-da-vila-com-swift-correio
+- Mandar a mesma carta duas vezes não faz mal, e isso dispensa muita precaução.
+- Dois pedidos de sincronização ao mesmo tempo viram uma viagem só.
+- As páginas vão em lotes de até cem, e as cartas são abertas em paralelo.
+- O teste com o servidor de verdade achou o que o de mentira escondia.
+
+## horta-da-vila-com-swift-tela
+- O caderno avisa quais vasos mudaram, e não só que algo mudou.
+- Cada linha tem o seu modelo, e a rega de um vaso redesenha uma linha entre trezentas.
+- Falta de internet não vira mensagem de erro: a página está guardada.
+- As frases ficam fora do SwiftUI e são testadas no computador.
+
+## horta-da-vila-com-swift-desempenho-e-entrega
+- O caos sorteia toques, quedas e cortes de rede, com semente para repetir os sorteios.
+- Um teste só merece confiança depois de pegar um defeito plantado.
+- O maior ganho veio de gravar uma linha, e não o arquivo inteiro.
+- Lotes maiores que cem páginas e retratos mais raros quase não mudaram nada.

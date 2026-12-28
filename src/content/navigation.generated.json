@@ -3142,6 +3142,20 @@
        "cheat-sheet-de-swift": "Cheat sheet de Swift",
        "cheat-sheet-de-swiftui": "Cheat sheet de SwiftUI"
       }
+     },
+     {
+      "label": "Módulo XVIII",
+      "href": "/modulos/swift-18",
+      "articles": {
+       "horta-da-vila-com-swift": "Horta da vila: o desafio",
+       "horta-da-vila-com-swift-arquitetura": "Horta da vila: arquitetura limpa em um pacote",
+       "horta-da-vila-com-swift-regras": "Horta da vila: regras que não dependem da ordem",
+       "horta-da-vila-com-swift-caderno": "Horta da vila: o caderno que não perde página",
+       "horta-da-vila-com-swift-cofre": "Horta da vila: cartas que o servidor não lê",
+       "horta-da-vila-com-swift-correio": "Horta da vila: o carteiro e a caixa postal",
+       "horta-da-vila-com-swift-tela": "Horta da vila: a tela que só mexe no que mudou",
+       "horta-da-vila-com-swift-desempenho-e-entrega": "Horta da vila: caos, medida e entrega"
+      }
      }
     ]
    },
