@@ -67,7 +67,7 @@ export function Vitrine({ produtos }: { produtos: string[] }) {
 
 Repare que a função não pergunta “é um tablet?”. Ela pergunta **quanto cabe**, com pelo menos 170 pontos por cartão. No dia em que sair um aparelho novo, a conta continua certa.
 
-O **`key={colunas}`** é obrigatório: a FlatList não troca o número de colunas com ela montada. Mudar a chave faz nascer outra lista.
+O **`key={colunas}`** é obrigatório: a [FlatList](/conceitos/flatlist-no-react-native) não troca o número de colunas com ela montada. Mudar a chave faz nascer outra lista.
 
 > [!nao] Dimensions.get fora do componente
 >

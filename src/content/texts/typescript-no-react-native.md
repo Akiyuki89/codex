@@ -139,7 +139,7 @@ npx tsc --noEmit
 
 > [!nao] Resolver com `any`
 >
-> Ele tampa o buraco do brinquedo: tudo entra, e nada é conferido. Para um dado de forma desconhecida, use `unknown` e confira o formato.
+> Ele tampa o buraco do brinquedo: tudo entra, e nada é conferido. Para um dado de forma desconhecida, use `unknown` e [confira o formato](/conceitos/cliente-de-api-com-tipos-no-react-native).
 
 > [!atencao] Estados que se excluem
 >

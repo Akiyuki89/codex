@@ -122,7 +122,7 @@ Ele precisa ter **o mesmo tamanho** do conteúdo real. É isso que evita o pulo 
 
 > [!sim] Mostre o que já tem
 >
-> Se a lista de ontem está guardada, mostre-a e atualize por baixo. É o que faz o TanStack Query, e a sensação é de um aplicativo que não espera.
+> Se a lista de ontem está guardada, mostre-a e atualize por baixo. É o que faz o [TanStack Query](/conceitos/tanstack-query-no-react-native), e a sensação é de um aplicativo que não espera.
 
 > [!nao] Uma rodinha que tranca a tela toda
 >

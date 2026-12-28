@@ -160,7 +160,7 @@ Para o servidor vão só os números. Ele não precisa saber de parênteses.
 
 > [!sim] Diga o erro perto do campo
 >
-> “Faltam 2 números” embaixo do telefone. Muitos campos, regras cruzadas e envio são assunto de formulários e validação.
+> “Faltam 2 números” embaixo do telefone. Muitos campos, regras cruzadas e envio são assunto de [formulários e validação](/conceitos/formularios-e-validacao-no-react-native).
 
 > [!atencao] Dezenas de campos e a tela engasga
 >

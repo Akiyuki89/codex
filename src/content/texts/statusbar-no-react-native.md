@@ -54,7 +54,7 @@ export default function Barraca() {
 
 Quando há várias, vale a **última que apareceu**. Ao voltar, a tela some, a `StatusBar` dela também, e a anterior volta a valer.
 
-Em abas, a tela que você deixou **não some**: continua montada atrás, com a barra dela. Nesse caso, mostre a peça só enquanto a tela está em foco, com o `useIsFocused` do `expo-router`.
+Em [abas](/conceitos/pilha-abas-e-gaveta-no-react-native), a tela que você deixou **não some**: continua montada atrás, com a barra dela. Nesse caso, mostre a peça só enquanto a tela está em foco, com o `useIsFocused` do `expo-router`.
 
 ## E a cor de fundo?
 

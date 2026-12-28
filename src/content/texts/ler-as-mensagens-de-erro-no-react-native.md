@@ -97,7 +97,7 @@ Repita a ação que derruba o aplicativo e procure a palavra **`FATAL EXCEPTION`
 
 > [!sim] Uma rede para as telas
 >
-> Um error boundary mostra “algo deu errado, tente de novo” no lugar da tela branca. No Expo Router, basta exportar um `ErrorBoundary` no arquivo da rota.
+> Um error boundary mostra “algo deu errado, tente de novo” no lugar da tela branca. No Expo Router, basta [exportar um `ErrorBoundary`](/conceitos/layouts-e-grupos-de-rotas-no-react-native) no arquivo da rota.
 
 > [!nao] Calar o aviso
 >

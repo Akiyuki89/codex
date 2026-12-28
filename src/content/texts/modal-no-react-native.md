@@ -119,7 +119,7 @@ export function Filtros({ aberta, aoFechar }: Props) {
 | Responder sim ou não | `Alert` |
 | Escolher um filtro, ver um detalhe curto | Folha de baixo |
 | Confirmar algo com a cara da marca | `Modal` |
-| Preencher, navegar, voltar por um link | Modal como rota |
+| Preencher, navegar, voltar por um link | [Modal como rota](/conceitos/modais-como-rotas-no-react-native) |
 | Só saber que deu certo | Nenhuma: um texto na própria tela |
 
 > [!sim] Desfazer é melhor do que confirmar

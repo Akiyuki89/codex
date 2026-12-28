@@ -35,14 +35,14 @@ feirinha/
 
 ## A gaveta com regra
 
-O Expo Router lê os nomes dos arquivos de `src/app` e monta a navegação:
+O [Expo Router](/conceitos/expo-router) lê os nomes dos arquivos de `src/app` e monta a navegação:
 
 | Arquivo | Endereço |
 | --- | --- |
 | `index.tsx` | `/` |
 | `sacola.tsx` | `/sacola` |
 | `barraca/[id].tsx` | `/barraca/7`, `/barraca/12`… |
-| `_layout.tsx` | Nenhum: ele envolve as telas da pasta |
+| `_layout.tsx` | Nenhum: ele [envolve as telas](/conceitos/layouts-e-grupos-de-rotas-no-react-native) da pasta |
 
 Toda tela é o `export default` do seu arquivo.
 
@@ -58,7 +58,7 @@ O **`app.json`** responde às perguntas do sistema e das lojas:
 | --- | --- |
 | `name` | O nome embaixo do ícone |
 | `slug` | O nome do projeto nos serviços do Expo |
-| `scheme` | O começo dos links que abrem o aplicativo: `feirinha://` |
+| `scheme` | O começo dos [links](/conceitos/deep-links-e-links-universais-no-react-native) que abrem o aplicativo: `feirinha://` |
 | `version` | A versão que a pessoa vê |
 | `orientation` | Travar em pé ou deixar girar |
 | `userInterfaceStyle` | Aceitar [tema escuro](/conceitos/tema-claro-e-escuro-no-react-native) |

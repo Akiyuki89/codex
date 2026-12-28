@@ -2133,6 +2133,56 @@
        "tokens-de-design-no-react-native": "Tokens de design no React Native",
        "unistyles-e-estilos-por-tema-no-react-native": "Unistyles e estilos por tema"
       }
+     },
+     {
+      "label": "Módulo IV",
+      "href": "/modulos/react-native-4",
+      "articles": {
+       "flatlist-no-react-native": "FlatList",
+       "chaves-e-identidade-dos-itens-no-react-native": "Chaves e identidade dos itens",
+       "sectionlist-no-react-native": "SectionList",
+       "listas-em-grade-no-react-native": "Listas em grade",
+       "puxar-para-atualizar-e-rolagem-infinita-no-react-native": "Puxar para atualizar e rolagem infinita",
+       "arrastar-reordenar-e-deslizar-itens-no-react-native": "Arrastar, reordenar e deslizar itens",
+       "flashlist-no-react-native": "FlashList"
+      }
+     },
+     {
+      "label": "Módulo V",
+      "href": "/modulos/react-native-5",
+      "articles": {
+       "expo-router": "Expo Router",
+       "pilha-abas-e-gaveta-no-react-native": "Pilha, abas e gaveta",
+       "layouts-e-grupos-de-rotas-no-react-native": "Layouts e grupos de rotas",
+       "parametros-entre-telas-no-react-native": "Parâmetros entre telas",
+       "react-navigation-no-react-native": "React Navigation",
+       "modais-como-rotas-no-react-native": "Modais como rotas",
+       "o-botao-voltar-do-android-no-react-native": "O botão voltar do Android",
+       "rotas-com-tipos-no-react-native": "Rotas com tipos",
+       "deep-links-e-links-universais-no-react-native": "Deep links e links universais",
+       "rotas-protegidas-por-login-no-react-native": "Rotas protegidas por login",
+       "guardar-e-restaurar-a-navegacao-no-react-native": "Guardar e restaurar a navegação"
+      }
+     },
+     {
+      "label": "Módulo VI",
+      "href": "/modulos/react-native-6",
+      "articles": {
+       "estado-local-e-context-no-react-native": "Estado local e Context",
+       "hooks-proprios-no-react-native": "Hooks próprios",
+       "usereducer-para-telas-complexas-no-react-native": "useReducer para telas complexas",
+       "estado-do-servidor-e-estado-da-tela-no-react-native": "Estado do servidor e estado da tela",
+       "zustand-no-react-native": "Zustand no React Native",
+       "redux-toolkit-no-react-native": "Redux Toolkit no React Native",
+       "fetch-no-celular-no-react-native": "fetch no celular",
+       "cliente-de-api-com-tipos-no-react-native": "Cliente de API com tipos",
+       "erros-novas-tentativas-e-tempo-limite-no-react-native": "Erros, novas tentativas e tempo limite",
+       "tanstack-query-no-react-native": "TanStack Query no React Native",
+       "formularios-e-validacao-no-react-native": "Formulários e validação",
+       "atualizacao-otimista-no-react-native": "Atualização otimista",
+       "graphql-no-celular-no-react-native": "GraphQL no celular",
+       "websocket-e-tempo-real-no-celular-no-react-native": "WebSocket e tempo real no celular"
+      }
      }
     ]
    },

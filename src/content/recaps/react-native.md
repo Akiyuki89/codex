@@ -249,3 +249,198 @@
 - O estilo recebe o tema e as medidas do aparelho como parâmetros.
 - Ao mudar o tema, a troca acontece no nativo, sem novo render.
 - Exige um development build; no Expo Go não funciona.
+
+## flatlist-no-react-native
+- A FlatList desenha só os itens perto da tela, e não a lista inteira.
+- Você entrega os dados e uma função que diz como é cada linha.
+- Cabeçalho, rodapé e lista vazia são props, e não peças em volta.
+- Nunca ponha uma FlatList dentro de uma ScrollView do mesmo sentido.
+
+## chaves-e-identidade-dos-itens-no-react-native
+- A chave diz qual item é aquele, e não em que lugar ele está.
+- Com o índice como chave, apagar o primeiro passa o estado dele para o segundo.
+- Use o identificador do servidor ou crie um quando o item nasce.
+- Linha que sai da janela da lista é desmontada, e o estado dela some.
+
+## sectionlist-no-react-native
+- A SectionList recebe grupos, cada um com título e itens.
+- O cabeçalho gruda no topo no iPhone; no Android é preciso pedir.
+- Quem agrupa é você, antes de entregar os dados.
+- Grupos vazios merecem sumir ou explicar por que estão vazios.
+
+## listas-em-grade-no-react-native
+- O numColumns transforma a FlatList em grade.
+- O espaço entre colunas vai no columnWrapperStyle; entre linhas, no contentContainerStyle.
+- Com flex 1, o item sozinho da última linha ocupa a largura toda.
+- Calcular a largura do cartão resolve isso e já serve para pedir a foto certa.
+
+## puxar-para-atualizar-e-rolagem-infinita-no-react-native
+- Puxar no topo busca de novo; chegar ao fim busca a próxima página.
+- O onEndReached avisa antes do fim, e a sua função deve ignorar avisos repetidos.
+- A rodinha de cima só aparece quando foi a pessoa que puxou.
+- Tire os itens repetidos ao juntar as páginas.
+- O fim da lista precisa ser dito, e o erro precisa de um botão.
+
+## arrastar-reordenar-e-deslizar-itens-no-react-native
+- Deslizar mostra ações da linha; segurar e arrastar muda a ordem.
+- Os dois gestos já vêm prontos em bibliotecas; não os escreva do zero.
+- Gesto escondido precisa de outro caminho visível para a mesma ação.
+- Depois de soltar, grave a nova ordem e saiba desfazer se falhar.
+
+## flashlist-no-react-native
+- A FlashList reaproveita a linha que saiu da tela para o próximo item.
+- Trocar FlatList por FlashList costuma ser mudar a importação.
+- O estado da linha reciclada continua lá; use useRecyclingState.
+- Linhas de formatos diferentes pedem getItemType.
+
+## expo-router
+- Um arquivo em src/app é uma tela, e o nome dele é o endereço.
+- O Link leva a outra tela; o useRouter faz o mesmo a partir do código.
+- navigate abre, push empilha sempre, replace troca e dismissTo volta até uma tela.
+- Toda tela já nasce com um endereço que pode ser aberto por fora.
+
+## pilha-abas-e-gaveta-no-react-native
+- A pilha é para ir mais fundo; as abas, para trocar de assunto.
+- A tela de baixo da pilha e a aba que você deixou continuam montadas.
+- Cada aba precisa ser declarada, ou não aparece.
+- De três a cinco abas; o resto vai em uma aba de mais opções.
+
+## layouts-e-grupos-de-rotas-no-react-native
+- O _layout.tsx envolve todas as telas da pasta em que está.
+- O layout da raiz é o lugar dos provedores, das fontes e da splash.
+- Uma pasta entre parênteses agrupa telas e não entra no endereço.
+- O layout continua montado enquanto se troca de tela dentro dele.
+
+## parametros-entre-telas-no-react-native
+- O parâmetro faz parte do endereço, e todo endereço é texto.
+- Passe só o identificador e busque o resto na tela de destino.
+- Confira o que chegou, porque um link de fora pode trazer qualquer coisa.
+- Para devolver um valor, use um estado compartilhado ou o dismissTo.
+
+## react-navigation-no-react-native
+- No React Navigation, você escreve a lista de telas em código.
+- A forma estática, um objeto, é a recomendada e já traz os tipos.
+- As telas se conhecem por nome, e não por endereço.
+- Em projeto novo com Expo, o Expo Router costuma ser a melhor escolha.
+
+## modais-como-rotas-no-react-native
+- Um modal que é rota tem endereço, histórico e o voltar funcionando.
+- A mudança é uma opção do layout: presentation modal ou formSheet.
+- O formSheet é a folha que sobe até meia tela.
+- Aberto direto por um link, o modal precisa de uma tela embaixo.
+
+## o-botao-voltar-do-android-no-react-native
+- O voltar desfaz o último passo: fecha teclado, modal e tela, nessa ordem.
+- O Expo Router já cuida do voltar entre telas; quase nunca você precisa mexer.
+- Para não perder um texto digitado, use usePreventRemove.
+- O BackHandler serve para fechar algo que você abriu dentro da tela.
+
+## rotas-com-tipos-no-react-native
+- O Expo lê as pastas e gera um tipo com todos os endereços.
+- Um endereço errado vira erro no editor, com sugestão do certo.
+- Rota com colchetes pede o objeto com pathname e params para ser conferida.
+- O tipo confere o que você escreve, e não o que chega por um link de fora.
+
+## deep-links-e-links-universais-no-react-native
+- Um esquema próprio, como feirinha://, abre o aplicativo se ele estiver instalado.
+- Um link universal é um https comum que o sistema entrega ao aplicativo.
+- O link universal exige um arquivo no site e uma configuração no aplicativo.
+- Com o Expo Router, o caminho do link já é a tela.
+- Trate todo link como texto de um desconhecido.
+
+## rotas-protegidas-por-login-no-react-native
+- A sessão tem três estados: conferindo, dentro e fora.
+- O Stack.Protected liga e desliga telas conforme a sessão.
+- Segure a splash até saber, para o login não piscar.
+- Peça o login o mais tarde possível e volte ao ponto de partida.
+- Esconder a tela não protege o dado; quem protege é o servidor.
+
+## guardar-e-restaurar-a-navegacao-no-react-native
+- Em segundo plano, o sistema pode encerrar o aplicativo sem avisar.
+- Ao reabrir, tudo o que estava só na memória se perdeu.
+- Guarde o endereço da tela e restaure se ele ainda for recente.
+- Salve o rascunho junto, ou a tela certa volta vazia.
+
+## estado-local-e-context-no-react-native
+- O que só uma tela usa fica em um useState dentro dela.
+- O que telas distantes leem e muda pouco vai para um contexto no layout.
+- As telas de baixo da pilha continuam montadas e também renderizam.
+- Separe o contexto do valor e o das funções para poupar trabalho.
+
+## hooks-proprios-no-react-native
+- Um hook próprio é uma função use… que junta outros hooks.
+- Ele reaproveita a lógica; cada tela tem o seu próprio estado.
+- Todo ouvinte do aparelho aberto no hook precisa ser fechado nele.
+- Contagem no celular se calcula pelo relógio, porque o timer para.
+
+## usereducer-para-telas-complexas-no-react-native
+- Vários booleanos juntos permitem combinações que não existem.
+- Um campo fase com união de tipos só permite estados reais.
+- O reducer recusa a ação fora de hora, como o segundo toque em pagar.
+- As regras viram uma função comum, testada sem aparelho.
+
+## estado-do-servidor-e-estado-da-tela-no-react-native
+- O dado do servidor é uma cópia que envelhece; o da tela é seu.
+- Cada tipo pede uma ferramenta: cache para um, useState ou store para o outro.
+- Guarde o identificador e a quantidade, e calcule o resto.
+- Copiar a resposta para um useState cria duas verdades.
+
+## zustand-no-react-native
+- A store fica fora das telas e não precisa de provider.
+- Cada tela lê só o pedaço que usa e só renderiza se ele mudar.
+- Com persist e AsyncStorage, a sacola sobrevive ao aplicativo fechado.
+- A leitura do aparelho demora um instante: espere antes de decidir.
+
+## redux-toolkit-no-react-native
+- Toda mudança é uma ação registrada; dá para ver a história inteira.
+- O provider fica no layout raiz e os hooks tipados vêm de withTypes.
+- As DevTools abrem pelo menu do Expo, com um plugin.
+- No celular, o RTK Query precisa que você avise foco e rede.
+
+## fetch-no-celular-no-react-native
+- No celular, localhost é o próprio celular, e não o seu computador.
+- O fetch só falha por falta de resposta; um 404 é uma resposta.
+- Fora do desenvolvimento, só endereços https funcionam.
+- CORS não existe no aplicativo, e isso não é uma proteção.
+
+## cliente-de-api-com-tipos-no-react-native
+- Todo pedido passa por uma função, e nenhuma tela chama o fetch.
+- O tipo do TypeScript não confere nada; quem confere é o Zod.
+- No 401, renove o token uma vez e repita o pedido.
+- Vários 401 ao mesmo tempo dividem uma renovação só.
+
+## erros-novas-tentativas-e-tempo-limite-no-react-native
+- O fetch não desiste por conta própria em um prazo útil; ponha um limite.
+- Repita só o que pode dar certo: falta de rede, 408, 429 e os 5xx.
+- Espere mais a cada tentativa, com um pouco de sorteio.
+- Para criar algo, mande uma chave que identifica a tentativa.
+
+## tanstack-query-no-react-native
+- Cada resposta fica guardada com um nome e uma hora.
+- A tela mostra a guardada na hora e confere no servidor por trás.
+- No celular, você precisa avisar foco, rede e tela em uso.
+- Sem rede, o pedido fica em pausa e continua quando ela volta.
+
+## formularios-e-validacao-no-react-native
+- No celular não há form nem register: cada campo passa por um Controller.
+- As regras ficam em um esquema do Zod, fora da tela.
+- Confira ao sair do campo e, depois do primeiro erro, a cada letra.
+- Grave um rascunho, porque o sistema pode encerrar o aplicativo.
+
+## atualizacao-otimista-no-react-native
+- A tela muda no toque, e o pedido vai por trás.
+- Antes de mudar, guarde como estava, para poder desfazer.
+- Mande o valor final, e nunca “inverta”.
+- Serve para o que é leve e reversível; pagamento espera a resposta.
+
+## graphql-no-celular-no-react-native
+- A tela escreve quais campos quer e recebe só eles, em um pedido.
+- O Apollo guarda cada objeto uma vez, pelo tipo e pelo id.
+- Foco e rede no celular precisam ser avisados, como no TanStack Query.
+- Um campo publicado não pode sumir: há aplicativos antigos o usando.
+
+## websocket-e-tempo-real-no-celular-no-react-native
+- O WebSocket é uma linha aberta: o servidor fala quando quer.
+- Em segundo plano a linha cai; feche ao sair e abra ao voltar.
+- Ao religar, pergunte o que aconteceu enquanto você não ouvia.
+- Com o aplicativo fechado, quem avisa é a notificação push.

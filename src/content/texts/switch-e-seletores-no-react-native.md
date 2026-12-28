@@ -114,7 +114,7 @@ export function EscolherBairro() {
 
 O **`Host`** é a ponte: do lado de fora, React Native; do lado de dentro, peças de SwiftUI no iPhone e de Jetpack Compose no Android. O `matchContents` manda o `Host` ter a altura do que está dentro. No iPhone, `appearance="wheel"` mostra a roda que gira.
 
-Passou de cem opções, como cidades? Nenhum seletor é bom. Abra uma tela com [campo de busca](/conceitos/textinput-no-react-native) e lista.
+Passou de cem opções, como cidades? Nenhum seletor é bom. Abra uma tela com [campo de busca](/conceitos/textinput-no-react-native) e [lista](/conceitos/flatlist-no-react-native).
 
 ## Uma data
 

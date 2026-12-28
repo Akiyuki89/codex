@@ -17,7 +17,7 @@ O React Native entrega as peças de tela e o motor. Um aplicativo precisa de mai
 | Você precisa de | Com Expo | Puro |
 | --- | --- | --- |
 | Criar o projeto | `create-expo-app` | CLI da comunidade |
-| Várias telas | Expo Router | Escolher e instalar |
+| Várias telas | [Expo Router](/conceitos/expo-router) | Escolher e instalar |
 | Câmera, avisos, arquivos | Pacotes `expo-*`, testados juntos | Um pacote de cada autor |
 | Pastas `android` e `ios` | Geradas por comando | Suas, para cuidar à mão |
 | Versões que combinam | `npx expo install` escolhe | Você confere |

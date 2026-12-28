@@ -64,8 +64,8 @@ As props, a condição com `&&` e a função que sobe para o pai são idênticas
 | Classe e folha de estilos | Objeto no `style` | [Não existe cascata](/conceitos/stylesheet-no-react-native) |
 | `display: block` por padrão | Tudo é [flexbox](/conceitos/flexbox-no-celular-no-react-native), em coluna | Tela em pé |
 | `16px`, `1rem`, `50vw` | `16`, sem unidade, ou `'50%'` | [Outra medida](/conceitos/unidades-e-densidade-de-pixels-no-react-native) |
-| A página rola sozinha | [`ScrollView`](/conceitos/scrollview-no-react-native) ou `FlatList` | A tela tem tamanho fixo |
-| Endereço na barra | Pilha de telas | O botão voltar desempilha |
+| A página rola sozinha | [`ScrollView`](/conceitos/scrollview-no-react-native) ou [`FlatList`](/conceitos/flatlist-no-react-native) | A tela tem tamanho fixo |
+| Endereço na barra | [Pilha de telas](/conceitos/pilha-abas-e-gaveta-no-react-native) | O botão voltar desempilha |
 | `localStorage` | AsyncStorage, SQLite… | Não há navegador |
 | `:hover` | Estado de pressionado | O dedo não paira |
 

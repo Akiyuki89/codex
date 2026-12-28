@@ -119,7 +119,7 @@ A paisagem inteira é construída antes de o trem sair. Com dez blocos, ninguém
 
 > [!nao] ScrollView com .map() de uma lista do servidor
 >
-> Hoje são 12 produtos. No ano que vem, 400. Para qualquer coisa que cresça, use a `FlatList`, que só constrói o que está perto da janela.
+> Hoje são 12 produtos. No ano que vem, 400. Para qualquer coisa que cresça, use a [`FlatList`](/conceitos/flatlist-no-react-native), que só constrói o que está perto da janela.
 
 > [!atencao] Uma lista dentro de uma ScrollView do mesmo sentido
 >

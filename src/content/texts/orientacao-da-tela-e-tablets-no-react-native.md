@@ -126,7 +126,7 @@ export function PerdeOTexto() {
 }
 ```
 
-O campo muda de lugar na árvore, e o React cria outro. Mantenha **a mesma estrutura** e troque só o estilo. Ou guarde o texto em um estado, acima dos dois.
+O campo muda de lugar na árvore, e o React [cria outro](/conceitos/chaves-e-identidade-dos-itens-no-react-native). Mantenha **a mesma estrutura** e troque só o estilo. Ou guarde o texto em um estado, acima dos dois.
 
 > [!sim] Aproveite o que só o tablet tem
 >
