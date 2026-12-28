@@ -1688,6 +1688,20 @@
        "cheat-sheet-de-nuxt": "Cheat sheet de Nuxt",
        "cheat-sheet-do-servidor-nuxt": "Cheat sheet do servidor Nuxt"
       }
+     },
+     {
+      "label": "Módulo XX",
+      "href": "/modulos/nuxtjs-20",
+      "articles": {
+       "escola-de-musica-com-nuxtjs": "Escola de música: o desafio",
+       "escola-de-musica-com-nuxtjs-arquitetura": "Escola de música: arquitetura limpa",
+       "escola-de-musica-com-nuxtjs-dados": "Escola de música: banco e montagem",
+       "escola-de-musica-com-nuxtjs-catalogo": "Escola de música: catálogo pronto e regras de cache",
+       "escola-de-musica-com-nuxtjs-limite": "Escola de música: entrada e limite de pedidos",
+       "escola-de-musica-com-nuxtjs-video": "Escola de música: vídeo com link assinado",
+       "escola-de-musica-com-nuxtjs-progresso": "Escola de música: progresso que não se perde",
+       "escola-de-musica-com-nuxtjs-desempenho-e-entrega": "Escola de música: desempenho, testes e entrega"
+      }
      }
     ]
    },
@@ -1933,6 +1947,20 @@
       "articles": {
        "cheat-sheet-de-angular": "Cheat sheet de Angular",
        "cheat-sheet-de-rxjs-rotas-e-formularios-no-angular": "Cheat sheet de rotas, formulários, HTTP e RxJS no Angular"
+      }
+     },
+     {
+      "label": "Módulo XXI",
+      "href": "/modulos/angular-21",
+      "articles": {
+       "central-de-emergencias-com-angular": "Central de emergências: o desafio",
+       "central-de-emergencias-com-angular-arquitetura": "Central de emergências: arquitetura limpa",
+       "central-de-emergencias-com-angular-prioridades": "Central de emergências: urgência que sobe sozinha",
+       "central-de-emergencias-com-angular-signals": "Central de emergências: um signal por chamado",
+       "central-de-emergencias-com-angular-reconexao": "Central de emergências: a linha que cai e volta",
+       "central-de-emergencias-com-angular-lista": "Central de emergências: cinco mil linhas, vinte e poucas na tela",
+       "central-de-emergencias-com-angular-acesso": "Central de emergências: papéis e carregamento adiado",
+       "central-de-emergencias-com-angular-desempenho-e-entrega": "Central de emergências: desempenho, testes e entrega"
       }
      }
     ]

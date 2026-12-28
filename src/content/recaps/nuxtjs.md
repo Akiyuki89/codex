@@ -560,3 +560,51 @@
 - Tudo o que chega de fora é validado antes de usar.
 - Segredo fica fora da parte public do runtimeConfig.
 - Cada rota privada confere a sessão.
+
+## escola-de-musica-com-nuxtjs
+- O projeto tem uma parte pública, igual para todos, e uma parte de cada aluno.
+- Cinco perigos guiam o desenho: movimento, mistura de alunos, vídeo copiado, progresso perdido e abuso.
+- O mesmo Nuxt cuida das páginas, da API, do vídeo e do limite de pedidos.
+- Na medição final, a página inicial foi de cerca de 120 para mais de 11 mil entregas por segundo.
+
+## escola-de-musica-com-nuxtjs-arquitetura
+- As regras puras ficam em shared, porque o navegador e o servidor usam as mesmas.
+- Os casos de uso recebem banco, segredos e relógio de fora.
+- Toda porta da área do aluno passa pela mesma função abrir.
+- Um não da escola é uma Recusa com motivo; o número HTTP é decidido em outro lugar.
+
+## escola-de-musica-com-nuxtjs-dados
+- As portas dizem o que a escola precisa; o SQLite é um jeito de cumprir.
+- Ler, decidir e gravar o progresso acontece dentro de uma transação só.
+- O arquivo server/utils/escola.ts é o único que conhece todas as peças.
+- Uma tabela pequena traduz cada recusa para um número HTTP.
+
+## escola-de-musica-com-nuxtjs-catalogo
+- Página igual para todos que muda pouco fica pronta no build.
+- Página igual para todos que muda sempre é refeita no máximo uma vez por minuto.
+- Página de uma pessoa só nunca para em cache.
+- O robô do prerender segue links, e pode congelar uma página que deveria ser viva.
+
+## escola-de-musica-com-nuxtjs-limite
+- Cada pedido gasta uma ficha, e o balde se enche com o passar do tempo.
+- Quem entrou gasta do próprio balde; quem não entrou gasta do balde do seu endereço.
+- O login tem um balde menor: cinco tentativas e depois uma a cada doze segundos.
+- O endereço escrito pelo próprio visitante no cabeçalho não merece confiança.
+
+## escola-de-musica-com-nuxtjs-video
+- O link leva aluno, aula, hora de vencer e uma assinatura que só o servidor sabe fazer.
+- O vídeo é enviado em pedaços, porque o tocador pede só o trecho em que está.
+- Quando a pessoa desiste no meio, o arquivo precisa ser fechado, e isso não é automático.
+- Se o link vence com a aula aberta, o tocador busca outro e continua do mesmo segundo.
+
+## escola-de-musica-com-nuxtjs-progresso
+- O progresso é uma lista de trechos vistos; juntar duas listas nunca perde nada.
+- Repetir um envio não estraga: o mesmo trecho somado duas vezes é o mesmo trecho.
+- Ao fechar a aba, o sendBeacon entrega o que faltava.
+- O servidor confere o ritmo: ninguém assiste a cem segundos em cinco.
+
+## escola-de-musica-com-nuxtjs-desempenho-e-entrega
+- A versão ingênua é uma camada do Nuxt: herda tudo e troca só o que muda.
+- Com movimento, o catálogo pronto atende quase cem vezes mais visitas.
+- Para um visitante sozinho, a diferença na tela é pequena.
+- Catorze testes provocam os perigos, contra o servidor de produção e um navegador de verdade.

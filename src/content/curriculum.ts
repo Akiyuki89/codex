@@ -2692,6 +2692,34 @@ export const curriculum = {
         { topics: ["cheat-sheet-de-nuxt", "cheat-sheet-do-servidor-nuxt"] },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "escola-de-musica-com-nuxtjs",
+            "escola-de-musica-com-nuxtjs-arquitetura",
+            "escola-de-musica-com-nuxtjs-dados",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "escola-de-musica-com-nuxtjs-catalogo",
+            "escola-de-musica-com-nuxtjs-limite",
+            "escola-de-musica-com-nuxtjs-video",
+            "escola-de-musica-com-nuxtjs-progresso",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "escola-de-musica-com-nuxtjs-desempenho-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   angular: [
     {
@@ -2833,6 +2861,34 @@ export const curriculum = {
       title: "Cheat sheet",
       sections: [
         { topics: ["cheat-sheet-de-angular", "cheat-sheet-de-rxjs-rotas-e-formularios-no-angular"] },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "central-de-emergencias-com-angular",
+            "central-de-emergencias-com-angular-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "central-de-emergencias-com-angular-prioridades",
+            "central-de-emergencias-com-angular-signals",
+            "central-de-emergencias-com-angular-reconexao",
+            "central-de-emergencias-com-angular-lista",
+            "central-de-emergencias-com-angular-acesso",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "central-de-emergencias-com-angular-desempenho-e-entrega",
+          ],
+        },
       ],
     },
   ],

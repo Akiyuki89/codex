@@ -727,3 +727,51 @@
 - Parâmetro da rota chega como entrada do componente.
 - Formulário novo nasce de um signal.
 - Na dúvida entre operadores, troque com switchMap e enfileire com concatMap.
+
+## central-de-emergencias-com-angular
+- O painel mostra cinco mil chamados abertos, em ordem de urgência, mudando a cada instante.
+- Cinco perigos guiam o desenho: avalanche, tempo, silêncio, disputa e curiosos.
+- A urgência sobe sozinha quando a espera aumenta, sem ninguém avisar.
+- Na medição final, a tela ocupada caiu de 99% para 8% num processador lento.
+
+## central-de-emergencias-com-angular-arquitetura
+- O domínio não importa o Angular, e o servidor usa as mesmas funções que a tela.
+- A função impedimento diz por que uma ação não pode ser feita, e quem pode.
+- A central recebe rede e relógio por portas, e o main.ts entrega os de verdade.
+- Um InjectionToken é a única ligação entre os componentes e a central.
+
+## central-de-emergencias-com-angular-prioridades
+- Cada chamado sabe a hora exata em que vai subir de nível.
+- Um único despertador toca na próxima mudança, e só quem mudou é mexido.
+- A lista fica sempre em ordem: tirar e pôr um item custa treze comparações, e não uma ordenação.
+- O relógio que vale é o do servidor, porque o da mesa pode estar errado.
+
+## central-de-emergencias-com-angular-signals
+- Um signal por chamado faz uma mudança acordar só a linha dele.
+- As notícias entram numa caixa, aberta uma vez por quadro da tela.
+- Notícia velha, com versão menor, é descartada.
+- Assumir um chamado espera a confirmação do servidor antes de aparecer na tela.
+
+## central-de-emergencias-com-angular-reconexao
+- O servidor dá um pulso a cada cinco segundos; doze segundos de silêncio valem como queda.
+- Ao religar, o painel diz onde parou e recebe só o que perdeu.
+- Se o servidor recomeçou ou já esqueceu, manda uma fotografia completa.
+- A espera entre tentativas cresce e é sorteada, para ninguém bater na porta junto.
+
+## central-de-emergencias-com-angular-lista
+- A lista tem a altura de cinco mil linhas, mas só cria as que cabem na tela.
+- Cada linha é posicionada com transform, conforme o seu lugar na ordem.
+- O leitor de tela ouve o lugar verdadeiro, como 30 de 5000.
+- Sem a janela, um signal por chamado não bastou: a tela ficou 99% ocupada.
+
+## central-de-emergencias-com-angular-acesso
+- O canMatch impede até o download do código da tela proibida.
+- Esconder um botão é gentileza; quem protege é o servidor.
+- O telefone de quem ligou nem sai do servidor para o telão.
+- Ao sair, a central esvazia tudo o que estava na memória da página.
+
+## central-de-emergencias-com-angular-desempenho-e-entrega
+- As duas versões ouvem o mesmo servidor, com o mesmo ritmo de mudanças.
+- Com 200 mudanças por segundo, a tela ocupada caiu de 99% para 8%.
+- Dez vezes mais mudanças quase não alteraram o trabalho da versão rápida.
+- Doze testes provocam os perigos, quatro deles num navegador de verdade.
