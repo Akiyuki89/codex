@@ -111,7 +111,7 @@ Mantenha `const`. Na versão final, o Flutter joga fora da fonte os desenhos que
 | Logotipo, ilustração simples e colorida | SVG |
 | Conjunto de símbolos de uma cor | Fonte de ícones |
 | Foto, ou ilustração cheia de sombras e texturas | PNG ou WebP, em [2.0x e 3.0x](/conceitos/fontes-imagens-e-recursos-no-flutter) |
-| Desenho que muda com os dados | CustomPaint |
+| Desenho que muda com os dados | [CustomPaint](/conceitos/custompainter-no-flutter) |
 
 > [!sim] Limpe antes de guardar
 >

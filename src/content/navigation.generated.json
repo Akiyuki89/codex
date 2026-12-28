@@ -3180,6 +3180,55 @@
        "hooks-no-flutter": "Hooks no Flutter",
        "testar-o-estado-no-flutter": "Testar o estado no Flutter"
       }
+     },
+     {
+      "label": "Módulo X",
+      "href": "/modulos/flutter-dart-10",
+      "articles": {
+       "http-e-dio-no-flutter": "http e Dio no Flutter",
+       "json-e-geracao-de-codigo-no-flutter": "JSON e geração de código no Flutter",
+       "cliente-de-api-com-tipos-no-flutter": "Cliente de API com tipos no Flutter",
+       "erros-novas-tentativas-e-tempo-limite-no-flutter": "Erros de rede, novas tentativas e tempo limite no Flutter",
+       "interceptadores-no-flutter": "Interceptadores no Flutter",
+       "login-e-renovacao-de-token-no-flutter": "Login e renovação de token no Flutter",
+       "websocket-no-flutter": "WebSocket no Flutter",
+       "graphql-no-flutter": "GraphQL no Flutter",
+       "grpc-no-flutter": "gRPC no Flutter",
+       "cache-de-rede-e-de-imagens-no-flutter": "Cache de rede e de imagens no Flutter",
+       "envio-e-download-de-arquivos-no-flutter": "Envio e download de arquivos no Flutter",
+       "shared-preferences-no-flutter": "shared_preferences no Flutter",
+       "dados-sensiveis-no-flutter": "Dados sensíveis no Flutter",
+       "banco-local-com-drift": "Banco local com Drift",
+       "relacoes-e-migracoes-no-drift": "Relações e migrações no Drift",
+       "aplicativo-offline-primeiro-no-flutter": "Aplicativo offline primeiro no Flutter",
+       "arquivos-e-pastas-no-flutter": "Arquivos e pastas no Flutter",
+       "fila-de-acoes-pendentes-no-flutter": "Fila de ações pendentes no Flutter",
+       "sincronizacao-e-conflitos-no-flutter": "Sincronização e conflitos no Flutter",
+       "firebase-no-flutter": "Firebase no Flutter",
+       "supabase-no-flutter": "Supabase no Flutter",
+       "notificacoes-push-com-firebase-no-flutter": "Notificações push com Firebase no Flutter"
+      }
+     },
+     {
+      "label": "Módulo XI",
+      "href": "/modulos/flutter-dart-11",
+      "articles": {
+       "animacoes-implicitas-no-flutter": "Animações implícitas no Flutter",
+       "curvas-e-tempos-no-flutter": "Curvas e tempos no Flutter",
+       "animationcontroller-no-flutter": "AnimationController no Flutter",
+       "hero-no-flutter": "Hero no Flutter",
+       "animatedbuilder-e-tween-no-flutter": "AnimatedBuilder e Tween no Flutter",
+       "animacoes-em-sequencia-no-flutter": "Animações em sequência no Flutter",
+       "animacao-ligada-a-rolagem-no-flutter": "Animação ligada à rolagem no Flutter",
+       "fisica-e-molas-no-flutter": "Física e molas no Flutter",
+       "lottie-e-rive-no-flutter": "Lottie e Rive no Flutter",
+       "resposta-tatil-no-flutter": "Resposta tátil no Flutter",
+       "custompainter-no-flutter": "CustomPainter no Flutter",
+       "graficos-no-flutter": "Gráficos no Flutter",
+       "renderobject-proprio-no-flutter": "RenderObject próprio no Flutter",
+       "recortes-filtros-e-desfoque-no-flutter": "Recortes, filtros e desfoque no Flutter",
+       "shaders-no-flutter": "Shaders no Flutter"
+      }
      }
     ]
    }

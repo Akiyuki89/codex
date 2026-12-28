@@ -95,7 +95,7 @@ Informe só a largura **ou** a altura, e a proporção se mantém. O capítulo i
 
 ## Ela baixa de novo?
 
-O Flutter guarda as figuras abertas **na memória**: até 1.000 delas ou 100 MB, o que vier primeiro. Fechou o aplicativo, perdeu tudo. Para guardar no aparelho e abrir sem internet, o caminho comum é o pacote `cached_network_image`.
+O Flutter guarda as figuras abertas **na memória**: até 1.000 delas ou 100 MB, o que vier primeiro. Fechou o aplicativo, perdeu tudo. Para guardar no aparelho e abrir sem internet, o caminho comum é o pacote [`cached_network_image`](/conceitos/cache-de-rede-e-de-imagens-no-flutter).
 
 Atenção à troca de foto: se o servidor puser outra figura no **mesmo endereço**, o aplicativo mostra a antiga. Peça ao servidor que mude o endereço a cada versão da foto.
 

@@ -140,7 +140,7 @@ true false
 
 Livro e autor não são parentes, e os dois ganharam a mesma habilidade, com campo e tudo. Dá para encaixar vários: `with A, B`. Se dois trazem o mesmo método, vale o **último**.
 
-Um mixin pode exigir uma base: `mixin X on State` só encaixa em quem é um `State`. É o caso do `SingleTickerProviderStateMixin`, que você verá em animações.
+Um mixin pode exigir uma base: `mixin X on State` só encaixa em quem é um `State`. É o caso do `SingleTickerProviderStateMixin`, que você verá em [animações](/conceitos/animationcontroller-no-flutter).
 
 ## As três, lado a lado
 

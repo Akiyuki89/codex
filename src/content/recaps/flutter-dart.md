@@ -1026,3 +1026,262 @@
 - Troque a rede por uma versão falsa que você controla.
 - Riverpod usa overrides; Bloc usa bloc_test; ChangeNotifier não precisa de nada.
 - Sem igualdade nos estados, a comparação falha mesmo com tudo certo.
+
+## http-e-dio-no-flutter
+- http é pequeno e mantido pela equipe do Dart; Dio traz mais coisas prontas.
+- No http, um 404 não é erro: confira o statusCode. No Dio, vira exceção.
+- Crie um cliente só e reaproveite: as conexões ficam abertas e o próximo pedido sai mais rápido.
+- Dados na consulta vão em um Uri, nunca colados à mão no texto.
+- No Android, a versão final só acessa a rede com a permissão INTERNET no manifesto principal.
+
+## json-e-geracao-de-codigo-no-flutter
+- jsonDecode devolve mapas e listas sem tipo: converta logo na entrada.
+- fromJson lê o mapa e monta o objeto; toJson faz a volta.
+- Um campo que pode faltar é opcional no tipo, ou tem valor padrão.
+- json_serializable escreve as duas conversões a partir dos campos da classe.
+- Número com casas decimais: leia como num e converta, porque 12 chega como int.
+
+## cliente-de-api-com-tipos-no-flutter
+- Junte todos os endereços em uma classe: a tela pede livros, e não URLs.
+- Cada método recebe e devolve tipos: o compilador confere os dois lados.
+- O Retrofit escreve o corpo dos métodos a partir de anotações, em cima do Dio.
+- Listas em páginas ganham um tipo próprio, reaproveitado por qualquer item.
+- Um cliente tipado se testa com um servidor falso, sem internet.
+
+## erros-novas-tentativas-e-tempo-limite-no-flutter
+- Tempo esgotado, falta de rede e erros 5xx podem passar sozinhos: vale tentar de novo.
+- Erros 4xx, como 404 e 422, dão a mesma resposta amanhã: não repita.
+- Espere cada vez mais entre as tentativas, com um pouco de sorteio.
+- Repetir um POST pode criar duas reservas: só com uma chave que o servidor reconheça.
+- Traduza a exceção técnica para poucos casos que a tela saiba explicar.
+
+## interceptadores-no-flutter
+- O interceptador vê cada pedido na saída, cada resposta na chegada e cada erro.
+- Toda passagem precisa terminar em next, resolve ou reject, uma vez só.
+- resolve no pedido responde sem ir à rede; reject vira erro.
+- Eles rodam na ordem em que foram adicionados, inclusive na volta.
+- Não registre senhas nem credenciais: o registro também vaza.
+
+## login-e-renovacao-de-token-no-flutter
+- O token de acesso dura minutos e vai em cada pedido; o de renovação dura semanas e só serve para trocar.
+- Quando o servidor responde 401, renove e refaça o pedido, sem incomodar a pessoa.
+- Cinco pedidos vencidos ao mesmo tempo devem gerar uma renovação, e não cinco.
+- Falha de rede ao renovar não é motivo para deslogar ninguém.
+- Os tokens moram no armazenamento seguro do sistema, e não nas preferências.
+
+## websocket-no-flutter
+- Em um WebSocket, os dois lados falam quando querem, pela mesma conexão.
+- web_socket_channel entrega as mensagens em um Stream e recebe as suas em um sink.
+- A conexão vai cair: reconecte sozinho, esperando mais a cada tentativa.
+- Ao voltar, busque o que perdeu; o WebSocket não guarda mensagens.
+- Feche quando o aplicativo sair da frente e reabra quando voltar.
+
+## graphql-no-flutter
+- Em GraphQL, o aplicativo escreve quais campos quer e recebe só eles.
+- Uma tela pode juntar livro, autor e fila em um pedido só.
+- Erro vem dentro da resposta, muitas vezes com o número 200: confira hasException.
+- O cliente guarda cada objeto uma vez, pelo tipo e pelo id, e atualiza todas as telas que o mostram.
+- Gere as classes a partir do esquema: o campo errado aparece antes de rodar.
+
+## grpc-no-flutter
+- O arquivo .proto é o contrato; dele saem as classes e o cliente em Dart.
+- As mensagens viajam em bytes, com números no lugar dos nomes dos campos.
+- O servidor pode mandar um fluxo de respostas, que chega como Stream.
+- Todo pedido leva um prazo; sem ele, a espera pode não ter fim.
+- No navegador, o gRPC comum não funciona: é preciso gRPC-Web e um tradutor no caminho.
+
+## cache-de-rede-e-de-imagens-no-flutter
+- Cache é uma cópia que pode ser jogada fora: sem ela, o aplicativo fica lento, e não quebrado.
+- O servidor diz o prazo de validade no cabeçalho Cache-Control.
+- Vencido o prazo, o ETag permite perguntar se mudou, sem baixar tudo de novo.
+- O Image.network guarda só na memória; cached_network_image guarda também no aparelho.
+- Ao sair da conta, limpe o cache: ele tem dados da pessoa.
+
+## envio-e-download-de-arquivos-no-flutter
+- Arquivo grande passa aos pedaços: nunca carregue tudo na memória.
+- FormData monta o envio com arquivo e campos; onSendProgress conta o andamento.
+- Baixe com nome provisório e só renomeie quando terminar e conferir.
+- O cabeçalho Range pede só o que falta, se o servidor aceitar.
+- Com o aplicativo fora da frente, só um pacote que usa o sistema termina a transferência.
+
+## shared-preferences-no-flutter
+- Serve para escolhas pequenas: tema, idioma, ordem da lista.
+- Guarda texto, número, sim ou não e lista de textos, cada um com uma chave.
+- SharedPreferencesAsync e SharedPreferencesWithCache substituem o antigo SharedPreferences.
+- Não é lugar de senha, nem de lista de livros.
+- Junte todas as chaves em uma classe, com valor padrão para cada uma.
+
+## dados-sensiveis-no-flutter
+- Tokens e chaves vão para o armazenamento seguro; preferências comuns, não.
+- No iPhone, o cofre é o Keychain; no Android, uma chave do Keystore cifra os dados.
+- Escreva como se o cofre pudesse voltar sem nada: a pessoa entra de novo.
+- No iPhone, o que está no Keychain costuma sobreviver à desinstalação.
+- Segredos também vazam por registros, cópias de segurança e capturas de tela.
+
+## arquivos-e-pastas-no-flutter
+- Cada aplicativo tem as suas pastas, e os outros não entram nelas.
+- Temporária: o sistema apaga quando quiser. Documentos: fica até a pessoa desinstalar.
+- Guarde no banco só o caminho relativo; no iPhone, o começo dele muda.
+- Grave em um arquivo provisório e renomeie, para nunca deixar um pela metade.
+- Entregar um arquivo à pessoa é outra coisa: use a janela de salvar ou o compartilhar.
+
+## banco-local-com-drift
+- O Drift usa o SQLite, um banco que é um arquivo só dentro do aplicativo.
+- Você descreve as tabelas em Dart, e o gerador cria as classes e as consultas.
+- Coluna errada é erro de compilação, e não falha na mão da pessoa.
+- watch devolve um Stream que emite de novo quando a tabela muda.
+- Em teste, o banco roda na memória, com o mesmo SQL de verdade.
+
+## relacoes-e-migracoes-no-drift
+- Uma relação é uma coluna que guarda o id da outra tabela.
+- O SQLite só cobra as relações se você ligar foreign_keys a cada abertura.
+- Mudou uma tabela? Aumente schemaVersion e escreva o passo entre as versões.
+- make-migrations guarda o desenho de cada versão e gera os testes dos passos.
+- Quem ficou um ano sem atualizar passa por todos os passos, um por um.
+
+## aplicativo-offline-primeiro-no-flutter
+- A tela nunca espera a rede: ela mostra o que está no banco local.
+- A resposta do servidor vai para o banco, e a tela se atualiza pela observação.
+- Falhar ao atualizar é um aviso discreto, e não uma tela de erro.
+- Diga de quando são os dados: “atualizado há 2 horas”.
+- Nem tudo cabe offline: decida, ação por ação, o que exige o servidor.
+
+## fila-de-acoes-pendentes-no-flutter
+- A mudança e a anotação “falta enviar” são gravadas na mesma transação.
+- Cada ação leva uma chave única, para o servidor reconhecer repetições.
+- Entregue em ordem, e pare na primeira falha de rede.
+- Ação recusada pelo servidor sai da fila, é desfeita e avisada à pessoa.
+- A fila anda ao abrir o aplicativo, quando a rede volta e em segundo plano.
+
+## sincronizacao-e-conflitos-no-flutter
+- Peça só o que mudou desde a última vez, com um marcador dado pelo servidor.
+- Apagar também é uma mudança: sem uma marca, o item volta.
+- “O último ganha” perde o trabalho de alguém em silêncio.
+- Guardar a versão de partida permite juntar campos mudados por pessoas diferentes.
+- Relógio de celular não serve para decidir quem veio depois.
+
+## firebase-no-flutter
+- O Firebase oferece login, banco de documentos, arquivos e outros serviços sem servidor próprio.
+- O comando `flutterfire configure` liga o projeto do Google ao seu aplicativo.
+- O Firestore guarda documentos e avisa a tela quando algo muda.
+- Quem protege os dados são as regras de segurança, que rodam no Google, e não o seu código.
+- A conta vem por documento lido: uma consulta sem limite sai cara.
+
+## supabase-no-flutter
+- O Supabase entrega um PostgreSQL com login, arquivos e API prontos.
+- Os dados ficam em tabelas, com SQL, chaves estrangeiras e junções.
+- A chave publicável vai no aplicativo; a secreta, nunca.
+- Quem protege cada linha é a política escrita no banco (RLS).
+- As chaves antigas, anon e service_role, saem de uso no começo de 2027.
+
+## notificacoes-push-com-firebase-no-flutter
+- O servidor entrega a mensagem ao Firebase, e o sistema do celular a mostra.
+- O endereço de cada instalação agora é o FID; o antigo token está obsoleto.
+- Aplicativo aberto, no fundo e fechado são três casos, com três caminhos.
+- Mande um dado que diga qual tela abrir, e confira esse dado antes de usar.
+- Push pode atrasar ou não chegar: a verdade continua no servidor.
+
+## animacoes-implicitas-no-flutter
+- Troque Container por AnimatedContainer, dê uma duração, e a mudança vira movimento.
+- Mudou no meio do caminho? A animação parte de onde está, sem pulo.
+- AnimatedSwitcher troca uma peça por outra, desde que as chaves sejam diferentes.
+- TweenAnimationBuilder anima qualquer valor, até um número na tela.
+- Quando é preciso repetir, pausar ou voltar, passe ao AnimationController.
+
+## curvas-e-tempos-no-flutter
+- Uma curva transforma tempo que passou em caminho andado.
+- O que entra na tela freia no fim; o que sai acelera.
+- Movimento pequeno pede de 100 a 200 ms; tela inteira, de 300 a 500 ms.
+- A volta costuma ser mais rápida do que a ida.
+- Respeite quem pediu menos movimento: no iPhone, isso fica por sua conta.
+
+## animationcontroller-no-flutter
+- O controlador é um número que anda de 0 a 1 durante o tempo que você disser.
+- Você manda: forward, reverse, repeat, stop.
+- O vsync acerta o passo com a tela e para a animação que ninguém vê.
+- Todo controlador criado precisa de um dispose.
+- Para só repetir, use RepeatingAnimationBuilder, que cuida de tudo.
+
+## hero-no-flutter
+- Envolva a peça das duas telas em Hero, com a mesma tag.
+- A tag precisa ser única dentro de cada tela.
+- Na lista, monte a tag com o id do item, e nunca com o título.
+- Dentro do voo, o texto precisa do estilo da própria tela.
+- As duas imagens devem ser a mesma, já carregada, para não piscar.
+
+## animatedbuilder-e-tween-no-flutter
+- O controlador diz quanto andou; o Tween diz o que isso significa.
+- Um controlador pode mover vários Tween ao mesmo tempo.
+- O AnimatedBuilder refaz só o seu pedaço, a cada quadro.
+- O que não muda vai no child, montado uma vez só.
+- Transições prontas, como FadeTransition, custam ainda menos.
+
+## animacoes-em-sequencia-no-flutter
+- Use um controlador para tudo, e não um por peça.
+- Cada peça anda em um Interval, uma fatia de 0 a 1.
+- Fatias que se cruzam parecem um movimento só.
+- Em lista, limite a cascata aos primeiros itens.
+- Uma tabela em milissegundos evita contas espalhadas.
+
+## animacao-ligada-a-rolagem-no-flutter
+- Aqui não existe duração: a posição da rolagem é que comanda.
+- Para o cabeçalho que encolhe, use SliverAppBar, que já faz tudo.
+- Transforme pixels rolados em um andamento de 0 a 1.
+- Nunca chame setState da tela a cada pixel rolado.
+- Efeito demais na rolagem atrapalha quem quer ler.
+
+## fisica-e-molas-no-flutter
+- Quando um dedo solta uma peça, use mola, e não duração com curva.
+- A mola recebe a velocidade do dedo, e a troca não dá tranco.
+- Duração e quique bastam para descrever uma mola.
+- animateWith toca uma simulação no controlador.
+- A velocidade também diz a intenção: um peteleco descarta o cartão.
+
+## lottie-e-rive-no-flutter
+- Lottie toca um filme vetorial exportado, em geral, do After Effects.
+- Rive toca uma animação que reage: tem estados e recebe valores do aplicativo.
+- Os dois arquivos são vetoriais e nítidos em qualquer tela.
+- Guarde o arquivo no aplicativo e mostre algo parado se ele falhar.
+- Muitas animações na mesma tela gastam bateria: pause as escondidas.
+
+## resposta-tatil-no-flutter
+- HapticFeedback vem no Flutter e não pede permissão.
+- Escolha pelo significado: seleção, impacto, sucesso ou erro.
+- Cada sistema traduz o pedido à sua maneira.
+- Vibre na mudança, e não a cada quadro do arrasto.
+- O tato reforça a tela: nunca é o único aviso.
+
+## custompainter-no-flutter
+- CustomPaint reserva o espaço; CustomPainter desenha nele.
+- O ponto zero é o canto de cima, à esquerda, e y cresce para baixo.
+- O que se desenha depois fica por cima.
+- shouldRepaint responde se algo que afeta o desenho mudou.
+- Para animar, passe a animação em repaint: nada é remontado.
+
+## graficos-no-flutter
+- Comece pela pergunta que o gráfico responde, e não pelo tipo dele.
+- Barras comparam; linhas mostram o tempo; a pizza quase nunca ajuda.
+- O fl_chart cobre os casos comuns, com toque e animação.
+- Desenhar o seu é questão de uma conta: valor vira posição.
+- Com milhares de pontos, reduza antes de desenhar.
+
+## renderobject-proprio-no-flutter
+- Widgets descrevem; os RenderObject medem, pintam e recebem o toque.
+- Use quando o tamanho depende do conteúdo de um jeito que nenhum widget faz.
+- performLayout recebe limites e define o próprio tamanho.
+- Cada propriedade avisa só o necessário: medir de novo ou só repintar.
+- Quase nunca é preciso: tente a escada de opções antes.
+
+## recortes-filtros-e-desfoque-no-flutter
+- Canto redondo em cor de fundo não precisa de recorte: use a decoração.
+- ImageFiltered desfoca o filho; BackdropFilter, o que está atrás.
+- Sempre ponha um recorte em volta do BackdropFilter.
+- Vários vidros na mesma tela devem dividir um BackdropGroup.
+- Opacity em lista custa caro; prefira cor com transparência.
+
+## shaders-no-flutter
+- O shader responde uma pergunta: que cor tem este ponto?
+- Todos os pontos são calculados ao mesmo tempo, na placa gráfica.
+- Os uniforms são os valores que o Dart entrega: tamanho, tempo, cor.
+- O arquivo é escrito em GLSL e declarado no pubspec.
+- Carregue antes de precisar, e tenha um plano sem shader.

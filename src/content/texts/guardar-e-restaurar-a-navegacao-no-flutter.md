@@ -108,9 +108,9 @@ O pacotinho é pequeno. No Android, passar de 1 MB **derruba** o aplicativo.
 
 | Guarde aqui | Guarde em outro lugar |
 | --- | --- |
-| Tela aberta, aba, rolagem | Livros e reservas: banco local |
-| Texto digitado e não enviado | Preferências: shared_preferences |
-| Passo de um formulário | Sessão: armazenamento seguro |
+| Tela aberta, aba, rolagem | Livros e reservas: [banco local](/conceitos/banco-local-com-drift) |
+| Texto digitado e não enviado | Preferências: [shared_preferences](/conceitos/shared-preferences-no-flutter) |
+| Passo de um formulário | Sessão: [armazenamento seguro](/conceitos/dados-sensiveis-no-flutter) |
 | O **código** do livro aberto | O livro inteiro |
 
 A regra: guarde o suficiente para **remontar**, e não o resultado montado.

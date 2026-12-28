@@ -113,7 +113,7 @@ void main() {
 Iracema: 128
 ```
 
-O **`as`** afirma um tipo: “isto é uma String”. Se não for, falha **ali**, na porta de entrada, com o nome dos dois tipos. Da porta para dentro, todo mundo trabalha com `Livro`, e o `dynamic` ficou do lado de fora. Para muitos campos, há geração de código.
+O **`as`** afirma um tipo: “isto é uma String”. Se não for, falha **ali**, na porta de entrada, com o nome dos dois tipos. Da porta para dentro, todo mundo trabalha com `Livro`, e o `dynamic` ficou do lado de fora. Para muitos campos, há [geração de código](/conceitos/json-e-geracao-de-codigo-no-flutter).
 
 > [!sim] dynamic só na porta
 >

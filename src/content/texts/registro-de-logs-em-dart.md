@@ -137,7 +137,7 @@ void ligarRegistro(void Function(LogRecord) enviar) {
 
 > [!nao] Dado pessoal no log
 >
-> Senha, token, CPF, e-mail, endereço. O registro é copiado, enviado e guardado por meses. Anote o código interno. Mais em dados sensíveis.
+> Senha, token, CPF, e-mail, endereço. O registro é copiado, enviado e guardado por meses. Anote o código interno. Mais em [dados sensíveis](/conceitos/dados-sensiveis-no-flutter).
 
 > [!atencao] Registrar não é tratar
 >

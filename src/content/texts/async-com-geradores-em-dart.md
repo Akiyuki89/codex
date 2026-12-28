@@ -106,7 +106,7 @@ Faltam 1
 É a sua vez!
 ```
 
-Em um aplicativo, o intervalo seria de segundos ou minutos. E, se o servidor puder **avisar**, com um WebSocket, é melhor do que perguntar.
+Em um aplicativo, o intervalo seria de segundos ou minutos. E, se o servidor puder **avisar**, com um [WebSocket](/conceitos/websocket-no-flutter), é melhor do que perguntar.
 
 ## Desligar o microfone
 

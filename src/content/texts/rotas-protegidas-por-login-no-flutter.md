@@ -120,4 +120,4 @@ Dois cuidados:
 
 > [!atencao] Isto não protege os dados
 >
-> Alguém com um aparelho modificado pula o `redirect`. Ele existe para o **conforto** de quem usa. Quem protege as reservas é o servidor, que confere a credencial em cada pedido. Se ele responder 401 (credencial vencida), chame `sessao.sair()`, e a recepção cuida do resto. Veja login e renovação de token.
+> Alguém com um aparelho modificado pula o `redirect`. Ele existe para o **conforto** de quem usa. Quem protege as reservas é o servidor, que confere a credencial em cada pedido. Se ele responder 401 (credencial vencida), chame `sessao.sair()`, e a recepção cuida do resto. Veja [login e renovação de token](/conceitos/login-e-renovacao-de-token-no-flutter).

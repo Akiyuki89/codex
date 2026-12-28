@@ -106,7 +106,7 @@ Na primeira tela, o botão de voltar do Android fecha o aplicativo. O “toque d
 
 > [!nao] Bloquear durante um envio
 >
-> `canPop: false` enquanto o pedido está a caminho prende a pessoa se a rede cair. Deixe sair, e termine o envio em segundo plano.
+> `canPop: false` enquanto o pedido está a caminho prende a pessoa se a rede cair. Deixe sair, e termine o envio [em segundo plano](/conceitos/fila-de-acoes-pendentes-no-flutter).
 
 > [!atencao] Um Navigator dentro do outro
 >

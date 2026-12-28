@@ -96,7 +96,7 @@ Várias telas usam? Suba para um objeto compartilhado
 Tem de existir amanhã? Grave também no aparelho ou no servidor
 ```
 
-A quarta pergunta separa duas coisas que se confundem. Estado do aplicativo vive **na memória**: fechou o aplicativo, sumiu. Para durar, ele precisa ser gravado.
+A quarta pergunta separa duas coisas que se confundem. Estado do aplicativo vive **na memória**: fechou o aplicativo, sumiu. Para durar, ele precisa ser [gravado](/conceitos/shared-preferences-no-flutter).
 
 ## Subir o estado
 

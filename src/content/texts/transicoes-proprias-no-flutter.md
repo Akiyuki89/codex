@@ -63,7 +63,7 @@ Widget subir(
 }
 ```
 
-`Offset(0, 1)` é “uma altura inteira para baixo”. A curva faz a tela chegar freando.
+`Offset(0, 1)` é “uma altura inteira para baixo”. A [curva](/conceitos/curvas-e-tempos-no-flutter) faz a tela chegar freando.
 
 ## No go_router
 
@@ -107,7 +107,7 @@ Um lugar só, e cada sistema com a sua.
 
 | Relação entre as telas | Movimento |
 | --- | --- |
-| Da lista ao detalhe | O padrão, ou o cartão que cresce com Hero |
+| Da lista ao detalhe | O padrão, ou o cartão que cresce com [Hero](/conceitos/hero-no-flutter) |
 | Tarefa à parte: escrever, filtrar | Sobe de baixo |
 | Seções do mesmo nível | Esmaecer, ou nada |
 | Passo 1, 2, 3 | Desliza para o lado, e volta pelo outro |

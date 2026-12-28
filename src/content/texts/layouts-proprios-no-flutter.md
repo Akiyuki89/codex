@@ -124,7 +124,7 @@ As regras: **toda** filha precisa ser medida, com `layoutChild`, **uma** vez só
 Repare no `getSize`: ele recebe só os limites, e devolvemos 48 de altura **fixa**. Os delegates não deixam o tamanho do conjunto depender das filhas. Se a altura precisa abraçar o conteúdo, há dois caminhos:
 
 - voltar um degrau: este exemplo, por sinal, sai pronto com um [`Wrap`](/conceitos/wrap-e-fluxo-no-flutter);
-- subir um: escrever o próprio `RenderObject`, em que você controla tudo.
+- subir um: escrever o próprio [`RenderObject`](/conceitos/renderobject-proprio-no-flutter), em que você controla tudo.
 
 Está aí a utilidade de conhecer a escada: ela mostra quando você está complicando.
 

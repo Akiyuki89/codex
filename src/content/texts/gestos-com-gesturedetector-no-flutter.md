@@ -67,7 +67,7 @@ class _MarcadorState extends State<Marcador> {
 }
 ```
 
-O dedo manda **diferenças** (`delta`), e você soma. A velocidade no fim separa quem pousou a peça de quem a **jogou**, e é ela que alimenta as animações com física.
+O dedo manda **diferenças** (`delta`), e você soma. A velocidade no fim separa quem pousou a peça de quem a **jogou**, e é ela que alimenta as [animações com física](/conceitos/fisica-e-molas-no-flutter).
 
 ## Quem ganha
 
