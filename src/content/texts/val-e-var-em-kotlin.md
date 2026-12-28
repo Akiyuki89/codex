@@ -100,7 +100,7 @@ fun main() {
 [Rex, Bia, Thor]
 ```
 
-É como uma mochila com o seu nome bordado. O nome não sai, e mesmo assim você põe e tira coisas de dentro. Para travar o conteúdo também, use `listOf`, explicado em coleções somente leitura.
+É como uma mochila com o seu nome bordado. O nome não sai, e mesmo assim você põe e tira coisas de dentro. Para travar o conteúdo também, use `listOf`, explicado em [coleções somente leitura](/conceitos/colecoes-mutaveis-e-somente-leitura-em-kotlin).
 
 ## `const val`: sabido de antemão
 
@@ -117,7 +117,7 @@ fun main() {
 Blocos de 15 minutos
 ```
 
-Um `const val` é resolvido **durante a compilação**: o número é copiado para dentro de cada lugar que o usa. Por isso só aceita texto, número, `Char` e `Boolean`, e só pode ficar no topo do arquivo ou dentro de um object.
+Um `const val` é resolvido **durante a compilação**: o número é copiado para dentro de cada lugar que o usa. Por isso só aceita texto, número, `Char` e `Boolean`, e só pode ficar no topo do arquivo ou dentro de um [object](/conceitos/object-e-companion-object-em-kotlin).
 
 > [!atencao] Cuidado com const em biblioteca
 >

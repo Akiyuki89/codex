@@ -218,3 +218,260 @@
 - O Kotlin chama esse caso de tipo de plataforma e mostra String! nas mensagens.
 - Escreva você o tipo ao receber, com ou sem interrogação.
 - Anotações como @Nullable e @NonNull fazem o compilador voltar a proteger.
+
+## classes-e-construtores-em-kotlin
+- Classe é o molde. Objeto é cada peça feita com ele.
+- O construtor primário fica na mesma linha do nome da classe.
+- Com val ou var na frente, o parâmetro vira propriedade do objeto.
+- Valores padrão evitam escrever vários construtores.
+- Em Kotlin não existe a palavra new.
+
+## blocos-init-e-ordem-de-inicializacao-em-kotlin
+- O bloco init roda durante a criação do objeto.
+- Propriedades e blocos init rodam juntos, na ordem em que estão escritos.
+- O construtor secundário roda depois de tudo isso.
+- Na herança, a classe mãe é montada antes da filha.
+- Chamar função aberta no init pode ler uma propriedade ainda vazia.
+
+## propriedades-get-e-set-em-kotlin
+- Toda propriedade tem um get, e as de var têm também um set.
+- Um get próprio calcula o valor a cada leitura.
+- Um set próprio confere ou ajusta o que está sendo gravado.
+- Dentro do set, field é o lugar onde o valor fica guardado.
+- private set deixa ler de fora e gravar só por dentro.
+
+## data-class-em-kotlin
+- data class é para classes cujo papel é guardar dados.
+- O compilador cria equals, hashCode, toString, copy e a desestruturação.
+- copy faz outro objeto igual, mudando só o que você disser.
+- Só contam as propriedades do construtor primário.
+- Prefira val nas propriedades, para ninguém mudar a ficha pelas costas.
+
+## igualdade-hashcode-e-copia-em-kotlin
+- Dois iguais comparam o conteúdo, chamando equals.
+- Três iguais perguntam se é exatamente o mesmo objeto.
+- Quem muda equals precisa mudar hashCode junto.
+- Objeto mutável como chave de mapa pode ficar perdido lá dentro.
+
+## desestruturacao-em-kotlin
+- Desestruturar é abrir um objeto em várias variáveis numa linha só.
+- Com val dentro dos parênteses, a ligação é pelo nome da propriedade.
+- Com val fora dos parênteses, a ligação é pela posição.
+- A forma por nome ficou estável no Kotlin 2.5.0 e evita trocas silenciosas.
+- O sublinhado pula o que você não quer.
+
+## enum-class-em-kotlin
+- enum class lista todas as opções possíveis de um assunto.
+- Um texto digitado errado compila. Uma opção de enum digitada errado, não.
+- Cada opção pode carregar dados e ter funções.
+- entries devolve todas as opções, na ordem em que foram escritas.
+- Nunca guarde a posição no banco: guarde o nome ou um código.
+
+## sealed-class-e-sealed-interface-em-kotlin
+- sealed fecha a lista de quem pode ser filho daquele tipo.
+- Cada filho tem os seus próprios dados.
+- O when conhece todos, e não compila se faltar um.
+- É o jeito mais usado de representar estado de tela e resultado de operação.
+- Prefira sealed interface, e use sealed class quando houver dados em comum.
+
+## object-e-companion-object-em-kotlin
+- object cria uma classe e o único objeto dela, de uma vez.
+- companion object guarda o que pertence à classe, e não a cada objeto.
+- É o lugar das funções de fábrica e das constantes.
+- Kotlin não tem a palavra static.
+- Um object com dados que mudam é uma variável global disfarçada.
+
+## value-class-em-kotlin
+- Uma value class embrulha um valor e lhe dá um nome próprio.
+- O compilador impede trocar um id de cão por um id de tutor.
+- Na maior parte dos usos, o embrulho some na compilação.
+- A conferência no init garante que só existe valor válido.
+- Em listas, em genéricos e como tipo anulável, o embrulho pode voltar.
+
+## classes-aninhadas-e-internas-em-kotlin
+- Uma classe aninhada só mora dentro da outra, e não enxerga os dados dela.
+- Com inner, ela guarda uma ligação com o objeto de fora.
+- Essa ligação impede o objeto de fora de sair da memória.
+- Em Java o padrão é o contrário, e isso confunde na conversão.
+
+## typealias-em-kotlin
+- typealias dá outro nome a um tipo que já existe.
+- Os dois nomes são o mesmo tipo: não há proteção contra troca.
+- Serve bem para tipos de função e genéricos compridos.
+- Quando a troca de valores é um risco, use value class.
+
+## heranca-e-interfaces-em-kotlin
+- Interface é uma lista de promessas sobre o que o tipo sabe fazer.
+- Herança recebe pronto o que a classe mãe tem.
+- Classe e função são fechadas por padrão. open libera, e override troca.
+- Uma classe herda de uma só, e cumpre quantas interfaces quiser.
+- Quem usa o tipo geral não precisa saber qual é o específico.
+
+## classes-abstratas-em-kotlin
+- Uma classe abstrata não pode ser criada, só herdada.
+- Ela mistura partes prontas com partes em aberto.
+- Função abstrata não tem corpo, e a filha é obrigada a escrever.
+- Serve quando há um roteiro fixo com passos que variam.
+
+## composicao-no-lugar-de-heranca-em-kotlin
+- Compor é ter uma peça. Herdar é ser um tipo.
+- Peças combinam entre si, e uma classe só pode ter uma mãe.
+- Cada peça se testa e se troca sozinha.
+- Herança continua boa para famílias pequenas e fechadas.
+
+## delegacao-com-by-em-kotlin
+- by manda o compilador escrever os repasses de uma interface.
+- Você escreve só as funções que quer mudar.
+- Serve para acrescentar algo em volta de um objeto pronto.
+- O objeto de dentro não sabe que está embrulhado, e chama as próprias funções.
+
+## generics-in-e-out-em-kotlin
+- T é um espaço em branco para um tipo, preenchido por quem usa.
+- Um limite, como T : Comparable, diz o mínimo que o tipo precisa saber fazer.
+- out marca quem só entrega valores. in marca quem só recebe.
+- List é out, por isso uma lista de cães serve onde se pede uma lista de animais.
+- MutableList não é nem um nem outro, e a troca é proibida.
+
+## propriedades-delegadas-em-kotlin
+- by depois da propriedade entrega a leitura e a gravação a outro objeto.
+- lazy calcula na primeira leitura e guarda.
+- observable avisa a cada mudança, e vetoable pode recusar.
+- Um mapa também serve de delegado, pelo nome da propriedade.
+- Criar o seu pede só as funções getValue e setValue.
+
+## anotacoes-em-kotlin
+- Anotação é uma etiqueta presa a uma classe, função ou propriedade.
+- Sozinha ela não faz nada: alguém precisa ler.
+- Quem lê pode ser o compilador, uma ferramenta ou o próprio programa.
+- Um alvo, como @field ou @get, diz em que parte a etiqueta gruda.
+- @OptIn é a sua assinatura ao usar algo que ainda pode mudar.
+
+## list-set-e-map-em-kotlin
+- List guarda em ordem e aceita repetidos.
+- Set não aceita repetidos e responde depressa se algo está lá.
+- Map liga uma chave a um valor.
+- A escolha depende da pergunta que você mais faz.
+- Procurar numa lista grande olha item por item. Set e Map vão direto.
+
+## colecoes-mutaveis-e-somente-leitura-em-kotlin
+- List só deixa ler. MutableList também deixa mudar.
+- Somente leitura não é o mesmo que imutável.
+- Quem tem a versão mutável ainda pode mudar o que você está lendo.
+- toList faz uma cópia, e a cópia não muda.
+- Receba List nos parâmetros e devolva List nas funções.
+
+## arraydeque-filas-e-pilhas-em-kotlin
+- Fila atende quem chegou primeiro.
+- Pilha atende quem chegou por último.
+- ArrayDeque faz os dois papéis, sem empurrar os outros itens.
+- removeFirstOrNull e removeLastOrNull evitam a queda com a fila vazia.
+
+## colecoes-persistentes-em-kotlin
+- Uma coleção persistente nunca muda depois de criada.
+- Cada mudança devolve uma versão nova, e a antiga continua valendo.
+- As versões dividem a maior parte da memória.
+- Vem numa biblioteca à parte, a kotlinx.collections.immutable.
+- Desde a versão 0.5, as funções se chamam adding, removing e putting.
+
+## lambdas-e-funcoes-de-ordem-superior-em-kotlin
+- Lambda é uma função sem nome, escrita entre chaves.
+- Ela pode ir para uma variável ou ser entregue a outra função.
+- Função de ordem superior é a que recebe ou devolve outra função.
+- Se o último parâmetro é uma função, a lambda sai dos parênteses.
+- A última linha da lambda é o resultado dela.
+
+## map-filter-e-fold-em-kotlin
+- filter escolhe, map transforma, fold resume.
+- Cada etapa devolve uma lista nova. A original não muda.
+- mapNotNull transforma e joga fora os nulls.
+- sumOf, count, any e maxByOrNull resolvem os resumos mais comuns.
+- fold serve quando nenhuma função pronta serve.
+
+## agrupar-ordenar-e-juntar-em-kotlin
+- groupBy monta um mapa em que cada chave tem uma lista.
+- associateBy monta um mapa em que cada chave tem um item só.
+- sortedBy devolve uma lista nova em ordem.
+- compareBy com thenBy ordena por mais de um critério.
+- groupingBy com eachCount conta sem guardar as listas.
+
+## referencias-de-funcao-em-kotlin
+- Dois-pontos duplos apontam para uma função sem executá-la.
+- Serve para funções, propriedades e construtores.
+- Com um objeto na frente, a referência já vem ligada a ele.
+- Use quando a lambda só repassa o que recebeu.
+
+## sequences-em-kotlin
+- Na lista, cada etapa trata todos os itens antes da próxima.
+- Na sequence, cada item passa por todas as etapas antes do próximo.
+- Nada acontece até alguém pedir o resultado.
+- Ela pode parar no meio, e pode não ter fim.
+- Para listas pequenas, a lista comum costuma ser melhor.
+
+## inline-e-reified-em-kotlin
+- inline copia o corpo da função para o lugar da chamada.
+- Com isso, a lambda não vira um objeto na memória.
+- E o return de dentro da lambda pode sair da função de fora.
+- reified deixa a função saber qual é o tipo T.
+- Use em funções curtas que recebem lambda. Em outras, quase não ajuda.
+
+## lambdas-com-receptor-em-kotlin
+- Numa lambda com receptor, o this é o objeto que recebeu a lambda.
+- O tipo se escreve com um ponto antes dos parênteses.
+- É assim que apply, buildString e buildList funcionam.
+- Com duas lambdas aninhadas, use this com rótulo.
+- Parâmetros de contexto pedem um objeto sem ele virar o this.
+
+## criar-uma-dsl-em-kotlin
+- DSL é uma linguagem pequena, feita para um assunto só.
+- Em Kotlin, ela é feita de lambdas com receptor.
+- Uma classe montadora guarda o que foi descrito, e no fim gera o objeto pronto.
+- DslMarker impede chamar, sem querer, uma função do nível de fora.
+- Só vale quando a descrição aparece muitas vezes.
+
+## excecoes-em-kotlin
+- Uma exceção interrompe a função e sobe até alguém tratar.
+- Se ninguém tratar, o programa cai. No celular, o aplicativo fecha.
+- try devolve valor, como o if.
+- O Kotlin não obriga ninguém a tratar. A documentação precisa avisar.
+- Capture o erro que você sabe resolver, e só ele.
+
+## excecoes-proprias-em-kotlin
+- Crie uma exceção quando quem captura vai agir de modo diferente.
+- Guarde os dados em propriedades, e não só no texto.
+- Ao trocar uma exceção por outra, passe a original como causa.
+- O nome diz o problema, na linguagem do seu negócio.
+- Não ponha senha nem documento na mensagem.
+
+## runcatching-e-result-em-kotlin
+- Result guarda o valor ou a exceção, nunca os dois.
+- runCatching executa um bloco e devolve um Result.
+- getOrElse, getOrDefault e fold abrem o envelope.
+- runCatching captura tudo, até o que não devia.
+- Em função suspend, relance a CancellationException.
+
+## use-e-o-fechamento-de-recursos-em-kotlin
+- Arquivos, conexões e cursores precisam ser fechados.
+- use fecha no fim do bloco, com ou sem erro.
+- Funciona com tudo que é AutoCloseable.
+- Fecha na ordem contrária à da abertura.
+- readText e useLines já fecham sozinhos.
+
+## erros-com-sealed-class-em-kotlin
+- A função devolve sucesso ou uma das falhas listadas.
+- O tipo de retorno conta o que pode dar errado.
+- O when obriga a tratar todas.
+- Exceção fica para defeitos. Falha esperada é um valor.
+- Traduza a exceção técnica na borda do sistema.
+
+## validacao-de-dados-em-kotlin
+- Tudo que vem de fora é texto suspeito até ser conferido.
+- Num formulário, mostre todos os erros de uma vez.
+- Transforme o texto num tipo que só existe se for válido.
+- A tela valida para ajudar. O servidor valida para proteger.
+
+## registro-de-logs-em-kotlin
+- Log é o diário do programa. println é um bilhete solto.
+- O nível diz a gravidade e permite filtrar.
+- Passe a mensagem numa lambda. Ela só é montada se for usada.
+- Ao registrar um erro, entregue a exceção inteira.
+- Nunca registre senha, token, documento nem endereço.

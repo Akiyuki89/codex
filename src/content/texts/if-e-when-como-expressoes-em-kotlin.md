@@ -127,9 +127,9 @@ fun texto(situacao: Situacao): String = when (situacao) {
                                         ^^^^
 ```
 
-Uma enum class é uma lista fechada de opções. O compilador conhece as três, e viu que falta uma. No dia em que alguém criar `CANCELADO`, ele aponta **cada `when`** que precisa ser revisto.
+Uma [enum class](/conceitos/enum-class-em-kotlin) é uma lista fechada de opções. O compilador conhece as três, e viu que falta uma. No dia em que alguém criar `CANCELADO`, ele aponta **cada `when`** que precisa ser revisto.
 
-Por isso, com `enum` e sealed class, **evite o `else`**. Ele cala esse aviso.
+Por isso, com `enum` e [sealed class](/conceitos/sealed-class-e-sealed-interface-em-kotlin), **evite o `else`**. Ele cala esse aviso.
 
 ## Qual usar
 

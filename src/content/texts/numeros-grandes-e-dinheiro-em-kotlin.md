@@ -141,4 +141,4 @@ O `Int` deu a volta, como o hodômetro de um carro velho, e **ninguém avisou**.
 
 > [!atencao] Dê um tipo próprio ao dinheiro
 >
-> `cobrar(30, 2590)` compila, e ninguém sabe se trocou minutos por centavos. Uma value class `Centavos(2590)` impede a troca, e o compilador a apaga na maior parte dos usos, sem custo de memória.
+> `cobrar(30, 2590)` compila, e ninguém sabe se trocou minutos por centavos. Uma [value class](/conceitos/value-class-em-kotlin) `Centavos(2590)` impede a troca, e o compilador a apaga na maior parte dos usos, sem custo de memória.

@@ -103,7 +103,7 @@ O programa caiu do mesmo jeito, e agora **conta a história**: qual passeio, e o
 Procure por `!!` no projeto. Se houver dezenas, o problema está nos tipos. As causas de sempre:
 
 1. Um campo que só é preenchido **depois**. Veja [lateinit e lazy](/conceitos/lateinit-e-lazy-em-kotlin).
-2. Uma classe que representa **duas situações**: “carregando”, com tudo nulo, e “pronto”, com tudo cheio. Separe em dois tipos, com sealed class.
+2. Uma classe que representa **duas situações**: “carregando”, com tudo nulo, e “pronto”, com tudo cheio. Separe em dois tipos, com [sealed class](/conceitos/sealed-class-e-sealed-interface-em-kotlin).
 3. O formato do servidor usado direto na tela. Traduza na entrada.
 
 > [!atencao] Uma linha, um !!

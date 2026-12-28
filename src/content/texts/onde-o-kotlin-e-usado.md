@@ -67,4 +67,4 @@ Também vale olhar o que já existe na equipe. Kotlin no servidor brilha onde j�
 
 > [!atencao] O Gradle já é Kotlin
 >
-> Ao abrir um projeto Android novo, você vai ver arquivos terminados em `.kts`. São **scripts de Kotlin**. Muita gente os trata como configuração misteriosa e copia pedaços da internet. São funções, chaves e valores, com as mesmas regras desta trilha. Quando você chegar em lambdas com receptor, aquelas chaves aninhadas vão fazer sentido.
+> Ao abrir um projeto Android novo, você vai ver arquivos terminados em `.kts`. São **scripts de Kotlin**. Muita gente os trata como configuração misteriosa e copia pedaços da internet. São funções, chaves e valores, com as mesmas regras desta trilha. Quando você chegar em [lambdas com receptor](/conceitos/lambdas-com-receptor-em-kotlin), aquelas chaves aninhadas vão fazer sentido.

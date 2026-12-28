@@ -152,4 +152,4 @@ Rex: 3 blocos
 
 > [!atencao] Não custam nada para rodar
 >
-> As cinco são inline: o compilador copia o bloco no lugar da chamada, sem criar objeto. A escolha entre elas é só de **leitura**. Se a equipe discute qual usar, a resposta é a que o próximo entender sem perguntar.
+> As cinco são [inline](/conceitos/inline-e-reified-em-kotlin): o compilador copia o bloco no lugar da chamada, sem criar objeto. A escolha entre elas é só de **leitura**. Se a equipe discute qual usar, a resposta é a que o próximo entender sem perguntar.

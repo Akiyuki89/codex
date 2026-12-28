@@ -2192,6 +2192,62 @@
        "require-check-e-error-em-kotlin": "require, check e error em Kotlin",
        "tipos-que-vem-do-java-em-kotlin": "Tipos que vêm do Java"
       }
+     },
+     {
+      "label": "Módulo IV",
+      "href": "/modulos/kotlin-4",
+      "articles": {
+       "classes-e-construtores-em-kotlin": "Classes e construtores em Kotlin",
+       "blocos-init-e-ordem-de-inicializacao-em-kotlin": "Blocos init e ordem de inicialização em Kotlin",
+       "propriedades-get-e-set-em-kotlin": "Propriedades, get e set em Kotlin",
+       "data-class-em-kotlin": "Data class em Kotlin",
+       "igualdade-hashcode-e-copia-em-kotlin": "Igualdade, hashCode e cópia em Kotlin",
+       "desestruturacao-em-kotlin": "Desestruturação em Kotlin",
+       "enum-class-em-kotlin": "Enum class em Kotlin",
+       "sealed-class-e-sealed-interface-em-kotlin": "Sealed class e sealed interface em Kotlin",
+       "object-e-companion-object-em-kotlin": "Object e companion object em Kotlin",
+       "value-class-em-kotlin": "Value class em Kotlin",
+       "classes-aninhadas-e-internas-em-kotlin": "Classes aninhadas e internas em Kotlin",
+       "typealias-em-kotlin": "Typealias em Kotlin",
+       "heranca-e-interfaces-em-kotlin": "Herança e interfaces em Kotlin",
+       "classes-abstratas-em-kotlin": "Classes abstratas em Kotlin",
+       "composicao-no-lugar-de-heranca-em-kotlin": "Composição no lugar de herança em Kotlin",
+       "delegacao-com-by-em-kotlin": "Delegação com by em Kotlin",
+       "generics-in-e-out-em-kotlin": "Generics, in e out em Kotlin",
+       "propriedades-delegadas-em-kotlin": "Propriedades delegadas em Kotlin",
+       "anotacoes-em-kotlin": "Anotações em Kotlin"
+      }
+     },
+     {
+      "label": "Módulo V",
+      "href": "/modulos/kotlin-5",
+      "articles": {
+       "list-set-e-map-em-kotlin": "List, Set e Map em Kotlin",
+       "colecoes-mutaveis-e-somente-leitura-em-kotlin": "Coleções mutáveis e somente leitura em Kotlin",
+       "arraydeque-filas-e-pilhas-em-kotlin": "ArrayDeque, filas e pilhas em Kotlin",
+       "colecoes-persistentes-em-kotlin": "Coleções persistentes em Kotlin",
+       "lambdas-e-funcoes-de-ordem-superior-em-kotlin": "Lambdas e funções de ordem superior em Kotlin",
+       "map-filter-e-fold-em-kotlin": "map, filter e fold em Kotlin",
+       "agrupar-ordenar-e-juntar-em-kotlin": "Agrupar, ordenar e juntar em Kotlin",
+       "referencias-de-funcao-em-kotlin": "Referências de função em Kotlin",
+       "sequences-em-kotlin": "Sequences em Kotlin",
+       "inline-e-reified-em-kotlin": "Inline e reified em Kotlin",
+       "lambdas-com-receptor-em-kotlin": "Lambdas com receptor em Kotlin",
+       "criar-uma-dsl-em-kotlin": "Criar uma DSL em Kotlin"
+      }
+     },
+     {
+      "label": "Módulo VI",
+      "href": "/modulos/kotlin-6",
+      "articles": {
+       "excecoes-em-kotlin": "Exceções em Kotlin",
+       "excecoes-proprias-em-kotlin": "Exceções próprias em Kotlin",
+       "runcatching-e-result-em-kotlin": "runCatching e Result em Kotlin",
+       "use-e-o-fechamento-de-recursos-em-kotlin": "O use e o fechamento de recursos em Kotlin",
+       "erros-com-sealed-class-em-kotlin": "Erros com sealed class em Kotlin",
+       "validacao-de-dados-em-kotlin": "Validação de dados em Kotlin",
+       "registro-de-logs-em-kotlin": "Registro de logs em Kotlin"
+      }
      }
     ]
    },

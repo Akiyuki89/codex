@@ -34,7 +34,7 @@ Exception in thread "main" java.lang.IllegalArgumentException: Minutos fora do l
 	at MainKt.main(Main.kt)
 ```
 
-Não existe `Passeio` inválido neste programa. Quem recebe um, em qualquer lugar, **não precisa conferir de novo**. O bloco init roda na criação.
+Não existe `Passeio` inválido neste programa. Quem recebe um, em qualquer lugar, **não precisa conferir de novo**. O bloco [init](/conceitos/blocos-init-e-ordem-de-inicializacao-em-kotlin) roda na criação.
 
 A mensagem fica entre chaves, e por isso só é montada **se falhar**. Ponha nela o valor recebido: “fora do limite: 900” ajuda muito mais que “valor inválido”.
 
@@ -122,7 +122,7 @@ O tipo conta de quem é a culpa. `IllegalArgumentException`: quem **chamou** err
 
 > [!nao] Não use para
 >
-> Erro de quem usa o aplicativo. A pessoa digitou “abc” no campo de minutos? Isso é **normal**. Não derrube nada: mostre um aviso ao lado do campo, como em validação de dados.
+> Erro de quem usa o aplicativo. A pessoa digitou “abc” no campo de minutos? Isso é **normal**. Não derrube nada: mostre um aviso ao lado do campo, como em [validação de dados](/conceitos/validacao-de-dados-em-kotlin).
 
 Os dois convivem. A tela valida com calma e fala com a pessoa. A classe `Passeio` confere com `require`, como última barreira.
 

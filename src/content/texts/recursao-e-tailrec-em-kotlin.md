@@ -116,7 +116,7 @@ Repare que é **aviso**, e não erro. O programa roda sem a melhoria, e ainda po
 | Contar, somar, repetir | `for`, ou `sum()` pronto |
 | Coisas dentro de coisas, com pouca profundidade | Recursão comum |
 | Passos em fila, e a ideia fica mais clara como função | `tailrec` |
-| Coisas dentro de coisas, sem limite de profundidade | Laço com uma pilha sua |
+| Coisas dentro de coisas, sem limite de profundidade | Laço com uma [pilha sua](/conceitos/arraydeque-filas-e-pilhas-em-kotlin) |
 
 O tamanho da pilha muda de aparelho para aparelho, e de uma tarefa para outra dentro do mesmo aplicativo. Uma recursão que passou no seu teste pode cair no celular de alguém. Se quem decide a profundidade é um **dado de fora**, como um JSON recebido, use a última linha da tabela.
 

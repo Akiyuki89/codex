@@ -139,7 +139,7 @@ Todos avisados
 | Pular um item | `continue` | `return@forEach` |
 | Parar tudo | `break` | Não há um jeito direto: use `for`, `firstOrNull` ou `takeWhile` |
 
-Desde o Kotlin 2.2, `break` e `continue` são aceitos dentro da lambda de uma função inline, como o `forEach`, quando ela está **dentro de um `for` ou `while`** seu. Atenção: eles agem sobre esse laço **de fora**, e não sobre o `forEach`.
+Desde o Kotlin 2.2, `break` e `continue` são aceitos dentro da lambda de uma função [inline](/conceitos/inline-e-reified-em-kotlin), como o `forEach`, quando ela está **dentro de um `for` ou `while`** seu. Atenção: eles agem sobre esse laço **de fora**, e não sobre o `forEach`.
 
 > [!atencao] Rótulo não é goto
 >

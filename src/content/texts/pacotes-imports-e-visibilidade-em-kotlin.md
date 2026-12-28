@@ -87,7 +87,7 @@ Carteira.kt:16:14: error: cannot access 'var centavos: Long': it is private in '
 
 Só há **uma porta** para mudar o saldo, e ela confere o valor. Se `centavos` fosse público, qualquer tela poderia deixá-lo negativo, e você teria de procurar qual foi.
 
-Para esse caso há um jeito mais curto: `var centavos: Long = 0` seguido de `private set` deixa **ler** de fora e **mudar** só por dentro. Veja propriedades.
+Para esse caso há um jeito mais curto: `var centavos: Long = 0` seguido de `private set` deixa **ler** de fora e **mudar** só por dentro. Veja [propriedades](/conceitos/propriedades-get-e-set-em-kotlin).
 
 ## Feche por padrão
 

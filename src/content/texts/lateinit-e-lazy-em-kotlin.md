@@ -93,7 +93,7 @@ Total de 95 minutos
 
 Nada foi calculado na criação. A primeira leitura fez a conta. A segunda **reusou** o resultado.
 
-O bloco devolve o valor na última linha. E a propriedade é `val`: depois de pronta, não muda. O `by` quer dizer que outro objeto cuida dela, assunto de propriedades delegadas.
+O bloco devolve o valor na última linha. E a propriedade é `val`: depois de pronta, não muda. O `by` quer dizer que outro objeto cuida dela, assunto de [propriedades delegadas](/conceitos/propriedades-delegadas-em-kotlin).
 
 ## Qual dos dois
 

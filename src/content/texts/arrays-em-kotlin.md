@@ -107,7 +107,7 @@ O primeiro `false` engana muita gente. As duas caixas têm os mesmos ovos, e sã
 
 > [!nao] Não use array para
 >
-> Listas de cães, pedidos ou mensagens. Use List: ela cresce, compara direito e tem versão só de leitura.
+> Listas de cães, pedidos ou mensagens. Use [List](/conceitos/list-set-e-map-em-kotlin): ela cresce, compara direito e tem versão só de leitura.
 
 ## `Array<Int>` não é `IntArray`
 
@@ -115,4 +115,4 @@ Os nomes parecem iguais. `IntArray` guarda os números **colados** um no outro, 
 
 > [!atencao] Array dentro de data class dá trabalho
 >
-> Uma data class compara os campos com `equals`. Como array se compara por “é a mesma caixa”, duas fichas com o mesmo conteúdo saem diferentes. O IntelliJ avisa e oferece gerar `equals` e `hashCode` na mão. Quase sempre é melhor trocar o campo por `List`.
+> Uma [data class](/conceitos/data-class-em-kotlin) compara os campos com `equals`. Como array se compara por “é a mesma caixa”, duas fichas com o mesmo conteúdo saem diferentes. O IntelliJ avisa e oferece gerar `equals` e `hashCode` na mão. Quase sempre é melhor trocar o campo por `List`.

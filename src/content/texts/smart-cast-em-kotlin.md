@@ -87,7 +87,7 @@ latiu 3 vezes
 parou 5 min em Praça
 ```
 
-Cada linha tem o seu carimbo. Essa dupla, `when` com sealed interface, aparece em quase todo aplicativo de Android para representar o estado da tela.
+Cada linha tem o seu carimbo. Essa dupla, `when` com [sealed interface](/conceitos/sealed-class-e-sealed-interface-em-kotlin), aparece em quase todo aplicativo de Android para representar o estado da tela.
 
 ## Quando o carimbo é negado
 

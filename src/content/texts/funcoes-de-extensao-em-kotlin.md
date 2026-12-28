@@ -119,7 +119,7 @@ fun main() {
 ...
 ```
 
-O objeto é um `Cao`, e a variável foi declarada como `Animal`. A escolha foi feita **na compilação**, olhando a declaração. Se cada tipo precisa do seu comportamento, use uma função da classe, com override.
+O objeto é um `Cao`, e a variável foi declarada como `Animal`. A escolha foi feita **na compilação**, olhando a declaração. Se cada tipo precisa do seu comportamento, use uma função da classe, com [override](/conceitos/heranca-e-interfaces-em-kotlin).
 
 > [!sim] Use para
 >

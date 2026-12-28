@@ -130,7 +130,7 @@ Quando só importa a quantidade, `repeat(3) { ... }` dispensa o intervalo.
 
 ## Laço ou função de lista
 
-Boa parte dos laços existe para **transformar**, **filtrar** ou **somar**. Para isso, há funções com nome: `minutos.filter { it > 30 }.sum()`. O nome `filter` já conta o que acontece, e o laço obriga a ler para descobrir. Elas estão em map, filter e fold.
+Boa parte dos laços existe para **transformar**, **filtrar** ou **somar**. Para isso, há funções com nome: `minutos.filter { it > 30 }.sum()`. O nome `filter` já conta o que acontece, e o laço obriga a ler para descobrir. Elas estão em [map, filter e fold](/conceitos/map-filter-e-fold-em-kotlin).
 
 > [!nao] Não mexa na lista enquanto anda por ela
 >
