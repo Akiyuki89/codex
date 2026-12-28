@@ -214,3 +214,51 @@
 - Todo workflow deve ter permissions, timeout-minutes e actions com versão travada.
 - Valor pequeno passa por output, arquivo por artefato, dependência por cache.
 - Texto de estranhos entra por env, nunca direto no run.
+
+## hortas-no-github-actions
+- Seis projetos vivem em um repositório, e cada mudança testa só o que ela atinge.
+- Uma ação própria, sem nenhuma dependência, calcula as partes da matriz.
+- Quem roda código não pode escrever, e quem pode escrever não roda código.
+- Mudar o calendário passou de 12,8 para 4,5 segundos de testes, pagando alguns minutos a mais.
+
+## hortas-no-github-actions-arquitetura
+- O YAML responde quando, em que ordem e com que permissão.
+- As decisões moram em funções puras, que rodam em qualquer computador.
+- O fluxo sempre começa e sempre termina com uma resposta única.
+- Em pull request, um commit novo cancela a volta anterior, e na main nada é cancelado.
+
+## hortas-no-github-actions-matriz
+- A matriz pode vir de um job anterior, em JSON.
+- Dividir por duração funciona melhor que dividir por quantidade de arquivos.
+- Sem saber o que mudou, a resposta segura é testar tudo.
+- A ação não tem dependências, então não precisa de pasta dist.
+
+## hortas-no-github-actions-reutilizavel
+- O fluxo reutilizável recebe uma parte e não sabe quantas existem.
+- Listas viajam como texto JSON, porque as entradas não aceitam lista.
+- O programa que recebe a lista confere cada nome antes de usar.
+- Pulado não é falha, e o ci-ok sabe a diferença.
+
+## hortas-no-github-actions-seguranca
+- O fluxo começa sem permissão, e cada job pede só a sua.
+- Uma etiqueta como v7 pode mudar de lugar, e o SHA do commit não.
+- Prender por SHA exige um robô que proponha as atualizações.
+- Um inspetor automático pega em segundos o que uma revisão cansada deixa passar.
+
+## hortas-no-github-actions-publicacao
+- O job que roda código do repositório só consegue ler.
+- O job que consegue escrever não baixa o repositório.
+- O atestado prova qual fluxo, de qual commit, gerou o arquivo.
+- Cada projeto tem a própria fila de publicação.
+
+## hortas-no-github-actions-desempenho
+- A maior economia é não testar o que não mudou.
+- Uma máquina por projeto quase não ajuda quando um projeto concentra o trabalho.
+- Dividir por duração cortou a espera a um terço e aumentou os minutos pagos.
+- Cada máquina arredonda para cima, então partes pequenas demais custam caro.
+
+## hortas-no-github-actions-testes-e-entrega
+- As decisões da ação são testadas sem GitHub e sem rede.
+- Um teste lê os próprios fluxos e recusa peça solta e permissão a mais.
+- O act executa o ci.yml em cópias descartáveis, inclusive com um defeito de propósito.
+- O que só existe no GitHub é listado, e conferido lá na primeira semana.

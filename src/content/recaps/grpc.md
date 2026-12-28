@@ -218,3 +218,51 @@
 - Chamada: sempre com prazo, e repetição só do que é seguro repetir.
 - Conexão: um cliente reaproveitado, com round_robin entre servidores.
 - Produção: TLS, health check, limites e desligamento com calma.
+
+## frota-de-entregas-com-grpc
+- A central conversa com os entregadores por uma linha aberta nos dois sentidos.
+- Cinco perigos guiam o projeto: contrato que quebra, espera sem fim, pedido repetido, queda e tela lenta.
+- Quando o serviço de rotas falha, o pedido sai com um palpite, e avisa que é palpite.
+- O gRPC não foi o mais rápido em tudo. A comparação com JSON está medida e contada.
+
+## frota-de-entregas-com-grpc-contrato
+- O contrato tem três serviços, e cada um cuida de um assunto.
+- Na rede, viajam os números dos campos, e não os nomes.
+- Uma coordenada é um número inteiro. Não há erro de arredondamento.
+- As regras de repetição ficam num lugar só, junto da ligação.
+
+## frota-de-entregas-com-grpc-evolucao
+- Somar campos, valores e chamadas é seguro. Trocar número ou tipo, não.
+- Campo que sai deixa o número reservado, para ninguém usar de novo.
+- Um programa de 42 linhas compara o contrato de hoje com o primeiro.
+- Um teste liga um cliente com o contrato velho na central nova.
+
+## frota-de-entregas-com-grpc-dominio
+- O domínio fala de pontos, entregadores e entregas. Nada de chamadas ou códigos.
+- O menor caminho é calculado de verdade, numa cidade inventada de um milhão de esquinas.
+- A conta para de tempos em tempos e pergunta se alguém ainda quer a resposta.
+- O serviço gRPC em volta tem 27 linhas, e só traduz.
+
+## frota-de-entregas-com-grpc-posicoes
+- Pela mesma linha sobem posições e descem entregas.
+- Cada posição tem um número. A central confirma de dez em dez.
+- O aviso confiável de que a linha acabou é o evento status.
+- O painel junta o que mudou em 100 milissegundos e manda só o último lugar de cada um.
+
+## frota-de-entregas-com-grpc-prazos
+- O serviço de rotas tem 300 milissegundos. Depois disso, vai um palpite.
+- A desistência de quem pediu chega até a conta lá no fim.
+- Com o aviso, 40 pedidos abandonados custaram 100 ms de processador, e não 3.245.
+- A chave do pedido faz a repetição devolver a mesma entrega.
+
+## frota-de-entregas-com-grpc-desempenho
+- Em perguntas soltas, JSON por HTTP atendeu de 1,4 a 1,9 vez mais pedidos.
+- Nos dados, o gRPC usou 118 bytes por pergunta, contra 398.
+- Uma linha contínua foi duas vezes mais rápida que um pedido por posição.
+- Cem posições num pedido só, em JSON, ganharam de todos. Só que não são ao vivo.
+
+## frota-de-entregas-com-grpc-testes-e-entrega
+- Cada teste abre serviços de verdade, em portas livres, e fecha no fim.
+- Rotas de mentira falham e travam quando o teste manda.
+- Oito defeitos plantados foram acusados, depois que três testes foram melhorados.
+- Desligar com educação leva em conta as linhas que não terminam sozinhas.

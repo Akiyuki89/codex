@@ -309,3 +309,45 @@
 - Portas: 4317 é gRPC, 4318 é HTTP, 8888 são as métricas do Collector e 13133 é a saúde.
 - Variáveis mínimas: OTEL_SERVICE_NAME e OTEL_EXPORTER_OTLP_ENDPOINT.
 - Antes de subir o Collector, valide o arquivo. Se algo sumir, siga: emitiu, recebeu, enviou, guardou.
+
+## floricultura-com-opentelemetry
+- Um pedido passa por quatro serviços por HTTP e por mais dois através de uma fila.
+- Rastros, métricas e logs saem dos seis no mesmo formato e se ligam por um identificador.
+- Um coletor guarda todo pedido com erro ou lento, e só 5% dos normais.
+- O rastro mostrou dois problemas que nenhum log contava.
+
+## floricultura-com-opentelemetry-arquitetura
+- O núcleo decide o que fazer com o pedido e não importa nada do OpenTelemetry.
+- `sinais.ts` conhece só a API, que não faz nada enquanto ninguém liga o SDK.
+- `telemetria.ts` entra pelo `--import`, antes do programa.
+- Tirar uma variável de ambiente desliga tudo, sem mudar o código.
+
+## floricultura-com-opentelemetry-propagacao
+- Por HTTP, a biblioteca escreve e lê o cabeçalho `traceparent` sozinha.
+- Na fila, nós escrevemos o mesmo cabeçalho no envelope, com `inject`, e lemos com `extract`.
+- O tempo de espera na fila vira um dado do trecho.
+- O pedido que esperou vinte segundos na fila continua numa história só.
+
+## floricultura-com-opentelemetry-coletor
+- A decisão de guardar sai dez segundos depois do primeiro trecho.
+- Erro, lentidão e pedido de teste ficam sempre. Do resto, ficam 5%.
+- As métricas são contadas antes do sorteio, e por isso não mentem.
+- Uma lista de decisões antigas acolhe os trechos que chegam atrasados.
+
+## floricultura-com-opentelemetry-investigacao
+- A métrica diz que está lento, o rastro diz onde, e o log diz o que o programa achou.
+- Uma escada de doze perguntas iguais explicava os pedidos lentos.
+- Uma pergunta só no lugar das doze levou o p95 de 300 para 74 ms.
+- Um vazio de 40 ms entre dois trechos revelou um defeito que ninguém procurava.
+
+## floricultura-com-opentelemetry-desempenho
+- Medimos os seis serviços desligados, com tudo, e com um décimo dos rastros.
+- O processador por pedido subiu uns 40%, e o tempo de resposta quase não mudou.
+- Sortear 10% na entrada economizou pouco nos serviços e perdeu nove em cada dez erros.
+- Decidir no fim guardou todos os erros com 8% dos trechos.
+
+## floricultura-com-opentelemetry-testes-e-entrega
+- A regra do pedido é testada sem rede e sem telemetria.
+- A trilha é testada com o conjunto de verdade, porque ela se perde nas trocas.
+- O teste para a montagem por vinte segundos e confere que a história continua inteira.
+- Ele também procura o e-mail do cliente onde ele não deveria estar.

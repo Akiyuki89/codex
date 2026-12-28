@@ -309,3 +309,51 @@
 - Os códigos de erro e o status de cada um.
 - As versões que combinam no Apollo e no NestJS.
 - A lista para conferir antes de ir para produção.
+
+## catalogo-de-filmes-com-graphql
+- O aplicativo pede tudo o que a tela precisa numa pergunta só.
+- Cinco perigos guiam o projeto: idas ao banco, consulta cara, página que pula, dado de outra pessoa e erro que fala demais.
+- Só duas dependências: graphql e dataloader. O banco é o SQLite que já vem no Node.js.
+- O servidor só aceita as consultas publicadas junto com o aplicativo.
+
+## catalogo-de-filmes-com-graphql-schema
+- O schema é uma promessa pública. O banco pode mudar sem que ele mude.
+- Cada nulo tem um motivo, escrito na descrição do campo.
+- Erro de preenchimento é parte da resposta. Falha é outra coisa.
+- Listas que crescem são sempre páginas, com limite.
+
+## catalogo-de-filmes-com-graphql-lotes
+- Um carregador junta os pedidos feitos no mesmo instante.
+- O repositório só tem funções que recebem listas. O jeito errado nem existe.
+- As três primeiras críticas de cinquenta filmes cabem numa consulta, com uma janela.
+- Os carregadores são novos a cada pedido, para não vazar dados entre pessoas.
+
+## catalogo-de-filmes-com-graphql-paginas
+- Pular por número conta tudo de novo e se perde quando chega um item.
+- O cursor guarda dois valores: a ordenação e o id, para desempatar.
+- Uma linha a mais no pedido diz se existe próxima página.
+- No filme 90.000, o cursor foi doze vezes mais rápido.
+
+## catalogo-de-filmes-com-graphql-permissoes
+- Em GraphQL, a mesma pessoa é alcançada por muitos caminhos.
+- Quem pede é identificado na porta. O que pode ver se decide em cada campo.
+- As regras são funções puras, sem GraphQL.
+- A crítica e a média do filme mudam na mesma gravação.
+
+## catalogo-de-filmes-com-graphql-limites
+- Uma consulta de uma linha pode pedir três milhões de campos.
+- O custo multiplica as páginas, uma dentro da outra, sem executar nada.
+- As consultas do aplicativo são registradas na entrega, cada uma com um código.
+- Uma consulta registrada que não combina com o schema impede o servidor de subir.
+
+## catalogo-de-filmes-com-graphql-desempenho
+- O número de consultas é o mesmo em qualquer máquina. O tempo, não.
+- Sem distância até o banco: 2,8 contra 2,2 milissegundos. Quase nada.
+- Com 2 milissegundos de distância: 58,9 contra 8,7.
+- Conhecer a consulta poupa 0,14 ms por pedido e quatro quintos do tamanho.
+
+## catalogo-de-filmes-com-graphql-testes-e-entrega
+- Cada teste tem um catálogo só seu, na memória.
+- A consulta passa pelo caminho inteiro: texto, custo, permissão e banco.
+- Nove defeitos plantados foram acusados. Dois só depois de melhorar os testes.
+- A porta só aceita JSON, tem tamanho máximo e tem prazo.

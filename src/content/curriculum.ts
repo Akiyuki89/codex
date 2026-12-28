@@ -5494,6 +5494,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "frota-de-entregas-com-grpc",
+            "frota-de-entregas-com-grpc-contrato",
+            "frota-de-entregas-com-grpc-evolucao",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "frota-de-entregas-com-grpc-dominio",
+            "frota-de-entregas-com-grpc-posicoes",
+            "frota-de-entregas-com-grpc-prazos",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "frota-de-entregas-com-grpc-desempenho",
+            "frota-de-entregas-com-grpc-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   graphql: [
     {
@@ -5698,6 +5726,34 @@ export const curriculum = {
         {
           topics: [
             "cheat-sheet-de-graphql",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "catalogo-de-filmes-com-graphql",
+            "catalogo-de-filmes-com-graphql-schema",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "catalogo-de-filmes-com-graphql-lotes",
+            "catalogo-de-filmes-com-graphql-paginas",
+            "catalogo-de-filmes-com-graphql-permissoes",
+            "catalogo-de-filmes-com-graphql-limites",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "catalogo-de-filmes-com-graphql-desempenho",
+            "catalogo-de-filmes-com-graphql-testes-e-entrega",
           ],
         },
       ],
@@ -6137,6 +6193,34 @@ export const curriculum = {
         { title: "Conceitos fundamentais", topics: ["integracao-e-entrega-continuas"] },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "mare-em-ci-cd",
+            "mare-em-ci-cd-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "mare-em-ci-cd-cache",
+            "mare-em-ci-cd-ordem",
+            "mare-em-ci-cd-pacote",
+            "mare-em-ci-cd-publicacao",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "mare-em-ci-cd-desempenho",
+            "mare-em-ci-cd-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   "github-actions": [
     {
@@ -6200,6 +6284,34 @@ export const curriculum = {
       title: "Cheat sheet",
       sections: [
         { topics: ["cheat-sheet-de-github-actions"] },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "hortas-no-github-actions",
+            "hortas-no-github-actions-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "hortas-no-github-actions-matriz",
+            "hortas-no-github-actions-reutilizavel",
+            "hortas-no-github-actions-seguranca",
+            "hortas-no-github-actions-publicacao",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "hortas-no-github-actions-desempenho",
+            "hortas-no-github-actions-testes-e-entrega",
+          ],
+        },
       ],
     },
   ],
@@ -9128,6 +9240,33 @@ export const curriculum = {
       title: "Cheat sheet",
       sections: [
         { topics: ["cheat-sheet-de-opentelemetry"] },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "floricultura-com-opentelemetry",
+            "floricultura-com-opentelemetry-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "floricultura-com-opentelemetry-propagacao",
+            "floricultura-com-opentelemetry-coletor",
+            "floricultura-com-opentelemetry-investigacao",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "floricultura-com-opentelemetry-desempenho",
+            "floricultura-com-opentelemetry-testes-e-entrega",
+          ],
+        },
       ],
     },
   ],

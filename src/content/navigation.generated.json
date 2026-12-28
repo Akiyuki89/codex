@@ -3821,6 +3821,20 @@
       "articles": {
        "cheat-sheet-de-grpc": "Cheat sheet de gRPC"
       }
+     },
+     {
+      "label": "Módulo XI",
+      "href": "/modulos/grpc-11",
+      "articles": {
+       "frota-de-entregas-com-grpc": "Frota de entregas: o desafio",
+       "frota-de-entregas-com-grpc-contrato": "Frota de entregas: o contrato",
+       "frota-de-entregas-com-grpc-evolucao": "Frota de entregas: mudar sem quebrar",
+       "frota-de-entregas-com-grpc-dominio": "Frota de entregas: as regras antes da rede",
+       "frota-de-entregas-com-grpc-posicoes": "Frota de entregas: a linha que não desliga",
+       "frota-de-entregas-com-grpc-prazos": "Frota de entregas: prazo, desistência e repetição",
+       "frota-de-entregas-com-grpc-desempenho": "Frota de entregas: gRPC contra JSON, medido",
+       "frota-de-entregas-com-grpc-testes-e-entrega": "Frota de entregas: testes e entrega"
+      }
      }
     ]
    },
@@ -3968,6 +3982,20 @@
       "href": "/modulos/graphql-15",
       "articles": {
        "cheat-sheet-de-graphql": "Cheat sheet de GraphQL"
+      }
+     },
+     {
+      "label": "Módulo XVI",
+      "href": "/modulos/graphql-16",
+      "articles": {
+       "catalogo-de-filmes-com-graphql": "Catálogo de filmes: o desafio",
+       "catalogo-de-filmes-com-graphql-schema": "Catálogo de filmes: o schema",
+       "catalogo-de-filmes-com-graphql-lotes": "Catálogo de filmes: de 251 consultas a 4",
+       "catalogo-de-filmes-com-graphql-paginas": "Catálogo de filmes: páginas que não pulam",
+       "catalogo-de-filmes-com-graphql-permissoes": "Catálogo de filmes: quem vê o quê",
+       "catalogo-de-filmes-com-graphql-limites": "Catálogo de filmes: o preço antes da compra",
+       "catalogo-de-filmes-com-graphql-desempenho": "Catálogo de filmes: medir com o banco longe",
+       "catalogo-de-filmes-com-graphql-testes-e-entrega": "Catálogo de filmes: testes e entrega"
       }
      }
     ]
@@ -4579,6 +4607,20 @@
       "articles": {
        "cheat-sheet-de-github-actions": "Cheat sheet de GitHub Actions"
       }
+     },
+     {
+      "label": "Módulo XI",
+      "href": "/modulos/github-actions-11",
+      "articles": {
+       "hortas-no-github-actions": "Hortas do bairro: o desafio",
+       "hortas-no-github-actions-arquitetura": "Hortas do bairro: o YAML só liga as peças",
+       "hortas-no-github-actions-matriz": "Hortas do bairro: a matriz calculada",
+       "hortas-no-github-actions-reutilizavel": "Hortas do bairro: uma receita para cada parte",
+       "hortas-no-github-actions-seguranca": "Hortas do bairro: poder mínimo",
+       "hortas-no-github-actions-publicacao": "Hortas do bairro: quem faz não assina",
+       "hortas-no-github-actions-desempenho": "Hortas do bairro: tempo e dinheiro",
+       "hortas-no-github-actions-testes-e-entrega": "Hortas do bairro: ensaiar antes de enviar"
+      }
      }
     ]
    },
@@ -4715,6 +4757,20 @@
     "href": "/modulos/ci-cd-1",
     "articles": {
      "integracao-e-entrega-continuas": "Integração e entrega contínuas"
+    }
+   },
+   {
+    "label": "Módulo II",
+    "href": "/modulos/ci-cd-2",
+    "articles": {
+     "mare-em-ci-cd": "Tábua de marés: o desafio",
+     "mare-em-ci-cd-arquitetura": "Tábua de marés: arquitetura limpa da esteira",
+     "mare-em-ci-cd-cache": "Tábua de marés: refazer só o que mudou",
+     "mare-em-ci-cd-ordem": "Tábua de marés: várias tarefas ao mesmo tempo",
+     "mare-em-ci-cd-pacote": "Tábua de marés: um pacote, todos os ambientes",
+     "mare-em-ci-cd-publicacao": "Tábua de marés: publicar aos poucos e voltar sozinho",
+     "mare-em-ci-cd-desempenho": "Tábua de marés: a esteira medida",
+     "mare-em-ci-cd-testes-e-entrega": "Tábua de marés: testes e entrega"
     }
    }
   ]
@@ -6291,6 +6347,19 @@
       "href": "/modulos/opentelemetry-13",
       "articles": {
        "cheat-sheet-de-opentelemetry": "Cheat sheet de OpenTelemetry"
+      }
+     },
+     {
+      "label": "Módulo XIV",
+      "href": "/modulos/opentelemetry-14",
+      "articles": {
+       "floricultura-com-opentelemetry": "Seguir um pedido por seis serviços: o desafio",
+       "floricultura-com-opentelemetry-arquitetura": "Seguir um pedido por seis serviços: arquitetura limpa",
+       "floricultura-com-opentelemetry-propagacao": "Seguir um pedido por seis serviços: a propagação",
+       "floricultura-com-opentelemetry-coletor": "Seguir um pedido por seis serviços: o coletor",
+       "floricultura-com-opentelemetry-investigacao": "Seguir um pedido por seis serviços: a investigação",
+       "floricultura-com-opentelemetry-desempenho": "Seguir um pedido por seis serviços: quanto custa",
+       "floricultura-com-opentelemetry-testes-e-entrega": "Seguir um pedido por seis serviços: testes e entrega"
       }
      }
     ]
