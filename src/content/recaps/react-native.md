@@ -444,3 +444,227 @@
 - Em segundo plano a linha cai; feche ao sair e abra ao voltar.
 - Ao religar, pergunte o que aconteceu enquanto você não ouvia.
 - Com o aplicativo fechado, quem avisa é a notificação push.
+
+## asyncstorage-e-mmkv-no-react-native
+- Cada item é um texto com uma etiqueta; objeto vira JSON.
+- O AsyncStorage responde depois; o MMKV e o kv-store podem responder na hora.
+- Confira o que leu, porque pode ter sido gravado por uma versão antiga.
+- Nada disso é cofre: senha e token vão no SecureStore.
+
+## dados-sensiveis-com-securestore-no-react-native
+- O SecureStore usa o cofre do sistema: Keychain no iPhone e Keystore no Android.
+- Ele é para textos curtos: token, chave, código.
+- No iPhone, o conteúdo pode sobreviver à desinstalação.
+- Um dado grande vai cifrado em arquivo, e só a chave fica no cofre.
+
+## sqlite-no-expo
+- O SQLite é um banco inteiro em um arquivo, dentro do aplicativo.
+- Valores sempre pelo ponto de interrogação, nunca colados no texto do SQL.
+- Muitas gravações juntas pedem uma transação; a diferença é enorme.
+- Um índice na coluna procurada evita ler a tabela inteira.
+
+## drizzle-com-sqlite-no-react-native
+- As tabelas são descritas em TypeScript, e o tipo sai delas.
+- As consultas se parecem com SQL; se você sabe SQL, sabe Drizzle.
+- O useLiveQuery refaz a consulta quando a tabela muda.
+- O drizzle-kit compara o esquema e escreve o SQL da mudança.
+
+## migracoes-do-banco-no-aparelho-no-react-native
+- Cada aparelho tem o seu banco, parado na versão em que a pessoa atualizou.
+- O banco guarda o próprio número; aplique os passos que faltam, em ordem.
+- Um passo publicado nunca muda; o conserto é um passo novo.
+- Teste partindo de cada versão antiga, com dados dentro.
+
+## cache-de-imagens-no-react-native
+- O expo-image guarda cada foto no disco, com o endereço como nome.
+- Mesmo endereço, mesma foto: para trocar a imagem, troque o endereço.
+- Endereço assinado muda sempre; dê a ele um cacheKey fixo.
+- Pré-carregue o que vem a seguir, e não o catálogo inteiro.
+
+## saber-se-ha-conexao-no-react-native
+- Estar no Wi-Fi não garante internet: são duas perguntas diferentes.
+- O valor pode ser nulo no começo; “não sei” não é “não”.
+- Use para avisar e para retomar, e nunca para impedir a tentativa.
+- Quem dá a resposta final é o próprio pedido.
+
+## aplicativo-offline-primeiro-no-react-native
+- A tela lê do banco local, com ou sem internet, pelo mesmo caminho.
+- A rede não fala com a tela: ela atualiza o banco.
+- Há graus: guardar o que já viu, ou poder trabalhar sem rede.
+- Mostre de quando é o dado, para a pessoa decidir se confia.
+
+## fila-de-acoes-pendentes-no-react-native
+- A ação e a mudança local são gravadas juntas, na mesma transação.
+- A fila mora no banco e sobrevive ao aplicativo fechado.
+- Uma falha de rede para a fila; uma recusa do servidor tira o item dela.
+- Cada ação tem uma chave, porque pode ser enviada duas vezes.
+
+## sincronizacao-e-conflitos-no-react-native
+- Conflito é mudar a partir de uma cópia que já não era a atual.
+- Um número de versão no servidor é o que permite perceber.
+- Guarde a cópia original: com ela, dá para juntar campo a campo.
+- Quando não há resposta certa, pergunte a quem escreveu.
+
+## watermelondb-no-react-native
+- Ele é uma camada sobre o SQLite, com modelos e observação.
+- Cada linha é um objeto que a tela pode observar.
+- Ele rastreia o que mudou e traz um protocolo de sincronização.
+- A última versão é de abril de 2025: confira se ela monta no seu projeto.
+
+## permissoes-no-react-native
+- O sistema mostra a janela poucas vezes; depois, só pelas configurações.
+- Peça no momento do uso, com uma frase sua explicando antes.
+- No iPhone, um texto em falta no app.json fecha o aplicativo.
+- Muita coisa funciona sem permissão, pelo seletor do sistema.
+
+## camera-e-galeria-no-react-native
+- Para escolher uma foto, o seletor do sistema basta e não pede permissão.
+- O CameraView é para quando a câmera faz parte da sua tela.
+- A foto vem em um lugar temporário: copie se for guardar.
+- Diminua antes de enviar, e o GPS da foto vai embora junto.
+
+## localizacao-e-mapas-no-react-native
+- A posição vem com uma margem de erro, em metros; leia os dois.
+- A última posição conhecida é instantânea; a nova pode levar segundos.
+- Peça só a precisão de que precisa: quanto mais fina, mais bateria.
+- No Android, o mapa do Google pede uma chave de acesso.
+
+## biometria-no-react-native
+- O aplicativo nunca vê o rosto nem a digital; recebe só sim ou não.
+- Ela prova que o dono do celular está ali, e não quem é o cliente.
+- Para proteger de verdade, prenda o segredo ao cofre com requireAuthentication.
+- Tenha sempre outro caminho: senha do aparelho ou login.
+
+## arquivos-e-compartilhamento-no-react-native
+- O aplicativo tem uma pasta só dele, e não vê a dos outros.
+- document é para guardar; cache o sistema apaga quando precisa de espaço.
+- Compartilhar abre a folha do sistema, e a pessoa escolhe o destino.
+- O caminho muda entre atualizações: guarde o nome, e não o endereço inteiro.
+
+## audio-e-video-no-react-native
+- O tocador guarda o som e a posição; a tela é só o painel dele.
+- No fim, ele para onde está: volte ao início antes de tocar de novo.
+- O modo de áudio decide se a música de fora para, abaixa ou continua.
+- Gravar pede permissão; tocar com o aplicativo fechado pede configuração nativa.
+
+## sensores-de-movimento-no-react-native
+- O acelerômetro sente até a gravidade: parado, ele não marca zero.
+- Os números tremem; filtre antes de usar.
+- Cada leitura custa: escolha o menor ritmo que serve e desligue ao sair.
+- Para mover algo na tela a cada quadro, use o Reanimated.
+
+## bluetooth-no-react-native
+- BLE é o Bluetooth de poucos dados e pouca bateria; som usa outro.
+- A ordem é fixa: ligar, procurar, conectar, descobrir, ler ou ouvir.
+- Pare a busca ao achar o aparelho: ela é o que mais gasta.
+- Os valores vêm em Base64, e os bytes têm uma ordem combinada.
+
+## qr-code-e-codigo-de-barras-no-react-native
+- A câmera avisa várias vezes por segundo: trave depois da primeira.
+- Diga quais tipos procurar; menos tipos, leitura mais rápida.
+- O que vem dentro é texto de um desconhecido: confira antes de agir.
+- Dê sempre a opção de digitar.
+
+## contatos-e-calendario-no-react-native
+- O seletor do sistema entrega um contato sem abrir a lista inteira.
+- No calendário, dá para pedir só para escrever, sem ler nada.
+- Os contatos são de terceiros, que não aceitaram nada: não envie ao servidor.
+- As bibliotecas mudaram: as funções soltas de antes agora dão erro.
+
+## notificacoes-locais-e-push-no-react-native
+- A local é um despertador do aparelho; a push vem do servidor.
+- O push passa pela Apple ou pelo Google, e a entrega não é garantida.
+- No Android, crie o canal antes de pedir a permissão e o endereço.
+- O toque abre um link: trate-o com o aplicativo aberto e fechado.
+- Avise pouco; quem desliga os avisos quase nunca liga de novo.
+
+## tarefas-em-segundo-plano-no-react-native
+- Fora da tela, o aplicativo é congelado em segundos, e pode ser encerrado.
+- Você pede um intervalo; quem escolhe a hora é o sistema.
+- A tarefa é definida fora de componente, porque não há tela.
+- Trabalhe em passos curtos, que possam parar no meio.
+
+## localizacao-em-segundo-plano-no-react-native
+- A cerca avisa ao entrar e sair, e gasta muito menos que a rota.
+- São duas permissões, em dois momentos: durante o uso e sempre.
+- No Android, a rota exige um aviso fixo na tela enquanto dura.
+- As lojas pedem justificativa, e recusam quem pede sem precisar.
+
+## widgets-e-live-activities-no-react-native
+- O widget é um cartão que o sistema desenha; o seu aplicativo nem está aberto.
+- Você manda os dados prontos; dentro dele não há hooks nem busca.
+- Live Activity é para algo que começa e termina, como uma entrega.
+- No Android há widgets, mas não Live Activities nem linha do tempo.
+
+## compras-no-aplicativo-no-react-native
+- Conteúdo digital usa a loja; produto de verdade usa Pix ou cartão.
+- O preço vem da loja, já na moeda da pessoa; não escreva no código.
+- Quem libera o acesso é o seu servidor, depois de conferir o recibo.
+- Finalize só depois de liberar, e recupere as que ficaram pelo meio.
+- O botão de restaurar compras é obrigatório no iPhone.
+
+## layoutanimation-no-react-native
+- Chame configureNext logo antes do set; vale só para o próximo layout.
+- Ela anima tudo o que mudar de lugar naquela hora, na tela inteira.
+- Quem anima é o lado nativo, sem gastar o JavaScript.
+- Não dá para parar no meio, voltar nem ligar ao dedo.
+
+## animated-no-react-native
+- O valor animado muda sem renderizar o componente de novo.
+- Com useNativeDriver, a animação segue mesmo com o JavaScript ocupado.
+- Com ele, só valem transform, opacidade e cores; nada de largura ou margem.
+- Guarde o valor com useAnimatedValue e pare o que se repete ao sair.
+
+## reanimated-e-worklets-no-react-native
+- Um worklet é uma função sua que roda na thread da interface.
+- O shared value é visto pelos dois lados e não renderiza o componente.
+- Para mudanças de estado, a transição de CSS resolve sem worklet.
+- Para voltar ao React de dentro de um worklet, use scheduleOnRN.
+
+## animacoes-de-entrada-e-saida-no-react-native
+- entering toca ao montar; exiting segura a view até a animação acabar.
+- layout faz os que ficaram deslizarem para o novo lugar.
+- O exiting só funciona se for o componente animado que sai, com chave estável.
+- Em lista, evite que os primeiros itens animem todos na abertura.
+
+## animacao-ligada-a-rolagem-no-react-native
+- A rolagem vira um número, e cada efeito é uma conta sobre ele.
+- interpolate converte faixas; o clamp segura nas pontas.
+- Mude transform e opacidade, e não a altura.
+- Para reagir a um ponto, avise o React só na virada.
+
+## transicoes-entre-telas-no-react-native
+- A transição da pilha é nativa e roda mesmo com o JavaScript ocupado.
+- De lado é avançar; de baixo é uma tarefa à parte; esmaecer é trocar.
+- Mudar a animação muda também o gesto de voltar; teste os dois.
+- A tela nova deve desenhar algo já no primeiro quadro.
+
+## gesture-handler-no-react-native
+- Quem reconhece o gesto é o sistema; você recebe o significado pronto.
+- O GestureDetector liga um gesto a uma Animated.View.
+- No fim, decida pela posição e pela velocidade, e não só pela distância.
+- Todo gesto precisa de um botão que faça o mesmo.
+
+## gestos-combinados-no-react-native
+- Simultâneos: beliscar e arrastar valem juntos.
+- Exclusivos: o toque simples espera saber se vem o segundo.
+- Concorrentes: o primeiro que se confirma cancela os outros.
+- Contra a rolagem, diga em que direção o seu gesto começa e em qual desiste.
+
+## resposta-tatil-no-react-native
+- São três famílias: seleção, impacto e notificação; cada uma tem um sentido.
+- Vibre no mesmo instante da mudança na tela.
+- No Android, o performAndroidHaptics usa os toques do próprio sistema.
+- Quem desligou a vibração não sente nada: ela nunca é o único aviso.
+
+## lottie-e-rive-no-react-native
+- A Lottie toca uma animação pronta, do começo ao fim.
+- O Rive tem estados: a animação reage ao que acontece.
+- Os dois são vetores: ficam nítidos em qualquer tamanho e pesam pouco.
+- Respeite reduzir movimento mostrando o quadro final parado.
+
+## skia-no-react-native
+- O Canvas é uma view só; dentro dele há formas, e não componentes nativos.
+- Um shared value vai direto na propriedade da forma, sem estilo animado.
+- O leitor de tela não vê nada ali dentro: descreva por fora.
+- Ele aumenta o aplicativo; para uma linha ou um ícone, não compensa.

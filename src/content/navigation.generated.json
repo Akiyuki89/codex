@@ -2183,6 +2183,61 @@
        "graphql-no-celular-no-react-native": "GraphQL no celular",
        "websocket-e-tempo-real-no-celular-no-react-native": "WebSocket e tempo real no celular"
       }
+     },
+     {
+      "label": "Módulo VII",
+      "href": "/modulos/react-native-7",
+      "articles": {
+       "asyncstorage-e-mmkv-no-react-native": "AsyncStorage e MMKV",
+       "dados-sensiveis-com-securestore-no-react-native": "Dados sensíveis com SecureStore",
+       "sqlite-no-expo": "SQLite no Expo",
+       "drizzle-com-sqlite-no-react-native": "Drizzle com SQLite",
+       "migracoes-do-banco-no-aparelho-no-react-native": "Migrações do banco no aparelho",
+       "cache-de-imagens-no-react-native": "Cache de imagens",
+       "saber-se-ha-conexao-no-react-native": "Saber se há conexão",
+       "aplicativo-offline-primeiro-no-react-native": "Aplicativo offline primeiro",
+       "fila-de-acoes-pendentes-no-react-native": "Fila de ações pendentes",
+       "sincronizacao-e-conflitos-no-react-native": "Sincronização e conflitos",
+       "watermelondb-no-react-native": "WatermelonDB"
+      }
+     },
+     {
+      "label": "Módulo VIII",
+      "href": "/modulos/react-native-8",
+      "articles": {
+       "permissoes-no-react-native": "Permissões",
+       "camera-e-galeria-no-react-native": "Câmera e galeria",
+       "localizacao-e-mapas-no-react-native": "Localização e mapas",
+       "biometria-no-react-native": "Biometria",
+       "arquivos-e-compartilhamento-no-react-native": "Arquivos e compartilhamento",
+       "audio-e-video-no-react-native": "Áudio e vídeo",
+       "sensores-de-movimento-no-react-native": "Sensores de movimento",
+       "bluetooth-no-react-native": "Bluetooth",
+       "qr-code-e-codigo-de-barras-no-react-native": "QR code e código de barras",
+       "contatos-e-calendario-no-react-native": "Contatos e calendário",
+       "notificacoes-locais-e-push-no-react-native": "Notificações locais e push",
+       "tarefas-em-segundo-plano-no-react-native": "Tarefas em segundo plano",
+       "localizacao-em-segundo-plano-no-react-native": "Localização em segundo plano",
+       "widgets-e-live-activities-no-react-native": "Widgets e Live Activities",
+       "compras-no-aplicativo-no-react-native": "Compras no aplicativo"
+      }
+     },
+     {
+      "label": "Módulo IX",
+      "href": "/modulos/react-native-9",
+      "articles": {
+       "layoutanimation-no-react-native": "LayoutAnimation",
+       "animated-no-react-native": "Animated",
+       "reanimated-e-worklets-no-react-native": "Reanimated e worklets",
+       "animacoes-de-entrada-e-saida-no-react-native": "Animações de entrada e saída",
+       "animacao-ligada-a-rolagem-no-react-native": "Animação ligada à rolagem",
+       "transicoes-entre-telas-no-react-native": "Transições entre telas",
+       "gesture-handler-no-react-native": "Gesture Handler",
+       "gestos-combinados-no-react-native": "Gestos combinados",
+       "resposta-tatil-no-react-native": "Resposta tátil",
+       "lottie-e-rive-no-react-native": "Lottie e Rive",
+       "skia-no-react-native": "Skia"
+      }
      }
     ]
    },

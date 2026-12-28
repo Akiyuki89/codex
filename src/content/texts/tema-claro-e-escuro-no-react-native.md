@@ -101,7 +101,7 @@ export function EscolhaDeTema({ inicial, aoEscolher }: Props) {
 
 O **`Appearance.setColorScheme`** muda o tema **só do seu aplicativo**. Todo `useColorScheme` percebe na hora, e também o que é do sistema: teclado, caixa de alerta, seletor de data. Com `'auto'`, ele volta a seguir o celular. Nenhum contexto foi necessário.
 
-O `aoEscolher` serve para **guardar** a decisão no aparelho. Na abertura seguinte, leia e aplique antes de soltar a splash. Se não, a pessoa vê um clarão branco às onze da noite.
+O `aoEscolher` serve para **guardar** a decisão [no aparelho](/conceitos/asyncstorage-e-mmkv-no-react-native). Na abertura seguinte, leia e aplique antes de soltar a splash. Se não, a pessoa vê um clarão branco às onze da noite.
 
 ## Os cantos esquecidos
 

@@ -20,7 +20,7 @@ Em um site, trocar de página costuma desmontar a anterior. No aplicativo, a tel
 | --- | --- |
 | A tela de baixo continua viva | O `useState` dela não se perde ao empilhar outra |
 | Cinco telas podem estar montadas | Mudou o contexto, **as cinco** podem renderizar |
-| O sistema pode encerrar tudo | Nada disso sobrevive: o que importa precisa ir para o aparelho |
+| O sistema pode encerrar tudo | Nada disso sobrevive: o que importa precisa ir para o [aparelho](/conceitos/asyncstorage-e-mmkv-no-react-native) |
 
 ## Um mural bem dividido
 

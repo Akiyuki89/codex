@@ -29,7 +29,7 @@ A primeira pergunta vem antes da tecnologia. Instalar custa: a pessoa vai à loj
 | Só para iPhone, com o visual mais novo da Apple | Você paga o preço da segunda plataforma sem usá-la | SwiftUI |
 | Um kit que outros aplicativos vão instalar | Ele levaria um motor inteiro de carona | Nativo |
 
-Jogos simples de carta ou palavras cabem bem: são telas ligadas a dados. Para desenho livre em 2D, há o Skia.
+Jogos simples de carta ou palavras cabem bem: são telas ligadas a dados. Para desenho livre em 2D, há o [Skia](/conceitos/skia-no-react-native).
 
 ## O preço que ele sempre cobra
 

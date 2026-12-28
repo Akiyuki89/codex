@@ -19,7 +19,7 @@ O protocolo é o mesmo da web, e a trilha de [WebSocket](/conceitos/conexao-webs
 | O pedido mudar de “separando” para “pronto”, com a tela aberta | Perguntar a cada 15 segundos resolve |
 | Conversa, mapa andando, leilão | WebSocket |
 | O servidor fala, e o aplicativo só ouve | [SSE](/conceitos/sse-no-express), com o `fetch` do Expo, que lê a resposta aos poucos |
-| Avisar com o aplicativo **fechado** | Notificação push. Só ela |
+| Avisar com o aplicativo **fechado** | [Notificação push](/conceitos/notificacoes-locais-e-push-no-react-native). Só ela |
 
 Perguntar de tempos em tempos é menos bonito e quebra muito menos. No [TanStack Query](/conceitos/tanstack-query-no-react-native), é uma linha: `refetchInterval: 15_000`.
 

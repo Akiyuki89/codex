@@ -141,7 +141,7 @@ O desenho tem 24 pontos, e o **toque**, 48. E o `accessibilityLabel` diz a açã
 | --- | --- |
 | Ícones comuns, com a cara do sistema | `expo-symbols` |
 | Um desenho igual nos dois sistemas | Uma coleção, como `@react-native-vector-icons/ionicons` |
-| O logotipo e os ícones da marca | SVG |
+| O logotipo e os ícones da marca | [SVG](/conceitos/skia-no-react-native) |
 
 Muitos tutoriais usam `@expo/vector-icons`. Ele ainda funciona, mas a documentação do Expo avisa que será aposentado e indica os pacotes `@react-native-vector-icons`.
 

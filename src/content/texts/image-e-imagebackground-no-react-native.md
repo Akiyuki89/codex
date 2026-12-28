@@ -88,7 +88,7 @@ export function FotoDoProduto({ url, borrao, nome }: Props) {
 
 | | `react-native` | `expo-image` |
 | --- | --- | --- |
-| Guardar no disco | Depende do sistema | Sim, e você controla |
+| Guardar no disco | Depende do sistema | Sim, e [você controla](/conceitos/cache-de-imagens-no-react-native) |
 | Borrão de espera | Não | BlurHash e ThumbHash |
 | Formatos | Os do sistema | Também SVG, AVIF e WebP animado |
 | Reaproveitar em lista | — | `recyclingKey` |

@@ -141,7 +141,7 @@ Este jeito nem mexe na cópia: a própria mutação lembra o que foi enviado, em
 >
 > O último pote de mel, disputado por vinte pessoas.
 
-E sem rede? O TanStack Query deixa a mutação **em pausa**, com o coração aceso, e a envia quando a conexão volta. Se o aplicativo fechar antes, ela se perde. Para isso existe a fila de ações pendentes.
+E sem rede? O TanStack Query deixa a mutação **em pausa**, com o coração aceso, e a envia quando a conexão volta. Se o aplicativo fechar antes, ela se perde. Para isso existe a [fila de ações pendentes](/conceitos/fila-de-acoes-pendentes-no-react-native).
 
 > [!atencao] Voltar em silêncio
 >

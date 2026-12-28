@@ -66,7 +66,7 @@ As props, a condição com `&&` e a função que sobe para o pai são idênticas
 | `16px`, `1rem`, `50vw` | `16`, sem unidade, ou `'50%'` | [Outra medida](/conceitos/unidades-e-densidade-de-pixels-no-react-native) |
 | A página rola sozinha | [`ScrollView`](/conceitos/scrollview-no-react-native) ou [`FlatList`](/conceitos/flatlist-no-react-native) | A tela tem tamanho fixo |
 | Endereço na barra | [Pilha de telas](/conceitos/pilha-abas-e-gaveta-no-react-native) | O botão voltar desempilha |
-| `localStorage` | AsyncStorage, SQLite… | Não há navegador |
+| `localStorage` | [AsyncStorage, SQLite…](/conceitos/asyncstorage-e-mmkv-no-react-native) | Não há navegador |
 | `:hover` | Estado de pressionado | O dedo não paira |
 
 > [!nao] Usar uma biblioteca que mexe no DOM
@@ -79,7 +79,7 @@ Na web, você quase nunca pensa nisto. No celular, toda semana:
 
 - **O aplicativo dorme.** A pessoa atende uma ligação, e ele vai para o segundo plano. Pode ser encerrado sem aviso.
 - **A internet some.** No elevador, no ônibus, na feira cheia.
-- **É preciso pedir.** Câmera e localização têm permissão, e a resposta pode ser não.
+- **É preciso pedir.** Câmera e localização têm [permissão](/conceitos/permissoes-no-react-native), e a resposta pode ser não.
 - **Publicar leva dias.** A loja revisa, e cada pessoa atualiza quando quer. Versões antigas suas vão conviver.
 - **O teclado cobre metade da tela**, e há [recortes nas bordas](/conceitos/area-segura-e-as-bordas-da-tela-no-react-native).
 

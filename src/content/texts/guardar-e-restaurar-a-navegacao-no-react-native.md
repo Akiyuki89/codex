@@ -19,7 +19,7 @@ Isso acontece todo dia em Androids com pouca memória. Em um celular bom, na mã
 | Onde o dado mora | Trocou de aplicativo | O sistema encerrou |
 | --- | --- | --- |
 | `useState`, contexto, store | Fica | **Some** |
-| AsyncStorage, SQLite | Fica | Fica |
+| [AsyncStorage, SQLite](/conceitos/asyncstorage-e-mmkv-no-react-native) | Fica | Fica |
 | Servidor | Fica | Fica |
 
 ## Guardar o endereço

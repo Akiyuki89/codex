@@ -151,7 +151,7 @@ Com o aviso de rede ligado, o pedido nem sai: fica **em pausa**. `isPending` con
 | Tem guardado, conferindo | não | `fetching` |
 | Tem guardado, tudo certo | não | `idle` |
 
-O que foi guardado mora na **memória**. Fechou o aplicativo, perdeu. Para gravar no aparelho, veja aplicativo offline primeiro.
+O que foi guardado mora na **memória**. Fechou o aplicativo, perdeu. Para gravar no aparelho, veja [aplicativo offline primeiro](/conceitos/aplicativo-offline-primeiro-no-react-native).
 
 ## Os padrões que valem conferir
 

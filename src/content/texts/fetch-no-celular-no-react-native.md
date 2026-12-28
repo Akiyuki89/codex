@@ -120,7 +120,7 @@ export async function enviarFoto(endereco: string, uri: string) {
 
 Tutoriais antigos passam um objeto `{ uri, name, type }`. O `fetch` do Expo **não aceita** esse formato e responde `Unsupported FormDataPart implementation`. Use o `File`. E não escreva o cabeçalho `Content-Type` à mão: ele leva um separador que só o `fetch` conhece.
 
-Para um vídeo grande, com barra de progresso, veja arquivos e compartilhamento.
+Para um vídeo grande, com barra de progresso, veja [arquivos e compartilhamento](/conceitos/arquivos-e-compartilhamento-no-react-native).
 
 > [!atencao] A rede do celular não é a sua
 >

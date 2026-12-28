@@ -22,7 +22,7 @@ Juntar: escrever tudo em ordem, em um arquivo
 
 **Resolver.** Para `import { Cartao } from '@/components/cartao'`, ele procura `cartao.tsx`, `cartao.ts`, e assim por diante. Para um pacote, procura em `node_modules`.
 
-**Transformar.** Os tipos somem, o JSX vira chamada de função, e plugins fazem trocas especiais, como os worklets das animações.
+**Transformar.** Os tipos somem, o JSX vira chamada de função, e plugins fazem trocas especiais, como os [worklets](/conceitos/reanimated-e-worklets-no-react-native) das animações.
 
 **Juntar.** Cada arquivo ganha um número, e o pacote termina com “comece pelo número tal”.
 

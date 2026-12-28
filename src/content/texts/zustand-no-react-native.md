@@ -123,7 +123,7 @@ export function TelaDaSacola() {
 }
 ```
 
-Com o MMKV, a leitura é imediata, e esse instante não existe.
+Com o [MMKV](/conceitos/asyncstorage-e-mmkv-no-react-native), a leitura é imediata, e esse instante não existe.
 
 ## Quando o formato muda
 
@@ -147,7 +147,7 @@ Ela entra nas opções do `persist`: `version: 2, migrate: converter`. Sem `migr
 
 ## Fora das telas
 
-`useSacola.getState().esvaziar()` funciona em qualquer arquivo: no cliente de API, em uma notificação, ao sair da conta. Dentro de um componente, use sempre o hook, ou a tela não fica sabendo da mudança.
+`useSacola.getState().esvaziar()` funciona em qualquer arquivo: no cliente de API, em uma [notificação](/conceitos/notificacoes-locais-e-push-no-react-native), ao sair da conta. Dentro de um componente, use sempre o hook, ou a tela não fica sabendo da mudança.
 
 > [!sim] Bom para o que é deste celular
 >
@@ -159,7 +159,7 @@ Ela entra nas opções do `persist`: `version: 2, migrate: converter`. Sem `migr
 
 > [!nao] Guardar o token no `persist`
 >
-> O `AsyncStorage` é um arquivo sem cifra. Segredo vai no SecureStore.
+> O `AsyncStorage` é um arquivo sem cifra. Segredo vai no [SecureStore](/conceitos/dados-sensiveis-com-securestore-no-react-native).
 
 > [!atencao] Saiu da conta, limpe a caixa
 >

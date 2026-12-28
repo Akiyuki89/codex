@@ -124,7 +124,7 @@ Você vai encontrá-lo em muito código. Ele ainda funciona, e faz uma coisa só
 
 > [!sim] Responda em até um décimo de segundo
 >
-> Mesmo que o servidor demore, algo precisa mudar na hora: a cor, o texto, uma vibração curta.
+> Mesmo que o servidor demore, algo precisa mudar na hora: a cor, o texto, uma [vibração curta](/conceitos/resposta-tatil-no-react-native).
 
 > [!nao] Um Pressable dentro de outro
 >
