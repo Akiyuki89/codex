@@ -72,7 +72,7 @@ export function BotaoQueAfunda({ aoTocar, children }: Props) {
 - **`useAnimatedStyle`** recebe um **worklet**. Ele roda de novo, na thread da interface, toda vez que um valor lido ali dentro muda.
 - **`withSpring(1)`** não é o número 1. É “vá até 1, como uma mola”. Há também `withTiming`, com duração, e `withDelay`, `withSequence` e `withRepeat`, que se encaixam uns nos outros.
 
-Em muito código você verá `apertado.value`. É o mesmo. O `.get()` e o `.set()` existem por causa do React Compiler, que não aceita mudar propriedade de um valor de hook.
+Em muito código você verá `apertado.value`. É o mesmo. O `.get()` e o `.set()` existem por causa do [React Compiler](/conceitos/react-compiler-no-react-native), que não aceita mudar propriedade de um valor de hook.
 
 > [!nao] Ler o valor durante o render
 >

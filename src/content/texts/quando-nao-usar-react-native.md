@@ -44,7 +44,7 @@ Mesmo no caso certo, existe uma conta:
 
 > [!nao] “Não dá para usar recurso nativo”
 >
-> Dá. Há bibliotecas para quase tudo, e o que faltar vira um módulo seu, escrito em Kotlin e Swift, dentro do mesmo projeto.
+> Dá. Há bibliotecas para quase tudo, e o que faltar vira um [módulo seu](/conceitos/modulos-nativos-com-expo-modules), escrito em Kotlin e Swift, dentro do mesmo projeto.
 
 > [!nao] “É lento”
 >

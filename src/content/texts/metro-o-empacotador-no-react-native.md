@@ -39,7 +39,7 @@ src/components/
 └── seletor-de-data.android.tsx  # vence no Android
 ```
 
-Quem usa escreve só `'./seletor-de-data'`. O código do iPhone nem entra no pacote do Android. Há mais em código por plataforma.
+Quem usa escreve só `'./seletor-de-data'`. O código do iPhone nem entra no pacote do Android. Há mais em [código por plataforma](/conceitos/codigo-por-plataforma-no-react-native).
 
 ## Imagens e outros arquivos
 

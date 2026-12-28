@@ -163,7 +163,7 @@ Dentro de `src/ui`, a regra não vale: alguém precisa usar a peça crua.
 
 > [!nao] Separar em um pacote no primeiro mês
 >
-> Publicar, dar número de versão e atualizar custa caro com um aplicativo só. A pasta basta. O pacote faz sentido quando houver dois, em um monorepo.
+> Publicar, dar número de versão e atualizar custa caro com um aplicativo só. A pasta basta. O pacote faz sentido quando houver dois, em um [monorepo](/conceitos/monorepo-com-expo).
 
 > [!atencao] Pegar uma pronta?
 >

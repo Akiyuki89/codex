@@ -49,7 +49,7 @@ O Expo propõe outra coisa. Você descreve o que quer em **um arquivo**, o `app.
 npx expo prebuild
 ```
 
-As pastas viram **resultado**, como o bolo que sai da receita. Estragou? Apague e gere de novo. O nome disso é *Continuous Native Generation*, geração contínua do nativo. Quando uma biblioteca precisa mexer nessas pastas, ela traz um config plugin, que faz a mudança toda vez que elas nascem.
+As pastas viram **resultado**, como o bolo que sai da receita. Estragou? Apague e gere de novo. O nome disso é *Continuous Native Generation*, geração contínua do nativo. Quando uma biblioteca precisa mexer nessas pastas, ela traz um [config plugin](/conceitos/config-plugins-e-prebuild-no-react-native), que faz a mudança toda vez que elas nascem.
 
 ## O que era verdade e deixou de ser
 
@@ -67,7 +67,7 @@ As pastas viram **resultado**, como o bolo que sai da receita. Estragou? Apague 
 
 ## Quando o puro faz sentido
 
-- Você vai pôr telas de React Native dentro de um aplicativo que já existe.
+- Você vai pôr telas de React Native [dentro de um aplicativo que já existe](/conceitos/colocar-react-native-em-um-aplicativo-que-ja-existe).
 - A empresa tem gente dedicada ao Android e ao iPhone, que prefere cuidar das pastas nativas.
 - O alvo é uma plataforma que o Expo ainda não cobre.
 

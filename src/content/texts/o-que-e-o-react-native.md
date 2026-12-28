@@ -66,7 +66,7 @@ Por isso a rolagem tem o balanço do iPhone no iPhone e o do Android no Android.
 | [React](/tecnologias/react) | A biblioteca que transforma dados em tela: componentes, props e estado |
 | React Native | Leva o React para o celular e traz as peças básicas |
 | [Expo](/conceitos/expo-ou-react-native-puro) | Um framework (conjunto de ferramentas) sobre o React Native: cria o projeto, dá acesso à câmera e afins, monta e publica |
-| Hermes | O motor que executa o seu JavaScript dentro do celular |
+| [Hermes](/conceitos/hermes-no-react-native) | O motor que executa o seu JavaScript dentro do celular |
 
 O React Native nasceu no Facebook e foi aberto em 2015. Em 2026, passou, junto com o React, para a **React Foundation**, uma fundação independente.
 

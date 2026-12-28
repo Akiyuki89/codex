@@ -68,7 +68,7 @@ Errou uma vírgula? Aparece o erro na tela. Corrija, salve, e o aplicativo segue
 O que há nele:
 
 - **Reload**: recomeça o JavaScript do zero. É o primeiro remédio quando algo parece assombrado. No terminal, é a tecla `r`.
-- **Toggle performance monitor**: um quadrinho com a memória e os quadros por segundo das duas threads.
+- **Toggle performance monitor**: um quadrinho com a memória e os quadros por segundo das duas [threads](/conceitos/as-threads-do-aplicativo-no-react-native).
 - **Toggle element inspector**: toque em uma peça da tela e veja o tamanho, a margem e o estilo dela.
 - **Open DevTools**: a ferramenta grande. No terminal, é a tecla `j`.
 

@@ -120,7 +120,7 @@ Um link antigo no grupo da família cai aqui, em vez de derrubar o aplicativo.
 
 > [!sim] A tela fina
 >
-> O arquivo em `src/app` lê o endereço, chama um componente e pronto. O resto mora em outra pasta, e você consegue testar sem navegação.
+> O arquivo em `src/app` lê o endereço, chama um componente e pronto. O resto mora em outra pasta, e você consegue [testar sem navegação](/conceitos/telas-sem-regra-de-negocio-no-react-native).
 
 > [!nao] Guardar outras coisas em src/app
 >

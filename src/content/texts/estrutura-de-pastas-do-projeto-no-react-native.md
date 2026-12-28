@@ -94,7 +94,7 @@ Assim, `import { Cartao } from '@/components/cartao'` funciona de qualquer pasta
 
 > [!nao] Editar a pasta `android` à mão
 >
-> Na próxima geração, a mudança some. Peça a mudança pelo `app.json` ou por um config plugin.
+> Na próxima geração, a mudança some. Peça a mudança pelo `app.json` ou por um [config plugin](/conceitos/config-plugins-e-prebuild-no-react-native).
 
 ## Quando o projeto cresce
 
@@ -110,7 +110,7 @@ src/
 └── compartilhado/  # botões, cores, datas
 ```
 
-O artigo sobre pastas por funcionalidade mostra como chegar lá sem parar o time.
+O artigo sobre [pastas por funcionalidade](/conceitos/pastas-por-funcionalidade-no-react-native) mostra como chegar lá sem parar o time.
 
 > [!atencao] Nome de arquivo em minúsculas
 >

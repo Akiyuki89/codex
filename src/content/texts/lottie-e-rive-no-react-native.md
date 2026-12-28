@@ -84,7 +84,7 @@ A Lottie não entende **tudo** o que o After Effects faz. Efeitos, sombras e alg
 
 ## O Rive, com seus fios
 
-O pacote atual é o **`@rive-app/react-native`**, feito sobre os Nitro Modules. Ele ainda está em versão `0.x`, tem código nativo e não roda no Expo Go. Este trecho segue a documentação deles:
+O pacote atual é o **`@rive-app/react-native`**, feito sobre os [Nitro Modules](/conceitos/nitro-modules-no-react-native). Ele ainda está em versão `0.x`, tem código nativo e não roda no Expo Go. Este trecho segue a documentação deles:
 
 ```tsx mascote.tsx
 import { Fit, RiveView, useRiveFile } from '@rive-app/react-native';

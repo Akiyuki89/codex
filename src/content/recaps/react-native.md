@@ -668,3 +668,216 @@
 - Um shared value vai direto na propriedade da forma, sem estilo animado.
 - O leitor de tela não vê nada ali dentro: descreva por fora.
 - Ele aumenta o aplicativo; para uma linha ou um ícone, não compensa.
+
+## da-ponte-antiga-a-nova-arquitetura-no-react-native
+- Na arquitetura antiga, JavaScript e celular trocavam textos por uma ponte.
+- A ponte era assíncrona: ninguém podia perguntar e receber na mesma hora.
+- Hoje o JavaScript segura objetos nativos e os chama direto, pelo JSI.
+- Desde o React Native 0.82, só existe a arquitetura nova.
+- Quem usa bibliotecas atuais não precisa ligar nem configurar nada.
+
+## as-threads-do-aplicativo-no-react-native
+- A thread do JavaScript roda o seu código, uma coisa de cada vez.
+- A thread principal desenha e percebe o dedo, e só ela mexe na tela.
+- Se a do JavaScript trava, a tela rola mas os botões não respondem.
+- Se a principal trava, nada se mexe.
+
+## hermes-no-react-native
+- O Hermes é o motor de JavaScript do React Native, feito para celular.
+- Ele recebe o código já compilado em bytecode, e não em texto.
+- Compilar antes poupa tempo na abertura, que é quando a pessoa espera.
+- Desde o React Native 0.84, a versão usada é o Hermes V1.
+
+## jsi-no-react-native
+- O JSI deixa o JavaScript guardar em uma variável um objeto que mora no C++.
+- Chamar um método dele é uma chamada direta, sem texto e sem fila.
+- A chamada pode responder na hora, e por isso pode travar a tela.
+- Você usa o JSI o tempo todo, por bibliotecas, e quase nunca o escreve.
+
+## fabric-no-react-native
+- O Fabric guarda uma árvore de sombra: a tela descrita em dados.
+- São três passos: calcular, medir e montar.
+- A árvore nunca é alterada; cada mudança cria uma cópia do que mudou.
+- Só a diferença entre a árvore velha e a nova chega às peças nativas.
+- Views que só arrumam espaço somem antes de virar peça.
+
+## turbomodules-e-codegen-no-react-native
+- Um TurboModule é um recurso nativo que o JavaScript importa como módulo.
+- O contrato é um arquivo TypeScript que começa com Native.
+- O Codegen lê o contrato e escreve a cola em C++, Java e Objective-C.
+- Se o lado nativo não cumprir o contrato, o aplicativo não compila.
+- O módulo só é criado na primeira vez em que alguém o usa.
+
+## o-caminho-de-um-toque-no-react-native
+- O toque nasce na thread principal e viaja até a do JavaScript.
+- O sistema descobre a peça tocada; o React descobre quem quer saber.
+- A resposta volta pelo caminho contrário e aparece no próximo quadro.
+- O maior atraso quase sempre é a espera na fila do JavaScript.
+
+## react-compiler-no-react-native
+- O projeto novo do Expo já vem com o React Compiler ligado.
+- Ele guarda contas e pedaços de tela, e refaz só o que mudou.
+- O lugar onde você escreve a conta muda o que ele consegue poupar.
+- Componente que quebra as regras do React é pulado, sem erro.
+- Alterar uma lista no lugar faz a tela parar de atualizar.
+
+## codigo-por-plataforma-no-react-native
+- `Platform.OS` responde em que sistema o código está rodando.
+- `Platform.select` escolhe um valor entre vários.
+- Arquivos `.ios`, `.android` e `.native` trocam a peça inteira.
+- Quem importa não sabe qual versão recebeu.
+- O código do outro sistema nem entra no pacote.
+
+## usar-uma-biblioteca-nativa-pronta-no-react-native
+- Biblioteca nativa traz Kotlin e Swift, e não só JavaScript.
+- Antes de instalar, veja se ela serve à sua versão e se tem dono.
+- `npx expo install` escolhe a versão que combina com o seu SDK.
+- Depois de instalar, é preciso montar o aplicativo de novo.
+- Importe a biblioteca em um arquivo só do seu projeto.
+
+## config-plugins-e-prebuild-no-react-native
+- O `prebuild` cria as pastas `android` e `ios` a partir do `app.json`.
+- Elas são descartáveis: podem ser apagadas e refeitas.
+- O que você muda à mão nelas some na próxima geração.
+- Config plugin é uma função que escreve a mudança por você.
+- Rodar duas vezes tem de dar o mesmo resultado que rodar uma.
+
+## modulos-nativos-com-expo-modules
+- Um módulo nativo é uma classe em Kotlin e outra em Swift, com o mesmo nome.
+- Uma lista descreve o que o JavaScript enxerga: funções e eventos.
+- `Function` responde na hora; `AsyncFunction` devolve uma promessa.
+- `Events` avisa o JavaScript quando algo muda no aparelho.
+- O módulo local mora na pasta `modules` do próprio aplicativo.
+
+## nitro-modules-no-react-native
+- No Nitro, você escreve o contrato em TypeScript e um gerador cria o resto.
+- O módulo é um objeto com propriedades e métodos, e você pode ter vários.
+- Ele pula etapas de conversão, e cada chamada custa pouco.
+- O ganho só aparece com milhares de chamadas.
+- Bibliotecas como o MMKV já usam: você ganha sem escrever nada.
+
+## componentes-nativos-proprios-no-react-native
+- Uma view nativa é uma peça de tela escrita em Kotlin e em Swift.
+- No React, ela vira uma tag como as outras.
+- O que entra são propriedades; o que sai são eventos.
+- Comandos, como limpar, chegam pelo `ref`.
+- Quem decide o tamanho é o React; quem pinta por dentro é o nativo.
+
+## colocar-react-native-em-um-aplicativo-que-ja-existe
+- Brownfield é um aplicativo nativo que ganha telas em React Native.
+- No modo integrado, os dois códigos moram e são montados juntos.
+- No modo isolado, a parte em React Native vira uma biblioteca pronta.
+- Os dois lados conversam por mensagens e por um estado comum.
+- O aplicativo carrega o motor de JavaScript mesmo que só uma tela o use.
+
+## por-que-separar-em-camadas-no-react-native
+- Uma tela que faz tudo é rápida de escrever e lenta de mudar.
+- Se a regra mora na tela, só dá para testá-la montando a tela.
+- A mesma regra acaba copiada em outras telas, com diferenças.
+- Separar é pôr cada decisão em um lugar que dá para achar.
+- Aplicativo de três telas pode viver sem isso.
+
+## dominio-aplicacao-dados-e-tela-no-react-native
+- Domínio: as regras, sem React, sem rede e sem banco.
+- Aplicação: os passos de uma tarefa da pessoa, em ordem.
+- Dados: onde se lê e se grava, de fato.
+- Tela: o que aparece e o que acontece ao tocar.
+- Cada camada responde a uma pergunta diferente.
+
+## a-regra-da-dependencia-no-react-native
+- A regra é uma só: o que é detalhe conhece a regra, e nunca o contrário.
+- Na prática, olhe a direção dos `import`.
+- O domínio não importa nada das outras camadas.
+- Quando a aplicação precisa de um dado, ela define o contrato.
+- O formato do servidor para na camada de dados e é traduzido ali.
+
+## entidades-e-casos-de-uso-no-react-native
+- Entidade é uma coisa do negócio com as suas regras: a encomenda.
+- Ela só nasce válida; não existe encomenda pela metade.
+- Caso de uso é uma tarefa da pessoa: fechar a encomenda.
+- Ele não decide a regra; chama a entidade e cuida da ordem.
+- Os dois são funções comuns, testadas sem celular.
+
+## pastas-por-funcionalidade-no-react-native
+- Por tipo: todos os componentes juntos, todos os hooks juntos.
+- Por funcionalidade: tudo o que é da encomenda, junto.
+- Cada funcionalidade tem uma porta de entrada, o `index.ts`.
+- As outras partes só usam o que passa por essa porta.
+- Os arquivos em `src/app` ficam finos: só ligam a rota à tela.
+
+## portas-e-adaptadores-no-celular-no-react-native
+- Porta é um contrato escrito com as palavras do seu aplicativo.
+- Adaptador é o código que cumpre o contrato com uma peça de verdade.
+- O mesmo contrato pode ter vários: GPS, web e teste.
+- Os erros do sistema viram respostas que o aplicativo entende.
+- Um teste só confere todos os adaptadores.
+
+## repositorios-rede-banco-e-cache-no-react-native
+- O repositório responde a perguntas do aplicativo sobre os dados.
+- Quem pede não sabe se veio da rede ou do aparelho.
+- A regra de validade mora ali: até quando a cópia serve?
+- Sem internet, uma cópia velha com aviso vale mais que um erro.
+- Não guarde a mesma lista em dois caches de memória.
+
+## injecao-de-dependencia-sem-biblioteca-no-react-native
+- Injetar é receber pronto, em vez de buscar por conta própria.
+- Em TypeScript, passar um argumento já é injeção de dependência.
+- Um arquivo só, a montagem, escolhe as peças de verdade.
+- O Context leva os serviços até as telas.
+- No teste, a tela recebe serviços de mentira pela mesma porta.
+
+## telas-sem-regra-de-negocio-no-react-native
+- A tela desenha o que recebe e avisa quando alguém toca.
+- Um hook traduz o que o caso de uso respondeu em estado de tela.
+- O estado é um só valor: arrumando, enviando, feita ou recusada.
+- Textos e formatos são da tela; contas e limites, não.
+- Cada situação pode ser vista e testada sem servidor.
+
+## erros-como-valores-no-react-native
+- Um erro esperado é uma resposta, e não uma surpresa.
+- O tipo `Resultado` traz o valor ou o erro, nunca os dois.
+- O TypeScript não deixa usar o valor sem conferir.
+- `throw` fica para o que não devia acontecer.
+- Um erro novo sem mensagem para de compilar.
+
+## regras-de-importacao-com-eslint-no-react-native
+- Regra que depende de memória dura até a primeira semana corrida.
+- O ESLint lê cada `import` e compara com uma lista de proibições.
+- O plugin necessário já vem com a configuração do Expo.
+- A mensagem deve dizer o que fazer, e não só o que é proibido.
+- Vale no editor, antes do commit e na integração contínua.
+
+## monorepo-com-expo
+- Monorepo é um repositório com vários projetos dentro.
+- Os workspaces do npm ligam um projeto ao outro por atalhos.
+- O Expo percebe o monorepo sozinho; não precisa configurar o Metro.
+- Todos os projetos devem usar a mesma versão de React.
+- Só compensa quando há código de verdade para dividir.
+
+## compartilhar-codigo-com-a-web-no-react-native
+- Regras, tipos e chamadas ao servidor servem aos dois.
+- O Expo também gera um site a partir das mesmas telas.
+- O arquivo `.web.tsx` troca só a peça que muda.
+- Com os papéis certos, o texto vira título e lista de verdade no HTML.
+- Dividir a tela inteira nem sempre compensa.
+
+## feature-flags-no-react-native
+- Uma chave decide, com o aplicativo já instalado, se algo aparece.
+- No celular isso pesa mais: não dá para desfazer uma versão publicada.
+- Sem resposta do servidor, vale o último valor guardado, e depois o padrão.
+- A pessoa sorteada hoje precisa ser a mesma amanhã.
+- Toda chave tem data para sair do código.
+
+## registro-de-decisoes-no-react-native
+- O código mostra o que foi feito; o registro conta por quê.
+- Uma decisão por arquivo, em uma página.
+- Escreva o que foi descartado e o motivo.
+- Diga o que faria vocês mudarem de ideia.
+- Decisão nova não apaga a antiga: aponta para ela.
+
+## migrar-um-projeto-baguncado-aos-poucos-no-react-native
+- Reescrever do zero para as entregas e repete defeitos já resolvidos.
+- Primeiro, impeça a bagunça de crescer.
+- Depois, escreva um teste que fotografa o que a tela faz hoje.
+- Tire uma peça por vez, com o aplicativo sempre funcionando.
+- Comece pela tela em que vocês já iam mexer.

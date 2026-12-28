@@ -30,7 +30,7 @@ O celular não entende TypeScript nem JSX, e um projeto pequeno já tem mais de 
 
 ## 2. Compilar
 
-Ler texto e entender o que ele manda fazer custa tempo, e esse tempo sairia da abertura do aplicativo. Então o compilador do Hermes faz isso **antes**, no seu computador. O resultado é o **bytecode**: instruções curtas, já digeridas, que o motor executa direto.
+Ler texto e entender o que ele manda fazer custa tempo, e esse tempo sairia da abertura do aplicativo. Então o compilador do [Hermes](/conceitos/hermes-no-react-native) faz isso **antes**, no seu computador. O resultado é o **bytecode**: instruções curtas, já digeridas, que o motor executa direto.
 
 Dá para ver os dois passos sem celular nenhum. Este comando gera a parte de JavaScript de um aplicativo Android:
 
@@ -63,14 +63,14 @@ Lá dentro vão o bytecode, as imagens, o motor Hermes e o código nativo das bi
 
 ## 4. Abrir
 
-A pessoa toca no ícone. O sistema liga a parte nativa, que mostra a **splash** (a tela com o logotipo). Ela acorda o Hermes, que executa o seu código. O React monta a **árvore**: uma caixa, dentro dela um texto, dentro dela um botão. O Fabric, a parte do React Native que cuida do desenho, calcula onde cada coisa fica e pede ao sistema as peças.
+A pessoa toca no ícone. O sistema liga a parte nativa, que mostra a **splash** (a tela com o logotipo). Ela acorda o Hermes, que executa o seu código. O React monta a **árvore**: uma caixa, dentro dela um texto, dentro dela um botão. O [Fabric](/conceitos/fabric-no-react-native), a parte do React Native que cuida do desenho, calcula onde cada coisa fica e pede ao sistema as peças.
 
 Dali em diante há pelo menos duas filas de trabalho, as **threads**:
 
 - A **do JavaScript** decide: soma a sacola, filtra a lista, responde ao toque.
 - A **principal**, do sistema, desenha e percebe o dedo.
 
-Quando a primeira fica ocupada demais, a tela continua lá, mas para de responder. Guarde isso: metade dos problemas de performance nasce aí.
+Quando a primeira fica ocupada demais, a tela continua lá, mas para de responder. Guarde isso: metade dos problemas de [performance](/conceitos/as-threads-do-aplicativo-no-react-native) nasce aí.
 
 ## Enquanto você desenvolve
 

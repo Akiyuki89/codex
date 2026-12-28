@@ -71,7 +71,7 @@ Há três prontas em `LayoutAnimation.Presets`: `easeInEaseOut`, `linear` e `spr
 
 > [!nao] O trecho do Android em tutoriais antigos
 >
-> `UIManager.setLayoutAnimationEnabledExperimental(true)` era obrigatório. Na arquitetura nova, a única que existe hoje, não faz mais nada. Pode apagar.
+> `UIManager.setLayoutAnimationEnabledExperimental(true)` era obrigatório. Na [arquitetura nova](/conceitos/da-ponte-antiga-a-nova-arquitetura-no-react-native), a única que existe hoje, não faz mais nada. Pode apagar.
 
 ## Quando escolher
 

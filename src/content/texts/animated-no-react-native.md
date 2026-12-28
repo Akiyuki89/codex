@@ -46,7 +46,7 @@ export function Aparecer({ children }: { children: ReactNode }) {
 
 O **`useNativeDriver: true`** é o caderno entregue ao amigo. A animação inteira é descrita e mandada de uma vez para o lado nativo, que a executa sozinho.
 
-Com `false`, é o JavaScript que calcula **cada folha**, 60 vezes por segundo. Se ele estiver ocupado montando uma lista, a animação engasga. Quem são essas partes está em as threads do aplicativo.
+Com `false`, é o JavaScript que calcula **cada folha**, 60 vezes por segundo. Se ele estiver ocupado montando uma lista, a animação engasga. Quem são essas partes está em [as threads do aplicativo](/conceitos/as-threads-do-aplicativo-no-react-native).
 
 | Com o driver nativo | |
 | --- | --- |

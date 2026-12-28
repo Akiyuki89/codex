@@ -27,7 +27,7 @@ Há ainda o site dentro de um aplicativo (Capacitor e parecidos). Serve quando o
 
 **Atualização.** O JavaScript pode ser trocado pelo ar, dentro das regras das lojas. O nativo passa pela loja a cada correção. O Flutter também, a menos que você contrate um serviço de fora, como o Shorebird.
 
-**Novidades do sistema.** O nativo as recebe no dia do lançamento. Os outros esperam alguém escrever a ligação, ou você mesmo escreve um módulo nativo.
+**Novidades do sistema.** O nativo as recebe no dia do lançamento. Os outros esperam alguém escrever a ligação, ou você mesmo escreve um [módulo nativo](/conceitos/modulos-nativos-com-expo-modules).
 
 **Gente.** Quem sabe React para web começa no React Native em dias. Dart quase todo mundo aprende do zero, e é uma linguagem pequena. O nativo pede dois conhecimentos, ou duas pessoas.
 
@@ -61,8 +61,8 @@ Quem vai manter isso daqui a três anos?
 
 ## Dá para misturar
 
-A escolha não é um casamento. Um aplicativo nativo pode ter algumas telas em React Native, e um aplicativo React Native pode ter uma tela escrita em SwiftUI ou Jetpack Compose. A Feirinha é React Native: telas, listas, câmera para o QR Code da retirada, e um time que veio da web.
+A escolha não é um casamento. Um aplicativo nativo pode ter [algumas telas em React Native](/conceitos/colocar-react-native-em-um-aplicativo-que-ja-existe), e um aplicativo React Native pode ter uma tela escrita em SwiftUI ou Jetpack Compose. A Feirinha é React Native: telas, listas, câmera para o QR Code da retirada, e um time que veio da web.
 
 > [!atencao] Cuidado com comparação velha
 >
-> Até 2024, o React Native mandava mensagens entre o JavaScript e o sistema por uma **ponte** lenta. A nova arquitetura acabou com ela, e desde a versão 0.82 é a única que existe. Texto que fala da “ponte” como defeito atual descreve outro React Native.
+> Até 2024, o React Native mandava mensagens entre o JavaScript e o sistema por uma **ponte** lenta. A [nova arquitetura](/conceitos/da-ponte-antiga-a-nova-arquitetura-no-react-native) acabou com ela, e desde a versão 0.82 é a única que existe. Texto que fala da “ponte” como defeito atual descreve outro React Native.

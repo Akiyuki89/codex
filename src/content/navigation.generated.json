@@ -2238,6 +2238,49 @@
        "lottie-e-rive-no-react-native": "Lottie e Rive",
        "skia-no-react-native": "Skia"
       }
+     },
+     {
+      "label": "Módulo X",
+      "href": "/modulos/react-native-10",
+      "articles": {
+       "da-ponte-antiga-a-nova-arquitetura-no-react-native": "Da ponte antiga à nova arquitetura",
+       "as-threads-do-aplicativo-no-react-native": "As threads do aplicativo",
+       "hermes-no-react-native": "Hermes",
+       "jsi-no-react-native": "JSI",
+       "fabric-no-react-native": "Fabric",
+       "turbomodules-e-codegen-no-react-native": "TurboModules e Codegen",
+       "o-caminho-de-um-toque-no-react-native": "O caminho de um toque",
+       "react-compiler-no-react-native": "React Compiler no React Native",
+       "codigo-por-plataforma-no-react-native": "Código por plataforma no React Native",
+       "usar-uma-biblioteca-nativa-pronta-no-react-native": "Usar uma biblioteca nativa pronta no React Native",
+       "config-plugins-e-prebuild-no-react-native": "Config plugins e prebuild",
+       "modulos-nativos-com-expo-modules": "Módulos nativos com Expo Modules",
+       "nitro-modules-no-react-native": "Nitro Modules",
+       "componentes-nativos-proprios-no-react-native": "Componentes nativos próprios no React Native",
+       "colocar-react-native-em-um-aplicativo-que-ja-existe": "Colocar React Native em um aplicativo que já existe"
+      }
+     },
+     {
+      "label": "Módulo XI",
+      "href": "/modulos/react-native-11",
+      "articles": {
+       "por-que-separar-em-camadas-no-react-native": "Por que separar em camadas no React Native",
+       "dominio-aplicacao-dados-e-tela-no-react-native": "Domínio, aplicação, dados e tela no React Native",
+       "a-regra-da-dependencia-no-react-native": "A regra da dependência no React Native",
+       "entidades-e-casos-de-uso-no-react-native": "Entidades e casos de uso no React Native",
+       "pastas-por-funcionalidade-no-react-native": "Pastas por funcionalidade no React Native",
+       "portas-e-adaptadores-no-celular-no-react-native": "Portas e adaptadores no celular",
+       "repositorios-rede-banco-e-cache-no-react-native": "Repositórios: rede, banco e cache",
+       "injecao-de-dependencia-sem-biblioteca-no-react-native": "Injeção de dependência sem biblioteca no React Native",
+       "telas-sem-regra-de-negocio-no-react-native": "Telas sem regra de negócio no React Native",
+       "erros-como-valores-no-react-native": "Erros como valores no React Native",
+       "regras-de-importacao-com-eslint-no-react-native": "Regras de importação com ESLint no React Native",
+       "monorepo-com-expo": "Monorepo com Expo",
+       "compartilhar-codigo-com-a-web-no-react-native": "Compartilhar código com a web no React Native",
+       "feature-flags-no-react-native": "Feature flags no React Native",
+       "registro-de-decisoes-no-react-native": "Registro de decisões no React Native",
+       "migrar-um-projeto-baguncado-aos-poucos-no-react-native": "Migrar um projeto bagunçado aos poucos no React Native"
+      }
      }
     ]
    },

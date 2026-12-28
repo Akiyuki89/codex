@@ -90,7 +90,7 @@ Este é o jeito **estático**, um objeto. Em projetos mais velhos, você verá o
 >
 > Fique. Ele é mantido, e trocar de navegação mexe em todas as telas.
 
-> [!sim] Telas de React Native dentro de um aplicativo nativo
+> [!sim] Telas de React Native [dentro de um aplicativo nativo](/conceitos/colocar-react-native-em-um-aplicativo-que-ja-existe)
 >
 > Um mapa em código, que você monta de vários jeitos, encaixa melhor.
 
