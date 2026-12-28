@@ -131,4 +131,4 @@ Sai um **APK**, o pacote que se instala, ou um **AAB**, o pacote que se manda pa
 
 > [!nao] Guardar tudo na MainActivity
 >
-> O projeto começa com um arquivo só, e é tentador continuar nele. Crie pastas por assunto cedo: `agenda/`, `cao/`, `mapa/`. Mais tarde, elas viram módulos quase sem dor.
+> O projeto começa com um arquivo só, e é tentador continuar nele. Crie pastas por assunto cedo: `agenda/`, `cao/`, `mapa/`. Mais tarde, elas viram [módulos](/conceitos/modulos-por-funcionalidade-em-kotlin) quase sem dor.

@@ -2475,6 +2475,56 @@
        "compose-e-telas-antigas-juntos": "Compose e telas antigas juntos",
        "glance-e-widgets-em-kotlin": "Glance e widgets"
       }
+     },
+     {
+      "label": "Módulo X",
+      "href": "/modulos/kotlin-10",
+      "articles": {
+       "por-que-separar-em-camadas-em-kotlin": "Por que separar em camadas",
+       "a-regra-da-dependencia-em-kotlin": "A regra da dependência",
+       "entidades-e-casos-de-uso-em-kotlin": "Entidades e casos de uso",
+       "solid-em-kotlin": "SOLID em Kotlin",
+       "camadas-de-dados-dominio-e-tela-em-kotlin": "Camadas de dados, domínio e tela",
+       "viewmodel-em-kotlin": "ViewModel",
+       "mvvm-e-fluxo-de-dados-em-um-sentido-em-kotlin": "MVVM e fluxo de dados em um sentido",
+       "estado-e-eventos-da-tela-em-kotlin": "Estado e eventos da tela",
+       "mvi-em-kotlin": "MVI",
+       "injecao-de-dependencia-com-hilt": "Injeção de dependência com Hilt",
+       "koin-em-kotlin": "Koin",
+       "repositorios-e-fontes-de-dados-em-kotlin": "Repositórios e fontes de dados",
+       "mapear-dados-entre-camadas-em-kotlin": "Mapear dados entre camadas",
+       "erros-de-ponta-a-ponta-em-kotlin": "Erros de ponta a ponta",
+       "projeto-em-varios-modulos-em-kotlin": "Projeto em vários módulos",
+       "modulos-por-funcionalidade-em-kotlin": "Módulos por funcionalidade",
+       "convention-plugins-do-gradle-em-kotlin": "Convention plugins do Gradle",
+       "regras-de-arquitetura-testadas-em-kotlin": "Regras de arquitetura testadas",
+       "feature-flags-em-kotlin": "Feature flags",
+       "migrar-um-projeto-antigo-aos-poucos-em-kotlin": "Migrar um projeto antigo aos poucos"
+      }
+     },
+     {
+      "label": "Módulo XI",
+      "href": "/modulos/kotlin-11",
+      "articles": {
+       "retrofit-e-okhttp-em-kotlin": "Retrofit e OkHttp",
+       "ktor-client": "Ktor Client",
+       "kotlinx-serialization-em-kotlin": "kotlinx.serialization",
+       "interceptadores-e-autenticacao-em-kotlin": "Interceptadores e autenticação",
+       "novas-tentativas-e-tempo-limite-em-kotlin": "Novas tentativas e tempo limite",
+       "cache-http-em-kotlin": "Cache HTTP",
+       "websocket-no-android": "WebSocket no Android",
+       "graphql-com-apollo-kotlin": "GraphQL com Apollo Kotlin",
+       "imagens-com-coil-em-kotlin": "Imagens com Coil",
+       "room": "Room",
+       "relacoes-e-consultas-no-room": "Relações e consultas no Room",
+       "migracoes-do-room": "Migrações do Room",
+       "datastore-em-kotlin": "DataStore",
+       "paging-em-kotlin": "Paging",
+       "aplicativo-offline-primeiro-em-kotlin": "Aplicativo offline primeiro",
+       "workmanager-em-kotlin": "WorkManager",
+       "arquivos-e-armazenamento-compartilhado-em-kotlin": "Arquivos e armazenamento compartilhado",
+       "sincronizacao-e-conflitos-em-kotlin": "Sincronização e conflitos"
+      }
      }
     ]
    },

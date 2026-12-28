@@ -120,7 +120,7 @@ Quando não há padrão possível, falhe com uma frase que **diga o que falta**.
 >
 > `LocalPasseioAtual` parece cômodo. A peça deixa de dizer do que precisa, a [Preview](/conceitos/previews-em-kotlin) quebra, e ninguém descobre de onde vem o dado. Parâmetro é barulhento e **honesto**. Se são muitos, agrupe-os num objeto.
 
-E o ViewModel ou o banco? Também não vão por aqui. Quem entrega dependências ao aplicativo é a injeção de dependência.
+E o [ViewModel](/conceitos/viewmodel-em-kotlin) ou o banco? Também não vão por aqui. Quem entrega dependências ao aplicativo é a [injeção de dependência](/conceitos/injecao-de-dependencia-com-hilt).
 
 > [!atencao] LocalContext dentro do onClick
 >

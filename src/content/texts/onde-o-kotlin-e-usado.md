@@ -53,7 +53,7 @@ Nada nesse arquivo fala de tela, de celular ou de servidor. Então ele serve:
 - no **servidor**, para cobrar o valor certo, sem confiar no que o celular mandou;
 - no **iPhone**, compilado com Kotlin Multiplatform.
 
-Uma regra, um lugar para corrigir. Essa ideia de deixar a regra **longe da tela** é a semente da arquitetura limpa, que tem módulo próprio mais adiante.
+Uma regra, um lugar para corrigir. Essa ideia de deixar a regra **longe da tela** é a semente da [arquitetura limpa](/conceitos/por-que-separar-em-camadas-em-kotlin), que tem módulo próprio mais adiante.
 
 ## O que não vem no pacote
 

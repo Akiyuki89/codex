@@ -108,7 +108,7 @@ Todo evento tem hora, então ela mora na mãe.
 
 - **Estado da tela**: carregando, pronta, falhou.
 - **Resultado** de uma operação: [erros com sealed class](/conceitos/erros-com-sealed-class-em-kotlin).
-- **Ações** que a pessoa faz na tela, no estilo MVI.
+- **Ações** que a pessoa faz na tela, no estilo [MVI](/conceitos/mvi-em-kotlin).
 - **Destinos** de navegação.
 
 > [!sim] O sinal de que cabe uma

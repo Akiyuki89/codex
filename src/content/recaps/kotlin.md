@@ -902,3 +902,269 @@
 - O que você escreve vira uma descrição enviada à tela inicial.
 - Quem atualiza o widget é o seu aplicativo, com update.
 - Mostre uma informação só, e de longe.
+
+## por-que-separar-em-camadas-em-kotlin
+- Tudo num lugar só funciona no primeiro mês, e trava no sexto.
+- Cada camada responde a uma pergunta. Mostrar, decidir ou guardar.
+- Separar permite testar a regra sem abrir o aplicativo.
+- Trocar o banco passa a mexer num arquivo, e não em vinte.
+- Camada demais também atrapalha. Comece com o que dói.
+
+## a-regra-da-dependencia-em-kotlin
+- A regra não importa nada de tela, banco ou internet.
+- Quem está fora conhece quem está dentro. O contrário, nunca.
+- Quando a regra precisa de dados, ela declara uma interface.
+- A camada de dados cumpre a interface.
+- Olhe os imports. Eles contam a verdade sobre a arquitetura.
+
+## entidades-e-casos-de-uso-em-kotlin
+- Entidade é uma coisa do negócio que cuida das próprias regras.
+- Caso de uso é uma ação completa, com nome de verbo.
+- Entidade impossível não deve nem nascer.
+- O caso de uso devolve o que houve, e não um texto para a tela.
+- Não crie um caso de uso que só repassa a chamada.
+
+## solid-em-kotlin
+- S é um motivo só para mudar.
+- O é acrescentar sem mexer no que já funciona.
+- L é o filho cumprir o que o pai prometeu.
+- I é não obrigar ninguém a conhecer o que não usa.
+- D é depender da ideia, e não da peça concreta.
+
+## camadas-de-dados-dominio-e-tela-em-kotlin
+- Dados busca e guarda. Domínio decide. Tela mostra e escuta.
+- Os dados sobem como Flow, e os pedidos descem como funções.
+- A camada de dados é a única que conhece banco e internet.
+- O domínio é opcional em aplicativo pequeno.
+- Organize as pastas por assunto, e dentro delas por camada.
+
+## viewmodel-em-kotlin
+- O ViewModel sobrevive ao giro da tela. Não sobrevive à morte do processo.
+- viewModelScope cancela o trabalho quando a tela vai embora de vez.
+- SavedStateHandle guarda o pouco que precisa voltar sempre.
+- Ele não conhece Activity, Context nem composable.
+- Um ViewModel por tela, e não um por aplicativo.
+
+## mvvm-e-fluxo-de-dados-em-um-sentido-em-kotlin
+- MVVM divide a tela em três papéis. Dados, estado e desenho.
+- O estado desce, e o acontecimento sobe.
+- Só o ViewModel muda o estado.
+- A tela é uma função do estado. Mesmo estado, mesma tela.
+- Defeito fica fácil de achar, porque há um só caminho.
+
+## estado-e-eventos-da-tela-em-kotlin
+- O estado da tela descreve tudo o que ela mostra agora.
+- Casos que se excluem viram sealed interface.
+- Coisas que convivem viram data class.
+- stateIn liga o Flow dos dados ao estado, e para quando ninguém olha.
+- Aviso que vem do ViewModel também é estado, e a tela confirma que mostrou.
+
+## mvi-em-kotlin
+- Cada pedido da tela é um objeto, chamado de intenção.
+- O redutor recebe o estado e a mudança, e devolve o estado novo.
+- O redutor não busca nada. Só calcula.
+- Com o histórico das intenções, o defeito se repete na sua mesa.
+- É mais escrita. Vale em telas com muitas ações.
+
+## injecao-de-dependencia-com-hilt
+- A classe pede o que precisa no construtor. O Hilt entrega.
+- Com Inject no construtor, o Hilt aprende a criar a classe.
+- Binds liga a interface à implementação. Provides ensina a criar o que não é seu.
+- O escopo diz por quanto tempo a mesma peça é reaproveitada.
+- Peça faltando é erro de compilação, e não queda no celular.
+
+## koin-em-kotlin
+- O Koin é uma biblioteca de injeção escrita em Kotlin puro.
+- Você lista as peças num módulo, e ele as cria quando alguém pede.
+- single cria uma vez. factory cria a cada pedido.
+- Sem o plugin de compilação, peça faltando só aparece ao rodar.
+- Funciona também fora do Android e em Kotlin Multiplatform.
+
+## repositorios-e-fontes-de-dados-em-kotlin
+- O repositório é a única porta para um tipo de dado.
+- Cada fonte de dados cuida de um lugar só. Banco, rede ou arquivo.
+- Escolha uma fonte da verdade, e faça as outras alimentarem ela.
+- Quem usa recebe um Flow e não sabe de onde veio.
+- Um repositório por assunto, e não por tela nem por tabela.
+
+## mapear-dados-entre-camadas-em-kotlin
+- O servidor, o banco e a tela falam línguas diferentes.
+- Cada camada tem a sua classe. A tradução fica na fronteira.
+- Uma função de extensão basta como tradutor.
+- Dado estranho é tratado na entrada, e não espalhado pelas telas.
+- Se as classes são iguais e vão continuar, uma só resolve.
+
+## erros-de-ponta-a-ponta-em-kotlin
+- Exceção de biblioteca não passa da camada de dados.
+- O domínio recebe falhas com nome de negócio.
+- A tela transforma cada falha numa frase e num botão.
+- Defeito de programação não vira aviso. Vira relatório.
+- Cancelamento não é erro, e nunca deve ser engolido.
+
+## projeto-em-varios-modulos-em-kotlin
+- Módulo é uma parte do projeto com o próprio build.gradle.kts.
+- Um módulo só enxerga os que declarou como dependência.
+- internal esconde uma classe dentro do seu módulo.
+- implementation esconde a dependência. api a repassa.
+- Mudou um módulo, só recompila quem precisa.
+
+## modulos-por-funcionalidade-em-kotlin
+- Divida pelo que o aplicativo faz, e não pelo tipo de arquivo.
+- Uma funcionalidade não depende de outra.
+- O que todas usam fica em módulos de base, pequenos.
+- O app conhece todas e liga uma à outra.
+- Em projeto grande, cada funcionalidade tem uma vitrine e um estoque.
+
+## convention-plugins-do-gradle-em-kotlin
+- Vinte módulos com a mesma configuração são vinte vezes o mesmo erro.
+- Um convention plugin guarda essa configuração e recebe um nome.
+- Ele mora num projeto à parte, chamado build-logic.
+- Cada módulo passa a ter três ou quatro linhas.
+- Mudar o compileSdk vira uma linha só.
+
+## regras-de-arquitetura-testadas-em-kotlin
+- A regra que só está no documento é esquecida em três meses.
+- Konsist lê o código Kotlin. ArchUnit lê o código compilado.
+- O teste falha dizendo o arquivo e a linha.
+- Teste poucas regras, as que doem quando quebram.
+- Em projeto antigo, comece proibindo casos novos.
+
+## feature-flags-em-kotlin
+- Uma flag separa entregar o código de ligar a novidade.
+- O valor vem do servidor, e o aplicativo tem um padrão para quando ele falta.
+- O padrão deve ser o comportamento seguro.
+- A mesma pessoa deve ver sempre a mesma coisa.
+- Flag tem data para morrer.
+
+## migrar-um-projeto-antigo-aos-poucos-em-kotlin
+- Reescrever do zero quase sempre demora mais e perde regras esquecidas.
+- Antes de mexer, escreva testes que fotografam o que o código faz hoje.
+- Tire a regra primeiro, depois os dados, por último a tela.
+- Cada passo vai para a loja e pode ser desfeito.
+- Só arrume o que vai mudar de qualquer jeito.
+
+## retrofit-e-okhttp-em-kotlin
+- OkHttp faz a conversa com o servidor. Retrofit transforma isso em funções.
+- Cada endereço do servidor é uma função da interface.
+- suspend faz a chamada sem travar a tela.
+- Crie um cliente só para o aplicativo inteiro.
+- Resposta fora da faixa 200 vira HttpException.
+
+## ktor-client
+- O Ktor Client é feito em Kotlin, com coroutines desde o começo.
+- Você instala só as peças que usa, chamadas de plugins.
+- O motor por baixo é trocável. No Android, costuma ser o OkHttp.
+- expectSuccess decide se um 404 vira exceção.
+- É a escolha natural em Kotlin Multiplatform.
+
+## kotlinx-serialization-em-kotlin
+- Serializar é transformar um objeto em texto. Desserializar é o contrário.
+- A anotação Serializable faz o compilador gerar o tradutor.
+- Campo com valor padrão pode faltar no JSON.
+- Configure o Json uma vez e use o mesmo em todo lugar.
+- Ele respeita o null do Kotlin, e as bibliotecas antigas não.
+
+## interceptadores-e-autenticacao-em-kotlin
+- Um interceptador vê todos os pedidos e todas as respostas.
+- Ele serve para o que se repete, como o cabeçalho com o token.
+- O Authenticator é chamado quando o servidor responde 401.
+- Dez pedidos com token vencido devem gerar uma renovação só.
+- Nunca escreva o token no registro.
+
+## novas-tentativas-e-tempo-limite-em-kotlin
+- Todo pedido precisa de um tempo limite.
+- Tente de novo só o que pode dar certo na segunda vez.
+- Espere cada vez mais entre uma tentativa e outra.
+- Some um pouco de sorteio, para nem todos voltarem juntos.
+- Repetir um pagamento pede um código que o identifique.
+
+## cache-http-em-kotlin
+- O servidor diz por quanto tempo a resposta vale.
+- Dentro do prazo, o OkHttp nem vai à rede.
+- Vencido o prazo, ele pergunta se mudou. Se não, o servidor responde 304, sem corpo.
+- Ligar o cache é uma linha. Ele vem desligado.
+- Para funcionar sem internet, prefira um banco de dados.
+
+## websocket-no-android
+- No HTTP comum, o servidor só responde. No WebSocket, ele também começa a conversa.
+- O OkHttp já traz o WebSocket. Um callbackFlow o transforma em Flow.
+- A conexão vai cair. Reconectar faz parte do projeto.
+- Ao voltar, peça o que foi perdido enquanto estava fora.
+- Com o aplicativo fechado, quem avisa é a notificação push.
+
+## graphql-com-apollo-kotlin
+- Em GraphQL, quem pede escolhe os campos.
+- Há um endereço só, e o pedido diz o que quer.
+- O Apollo lê os seus pedidos e gera as classes.
+- Pedir um campo que não existe é erro de compilação.
+- O servidor pode responder 200 e trazer erros dentro.
+
+## imagens-com-coil-em-kotlin
+- AsyncImage mostra uma foto a partir do endereço.
+- Ela é reduzida para o tamanho em que aparece na tela.
+- Uma foto aberta ocupa quatro bytes por ponto, muito mais que o arquivo.
+- Há dois caches: na memória e no disco.
+- Reserve o espaço da foto antes de ela chegar.
+
+## room
+- O Room fica por cima do SQLite, o banco que já existe no aparelho.
+- Entity é a tabela. DAO são as perguntas. Database junta tudo.
+- A consulta em SQL é conferida na compilação.
+- Uma consulta que devolve Flow avisa sozinha quando a tabela muda.
+- A versão 3 usa o pacote androidx.room3 e pede um driver.
+
+## relacoes-e-consultas-no-room
+- Uma tabela aponta para outra guardando o código dela.
+- A chave estrangeira impede apontar para algo que não existe.
+- Relation traz o dono com a lista dele, em duas consultas.
+- Para um resumo, escreva o JOIN e devolva uma classe pequena.
+- Transaction faz tudo valer, ou nada.
+
+## migracoes-do-room
+- Mudou uma tabela? Aumente a versão do banco.
+- Para cada salto de versão, há uma migração que transforma o antigo no novo.
+- AutoMigration resolve coluna nova, tabela nova e renomeações.
+- Migration à mão serve para dividir, juntar e calcular.
+- Teste saindo da versão mais antiga que ainda existe por aí.
+
+## datastore-em-kotlin
+- DataStore serve para poucos dados soltos. Para listas, use o Room.
+- Ler devolve um Flow. Gravar é uma função suspend.
+- A versão Preferences usa chaves. A versão com tipo usa uma classe sua.
+- Cada arquivo tem um DataStore só.
+- Ele substitui o SharedPreferences, que travava a tela.
+
+## paging-em-kotlin
+- O Paging busca a próxima página antes de a pessoa chegar ao fim.
+- PagingSource diz como buscar uma página.
+- Pager decide quando, e entrega um Flow.
+- No Compose, a lista usa collectAsLazyPagingItems.
+- Com menos de umas centenas de itens, não precisa dele.
+
+## aplicativo-offline-primeiro-em-kotlin
+- A tela nunca espera a rede: ela observa o banco do aparelho.
+- A rede só escreve no banco. Quem avisa a tela é o banco.
+- O que a pessoa faz sem internet vale na hora e entra numa fila.
+- Mostre de quando são os dados, e o que falta enviar.
+- Nem tudo pode ser offline: pagamento precisa do servidor.
+
+## workmanager-em-kotlin
+- Serve para trabalho que pode esperar, mas não pode se perder.
+- Você diz as condições, como ter internet. O sistema escolhe a hora.
+- A tarefa sobrevive a fechar o aplicativo e a reiniciar o aparelho.
+- Ela pode rodar mais de uma vez. Prepare-a para isso.
+- Trabalho periódico tem intervalo mínimo de 15 minutos.
+
+## arquivos-e-armazenamento-compartilhado-em-kotlin
+- Cada aplicativo tem uma pasta que só ele lê. Não precisa de permissão.
+- O cache pode ser apagado pelo sistema a qualquer hora.
+- Fotos para a galeria vão pelo MediaStore.
+- Para a pessoa escolher uma foto, use o seletor. Também não pede permissão.
+- Desinstalar apaga a pasta do aplicativo, e não a galeria.
+
+## sincronizacao-e-conflitos-em-kotlin
+- Conflito é quando dois lados mudaram o mesmo item desde a última vez em que se falaram.
+- Vencer o último é fácil de fazer, e perde uma das mudanças.
+- Um número de versão deixa o servidor perceber o conflito.
+- Juntar campo por campo salva quase tudo.
+- Apagar também precisa ser enviado: guarde uma marca.

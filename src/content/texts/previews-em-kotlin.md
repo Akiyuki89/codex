@@ -115,7 +115,7 @@ O Studio desenha um quadro para cada valor da lista.
 
 ## Quando o preview não funciona
 
-O preview não tem servidor, banco nem ViewModel de verdade. Uma tela que busca os próprios dados não consegue aparecer. A saída melhora o código inteiro: **separe** quem busca de quem mostra.
+O preview não tem servidor, banco nem [ViewModel](/conceitos/viewmodel-em-kotlin) de verdade. Uma tela que busca os próprios dados não consegue aparecer. A saída melhora o código inteiro: **separe** quem busca de quem mostra.
 
 > [!sim] Fácil de mostrar
 >

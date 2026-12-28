@@ -145,7 +145,7 @@ O `computedStateOf` evita redesenhar a cada pixel rolado. O motivo está em [der
 | Animar entrada, saída e troca de lugar | `Modifier.animateItem()` no item, com `key` |
 | Grade que se adapta à largura | `LazyVerticalGrid(GridCells.Adaptive(160.dp))` |
 | Itens de tipos diferentes | `contentType = { ... }`, para reaproveitar melhor |
-| Lista que vem aos pedaços da internet | Paging |
+| Lista que vem aos pedaços da internet | [Paging](/conceitos/paging-em-kotlin) |
 
 > [!nao] LazyColumn dentro de Column com verticalScroll
 >
@@ -153,4 +153,4 @@ O `computedStateOf` evita redesenhar a cada pixel rolado. O motivo está em [der
 
 > [!atencao] Filtre antes de entregar
 >
-> `items(caes.filter { it.ativo })` refaz o filtro toda vez que a tela é redesenhada. Com poucos itens, ninguém nota. Com milhares, a rolagem engasga. Deixe a conta no ViewModel e entregue a lista pronta. Mais cuidados em listas fluidas.
+> `items(caes.filter { it.ativo })` refaz o filtro toda vez que a tela é redesenhada. Com poucos itens, ninguém nota. Com milhares, a rolagem engasga. Deixe a conta no [ViewModel](/conceitos/viewmodel-em-kotlin) e entregue a lista pronta. Mais cuidados em listas fluidas.

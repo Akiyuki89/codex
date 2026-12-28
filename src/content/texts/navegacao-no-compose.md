@@ -153,7 +153,7 @@ voltou à aba  : Ficha do cão 1 | Voltar | Agenda | Mapa
 
 ## O ViewModel de cada tela
 
-Sem nada a mais, um ViewModel pedido dentro de uma tela pertence à **Activity**, e as fichas do Rex e da Bia dividiriam o mesmo. Para cada chave ter o seu, e ele ser descartado quando a carta sai da mesa, acrescente um **decorador**:
+Sem nada a mais, um [ViewModel](/conceitos/viewmodel-em-kotlin) pedido dentro de uma tela pertence à **Activity**, e as fichas do Rex e da Bia dividiriam o mesmo. Para cada chave ter o seu, e ele ser descartado quando a carta sai da mesa, acrescente um **decorador**:
 
 ```kotlin Decoradores.kt
 import androidx.compose.material3.Text

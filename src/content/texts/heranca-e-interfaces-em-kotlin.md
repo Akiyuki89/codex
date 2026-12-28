@@ -130,4 +130,4 @@ fun main() {
 
 > [!atencao] O teste da troca
 >
-> Antes de herdar, pergunte: “em **todo** lugar que usa a mãe, posso pôr a filha sem surpresa?”. Se `Gato` lança erro em `passear`, quem recebeu um `Passeavel` foi enganado. Essa regra tem nome, princípio de Liskov, e é o L do SOLID.
+> Antes de herdar, pergunte: “em **todo** lugar que usa a mãe, posso pôr a filha sem surpresa?”. Se `Gato` lança erro em `passear`, quem recebeu um `Passeavel` foi enganado. Essa regra tem nome, princípio de Liskov, e é o L do [SOLID](/conceitos/solid-em-kotlin).

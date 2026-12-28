@@ -57,7 +57,7 @@ Na prática, a IDE escreve os `import` para você. `println`, `listOf` e companh
 | `protected` | Não se aplica | A classe e as que herdam dela |
 | `private` | Só este **arquivo** | Só esta classe |
 
-**Módulo** é uma parte do projeto que é compilada de uma vez. Um projeto simples tem um só. Projetos grandes têm vários, e aí o `internal` brilha.
+**Módulo** é uma parte do projeto que é compilada de uma vez. Um projeto simples tem um só. Projetos grandes têm [vários](/conceitos/projeto-em-varios-modulos-em-kotlin), e aí o `internal` brilha.
 
 ```kotlin Carteira.kt
 class Carteira {

@@ -60,7 +60,7 @@ The default implementation only supports types which can be stored inside the Bu
 Please consider implementing a custom Saver for this class and pass it to rememberSaveable().
 ```
 
-Duas saídas. Se a classe pode ser serializada, isto é, transformada em dados simples, use **`rememberSerializable`**:
+Duas saídas. Se a classe pode ser [serializada](/conceitos/kotlinx-serialization-em-kotlin), isto é, transformada em dados simples, use **`rememberSerializable`**:
 
 ```kotlin Serial.kt
 import androidx.compose.material3.Button
@@ -115,7 +115,7 @@ fun CentroDoMapa() {
 | --- | --- | --- | --- |
 | `remember` | Perde | Perde | Tudo |
 | `retain` | **Fica**, o mesmo objeto | Perde | Tudo que não aponte para a Activity |
-| ViewModel | **Fica**, o mesmo objeto | Perde | Tudo que não aponte para a Activity |
+| [ViewModel](/conceitos/viewmodel-em-kotlin) | **Fica**, o mesmo objeto | Perde | Tudo que não aponte para a Activity |
 | `rememberSaveable` | **Fica**, uma cópia igual | **Fica**, uma cópia igual | Pouco, e em tipos simples |
 
 O `retain` é o mais novo dos quatro. Serve para objetos caros da própria tela, como um tocador de vídeo.
@@ -132,7 +132,7 @@ Campo de texto e rolagem já fazem isso sozinhos: `rememberTextFieldState` e `re
 
 > [!nao] Usar a mochila como banco
 >
-> Se a pessoa **fecha** o aplicativo de propósito, a mochila é jogada fora. Rascunho de mensagem, carrinho e preferência vão para o disco.
+> Se a pessoa **fecha** o aplicativo de propósito, a mochila é jogada fora. Rascunho de mensagem, carrinho e preferência vão para o [disco](/conceitos/datastore-em-kotlin).
 
 > [!atencao] Dentro de uma lista também funciona
 >

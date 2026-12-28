@@ -97,7 +97,7 @@ Até o **primeiro ancestral comum** de quem lê e de quem muda. Nem um degrau a 
 | --- | --- |
 | Só a própria peça, como um menu aberto | Na peça, com `remember` |
 | Duas peças irmãs | No composable que contém as duas |
-| A regra do aplicativo, ou outra tela | No ViewModel |
+| A regra do aplicativo, ou outra tela | No [ViewModel](/conceitos/viewmodel-em-kotlin) |
 
 > [!nao] Subir tudo por via das dúvidas
 >
@@ -105,7 +105,7 @@ Até o **primeiro ancestral comum** de quem lê e de quem muda. Nem um degrau a 
 
 ## Quando os parâmetros se multiplicam
 
-Uma tela com oito valores e doze funções fica difícil de ler. Agrupe: um objeto com o estado da tela e, se fizer sentido, uma interface com as ações. Para peças com lógica própria, como uma lista, crie uma **classe de estado** e uma função `rememberAlgumaCoisaState()`. É assim que `rememberLazyListState` funciona.
+Uma tela com oito valores e doze funções fica difícil de ler. Agrupe: um objeto com o [estado da tela](/conceitos/estado-e-eventos-da-tela-em-kotlin) e, se fizer sentido, uma interface com as ações. Para peças com lógica própria, como uma lista, crie uma **classe de estado** e uma função `rememberAlgumaCoisaState()`. É assim que `rememberLazyListState` funciona.
 
 > [!atencao] Duas versões da mesma peça
 >

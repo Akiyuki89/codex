@@ -137,10 +137,10 @@ Há, portanto, um objeto a mais por propriedade e uma chamada a mais por leitura
 ## Você vai ver muito no Android
 
 - `var texto by remember { mutableStateOf("") }`, no [Compose](/conceitos/remember-e-mutablestateof-em-kotlin): ler e gravar passam pelo estado, e a tela se redesenha.
-- `val viewModel: AgendaViewModel by viewModels()`: o ViewModel é buscado na primeira leitura.
+- `val viewModel: AgendaViewModel by viewModels()`: o [ViewModel](/conceitos/viewmodel-em-kotlin) é buscado na primeira leitura.
 
 Quando o `by` do Compose aparece sublinhado de vermelho, quase sempre falta importar `getValue` e `setValue`. Agora você sabe por quê.
 
 > [!atencao] Preferência não é banco
 >
-> O exemplo guarda num mapa, em memória. Num aplicativo, a leitura do disco pode demorar, e uma propriedade **parece** instantânea. É por isso que o DataStore do Android entrega um fluxo de valores, e não uma propriedade: ele não deixa você esquecer que há um disco no caminho.
+> O exemplo guarda num mapa, em memória. Num aplicativo, a leitura do disco pode demorar, e uma propriedade **parece** instantânea. É por isso que o [DataStore](/conceitos/datastore-em-kotlin) do Android entrega um fluxo de valores, e não uma propriedade: ele não deixa você esquecer que há um disco no caminho.

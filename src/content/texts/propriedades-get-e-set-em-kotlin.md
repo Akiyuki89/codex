@@ -123,7 +123,7 @@ class Agenda {
 }
 ```
 
-O par `_estado` e `estado` aparece em quase todo ViewModel do Android, pelo mesmo motivo.
+O par `_estado` e `estado` aparece em quase todo [ViewModel](/conceitos/viewmodel-em-kotlin) do Android, pelo mesmo motivo.
 
 ## Propriedade ou função?
 

@@ -123,4 +123,4 @@ Se são **dois ou mais** campos, use [data class](/conceitos/data-class-em-kotli
 
 > [!atencao] O id do banco e o do servidor
 >
-> Aplicativo que funciona sem internet costuma ter **dois** ids para a mesma coisa: o local, criado no celular, e o do servidor, que chega depois. Os dois são números. Trocar um pelo outro é um dos defeitos mais comuns de sincronização. `IdLocal` e `IdRemoto` acabam com ele em duas linhas.
+> Aplicativo que funciona sem internet costuma ter **dois** ids para a mesma coisa: o local, criado no celular, e o do servidor, que chega depois. Os dois são números. Trocar um pelo outro é um dos defeitos mais comuns de [sincronização](/conceitos/sincronizacao-e-conflitos-em-kotlin). `IdLocal` e `IdRemoto` acabam com ele em duas linhas.

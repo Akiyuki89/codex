@@ -61,9 +61,9 @@ morreu:  remember 0 | ViewModel 0 | rememberSaveable 3
 | Onde está | Girar a tela | Morte do processo | Cabe |
 | --- | --- | --- | --- |
 | [`remember`](/conceitos/remember-e-mutablestateof-em-kotlin) | Perde | Perde | O que couber na memória |
-| `ViewModel` | **Fica** | Perde | O que couber na memória |
+| [`ViewModel`](/conceitos/viewmodel-em-kotlin) | **Fica** | Perde | O que couber na memória |
 | [`rememberSaveable`](/conceitos/remembersaveable-em-kotlin) e `SavedStateHandle` | **Fica** | **Fica** | Pouco: um id, um texto digitado |
-| Banco ou DataStore | **Fica** | **Fica** | O tamanho do disco |
+| [Banco](/conceitos/room) ou [DataStore](/conceitos/datastore-em-kotlin) | **Fica** | **Fica** | O tamanho do disco |
 
 E se a pessoa **fecha** o aplicativo de propósito, arrastando-o para fora da lista? Só o disco fica. É o certo: ela terminou.
 

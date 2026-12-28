@@ -123,4 +123,4 @@ Uma classe em Kotlin **não pode ser herdada**, a não ser que você escreva `op
 
 > [!atencao] O construtor mostra as dependências
 >
-> `class Agenda(private val banco: Banco, private val relogio: Relogio)` conta, na primeira linha, do que a agenda depende. No teste, você entrega um banco de mentira. Se a classe criasse o banco **por dentro**, não haveria como trocar. Essa é a ideia inteira por trás da injeção de dependência.
+> `class Agenda(private val banco: Banco, private val relogio: Relogio)` conta, na primeira linha, do que a agenda depende. No teste, você entrega um banco de mentira. Se a classe criasse o banco **por dentro**, não haveria como trocar. Essa é a ideia inteira por trás da [injeção de dependência](/conceitos/injecao-de-dependencia-com-hilt).

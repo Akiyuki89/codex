@@ -130,7 +130,7 @@ Telas cheias são refeitas pedaço a pedaço, de baixo para cima
 Os Fragments que sobraram viram destinos do Navigation 3
 ```
 
-O que atrapalha a migração quase nunca é o desenho. É a **lógica** dentro da Activity. Uma tela cujo estado já mora num ViewModel troca de roupa numa tarde. A que faz tudo sozinha precisa ser separada antes, o que está em migrar um projeto antigo.
+O que atrapalha a migração quase nunca é o desenho. É a **lógica** dentro da Activity. Uma tela cujo estado já mora num [ViewModel](/conceitos/viewmodel-em-kotlin) troca de roupa numa tarde. A que faz tudo sozinha precisa ser separada antes, o que está em [migrar um projeto antigo](/conceitos/migrar-um-projeto-antigo-aos-poucos-em-kotlin).
 
 > [!nao] Muitos ComposeView pequenos numa lista
 >

@@ -53,7 +53,7 @@ fun main() {
 Cao(nome=Rex da Silva, minutos=30)
 ```
 
-`Cao` não precisa saber que existe um servidor. Isso é a base de mapear dados entre camadas.
+`Cao` não precisa saber que existe um servidor. Isso é a base de [mapear dados entre camadas](/conceitos/mapear-dados-entre-camadas-em-kotlin).
 
 ## Em cima do que pode ser nulo
 

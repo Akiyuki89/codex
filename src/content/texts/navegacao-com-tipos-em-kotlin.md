@@ -1,6 +1,6 @@
 > [!definicao]
 >
-> **Navegação com tipos** é descrever cada destino com uma **classe**, em vez de um texto. O que a tela precisa saber vira propriedade, com nome e tipo. O compilador confere, e o destino pode ser guardado, porque é serializável.
+> **Navegação com tipos** é descrever cada destino com uma **classe**, em vez de um texto. O que a tela precisa saber vira propriedade, com nome e tipo. O compilador confere, e o destino pode ser guardado, porque é [serializável](/conceitos/kotlinx-serialization-em-kotlin).
 
 > [!analogia] A passagem preenchida
 >
@@ -119,7 +119,7 @@ girou: Cão 7, aba Vacinas
 - A pilha é guardada num pacote pequeno, e um objeto grande estoura o limite.
 - Um link de fora nunca traria o objeto. Traria o número.
 
-A tela recebe o id e busca o resto no repositório.
+A tela recebe o id e busca o resto no [repositório](/conceitos/repositorios-e-fontes-de-dados-em-kotlin).
 
 ## Links que abrem uma tela
 

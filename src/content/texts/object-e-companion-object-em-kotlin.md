@@ -115,7 +115,7 @@ Maior trecho: 250 m
 >
 > Constantes, contas e conversões. Sem `var` dentro, um `object` é seguro: a mesma entrada dá sempre a mesma saída.
 
-Para algo único **com** estado, como o banco de dados, crie uma classe comum e deixe a injeção de dependência entregar sempre a mesma. No teste, você entrega outra.
+Para algo único **com** estado, como o banco de dados, crie uma classe comum e deixe a [injeção de dependência](/conceitos/injecao-de-dependencia-com-hilt) entregar sempre a mesma. No teste, você entrega outra.
 
 > [!atencao] O companion não é de graça
 >

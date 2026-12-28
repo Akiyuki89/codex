@@ -135,7 +135,7 @@ A letra pequena quase dobrou, e o título cresceu bem menos. Desde o Android 14,
 
 ## Imagens
 
-Ícone vai em **vetor** (`res/drawable/pata.xml`): é um desenho descrito em linhas, que cresce sem embaçar e ocupa pouco. O Android Studio converte um SVG em **New > Vector Asset**. Foto vai em WebP, e foto que vem da internet passa por uma biblioteca de imagens.
+Ícone vai em **vetor** (`res/drawable/pata.xml`): é um desenho descrito em linhas, que cresce sem embaçar e ocupa pouco. O Android Studio converte um SVG em **New > Vector Asset**. Foto vai em WebP, e foto que vem da internet passa por uma [biblioteca de imagens](/conceitos/imagens-com-coil-em-kotlin).
 
 > [!nao] Texto colado com +
 >

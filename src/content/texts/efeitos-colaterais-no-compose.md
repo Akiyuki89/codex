@@ -136,7 +136,7 @@ fun BotaoSalvar(avisos: SnackbarHostState) {
 
 > [!nao] Gravar dados com o escopo da tela
 >
-> A pessoa toca em Salvar e fecha a tela. O `rememberCoroutineScope` é cancelado, e a gravação para no meio. Trabalho que precisa terminar é do ViewModel, ou do WorkManager.
+> A pessoa toca em Salvar e fecha a tela. O `rememberCoroutineScope` é cancelado, e a gravação para no meio. Trabalho que precisa terminar é do [ViewModel](/conceitos/viewmodel-em-kotlin), ou do [WorkManager](/conceitos/workmanager-em-kotlin).
 
 > [!atencao] Carregar dados com LaunchedEffect(Unit) recarrega no giro
 >

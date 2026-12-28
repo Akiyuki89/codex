@@ -153,7 +153,7 @@ recebe em main
 
 ## No Android
 
-O Room devolve `Flow<List<Cao>>`: a cada mudança na tabela, chega uma lista nova. O DataStore faz o mesmo com as preferências. A tela só coleta. Ninguém precisa avisar ninguém de que “algo mudou, recarregue”.
+O [Room](/conceitos/room) devolve `Flow<List<Cao>>`: a cada mudança na tabela, chega uma lista nova. O [DataStore](/conceitos/datastore-em-kotlin) faz o mesmo com as preferências. A tela só coleta. Ninguém precisa avisar ninguém de que “algo mudou, recarregue”.
 
 > [!atencao] collect não volta
 >

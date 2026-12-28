@@ -104,7 +104,7 @@ Procure por `!!` no projeto. Se houver dezenas, o problema está nos tipos. As c
 
 1. Um campo que só é preenchido **depois**. Veja [lateinit e lazy](/conceitos/lateinit-e-lazy-em-kotlin).
 2. Uma classe que representa **duas situações**: “carregando”, com tudo nulo, e “pronto”, com tudo cheio. Separe em dois tipos, com [sealed class](/conceitos/sealed-class-e-sealed-interface-em-kotlin).
-3. O formato do servidor usado direto na tela. Traduza na entrada.
+3. O formato do servidor usado direto na tela. [Traduza na entrada](/conceitos/mapear-dados-entre-camadas-em-kotlin).
 
 > [!atencao] Uma linha, um !!
 >

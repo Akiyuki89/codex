@@ -69,7 +69,7 @@ Prefira o `style` do tema a um `fontSize = 22.sp` solto. No dia em que o título
 
 ## Imagem
 
-- **`painterResource`** serve para figura que **vem dentro** do aplicativo. Foto da internet pede uma biblioteca como a Coil.
+- **`painterResource`** serve para figura que **vem dentro** do aplicativo. Foto da internet pede uma [biblioteca como a Coil](/conceitos/imagens-com-coil-em-kotlin).
 - **`contentScale`** diz como a foto se ajusta: `Crop` enche o espaço e corta as sobras, `Fit` mostra inteira e deixa vazios.
 
 **`contentDescription`** é o que o leitor de tela **fala** para quem não enxerga. É obrigatório, e isso é de propósito:

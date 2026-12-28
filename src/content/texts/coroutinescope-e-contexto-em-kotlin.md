@@ -53,7 +53,7 @@ A busca era um laço **sem fim**. Quando a tela fechou, o escopo foi cancelado, 
 
 | Escopo | Vive enquanto |
 | --- | --- |
-| `viewModelScope` | O ViewModel existir |
+| `viewModelScope` | O [ViewModel](/conceitos/viewmodel-em-kotlin) existir |
 | `lifecycleScope` | A Activity ou o Fragment existir |
 | `rememberCoroutineScope()` | Aquele pedaço da tela do Compose estiver visível |
 
@@ -101,7 +101,7 @@ O **`Job`** é o único que não é herdado igual: cada coroutine ganha o **seu*
 
 `GlobalScope.launch` vive até o programa acabar. Ninguém a cancela, ninguém vê os erros dela, e nos testes ela continua rodando no teste seguinte. O compilador pede uma [assinatura de risco](/conceitos/anotacoes-em-kotlin) para usá-la.
 
-Se um trabalho precisa **sobreviver à tela**, como enviar as fotos do passeio, há dois caminhos: um escopo do aplicativo inteiro, criado de propósito e entregue pelo construtor, ou o WorkManager, que continua até se o aplicativo for fechado.
+Se um trabalho precisa **sobreviver à tela**, como enviar as fotos do passeio, há dois caminhos: um escopo do aplicativo inteiro, criado de propósito e entregue pelo construtor, ou o [WorkManager](/conceitos/workmanager-em-kotlin), que continua até se o aplicativo for fechado.
 
 > [!atencao] CoroutineScope e coroutineScope
 >

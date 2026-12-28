@@ -134,4 +134,4 @@ Aqui `agenda[1]` é o **primeiro** cão. Cabe na conversa com o tutor, mas contr
 
 > [!atencao] invoke deixa o objeto parecer função
 >
-> Com `operator fun invoke(...)`, você escreve `calcularPreco(passeio)` mesmo que `calcularPreco` seja um **objeto**. É o costume em casos de uso nos projetos Android com arquitetura limpa. Ao ver uma “função” que recebeu coisas no construtor, já sabe: é o `invoke`.
+> Com `operator fun invoke(...)`, você escreve `calcularPreco(passeio)` mesmo que `calcularPreco` seja um **objeto**. É o costume em [casos de uso](/conceitos/entidades-e-casos-de-uso-em-kotlin) nos projetos Android com arquitetura limpa. Ao ver uma “função” que recebeu coisas no construtor, já sabe: é o `invoke`.

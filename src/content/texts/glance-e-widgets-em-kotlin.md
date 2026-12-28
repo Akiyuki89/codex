@@ -130,7 +130,7 @@ suspend fun aoSalvarPasseio(contexto: Context, agenda: Agenda) {
 | Quando | Como |
 | --- | --- |
 | O aplicativo está aberto e algo mudou | `updateAll`, na hora |
-| Com o aplicativo fechado | Um Worker que busca e chama `updateAll`, a cada 15 minutos ou mais |
+| Com o aplicativo fechado | Um [Worker](/conceitos/workmanager-em-kotlin) que busca e chama `updateAll`, a cada 15 minutos ou mais |
 | De tempos em tempos, sem código | `updatePeriodMillis` na ficha, no mínimo a cada 30 minutos |
 
 Não atualize a cada minuto. Um cronômetro na tela inicial gasta a bateria de quem nem está olhando.
@@ -156,7 +156,7 @@ Ações pequenas, como “marcar como feito”, usam `actionRunCallback`, que ro
 
 > [!nao] Guardar estado numa variável do widget
 >
-> O seu processo pode morrer um segundo depois de entregar o desenho. A variável vai junto, e o widget continua lá, mostrando o que mostrava. O dado mora no disco, e `provideGlance` o lê de novo a cada vez.
+> O seu processo pode morrer um segundo depois de entregar o desenho. A variável vai junto, e o widget continua lá, mostrando o que mostrava. O dado mora no [disco](/conceitos/datastore-em-kotlin), e `provideGlance` o lê de novo a cada vez.
 
 > [!atencao] Planeje o vazio e o velho
 >

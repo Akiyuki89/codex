@@ -62,7 +62,7 @@ Cao(nome=Rex, peso=12.0, vacinado=false)
 Cao(nome=Rex, peso=12.8, vacinado=true)
 ```
 
-O de janeiro **continua lá**, intacto. É assim que os aplicativos modernos guardam o estado da tela: cada mudança cria um estado novo, e o Compose compara o velho com o novo para saber o que redesenhar.
+O de janeiro **continua lá**, intacto. É assim que os aplicativos modernos guardam o [estado da tela](/conceitos/estado-e-eventos-da-tela-em-kotlin): cada mudança cria um estado novo, e o Compose compara o velho com o novo para saber o que redesenhar.
 
 ## A cópia é rasa
 

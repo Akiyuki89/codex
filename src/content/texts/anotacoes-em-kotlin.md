@@ -74,9 +74,9 @@ Você vai ver muito isso no Compose. Não é proibido usar. É só um lembrete: 
 
 Aqui está o uso mais forte. Você escreve a etiqueta, e uma ferramenta **gera código** a partir dela:
 
-- `@Entity` e `@Dao`, no Room: geram o acesso ao banco.
-- `@Serializable`, na serialização: gera a conversão para JSON.
-- `@Inject`, no Hilt: gera a entrega das dependências.
+- `@Entity` e `@Dao`, no [Room](/conceitos/room): geram o acesso ao banco.
+- `@Serializable`, na [serialização](/conceitos/kotlinx-serialization-em-kotlin): gera a conversão para JSON.
+- `@Inject`, no [Hilt](/conceitos/injecao-de-dependencia-com-hilt): gera a entrega das dependências.
 
 Quem gera costuma ser o **KSP** (*Kotlin Symbol Processing*). Em projeto antigo você acha o **kapt**, que faz o mesmo passando antes por Java, e por isso demora mais.
 

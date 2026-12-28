@@ -126,4 +126,4 @@ Em Kotlin, atribuir **nunca copia** objeto. Para ter outro de verdade: `copy()` 
 
 > [!atencao] Igual por fora, identidade por dentro
 >
-> Num banco de dados, dois registros com os mesmos dados ainda são dois registros. O que os separa é o **id**. Decida, para cada tipo, o que “igual” quer dizer: um cadastro é igual pelo id, e um preço é igual pelo valor. Essa decisão é a base da separação entre entidade e valor.
+> Num banco de dados, dois registros com os mesmos dados ainda são dois registros. O que os separa é o **id**. Decida, para cada tipo, o que “igual” quer dizer: um cadastro é igual pelo id, e um preço é igual pelo valor. Essa decisão é a base da separação entre [entidade](/conceitos/entidades-e-casos-de-uso-em-kotlin) e valor.
