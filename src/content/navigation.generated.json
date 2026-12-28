@@ -770,6 +770,20 @@
      "listas-encadeadas": "Listas encadeadas",
      "arvores-binarias-de-busca": "Árvores binárias de busca"
     }
+   },
+   {
+    "label": "Módulo III",
+    "href": "/modulos/fundamentos-da-programacao-3",
+    "articles": {
+     "elevadores-do-predio": "Elevadores do prédio: o projeto e a arquitetura",
+     "elevadores-do-predio-agenda": "Elevadores do prédio: a agenda do que vem depois",
+     "elevadores-do-predio-filas-e-paradas": "Elevadores do prédio: quem espera e onde parar",
+     "elevadores-do-predio-pessoas": "Elevadores do prédio: as pessoas e as cabines",
+     "elevadores-do-predio-simulacao": "Elevadores do prédio: um acontecimento de cada vez",
+     "elevadores-do-predio-estrategias": "Elevadores do prédio: três regras em disputa",
+     "elevadores-do-predio-falhas-e-testes": "Elevadores do prédio: cabine quebrada e testes",
+     "elevadores-do-predio-desempenho": "Elevadores do prédio: medir, entregar e ir além"
+    }
    }
   ]
  },
@@ -2896,6 +2910,20 @@
     "href": "/modulos/back-end-1",
     "articles": {
      "http": "HTTP"
+    }
+   },
+   {
+    "label": "Módulo II",
+    "href": "/modulos/back-end-2",
+    "articles": {
+     "api-do-tempo": "API do tempo: o projeto e a arquitetura",
+     "api-do-tempo-estacoes": "API do tempo: conversar com quem falha",
+     "api-do-tempo-frescor": "API do tempo: a gaveta de leituras",
+     "api-do-tempo-formatos": "API do tempo: um endereço, três formatos",
+     "api-do-tempo-selos-e-compressao": "API do tempo: selos, prazos e compressão",
+     "api-do-tempo-servidor": "API do tempo: a porta de entrada",
+     "api-do-tempo-falhas-e-testes": "API do tempo: derrubar estações de propósito",
+     "api-do-tempo-desempenho-e-entrega": "API do tempo: medir, entregar e ir além"
     }
    }
   ]

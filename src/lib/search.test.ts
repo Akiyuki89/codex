@@ -180,9 +180,9 @@ describe("searchEntries", () => {
   });
 
   it("encontra pela área", () => {
-    expect(titles("fundamentos")).toEqual(
-      expect.arrayContaining(["Fundamentos da Programação", "JavaScript", "TypeScript"]),
-    );
+    expect(titles("fundamentos")[0]).toBe("Fundamentos da Programação");
+    const all = searchEntries(searchIndex, "fundamentos", searchIndex.length).map(({ title }) => title);
+    expect(all).toEqual(expect.arrayContaining(["JavaScript", "TypeScript"]));
   });
 
   it("deixa os módulos por último", () => {

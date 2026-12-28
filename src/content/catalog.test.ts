@@ -126,7 +126,8 @@ describe("integridade do catálogo", () => {
     });
     expect(stepOf(concepts["quick-sort"]).next).toBe(concepts["planilha-em-javascript"]);
     expect(stepOf(concepts["planilha-em-javascript-desempenho-e-entrega"]).next).toBe(concepts["tipos-basicos"]);
-    expect(stepOf(concepts.http).next).toBe(concepts["introducao-ao-nodejs"]);
+    expect(stepOf(concepts.http).next).toBe(concepts["api-do-tempo"]);
+    expect(stepOf(concepts["api-do-tempo-desempenho-e-entrega"]).next).toBe(concepts["introducao-ao-nodejs"]);
     allConcepts.forEach((concept) => {
       const { next } = stepOf(concept);
       if (next) expect(stepOf(next).previous).toBe(concept);

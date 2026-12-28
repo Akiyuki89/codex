@@ -1984,6 +1984,34 @@ export const curriculum = {
         { title: "Árvores", topics: ["arvores-binarias-de-busca"] },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O prédio e as peças",
+          topics: [
+            "elevadores-do-predio",
+            "elevadores-do-predio-agenda",
+            "elevadores-do-predio-filas-e-paradas",
+          ],
+        },
+        {
+          title: "O dia inteiro",
+          topics: [
+            "elevadores-do-predio-pessoas",
+            "elevadores-do-predio-simulacao",
+            "elevadores-do-predio-estrategias",
+          ],
+        },
+        {
+          title: "A prova",
+          topics: [
+            "elevadores-do-predio-falhas-e-testes",
+            "elevadores-do-predio-desempenho",
+          ],
+        },
+      ],
+    },
   ],
 
   // Front-End
@@ -3011,6 +3039,34 @@ export const curriculum = {
       title: "Comunicação na web",
       sections: [
         { title: "Protocolos", topics: ["http"] },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "Do sensor à gaveta",
+          topics: [
+            "api-do-tempo",
+            "api-do-tempo-estacoes",
+            "api-do-tempo-frescor",
+          ],
+        },
+        {
+          title: "A conversa em HTTP",
+          topics: [
+            "api-do-tempo-formatos",
+            "api-do-tempo-selos-e-compressao",
+            "api-do-tempo-servidor",
+          ],
+        },
+        {
+          title: "A prova",
+          topics: [
+            "api-do-tempo-falhas-e-testes",
+            "api-do-tempo-desempenho-e-entrega",
+          ],
+        },
       ],
     },
   ],
