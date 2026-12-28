@@ -21,7 +21,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { navigationTree } from "@/content/navigation-tree";
 import type { DomainSlug } from "@/content/types";
 import { ABOUT_PAGE, findPlace, INDEX_PAGE } from "@/lib/trail";
@@ -64,17 +64,29 @@ export function SidebarNav({ collapsible = false, onNavigate }: SidebarNavProps)
   const [choice, setChoice] = useState<{ pathname: string; area?: DomainSlug }>();
   const openArea = choice?.pathname === pathname ? choice.area : currentArea;
 
+  // A barra de rolagem fica oculta, então o item da página atual precisa aparecer sozinho.
+  const root = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const item = [...(root.current?.querySelectorAll("[data-atual]") ?? [])].at(-1);
+    const frame = root.current?.parentElement;
+    if (!item || !frame) return;
+    const [{ top, bottom }, view] = [item.getBoundingClientRect(), frame.getBoundingClientRect()];
+    const [above, below] = [view.top + 104 - top, bottom - (view.bottom - 56)];
+    if (below > 0) frame.scrollTop += below;
+    else if (above > 0) frame.scrollTop -= above;
+  }, [pathname]);
+
   const label = collapsible ? "sr-only xl:not-sr-only xl:whitespace-nowrap" : "whitespace-nowrap";
   const onlyExpanded = collapsible ? "hidden xl:block" : "";
 
   return (
-    <div className="px-3">
+    <div ref={root} className="px-3">
       <Link
         href="/"
         onClick={onNavigate}
         title={collapsible ? "CODEX, página inicial" : undefined}
         className={`flex h-[88px] items-center gap-4 border-b border-linha ${
-          collapsible ? "justify-center xl:justify-start xl:px-[10px]" : "px-[10px]"
+          collapsible ? "sticky top-0 z-10 justify-center bg-lateral xl:justify-start xl:px-[10px]" : "px-[10px]"
         }`}
       >
         <LogoMark className="w-[46px] shrink-0" />
@@ -84,7 +96,7 @@ export function SidebarNav({ collapsible = false, onNavigate }: SidebarNavProps)
         </span>
       </Link>
 
-      <nav aria-label="Biblioteca" className="py-4">
+      <nav aria-label="Biblioteca" className="pt-4 pb-8">
         <ul className="space-y-1">
           {navigationTree.map((area) => {
             const Icon = icons[area.slug];
@@ -103,6 +115,7 @@ export function SidebarNav({ collapsible = false, onNavigate }: SidebarNavProps)
                     onClick={onNavigate}
                     title={collapsible ? area.label : undefined}
                     aria-current={pathname === area.href ? "page" : undefined}
+                    data-atual={isCurrent || undefined}
                     className={`flex h-11 min-w-0 flex-1 items-center gap-3 rounded-lg text-[14.5px] font-semibold tracking-[-0.015em] ${
                       collapsible ? "justify-center xl:justify-start xl:pl-[10px]" : "pl-[10px]"
                     }`}
@@ -141,8 +154,11 @@ export function SidebarNav({ collapsible = false, onNavigate }: SidebarNavProps)
                               href={item.href}
                               onClick={onNavigate}
                               aria-current={pathname === item.href ? "page" : undefined}
-                              className={`flex h-9 items-center rounded-lg px-[10px] text-[14.5px] hover:bg-superficie-2 ${
-                                isActive ? "font-semibold text-verde" : "text-texto-2 hover:text-texto"
+                              data-atual={isActive || undefined}
+                              className={`relative flex h-10 items-center xl:h-9 rounded-lg px-[10px] text-[14.5px] hover:bg-superficie-2 ${
+                                isActive
+                                  ? "font-semibold text-verde before:absolute before:inset-y-2 before:-left-[14px] before:w-0.5 before:rounded-full before:bg-verde"
+                                  : "text-texto-2 hover:text-texto"
                               }`}
                             >
                               {item.label}

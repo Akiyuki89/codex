@@ -54,7 +54,7 @@ export default async function DomainPage({ params }: PageProps<"/dominios/[slug]
   );
 
   return (
-    <div className="mx-auto max-w-[1120px] py-6 md:py-9">
+    <div className="coluna py-6 md:py-9">
       <header className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
         <div className="max-w-[620px]">
           <h1 className="text-[34px] leading-tight font-extrabold tracking-[-0.03em] md:text-[44px]">
@@ -75,9 +75,9 @@ export default async function DomainPage({ params }: PageProps<"/dominios/[slug]
       {tracks.length > 0 && (
         <section aria-labelledby="tecnologias" className="mt-10">
           <SectionTitle id="tecnologias">{domain.tracksLabel ?? "Tecnologias"}</SectionTitle>
-          <ul className="mt-5 grid gap-4 lg:grid-cols-2">
+          <ul className="mt-5 grid gap-3 sm:gap-4 lg:grid-cols-2">
             {tracks.map((track) => (
-              <li key={track.slug}>
+              <li key={track.slug} className="lg:last:odd:col-span-2">
                 <LinkCard
                   href={trackHref(track.slug)}
                   title={track.title}

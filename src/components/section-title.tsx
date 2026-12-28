@@ -11,7 +11,7 @@ export function SectionTitle({ id, letter, children }: { id: string; letter?: st
           {letter}
         </span>
       )}
-      <h2 id={id} className="text-[24px] leading-9 font-bold text-texto tracking-[-0.02em] md:text-[29px]">
+      <h2 id={id} className="text-[24px] leading-[1.35] font-bold text-texto tracking-[-0.02em] md:text-[29px]">
         {children}
       </h2>
       <div className="filete mt-3" aria-hidden="true" />

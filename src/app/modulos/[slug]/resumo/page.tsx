@@ -43,18 +43,18 @@ export default async function RecapPage({ params }: PageProps<"/modulos/[slug]/r
   const { next } = stepOf(last);
 
   return (
-    <div className="mx-auto flex max-w-[1120px] gap-14 py-6 md:py-9">
-      <article className="min-w-0 max-w-[780px] flex-1 text-[17px] leading-7 text-texto-2">
+    <div className="coluna flex justify-between gap-12 py-6 md:py-9">
+      <article className="min-w-0 max-w-[770px] flex-1 text-[17px] leading-7 text-texto-2">
         <header>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <Link
               href={owner.href}
-              className="inline-flex min-h-[30px] items-center rounded-full border border-verde px-3 text-[14px] font-semibold text-verde hover:bg-verde-fundo"
+              className="selo"
             >
               {owner.title}
             </Link>
-            <Link href={currentModule.href} className="rounded text-[15px] leading-6 font-semibold text-lilas hover:underline">
-              {currentModule.label} — {currentModule.title}
+            <Link href={currentModule.href} className="-my-2 rounded py-2 text-[15px] leading-6 font-semibold text-lilas hover:underline">
+              {currentModule.label}: {currentModule.title}
             </Link>
           </div>
           <h1 className="mt-3 text-[34px] leading-[1.1] font-extrabold tracking-[-0.03em] text-texto md:text-[44px]">
@@ -75,7 +75,7 @@ export default async function RecapPage({ params }: PageProps<"/modulos/[slug]/r
                 <li key={slug} className="rounded-cartao border border-linha bg-superficie p-5">
                   <h3 id={slug} className="flex gap-2.5 text-[18px] leading-7 font-bold text-texto">
                     {number && <span className="shrink-0 font-mono text-[15px] text-verde">{twoDigits(number)}.</span>}
-                    <Link href={conceptHref(slug)} className="rounded hover:text-verde hover:underline">{title}</Link>
+                    <Link href={conceptHref(slug)} className="-my-1.5 rounded py-1.5 hover:text-verde hover:underline">{title}</Link>
                   </h3>
                   <ul className="mt-2 list-disc space-y-1.5 pl-5 text-[16px] leading-[26px] marker:text-verde">
                     {points.map((point) => <li key={point}><RichText>{point}</RichText></li>)}

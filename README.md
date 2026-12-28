@@ -72,7 +72,7 @@ Um artigo pode seguir as seções fixas, de “O que é” a “Erro comum”, o
 
 Recursos visuais do texto livre:
 
-- `> [!sim] Título`, `> [!nao] Título`, `> [!atencao]`, `> [!analogia] Título` e `> [!definicao]` criam avisos. Para as leis do Manual da Idempotência do Rei, há também `> [!tatica]` e `> [!dominio]`. Deixe uma linha `>` vazia entre o marcador e o conteúdo. Dois avisos seguidos ficam lado a lado.
+- `> [!sim] Título`, `> [!nao] Título`, `> [!atencao]`, `> [!analogia] Título` e `> [!definicao]` criam avisos. Para as leis do Manual da Idempotência do Rei, há também `> [!tatica]` e `> [!dominio]`. Deixe uma linha `>` vazia entre o marcador e o conteúdo. Dois avisos seguidos ficam lado a lado, menos quando um deles é a definição ou tem código.
 - Cada `###` vira um bloco. Sem código, os blocos ficam em cartões. Use `---` para encerrar o grupo.
 - Listas só com itens curtos viram etiquetas, exceto dentro dos cartões.
 - Em `## Título — subtítulo`, a parte depois do travessão aparece menor.

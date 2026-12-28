@@ -15,7 +15,7 @@ const link = "font-semibold text-verde underline underline-offset-4 hover:no-und
 
 export default function AboutPage() {
   return (
-    <div className="mx-auto max-w-[1120px] py-6 md:py-9">
+    <div className="coluna py-6 md:py-9">
       <h1 className="text-[34px] leading-tight font-extrabold tracking-[-0.03em] md:text-[44px]">Sobre o CODEX</h1>
       <p className={paragraph}>
         O CODEX é uma enciclopédia de programação em português, criada por{" "}
@@ -56,7 +56,7 @@ export default function AboutPage() {
           <Link href={conceptHref("as-5-variaveis")} className={link}>cinco variáveis</Link>: desempenho, escala, tempo,
           custo e complexidade. Nas palavras de Akiyuki:
         </p>
-        <blockquote className="mt-5 max-w-[68ch] border-l-2 border-verde pl-5 text-[18px] leading-8 font-semibold">
+        <blockquote className="mt-5 max-w-[735px] border-l-2 border-verde pl-5 text-[18px] leading-8 font-semibold">
           “{motto}”
         </blockquote>
         <h3 className="mt-8 text-[20px] font-bold">Carreira</h3>

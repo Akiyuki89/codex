@@ -19,6 +19,7 @@
   --lateral: #080c14;
   --superficie: #0d1319;
   --superficie-2: #151c26;
+  --codigo: #090d13;
   --linha: #263140;
   --linha-forte: #4d5d70;
   --texto: #f5f7fa;
@@ -40,7 +41,8 @@
   /* Medidas */
   --largura-lateral: 272px;
   --largura-trilho: 72px;
-  --altura-topo: 52px;
+  --altura-topo: 60px;
+  --coluna: 1120px;
   --raio: 12px;
   --margem: 16px;
   --duracao: 180ms;
@@ -52,6 +54,7 @@
 @media (min-width: 48rem) {
   :root {
     --margem: 24px;
+    --altura-topo: 52px;
   }
 }
 
@@ -60,6 +63,7 @@
   --color-lateral: var(--lateral);
   --color-superficie: var(--superficie);
   --color-superficie-2: var(--superficie-2);
+  --color-codigo: var(--codigo);
   --color-linha: var(--linha);
   --color-linha-forte: var(--linha-forte);
   --color-texto: var(--texto);
@@ -85,12 +89,35 @@
   }
 
   body {
-
     overflow-wrap: break-word;
     background: var(--fundo);
     color: var(--texto);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background: rgb(103 245 197 / 0.28);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  /* Em colunas estreitas, evitar a palavra solta deixaria degraus no texto. */
+  @media (width >= 40rem) {
+    p,
+    li,
+    figcaption {
+      text-wrap: pretty;
+    }
+  }
+
+  button,
+  a {
+    text-wrap: wrap;
   }
 
   button {
@@ -108,7 +135,9 @@
 
   a,
   button,
-  input {
+  input,
+  summary,
+  details {
     transition:
       color var(--duracao),
       background-color var(--duracao),
@@ -142,15 +171,194 @@
       var(--superficie);
   }
 
+  /* Para listas longas: o mesmo cartão, com o brilho só no canto do título. */
+  .cartao-linha {
+    background:
+      radial-gradient(45% 7rem at 0 0, rgb(103 245 197 / 0.13), transparent 75%),
+      var(--superficie);
+  }
+
+  /* Coluna das páginas internas. O rodapé acompanha a largura dela. */
+  .coluna,
+  main:has(> .coluna) + footer > div {
+    max-width: var(--coluna);
+    margin-inline: auto;
+  }
+
+  .selo {
+    position: relative;
+    display: inline-flex;
+    min-height: 30px;
+    align-items: center;
+    border: 1px solid var(--verde);
+    border-radius: 99px;
+    padding: 0 12px;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+    color: var(--verde);
+  }
+
+  a.selo:hover {
+    background: var(--verde-fundo);
+  }
+
+  /* Área de toque de 40 px em um elemento baixo. */
+  a.selo::after {
+    content: "";
+    position: absolute;
+    inset: -6px 0;
+  }
+
+  /* Tópicos de um módulo: um cartão por seção, com uma linha para cada tópico. */
+  .topicos {
+    overflow: hidden;
+    border: 1px solid var(--linha);
+    border-radius: var(--raio);
+  }
+
+  .topicos > li + li {
+    border-top: 1px solid var(--linha);
+  }
+
+  .topico {
+    display: grid;
+    grid-template-columns: 1.75rem minmax(0, 1fr) auto;
+    column-gap: 10px;
+    padding: 14px 16px;
+    line-height: 24px;
+    color: var(--texto-2);
+
+    @media (width >= 40rem) {
+      padding-inline: 20px;
+    }
+  }
+
+  a.topico:hover {
+    background: rgb(103 245 197 / 0.05);
+  }
+
+  a.topico:focus-visible {
+    outline-offset: -2px;
+    border-radius: var(--raio);
+  }
+
+  .topico-numero {
+    font-family: var(--fonte-mono);
+    font-size: 15px;
+  }
+
+  a.topico .topico-numero {
+    color: var(--verde);
+  }
+
+  a.topico strong {
+    display: block;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--texto);
+  }
+
+  a.topico:hover strong {
+    color: var(--verde);
+  }
+
+  /* Tópicos planejados de um módulo em preparação, dentro da lista de módulos. */
+  .planejados {
+    border-top: 1px solid var(--linha);
+    padding: 4px 16px 18px;
+
+    @media (width >= 40rem) {
+      padding-inline: 20px;
+    }
+  }
+
+  .planejados h3 {
+    margin-top: 16px;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 600;
+    color: var(--texto);
+  }
+
+  .planejados p {
+    font-size: 15px;
+    color: var(--lilas);
+  }
+
+  .planejados ol {
+    margin-top: 6px;
+    column-gap: 32px;
+
+    @media (width >= 48rem) {
+      columns: 2;
+    }
+  }
+
+  .planejados li {
+    display: grid;
+    grid-template-columns: 1.75rem minmax(0, 1fr);
+    gap: 8px;
+    break-inside: avoid;
+    padding-block: 3px;
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  .planejados a {
+    font-weight: 600;
+    color: var(--verde);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .planejados li > span {
+    font-family: var(--fonte-mono);
+    font-size: 14px;
+  }
+
   /* Índice A–Z: milhares de itens, por isso o estilo fica aqui e não em cada um. */
+  .verbetes {
+    --colunas: 1;
+    /* Fora da tela, o navegador não desenha o grupo e usa esta altura aproximada. */
+    content-visibility: auto;
+    contain-intrinsic-height: auto calc(var(--itens) * 58px / var(--colunas) + 80px);
+    margin-inline: -6px; /* espaço para o contorno do foco */
+    padding: 20px 6px 24px;
+    background: linear-gradient(var(--linha) 0 0) 6px 0 / calc(100% - 12px) 1px no-repeat;
+    scroll-margin-top: calc(var(--altura-topo) + 56px);
+
+    @media (width >= 40rem) {
+      --colunas: 2;
+    }
+
+    @media (width >= 64rem) {
+      --colunas: 3;
+    }
+  }
+
+  .verbetes h2 {
+    margin-bottom: 12px;
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--verde);
+  }
+
+  .verbetes ul {
+    columns: var(--colunas);
+    column-gap: 32px;
+  }
+
   .verbetes li {
     break-inside: avoid;
-    padding-bottom: 12px;
   }
 
   .verbetes a {
     display: block;
-    border-radius: 4px;
+    border-radius: 6px;
+    padding-block: 6px;
+    line-height: 24px;
     font-weight: 600;
     overflow-wrap: anywhere;
   }
@@ -165,6 +373,156 @@
     font-weight: 400;
     line-height: 20px;
     color: var(--texto-2);
+  }
+
+  /*
+   * Rolagem lateral de código e tabela: um brilho na borda mostra que há mais conteúdo.
+   * As duas primeiras camadas andam com o conteúdo e escondem o brilho no começo e no fim.
+   */
+  .rola {
+    --piso: var(--superficie);
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--linha-forte) transparent;
+    background:
+      linear-gradient(90deg, var(--piso) 35%, transparent) 0 0 / 44px 100% no-repeat local,
+      linear-gradient(270deg, var(--piso) 35%, transparent) 100% 0 / 44px 100% no-repeat local,
+      linear-gradient(90deg, rgb(103 245 197 / 0.18), transparent) 0 0 / 16px 100% no-repeat scroll,
+      linear-gradient(270deg, rgb(103 245 197 / 0.18), transparent) 100% 0 / 16px 100% no-repeat scroll,
+      var(--piso);
+  }
+
+  .codigo-bloco {
+    --piso: var(--codigo);
+    padding: 16px;
+    font-family: var(--fonte-mono);
+    font-size: 14px;
+    line-height: 1.7;
+    tab-size: 2;
+    color: var(--texto);
+
+    @media (width >= 40rem) {
+      padding: 18px 20px;
+    }
+  }
+
+  .codigo-bloco:focus-visible {
+    outline-offset: -2px;
+  }
+
+  /* Código no meio do texto. */
+  .codigo {
+    border-radius: 5px;
+    padding: 2px 6px;
+    font-family: var(--fonte-mono);
+    font-size: 0.88em;
+    color: var(--texto);
+    background: var(--superficie-2);
+    overflow-wrap: anywhere;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+
+  .tabela {
+    border: 1px solid var(--linha);
+    border-radius: var(--raio);
+  }
+
+  .tabela table {
+    width: 100%;
+    text-align: left;
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .tabela tr {
+    border-bottom: 1px solid var(--linha);
+  }
+
+  .tabela thead tr {
+    border-color: var(--linha-forte);
+  }
+
+  .tabela tbody tr:last-child {
+    border: 0;
+  }
+
+  .tabela :is(th, td) {
+    padding: 11px 16px 11px 0;
+    vertical-align: top;
+  }
+
+  .tabela :is(th, td):first-child {
+    padding-left: 20px;
+  }
+
+  .tabela :is(th, td):last-child {
+    padding-right: 20px;
+  }
+
+  .tabela th {
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .tabela th:first-child {
+    width: 31%;
+  }
+
+  .tabela td:first-child {
+    font-weight: 700;
+    color: var(--texto);
+  }
+
+  .tabela td:first-child .codigo {
+    overflow-wrap: break-word;
+  }
+
+  @media (width < 40rem) {
+    .tabela :is(th, td):first-child {
+      padding-left: 16px;
+    }
+
+    /* Coluna estreita demais corta palavras: melhor rolar a tabela. */
+    .tabela td:not(:first-child) {
+      min-width: 8.5rem;
+    }
+
+    .tabela td:first-child .codigo {
+      font-size: 13px;
+    }
+  }
+
+  @media (width >= 40rem) {
+    .tabela td:first-child .codigo {
+      white-space: nowrap;
+    }
+  }
+
+  @media (width >= 80rem) {
+    .tabela td .codigo {
+      overflow-wrap: break-word;
+    }
+  }
+
+  /* Quanto do artigo já passou. Só existe onde a rolagem move a barra sem JavaScript. */
+  .leitura {
+    display: none;
+  }
+
+  @supports (animation-timeline: scroll()) {
+    @media (prefers-reduced-motion: no-preference) {
+      body:has(main article) .leitura {
+        position: absolute;
+        inset: auto 0 -1px;
+        display: block;
+        height: 2px;
+        background: linear-gradient(90deg in oklch, var(--verde), var(--lilas));
+        transform-origin: left;
+        animation: preencher linear;
+        animation-timeline: scroll(root);
+      }
+    }
   }
 
   a.cartao:hover,
@@ -434,7 +792,7 @@
   }
 
   input[type="range"] {
-    height: 32px;
+    height: 40px;
     width: 100%;
     accent-color: var(--verde);
   }
@@ -486,3 +844,78 @@ pre code i {
 .c-constant { color: #ffbd8a; }
 .c-comment { color: #8b99ab; }
 .c-punctuation { color: var(--texto-2); }
+
+@media print {
+  :root {
+    color-scheme: light;
+    --fundo: #fff;
+    --superficie: #fff;
+    --superficie-2: #f2f4f6;
+    --codigo: #fff;
+    --linha: #ccd2d9;
+    --linha-forte: #97a1ad;
+    --texto: #12161c;
+    --texto-2: #333b45;
+    --verde: #0a6b4f;
+    --lilas: #6a35a8;
+    --erro: #a32020;
+  }
+
+  @page {
+    margin: 16mm;
+  }
+
+  aside,
+  body header:has([role="search"]),
+  article nav,
+  main nav,
+  .sumario,
+  .palco,
+  main button:not(li button, [role="tab"][aria-selected="true"]) {
+    display: none !important;
+  }
+
+  /* Da animação ficam as legendas, em sequência. */
+  div:has(> .palco) {
+    display: block;
+  }
+
+  main {
+    padding: 0 !important;
+  }
+
+  .cartao,
+  .rola {
+    background: none;
+  }
+
+  .ficha::details-content {
+    content-visibility: visible;
+    block-size: auto;
+  }
+
+  .codigo-bloco {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
+  .verbetes {
+    content-visibility: visible;
+  }
+
+  .cartao,
+  .bloco,
+  .codigo-bloco,
+  tr {
+    break-inside: avoid;
+  }
+
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  pre code i {
+    color: inherit !important;
+  }
+}

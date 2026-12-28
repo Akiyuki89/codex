@@ -18,7 +18,7 @@ export function FeatureCard({ href, id, title, description, Illustration, illust
         <div className="flex min-w-0 flex-1 flex-col @min-[560px]:py-[6px]">
           <h3 id={id} className="text-[23px] leading-7 font-bold tracking-[-0.025em] @min-[560px]:whitespace-nowrap">{title}</h3>
           <p className="mt-3 max-w-[46ch] text-[15px] leading-[19px] text-texto-2">{description}</p>
-          <ArrowRight size={21} aria-hidden="true" className="seta mt-3 @min-[560px]:mt-auto" />
+          <ArrowRight size={21} aria-hidden="true" className="seta mt-3 shrink-0 @min-[560px]:mt-auto @min-[560px]:box-content @min-[560px]:pt-2" />
         </div>
         <div
           className="mx-auto w-full shrink-0 self-center @min-[560px]:mx-0"

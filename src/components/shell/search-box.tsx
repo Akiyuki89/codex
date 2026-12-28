@@ -11,6 +11,14 @@ const messages = {
   falhou: "Não foi possível carregar a busca. Digite de novo para tentar.",
 };
 
+/** Artigos são a maioria e ficam sem rótulo. */
+const kinds: Partial<Record<SearchEntry["kind"], string>> = {
+  dominio: "Área",
+  tecnologia: "Tecnologia",
+  modulo: "Módulo",
+  pagina: "Página",
+};
+
 type Index = { status: "carregando" | "pronto" | "falhou"; entries: SearchEntry[] };
 
 /** Baixa o índice ao usar a busca, e não em toda página. Depois de uma falha, tenta de novo. */
@@ -138,14 +146,22 @@ export function SearchBox() {
         }}
         onBlur={() => setOpen(false)}
         onKeyDown={handleKeyDown}
-        className="h-10 w-full rounded-[7px] border border-linha-forte/70 bg-superficie pr-3 pl-[47px] text-base placeholder:text-texto-2 hover:border-linha-forte md:h-[34px] md:text-[15px]"
+        className="h-10 w-full rounded-[7px] border border-linha-forte/70 bg-superficie pr-3 pl-[47px] text-base placeholder:text-texto-2 hover:border-linha-forte md:h-[34px] md:text-[15px] pointer-coarse:h-10 lg:pr-[74px]"
       />
+      {!query && (
+        <kbd
+          aria-hidden="true"
+          className="pointer-events-none absolute top-1/2 right-[7px] hidden -translate-y-1/2 rounded-[5px] border border-linha px-1.5 font-sans text-[12px] leading-5 text-texto-2 lg:block"
+        >
+          Ctrl K
+        </kbd>
+      )}
 
       {showPopup && (
         <div
           // Evita que o clique tire o foco do campo antes de navegar.
           onMouseDown={(event) => event.preventDefault()}
-          className="absolute top-full right-0 left-0 z-40 mt-2 max-h-[min(440px,70dvh)] overflow-y-auto rounded-cartao border border-linha-forte bg-superficie p-1.5 shadow-2xl shadow-black/60"
+          className="absolute top-full right-0 left-0 z-40 mt-2 max-h-[min(440px,70dvh)] overflow-y-auto overscroll-contain rounded-cartao border border-linha-forte bg-superficie p-1.5 [scrollbar-color:var(--linha-forte)_transparent] [scrollbar-width:thin] shadow-2xl shadow-black/60"
         >
           {showResults ? (
             <ul id={listId} role="listbox" aria-label="Resultados da busca">
@@ -160,12 +176,17 @@ export function SearchBox() {
                   }}
                   onMouseMove={() => setActive(index)}
                   onClick={() => goTo(entry)}
-                  className="cursor-pointer rounded-lg px-3 py-2 aria-selected:bg-verde-fundo aria-selected:text-verde"
+                  className="flex cursor-pointer items-center justify-between gap-3 rounded-lg px-3 py-2 aria-selected:bg-verde-fundo aria-selected:text-verde"
                 >
-                  <span className="block text-[15px] font-semibold">{entry.title}</span>
-                  <span className="block text-[13px] text-texto-2">
-                    {entry.kind === "dominio" ? "Área" : entry.domain}
+                  <span className="min-w-0">
+                    <span className="block text-[15px] leading-[22px] font-semibold">{entry.title}</span>
+                    {entry.kind !== "dominio" && <span className="block truncate text-[13px] text-texto-2">{entry.domain}</span>}
                   </span>
+                  {kinds[entry.kind] && (
+                    <span className="shrink-0 rounded-full border border-linha-forte px-2 text-[12px] leading-5 text-texto-2">
+                      {kinds[entry.kind]}
+                    </span>
+                  )}
                 </li>
               ))}
             </ul>

@@ -23,11 +23,11 @@ export default async function TrackPage({ params }: PageProps<"/tecnologias/[slu
   const domain = domains[track.domain];
 
   return (
-    <div className="mx-auto max-w-[1120px] py-6 md:py-9">
+    <div className="coluna py-6 md:py-9">
       <header className="max-w-[720px]">
         <Link
           href={domainHref(domain.slug)}
-          className="inline-flex min-h-[30px] items-center rounded-full border border-verde px-3 text-[14px] font-semibold text-verde hover:bg-verde-fundo"
+          className="selo"
         >
           {domain.title}
         </Link>

@@ -8,7 +8,7 @@ export function Hero() {
       className="@container relative -mx-(--margem) px-(--margem) overflow-x-clip pt-5 pb-8 xl:pb-[10px]"
     >
       <div className="flex flex-col gap-9 @min-[900px]:gap-3 @min-[900px]:flex-row @min-[900px]:items-start @min-[900px]:justify-between">
-        <div className="relative z-10 xl:pl-4">
+        <div className="relative z-10">
           <p className="inline-flex h-[30px] items-center rounded-full border border-verde px-3 text-[12px] font-bold tracking-[0.04em] text-verde md:text-[14px]">
             BIBLIOTECA DE CONHECIMENTO
           </p>

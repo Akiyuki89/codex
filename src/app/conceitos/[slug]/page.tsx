@@ -50,7 +50,7 @@ const guidedTitles: Record<string, string> = Object.fromEntries(guidedSections);
 
 function Section({ id, title, children }: { id: string; title: string; children: ReactNode }) {
   return (
-    <section aria-labelledby={id} className="mt-12">
+    <section aria-labelledby={id} className="mt-14">
       <div className="mb-4"><SectionTitle id={id}>{title}</SectionTitle></div>
       {children}
     </section>
@@ -112,7 +112,7 @@ function GuidedBody({ concept }: { concept: GuidedConcept }) {
           tabIndex={0}
           role="region"
           aria-label="Resultado esperado"
-          className="overflow-x-auto rounded-cartao border border-verde/40 bg-superficie p-4 font-mono text-[14px] leading-[1.65] text-texto"
+          className="codigo-bloco rola rounded-cartao border border-verde/40"
         >
           {concept.example.result}
         </pre>
@@ -152,13 +152,13 @@ export default async function ConceptPage({ params }: PageProps<"/conceitos/[slu
   ];
 
   return (
-    <div className="mx-auto flex max-w-[1120px] gap-14 py-6 md:py-9">
-      <article className="min-w-0 max-w-[780px] flex-1 text-[17px] leading-7 text-texto-2">
+    <div className="coluna flex justify-between gap-12 py-6 md:py-9">
+      <article className="min-w-0 max-w-[770px] flex-1 text-[17px] leading-7 text-texto-2">
         <header>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <Link
               href={owner.href}
-              className="inline-flex min-h-[30px] items-center rounded-full border border-verde px-3 text-[14px] font-semibold text-verde hover:bg-verde-fundo"
+              className="selo"
             >
               {owner.title}
             </Link>
@@ -167,7 +167,8 @@ export default async function ConceptPage({ params }: PageProps<"/conceitos/[slu
                 {currentModule.label}
               </Link>
               {section.title && ` · ${twoDigits(section.number!)}. ${section.title}`}
-              {topic.number ? ` · tópico ${twoDigits(topic.number)}` : " · abertura"}
+              {"\u00a0· "}
+              <span className="whitespace-nowrap">{topic.number ? `tópico ${twoDigits(topic.number)}` : "abertura"}</span>
             </p>
           </div>
           <h1 className="mt-3 text-[34px] leading-[1.1] font-extrabold tracking-[-0.03em] text-texto md:text-[44px]">
@@ -192,7 +193,7 @@ export default async function ConceptPage({ params }: PageProps<"/conceitos/[slu
           <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {concept.related.map((slug) => (
               <li key={slug}>
-                <Link href={conceptHref(slug)} className="cartao flex h-full items-center justify-between gap-3 p-4">
+                <Link href={conceptHref(slug)} className="cartao cartao-linha flex h-full items-center justify-between gap-3 p-4">
                   <span>
                     <span className="block font-bold text-texto">{concepts[slug].title}</span>
                     <span className="block text-[14px] leading-5">{domains[concepts[slug].domain].title}</span>

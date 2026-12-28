@@ -176,7 +176,7 @@ const components: Components = {
   h2: ({ children }) => {
     const { letter, title, subtitle } = splitHeading(textOf(children));
     return (
-      <div className="pt-9">
+      <div className="pt-9 first:pt-1">
         <SectionTitle id={headingId(title)} letter={letter}>{title}</SectionTitle>
         {subtitle && <p className="mt-1 text-[18px] text-lilas first-letter:uppercase">{subtitle}</p>}
       </div>
@@ -278,14 +278,7 @@ const components: Components = {
     });
     return <CodeExample samples={samples} />;
   },
-  table: ({ children }) => (
-    <div className="relative overflow-x-auto rounded-cartao border border-linha bg-superficie px-5">
-      <table className="w-full text-left">{children}</table>
-    </div>
-  ),
-  tr: ({ children }) => <tr className="border-b border-linha [tbody_&]:last:border-0">{children}</tr>,
-  th: ({ children }) => <th className="py-3 pr-4 text-[14px] font-semibold first:w-[31%]">{children}</th>,
-  td: ({ children }) => <td className="py-3 pr-4 align-top xl:[&_code]:[overflow-wrap:break-word] first:font-bold first:text-texto first:[&_code]:[overflow-wrap:break-word] max-sm:first:[&_code]:text-[12px] sm:first:[&_code]:whitespace-nowrap">{children}</td>,
+  table: ({ children }) => <div className="tabela rola"><table>{children}</table></div>,
 };
 
 export function Markdown({ children }: { children: string }) {

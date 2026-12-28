@@ -28,9 +28,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </a>
         <div className="flex min-h-dvh">
           <Sidebar />
-          <div className="min-w-0 flex-1">
+          <div className="flex min-w-0 flex-1 flex-col">
             <Topbar />
-            <main id="conteudo" tabIndex={-1} className="px-(--margem) pb-7 outline-none">
+            <main id="conteudo" tabIndex={-1} className="min-w-0 flex-1 px-(--margem) pb-7 outline-none">
               <div className="pt-4 lg:hidden">
                 <Breadcrumb />
               </div>

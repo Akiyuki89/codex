@@ -161,7 +161,9 @@ export function structure() {
       files = [];
     };
     const closePair = () => {
-      const fitsSideBySide = pair.length > 1 && !pair.some((callout) => contains(callout, "pre"));
+      // A definição é o texto principal da página: em meia coluna, as linhas ficariam curtas demais.
+      const fitsSideBySide =
+        pair.length > 1 && !pair.some((callout) => callout.properties.dataTone === "definicao" || contains(callout, "pre"));
       result.push(...(fitsSideBySide ? [box("grid gap-4 sm:grid-cols-2", pair)] : pair));
       pair = [];
     };

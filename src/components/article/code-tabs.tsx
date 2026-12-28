@@ -40,7 +40,7 @@ function CopyButton({ source }: { source: RefObject<HTMLElement | null> }) {
         type="button"
         onClick={copy}
         aria-label={status === "parado" ? "Copiar código" : copyLabels[status]}
-        className={`flex h-9 shrink-0 items-center gap-2 rounded-lg px-3 text-[14px] font-semibold hover:bg-superficie-2 ${
+        className={`flex h-10 shrink-0 items-center gap-2 rounded-lg px-3 text-[14px] font-semibold hover:bg-superficie-2 ${
           status === "copiado" ? "text-verde" : status === "falhou" ? "text-erro" : "text-texto-2"
         }`}
       >
@@ -85,7 +85,7 @@ export function CodeTabs({ samples, children }: { samples: RenderedSample[]; chi
   return (
     <div className="overflow-hidden rounded-cartao border border-linha bg-superficie">
       <div
-        className={`border-b border-linha px-2 ${
+        className={`border-b border-linha px-1 sm:px-2 ${
           hasFiles ? "pt-2" : "flex min-h-[46px] items-center justify-between gap-2"
         }`}
       >
@@ -109,7 +109,7 @@ export function CodeTabs({ samples, children }: { samples: RenderedSample[]; chi
                 aria-controls={`${id}-painel`}
                 tabIndex={index === selected ? 0 : -1}
                 onClick={() => setSelected(index)}
-                className={`h-9 rounded-lg px-3 text-[14px] text-texto-2 hover:text-texto aria-selected:bg-verde-fundo aria-selected:text-verde ${
+                className={`h-10 rounded-lg px-3 text-[14px] text-texto-2 hover:text-texto aria-selected:bg-verde-fundo aria-selected:text-verde ${
                   hasFiles ? "font-mono" : "font-semibold"
                 }`}
               >
@@ -135,7 +135,7 @@ export function CodeTabs({ samples, children }: { samples: RenderedSample[]; chi
         aria-label={hasTabs ? undefined : `Código: ${labelOf(sample)}`}
         aria-labelledby={hasTabs ? `${id}-aba-${selected}` : undefined}
         tabIndex={0}
-        className="overflow-x-auto p-4 font-mono text-[14px] leading-[1.65] text-texto focus-visible:-outline-offset-2"
+        className="codigo-bloco rola"
       >
         <code ref={code} dangerouslySetInnerHTML={{ __html: sample.html }} />
       </pre>
