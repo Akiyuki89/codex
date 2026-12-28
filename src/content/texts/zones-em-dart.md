@@ -148,7 +148,7 @@ void registrar(Object erro, StackTrace? pilha) => debugPrint('Falha: $erro');
 
 > [!sim] Rede de segurança registra e segue
 >
-> Ela serve para **você** ficar sabendo. Mande o erro para um serviço de relatório, e conserte a origem.
+> Ela serve para **você** ficar sabendo. Mande o erro para um [serviço de relatório](/conceitos/relatorio-de-falhas-em-producao-no-flutter), e conserte a origem.
 
 > [!nao] Zone no lugar de tratar
 >

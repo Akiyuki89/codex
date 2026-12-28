@@ -1754,3 +1754,220 @@
 - Momento se guarda em UTC; dia do calendário se guarda sem hora.
 - Use start e end no lugar de left e right, e a tela se espelha sozinha.
 - Espelhe a seta de voltar; não espelhe o relógio nem o botão de tocar.
+
+## flutter-na-web
+- O Flutter não gera uma página com parágrafos: ele desenha tudo em um quadro só.
+- Serve para aplicativo dentro do navegador, e não para site de texto.
+- A primeira abertura baixa mais de 2 MB antes de mostrar a primeira tela.
+- Nada de dart:io nem de isolates: o navegador tem as regras dele.
+- Recarregar a página apaga a memória. O que importa vai para o endereço ou para o armazenamento.
+
+## flutter-no-computador
+- O Flutter gera programa de verdade: .exe no Windows, .app no Mac e binário no Linux.
+- Cada sistema só se compila nele mesmo. Para os três, três máquinas.
+- A pasta do sistema traz um programinha que abre a janela e chama o Flutter.
+- No Mac, o programa nasce trancado: para usar a internet é preciso declarar.
+- Confira se cada pacote que você usa aceita o computador.
+
+## dart-no-servidor
+- O Dart roda fora do Flutter, em qualquer servidor.
+- O maior ganho é dividir as regras: a mesma validação no aplicativo e no servidor.
+- O Shelf é a base: uma função recebe o pedido e devolve a resposta.
+- dart compile exe gera um arquivo só, que roda sem o Dart instalado.
+- Validar no aplicativo é cortesia. Quem decide é o servidor.
+
+## webassembly-e-o-flutter-na-web
+- WebAssembly é um formato que o navegador executa quase sem tradução.
+- flutter build web --wasm gera os dois: Wasm e JavaScript.
+- Quem escolhe é o navegador, na hora de abrir.
+- No Flutter 3.50, Safari e Firefox só usam Wasm se você autorizar.
+- Pacotes que usam dart:html ou package:js impedem a compilação.
+
+## enderecos-e-seo-na-web-no-flutter
+- De fábrica, os endereços do Flutter na web levam um #.
+- usePathUrlStrategy tira o #, e passa a exigir uma regra no servidor.
+- Sem a regra, a tela abre pelo botão e dá 404 ao recarregar.
+- O que a pessoa filtrou também cabe no endereço.
+- Para ser achado no Google, o texto precisa existir em HTML.
+
+## janelas-menus-e-atalhos-no-computador-no-flutter
+- Escreva cada comando uma vez: menu, tecla e botão chamam o mesmo.
+- O menu do Flutter mostra o atalho, mas não o liga sozinho.
+- No Mac a tecla é Command e o menu fica no alto da tela.
+- onExitRequested deixa perguntar antes de perder o que não foi salvo.
+- Várias janelas ainda são recurso experimental no Flutter 3.50.
+
+## teclado-mouse-e-telas-grandes-no-flutter
+- O mouse aponta fino e passa por cima antes de clicar; o dedo, não.
+- Arrastar com o mouse não rola listas nem vira páginas, e isso é de propósito.
+- Ctrl marca um a um, Shift marca o intervalo, setas andam: as pessoas esperam os três.
+- Tudo o que se faz com o mouse precisa de um caminho pelo teclado.
+- Tela larga pede limite de largura e lista ao lado do detalhe.
+
+## codigo-por-plataforma-no-flutter
+- Pergunte só para o que muda de verdade; para tamanho de tela, use a largura.
+- defaultTargetPlatform funciona em todo lugar; Platform quebra na web.
+- Quando o código nem compila no outro lado, use import condicional.
+- Esconda a diferença atrás de uma interface, e pergunte uma vez só.
+- Em teste, dá para fingir qualquer sistema.
+
+## ferramentas-de-terminal-com-dart
+- O time já sabe Dart: o script do projeto pode ser em Dart também.
+- package:args lê as opções e escreve a ajuda sozinho.
+- Código de saída zero é sucesso; qualquer outro para o CI.
+- Resultado vai para stdout; aviso e erro vão para stderr.
+- Ponha a regra em funções comuns, e deixe o main fino.
+
+## jogos-com-flame-no-flutter
+- Um jogo repete duas coisas sem parar: atualizar e desenhar.
+- Multiplique o movimento por dt, o tempo que passou, ou o jogo corre nos celulares rápidos.
+- Tudo é componente dentro de uma árvore, parecida com a de widgets.
+- Menus e placar podem ser widgets comuns, por cima do jogo.
+- Sem tela nenhuma, dá para testar as regras avançando o relógio à mão.
+
+## o-que-testar-em-cada-camada-no-flutter
+- Teste a regra sem tela, a rede sem servidor e a tela sem rede.
+- Muitos testes pequenos e poucos do aplicativo inteiro.
+- Teste o que a pessoa percebe, e não como o código foi escrito.
+- Não teste o Flutter nem os pacotes: isso é trabalho deles.
+- Cada defeito que escapou vira um teste antes do conserto.
+
+## testes-de-unidade-e-de-widget-no-flutter
+- Prepare, aja, confira: três partes, nessa ordem, em todo teste.
+- Um teste de widget monta a tela na memória, sem aparelho.
+- Nada se redesenha sozinho: pump desenha um quadro quando você manda.
+- pumpAndSettle espera as animações acabarem, e falha se elas não acabam.
+- Procure pelo que a pessoa vê: texto, dica, papel. A Key é o último recurso.
+
+## testes-de-integracao-no-flutter
+- Roda o aplicativo inteiro em um celular, emulador ou computador.
+- Escreve-se quase igual a um teste de widget, em outra pasta.
+- Só ele percebe permissão faltando, pacote nativo quebrado e abertura que falha.
+- Mantenha poucos: os caminhos sem os quais o aplicativo não presta.
+- Janelas do sistema, como a de permissão, pedem o pacote patrol.
+
+## golden-tests-no-flutter
+- Um golden é a foto aprovada de um widget, guardada no Git.
+- O teste desenha de novo e compara ponto por ponto.
+- A foto só vale no mesmo sistema e na mesma versão do Flutter.
+- De fábrica, as letras saem como quadrados, e isso ajuda.
+- Atualizar a foto é uma decisão: olhe a imagem antes.
+
+## fakes-ou-mocks-no-flutter
+- Fake é uma versão simples que funciona; mock é um objeto que anota as chamadas.
+- Comece pelo fake: ele sobrevive às mudanças do código.
+- Use mock para conferir que algo foi, ou não foi, chamado.
+- Um dublê que mente sobre o contrato deixa o teste verde e o aplicativo quebrado.
+- Não ponha dublê no que é seu e é rápido: use o de verdade.
+
+## testar-navegacao-e-tempo-no-flutter
+- Teste a navegação pela tela que aparece, e não pela função chamada.
+- Abra o roteador já no endereço que interessa.
+- DateTime.now dentro da regra torna o teste impossível: use um relógio que se troca.
+- Em teste, o relógio só anda quando você manda.
+- Timer que sobra no fim é defeito seu, e o Flutter acusa.
+
+## testes-em-varios-aparelhos-no-flutter
+- A maioria dos defeitos de tela aparece sem aparelho nenhum, mudando o tamanho no teste.
+- Combine largura, tamanho de letra e idioma: é a soma que estoura.
+- Três ou quatro aparelhos bem escolhidos valem mais que vinte parecidos.
+- O Firebase Test Lab será desligado em 30 de setembro de 2027.
+- Emulador serve para o fluxo; desempenho e câmera pedem aparelho.
+
+## cobertura-e-testes-no-ci-no-flutter
+- Cobertura diz por onde os testes passaram, e não o que eles conferiram.
+- Arquivo que nenhum teste importa nem aparece na conta.
+- Use a cobertura para achar buracos, e não como nota.
+- No CI, fixe a versão do Flutter e use --enforce-lockfile.
+- Formatar, analisar e testar: nessa ordem, do mais rápido ao mais lento.
+
+## icone-splash-e-identidade-no-flutter
+- Ícone, nome e abertura vivem nas pastas nativas, e não no Dart.
+- No Android, o ícone tem camadas, e cada fabricante recorta de um jeito.
+- Do Android 12 em diante, a abertura é do sistema: uma cor e um desenho no centro.
+- A cor da abertura deve ser a mesma do fundo da primeira tela.
+- Escolha o identificador com calma: depois de publicado, ele não muda.
+
+## versoes-e-numeros-de-build-no-flutter
+- Em 1.4.0+57, a pessoa lê 1.4.0 e a loja compara o 57.
+- O número de build sobe a cada envio, mesmo se o envio foi rejeitado.
+- Um sufixo como -beta.2 vira um número estranho no iPhone.
+- Compare versões como números: em texto, 1.10 vem antes de 1.9.
+- Tenha desde o começo um jeito de avisar que a versão é velha demais.
+
+## flavors-e-ambientes-no-flutter
+- Ambiente é para onde o aplicativo aponta; flavor é como ele se veste.
+- Com identificadores diferentes, os três ficam instalados lado a lado.
+- Guarde a configuração em um arquivo por ambiente, sem segredo nenhum.
+- Se faltar configuração, o aplicativo deve parar ao abrir, e não adivinhar.
+- Dê nome e cor diferentes a cada um: engano aqui apaga dado de verdade.
+
+## assinatura-para-android-e-ios-no-flutter
+- O sistema só aceita atualizar se a assinatura for a mesma.
+- No Android há duas chaves: a sua, de envio, e a do Google, de distribuição.
+- Perdeu a de envio? Pede-se outra. A de distribuição, sem o Google, não tem volta.
+- O projeto novo assina a versão final com a chave de depuração: troque.
+- No iOS, certificado, identificador e perfil precisam combinar.
+
+## google-play-e-app-store-no-flutter
+- O Flutter gera os arquivos; tudo o que vem depois é igual a um aplicativo nativo.
+- Conta pessoal nova no Google Play: 12 testadores por 14 dias antes de publicar.
+- Todo aplicativo precisa de política de privacidade, com endereço próprio.
+- Se há tela de entrada, dê ao revisor uma conta que funcione.
+- Formulário de privacidade errado rejeita tanto quanto defeito.
+
+## teste-interno-e-testflight-no-flutter
+- Teste interno: até 100 pessoas, em minutos, sem esperar revisão completa.
+- No TestFlight, são até 100 internos e até 10 mil externos.
+- Uma versão no TestFlight vence em 90 dias.
+- Diga aos testadores o que experimentar: "testem aí" não traz resposta.
+- O relato já deve sair com versão, aparelho e tela preenchidos.
+
+## liberacao-gradual-e-volta-atras-no-flutter
+- Num site você desfaz em um minuto; no celular de alguém, não.
+- Comece com 5% e só suba depois de olhar as falhas da versão nova.
+- Parar a liberação não conserta quem já recebeu.
+- Voltar atrás é publicar o código antigo com número de build maior.
+- O desligamento mais rápido é uma chave no servidor, posta antes.
+
+## ci-cd-para-flutter
+- CI confere cada mudança; CD leva a versão pronta até a loja.
+- O roteiro de publicação mora no repositório, e não na cabeça de alguém.
+- Android compila no Linux; iOS e macOS só em um Mac.
+- Guarde os símbolos de cada versão, ou as falhas virão ilegíveis.
+- A máquina envia para o teste interno; a produção é decisão de gente.
+
+## atualizar-a-versao-do-flutter
+- Sai uma versão estável a cada três meses, mais ou menos.
+- Atualize em um ramo separado, sem misturar com funcionalidade nova.
+- Leia o guia de mudanças antes de culpar o seu código.
+- O comando dart fix faz boa parte do trabalho, e sobra um pouco para a mão.
+- O time e o CI precisam estar na mesma versão, sempre.
+
+## relatorio-de-falhas-em-producao-no-flutter
+- Um erro em Dart não fecha o aplicativo: a tela fica quebrada, em silêncio.
+- São duas portas para ligar: a do Flutter e a da plataforma.
+- Os últimos passos valem mais que a mensagem do erro.
+- Limpe o texto antes de enviar: e-mail e busca não saem do aparelho.
+- Provoque um erro de propósito e veja se ele chega, já traduzido.
+
+## publicar-na-web-e-no-computador-no-flutter
+- Na web, o inimigo é o cache: dê nome novo a cada arquivo novo.
+- Envie os arquivos pesados primeiro e o index.html por último.
+- Deixe a versão anterior no ar por um ou dois dias.
+- No computador, sem assinatura o sistema assusta quem baixa.
+- Fora das lojas, avisar que há versão nova é trabalho seu.
+
+## cheat-sheet-de-dart
+- `final` por padrão, `const` quando o valor já é conhecido, `var` quando muda.
+- O `?` no tipo diz onde pode faltar. O `??` diz o que usar no lugar.
+- Record para juntar dois valores, sealed para "é um destes".
+- `await` espera uma vez. `await for` espera várias.
+- Dinheiro em centavos, com `int`, nunca com `double`.
+
+## cheat-sheet-de-flutter
+- O pai manda o limite, o filho escolhe o tamanho, o pai decide a posição.
+- `const` onde der. Listas longas, sempre com `builder`.
+- O que tem controlador tem `dispose`.
+- Depois de um `await`, confira o `mounted` antes de usar o `context`.
+- Desempenho se mede em profile, em um aparelho.

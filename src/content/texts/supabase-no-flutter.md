@@ -43,7 +43,7 @@ Future<void> main() async {
 }
 ```
 
-Os dois valores aparecem no botão **Connect** do painel. Aqui eles entram por `--dart-define`, o que deixa trocar o projeto de testes pelo real sem mexer no código.
+Os dois valores aparecem no botão **Connect** do painel. Aqui eles entram por [`--dart-define`](/conceitos/flavors-e-ambientes-no-flutter), o que deixa trocar o projeto de testes pelo real sem mexer no código.
 
 ### Qual chave é qual
 

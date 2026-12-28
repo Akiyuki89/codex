@@ -103,7 +103,7 @@ O resumo foi calculado **uma** vez, só para o `info`. No `fine`, a função nem
 - **`log`**, de `dart:developer`, manda para a aba Logging do [DevTools](/conceitos/flutter-devtools), com nome e nível.
 - **`flutter logs`** mostra no terminal o que o aparelho ligado está escrevendo.
 
-No aplicativo publicado, ninguém lê o terminal. Mande `warning` para cima a um serviço de relatório:
+No aplicativo publicado, ninguém lê o terminal. Mande `warning` para cima a um [serviço de relatório](/conceitos/relatorio-de-falhas-em-producao-no-flutter):
 
 ```dart registro.dart
 import 'package:flutter/foundation.dart';

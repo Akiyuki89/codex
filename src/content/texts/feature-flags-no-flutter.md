@@ -234,7 +234,7 @@ versão da loja
 flutter build appbundle --dart-define=PARA_TESTE=true
 ```
 
-O valor é fixado **ao compilar**. O código do lado falso nem vai no pacote, o que é ótimo para ferramentas internas. Mas ele não muda depois de publicado, então não serve para liberar nem para emergência. Veja flavors e ambientes.
+O valor é fixado **ao compilar**. O código do lado falso nem vai no pacote, o que é ótimo para ferramentas internas. Mas ele não muda depois de publicado, então não serve para liberar nem para emergência. Veja [flavors e ambientes](/conceitos/flavors-e-ambientes-no-flutter).
 
 ## A chave precisa morrer
 
@@ -269,7 +269,7 @@ No projeto, o teste usa `DateTime.now()`. Um dia ele falha, e a equipe escolhe: 
 
 1. Nasce desligada, com dono e data.
 2. A equipe liga à mão nos próprios aparelhos.
-3. 5%, com os olhos no relatório de falhas.
+3. 5%, com os olhos no [relatório de falhas](/conceitos/relatorio-de-falhas-em-producao-no-flutter).
 4. 25%, 50%, 100%, com alguns dias entre um passo e outro.
 5. Duas semanas em 100%, sem susto.
 6. **Apaga-se o caminho antigo, a chave e a linha no painel.**

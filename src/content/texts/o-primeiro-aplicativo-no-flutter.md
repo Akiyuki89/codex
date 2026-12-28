@@ -119,4 +119,4 @@ A variável mudou. A tela, não, porque ninguém avisou. É o engano mais comum 
 
 > [!atencao] O teste que vem pronto vai quebrar
 >
-> `flutter create` traz um `test/widget_test.dart` que procura o contador original. Quando você troca o `main.dart`, ele falha. Não é defeito seu: apague esse arquivo por enquanto, ou reescreva quando chegar a testes de widget.
+> `flutter create` traz um `test/widget_test.dart` que procura o contador original. Quando você troca o `main.dart`, ele falha. Não é defeito seu: apague esse arquivo por enquanto, ou reescreva quando chegar a [testes de widget](/conceitos/testes-de-unidade-e-de-widget-no-flutter).

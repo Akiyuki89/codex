@@ -190,7 +190,7 @@ Olhe a terceira linha. A tradução para o árabe **não foi feita**, e o texto 
 }
 ```
 
-No CI, um arquivo diferente de `{}` é motivo para barrar a publicação.
+No [CI](/conceitos/ci-cd-para-flutter), um arquivo diferente de `{}` é motivo para barrar a publicação.
 
 Os outros formatos estão em [Datas, moedas e direção do texto](/conceitos/datas-moedas-e-direcao-do-texto-no-flutter).
 

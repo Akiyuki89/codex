@@ -131,7 +131,7 @@ Future<List<XFile>> fotosPerdidas(ImagePicker seletor) async {
 }
 ```
 
-O método só existe para o Android. No iPhone, ele lança `UnimplementedError`: cheque a plataforma antes. Para testar, ligue **Não manter atividades** nas opções do desenvolvedor do aparelho.
+O método só existe para o Android. No iPhone, ele lança `UnimplementedError`: cheque a [plataforma](/conceitos/codigo-por-plataforma-no-flutter) antes. Para testar, ligue **Não manter atividades** nas opções do desenvolvedor do aparelho.
 
 ## O caminho longo: camera
 

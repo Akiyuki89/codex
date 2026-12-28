@@ -118,7 +118,7 @@ Aqui o `on Error` serviu só para mostrar o resultado. No aplicativo, ele não e
 
 ## A única exceção à regra
 
-A **rede de segurança** do aplicativo pega tudo, das duas famílias. Ela não resolve nada: **registra e manda para você**. Fica no começo do programa, uma vez só. Está em [zones](/conceitos/zones-em-dart) e em relatório de falhas.
+A **rede de segurança** do aplicativo pega tudo, das duas famílias. Ela não resolve nada: **registra e manda para você**. Fica no começo do programa, uma vez só. Está em [zones](/conceitos/zones-em-dart) e em [relatório de falhas](/conceitos/relatorio-de-falhas-em-producao-no-flutter).
 
 > [!sim] Escreva o on, sempre
 >

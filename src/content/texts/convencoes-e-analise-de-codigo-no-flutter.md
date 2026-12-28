@@ -90,7 +90,7 @@ Uma exceção, em um lugar só, é um comentário na linha de cima: `// ignore: 
 
 > [!sim] Zero avisos, sempre
 >
-> Com 200 avisos na lista, ninguém nota o 201º, que era o importante. Resolva ou desligue a regra, mas não conviva com a lista cheia. Peça ao servidor de testes que recuse código com aviso novo.
+> Com 200 avisos na lista, ninguém nota o 201º, que era o importante. Resolva ou desligue a regra, mas não conviva com a lista cheia. Peça ao [servidor de testes](/conceitos/cobertura-e-testes-no-ci-no-flutter) que recuse código com aviso novo.
 
 > [!nao] Discutir estilo na revisão
 >

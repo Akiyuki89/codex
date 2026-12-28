@@ -101,4 +101,4 @@ O comando mostra cada texto e pergunta. Leia antes de responder.
 
 > [!atencao] Sem Mac, ainda há iPhone
 >
-> Você escreve o código em Windows ou Linux e deixa **um Mac alugado na nuvem** montar o pacote da Apple, em um serviço de CI/CD. Para ver e sentir a tela no dia a dia, use o Android ou o navegador.
+> Você escreve o código em Windows ou Linux e deixa **um Mac alugado na nuvem** montar o pacote da Apple, em um serviço de [CI/CD](/conceitos/ci-cd-para-flutter). Para ver e sentir a tela no dia a dia, use o Android ou o navegador.

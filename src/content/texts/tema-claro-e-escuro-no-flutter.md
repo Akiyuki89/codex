@@ -117,7 +117,7 @@ Use `Theme.of(context).brightness`, e não `MediaQuery.platformBrightnessOf(cont
 
 ## Antes do Flutter abrir
 
-A tela de abertura é desenhada pelo **sistema**, antes de o Flutter existir. Ela tem a própria cor clara e escura, configurada nas pastas `android` e `ios`. Se for branca sempre, há um clarão antes do tema escuro. Está em ícone, splash e identidade.
+A tela de abertura é desenhada pelo **sistema**, antes de o Flutter existir. Ela tem a própria cor clara e escura, configurada nas pastas `android` e `ios`. Se for branca sempre, há um clarão antes do tema escuro. Está em [ícone, splash e identidade](/conceitos/icone-splash-e-identidade-no-flutter).
 
 > [!sim] Olhe toda tela nos dois
 >

@@ -145,7 +145,7 @@ depois: primeira tela 60 ms, algum livro 270 ms, novidade de hoje 1170 ms
 
 A novidade de hoje depende da internet nos dois, e chega só um pouco mais cedo. O que mudou de verdade foi a espera **antes** dela.
 
-Uma exceção à pergunta 1: o serviço que registra falhas costuma ligar **cedo**. Se ele ficar para depois, os erros da própria abertura não são registrados. Meça quanto ele custa antes de decidir. O assunto está em Relatório de falhas.
+Uma exceção à pergunta 1: o serviço que registra falhas costuma ligar **cedo**. Se ele ficar para depois, os erros da própria abertura não são registrados. Meça quanto ele custa antes de decidir. O assunto está em [Relatório de falhas](/conceitos/relatorio-de-falhas-em-producao-no-flutter).
 
 ## Medir de verdade
 

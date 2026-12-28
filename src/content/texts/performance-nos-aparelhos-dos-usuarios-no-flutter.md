@@ -201,7 +201,7 @@ A **bateria** e a **memória** entraram na mesma conta. Segurar o processador ac
 
 > [!sim] Compare versões, e não dias
 >
-> O número sobe no fim de semana, quando mais gente usa. O que importa é a versão 1.8 contra a 1.7, nos mesmos modelos. Combine com a liberação gradual: 5% dos clientes já respondem se a versão nova piorou.
+> O número sobe no fim de semana, quando mais gente usa. O que importa é a versão 1.8 contra a 1.7, nos mesmos modelos. Combine com a [liberação gradual](/conceitos/liberacao-gradual-e-volta-atras-no-flutter): 5% dos clientes já respondem se a versão nova piorou.
 
 > [!atencao] Uma pergunta por mês
 >

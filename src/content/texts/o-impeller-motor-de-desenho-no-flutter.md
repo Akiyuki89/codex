@@ -86,4 +86,4 @@ O shader que **você** escreve também vai compilado no pacote, e precisa ser **
 
 > [!atencao] As imagens de referência mudam com o motor
 >
-> O serrilhado das curvas e o borrão das sombras não são idênticos, ponto a ponto, entre um motor e outro. Se você compara a tela com uma foto guardada, gere as fotos sempre no mesmo ambiente. Está em golden tests.
+> O serrilhado das curvas e o borrão das sombras não são idênticos, ponto a ponto, entre um motor e outro. Se você compara a tela com uma foto guardada, gere as fotos sempre no mesmo ambiente. Está em [golden tests](/conceitos/golden-tests-no-flutter).

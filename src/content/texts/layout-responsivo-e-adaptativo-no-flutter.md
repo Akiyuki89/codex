@@ -124,7 +124,7 @@ A grade nem precisa de `if`: com `maxCrossAxisExtent: 200`, ela calcula quantas 
 - **Barra de rolagem visível** no computador, sem que você peça.
 - **O que não existe ali**: “puxar para atualizar” não faz sentido com mouse. Ofereça um botão.
 
-O detalhe está em teclado, mouse e telas grandes.
+O detalhe está em [teclado, mouse e telas grandes](/conceitos/teclado-mouse-e-telas-grandes-no-flutter).
 
 ## A pergunta errada
 

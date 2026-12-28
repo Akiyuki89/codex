@@ -3489,6 +3489,55 @@
        "traducao-com-arquivos-arb-no-flutter": "Tradução com arquivos ARB no Flutter",
        "datas-moedas-e-direcao-do-texto-no-flutter": "Datas, moedas e direção do texto no Flutter"
       }
+     },
+     {
+      "label": "Módulo XVI",
+      "href": "/modulos/flutter-dart-16",
+      "articles": {
+       "flutter-na-web": "Flutter na web",
+       "flutter-no-computador": "Flutter no computador",
+       "dart-no-servidor": "Dart no servidor",
+       "webassembly-e-o-flutter-na-web": "WebAssembly e o Flutter na web",
+       "enderecos-e-seo-na-web-no-flutter": "Endereços e SEO na web no Flutter",
+       "janelas-menus-e-atalhos-no-computador-no-flutter": "Janelas, menus e atalhos no computador no Flutter",
+       "teclado-mouse-e-telas-grandes-no-flutter": "Teclado, mouse e telas grandes no Flutter",
+       "codigo-por-plataforma-no-flutter": "Código por plataforma no Flutter",
+       "ferramentas-de-terminal-com-dart": "Ferramentas de terminal com Dart",
+       "jogos-com-flame-no-flutter": "Jogos com Flame no Flutter"
+      }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/flutter-dart-17",
+      "articles": {
+       "o-que-testar-em-cada-camada-no-flutter": "O que testar em cada camada no Flutter",
+       "testes-de-unidade-e-de-widget-no-flutter": "Testes de unidade e de widget no Flutter",
+       "testes-de-integracao-no-flutter": "Testes de integração no Flutter",
+       "golden-tests-no-flutter": "Golden tests no Flutter",
+       "fakes-ou-mocks-no-flutter": "Fakes ou mocks no Flutter",
+       "testar-navegacao-e-tempo-no-flutter": "Testar navegação e tempo no Flutter",
+       "testes-em-varios-aparelhos-no-flutter": "Testes em vários aparelhos no Flutter",
+       "cobertura-e-testes-no-ci-no-flutter": "Cobertura e testes no CI no Flutter",
+       "icone-splash-e-identidade-no-flutter": "Ícone, splash e identidade no Flutter",
+       "versoes-e-numeros-de-build-no-flutter": "Versões e números de build no Flutter",
+       "flavors-e-ambientes-no-flutter": "Flavors e ambientes no Flutter",
+       "assinatura-para-android-e-ios-no-flutter": "Assinatura para Android e iOS no Flutter",
+       "google-play-e-app-store-no-flutter": "Google Play e App Store no Flutter",
+       "teste-interno-e-testflight-no-flutter": "Teste interno e TestFlight no Flutter",
+       "liberacao-gradual-e-volta-atras-no-flutter": "Liberação gradual e volta atrás no Flutter",
+       "ci-cd-para-flutter": "CI/CD para Flutter",
+       "atualizar-a-versao-do-flutter": "Atualizar a versão do Flutter",
+       "relatorio-de-falhas-em-producao-no-flutter": "Relatório de falhas em produção no Flutter",
+       "publicar-na-web-e-no-computador-no-flutter": "Publicar na web e no computador no Flutter"
+      }
+     },
+     {
+      "label": "Módulo XVIII",
+      "href": "/modulos/flutter-dart-18",
+      "articles": {
+       "cheat-sheet-de-dart": "Cheat sheet de Dart",
+       "cheat-sheet-de-flutter": "Cheat sheet de Flutter"
+      }
      }
     ]
    }

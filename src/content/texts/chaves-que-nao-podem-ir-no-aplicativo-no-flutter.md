@@ -148,7 +148,7 @@ O contador deste exemplo mora na memória e zera quando o servidor reinicia. Em 
 
 ## E o dart-define, serve para quê?
 
-Para configuração que muda entre ambientes e **pode ser lida**: o endereço do servidor, o nome do ambiente, o identificador do Firebase. É o assunto de Flavors e ambientes.
+Para configuração que muda entre ambientes e **pode ser lida**: o endereço do servidor, o nome do ambiente, o identificador do Firebase. É o assunto de [Flavors e ambientes](/conceitos/flavors-e-ambientes-no-flutter).
 
 O **token da pessoa** é outro caso. Ele chega depois do login, vale por pouco tempo e só abre os dados dela. Vai para o [armazenamento seguro](/conceitos/dados-sensiveis-no-flutter) do aparelho.
 
@@ -172,4 +172,4 @@ Apagar a linha e enviar outra versão **não resolve**: o pacote antigo continua
 
 > [!atencao] Uma busca antes de publicar
 >
-> Rode `strings` no arquivo compilado e procure pelo começo das suas chaves. Muitos serviços usam um começo fixo, o que facilita. Leva um minuto e cabe no CI.
+> Rode `strings` no arquivo compilado e procure pelo começo das suas chaves. Muitos serviços usam um começo fixo, o que facilita. Leva um minuto e cabe no [CI](/conceitos/ci-cd-para-flutter).

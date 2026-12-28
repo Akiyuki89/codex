@@ -2816,7 +2816,7 @@ export const swift = {
     keywords: ["diferença entre version e build xcode", "cfbundleversion must be higher", "incrementar build number automaticamente", "comparar versao swift", "forçar atualização do app ios"],
     summary: "A versão é o nome que a pessoa vê; o build conta quantas vezes aquela versão foi enviada.",
     authored: true,
-    related: ["testflight-em-swift", "app-store-connect-e-a-revisao-em-swift", "ci-cd-com-xcode-cloud", "relatorio-de-falhas-em-producao-em-swift"],
+    related: ["testflight-em-swift", "app-store-connect-e-a-revisao-em-swift", "ci-cd-com-xcode-cloud", "relatorio-de-falhas-em-producao-em-swift", "versoes-e-numeros-de-build-no-flutter"],
   },
   "ambientes-e-arquivos-de-configuracao-em-swift": {
     slug: "ambientes-e-arquivos-de-configuracao-em-swift",
@@ -2838,7 +2838,7 @@ export const swift = {
     keywords: ["provisioning profile o que é", "no profiles for were found xcode", "certificado de desenvolvimento e distribuição ios", "automatically manage signing", "app id e entitlements"],
     summary: "Quem assinou, qual aplicativo, em quais aparelhos e com quais permissões: o iPhone confere tudo antes de abrir.",
     authored: true,
-    related: ["targets-schemes-e-configuracoes-em-swift", "testflight-em-swift", "simulador-e-iphone-de-verdade-em-swift", "fastlane-em-swift"],
+    related: ["targets-schemes-e-configuracoes-em-swift", "testflight-em-swift", "simulador-e-iphone-de-verdade-em-swift", "fastlane-em-swift", "assinatura-para-android-e-ios-no-flutter"],
   },
   "testflight-em-swift": {
     slug: "testflight-em-swift",
@@ -2849,7 +2849,7 @@ export const swift = {
     keywords: ["como usar testflight", "testador interno e externo diferença", "quanto tempo dura build testflight", "link público testflight", "testflight precisa de revisão"],
     summary: "O aplicativo da Apple que entrega a versão de teste a colegas e a convidados, antes de ela ir para a loja.",
     authored: true,
-    related: ["certificados-e-perfis-em-swift", "versoes-e-numeros-de-build-em-swift", "app-store-connect-e-a-revisao-em-swift", "relatorio-de-falhas-em-producao-em-swift"],
+    related: ["certificados-e-perfis-em-swift", "versoes-e-numeros-de-build-em-swift", "app-store-connect-e-a-revisao-em-swift", "relatorio-de-falhas-em-producao-em-swift", "teste-interno-e-testflight-no-flutter"],
   },
   "app-store-connect-e-a-revisao-em-swift": {
     slug: "app-store-connect-e-a-revisao-em-swift",

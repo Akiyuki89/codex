@@ -24,7 +24,7 @@ O `workmanager` usa o WorkManager no Android e as Background Tasks no iPhone.
 
 ## O trabalho, sem o pacote
 
-Comece pela função que faz o serviço. Ela recebe o que precisa e devolve se deu certo. Assim dá para testá-la sem celular:
+Comece pela função que faz o serviço. Ela recebe o que precisa e devolve se deu certo. Assim dá para [testá-la](/conceitos/testes-de-unidade-e-de-widget-no-flutter) sem celular:
 
 ```dart sincronizar.dart
 /// Uma ação feita sem internet, esperando para subir.

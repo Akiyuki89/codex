@@ -28,7 +28,7 @@ String? validarEmail(String? texto) {
 }
 ```
 
-**`null` quer dizer “está certo”**. Qualquer texto devolvido é a mensagem de erro. São funções comuns, que um teste de unidade confere em milésimos.
+**`null` quer dizer “está certo”**. Qualquer texto devolvido é a mensagem de erro. São funções comuns, que um [teste de unidade](/conceitos/testes-de-unidade-e-de-widget-no-flutter) confere em milésimos.
 
 ```dart cadastro.dart
 import 'package:material_ui/material_ui.dart';

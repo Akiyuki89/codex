@@ -141,4 +141,4 @@ Future<int> contarLinhas(File arquivo) => arquivo
 
 > [!atencao] Na web não há pastas
 >
-> `dart:io` não funciona no navegador, e nem o `path_provider`. Se o aplicativo também vai para a web, esconda os arquivos atrás de uma classe sua, como `Anotacoes`, e faça outra versão dela para lá. O caminho está em código por plataforma.
+> `dart:io` não funciona no navegador, e nem o `path_provider`. Se o aplicativo também vai para a web, esconda os arquivos atrás de uma classe sua, como `Anotacoes`, e faça outra versão dela para lá. O caminho está em [código por plataforma](/conceitos/codigo-por-plataforma-no-flutter).

@@ -95,7 +95,7 @@ Bad state: empréstimo sem atraso
 #1      main (multa.dart:9:22)
 ```
 
-Sem ofuscar, vinha a linha. Aqui, vem até a coluna. No dia a dia, ninguém faz isso à mão. Os serviços de relatório de falhas recebem os símbolos no momento da publicação e já mostram o erro traduzido. Confira com um erro proposital **antes** de precisar.
+Sem ofuscar, vinha a linha. Aqui, vem até a coluna. No dia a dia, ninguém faz isso à mão. Os serviços de [relatório de falhas](/conceitos/relatorio-de-falhas-em-producao-no-flutter) recebem os símbolos no momento da publicação e já mostram o erro traduzido. Confira com um erro proposital **antes** de precisar.
 
 ## O que quebra
 
@@ -156,7 +156,7 @@ A documentação do Flutter diz com todas as letras: ofuscação só renomeia. E
 Quase sempre: não custa desempenho e ainda diminui um pouco o arquivo. A conta está em [Tamanho do aplicativo](/conceitos/tamanho-do-aplicativo-no-flutter). O preço é a disciplina com os símbolos:
 
 - [ ] A pasta de símbolos tem o número da versão no nome
-- [ ] O CI a guarda sozinho, em lugar que não se apaga
+- [ ] O [CI](/conceitos/ci-cd-para-flutter) a guarda sozinho, em lugar que não se apaga
 - [ ] Os símbolos **não** vão junto com o aplicativo nem para um repositório público
 - [ ] Um erro proposital, na versão de teste interno, já foi lido até o fim
 - [ ] Procuramos por `runtimeType` no projeto

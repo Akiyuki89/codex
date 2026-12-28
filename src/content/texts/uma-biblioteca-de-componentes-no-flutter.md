@@ -164,7 +164,7 @@ Peça que ninguém acha é peça copiada de novo. O catálogo mostra **todas**, 
 - o [Widget Previewer](/conceitos/widget-previewer-no-flutter), que já vem no Flutter;
 - o **Widgetbook**, um pacote que monta um aplicativo-catálogo, bom para mostrar a quem desenha e não programa.
 
-E os golden tests guardam uma foto de cada peça e avisam quando um ponto muda.
+E os [golden tests](/conceitos/golden-tests-no-flutter) guardam uma foto de cada peça e avisam quando um ponto muda.
 
 > [!sim] Três regras escritas em cada peça
 >

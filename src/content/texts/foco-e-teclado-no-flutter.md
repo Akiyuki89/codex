@@ -130,7 +130,7 @@ No computador e na web, a tecla **Tab** anda de botão em botão, e o Enter acio
 - a ordem segue a leitura: de cima para baixo, no sentido da língua. Para mudar, `FocusTraversalGroup` e `FocusTraversalOrder`;
 - **`Shortcuts`** e `Actions` ligam teclas a ações, como Ctrl e S para salvar.
 
-O assunto continua em teclado, mouse e telas grandes.
+O assunto continua em [teclado, mouse e telas grandes](/conceitos/teclado-mouse-e-telas-grandes-no-flutter).
 
 > [!sim] Feche o teclado ao enviar
 >

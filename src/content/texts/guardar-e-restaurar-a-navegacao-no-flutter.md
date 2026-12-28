@@ -119,7 +119,7 @@ Um rascunho valioso merece mais do que isto. Como o fechamento de propósito des
 
 ## Testar em um aparelho
 
-No Android, nas opções do desenvolvedor, há **“não manter atividades”**: o sistema encerra a tela assim que você sai dela. No iPhone, a restauração depende ainda de um ajuste no Xcode, o *Restoration ID* da tela inicial. No teste automático, `restartAndRestore()`, como acima.
+No Android, nas opções do desenvolvedor, há **“não manter atividades”**: o sistema encerra a tela assim que você sai dela. No iPhone, a restauração depende ainda de um ajuste no Xcode, o *Restoration ID* da tela inicial. No [teste automático](/conceitos/testes-de-unidade-e-de-widget-no-flutter), `restartAndRestore()`, como acima.
 
 > [!sim] Comece pelos dois nomes do alto
 >

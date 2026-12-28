@@ -150,4 +150,4 @@ abstract final class Rotas {
 
 > [!atencao] Gerado entra no Git?
 >
-> Há equipes que guardam os `.g.dart` e outras que geram a cada montagem. As duas funcionam. O que não funciona é **misturar**: um arquivo gerado velho, guardado, com uma rota nova. Escolha uma regra e ponha a conferência no CI.
+> Há equipes que guardam os `.g.dart` e outras que geram a cada montagem. As duas funcionam. O que não funciona é **misturar**: um arquivo gerado velho, guardado, com uma rota nova. Escolha uma regra e ponha a conferência no [CI](/conceitos/ci-cd-para-flutter).

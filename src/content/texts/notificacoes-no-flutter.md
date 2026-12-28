@@ -225,7 +225,7 @@ O lembrete do Sebinho pode chegar às 9h07. Fica com o aproximado, e não pede n
 
 - **iPhone: 64 avisos pendentes.** O sistema descarta o que passar disso. Agende só os próximos e complete a lista a cada abertura.
 - **Alguns Android: 500 alarmes.** Aparelhos da Samsung lançam erro acima disso.
-- **Fabricantes que matam o aplicativo.** Alguns celulares cortam agendamentos para poupar bateria. O problema aparece em um modelo e some em outro. Teste em mais de um aparelho.
+- **Fabricantes que matam o aplicativo.** Alguns celulares cortam agendamentos para poupar bateria. O problema aparece em um modelo e some em outro. Teste em [mais de um aparelho](/conceitos/testes-em-varios-aparelhos-no-flutter).
 - **Força de parada.** Se a pessoa usar “Forçar parada” nos Ajustes do Android, os avisos agendados somem até a próxima abertura.
 
 ## Conferir

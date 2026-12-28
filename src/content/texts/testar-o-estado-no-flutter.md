@@ -83,7 +83,7 @@ class CatalogoFalso implements Catalogo {
 }
 ```
 
-Uma classe curta, com um botão de pane. É um **fake**. A diferença para os mocks está em fakes ou mocks.
+Uma classe curta, com um botão de pane. É um **fake**. A diferença para os mocks está em [fakes ou mocks](/conceitos/fakes-ou-mocks-no-flutter).
 
 ## Sem biblioteca
 

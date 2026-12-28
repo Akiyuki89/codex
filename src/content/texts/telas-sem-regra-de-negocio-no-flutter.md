@@ -235,7 +235,7 @@ class CartaoDoEmprestimo extends StatelessWidget {
 
 O `switch` que sobrou escolhe **cor e ícone**. É assunto de tela, e usa o tema, então funciona no modo escuro.
 
-E ganhamos algo que antes não dava: ver o cartão em qualquer estado, sem servidor, sem data combinada. Uma prévia ou um teste de imagem recebe `ResumoDoEmprestimo(...)` à mão. O teste de widget que sobra é curto, porque só há uma coisa a provar: que o botão chama a função.
+E ganhamos algo que antes não dava: ver o cartão em qualquer estado, sem servidor, sem data combinada. Uma prévia ou um [teste de imagem](/conceitos/golden-tests-no-flutter) recebe `ResumoDoEmprestimo(...)` à mão. O teste de widget que sobra é curto, porque só há uma coisa a provar: que o botão chama a função.
 
 ```dart
 import 'package:flutter_test/flutter_test.dart';

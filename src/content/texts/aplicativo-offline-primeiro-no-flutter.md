@@ -138,7 +138,7 @@ class RepositorioDeLivros {
 - **`insertAllOnConflictUpdate`** cria os que faltam e atualiza os que já existem. O nome popular é _upsert_.
 - O `delete` tira o que o servidor não tem mais. Sem ele, um livro retirado do acervo ficaria para sempre no aparelho.
 - A **transação** faz as três mudanças valerem juntas. Quem observa vê o antes e o depois, nunca o meio.
-- O relógio entra de fora, para o teste controlar o tempo.
+- O relógio entra de fora, para o teste [controlar o tempo](/conceitos/testar-navegacao-e-tempo-no-flutter).
 
 Uma manhã inteira, em um teste. A rede cai no meio:
 

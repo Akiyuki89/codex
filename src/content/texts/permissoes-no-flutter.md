@@ -34,7 +34,7 @@ No iPhone, fica no `Info.plist`, e leva **uma frase escrita por você**. É ela 
 <string>Para fotografar a capa do livro que você vai doar.</string>
 ```
 
-> Sem essa frase, o iPhone **fecha o aplicativo** no momento do pedido. E frase vaga, como “precisamos da câmera”, costuma voltar da revisão da loja.
+> Sem essa frase, o iPhone **fecha o aplicativo** no momento do pedido. E frase vaga, como “precisamos da câmera”, costuma voltar da [revisão da loja](/conceitos/google-play-e-app-store-no-flutter).
 
 ## As respostas possíveis
 

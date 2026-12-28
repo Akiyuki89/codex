@@ -159,7 +159,7 @@ A linha `apertado` é o aviso amarelo: passou de 90% do limite. Ninguém é barr
 | Uma vez por dia, em um celular separado | Abertura e rolagem | Precisam de aparelho |
 | Antes de publicar | Tudo | É a última porta |
 
-O passo a passo de montar esse caminho está em CI/CD para Flutter.
+O passo a passo de montar esse caminho está em [CI/CD para Flutter](/conceitos/ci-cd-para-flutter).
 
 ## Quando estoura
 

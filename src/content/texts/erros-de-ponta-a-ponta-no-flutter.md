@@ -243,7 +243,7 @@ Seis servidores diferentes, uma frase certa para cada um. E o registro guarda o 
 | Tela | Mostra a frase e o botão. Mantém o que já estava digitado |
 | Raiz do aplicativo | Recebe o que ninguém esperava, e manda para o relatório |
 
-A última linha é a rede de segurança: `FlutterError.onError` e `PlatformDispatcher.instance.onError`, no `main`. O que cai ali é defeito. Está em relatórios de falhas.
+A última linha é a rede de segurança: `FlutterError.onError` e `PlatformDispatcher.instance.onError`, no `main`. O que cai ali é defeito. Está em [relatórios de falhas](/conceitos/relatorio-de-falhas-em-producao-no-flutter).
 
 ## Exceção ou valor?
 

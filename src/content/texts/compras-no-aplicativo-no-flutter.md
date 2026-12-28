@@ -231,7 +231,7 @@ E ele precisa ouvir **as notificações da loja**. Assinatura cancelada, cartão
 
 ## Testar sem gastar
 
-- **Google Play**: publique em teste interno e cadastre a conta como **testador de licença**. A assinatura mensal renova em minutos.
+- **Google Play**: publique em [teste interno](/conceitos/teste-interno-e-testflight-no-flutter) e cadastre a conta como **testador de licença**. A assinatura mensal renova em minutos.
 - **App Store**: use uma conta de **sandbox**, ou um arquivo de configuração do StoreKit no Xcode, sem conta nenhuma.
 - Rode o roteiro difícil: sem internet no meio, pagamento pendente, compra na conta de outra pessoa, reinstalar e restaurar.
 

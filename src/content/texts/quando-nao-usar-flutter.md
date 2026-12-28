@@ -28,7 +28,7 @@ Instalar dá trabalho para a pessoa. Ela só aceita se for **voltar**.
 | Kit para outros aplicativos instalarem | Cada um levaria um motor inteiro de carona | Nativo |
 | Aplicativo que precisa ser minúsculo | O motor ocupa alguns megabytes antes da sua primeira tela | Nativo |
 
-Jogos 2D pequenos cabem bem, com o Flame.
+Jogos 2D pequenos cabem bem, com o [Flame](/conceitos/jogos-com-flame-no-flutter).
 
 A própria documentação do Flutter diz que ele **não** serve para site parado, cheio de texto. Ele é bom na web quando a página se comporta como **aplicativo**: um painel, um editor, a versão de computador do Sebinho.
 
