@@ -155,6 +155,22 @@ export function Fila() {
 
 Prefira um `width` de até 360 com texto a partir de 11 ou 12 unidades, para que os rótulos continuem legíveis no celular.
 
+## Login do site publicado
+
+O site na Netlify pede e-mail e senha. Quem barra é uma *edge function*, antes de cada página: sem sessão, ninguém recebe texto, navegação nem busca. No computador (`npm run dev`) não há login.
+
+- `netlify/edge-functions/portaria.ts` confere a sessão e mostra a tela de login. `/sair` encerra a sessão.
+- `netlify/edge-functions/entrar.ts` recebe o formulário. São 5 tentativas a cada 3 minutos por endereço IP, contadas pela Netlify e pela própria função.
+- `netlify/porta/` guarda as regras, a página e os testes.
+
+As credenciais ficam nas variáveis secretas `CODEX_EMAIL`, `CODEX_SENHA` e `CODEX_SEGREDO` da Netlify, **nunca no repositório**. A sessão dura 7 dias. Para trocar a senha, rode o comando abaixo e publique de novo; as sessões abertas caem.
+
+```bash
+netlify env:set CODEX_SENHA "nova-senha" --secret --context production deploy-preview branch-deploy
+```
+
+Se faltar alguma variável, o site inteiro fica fechado.
+
 ## Autoria e direitos
 
 © 2026 Akiyuki Miyama. Todos os direitos reservados. O que é permitido e como pedir autorização está na página `/sobre`, que lê os textos de `src/content/about.ts`.
