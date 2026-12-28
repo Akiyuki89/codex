@@ -121,7 +121,7 @@ export const reactNative = {
     keywords: ["fast refresh não funciona", "como abrir o menu de desenvolvedor react native", "debugar react native", "hot reload react native", "inspecionar elemento react native"],
     summary: "A mudança que aparece ao salvar, quando ela perde o estado e as ferramentas que vivem no menu.",
     authored: true,
-    related: ["metro-o-empacotador-no-react-native", "ler-as-mensagens-de-erro-no-react-native", "medir-com-o-react-native-devtools", "expo-e-o-primeiro-projeto"],
+    related: ["metro-o-empacotador-no-react-native", "ler-as-mensagens-de-erro-no-react-native", "medir-com-o-react-native-devtools", "expo-e-o-primeiro-projeto", "error-boundaries"],
   },
   "typescript-no-react-native": {
     slug: "typescript-no-react-native",
@@ -154,7 +154,7 @@ export const reactNative = {
     keywords: ["tela vermelha react native", "text strings must be rendered within a text component", "como ler erro react native", "app fecha sozinho react native", "adb logcat"],
     summary: "De qual dos três mundos veio o erro, que linha olhar primeiro e o que fazer em cada caso.",
     authored: true,
-    related: ["metro-o-empacotador-no-react-native", "fast-refresh-e-o-menu-de-desenvolvimento-no-react-native", "expo-go-e-development-build", "relatorio-de-falhas-em-producao-no-react-native"],
+    related: ["metro-o-empacotador-no-react-native", "fast-refresh-e-o-menu-de-desenvolvimento-no-react-native", "expo-go-e-development-build", "error-boundaries", "relatorio-de-falhas-em-producao-no-react-native"],
   },
   "view-e-text-no-react-native": {
     slug: "view-e-text-no-react-native",
@@ -286,7 +286,7 @@ export const reactNative = {
     keywords: ["criar componente reutilizável react native", "botão com variantes react native", "passar estilo por props react native", "props children react native"],
     summary: "Como transformar um pedaço repetido em uma peça sua, com props que não viram bagunça.",
     authored: true,
-    related: ["componentes-e-props", "componentes-compostos-no-react-native", "uma-biblioteca-de-componentes-da-equipe-no-react-native", "typescript-no-react-native"],
+    related: ["componentes-e-props", "componentes-compostos-no-react-native", "uma-biblioteca-de-componentes-da-equipe-no-react-native", "typescript-no-react-native", "children-e-composicao"],
   },
   "componentes-compostos-no-react-native": {
     slug: "componentes-compostos-no-react-native",
@@ -297,7 +297,7 @@ export const reactNative = {
     keywords: ["compound components react native", "componente com muitas props", "composição react native", "context dentro do componente"],
     summary: "Peças que só fazem sentido juntas e dividem um estado, para a tela montar do jeito que precisar.",
     authored: true,
-    related: ["componentes-proprios-e-props-no-react-native", "estado-local-e-context-no-react-native", "uma-biblioteca-de-componentes-da-equipe-no-react-native"],
+    related: ["compound-components", "componentes-proprios-e-props-no-react-native", "children-e-composicao", "estado-local-e-context-no-react-native", "uma-biblioteca-de-componentes-da-equipe-no-react-native"],
   },
   "uma-biblioteca-de-componentes-da-equipe-no-react-native": {
     slug: "uma-biblioteca-de-componentes-da-equipe-no-react-native",
@@ -649,7 +649,7 @@ export const reactNative = {
     keywords: ["custom hook react native", "hook para appstate", "contagem regressiva para em segundo plano", "reenviar código em 30 segundos", "app voltou do segundo plano"],
     summary: "Dar nome a um pedaço de lógica do aparelho e reutilizá-lo, com dois exemplos que o celular complica.",
     authored: true,
-    related: ["hooks-personalizados", "estado-local-e-context-no-react-native", "usereducer-para-telas-complexas-no-react-native", "use-effect-event"],
+    related: ["hooks-personalizados", "estado-local-e-context-no-react-native", "usereducer-para-telas-complexas-no-react-native", "receitas-de-hooks-no-react", "use-effect-event"],
   },
   "usereducer-para-telas-complexas-no-react-native": {
     slug: "usereducer-para-telas-complexas-no-react-native",
@@ -660,7 +660,7 @@ export const reactNative = {
     keywords: ["usereducer react native", "muitos usestate na tela", "evitar toque duplo no pagamento", "estado impossível", "tela de pagamento react native"],
     summary: "Quando uma tela tem muitos passos, junte as regras em uma função que recusa jogada proibida.",
     authored: true,
-    related: ["use-reducer", "estado-local-e-context-no-react-native", "formularios-e-validacao-no-react-native", "redux-toolkit-no-react-native"],
+    related: ["use-reducer", "maquinas-de-estado-no-react", "estado-local-e-context-no-react-native", "formularios-e-validacao-no-react-native", "redux-toolkit-no-react-native"],
   },
   "estado-do-servidor-e-estado-da-tela-no-react-native": {
     slug: "estado-do-servidor-e-estado-da-tela-no-react-native",
@@ -693,7 +693,7 @@ export const reactNative = {
     keywords: ["redux react native", "redux toolkit expo", "redux ou zustand react native", "redux devtools expo", "rtk query refetchonfocus react native"],
     summary: "O livro-caixa do aplicativo, em que toda mudança deixa um recibo, e o que ligar para ele funcionar no celular.",
     authored: true,
-    related: ["introducao-ao-redux", "zustand-no-react-native", "usereducer-para-telas-complexas-no-react-native", "tanstack-query-no-react-native"],
+    related: ["introducao-ao-redux", "zustand-no-react-native", "usereducer-para-telas-complexas-no-react-native", "rtk-query", "tanstack-query-no-react-native"],
   },
   "fetch-no-celular-no-react-native": {
     slug: "fetch-no-celular-no-react-native",
@@ -1562,7 +1562,7 @@ export const reactNative = {
     keywords: ["react native devtools performance", "profiler react native", "flame graph", "highlight updates", "performance.mark", "performance.measure", "por que o componente renderizou"],
     summary: "Gravar o que o aplicativo fez, ler a gravação e achar a função ou o componente que gastou o tempo.",
     authored: true,
-    related: ["fast-refresh-e-o-menu-de-desenvolvimento-no-react-native", "renderizacoes-desnecessarias-no-react-native", "perfil-nativo-com-android-studio-e-instruments-no-react-native"],
+    related: ["fast-refresh-e-o-menu-de-desenvolvimento-no-react-native", "renderizacoes-desnecessarias-no-react-native", "medir-desempenho-no-react", "perfil-nativo-com-android-studio-e-instruments-no-react-native"],
   },
   "perfil-nativo-com-android-studio-e-instruments-no-react-native": {
     slug: "perfil-nativo-com-android-studio-e-instruments-no-react-native",
@@ -1859,7 +1859,7 @@ export const reactNative = {
     keywords: ["accessibilitylabel react native", "talkback testar app", "voiceover react native", "aria-label react native", "botão sem nome leitor de tela", "accessibilityactions", "role react native"],
     summary: "Fazer o aplicativo funcionar para quem ouve a tela em vez de vê-la, com nomes, papéis, estados e avisos.",
     authored: true,
-    related: ["tamanho-de-fonte-e-contraste-no-react-native", "pressable-e-o-toque-no-react-native", "jest-e-react-native-testing-library"],
+    related: ["tamanho-de-fonte-e-contraste-no-react-native", "acessibilidade-no-react", "pressable-e-o-toque-no-react-native", "jest-e-react-native-testing-library"],
   },
   "tamanho-de-fonte-e-contraste-no-react-native": {
     slug: "tamanho-de-fonte-e-contraste-no-react-native",
@@ -1881,7 +1881,7 @@ export const reactNative = {
     keywords: ["expo-localization", "i18next react native", "plural react native hermes", "intl.pluralrules hermes", "moeda e data por idioma", "rtl react native", "traduzir app expo"],
     summary: "Trocar as frases, os plurais, as datas e as moedas conforme a pessoa, e um plural que só erra no celular.",
     authored: true,
-    related: ["acessibilidade-no-react-native", "hermes-no-react-native"],
+    related: ["internacionalizacao-no-react", "acessibilidade-no-react-native", "hermes-no-react-native"],
   },
   "o-que-testar-em-um-aplicativo-no-react-native": {
     slug: "o-que-testar-em-um-aplicativo-no-react-native",
@@ -1914,7 +1914,7 @@ export const reactNative = {
     keywords: ["jest expo configurar", "react native testing library", "userEvent press", "getByRole react native", "findByText", "act warning", "render async v14"],
     summary: "Desenhar uma tela na memória, tocar nos botões como uma pessoa faria e conferir o que aparece.",
     authored: true,
-    related: ["testes-do-dominio-sem-celular-no-react-native", "simular-rede-e-modulos-nativos-no-react-native", "acessibilidade-no-react-native"],
+    related: ["testing-library-no-react", "testes-do-dominio-sem-celular-no-react-native", "simular-rede-e-modulos-nativos-no-react-native", "acessibilidade-no-react-native"],
   },
   "testes-de-ponta-a-ponta-com-maestro-no-react-native": {
     slug: "testes-de-ponta-a-ponta-com-maestro-no-react-native",

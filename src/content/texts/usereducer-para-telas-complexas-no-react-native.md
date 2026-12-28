@@ -159,7 +159,7 @@ A ação `olhou-o-relogio` recebe a hora **de fora**. Um `Date.now()` dentro do 
 
 > [!sim] Muitos passos, com ramos e esperas
 >
-> Olhe também máquinas de estado.
+> Olhe também [máquinas de estado](/conceitos/maquinas-de-estado-no-react).
 
 > [!atencao] O juiz da tela não é o do banco
 >

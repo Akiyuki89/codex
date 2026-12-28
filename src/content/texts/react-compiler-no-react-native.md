@@ -129,7 +129,7 @@ sem o compilador:  Tomate, Uva
 com o compilador:  Tomate
 ```
 
-O certo sempre foi criar uma lista nova: `setItens([...itens, 'Uva'])`. Veja atualizar objetos e listas no estado.
+O certo sempre foi criar uma lista nova: `setItens([...itens, 'Uva'])`. Veja [atualizar objetos e listas no estado](/conceitos/atualizar-objetos-e-listas-no-estado).
 
 ## Quando ele pula um componente
 

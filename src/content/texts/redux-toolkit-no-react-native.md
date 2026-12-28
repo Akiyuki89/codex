@@ -131,7 +131,7 @@ sacola/saiuDaConta                 { itens: {}, cupom: null }
 
 ## RTK Query precisa de dois avisos
 
-O RTK Query busca dados do servidor. Na web, ele atualiza quando a pessoa volta à aba ou a internet retorna, porque o **navegador** avisa. No celular, quem avisa é você:
+O [RTK Query](/conceitos/rtk-query) busca dados do servidor. Na web, ele atualiza quando a pessoa volta à aba ou a internet retorna, porque o **navegador** avisa. No celular, quem avisa é você:
 
 ```ts src/loja/avisos.ts
 import NetInfo from '@react-native-community/netinfo';

@@ -103,4 +103,4 @@ Voltar à tela de avaliação com o texto **vazio** é meia solução. O que foi
 
 > [!atencao] Se a tela restaurada quebra, a pessoa fica presa
 >
-> Ela abre, o marcador leva à tela com defeito, o aplicativo fecha. Abre de novo, e de novo. Apague o marcador quando houver um erro grave, na barreira de erros, para a próxima abertura começar limpa.
+> Ela abre, o marcador leva à tela com defeito, o aplicativo fecha. Abre de novo, e de novo. Apague o marcador quando houver um erro grave, na [barreira de erros](/conceitos/error-boundaries), para a próxima abertura começar limpa.

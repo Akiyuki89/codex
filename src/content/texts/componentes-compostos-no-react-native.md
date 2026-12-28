@@ -1,6 +1,6 @@
 > [!definicao]
 >
-> **Componentes compostos** são um conjunto de peças que funcionam **juntas**, com um estado escondido entre elas. A tela decide **quais** usar e **em que ordem**. A ideia é a mesma dos compound components na web; aqui ela resolve um contador de quantidade.
+> **Componentes compostos** são um conjunto de peças que funcionam **juntas**, com um estado escondido entre elas. A tela decide **quais** usar e **em que ordem**. A ideia é a mesma dos [compound components na web](/conceitos/compound-components); aqui ela resolve um contador de quantidade.
 
 > [!analogia] Montar o próprio sanduíche
 >
