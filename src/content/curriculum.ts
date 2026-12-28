@@ -9613,6 +9613,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "promocao-com-kubernetes",
+            "promocao-com-kubernetes-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "promocao-com-kubernetes-loja",
+            "promocao-com-kubernetes-pico",
+            "promocao-com-kubernetes-atualizacao",
+            "promocao-com-kubernetes-quedas",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "promocao-com-kubernetes-desempenho",
+            "promocao-com-kubernetes-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   terraform: [
     {

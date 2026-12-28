@@ -129934,6 +129934,296 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "posto-na-campanha-kubernetes": {
+    title: "O reforço chega antes",
+    neutral: true,
+    pieces: {
+      "f": { label: "fila", width: 44 },
+      "a": { label: "loja 1", width: 58 },
+      "b": { label: "loja 2", width: 58 },
+      "c": { label: "loja 3", width: 58 },
+      "e": { label: "embalador", width: 82 },
+      "r": { label: "relógio", width: 66 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Dia comum. Poucas cópias dão conta da fila.",
+        places: { "f": [50, 125], "a": [170, 60, "verde"], "b": [170, 190, "verde"], "e": [300, 125] },
+        links: [{ from: "f", to: "a", tone: "verde" }, { from: "f", to: "b", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "O relógio avisa que a campanha vai começar. O reforço liga antes.",
+        places: { "f": [50, 125], "r": [300, 40, "lilas"], "a": [170, 60, "verde"], "b": [170, 190, "verde"], "c": [170, 125, "lilas"] },
+        links: [{ from: "r", to: "c", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Às dez, a fila dobra a esquina. Há gente para atender.",
+        places: { "f": [50, 125, "lilas"], "a": [170, 60, "verde"], "b": [170, 190, "verde"], "c": [170, 125, "verde"], "e": [300, 125] },
+        links: [{ from: "f", to: "a", tone: "lilas" }, { from: "f", to: "b", tone: "lilas" }, { from: "f", to: "c", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Uma cópia passa mal. As outras seguram, e a fila anda.",
+        places: { "f": [50, 125, "lilas"], "a": [170, 60, "verde"], "b": [170, 190, "erro"], "c": [170, 125, "verde"], "e": [300, 125] },
+        links: [{ from: "f", to: "a", tone: "verde" }, { from: "f", to: "c", tone: "verde" }],
+      },
+    ],
+  },
+  "navio-de-compartimentos-kubernetes": {
+    title: "A água para na parede",
+    neutral: true,
+    pieces: {
+      "r": { label: "rua", width: 36 },
+      "p": { label: "porteiro", width: 74 },
+      "l": { label: "loja", width: 44 },
+      "b": { label: "banco", width: 50 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada compartimento só tem a porta de que precisa.",
+        places: { "r": [30, 125], "p": [125, 125, "lilas"], "l": [220, 125, "lilas"], "b": [315, 125, "lilas"] },
+        links: [{ from: "r", to: "p", tone: "lilas" }, { from: "p", to: "l", tone: "lilas" }, { from: "l", to: "b", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Um furo: alguém invade o porteiro.",
+        places: { "r": [30, 125, "erro"], "p": [125, 125, "erro"], "l": [220, 125], "b": [315, 125] },
+        links: [{ from: "r", to: "p", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Dali, tenta o banco. A porta não existe.",
+        places: { "r": [30, 125, "erro"], "p": [125, 125, "erro"], "l": [220, 125], "b": [315, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Só a loja alcança o banco, e sem poder apagar nada.",
+        places: { "r": [30, 125], "p": [125, 125, "erro"], "l": [220, 125, "verde"], "b": [315, 125, "verde"] },
+        links: [{ from: "l", to: "b", tone: "verde" }],
+      },
+    ],
+  },
+  "barraca-de-pastel-kubernetes": {
+    title: "Volte em um minutinho",
+    pieces: {
+      "f": { label: "fregueses", width: 82 },
+      "c": { label: "chapa", width: 50 },
+      "x": { label: "fila enorme", width: 96 },
+      "o": { label: "pastel", width: 58 },
+      "v": { label: "volte já", width: 74 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A chapa aceita todos os pedidos de uma vez.",
+        places: { "f": [60, 60], "x": [60, 180, "erro"], "c": [200, 120, "erro"] },
+        links: [{ from: "f", to: "c", tone: "erro" }, { from: "x", to: "c", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Ninguém come. Quem pergunta se está tudo bem também espera.",
+        places: { "f": [60, 60, "erro"], "x": [60, 180, "erro"], "c": [200, 120, "erro"], "o": [310, 120] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Com dez na chapa, o décimo primeiro ouve “volte já”, na hora.",
+        places: { "f": [60, 60, "lilas"], "c": [200, 60, "lilas"], "v": [200, 190, "verde"] },
+        links: [{ from: "f", to: "c", tone: "lilas" }, { from: "f", to: "v", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Os dez comem quentinho. O outro volta e também come.",
+        places: { "f": [60, 60, "verde"], "c": [200, 60, "verde"], "o": [310, 60, "verde"], "v": [200, 190] },
+        links: [{ from: "f", to: "c", tone: "verde" }, { from: "c", to: "o", tone: "verde" }],
+      },
+    ],
+  },
+  "termometro-curto-kubernetes": {
+    title: "A febre que não aparece",
+    pieces: {
+      "g": { label: "gente", width: 50 },
+      "t": { label: "medida", width: 90 },
+      "e": { label: "escala", width: 80 },
+      "a": { label: "2 cópias", width: 80 },
+      "b": { label: "10 cópias", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O limite freia a loja em 100%. O termômetro para aí também.",
+        places: { "g": [45, 60, "erro"], "a": [52, 190, "erro"], "t": [180, 125, "erro"], "e": [305, 125] },
+        links: [{ from: "a", to: "t", tone: "erro" }, { from: "t", to: "e", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Alvo 80, medida 100: a escala pede só um quarto a mais.",
+        places: { "g": [45, 60, "erro"], "a": [52, 190, "erro"], "t": [180, 125, "erro"], "e": [305, 125, "erro"] },
+        links: [{ from: "g", to: "a", tone: "erro" }, { from: "e", to: "t", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Sem limite, a medida mostra a febre inteira: 250%.",
+        places: { "g": [45, 60, "lilas"], "a": [52, 190, "lilas"], "t": [180, 125, "lilas"], "e": [305, 125, "lilas"] },
+        links: [{ from: "a", to: "t", tone: "lilas" }, { from: "t", to: "e", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "A escala pede quatro vezes mais de uma vez, e todos são atendidos.",
+        places: { "g": [45, 60, "verde"], "b": [180, 60, "verde"], "t": [180, 190], "e": [305, 125, "verde"] },
+        links: [{ from: "g", to: "b", tone: "verde" }, { from: "e", to: "b", tone: "verde" }],
+      },
+    ],
+  },
+  "orquestra-que-nao-para-kubernetes": {
+    title: "O substituto senta ao lado",
+    neutral: true,
+    pieces: {
+      "p": { label: "porteiro", width: 74 },
+      "a": { label: "cópia v1", width: 74 },
+      "n": { label: "cópia v2", width: 74 },
+      "b": { label: "banco", width: 50 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A cópia antiga toca. O porteiro manda gente para ela.",
+        places: { "p": [60, 125], "a": [190, 60, "verde"], "b": [310, 125] },
+        links: [{ from: "p", to: "a", tone: "verde" }, { from: "a", to: "b", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "A nova senta ao lado e prova que está afinada, sem público.",
+        places: { "p": [60, 125], "a": [190, 60, "verde"], "n": [190, 190, "lilas"], "b": [310, 125] },
+        links: [{ from: "p", to: "a", tone: "verde" }, { from: "n", to: "b", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "A nova entra. A antiga ainda atende por cinco segundos.",
+        places: { "p": [60, 125], "a": [190, 60, "lilas"], "n": [190, 190, "verde"], "b": [310, 125] },
+        links: [{ from: "p", to: "a", tone: "lilas" }, { from: "p", to: "n", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Quando ninguém mais chega, ela termina a frase e sai.",
+        places: { "p": [60, 125], "n": [190, 190, "verde"], "b": [310, 125] },
+        links: [{ from: "p", to: "n", tone: "verde" }, { from: "n", to: "b", tone: "verde" }],
+      },
+    ],
+  },
+  "cordada-de-alpinistas-kubernetes": {
+    title: "Um escorrega, dois seguram",
+    neutral: true,
+    pieces: {
+      "p": { label: "porteiro", width: 74 },
+      "a": { label: "zona A", width: 58 },
+      "b": { label: "zona B", width: 58 },
+      "c": { label: "zona C", width: 58 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Três cópias, cada uma no seu ponto da rocha.",
+        places: { "p": [60, 125], "a": [270, 40, "lilas"], "b": [270, 125, "lilas"], "c": [270, 210, "lilas"] },
+        links: [{ from: "p", to: "a", tone: "lilas" }, { from: "p", to: "b", tone: "lilas" }, { from: "p", to: "c", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "A zona B some. Ninguém avisou o porteiro ainda.",
+        places: { "p": [60, 125, "lilas"], "a": [270, 40], "b": [270, 125, "erro"], "c": [270, 210] },
+        links: [{ from: "p", to: "b", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Meio segundo sem resposta, e ele tenta em outra. O cliente mal nota.",
+        places: { "p": [60, 125, "verde"], "a": [270, 40, "verde"], "b": [270, 125, "erro"], "c": [270, 210] },
+        links: [{ from: "p", to: "a", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O cluster percebe, risca a zona B da lista e repõe a cópia.",
+        places: { "p": [60, 125, "verde"], "a": [270, 40, "verde"], "c": [270, 210, "verde"] },
+        links: [{ from: "p", to: "a", tone: "verde" }, { from: "p", to: "c", tone: "verde" }],
+      },
+    ],
+  },
+  "tunel-de-vento-kubernetes": {
+    title: "O mesmo vento para os dois",
+    neutral: true,
+    pieces: {
+      "v": { label: "vento", width: 50 },
+      "a": { label: "comum", width: 50 },
+      "b": { label: "projeto", width: 66 },
+      "m": { label: "medidor", width: 66 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Dois carros, um túnel. O vento é igual para os dois.",
+        places: { "v": [55, 125, "lilas"], "a": [180, 60], "b": [180, 190] },
+        links: [{ from: "v", to: "a", tone: "lilas" }, { from: "v", to: "b", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "O carro comum treme e perde peças.",
+        places: { "v": [55, 125, "lilas"], "a": [180, 60, "erro"], "b": [180, 190], "m": [305, 125] },
+        links: [{ from: "v", to: "a", tone: "erro" }, { from: "a", to: "m", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O do projeto corta o vento.",
+        places: { "v": [55, 125, "lilas"], "a": [180, 60], "b": [180, 190, "verde"], "m": [305, 125] },
+        links: [{ from: "v", to: "b", tone: "verde" }, { from: "b", to: "m", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Só então se troca uma peça por vez, para saber qual ajudou.",
+        places: { "v": [55, 125, "lilas"], "a": [180, 60, "erro"], "b": [180, 190, "verde"], "m": [305, 125, "verde"] },
+        links: [{ from: "a", to: "m", tone: "lilas" }, { from: "b", to: "m", tone: "lilas" }],
+      },
+    ],
+  },
+  "simulado-na-escola-kubernetes": {
+    title: "O alarme de mentira",
+    neutral: true,
+    pieces: {
+      "s": { label: "sirene", width: 58 },
+      "a": { label: "turma A", width: 66 },
+      "b": { label: "turma B", width: 66 },
+      "p": { label: "pátio", width: 50 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um dia comum. O alarme toca, e ninguém avisou que é treino.",
+        places: { "s": [60, 125, "lilas"], "a": [190, 60], "b": [190, 190], "p": [310, 125] },
+        links: [{ from: "s", to: "a", tone: "lilas" }, { from: "s", to: "b", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "A turma A chega ao pátio. A turma B acha a porta trancada.",
+        places: { "s": [60, 125], "a": [190, 60, "verde"], "b": [190, 190, "erro"], "p": [310, 125] },
+        links: [{ from: "a", to: "p", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Foi para isso que serviu: destranca-se a porta.",
+        places: { "s": [60, 125], "a": [190, 60], "b": [190, 190, "lilas"], "p": [310, 125] },
+        links: [{ from: "b", to: "p", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "No próximo treino, todos saem em um minuto.",
+        places: { "s": [60, 125, "verde"], "a": [190, 60, "verde"], "b": [190, 190, "verde"], "p": [310, 125, "verde"] },
+        links: [{ from: "a", to: "p", tone: "verde" }, { from: "b", to: "p", tone: "verde" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

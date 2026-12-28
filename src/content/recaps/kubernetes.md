@@ -843,3 +843,51 @@
 - Deployment mantém as cópias, e Service dá o endereço.
 - Controller é quem compara o desejado com o real.
 - Na dúvida, kubectl explain traz a definição oficial.
+
+## promocao-com-kubernetes
+- A loja Pião vende brinquedos, e às dez da manhã a promoção multiplica o público por dez.
+- Cinco perigos guiam o desenho: o pico, o estoque disputado, a atualização, as quedas e a fila dos bastidores.
+- O mesmo programa foi medido com o manifesto comum e com o deste projeto.
+- Tudo roda em quatro máquinas de mentira, em um computador só, e o texto diz o que isso não prova.
+
+## promocao-com-kubernetes-arquitetura
+- A plataforma, a loja e o ambiente ficam em pastas separadas, porque mudam por motivos diferentes.
+- A base não sabe em que ambiente está; o ambiente só diz o que é diferente nele.
+- O programa não sabe que existe Kubernetes, e o banco é só um nome.
+- Tudo começa proibido, e cada caminho entre as peças é aberto por escrito.
+
+## promocao-com-kubernetes-loja
+- A regra da sacola é uma função pura: entram volumes, sai o frete mais barato.
+- Com dez contas na fila, a loja responde volte já na hora, em vez de ficar lenta para todos.
+- Pronto quer dizer que já li o catálogo, e não que o banco está de pé neste instante.
+- A compra usa PUT com a chave no endereço, e por isso pode ser repetida sem medo.
+
+## promocao-com-kubernetes-pico
+- Limite de CPU igual ao pedido esconde o tamanho da multidão, e a escala cresce de pouquinho em pouquinho.
+- Sem limite de CPU, a primeira medida já mostra quanto falta, e a loja salta de 3 para 10 cópias.
+- Pico com hora marcada pede equipe antes da hora, com o gatilho de relógio do KEDA.
+- O embalador escala pela fila, chega a zero sem trabalho e cede o lugar à loja.
+
+## promocao-com-kubernetes-atualizacao
+- O banco é preparado por um Job, antes de qualquer cópia nova ligar.
+- Nenhuma cópia antiga sai antes de uma nova provar que atende.
+- Cinco segundos de espera antes do desligamento dão tempo de a notícia correr pelo cluster.
+- Uma versão que não fica pronta em um minuto é desfeita pelo próprio script.
+
+## promocao-com-kubernetes-quedas
+- O cluster leva quase um minuto para notar que uma máquina sumiu, e nesse tempo quem protege o cliente é o porteiro.
+- Prazo curto e nova tentativa em outra cópia transformam uma queda em um pequeno atraso.
+- Só se repete sozinho o pedido que pode ser repetido, e a compra foi desenhada para isso.
+- Sem o banco, a vitrine e o cálculo da sacola continuam funcionando.
+
+## promocao-com-kubernetes-desempenho
+- O público salta de 120 para 1.200 pedidos por segundo em cinco segundos, e continua assim por dois minutos.
+- Os clientes chegam no ritmo deles, mesmo com a loja lenta, como na vida real.
+- No primeiro minuto do pico, o jeito comum errou metade das respostas, e o projeto errou de 1% a 14%.
+- Com oito cópias chamadas antes da hora, o mesmo salto passou com 20 erros em 69 mil pedidos.
+
+## promocao-com-kubernetes-testes-e-entrega
+- Cada muro é testado com uma tentativa real, e ao lado dela vai um caminho que precisa funcionar.
+- Trezentas pessoas disputam cinquenta brinquedos, e saem exatamente cinquenta compras.
+- O banco e o embalador são derrubados no meio do trabalho, e nada se perde nem se repete.
+- A lista final separa o que o laboratório provou do que só a sua nuvem pode provar.

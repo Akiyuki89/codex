@@ -6005,6 +6005,20 @@
        "cheat-sheet-de-kubernetes": "Folha de consulta do Kubernetes",
        "glossario-do-kubernetes": "Glossário: o Kubernetes em português"
       }
+     },
+     {
+      "label": "Módulo XXIII",
+      "href": "/modulos/kubernetes-23",
+      "articles": {
+       "promocao-com-kubernetes": "Dia de promoção: o desafio",
+       "promocao-com-kubernetes-arquitetura": "Dia de promoção: arquitetura limpa",
+       "promocao-com-kubernetes-loja": "Dia de promoção: o programa",
+       "promocao-com-kubernetes-pico": "Dia de promoção: aguentar o pico",
+       "promocao-com-kubernetes-atualizacao": "Dia de promoção: atualizar sem parar",
+       "promocao-com-kubernetes-quedas": "Dia de promoção: sobreviver às quedas",
+       "promocao-com-kubernetes-desempenho": "Dia de promoção: desempenho medido",
+       "promocao-com-kubernetes-testes-e-entrega": "Dia de promoção: testes e entrega"
+      }
      }
     ]
    },
