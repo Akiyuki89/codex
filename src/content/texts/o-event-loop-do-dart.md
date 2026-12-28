@@ -120,7 +120,7 @@ Na espera pela rede, quem trabalha é o sistema do celular. O caixa só é chama
 
 ## Quanto é muito?
 
-Em uma tela de 60 quadros por segundo, há uns 16 milissegundos por quadro, e o próprio Flutter precisa de parte deles. Uma tarefa sua com mais de alguns milissegundos já merece atenção. Veja os 16 milissegundos de cada quadro.
+Em uma tela de 60 quadros por segundo, há uns 16 milissegundos por quadro, e o próprio Flutter precisa de parte deles. Uma tarefa sua com mais de alguns milissegundos já merece atenção. Veja [os 16 milissegundos de cada quadro](/conceitos/os-16-milissegundos-de-cada-quadro-no-flutter).
 
 > [!sim] Uma vantagem escondida
 >

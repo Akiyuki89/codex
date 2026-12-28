@@ -1551,3 +1551,206 @@
 - Abra uma fresta: uma interface entre a tela e o código velho.
 - Rode o velho e o novo com os mesmos dados e compare.
 - Uma catraca impede a bagunça de crescer enquanto você limpa.
+
+## os-16-milissegundos-de-cada-quadro-no-flutter
+- A 60 quadros por segundo, cada um tem 16,7 ms. A 120, tem 8,3 ms.
+- Duas threads trabalham no quadro: a de UI, com o seu Dart, e a de raster, que pinta.
+- Passou um pouco do prazo, o quadro só aparece na próxima batida da tela.
+- A média esconde o engasgo. Olhe os piores quadros.
+- Com a tela parada, o Flutter não desenha nada.
+
+## modo-profile-e-aparelho-fraco-no-flutter
+- O modo debug troca velocidade por conforto de quem programa. Não meça nele.
+- O modo profile é o de loja, com uma janela para as ferramentas de medida.
+- O modo release é o que a pessoa instala, sem janela nenhuma.
+- Emulador e simulador não aceitam o modo profile.
+- Meça no aparelho mais fraco que o seu público usa de verdade.
+
+## o-impeller-motor-de-desenho-no-flutter
+- O Impeller recebe as ordens de pintura e fala com a placa gráfica.
+- Os programinhas de desenho dele são compilados junto com o motor, e não durante o uso.
+- Isso acaba com o engasgo da primeira vez de cada animação.
+- É o único motor no iPhone e o padrão no Android 10 ou mais novo. Na web, continua o Skia.
+- Só desligue para comparar, e conte o problema a quem cuida do Flutter.
+
+## flutter-devtools
+- DevTools vem com o Flutter e abre no navegador ou dentro do editor.
+- Cada aba responde uma pergunta. Comece pela pergunta, e não pela aba.
+- Layout e reconstrução se investigam em debug; tempo e memória, em profile.
+- Com o modo release, ele não se conecta.
+- Seu código pode mandar marcas para lá, com dart:developer.
+
+## linha-do-tempo-e-quadros-perdidos-no-flutter
+- Cada quadro vira um par de barras: uma da thread de UI, outra da de raster.
+- A barra que passou da linha diz de que lado está o problema.
+- A linha do tempo mostra as etapas dentro do quadro, uma embaixo da outra.
+- Dê nome aos seus trechos com Timeline.timeSync, e eles aparecem lá.
+- Conserte o maior bloco, meça de novo e só então vá ao próximo.
+
+## memoria-e-vazamentos-no-flutter
+- O coletor de lixo só recolhe o que ninguém mais alcança.
+- Vazamento é um objeto inútil que alguém ainda segura.
+- Os suspeitos de sempre: escuta sem cancelar, controlador sem dispose, timer ligado.
+- O leak_tracker, que vem com o Flutter, aponta os dois tipos em teste.
+- Memória alta nem sempre é vazamento: pode ser só imagem grande.
+
+## reconstrucoes-desnecessarias-no-flutter
+- Reconstruir é barato; reconstruir a tela inteira a cada tecla não é.
+- Conte antes de mexer: o Flutter avisa cada peça remontada.
+- Quem lê o estado é quem reconstrói. Leia o mais embaixo possível.
+- Conta pesada sai do build e roda só quando a entrada muda.
+- Peça à MediaQuery só o que você usa.
+
+## const-divisao-de-widgets-e-repaintboundary-no-flutter
+- const e child evitam montar de novo. RepaintBoundary evita pintar de novo.
+- Uma peça que anima repinta os vizinhos da mesma camada.
+- O RepaintBoundary põe a peça em uma folha só dela.
+- Cada folha custa memória e trabalho de juntar. Use onde a medida mandar.
+- Listas já separam cada item sozinhas.
+
+## listas-longas-sem-travar-no-flutter
+- Uma lista preguiçosa monta o que aparece, mais uma folga pequena.
+- shrinkWrap e Column dentro de rolagem acabam com a preguiça.
+- Se a altura é conhecida, conte à lista: pular para longe fica barato.
+- IntrinsicHeight mede cada linha duas vezes ou mais.
+- Linha leve: imagem reduzida, sem camada extra, sem conta no build.
+
+## imagens-no-tamanho-certo-no-flutter
+- A memória gasta depende dos pontos da figura, e não do peso do arquivo.
+- cacheWidth abre a figura já reduzida; o widget continua do mesmo tamanho.
+- Com useLogicalCacheSize, a conta da densidade da tela é do Flutter.
+- Informe largura ou altura, uma só, para não amassar a figura.
+- O melhor corte é o do servidor: a foto pequena nem viaja grande.
+
+## trabalho-pesado-em-isolates-no-flutter
+- O que importa não é o tempo da resposta, e sim o tempo em que a tela ficou parada.
+- Antes do isolate, veja se dá para trabalhar menos: guarde o que já calculou.
+- Isolate.run copia os dados a cada chamada. Para muitas chamadas, mantenha um vivo.
+- Numere os pedidos, para a resposta velha não cobrir a nova.
+- Na web não há isolates: divida o trabalho ou deixe-o no servidor.
+
+## opacidade-recortes-e-camadas-caras-no-flutter
+- Transparência, filtro e desfoque em um grupo pedem uma folha à parte.
+- Uma folha não pesa. Uma por linha de lista pesa.
+- Quase sempre há um jeito de obter o mesmo visual sem ela.
+- Transparência peça por peça só serve quando elas não se cruzam.
+- Se a thread de raster está vermelha, procure aqui primeiro.
+
+## tempo-de-abertura-no-flutter
+- Enquanto o main espera, a pessoa vê a tela de abertura parada.
+- Antes do runApp fica só o que a primeira tela não consegue desenhar sem.
+- Esperas que não dependem uma da outra correm juntas, com .wait.
+- A primeira tela pode aparecer com o que ficou guardado da última visita.
+- Meça em profile, com --trace-startup, abrindo o aplicativo do zero.
+
+## codigo-carregado-depois-no-flutter
+- deferred as marca um import que só chega quando alguém pede.
+- loadLibrary busca a parte; antes dela, usar o import é um erro.
+- Na web, a parte vira um arquivo .js separado, sem configuração.
+- No Android, exige módulos de recurso e publicação pelo Google Play.
+- No iPhone, tudo vai no pacote desde o começo.
+
+## tamanho-do-aplicativo-no-flutter
+- O pacote de debug não serve de medida: ele carrega ferramentas de desenvolvimento.
+- --analyze-size mostra quanto cada pacote e cada recurso ocupa.
+- --split-debug-info tira os nomes de dentro e os guarda em um arquivo à parte.
+- O compilador já descarta o que não é usado, até ícones, se os nomes forem constantes.
+- Na maioria dos aplicativos, figuras e fontes pesam mais que o código.
+
+## rede-bateria-e-segundo-plano-no-flutter
+- O rádio do celular continua ligado por segundos depois de cada pedido.
+- Dez pedidos juntos gastam menos bateria que dez espalhados.
+- Um Timer não sabe que a tela sumiu; quem pausa é o seu código.
+- Uma animação escondida em outra aba continua pedindo quadros.
+- O trabalho sem pressa vai para o sistema, que escolhe a hora.
+
+## testes-de-performance-no-flutter
+- Contagem não depende da máquina: roda a cada mudança e dá sempre o mesmo número.
+- Tempo depende do aparelho: só vale em profile, em um celular de verdade.
+- watchPerformance observa os quadros de uma ação e resume os tempos.
+- Compare a rodada do meio de várias, e nunca uma contra uma.
+- O teste guarda o ganho: sem ele, a lentidão volta em silêncio.
+
+## orcamento-de-performance-no-flutter
+- O aplicativo não fica lento de uma vez: ele engorda um pouco por semana.
+- Orçamento é um número por medida, escrito em um arquivo do projeto.
+- Um script compara e termina com erro quando o limite estoura.
+- Avisar aos 90% dá tempo de agir antes de travar o time.
+- Aumentar um limite é permitido, com motivo e com nome.
+
+## performance-nos-aparelhos-dos-usuarios-no-flutter
+- O seu celular não representa os dos clientes: meça nos deles.
+- addTimingsCallback entrega os tempos de cada quadro, também em release.
+- Guarde contagens por faixa, e não a lista de quadros.
+- Percentil 95 mostra quem sofre; a média esconde.
+- Sem dado pessoal, por amostra e junto com outros envios.
+
+## chaves-que-nao-podem-ir-no-aplicativo-no-flutter
+- Tudo o que está no aplicativo pode ser lido por quem o baixou.
+- dart-define, .env, base64 e ofuscação não escondem uma chave.
+- Chave que gasta dinheiro ou abre dados fica no servidor.
+- Chave feita para ser pública vai no aplicativo, com restrições ligadas.
+- Vazou? Troque a chave primeiro, e limpe o código depois.
+
+## https-e-certificate-pinning-no-flutter
+- O HTTPS cifra a conversa e confere quem está do outro lado.
+- Devolver true no badCertificateCallback desliga essa conferência inteira.
+- Pinning aceita só a chave combinada, mesmo que o certificado seja válido.
+- Fixe a chave pública e leve sempre uma reserva.
+- Pinning mal cuidado tira o aplicativo do ar: a maioria não precisa.
+
+## ofuscacao-do-codigo-no-flutter
+- Ofuscar troca nomes de classes e funções; textos e lógica continuam lá.
+- Dificulta a leitura do código, e não protege segredos.
+- Exige --split-debug-info, que gera o arquivo de símbolos.
+- Sem o arquivo daquela versão, o erro de produção não pode ser lido.
+- Código que compara nomes de tipos quebra só em release.
+
+## integridade-do-aparelho-e-do-aplicativo-no-flutter
+- O aplicativo não consegue provar que é honesto: quem o modifica muda a resposta.
+- Quem atesta é o Google ou a Apple, e quem confere é o servidor.
+- App Check junta os dois serviços em um pacote só para o Flutter.
+- Comece só observando, e bloqueie depois de conhecer os números.
+- Aparelho com root nem sempre é golpe: prefira restringir a proibir.
+
+## privacidade-e-lgpd-no-aplicativo-no-flutter
+- Dado pessoal é o que identifica alguém, sozinho ou combinado.
+- O dado que você não coleta não vaza e não precisa de explicação.
+- Consentimento é separado por finalidade, e voltar atrás é tão simples quanto aceitar.
+- Quem cria conta no aplicativo precisa poder apagá-la ali dentro.
+- O que os pacotes coletam também conta como seu.
+
+## dependencias-seguras-no-flutter
+- Um pacote roda com as mesmas permissões que o seu código.
+- O pub get avisa de falhas conhecidas, mas termina com sucesso.
+- O pubspec.lock guarda a versão e a impressão digital de cada pacote.
+- No CI, use --enforce-lockfile para ninguém trocar nada por baixo.
+- Atualize pouco e sempre, lendo o que mudou.
+
+## semantics-e-leitores-de-tela-no-flutter
+- O leitor de tela não vê pixels: ele lê uma árvore de descrições.
+- Os widgets prontos já se descrevem; o que você desenhou, não.
+- Todo botão que só tem ícone precisa de um nome.
+- MergeSemantics junta um cartão em uma frase; ExcludeSemantics cala o enfeite.
+- Feche os olhos e use a sua tela com o leitor ligado: nada substitui isso.
+
+## tamanho-de-fonte-e-contraste-no-flutter
+- A pessoa escolhe o tamanho da letra no sistema, e o Text obedece sozinho.
+- Quem quebra é o layout com altura fixa: troque por altura mínima.
+- Travar a escala em 1 tira o aplicativo de quem precisa dela.
+- Texto comum pede contraste de 4,5 para 1; texto grande, 3 para 1.
+- Cor nunca informa sozinha: junte ícone ou palavra.
+
+## traducao-com-arquivos-arb-no-flutter
+- Um arquivo ARB por idioma guarda os textos; o Flutter gera a classe.
+- Cada texto vira uma função com tipos: errar o nome não compila.
+- Nunca monte frase somando pedaços: a ordem muda entre as línguas.
+- O plural é decidido pela regra do idioma, e não por um if.
+- Sem escolher a ordem, o idioma de reserva é o primeiro do alfabeto.
+
+## datas-moedas-e-direcao-do-texto-no-flutter
+- Guarde o valor puro; formate só na hora de mostrar.
+- O formato vem do idioma; a moeda vem do preço. São coisas separadas.
+- Momento se guarda em UTC; dia do calendário se guarda sem hora.
+- Use start e end no lugar de left e right, e a tela se espelha sozinha.
+- Espelhe a seta de voltar; não espelhe o relógio nem o botão de tocar.

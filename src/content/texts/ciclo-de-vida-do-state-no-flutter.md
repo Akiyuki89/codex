@@ -102,7 +102,7 @@ Regra: tudo o que o State **cria** e que continua vivo sozinho precisa de uma li
 | `Timer`, `StreamSubscription` | `.cancel()` |
 | Ouvinte com `addListener` | `removeListener` |
 
-Esqueceu? O relógio continua contando, segurando na memória uma tela que ninguém vê. É um vazamento.
+Esqueceu? O relógio continua contando, segurando na memória uma tela que ninguém vê. É um [vazamento](/conceitos/memoria-e-vazamentos-no-flutter).
 
 ## A resposta que chegou tarde
 

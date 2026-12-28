@@ -31,7 +31,7 @@ Imagine o botão “Reservar” do Sebinho.
 - **React Native:** o seu código diz “quero um botão”. No iPhone nasce um botão do iPhone, e no Android, um do Android.
 - **Flutter:** o seu código diz “quero um botão”, e o Flutter **pinta** um retângulo, um texto e a onda do toque. O sistema nem fica sabendo que aquilo é um botão.
 
-E o leitor de tela, usado por quem não enxerga? O Flutter descreve a tela para ele à parte, com o Semantics. Os widgets prontos já fazem isso. O que você desenhar do zero precisa ser descrito por você.
+E o leitor de tela, usado por quem não enxerga? O Flutter descreve a tela para ele à parte, com o [Semantics](/conceitos/semantics-e-leitores-de-tela-no-flutter). Os widgets prontos já fazem isso. O que você desenhar do zero precisa ser descrito por você.
 
 ## Onde o Flutter se dá bem
 

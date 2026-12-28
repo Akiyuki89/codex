@@ -121,7 +121,7 @@ Dois enganos comuns:
 - **Criar no `build`.** A cada montagem nasce uma cesta nova, sem nenhum livro.
 - **Usar depois do descarte.** Uma resposta da rede chega tarde e chama `notifyListeners`. O erro é `A CestaDeReservas was used after being disposed`. Guarde um campo `_descartada`, marcado no `dispose`, e confira depois de cada `await`.
 
-Se você se inscrever à mão, com `addListener`, cancele com `removeListener` e **a mesma função**. Uma função anônima escrita duas vezes são duas funções. É um dos vazamentos mais comuns.
+Se você se inscrever à mão, com `addListener`, cancele com `removeListener` e **a mesma função**. Uma função anônima escrita duas vezes são duas funções. É um dos [vazamentos](/conceitos/memoria-e-vazamentos-no-flutter) mais comuns.
 
 ## O sino toca para todos
 

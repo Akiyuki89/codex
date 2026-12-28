@@ -123,7 +123,7 @@ Em português: seg., 28 de dez. | dezembro de 2026 | Cancelar
 Escolheu o dia 30: 2026-12-30 00:00:00.000
 ```
 
-Para mostrar a data escolhida à pessoa, formate com o `intl`, visto em datas, moedas e direção do texto. Para o horário, `showTimePicker`.
+Para mostrar a data escolhida à pessoa, formate com o `intl`, visto em [datas, moedas e direção do texto](/conceitos/datas-moedas-e-direcao-do-texto-no-flutter). Para o horário, `showTimePicker`.
 
 ## Um arquivo
 

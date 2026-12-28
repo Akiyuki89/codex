@@ -235,7 +235,7 @@ class MapaDosPontos extends StatelessWidget {
 
 > O servidor público do OpenStreetMap (`tile.openstreetmap.org`) é mantido por doações. Ele **proíbe** baixar regiões inteiras para usar sem internet, pede que o endereço possa ser trocado sem atualização do aplicativo, e não garante funcionamento. Para um aplicativo com muita gente, contrate um servidor de ladrilhos.
 
-Com o Google, o desenho muda pouco. A chave vai no manifesto do Android e no `AppDelegate` do iPhone, e precisa ser restrita ao seu aplicativo no painel do Google:
+Com o Google, o desenho muda pouco. A chave vai no manifesto do Android e no `AppDelegate` do iPhone, e precisa ser [restrita ao seu aplicativo](/conceitos/chaves-que-nao-podem-ir-no-aplicativo-no-flutter) no painel do Google:
 
 ```dart mapa_google.dart
 import 'package:google_maps_flutter/google_maps_flutter.dart';
@@ -263,7 +263,7 @@ Localização em segundo plano é outra categoria. Pede uma **segunda** permiss�
 
 - **Sem localização, ainda há aplicativo.** Ofereça a busca por bairro ou por CEP.
 - **Latitude vem antes.** Muitos serviços e o formato GeoJSON usam a ordem contrária, longitude primeiro. Ponto no meio do oceano costuma ser isso.
-- **Posição é dado pessoal.** Calcule a distância no aparelho e não envie as coordenadas ao servidor, se não precisar. Veja privacidade e LGPD.
+- **Posição é dado pessoal.** Calcule a distância no aparelho e não envie as coordenadas ao servidor, se não precisar. Veja [privacidade e LGPD](/conceitos/privacidade-e-lgpd-no-aplicativo-no-flutter).
 
 > [!sim] Pedir a aproximada
 >

@@ -100,7 +100,7 @@ No caso 2, a **medida não foi refeita**: cor não muda tamanho. No caso 4, nada
 
 Um celular comum mostra 60 quadros por segundo. Sobram cerca de **16 milissegundos** para cada um, e os três passos precisam caber ali. Em telas de 120 quadros, é a metade.
 
-Quem passa do tempo perde o quadro, e a pessoa vê um engasgo. Em inglês, *jank*. O orçamento detalhado está em os 16 milissegundos de cada quadro.
+Quem passa do tempo perde o quadro, e a pessoa vê um engasgo. Em inglês, *jank*. O orçamento detalhado está em [os 16 milissegundos de cada quadro](/conceitos/os-16-milissegundos-de-cada-quadro-no-flutter).
 
 ## Quem é o Impeller
 
@@ -118,4 +118,4 @@ O antecessor, o Skia, preparava alguns programinhas de desenho **na hora**, e a 
 
 > [!atencao] O teste acima não tem celular
 >
-> A saída veio de um teste de widget, que roda no computador. Montar e medir são idênticos ao aparelho. O tempo de cada passo, não: velocidade só se mede em celular de verdade e em modo profile.
+> A saída veio de um teste de widget, que roda no computador. Montar e medir são idênticos ao aparelho. O tempo de cada passo, não: velocidade só se mede em [celular de verdade e em modo profile](/conceitos/modo-profile-e-aparelho-fraco-no-flutter).

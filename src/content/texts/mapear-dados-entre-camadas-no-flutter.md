@@ -242,7 +242,7 @@ A dúvida é justa: são objetos a mais. Medimos com 10 mil livros, em um progra
 | `jsonDecode`, quase 1 MB de texto | 4,6 ms |
 | O mapa, do `Map` ao `Livro` | 9,9 ms |
 
-O mapa custa o **dobro** da leitura. Desmontar datas e arrumar maiúsculas dá trabalho. Mesmo assim, é um milésimo de milissegundo por livro, e uma página de cinquenta não se percebe. Com milhares de uma vez, em um celular, os dois juntos passam do tempo de um quadro. Leve o trabalho inteiro para um isolate, e não abra mão do mapa.
+O mapa custa o **dobro** da leitura. Desmontar datas e arrumar maiúsculas dá trabalho. Mesmo assim, é um milésimo de milissegundo por livro, e uma página de cinquenta não se percebe. Com milhares de uma vez, em um celular, os dois juntos passam do tempo de um quadro. Leve o trabalho inteiro para um [isolate](/conceitos/trabalho-pesado-em-isolates-no-flutter), e não abra mão do mapa.
 
 ## Quando uma classe só basta
 

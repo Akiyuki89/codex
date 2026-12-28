@@ -91,7 +91,7 @@ Aberta em 240 x 360: 0.3 MB
 
 Vinte capas dessas em uma lista, e o celular pede socorro. O **`cacheWidth`** manda abrir já reduzida, na largura de que você precisa. A conta multiplica pela **densidade** da tela: um espaço de 80 pixels lógicos em um celular de densidade 3 usa 240 pontos de verdade.
 
-Informe só a largura **ou** a altura, e a proporção se mantém. O capítulo inteiro está em imagens no tamanho certo.
+Informe só a largura **ou** a altura, e a proporção se mantém. O capítulo inteiro está em [imagens no tamanho certo](/conceitos/imagens-no-tamanho-certo-no-flutter).
 
 ## Ela baixa de novo?
 

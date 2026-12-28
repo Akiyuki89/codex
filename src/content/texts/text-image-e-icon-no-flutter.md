@@ -115,7 +115,7 @@ O ícone é uma **letra** de uma fonte em que cada caractere é um desenho. Por 
 
 ## Letra maior no celular da pessoa
 
-Muita gente aumenta a letra nas configurações do sistema. O `Text` obedece sozinho. Se você prendeu o texto em uma altura fixa, ele não cabe mais. Deixe a altura livre, ou limite as linhas com `maxLines`. A prova está em tamanho de fonte e contraste.
+Muita gente aumenta a letra nas configurações do sistema. O `Text` obedece sozinho. Se você prendeu o texto em uma altura fixa, ele não cabe mais. Deixe a altura livre, ou limite as linhas com `maxLines`. A prova está em [tamanho de fonte e contraste](/conceitos/tamanho-de-fonte-e-contraste-no-flutter).
 
 > [!sim] Símbolo com palavra
 >

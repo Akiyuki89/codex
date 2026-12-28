@@ -104,4 +104,4 @@ final leitura = Center(
 
 > [!atencao] O inspetor mostra a conversa
 >
-> No DevTools, toque em uma peça e abra o painel de layout. Ele desenha o limite recebido e o tamanho respondido, com o valor de cada `flex`. Dá para mudar o alinhamento ali e ver o resultado, antes de mexer no código.
+> No [DevTools](/conceitos/flutter-devtools), toque em uma peça e abra o painel de layout. Ele desenha o limite recebido e o tamanho respondido, com o valor de cada `flex`. Dá para mudar o alinhamento ali e ver o resultado, antes de mexer no código.

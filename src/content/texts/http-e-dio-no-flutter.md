@@ -163,7 +163,7 @@ O projeto criado pelo Flutter já pede acesso à internet nas versões de **dese
 </manifest>
 ```
 
-E use sempre `https://`. O Android e o iPhone recusam endereços sem criptografia **nas conexões que o próprio sistema abre**. O `http` e o Dio, do jeito que vêm, abrem as suas pelo Dart, e aí ninguém barra: um `http://` esquecido sai aberto, para quem estiver na mesma rede ler. Veja HTTPS e certificate pinning.
+E use sempre `https://`. O Android e o iPhone recusam endereços sem criptografia **nas conexões que o próprio sistema abre**. O `http` e o Dio, do jeito que vêm, abrem as suas pelo Dart, e aí ninguém barra: um `http://` esquecido sai aberto, para quem estiver na mesma rede ler. Veja [HTTPS e certificate pinning](/conceitos/https-e-certificate-pinning-no-flutter).
 
 > [!sim] Peça de dentro de um repositório
 >

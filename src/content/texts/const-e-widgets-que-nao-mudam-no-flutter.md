@@ -132,7 +132,7 @@ A cada toque, o `Expansor` roda o `build`. O `child` não foi criado ali: veio p
 
 > [!nao] Tratar const como remédio para tela lenta
 >
-> Em uma tela pequena, a diferença não se vê. Se está travando, meça antes. O culpado costuma ser uma lista sem `builder` ou uma imagem gigante.
+> Em uma tela pequena, a diferença não se vê. Se está travando, [meça antes](/conceitos/reconstrucoes-desnecessarias-no-flutter). O culpado costuma ser uma lista sem `builder` ou uma imagem gigante.
 
 > [!atencao] const no construtor já ajuda quem usa
 >

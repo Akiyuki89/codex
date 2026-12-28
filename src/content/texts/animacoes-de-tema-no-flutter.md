@@ -28,7 +28,7 @@ Cada linha dessas é um tema **completo**, com todas as cores misturadas naquela
 
 Todo widget que usa `Theme.of(context)` [se reconstrói](/conceitos/quando-o-flutter-reconstroi) a cada tom. Em 60 quadros por segundo, são uns doze seguidos. Para uma troca que a pessoa faz uma vez por mês, está ótimo.
 
-Se engasgar, a culpa costuma ser de um `build` caro que já estava lá e que só agora roda doze vezes seguidas. Meça em modo profile.
+Se engasgar, a culpa costuma ser de um `build` caro que já estava lá e que só agora roda doze vezes seguidas. Meça em [modo profile](/conceitos/modo-profile-e-aparelho-fraco-no-flutter).
 
 ## Ajustar ou desligar
 

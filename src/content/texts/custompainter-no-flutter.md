@@ -250,7 +250,7 @@ Quando o widget é refeito, o Flutter chega com um pintor novo e pergunta: “o 
 - Responder sempre `true` funciona, e repinta à toa.
 - Esquecer um campo é pior: a cor do tema muda, e o anel continua na antiga.
 
-O `shouldRepaint` não impede toda repintura. Um vizinho que muda, na mesma camada, pode levar o seu desenho junto. Se ele for pesado, isole-o com um `RepaintBoundary`.
+O `shouldRepaint` não impede toda repintura. Um vizinho que muda, na mesma camada, pode levar o seu desenho junto. Se ele for pesado, isole-o com um [`RepaintBoundary`](/conceitos/const-divisao-de-widgets-e-repaintboundary-no-flutter).
 
 ## Toques no desenho
 

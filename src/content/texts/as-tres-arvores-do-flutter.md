@@ -96,4 +96,4 @@ Por isso dividir a tela em classes pequenas pesa pouco: a árvore que custa não
 
 > [!atencao] Veja as árvores do seu aplicativo
 >
-> Com o aplicativo rodando no terminal, a tecla `w` escreve a árvore de widgets, e `t`, a de render objects. No DevTools, o inspetor mostra as duas ligadas à tela. Existe ainda uma árvore de **semântica**, que o leitor de tela usa.
+> Com o aplicativo rodando no terminal, a tecla `w` escreve a árvore de widgets, e `t`, a de render objects. No [DevTools](/conceitos/flutter-devtools), o inspetor mostra as duas ligadas à tela. Existe ainda uma árvore de **semântica**, que o leitor de tela usa.

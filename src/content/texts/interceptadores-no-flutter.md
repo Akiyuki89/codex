@@ -159,4 +159,4 @@ Todos os métodos, como `get` e `post`, passam pelo `send`. Escrever um já cobr
 
 > [!atencao] O registro também vaza
 >
-> O `LogInterceptor` do Dio, com tudo ligado, escreve o cabeçalho `Authorization` e o corpo do login, com a senha. Em desenvolvimento, já é ruim. Na versão final, é um vazamento. Ligue só com `if (kDebugMode)` e registre método, caminho, número e tempo, como no exemplo. Para ver o resto, use a aba de rede do DevTools.
+> O `LogInterceptor` do Dio, com tudo ligado, escreve o cabeçalho `Authorization` e o corpo do login, com a senha. Em desenvolvimento, já é ruim. Na versão final, é um vazamento. Ligue só com `if (kDebugMode)` e registre método, caminho, número e tempo, como no exemplo. Para ver o resto, use a aba de rede do [DevTools](/conceitos/flutter-devtools).

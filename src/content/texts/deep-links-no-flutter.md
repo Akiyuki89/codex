@@ -84,7 +84,7 @@ adb shell pm get-app-links br.exemplo.sebinho
 xcrun simctl openurl booted https://sebinho.exemplo/livros/42
 ```
 
-O DevTools tem um validador de links, que confere o manifesto, o arquivo do site e a impressão digital. E teste como uma pessoa faria: mande o link para si por mensagem e **toque** nele. Escrever o endereço no navegador não abre o aplicativo.
+O [DevTools](/conceitos/flutter-devtools) tem um validador de links, que confere o manifesto, o arquivo do site e a impressão digital. E teste como uma pessoa faria: mande o link para si por mensagem e **toque** nele. Escrever o endereço no navegador não abre o aplicativo.
 
 ## Quando usar um pacote
 

@@ -14,7 +14,7 @@ padeiro-da-madrugada-fl
 
 | O que você quer | O caminho |
 | --- | --- |
-| Terminar um cálculo pesado com a tela aberta | Um isolate |
+| Terminar um cálculo pesado com a tela aberta | Um [isolate](/conceitos/trabalho-pesado-em-isolates-no-flutter) |
 | Avisar em uma hora marcada | Uma [notificação agendada](/conceitos/notificacoes-no-flutter) |
 | Acordar quando algo muda no servidor | Uma [push](/conceitos/notificacoes-push-com-firebase-no-flutter) |
 | Mandar e buscar dados sem pressa, com o aplicativo fechado | **`workmanager`**, este artigo |
@@ -129,7 +129,7 @@ Quatro envios, três ações. Nada se perdeu e nada foi feito em dobro.
 
 ## Entregar o pedido ao sistema
 
-A função que o sistema chama precisa estar **fora de qualquer classe**, e com a anotação `vm:entry-point`. Sem ela, o compilador acha que ninguém a usa e a remove da versão final.
+A função que o sistema chama precisa estar **fora de qualquer classe**, e com a anotação `vm:entry-point`. Sem ela, o compilador acha que ninguém a usa e a [remove da versão final](/conceitos/ofuscacao-do-codigo-no-flutter).
 
 ```dart tarefas.dart
 import 'package:workmanager/workmanager.dart';

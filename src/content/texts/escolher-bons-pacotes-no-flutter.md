@@ -16,7 +16,7 @@ melancia-da-feira-fl
 - **Outros pacotes.** Cada um traz os dele. `dart pub deps` mostra a árvore inteira.
 - **Permissões e tamanho.** Um plugin pode acrescentar linhas ao seu manifesto.
 - **Uma licença**, com obrigações que valem para o seu aplicativo.
-- **Confiança.** O código roda com as mesmas permissões que o seu. Veja dependências seguras.
+- **Confiança.** O código roda com as mesmas permissões que o seu. Veja [dependências seguras](/conceitos/dependencias-seguras-no-flutter).
 
 ## O minuto na feira
 

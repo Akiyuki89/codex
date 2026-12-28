@@ -19,7 +19,7 @@ cofre-e-gaveta-fl
 | Tema, idioma | [Preferências](/conceitos/shared-preferences-no-flutter) |
 | Lista de livros emprestados | [Banco](/conceitos/banco-local-com-drift) |
 | Senha da pessoa | **Lugar nenhum**. Use-a no login e esqueça |
-| Chave de um serviço pago | Nem no aplicativo |
+| Chave de um serviço pago | [Nem no aplicativo](/conceitos/chaves-que-nao-podem-ir-no-aplicativo-no-flutter) |
 
 ## Guardar os tokens
 

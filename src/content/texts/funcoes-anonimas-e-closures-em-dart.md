@@ -153,4 +153,4 @@ A função em `onPressed` só roda no toque, talvez minutos depois. E ainda sabe
 
 > [!atencao] A memória tem dono
 >
-> Enquanto a closure existir, tudo o que ela lembra continua ocupando espaço. Um aviso registrado em um lugar que dura para sempre segura a tela inteira junto. Por isso telas cancelam seus avisos no `dispose`. Veja memória e vazamentos.
+> Enquanto a closure existir, tudo o que ela lembra continua ocupando espaço. Um aviso registrado em um lugar que dura para sempre segura a tela inteira junto. Por isso telas cancelam seus avisos no `dispose`. Veja [memória e vazamentos](/conceitos/memoria-e-vazamentos-no-flutter).

@@ -110,7 +110,7 @@ class Capa extends StatelessWidget {
 }
 ```
 
-São dois limites diferentes. **`memCacheWidth`** é o tamanho da figura aberta, na memória. **`maxWidthDiskCache`** é o tamanho do arquivo guardado. A conta da densidade está em imagens no tamanho certo.
+São dois limites diferentes. **`memCacheWidth`** é o tamanho da figura aberta, na memória. **`maxWidthDiskCache`** é o tamanho do arquivo guardado. A conta da densidade está em [imagens no tamanho certo](/conceitos/imagens-no-tamanho-certo-no-flutter).
 
 Por padrão, ficam até **200 arquivos**, e o que passa 30 dias sem uso sai. Para outros números, dê uma despensa só às capas:
 

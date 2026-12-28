@@ -128,7 +128,7 @@ O pacote **`google_fonts`** dá acesso a mais de mil famílias gratuitas pelo no
 
 > [!nao] Segredo em arquivo de recurso
 >
-> O aplicativo é um pacote que qualquer um pode abrir. Chave de servidor em `assets/config.json` é chave publicada. Veja chaves que não podem ir no aplicativo.
+> O aplicativo é um pacote que qualquer um pode abrir. Chave de servidor em `assets/config.json` é chave publicada. Veja [chaves que não podem ir no aplicativo](/conceitos/chaves-que-nao-podem-ir-no-aplicativo-no-flutter).
 
 > [!atencao] Tudo o que está na pasta entra
 >

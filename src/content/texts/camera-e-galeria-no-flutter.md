@@ -273,7 +273,7 @@ Future<String> salvarComprovante(String caminho) async {
 
 ## Cuidados
 
-- **A tela não vê o tamanho do arquivo.** Para mostrar a foto em uma miniatura, reduza também na leitura, com `cacheWidth`.
+- **A tela não vê o tamanho do arquivo.** Para mostrar a foto em uma miniatura, [reduza também na leitura](/conceitos/imagens-no-tamanho-certo-no-flutter), com `cacheWidth`.
 - **O emulador engana.** Ele traz uma câmera de mentira. Foco, luz e rotação só se conferem [em aparelho](/conceitos/emulador-simulador-e-celular-de-verdade-no-flutter).
 - **A foto carrega o endereço.** Fotos podem trazer a posição de onde foram tiradas. Antes de publicar, limpe no servidor também: o cliente pode ser antigo.
 

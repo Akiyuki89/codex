@@ -3384,6 +3384,47 @@
        "feature-flags-no-flutter": "Feature flags no Flutter",
        "migrar-um-projeto-baguncado-aos-poucos-no-flutter": "Migrar um projeto bagunçado aos poucos no Flutter"
       }
+     },
+     {
+      "label": "Módulo XIV",
+      "href": "/modulos/flutter-dart-14",
+      "articles": {
+       "os-16-milissegundos-de-cada-quadro-no-flutter": "Os 16 milissegundos de cada quadro no Flutter",
+       "modo-profile-e-aparelho-fraco-no-flutter": "Modo profile e aparelho fraco no Flutter",
+       "o-impeller-motor-de-desenho-no-flutter": "O Impeller, motor de desenho do Flutter",
+       "flutter-devtools": "Flutter DevTools",
+       "linha-do-tempo-e-quadros-perdidos-no-flutter": "Linha do tempo e quadros perdidos no Flutter",
+       "memoria-e-vazamentos-no-flutter": "Memória e vazamentos no Flutter",
+       "reconstrucoes-desnecessarias-no-flutter": "Reconstruções desnecessárias no Flutter",
+       "const-divisao-de-widgets-e-repaintboundary-no-flutter": "const, divisão de widgets e RepaintBoundary no Flutter",
+       "listas-longas-sem-travar-no-flutter": "Listas longas sem travar no Flutter",
+       "imagens-no-tamanho-certo-no-flutter": "Imagens no tamanho certo no Flutter",
+       "trabalho-pesado-em-isolates-no-flutter": "Trabalho pesado em isolates no Flutter",
+       "opacidade-recortes-e-camadas-caras-no-flutter": "Opacidade, recortes e camadas caras no Flutter",
+       "tempo-de-abertura-no-flutter": "Tempo de abertura no Flutter",
+       "codigo-carregado-depois-no-flutter": "Código carregado depois no Flutter",
+       "tamanho-do-aplicativo-no-flutter": "Tamanho do aplicativo no Flutter",
+       "rede-bateria-e-segundo-plano-no-flutter": "Rede, bateria e segundo plano no Flutter",
+       "testes-de-performance-no-flutter": "Testes de performance no Flutter",
+       "orcamento-de-performance-no-flutter": "Orçamento de performance no Flutter",
+       "performance-nos-aparelhos-dos-usuarios-no-flutter": "Performance nos aparelhos dos usuários no Flutter"
+      }
+     },
+     {
+      "label": "Módulo XV",
+      "href": "/modulos/flutter-dart-15",
+      "articles": {
+       "chaves-que-nao-podem-ir-no-aplicativo-no-flutter": "Chaves que não podem ir no aplicativo Flutter",
+       "https-e-certificate-pinning-no-flutter": "HTTPS e certificate pinning no Flutter",
+       "ofuscacao-do-codigo-no-flutter": "Ofuscação do código no Flutter",
+       "integridade-do-aparelho-e-do-aplicativo-no-flutter": "Integridade do aparelho e do aplicativo no Flutter",
+       "privacidade-e-lgpd-no-aplicativo-no-flutter": "Privacidade e LGPD no aplicativo Flutter",
+       "dependencias-seguras-no-flutter": "Dependências seguras no Flutter",
+       "semantics-e-leitores-de-tela-no-flutter": "Semantics e leitores de tela no Flutter",
+       "tamanho-de-fonte-e-contraste-no-flutter": "Tamanho de fonte e contraste no Flutter",
+       "traducao-com-arquivos-arb-no-flutter": "Tradução com arquivos ARB no Flutter",
+       "datas-moedas-e-direcao-do-texto-no-flutter": "Datas, moedas e direção do texto no Flutter"
+      }
      }
     ]
    }

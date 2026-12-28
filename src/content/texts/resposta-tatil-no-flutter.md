@@ -203,4 +203,4 @@ Precisa de um ritmo próprio, como um batimento de coração? O `HapticFeedback`
 
 > [!atencao] Nunca só pelo tato
 >
-> Tablets muitas vezes não têm motor de vibração, e muita gente a desliga. O erro precisa aparecer escrito também, e ser lido pelo leitor de tela.
+> Tablets muitas vezes não têm motor de vibração, e muita gente a desliga. O erro precisa aparecer escrito também, e ser lido pelo [leitor de tela](/conceitos/semantics-e-leitores-de-tela-no-flutter).

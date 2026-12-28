@@ -100,7 +100,7 @@ O resumo foi calculado **uma** vez, só para o `info`. No `fine`, a função nem
 ## No Flutter
 
 - **`debugPrint`** escreve como o `print`, mas dosa a velocidade, porque o Android descarta linhas quando elas vêm rápido demais. Ele também aparece **na loja**, apesar do nome.
-- **`log`**, de `dart:developer`, manda para a aba Logging do DevTools, com nome e nível.
+- **`log`**, de `dart:developer`, manda para a aba Logging do [DevTools](/conceitos/flutter-devtools), com nome e nível.
 - **`flutter logs`** mostra no terminal o que o aparelho ligado está escrevendo.
 
 No aplicativo publicado, ninguém lê o terminal. Mande `warning` para cima a um serviço de relatório:

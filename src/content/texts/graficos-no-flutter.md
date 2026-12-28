@@ -248,7 +248,7 @@ menor e maior       640 pontos, pico de 97.0%
 
 Com um dado inventado e um pico de 97% posto de propósito, o salto simples perdeu a hora mais grave do ano. A redução por coluna ficou com quase catorze vezes menos pontos, e o pico está lá.
 
-Faça essa conta **uma vez**, quando os dados chegam, e não dentro do `paint`. Se forem milhões, leve-a para um isolate.
+Faça essa conta **uma vez**, quando os dados chegam, e não dentro do `paint`. Se forem milhões, leve-a para um [isolate](/conceitos/trabalho-pesado-em-isolates-no-flutter).
 
 > [!sim] Diga a conclusão no título
 >
