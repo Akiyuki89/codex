@@ -163,4 +163,4 @@ O Compose e muitas bibliotecas do Android trazem os perfis delas, que se somam a
 
 > [!atencao] Perfil velho
 >
-> O código muda, as funções mudam de nome, e o perfil continua apontando para as antigas. Nada quebra, e o ganho **evapora** em silêncio. Gere de novo antes de cada versão grande, de preferência no servidor de integração.
+> O código muda, as funções mudam de nome, e o perfil continua apontando para as antigas. Nada quebra, e o ganho **evapora** em silêncio. Gere de novo antes de cada versão grande, de preferência no [servidor de integração](/conceitos/ci-cd-para-android).

@@ -104,4 +104,4 @@ Com cinco segundos, a virada passa despercebida. E, se a pessoa sai do aplicativ
 
 > [!atencao] Fluxo quente não acaba
 >
-> `collect` num `StateFlow` **nunca** volta, e `toList()` esperaria para sempre. Num teste, use `first()`, `take(n)` ou a biblioteca Turbine.
+> `collect` num `StateFlow` **nunca** volta, e `toList()` esperaria para sempre. Num teste, use `first()`, `take(n)` ou a biblioteca [Turbine](/conceitos/turbine-para-testar-flow-em-kotlin).

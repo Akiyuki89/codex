@@ -1560,3 +1560,150 @@
 - A moeda é do preço. O formato é da pessoa.
 - Nunca monte frase juntando pedaços traduzidos.
 - Para falar com o servidor, use um formato fixo, sem região.
+
+## o-que-testar-em-cada-camada-em-kotlin
+- Teste a regra no lugar mais barato em que ela pode falhar.
+- A pasta `test` roda no computador; a `androidTest`, num aparelho.
+- Os defeitos moram nas beiradas: zero, um, o limite e um a mais.
+- Não teste o Android nem as bibliotecas: teste o que você escreveu.
+- Todo defeito corrigido deixa um teste para trás.
+
+## fakes-ou-mocks-em-kotlin
+- Fake é uma versão de verdade, só que pequena: guarda numa lista.
+- Mock é um ator com roteiro, que anota quem o chamou.
+- O fake confere o resultado; o mock confere a conversa.
+- Prefira o fake para as peças suas. O mock serve quando a chamada é o resultado.
+- Teste o fake com as mesmas perguntas que faz ao banco de verdade.
+
+## testes-de-unidade-com-junit-e-mockk-em-kotlin
+- Um teste tem três tempos: preparar, agir, conferir.
+- O nome do teste diz a regra, e não o nome da função.
+- Cada teste ganha um objeto novo da classe: nada sobra do anterior.
+- No MockK, `every` ensina a resposta e `verify` cobra a chamada.
+- Veja o teste falhar pelo menos uma vez antes de confiar nele.
+
+## testes-de-coroutines-e-flow-em-kotlin
+- `runTest` pula as esperas: meia hora passa num instante.
+- O dispatcher entra pelo construtor, para o teste trocar por um de mentira.
+- O que foi lançado com `launch` só roda quando o teste deixa.
+- Para testar um ViewModel, troque o `Main` antes e devolva depois.
+- Um `stateIn` com `WhileSubscribed` só trabalha se alguém estiver ouvindo.
+
+## testes-de-tela-no-compose
+- O teste enxerga a tela como o leitor de tela: por textos e papéis.
+- Todo teste faz três coisas: achar, agir, conferir.
+- Teste a tela sozinha, com os dados entregues por parâmetro.
+- Use `testTag` só quando não houver texto nem descrição.
+- O mesmo teste roda no computador e no aparelho.
+
+## turbine-para-testar-flow-em-kotlin
+- `test { }` começa a coletar e cancela sozinho no fim.
+- `awaitItem()` espera o próximo valor, e falha se ele não vier.
+- Valor que sobrou sem conferir também reprova o teste.
+- Erro e fim do fluxo são eventos, e precisam ser esperados.
+- Um `StateFlow` pode juntar mudanças rápidas: confira o estado final.
+
+## testes-do-room
+- O Room confere se o SQL existe. Se ele responde certo, é com você.
+- Um banco em memória nasce vazio e some no fim do teste.
+- O SQLite embutido é igual no computador e no aparelho.
+- Os defeitos moram nos limites: meia-noite, lista vazia, repetido.
+- Teste cada migração com dados dentro, a partir do retrato antigo.
+
+## testes-com-robolectric-em-kotlin
+- Ele roda o código do Android de verdade dentro da JVM do computador.
+- As partes que falariam com o aparelho são trocadas por sombras.
+- As sombras deixam o teste perguntar: que tela foi aberta? Que aviso saiu?
+- `@Config` muda idioma, tamanho e tema do aparelho simulado.
+- Câmera, GPU, bateria e fabricante continuam pedindo aparelho.
+
+## testes-de-imagem-da-tela-em-kotlin
+- A primeira foto é aprovada por gente e vira a referência.
+- Depois, cada mudança tira outra foto e compara ponto a ponto.
+- Vermelho não quer dizer erro: quer dizer “mudou, foi de propósito?”.
+- Fotografe componentes e poucas telas, e não todas as combinações.
+- Tire as fotos sempre no mesmo tipo de máquina.
+
+## testes-em-varios-aparelhos-em-kotlin
+- São milhares de modelos. Você testa representantes, e não todos.
+- Tamanho, letra e idioma se simulam no computador, em segundos.
+- O Gradle cria, usa e desliga emuladores sozinho.
+- Fabricante, câmera e memória curta pedem aparelho físico.
+- Escolha a lista pelos números de quem já usa o aplicativo.
+
+## lint-detekt-e-formatacao-em-kotlin
+- O ktlint arruma espaços e linhas sozinho. Ninguém discute isso na revisão.
+- O detekt aponta hábitos perigosos: erro engolido, `!!`, função enorme.
+- O Lint conhece o Android: permissão esquecida, função nova em aparelho velho.
+- Num projeto antigo, comece por uma foto do que já existe.
+- Verifique a cada envio de código, e não uma vez por mês.
+
+## build-types-e-flavors-em-kotlin
+- O build type diz para quem é: para você (debug) ou para a loja (release).
+- O flavor diz qual produto: grátis ou completo.
+- Cada par vira uma variante, com as suas tarefas no Gradle.
+- Um identificador por variante permite todas instaladas juntas.
+- Cada flavor novo multiplica o que há para montar e testar.
+
+## assinatura-e-android-app-bundle
+- Você envia um AAB com tudo. A loja monta o APK de cada aparelho.
+- Cada pessoa baixa só o seu processador, a sua tela e o seu idioma.
+- Há duas chaves: a de envio, sua, e a do aplicativo, com o Google.
+- Perdeu a de envio? O Google troca. A outra não pode mudar à toa.
+- Mapas, login e App Links usam a impressão digital da chave do Google.
+
+## google-play-console-em-kotlin
+- A conta custa 25 dólares, uma vez, e pede documentos.
+- O nome do pacote é para sempre. Escolha com calma.
+- Metade do trabalho é papel: privacidade, idade, acesso para o revisor.
+- Reserve uma semana para a revisão, e controle a hora de aparecer.
+- Cada pessoa da equipe entra com a própria conta e só com o que precisa.
+
+## teste-interno-fechado-e-aberto-em-kotlin
+- Interno: até 100 pessoas, em minutos. É o do dia a dia.
+- Fechado: convidados por lista. É o que destrava as contas pessoais.
+- Aberto: qualquer pessoa, pela página da loja.
+- Sair da lista por um dia recomeça a contagem dos 14.
+- Quem está no interno não recebe o fechado nem o aberto.
+
+## liberacao-gradual-e-volta-atras-em-kotlin
+- Comece com poucos por cento e aumente à mão. Ela não sobe sozinha.
+- Parar impede novos. Quem já recebeu continua com a versão ruim.
+- O Android não instala número menor. Voltar é publicar para a frente.
+- Escreva o limite de quedas antes de liberar, e não durante.
+- O banco de dados é o que mais atrapalha a volta.
+
+## ci-cd-para-android
+- A cada mudança: formatação, hábitos, Lint e testes. Vermelho não entra.
+- A cada etiqueta de versão: montar, assinar e mandar para o teste interno.
+- A chave e a senha moram nos segredos do servidor.
+- O número da versão vem do servidor, e nunca se repete.
+- Publicar para todos continua sendo a decisão de uma pessoa.
+
+## atualizacao-dentro-do-aplicativo-em-kotlin
+- Flexível baixa por trás, e a pessoa continua usando.
+- Imediata cobre a tela até terminar. Guarde para o que é grave.
+- A decisão é uma regra sua: prioridade, dias de atraso, versão mínima.
+- Um download pronto e não instalado fica ocupando o celular.
+- A trava de verdade é a do servidor, que recusa versão velha demais.
+
+## relatorio-de-falhas-em-producao-em-kotlin
+- Em produção não há Logcat. O relatório é o que você tem.
+- Uma pilha sem contexto diz onde, e não por quê.
+- Anote passos e poucas chaves, nunca nome, endereço ou telefone.
+- Registre também o erro que o aplicativo contornou.
+- Conserte por número de pessoas atingidas, e não por ordem de chegada.
+
+## cheat-sheet-de-kotlin
+- `val` primeiro, `var` só quando muda.
+- O `?` no tipo diz onde pode faltar. O `?:` diz o que usar no lugar.
+- `data class` para dados, `sealed interface` para “é um destes”.
+- `suspend` é o que espera uma vez. `Flow` é o que chega muitas vezes.
+- Dinheiro em centavos, com `Int` ou `Long`, nunca com `Double`.
+
+## cheat-sheet-de-jetpack-compose
+- O estado desce por parâmetro, e o evento sobe por função.
+- A ordem dos modificadores muda o resultado.
+- Lista grande pede `LazyColumn`, sempre com `key`.
+- Efeito tem chave: quando ela muda, ele recomeça.
+- Ouça o ViewModel com `collectAsStateWithLifecycle`.

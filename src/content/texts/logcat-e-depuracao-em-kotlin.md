@@ -128,4 +128,4 @@ Clique com o botão direito na bola vermelha para pôr uma **condição**, como 
 
 > [!atencao] Cuidado com o log na versão final
 >
-> As chamadas de `Log.d` continuam existindo no aplicativo publicado, e montar o texto custa um pouco mesmo que ninguém leia. Envolva as mais pesadas em `if (BuildConfig.DEBUG)`, ou use uma biblioteca como o Timber, que só liga na versão de depuração. E o Logcat do cliente não chega até você: para isso serve o relatório de falhas.
+> As chamadas de `Log.d` continuam existindo no aplicativo publicado, e montar o texto custa um pouco mesmo que ninguém leia. Envolva as mais pesadas em `if (BuildConfig.DEBUG)`, ou use uma biblioteca como o Timber, que só liga na versão de depuração. E o Logcat do cliente não chega até você: para isso serve o [relatório de falhas](/conceitos/relatorio-de-falhas-em-producao-em-kotlin).

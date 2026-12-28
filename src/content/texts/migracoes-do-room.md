@@ -179,4 +179,4 @@ O passo 3 pega o erro mais caro: a migração que passa e perde os dados.
 
 > [!atencao] Voltar atrás não é grátis
 >
-> Se a versão nova tem defeito, publicar a anterior não funciona: o banco já está na 2, e ela só entende a 1. O conserto é uma versão **3**, para a frente. Por isso, mudança de banco grande combina com liberação gradual.
+> Se a versão nova tem defeito, publicar a anterior não funciona: o banco já está na 2, e ela só entende a 1. O conserto é uma versão **3**, para a frente. Por isso, mudança de banco grande combina com [liberação gradual](/conceitos/liberacao-gradual-e-volta-atras-em-kotlin).

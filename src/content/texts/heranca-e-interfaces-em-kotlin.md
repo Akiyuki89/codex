@@ -103,7 +103,7 @@ Faltou `open`. No Java é o contrário: tudo é aberto. O Kotlin fechou de prop�
 
 > [!sim] Comece pela interface
 >
-> Ela não prende ninguém a uma família, e no teste você cria uma versão de mentira em três linhas.
+> Ela não prende ninguém a uma família, e no [teste](/conceitos/fakes-ou-mocks-em-kotlin) você cria uma versão de mentira em três linhas.
 
 > [!nao] Herdar para reaproveitar função
 >

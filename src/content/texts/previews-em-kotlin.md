@@ -133,4 +133,4 @@ O preview não tem servidor, banco nem [ViewModel](/conceitos/viewmodel-em-kotli
 
 > [!atencao] Transforme o preview em teste
 >
-> O preview só avisa se alguém olhar. Existe uma ferramenta que fotografa cada `@Preview`, guarda a imagem e reclama quando ela muda sem querer. As funções são as mesmas que você já escreveu. Veja testes de imagem da tela.
+> O preview só avisa se alguém olhar. Existe uma ferramenta que fotografa cada `@Preview`, guarda a imagem e reclama quando ela muda sem querer. As funções são as mesmas que você já escreveu. Veja [testes de imagem da tela](/conceitos/testes-de-imagem-da-tela-em-kotlin).

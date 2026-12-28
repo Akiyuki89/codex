@@ -105,7 +105,7 @@ Discutir espaço em revisão de código cansa e não melhora o aplicativo. Combi
 
 1. No IntelliJ, em **Settings → Editor → Code Style → Kotlin**, use **Set from…** e escolha **Kotlin style guide**.
 2. Formate com **Ctrl+Alt+L** (no Mac, **⌥⌘L**).
-3. No servidor de testes, uma ferramenta como o ktlint recusa o que fugir do combinado.
+3. No servidor de testes, uma ferramenta como o [ktlint](/conceitos/lint-detekt-e-formatacao-em-kotlin) recusa o que fugir do combinado.
 
 > [!atencao] Compose quebra uma regra de propósito
 >

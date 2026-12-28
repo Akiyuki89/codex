@@ -102,7 +102,7 @@ class Repositorio(private val io: CoroutineDispatcher = Dispatchers.IO) {
 }
 ```
 
-Com o dispatcher no construtor, o teste entrega um de mentira, em que o tempo passa num instante. Com `Dispatchers.IO` escrito lá dentro, não há como trocar. Veja testes de coroutines.
+Com o dispatcher no construtor, o teste entrega um de mentira, em que o tempo passa num instante. Com `Dispatchers.IO` escrito lá dentro, não há como trocar. Veja [testes de coroutines](/conceitos/testes-de-coroutines-e-flow-em-kotlin).
 
 > [!atencao] Main.immediate
 >

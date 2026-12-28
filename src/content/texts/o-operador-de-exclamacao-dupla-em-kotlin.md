@@ -108,4 +108,4 @@ Procure por `!!` no projeto. Se houver dezenas, o problema está nos tipos. As c
 
 > [!atencao] Uma linha, um !!
 >
-> Em `a!!.b!!.c`, o relatório de falha aponta a linha, e não qual dos dois faltou. Se precisar mesmo de dois, separe em duas linhas. E dá para proibir no projeto: ferramentas como o detekt têm uma regra só para isso.
+> Em `a!!.b!!.c`, o relatório de falha aponta a linha, e não qual dos dois faltou. Se precisar mesmo de dois, separe em duas linhas. E dá para proibir no projeto: ferramentas como o [detekt](/conceitos/lint-detekt-e-formatacao-em-kotlin) têm uma regra só para isso.

@@ -2704,6 +2704,39 @@
        "tamanho-de-fonte-e-contraste-em-kotlin": "Tamanho de fonte e contraste",
        "traducao-e-formatos-regionais-em-kotlin": "Tradução e formatos regionais no Android"
       }
+     },
+     {
+      "label": "Módulo XVI",
+      "href": "/modulos/kotlin-16",
+      "articles": {
+       "o-que-testar-em-cada-camada-em-kotlin": "O que testar em cada camada do aplicativo Android",
+       "fakes-ou-mocks-em-kotlin": "Fakes ou mocks em Kotlin",
+       "testes-de-unidade-com-junit-e-mockk-em-kotlin": "Testes de unidade com JUnit e MockK",
+       "testes-de-coroutines-e-flow-em-kotlin": "Testes de coroutines e Flow em Kotlin",
+       "testes-de-tela-no-compose": "Testes de tela no Compose",
+       "turbine-para-testar-flow-em-kotlin": "Turbine para testar Flow",
+       "testes-do-room": "Testes do Room",
+       "testes-com-robolectric-em-kotlin": "Testes com Robolectric",
+       "testes-de-imagem-da-tela-em-kotlin": "Testes de imagem da tela no Compose",
+       "testes-em-varios-aparelhos-em-kotlin": "Testes em vários aparelhos no Android",
+       "lint-detekt-e-formatacao-em-kotlin": "Lint, detekt e formatação em Kotlin",
+       "build-types-e-flavors-em-kotlin": "Build types e flavors no Android",
+       "assinatura-e-android-app-bundle": "Assinatura e Android App Bundle",
+       "google-play-console-em-kotlin": "Google Play Console",
+       "teste-interno-fechado-e-aberto-em-kotlin": "Teste interno, fechado e aberto na Google Play",
+       "liberacao-gradual-e-volta-atras-em-kotlin": "Liberação gradual e volta atrás no Android",
+       "ci-cd-para-android": "CI/CD para Android",
+       "atualizacao-dentro-do-aplicativo-em-kotlin": "Atualização dentro do aplicativo no Android",
+       "relatorio-de-falhas-em-producao-em-kotlin": "Relatório de falhas em produção no Android"
+      }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/kotlin-17",
+      "articles": {
+       "cheat-sheet-de-kotlin": "Cheat sheet de Kotlin",
+       "cheat-sheet-de-jetpack-compose": "Cheat sheet de Jetpack Compose"
+      }
      }
     ]
    },

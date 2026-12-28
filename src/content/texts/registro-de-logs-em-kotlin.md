@@ -131,4 +131,4 @@ O Android tem o próprio diário, o **Logcat**, e uma classe pronta: `Log.i("Pas
 
 > [!atencao] Log não é relatório de quedas
 >
-> O diário fica no aparelho da pessoa, e você não o vê. Para saber que o aplicativo caiu na mão de alguém, é preciso um serviço que **envie** o relatório, como o do relatório de falhas em produção.
+> O diário fica no aparelho da pessoa, e você não o vê. Para saber que o aplicativo caiu na mão de alguém, é preciso um serviço que **envie** o relatório, como o do [relatório de falhas em produção](/conceitos/relatorio-de-falhas-em-producao-em-kotlin).

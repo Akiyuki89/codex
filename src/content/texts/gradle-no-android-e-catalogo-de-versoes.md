@@ -115,7 +115,7 @@ A seta mostra a versão que **ninguém escreveu**: veio do BOM.
 | Otimização | Nenhuma, abre rápido no Studio | R8 encolhe e acelera |
 | Comando | `./gradlew assembleDebug` | `./gradlew bundleRelease` |
 
-Dá para criar outras variações, como uma gratuita e uma paga: veja build types e flavors.
+Dá para criar outras variações, como uma gratuita e uma paga: veja [build types e flavors](/conceitos/build-types-e-flavors-em-kotlin).
 
 ## Se o tutorial é antigo
 

@@ -147,4 +147,4 @@ Diga **o que aconteceu com o que a pessoa fez**: foi marcado ou não? É a prime
 
 > [!atencao] Por que não usar runCatching aqui
 >
-> O [`runCatching`](/conceitos/runcatching-e-result-em-kotlin) pega **tudo**, inclusive o cancelamento e os defeitos de programação. Em código com coroutines, prefira o `try` com as exceções que você sabe tratar. O resto sobe, e o relatório de falhas conta para você.
+> O [`runCatching`](/conceitos/runcatching-e-result-em-kotlin) pega **tudo**, inclusive o cancelamento e os defeitos de programação. Em código com coroutines, prefira o `try` com as exceções que você sabe tratar. O resto sobe, e o [relatório de falhas](/conceitos/relatorio-de-falhas-em-producao-em-kotlin) conta para você.
