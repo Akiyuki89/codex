@@ -2905,6 +2905,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "bilheteria-em-nodejs",
+            "bilheteria-em-nodejs-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "bilheteria-em-nodejs-gravacao",
+            "bilheteria-em-nodejs-pagamento",
+            "bilheteria-em-nodejs-mapa-ao-vivo",
+            "bilheteria-em-nodejs-ingressos",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "bilheteria-em-nodejs-desempenho",
+            "bilheteria-em-nodejs-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   express: [
     {

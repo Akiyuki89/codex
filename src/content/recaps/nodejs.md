@@ -224,3 +224,51 @@
 - Guardam o que muda entre os ambientes, fora do código, e ficam em `process.env`.
 - Chegam sempre como texto: converta números e booleanos.
 - O `.env` não vai para o repositório.
+
+## bilheteria-em-nodejs
+- O projeto vende 5.000 assentos numerados para muita gente ao mesmo tempo.
+- Quatro perigos guiam o desenho: disputa, pagamento que falha, mapa pesado e conta demorada.
+- O programa roda só com o que já vem no Node.js, sem instalar pacotes.
+- Na medição final, o mapa foi de cerca de 250 para 25 mil pedidos por segundo na mesma máquina.
+
+## bilheteria-em-nodejs-arquitetura
+- O domínio tem só funções puras: entra um assento e sai outro, ou um erro com motivo.
+- As portas dizem o que o caso de uso precisa, sem dizer quem vai fazer.
+- As dependências apontam para dentro: a infraestrutura conhece a regra, e a regra não conhece a infraestrutura.
+- O relógio também é uma porta, e por isso dá para testar cinco minutos em um milésimo de segundo.
+
+## bilheteria-em-nodejs-gravacao
+- Ler, conferir e gravar no mesmo passo impede que dois pedidos vejam o assento livre.
+- O COMMIT é a parte cara, porque espera o disco confirmar.
+- O lote junta os pedidos que chegaram na mesma volta do event loop em um só COMMIT.
+- A resposta só sai depois do COMMIT, então ninguém recebe uma reserva que não foi gravada.
+
+## bilheteria-em-nodejs-pagamento
+- Silêncio não quer dizer que a cobrança falhou: a resposta pode ter se perdido na volta.
+- A chave de idempotência acompanha a reserva, e repetir o pedido não cobra de novo.
+- As novas tentativas esperam um tempo sorteado e crescente, para não chegarem todas juntas.
+- O disjuntor para de insistir depois de falhas seguidas e responde 503 na hora.
+
+## bilheteria-em-nodejs-mapa-ao-vivo
+- O mapa é montado uma vez e entregue muitas, como bytes já comprimidos.
+- A etiqueta ETag permite responder 304, sem corpo, a quem já tem o mapa atual.
+- Os avisos ao vivo mandam só a cadeira que mudou, por uma conexão que fica aberta.
+- Quem lê devagar demais é desligado, para não encher a memória do servidor.
+
+## bilheteria-em-nodejs-ingressos
+- Uma conta longa na thread principal para o servidor inteiro, inclusive para quem só quer o mapa.
+- As threads ficam abertas e recebem trabalho por mensagens, porque abrir uma por pedido é caro.
+- Se uma thread quebra, quem esperava recebe um erro e outra ocupa o lugar.
+- O arquivo montar.ts é o único que conhece todas as peças.
+
+## bilheteria-em-nodejs-desempenho
+- Medir vem antes de otimizar, com o mesmo teste nas duas versões.
+- A média engana: o p99 mostra o que sente quem deu azar.
+- O atraso do event loop mostra por quanto tempo o servidor ficou sem atender ninguém.
+- Trocar três peças bastou, porque as regras não dependem delas.
+
+## bilheteria-em-nodejs-testes-e-entrega
+- Cada perigo do início tem um teste que o provoca de propósito.
+- A regra é testada sem servidor e sem espera, porque a hora é um parâmetro.
+- O contêiner roda sem privilégio de administrador e guarda o banco em um volume.
+- Ao desligar, o programa termina os pedidos em andamento antes de sair.

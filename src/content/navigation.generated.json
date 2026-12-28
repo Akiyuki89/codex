@@ -2012,6 +2012,20 @@
        "logging-estruturado-no-node": "Logging estruturado (Winston, Pino)",
        "opentelemetry-e-jaeger": "Observabilidade (OpenTelemetry, Jaeger)"
       }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/nodejs-12",
+      "articles": {
+       "bilheteria-em-nodejs": "Bilheteria de shows: o desafio",
+       "bilheteria-em-nodejs-arquitetura": "Bilheteria: arquitetura limpa",
+       "bilheteria-em-nodejs-gravacao": "Bilheteria: um assento, um dono",
+       "bilheteria-em-nodejs-pagamento": "Bilheteria: o pagamento que falha",
+       "bilheteria-em-nodejs-mapa-ao-vivo": "Bilheteria: o mapa ao vivo",
+       "bilheteria-em-nodejs-ingressos": "Bilheteria: ingressos em outra thread",
+       "bilheteria-em-nodejs-desempenho": "Bilheteria: desempenho medido",
+       "bilheteria-em-nodejs-testes-e-entrega": "Bilheteria: testes e entrega"
+      }
      }
     ]
    },

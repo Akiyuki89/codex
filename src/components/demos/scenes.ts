@@ -94734,6 +94734,296 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "portao-das-dez-node": {
+    title: "Uma cadeira, três corredores",
+    neutral: true,
+    pieces: {
+      "a": { label: "Ana", width: 36 },
+      "b": { label: "Bia", width: 36 },
+      "c": { label: "Caio", width: 44 },
+      "s": { label: "cadeira F1-1", width: 104 },
+      "n": { label: "essa já foi", width: 96 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "10h. O portão abre, e os três querem a mesma cadeira.",
+        places: { "a": [50, 50], "b": [50, 125], "c": [50, 200], "s": [280, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Os pedidos chegam quase juntos.",
+        places: { "a": [50, 50], "b": [50, 125], "c": [50, 200], "s": [280, 125, "lilas"] },
+        links: [{ from: "a", to: "s", tone: "lilas" }, { from: "b", to: "s", tone: "lilas" }, { from: "c", to: "s", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "A bilheteria atende um por vez. Bia chegou primeiro.",
+        places: { "a": [50, 50], "b": [50, 125, "verde"], "c": [50, 200], "s": [280, 125, "verde"] },
+        links: [{ from: "b", to: "s", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Os outros recebem a resposta na hora e escolhem outra.",
+        places: { "a": [50, 50], "b": [50, 125, "verde"], "c": [50, 200], "s": [280, 125, "verde"], "n": [190, 200, "lilas"] },
+        links: [{ from: "n", to: "c", tone: "lilas" }],
+      },
+    ],
+  },
+  "tomada-da-parede-node": {
+    title: "A regra só conhece a tomada",
+    neutral: true,
+    pieces: {
+      "r": { label: "regra", width: 50 },
+      "t": { label: "porta", width: 50 },
+      "s": { label: "SQLite", width: 66 },
+      "g": { label: "PostgreSQL", width: 98 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A regra precisa guardar um assento.",
+        places: { "r": [60, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Ela não chama o banco. Ela usa a porta.",
+        places: { "r": [60, 125, "lilas"], "t": [175, 125, "lilas"] },
+        links: [{ from: "r", to: "t", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Do outro lado da porta está o SQLite.",
+        places: { "r": [60, 125], "t": [175, 125, "lilas"], "s": [295, 70, "verde"] },
+        links: [{ from: "r", to: "t", tone: "neutro" }, { from: "s", to: "t", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Trocou o banco? A regra nem percebe.",
+        places: { "r": [60, 125, "verde"], "t": [175, 125], "s": [295, 70], "g": [295, 180, "verde"] },
+        links: [{ from: "r", to: "t", tone: "neutro" }, { from: "g", to: "t", tone: "verde" }],
+      },
+    ],
+  },
+  "elevador-do-commit-node": {
+    title: "Uma viagem para todos",
+    pieces: {
+      "a": { label: "pedido 1", width: 74 },
+      "b": { label: "pedido 2", width: 74 },
+      "c": { label: "pedido 3", width: 74 },
+      "e": { label: "COMMIT", width: 74 },
+      "d": { label: "disco", width: 50 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um passageiro por viagem. Os outros esperam no saguão.",
+        places: { "a": [60, 50, "lilas"], "b": [60, 125], "c": [60, 200], "e": [190, 125], "d": [305, 125] },
+        links: [{ from: "a", to: "e", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "A porta fecha, sobe, desce. E começa tudo de novo.",
+        places: { "b": [60, 125, "lilas"], "c": [60, 200], "e": [190, 125, "erro"], "d": [305, 125, "erro"] },
+        links: [{ from: "e", to: "d", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "No lote, quem já estava no saguão entra junto.",
+        places: { "a": [60, 50, "verde"], "b": [60, 125, "verde"], "c": [60, 200, "verde"], "e": [190, 125, "verde"], "d": [305, 125] },
+        links: [{ from: "a", to: "e", tone: "verde" }, { from: "b", to: "e", tone: "verde" }, { from: "c", to: "e", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Uma viagem só, e as três reservas estão no disco.",
+        places: { "a": [60, 50, "verde"], "b": [60, 125, "verde"], "c": [60, 200, "verde"], "e": [190, 125], "d": [305, 125, "verde"] },
+        links: [{ from: "e", to: "d", tone: "verde" }],
+      },
+    ],
+  },
+  "senha-do-cafe-node": {
+    title: "É a senha 42",
+    pieces: {
+      "v": { label: "você", width: 44 },
+      "b": { label: "balcão", width: 58 },
+      "s": { label: "senha 42", width: 74 },
+      "c": { label: "1 café", width: 58 },
+      "d": { label: "2 cafés", width: 66 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Você pede um café. O balcão não responde.",
+        places: { "v": [60, 125, "lilas"], "b": [290, 125] },
+        links: [{ from: "v", to: "b", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Sem senha, pedir de novo pode virar dois cafés.",
+        places: { "v": [60, 125], "b": [290, 125, "erro"], "d": [290, 200, "erro"] },
+        links: [{ from: "v", to: "b", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Com a senha, você repete sem medo.",
+        places: { "v": [60, 125], "s": [170, 60, "verde"], "b": [290, 125] },
+        links: [{ from: "v", to: "s", tone: "verde" }, { from: "s", to: "b", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O balcão reconhece o 42: um café só.",
+        places: { "v": [60, 125, "verde"], "s": [170, 60], "b": [290, 125], "c": [290, 200, "verde"] },
+        links: [{ from: "b", to: "v", tone: "verde" }],
+      },
+    ],
+  },
+  "painel-do-aeroporto-node": {
+    title: "Um painel, mil olhares",
+    neutral: true,
+    pieces: {
+      "b": { label: "banco", width: 50 },
+      "m": { label: "mapa pronto", width: 96 },
+      "a": { label: "Ana", width: 36 },
+      "c": { label: "Caio", width: 44 },
+      "x": { label: "F2-7 ocupou", width: 96 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O painel é montado uma vez.",
+        places: { "b": [60, 60], "m": [190, 60, "lilas"] },
+        links: [{ from: "b", to: "m", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Todos olham para ele. O banco descansa.",
+        places: { "b": [60, 60], "m": [190, 60, "lilas"], "a": [100, 200], "c": [280, 200] },
+        links: [{ from: "m", to: "a", tone: "lilas" }, { from: "m", to: "c", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Uma cadeira muda. O alto-falante diz só a mudança.",
+        places: { "b": [60, 60], "m": [190, 60], "x": [190, 130, "verde"], "a": [100, 200], "c": [280, 200] },
+        links: [{ from: "x", to: "a", tone: "verde" }, { from: "x", to: "c", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "As telas pintam uma cadeira, sem baixar tudo de novo.",
+        places: { "b": [60, 60], "m": [190, 60, "verde"], "a": [100, 200, "verde"], "c": [280, 200, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "caixa-e-cozinha-node": {
+    title: "O caixa não frita",
+    pieces: {
+      "f": { label: "fila", width: 44 },
+      "c": { label: "caixa", width: 50 },
+      "k": { label: "cozinha", width: 66 },
+      "n": { label: "pedido 7", width: 74 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O caixa resolve fritar o lanche sozinho.",
+        places: { "f": [60, 125], "c": [180, 125, "erro"] },
+        links: [{ from: "f", to: "c", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "A fila inteira espera a fritura terminar.",
+        places: { "f": [60, 125, "erro"], "c": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Agora ele passa o papel para a cozinha e chama o próximo.",
+        places: { "f": [60, 125, "verde"], "c": [180, 125, "verde"], "k": [300, 60, "lilas"], "n": [300, 190] },
+        links: [{ from: "f", to: "c", tone: "verde" }, { from: "c", to: "k", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O pedido 7 fica pronto e volta pelo número.",
+        places: { "f": [60, 125, "verde"], "c": [180, 125, "verde"], "k": [300, 60], "n": [300, 190, "verde"] },
+        links: [{ from: "k", to: "n", tone: "verde" }, { from: "n", to: "c", tone: "verde" }],
+      },
+    ],
+  },
+  "duas-pistas-node": {
+    title: "A mesma pista para os dois",
+    neutral: true,
+    pieces: {
+      "t": { label: "mesmo teste", width: 96 },
+      "i": { label: "ingênua", width: 66 },
+      "r": { label: "rápida", width: 58 },
+      "a": { label: "250 por s", width: 82 },
+      "b": { label: "25 mil por s", width: 104 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um teste só: cem pessoas pedindo o mapa.",
+        places: { "t": [70, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "A versão ingênua corre primeiro.",
+        places: { "t": [70, 125], "i": [190, 60, "lilas"], "a": [300, 60] },
+        links: [{ from: "t", to: "i", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "A rápida corre a mesma pista.",
+        places: { "t": [70, 125], "i": [190, 60], "a": [300, 60], "r": [190, 190, "lilas"], "b": [300, 190] },
+        links: [{ from: "t", to: "r", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "A diferença veio das peças, porque a pista é igual.",
+        places: { "t": [70, 125], "i": [190, 60], "a": [300, 60, "lilas"], "r": [190, 190, "verde"], "b": [300, 190, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "treino-de-incendio-node": {
+    title: "O alarme num dia comum",
+    neutral: true,
+    pieces: {
+      "t": { label: "teste", width: 50 },
+      "s": { label: "sistema", width: 66 },
+      "x": { label: "banco caiu", width: 88 },
+      "o": { label: "cobrou 1 vez", width: 104 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Dia calmo. O sistema trabalha.",
+        places: { "s": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O teste toca o alarme: derruba o banco de propósito.",
+        places: { "t": [60, 125, "lilas"], "s": [180, 125], "x": [300, 60, "erro"] },
+        links: [{ from: "x", to: "s", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O sistema tenta de novo, com a mesma chave.",
+        places: { "t": [60, 125], "s": [180, 125, "lilas"], "x": [300, 60, "erro"] },
+        links: [{ from: "s", to: "x", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O teste confere: uma cobrança, um ingresso.",
+        places: { "t": [60, 125, "verde"], "s": [180, 125, "verde"], "o": [300, 190, "verde"] },
+        links: [{ from: "o", to: "s", tone: "verde" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {
