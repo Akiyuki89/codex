@@ -62,6 +62,7 @@ import { threejs } from "./concepts/threejs";
 import { trafegoPago } from "./concepts/trafego-pago";
 import { typescript } from "./concepts/typescript";
 import { reactNative } from "./concepts/react-native";
+import { kotlin } from "./concepts/kotlin";
 import { projetosIntegradores } from "./concepts/projetos-integradores";
 import { condicionais, lacos } from "./concepts/logica";
 import { funcional, poo } from "./concepts/paradigmas";
@@ -151,6 +152,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...lideranca,
   ...governanca,
   ...reactNative,
+  ...kotlin,
   ...projetosIntegradores,
 };
 

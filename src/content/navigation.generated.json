@@ -2139,7 +2139,61 @@
    {
     "label": "Kotlin",
     "href": "/tecnologias/kotlin",
-    "modules": []
+    "modules": [
+     {
+      "label": "Módulo I",
+      "href": "/modulos/kotlin-1",
+      "articles": {
+       "o-que-e-o-kotlin": "O que é o Kotlin",
+       "kotlin-e-java": "Kotlin e Java",
+       "como-o-kotlin-vira-programa-jvm-android-e-nativo": "Como o Kotlin vira programa: JVM, Android e nativo",
+       "onde-o-kotlin-e-usado": "Onde o Kotlin é usado",
+       "kotlin-playground-e-scripts": "Kotlin Playground e scripts",
+       "instalar-o-kotlin-e-o-intellij-idea": "Instalar o Kotlin e o IntelliJ IDEA",
+       "o-primeiro-programa-em-kotlin": "O primeiro programa em Kotlin",
+       "gradle-em-poucas-palavras-em-kotlin": "Gradle em poucas palavras",
+       "convencoes-de-codigo-em-kotlin": "Convenções de código em Kotlin",
+       "ler-as-mensagens-do-compilador-em-kotlin": "Ler as mensagens do compilador do Kotlin"
+      }
+     },
+     {
+      "label": "Módulo II",
+      "href": "/modulos/kotlin-2",
+      "articles": {
+       "val-e-var-em-kotlin": "val e var em Kotlin",
+       "inferencia-de-tipos-em-kotlin": "Inferência de tipos em Kotlin",
+       "tipos-basicos-e-conversoes-em-kotlin": "Tipos básicos e conversões em Kotlin",
+       "textos-e-modelos-de-string-em-kotlin": "Textos e modelos de string em Kotlin",
+       "arrays-em-kotlin": "Arrays em Kotlin",
+       "numeros-grandes-e-dinheiro-em-kotlin": "Números grandes e dinheiro em Kotlin",
+       "if-e-when-como-expressoes-em-kotlin": "if e when como expressões em Kotlin",
+       "repeticoes-e-intervalos-em-kotlin": "Repetições e intervalos em Kotlin",
+       "smart-cast-em-kotlin": "Smart cast: o compilador lembra do que você conferiu",
+       "condicoes-de-guarda-no-when-em-kotlin": "Condições de guarda no when",
+       "rotulos-break-e-continue-em-kotlin": "Rótulos, break e continue em Kotlin",
+       "funcoes-e-parametros-com-nome-em-kotlin": "Funções e parâmetros com nome em Kotlin",
+       "valores-padrao-e-vararg-em-kotlin": "Valores padrão e vararg em Kotlin",
+       "escopo-e-funcoes-locais-em-kotlin": "Escopo e funções locais em Kotlin",
+       "pacotes-imports-e-visibilidade-em-kotlin": "Pacotes, imports e visibilidade em Kotlin",
+       "funcoes-de-extensao-em-kotlin": "Funções de extensão em Kotlin",
+       "funcoes-infix-e-operadores-em-kotlin": "Funções infix e operadores em Kotlin",
+       "recursao-e-tailrec-em-kotlin": "Recursão e tailrec em Kotlin"
+      }
+     },
+     {
+      "label": "Módulo III",
+      "href": "/modulos/kotlin-3",
+      "articles": {
+       "tipos-que-aceitam-null-em-kotlin": "Tipos que aceitam null em Kotlin",
+       "chamada-segura-e-operador-elvis-em-kotlin": "Chamada segura e operador Elvis em Kotlin",
+       "o-operador-de-exclamacao-dupla-em-kotlin": "O operador de exclamação dupla em Kotlin",
+       "let-run-with-apply-e-also-em-kotlin": "let, run, with, apply e also em Kotlin",
+       "lateinit-e-lazy-em-kotlin": "lateinit e lazy em Kotlin",
+       "require-check-e-error-em-kotlin": "require, check e error em Kotlin",
+       "tipos-que-vem-do-java-em-kotlin": "Tipos que vêm do Java"
+      }
+     }
+    ]
    },
    {
     "label": "Swift",
