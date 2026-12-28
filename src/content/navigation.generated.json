@@ -2281,6 +2281,50 @@
        "registro-de-decisoes-no-react-native": "Registro de decisões no React Native",
        "migrar-um-projeto-baguncado-aos-poucos-no-react-native": "Migrar um projeto bagunçado aos poucos no React Native"
       }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/react-native-12",
+      "articles": {
+       "os-16-milissegundos-de-cada-quadro-no-react-native": "Os 16 milissegundos de cada quadro no React Native",
+       "medir-em-aparelho-fraco-e-em-modo-de-producao-no-react-native": "Medir em aparelho fraco e em modo de produção no React Native",
+       "medir-com-o-react-native-devtools": "Medir com o React Native DevTools",
+       "perfil-nativo-com-android-studio-e-instruments-no-react-native": "Perfil nativo com Android Studio e Instruments no React Native",
+       "renderizacoes-desnecessarias-no-react-native": "Renderizações desnecessárias no React Native",
+       "memo-usememo-e-usecallback-no-react-native": "memo, useMemo e useCallback no React Native",
+       "listas-que-nao-travam-no-react-native": "Listas que não travam no React Native",
+       "trabalho-pesado-fora-da-thread-do-javascript-no-react-native": "Trabalho pesado fora da thread do JavaScript no React Native",
+       "imagens-no-tamanho-certo-no-react-native": "Imagens no tamanho certo no React Native",
+       "animacoes-que-nao-perdem-quadros-no-react-native": "Animações que não perdem quadros no React Native",
+       "adiar-o-que-nao-e-urgente-no-react-native": "Adiar o que não é urgente no React Native",
+       "tempo-de-abertura-no-react-native": "Tempo de abertura no React Native",
+       "bytecode-do-hermes-e-carregamento-tardio-no-react-native": "Bytecode do Hermes e carregamento tardio no React Native",
+       "analisar-o-pacote-javascript-no-react-native": "Analisar o pacote JavaScript no React Native",
+       "tamanho-do-aplicativo-no-react-native": "Tamanho do aplicativo no React Native",
+       "vazamento-de-memoria-no-react-native": "Vazamento de memória no React Native",
+       "rede-menos-pedidos-e-menos-dados-no-react-native": "Rede: menos pedidos e menos dados no React Native",
+       "bateria-e-aquecimento-no-react-native": "Bateria e aquecimento no React Native",
+       "orcamento-de-performance-no-celular-no-react-native": "Orçamento de performance no celular no React Native",
+       "testes-de-regressao-de-performance-no-react-native": "Testes de regressão de performance no React Native",
+       "performance-nos-aparelhos-dos-usuarios-no-react-native": "Performance nos aparelhos dos usuários no React Native"
+      }
+     },
+     {
+      "label": "Módulo XIII",
+      "href": "/modulos/react-native-13",
+      "articles": {
+       "login-com-oauth-e-pkce-no-react-native": "Login com OAuth e PKCE no React Native",
+       "guardar-e-renovar-tokens-no-react-native": "Guardar e renovar tokens no React Native",
+       "chaves-que-nao-podem-ir-no-aplicativo-no-react-native": "Chaves que não podem ir no aplicativo no React Native",
+       "certificate-pinning-no-react-native": "Certificate pinning no React Native",
+       "protecao-contra-captura-de-tela-no-react-native": "Proteção contra captura de tela no React Native",
+       "integridade-do-aparelho-e-do-aplicativo-no-react-native": "Integridade do aparelho e do aplicativo no React Native",
+       "dependencias-seguras-no-react-native": "Dependências seguras no React Native",
+       "privacidade-e-lgpd-no-aplicativo-no-react-native": "Privacidade e LGPD no aplicativo React Native",
+       "acessibilidade-no-react-native": "Acessibilidade no React Native",
+       "tamanho-de-fonte-e-contraste-no-react-native": "Tamanho de fonte e contraste no React Native",
+       "traducao-e-formatos-regionais-no-react-native": "Tradução e formatos regionais no React Native"
+      }
      }
     ]
    },

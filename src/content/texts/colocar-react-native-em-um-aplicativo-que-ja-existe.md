@@ -115,7 +115,7 @@ export function Ofertas() {
 O quiosque usa a energia do prédio. Com a primeira tela, entram o React Native, o Hermes e o tempo de ligá-los. Uma tela só carrega o custo inteiro. A segunda já vem quase de graça.
 
 - Comece por uma tela que **muda sempre** e que hoje é feita duas vezes.
-- Evite a primeira tela do aplicativo: ela pagaria o tempo de ligar o motor na abertura.
+- Evite a primeira tela do aplicativo: ela pagaria o tempo de ligar o motor na [abertura](/conceitos/tempo-de-abertura-no-react-native).
 - Decida quem é dono do login. O lado nativo entrega o que a tela precisa, e ela não pede a senha de novo.
 
 > [!nao] Contar com o aplicativo de desenvolvimento do Expo

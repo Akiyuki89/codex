@@ -64,7 +64,7 @@ Para imagens **dentro** do projeto, basta guardar três versões, `logo.png`, `l
 
 ## O texto tem uma escala a mais
 
-A pessoa pode aumentar a letra nas configurações do celular. O `fontSize: 16` dela pode virar 24. O React Native obedece, e isso é bom: é acessibilidade de graça.
+A pessoa pode aumentar a letra nas configurações do celular. O `fontSize: 16` dela pode virar 24. O React Native obedece, e isso é bom: é [acessibilidade](/conceitos/acessibilidade-no-react-native) de graça.
 
 > [!nao] Prender a altura do que tem texto
 >

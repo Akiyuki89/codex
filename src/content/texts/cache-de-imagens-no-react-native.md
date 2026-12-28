@@ -103,4 +103,4 @@ Um botão “liberar espaço” nas configurações chama `Image.clearDiskCache(
 
 > [!atencao] O cache não conserta foto grande
 >
-> Guardar um original de 4 MB para mostrar em 96 pontos ainda obriga o celular a abri-lo inteiro. Peça ao servidor a foto no tamanho certo. O cache faz a segunda vez ser rápida. O tamanho faz a primeira.
+> Guardar um original de 4 MB para mostrar em 96 pontos ainda obriga o celular a abri-lo inteiro. Peça ao servidor a [foto no tamanho certo](/conceitos/imagens-no-tamanho-certo-no-react-native). O cache faz a segunda vez ser rápida. O tamanho faz a primeira.

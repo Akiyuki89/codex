@@ -881,3 +881,227 @@
 - Depois, escreva um teste que fotografa o que a tela faz hoje.
 - Tire uma peça por vez, com o aplicativo sempre funcionando.
 - Comece pela tela em que vocês já iam mexer.
+
+## os-16-milissegundos-de-cada-quadro-no-react-native
+- A tela é uma sequência de fotos, trocadas pelo menos 60 vezes por segundo.
+- Em 60 fotos por segundo, cada uma tem 16,67 ms para ficar pronta.
+- Passou do prazo, a foto velha fica na tela: é o engasgo.
+- São duas contagens: a da thread do JavaScript e a da thread da tela.
+- Tela de 120 Hz dá metade do tempo: 8,3 ms.
+
+## medir-em-aparelho-fraco-e-em-modo-de-producao-no-react-native
+- O modo de desenvolvimento faz trabalho a mais: avisos, conferências, mensagens.
+- Só o modo de produção mostra a velocidade que a pessoa vai sentir.
+- Meça no pior aparelho que você quer atender, não no seu.
+- Repita e use a mediana: uma medida sozinha não prova nada.
+- Registre a condição junto do número.
+
+## medir-com-o-react-native-devtools
+- O DevTools abre com a tecla j no terminal do Expo.
+- O painel Performance grava a linha do tempo do JavaScript.
+- O painel Profiler mostra quais componentes foram desenhados, e por quê.
+- `performance.measure` põe o seu nome na gravação.
+- Ele não enxerga dentro do código nativo.
+
+## perfil-nativo-com-android-studio-e-instruments-no-react-native
+- O DevTools vê o JavaScript; estas ferramentas veem o aparelho inteiro.
+- No Android: Profiler do Android Studio, na tarefa Capture System Activities.
+- No iOS: Instruments, com os modelos Animation Hitches e Time Profiler.
+- Leia por thread: quem passou da linha dos 16 ms?
+- Sempre com o aplicativo em modo de produção.
+
+## renderizacoes-desnecessarias-no-react-native
+- Quando um estado muda, o React chama de novo o componente e tudo abaixo dele.
+- Desenhar de novo não é erro; desenhar 200 linhas por letra digitada é.
+- O primeiro conserto é o lugar: o estado mora perto de quem o usa.
+- O segundo é passar a parte cara como `children`.
+- Meça antes: a maioria dos desenhos extras não pesa.
+
+## memo-usememo-e-usecallback-no-react-native
+- `memo` pula o desenho do componente se as props forem as mesmas.
+- `useMemo` guarda um resultado; `useCallback` guarda uma função.
+- Função ou objeto criado na hora é sempre novo, e derruba o `memo`.
+- Projetos novos do Expo já ligam o compilador, que faz isso sozinho.
+- O compilador não alcança tudo; meça o que ficou.
+
+## listas-que-nao-travam-no-react-native
+- Lista grande em `ScrollView` com `map` monta tudo de uma vez.
+- FlatList e FlashList montam só o que está perto da tela.
+- Depois da troca, o que pesa é a linha: deixe-a leve.
+- `getItemLayout` poupa medições quando a altura é fixa.
+- Cada ajuste troca memória por espaço em branco; meça.
+
+## trabalho-pesado-fora-da-thread-do-javascript-no-react-native
+- `async` não tira o trabalho da thread; só espera por ele.
+- Primeiro pergunte se o trabalho pode ser do servidor ou do banco.
+- Fatiar devolve a vez à tela a cada poucos milissegundos.
+- `runOnRuntimeAsync` roda a função em outra thread.
+- Levar os dados de uma thread à outra também custa.
+
+## imagens-no-tamanho-certo-no-react-native
+- O arquivo é comprimido; na memória, a foto é aberta inteira.
+- A conta é largura × altura × 4 bytes.
+- Peça ao servidor o tamanho em que ela será vista, vezes a densidade.
+- Na lista, miniatura; na tela do produto, a maior.
+- Antes de enviar uma foto, reduza no próprio aparelho.
+
+## animacoes-que-nao-perdem-quadros-no-react-native
+- Animação com `useState` pede um desenho do React por quadro.
+- Com Reanimated ou `useNativeDriver`, o movimento segue sem o JavaScript.
+- Prefira `transform` e `opacity`: não obrigam a refazer o layout.
+- Trabalho pesado espera o movimento terminar.
+- Respeite quem pediu menos movimento.
+
+## adiar-o-que-nao-e-urgente-no-react-native
+- A letra digitada é urgente; a lista filtrada pode esperar.
+- `useDeferredValue` deixa um valor chegar atrasado ao que é caro.
+- `startTransition` marca uma mudança de estado como não urgente.
+- `requestIdleCallback` roda quando a thread estiver livre.
+- O InteractionManager foi retirado do React Native.
+
+## tempo-de-abertura-no-react-native
+- A abertura a frio cria o processo do zero; é a mais lenta.
+- São quatro etapas: sistema, pacote JavaScript, primeira tela, dados.
+- Espere só pelo que a primeira tela precisa, tudo ao mesmo tempo.
+- Ponha um limite: a tela de abertura nunca pode ficar presa.
+- O número que importa é quando a pessoa já consegue tocar.
+
+## bytecode-do-hermes-e-carregamento-tardio-no-react-native
+- O Hermes recebe o JavaScript já traduzido para bytecode.
+- Assim, o celular não perde tempo lendo texto na abertura.
+- Carregar o arquivo não é o mesmo que rodar cada módulo.
+- `lazy` deixa uma tela pesada para quando ela for aberta.
+- `inlineRequires` faz isso de forma automática, com um cuidado.
+
+## analisar-o-pacote-javascript-no-react-native
+- O pacote JavaScript leva o seu código e o de todas as bibliotecas.
+- O Expo Atlas mostra o tamanho de cada parte em um mapa.
+- Importar do índice da biblioteca pode trazer tudo que há nela.
+- Antes de instalar, pergunte se o aparelho já não faz aquilo.
+- Meça antes e depois: o palpite costuma errar.
+
+## tamanho-do-aplicativo-no-react-native
+- O arquivo que você gera não é o que a pessoa baixa.
+- No Android, publique em App Bundle: a loja corta o que não serve.
+- Fontes, imagens e vídeos costumam pesar mais que o seu código.
+- O R8 tira código nativo sem uso; no Expo, liga-se por plugin.
+- Meça na loja, por modelo de aparelho.
+
+## vazamento-de-memoria-no-react-native
+- O motor apaga da memória só o que ninguém mais alcança.
+- Um ouvinte esquecido segura a tela inteira a que pertence.
+- Todo `useEffect` que liga algo precisa devolver como desligar.
+- Sinal: a memória sobe a cada visita à mesma tela e não volta.
+- Cache sem limite também é vazamento.
+
+## rede-menos-pedidos-e-menos-dados-no-react-native
+- Cada pedido paga a viagem de ida e volta, mesmo que traga pouco.
+- Pedidos em fila somam as viagens; juntos, pagam uma.
+- Peça só os campos que a tela mostra, uma página por vez.
+- A compressão encolhe muito o JSON, e o aparelho já a aceita.
+- O pedido mais rápido é o que não precisou ser feito.
+
+## bateria-e-aquecimento-no-react-native
+- Tela, rádio, GPS e processador são os grandes gastadores.
+- Um pedido a cada cinco segundos não deixa o aparelho descansar.
+- Pare o que se repete quando a tela sai ou o aplicativo se esconde.
+- Peça a localização com a menor precisão que serve.
+- Aparelho quente fica mais lento, e a sua tela engasga junto.
+
+## orcamento-de-performance-no-celular-no-react-native
+- Orçamento é um limite combinado antes, com número e condição.
+- Limite em tamanho dá para conferir em cada mudança, sem aparelho.
+- Limite em tempo pede aparelho e modo de produção.
+- Passou do limite? Corta, troca ou aumenta o limite por escrito.
+- Comece pelo que você tem hoje, e não por um número bonito.
+
+## testes-de-regressao-de-performance-no-react-native
+- Regressão é algo que era bom e piorou sem ninguém notar.
+- Contar desenhos é exato; cronometrar varia de uma vez para outra.
+- O Reassure repete o cenário e compara com a medida anterior.
+- Compare na mesma máquina, uma versão logo depois da outra.
+- O teste vê o React, e não o celular.
+
+## performance-nos-aparelhos-dos-usuarios-no-react-native
+- O seu aparelho é um; os dos usuários são centenas de modelos.
+- As lojas já medem abertura, travamento e quedas para você.
+- Olhe o percentil 90, e não só a média.
+- Meça poucos momentos: abrir, buscar, pagar.
+- Não mande dado pessoal junto com a medida.
+
+## login-com-oauth-e-pkce-no-react-native
+- A pessoa digita a senha no site do serviço, e não no seu aplicativo.
+- O login abre no navegador do sistema, nunca em uma janela embutida.
+- O serviço devolve um código, que é trocado por tokens.
+- O PKCE garante que só quem começou o login consegue fazer a troca.
+- O aplicativo não tem segredo fixo: qualquer um pode abri-lo.
+
+## guardar-e-renovar-tokens-no-react-native
+- O token de acesso dura pouco e vai em cada pedido.
+- O de renovação dura muito, vai só para um endereço e mora no cofre.
+- AsyncStorage não é cofre: o conteúdo fica legível no aparelho.
+- Vários pedidos com 401 devem esperar a mesma renovação.
+- Renovação recusada quer dizer sair, e não tentar de novo.
+
+## chaves-que-nao-podem-ir-no-aplicativo-no-react-native
+- O aplicativo publicado é um arquivo que qualquer pessoa baixa e abre.
+- EXPO_PUBLIC_ quer dizer público, no nome e na prática.
+- Embaralhar atrasa; não esconde.
+- Chave que gasta dinheiro ou lê dados de todos fica no servidor.
+- Chave feita para o celular precisa de restrição no painel do serviço.
+
+## certificate-pinning-no-react-native
+- O HTTPS comum já protege a grande maioria dos aplicativos.
+- O pinning recusa certificados válidos que não sejam os seus.
+- Fixe a chave pública, e não o certificado, que muda sempre.
+- Sem uma chave reserva, uma troca no servidor derruba todos.
+- Ele não impede o dono do aparelho de olhar o tráfego.
+
+## protecao-contra-captura-de-tela-no-react-native
+- Proteja telas específicas: saldo, código, documento.
+- Um hook liga a proteção enquanto a tela está montada.
+- No iPhone, a lista de aplicativos abertos pede um ajuste à parte.
+- Detectar a captura serve para avisar, e não para punir.
+- Nada impede a foto feita com outro celular.
+
+## integridade-do-aparelho-e-do-aplicativo-no-react-native
+- O aplicativo não pode atestar a si mesmo: quem o alterou altera a resposta.
+- Google e Apple assinam um atestado, e o seu servidor confere.
+- Use em ações que custam caro, e não em toda tela.
+- Aparelho reprovado nem sempre é golpe; há gente honesta no meio.
+- Amarre o atestado ao pedido, para não ser reaproveitado.
+
+## dependencias-seguras-no-react-native
+- Cada pacote instalado traz outros, que você não escolheu.
+- O lockfile trava as versões; em robô, use `npm ci`.
+- O npm 12 não roda scripts de instalação sem a sua aprovação.
+- Espere alguns dias antes de adotar uma versão recém-lançada.
+- `npm audit` aponta; a decisão é sua, e não do `--force`.
+
+## privacidade-e-lgpd-no-aplicativo-no-react-native
+- O melhor dado para proteger é o que você não coletou.
+- Consentimento é um dos dez motivos previstos em lei, e não o único.
+- Cada finalidade pede uma escolha separada, que dá para desfazer.
+- Quem cria conta no aplicativo precisa poder apagá-la nele.
+- O que você declara à loja inclui o que as bibliotecas coletam.
+
+## acessibilidade-no-react-native
+- O leitor de tela fala o nome, o papel e o estado de cada peça.
+- Botão só com ícone precisa de um nome escrito por você.
+- Junte em uma parada o que se lê junto.
+- Gesto escondido, como arrastar, precisa de outro caminho.
+- Teste ligando o TalkBack ou o VoiceOver e fechando os olhos.
+
+## tamanho-de-fonte-e-contraste-no-react-native
+- A pessoa escolhe o tamanho da letra no aparelho, e o Text obedece.
+- O que quebra é a altura fixa, e não a letra grande.
+- Quando a letra cresce muito, troque a linha por coluna.
+- Texto comum pede contraste de 4,5 para 1; texto grande, 3.
+- Cor sozinha não informa: junte uma palavra ou um ícone.
+
+## traducao-e-formatos-regionais-no-react-native
+- Idioma e região são duas escolhas: português no Brasil, português em Portugal.
+- Frases ficam em arquivos, com chave; o código não tem texto solto.
+- Plural tem regra em cada língua; não some um s.
+- Data, número e moeda são do Intl, e não da tradução.
+- Para línguas com mais de duas formas de plural, complete o Hermes.

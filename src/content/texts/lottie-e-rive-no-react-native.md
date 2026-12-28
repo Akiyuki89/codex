@@ -111,4 +111,4 @@ Antes de decidir, veja a **licença** do editor: o plano grátis põe uma tela d
 
 > [!atencao] Uma tela de espera bonita continua sendo espera
 >
-> A animação de carregar distrai por uns três segundos. Depois, só chama a atenção para a demora. Antes de encomendar uma, veja se dá para mostrar o conteúdo mais cedo. E pause o que saiu da tela: em laço, ela gasta bateria sem ninguém ver.
+> A animação de carregar distrai por uns três segundos. Depois, só chama a atenção para a demora. Antes de encomendar uma, veja se dá para mostrar o conteúdo [mais cedo](/conceitos/tempo-de-abertura-no-react-native). E pause o que saiu da tela: em laço, ela gasta bateria sem ninguém ver.

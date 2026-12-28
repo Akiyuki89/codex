@@ -60,7 +60,7 @@ Só a animação engasga: descubra em qual thread ela roda
 
 A rolagem é o melhor termômetro porque é **toda da thread principal**. Uma lista continua deslizando com o JavaScript parado.
 
-No [menu de desenvolvimento](/conceitos/fast-refresh-e-o-menu-de-desenvolvimento-no-react-native), o monitor de desempenho mostra quadros por segundo das duas, lado a lado. Para achar o culpado, use o React Native DevTools.
+No [menu de desenvolvimento](/conceitos/fast-refresh-e-o-menu-de-desenvolvimento-no-react-native), o monitor de desempenho mostra quadros por segundo das duas, lado a lado. Para achar o culpado, use o [React Native DevTools](/conceitos/medir-com-o-react-native-devtools).
 
 ## O que costuma travar cada uma
 
@@ -68,25 +68,25 @@ No [menu de desenvolvimento](/conceitos/fast-refresh-e-o-menu-de-desenvolvimento
 
 - ler ou escrever um JSON de alguns megabytes;
 - filtrar milhares de itens a cada letra digitada;
-- redesenhar a tela inteira por causa de um item;
+- redesenhar a tela inteira por causa de [um item](/conceitos/renderizacoes-desnecessarias-no-react-native);
 - carregar muitos módulos na abertura.
 
 **A principal:**
 
 - criar centenas de peças nativas de uma vez;
-- decodificar uma imagem enorme;
+- decodificar uma [imagem enorme](/conceitos/imagens-no-tamanho-certo-no-react-native);
 - uma biblioteca nativa que trabalha no lugar errado.
 
 ## O React não fica preso a uma
 
 Com a [arquitetura nova](/conceitos/da-ponte-antiga-a-nova-arquitetura-no-react-native), a divisão ganhou exceções. O React calcula a tela na thread do JavaScript, quase sempre. Mas um evento urgente pode ser tratado **na hora, na thread principal**, sem esperar a fila. Isso só é seguro porque a árvore da tela [nunca é alterada](/conceitos/fabric-no-react-native): cada mudança cria uma cópia, e duas threads podem ler sem se atrapalhar.
 
-Você não escolhe isso. O que você pode fazer é dizer o que **não** é urgente, com uma transição.
+Você não escolhe isso. O que você pode fazer é dizer o que **não** é urgente, com uma [transição](/conceitos/adiar-o-que-nao-e-urgente-no-react-native).
 
 > [!sim] Partir o trabalho
 >
-> Processe 200 itens, devolva a vez, processe mais 200. O toque entra no meio. Quando nem isso basta, leve a conta para fora.
+> Processe 200 itens, devolva a vez, processe mais 200. O toque entra no meio. Quando nem isso basta, leve a conta [para fora](/conceitos/trabalho-pesado-fora-da-thread-do-javascript-no-react-native).
 
 > [!atencao] O travamento que só o usuário vê
 >
-> Seu celular é bom e a lista de teste tem doze itens. O da pessoa custou um terço do preço e tem 900 pedidos no histórico. A conta que leva 5 milissegundos aí leva 200 lá. Teste com dados de verdade, em aparelho fraco.
+> Seu celular é bom e a lista de teste tem doze itens. O da pessoa custou um terço do preço e tem 900 pedidos no histórico. A conta que leva 5 milissegundos aí leva 200 lá. Teste com dados de verdade, em [aparelho fraco](/conceitos/medir-em-aparelho-fraco-e-em-modo-de-producao-no-react-native).

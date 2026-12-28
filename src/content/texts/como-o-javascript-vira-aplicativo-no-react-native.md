@@ -85,7 +85,7 @@ O caminhão não viaja. O aplicativo instalado no seu celular busca o pacote **n
 
 > [!nao] Medir velocidade desenvolvendo
 >
-> O modo de desenvolvimento faz checagens extras o tempo todo e é bem mais lento. Meça sempre em modo de produção.
+> O modo de desenvolvimento faz checagens extras o tempo todo e é bem mais lento. Meça sempre em [modo de produção](/conceitos/medir-em-aparelho-fraco-e-em-modo-de-producao-no-react-native).
 
 > [!atencao] Dois tipos de mudança
 >

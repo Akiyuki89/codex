@@ -46,7 +46,7 @@ O pedido feito é um caso à parte. A compra acabou, e voltar com o dedo levaria
 A transição da pilha nativa roda **fora** do JavaScript. Mesmo que a tela nova demore a montar, o movimento é liso. O que pode acontecer é ela chegar **vazia** e encher depois, com um pulo. Três cuidados:
 
 - **Desenhe algo no primeiro render.** O nome e a foto já estavam na lista: passe, ou leia do [cache](/conceitos/tanstack-query-no-react-native).
-- **Adie o pesado.** O mapa e o gráfico podem vir depois da transição.
+- **Adie o pesado.** O mapa e o gráfico podem vir [depois da transição](/conceitos/adiar-o-que-nao-e-urgente-no-react-native).
 - **Reserve o lugar** do que ainda vem, para nada pular.
 
 ```tsx src/use-transicao-acabou.ts

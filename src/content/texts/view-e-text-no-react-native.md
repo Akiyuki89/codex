@@ -77,7 +77,7 @@ O `12h` está em um `Text` **dentro de outro**. Ele herda o tamanho e a cor do d
 | `adjustsFontSizeToFit` | Encolhe a letra para caber |
 | `maxFontSizeMultiplier` | Limita o quanto a letra cresce com o ajuste do sistema |
 
-A pessoa pode aumentar a letra nas configurações do celular, e o `Text` obedece. É por isso que uma caixa com altura fixa de `40` corta o texto de quem mais precisa ler. Use `minHeight` ou só `padding`.
+A pessoa pode [aumentar a letra](/conceitos/tamanho-de-fonte-e-contraste-no-react-native) nas configurações do celular, e o `Text` obedece. É por isso que uma caixa com altura fixa de `40` corta o texto de quem mais precisa ler. Use `minHeight` ou só `padding`.
 
 ## O que a View sabe fazer
 

@@ -151,8 +151,8 @@ Quem chama é o botão: `router.push({ pathname: '/entrar', params: { depois: '/
 
 > [!nao] Esconder o botão e achar que protegeu
 >
-> O código do aplicativo está no celular da pessoa, e o endereço do servidor também. **Toda** resposta com dado pessoal precisa conferir o token no servidor.
+> O código do aplicativo está no celular da pessoa, e o endereço do servidor também. **Toda** resposta com dado pessoal precisa conferir o token [no servidor](/conceitos/chaves-que-nao-podem-ir-no-aplicativo-no-react-native).
 
 > [!atencao] O token vence no meio do uso
 >
-> O servidor responde 401, e a tela mostra um erro sem saída. Trate isso em um lugar só, o [cliente de API](/conceitos/cliente-de-api-com-tipos-no-react-native): tente renovar uma vez e, se não der, chame `sair()`. As cercas fazem o resto.
+> O servidor responde 401, e a tela mostra um erro sem saída. Trate isso em um lugar só, o [cliente de API](/conceitos/cliente-de-api-com-tipos-no-react-native): tente [renovar](/conceitos/guardar-e-renovar-tokens-no-react-native) uma vez e, se não der, chame `sair()`. As cercas fazem o resto.

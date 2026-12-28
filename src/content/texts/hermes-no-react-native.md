@@ -45,7 +45,7 @@ Leia em voz alta: pega o segundo parâmetro, pega o preço, pega a quantidade, m
 | Truque principal | Traduzir para código de máquina enquanto roda | Chegar com o trabalho feito |
 | Bom para | Página que fica horas aberta | Aplicativo que abre trinta vezes por dia |
 
-O bytecode também é lido **do arquivo, aos pedaços**, à medida que as funções são usadas. Código que ninguém chamou quase não ocupa memória. Há mais em bytecode e carregamento tardio.
+O bytecode também é lido **do arquivo, aos pedaços**, à medida que as funções são usadas. Código que ninguém chamou quase não ocupa memória. Há mais em [bytecode e carregamento tardio](/conceitos/bytecode-do-hermes-e-carregamento-tardio-no-react-native).
 
 ## Hermes V1
 
@@ -76,7 +76,7 @@ Ninguém escreve `with`. Mas uma biblioteca velha pode trazer, e aí a mensagem 
 
 > [!nao] Conferir velocidade em desenvolvimento
 >
-> Nesse modo o celular recebe texto pela rede, com avisos ligados. O bytecode otimizado só entra na versão de produção.
+> Nesse modo o celular recebe texto pela rede, com avisos ligados. O bytecode otimizado só entra na [versão de produção](/conceitos/medir-em-aparelho-fraco-e-em-modo-de-producao-no-react-native).
 
 > [!sim] Guarde os mapas do código
 >
@@ -84,4 +84,4 @@ Ninguém escreve `with`. Mas uma biblioteca velha pode trazer, e aí a mensagem 
 
 > [!atencao] Bytecode não é segredo
 >
-> Ele parece cifrado, mas existem ferramentas que o transformam de volta em algo legível, e os textos ficam inteiros lá dentro. No nosso exemplo, `"preco"` e `"quantos"` aparecem com todas as letras. Uma chave secreta no código é uma chave pública.
+> Ele parece cifrado, mas existem ferramentas que o transformam de volta em algo legível, e os textos ficam inteiros lá dentro. No nosso exemplo, `"preco"` e `"quantos"` aparecem com todas as letras. Uma [chave secreta](/conceitos/chaves-que-nao-podem-ir-no-aplicativo-no-react-native) no código é uma chave pública.

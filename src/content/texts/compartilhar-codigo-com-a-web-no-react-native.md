@@ -62,7 +62,7 @@ Exportamos uma tela assim e abrimos o arquivo gerado:
 | `Link` com `href` | `<a href="…">` |
 | `Text` sem papel | `<div>` |
 
-A última linha é a armadilha. Uma tela sem papéis vira uma pilha de `<div>`, sem título para o leitor de tela nem para o buscador. No celular, os mesmos papéis alimentam a acessibilidade. Um cuidado, dois ganhos.
+A última linha é a armadilha. Uma tela sem papéis vira uma pilha de `<div>`, sem título para o leitor de tela nem para o buscador. No celular, os mesmos papéis alimentam a [acessibilidade](/conceitos/acessibilidade-no-react-native). Um cuidado, dois ganhos.
 
 ## A peça que muda
 

@@ -133,7 +133,7 @@ O círculo **gruda** no dia mais próximo, no mesmo quadro do dedo, sem renderiz
 
 **Toque e texto.** Não há `onPress` em um círculo: você calcula onde o dedo caiu. Texto precisa da fonte carregada e não quebra linha sozinho.
 
-**Tamanho.** A biblioteca acrescenta alguns megabytes ao aplicativo. Meça em tamanho do aplicativo.
+**Tamanho.** A biblioteca acrescenta alguns megabytes ao aplicativo. Meça em [tamanho do aplicativo](/conceitos/tamanho-do-aplicativo-no-react-native).
 
 > [!sim] Gráfico com interação, editor de foto, assinatura, efeito de marca
 >

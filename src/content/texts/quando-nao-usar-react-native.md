@@ -48,7 +48,7 @@ Mesmo no caso certo, existe uma conta:
 
 > [!nao] “É lento”
 >
-> Uma tela comum roda na mesma cadência da nativa. Quando trava, a causa costuma ser uma lista sem cuidado ou uma conta pesada na hora errada.
+> Uma tela comum roda na mesma cadência da nativa. Quando trava, a causa costuma ser uma [lista sem cuidado](/conceitos/listas-que-nao-travam-no-react-native) ou uma conta pesada na hora errada.
 
 > [!nao] “É só para protótipo”
 >

@@ -86,7 +86,7 @@ Parece perda, e tem um lado bom: um estilo **nunca vaza**. Mudar o cartão não 
 Os dois funcionam. O `create` faz três favores:
 
 1. **Confere os nomes.** `StyleSheet.create({ a: { paddin: 8 } })` não passa pelo TypeScript.
-2. **Fica fora do componente.** O objeto nasce uma vez. Um `style={{ padding: 8 }}` cria um novo a cada render, e isso derruba o memo da peça que o recebe.
+2. **Fica fora do componente.** O objeto nasce uma vez. Um `style={{ padding: 8 }}` cria um novo a cada render, e isso derruba o [memo](/conceitos/memo-usememo-e-usecallback-no-react-native) da peça que o recebe.
 3. **Dá nome.** `estilos.apagado` explica mais do que `{ opacity: 0.5 }`.
 
 Ele não deixa o desenho em si mais rápido, ao contrário do que muito texto antigo promete. Para um valor que **depende de uma variável**, misture:

@@ -19,7 +19,7 @@ cofre-do-hotel-rn
 | Tema, última tela | [AsyncStorage](/conceitos/asyncstorage-e-mmkv-no-react-native) |
 | Lista de pedidos | [SQLite](/conceitos/sqlite-no-expo) |
 | Senha digitada pela pessoa | **Nenhum lugar.** Troque por um token |
-| Chave secreta de um serviço seu | **Nenhum lugar.** Fica no servidor |
+| Chave secreta de um serviço seu | **Nenhum lugar.** [Fica no servidor](/conceitos/chaves-que-nao-podem-ir-no-aplicativo-no-react-native) |
 
 ## Usar
 

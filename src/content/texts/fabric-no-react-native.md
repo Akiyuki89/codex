@@ -102,7 +102,7 @@ Como a árvore de sombra está na memória do próprio processo, o JavaScript po
 
 O Fabric faz a parte dele depressa. O que você controla:
 
-- **quantos componentes rodam** para descobrir uma mudança pequena. Isso é o passo 1, e é seu;
+- **quantos componentes rodam** para descobrir uma mudança pequena. Isso é o passo 1, e é [seu](/conceitos/renderizacoes-desnecessarias-no-react-native);
 - **quantas peças nascem de uma vez**. Abrir uma tela com 300 linhas prontas cria 300 linhas no passo 3. Use uma [lista](/conceitos/flatlist-no-react-native);
 - **quantas vezes o tamanho muda**. Animar `height` refaz o passo 2 a cada quadro. Animar `transform` pula direto para a peça.
 

@@ -69,8 +69,8 @@ export function observarToques(limite: number, avisar: (toque: Toque) => void) {
 Os três números dizem o que consertar:
 
 - **`espera` alta**: outra coisa ocupava a fila. O culpado **não é** o seu `onPress`. Procure o que rodava antes.
-- **`seuCodigo` alto**: o `onPress` faz demais. Mude a tela primeiro e adie o resto.
-- **`ateDesenhar` alto**: a mudança é grande. São componentes demais recalculados.
+- **`seuCodigo` alto**: o `onPress` faz demais. Mude a tela primeiro e [adie o resto](/conceitos/adiar-o-que-nao-e-urgente-no-react-native).
+- **`ateDesenhar` alto**: a mudança é grande. São [componentes demais](/conceitos/renderizacoes-desnecessarias-no-react-native) recalculados.
 
 Se você não disser um limite, só chegam eventos de 104 milissegundos para cima, como na web.
 

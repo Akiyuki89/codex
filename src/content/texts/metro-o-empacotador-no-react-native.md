@@ -100,8 +100,8 @@ Leia assim: **em** `src/app/index.tsx`, há um `import` de `../componentes/sacol
 
 > [!sim] Meça antes de publicar
 >
-> O que você importa vai na mala. Uma biblioteca de datas pode pesar mais do que todas as suas telas. Veja como analisar o pacote.
+> O que você importa vai na mala. Uma biblioteca de datas pode pesar mais do que todas as suas telas. Veja [como analisar o pacote](/conceitos/analisar-o-pacote-javascript-no-react-native).
 
 > [!atencao] O segredo que não é segredo
 >
-> Uma variável de ambiente que começa com `EXPO_PUBLIC_` é **escrita dentro do pacote**, em texto puro, na hora de juntar. Ela serve para o endereço da API. Uma chave secreta ali fica à vista de quem baixar o aplicativo.
+> Uma variável de ambiente que começa com `EXPO_PUBLIC_` é **escrita dentro do pacote**, em texto puro, na hora de juntar. Ela serve para o endereço da API. Uma [chave secreta](/conceitos/chaves-que-nao-podem-ir-no-aplicativo-no-react-native) ali fica à vista de quem baixar o aplicativo.

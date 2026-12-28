@@ -107,7 +107,7 @@ export function ListaComEscolha({ horarios }: { horarios: string[] }) {
 
 ## Os botões de ajuste
 
-O padrão serve para quase tudo. Quando não servir, mexa em **um** por vez e meça:
+O padrão serve para quase tudo. Quando não servir, mexa em **um** por vez e [meça](/conceitos/listas-que-nao-travam-no-react-native):
 
 | Prop | Padrão | Aumentar | Diminuir |
 | --- | --- | --- | --- |

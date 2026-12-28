@@ -78,7 +78,7 @@ export function Campo<T extends FieldValues>({ control, name, rotulo, ...resto }
 }
 ```
 
-O erro aparece **embaixo do campo**, em texto. Só a borda vermelha não serve para quem não distingue cores. O rótulo lido pelo leitor de tela leva o erro junto.
+O erro aparece **embaixo do campo**, em texto. Só a borda vermelha não serve para quem não distingue cores. O rótulo lido pelo [leitor de tela](/conceitos/acessibilidade-no-react-native) leva o erro junto.
 
 ## A tela
 

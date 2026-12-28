@@ -39,7 +39,7 @@ escrever e reler o JSON:    0,28 ms
 entregar o próprio objeto:  0,0002 ms
 ```
 
-Um terço de milissegundo parece nada. Só que um quadro da tela tem 16 milissegundos, um celular barato é bem mais lento do que este computador, e a ponte fazia isso para **tudo**, o tempo todo.
+Um terço de milissegundo parece nada. Só que um quadro da tela tem [16 milissegundos](/conceitos/os-16-milissegundos-de-cada-quadro-no-react-native), um celular barato é bem mais lento do que este computador, e a ponte fazia isso para **tudo**, o tempo todo.
 
 ## As peças novas
 

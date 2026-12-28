@@ -148,4 +148,4 @@ O Reanimated já respeita a opção **reduzir movimento** do sistema: `withTimin
 
 > [!atencao] O worklet também trava
 >
-> Fora do JavaScript, mas **dentro** de quem desenha. Um laço pesado ali atrasa o próprio quadro e a rolagem junto, o que é pior. Worklet faz conta curta. O trabalho longo vai para outra thread.
+> Fora do JavaScript, mas **dentro** de quem desenha. Um laço pesado ali atrasa o próprio quadro e a rolagem junto, o que é pior. Worklet faz conta curta. O trabalho longo vai para [outra thread](/conceitos/trabalho-pesado-fora-da-thread-do-javascript-no-react-native).

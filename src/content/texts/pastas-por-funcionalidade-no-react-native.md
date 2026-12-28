@@ -73,7 +73,7 @@ O resto do aplicativo escreve `import { BotaoFavorita } from '@/favoritas'`. O q
 
 > [!nao] Uma porta para as portas
 >
-> Um `src/index.ts` que reexporta todas as funcionalidades faz qualquer importação carregar o aplicativo inteiro. Importe de `@/favoritas`, de `@/encomendas`, uma de cada vez. O custo disso está em bytecode e carregamento tardio.
+> Um `src/index.ts` que reexporta todas as funcionalidades faz qualquer importação carregar o aplicativo inteiro. Importe de `@/favoritas`, de `@/encomendas`, uma de cada vez. O custo disso está em [bytecode e carregamento tardio](/conceitos/bytecode-do-hermes-e-carregamento-tardio-no-react-native).
 
 ## As rotas ficam finas
 

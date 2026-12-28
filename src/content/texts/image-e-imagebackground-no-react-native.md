@@ -126,7 +126,7 @@ São três camadas, na ordem em que foram escritas: a foto, um **véu** escuro e
 
 > [!nao] Baixar uma foto de 4.000 pontos para mostrar em 160
 >
-> Ela ocupa memória pelo tamanho **real**, e não pelo que aparece. Vinte delas numa lista derrubam um celular simples. Peça ao servidor o tamanho certo.
+> Ela ocupa memória pelo tamanho **real**, e não pelo que aparece. Vinte delas numa lista derrubam um celular simples. Peça ao servidor [o tamanho certo](/conceitos/imagens-no-tamanho-certo-no-react-native).
 
 > [!atencao] As três versões do mesmo desenho
 >

@@ -82,7 +82,7 @@ O **React Native DevTools** parece o painel do Chrome, porque é feito dele:
 | Sources | Em que linha parar para olhar as variáveis |
 | Network | Que pedidos saíram, com que cabeçalho e quanto demoraram |
 | Components | Que props e que estado cada componente tem agora |
-| Profiler e Performance | Quem renderizou e quanto custou |
+| Profiler e Performance | [Quem renderizou e quanto custou](/conceitos/medir-com-o-react-native-devtools) |
 | Memory | O que está ocupando memória |
 
 Para parar numa linha sem procurar o arquivo, escreva `debugger;` no código e salve. A execução congela ali, e o painel mostra o valor de tudo.

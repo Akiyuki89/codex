@@ -107,7 +107,7 @@ Repare no **`erro`**: se a fonte falhar, o aplicativo abre com a do sistema. Uma
 
 > [!nao] Pedir um peso que não veio
 >
-> Com só o arquivo 400, um `fontWeight: '700'` faz o Android **engordar** a letra por conta própria, e o resultado fica borrado. Traga os pesos que usa, e só eles: cada arquivo aumenta o tamanho do aplicativo.
+> Com só o arquivo 400, um `fontWeight: '700'` faz o Android **engordar** a letra por conta própria, e o resultado fica borrado. Traga os pesos que usa, e só eles: cada arquivo aumenta o [tamanho do aplicativo](/conceitos/tamanho-do-aplicativo-no-react-native).
 
 ## Ícones
 

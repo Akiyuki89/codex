@@ -87,7 +87,7 @@ return (
 
 O compilador aceitou, sem aviso, e o toque em “Filtros” refez as **200** linhas. Olhamos o código gerado: ele não tem certeza de que o `filter` devolve algo que ninguém mais altera, então guarda tudo **em um bloco só**, da conta até o último uso. Como o botão ficou no meio, mudar `filtros` refaz o bloco inteiro.
 
-Pôr o resultado em uma variável, **antes** do `return`, separou os blocos. Tirar a lista para um componente próprio, que recebe `achados` pronto, também ajuda quem lê. A lição é maior do que o truque: “o compilador está ligado” não prova nada. Quem prova é a medida.
+Pôr o resultado em uma variável, **antes** do `return`, separou os blocos. Tirar a lista para um componente próprio, que recebe `achados` pronto, também ajuda quem lê. A lição é maior do que o truque: “o compilador está ligado” não prova nada. Quem prova é a [medida](/conceitos/medir-com-o-react-native-devtools).
 
 ## O descuido que ele não perdoa
 
@@ -154,7 +154,7 @@ npx expo lint
 
 ## E o `useMemo` que já existe?
 
-Pode ficar. O compilador entende os seus e os respeita. Em código novo, escreva sem. Os casos em que ainda vale fazer à mão estão em memo, useMemo e useCallback.
+Pode ficar. O compilador entende os seus e os respeita. Em código novo, escreva sem. Os casos em que ainda vale fazer à mão estão em [memo, useMemo e useCallback](/conceitos/memo-usememo-e-usecallback-no-react-native).
 
 > [!atencao] O teste não enxerga
 >

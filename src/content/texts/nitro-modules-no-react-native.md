@@ -118,7 +118,7 @@ O Nitro é instalado à parte, e quem usa a sua biblioteca precisa instalá-lo t
 
 > [!nao] Trocar de ferramenta para ficar mais rápido
 >
-> Meça primeiro. Se a tela trava, o culpado costuma ser desenhar demais, e não o custo de atravessar para o lado nativo.
+> Meça primeiro. Se a tela trava, o culpado costuma ser [desenhar demais](/conceitos/renderizacoes-desnecessarias-no-react-native), e não o custo de atravessar para o lado nativo.
 
 > [!atencao] A documentação está adiante
 >

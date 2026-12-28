@@ -102,7 +102,7 @@ Ainda não atende? O servidor pode estar ouvindo só a própria máquina: suba-o
 
 > [!sim] Cookies existem, e atrapalham
 >
-> Eles são guardados pelo sistema e somem em momentos difíceis de prever. Em aplicativo, prefira mandar um token no cabeçalho.
+> Eles são guardados pelo sistema e somem em momentos difíceis de prever. Em aplicativo, prefira mandar um [token](/conceitos/guardar-e-renovar-tokens-no-react-native) no cabeçalho.
 
 ## Mandar uma foto
 

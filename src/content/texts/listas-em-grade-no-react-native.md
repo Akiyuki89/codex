@@ -81,7 +81,7 @@ export function Grade({ nomes }: { nomes: string[] }) {
 A conta: em 390 pontos com 2 colunas, há **três** espaços (as duas bordas e o meio). Sobram 390 − 36 = 354, e cada cartão tem **177**. O quinto fica com 177 também.
 
 - O **`aspectRatio: 1`** mantém o espaço da foto quadrado, antes mesmo de ela chegar. A grade não pula.
-- A largura serve ainda para pedir ao servidor uma foto do tamanho certo.
+- A largura serve ainda para pedir ao servidor uma foto [do tamanho certo](/conceitos/imagens-no-tamanho-certo-no-react-native).
 - O **`key={colunas}`** recria a lista ao girar a tela. Sem ele, o React Native para com um erro, que pede exatamente isso.
 
 ## Alturas diferentes

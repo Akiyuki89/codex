@@ -115,7 +115,7 @@ O `getItemType` faz título virar título, e produto virar produto. Com ele, a F
 
 > [!sim] Meça antes e depois
 >
-> Em um Android barato, com o aplicativo em modo de produção. Em desenvolvimento, a FlashList parece **mais lenta** do que é.
+> Em um Android barato, com o aplicativo em [modo de produção](/conceitos/medir-em-aparelho-fraco-e-em-modo-de-producao-no-react-native). Em desenvolvimento, a FlashList parece **mais lenta** do que é.
 
 > [!nao] Trocar a lista para consertar a linha
 >
