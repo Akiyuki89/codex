@@ -144,4 +144,4 @@ Aqui o começo não é o topo do arquivo, e sim a função `main()` do tipo marc
 
 > [!atencao] O print não aparece para quem usa
 >
-> Num aplicativo de iPhone, o texto do `print` sai na área de depuração do Xcode, para você. A pessoa com o celular na mão não vê nada. Para mostrar algo a ela, é preciso uma tela, com Text.
+> Num aplicativo de iPhone, o texto do `print` sai na área de depuração do Xcode, para você. A pessoa com o celular na mão não vê nada. Para mostrar algo a ela, é preciso uma tela, com [Text](/conceitos/text-image-e-button-em-swift).

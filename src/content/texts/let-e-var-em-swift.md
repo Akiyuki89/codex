@@ -141,4 +141,4 @@ print(vaso.litros)
 
 > [!atencao] let também ajuda várias tarefas
 >
-> Quando partes do aplicativo trabalham ao mesmo tempo, o perigo é uma mudar o que a outra está lendo. Um valor em `let` não muda, então pode ser lido por todas sem combinação nenhuma. É um dos motivos de o Swift insistir tanto nele. Veja Sendable.
+> Quando partes do aplicativo trabalham ao mesmo tempo, o perigo é uma mudar o que a outra está lendo. Um valor em `let` não muda, então pode ser lido por todas sem combinação nenhuma. É um dos motivos de o Swift insistir tanto nele. Veja [Sendable](/conceitos/sendable-e-a-verificacao-do-swift-6).

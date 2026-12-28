@@ -44,7 +44,7 @@ export const reactNative = {
     keywords: ["react native ou flutter qual escolher", "vale a pena fazer app nativo", "diferença entre nativo e multiplataforma", "melhor tecnologia para app"],
     summary: "Quatro caminhos para fazer um aplicativo, o que cada um cobra e uma ordem de perguntas para escolher.",
     authored: true,
-    related: ["quando-nao-usar-react-native", "o-que-e-o-react-native", "flutter-react-native-ou-nativo"],
+    related: ["quando-nao-usar-react-native", "o-que-e-o-react-native", "flutter-react-native-ou-nativo", "o-que-e-o-swiftui"],
   },
   "quando-nao-usar-react-native": {
     slug: "quando-nao-usar-react-native",
@@ -55,7 +55,7 @@ export const reactNative = {
     keywords: ["desvantagens do react native", "react native é ruim", "react native serve para jogos", "quando fazer app nativo"],
     summary: "Os casos em que outra escolha poupa sofrimento, e os motivos falsos que ainda circulam.",
     authored: true,
-    related: ["react-native-flutter-ou-nativo", "o-que-e-o-react-native", "modulos-nativos-com-expo-modules", "o-que-e-o-kotlin"],
+    related: ["react-native-flutter-ou-nativo", "o-que-e-o-react-native", "modulos-nativos-com-expo-modules", "o-que-e-o-swiftui", "o-que-e-o-kotlin"],
   },
   "expo-ou-react-native-puro": {
     slug: "expo-ou-react-native-puro",

@@ -130,4 +130,4 @@ O `some IteratorProtocol<String>` esconde qual é o iterador de verdade, e deixa
 
 > [!atencao] Existe a versão que espera
 >
-> Quando o próximo item **demora**, como mensagens que chegam da rede, o protocolo é outro: AsyncSequence, percorrido com `for await`. O desenho é o mesmo, com um `next()` que pode esperar.
+> Quando o próximo item **demora**, como mensagens que chegam da rede, o protocolo é outro: [AsyncSequence](/conceitos/asyncsequence-em-swift), percorrido com `for await`. O desenho é o mesmo, com um `next()` que pode esperar.

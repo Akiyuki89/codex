@@ -138,7 +138,7 @@ O `continue` pulou a rega, e não pulou o `defer`.
 - Desligar o indicador de “carregando”, tenha dado certo ou não.
 - Devolver um cadeado que foi trancado para mexer num dado.
 
-Desde o Swift 6.4, o bloco pode ter `await` dentro de uma função assíncrona. Antes, isso não compilava.
+Desde o Swift 6.4, o bloco pode ter `await` dentro de uma [função assíncrona](/conceitos/funcoes-assincronas-em-swift). Antes, isso não compilava.
 
 > [!sim] Escreva logo depois de abrir
 >

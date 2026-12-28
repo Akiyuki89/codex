@@ -26,7 +26,7 @@ A primeira pergunta vem antes da tecnologia. Instalar custa: a pessoa vai à loj
 | Editor de vídeo, filtro ao vivo na câmera | Contas enormes sobre cada imagem | Nativo |
 | Instrumento musical, afinador | O som não pode atrasar | Nativo, nessa parte |
 | Só para relógio, TV ou carro | As peças são outras, e o apoio é parcial | Nativo |
-| Só para iPhone, com o visual mais novo da Apple | Você paga o preço da segunda plataforma sem usá-la | SwiftUI |
+| Só para iPhone, com o visual mais novo da Apple | Você paga o preço da segunda plataforma sem usá-la | [SwiftUI](/conceitos/o-que-e-o-swiftui) |
 | Um kit que outros aplicativos vão instalar | Ele levaria um motor inteiro de carona | Nativo |
 
 Jogos simples de carta ou palavras cabem bem: são telas ligadas a dados. Para desenho livre em 2D, há o [Skia](/conceitos/skia-no-react-native).

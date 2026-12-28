@@ -130,7 +130,7 @@ O `self.` é um lembrete: “esta closure está segurando **a tela**”. A mensa
 | “Me avise quando a resposta chegar” (*completion handler*) | Sim |
 | Closure guardada em propriedade, lista ou optional | Sim, sempre |
 
-Um *completion handler* é a forma antiga de esperar: você entrega a closure, e a função a chama quando terminar. Ainda existe em muito código da Apple. Em código novo, prefira async e await. Para ligar um mundo ao outro, há as continuations.
+Um *completion handler* é a forma antiga de esperar: você entrega a closure, e a função a chama quando terminar. Ainda existe em muito código da Apple. Em código novo, prefira [async e await](/conceitos/funcoes-assincronas-em-swift). Para ligar um mundo ao outro, há as [continuations](/conceitos/continuations-em-swift).
 
 ## Um parente: @autoclosure
 

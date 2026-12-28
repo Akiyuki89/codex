@@ -132,7 +132,7 @@ O mesmo pacote traz `OrderedSet`, `OrderedDictionary` e `Heap`, para quando a ve
 
 > [!nao] Não use a fila para trabalho ao mesmo tempo
 >
-> Duas tarefas mexendo na mesma `Fila` precisam de proteção, porque ela é uma struct comum. Ponha-a dentro de um actor ou use uma AsyncStream.
+> Duas tarefas mexendo na mesma `Fila` precisam de proteção, porque ela é uma struct comum. Ponha-a dentro de um [actor](/conceitos/actors-em-swift) ou use uma [AsyncStream](/conceitos/asyncstream-em-swift).
 
 > [!atencao] Ler de trás para a frente
 >

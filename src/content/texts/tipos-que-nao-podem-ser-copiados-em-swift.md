@@ -159,7 +159,7 @@ Um optional também pode guardar um deles, e o método `take()` tira o valor e d
 | Buffer grande que não pode ser duplicado por engano | Sim |
 | Planta, rega, configuração | Não |
 
-Em código de aplicativo, você vai **encontrar** mais do que escrever: `Mutex` e `Atomic`, usados para proteger dados, são não copiáveis. Agora a mensagem `cannot be copied` ou `used after consume` já tem explicação.
+Em código de aplicativo, você vai **encontrar** mais do que escrever: `Mutex` e `Atomic`, usados para [proteger dados](/conceitos/mutex-e-atomics-em-swift), são não copiáveis. Agora a mensagem `cannot be copied` ou `used after consume` já tem explicação.
 
 > [!sim] Um recurso que se fecha sozinho
 >

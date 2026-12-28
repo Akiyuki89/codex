@@ -125,7 +125,7 @@ Você nunca chama o `deinit`. Ele serve para soltar o que o objeto segurava, com
 
 | Lugar | Por que é classe |
 | --- | --- |
-| Estado dividido entre telas, com `@Observable` | Todas precisam ver o mesmo |
+| Estado dividido entre telas, com [`@Observable`](/conceitos/observable-e-environment-em-swift) | Todas precisam ver o mesmo |
 | Conexão, arquivo aberto, cache | Existe um só, com começo e fim |
 | Telas do UIKit | Herdam de `UIViewController` |
 | Dados do SwiftData | A biblioteca acompanha cada objeto |
@@ -140,4 +140,4 @@ Você nunca chama o `deinit`. Ele serve para soltar o que o objeto segurava, com
 
 > [!atencao] Classe e tarefas ao mesmo tempo
 >
-> Se duas tarefas mexem no mesmo objeto, o resultado depende de quem chega primeiro. No modo Swift 6, o compilador recusa boa parte desses casos. A saída é um actor ou prender a classe à tela com `@MainActor`.
+> Se duas tarefas mexem no mesmo objeto, o resultado depende de quem chega primeiro. No modo Swift 6, o compilador recusa boa parte desses casos. A saída é um [actor](/conceitos/actors-em-swift) ou prender a classe à tela com [`@MainActor`](/conceitos/mainactor-em-swift).

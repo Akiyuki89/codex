@@ -151,7 +151,7 @@ extension ButtonStyle where Self == EstiloDaHorta {
 }
 ```
 
-Depois disso, `.buttonStyle(.horta)` funciona igual aos estilos da Apple. O `Self == EstiloDaHorta` é o que permite escrever o ponto. Veja estilos próprios.
+Depois disso, `.buttonStyle(.horta)` funciona igual aos estilos da Apple. O `Self == EstiloDaHorta` é o que permite escrever o ponto. Veja [estilos próprios](/conceitos/modificadores-proprios-em-swift).
 
 > [!sim] Prefira a condição mais larga que funcione
 >

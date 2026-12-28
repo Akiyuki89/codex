@@ -127,7 +127,7 @@ Não. Siga as perguntas:
 2. **O objeto guarda a closure, direto ou por outro?** Se não guarda, não há ciclo. No máximo, ela segura o objeto **por um tempo**.
 3. **Esse tempo incomoda?** Um envio de dois segundos que segura a tela é aceitável. Um relógio que repete para sempre, não.
 
-No **SwiftUI**, as telas são structs, e struct não forma ciclo por si. `Button { regas += 1 }` não pede `weak`. O cuidado volta nas **classes** de estado, as que você marca com `@Observable`, quando guardam closures ou tarefas longas.
+No **SwiftUI**, as telas são structs, e struct não forma ciclo por si. `Button { regas += 1 }` não pede `weak`. O cuidado volta nas **classes** de estado, as que você marca com [`@Observable`](/conceitos/observable-e-environment-em-swift), quando guardam closures ou tarefas longas.
 
 > [!sim] Escreva o guard na primeira linha
 >
@@ -139,4 +139,4 @@ No **SwiftUI**, as telas são structs, e struct não forma ciclo por si. `Button
 
 > [!atencao] O guard dentro de uma espera longa
 >
-> Em uma tarefa, `guard let self` antes de um laço que nunca acaba **segura** a tela pelo laço inteiro, e o `weak` deixa de servir. Faça o `guard` **dentro** de cada volta, ou cancele a tarefa quando a tela sair.
+> Em uma tarefa, `guard let self` antes de um laço que nunca acaba **segura** a tela pelo laço inteiro, e o `weak` deixa de servir. Faça o `guard` **dentro** de cada volta, ou [cancele a tarefa](/conceitos/task-e-cancelamento-em-swift) quando a tela sair.

@@ -23,7 +23,7 @@ Instalar dá trabalho para a pessoa. Ela só aceita se for **voltar**.
 | --- | --- | --- |
 | Blog, notícia, loja que depende do Google | O Flutter pinta a página como um quadro, e o buscador quer ler texto | HTML comum. Em Dart, existe o Jaspr |
 | Extra do sistema: widget da tela inicial, relógio | São miniaturas com regras do sistema | Código nativo, nessa parte |
-| Só para iPhone, com o visual do dia da Apple | O visual novo chega depois | SwiftUI |
+| Só para iPhone, com o visual do dia da Apple | O visual novo chega depois | [SwiftUI](/conceitos/o-que-e-o-swiftui) |
 | Jogo 3D grande | Faltam editor de cena, física e ferramentas de arte | Unity, Godot, Unreal |
 | Kit para outros aplicativos instalarem | Cada um levaria um motor inteiro de carona | Nativo |
 | Aplicativo que precisa ser minúsculo | O motor ocupa alguns megabytes antes da sua primeira tela | Nativo |

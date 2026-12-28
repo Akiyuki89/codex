@@ -60,7 +60,7 @@ struct ContentView: View {
 }
 ```
 
-Um desenho de folha em cima, um texto embaixo. O `#Preview` do fim mostra essa tela ao lado do código. Os detalhes vêm em o que é o SwiftUI. O nome `ContentView` não é especial, e é bom trocá-lo por algo como `TelaDaHorta` quando o projeto crescer.
+Um desenho de folha em cima, um texto embaixo. O `#Preview` do fim mostra essa tela ao lado do código. Os detalhes vêm em [o que é o SwiftUI](/conceitos/o-que-e-o-swiftui). O nome `ContentView` não é especial, e é bom trocá-lo por algo como `TelaDaHorta` quando o projeto crescer.
 
 ## As palavras do Xcode
 

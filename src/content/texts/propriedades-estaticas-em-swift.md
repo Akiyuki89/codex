@@ -110,7 +110,7 @@ Registro.compartilhado.anotar("abriu a tela da horta")
 [registro] abriu a tela da horta
 ```
 
-O `private init` impede criar outro. A Apple usa isso em `URLSession.shared` e `FileManager.default`. (O `Sendable` diz que o objeto pode ser usado por várias tarefas. Está em Sendable.)
+O `private init` impede criar outro. A Apple usa isso em `URLSession.shared` e `FileManager.default`. (O `Sendable` diz que o objeto pode ser usado por várias tarefas. Está em [Sendable](/conceitos/sendable-e-a-verificacao-do-swift-6).)
 
 > [!nao] Não use singleton para encurtar caminho
 >
@@ -140,7 +140,7 @@ main.swift:2:16: error: static property 'regas' is not concurrency-safe because 
 [#MutableGlobalVariable]: <https://docs.swift.org/compiler/documentation/diagnostics/mutable-global-variable>
 ```
 
-A mensagem diz que aquele é um estado mudável, dividido por todos, e sem proteção. As notas dão três saídas: virar `let`, prender à tela com `@MainActor` ou assumir o risco. A melhor, em geral, é a quarta: **não ter** esse valor global.
+A mensagem diz que aquele é um estado mudável, dividido por todos, e sem proteção. As notas dão três saídas: virar `let`, prender à tela com [`@MainActor`](/conceitos/mainactor-em-swift) ou assumir o risco. A melhor, em geral, é a quarta: **não ter** esse valor global.
 
 Num projeto de aplicativo novo do Xcode, essa mesma linha pode compilar. Lá, a configuração padrão já prende tudo ao `@MainActor`.
 

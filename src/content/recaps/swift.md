@@ -571,3 +571,276 @@
 - Span é uma janela para ler itens de outro, sem copiar.
 - O compilador não deixa a janela viver mais do que o dono.
 - São para trechos que você mediu e que rodam muitas vezes.
+
+## funcoes-assincronas-em-swift
+- async diz que a função pode parar no meio e continuar depois.
+- await marca o ponto exato onde a parada pode acontecer.
+- Enquanto uma função espera, o aplicativo segue respondendo ao toque.
+- Dois awaits seguidos rodam um depois do outro, e não ao mesmo tempo.
+- Uma função comum não chama uma async direto: é preciso abrir uma Task.
+
+## task-thread-e-fila-em-swift
+- Task é o trabalho a fazer; thread é quem executa; fila é onde o trabalho espera.
+- O sistema mantém poucas threads, perto do número de núcleos do processador.
+- Uma Task pode começar em uma thread e terminar em outra.
+- Bloquear uma thread tira um trabalhador de todos os outros.
+- A thread principal cuida da tela e precisa ficar livre.
+
+## task-e-cancelamento-em-swift
+- Task abre um trabalho que corre por fora e devolve um recibo.
+- cancel é um pedido; o trabalho precisa olhar e decidir parar.
+- Task.sleep e as buscas de rede já olham sozinhas e lançam erro.
+- Em laços de conta, confira o pedido a cada volta.
+- Jogar o recibo fora não cancela nada.
+
+## async-let-e-taskgroup-em-swift
+- async let serve para um número fixo de esperas, escritas uma a uma.
+- TaskGroup serve para uma lista de tamanho qualquer.
+- As tarefas filhas nunca vivem mais que a função que as criou.
+- Os resultados de um grupo chegam na ordem em que terminam.
+- Se uma filha falha e o erro sai do grupo, as outras são canceladas.
+
+## asyncsequence-em-swift
+- É uma sequência em que cada item pode demorar a chegar.
+- for await espera o próximo item e segue quando ele aparece.
+- O laço termina quando a sequência acaba, quando você dá break ou quando ela falha.
+- map, filter e prefix funcionam nela sem esperar tudo chegar.
+- Uma sequência que nunca acaba segura a tarefa até ser cancelada.
+
+## continuations-em-swift
+- Uma continuation é a função parada, guardada para ser acordada depois.
+- Você a acorda com resume, passando o valor ou o erro.
+- Cada continuation pede exatamente um resume: nem zero, nem dois.
+- Sem nenhum, a tarefa espera para sempre; com dois, o aplicativo cai.
+- Se a API já tem versão async, use-a e não escreva a ponte.
+
+## asyncstream-em-swift
+- De um lado, yield deixa um valor na caixa; do outro, for await o recolhe.
+- finish fecha a caixa e encerra o laço.
+- Os valores esperam guardados até alguém recolher.
+- A política de espera decide o que jogar fora quando a caixa enche.
+- Um AsyncStream é para um ouvinte só.
+
+## prioridades-em-swift
+- A prioridade é uma dica sobre urgência, e não uma promessa de ordem.
+- userInitiated é para o que a pessoa pediu e está olhando.
+- background é para o que ninguém está esperando.
+- Tarefas filhas herdam a prioridade de quem as criou.
+- Se algo urgente espera por algo lento, o lento sobe de prioridade.
+
+## grand-central-dispatch-em-swift
+- GCD é o sistema de filas da Apple, anterior ao async e await.
+- Uma fila serial faz um trabalho por vez; a concorrente faz vários.
+- async deixa o trabalho e segue; sync espera terminar.
+- Chamar sync na própria fila trava ou derruba o aplicativo.
+- Em código novo, prefira Task, actors e MainActor.
+
+## actors-em-swift
+- Um actor é parecido com uma classe, mas atende um trabalho por vez.
+- Quem está fora precisa de await para falar com ele.
+- Dentro dele, o código mexe nos campos sem await.
+- O compilador recusa quem tenta mexer nos campos por fora.
+- Ele protege contra corrida de dados, e não contra decisões velhas.
+
+## reentrancia-em-actors-em-swift
+- Durante um await, o ator atende outros pedidos.
+- O que você conferiu antes do await pode não valer depois.
+- Confira de novo depois de esperar, ou mude o estado antes.
+- Guardar a Task em andamento evita fazer o mesmo trabalho duas vezes.
+- Um trecho sem await dentro do ator nunca é interrompido.
+
+## mainactor-em-swift
+- MainActor é o ator que cuida da tela, na thread principal.
+- Marque com ele as classes que guardam o que a tela mostra.
+- O trabalho pesado sai dele com uma função marcada com @concurrent.
+- Depois do await, o código volta sozinho para o MainActor.
+- Aplicativos novos do Xcode põem tudo nele, até você dizer o contrário.
+
+## sendable-e-a-verificacao-do-swift-6
+- Sendable marca o que pode atravessar de uma tarefa para outra com segurança.
+- Structs e enums de partes seguras já ganham o selo sozinhas.
+- Actors e classes de MainActor também são seguros.
+- Uma classe comum com var não é, e o compilador recusa.
+- @unchecked Sendable desliga a conferência e deixa a culpa com você.
+
+## atores-globais-proprios-em-swift
+- Um ator global é um ator único que vira uma marca com arroba.
+- Tipos e funções com a mesma marca se chamam sem await.
+- Serve quando várias peças precisam dividir a mesma fila.
+- Para proteger um dado só, um actor comum basta.
+- Poucos aplicativos precisam de mais de um ator global próprio.
+
+## mutex-e-atomics-em-swift
+- Mutex é uma trava que guarda o valor dentro dela.
+- withLock abre, deixa mexer e fecha sozinho.
+- Ele não usa await, e por isso serve em código comum.
+- Atomic protege um número só, sem trava nenhuma.
+- Os dois pedem o iOS 18; antes dele há OSAllocatedUnfairLock e NSLock.
+
+## migrar-para-o-modo-swift-6
+- Ter o compilador 6 não obriga a usar o modo 6 da linguagem.
+- Ligue primeiro os avisos, ainda no modo 5.
+- Migre um módulo por vez, começando pelo aplicativo.
+- A maior parte dos avisos some com MainActor, let e struct.
+- As saídas de emergência existem, e cada uma merece um comentário.
+
+## combine-em-swift
+- Um publisher manda valores com o tempo, e um subscriber os recebe.
+- Entre os dois, operadores filtram, transformam e juntam valores.
+- A ligação vive enquanto alguém guarda o AnyCancellable.
+- Combine continua funcionando, e código novo tem opções mais diretas.
+- A propriedade values transforma um publisher em for await.
+
+## o-que-e-o-swiftui
+- SwiftUI monta telas a partir de uma descrição, e não de uma lista de ordens.
+- Cada pedaço da tela é uma struct que segue o protocolo View.
+- body devolve a descrição da tela para o estado de agora.
+- Quando o estado muda, o SwiftUI pede a descrição de novo e altera só a diferença.
+- Ele funciona no iPhone, iPad, Mac, Apple Watch, Apple TV e Vision Pro.
+
+## text-image-e-button-em-swift
+- Text mostra texto e ocupa só o espaço de que precisa.
+- Image não muda de tamanho sem o resizable.
+- Button junta uma ação e uma aparência, que pode ser qualquer view.
+- Label é o par de ícone e texto, pronto para menus e listas.
+- Dê ao botão uma função, como destructive, e o sistema escolhe a cor.
+
+## previews-em-swift
+- Uma preview mostra a tela ao lado do código, sem rodar o aplicativo inteiro.
+- Escreva várias: vazia, cheia, com erro, com texto enorme.
+- @Previewable permite criar um estado dentro da preview.
+- Dados de exemplo ficam em um lugar só e servem a todas.
+- Tela difícil de prever costuma ser tela que depende de coisas demais.
+
+## vstack-hstack-e-zstack-em-swift
+- VStack põe um embaixo do outro, HStack ao lado, ZStack na frente.
+- spacing é a distância entre as peças, e alignment é onde elas se encostam.
+- Spacer é uma mola que empurra o resto para as pontas.
+- A pilha atende primeiro as peças rígidas e divide a sobra entre as flexíveis.
+- ViewThatFits troca de arrumação quando a primeira não cabe.
+
+## modificadores-em-swift
+- Um modificador não altera a view: devolve outra, que embrulha a primeira.
+- A ordem importa, e padding antes ou depois do fundo dá desenhos diferentes.
+- Leia de cima para baixo, de dentro para fora.
+- Alguns modificadores descem para todos os filhos, como a fonte e a cor.
+- Trocar um valor é melhor que pôr um if em volta da view.
+
+## list-e-form-em-swift
+- List mostra uma coluna de linhas e já sabe rolar, separar e apagar.
+- Cada item precisa de um id que não mude.
+- Section agrupa linhas, com título e rodapé.
+- swipeActions põe botões ao arrastar, e refreshable atualiza ao puxar.
+- Form é o recipiente dos controles, com a cara dos Ajustes.
+
+## grades-e-scrollview-em-swift
+- ScrollView faz rolar o conteúdo; a arrumação é da pilha ou grade dentro dela.
+- LazyVStack e LazyVGrid só criam o que está perto de aparecer.
+- adaptive calcula sozinho quantas colunas cabem.
+- Grid é uma tabela pequena, com linhas e colunas alinhadas.
+- scrollTargetBehavior faz a rolagem parar no lugar certo.
+
+## campos-de-texto-e-teclado-em-swift
+- TextField recebe texto e escreve direto no seu estado.
+- O tipo de teclado ajuda, mas não impede texto colado; confira o valor.
+- textContentType deixa o iPhone sugerir e-mail, senha e código.
+- FocusState diz e muda qual campo está ativo.
+- Número com vírgula precisa ser lido com o idioma da pessoa.
+
+## escolhas-datas-e-botoes-de-ligar-em-swift
+- Toggle liga e desliga; Picker escolhe uma entre várias opções.
+- Stepper conta de um em um, e Slider desliza por uma faixa.
+- DatePicker escolhe data, hora ou as duas, dentro de limites.
+- No Picker, o tipo da tag precisa ser igual ao tipo do valor.
+- Todos recebem um caminho com cifrão para o seu estado.
+
+## barras-de-ferramentas-e-menus-em-swift
+- toolbar descreve os botões, e o sistema escolhe o lugar pela função deles.
+- Diga o papel do botão, como confirmar ou cancelar, e não a posição.
+- Menu guarda as ações menos usadas; contextMenu aparece ao segurar o dedo.
+- No iOS 27, a prioridade decide quem some primeiro quando falta espaço.
+- Uma ação que só existe no menu escondido é uma ação que ninguém acha.
+
+## imagens-remotas-em-swift
+- AsyncImage baixa a foto e mostra algo no lugar enquanto espera.
+- Reserve o espaço antes, para a tela não pular quando a foto chega.
+- As fases dizem se está vazio, pronto ou com falha.
+- Só a partir do iOS 27 ela guarda as fotos já baixadas.
+- Peça ao servidor uma foto do tamanho que vai aparecer.
+
+## sf-symbols-em-swift
+- São mais de 7.000 ícones, escolhidos pelo nome.
+- Eles crescem com a fonte e acompanham o negrito do texto.
+- Há quatro formas de colorir, de uma cor só até as cores próprias.
+- symbolEffect faz o ícone reagir, como pular ou girar.
+- A licença proíbe usá-los como ícone do aplicativo ou logotipo.
+
+## modificadores-proprios-em-swift
+- Um ViewModifier junta vários ajustes e pode ter estado próprio.
+- Uma extension de View dá a ele um nome curto.
+- ButtonStyle muda a cara do botão sem perder o comportamento.
+- Se o conjunto não guarda estado, a extension sozinha basta.
+- Nomeie pelo papel, como cartao, e não pela aparência.
+
+## layout-proprio-em-swift
+- Um layout próprio responde duas perguntas: qual o tamanho, e onde fica cada peça.
+- sizeThatFits mede; placeSubviews posiciona.
+- As duas contas precisam concordar, e por isso moram em uma função só.
+- AnyLayout troca de arrumação com animação, sem recriar as peças.
+- GeometryReader lê o espaço, e costuma ser usado onde não precisa.
+
+## liquid-glass-e-o-visual-do-sistema-em-swift
+- Liquid Glass é o material das barras e botões desde o iOS 26.
+- Quem usa as peças do sistema já o recebe, sem escrever nada.
+- Ele fica na camada dos controles, e não no conteúdo.
+- glassEffect aplica o vidro em uma peça sua, e deve ser raro.
+- Teste com transparência reduzida e contraste aumentado.
+
+## state-e-binding-em-swift
+- State guarda um valor da tela e pede uma descrição nova quando ele muda.
+- Binding dá a outra view o direito de ler e escrever nesse valor.
+- O cifrão antes do nome entrega o binding, e não o valor.
+- Cada valor tem um dono só; o resto lê ou recebe a chave.
+- O que se calcula a partir do estado não precisa ser outro estado.
+
+## observable-e-environment-em-swift
+- Observable torna uma classe visível para as telas.
+- A tela só se refaz se leu a propriedade que mudou.
+- Environment entrega o objeto a todas as telas de baixo.
+- Quem cria o objeto guarda em um State; quem usa só recebe.
+- ObservableObject, Published e EnvironmentObject são o jeito antigo.
+
+## ciclo-de-vida-de-uma-view-em-swift
+- A struct da view é uma descrição, criada e descartada muitas vezes.
+- O que dura é o lugar na tela, com o estado guardado nele.
+- O body roda de novo quando muda algo que ele leu ou recebeu.
+- O init e o body devem ser rápidos e não causar efeitos.
+- Aparecer e sumir da tela são os momentos para começar e parar trabalho.
+
+## bindable-e-formularios-em-swift
+- Bindable cria ligações para os campos de um objeto Observable.
+- Editar o objeto direto muda o dado na hora, sem volta.
+- Para ter um cancelar de verdade, edite um rascunho.
+- As regras do formulário ficam no rascunho, longe da tela.
+- O botão de salvar só acende quando o rascunho está válido.
+
+## preferencias-que-sobem-na-arvore-em-swift
+- O ambiente leva valores para baixo; a preferência leva para cima.
+- A chave diz o valor padrão e como juntar vários em um.
+- O navigationTitle é o caso mais conhecido desse caminho.
+- Para só medir uma peça, onGeometryChange é mais curto.
+- Um valor que sobe e muda o que desce pode dar volta sem fim.
+
+## identidade-das-views-em-swift
+- O SwiftUI reconhece cada view pela posição no código ou por um id seu.
+- O estado acompanha a identidade: mudou o id, o estado recomeça.
+- Em listas, use um id próprio do dado, e nunca a posição.
+- Um if com dois lados cria duas views diferentes.
+- Trocar o id de propósito serve para começar do zero.
+
+## task-onappear-e-onchange-em-swift
+- task começa junto com a view e é cancelado quando ela some.
+- onAppear serve para um ajuste rápido, que não espera nada.
+- onChange reage quando um valor muda.
+- task com id cancela o trabalho antigo e recomeça quando o valor muda.
+- scenePhase avisa quando o aplicativo sai da frente.

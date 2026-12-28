@@ -98,4 +98,4 @@ Por isso a trilha vai nesta ordem: primeiro a língua, que roda até em computad
 
 > [!atencao] O número 6 esconde dois assuntos
 >
-> A **versão do compilador** (6.4) e o **modo de linguagem** (5 ou 6) são coisas diferentes. O compilador 6.4 aceita os dois modos. O modo 6 é mais rígido quando várias tarefas mexem no mesmo dado ao mesmo tempo. Se um exemplo da internet compila no projeto do colega e não no seu, confira o modo antes de culpar o código. A mudança tem artigo próprio: migrar para o modo Swift 6.
+> A **versão do compilador** (6.4) e o **modo de linguagem** (5 ou 6) são coisas diferentes. O compilador 6.4 aceita os dois modos. O modo 6 é mais rígido quando várias tarefas mexem no mesmo dado ao mesmo tempo. Se um exemplo da internet compila no projeto do colega e não no seu, confira o modo antes de culpar o código. A mudança tem artigo próprio: [migrar para o modo Swift 6](/conceitos/migrar-para-o-modo-swift-6).

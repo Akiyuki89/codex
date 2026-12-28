@@ -147,7 +147,7 @@ Os colchetes são a **lista de captura**: “guarde o valor de agora”. Ela fic
 
 > [!nao] Não encadeie seis blocos
 >
-> Closure dentro de closure dentro de closure empurra o código para a direita até ninguém entender. Para esperar respostas em sequência, hoje se usa async e await. Para o resto, dê nome a uma função.
+> Closure dentro de closure dentro de closure empurra o código para a direita até ninguém entender. Para esperar respostas em sequência, hoje se usa [async e await](/conceitos/funcoes-assincronas-em-swift). Para o resto, dê nome a uma função.
 
 > [!atencao] Uma função pronta também serve
 >

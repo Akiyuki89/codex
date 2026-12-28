@@ -2693,6 +2693,57 @@
        "tipos-que-nao-podem-ser-copiados-em-swift": "Tipos que não podem ser copiados em Swift",
        "inlinearray-e-span-em-swift": "InlineArray e Span em Swift"
       }
+     },
+     {
+      "label": "Módulo VII",
+      "href": "/modulos/swift-7",
+      "articles": {
+       "funcoes-assincronas-em-swift": "Funções assíncronas em Swift",
+       "task-thread-e-fila-em-swift": "Task, thread e fila em Swift",
+       "task-e-cancelamento-em-swift": "Task e cancelamento em Swift",
+       "async-let-e-taskgroup-em-swift": "async let e TaskGroup em Swift",
+       "asyncsequence-em-swift": "AsyncSequence em Swift",
+       "continuations-em-swift": "Continuations em Swift",
+       "asyncstream-em-swift": "AsyncStream em Swift",
+       "prioridades-em-swift": "Prioridades em Swift",
+       "grand-central-dispatch-em-swift": "Grand Central Dispatch em Swift",
+       "actors-em-swift": "Actors em Swift",
+       "reentrancia-em-actors-em-swift": "Reentrância em actors no Swift",
+       "mainactor-em-swift": "MainActor em Swift",
+       "sendable-e-a-verificacao-do-swift-6": "Sendable e a verificação do Swift 6",
+       "atores-globais-proprios-em-swift": "Atores globais próprios em Swift",
+       "mutex-e-atomics-em-swift": "Mutex e Atomics em Swift",
+       "migrar-para-o-modo-swift-6": "Migrar para o modo Swift 6",
+       "combine-em-swift": "Combine em Swift"
+      }
+     },
+     {
+      "label": "Módulo VIII",
+      "href": "/modulos/swift-8",
+      "articles": {
+       "o-que-e-o-swiftui": "O que é o SwiftUI",
+       "text-image-e-button-em-swift": "Text, Image e Button no SwiftUI",
+       "previews-em-swift": "Previews no SwiftUI",
+       "vstack-hstack-e-zstack-em-swift": "VStack, HStack e ZStack no SwiftUI",
+       "modificadores-em-swift": "Modificadores no SwiftUI",
+       "list-e-form-em-swift": "List e Form no SwiftUI",
+       "grades-e-scrollview-em-swift": "Grades e ScrollView no SwiftUI",
+       "campos-de-texto-e-teclado-em-swift": "Campos de texto e teclado no SwiftUI",
+       "escolhas-datas-e-botoes-de-ligar-em-swift": "Escolhas, datas e botões de ligar no SwiftUI",
+       "barras-de-ferramentas-e-menus-em-swift": "Barras de ferramentas e menus no SwiftUI",
+       "imagens-remotas-em-swift": "Imagens remotas no SwiftUI",
+       "sf-symbols-em-swift": "SF Symbols em Swift",
+       "modificadores-proprios-em-swift": "Modificadores próprios no SwiftUI",
+       "layout-proprio-em-swift": "Layout próprio no SwiftUI",
+       "liquid-glass-e-o-visual-do-sistema-em-swift": "Liquid Glass e o visual do sistema em Swift",
+       "state-e-binding-em-swift": "State e Binding no SwiftUI",
+       "observable-e-environment-em-swift": "Observable e Environment no SwiftUI",
+       "ciclo-de-vida-de-uma-view-em-swift": "Ciclo de vida de uma view no SwiftUI",
+       "bindable-e-formularios-em-swift": "Bindable e formulários no SwiftUI",
+       "preferencias-que-sobem-na-arvore-em-swift": "Preferências que sobem na árvore no SwiftUI",
+       "identidade-das-views-em-swift": "Identidade das views no SwiftUI",
+       "task-onappear-e-onchange-em-swift": "task, onAppear e onChange no SwiftUI"
+      }
      }
     ]
    },

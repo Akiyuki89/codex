@@ -111,7 +111,7 @@ Sem ela, o [`some`](/conceitos/some-e-any-em-swift) reclamaria dos dois tipos. O
 
 > [!sim] Aceite blocos nos seus componentes
 >
-> Um `Cartao { … }` seu fica natural quando o construtor recebe `@ContentBuilder conteudo: () -> Conteudo`. É o uso mais comum da marca, e você o verá de novo nos modificadores próprios.
+> Um `Cartao { … }` seu fica natural quando o construtor recebe `@ContentBuilder conteudo: () -> Conteudo`. É o uso mais comum da marca, e você o verá de novo nos [modificadores próprios](/conceitos/modificadores-proprios-em-swift).
 
 > [!nao] Não invente uma língua para cada coisa
 >

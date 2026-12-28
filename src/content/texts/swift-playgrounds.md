@@ -49,7 +49,7 @@ A vantagem sobre um arquivo separado é que ele enxerga as **suas** funções e 
 | Nunca programei | Aplicativo, começando pelas lições |
 | Só tenho iPad | Aplicativo |
 | Quero ver quanto dá uma conta do meu projeto | `#Playground` |
-| Quero ver como fica uma tela | Prévia, com `#Preview` |
+| Quero ver como fica uma tela | [Prévia](/conceitos/previews-em-swift), com `#Preview` |
 | Estou no Linux ou no Windows | Um arquivo `main.swift` e o [terminal](/conceitos/swift-fora-do-mac) |
 
 > [!sim] Use para tirar dúvida de linguagem

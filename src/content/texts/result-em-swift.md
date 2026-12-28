@@ -118,7 +118,7 @@ failure(main.Aviso(texto: "Tente quando houver sinal"))
 | Avisar por closure, em API antiga | `Result` no parâmetro da closure |
 | A tela também precisa de “carregando” | Um enum seu, com três casos |
 
-Antes do `async`/`await`, `Result` estava em toda parte, dentro de *completion handlers*: `buscar { resultado in … }`. Você vai encontrá-lo em muito código. Para escrever novo, async e await é mais direto.
+Antes do `async`/`await`, `Result` estava em toda parte, dentro de *completion handlers*: `buscar { resultado in … }`. Você vai encontrá-lo em muito código. Para escrever novo, [async e await](/conceitos/funcoes-assincronas-em-swift) é mais direto.
 
 > [!sim] Bom em testes
 >

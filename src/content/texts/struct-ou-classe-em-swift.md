@@ -118,8 +118,8 @@ Existe **uma** `Horta`, e todas as telas veem a mesma. As plantas são valores: 
 
 1. É uma alternativa entre casos fixos? [Enum](/conceitos/enums-com-valores-associados-em-swift).
 2. É dado: algo que se mostra, salva ou envia? **Struct.**
-3. Várias telas precisam ver a mesma mudança? **Classe**, em geral com `@Observable`.
-4. Várias tarefas mexem ao mesmo tempo? Actor.
+3. Várias telas precisam ver a mesma mudança? **Classe**, em geral com [`@Observable`](/conceitos/observable-e-environment-em-swift).
+4. Várias tarefas mexem ao mesmo tempo? [Actor](/conceitos/actors-em-swift).
 5. A biblioteca da Apple exige, como no UIKit e no SwiftData? **Classe.**
 
 > [!nao] Não decida por velocidade
