@@ -151,7 +151,7 @@ void main() {
 false
 ```
 
-Uma lista nova é fácil de notar: basta ver que **não é a mesma**. Ferramentas de estado dependem disso para saber que a tela precisa ser refeita. Está em imutabilidade e copyWith.
+Uma lista nova é fácil de notar: basta ver que **não é a mesma**. Ferramentas de estado dependem disso para saber que a tela precisa ser refeita. Está em [imutabilidade e copyWith](/conceitos/imutabilidade-e-copywith-no-flutter).
 
 > [!sim] Proteja na fronteira
 >

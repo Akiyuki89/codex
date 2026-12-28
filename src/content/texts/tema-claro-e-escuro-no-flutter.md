@@ -92,7 +92,7 @@ class Ajustes extends StatelessWidget {
 }
 ```
 
-O `ValueNotifier` guarda um valor e avisa quando muda. Ele tem o próprio artigo: setState e ValueNotifier.
+O `ValueNotifier` guarda um valor e avisa quando muda. Ele tem o próprio artigo: [setState e ValueNotifier](/conceitos/setstate-e-valuenotifier-no-flutter).
 
 Guarde a escolha com `shared_preferences`, e leia **antes** do `runApp`. Se a leitura vier depois, o aplicativo abre branco e escurece na cara da pessoa, à noite.
 

@@ -102,7 +102,7 @@ body: Builder(
 
 ## Perguntar é assinar
 
-`Theme.of(context)` faz duas coisas: responde agora e **anota o seu endereço**. Quando o tema mudar, o Flutter redesenha todos os que perguntaram, e só eles. É o mecanismo do `InheritedWidget`.
+`Theme.of(context)` faz duas coisas: responde agora e **anota o seu endereço**. Quando o tema mudar, o Flutter redesenha todos os que perguntaram, e só eles. É o mecanismo do [`InheritedWidget`](/conceitos/inheritedwidget-no-flutter).
 
 Daí vem uma regra de economia. `MediaQuery.of(context).size` assina **tudo** da janela, até a abertura do teclado. `MediaQuery.sizeOf(context)` assina só o tamanho.
 

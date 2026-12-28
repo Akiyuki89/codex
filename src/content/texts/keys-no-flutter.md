@@ -79,7 +79,7 @@ Agora ele procura a peça **pelo nome**. O `super.key` no construtor das suas cl
 | `ValueKey(livro.codigo)` | Valor | Quase sempre: um código, um texto único |
 | `ObjectKey(livro)` | O próprio objeto | Quando não há código que diferencie |
 | `UniqueKey()` | Nada é igual a ela | Para **forçar** uma peça nova |
-| `PageStorageKey('estante')` | Valor | Para lembrar a rolagem |
+| `PageStorageKey('estante')` | Valor | Para [lembrar a rolagem](/conceitos/manter-a-posicao-da-rolagem-no-flutter) |
 | [`GlobalKey()`](/conceitos/globalkey-no-flutter) | Única no aplicativo | Para alcançar a peça de longe |
 
 As quatro primeiras só precisam ser diferentes **entre irmãs**, as filhas da mesma mãe.

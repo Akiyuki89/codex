@@ -136,7 +136,7 @@ Ele não espera nada. Serve para obter um [context](/conceitos/buildcontext-no-f
 
 ## Até onde vão
 
-Ótimos para um valor em uma tela. Ficam curtos quando duas telas precisam do mesmo dado, quando é preciso guardar o resultado ao voltar ou quando há várias ações sobre ele. Aí o pedido sai da tela e vai para uma classe de estado.
+Ótimos para um valor em uma tela. Ficam curtos quando duas telas precisam do mesmo dado, quando é preciso guardar o resultado ao voltar ou quando há várias ações sobre ele. Aí o pedido sai da tela e vai para uma [classe de estado](/conceitos/changenotifier-e-listenablebuilder-no-flutter).
 
 > [!sim] Trate o erro com uma saída
 >

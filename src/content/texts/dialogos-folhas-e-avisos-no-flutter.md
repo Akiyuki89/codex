@@ -114,7 +114,7 @@ Future<String?> escolherOrdem(BuildContext context) {
 | Ação que se pode desfazer | `SnackBar` com “Desfazer” |
 | Escolher entre opções, filtrar, compartilhar | Folha |
 | Perda sem volta: apagar a conta | Diálogo |
-| Erro em um campo | Nenhum: escreva no próprio campo |
+| Erro em um campo | Nenhum: escreva [no próprio campo](/conceitos/formularios-e-validacao-no-flutter) |
 | “Sem internet” que continua valendo | `MaterialBanner`, uma faixa fixa no alto |
 
 > [!sim] Desfazer vale mais do que confirmar
@@ -127,4 +127,4 @@ Future<String?> escolherOrdem(BuildContext context) {
 
 > [!atencao] Quem fecha é o context de dentro
 >
-> O `builder` do diálogo entrega um `context` próprio. Use **esse** no `Navigator.pop`. O diálogo é uma rota empilhada sobre a tela, e fechar pelo context errado, em aplicativos com abas, pode tirar a tela de baixo e deixar o diálogo aberto.
+> O `builder` do diálogo entrega um `context` próprio. Use **esse** no `Navigator.pop`. O diálogo é uma [rota empilhada](/conceitos/modais-e-folhas-como-rotas-no-flutter) sobre a tela, e fechar pelo context errado, em aplicativos com abas, pode tirar a tela de baixo e deixar o diálogo aberto.

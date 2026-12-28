@@ -128,7 +128,7 @@ Coleções também comparam pela identidade. O pacote `collection` compara pelo 
 | [Record](/conceitos/records-em-dart) | `(isbn: '978', edicao: 1)` | Um grupinho de valores, sem métodos |
 | À mão | Como acima | Uma ou duas classes |
 | Pacote `equatable` | Lista os campos em `props` | Várias classes simples |
-| Freezed | Gera o código por você | Modelos do aplicativo |
+| [Freezed](/conceitos/freezed-no-flutter) | Gera o código por você | Modelos do aplicativo |
 
 > [!sim] Compare o que identifica
 >

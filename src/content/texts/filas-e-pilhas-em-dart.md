@@ -70,7 +70,7 @@ Desfeito: mudou a capa
 Desfeito: mudou o título
 ```
 
-O botão **desfazer** é o exemplo perfeito: volta primeiro o que você fez por último. As telas do Flutter também são uma pilha. Abrir uma tela a põe em cima, e voltar tira a de cima. É o assunto do Navigator.
+O botão **desfazer** é o exemplo perfeito: volta primeiro o que você fez por último. As telas do Flutter também são uma pilha. Abrir uma tela a põe em cima, e voltar tira a de cima. É o assunto do [Navigator](/conceitos/navigator-no-flutter).
 
 ## Quando a ordem é a urgência
 

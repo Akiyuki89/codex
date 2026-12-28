@@ -110,7 +110,7 @@ Barra embaixo é boa para o polegar. Em um tablet deitado, ela gasta a altura, q
 
 | Peça | Estreito | Largo |
 | --- | --- | --- |
-| Lista de livros | Uma coluna | Grade com colunas de até 200 |
+| Lista de livros | Uma coluna | [Grade](/conceitos/listview-e-gridview-no-flutter) com colunas de até 200 |
 | Lista e detalhe | Uma tela, depois a outra | As duas lado a lado |
 | Texto corrido | Largura toda | No máximo uns 600, centralizado |
 | Folha de opções | Sobe de baixo | Diálogo ou menu |

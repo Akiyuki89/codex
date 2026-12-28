@@ -142,4 +142,4 @@ O Bento apareceu, mesmo tendo chegado **depois** do `where`. O pedido foi anotad
 
 > [!atencao] A mesma preguiça salva a rolagem
 >
-> O `ListView.builder` do Flutter só monta as linhas que estão **perto da tela**. Uma lista de dez mil livros abre depressa porque quase ninguém foi construído ainda. É a mesma ideia, em outra roupa: veja ListView e GridView.
+> O `ListView.builder` do Flutter só monta as linhas que estão **perto da tela**. Uma lista de dez mil livros abre depressa porque quase ninguém foi construído ainda. É a mesma ideia, em outra roupa: veja [ListView e GridView](/conceitos/listview-e-gridview-no-flutter).

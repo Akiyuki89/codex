@@ -753,3 +753,276 @@
 - Um SVG com bloco style perde as cores e aparece preto.
 - colorFilter pinta o desenho todo de uma cor do tema.
 - Muitos símbolos de uma cor só? Uma fonte de ícones resolve.
+
+## listview-e-gridview-no-flutter
+- ListView rola em uma direção; GridView arruma em colunas.
+- O construtor builder monta cada item só quando ele vai aparecer.
+- A lista com children pronta serve para poucos itens fixos.
+- Diga a altura do item, se for sempre igual: a lista calcula menos.
+- maxCrossAxisExtent faz a grade escolher quantas colunas cabem.
+
+## separadores-secoes-e-cabecalhos-no-flutter
+- ListView.separated põe uma peça entre os itens, e nunca depois do último.
+- Uma lista com seções é uma lista só, com dois tipos de linha.
+- Uma classe sealed diz qual linha é título e qual é livro.
+- Para o título grudar no topo, use PinnedHeaderSliver dentro de um grupo.
+- Espaço em branco separa tão bem quanto um risco.
+
+## puxar-para-atualizar-no-flutter
+- RefreshIndicator envolve a lista e escuta o gesto.
+- onRefresh devolve um Future, e a rodinha gira até ele acabar.
+- Mantenha a lista antiga na tela enquanto a nova não chega.
+- Lista curta não rola: ligue o AlwaysScrollableScrollPhysics.
+- Com mouse o gesto não existe; ofereça também um botão.
+
+## slivers-no-flutter
+- Sliver é um pedaço de uma área que rola.
+- CustomScrollView junta vários em uma rolagem só.
+- SliverAppBar encolhe, gruda ou some enquanto a pessoa rola.
+- Peça comum entra embrulhada em SliverToBoxAdapter.
+- ListView é, por dentro, uma rolagem com um sliver.
+
+## rolagem-infinita-no-flutter
+- A lista chega em páginas, e a próxima é pedida antes do fim.
+- Uma trava impede pedir a mesma página duas vezes.
+- A última linha da lista mostra espera, erro ou fim.
+- Paginar por cursor não repete nem pula itens quando a lista muda.
+- O pacote infinite_scroll_pagination já traz tudo isso pronto.
+
+## arrastar-reordenar-e-deslizar-itens-no-flutter
+- ReorderableListView troca a ordem; Dismissible desliza para fora.
+- Os dois exigem uma key que venha do dado.
+- onReorderItem já entrega a posição certa, sem descontar um.
+- Deslizou? Tire o item dos dados na hora e ofereça desfazer.
+- Todo gesto precisa de um caminho alternativo à vista.
+
+## manter-a-posicao-da-rolagem-no-flutter
+- Abrir uma tela por cima não perde a posição; destruir a lista, sim.
+- PageStorageKey guarda a posição quando a lista some e volta.
+- ScrollController lê a posição e manda a lista a um ponto.
+- restorationId guarda a posição se o sistema encerrar o aplicativo.
+- Itens novos no topo empurram o que a pessoa lia.
+
+## tabelas-e-grades-com-duas-direcoes-no-flutter
+- Table alinha colunas; DataTable traz o visual e a ordenação.
+- As duas montam todas as células de uma vez.
+- TableView monta só as células à vista, nas duas direções.
+- Prenda o cabeçalho e a primeira coluna, senão o número perde o sentido.
+- No celular, uma lista de cartões costuma ler melhor que uma tabela.
+
+## textfield-e-controladores-no-flutter
+- TextField é o campo; o controlador guarda e muda o texto dele.
+- Crie o controlador no State e descarte no dispose.
+- onChanged avisa a cada letra; onSubmitted, quando a pessoa conclui.
+- O rótulo fica sempre à vista; a dica some ao digitar.
+- Só precisa saber o que foi digitado no fim? Use o controlador.
+
+## formularios-e-validacao-no-flutter
+- Form reúne os campos e valida todos de uma vez.
+- validator devolve a mensagem de erro, ou null se estiver certo.
+- Valide ao enviar e, depois do erro, a cada correção.
+- A mensagem diz como consertar, e não só que está errado.
+- A regra fica fora da tela, em uma função que se testa sozinha.
+
+## foco-e-teclado-no-flutter
+- Só um campo tem o foco por vez, e é ele que recebe as teclas.
+- textInputAction next já passa ao campo seguinte.
+- FocusNode serve para mandar o foco a um campo por código.
+- Tirar o foco fecha o teclado.
+- No celular, tocar fora do campo não fecha o teclado sozinho.
+
+## mascaras-e-formatos-no-flutter
+- inputFormatters passa pelo texto antes de ele aparecer.
+- O filtro recusa o que não serve; a máscara acrescenta os pontos.
+- Guarde o valor limpo e formate só para mostrar.
+- Texto colado vem com espaços, traços e o +55: trate também.
+- Máscara não valida: um CPF com pontos certos pode ser falso.
+
+## escolhas-datas-e-arquivos-no-flutter
+- Poucas opções ficam à vista; muitas, em uma lista que se abre.
+- RadioGroup guarda a escolha de um grupo de botões redondos.
+- showDatePicker devolve a data, ou null se a pessoa desistir.
+- Sem o idioma configurado, o calendário aparece em inglês.
+- file_selector abre a janela de arquivos do próprio sistema.
+
+## validacao-no-servidor-no-flutter
+- Algumas regras só o servidor conhece: e-mail repetido, livro já levado.
+- validator não espera: não dá para pôr um pedido dentro dele.
+- Guarde os erros do servidor por campo e mostre com forceErrorText.
+- Apague o erro do campo assim que a pessoa mexer nele.
+- Falha de rede não é erro de preenchimento: a mensagem é outra.
+
+## navigator-no-flutter
+- As telas formam uma pilha, e só a de cima é vista.
+- push põe uma tela; pop tira a do topo.
+- A de baixo continua viva, com rolagem e texto no lugar.
+- pushReplacement troca a de cima; pushAndRemoveUntil limpa a pilha.
+- Links e endereços pedem o go_router, e não o Navigator sozinho.
+
+## passar-dados-e-receber-de-volta-no-flutter
+- Para levar dados, use o construtor da tela.
+- Para trazer de volta, push devolve um Future com o valor do pop.
+- Se a pessoa só voltar, o valor é null: trate esse caso.
+- Depois do await, confira mounted.
+- Com endereço, passe o código do livro, e não o livro inteiro.
+
+## botao-voltar-e-gesto-de-voltar-no-flutter
+- Voltar vem de vários lugares: seta, botão, gesto da borda.
+- PopScope diz de antemão se a tela pode ser fechada.
+- Com canPop false, o aviso chega com didPop false, e você decide.
+- Só impeça a saída enquanto houver algo a perder.
+- WillPopScope ficou para trás; não use em código novo.
+
+## go-router-no-flutter
+- Cada tela ganha um caminho, como /livros/42.
+- go vai ao endereço e monta a pilha dele; push empilha por cima.
+- Um trecho com dois-pontos é um parâmetro: /livros/:id.
+- Rotas dentro de rotas definem quem fica embaixo.
+- Crie o GoRouter uma vez, fora do build.
+
+## abas-e-rotas-aninhadas-no-flutter
+- A moldura fica; só o miolo troca.
+- Cada aba tem a própria pilha de telas.
+- StatefulShellRoute guarda a pilha e a rolagem de cada aba.
+- goBranch troca de aba; tocar na aba atual volta ao começo dela.
+- Uma tela que deve cobrir a barra vai fora da moldura.
+
+## deep-links-no-flutter
+- Deep link abre o aplicativo em uma tela, e não só no início.
+- App Link e Universal Link usam o endereço do seu próprio site.
+- Site e aplicativo precisam se reconhecer, com um arquivo publicado.
+- No Flutter, a rota do go_router recebe o caminho sem código a mais.
+- Trate o que chega como dado de fora: confira antes de usar.
+
+## rotas-protegidas-por-login-no-flutter
+- redirect é consultado antes de mostrar qualquer tela.
+- Devolve null para deixar passar, ou outro caminho para desviar.
+- Leve o destino original junto, para voltar a ele depois.
+- refreshListenable refaz a pergunta quando a sessão muda.
+- A tela escondida não é segurança: quem protege é o servidor.
+
+## transicoes-proprias-no-flutter
+- A transição padrão já segue o costume de cada sistema.
+- PageRouteBuilder troca a de uma rota; o tema, a de todas.
+- animation vai de 0 a 1 na ida e de 1 a 0 na volta.
+- secondaryAnimation move a tela que está ficando para trás.
+- Curta e com sentido: a direção precisa contar algo.
+
+## rotas-com-tipos-no-flutter
+- Endereço escrito como texto só dá erro quando alguém toca.
+- Com go_router_builder, cada rota é uma classe com os seus campos.
+- LivroRoute(id: 42).go(context) monta o endereço por você.
+- O id chega já convertido para int; um texto inválido vira página não encontrada.
+- Mudou uma rota? Rode o build_runner outra vez.
+
+## guardar-e-restaurar-a-navegacao-no-flutter
+- O sistema pode encerrar um aplicativo parado para liberar memória.
+- A pessoa volta e espera achar tudo onde deixou.
+- restorationScopeId liga o recurso; restorationId dá nome a cada parte.
+- RestorationMixin guarda os valores que são seus.
+- É para coisas pequenas e passageiras; dados de verdade vão para o banco.
+
+## modais-e-folhas-como-rotas-no-flutter
+- showDialog e showModalBottomSheet empilham uma rota.
+- Por isso pop fecha, voltar fecha e o PopScope funciona neles.
+- Em abas, o diálogo vai por padrão à pilha de fora.
+- Um modal com endereço abre por link e sobrevive ao recarregar.
+- Só dê endereço ao modal que alguém compartilharia.
+
+## estado-da-tela-e-estado-do-aplicativo-no-flutter
+- Estado é todo dado que a tela precisa para se desenhar.
+- Estado da tela interessa a um widget só e pode se perder com ele.
+- Estado do aplicativo interessa a várias telas e vive fora delas.
+- O que dá para calcular a partir de outro dado não se guarda: calcula-se.
+- Comece perto do widget e suba só quando outra tela precisar.
+
+## setstate-e-valuenotifier-no-flutter
+- setState muda o dado e pede uma nova montagem do widget inteiro.
+- Vários setState antes do próximo quadro geram uma montagem só.
+- ValueNotifier guarda um valor e avisa quando ele é trocado.
+- Mexer por dentro de uma lista não avisa ninguém: troque a lista.
+- Depois de um await, confira mounted antes de chamar setState.
+
+## changenotifier-e-listenablebuilder-no-flutter
+- ChangeNotifier junta dados, regras e o aviso de mudança em uma classe.
+- notifyListeners toca o sino, e quem está inscrito se refaz.
+- ListenableBuilder faz a inscrição, a montagem e o cancelamento por você.
+- O sino toca para todos, mesmo para quem não usa o dado que mudou.
+- Os dados saem só para leitura; mudar, só pelos métodos da classe.
+
+## inheritedwidget-no-flutter
+- O dado fica no alto da árvore, e qualquer descendente o pega pelo context.
+- Quem lê fica inscrito e se refaz quando o dado muda.
+- Os widgets do meio do caminho não recebem nem repassam nada.
+- updateShouldNotify decide se a troca merece um aviso.
+- Theme.of, MediaQuery.of e o pacote provider funcionam sobre ele.
+
+## imutabilidade-e-copywith-no-flutter
+- Um objeto imutável não muda depois de criado: para mudar, faz-se outro.
+- copyWith cria a cópia e troca só os campos que você citar.
+- Sem uma igualdade própria, duas cópias iguais são consideradas diferentes.
+- Guardar as versões antigas dá o “desfazer” quase de graça.
+- O copyWith comum não consegue trocar um campo por null.
+
+## estados-de-espera-erro-e-sucesso-no-flutter
+- Uma tela que busca dados pode estar parada, esperando, com resultado ou com erro.
+- Três variáveis soltas permitem combinações que não existem, como esperar e falhar ao mesmo tempo.
+- Com uma classe sealed, o compilador cobra que a tela trate todos os casos.
+- Lista sem nenhum item é sucesso, mas merece uma tela própria.
+- A resposta de uma busca antiga pode chegar depois da nova: descarte-a.
+
+## comparar-as-opcoes-no-flutter
+- Comece com o que vem no Flutter e adote uma biblioteca quando doer.
+- Provider é o passo curto a partir do ChangeNotifier.
+- Riverpod cuida de dados que vêm da rede e dependem uns dos outros.
+- Bloc impõe um formato único, o que ajuda equipes grandes.
+- Regra de negócio fora dos widgets importa mais que a biblioteca escolhida.
+
+## provider-no-flutter
+- Provider é um InheritedWidget com criação, descarte e leitura prontos.
+- watch lê e se inscreve; read só lê; select se inscreve em um pedaço.
+- No build use watch ou select; dentro de um toque, read.
+- create é para objeto novo; .value é para objeto que já existe.
+- ProviderNotFoundException quase sempre é o context errado.
+
+## riverpod
+- Um provider é a receita de um dado, declarada fora dos widgets.
+- ref.watch cria a ligação: mudou a origem, o resultado se refaz.
+- AsyncValue traz espera, erro e valor juntos, para a tela tratar.
+- Com isAutoDispose, o dado é descartado quando ninguém mais o usa.
+- Uma falha é tentada de novo sozinha, até dez vezes, e isso pode ser desligado.
+
+## bloc-e-cubit-no-flutter
+- Um Cubit tem métodos que emitem estados; um Bloc recebe eventos e emite estados.
+- BlocBuilder desenha, e BlocListener reage uma vez, com aviso ou navegação.
+- Emitir um estado igual ao atual não avisa ninguém, salvo na primeira vez.
+- Os eventos do Bloc deixam rastro e permitem regras de concorrência.
+- Comece com Cubit e suba para Bloc quando o evento importar.
+
+## signals-no-flutter
+- Um signal guarda um valor e percebe sozinho quem o leu.
+- computed é uma fórmula: recalcula quando uma origem muda, e só se alguém ler.
+- SignalBuilder refaz só o pedaço da tela que leu o signal.
+- batch junta várias trocas em um aviso só.
+- Desde a versão 7, Watch e .watch(context) estão obsoletos.
+
+## freezed-no-flutter
+- O Freezed gera copyWith, ==, hashCode e toString a partir dos campos.
+- O copyWith dele aceita null e alcança objetos dentro de objetos.
+- Listas saem só para leitura.
+- Com sealed, várias formas de estado cabem em poucas linhas.
+- Desde a versão 3, a classe é declarada abstract ou sealed.
+
+## hooks-no-flutter
+- Um hook guarda algo entre montagens e o descarta quando o widget sai.
+- useState, useEffect e useMemoized são os três que mais aparecem.
+- Hooks são reconhecidos pela ordem: nunca os chame dentro de if ou laço.
+- useFuture pede um Future memorizado, ou a busca se repete.
+- É um pacote de terceiros: ótimo para controladores, dispensável no resto.
+
+## testar-o-estado-no-flutter
+- A classe do estado se testa sozinha, sem widget e sem emulador.
+- Teste a sequência de estados, e não só o último.
+- Troque a rede por uma versão falsa que você controla.
+- Riverpod usa overrides; Bloc usa bloc_test; ChangeNotifier não precisa de nada.
+- Sem igualdade nos estados, a comparação falha mesmo com tudo certo.

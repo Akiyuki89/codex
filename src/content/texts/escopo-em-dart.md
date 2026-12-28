@@ -134,7 +134,7 @@ A primeira linha explica um susto comum: um contador criado **dentro** do `build
 
 > [!nao] Variável global que muda
 >
-> `var usuarioAtual` fora de tudo pode ser trocada por qualquer arquivo, a qualquer hora, e a tela não fica sabendo. Constantes globais, sim. Estado que muda tem lugar próprio.
+> `var usuarioAtual` fora de tudo pode ser trocada por qualquer arquivo, a qualquer hora, e a tela não fica sabendo. Constantes globais, sim. Estado que muda tem [lugar próprio](/conceitos/estado-da-tela-e-estado-do-aplicativo-no-flutter).
 
 > [!atencao] O sublinhado muda o alcance do arquivo
 >

@@ -2975,6 +2975,63 @@
        "animacoes-de-tema-no-flutter": "Animações de tema no Flutter",
        "svg-e-icones-proprios-no-flutter": "SVG e ícones próprios no Flutter"
       }
+     },
+     {
+      "label": "Módulo VII",
+      "href": "/modulos/flutter-dart-7",
+      "articles": {
+       "listview-e-gridview-no-flutter": "ListView e GridView no Flutter",
+       "separadores-secoes-e-cabecalhos-no-flutter": "Separadores, seções e cabeçalhos no Flutter",
+       "puxar-para-atualizar-no-flutter": "Puxar para atualizar no Flutter",
+       "slivers-no-flutter": "Slivers no Flutter",
+       "rolagem-infinita-no-flutter": "Rolagem infinita no Flutter",
+       "arrastar-reordenar-e-deslizar-itens-no-flutter": "Arrastar, reordenar e deslizar itens no Flutter",
+       "manter-a-posicao-da-rolagem-no-flutter": "Manter a posição da rolagem no Flutter",
+       "tabelas-e-grades-com-duas-direcoes-no-flutter": "Tabelas e grades com duas direções no Flutter",
+       "textfield-e-controladores-no-flutter": "TextField e controladores no Flutter",
+       "formularios-e-validacao-no-flutter": "Formulários e validação no Flutter",
+       "foco-e-teclado-no-flutter": "Foco e teclado no Flutter",
+       "mascaras-e-formatos-no-flutter": "Máscaras e formatos no Flutter",
+       "escolhas-datas-e-arquivos-no-flutter": "Escolhas, datas e arquivos no Flutter",
+       "validacao-no-servidor-no-flutter": "Validação no servidor no Flutter"
+      }
+     },
+     {
+      "label": "Módulo VIII",
+      "href": "/modulos/flutter-dart-8",
+      "articles": {
+       "navigator-no-flutter": "Navigator no Flutter",
+       "passar-dados-e-receber-de-volta-no-flutter": "Passar dados e receber de volta no Flutter",
+       "botao-voltar-e-gesto-de-voltar-no-flutter": "Botão voltar e gesto de voltar no Flutter",
+       "go-router-no-flutter": "go_router no Flutter",
+       "abas-e-rotas-aninhadas-no-flutter": "Abas e rotas aninhadas no Flutter",
+       "deep-links-no-flutter": "Deep links no Flutter",
+       "rotas-protegidas-por-login-no-flutter": "Rotas protegidas por login no Flutter",
+       "transicoes-proprias-no-flutter": "Transições próprias no Flutter",
+       "rotas-com-tipos-no-flutter": "Rotas com tipos no Flutter",
+       "guardar-e-restaurar-a-navegacao-no-flutter": "Guardar e restaurar a navegação no Flutter",
+       "modais-e-folhas-como-rotas-no-flutter": "Modais e folhas como rotas no Flutter"
+      }
+     },
+     {
+      "label": "Módulo IX",
+      "href": "/modulos/flutter-dart-9",
+      "articles": {
+       "estado-da-tela-e-estado-do-aplicativo-no-flutter": "Estado da tela e estado do aplicativo no Flutter",
+       "setstate-e-valuenotifier-no-flutter": "setState e ValueNotifier no Flutter",
+       "changenotifier-e-listenablebuilder-no-flutter": "ChangeNotifier e ListenableBuilder no Flutter",
+       "inheritedwidget-no-flutter": "InheritedWidget no Flutter",
+       "imutabilidade-e-copywith-no-flutter": "Imutabilidade e copyWith no Flutter",
+       "estados-de-espera-erro-e-sucesso-no-flutter": "Estados de espera, erro e sucesso no Flutter",
+       "comparar-as-opcoes-no-flutter": "Comparar as opções de estado no Flutter",
+       "provider-no-flutter": "Provider no Flutter",
+       "riverpod": "Riverpod no Flutter",
+       "bloc-e-cubit-no-flutter": "Bloc e Cubit no Flutter",
+       "signals-no-flutter": "Signals no Flutter",
+       "freezed-no-flutter": "Freezed no Flutter",
+       "hooks-no-flutter": "Hooks no Flutter",
+       "testar-o-estado-no-flutter": "Testar o estado no Flutter"
+      }
      }
     ]
    }

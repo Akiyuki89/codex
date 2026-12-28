@@ -137,7 +137,7 @@ O problema aparece em duas situações: quando há trabalho pesado **dentro** do
 | `setState` na tela toda por causa de um ícone | Passe o estado para uma peça só do ícone |
 | Metade da peça nunca muda | Extraia em uma classe `const` |
 | Peça grande dentro de outra que anima | Receba-a como `child`, já pronta |
-| Só um número muda | `ValueListenableBuilder` em volta do número |
+| Só um número muda | [`ValueListenableBuilder`](/conceitos/setstate-e-valuenotifier-no-flutter) em volta do número |
 | Lê só a largura da tela | `MediaQuery.sizeOf`, no lugar de `MediaQuery.of` |
 
 > [!sim] Suponha que o build pode rodar a qualquer hora

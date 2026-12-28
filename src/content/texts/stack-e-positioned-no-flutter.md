@@ -94,7 +94,7 @@ Widget conteudo(int aba) => IndexedStack(
 );
 ```
 
-Só a escolhida aparece. As outras continuam **vivas**, com a rolagem e o texto digitado no lugar. Em troca, todas são montadas logo na abertura. É a base das abas que lembram onde você estava.
+Só a escolhida aparece. As outras continuam **vivas**, com a rolagem e o texto digitado no lugar. Em troca, todas são montadas logo na abertura. É a base das [abas que lembram onde você estava](/conceitos/abas-e-rotas-aninhadas-no-flutter).
 
 ## Antes de empilhar
 

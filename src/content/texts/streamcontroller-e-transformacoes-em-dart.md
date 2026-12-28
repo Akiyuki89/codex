@@ -136,8 +136,8 @@ Não precisa escrever isso no seu projeto: o pacote **`stream_transform`**, do t
 | --- | --- |
 | Os valores saem de um laço ou de esperas em ordem | [`async*`](/conceitos/async-com-geradores-em-dart) |
 | Os valores vêm de fora: toque, retorno de um pacote | `StreamController` |
-| Um valor atual, que a tela mostra | `ValueNotifier`, mais direto |
-| Um estado com regras e eventos | Bloc |
+| Um valor atual, que a tela mostra | [`ValueNotifier`](/conceitos/setstate-e-valuenotifier-no-flutter), mais direto |
+| Um estado com regras e eventos | [Bloc](/conceitos/bloc-e-cubit-no-flutter) |
 
 > [!sim] Um dono para cada controlador
 >

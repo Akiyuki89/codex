@@ -104,7 +104,7 @@ Só esta peça precisa lembrar? StatefulWidget
 Várias telas precisam saber? O estado sai daqui e vai para um lugar comum
 ```
 
-Texto que está sendo digitado, aba aberta, animação em andamento: estado da peça. Usuário logado, livros reservados: estado do aplicativo.
+Texto que está sendo digitado, aba aberta, animação em andamento: estado da peça. Usuário logado, livros reservados: [estado do aplicativo](/conceitos/estado-da-tela-e-estado-do-aplicativo-no-flutter).
 
 ## Os erros de sempre
 

@@ -97,7 +97,7 @@ Traduzindo: a coluna disse “use a altura que quiser”, e a lista, que quer **
 
 - **`Expanded(child: ListView(...))`**: a lista fica com a sobra. É o conserto certo em quase todo caso.
 - **`shrinkWrap: true`**: a lista mede todos os itens e fica do tamanho deles. Serve para meia dúzia. Com mil, ela monta os mil de uma vez.
-- Se **tudo** deve rolar junto, título e lista, use slivers.
+- Se **tudo** deve rolar junto, título e lista, use [slivers](/conceitos/slivers-no-flutter).
 
 ## Caso 3: só em alguns aparelhos
 

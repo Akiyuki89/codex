@@ -61,7 +61,7 @@ Com uma `Row`, as duas primeiras larguras mostrariam a [faixa amarela e preta](/
 
 ## O que ele não faz
 
-**Não estica.** Dentro de um `Wrap`, `Expanded` dá erro: não há uma “sobra” única para distribuir, porque cada linha tem a sua. Quer peças de mesma largura, em colunas alinhadas? É o trabalho de uma `GridView`.
+**Não estica.** Dentro de um `Wrap`, `Expanded` dá erro: não há uma “sobra” única para distribuir, porque cada linha tem a sua. Quer peças de mesma largura, em colunas alinhadas? É o trabalho de uma [`GridView`](/conceitos/listview-e-gridview-no-flutter).
 
 **Não economiza.** Todas as peças são montadas e medidas, mesmo as que estão fora da tela. Para trinta etiquetas, ótimo. Para mil capas, use uma grade com `builder`.
 
@@ -100,7 +100,7 @@ class Filtros extends StatelessWidget {
 }
 ```
 
-A peça entrega um **conjunto novo** a cada toque, sem mexer no antigo. O porquê está em imutabilidade.
+A peça entrega um **conjunto novo** a cada toque, sem mexer no antigo. O porquê está em [imutabilidade](/conceitos/imutabilidade-e-copywith-no-flutter).
 
 ## Dois botões que às vezes não cabem
 

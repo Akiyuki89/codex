@@ -60,7 +60,7 @@ Na tela: Escreva o seu nome
 Enviado
 ```
 
-O resto dos formulários está em formulários e validação.
+O resto dos formulários está em [formulários e validação](/conceitos/formularios-e-validacao-no-flutter).
 
 ## O que a chave alcança
 
@@ -109,10 +109,10 @@ Só a última sobreviveu à mudança da `Column` para a `Row`.
 
 | Você quer | Caminho mais limpo |
 | --- | --- |
-| Ler o que foi digitado | `TextEditingController` |
+| Ler o que foi digitado | [`TextEditingController`](/conceitos/textfield-e-controladores-no-flutter) |
 | Saber que algo aconteceu lá dentro | Uma função recebida, `aoMudar` |
 | Mudar algo lá dentro | O valor pelo construtor |
-| Várias telas com o mesmo dado | Estado do aplicativo |
+| Várias telas com o mesmo dado | [Estado do aplicativo](/conceitos/estado-da-tela-e-estado-do-aplicativo-no-flutter) |
 
 > [!sim] Formulário, rolagem e mudança de lugar
 >

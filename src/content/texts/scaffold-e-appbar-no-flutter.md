@@ -80,7 +80,7 @@ O canto esquerdo da `AppBar`, o **`leading`**, muda conforme a situação:
 
 Você só preenche o `leading` para trocar esse comportamento.
 
-Quando o conteúdo rola por baixo, a barra muda levemente de cor. É de propósito, para mostrar que há algo escondido. O ajuste é `scrolledUnderElevation: 0`. A barra que encolhe e some ao rolar é outra peça, a `SliverAppBar`.
+Quando o conteúdo rola por baixo, a barra muda levemente de cor. É de propósito, para mostrar que há algo escondido. O ajuste é `scrolledUnderElevation: 0`. A barra que encolhe e some ao rolar é outra peça, a [`SliverAppBar`](/conceitos/slivers-no-flutter).
 
 ## O teclado
 
@@ -92,7 +92,7 @@ Dá para desligar com `resizeToAvoidBottomInset: false`. Só faça isso em telas
 
 Cada tela, um `Scaffold`. A troca de telas leva um embora e traz outro, com a própria barra.
 
-A exceção é a **moldura com abas**: a barra de navegação fica fixa em um `Scaffold` de fora, e cada aba tem o seu por dentro. Está em abas e rotas aninhadas.
+A exceção é a **moldura com abas**: a barra de navegação fica fixa em um `Scaffold` de fora, e cada aba tem o seu por dentro. Está em [abas e rotas aninhadas](/conceitos/abas-e-rotas-aninhadas-no-flutter).
 
 > [!sim] Título curto e que situa
 >

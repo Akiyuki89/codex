@@ -57,7 +57,7 @@ class _LivrosState extends State<Livros> {
 }
 ```
 
-O livro escolhido mora no `State`, **fora** da decisão de layout. Quando o aparelho abre, a escolha continua. O `PopScope` faz o botão de voltar retornar à lista no modo estreito.
+O livro escolhido mora no `State`, **fora** da decisão de layout. Quando o aparelho abre, a escolha continua. O [`PopScope`](/conceitos/botao-voltar-e-gesto-de-voltar-no-flutter) faz o botão de voltar retornar à lista no modo estreito.
 
 ```text Simulando a abertura em um teste
 Fechado:                lista
@@ -67,7 +67,7 @@ Fechou de novo:         Detalhe: Helena
 Voltou:                 lista
 ```
 
-A navegação com rotas faz o mesmo em aplicativos maiores, com um endereço para cada livro.
+A [navegação com rotas](/conceitos/abas-e-rotas-aninhadas-no-flutter) faz o mesmo em aplicativos maiores, com um endereço para cada livro.
 
 ## Onde está a dobra
 
@@ -125,7 +125,7 @@ Há casos legítimos, como um jogo ou a leitura de um código. Para um aplicativ
 Um celular de lado tem uns 360 de altura. Com `AppBar`, barra de navegação e teclado, o conteúdo desaparece. O que ajuda:
 
 - navegação na lateral, mesmo no celular, quando a **altura** é pequena;
-- barra do alto que some ao rolar, com `SliverAppBar`;
+- barra do alto que some ao rolar, com [`SliverAppBar`](/conceitos/slivers-no-flutter);
 - formulários que rolam até o campo com foco.
 
 > [!sim] Teste a virada, e não só as duas posições
