@@ -151,10 +151,11 @@ export const domains: Record<DomainSlug, Domain> = {
   "cybersec-devsecops": {
     slug: "cybersec-devsecops",
     title: "Cybersec & DevSecOps",
-    description: "Como proteger sistemas, do código à operação.",
+    description: "Atacar no laboratório para aprender a defender.",
     intro: [
       "Segurança começa por entender o que está sendo protegido: sistemas operacionais, redes e a web. Com essa base, fica mais fácil reconhecer ataques e escolher as defesas.",
-      "O Blue Team protege e monitora, e o Red Team testa as defesas com autorização. O DevSecOps leva esses cuidados para cada etapa do desenvolvimento.",
+      "Depois, cada assunto tem dois lados. O Red Team testa as defesas com autorização, e o Blue Team vigia, detecta e responde. O DevSecOps leva esses cuidados para cada etapa do desenvolvimento.",
+      "Tudo o que é ataque aqui se pratica em um laboratório seu, isolado, contra alvos feitos para isso. Testar o sistema dos outros sem autorização é crime.",
     ],
     visual: "defesa",
     aliases: ["Cybersec", "DevSecOps", "Cibersegurança", "Segurança da informação"],

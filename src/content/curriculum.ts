@@ -15843,23 +15843,79 @@ export const curriculum = {
   ],
   "cybersec-devsecops": [
     {
+      title: "Comece por aqui",
+      sections: [
+        {
+          title: "O mapa",
+          topics: [
+            { planned: "O que é cibersegurança" },
+            { planned: "Quem ataca e por quê" },
+            { planned: "Como um ataque acontece, do começo ao fim" },
+            { planned: "Atacar para defender: como este curso funciona" },
+            { planned: "As áreas da cibersegurança" },
+          ],
+        },
+        {
+          title: "As regras do jogo",
+          topics: [
+            { planned: "Hacker, cracker e pesquisador de segurança" },
+            { planned: "O que a lei brasileira permite e proíbe" },
+            { planned: "Autorização por escrito: a sua primeira ferramenta" },
+          ],
+        },
+        {
+          title: "Proteja a si mesmo primeiro",
+          topics: [
+            { planned: "As suas contas, o seu celular e a sua casa" },
+            { planned: "O que a internet já sabe sobre você" },
+          ],
+        },
+      ],
+    },
+    {
       title: "Sistemas Operacionais",
       sections: [
         {
+          title: "Como o sistema se protege",
           topics: [
             { planned: "O que um sistema operacional protege" },
+            { planned: "Modo usuário e modo kernel" },
+            { planned: "Memória, processos e isolamento" },
+            { planned: "Atualizações e correções" },
+          ],
+        },
+        {
+          title: "Linux",
+          topics: [
             { planned: "Usuários, grupos e permissões no Linux" },
             { planned: "sudo e menor privilégio" },
             { planned: "Processos e serviços" },
             { planned: "Logs do Linux" },
+            { planned: "SELinux e AppArmor" },
+            { reference: "linux-para-seguranca", title: "Linux para segurança" },
+            { reference: "auditoria-e-fail2ban", title: "Auditoria e Fail2ban" },
+          ],
+        },
+        {
+          title: "Windows",
+          topics: [
             { planned: "Contas e permissões no Windows" },
             { planned: "Registro do Windows" },
             { planned: "Visualizador de eventos" },
+            { planned: "Serviços e tarefas agendadas no Windows" },
+            { planned: "UAC, Defender e SmartScreen" },
             { planned: "PowerShell para defesa" },
             { planned: "Active Directory: a base" },
-            { planned: "Atualizações e correções" },
+          ],
+        },
+        {
+          title: "Deixar mais forte",
+          topics: [
             { planned: "Reforçar a configuração (hardening)" },
+            { planned: "Guias prontos: CIS Benchmarks" },
             { planned: "Criptografia de disco" },
+            { planned: "Secure Boot e TPM" },
+            { planned: "macOS: as proteções de fábrica" },
           ],
         },
       ],
@@ -15868,20 +15924,38 @@ export const curriculum = {
       title: "Redes de computadores",
       sections: [
         {
+          title: "A base",
           topics: [
             { planned: "Modelos OSI e TCP/IP" },
             { planned: "Endereços IP, máscaras e sub-redes" },
+            { planned: "IPv6 para quem defende" },
             { planned: "Portas e protocolos" },
             { planned: "TCP e UDP" },
             { planned: "DNS" },
             { planned: "DHCP e ARP" },
             { planned: "NAT" },
+          ],
+        },
+        {
+          title: "Os equipamentos",
+          topics: [
             { planned: "Roteadores, switches e VLANs" },
             { planned: "Firewall" },
+            { planned: "Proxy, proxy reverso e WAF" },
             { planned: "VPN" },
             { planned: "Wi-Fi: WPA2 e WPA3" },
             { planned: "Segmentação de rede" },
+          ],
+        },
+        {
+          title: "Olhar o tráfego",
+          topics: [
             { planned: "Capturar pacotes com Wireshark" },
+            { planned: "tcpdump: capturar pelo terminal" },
+            { planned: "Ler uma conversa TCP, pacote por pacote" },
+            { planned: "O que o tráfego cifrado ainda revela" },
+            { planned: "NetFlow: a conta de telefone da rede" },
+            { reference: "strace-lsof-e-tcpdump", title: "strace, lsof e tcpdump" },
           ],
         },
       ],
@@ -15890,19 +15964,27 @@ export const curriculum = {
       title: "HTTP e web básico",
       sections: [
         {
+          title: "A conversa",
           topics: [
             { planned: "Como o navegador conversa com o servidor" },
             { planned: "Métodos e códigos de status" },
             { planned: "Cabeçalhos" },
             { planned: "Cookies e sessões" },
+            { planned: "APIs REST" },
+            { planned: "Ver requisições no DevTools" },
+            { planned: "Fazer requisições à mão com curl" },
+            { planned: "Codificações: URL, Base64 e HTML" },
+          ],
+        },
+        {
+          title: "As proteções",
+          topics: [
             { planned: "HTTPS e TLS" },
             { planned: "Certificados" },
             { planned: "Same-Origin Policy e CORS" },
             { planned: "Cabeçalhos de segurança: CSP, HSTS e outros" },
             { planned: "Autenticação e autorização" },
             { planned: "JWT: usos e cuidados" },
-            { planned: "APIs REST" },
-            { planned: "Ver requisições no DevTools" },
           ],
         },
       ],
@@ -15911,17 +15993,60 @@ export const curriculum = {
       title: "Virtualização e laboratório",
       sections: [
         {
+          title: "Montar",
           topics: [
             { planned: "O que é uma máquina virtual" },
             { planned: "VirtualBox e VMware" },
             { planned: "Rede isolada para estudos" },
             { planned: "Snapshots: voltar no tempo" },
+            { planned: "Contêineres no laboratório" },
             { planned: "Kali Linux" },
             { planned: "Alvos feitos para treinar: DVWA, Juice Shop e Metasploitable" },
-            { planned: "Contêineres no laboratório" },
-            { planned: "TryHackMe, Hack The Box e CTFs" },
+            { planned: "Um laboratório de Windows e Active Directory" },
+            { planned: "Um laboratório de defesa: SIEM, sensores e vítimas" },
+          ],
+        },
+        {
+          title: "Praticar",
+          topics: [
             { planned: "Regras do laboratório: só ataque o que é seu" },
+            { planned: "TryHackMe, Hack The Box e CTFs" },
+            { planned: "Como resolver um CTF sem se perder" },
             { planned: "Anotar e documentar" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Programação para segurança",
+      sections: [
+        {
+          title: "Bash",
+          topics: [
+            { planned: "Encontrar agulhas em logs com grep, awk e jq" },
+            { planned: "Automatizar tarefas de segurança com Bash" },
+            { planned: "Expressões regulares para segurança" },
+          ],
+        },
+        {
+          title: "Python",
+          topics: [
+            { planned: "Python para segurança: o essencial" },
+            { planned: "Sockets em Python: conversar com uma porta" },
+            { planned: "Um verificador de portas para o seu laboratório" },
+            { planned: "Conversar com sites e APIs usando Python" },
+            { planned: "Ler e montar pacotes com Scapy" },
+            { planned: "Analisar logs com Python" },
+            { planned: "Verificar a integridade de arquivos com Python" },
+          ],
+        },
+        {
+          title: "Ler o que os outros escreveram",
+          topics: [
+            { planned: "Ler código procurando falhas" },
+            { planned: "Ler uma prova de conceito antes de rodar" },
+            { planned: "Noções de C e memória" },
+            { planned: "Noções de Assembly" },
           ],
         },
       ],
@@ -15930,6 +16055,7 @@ export const curriculum = {
       title: "Princípios de segurança da informação",
       sections: [
         {
+          title: "As ideias",
           topics: [
             { planned: "Confidencialidade, integridade e disponibilidade" },
             { planned: "Ameaça, vulnerabilidade e risco" },
@@ -15937,72 +16063,104 @@ export const curriculum = {
             { planned: "Defesa em profundidade" },
             { planned: "Menor privilégio" },
             { planned: "Zero Trust" },
+            { planned: "Segurança por projeto e por padrão" },
+          ],
+        },
+        {
+          title: "As pessoas e as provas",
+          topics: [
             { planned: "Autenticação de vários fatores e passkeys" },
-            { planned: "Criptografia simétrica e assimétrica" },
             { planned: "Hash, sal e senhas" },
+            { planned: "Criptografia simétrica e assimétrica" },
             { planned: "Assinatura digital" },
-            { planned: "Modelagem de ameaças com STRIDE" },
-            { reference: "risk-management", title: "Gestão de riscos" },
-            { planned: "ISO 27001, NIST CSF e CIS Controls" },
-            { planned: "LGPD" },
-            { planned: "Ética e lei: Lei Carolina Dieckmann" },
             { planned: "Conscientização das pessoas" },
           ],
         },
-      ],
-    },
-    {
-      title: "Blue Team",
-      sections: [
         {
+          title: "Pensar antes",
           topics: [
-            { planned: "O que faz o Blue Team" },
-            { planned: "SOC: centro de operações de segurança" },
-            { planned: "Coletar e centralizar logs" },
-            { planned: "SIEM" },
-            { planned: "EDR e XDR" },
-            { planned: "IDS e IPS" },
-            { planned: "MITRE ATT&CK" },
-            { planned: "Escrever regras de detecção com Sigma" },
-            { planned: "Threat hunting" },
-            { planned: "Inteligência de ameaças" },
-            { planned: "Gestão de vulnerabilidades: CVE, CVSS e EPSS" },
-            { planned: "Resposta a incidentes" },
-            { planned: "Perícia digital: preservar evidências" },
-            { planned: "Backup que resiste a ransomware" },
-            { planned: "Engodos: honeypots" },
-            { planned: "DevSecOps: segurança no pipeline" },
-            { planned: "SAST, DAST e SCA" },
-            { planned: "Segredos fora do código" },
-            { planned: "Segurança da cadeia de suprimentos e SBOM" },
-            { planned: "Segurança de contêineres e Kubernetes" },
-            { planned: "Segurança na nuvem" },
+            { planned: "Modelagem de ameaças com STRIDE" },
+            { planned: "Árvores de ataque" },
+            { planned: "Desenhar o caminho dos dados" },
+            { reference: "risk-management", title: "Gestão de riscos" },
+          ],
+        },
+        {
+          title: "As regras",
+          topics: [
+            { planned: "ISO 27001, NIST CSF e CIS Controls" },
+            { planned: "LGPD" },
+            { planned: "Ética e lei: Lei Carolina Dieckmann" },
           ],
         },
       ],
     },
     {
-      title: "Red Team",
+      title: "Criptografia na prática",
       sections: [
         {
+          title: "As peças",
           topics: [
-            { planned: "O que faz o Red Team" },
-            { planned: "Autorização, escopo e contrato" },
-            { planned: "Pentest, Red Team e bug bounty" },
-            { planned: "As fases de um teste" },
-            { planned: "Reconhecimento e OSINT" },
-            { planned: "Varredura e enumeração" },
-            { planned: "Análise de vulnerabilidades" },
-            { planned: "Exploração em ambiente autorizado" },
-            { planned: "Pós-exploração: medir o impacto" },
-            { planned: "Movimentação lateral: o conceito" },
-            { planned: "Escalada de privilégios: o conceito" },
-            { planned: "Testar aplicações web com o guia da OWASP" },
-            { planned: "Testar APIs" },
-            { planned: "Purple Team: atacar e defender juntos" },
-            { planned: "Escrever o relatório" },
-            { planned: "Divulgação responsável" },
-            { planned: "Certificações e carreira" },
+            { planned: "AES e os modos de operação" },
+            { planned: "Criptografia autenticada: AES-GCM e ChaCha20" },
+            { planned: "RSA e curvas elípticas" },
+            { planned: "Combinar uma chave em público: Diffie-Hellman" },
+            { planned: "HMAC: provar quem escreveu" },
+            { planned: "Números aleatórios de verdade" },
+            { planned: "Argon2, scrypt e bcrypt" },
+          ],
+        },
+        {
+          title: "As peças juntas",
+          topics: [
+            { planned: "O aperto de mãos do TLS 1.3" },
+            { planned: "Autoridades certificadoras e PKI" },
+            { planned: "A sua própria autoridade certificadora" },
+            { planned: "mTLS: os dois lados mostram o documento" },
+            { planned: "Criptografia de ponta a ponta" },
+            { planned: "Guardar e trocar chaves: KMS e HSM" },
+          ],
+        },
+        {
+          title: "Onde ela quebra",
+          topics: [
+            { planned: "Erros comuns ao usar criptografia" },
+            { planned: "Atacar criptografia mal usada no laboratório" },
+            { planned: "Computadores quânticos e criptografia pós-quântica" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Identidade e acesso",
+      sections: [
+        {
+          title: "Entrar",
+          topics: [
+            { planned: "O ciclo de vida de uma conta" },
+            { planned: "Login único: SAML e OpenID Connect" },
+            { planned: "OAuth 2 passo a passo" },
+            { planned: "Passkeys por dentro" },
+            { planned: "Sessões e tokens: guardar, renovar e revogar" },
+          ],
+        },
+        {
+          title: "Poder",
+          topics: [
+            { planned: "RBAC, ABAC e ReBAC" },
+            { planned: "Contas privilegiadas e PAM" },
+            { planned: "Contas de serviço e identidade de máquinas" },
+            { planned: "Revisar acessos sem enlouquecer" },
+          ],
+        },
+        {
+          title: "Atacar e defender",
+          topics: [
+            { planned: "Ataques a login e a sessão no laboratório" },
+            { planned: "Erros comuns em OAuth e SAML" },
+            { planned: "Cansaço de MFA e roubo de sessão" },
+            { planned: "Recuperação de conta: a porta dos fundos" },
+            { planned: "Detectar uma conta invadida" },
           ],
         },
       ],
@@ -16011,10 +16169,26 @@ export const curriculum = {
       title: "Principais ataques",
       sections: [
         {
+          title: "As listas",
           topics: [
             { planned: "OWASP Top 10" },
+            { planned: "O Top 10 de 2025, item por item" },
+            { planned: "CWE: o catálogo dos erros" },
+          ],
+        },
+        {
+          title: "Contra as pessoas",
+          topics: [
             { planned: "Phishing e engenharia social" },
+            { planned: "Golpe do falso chefe e da falsa fatura" },
+            { planned: "Golpes brasileiros: Pix, WhatsApp e falsa central" },
+            { planned: "Golpes com deepfake" },
             { planned: "Ataques a senhas e credential stuffing" },
+          ],
+        },
+        {
+          title: "Contra a web",
+          topics: [
             { planned: "SQL injection" },
             { planned: "Cross-Site Scripting (XSS)" },
             { planned: "Cross-Site Request Forgery (CSRF)" },
@@ -16024,13 +16198,24 @@ export const curriculum = {
             { planned: "Path traversal" },
             { planned: "Upload de arquivos maliciosos" },
             { planned: "Desserialização insegura" },
+            { planned: "Prompt injection e ataques a sistemas com IA" },
+          ],
+        },
+        {
+          title: "Contra redes e sistemas",
+          topics: [
             { planned: "Man-in-the-middle" },
             { planned: "Envenenamento de DNS e ARP" },
             { planned: "DoS e DDoS" },
+            { planned: "Pontos de acesso Wi-Fi falsos" },
+            { planned: "Estouro de memória: o que é um buffer overflow" },
             { planned: "Ataques à cadeia de suprimentos" },
-            { planned: "Prompt injection e ataques a sistemas com IA" },
-            { planned: "Golpes com deepfake" },
             { planned: "Zero-day" },
+          ],
+        },
+        {
+          title: "Juntar tudo",
+          topics: [
             { planned: "Como se defender de cada um: resumo" },
           ],
         },
@@ -16040,6 +16225,7 @@ export const curriculum = {
       title: "Malwares",
       sections: [
         {
+          title: "As famílias",
           topics: [
             { planned: "O que é malware" },
             { planned: "Vírus e worms" },
@@ -16051,13 +16237,28 @@ export const curriculum = {
             { planned: "Botnets" },
             { planned: "Malware sem arquivo (fileless)" },
             { planned: "Mineradores escondidos" },
+            { planned: "Malware de celular" },
+            { planned: "Wiper: feito só para destruir" },
+          ],
+        },
+        {
+          title: "O caminho e os sinais",
+          topics: [
             { planned: "Como um malware chega até você" },
+            { planned: "Como um malware fala com o dono" },
             { planned: "Sinais de infecção" },
             { planned: "Antivírus: assinatura e comportamento" },
             { planned: "Análise segura em sandbox: visão geral" },
             { planned: "Regras YARA" },
             { planned: "O que fazer se for infectado" },
+          ],
+        },
+        {
+          title: "As histórias",
+          topics: [
             { planned: "Casos que marcaram: WannaCry, NotPetya e Stuxnet" },
+            { planned: "O negócio do ransomware" },
+            { planned: "O caso SolarWinds e o caso XZ" },
           ],
         },
       ],
@@ -16066,6 +16267,7 @@ export const curriculum = {
       title: "Ferramentas",
       sections: [
         {
+          title: "Ver e testar",
           topics: [
             { planned: "Nmap" },
             { planned: "Wireshark" },
@@ -16073,19 +16275,805 @@ export const curriculum = {
             { planned: "Metasploit: para que serve" },
             { planned: "Nuclei" },
             { planned: "OpenVAS e Nessus" },
+            { planned: "Hashcat e John: auditar senhas" },
+            { planned: "ffuf e listas de palavras" },
+            { planned: "Ghidra: abrir um programa por dentro" },
+            { planned: "CyberChef: o canivete dos dados" },
+          ],
+        },
+        {
+          title: "Vigiar e responder",
+          topics: [
             { planned: "Suricata e Snort" },
+            { planned: "Zeek: o diário da rede" },
             { planned: "Wazuh" },
             { planned: "Splunk e Elastic Security" },
+            { planned: "osquery: perguntar ao computador em SQL" },
             { planned: "Velociraptor" },
+            { planned: "Autopsy e Volatility" },
+          ],
+        },
+        {
+          title: "Construir seguro",
+          topics: [
             { planned: "Trivy e Grype" },
             { planned: "Semgrep e CodeQL" },
             { planned: "Gitleaks" },
             { planned: "Vault" },
-            { planned: "Hashcat e John: auditar senhas" },
+            { planned: "Checkov e OPA" },
+          ],
+        },
+        {
+          title: "O kit",
+          topics: [
             { planned: "Gerenciadores de senhas" },
             { planned: "Bibliotecas de consulta: CVE, NVD e Exploit-DB" },
             { planned: "Montar o seu kit de estudos" },
             { planned: "Cheat sheet de segurança" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Red Team",
+      sections: [
+        {
+          title: "O trabalho",
+          topics: [
+            { planned: "O que faz o Red Team" },
+            { planned: "Autorização, escopo e contrato" },
+            { planned: "Pentest, Red Team e bug bounty" },
+            { planned: "As fases de um teste" },
+            { planned: "Caixa preta, cinza e branca" },
+            { planned: "Regras de engajamento e contato de emergência" },
+          ],
+        },
+        {
+          title: "Do começo ao fim",
+          topics: [
+            { planned: "Reconhecimento e OSINT" },
+            { planned: "Varredura e enumeração" },
+            { planned: "Análise de vulnerabilidades" },
+            { planned: "Exploração em ambiente autorizado" },
+            { planned: "Pós-exploração: medir o impacto" },
+            { planned: "Movimentação lateral: o conceito" },
+            { planned: "Escalada de privilégios: o conceito" },
+            { planned: "Limpar a casa depois do teste" },
+            { planned: "Testar aplicações web com o guia da OWASP" },
+            { planned: "Testar APIs" },
+          ],
+        },
+        {
+          title: "Entregar valor",
+          topics: [
+            { planned: "Escrever o relatório" },
+            { planned: "Apresentar para quem decide" },
+            { planned: "Testar de novo depois da correção" },
+            { planned: "Divulgação responsável" },
+            { planned: "Bug bounty: o primeiro relatório" },
+            { planned: "Purple Team: atacar e defender juntos" },
+            { planned: "Certificações e carreira" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Reconhecimento na prática",
+      sections: [
+        {
+          title: "De longe",
+          topics: [
+            { planned: "Descobrir domínios e subdomínios" },
+            { planned: "Certificados públicos contam segredos" },
+            { planned: "Buscas avançadas e o que ficou esquecido" },
+            { planned: "Shodan e Censys: o que está exposto" },
+            { planned: "Metadados em fotos e documentos" },
+            { planned: "Vazamentos: conferir se a empresa está neles" },
+          ],
+        },
+        {
+          title: "De perto",
+          topics: [
+            { planned: "Varredura com Nmap no laboratório" },
+            { planned: "Descobrir versões e serviços" },
+            { planned: "Enumerar SMB, SSH, FTP e SNMP" },
+            { planned: "Mapear uma aplicação web" },
+            { planned: "Do achado à prioridade" },
+          ],
+        },
+        {
+          title: "Defender",
+          topics: [
+            { planned: "Inventário: não se defende o que não se conhece" },
+            { planned: "Reduzir o que aparece de fora" },
+            { planned: "Perceber que alguém está olhando" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Aplicações web: ataque e defesa",
+      sections: [
+        {
+          title: "Preparar",
+          topics: [
+            { planned: "Montar o alvo e o proxy" },
+            { planned: "Entender a aplicação antes de testar" },
+          ],
+        },
+        {
+          title: "Entradas",
+          topics: [
+            { planned: "SQL injection: do erro ao banco, no laboratório" },
+            { planned: "SQL injection às cegas" },
+            { planned: "Consertar SQL injection de verdade" },
+            { planned: "NoSQL injection" },
+            { planned: "XSS refletido, armazenado e no DOM" },
+            { planned: "Consertar XSS: escapar, sanear e CSP" },
+            { planned: "Injeção de modelos no servidor (SSTI)" },
+            { planned: "XXE: quando o XML busca arquivos" },
+            { planned: "Path traversal e inclusão de arquivos no laboratório" },
+            { planned: "Upload seguro, do formulário ao disco" },
+          ],
+        },
+        {
+          title: "Acesso",
+          topics: [
+            { planned: "IDOR no laboratório: trocar um número" },
+            { planned: "Autorização que não se esquece" },
+            { planned: "Atacar e consertar o fluxo de senha" },
+            { planned: "Atacar e consertar JWT" },
+            { planned: "CSRF no laboratório e SameSite" },
+            { planned: "CORS mal configurado" },
+          ],
+        },
+        {
+          title: "Servidor e lógica",
+          topics: [
+            { planned: "SSRF no laboratório e a rede interna" },
+            { planned: "Desserialização insegura no laboratório" },
+            { planned: "Condições de corrida: gastar o mesmo saldo duas vezes" },
+            { planned: "Falhas de lógica: comprar por valor negativo" },
+            { planned: "Cache e cabeçalhos: envenenar e proteger" },
+            { planned: "Request smuggling: dois servidores, duas leituras" },
+            { planned: "Poluição de protótipo no JavaScript" },
+            { planned: "WebSocket: testar e proteger" },
+          ],
+        },
+        {
+          title: "Defender em volta",
+          topics: [
+            { reference: "content-security-policy", title: "Content Security Policy" },
+            { planned: "WAF: o que ele pega e o que não pega" },
+            { planned: "Limite de tentativas que funciona" },
+            { planned: "Logs que ajudam no dia do ataque" },
+            { planned: "Missão: invadir e consertar uma loja" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "APIs e aplicativos móveis",
+      sections: [
+        {
+          title: "APIs",
+          topics: [
+            { planned: "O Top 10 de APIs da OWASP" },
+            { reference: "owasp-para-apis", title: "OWASP para APIs" },
+            { planned: "Mapear uma API sem documentação" },
+            { planned: "BOLA: o objeto que não é seu" },
+            { planned: "Dados demais na resposta" },
+            { planned: "Atribuição em massa: o campo que ninguém esperava" },
+            { planned: "Consumo sem limite" },
+            { planned: "GraphQL: testar e proteger" },
+            { planned: "Chaves de API: criar, guardar e trocar" },
+          ],
+        },
+        {
+          title: "Celular",
+          topics: [
+            { planned: "Como se testa um aplicativo de celular" },
+            { planned: "O que se acha dentro de um APK" },
+            { planned: "Guardar dados no aparelho com segurança" },
+            { planned: "Interceptar o tráfego do seu próprio aplicativo" },
+            { planned: "MASVS: a régua dos aplicativos móveis" },
+            { planned: "Missão: revisar um aplicativo de ponta a ponta" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Servidores e redes: ataque e defesa",
+      sections: [
+        {
+          title: "Entrar",
+          topics: [
+            { planned: "Serviço exposto e senha padrão" },
+            { planned: "Vulnerabilidade conhecida: do CVE ao laboratório" },
+            { planned: "Shell reverso: entender para detectar" },
+          ],
+        },
+        {
+          title: "Linux",
+          topics: [
+            { planned: "Enumerar um Linux por dentro" },
+            { planned: "Escalar privilégios no Linux: sudo e SUID" },
+            { planned: "Escalar privilégios no Linux: cron, PATH e capabilities" },
+            { planned: "Fechar os caminhos no Linux" },
+          ],
+        },
+        {
+          title: "Windows",
+          topics: [
+            { planned: "Enumerar um Windows por dentro" },
+            { planned: "Escalar privilégios no Windows: serviços e permissões" },
+            { planned: "Credenciais na memória e como protegê-las" },
+            { planned: "Fechar os caminhos no Windows" },
+          ],
+        },
+        {
+          title: "Rede",
+          topics: [
+            { planned: "Túneis e pivô no laboratório" },
+            { planned: "Ataques na rede local e como travá-los" },
+            { planned: "Wi-Fi: auditar a sua própria rede" },
+            { planned: "Persistência: onde o invasor se esconde" },
+            { planned: "Missão: de uma porta aberta ao administrador, e a correção" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Active Directory: ataque e defesa",
+      sections: [
+        {
+          title: "Entender",
+          topics: [
+            { planned: "Domínio, floresta e controlador" },
+            { planned: "Kerberos: o parque de diversões e os ingressos" },
+            { planned: "NTLM: o jeito antigo" },
+            { planned: "GPO: regras para todos os computadores" },
+          ],
+        },
+        {
+          title: "Atacar no laboratório",
+          topics: [
+            { planned: "Enumerar o domínio" },
+            { planned: "Ver os caminhos com BloodHound" },
+            { planned: "Password spraying" },
+            { planned: "Kerberoasting e AS-REP roasting" },
+            { planned: "Pass-the-hash e pass-the-ticket" },
+            { planned: "Delegação perigosa" },
+            { planned: "Certificados do domínio (AD CS)" },
+            { planned: "DCSync e Golden Ticket: o domínio perdido" },
+          ],
+        },
+        {
+          title: "Defender",
+          topics: [
+            { planned: "Contas em camadas (tiering)" },
+            { planned: "LAPS e senhas de administrador local" },
+            { planned: "Detectar ataques ao Active Directory" },
+            { planned: "Entra ID: a identidade na nuvem" },
+            { planned: "Recuperar um domínio invadido" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Nuvem e contêineres: ataque e defesa",
+      sections: [
+        {
+          title: "Nuvem",
+          topics: [
+            { planned: "Quem cuida do quê: responsabilidade compartilhada" },
+            { planned: "Como se invade uma conta de nuvem" },
+            { planned: "Permissões demais no IAM" },
+            { planned: "Armazenamento aberto por engano" },
+            { planned: "O serviço de metadados e o SSRF" },
+            { planned: "Chave vazada: os primeiros minutos" },
+            { planned: "Logs da nuvem: CloudTrail e parentes" },
+            { planned: "CSPM: achar a configuração errada" },
+            { planned: "Conta de aterrissagem segura (landing zone)" },
+          ],
+        },
+        {
+          title: "Contêineres",
+          topics: [
+            { planned: "Fuga de contêiner no laboratório" },
+            { reference: "seguranca-de-containers", title: "Segurança de containers" },
+            { reference: "docker-rootless", title: "Docker rootless" },
+            { reference: "escanear-imagens", title: "Escanear imagens" },
+          ],
+        },
+        {
+          title: "Kubernetes",
+          topics: [
+            { planned: "Como se invade um cluster" },
+            { reference: "rbac-no-kubernetes", title: "RBAC no Kubernetes" },
+            { reference: "networkpolicy", title: "NetworkPolicy" },
+            { reference: "seguranca-do-cluster", title: "Endurecer o cluster" },
+            { planned: "Detectar em tempo real com Falco" },
+            { planned: "Missão: proteger um cluster furado" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Inteligência artificial: ataque e defesa",
+      sections: [
+        {
+          title: "Atacar no laboratório",
+          topics: [
+            { planned: "O Top 10 de LLMs da OWASP" },
+            { planned: "Prompt injection direta e indireta" },
+            { planned: "Vazar o que o modelo não devia contar" },
+            { planned: "Envenenar dados e documentos do RAG" },
+            { planned: "O Top 10 de agentes da OWASP" },
+            { planned: "Agentes com ferramentas demais" },
+            { planned: "Enganar modelos de imagem" },
+          ],
+        },
+        {
+          title: "Defender",
+          topics: [
+            { planned: "Separar instrução de dado" },
+            { planned: "Dar pouco poder ao agente" },
+            { planned: "Filtrar a saída antes de usar" },
+            { reference: "seguranca-de-sistemas-com-llm", title: "Não obedecer a qualquer texto que chega" },
+            { planned: "Testar uma IA como um Red Team" },
+            { planned: "IA para defender: triagem e resumo de alertas" },
+            { planned: "Missão: um assistente que não entrega o cofre" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Blue Team",
+      sections: [
+        {
+          title: "A equipe",
+          topics: [
+            { planned: "O que faz o Blue Team" },
+            { planned: "SOC: centro de operações de segurança" },
+            { planned: "Um dia no SOC: triagem de alertas" },
+            { planned: "Runbooks e playbooks" },
+          ],
+        },
+        {
+          title: "Os olhos",
+          topics: [
+            { planned: "Coletar e centralizar logs" },
+            { planned: "SIEM" },
+            { planned: "EDR e XDR" },
+            { planned: "IDS e IPS" },
+            { planned: "MITRE ATT&CK" },
+            { planned: "D3FEND: o mapa da defesa" },
+          ],
+        },
+        {
+          title: "O dia a dia",
+          topics: [
+            { planned: "Gestão de vulnerabilidades: CVE, CVSS e EPSS" },
+            { planned: "Backup que resiste a ransomware" },
+            { planned: "Engodos: honeypots" },
+            { planned: "Defender o e-mail: SPF, DKIM e DMARC" },
+            { planned: "Proteger navegadores e estações" },
+            { planned: "DLP: impedir que os dados saiam" },
+          ],
+        },
+        {
+          title: "Os temas",
+          topics: [
+            { planned: "Escrever regras de detecção com Sigma" },
+            { planned: "Threat hunting" },
+            { planned: "Inteligência de ameaças" },
+            { planned: "Resposta a incidentes" },
+            { planned: "Perícia digital: preservar evidências" },
+            { planned: "DevSecOps: segurança no pipeline" },
+            { planned: "SAST, DAST e SCA" },
+            { planned: "Segredos fora do código" },
+            { planned: "Segurança da cadeia de suprimentos e SBOM" },
+            { planned: "Segurança de contêineres e Kubernetes" },
+            { planned: "Segurança na nuvem" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Engenharia de detecção",
+      sections: [
+        {
+          title: "Ter o que olhar",
+          topics: [
+            { planned: "Quais logs valem a pena" },
+            { planned: "Sysmon: o Windows que conta tudo" },
+            { planned: "auditd: o Linux que conta tudo" },
+            { planned: "Normalizar: todos os logs na mesma língua" },
+            { planned: "Relógios certos: NTP e fusos" },
+          ],
+        },
+        {
+          title: "Escrever detecções",
+          topics: [
+            { planned: "Do ataque ao rastro que ele deixa" },
+            { planned: "A pirâmide da dor" },
+            { planned: "Regras de rede com Suricata" },
+            { planned: "Detectar força bruta e password spraying" },
+            { planned: "Detectar comandos estranhos" },
+            { planned: "Detectar dados saindo" },
+            { planned: "Correlacionar: três sinais fracos viram um forte" },
+          ],
+        },
+        {
+          title: "Cuidar das detecções",
+          topics: [
+            { planned: "Alarme falso: medir e reduzir" },
+            { planned: "Testar detecções com Atomic Red Team" },
+            { planned: "Detecção como código" },
+            { planned: "Cobertura no ATT&CK sem se enganar" },
+            { planned: "Resposta automática (SOAR)" },
+            { planned: "Missão: montar um SOC em casa" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Caça e inteligência",
+      sections: [
+        {
+          title: "Caçar",
+          topics: [
+            { planned: "Uma caça começa com uma pergunta" },
+            { planned: "Caçar persistência" },
+            { planned: "Caçar movimentação lateral" },
+            { planned: "Caçar conversas com servidores de comando" },
+            { planned: "Da caça à detecção permanente" },
+          ],
+        },
+        {
+          title: "Inteligência",
+          topics: [
+            { planned: "Indicadores: IP, domínio e hash" },
+            { planned: "Táticas, técnicas e procedimentos" },
+            { planned: "MISP, STIX e TAXII" },
+            { planned: "O modelo diamante e a kill chain" },
+            { planned: "Ler um relatório de ameaça e agir" },
+            { planned: "Grupos conhecidos e a armadilha da atribuição" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Resposta a incidentes",
+      sections: [
+        {
+          title: "Antes",
+          topics: [
+            { planned: "O plano de resposta" },
+            { planned: "Quem faz o quê: papéis e contatos" },
+            { planned: "Treinar com exercícios de mesa" },
+          ],
+        },
+        {
+          title: "Durante",
+          topics: [
+            { planned: "Confirmar: é incidente mesmo?" },
+            { planned: "Conter sem destruir as provas" },
+            { planned: "Erradicar e recuperar" },
+            { planned: "A linha do tempo do ataque" },
+            { planned: "Falar com clientes, imprensa e autoridades" },
+            { planned: "Comunicar à ANPD" },
+          ],
+        },
+        {
+          title: "Situações",
+          topics: [
+            { planned: "Ransomware: as primeiras horas" },
+            { planned: "Conta de e-mail invadida" },
+            { planned: "Servidor web invadido" },
+            { planned: "Funcionário mal-intencionado" },
+            { planned: "Fornecedor invadido" },
+          ],
+        },
+        {
+          title: "Depois",
+          topics: [
+            { planned: "Aprender sem procurar culpados" },
+            { planned: "Medir a resposta: MTTD e MTTR" },
+            { planned: "Missão: um incidente do alerta ao relatório" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Perícia digital",
+      sections: [
+        {
+          title: "Preservar",
+          topics: [
+            { planned: "Cadeia de custódia" },
+            { planned: "Copiar um disco sem alterar nada" },
+            { planned: "Ordem de volatilidade" },
+          ],
+        },
+        {
+          title: "Investigar",
+          topics: [
+            { planned: "Sistema de arquivos e arquivos apagados" },
+            { planned: "Linha do tempo com Plaso" },
+            { planned: "Rastros no Windows" },
+            { planned: "Rastros no Linux" },
+            { planned: "Memória com Volatility" },
+            { planned: "Navegador, e-mail e documentos" },
+            { planned: "Perícia de rede" },
+            { planned: "Perícia na nuvem" },
+            { planned: "Perícia em celulares: o que é possível" },
+          ],
+        },
+        {
+          title: "Contar",
+          topics: [
+            { planned: "O laudo que se sustenta" },
+            { planned: "Missão: o computador que sabia demais" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Análise de malware",
+      sections: [
+        {
+          title: "Com segurança",
+          topics: [
+            { planned: "Um laboratório que não vaza" },
+            { planned: "Conseguir amostras seguras para estudo" },
+          ],
+        },
+        {
+          title: "Olhar parado",
+          topics: [
+            { planned: "Análise estática: strings, hash e cabeçalhos" },
+            { planned: "Arquivos PE e ELF" },
+            { planned: "Empacotados e ofuscados" },
+            { planned: "Documentos e scripts maliciosos" },
+          ],
+        },
+        {
+          title: "Olhar funcionando",
+          topics: [
+            { planned: "Análise dinâmica: arquivos, processos e rede" },
+            { planned: "Fingir a internet" },
+            { planned: "Ler Assembly com o Ghidra" },
+            { planned: "Usar um depurador" },
+          ],
+        },
+        {
+          title: "Devolver para a defesa",
+          topics: [
+            { planned: "Extrair indicadores" },
+            { planned: "Escrever YARA que não erra" },
+            { planned: "O relatório de análise" },
+            { planned: "Missão: desmontar uma amostra inofensiva" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Desenvolvimento seguro",
+      sections: [
+        {
+          title: "Desenhar",
+          topics: [
+            { planned: "Segurança no ciclo de desenvolvimento" },
+            { planned: "Requisitos de segurança e ASVS" },
+            { planned: "Modelar ameaças com o time" },
+            { planned: "Padrões seguros por padrão" },
+          ],
+        },
+        {
+          title: "Escrever",
+          topics: [
+            { planned: "Validar entradas e codificar saídas" },
+            { planned: "Tratar erros sem contar segredos" },
+            { planned: "Guardar segredos na aplicação" },
+            { planned: "Memória segura: por que Rust ajuda" },
+            { planned: "Dependências: escolher e atualizar" },
+          ],
+        },
+        {
+          title: "Revisar",
+          topics: [
+            { planned: "Revisão de código com olhos de segurança" },
+            { planned: "Fuzzing: jogar lixo até quebrar" },
+            { planned: "Testes de segurança automatizados" },
+            { planned: "Security champions" },
+            { planned: "Programa de recompensa e canal de denúncia de falhas" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "DevSecOps na prática",
+      sections: [
+        {
+          title: "A esteira",
+          topics: [
+            { planned: "Desenhar uma esteira segura" },
+            { planned: "Barrar segredos antes do commit" },
+            { planned: "SAST sem afogar o time" },
+            { planned: "SCA: a biblioteca vulnerável" },
+            { planned: "DAST contra o ambiente de teste" },
+            { planned: "Analisar Terraform e manifestos" },
+            { planned: "Escanear e assinar imagens" },
+            { planned: "Quando quebrar o build" },
+          ],
+        },
+        {
+          title: "Proteger a própria esteira",
+          topics: [
+            { planned: "Como se invade um pipeline" },
+            { reference: "segredos-no-github-actions", title: "Segredos no GitHub Actions" },
+            { reference: "permissoes-do-github-token", title: "GITHUB_TOKEN e permissões" },
+            { reference: "injecao-de-script", title: "Injeção de script no GitHub Actions" },
+            { planned: "Trocar chaves fixas por OIDC" },
+          ],
+        },
+        {
+          title: "A cadeia de suprimentos",
+          topics: [
+            { planned: "SBOM na prática" },
+            { planned: "SLSA: de onde veio este arquivo" },
+            { planned: "Sigstore e Cosign" },
+            { planned: "Pacotes falsos: typosquatting e confusão de dependência" },
+            { planned: "VEX: vulnerável, mas não explorável" },
+          ],
+        },
+        {
+          title: "Em produção",
+          topics: [
+            { planned: "Política como código com OPA e Kyverno" },
+            { planned: "Trocar segredos sem parar nada" },
+            { planned: "Juntar os achados e priorizar" },
+            { planned: "Missão: uma esteira que barra cinco ataques" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Governança, risco e conformidade",
+      sections: [
+        {
+          title: "Organizar",
+          topics: [
+            { planned: "Política, norma e procedimento" },
+            { planned: "NIST CSF 2.0 por funções" },
+            { planned: "ISO 27001: o caminho da certificação" },
+            { planned: "CIS Controls: por onde começar" },
+            { planned: "PCI DSS para quem recebe cartão" },
+            { planned: "SOC 2 explicado" },
+          ],
+        },
+        {
+          title: "Risco",
+          topics: [
+            { planned: "Calcular e tratar riscos na prática" },
+            { planned: "Risco de fornecedores" },
+            { planned: "Continuidade de negócios: BIA, RTO e RPO" },
+            { planned: "Seguro cibernético" },
+            { planned: "Métricas que a diretoria entende" },
+          ],
+        },
+        {
+          title: "Privacidade",
+          topics: [
+            { planned: "LGPD para quem desenvolve" },
+            { planned: "Mapear os dados pessoais" },
+            { planned: "Anonimizar e pseudonimizar" },
+            { planned: "Privacidade desde o projeto" },
+            { planned: "Direitos do titular na prática" },
+          ],
+        },
+        {
+          title: "Auditoria",
+          topics: [
+            { planned: "Auditoria: evidências e achados" },
+            { planned: "Montar um programa de conscientização" },
+            { planned: "Segurança para empresa pequena" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Indústria, IoT e o mundo físico",
+      sections: [
+        {
+          title: "Coisas conectadas",
+          topics: [
+            { planned: "Por que câmeras e roteadores são alvos" },
+            { planned: "Olhar um firmware por dentro" },
+            { planned: "MQTT e Bluetooth: riscos e proteção" },
+            { planned: "Uma rede separada para as coisas" },
+          ],
+        },
+        {
+          title: "Indústria",
+          topics: [
+            { planned: "SCADA e CLP: quando o ataque mexe no mundo" },
+            { planned: "O modelo Purdue" },
+            { planned: "Vigiar sem parar a fábrica" },
+          ],
+        },
+        {
+          title: "Físico e rádio",
+          topics: [
+            { planned: "Segurança física: portas, crachás e pendrives" },
+            { planned: "RFID e NFC" },
+            { planned: "Carros e drones: visão geral" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Purple Team e missões",
+      sections: [
+        {
+          title: "Juntar os lados",
+          topics: [
+            { planned: "Emular um adversário com o ATT&CK" },
+            { planned: "Planejar um exercício de Purple Team" },
+            { planned: "Medir o que foi detectado" },
+          ],
+        },
+        {
+          title: "Missões completas",
+          topics: [
+            { planned: "Missão: o ataque de phishing, dos dois lados" },
+            { planned: "Missão: ransomware simulado e recuperação" },
+            { planned: "Missão: a web, o servidor e o domínio" },
+            { planned: "Missão: a chave de nuvem que vazou" },
+            { planned: "Missão: capture a bandeira do CODEX" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Carreira",
+      sections: [
+        {
+          title: "Entrar",
+          topics: [
+            { planned: "Por onde começar sem experiência" },
+            { planned: "Um plano de estudos de doze meses" },
+            { planned: "Portfólio: laboratório, relatórios e CTFs" },
+            { planned: "Certificações, da entrada ao avançado" },
+            { planned: "Inglês, comunidade e eventos no Brasil" },
+          ],
+        },
+        {
+          title: "Crescer",
+          topics: [
+            { planned: "Currículo e entrevista técnica" },
+            { planned: "Trabalhar por conta própria" },
+            { planned: "Saúde mental em plantões e incidentes" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Consulta rápida",
+      sections: [
+        {
+          title: "Colar na parede",
+          topics: [
+            { planned: "Cheat sheet de Nmap e redes" },
+            { planned: "Cheat sheet de testes em aplicações web" },
+            { planned: "Cheat sheet de Linux e Windows para investigação" },
+            { planned: "Cheat sheet de resposta a incidentes" },
+            { planned: "Cheat sheet de cabeçalhos e configurações seguras" },
+            { planned: "Portas e serviços mais comuns" },
+            { planned: "Eventos do Windows que importam" },
+            { planned: "Glossário de cibersegurança" },
           ],
         },
       ],
