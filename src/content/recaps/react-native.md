@@ -1264,3 +1264,51 @@
 - `eas` conversa com os servidores da Expo e pede conta.
 - Biblioteca se instala com `npx expo install`, e não com `npm install`.
 - Na dúvida, `npx expo-doctor`.
+
+## feirinha-sem-internet-com-react-native
+- Cinco mil produtos no aparelho, com busca, sacola e encomenda, mesmo sem sinal.
+- Cinco perigos guiam o desenho: sinal, resposta perdida, estoque, morte no meio e volume.
+- O servidor decide o estoque, e a pessoa combina antes o que fazer se faltar.
+- O projeto inteiro roda no seu computador: servidor, testes e versão web.
+
+## feirinha-sem-internet-com-react-native-arquitetura
+- O domínio e a aplicação não importam React, Expo nem SQLite.
+- As portas dizem o que a aplicação precisa, com as garantias escritas.
+- A sacola responde da memória e grava no aparelho em seguida.
+- Um arquivo só, a montagem, escolhe as peças de verdade.
+
+## feirinha-sem-internet-com-react-native-dominio
+- Uma função só muda a encomenda, e evento fora de hora não faz nada.
+- O item guarda o preço que a pessoa viu, e não o de agora.
+- A pessoa combina antes o que fazer se faltar produto.
+- Preço que sobe sempre pergunta; preço que cai é cobrado menor.
+
+## feirinha-sem-internet-com-react-native-fila
+- Encomenda e carta entram na mesma transação: ou as duas, ou nenhuma.
+- Quem entrega pega a carta emprestada por trinta segundos.
+- A ordem vale dentro de cada encomenda, e não na fila inteira.
+- As escritas fazem fila, porque a conexão com o banco é uma só.
+
+## feirinha-sem-internet-com-react-native-conflitos
+- O celular pede, e só o servidor vende.
+- A mesma chave recebe a mesma resposta, sem separar o produto de novo.
+- Uma proposta aceita vira pedido novo, e pode ser recusada de novo.
+- O cancelamento vale até quando chega antes do pedido.
+
+## feirinha-sem-internet-com-react-native-lista
+- O aparelho pede ao servidor só o que mudou desde a última marca.
+- Mil produtos entram no banco em um comando só.
+- A página seguinte começa depois do último nome, e não na posição 40.
+- O produto que não mudou continua o mesmo objeto, e a linha dele fica quieta.
+
+## feirinha-sem-internet-com-react-native-desempenho
+- As duas versões usam o mesmo servidor, o mesmo SQLite e a mesma medição.
+- O maior ganho veio de fazer menos: gravar menos vezes e desenhar menos linhas.
+- Reabrir o aplicativo ficou igual, e dizemos por quê.
+- São números de Node e de Chromium: servem para comparar, e não para prometer.
+
+## feirinha-sem-internet-com-react-native-testes-e-entrega
+- Quase todos os testes rodam no Node, com SQLite e servidor de verdade.
+- O teste de caos sorteia falhas e confere se as contas fecham no fim.
+- Plantamos seis defeitos, e os testes acharam os seis.
+- A versão web provou o caminho inteiro, com o banco de verdade.

@@ -2366,6 +2366,20 @@
        "cheat-sheet-de-react-native": "Cheat sheet de React Native",
        "cheat-sheet-do-expo-e-da-eas": "Cheat sheet do Expo e da EAS"
       }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/react-native-17",
+      "articles": {
+       "feirinha-sem-internet-com-react-native": "Feirinha sem internet: o desafio",
+       "feirinha-sem-internet-com-react-native-arquitetura": "Feirinha sem internet: arquitetura limpa",
+       "feirinha-sem-internet-com-react-native-dominio": "Feirinha sem internet: as regras",
+       "feirinha-sem-internet-com-react-native-fila": "Feirinha sem internet: a fila que não perde nem repete",
+       "feirinha-sem-internet-com-react-native-conflitos": "Feirinha sem internet: a briga pelas últimas três caixas",
+       "feirinha-sem-internet-com-react-native-lista": "Feirinha sem internet: cinco mil produtos na mão",
+       "feirinha-sem-internet-com-react-native-desempenho": "Feirinha sem internet: antes e depois, medido",
+       "feirinha-sem-internet-com-react-native-testes-e-entrega": "Feirinha sem internet: testes, caos e entrega"
+      }
      }
     ]
    },

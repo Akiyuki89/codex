@@ -3533,24 +3533,24 @@ export const curriculum = {
         {
           title: "O projeto",
           topics: [
-            { planned: "O desafio" },
-            { planned: "Arquitetura limpa" },
+            "feirinha-sem-internet-com-react-native",
+            "feirinha-sem-internet-com-react-native-arquitetura",
           ],
         },
         {
           title: "A construção",
           topics: [
-            { planned: "Dados offline e sincronização" },
-            { planned: "Listas e animações a 120 quadros" },
-            { planned: "Módulo nativo próprio" },
-            { planned: "Segurança e login" },
+            "feirinha-sem-internet-com-react-native-dominio",
+            "feirinha-sem-internet-com-react-native-fila",
+            "feirinha-sem-internet-com-react-native-conflitos",
+            "feirinha-sem-internet-com-react-native-lista",
           ],
         },
         {
           title: "Pronto para o mundo",
           topics: [
-            { planned: "Desempenho medido" },
-            { planned: "Testes e entrega" },
+            "feirinha-sem-internet-com-react-native-desempenho",
+            "feirinha-sem-internet-com-react-native-testes-e-entrega",
           ],
         },
       ],
