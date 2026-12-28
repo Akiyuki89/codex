@@ -93,7 +93,7 @@ struct MinhaHortaApp: App {
 
 ## SwiftUI ou UIKit
 
-O UIKit é o jeito anterior, de 2008. Nele, você dá **ordens**: crie o rótulo, ponha aqui, agora troque o texto.
+O [UIKit](/conceitos/uiview-e-o-ciclo-de-desenho-em-swift) é o jeito anterior, de 2008. Nele, você dá **ordens**: crie o rótulo, ponha aqui, agora troque o texto.
 
 | | SwiftUI | UIKit |
 | --- | --- | --- |
@@ -102,7 +102,7 @@ O UIKit é o jeito anterior, de 2008. Nele, você dá **ordens**: crie o rótulo
 | Um pedaço de tela | Struct leve | Objeto que vive na memória |
 | Quando usar | Tela nova | Projeto antigo e casos muito finos |
 
-Os dois convivem no mesmo aplicativo. O SwiftUI existe desde o iOS 13, e cada versão traz peças novas. Antes de usar uma, confira a versão mínima do seu projeto.
+Os dois [convivem no mesmo aplicativo](/conceitos/uikit-e-swiftui-juntos). O SwiftUI existe desde o iOS 13, e cada versão traz peças novas. Antes de usar uma, confira a versão mínima do seu projeto.
 
 > [!sim] Quebre em pedaços pequenos
 >

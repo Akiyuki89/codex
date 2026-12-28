@@ -121,7 +121,7 @@ Com um `if` entre `VStack` e `HStack`, elas seriam apagadas e criadas de novo.
 | Um terço da largura visível | [`containerRelativeFrame`](/conceitos/grades-e-scrollview-em-swift), iOS 17 |
 | Trocar quando não cabe | `ViewThatFits` |
 | **Saber** o tamanho que uma view teve | `onGeometryChange`, iOS 16 |
-| Desenhar conforme a posição na rolagem | `visualEffect` |
+| Desenhar conforme a posição na rolagem | [`visualEffect`](/conceitos/efeitos-de-rolagem-em-swift) |
 
 > [!sim] Separe a conta da view
 >

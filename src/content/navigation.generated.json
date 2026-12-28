@@ -2744,6 +2744,46 @@
        "identidade-das-views-em-swift": "Identidade das views no SwiftUI",
        "task-onappear-e-onchange-em-swift": "task, onAppear e onChange no SwiftUI"
       }
+     },
+     {
+      "label": "Módulo IX",
+      "href": "/modulos/swift-9",
+      "articles": {
+       "navigationstack-em-swift": "NavigationStack no SwiftUI",
+       "navegacao-com-tipos-em-swift": "Navegação com tipos no SwiftUI",
+       "sheets-e-alertas-em-swift": "Sheets e alertas no SwiftUI",
+       "tabview-em-swift": "TabView no SwiftUI",
+       "links-universais-em-swift": "Links universais em Swift",
+       "navigationsplitview-no-ipad-em-swift": "NavigationSplitView no iPad",
+       "busca-na-lista-em-swift": "Busca na lista no SwiftUI",
+       "guardar-e-restaurar-a-navegacao-em-swift": "Guardar e restaurar a navegação no SwiftUI",
+       "varias-janelas-em-swift": "Várias janelas no SwiftUI",
+       "animacoes-e-transicoes-em-swift": "Animações e transições no SwiftUI",
+       "gestos-em-swift": "Gestos no SwiftUI",
+       "canvas-e-desenhos-proprios-em-swift": "Canvas e desenhos próprios no SwiftUI",
+       "animacoes-em-fases-e-por-quadros-chave-em-swift": "Animações em fases e por quadros-chave no SwiftUI",
+       "matchedgeometryeffect-em-swift": "matchedGeometryEffect no SwiftUI",
+       "efeitos-de-rolagem-em-swift": "Efeitos de rolagem no SwiftUI",
+       "shaders-com-metal-em-swift": "Shaders com Metal no SwiftUI",
+       "resposta-tatil-em-swift": "Resposta tátil em Swift",
+       "graficos-com-swift-charts": "Gráficos com Swift Charts"
+      }
+     },
+     {
+      "label": "Módulo X",
+      "href": "/modulos/swift-10",
+      "articles": {
+       "uiview-e-o-ciclo-de-desenho-em-swift": "UIView e o ciclo de desenho",
+       "uiviewcontroller-e-ciclo-de-vida-em-swift": "UIViewController e ciclo de vida",
+       "auto-layout-em-swift": "Auto Layout em Swift",
+       "uinavigationcontroller-em-swift": "UINavigationController em Swift",
+       "delegates-e-data-sources-em-swift": "Delegates e data sources",
+       "uicollectionview-em-swift": "UICollectionView em Swift",
+       "uikit-e-swiftui-juntos": "UIKit e SwiftUI juntos",
+       "fontes-de-dados-com-snapshot-em-swift": "Fontes de dados com snapshot",
+       "gestos-no-uikit": "Gestos no UIKit",
+       "migrar-do-uikit-para-o-swiftui": "Migrar do UIKit para o SwiftUI"
+      }
      }
     ]
    },

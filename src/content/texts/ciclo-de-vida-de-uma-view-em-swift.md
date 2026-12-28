@@ -120,7 +120,7 @@ dentro do body, 60 passadas: 60 ordenações
 guardada ao mudar a lista:   1 ordenação
 ```
 
-Com três vasos, tanto faz. Com três mil e uma animação rodando, trava. Guarde a lista pronta no modelo e refaça só quando os vasos mudarem.
+Com três vasos, tanto faz. Com três mil e uma [animação](/conceitos/animacoes-e-transicoes-em-swift) rodando, trava. Guarde a lista pronta no modelo e refaça só quando os vasos mudarem.
 
 ## Descobrir por que rodou
 

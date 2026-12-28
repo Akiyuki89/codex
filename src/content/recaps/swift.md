@@ -844,3 +844,199 @@
 - onChange reage quando um valor muda.
 - task com id cancela o trabalho antigo e recomeça quando o valor muda.
 - scenePhase avisa quando o aplicativo sai da frente.
+
+## navigationstack-em-swift
+- NavigationStack guarda uma pilha de telas e mostra a de cima.
+- NavigationLink diz qual valor abrir; navigationDestination diz qual tela o mostra.
+- O caminho é uma lista sua, e mexer nela é navegar.
+- Esvaziar a lista volta para a primeira tela.
+- NavigationView é o nome antigo e está obsoleto.
+
+## navegacao-com-tipos-em-swift
+- Um enum lista todos os destinos, cada um com os dados de que precisa.
+- Um só navigationDestination transforma cada destino em tela.
+- O compilador avisa quando você cria um destino e esquece a tela.
+- NavigationPath aceita tipos misturados, mas esconde o que há dentro.
+- Passe ids nas rotas, e não objetos inteiros.
+
+## sheets-e-alertas-em-swift
+- sheet abre uma folha por cima, para uma tarefa curta.
+- Com item, a folha abre quando o valor existe e fecha quando vira nil.
+- presentationDetents deixa a folha parar no meio da tela.
+- alert interrompe; use só para o que é importante e pede ação.
+- confirmationDialog pergunta antes de algo que a pessoa pediu e não tem volta.
+
+## tabview-em-swift
+- TabView divide o aplicativo em poucas seções principais.
+- Cada Tab tem título, ícone, valor e uma tela.
+- Cada aba tem a própria NavigationStack e guarda onde parou.
+- Mudar o valor da seleção troca de aba pelo código.
+- Aba é lugar, e não ação; botões de fazer ficam na barra de ferramentas.
+
+## links-universais-em-swift
+- É um endereço https comum, que abre o aplicativo se ele estiver instalado.
+- Quem não tem o aplicativo vê a página do site.
+- O site e o aplicativo precisam declarar um ao outro.
+- onOpenURL entrega o endereço, e você o transforma em uma rota.
+- Trate o endereço como texto de um estranho e confira tudo.
+
+## navigationsplitview-no-ipad-em-swift
+- NavigationSplitView mostra duas ou três colunas lado a lado.
+- Escolher na primeira coluna muda o que aparece na seguinte.
+- No iPhone e em janelas estreitas, ela vira uma pilha sozinha.
+- A ligação entre as colunas é a seleção da List.
+- Trate o caso em que nada está escolhido.
+
+## busca-na-lista-em-swift
+- searchable põe o campo de busca na barra e escreve no seu texto.
+- Quem filtra é você, com uma propriedade calculada.
+- localizedStandardContains ignora maiúsculas e acentos.
+- Para buscar no servidor, espere a pessoa parar de digitar.
+- Diga quando não achou nada, e com qual palavra.
+
+## guardar-e-restaurar-a-navegacao-em-swift
+- O iPhone encerra aplicativos parados, e a pessoa espera voltar ao mesmo lugar.
+- SceneStorage guarda valores pequenos, um conjunto por janela.
+- Um caminho de rotas Codable vira texto e volta a ser caminho.
+- O que não puder ser lido deve virar a tela inicial, e não uma queda.
+- Dados de verdade não se guardam assim.
+
+## varias-janelas-em-swift
+- WindowGroup é o molde de onde saem as janelas do aplicativo.
+- Cada janela tem o próprio State; os dados ficam acima de todas.
+- openWindow abre uma janela com um valor, como o id da planta.
+- Se já há uma janela com aquele valor, ela vem para a frente.
+- No iPad, é preciso ligar a permissão no Info.plist.
+
+## animacoes-e-transicoes-em-swift
+- Você muda o estado, e o SwiftUI calcula os quadros intermediários.
+- withAnimation anima tudo o que mudar por causa daquela linha.
+- animation com value anima uma view quando um valor muda.
+- transition é a entrada e a saída de uma view que aparece ou some.
+- Movimento explica uma mudança; sem motivo, ele só cansa.
+
+## gestos-em-swift
+- Um gesto avisa enquanto acontece e quando termina.
+- GestureState volta ao valor inicial sozinho quando o dedo solta.
+- Ao soltar, decida pela distância e pela velocidade.
+- contentShape aumenta a área que aceita o toque.
+- Todo gesto precisa de um botão que faça o mesmo.
+
+## canvas-e-desenhos-proprios-em-swift
+- Shape descreve uma forma e se comporta como qualquer view.
+- Path é a sequência de riscos: vá até aqui, trace até ali.
+- O eixo vertical cresce para baixo.
+- Canvas desenha muitas coisas de uma vez, como uma pintura.
+- O que está dentro do Canvas não recebe toque nem é lido em voz alta.
+
+## animacoes-em-fases-e-por-quadros-chave-em-swift
+- Fases são poses em ordem; o SwiftUI anima de uma para a próxima.
+- Quadros-chave dão a cada propriedade a sua linha do tempo.
+- Um gatilho faz a sequência tocar uma vez.
+- Sem gatilho, as fases se repetem sem parar.
+- Quadros-chave seguem um roteiro e não acompanham o estado no meio.
+
+## matchedgeometryeffect-em-swift
+- Duas views com o mesmo id no mesmo Namespace dividem posição e tamanho.
+- Quando uma sai e a outra entra, parece uma só se movendo.
+- As duas não podem ser a origem ao mesmo tempo.
+- Entre telas do NavigationStack, use a transição de zoom.
+- Sem animação em volta, nada se move.
+
+## efeitos-de-rolagem-em-swift
+- scrollTransition muda a peça que entra e sai da área visível.
+- visualEffect dá a posição da peça e aceita só mudanças de aparência.
+- onScrollGeometryChange avisa quanto já se rolou.
+- Peça ao sistema só a resposta de que precisa, como sim ou não.
+- O sistema já cuida das bordas embaixo das barras.
+
+## shaders-com-metal-em-swift
+- Um shader decide a cor de um ponto, sem saber dos vizinhos.
+- A placa de vídeo o executa para todos os pontos ao mesmo tempo.
+- colorEffect muda cores, distortionEffect move pontos, layerEffect lê a imagem.
+- O shader é escrito em outra linguagem, em um arquivo .metal.
+- Antes de escrever um, veja se um modificador pronto resolve.
+
+## resposta-tatil-em-swift
+- sensoryFeedback toca quando um valor muda.
+- Cada tipo tem um significado: sucesso, aviso, erro, escolha, impacto.
+- Alguns tipos existem no código e não fazem nada no iPhone.
+- Chaves, seletores e barras do sistema já têm a sua resposta.
+- Se tudo vibra, nada quer dizer nada.
+
+## graficos-com-swift-charts
+- Um gráfico é uma lista de marcas, e cada marca vem de um dado.
+- value liga um campo seu ao eixo, à cor ou à forma.
+- Escolha a marca pela pergunta: comparar, evoluir ou relacionar.
+- Prepare os dados antes; dias sem registro precisam de decisão.
+- Barras começam no zero, ou a comparação engana.
+
+## uiview-e-o-ciclo-de-desenho-em-swift
+- UIKit é a biblioteca de telas anterior ao SwiftUI, ainda muito usada.
+- Uma UIView é um objeto que vive e que você altera.
+- setNeeds marca o que mudou, e o trabalho vem depois, junto.
+- Conteúdo, posição e desenho têm cada um o seu método.
+- Desde o iOS 26, o UIKit percebe sozinho a mudança em um Observable.
+
+## uiviewcontroller-e-ciclo-de-vida-em-swift
+- O controller cuida de uma tela: monta, atualiza e responde a toques.
+- viewDidLoad roda uma vez; os de aparecer rodam a cada visita.
+- Em viewIsAppearing, tamanho e ambiente já estão certos.
+- O que se liga ao aparecer se desliga ao sumir.
+- Chame sempre o super.
+
+## auto-layout-em-swift
+- Uma regra liga uma borda ou medida a outra.
+- Cada view precisa de posição e tamanho nos dois sentidos.
+- Desligue a tradução automática em cada view criada por código.
+- A prioridade decide quem cede quando não cabe tudo.
+- UIStackView resolve filas e colunas com poucas regras.
+
+## uinavigationcontroller-em-swift
+- Um controller que guarda outros, em pilha.
+- push põe uma tela por cima, e pop tira.
+- Cada tela diz o que a barra mostra, pelo navigationItem.
+- Dados vão pelo init e voltam por closure ou delegate.
+- viewControllers é a pilha, e pode ser trocada inteira.
+
+## delegates-e-data-sources-em-swift
+- Delegate é um objeto a quem outro avisa e pergunta.
+- O combinado é um protocolo.
+- A data source responde sobre os dados, e o delegate, sobre o comportamento.
+- A referência ao delegate é weak, para não formar um ciclo.
+- Para um aviso só, um bloco costuma bastar.
+
+## uicollectionview-em-swift
+- A coleção mostra itens, e um layout à parte diz onde.
+- As células são poucas e voltam para ser preenchidas de novo.
+- CellRegistration liga um tipo de célula a um tipo de dado.
+- O layout por composição monta item, grupo e seção.
+- Toda célula precisa receber todos os seus valores, sempre.
+
+## uikit-e-swiftui-juntos
+- UIHostingController leva SwiftUI para dentro do UIKit.
+- UIViewRepresentable leva uma UIView para dentro do SwiftUI.
+- O Coordinator recebe os avisos do UIKit e os passa adiante.
+- Um objeto Observable serve aos dois lados.
+- Tamanho e posição são de quem hospeda.
+
+## fontes-de-dados-com-snapshot-em-swift
+- Um snapshot é a lista de ids, em ordem, por seção.
+- apply compara com o anterior e anima a diferença.
+- Não há mais insert e delete para errar.
+- Use ids, e não o objeto inteiro.
+- Conteúdo que mudou sem mudar de id pede reconfigureItems.
+
+## gestos-no-uikit
+- Um reconhecedor olha os toques de uma view e avisa.
+- Toque avisa uma vez; arrasto avisa muitas.
+- O estado diz se começou, mudou, terminou ou foi cancelado.
+- Entre dois gestos, o normal é só um ganhar.
+- Imagens e rótulos vêm com o toque desligado.
+
+## migrar-do-uikit-para-o-swiftui
+- Ninguém precisa parar tudo para migrar.
+- Primeiro, tire as regras de dentro das telas.
+- Comece por peças pequenas ou por telas novas.
+- A navegação antiga pode abrir telas novas por muito tempo.
+- A entrada do aplicativo é a última troca, e é opcional.

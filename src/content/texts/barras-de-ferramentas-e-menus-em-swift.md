@@ -34,7 +34,7 @@ struct TelaDaPlanta: View {
 }
 ```
 
-A barra de cima só existe dentro de uma `NavigationStack`. Sem ela, o botão some, e não há aviso. É a primeira coisa a conferir.
+A barra de cima só existe dentro de uma [`NavigationStack`](/conceitos/navigationstack-em-swift). Sem ela, o botão some, e não há aviso. É a primeira coisa a conferir.
 
 `ShareLink` (iOS 16) é o botão de compartilhar pronto.
 
@@ -43,7 +43,7 @@ A barra de cima só existe dentro de uma `NavigationStack`. Sem ela, o botão so
 | `placement` | Para |
 | --- | --- |
 | `.primaryAction` | A ação principal da tela |
-| `.confirmationAction` | **Salvar**, em uma folha |
+| `.confirmationAction` | **Salvar**, em uma [folha](/conceitos/sheets-e-alertas-em-swift) |
 | `.cancellationAction` | **Cancelar** |
 | `.principal` | Um título próprio, no centro |
 | `.bottomBar` | A barra de baixo |

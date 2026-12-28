@@ -145,7 +145,7 @@ struct FormularioDaPlanta: View {
 }
 ```
 
-O `interactiveDismissDisabled` impede fechar a folha arrastando quando há algo digitado. Repare que quem salva é **quem abriu** o formulário. A tela só devolve o rascunho.
+O `interactiveDismissDisabled` impede fechar a [folha](/conceitos/sheets-e-alertas-em-swift) arrastando quando há algo digitado. Repare que quem salva é **quem abriu** o formulário. A tela só devolve o rascunho.
 
 > [!sim] Mostre o problema perto do campo
 >

@@ -1452,7 +1452,7 @@ export const kotlin = {
     keywords: ["desenhar no compose", "canvas compose gráfico de barras", "drawbehind drawwithcache", "desenhar linha círculo jetpack compose"],
     summary: "Uma folha quadriculada em que você diz a posição, o tamanho e a cor de cada risco.",
     authored: true,
-    related: ["recomposicao-em-kotlin", "modifier-em-kotlin", "layout-proprio-em-kotlin", "animacoes-no-compose"],
+    related: ["recomposicao-em-kotlin", "modifier-em-kotlin", "layout-proprio-em-kotlin", "animacoes-no-compose", "canvas-e-desenhos-proprios-em-swift"],
   },
   "compose-e-telas-antigas-juntos": {
     slug: "compose-e-telas-antigas-juntos",

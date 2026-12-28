@@ -32,7 +32,7 @@ Topo agora: mudou o vaso
 
 Um `Array` faz isso muito bem. Pôr e tirar **no fim** não mexe em mais ninguém. `popLast()` devolve um optional, então pilha vazia não derruba nada. O `removeLast()` derruba.
 
-A navegação entre telas também é uma pilha: abrir empilha, voltar desempilha. Veja NavigationStack.
+A navegação entre telas também é uma pilha: abrir empilha, voltar desempilha. Veja [NavigationStack](/conceitos/navigationstack-em-swift).
 
 ## Fila: as fotos para enviar
 

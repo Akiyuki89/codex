@@ -129,7 +129,7 @@ struct Aviso: View {
 }
 ```
 
-Agora é a mesma view, com o mesmo estado, e a cor pode ser animada.
+Agora é a mesma view, com o mesmo estado, e a cor pode ser [animada](/conceitos/animacoes-e-transicoes-em-swift).
 
 ## Recomeçar de propósito
 

@@ -58,7 +58,7 @@ struct Busca: View {
 }
 ```
 
-O campo de busca só aparece quando a lista está dentro de uma `NavigationStack`, que ficou de fora do exemplo. A espera no começo é o truque: enquanto a pessoa digita, cada tarefa morre **dormindo**, antes de incomodar o servidor. O mesmo mecanismo em Swift comum:
+O campo de busca só aparece quando a lista está dentro de uma [`NavigationStack`](/conceitos/navigationstack-em-swift), que ficou de fora do exemplo. A espera no começo é o truque: enquanto a pessoa digita, cada tarefa morre **dormindo**, antes de incomodar o servidor. O mesmo mecanismo em Swift comum:
 
 ```swift main.swift
 func procurar(_ texto: String) async {
@@ -85,7 +85,7 @@ cancelada: “tom”
 servidor: busco “toma”
 ```
 
-Três letras, **um** pedido. Mais sobre isso em busca na lista.
+Três letras, **um** pedido. Mais sobre isso em [busca na lista](/conceitos/busca-na-lista-em-swift).
 
 ## Reagir a uma mudança
 

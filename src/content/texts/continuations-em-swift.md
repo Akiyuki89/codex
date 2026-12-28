@@ -109,7 +109,7 @@ Há um caso clássico: a função antiga chama o bloco com erro, **esquece o `re
 
 ## Quando a resposta chega por um delegate
 
-*Delegate* é o objeto que uma peça antiga avisa por meio de métodos. Aqui é preciso **guardar** a continuation até o método ser chamado:
+*Delegate* é o objeto que uma peça antiga [avisa por meio de métodos](/conceitos/delegates-e-data-sources-em-swift). Aqui é preciso **guardar** a continuation até o método ser chamado:
 
 ```swift main.swift
 @MainActor protocol LocalizadorDelegate: AnyObject {
