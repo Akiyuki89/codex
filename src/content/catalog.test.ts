@@ -124,7 +124,8 @@ describe("integridade do catálogo", () => {
       previous: concepts["lacos-de-repeticao"],
       next: concepts["escopo-e-closures"],
     });
-    expect(stepOf(concepts["quick-sort"]).next).toBe(concepts["tipos-basicos"]);
+    expect(stepOf(concepts["quick-sort"]).next).toBe(concepts["planilha-em-javascript"]);
+    expect(stepOf(concepts["planilha-em-javascript-desempenho-e-entrega"]).next).toBe(concepts["tipos-basicos"]);
     expect(stepOf(concepts.http).next).toBe(concepts["introducao-ao-nodejs"]);
     allConcepts.forEach((concept) => {
       const { next } = stepOf(concept);

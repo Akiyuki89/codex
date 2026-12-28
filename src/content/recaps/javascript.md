@@ -71,3 +71,51 @@
 - Escolhe um pivot, separa menores e maiores e repete em cada lado.
 - Em média custa O(n log n). Com um pivot ruim, chega a O(n²).
 - Usar o primeiro ou o último como pivot é o pior caso em uma lista já ordenada.
+
+## planilha-em-javascript
+- O projeto é uma planilha com fórmulas, desfazer, gravação no navegador e abas que conversam.
+- Cinco perigos guiam o desenho: volume, recálculo, ciclo, tela travada e duas abas abertas.
+- Nenhuma biblioteca vai para o navegador, só módulos que você escreve.
+- Na medição final, mudar uma célula entre um milhão levou perto de 40 ms até aparecer na tela.
+
+## planilha-em-javascript-arquitetura
+- O domínio recebe pares de célula e texto e devolve valores, sem tocar no navegador.
+- Os números moram numa fila contínua de memória, com uma posição para cada célula.
+- As portas são descritas em comentários JSDoc, porque JavaScript puro não tem interfaces.
+- Dois arquivos encaixam as peças: um do lado da tela e outro do lado do worker.
+
+## planilha-em-javascript-formulas
+- O texto vira pedaços, e os pedaços viram uma função montada com closures.
+- Cada sinal tem uma força, e a comparação das forças resolve a ordem das contas.
+- A leitura acontece uma vez; depois disso, refazer a conta é só chamar a função.
+- Erros como divisão por zero são valores que passam adiante, sem try e catch no meio da conta.
+
+## planilha-em-javascript-dependencias
+- O grafo guarda, para cada célula, quais fórmulas a leem.
+- Uma faixa grande é um nó só, e cada fórmula que a usa se liga a ele.
+- A ordem certa sai de uma contagem: só é refeito quem já não espera por ninguém.
+- Quem nunca chega a zero espera por si mesmo, e isso é um ciclo.
+
+## planilha-em-javascript-tela
+- Só existem na página as linhas que cabem na tela, mais uma.
+- A linha que sai por cima é reaproveitada embaixo, sem criar nem apagar elementos.
+- O desenho acontece no máximo uma vez por quadro, mesmo com muitos eventos de rolagem.
+- O leitor de tela recebe o tamanho verdadeiro da planilha pelos atributos aria.
+
+## planilha-em-javascript-worker
+- O worker guarda a planilha inteira, e a página só conhece o pedaço que mostra.
+- Cada pedido leva um número, e a resposta volta com o mesmo número.
+- Se o worker quebra, a página abre outro, que relê o que estava guardado.
+- Uma resposta atrasada é ignorada quando a pessoa já foi para outra célula.
+
+## planilha-em-javascript-desfazer-e-abas
+- Cada mudança leva um número de vez e o nome da aba que a fez.
+- A mais nova vence em todo lugar, então as cópias terminam iguais em qualquer ordem.
+- Desfazer só volta a célula que ainda está como você a deixou.
+- O IndexedDB guarda uma ficha por célula, e a comparação acontece dentro da transação.
+
+## planilha-em-javascript-desempenho-e-entrega
+- O cronômetro vai do Enter até a célula nova ser pintada, e não só até a conta terminar.
+- Com cem mil células, mudar uma caiu de cerca de 1,2 segundo para 36 milissegundos.
+- Dez vezes mais células quase não mudam o tempo, porque o trabalho depende do que foi afetado.
+- Um dos testes derruba o motor de propósito e confere que nada guardado se perdeu.

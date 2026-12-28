@@ -202,3 +202,51 @@
 - Defina attempts, backoff e retenção em todas as filas.
 - No Redis: AOF ligado e noeviction.
 - No worker: erro tratado, close no SIGTERM e efeito idempotente.
+
+## notas-fiscais-com-bullmq
+- O projeto recebe lotes de até mil notas e responde na hora, enquanto o trabalho segue nos fundos.
+- Cinco perigos guiam o desenho: nota em dobro, porta estreita, cliente gigante, queda no meio e nota sem conserto.
+- A fila transporta, e a verdade fica guardada em outro lugar.
+- Medimos a fábrica contra uma versão ingênua, com o mesmo serviço externo de mentira.
+
+## notas-fiscais-com-bullmq-arquitetura
+- O que cada posto faz é uma função comum, que recebe o número da nota.
+- A verdade mora num arquivo de banco, e o Redis guarda apenas o que falta fazer.
+- Cada posto confere a situação antes de agir, então repetir não repete o efeito.
+- Um arquivo só encaixa as peças para os dois programas.
+
+## notas-fiscais-com-bullmq-fluxo
+- Um fluxo é uma árvore de tarefas, e o pai só começa quando todos os filhos terminam.
+- Cada posto tem a própria fila, porque cada um tem um ritmo e um limite diferentes.
+- O lote inteiro entra na esteira de uma vez, ou não entra.
+- Tarefa pronta é apagada, e o Redis guarda só o que falta fazer.
+
+## notas-fiscais-com-bullmq-vez
+- A prioridade de cada nota é a posição dela na fila da própria empresa.
+- Assim, as primeiras de cada empresa saem antes das últimas de qualquer uma.
+- Um plano melhor encurta a senha, sem deixar os outros parados.
+- O número da nota nasce numa transação, um lote por vez.
+
+## notas-fiscais-com-bullmq-limite
+- O limite vale para a fila, some quantos operários houver.
+- Um pedido de calma do serviço para a fila inteira, e não só uma nota.
+- Pedido de calma não gasta tentativa, porque a nota não fez nada de errado.
+- Erro de verdade gasta tentativa e espera cada vez mais.
+
+## notas-fiscais-com-bullmq-quedas
+- Cada tarefa em andamento tem uma trava com prazo, que o operário precisa renovar.
+- Prazo vencido quer dizer operário sumido, e a tarefa volta para a fila.
+- Quem esgota as tentativas vai para a lista de mortas, à espera de uma pessoa.
+- Se o Redis perder tudo, a esteira é refeita a partir do arquivo.
+
+## notas-fiscais-com-bullmq-desempenho
+- A versão mais rápida perdeu uma em cada cinco notas.
+- A senha não acelera o total: ela muda quem espera.
+- Assinar fora da linha principal foi mais de três vezes mais rápido e não travou o programa.
+- O fluxo ocupa mais memória no Redis, e esse é o preço da ordem garantida.
+
+## notas-fiscais-com-bullmq-testes-e-entrega
+- Cada teste cria o próprio arquivo, o próprio espaço no Redis e os próprios vizinhos.
+- Balcão e operários usam a mesma imagem, com comandos diferentes.
+- O Redis grava em disco e recusa tarefa nova quando a memória acaba.
+- Derrubamos cada peça com 300 notas em andamento, e as 300 foram entregues.

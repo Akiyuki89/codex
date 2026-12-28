@@ -1476,6 +1476,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "planilha-em-javascript",
+            "planilha-em-javascript-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "planilha-em-javascript-formulas",
+            "planilha-em-javascript-dependencias",
+            "planilha-em-javascript-tela",
+            "planilha-em-javascript-worker",
+            "planilha-em-javascript-desfazer-e-abas",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "planilha-em-javascript-desempenho-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   typescript: [
     {
@@ -1847,6 +1875,34 @@ export const curriculum = {
             { planned: "Decoradores de classe e de método" },
             { planned: "Decoradores padrão e os antigos (experimentalDecorators)" },
             { planned: "Onde aparecem: NestJS e Angular" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "motor-de-frete-em-typescript",
+            "motor-de-frete-em-typescript-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "motor-de-frete-em-typescript-regras",
+            "motor-de-frete-em-typescript-calculo",
+            "motor-de-frete-em-typescript-fronteira",
+            "motor-de-frete-em-typescript-contrato",
+            "motor-de-frete-em-typescript-envios",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "motor-de-frete-em-typescript-desempenho-e-entrega",
           ],
         },
       ],
@@ -4632,6 +4688,34 @@ export const curriculum = {
         {
           topics: [
             "cheat-sheet-de-bullmq",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "notas-fiscais-com-bullmq",
+            "notas-fiscais-com-bullmq-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "notas-fiscais-com-bullmq-fluxo",
+            "notas-fiscais-com-bullmq-vez",
+            "notas-fiscais-com-bullmq-limite",
+            "notas-fiscais-com-bullmq-quedas",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "notas-fiscais-com-bullmq-desempenho",
+            "notas-fiscais-com-bullmq-testes-e-entrega",
           ],
         },
       ],
