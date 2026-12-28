@@ -86,7 +86,7 @@ Outra ajuda: as pastas que você vê no Xcode são as **pastas de verdade** do d
 
 É a ficha do aplicativo para o sistema: nome, versão, permissões. Em projeto novo você não encontra o arquivo, porque o Xcode o **gera** a partir da aba **Info** do target. Ele só aparece quando você precisa de algo que a aba não oferece.
 
-Um caso que todo mundo encontra: para usar a câmera, é obrigatório escrever ali **o motivo**, na chave `NSCameraUsageDescription`. Sem o texto, o aplicativo é encerrado na hora em que pede a câmera. Veja permissões.
+Um caso que todo mundo encontra: para usar a câmera, é obrigatório escrever ali **o motivo**, na chave `NSCameraUsageDescription`. Sem o texto, o aplicativo é encerrado na hora em que pede a câmera. Veja [permissões](/conceitos/permissoes-e-privacidade-em-swift).
 
 > [!sim] Organize por assunto desde cedo
 >

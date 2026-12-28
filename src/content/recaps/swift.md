@@ -1040,3 +1040,297 @@
 - Comece por peças pequenas ou por telas novas.
 - A navegação antiga pode abrir telas novas por muito tempo.
 - A entrada do aplicativo é a última troca, e é opcional.
+
+## urlsession-em-swift
+- URLSession faz o pedido, e await espera a resposta sem travar a tela.
+- A volta traz duas coisas: os dados e a resposta, com o código de status.
+- Um 404 ou um 500 não lança erro; conferir o status é tarefa sua.
+- URLRequest guarda o método, os cabeçalhos e o corpo do pedido.
+- Tenha uma sessão para o aplicativo todo, e não uma por pedido.
+
+## codable-em-swift
+- Decodable lê, Encodable escreve, e Codable é os dois juntos.
+- O compilador escreve a conversão se todos os campos também forem Codable.
+- CodingKeys liga o nome do JSON ao nome do seu campo.
+- Um campo que falta derruba a leitura inteira, a menos que seja opcional.
+- O erro diz o caminho exato do problema; leia-o antes de mexer.
+
+## cliente-de-api-com-tipos-em-swift
+- Cada pedido é um valor que descreve caminho, método e corpo.
+- O tipo da resposta faz parte do pedido, e o compilador cobra.
+- Só o cliente sabe de URLSession, status e JSON.
+- Trocar o transporte por um falso deixa testar sem internet.
+- As telas nunca escrevem endereços.
+
+## erros-novas-tentativas-e-tempo-limite-em-swift
+- Só vale insistir em falha passageira: rede que caiu, tempo esgotado, 503.
+- Cada nova espera é maior que a anterior, com um pouco de sorteio.
+- Há dois relógios: um conta o silêncio, o outro conta a transferência toda.
+- Repetir um envio pode criar dois registros; uma chave única evita isso.
+- waitsForConnectivity espera a rede voltar em vez de falhar na hora.
+
+## login-e-renovacao-de-token-em-swift
+- O token de acesso acompanha cada pedido e dura pouco.
+- O token de renovação serve só para pedir outro de acesso.
+- Um 401 pede uma renovação e uma segunda tentativa, e só uma.
+- Vários pedidos com o token vencido precisam dividir a mesma renovação.
+- Os dois tokens ficam na Keychain, nunca no UserDefaults.
+
+## envio-e-download-em-segundo-plano-em-swift
+- Uma sessão de segundo plano entrega a transferência a outro processo do sistema.
+- Ela trabalha com arquivos e avisa por delegate, e não por await.
+- O arquivo baixado some se você não o mover na hora.
+- Se o aplicativo for reaberto, recrie a sessão com o mesmo nome.
+- Fechar o aplicativo à força cancela as transferências.
+
+## websocket-no-swift
+- Em um WebSocket, o servidor fala sem esperar pergunta.
+- receive traz uma mensagem só; para ouvir sempre, chame de novo.
+- Um AsyncThrowingStream transforma a conversa em um for await.
+- A conexão cai; planeje reconectar e buscar o que perdeu.
+- Em segundo plano a conversa para; quem avisa ali é o push.
+
+## cache-http-e-de-imagens-em-swift
+- Quem decide a validade é o servidor, com o cabeçalho Cache-Control.
+- O ETag permite perguntar se mudou, em vez de baixar de novo.
+- URLCache guarda a resposta em bytes; NSCache guarda a imagem pronta.
+- O iOS pode apagar os dois a qualquer momento, e isso é normal.
+- Desde o iOS 27, AsyncImage segue o cache do HTTP.
+
+## userdefaults-em-swift
+- UserDefaults guarda pares de nome e valor, para preferências pequenas.
+- @AppStorage lê, grava e redesenha a tela quando o valor muda.
+- register dá o valor de quem nunca mexeu, e precisa rodar a cada abertura.
+- O arquivo não é cifrado: senha e token não entram aqui.
+- Plantas, fotos e listas grandes pedem um banco ou um arquivo.
+
+## arquivos-e-filemanager-em-swift
+- Cada aplicativo tem a sua pasta e não enxerga a dos outros.
+- Documents é da pessoa, Application Support é do aplicativo, Caches pode sumir.
+- Grave com a opção atomic para nunca deixar um arquivo pela metade.
+- Guarde o nome do arquivo, e não o endereço completo, que muda.
+- Marque como fora do backup o que dá para baixar de novo.
+
+## keychain-em-swift
+- A Keychain guarda segredos cifrados, separados por aplicativo.
+- Cada item é achado por serviço e conta, como gaveta e etiqueta.
+- A opção de acesso diz quando o segredo pode ser lido.
+- Os itens com ThisDeviceOnly não passam para um aparelho novo.
+- Embrulhe a API antiga em um tipo pequeno e use só ele.
+
+## swiftdata
+- @Model transforma uma classe em algo que o banco sabe guardar.
+- O container é o arquivo; o contexto é a mesa onde você mexe.
+- @Query busca, ordena e redesenha a tela quando os dados mudam.
+- O contexto principal salva sozinho; em importações, chame save.
+- Trabalho pesado vai para um ModelActor, e entre atores viaja só o identificador.
+
+## relacoes-e-consultas-no-swiftdata
+- Uma lista de outro @Model já é uma relação de um para muitos.
+- A regra de apagar decide o que acontece com os filhos.
+- #Predicate é um filtro que o compilador confere e o banco executa.
+- Um filtro que muda exige montar o @Query no init da view.
+- fetchLimit, fetchCount e índices evitam trazer o banco inteiro.
+
+## migracoes-do-swiftdata
+- O banco da pessoa tem o desenho da versão antiga do aplicativo.
+- Campo novo com valor padrão ou opcional costuma migrar sozinho.
+- Renomear pede originalName; sem ele, o dado antigo se perde.
+- Converter valores pede um plano, com versões e etapas.
+- Teste com um banco de verdade da versão antiga, e não com um vazio.
+
+## core-data-em-swift
+- O Core Data guarda objetos e as ligações entre eles, desde 2009 no iPhone.
+- As peças são as mesmas do SwiftData, com outros nomes.
+- Cada contexto tem a sua fila, e objeto não troca de fila.
+- Os dois podem abrir o mesmo banco e conviver no mesmo aplicativo.
+- Projeto novo em SwiftUI começa em SwiftData; o antigo não precisa correr.
+
+## aplicativo-offline-primeiro-em-swift
+- A tela lê e grava no aparelho, e nunca espera a rede.
+- Cada mudança deixa um recado em uma fila gravada no banco.
+- A mudança e o recado são gravados juntos, ou nenhum dos dois.
+- Quem envia a fila respeita a ordem e usa uma chave única por recado.
+- O monitor de rede serve de gatilho; quem diz a verdade é o pedido.
+
+## cloudkit-e-sincronizacao-em-swift
+- CloudKit é o servidor da Apple, ligado à conta iCloud da pessoa.
+- O banco privado é dela, e ocupa a cota dela.
+- Com SwiftData, a sincronização é uma configuração e algumas regras no modelo.
+- CKSyncEngine serve para quem tem o próprio banco.
+- A sincronização não é imediata, e a pessoa pode estar sem iCloud.
+
+## sqlite-com-grdb-em-swift
+- SQLite é o banco que já vem no iPhone; o GRDB é um jeito seguro de usá-lo em Swift.
+- As fichas são structs comuns, e podem passar entre tarefas.
+- Toda leitura é em read, e toda escrita, em write.
+- As migrações são uma lista que só cresce.
+- ValueObservation avisa a tela quando o resultado de uma consulta muda.
+
+## sincronizacao-e-conflitos-em-swift
+- Conflito é quando dois lados mudam o mesmo dado a partir da mesma versão.
+- O último que grava vence é a regra mais curta, e perde trabalho em silêncio.
+- Guardar a versão de origem permite juntar campo por campo.
+- Somar eventos, em vez de gravar o total, evita muitos conflitos.
+- Apagar também é uma mudança, e precisa deixar uma marca.
+
+## permissoes-e-privacidade-em-swift
+- O sistema pergunta uma vez só; depois do não, só os Ajustes mudam a resposta.
+- Cada recurso exige um texto que explica o motivo, ou o acesso falha.
+- Peça na hora em que a pessoa toca em algo que precisa daquilo.
+- O aplicativo continua útil depois de um não.
+- Muitas vezes há um caminho que não pede permissão nenhuma.
+
+## camera-e-fotos-em-swift
+- PhotosPicker entrega só o que a pessoa escolheu, sem pergunta do sistema.
+- O item escolhido é uma promessa; os bytes vêm com loadTransferable.
+- Para uma foto rápida, a câmera pronta da Apple basta.
+- AVCaptureSession é para quem precisa da sua própria tela de câmera.
+- Reduza a foto antes de guardar; a original é grande demais para uma lista.
+
+## localizacao-e-mapkit-em-swift
+- Desde o iOS 17, a localização chega por um for await.
+- Pedir menos precisão gasta menos bateria e assusta menos.
+- Pare de escutar assim que tiver o que queria.
+- Map aceita marcadores, círculos e a posição da pessoa.
+- CLGeocoder ficou obsoleto no iOS 26; use os pedidos do MapKit.
+
+## notificacoes-em-swift
+- A notificação local é agendada no aparelho e dispara sem internet.
+- O pedido junta conteúdo, gatilho e um identificador.
+- Agendar de novo com o mesmo identificador troca o anterior.
+- Com o aplicativo aberto, ela só aparece se você disser que sim.
+- O sistema guarda um número limitado de avisos; agende poucos.
+
+## notificacoes-push-em-swift
+- O seu servidor nunca fala direto com o iPhone; quem entrega é a APNs.
+- O endereço do aparelho é um token, que pode mudar.
+- O conteúdo é um JSON de até 4 KB.
+- O push silencioso é um palpite, e não uma garantia.
+- O texto que vai na notificação passa pela tela bloqueada; cuide dele.
+
+## tarefas-em-segundo-plano-em-swift
+- Fora da tela, o aplicativo é suspenso em segundos.
+- Você pede o trabalho, e o sistema escolhe a hora.
+- Atualização leve tem até 30 segundos; manutenção pode levar minutos.
+- Desde o iOS 26, uma ação da pessoa pode terminar fora da tela, com progresso visível.
+- Faça em pedaços e salve a cada um, porque o tempo pode acabar no meio.
+
+## face-id-e-touch-id-em-swift
+- O aplicativo recebe só sim ou não. O rosto e a digital nunca chegam até ele.
+- Use a política que aceita o código do aparelho como saída.
+- A biometria não substitui o login: ela só confirma quem está com o aparelho na mão.
+- Para proteger um segredo de verdade, peça a biometria no Keychain, e não num if.
+- O texto do motivo do Face ID é obrigatório.
+
+## entrar-com-a-apple-em-swift
+- A pessoa entra sem criar senha e pode esconder o e-mail.
+- O nome vem só na primeira vez. Guarde na hora, antes de falar com o servidor.
+- Quem identifica a pessoa é o user, e não o e-mail.
+- O aplicativo entrega o token, e o servidor confere a assinatura.
+- Confira o estado da credencial ao abrir: a pessoa pode ter cancelado.
+
+## sensores-com-core-motion-em-swift
+- Prefira os dados já combinados do device motion aos sensores crus.
+- Tenha um só CMMotionManager no aplicativo inteiro.
+- Peça só a frequência de que a tela precisa.
+- Suavize a leitura antes de mostrar: o número cru treme.
+- Pare o sensor quando a tela some.
+
+## audio-e-video-com-avfoundation-em-swift
+- A categoria da sessão diz ao sistema que papel tem o seu som.
+- Com playback, o som toca até com o aparelho no silencioso.
+- Ligação, alarme e outro aplicativo interrompem: pare e saiba voltar.
+- Para vídeo comum, o VideoPlayer já traz os controles prontos.
+- Gravar pede permissão de microfone e um motivo escrito.
+
+## bluetooth-em-swift
+- Quem anuncia é o periférico, e quem procura e conecta é a central.
+- Só comece depois que o estado virar poweredOn.
+- Procure pelo serviço que interessa, nunca por tudo.
+- Guarde uma referência ao periférico, ou a conexão some.
+- Os dados chegam em bytes: confira o tamanho antes de ler.
+
+## saude-com-healthkit-em-swift
+- A pessoa libera cada tipo de dado em separado, para ler e para gravar.
+- Você não fica sabendo se a leitura foi negada: só vê uma lista vazia.
+- Some com as consultas de estatística, que não contam o relógio e o celular em dobro.
+- Só use se o aplicativo tiver um propósito claro de saúde ou exercício.
+- Com o aparelho bloqueado, ler pode falhar.
+
+## nfc-e-qr-code-em-swift
+- Ponha um endereço na etiqueta, e não os dados da planta.
+- Com link universal, o iPhone abre o aplicativo sem que ele esteja aberto.
+- O QR Code funciona de longe e se imprime; o NFC pede o toque.
+- Tudo que vem de uma etiqueta é texto de um estranho: confira.
+- DataScannerViewController já traz a câmera e a leitura prontas.
+
+## widgets-e-live-activities-em-swift
+- O widget não fica rodando: ele entrega uma lista de telas prontas, com hora marcada.
+- O sistema dá um orçamento de atualizações por dia.
+- O widget mora em outro processo e lê os dados por um App Group.
+- Botão no widget executa um App Intent.
+- Live Activity é para algo que começa e termina, e dura até oito horas.
+
+## app-intents-e-siri-em-swift
+- Um App Intent é um verbo do aplicativo: regar, abrir, anotar.
+- Uma App Entity é um substantivo: a planta, o canteiro.
+- O mesmo intent serve à Siri, aos Atalhos, ao Spotlight e ao botão do widget.
+- A frase falada precisa conter o nome do aplicativo.
+- O intent chama a regra que já existe. Ele não a repete.
+
+## compras-no-aplicativo-com-storekit-em-swift
+- Conteúdo digital usado no aplicativo passa pela compra da Apple.
+- Escute Transaction.updates desde a abertura.
+- Pergunte ao sistema o que a pessoa tem direito: não guarde um pago = true.
+- Entregue primeiro e só depois chame finish.
+- O preço na tela vem do displayPrice, nunca do código.
+
+## apple-watch-em-swift
+- O uso no pulso dura segundos: uma tela, uma decisão.
+- O aplicativo do relógio funciona sozinho, com rede própria.
+- O iPhone pode estar longe. Mande a conversa como quem deixa um bilhete.
+- Contexto guarda só o último valor; informação entra numa fila.
+- A complicação é o caminho mais curto até o seu aplicativo.
+
+## extensoes-do-aplicativo-em-swift
+- Uma extensão é outro programa, que vai na mesma caixa.
+- Ela não conversa com o aplicativo por variáveis: usa uma pasta em comum.
+- Ela tem pouca memória e pouco tempo: receba, guarde e saia.
+- Sempre avise ao sistema que terminou.
+- Diga exatamente o que aceita, ou ela aparece onde não devia.
+
+## core-ml-e-vision-em-swift
+- O Vision já reconhece texto, rostos, códigos e objetos comuns.
+- Para o que é só seu, treine um modelo no Create ML e rode com Core ML.
+- O modelo devolve um palpite com nota, e nunca uma certeza.
+- A regra do que fazer com a dúvida é sua, e se testa sem modelo.
+- Tudo roda no aparelho: funciona sem internet, e a foto não sai dali.
+
+## modelos-da-apple-no-aparelho-em-swift
+- O modelo já está no aparelho: sem servidor, sem chave e sem conta.
+- Ele falta em muitos iPhones. Tenha sempre o caminho sem ele.
+- Peça uma struct, e não um texto para recortar.
+- Ele escreve bem e calcula mal. Conta e data ficam com o seu código.
+- Confira tudo que voltar, como se viesse de um formulário.
+
+## apple-pay-em-swift
+- Produto físico e serviço fora do aplicativo: Apple Pay. Conteúdo digital: StoreKit.
+- O aplicativo recebe um pacote cifrado, e nunca o número do cartão.
+- Quem cobra é o seu servidor, com a empresa de pagamentos.
+- A folha só mostra o sinal verde depois que o servidor confirmar.
+- O total é a última linha, com o nome da sua loja.
+
+## ipad-mac-e-visionos-em-swift
+- Um alvo só atende iPhone, iPad, Mac e Vision Pro. O relógio fica à parte.
+- Decida pelo espaço que a janela tem, e não pelo nome do aparelho.
+- No iPad e no Mac, a janela muda de tamanho a qualquer hora.
+- No Mac, espera-se menu, teclado e várias janelas.
+- As regras ficam iguais em todo lugar. Só o palco muda.
+
+## app-clips-em-swift
+- Um App Clip resolve uma tarefa, sem loja, sem cadastro e sem instalação.
+- Quem o abre é um endereço: QR Code, NFC, mapa ou site.
+- O tamanho é limitado, e a conta é sobre o arquivo descomprimido.
+- Vários frameworks compilam, mas não funcionam lá dentro.
+- Ao instalar o aplicativo completo, os dados seguem pela pasta em comum.

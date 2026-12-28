@@ -112,7 +112,7 @@ nil
 
 Repare que `as?` não **transforma**: o 3 não virou `"3"`. Ele só reconhece o que já é.
 
-Para dados do servidor, em vez de dicionário de `Any`, use o Codable, que confere tudo de uma vez.
+Para dados do servidor, em vez de dicionário de `Any`, use o [Codable](/conceitos/codable-em-swift), que confere tudo de uma vez.
 
 ## try?
 

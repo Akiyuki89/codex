@@ -120,7 +120,7 @@ O `&` pede os dois ao mesmo tempo. É a saída para o que a [herança](/conceito
 | --- | --- |
 | `Equatable`, `Hashable`, `Comparable` | [Comparar, achar e ordenar](/conceitos/hashable-equatable-e-comparable-em-swift) |
 | `Identifiable` | Ter um `id` |
-| `Codable` | Virar JSON e voltar |
+| `Codable` | [Virar JSON e voltar](/conceitos/codable-em-swift) |
 | `CustomStringConvertible` | Saber se descrever em texto |
 | `Error` | [Ser lançado com `throw`](/conceitos/erros-proprios-e-erros-com-tipo-em-swift) |
 | `View` | Ser um pedaço de tela no SwiftUI |

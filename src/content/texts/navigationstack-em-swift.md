@@ -92,7 +92,7 @@ ir direto -> Horta > Tomate > Regas
 voltar tudo -> Horta
 ```
 
-Repare em “ir direto”: com **uma** atribuição, a pessoa cai na tela de regas do tomate, e o botão de voltar leva ao tomate, como se ela tivesse andado até lá. É assim que uma notificação ou um [link](/conceitos/links-universais-em-swift) abre a tela certa.
+Repare em “ir direto”: com **uma** atribuição, a pessoa cai na tela de regas do tomate, e o botão de voltar leva ao tomate, como se ela tivesse andado até lá. É assim que uma [notificação](/conceitos/notificacoes-em-swift) ou um [link](/conceitos/links-universais-em-swift) abre a tela certa.
 
 ## Abrir sem um toque na lista
 

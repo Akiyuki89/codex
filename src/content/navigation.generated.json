@@ -2919,6 +2919,60 @@
        "gestos-no-uikit": "Gestos no UIKit",
        "migrar-do-uikit-para-o-swiftui": "Migrar do UIKit para o SwiftUI"
       }
+     },
+     {
+      "label": "Módulo XI",
+      "href": "/modulos/swift-11",
+      "articles": {
+       "urlsession-em-swift": "URLSession em Swift",
+       "codable-em-swift": "Codable em Swift",
+       "cliente-de-api-com-tipos-em-swift": "Cliente de API com tipos em Swift",
+       "erros-novas-tentativas-e-tempo-limite-em-swift": "Erros de rede, novas tentativas e tempo limite em Swift",
+       "login-e-renovacao-de-token-em-swift": "Login e renovação de token em Swift",
+       "envio-e-download-em-segundo-plano-em-swift": "Envio e download em segundo plano em Swift",
+       "websocket-no-swift": "WebSocket no Swift",
+       "cache-http-e-de-imagens-em-swift": "Cache HTTP e de imagens em Swift",
+       "userdefaults-em-swift": "UserDefaults em Swift",
+       "arquivos-e-filemanager-em-swift": "Arquivos e FileManager em Swift",
+       "keychain-em-swift": "Keychain em Swift",
+       "swiftdata": "SwiftData",
+       "relacoes-e-consultas-no-swiftdata": "Relações e consultas no SwiftData",
+       "migracoes-do-swiftdata": "Migrações do SwiftData",
+       "core-data-em-swift": "Core Data em Swift",
+       "aplicativo-offline-primeiro-em-swift": "Aplicativo offline primeiro em Swift",
+       "cloudkit-e-sincronizacao-em-swift": "CloudKit e sincronização em Swift",
+       "sqlite-com-grdb-em-swift": "SQLite com GRDB em Swift",
+       "sincronizacao-e-conflitos-em-swift": "Sincronização e conflitos em Swift"
+      }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/swift-12",
+      "articles": {
+       "permissoes-e-privacidade-em-swift": "Permissões e privacidade no iOS",
+       "camera-e-fotos-em-swift": "Câmera e fotos em Swift",
+       "localizacao-e-mapkit-em-swift": "Localização e MapKit em Swift",
+       "notificacoes-em-swift": "Notificações locais em Swift",
+       "notificacoes-push-em-swift": "Notificações push em Swift",
+       "tarefas-em-segundo-plano-em-swift": "Tarefas em segundo plano em Swift",
+       "face-id-e-touch-id-em-swift": "Face ID e Touch ID no iOS",
+       "entrar-com-a-apple-em-swift": "Entrar com a Apple em Swift",
+       "sensores-com-core-motion-em-swift": "Sensores com Core Motion em Swift",
+       "audio-e-video-com-avfoundation-em-swift": "Áudio e vídeo com AVFoundation em Swift",
+       "bluetooth-em-swift": "Bluetooth com Core Bluetooth em Swift",
+       "saude-com-healthkit-em-swift": "Saúde com HealthKit em Swift",
+       "nfc-e-qr-code-em-swift": "NFC e QR Code em Swift",
+       "widgets-e-live-activities-em-swift": "Widgets e Live Activities em Swift",
+       "app-intents-e-siri-em-swift": "App Intents e Siri em Swift",
+       "compras-no-aplicativo-com-storekit-em-swift": "Compras no aplicativo com StoreKit em Swift",
+       "apple-watch-em-swift": "Aplicativo para Apple Watch em Swift",
+       "extensoes-do-aplicativo-em-swift": "Extensões do aplicativo em Swift",
+       "core-ml-e-vision-em-swift": "Core ML e Vision em Swift",
+       "modelos-da-apple-no-aparelho-em-swift": "Modelos da Apple no aparelho em Swift",
+       "apple-pay-em-swift": "Apple Pay em Swift",
+       "ipad-mac-e-visionos-em-swift": "iPad, Mac e visionOS em Swift",
+       "app-clips-em-swift": "App Clips em Swift"
+      }
      }
     ]
    },

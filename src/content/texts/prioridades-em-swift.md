@@ -94,7 +94,7 @@ Prioridade alta **não**:
 
 - tira o trabalho da thread principal. Uma conta pesada em `Task(priority: .background) { }` aberta na tela **continua no [`MainActor`](/conceitos/mainactor-em-swift)** e congela a tela;
 - garante a ordem. Se B depende de A, escreva `await a` antes de B;
-- mantém o aplicativo vivo ao fechar. Isso é assunto de tarefas em segundo plano.
+- mantém o aplicativo vivo ao fechar. Isso é assunto de [tarefas em segundo plano](/conceitos/tarefas-em-segundo-plano-em-swift).
 
 > [!sim] Rebaixe o que ninguém espera
 >

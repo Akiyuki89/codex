@@ -33,7 +33,7 @@ O uso é igual ao de `@State`, com um nome a mais. Ele aceita números, `Bool`, 
 
 ## Guardar o caminho inteiro
 
-O caminho é uma lista de [rotas](/conceitos/navegacao-com-tipos-em-swift). Se a rota segue `Codable`, a lista vira `Data` e volta. Esta parte roda sem tela:
+O caminho é uma lista de [rotas](/conceitos/navegacao-com-tipos-em-swift). Se a rota segue [`Codable`](/conceitos/codable-em-swift), a lista vira `Data` e volta. Esta parte roda sem tela:
 
 ```swift Caminho.swift
 import Foundation
@@ -115,9 +115,9 @@ Se o seu caminho é um `NavigationPath`, ele tem a propriedade **`codable`**. El
 | O quê | Onde |
 | --- | --- |
 | Aba, caminho, filtro, texto da busca | `@SceneStorage` |
-| Preferências, como a unidade da rega | `@AppStorage` |
-| Plantas, regas, fotos | Banco de dados ou arquivos |
-| Senha, token | Keychain |
+| Preferências, como a unidade da rega | [`@AppStorage`](/conceitos/userdefaults-em-swift) |
+| Plantas, regas, fotos | [Banco de dados](/conceitos/swiftdata) ou arquivos |
+| Senha, token | [Keychain](/conceitos/keychain-em-swift) |
 
 O `@SceneStorage` é para **pouca coisa**. A Apple avisa que ele não promete **quando** grava, que valores grandes deixam o aplicativo lento e que nada sigiloso deve ir ali. Se a pessoa fecha a janela de vez, o que havia ali é apagado.
 

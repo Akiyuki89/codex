@@ -74,7 +74,7 @@ GradeDeFotos(fotos: fotos)
     .asyncImageURLSession(sessaoDeFotos)
 ```
 
-Se o seu aplicativo atende ao iOS 26 ou anterior e mostra muitas fotos, faça um carregador próprio com cache, ou use uma biblioteca. O assunto continua em Cache HTTP e de imagens.
+Se o seu aplicativo atende ao iOS 26 ou anterior e mostra muitas fotos, faça um carregador próprio com cache, ou use uma biblioteca. O assunto continua em [Cache HTTP e de imagens](/conceitos/cache-http-e-de-imagens-em-swift).
 
 ## A foto de 12 megapixels em 80 pontos
 
@@ -105,7 +105,7 @@ Oitenta pontos em uma tela de três pixels por ponto são 240 pixels. Peça **es
 
 > [!nao] Não use para fotos que são da pessoa
 >
-> Foto tirada no aparelho fica em um arquivo local. Ela precisa aparecer sem internet, e não passar por um `AsyncImage`.
+> Foto tirada no aparelho fica em um [arquivo local](/conceitos/arquivos-e-filemanager-em-swift). Ela precisa aparecer sem internet, e não passar por um `AsyncImage`.
 
 > [!atencao] O download para quando a linha some
 >

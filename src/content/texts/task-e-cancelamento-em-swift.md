@@ -84,7 +84,7 @@ do {
 parou no meio, como pedido
 ```
 
-`Task.sleep` também ouve o apito: ele acorda na hora e lança o erro. As buscas da `URLSession` feitas com `await` fazem o mesmo, e a conexão é encerrada. Em código que só espera, o cancelamento sai quase de graça. Em **laço de contas**, a conferência é sua.
+`Task.sleep` também ouve o apito: ele acorda na hora e lança o erro. As buscas da [`URLSession`](/conceitos/urlsession-em-swift) feitas com `await` fazem o mesmo, e a conexão é encerrada. Em código que só espera, o cancelamento sai quase de graça. Em **laço de contas**, a conferência é sua.
 
 ## Avisar quem não fala async
 

@@ -97,7 +97,7 @@ struct TelaDaRega: View {
 ```
 
 - `@State` guarda o valor **fora** da struct da tela, e avisa para redesenhar quando ele muda.
-- `@AppStorage` lê e grava nas preferências do aparelho.
+- `@AppStorage` lê e grava nas [preferências](/conceitos/userdefaults-em-swift) do aparelho.
 - Em `@State`, o `$` entrega um **`Binding`**: um caminho de ida e volta para o controle ler e mudar o valor. É por isso que `Stepper` pede `$ml`, e não `ml`. O assunto está em [State e Binding](/conceitos/state-e-binding-em-swift).
 
 ## Uma versão genérica

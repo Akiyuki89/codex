@@ -124,7 +124,7 @@ Resumo(titulo: "Salsa", totalDeAgua: 250)
 | Situação | Aninhar? |
 | --- | --- |
 | Só faz sentido falando do tipo de fora: estado, porte, erro | Sim |
-| As chaves do Codable, `CodingKeys` | Sim, é obrigatório |
+| As chaves do [Codable](/conceitos/codable-em-swift), `CodingKeys` | Sim, é obrigatório |
 | É usado sozinho em várias telas | Não: solte |
 | O de fora viraria `App.Tela.Lista.Item.Estado` | Não: dois níveis já bastam |
 
