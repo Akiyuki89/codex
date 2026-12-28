@@ -107609,6 +107609,294 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "piso-do-supermercado-sebo": {
+    title: "Um corredor por noite",
+    neutral: true,
+    pieces: {
+      "a": { label: "corredor 1", width: 88 },
+      "b": { label: "corredor 2", width: 88 },
+      "c": { label: "corredor 3", width: 88 },
+      "o": { label: "obra", width: 44 },
+      "g": { label: "clientes", width: 74 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O piso está quebrado, e o mercado não pode fechar.",
+        places: { "a": [70, 60, "erro"], "b": [70, 125, "erro"], "c": [70, 190, "erro"], "g": [290, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Na primeira noite, a obra troca só um corredor.",
+        places: { "a": [70, 60, "lilas"], "b": [70, 125], "c": [70, 190], "o": [190, 60, "lilas"], "g": [290, 125] },
+        links: [{ from: "o", to: "a", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Deu problema? Só aquele corredor fecha.",
+        places: { "a": [70, 60, "verde"], "b": [70, 125, "erro"], "c": [70, 190], "o": [190, 125, "lilas"], "g": [290, 190] },
+        links: [{ from: "o", to: "b", tone: "lilas" }, { from: "g", to: "c", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "No fim, o piso é outro, e ninguém ficou sem arroz.",
+        places: { "a": [70, 60, "verde"], "b": [70, 125, "verde"], "c": [70, 190, "verde"], "g": [290, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "engate-do-reboque-sebo": {
+    title: "A bola de engate",
+    neutral: true,
+    pieces: {
+      "r": { label: "a venda", width: 86 },
+      "e": { label: "porta", width: 50 },
+      "v": { label: "banco antigo", width: 114 },
+      "n": { label: "banco novo", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O reboque pede um engate de tamanho certo, e só.",
+        places: { "r": [60, 125, "lilas"], "e": [170, 125, "lilas"] },
+        links: [{ from: "r", to: "e", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Hoje quem puxa é o banco antigo.",
+        places: { "r": [60, 125], "e": [170, 125], "v": [290, 60, "lilas"] },
+        links: [{ from: "v", to: "e", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Outro chega, com o mesmo engate.",
+        places: { "r": [60, 125], "e": [170, 125], "v": [290, 60], "n": [290, 190, "lilas"] },
+        links: [{ from: "v", to: "e", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "A troca acontece sem descarregar o reboque.",
+        places: { "r": [60, 125, "verde"], "e": [170, 125, "verde"], "n": [290, 190, "verde"] },
+        links: [{ from: "n", to: "e", tone: "verde" }],
+      },
+    ],
+  },
+  "telefonista-da-fabrica-sebo": {
+    title: "Um número só",
+    pieces: {
+      "c": { label: "cliente", width: 66 },
+      "t": { label: "portaria", width: 74 },
+      "a": { label: "antiga", width: 58 },
+      "n": { label: "nova", width: 44 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Todos ligam para a portaria. Ela passa para a antiga.",
+        places: { "c": [50, 125], "t": [170, 125, "lilas"], "a": [300, 60], "n": [300, 190] },
+        links: [{ from: "c", to: "t", tone: "lilas" }, { from: "t", to: "a", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Na sombra, a nova calcula junto, e ninguém ouve.",
+        places: { "c": [50, 125], "t": [170, 125, "lilas"], "a": [300, 60, "verde"], "n": [300, 190, "lilas"] },
+        links: [{ from: "t", to: "a", tone: "verde" }, { from: "t", to: "n", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Depois, a nova responde a uma parte das pessoas.",
+        places: { "c": [50, 125], "t": [170, 125], "a": [300, 60], "n": [300, 190, "verde"] },
+        links: [{ from: "t", to: "n", tone: "verde" }, { from: "t", to: "a", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "A nova não atendeu? A leitura volta para a antiga.",
+        places: { "c": [50, 125], "t": [170, 125, "lilas"], "a": [300, 60, "verde"], "n": [300, 190, "erro"] },
+        links: [{ from: "t", to: "n", tone: "erro" }, { from: "t", to: "a", tone: "verde" }],
+      },
+    ],
+  },
+  "letra-do-medico-sebo": {
+    title: "Dona Teresa passa a limpo",
+    neutral: true,
+    pieces: {
+      "a": { label: "peso: 0", width: 66 },
+      "b": { label: "st: 9", width: 50 },
+      "t": { label: "tradutor", width: 74 },
+      "x": { label: "não pesado", width: 98 },
+      "y": { label: "cancelado", width: 82 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "As fichas antigas usam uma letra que poucos leem.",
+        places: { "a": [60, 70, "erro"], "b": [60, 180, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O tradutor é o único que sabe ler.",
+        places: { "a": [60, 70], "b": [60, 180], "t": [180, 125, "lilas"] },
+        links: [{ from: "a", to: "t", tone: "lilas" }, { from: "b", to: "t", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Do outro lado saem palavras que todos entendem.",
+        places: { "a": [60, 70], "b": [60, 180], "t": [180, 125, "lilas"], "x": [300, 70, "verde"], "y": [300, 180, "verde"] },
+        links: [{ from: "t", to: "x", tone: "verde" }, { from: "t", to: "y", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Um dia as fichas acabam, e o tradutor vai junto.",
+        places: { "x": [300, 70, "verde"], "y": [300, 180, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "carta-presa-na-chave-sebo": {
+    title: "A carta no chaveiro",
+    pieces: {
+      "p": { label: "pedido", width: 58 },
+      "a": { label: "aviso", width: 50 },
+      "b": { label: "banco", width: 50 },
+      "e": { label: "entregador", width: 98 },
+      "c": { label: "correio", width: 66 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Enviar na hora é arriscado: o correio pode estar fechado.",
+        places: { "p": [60, 125], "c": [300, 125, "erro"] },
+        links: [{ from: "p", to: "c", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "O pedido e o aviso são gravados juntos.",
+        places: { "p": [60, 80, "lilas"], "a": [60, 170, "lilas"], "b": [180, 125] },
+        links: [{ from: "p", to: "b", tone: "lilas" }, { from: "a", to: "b", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O entregador tenta. Fechado? Fica para depois.",
+        places: { "b": [60, 60], "a": [60, 125], "e": [180, 125, "lilas"], "c": [300, 125, "erro"] },
+        links: [{ from: "a", to: "e", tone: "neutro" }, { from: "e", to: "c", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O correio voltou, e o aviso sai com a mesma chave.",
+        places: { "b": [60, 60], "a": [60, 125, "verde"], "e": [180, 125], "c": [300, 125, "verde"] },
+        links: [{ from: "a", to: "e", tone: "verde" }, { from: "e", to: "c", tone: "verde" }],
+      },
+    ],
+  },
+  "album-escaneado-sebo": {
+    title: "Escanear sem parar de fotografar",
+    neutral: true,
+    pieces: {
+      "f": { label: "foto nova", width: 82 },
+      "v": { label: "álbum", width: 50 },
+      "n": { label: "pasta nova", width: 98 },
+      "x": { label: "envelope", width: 74 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Primeiro, toda foto nova vai para os dois lugares.",
+        places: { "f": [180, 50, "lilas"], "v": [70, 125], "n": [290, 125] },
+        links: [{ from: "f", to: "v", tone: "lilas" }, { from: "f", to: "n", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Depois, o passado é copiado, dez páginas por vez.",
+        places: { "f": [180, 50], "v": [70, 125, "lilas"], "n": [290, 125] },
+        links: [{ from: "v", to: "n", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "A foto rasgada vai para o envelope, com um bilhete.",
+        places: { "v": [70, 125], "n": [290, 125], "x": [180, 205, "erro"] },
+        links: [{ from: "v", to: "x", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "No fim, a contagem dos dois lados é conferida.",
+        places: { "v": [70, 125, "verde"], "n": [290, 125, "verde"], "x": [180, 205] },
+        links: [{ from: "v", to: "n", tone: "verde" }],
+      },
+    ],
+  },
+  "camera-no-cruzamento-sebo": {
+    title: "A câmera ligada desde antes",
+    pieces: {
+      "c": { label: "câmera", width: 58 },
+      "a": { label: "antes: 122 ms", width: 122 },
+      "o": { label: "troca: 0 erros", width: 126 },
+      "d": { label: "depois: 2 ms", width: 118 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A câmera começa a filmar antes da obra.",
+        places: { "c": [60, 125, "lilas"], "a": [260, 50, "lilas"] },
+        links: [{ from: "c", to: "a", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Ela continua ligada enquanto tudo é trocado.",
+        places: { "c": [60, 125, "lilas"], "a": [260, 50], "o": [260, 125, "lilas"] },
+        links: [{ from: "c", to: "o", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "E filma também o que vem depois.",
+        places: { "c": [60, 125, "lilas"], "a": [260, 50], "o": [260, 125], "d": [260, 200, "verde"] },
+        links: [{ from: "c", to: "d", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Agora dá para comparar, com o meio incluído.",
+        places: { "c": [60, 125], "a": [260, 50, "erro"], "o": [260, 125, "verde"], "d": [260, 200, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "andaimes-da-igreja-sebo": {
+    title: "A reforma acaba quando o andaime sai",
+    neutral: true,
+    pieces: {
+      "t": { label: "loja nova", width: 90 },
+      "a": { label: "antiga", width: 58 },
+      "p": { label: "portaria", width: 74 },
+      "r": { label: "tradutor", width: 74 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Durante a obra, os andaimes sustentam tudo.",
+        places: { "t": [180, 125], "a": [60, 125], "p": [180, 50, "lilas"], "r": [180, 200, "lilas"] },
+        links: [{ from: "a", to: "t", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "A antiga para de receber visitas, mas continua de pé.",
+        places: { "t": [180, 125, "verde"], "a": [60, 125], "p": [180, 50], "r": [180, 200] },
+        links: [{ from: "p", to: "t", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Um mês sem ninguém reclamar: ela pode sair.",
+        places: { "t": [180, 125, "verde"], "p": [180, 50, "lilas"], "r": [180, 200, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Por último saem os andaimes. A obra acabou.",
+        places: { "t": [180, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

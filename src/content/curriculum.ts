@@ -9913,6 +9913,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "sebo-sem-parar",
+            "sebo-sem-parar-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "sebo-sem-parar-portaria",
+            "sebo-sem-parar-tradutor",
+            "sebo-sem-parar-caixa-de-saida",
+            "sebo-sem-parar-copia-dos-dados",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "sebo-sem-parar-medicao",
+            "sebo-sem-parar-testes-e-despedida",
+          ],
+        },
+      ],
+    },
   ],
 
   // Engenharia de Performance

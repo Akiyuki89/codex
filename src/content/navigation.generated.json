@@ -6518,6 +6518,20 @@
     "articles": {
      "circuit-breaker": "Circuit breaker"
     }
+   },
+   {
+    "label": "Módulo V",
+    "href": "/modulos/arquitetura-de-software-5",
+    "articles": {
+     "sebo-sem-parar": "Sebo sem parar: o desafio",
+     "sebo-sem-parar-arquitetura": "Sebo sem parar: arquitetura limpa",
+     "sebo-sem-parar-portaria": "Sebo sem parar: a portaria",
+     "sebo-sem-parar-tradutor": "Sebo sem parar: o tradutor e a regra escondida",
+     "sebo-sem-parar-caixa-de-saida": "Sebo sem parar: a caixa de saída",
+     "sebo-sem-parar-copia-dos-dados": "Sebo sem parar: a cópia dos dados",
+     "sebo-sem-parar-medicao": "Sebo sem parar: a troca, medida",
+     "sebo-sem-parar-testes-e-despedida": "Sebo sem parar: testes e a despedida"
+    }
    }
   ]
  },

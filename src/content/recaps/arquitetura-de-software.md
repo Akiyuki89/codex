@@ -226,3 +226,51 @@
 - Depois de muitas falhas, para de chamar o serviço por um tempo e responde na hora.
 - Precisa de timeout: sem ele, a chamada pendurada nunca conta como falha.
 - Erro do cliente, como um 400, não conta.
+
+## sebo-sem-parar
+- A loja antiga vende o mesmo livro para duas pessoas e fica fora do ar quando o e-mail cai.
+- A nova entra pela frente, uma rota por vez, com a antiga pronta para voltar.
+- Vinte visitantes compraram sem parar durante a troca inteira: nenhum erro causado por ela.
+- A compra passou de 122 para 1 ou 2 milésimos, porque deixou de esperar o e-mail.
+
+## sebo-sem-parar-arquitetura
+- O domínio calcula preço e frete, e não importa nada de fora dele.
+- A aplicação diz do que precisa por meio de portas, que são só descrições.
+- O banco velho entra como um adaptador, e pode sair sem que a venda mude.
+- Um teste lê os imports e reprova quem furar a regra.
+
+## sebo-sem-parar-portaria
+- A portaria assume o endereço da loja, e os clientes não mudam nada.
+- Cada rota está em um de três modos: antiga, sombra ou nova.
+- A mesma pessoa cai sempre do mesmo lado, porque o sorteio usa o nome dela.
+- Leitura pode ser refeita na loja antiga. Compra, nunca.
+
+## sebo-sem-parar-tradutor
+- A camada anticorrupção traduz códigos e datas antigas para as palavras do sistema novo.
+- Só um arquivo sabe que 9 quer dizer cancelado e que peso zero quer dizer não pesado.
+- Na sombra, 51 de 2.000 fretes saíram R$ 3,50 mais baratos do que na antiga.
+- As 51 tinham a mesma causa: livro sem peso paga como se tivesse 600 gramas.
+
+## sebo-sem-parar-caixa-de-saida
+- Separar o livro, gravar o pedido e guardar o aviso acontecem juntos ou não acontecem.
+- O livro é separado com uma condição, e só uma pessoa consegue.
+- Um entregador tenta de novo com pausas cada vez maiores, sempre com a mesma chave.
+- Com o e-mail fora do ar, a loja antiga vendeu zero, e a nova continuou vendendo.
+
+## sebo-sem-parar-copia-dos-dados
+- Primeiro se grava nos dois lugares, depois se copia o passado, e só então se apaga.
+- A cópia anda em lotes de 500 e pode ser interrompida e repetida.
+- Uma linha que não faz sentido é anotada, e nunca inventada.
+- Pedidos e centavos são somados dos dois lados, e precisam dar o mesmo número.
+
+## sebo-sem-parar-medicao
+- Um único programa liga as duas lojas, faz a mudança inteira e mede cada etapa.
+- Durante a troca, mais de 40 mil pedidos passaram sem nenhum erro causado por ela.
+- A antiga vendeu de 12 a 15 livros em dobro a cada cinco segundos. A nova, zero.
+- A metade das compras passou de 122 milésimos ou mais para 1 ou 2.
+
+## sebo-sem-parar-testes-e-despedida
+- O teste mais valioso pergunta a mesma coisa às duas lojas, 2.400 vezes.
+- Trinta pessoas tentam o mesmo livro, e só uma leva.
+- A queda da loja nova e a falta de luz no meio do envio são provocadas.
+- A obra só termina quando a loja antiga, a portaria e o tradutor são apagados.
