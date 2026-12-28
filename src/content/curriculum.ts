@@ -4038,6 +4038,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "tres-marcas-em-sass",
+            "tres-marcas-em-sass-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "tres-marcas-em-sass-contrato",
+            "tres-marcas-em-sass-cores",
+            "tres-marcas-em-sass-componentes",
+            "tres-marcas-em-sass-valor-ou-variavel",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "tres-marcas-em-sass-desempenho",
+            "tres-marcas-em-sass-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   "styled-components": [
     {
@@ -4181,6 +4209,34 @@ export const curriculum = {
         {
           topics: [
             "cheat-sheet-de-styled-components",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "tocador-em-styled-components",
+            "tocador-em-styled-components-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "tocador-em-styled-components-tema-e-pecas",
+            "tocador-em-styled-components-telas",
+            "tocador-em-styled-components-movimento",
+            "tocador-em-styled-components-servidor",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "tocador-em-styled-components-desempenho",
+            "tocador-em-styled-components-testes-e-entrega",
           ],
         },
       ],
@@ -4386,6 +4442,34 @@ export const curriculum = {
         {
           topics: [
             "cheat-sheet-de-tailwind",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "painel-de-financas-com-tailwind",
+            "painel-de-financas-com-tailwind-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "painel-de-financas-com-tailwind-tokens",
+            "painel-de-financas-com-tailwind-componentes",
+            "painel-de-financas-com-tailwind-graficos",
+            "painel-de-financas-com-tailwind-tabela",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "painel-de-financas-com-tailwind-desempenho",
+            "painel-de-financas-com-tailwind-testes-e-entrega",
           ],
         },
       ],
@@ -6516,6 +6600,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "condominio-com-docker",
+            "condominio-com-docker-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "condominio-com-docker-imagens",
+            "condominio-com-docker-portaria",
+            "condominio-com-docker-avisador",
+            "condominio-com-docker-atualizacao",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "condominio-com-docker-desempenho",
+            "condominio-com-docker-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   kubernetes: [
     {
@@ -7512,6 +7624,33 @@ export const curriculum = {
       title: "Cheat sheet",
       sections: [
         { topics: ["cheat-sheet-de-comandos-ansible", "cheat-sheet-de-modulos-ansible"] },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "bibliotecas-com-ansible",
+            "bibliotecas-com-ansible-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "bibliotecas-com-ansible-papeis",
+            "bibliotecas-com-ansible-segredos",
+            "bibliotecas-com-ansible-ondas",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "bibliotecas-com-ansible-desempenho",
+            "bibliotecas-com-ansible-testes-e-entrega",
+          ],
+        },
       ],
     },
   ],
@@ -9168,6 +9307,33 @@ export const curriculum = {
             { planned: "Backup de dashboards" },
             { planned: "Projeto: observabilidade completa de uma API" },
             { planned: "Cheat sheet de PromQL" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "plantao-com-prometheus",
+            "plantao-com-prometheus-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "plantao-com-prometheus-promessa",
+            "plantao-com-prometheus-alertas",
+            "plantao-com-prometheus-painel",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "plantao-com-prometheus-desempenho",
+            "plantao-com-prometheus-testes-e-entrega",
           ],
         },
       ],

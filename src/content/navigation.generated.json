@@ -3036,6 +3036,20 @@
       "articles": {
        "cheat-sheet-de-sass": "Cheat sheet de Sass"
       }
+     },
+     {
+      "label": "Módulo IX",
+      "href": "/modulos/sass-9",
+      "articles": {
+       "tres-marcas-em-sass": "Três marcas, uma folha de estilo: o desafio",
+       "tres-marcas-em-sass-arquitetura": "Três marcas: quem pode conhecer quem",
+       "tres-marcas-em-sass-contrato": "Três marcas: o contrato conferido na compilação",
+       "tres-marcas-em-sass-cores": "Três marcas: cores que sempre se leem",
+       "tres-marcas-em-sass-componentes": "Três marcas: componentes feitos de mixins",
+       "tres-marcas-em-sass-valor-ou-variavel": "Três marcas: valor escrito ou variável CSS",
+       "tres-marcas-em-sass-desempenho": "Três marcas: tamanho e tempo medidos",
+       "tres-marcas-em-sass-testes-e-entrega": "Três marcas: testes e entrega"
+      }
      }
     ]
    },
@@ -3126,6 +3140,20 @@
       "href": "/modulos/styled-components-9",
       "articles": {
        "cheat-sheet-de-styled-components": "Cheat sheet de Styled Components"
+      }
+     },
+     {
+      "label": "Módulo X",
+      "href": "/modulos/styled-components-10",
+      "articles": {
+       "tocador-em-styled-components": "Tocador de música: o desafio",
+       "tocador-em-styled-components-arquitetura": "Tocador: a música não sabe da roupa",
+       "tocador-em-styled-components-tema-e-pecas": "Tocador: temas ao vivo e peças com variantes",
+       "tocador-em-styled-components-telas": "Tocador: peças sem lugar, telas que arrumam",
+       "tocador-em-styled-components-movimento": "Tocador: o que se mexe sem acordar ninguém",
+       "tocador-em-styled-components-servidor": "Tocador: a página chega vestida",
+       "tocador-em-styled-components-desempenho": "Tocador: quanto custa o estilo feito na hora",
+       "tocador-em-styled-components-testes-e-entrega": "Tocador: testes, entrega e o futuro da biblioteca"
       }
      }
     ]
@@ -3255,6 +3283,20 @@
       "href": "/modulos/tailwindcss-13",
       "articles": {
        "cheat-sheet-de-tailwind": "Cheat sheet de Tailwind"
+      }
+     },
+     {
+      "label": "Módulo XIV",
+      "href": "/modulos/tailwindcss-14",
+      "articles": {
+       "painel-de-financas-com-tailwind": "Painel de finanças: o desafio",
+       "painel-de-financas-com-tailwind-arquitetura": "Finanças: o dinheiro não sabe de cor",
+       "painel-de-financas-com-tailwind-tokens": "Finanças: tokens e dois temas",
+       "painel-de-financas-com-tailwind-componentes": "Finanças: a hora de criar um componente",
+       "painel-de-financas-com-tailwind-graficos": "Finanças: gráficos em SVG que todos leem",
+       "painel-de-financas-com-tailwind-tabela": "Finanças: dez mil linhas, trinta na página",
+       "painel-de-financas-com-tailwind-desempenho": "Finanças: o peso do CSS e da tabela",
+       "painel-de-financas-com-tailwind-testes-e-entrega": "Finanças: testes e entrega"
       }
      }
     ]
@@ -4840,6 +4882,20 @@
       "articles": {
        "cheat-sheet-de-comandos-docker": "Cheat sheet de comandos Docker"
       }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/docker-17",
+      "articles": {
+       "condominio-com-docker": "Portaria do condomínio: o desafio",
+       "condominio-com-docker-arquitetura": "Portaria do condomínio: arquitetura limpa",
+       "condominio-com-docker-imagens": "Portaria do condomínio: imagens pequenas",
+       "condominio-com-docker-portaria": "Portaria do condomínio: a aplicação",
+       "condominio-com-docker-avisador": "Portaria do condomínio: o avisador",
+       "condominio-com-docker-atualizacao": "Portaria do condomínio: trocar sem fechar",
+       "condominio-com-docker-desempenho": "Portaria do condomínio: desempenho medido",
+       "condominio-com-docker-testes-e-entrega": "Portaria do condomínio: testes e entrega"
+      }
      }
     ]
    },
@@ -5291,6 +5347,19 @@
       "articles": {
        "cheat-sheet-de-comandos-ansible": "Cheat sheet: comandos do Ansible",
        "cheat-sheet-de-modulos-ansible": "Cheat sheet: módulos e sintaxe"
+      }
+     },
+     {
+      "label": "Módulo XIII",
+      "href": "/modulos/ansible-13",
+      "articles": {
+       "bibliotecas-com-ansible": "Vinte servidores iguais: o desafio",
+       "bibliotecas-com-ansible-arquitetura": "Vinte servidores iguais: arquitetura limpa",
+       "bibliotecas-com-ansible-papeis": "Vinte servidores iguais: as roles",
+       "bibliotecas-com-ansible-segredos": "Vinte servidores iguais: os segredos",
+       "bibliotecas-com-ansible-ondas": "Vinte servidores iguais: atualizar em ondas",
+       "bibliotecas-com-ansible-desempenho": "Vinte servidores iguais: desempenho medido",
+       "bibliotecas-com-ansible-testes-e-entrega": "Vinte servidores iguais: testes e entrega"
       }
      }
     ]
@@ -6214,6 +6283,19 @@
       "href": "/modulos/prometheus-grafana-8",
       "articles": {
        "paineis-no-grafana": "Painéis no Grafana"
+      }
+     },
+     {
+      "label": "Módulo XV",
+      "href": "/modulos/prometheus-grafana-15",
+      "articles": {
+       "plantao-com-prometheus": "O plantão que dorme: o desafio",
+       "plantao-com-prometheus-arquitetura": "O plantão que dorme: arquitetura limpa",
+       "plantao-com-prometheus-promessa": "O plantão que dorme: a promessa e o orçamento",
+       "plantao-com-prometheus-alertas": "O plantão que dorme: alertas com contexto",
+       "plantao-com-prometheus-painel": "O plantão que dorme: o painel como código",
+       "plantao-com-prometheus-desempenho": "O plantão que dorme: medir o alerta e o custo",
+       "plantao-com-prometheus-testes-e-entrega": "O plantão que dorme: testes e entrega"
       }
      }
     ]

@@ -598,3 +598,52 @@
 - Emergência vem primeiro: logs, código de saída, disco e volta de versão.
 - Antes de qualquer prune, olhe com docker system df e docker volume ls.
 - Volume apagado não volta. Imagem e cache, sim.
+
+## condominio-com-docker
+- A plataforma registra encomendas, avisa o morador e só entrega a quem sabe o código.
+- Cinco perigos guiam o desenho: imagem inchada, invasão que se espalha, senha vazada, ordem de partida e atualização que derruba.
+- Tudo roda em uma máquina, com Docker Compose e sem orquestrador.
+- Na troca de versão sob carga, o jeito comum falhou 134 vezes e o deste projeto, nenhuma.
+
+## condominio-com-docker-arquitetura
+- A regra de não conhecer o que não precisa vira rede: sem caminho, não há conversa.
+- Só o proxy abre uma porta para fora, e ele não enxerga o banco.
+- As exigências comuns ficam em um lugar, reaproveitadas com âncoras do YAML.
+- Saúde e dependência no compose garantem a ordem de partida.
+- No banco, cada serviço tem um usuário que só pode fazer o próprio trabalho.
+
+## condominio-com-docker-imagens
+- A oficina fica de fora da imagem: só viaja o que o programa usa.
+- A ordem das linhas decide o que será refeito a cada mudança.
+- A construção para se um teste falhar.
+- Um programa em Go cabe em uma imagem sem sistema, sem shell e sem gerenciador de pacotes.
+
+## condominio-com-docker-portaria
+- A regra da encomenda não conhece banco, HTTP nem contêiner.
+- A senha é lida de um arquivo, e o endereço vem do ambiente.
+- Pronto quer dizer que o banco respondeu, e não só que o processo existe.
+- Ao receber SIGTERM, o programa termina os pedidos em andamento e sai com código 0.
+
+## condominio-com-docker-avisador
+- O aviso pego fica invisível por uns segundos e reaparece se o trabalhador morrer.
+- Uma chave por encomenda deixa o carteiro reconhecer a mensagem repetida.
+- O próprio programa responde à checagem de saúde, porque a imagem não tem curl.
+- A espera dobra a cada tentativa, para não soterrar um serviço que já está mal.
+
+## condominio-com-docker-atualizacao
+- A versão nova liga ao lado da antiga e só recebe gente depois de pronta.
+- O Nginx recarrega a configuração sem cortar quem está no meio de um pedido.
+- Uma versão quebrada é recusada, e a antiga nem percebe.
+- Voltar atrás é religar o contêiner que ficou parado ao lado.
+
+## condominio-com-docker-desempenho
+- Vinte moradores pedem sem parar enquanto a versão é trocada.
+- Recriar o contêiner no lugar perdeu 134 pedidos, com 1,2 segundo de silêncio.
+- Na troca por cores, nenhum pedido se perdeu, e o maior intervalo foi de 40 ms.
+- O cache rende muito no Go e pouco no Node.js deste projeto, que tem um pacote só.
+
+## condominio-com-docker-testes-e-entrega
+- Os muros entre as redes são testados com tentativas reais de atravessar.
+- O avisador morre no meio do trabalho, e o aviso chega uma vez só.
+- O banco cai, a portaria responde 503 e volta sozinha.
+- Cada teste de proibição tem ao lado um que prova que o permitido funciona.

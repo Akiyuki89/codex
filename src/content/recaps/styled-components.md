@@ -181,3 +181,51 @@
 ## cheat-sheet-de-styled-components
 - Uma página de consulta: criar, estender, tema, animação e servidor.
 - Travou? A tabela de sintomas está em Erros comuns.
+
+## tocador-em-styled-components
+- O projeto toca uma fila de músicas, com três temas trocados ao vivo e barra de progresso.
+- Cinco perigos guiam o desenho, e quase todos vêm de estilo criado com a página aberta.
+- Trocar o tema não muda nenhuma classe e não acorda nenhum componente.
+- Na medição, cem avisos do ponteiro caíram de cerca de 3,4 para 0,14 segundo de trabalho.
+
+## tocador-em-styled-components-arquitetura
+- A fila é uma função pura: recebe um estado e uma ação e devolve o próximo estado.
+- O som entra por uma porta, e nos testes quem atende é um aparelho de mentira.
+- O ponteiro anda por um caminho separado, que não redesenha a tela.
+- Um pedido antigo que falha não pode desligar a música nova.
+
+## tocador-em-styled-components-tema-e-pecas
+- createTheme devolve nomes de variáveis, e não cores.
+- Trocar o tema muda um atributo do html, sem recalcular nenhum componente.
+- As variantes do botão são blocos prontos, escolhidos por uma prop com cifrão.
+- Estender um componente reaproveita o foco, o cursor e as variantes.
+
+## tocador-em-styled-components-telas
+- Só o arquivo da tela tem colunas, posição fixa e largura máxima.
+- Estender a Pilha dá um nome ao lugar, sem mudar a peça original.
+- A lista tem um componente estilizado que alcança as linhas pelo elemento.
+- Com memo, trocar de música redesenha duas linhas.
+
+## tocador-em-styled-components-movimento
+- Um valor que muda sem parar não pode passar pela interpolação do estilo.
+- A barra atualiza o próprio elemento, e o React não fica sabendo.
+- Animações mexem só em transform e rotate, que o navegador faz com pouco trabalho.
+- O padrão é parado: o movimento é acrescentado para quem não pediu sossego.
+
+## tocador-em-styled-components-servidor
+- O ServerStyleSheet anota o CSS que a página usou enquanto ela é montada.
+- O tema vem de um cookie, para a primeira pintura já sair na cor certa.
+- Uma senha sorteada por resposta diz ao navegador que estilo é nosso.
+- As peças precisam ser criadas na mesma ordem no servidor e no navegador.
+
+## tocador-em-styled-components-desempenho
+- O maior ganho veio de tirar do React e do estilo o valor que muda sem parar.
+- No servidor, três peças por linha custaram mais que o dobro de uma peça por lista.
+- Trocar o tema com variáveis ajudou menos do que se costuma prometer.
+- A biblioteca pesa cerca de 12 KB comprimidos, com ou sem capricho.
+
+## tocador-em-styled-components-testes-e-entrega
+- O aparelho de mentira falha quando o teste manda, sem caixa de som.
+- A página é testada sem JavaScript, para provar que chegou vestida.
+- Um teste conta as regras de estilo antes e depois de tocar.
+- A biblioteca está ativa, mas depende sobretudo de uma pessoa.

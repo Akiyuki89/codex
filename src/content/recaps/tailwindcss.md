@@ -265,3 +265,51 @@
 ## cheat-sheet-de-tailwind
 - Uma página de consulta: layout, espaço, texto, cor, estado e configuração.
 - A classe não funcionou? Veja Quando a classe não aparece.
+
+## painel-de-financas-com-tailwind
+- O painel lê um extrato em texto, soma tudo em centavos e desenha gráficos sem biblioteca.
+- Cinco perigos guiam o projeto: centavos que somem, classe que não existe, cor sem texto, repetição e tabela enorme.
+- O CSS inteiro tem 3,7 KB comprimidos, com dois temas.
+- A tabela de dez mil linhas mantém menos de trinta na página.
+
+## painel-de-financas-com-tailwind-arquitetura
+- Dinheiro é guardado em centavos inteiros e só vira texto na hora de mostrar.
+- Uma linha estragada do extrato vai para uma lista de recusadas, com o motivo.
+- O domínio devolve a situação de um limite, e a tela decide a cor.
+- A pasta do domínio não importa React nem cita nenhuma classe.
+
+## painel-de-financas-com-tailwind-tokens
+- As classes usam a função da cor, como bg-placa e text-tinta-suave.
+- Apagar a paleta padrão faz uma cor fora do combinado simplesmente não existir.
+- Nenhum componente cita o tema escuro.
+- Arquivo fora da lista de leitura do Tailwind perde suas classes em silêncio.
+
+## painel-de-financas-com-tailwind-componentes
+- Duas listas parecidas podem ser coincidência, e a terceira costuma ser uma peça.
+- O componente leva junto o comportamento e a acessibilidade, e não só as classes.
+- Uma constante basta quando a repetição mora num arquivo só.
+- Um objeto com nomes inteiros faz o papel de uma biblioteca de variantes.
+
+## painel-de-financas-com-tailwind-graficos
+- Um gráfico é uma conta: transformar um valor numa posição.
+- As cores do gráfico são classes comuns, como fill-entrou, e trocam de tema sozinhas.
+- Setas do teclado percorrem os meses, e um texto diz os números.
+- A tabela embaixo serve a quem não vê o desenho e a quem quer o número exato.
+
+## painel-de-financas-com-tailwind-tabela
+- Só as linhas à vista e algumas de folga existem na página.
+- Um espaço vazio com a altura total mantém a barra de rolagem honesta.
+- A busca espera a pessoa digitar, sem travar a tecla.
+- A tabela diz quantas linhas tem de verdade, mesmo mostrando poucas.
+
+## painel-de-financas-com-tailwind-desempenho
+- Cada tela nova acrescenta pouco, porque reaproveita as classes das anteriores.
+- Garantir todas as cores multiplicou o CSS comprimido por mais de três.
+- A tabela foi de 1,7 segundo para cerca de 60 milissegundos ao abrir.
+- O CSS deste painel pesa vinte vezes menos que o JavaScript dele.
+
+## painel-de-financas-com-tailwind-testes-e-entrega
+- Classe que falta não dá erro, então um teste precisa procurá-la.
+- As contas de dinheiro são testadas sem navegador.
+- O contraste dos dois temas é calculado, e não olhado.
+- Uma regra proíbe montar nome de classe aos pedaços.

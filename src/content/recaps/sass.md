@@ -211,3 +211,51 @@
 ## cheat-sheet-de-sass
 - Uma página de consulta: comandos, sintaxe, módulos e trocas do Sass 2.
 - Na dúvida entre dois recursos, use a tabela "qual usar".
+
+## tres-marcas-em-sass
+- A biblioteca gera o CSS de um café, de uma livraria e de um pet shop com os mesmos componentes.
+- Cada marca escreve sete valores, e o Sass calcula os outros.
+- Marca incompleta ou texto que não se lê param a compilação, antes de chegar a alguém.
+- O mesmo código gera uma folha por marca ou uma folha só com variáveis CSS.
+
+## tres-marcas-em-sass-arquitetura
+- O núcleo só faz contas e não escreve nenhuma linha de CSS.
+- Os componentes pedem valores ao tema e não sabem que marca estão vestindo.
+- Quem usa a biblioteca enxerga três nomes, e o resto fica escondido.
+- A ordem do primeiro @forward decide se a marca chega a tempo.
+
+## tres-marcas-em-sass-contrato
+- O contrato lista sete nomes e o tipo de cada um.
+- Todos os problemas aparecem juntos, em vez de um por compilação.
+- Nome desconhecido também é erro, porque quase sempre é um nome digitado errado.
+- O que dá para calcular a marca não precisa informar.
+
+## tres-marcas-em-sass-cores
+- O contraste é uma conta com a luz das duas cores, e o Sass sabe fazê-la.
+- Sobre qualquer cor, preto puro ou branco puro sempre passa do mínimo de 4,5.
+- Quando a cor da marca não se lê como texto, uma busca acha o tom legível mais próximo.
+- Cortar a distância ao meio chega à resposta em dez contas.
+
+## tres-marcas-em-sass-componentes
+- Carregar um componente não escreve nada, porque ele é um mixin à espera de ser chamado.
+- As variantes do botão vêm de um mapa, e uma variante nova é uma linha.
+- O anel de foco é um mixin só, e todo componente o recebe igual.
+- Nenhum componente conhece uma cor ou uma marca.
+
+## tres-marcas-em-sass-valor-ou-variavel
+- O Sass decide durante a compilação, e a variável CSS decide na tela da pessoa.
+- Com uma marca, a função token devolve o valor; com várias, devolve a variável.
+- Os componentes não mudam nenhuma linha entre um caso e outro.
+- Um teste compara as duas saídas, propriedade por propriedade.
+
+## tres-marcas-em-sass-desempenho
+- Regras repetidas encolhem muito com gzip, então a economia na rede é menor do que parece.
+- O sass-embedded perde do sass quando liga e desliga a cada folha, e ganha quando fica ligado.
+- A busca que corta ao meio fez o trabalho em cerca de um quinto do tempo.
+- No navegador, as três formas de publicar ficaram praticamente empatadas.
+
+## tres-marcas-em-sass-testes-e-entrega
+- Uma função do Sass se testa compilando uma linha de CSS e lendo o valor.
+- Sortear entradas acha casos que ninguém pensaria em escrever.
+- O teste mais importante prova que as duas saídas pintam a mesma página.
+- A construção compila tudo antes de apagar a versão anterior.

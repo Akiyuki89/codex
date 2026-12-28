@@ -490,3 +490,45 @@
 - Escreva o nome completo do módulo, como ansible.builtin.copy.
 - when, loop, register e notify acompanham qualquer módulo.
 - Aspas em volta de tudo que começa com duas chaves.
+
+## bibliotecas-com-ansible
+- O projeto mantém servidores iguais em dois ambientes, com o mesmo código para os dois.
+- Quatro perigos guiam o desenho: servidor diferente dos irmãos, senha no repositório, versão ruim em todos e conferência lenta.
+- O laboratório tem doze servidores em contêineres, e passar a vinte é mudar uma linha.
+- Uma versão quebrada chegou a um servidor só, e nenhum leitor recebeu erro.
+
+## bibliotecas-com-ansible-arquitetura
+- A role não sabe em que ambiente está nem como os servidores se chamam.
+- Tudo o que difere entre homologação e produção cabe em um arquivo curto por ambiente.
+- O contrato da role recusa valores errados antes de tocar no servidor.
+- O playbook é o único lugar que liga servidores a roles.
+
+## bibliotecas-com-ansible-papeis
+- Cada tarefa descreve como a coisa deve ficar, e não o que fazer.
+- Cada versão fica na própria pasta, e um link diz qual está valendo.
+- O validate testa a configuração antes de ela substituir a antiga.
+- A role só termina quando a versão certa responde.
+
+## bibliotecas-com-ansible-segredos
+- O arquivo cifrado vai para o Git, e a senha que o abre não vai.
+- Cada ambiente tem a própria senha, e uma não abre o cofre do outro.
+- A variável pública aponta para a secreta, e uma busca no projeto encontra as duas.
+- No servidor, o segredo fica em um arquivo que só o root lê.
+
+## bibliotecas-com-ansible-ondas
+- A primeira onda tem um servidor só, e uma falha nela impede as outras.
+- Antes de mexer, o servidor sai da porta de entrada e termina os pedidos em andamento.
+- Se a versão nova não responde, o link volta para a anterior e o serviço religa.
+- O servidor só volta a receber gente depois que o balanceador confirma.
+
+## bibliotecas-com-ansible-desempenho
+- A conferência de nove servidores caiu de 17,9 para 10 segundos, com quatro linhas de configuração.
+- Trocar os oito de uma vez perdeu 61 pedidos quando a versão era boa.
+- Com a versão ruim, foram mais de 14 mil erros e o site fora do ar.
+- Em ondas, nenhum leitor recebeu erro, nem com a versão ruim.
+
+## bibliotecas-com-ansible-testes-e-entrega
+- A segunda execução tem de terminar com zero mudanças em todos os servidores.
+- O modo de conferência mostra o que alguém mudou à mão, sem consertar.
+- A versão ruim faz parte dos testes, e a prova é que só a cobaia a recebeu.
+- Rodar a conferência toda noite transforma surpresa em aviso.
