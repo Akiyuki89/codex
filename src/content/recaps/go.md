@@ -1110,3 +1110,51 @@
 - As palavras estão agrupadas por assunto, do básico ao avançado.
 - Cada uma tem uma frase e o link para a explicação completa.
 - O nome em inglês é o que aparece na documentação.
+
+## coletor-de-logs-em-go
+- O coletor recebe lotes de linhas, grava em disco, conta por minuto e responde a buscas.
+- A resposta 200 é uma promessa: as linhas já estão no disco.
+- Cinco perigos guiam o desenho: enxurrada, disco lento, queda, contagem sem fim e busca pesada.
+- O programa usa só a biblioteca padrão do Go e vira um arquivo de 7 MB.
+
+## coletor-de-logs-em-go-arquitetura
+- O pacote registro não conhece disco, rede nem goroutine.
+- Em Go, a interface fica no pacote que precisa dela, e não no que a implementa.
+- A camada HTTP só traduz: pedido vira chamada, e erro vira status.
+- O main é o único que conhece todos os pacotes.
+
+## coletor-de-logs-em-go-fila
+- Um channel com 256 lugares funciona como um conjunto de vagas.
+- O corpo do pedido só é lido depois que há vaga, e por isso a memória tem teto.
+- Uma goroutine grava todos os lotes que esperavam com uma única ida ao disco.
+- Sem vaga em 200 milésimos de segundo, o cliente ouve 429 e tenta depois.
+
+## coletor-de-logs-em-go-janelas
+- O anel tem 60 casas, uma por minuto, e a casa velha é reaproveitada.
+- Cada lote é somado sozinho e entra na conta geral com uma trava só.
+- Acima de 5.000 séries, os nomes novos caem em "outros", para a memória não crescer sem fim.
+- Uma linha com data no futuro é recusada, porque ocuparia o lugar do minuto atual.
+
+## coletor-de-logs-em-go-disco
+- Cada lote vai para o disco com tamanho e conferência, e por isso meio lote é reconhecido.
+- Write entrega ao sistema operacional, e só o Sync espera o disco.
+- Depois de um Sync que falhou, o diário para: tentar de novo pode mentir.
+- Segmentos permitem apagar o que é velho sem reescrever nada.
+
+## coletor-de-logs-em-go-consulta
+- A busca descarta segmentos e lotes inteiros só pelo horário.
+- Cada núcleo lê um segmento, do mais novo para o mais velho.
+- Olhar os bytes antes de interpretar o JSON custou doze vezes menos por linha.
+- Quem fecha a página cancela a busca pelo context.
+
+## coletor-de-logs-em-go-desempenho
+- As duas versões só respondem depois do Sync, então a comparação é justa.
+- Com lotes pequenos, gravar em grupo rendeu cerca de trinta vezes ou mais.
+- Com lotes grandes, o ganho foi de quatro a seis vezes.
+- A memória do projeto é maior que a da versão ingênua, e isso é parte do preço.
+
+## coletor-de-logs-em-go-testes-e-entrega
+- O teste principal mata o processo com clientes no meio do envio e confere as linhas confirmadas.
+- Outro teste corta um lote no meio e exige que só ele suma.
+- O detector de corrida roda junto e aponta acesso sem trava.
+- A entrega é um binário estático e um arquivo do systemd com limites.

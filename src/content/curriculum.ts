@@ -266,6 +266,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "zelador-com-linux",
+            "zelador-com-linux-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "zelador-com-linux-servico",
+            "zelador-com-linux-copias",
+            "zelador-com-linux-ronda",
+            "zelador-com-linux-ssh",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "zelador-com-linux-desempenho",
+            "zelador-com-linux-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   "git-github": [
     {
@@ -12454,6 +12482,34 @@ export const curriculum = {
       sections: [
         { title: "Projetos", topics: ["projeto-cli-em-go", "projeto-monitor-de-sites-em-go", "projeto-api-rest-em-go", "projeto-chat-em-go", "projeto-processador-de-tarefas-em-go", "projeto-grpc-observavel-em-go"] },
         { title: "Cheat sheet", topics: ["cheat-sheet-de-go", "cheat-sheet-do-comando-go", "glossario-de-go"] },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "coletor-de-logs-em-go",
+            "coletor-de-logs-em-go-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "coletor-de-logs-em-go-fila",
+            "coletor-de-logs-em-go-janelas",
+            "coletor-de-logs-em-go-disco",
+            "coletor-de-logs-em-go-consulta",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "coletor-de-logs-em-go-desempenho",
+            "coletor-de-logs-em-go-testes-e-entrega",
+          ],
+        },
       ],
     },
   ],

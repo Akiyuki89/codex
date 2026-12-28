@@ -177,6 +177,20 @@
       "articles": {
        "cheat-sheet-de-comandos-linux": "Cheat sheet de comandos"
       }
+     },
+     {
+      "label": "Módulo XV",
+      "href": "/modulos/linux-15",
+      "articles": {
+       "zelador-com-linux": "Servidor que se cuida: o desafio",
+       "zelador-com-linux-arquitetura": "Servidor que se cuida: arquitetura limpa",
+       "zelador-com-linux-servico": "Servidor que se cuida: o serviço com limites",
+       "zelador-com-linux-copias": "Servidor que se cuida: a cópia que volta",
+       "zelador-com-linux-ronda": "Servidor que se cuida: a ronda",
+       "zelador-com-linux-ssh": "Servidor que se cuida: a porta do SSH",
+       "zelador-com-linux-desempenho": "Servidor que se cuida: por que está lento?",
+       "zelador-com-linux-testes-e-entrega": "Servidor que se cuida: testes e entrega"
+      }
      }
     ]
    },
@@ -7082,6 +7096,20 @@
        "cheat-sheet-de-go": "Cheat sheet: a linguagem Go",
        "cheat-sheet-do-comando-go": "Cheat sheet: o comando go",
        "glossario-de-go": "Cheat sheet: glossário do Go"
+      }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/go-17",
+      "articles": {
+       "coletor-de-logs-em-go": "Coletor de logs: o desafio",
+       "coletor-de-logs-em-go-arquitetura": "Coletor de logs: arquitetura limpa",
+       "coletor-de-logs-em-go-fila": "Coletor de logs: a fila que diz não",
+       "coletor-de-logs-em-go-janelas": "Coletor de logs: contar por minuto",
+       "coletor-de-logs-em-go-disco": "Coletor de logs: gravar sem perder",
+       "coletor-de-logs-em-go-consulta": "Coletor de logs: achar a agulha",
+       "coletor-de-logs-em-go-desempenho": "Coletor de logs: desempenho medido",
+       "coletor-de-logs-em-go-testes-e-entrega": "Coletor de logs: testes e entrega"
       }
      }
     ]

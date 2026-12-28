@@ -517,3 +517,51 @@
 - Para um servidor lento, siga a ordem: carga, memória, disco, `vmstat`, processos e `iostat`.
 - Para um serviço fora do ar: `systemctl status`, `journalctl`, `ss`, `curl` local e firewall.
 - Pense duas vezes antes de `rm -rf`, `mkfs`, `dd`, `chmod -R 777` e `rsync --delete`.
+
+## zelador-com-linux
+- Um comando transforma um Debian vazio em um servidor pronto, e repeti-lo não muda nada.
+- Cinco perigos guiam o desenho: servidor feito à mão, serviço que devora tudo, cópia que não volta, disco cheio e porta aberta.
+- O projeto usa só bash, systemd, SQLite, rsync e OpenSSH, sem painel nem agente instalado.
+- Os testes derrubam, travam, enchem e corrompem o servidor de treino de propósito.
+
+## zelador-com-linux-arquitetura
+- As regras recebem texto e devolvem texto, e por isso são testadas em qualquer computador.
+- Só um arquivo tem permissão para mudar o servidor, e ele compara antes de gravar.
+- O instalar.sh é o único que conhece todas as peças.
+- Dentro de um if, o set -e deixa de valer, e a função precisa tratar o próprio erro.
+
+## zelador-com-linux-servico
+- Cair é diferente de travar: a queda o systemd vê sozinho, e o travamento precisa de um ponto batido.
+- MemoryMax faz um defeito matar só o programa defeituoso, e não o vizinho.
+- Depois de cinco quedas em um minuto, o systemd desiste e avisa.
+- As linhas de isolamento levaram a exposição do serviço de 9,6 para 1,1 na nota do systemd-analyze.
+
+## zelador-com-linux-copias
+- Copiar com cp um banco que está sendo gravado produz, às vezes, um arquivo quebrado.
+- Arquivo que não mudou vira um segundo nome para o mesmo conteúdo, e não ocupa espaço de novo.
+- Uma cópia só recebe a data como nome depois de completa.
+- O ensaio liga o programa de verdade em cima da cópia e confere a resposta.
+
+## zelador-com-linux-ronda
+- A ronda olha quatro coisas: disco, memória, serviço e idade das cópias.
+- O aviso sai quando a situação muda, e não a cada volta.
+- A previsão de quando o disco enche vale mais que a porcentagem de agora.
+- Na limpeza automática só entra o que pode ser refeito.
+
+## zelador-com-linux-ssh
+- Senha pode ser adivinhada por tentativa, e por isso a porta só aceita chave.
+- Quem administra pertence a um grupo, e root não entra direto.
+- O sshd confere as regras novas antes de elas valerem.
+- Sem confirmação em cinco minutos, as regras antigas voltam sozinhas.
+
+## zelador-com-linux-desempenho
+- Lentidão é espera, e a pergunta certa é por qual recurso.
+- O kernel mede o tempo de espera de cada serviço, sem instalar nada.
+- Pôr o trabalho pesado em segundo plano derrubou o p99 do mural de 25,6 ms para 6,9 ms.
+- Um tempo redondo demais, como um segundo exato, costuma ser um prazo vencendo.
+
+## zelador-com-linux-testes-e-entrega
+- As regras são testadas em qualquer computador, sem root, em menos de um segundo.
+- No servidor de treino, cada teste provoca um dos cinco perigos.
+- Dois defeitos do próprio projeto apareceram nesses testes.
+- O servidor velho e o novo convivem até o novo provar que restaurou os dados.
