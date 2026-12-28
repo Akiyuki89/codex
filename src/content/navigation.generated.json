@@ -2332,7 +2332,78 @@
    {
     "label": "Swift",
     "href": "/tecnologias/swift",
-    "modules": []
+    "modules": [
+     {
+      "label": "Módulo I",
+      "href": "/modulos/swift-1",
+      "articles": {
+       "o-que-e-o-swift": "O que é o Swift",
+       "onde-o-swift-e-usado": "Onde o Swift é usado",
+       "swift-e-objective-c": "Swift e Objective-C",
+       "como-o-swift-vira-programa": "Como o Swift vira programa",
+       "xcode-e-o-que-e-preciso-ter": "Xcode e o que é preciso ter",
+       "swift-playgrounds": "Swift Playgrounds",
+       "o-primeiro-programa-em-swift": "O primeiro programa em Swift",
+       "estrutura-de-um-projeto-no-xcode": "Estrutura de um projeto no Xcode",
+       "simulador-e-iphone-de-verdade-em-swift": "Simulador e iPhone de verdade",
+       "swift-fora-do-mac": "Swift fora do Mac",
+       "ler-as-mensagens-do-compilador-em-swift": "Ler as mensagens do compilador do Swift"
+      }
+     },
+     {
+      "label": "Módulo II",
+      "href": "/modulos/swift-2",
+      "articles": {
+       "let-e-var-em-swift": "let e var em Swift",
+       "inferencia-de-tipos-em-swift": "Inferência de tipos em Swift",
+       "tipos-basicos-e-conversoes-em-swift": "Tipos básicos e conversões em Swift",
+       "strings-e-caracteres-em-swift": "Strings e caracteres em Swift",
+       "tuplas-em-swift": "Tuplas em Swift",
+       "numeros-dinheiro-e-decimal-em-swift": "Números, dinheiro e Decimal em Swift",
+       "datas-e-fusos-horarios-em-swift": "Datas e fusos horários em Swift",
+       "expressoes-regulares-em-swift": "Expressões regulares em Swift",
+       "if-guard-e-switch-em-swift": "if, guard e switch em Swift",
+       "repeticoes-e-intervalos-em-swift": "Repetições e intervalos em Swift",
+       "casamento-de-padroes-em-swift": "Casamento de padrões em Swift",
+       "rotulos-break-e-continue-em-swift": "Rótulos, break e continue em Swift",
+       "if-e-switch-como-expressoes-em-swift": "if e switch como expressões em Swift",
+       "funcoes-e-rotulos-de-argumento-em-swift": "Funções e rótulos de argumento em Swift",
+       "valores-padrao-e-parametros-variaveis-em-swift": "Valores padrão e parâmetros variáveis em Swift",
+       "parametros-inout-em-swift": "Parâmetros inout em Swift",
+       "closures-em-swift": "Closures em Swift",
+       "closures-que-escapam-em-swift": "Closures que escapam em Swift",
+       "modulos-e-controle-de-acesso-em-swift": "Módulos e controle de acesso em Swift",
+       "defer-em-swift": "defer em Swift"
+      }
+     },
+     {
+      "label": "Módulo III",
+      "href": "/modulos/swift-3",
+      "articles": {
+       "o-que-e-um-optional-em-swift": "O que é um optional em Swift",
+       "if-let-e-guard-let-em-swift": "if let e guard let em Swift",
+       "encadeamento-opcional-e-valor-padrao-em-swift": "Encadeamento opcional e valor padrão em Swift",
+       "o-perigo-da-exclamacao-em-swift": "O perigo da exclamação em Swift",
+       "map-e-flatmap-em-optionals-em-swift": "map e flatMap em optionals em Swift",
+       "optionals-em-propriedades-em-swift": "Optionals em propriedades em Swift",
+       "conversoes-que-podem-falhar-em-swift": "Conversões que podem falhar em Swift"
+      }
+     },
+     {
+      "label": "Módulo IV",
+      "href": "/modulos/swift-4",
+      "articles": {
+       "array-set-e-dictionary-em-swift": "Array, Set e Dictionary em Swift",
+       "map-filter-e-reduce-em-swift": "map, filter e reduce em Swift",
+       "ordenar-agrupar-e-juntar-em-swift": "Ordenar, agrupar e juntar em Swift",
+       "hashable-equatable-e-comparable-em-swift": "Hashable, Equatable e Comparable em Swift",
+       "colecoes-preguicosas-em-swift": "Coleções preguiçosas em Swift",
+       "fatias-de-colecoes-em-swift": "Fatias de coleções em Swift",
+       "filas-e-pilhas-em-swift": "Filas e pilhas em Swift",
+       "criar-a-sua-propria-sequencia-em-swift": "Criar a sua própria sequência em Swift"
+      }
+     }
+    ]
    },
    {
     "label": "Flutter & Dart",

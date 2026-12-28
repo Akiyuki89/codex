@@ -55,9 +55,14 @@ describe("integridade do catálogo", () => {
   });
 
   it("separa avisos seguidos com uma linha em branco, senão o segundo aparece como texto", () => {
-    const glued = textSlugs().filter((slug) => /^>.*\n> \[!/m.test(readText(slug).replace(/^```[\s\S]*?^```/gm, "")));
+    const glued = textSlugs().filter((slug) => {
+      const text = readText(slug);
+      // Quase nenhum texto chega à parte cara, que tira os blocos de código.
+      return /^>.*\n> \[!/m.test(text) && /^>.*\n> \[!/m.test(text.replace(/^```[\s\S]*?^```/gm, ""));
+    });
     expect(glued).toEqual([]);
-  });
+    // Lê todos os artigos do disco: com a máquina ocupada, passa dos 5 s de costume.
+  }, 30_000);
 
   it("tem um resumo curto para cada artigo, usado no fim do módulo", () => {
     const recaps = readRecaps();
