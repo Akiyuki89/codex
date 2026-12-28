@@ -410,3 +410,51 @@
 - Estragou? `git reflog` mostra os commits que parecem ter sumido.
 - Já enviou? Use `git revert`. Ainda não? `git reset`.
 - Antes de forçar um push: `--force-with-lease`, e só no seu branch.
+
+## clinica-no-git
+- Seis pessoas cuidam de cinco projetos no mesmo repositório, sem parar umas às outras.
+- Cinco perigos guiam o desenho: mudanças que brigam, defeito antigo, clone pesado, regra furada e versão misturada.
+- Tudo roda no seu computador, com um servidor Git de treino que faz o papel do GitHub.
+- O clone caiu de 161 MB para 13 MB, e a fila de merge, de 15,4 para 3,1 segundos.
+
+## clinica-no-git-arquitetura
+- Uma regra escrita em três lugares vira três regras diferentes com o tempo.
+- O arquivo de regras recebe texto e devolve texto, sem chamar o Git.
+- O mapa diz quem depende de quem, e a conta dos afetados sai dele.
+- Na dúvida sobre um arquivo comum, o projeto testa tudo.
+
+## clinica-no-git-na-mesa
+- Quem chega roda um comando e recebe só as pastas do projeto em que vai trabalhar.
+- A conferência do commit olha só o que está preparado, e por isso é quase instantânea.
+- A conferência do envio pode demorar mais, porque acontece menos vezes.
+- Um hook ajuda quem está distraído, e não impede quem quer pular.
+
+## clinica-no-git-portao
+- O servidor é o único lugar em que a regra vale para todos.
+- Conferir só o resultado final deixa passar o que entrou e saiu no meio do ramo.
+- As regras vêm da cópia do servidor, e não do ramo que está chegando.
+- No GitHub, o mesmo papel é das rulesets, do CODEOWNERS e da esteira obrigatória.
+
+## clinica-no-git-fila
+- Duas mudanças podem passar sozinhas e quebrar juntas, sem conflito de texto.
+- A fila cria a soma antes do merge e testa a soma.
+- Testar todas as somas ao mesmo tempo levou 3,1 segundos no lugar de 15,4.
+- A main só anda se ainda estiver no ponto que foi testado.
+
+## clinica-no-git-investigacao
+- A reclamação do cliente vira uma prova que qualquer versão consegue responder.
+- Cortar pela metade precisa de 12 testes, e dizer a pasta suspeita baixa para 7.
+- A investigação acontece em outra pasta, sem atrapalhar o seu trabalho.
+- Um histórico investigável depende de merges que sempre funcionam.
+
+## clinica-no-git-desempenho
+- O clone completo traz todas as versões de todos os arquivos, e quase nenhuma será aberta.
+- O clone parcial traz a lista de tudo e busca o conteúdo quando alguém pede.
+- Buscar um por um saiu caro, e o git backfill trouxe tudo em uma viagem.
+- O clone raso é bom para a esteira e ruim para investigar.
+
+## clinica-no-git-testes-e-entrega
+- Cada projeto tem a sua versão, no formato agenda/v1.2.0.
+- As notas incluem o que mudou nas bibliotecas que o projeto usa.
+- O conserto urgente nasce na main e é copiado para a versão antiga.
+- Um teste monta servidor e pessoas em uma pasta temporária e provoca os cinco perigos.

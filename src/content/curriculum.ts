@@ -517,6 +517,34 @@ export const curriculum = {
         },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "clinica-no-git",
+            "clinica-no-git-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "clinica-no-git-na-mesa",
+            "clinica-no-git-portao",
+            "clinica-no-git-fila",
+            "clinica-no-git-investigacao",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "clinica-no-git-desempenho",
+            "clinica-no-git-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   html: [
     {
@@ -4483,6 +4511,34 @@ export const curriculum = {
         { title: "Movimento", topics: ["animacao-no-threejs"] },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "vitrine-3d-com-threejs",
+            "vitrine-3d-com-threejs-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "vitrine-3d-com-threejs-carregamento",
+            "vitrine-3d-com-threejs-luz",
+            "vitrine-3d-com-threejs-gestos",
+            "vitrine-3d-com-threejs-loja",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "vitrine-3d-com-threejs-desempenho",
+            "vitrine-3d-com-threejs-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
   redis: [
     {
@@ -5259,6 +5315,34 @@ export const curriculum = {
         {
           topics: [
             "cheat-sheet-de-websocket",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "quadro-branco-com-websocket",
+            "quadro-branco-com-websocket-mensagens",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "quadro-branco-com-websocket-ordem",
+            "quadro-branco-com-websocket-queda",
+            "quadro-branco-com-websocket-tela",
+            "quadro-branco-com-websocket-freios",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "quadro-branco-com-websocket-desempenho",
+            "quadro-branco-com-websocket-testes-e-entrega",
           ],
         },
       ],

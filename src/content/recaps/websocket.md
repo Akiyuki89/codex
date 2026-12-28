@@ -218,3 +218,51 @@
 - Grave antes de avisar, e recupere pelo último id.
 - Autentique na entrada, autorize por sala e limite tamanho e ritmo.
 - Com mais de um servidor: adapter, e sticky session se houver long polling.
+
+## quadro-branco-com-websocket
+- Todos veem o mesmo desenho, na mesma ordem, mesmo riscando ao mesmo tempo.
+- Cinco perigos guiam o projeto: conflito, queda, gente demais, cliente lento e quem envia sem parar.
+- O servidor junta tudo em 30 batidas por segundo, em vez de repassar cada ponto.
+- Com 300 pessoas, o jeito comum atrasou 2 segundos. Este ficou em 32 milissegundos.
+
+## quadro-branco-com-websocket-mensagens
+- Números pequenos ocupam um byte. Só os grandes gastam mais.
+- O primeiro ponto vai inteiro. Os outros são a distância até o anterior.
+- A leitura confere cada limite. Mensagem cortada vira erro, e não desenho estranho.
+- O mesmo arquivo serve para o navegador e para o servidor.
+
+## quadro-branco-com-websocket-ordem
+- O desenho é o resultado de uma lista de operações, aplicada em ordem.
+- Só o servidor dá o número de ordem. O relógio de cada computador não conta.
+- Duas regras bastam: quem começou depois fica por cima, e apagado não volta.
+- Cada pessoa tem um marcador de até onde já recebeu.
+
+## quadro-branco-com-websocket-queda
+- Cada operação tem um número, dado por quem a fez: 1, 2, 3.
+- Ao voltar, o servidor diz até qual número já guardou. O resto é reenviado.
+- O servidor só confirma o que já está escrito no diário.
+- Sem rede, os pedaços do mesmo traço se juntam numa mensagem.
+
+## quadro-branco-com-websocket-tela
+- O traço de quem desenha aparece no mesmo quadro de animação, sem esperar o servidor.
+- Duas telas sobrepostas separam o confirmado do que está a caminho.
+- Emendar é barato. Redesenhar tudo na ordem certa fica para o silêncio.
+- O cursor dos outros é passageiro: some em três segundos se nada chegar.
+
+## quadro-branco-com-websocket-freios
+- Rede entupida: o servidor para de mandar e deixa o marcador onde está.
+- Excesso de envio: o servidor para de ler aquela linha, sem jogar nada fora.
+- Mensagem inválida, grande demais ou de outro site: a linha é fechada.
+- Quem não responde ao pulso é desligado.
+
+## quadro-branco-com-websocket-desempenho
+- Repassar tudo cresce com o quadrado: o dobro de gente, quatro vezes mais mensagens.
+- Com 300 pessoas, o processador do servidor caiu de 101% para 8%.
+- Com 50 pessoas, o jeito simples é mais rápido. A escolha depende do tamanho.
+- Trezentas pessoas caíram juntas e voltaram em meio segundo.
+
+## quadro-branco-com-websocket-testes-e-entrega
+- Cada ponto desenhado no teste leva uma marca, para procurar faltas e repetições.
+- O servidor é morto com kill -9 de verdade, em outro processo.
+- Sete defeitos plantados foram acusados. Alguns escaparam antes, e os testes melhoraram.
+- Na entrega, o proxy precisa conhecer WebSocket e ter um tempo limite maior.

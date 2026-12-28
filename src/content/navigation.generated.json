@@ -367,6 +367,20 @@
       "articles": {
        "cheat-sheet-de-comandos-git": "Cheat sheet de comandos Git"
       }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/git-github-17",
+      "articles": {
+       "clinica-no-git": "Clínicas em um repositório só: o desafio",
+       "clinica-no-git-arquitetura": "Clínicas em um repositório só: uma regra, três portas",
+       "clinica-no-git-na-mesa": "Clínicas em um repositório só: do ramo ao commit",
+       "clinica-no-git-portao": "Clínicas em um repositório só: o portão do servidor",
+       "clinica-no-git-fila": "Clínicas em um repositório só: a fila de merge",
+       "clinica-no-git-investigacao": "Clínicas em um repositório só: a investigação",
+       "clinica-no-git-desempenho": "Clínicas em um repositório só: 161 MB viram 13",
+       "clinica-no-git-testes-e-entrega": "Clínicas em um repositório só: testes e entrega"
+      }
      }
     ]
    },
@@ -3312,6 +3326,20 @@
        "cena-camera-e-renderizador": "Cena, câmera e renderizador",
        "animacao-no-threejs": "Animação no Three.js"
       }
+     },
+     {
+      "label": "Módulo II",
+      "href": "/modulos/threejs-2",
+      "articles": {
+       "vitrine-3d-com-threejs": "Vitrine 3D: o desafio",
+       "vitrine-3d-com-threejs-arquitetura": "Vitrine 3D: quem sabe o quê",
+       "vitrine-3d-com-threejs-carregamento": "Vitrine 3D: a peça que chega aos poucos",
+       "vitrine-3d-com-threejs-luz": "Vitrine 3D: luz, sombra e material",
+       "vitrine-3d-com-threejs-gestos": "Vitrine 3D: dedo, mouse e teclado",
+       "vitrine-3d-com-threejs-loja": "Vitrine 3D: quatrocentas peças de uma vez",
+       "vitrine-3d-com-threejs-desempenho": "Vitrine 3D: medir, descartar e descansar",
+       "vitrine-3d-com-threejs-testes-e-entrega": "Vitrine 3D: testes e entrega"
+      }
      }
     ]
    },
@@ -3675,6 +3703,20 @@
       "href": "/modulos/websocket-10",
       "articles": {
        "cheat-sheet-de-websocket": "Cheat sheet de WebSocket e Socket.IO"
+      }
+     },
+     {
+      "label": "Módulo XI",
+      "href": "/modulos/websocket-11",
+      "articles": {
+       "quadro-branco-com-websocket": "Quadro branco: o desafio",
+       "quadro-branco-com-websocket-mensagens": "Quadro branco: mensagens em bytes",
+       "quadro-branco-com-websocket-ordem": "Quadro branco: quem veio primeiro",
+       "quadro-branco-com-websocket-queda": "Quadro branco: a rede caiu, o traço ficou",
+       "quadro-branco-com-websocket-tela": "Quadro branco: o traço que aparece na hora",
+       "quadro-branco-com-websocket-freios": "Quadro branco: freios dos dois lados",
+       "quadro-branco-com-websocket-desempenho": "Quadro branco: trezentas pessoas na folha",
+       "quadro-branco-com-websocket-testes-e-entrega": "Quadro branco: testes e entrega"
       }
      }
     ]
