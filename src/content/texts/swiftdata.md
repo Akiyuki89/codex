@@ -167,7 +167,7 @@ O armário fica só na memória e some no fim. Nos testes, use o mesmo arranjo: 
 
 > [!nao] Não espalhe @Query por toda parte
 >
-> Ele só funciona dentro de views, e amarra a tela ao banco. Em telas simples, é ótimo. Quando há regra de negócio no meio, busque em um repositório. No iOS 27, o `ResultsObserver` faz o papel do `@Query` **fora** das views.
+> Ele só funciona dentro de views, e amarra a tela ao banco. Em telas simples, é ótimo. Quando há regra de negócio no meio, busque em um [repositório](/conceitos/repositorios-rede-banco-e-cache-em-swift). No iOS 27, o `ResultsObserver` faz o papel do `@Query` **fora** das views.
 
 > [!atencao] Apagar um objeto que a tela ainda mostra
 >

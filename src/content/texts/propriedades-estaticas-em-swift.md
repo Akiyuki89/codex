@@ -114,7 +114,7 @@ O `private init` impede criar outro. A Apple usa isso em `URLSession.shared` e `
 
 > [!nao] Não use singleton para encurtar caminho
 >
-> Se vinte telas chamam `Banco.compartilhado`, nenhuma pode ser testada com um banco de mentira, e nada no código avisa que elas dependem dele. Prefira **receber** o objeto pelo construtor. É a injeção de dependência.
+> Se vinte telas chamam `Banco.compartilhado`, nenhuma pode ser testada com um banco de mentira, e nada no código avisa que elas dependem dele. Prefira **receber** o objeto pelo construtor. É a [injeção de dependência](/conceitos/injecao-de-dependencia-em-swift).
 
 ## static var e o Swift 6
 

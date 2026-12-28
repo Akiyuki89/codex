@@ -84,7 +84,7 @@ Vá para o próximo módulo
 
 Comece pelo módulo de fora, o do aplicativo. Ninguém depende dele, então o que você mexe ali não quebra os outros. Se os avisos forem centenas, feche a opção, publique o que consertou e volte amanhã. **Isso é permitido.**
 
-Num pacote, a escolha é por alvo:
+Num [pacote](/conceitos/swift-package-manager), a escolha é por alvo:
 
 ```swift Package.swift
 // swift-tools-version: 6.2

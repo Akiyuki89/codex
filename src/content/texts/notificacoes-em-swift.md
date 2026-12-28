@@ -130,7 +130,7 @@ final class Central: NSObject, UNUserNotificationCenterDelegate {
 ```
 
 - **`willPresent`**: sem ele, um aviso que chega com o aplicativo **aberto** não aparece. É a dúvida número um sobre o assunto.
-- **`didReceive`**: o toque. O `userInfo` diz qual planta, e o navegador abre a tela.
+- **`didReceive`**: o toque. O `userInfo` diz qual planta, e o [navegador](/conceitos/navegacao-fora-das-views-em-swift) abre a tela.
 
 Ligue o delegate **logo na abertura**, em `application(_:didFinishLaunchingWithOptions:)`. Depois disso, o toque que abriu o aplicativo se perde.
 

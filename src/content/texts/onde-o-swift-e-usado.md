@@ -56,7 +56,7 @@ Esse pedaço foi compilado e rodado em **Linux** para este artigo. Ele é o mesm
 | SwiftUI e UIKit (telas) | Sim | Não | Não |
 | Câmera, notificações, HealthKit | Sim | Não | Só pelas peças do Android |
 
-É por isso que projetos bem organizados separam as regras da tela: a parte separada viaja.
+É por isso que projetos bem organizados [separam as regras da tela](/conceitos/por-que-separar-em-camadas-em-swift): a parte separada viaja.
 
 ## Um exemplo no servidor
 

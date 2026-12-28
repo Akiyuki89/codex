@@ -20,7 +20,7 @@ cambio-manual-sw
 | Sincronizar com iCloud | Pronto | Por sua conta |
 | Funciona no Linux | Não | Sim |
 
-A última linha tem um efeito agradável: **todo o código deste artigo foi compilado e executado**, com o GRDB 7.12.1. Ele entra no projeto pelo Swift Package Manager, no endereço `https://github.com/groue/GRDB.swift`.
+A última linha tem um efeito agradável: **todo o código deste artigo foi compilado e executado**, com o GRDB 7.12.1. Ele entra no projeto pelo [Swift Package Manager](/conceitos/swift-package-manager), no endereço `https://github.com/groue/GRDB.swift`.
 
 ## A ficha e a tabela
 

@@ -129,7 +129,7 @@ Alguns, como `Equatable`, o compilador cumpre por você quando todos os campos p
 
 ## Para que serve, no dia a dia
 
-O uso mais valioso é **trocar uma peça nos testes**. A tela pede “algo que saiba buscar o clima”. No aplicativo, vai o que consulta a internet. No teste, vai um que responde sempre “sol”, na hora. É a injeção de dependência.
+O uso mais valioso é **trocar uma peça nos testes**. A tela pede “algo que saiba buscar o clima”. No aplicativo, vai o que consulta a internet. No teste, vai um que responde sempre “sol”, na hora. É a [injeção de dependência](/conceitos/injecao-de-dependencia-em-swift).
 
 > [!sim] Dê nome de papel
 >

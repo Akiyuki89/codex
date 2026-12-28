@@ -125,7 +125,7 @@ Ou há um lugar completo, ou não há lugar.
 
 > [!sim] Trate a falta na entrada
 >
-> O servidor manda campos que podem faltar. Leia para um tipo frouxo, confira, e entregue ao resto do aplicativo um tipo **sem** interrogações. O caminho está em mapear dados entre camadas.
+> O servidor manda campos que podem faltar. Leia para um tipo frouxo, confira, e entregue ao resto do aplicativo um tipo **sem** interrogações. O caminho está em [mapear dados entre camadas](/conceitos/mapear-dados-entre-camadas-em-swift).
 
 > [!atencao] Pôr depois é mais fácil do que tirar
 >

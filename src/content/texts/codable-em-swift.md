@@ -176,7 +176,7 @@ O aplicativo publicado hoje vai conversar com o servidor do ano que vem. Sem o c
 
 > [!sim] Um tipo para a API, outro para o aplicativo
 >
-> Deixe o `Planta` do JSON com os nomes e as ausências da API, e converta para o seu. Quando ela mudar, só a conversão muda.
+> Deixe o `Planta` do JSON com os nomes e as ausências da API, e converta para o seu. Quando ela mudar, só [a conversão](/conceitos/mapear-dados-entre-camadas-em-swift) muda.
 
 > [!nao] Não torne tudo opcional para calar o erro
 >

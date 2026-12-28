@@ -159,7 +159,7 @@ A Apple mostra, em um projeto de exemplo, o caminho da **convivência**: o aplic
 
 > [!sim] Esconda atrás de um repositório
 >
-> Se as telas recebem uma struct `Planta`, e não o `NSManagedObject`, trocar o banco vira trabalho de **um arquivo**. É o melhor preparo para uma migração aos poucos.
+> Se as telas recebem uma struct `Planta`, e não o `NSManagedObject`, trocar o banco vira trabalho de **um arquivo**. É o melhor preparo para uma [migração aos poucos](/conceitos/migrar-um-projeto-antigo-aos-poucos-em-swift).
 
 > [!nao] Não migre por moda
 >

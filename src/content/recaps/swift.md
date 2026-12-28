@@ -1334,3 +1334,143 @@
 - O tamanho é limitado, e a conta é sobre o arquivo descomprimido.
 - Vários frameworks compilam, mas não funcionam lá dentro.
 - Ao instalar o aplicativo completo, os dados seguem pela pasta em comum.
+
+## por-que-separar-em-camadas-em-swift
+- Separar em camadas é dar um lugar para cada assunto: regra, dados e tela.
+- Regra dentro da tela só se testa abrindo a tela.
+- O ganho aparece quando algo muda: mexe-se num lugar só.
+- Separação custa arquivos e passos. Num aplicativo de uma tela, pode não valer.
+- Comece tirando a regra. É o corte que mais rende.
+
+## dominio-aplicacao-dados-e-tela-em-swift
+- Domínio: o que é verdade sobre plantas, com ou sem aplicativo.
+- Aplicação: o que a pessoa consegue fazer, passo a passo.
+- Dados: de onde vem e onde fica guardado.
+- Tela: o que aparece e o que foi tocado.
+- Um quinto lugar, a raiz de composição, junta as peças uma única vez.
+
+## a-regra-da-dependencia-em-swift
+- O código de fora cita o de dentro. O de dentro nem sabe que o de fora existe.
+- O centro é a regra; a rede, o banco e a tela são a borda.
+- Quando o centro precisa da borda, ele declara um protocolo, e a borda obedece.
+- A chamada pode sair do centro. A dependência, não.
+- Um import fora do lugar é o primeiro sinal, e um script de poucas linhas acha.
+
+## entidades-e-casos-de-uso-em-swift
+- A entidade protege a verdade: não deixa existir uma planta impossível.
+- O caso de uso é uma tarefa da pessoa, com começo, meio e fim.
+- Regra que vale em qualquer tarefa é da entidade.
+- Sequência de passos e consulta a outros dados são do caso de uso.
+- Os dois se testam sem tela, sem rede e sem banco.
+
+## solid-em-swift
+- S: um motivo para mudar por tipo.
+- O: um caso novo entra sem mexer nos antigos.
+- L: quem cumpre um protocolo cumpre também a promessa, e não só a assinatura.
+- I: protocolos pequenos, do tamanho de quem usa.
+- D: a regra pede por protocolo, e o detalhe obedece.
+
+## mvvm-com-swiftui
+- O view model guarda o que mostrar e o que fazer com cada toque.
+- A tela lê e avisa. Ela não decide.
+- Ele não importa SwiftUI, e por isso se testa sem aparelho.
+- A tela guarda o seu em um State privado.
+- Tela sem decisão nenhuma não precisa de view model.
+
+## estado-e-eventos-da-tela-em-swift
+- A tela está sempre em um estado só. Escreva os estados como casos de um enum.
+- Vários booleanos permitem combinações que não existem na vida real.
+- A tela manda eventos; quem muda o estado é uma função.
+- O estado desce, o evento sobe: um sentido só.
+- Resposta atrasada de um pedido velho precisa ser reconhecida e jogada fora.
+
+## injecao-de-dependencia-em-swift
+- Injetar é receber pelo init o que o código usa.
+- Singleton, Date.now e UUID() dentro da regra são dependências escondidas.
+- O relógio também se injeta, e o teste deixa de esperar.
+- A montagem fica em um lugar só, na abertura do aplicativo.
+- Em Swift, um init e uma struct resolvem. Biblioteca é opcional.
+
+## protocolos-como-portas-em-swift
+- A porta é um protocolo escrito por quem usa, com as palavras do assunto.
+- O adaptador é a peça que traduz para a rede, o banco ou a biblioteca.
+- Porta boa não deixa vazar URL, SQL nem tipo de biblioteca.
+- Um mesmo conjunto de testes roda em todos os adaptadores.
+- Biblioteca de terceiros atrás de uma porta se troca em um arquivo.
+
+## repositorios-rede-banco-e-cache-em-swift
+- O repositório esconde de onde o dado veio, mas conta se ele é velho.
+- A ordem comum: memória, banco, rede.
+- Se a rede cair, mostre o que tem e avise a idade.
+- Dois pedidos iguais ao mesmo tempo viram uma ida só.
+- Escrever apaga ou atualiza o cache, sempre.
+
+## mapear-dados-entre-camadas-em-swift
+- O formato da API é da API. O domínio não copia os nomes nem os buracos dela.
+- A tradução é uma função comum, na camada de dados, e se testa com um JSON.
+- Um item estragado não pode derrubar a lista inteira.
+- Valor desconhecido no JSON vai acontecer. Decida antes o que fazer.
+- A tela recebe texto pronto, e não o objeto do domínio para formatar.
+
+## navegacao-fora-das-views-em-swift
+- A tela conta o que aconteceu. Quem decide o destino é o navegador.
+- O caminho é uma lista de valores, e por isso se testa sem tela.
+- Link, notificação e botão entram pela mesma porta.
+- Destino que pede login fica guardado e continua depois da entrada.
+- Um navegador por fluxo ou por aba, e não um para o aplicativo todo.
+
+## erros-de-ponta-a-ponta-em-swift
+- Cada camada traduz o erro para as suas palavras, e a causa vai junto para o log.
+- O domínio conhece poucos erros: os que mudam o que a pessoa pode fazer.
+- A mensagem diz o que houve e o que fazer agora.
+- Cancelamento não é erro: não mostre nada.
+- localizedDescription não é texto para tela.
+
+## the-composable-architecture-em-swift
+- Tudo que acontece é uma ação, e só o redutor muda o estado.
+- O redutor devolve o trabalho a fazer, sem executá-lo.
+- O teste conta a história passo a passo e reclama do que você não previu.
+- Recursos grandes são a soma de redutores pequenos.
+- É uma dependência que atravessa o aplicativo todo. Decida com calma.
+
+## swift-package-manager
+- Um pacote é uma pasta com um Package.swift e o código em Sources.
+- Alvo é o que se compila; produto é o que se mostra para fora.
+- from: "1.3.0" aceita tudo até antes da 2.0.0.
+- O Package.resolved trava as versões. Guarde-o no git do aplicativo.
+- Cada dependência é código de estranhos no seu aplicativo: escolha poucas.
+
+## pacotes-por-funcionalidade-em-swift
+- Um módulo por assunto do usuário: hoje, plantas, ajustes. Não por tipo de arquivo.
+- Uma funcionalidade não importa a outra. As duas conhecem o centro.
+- O aplicativo é o único que conhece todas.
+- Um pacote local com vários alvos basta para quase todo mundo.
+- O ganho de tempo vem de mexer num módulo sem tocar o centro.
+
+## regras-de-dependencia-entre-pacotes-em-swift
+- As setas vão das bordas para o centro, e nunca entre funcionalidades.
+- O SwiftPM recusa ciclos na hora.
+- O import não declarado pode passar por sorte. Um teste não depende de sorte.
+- package abre um tipo para os alvos do mesmo pacote, e para mais ninguém.
+- Precisa de algo do vizinho? O assunto desce para o centro.
+
+## feature-flags-em-swift
+- A chave decide se um caminho está ligado, sem nova versão na loja.
+- O valor padrão mora no aplicativo e precisa ser o seguro.
+- A mesma pessoa vê sempre o mesmo lado: use uma conta estável, e não um sorteio.
+- Leia a chave uma vez, na entrada do recurso, e não em vinte lugares.
+- Toda chave nasce com data para morrer.
+
+## targets-schemes-e-configuracoes-em-swift
+- Target é o que se constrói: aplicativo, widget, testes.
+- Configuração é o jeito de construir: Debug ou Release.
+- Scheme é a receita: qual target, em qual configuração, para rodar, testar ou publicar.
+- Dois ambientes pedem duas configurações, e não dois targets copiados.
+- O que está no xcconfig vai dentro do aplicativo. Nada de segredo ali.
+
+## migrar-um-projeto-antigo-aos-poucos-em-swift
+- Reescrever do zero para tudo e perde regras que ninguém lembrava.
+- Antes de mexer, fotografe o comportamento com testes.
+- Ponha uma porta na frente do código velho, e troque o que há atrás dela.
+- Rode o velho e o novo lado a lado e compare antes de trocar.
+- Cada passo vai para a loja. Se der errado, volta com uma chave.

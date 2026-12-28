@@ -116,7 +116,7 @@ dois toques rápidos: 1 tela
 voltei até: [main.Rota.planta(7)]
 ```
 
-O `guard` do `abrir` resolve um defeito comum: dois toques rápidos empilham a mesma tela duas vezes. Quando a navegação cresce, este tipo sai da view e vira uma peça própria.
+O `guard` do `abrir` resolve um defeito comum: dois toques rápidos empilham a mesma tela duas vezes. Quando a navegação cresce, este tipo sai da view e vira [uma peça própria](/conceitos/navegacao-fora-das-views-em-swift).
 
 ## E o NavigationPath?
 
@@ -129,7 +129,7 @@ O `guard` do `abrir` resolve um defeito comum: dois toques rápidos empilham a m
 | Esquecer uma tela | Erro de compilação | Só se descobre rodando |
 | Bom para | Um aplicativo | Módulos que não se conhecem |
 
-Comece pelo enum. O `NavigationPath` ajuda quando pacotes separados empilham telas sem dividir um tipo.
+Comece pelo enum. O `NavigationPath` ajuda quando [pacotes separados](/conceitos/pacotes-por-funcionalidade-em-swift) empilham telas sem dividir um tipo.
 
 > [!sim] Um enum por aba
 >

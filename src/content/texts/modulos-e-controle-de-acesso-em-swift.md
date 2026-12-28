@@ -114,9 +114,9 @@ public struct Rega {
 }
 ```
 
-Quem importa vê `ml`, e não vê `origem`. O `init` precisou ser escrito e marcado: o construtor que o Swift cria de graça nas structs é **internal**, e não atravessa a vitrine. É o tropeço mais comum de quem monta o primeiro pacote.
+Quem importa vê `ml`, e não vê `origem`. O `init` precisou ser escrito e marcado: o construtor que o Swift cria de graça nas structs é **internal**, e não atravessa a vitrine. É o tropeço mais comum de quem monta o primeiro [pacote](/conceitos/swift-package-manager).
 
-Separar o aplicativo em módulos faz o `internal` virar uma parede de verdade, e o compilador passa a vigiar a arquitetura por você.
+Separar o aplicativo em módulos faz o `internal` virar uma parede de verdade, e o compilador passa a vigiar a [arquitetura](/conceitos/regras-de-dependencia-entre-pacotes-em-swift) por você.
 
 > [!sim] Comece fechado e abra quando pedirem
 >

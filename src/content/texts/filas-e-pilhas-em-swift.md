@@ -121,7 +121,7 @@ while let foto = envios.popFirst() {
 }
 ```
 
-O mesmo pacote traz `OrderedSet`, `OrderedDictionary` e `Heap`, para quando a vez depende de **prioridade**. Como acrescentar um pacote ao projeto está em Swift Package Manager.
+O mesmo pacote traz `OrderedSet`, `OrderedDictionary` e `Heap`, para quando a vez depende de **prioridade**. Como acrescentar um pacote ao projeto está em [Swift Package Manager](/conceitos/swift-package-manager).
 
 | Situação | Use |
 | --- | --- |

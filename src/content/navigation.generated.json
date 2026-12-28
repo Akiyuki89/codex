@@ -2973,6 +2973,32 @@
        "ipad-mac-e-visionos-em-swift": "iPad, Mac e visionOS em Swift",
        "app-clips-em-swift": "App Clips em Swift"
       }
+     },
+     {
+      "label": "Módulo XIII",
+      "href": "/modulos/swift-13",
+      "articles": {
+       "por-que-separar-em-camadas-em-swift": "Por que separar em camadas em Swift",
+       "dominio-aplicacao-dados-e-tela-em-swift": "Domínio, aplicação, dados e tela em Swift",
+       "a-regra-da-dependencia-em-swift": "A regra da dependência em Swift",
+       "entidades-e-casos-de-uso-em-swift": "Entidades e casos de uso em Swift",
+       "solid-em-swift": "SOLID em Swift",
+       "mvvm-com-swiftui": "MVVM com SwiftUI",
+       "estado-e-eventos-da-tela-em-swift": "Estado e eventos da tela em Swift",
+       "injecao-de-dependencia-em-swift": "Injeção de dependência em Swift",
+       "protocolos-como-portas-em-swift": "Protocolos como portas em Swift",
+       "repositorios-rede-banco-e-cache-em-swift": "Repositórios em Swift: rede, banco e cache",
+       "mapear-dados-entre-camadas-em-swift": "Mapear dados entre camadas em Swift",
+       "navegacao-fora-das-views-em-swift": "Navegação fora das views em Swift",
+       "erros-de-ponta-a-ponta-em-swift": "Erros de ponta a ponta em Swift",
+       "the-composable-architecture-em-swift": "The Composable Architecture em Swift",
+       "swift-package-manager": "Swift Package Manager",
+       "pacotes-por-funcionalidade-em-swift": "Pacotes por funcionalidade em Swift",
+       "regras-de-dependencia-entre-pacotes-em-swift": "Regras de dependência entre pacotes em Swift",
+       "feature-flags-em-swift": "Feature flags em Swift",
+       "targets-schemes-e-configuracoes-em-swift": "Targets, schemes e configurações no Xcode",
+       "migrar-um-projeto-antigo-aos-poucos-em-swift": "Migrar um projeto antigo aos poucos em Swift"
+      }
      }
     ]
    },

@@ -113,7 +113,7 @@ O Xcode gera um arquivo `MinhaHorta-Swift.h`, e o lado antigo o importa. Structs
 
 > [!nao] Não reescreva tudo de uma vez
 >
-> Troque um arquivo por vez, começando pelos que você já ia mexer. A receita está em migrar um projeto antigo.
+> Troque um arquivo por vez, começando pelos que você já ia mexer. A receita está em [migrar um projeto antigo](/conceitos/migrar-um-projeto-antigo-aos-poucos-em-swift).
 
 > [!atencao] Tipos com exclamação vêm da ponte
 >

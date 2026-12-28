@@ -163,7 +163,7 @@ Salsa
 recusa: Sem acesso.
 ```
 
-Nenhum pedido saiu do computador. O endereço, o método, o status e a leitura foram conferidos mesmo assim. O protocolo `Transporte` é uma porta: quem está do outro lado pode ser a internet ou um dicionário.
+Nenhum pedido saiu do computador. O endereço, o método, o status e a leitura foram conferidos mesmo assim. O protocolo `Transporte` é uma [porta](/conceitos/protocolos-como-portas-em-swift): quem está do outro lado pode ser a internet ou um dicionário.
 
 ## Onde entra o resto
 
@@ -172,7 +172,7 @@ Nenhum pedido saiu do computador. O endereço, o método, o status e a leitura f
 | Cabeçalho com o [login](/conceitos/login-e-renovacao-de-token-em-swift) | Um `Transporte` que embrulha outro |
 | [Tentar de novo](/conceitos/erros-novas-tentativas-e-tempo-limite-em-swift) | Outro embrulho |
 | Registro do que foi pedido | Outro ainda |
-| Regra de negócio, como “no máximo 50 plantas” | Fora daqui, em um caso de uso |
+| Regra de negócio, como “no máximo 50 plantas” | Fora daqui, em um [caso de uso](/conceitos/entidades-e-casos-de-uso-em-swift) |
 
 > [!sim] Um pedido, um nome do negócio
 >
@@ -180,7 +180,7 @@ Nenhum pedido saiu do computador. O endereço, o método, o status e a leitura f
 
 > [!nao] Não devolva o tipo do JSON às telas
 >
-> O cliente entrega o que a API mandou. Um repositório converte para o modelo do aplicativo. Sem essa parada, um campo renomeado no servidor mexe em dez telas.
+> O cliente entrega o que a API mandou. Um [repositório](/conceitos/repositorios-rede-banco-e-cache-em-swift) converte para o modelo do aplicativo. Sem essa parada, um campo renomeado no servidor mexe em dez telas.
 
 > [!atencao] A recusa também pode vir estragada
 >
