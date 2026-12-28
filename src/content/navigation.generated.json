@@ -5813,6 +5813,20 @@
        "projeto-final-de-argo-cd": "Projeto final: uma loja que se reconstrói",
        "cheat-sheet-do-argo-cd": "Cheat sheet do Argo CD"
       }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/argocd-12",
+      "articles": {
+       "floricultura-com-argo-cd": "Floricultura em três ambientes: o desafio",
+       "floricultura-com-argo-cd-arquitetura": "Floricultura em três ambientes: arquitetura limpa",
+       "floricultura-com-argo-cd-ambientes": "Floricultura em três ambientes: a loja em cada lugar",
+       "floricultura-com-argo-cd-promocao": "Floricultura em três ambientes: promover com carimbo",
+       "floricultura-com-argo-cd-canario": "Floricultura em três ambientes: o canário e o fiscal",
+       "floricultura-com-argo-cd-acidentes": "Floricultura em três ambientes: acidentes",
+       "floricultura-com-argo-cd-desempenho": "Floricultura em três ambientes: desempenho medido",
+       "floricultura-com-argo-cd-testes-e-entrega": "Floricultura em três ambientes: testes e entrega"
+      }
      }
     ]
    }

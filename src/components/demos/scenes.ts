@@ -139087,6 +139087,294 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "passaporte-carimbado-argocd": {
+    title: "O passaporte carimbado",
+    neutral: true,
+    pieces: {
+      "p": { label: "passageiro", width: 88 },
+      "m": { label: "médico", width: 58 },
+      "a": { label: "alfândega", width: 82 },
+      "n": { label: "navio", width: 50 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Três balcões até o navio. O passaporte está vazio.",
+        places: { "p": [70, 200, "lilas"], "m": [60, 60], "a": [180, 60], "n": [300, 60] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O médico examina e carimba.",
+        places: { "p": [60, 150, "lilas"], "m": [60, 60, "verde"], "a": [180, 60], "n": [300, 60] },
+        links: [{ from: "m", to: "p", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "A alfândega olha o carimbo do médico, e carimba também.",
+        places: { "p": [180, 150, "lilas"], "m": [60, 60, "verde"], "a": [180, 60, "verde"], "n": [300, 60] },
+        links: [{ from: "p", to: "a", tone: "lilas" }, { from: "a", to: "p", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Com os dois carimbos, o capitão deixa embarcar. Ninguém telefonou.",
+        places: { "p": [300, 150, "verde"], "m": [60, 60, "verde"], "a": [180, 60, "verde"], "n": [300, 60, "verde"] },
+        links: [{ from: "p", to: "n", tone: "verde" }],
+      },
+    ],
+  },
+  "receita-cardapio-alvara-argocd": {
+    title: "Receita, cardápio e alvará",
+    neutral: true,
+    pieces: {
+      "r": { label: "receita", width: 66 },
+      "c": { label: "cardápio", width: 74 },
+      "a": { label: "alvará", width: 58 },
+      "s": { label: "salão", width: 50 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A receita ensina a fazer. O cardápio diz qual se serve hoje.",
+        places: { "r": [70, 60, "lilas"], "c": [180, 60, "lilas"], "a": [300, 60], "s": [180, 200] },
+        links: [{ from: "c", to: "r", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "O salão come o que o cardápio aponta.",
+        places: { "r": [70, 60], "c": [180, 60, "lilas"], "a": [300, 60], "s": [180, 200, "verde"] },
+        links: [{ from: "c", to: "s", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "A receita nova já existe, e o salão ainda não a vê.",
+        places: { "r": [70, 60, "lilas"], "c": [180, 60], "a": [300, 60], "s": [180, 200, "verde"] },
+        links: [{ from: "c", to: "s", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O alvará barra um prato que a casa não pode vender.",
+        places: { "r": [70, 60], "c": [180, 60, "erro"], "a": [300, 60, "lilas"], "s": [180, 200, "verde"] },
+        links: [{ from: "a", to: "c", tone: "erro" }],
+      },
+    ],
+  },
+  "ensaio-e-estreia-argocd": {
+    title: "O mesmo texto, três rigores",
+    neutral: true,
+    pieces: {
+      "t": { label: "texto", width: 50 },
+      "a": { label: "ensaio", width: 58 },
+      "b": { label: "ensaio geral", width: 104 },
+      "c": { label: "estreia", width: 66 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O texto da peça é um só.",
+        places: { "t": [70, 125, "lilas"], "a": [270, 50], "b": [270, 125], "c": [270, 200] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "No ensaio, dois atores leem sentados.",
+        places: { "t": [70, 125, "lilas"], "a": [270, 50, "verde"], "b": [270, 125], "c": [270, 200] },
+        links: [{ from: "t", to: "a", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "No ensaio geral, há figurino e luz.",
+        places: { "t": [70, 125, "lilas"], "a": [270, 50], "b": [270, 125, "verde"], "c": [270, 200] },
+        links: [{ from: "t", to: "b", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Na estreia há plateia, e um diretor com a mão na cortina.",
+        places: { "t": [70, 125, "lilas"], "a": [270, 50], "b": [270, 125], "c": [270, 200, "verde"] },
+        links: [{ from: "t", to: "c", tone: "verde" }],
+      },
+    ],
+  },
+  "corrida-de-bastao-argocd": {
+    title: "O bastão na mão",
+    neutral: true,
+    pieces: {
+      "a": { label: "corredor 1", width: 88 },
+      "b": { label: "corredor 2", width: 88 },
+      "k": { label: "bastão", width: 58 },
+      "r": { label: "arquibancada", width: 104 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O primeiro corre com o bastão. O segundo espera parado.",
+        places: { "a": [70, 190, "lilas"], "k": [70, 140, "lilas"], "b": [250, 190], "r": [180, 50] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Gritar “estou chegando” não vale. Sem bastão, ele não sai.",
+        places: { "a": [130, 190], "k": [130, 140], "b": [250, 190, "erro"], "r": [180, 50] },
+        links: [{ from: "a", to: "b", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O bastão encostou na mão. Agora sim.",
+        places: { "a": [150, 190], "k": [250, 140, "verde"], "b": [250, 190, "verde"], "r": [180, 50] },
+        links: [{ from: "k", to: "b", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "E quem está na arquibancada viu a entrega.",
+        places: { "a": [90, 190], "k": [300, 140, "verde"], "b": [300, 190, "verde"], "r": [180, 50, "lilas"] },
+        links: [{ from: "r", to: "k", tone: "lilas" }],
+      },
+    ],
+  },
+  "bandeja-de-prova-argocd": {
+    title: "A bandeja de prova",
+    neutral: true,
+    pieces: {
+      "n": { label: "pão novo", width: 74 },
+      "v": { label: "pão de sempre", width: 112 },
+      "c": { label: "clientes", width: 74 },
+      "d": { label: "dona", width: 44 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A padaria tem uma receita nova. Só uma bandeja vai para o balcão.",
+        places: { "n": [80, 70, "lilas"], "v": [80, 180, "verde"], "c": [270, 180], "d": [270, 60] },
+        links: [{ from: "v", to: "c", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "De cada cinco clientes, um prova. A dona observa.",
+        places: { "n": [80, 70, "lilas"], "v": [80, 180, "verde"], "c": [270, 180], "d": [270, 60, "lilas"] },
+        links: [{ from: "n", to: "c", tone: "lilas" }, { from: "v", to: "c", tone: "verde" }, { from: "d", to: "c", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Caretas. A segunda careta basta.",
+        places: { "n": [80, 70, "erro"], "v": [80, 180, "verde"], "c": [270, 180, "erro"], "d": [270, 60, "erro"] },
+        links: [{ from: "n", to: "c", tone: "erro" }, { from: "c", to: "d", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "A bandeja sai. Quase ninguém ficou sabendo.",
+        places: { "n": [80, 70], "v": [80, 180, "verde"], "c": [270, 180, "verde"], "d": [270, 60, "verde"] },
+        links: [{ from: "v", to: "c", tone: "verde" }],
+      },
+    ],
+  },
+  "jardim-do-desenho-argocd": {
+    title: "O jardim e o desenho",
+    neutral: true,
+    pieces: {
+      "d": { label: "desenho", width: 66 },
+      "j": { label: "jardineiro", width: 88 },
+      "r": { label: "roseira", width: 66 },
+      "m": { label: "muda da visita", width: 120 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O desenho diz o que cresce no jardim. O jardineiro obedece.",
+        places: { "d": [60, 60, "lilas"], "j": [60, 190], "r": [180, 190, "verde"], "m": [295, 60] },
+        links: [{ from: "d", to: "j", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Uma visita planta uma muda por conta própria.",
+        places: { "d": [60, 60], "j": [60, 190], "r": [180, 190, "verde"], "m": [290, 190, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "O jardineiro compara com o desenho e tira a muda.",
+        places: { "d": [60, 60, "lilas"], "j": [60, 190, "lilas"], "r": [180, 190, "verde"], "m": [295, 60, "neutro"] },
+        links: [{ from: "d", to: "j", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Quer mesmo a muda? Peça para mudar o desenho.",
+        places: { "d": [60, 60, "verde"], "j": [60, 190, "verde"], "r": [180, 190, "verde"], "m": [290, 190, "verde"] },
+        links: [{ from: "d", to: "j", tone: "verde" }],
+      },
+    ],
+  },
+  "lavar-so-o-que-sujou-argocd": {
+    title: "Uma camisa manchada",
+    neutral: true,
+    pieces: {
+      "c": { label: "camisa", width: 58 },
+      "g": { label: "guarda-roupa", width: 104 },
+      "m": { label: "máquina", width: 66 },
+      "v": { label: "varal", width: 50 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Uma camisa ganhou uma mancha de café.",
+        places: { "c": [70, 60, "erro"], "g": [70, 190], "m": [200, 125], "v": [310, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Sem pensar, lava-se o guarda-roupa inteiro. A máquina passa o dia ligada.",
+        places: { "c": [70, 60, "erro"], "g": [70, 190, "erro"], "m": [200, 125, "erro"], "v": [310, 125] },
+        links: [{ from: "c", to: "m", tone: "erro" }, { from: "g", to: "m", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Com um olhar na etiqueta, só vai a camisa.",
+        places: { "c": [70, 60, "lilas"], "g": [70, 190, "verde"], "m": [200, 125, "lilas"], "v": [310, 125] },
+        links: [{ from: "c", to: "m", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Em meia hora ela está no varal, e a máquina, livre.",
+        places: { "c": [310, 60, "verde"], "g": [70, 190, "verde"], "m": [200, 125, "verde"], "v": [310, 125, "verde"] },
+        links: [{ from: "m", to: "v", tone: "verde" }],
+      },
+    ],
+  },
+  "cabine-de-treino-argocd": {
+    title: "A cabine de treino",
+    neutral: true,
+    pieces: {
+      "i": { label: "instrutor", width: 82 },
+      "c": { label: "cabine", width: 58 },
+      "t": { label: "piloto", width: 58 },
+      "v": { label: "voo real", width: 74 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O piloto nunca viu um motor parar. O instrutor apaga um.",
+        places: { "i": [60, 60, "lilas"], "c": [180, 60], "t": [180, 190], "v": [300, 190] },
+        links: [{ from: "i", to: "c", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Na cabine de treino, errar não machuca ninguém.",
+        places: { "i": [60, 60], "c": [180, 60, "erro"], "t": [180, 190, "erro"], "v": [300, 190] },
+        links: [{ from: "c", to: "t", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Ele repete até a mão saber o caminho.",
+        places: { "i": [60, 60], "c": [180, 60, "lilas"], "t": [180, 190, "lilas"], "v": [300, 190] },
+        links: [{ from: "t", to: "c", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "No voo de verdade, o motor para, e ninguém grita.",
+        places: { "i": [60, 60], "c": [180, 60], "t": [180, 190, "verde"], "v": [300, 190, "verde"] },
+        links: [{ from: "t", to: "v", tone: "verde" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

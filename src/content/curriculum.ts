@@ -8533,6 +8533,34 @@ export const curriculum = {
         { title: "Cheat sheet", topics: ["cheat-sheet-do-argo-cd"] },
       ],
     },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "floricultura-com-argo-cd",
+            "floricultura-com-argo-cd-arquitetura",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "floricultura-com-argo-cd-ambientes",
+            "floricultura-com-argo-cd-promocao",
+            "floricultura-com-argo-cd-canario",
+            "floricultura-com-argo-cd-acidentes",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "floricultura-com-argo-cd-desempenho",
+            "floricultura-com-argo-cd-testes-e-entrega",
+          ],
+        },
+      ],
+    },
   ],
 
   // Infraestrutura & DevOps

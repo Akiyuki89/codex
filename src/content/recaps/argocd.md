@@ -321,3 +321,50 @@
 - A ficha da Application com os campos mais usados.
 - As etiquetas de sync e saúde, e o que fazer em cada uma.
 - As anotações, os geradores e os comandos do Argo Rollouts.
+
+## floricultura-com-argo-cd
+- A floricultura Jasmim tem três ambientes, e só um arquivo é aplicado à mão.
+- Cinco perigos guiam o desenho: a mudança que atinge tudo, a versão ruim, o remendo à mão, a pressa e a véspera de festa.
+- Cada ambiente aponta para um commit exato, e promover é mudar esse ponteiro.
+- Quem promove só conversa com o Git, e nunca recebe a chave do cluster.
+
+## floricultura-com-argo-cd-arquitetura
+- A raiz cria os projetos, depois as ferramentas e só então os ambientes.
+- O molde lê três fichas e fabrica uma aplicação para cada uma.
+- A ficha de um ambiente diz apenas o nome dele e o commit que ele roda.
+- Cada projeto é uma cerca: a loja não consegue criar permissões nem mexer em outro namespace.
+
+## floricultura-com-argo-cd-ambientes
+- A base descreve a loja uma vez, e cada ambiente acrescenta só o que é diferente nele.
+- A imagem é escrita pelo digest, que é a impressão digital do conteúdo e nunca muda de dono.
+- Em homologação não há clientes, então uma tarefa faz vinte visitas à versão nova.
+- Um conferidor roda antes do envio e pega o erro no seu computador, e não no cluster.
+
+## floricultura-com-argo-cd-promocao
+- O resultado de cada publicação é escrito no próprio commit, como um carimbo verde ou vermelho.
+- Promover lê o carimbo do ambiente anterior e muda uma linha de uma ficha.
+- Um commit que já adoeceu em produção não consegue voltar para lá.
+- Voltar é apontar para o último commit que já foi saudável ali.
+
+## floricultura-com-argo-cd-canario
+- A versão nova atende um cliente em cada cinco durante o primeiro minuto.
+- O fiscal pergunta ao Prometheus se ela acerta e se é rápida, e a segunda resposta ruim reprova.
+- Quando ele reprova, o Argo Rollouts devolve os clientes à versão antiga sem esperar ninguém.
+- O mesmo defeito que atingiu 29% das visitas num Deployment comum atingiu 1% com o canário.
+
+## floricultura-com-argo-cd-acidentes
+- Uma mudança feita à mão some sozinha, e quem quer a mudança a escreve no Git.
+- Apagar a ficha ou o molde não apaga a loja, porque isso foi pedido por escrito.
+- Uma janela fechada também desliga o conserto automático, e isso surpreende muita gente.
+- O cluster inteiro renasce do Git, menos os segredos e os dados.
+
+## floricultura-com-argo-cd-desempenho
+- Com a campainha ligada, a mudança chega ao cluster em menos de um segundo, e não em três minutos.
+- Uma anotação de uma linha cortou de 435 para 41 as comparações feitas em dez commits.
+- O canário deixa a entrega boa bem mais lenta, e troca 29% de visitas com erro por 1% quando a versão é ruim.
+
+## floricultura-com-argo-cd-testes-e-entrega
+- O conferidor pega o erro de digitação em segundos, sem cluster nenhum.
+- A prova em homologação e o fiscal em produção pegam o que só aparece com a loja de pé.
+- Os acidentes são ensaiados numa terça à tarde, e não descobertos na véspera da festa.
+- A lista final separa o que o laboratório provou do que só a sua empresa pode provar.
