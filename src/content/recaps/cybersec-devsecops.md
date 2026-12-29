@@ -1157,6 +1157,132 @@
 - Ligue a auditoria no primeiro dia e guarde em outra conta.
 - Alerta de gasto também é alerta de segurança.
 
+## quais-logs-valem-a-pena
+- Comece pelas perguntas de um incidente e veja que registro responde.
+- Identidade, acesso remoto e ações de administrador vêm primeiro.
+- Um bom registro diz quem, o quê, onde, quando e se deu certo.
+- Volume alto com pouca resposta fica fora ou é resumido.
+- Teste agora se a pergunta tem resposta; não espere o incidente.
+
+## sysmon
+- O Sysmon registra programas, conexões e arquivos com detalhes.
+- No Windows 11 e no Server 2025, é um recurso opcional, desligado de fábrica.
+- Ele só registra; não bloqueia nem avisa.
+- A configuração decide se ajuda ou se afoga.
+- Comece com uma configuração pública e adapte.
+
+## auditd
+- O auditd registra a partir do núcleo, e não do programa.
+- Regras dizem que arquivo ou ação observar, com uma etiqueta.
+- A etiqueta é o que torna a busca simples.
+- O modo travado impede mudar as regras até reiniciar.
+- Poucas regras boas; registrar tudo deixa a máquina lenta.
+
+## normalizar-logs
+- Normalizar é dar o mesmo nome e o mesmo formato às mesmas coisas.
+- Use um esquema público em vez de inventar o seu.
+- Converta hora, conta e endereço logo na entrada.
+- Guarde também a linha original.
+- Conte as linhas que não couberam no molde; elas são um alerta.
+
+## relogios-certos-ntp-e-fusos
+- Todas as máquinas devem seguir a mesma fonte de hora.
+- Grave em UTC, ou sempre com o fuso escrito.
+- Ordenar horas como texto engana.
+- Relógio errado também quebra certificado, código de MFA e Kerberos.
+- Em uma coleta, anote a diferença entre a hora da máquina e a certa.
+
+## do-ataque-ao-rastro
+- Separe o que o atacante escolhe do que ele não tem como evitar.
+- Descreva a ação em passos e veja qual deles deixa registro.
+- Prefira a regra mais perto do inevitável.
+- Escreva o que é normal antes de escrever o que é suspeito.
+- Se o registro não existe, a tarefa é ligar o registro.
+
+## piramide-da-dor
+- Quanto mais fácil trocar, menos tempo a regra dura.
+- Hash e IP servem para agir rápido e envelhecem rápido.
+- Comportamento é o topo: difícil de trocar.
+- Use os dois, com prazo de validade nos de baixo.
+- Meça quantas regras suas estão em cada andar.
+
+## regras-de-rede-com-suricata
+- Uma regra tem ação, protocolo, origem, destino e opções.
+- Use campos do protocolo, como http.uri, em vez de procurar texto solto.
+- Limite de contagem evita mil alertas iguais.
+- Teste com uma captura que deve disparar e outra que não deve.
+- Cada regra tem número próprio e versão.
+
+## detectar-forca-bruta-e-password-spraying
+- Contar só por conta não enxerga quem tenta pouco em cada uma.
+- Conte por conta, por origem e por origens distintas.
+- O alerta que importa é o acerto depois das recusas.
+- Muita gente no mesmo endereço pode ser só a escola.
+- Senha sozinha é o problema; passkey encerra a categoria.
+
+## detectar-comandos-estranhos
+- Atacantes usam programas que já vêm no sistema.
+- O parentesco entre processos diz mais do que o nome.
+- Raridade é um sinal barato e poderoso.
+- Some pontos em vez de procurar uma prova única.
+- Restrinja quem pode rodar interpretadores.
+
+## detectar-dados-saindo
+- Um limite único para todas as máquinas não funciona.
+- Compare hoje com o costume daquela mesma máquina.
+- Mediana aguenta dias estranhos melhor do que média.
+- Destino novo e hora incomum reforçam o sinal.
+- Saída restrita por padrão reduz o problema e o ruído.
+
+## correlacionar-sinais-fracos
+- Junte por entidade: a conta, a máquina, o endereço.
+- Sinais diferentes valem mais do que o mesmo repetido.
+- Pontos perdem valor com o tempo.
+- O alerta precisa mostrar a história, e não só o total.
+- Poucos sinais bem escolhidos bastam.
+
+## alarme-falso-medir-e-reduzir
+- Registre em cada alerta se era real e por que se enganou.
+- Meça acerto e horas gastas por regra.
+- Corrija a causa mais frequente, com a menor exceção possível.
+- Exceção tem dono, motivo e data para acabar.
+- Reduzir barulho pode criar cegueira; teste os dois lados.
+
+## testar-deteccoes-com-atomic-red-team
+- Uma detecção só existe depois de disparar uma vez.
+- Cada teste imita um passo pequeno e tem limpeza prevista.
+- Só rode com autorização por escrito, em máquina de teste.
+- Quando não toca, descubra em qual elo a corrente partiu.
+- Repita depois de cada mudança.
+
+## deteccao-como-codigo
+- Cada regra é um arquivo, com histórico e autor.
+- Toda regra leva exemplos que disparam e que não disparam.
+- A esteira recusa a mudança se um exemplo falhar.
+- O SIEM recebe só o que está no repositório.
+- Voltar atrás vira uma tarefa de um minuto.
+
+## cobertura-no-attack-sem-se-enganar
+- Ter uma regra com a etiqueta não é detectar a técnica.
+- Pinte em níveis, do nada ao testado.
+- Escolha as técnicas que ameaçam a sua casa.
+- Diga em quais máquinas a regra enxerga.
+- O número de cobertura não é nota da equipe.
+
+## resposta-automatica-soar
+- Comece por juntar contexto; isso não quebra nada.
+- Automatize o que é certo, frequente e reversível.
+- Contas de emergência ficam fora do bloqueio automático.
+- Um limite por hora impede o robô de derrubar a casa.
+- Toda ação fica registrada e pode ser desfeita.
+
+## missao-um-soc-em-casa
+- Comece pequeno, com uma história completa em vez de dez ferramentas.
+- Use a sua rede isolada e dados inventados.
+- Termine com um caso escrito, e não com uma tela bonita.
+- Cada semana acrescenta uma peça.
+- O relatório é o que mostra o seu trabalho a alguém.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.

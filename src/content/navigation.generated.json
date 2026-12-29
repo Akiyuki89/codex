@@ -9949,6 +9949,30 @@
     }
    },
    {
+    "label": "Módulo XXII",
+    "href": "/modulos/cybersec-devsecops-22",
+    "articles": {
+     "quais-logs-valem-a-pena": "Quais logs valem a pena",
+     "sysmon": "Sysmon: o Windows que conta tudo",
+     "auditd": "auditd: o Linux que conta tudo",
+     "normalizar-logs": "Normalizar: todos os logs na mesma língua",
+     "relogios-certos-ntp-e-fusos": "Relógios certos: NTP e fusos",
+     "do-ataque-ao-rastro": "Do ataque ao rastro que ele deixa",
+     "piramide-da-dor": "A pirâmide da dor",
+     "regras-de-rede-com-suricata": "Regras de rede com Suricata",
+     "detectar-forca-bruta-e-password-spraying": "Detectar força bruta e password spraying",
+     "detectar-comandos-estranhos": "Detectar comandos estranhos",
+     "detectar-dados-saindo": "Detectar dados saindo",
+     "correlacionar-sinais-fracos": "Correlacionar: três sinais fracos viram um forte",
+     "alarme-falso-medir-e-reduzir": "Alarme falso: medir e reduzir",
+     "testar-deteccoes-com-atomic-red-team": "Testar detecções com Atomic Red Team",
+     "deteccao-como-codigo": "Detecção como código",
+     "cobertura-no-attack-sem-se-enganar": "Cobertura no ATT&CK sem se enganar",
+     "resposta-automatica-soar": "Resposta automática (SOAR)",
+     "missao-um-soc-em-casa": "Missão: montar um SOC em casa"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {
