@@ -1467,3 +1467,150 @@
 - Motores: banco, Meilisearch, Typesense, Algolia.
 - O índice é uma cópia. Ela pode atrasar.
 - Comece pelo banco.
+
+## api-com-recursos-no-laravel
+- `install:api` cria o `routes/api.php`.
+- `Route::apiResource` faz as cinco rotas.
+- O recurso decide o que sai.
+- `whenLoaded` evita consulta escondida.
+- Nunca devolva o modelo puro.
+
+## sanctum-e-passport
+- Sanctum: tokens simples e site com JavaScript.
+- Passport: um servidor OAuth 2 completo.
+- Na dúvida, Sanctum.
+- O token aparece uma vez.
+- Habilidades limitam o que ele pode.
+
+## limite-de-requisicoes-no-laravel
+- `throttle:60,1`: 60 por minuto.
+- Conte por usuário, e não só por IP.
+- 429 com `Retry-After`.
+- Limite mais duro no que é caro.
+- Vários servidores: contador no Redis.
+
+## versionar-e-documentar-api-em-php
+- Acrescentar campo não quebra ninguém.
+- Tirar ou renomear quebra.
+- `/api/v1` só quando for preciso o v2.
+- Documentação gerada do código.
+- Avise e dê prazo antes de desligar.
+
+## idempotencia-em-api-php
+- Repetir tem de dar no mesmo.
+- O cliente manda uma chave única.
+- Você guarda a chave e a resposta.
+- Índice único resolve a corrida.
+- Mesma chave com outro conteúdo: 422.
+
+## filas-no-laravel
+- Demora ou pode falhar? Vai para a fila.
+- `dispatch()` põe; `queue:work` tira.
+- `#[Tries]`, `#[Backoff]`, `#[Timeout]`.
+- O job pode rodar duas vezes. Prepare-se.
+- Depois de publicar: `queue:restart`.
+
+## horizon
+- Só para filas no Redis.
+- Um comando só: `php artisan horizon`.
+- Trabalhadores mudam de fila conforme a espera.
+- Painel em `/horizon`. Proteja.
+- Depois de publicar: `horizon:terminate`.
+
+## tarefas-agendadas-no-laravel
+- Uma linha no `cron`, para sempre.
+- A agenda mora em `routes/console.php`.
+- `withoutOverlapping`: não atropele.
+- `onOneServer`: só um executa.
+- Diga o fuso. E avise quando falhar.
+
+## eventos-e-ouvintes-no-laravel
+- Evento: um fato, no passado.
+- Ouvinte: uma reação.
+- O Laravel os liga pelo tipo do parâmetro.
+- `ShouldQueue`: o ouvinte vai para a fila.
+- O essencial não vira evento.
+
+## notificacoes-e-emails-no-laravel
+- Mailable: um e-mail.
+- Notificação: um aviso por vários caminhos.
+- Sempre pela fila.
+- Em casa, nada sai: `log` ou Mailpit.
+- SPF, DKIM e DMARC, ou vai para o spam.
+
+## cache-no-laravel
+- `Cache::remember('chave', 600, fn)`.
+- `flexible`: serve o velho e renova por trás.
+- `Cache::lock`: um de cada vez.
+- Esquecer na hora certa é o difícil.
+- Primeiro, conserte a consulta.
+
+## armazenamento-de-arquivos-no-laravel
+- `Storage::disk('...')` esconde onde fica.
+- Público e particular em discos diferentes.
+- `store()` inventa o nome. Deixe.
+- Endereço com prazo para o que é particular.
+- Mais de um servidor? Nuvem.
+
+## livewire
+- Uma classe e uma tela, juntas.
+- `wire:click` chama um método em PHP.
+- `wire:model` liga um campo a uma propriedade.
+- Cada interação é uma ida ao servidor.
+- Propriedade pública pode ser mudada por fora.
+
+## inertia-com-react-ou-vue
+- O controlador devolve uma página e dados.
+- A tela é um componente React, Vue ou Svelte.
+- Sem API e sem rotas em dobro.
+- A primeira visita é HTML; as outras, JSON.
+- O que você manda, a pessoa vê.
+
+## tempo-real-com-reverb
+- A conexão fica aberta.
+- Evento com `ShouldBroadcast`.
+- Canal público, privado ou de presença.
+- `routes/channels.php` diz quem entra.
+- Mande um aviso, e não os dados todos.
+
+## paineis-com-filament
+- Cadastros completos em poucas linhas.
+- Um recurso por modelo: lista e formulário.
+- Respeita as policies do Laravel.
+- Feito em Livewire e Tailwind.
+- Painel de dentro, e não a loja.
+
+## autorizacao-com-gates-e-policies-no-laravel
+- Autenticação: quem é. Autorização: o que pode.
+- Policy: as regras de um modelo.
+- Gate: uma regra solta.
+- Confira no servidor, sempre.
+- Busque pelos pedidos da pessoa.
+
+## testar-no-laravel
+- `Feature`: a rota inteira. `Unit`: uma classe.
+- `RefreshDatabase` limpa a cada teste.
+- `Http::fake`, `Mail::fake`, `Queue::fake`.
+- `preventStrayRequests`: nada sai.
+- Teste o que a pessoa vê.
+
+## telescope-pulse-e-depuracao
+- `dump` e `dd` para olhar rápido.
+- Pail: o registro ao vivo.
+- Telescope: tudo de uma requisição, em casa.
+- Pulse: totais, na produção.
+- Nenhum deles aberto ao público.
+
+## laravel-octane
+- Normal: monta e desmonta a cada visita.
+- Octane: monta uma vez, em memória.
+- FrankenPHP, RoadRunner ou Swoole.
+- Estado que sobra é o grande perigo.
+- Página lenta por consulta continua lenta.
+
+## sistema-de-chamados-em-laravel
+- Um estado por vez, com regras de passagem.
+- Cada cliente vê só os seus.
+- Responder avisa a outra parte, pela fila.
+- Uma tarefa vigia os prazos.
+- Os testes contam a história.

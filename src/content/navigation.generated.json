@@ -5801,6 +5801,33 @@
        "paginacao-no-laravel": "Paginação",
        "busca-com-scout": "Busca com Scout"
       }
+     },
+     {
+      "label": "Módulo XVI",
+      "href": "/modulos/php-16",
+      "articles": {
+       "api-com-recursos-no-laravel": "API com recursos",
+       "sanctum-e-passport": "Autenticação com Sanctum e Passport",
+       "limite-de-requisicoes-no-laravel": "Limite de requisições",
+       "versionar-e-documentar-api-em-php": "Versionar e documentar",
+       "idempotencia-em-api-php": "Idempotência em uma API PHP",
+       "filas-no-laravel": "Filas e jobs",
+       "horizon": "Horizon",
+       "tarefas-agendadas-no-laravel": "Tarefas agendadas",
+       "eventos-e-ouvintes-no-laravel": "Eventos e ouvintes",
+       "notificacoes-e-emails-no-laravel": "Notificações e e-mails",
+       "cache-no-laravel": "Cache",
+       "armazenamento-de-arquivos-no-laravel": "Armazenamento de arquivos",
+       "livewire": "Livewire",
+       "inertia-com-react-ou-vue": "Inertia com React ou Vue",
+       "tempo-real-com-reverb": "Tempo real com Reverb",
+       "paineis-com-filament": "Painéis com Filament",
+       "autorizacao-com-gates-e-policies-no-laravel": "Autorização com gates e policies",
+       "testar-no-laravel": "Testar no Laravel",
+       "telescope-pulse-e-depuracao": "Telescope, Pulse e depuração",
+       "laravel-octane": "Octane",
+       "sistema-de-chamados-em-laravel": "Prática: sistema de chamados"
+      }
      }
     ]
    }
