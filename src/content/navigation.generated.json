@@ -5314,6 +5314,26 @@
        "testes-por-fatias-no-spring": "Testes por fatias",
        "testes-de-ponta-a-ponta-no-spring": "Testes de ponta a ponta no Spring"
       }
+     },
+     {
+      "label": "Módulo XX",
+      "href": "/modulos/java-20",
+      "articles": {
+       "cadeia-de-filtros-do-spring-security": "Como a cadeia de filtros funciona",
+       "login-com-sessao-no-spring": "Autenticação com sessão",
+       "jwt-no-spring": "JWT em uma API",
+       "oauth2-e-oidc-no-spring": "OAuth 2 e OpenID Connect",
+       "passkeys-no-spring": "Passkeys com Spring",
+       "autorizacao-no-spring": "Autorização por papel e por método",
+       "cors-e-csrf-no-spring": "CORS e CSRF",
+       "senhas-no-spring": "Guardar senhas direito",
+       "injecao-em-java": "Injeção: SQL, comandos e expressões",
+       "desserializacao-insegura-em-java": "Desserialização insegura",
+       "arquivos-enviados-com-seguranca-em-java": "Validar arquivos enviados",
+       "log4shell": "Log4Shell: a lição das dependências",
+       "criptografia-com-jca": "Criptografia com a JCA",
+       "dependencias-vulneraveis-em-java": "Análise de dependências no build"
+      }
      }
     ]
    },

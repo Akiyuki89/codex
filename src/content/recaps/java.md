@@ -2020,3 +2020,101 @@
 - O banco é real e começa limpo.
 - Poucos: só os caminhos que importam.
 - Aqui, desfazer sozinho não funciona.
+
+## cadeia-de-filtros-do-spring-security
+- A dependência já fecha tudo.
+- São filtros, um depois do outro.
+- Primeiro quem é, depois se pode.
+- 401 é "quem é você?", 403 é "não pode".
+- A última regra nega o resto.
+
+## login-com-sessao-no-spring
+- O cookie leva só um número.
+- Os dados ficam no servidor.
+- O número muda depois do login.
+- Sair apaga dos dois lados.
+- Dois servidores precisam dividir a lista.
+
+## jwt-no-spring
+- O token é assinado, e não escondido.
+- Todos podem ler o que há nele.
+- Confira assinatura, prazo e destino.
+- Não dá para cancelar: dure pouco.
+- Não escreva o conferidor você mesmo.
+
+## oauth2-e-oidc-no-spring
+- OAuth é permissão; OpenID é identidade.
+- Você nunca vê a senha.
+- Três papéis, três dependências.
+- Programa com programa usa outro caminho.
+- O endereço de volta é exato.
+
+## passkeys-no-spring
+- A chave secreta não sai do aparelho.
+- O servidor guarda só a pública.
+- Ela só funciona no site certo.
+- Guarde as chaves no banco.
+- Tenha um caminho de recuperação.
+
+## autorizacao-no-spring
+- O papel diz o que a pessoa faz.
+- O dono diz de quem é a coisa.
+- A segunda pergunta é a mais esquecida.
+- Confira no serviço, e não só na porta.
+- De quem não é, responda 404.
+
+## cors-e-csrf-no-spring
+- CSRF é uma proteção: deixe ligada.
+- CORS é uma permissão: abra pouco.
+- Há cookie? Precisa de CSRF.
+- A origem é exata, sem asterisco.
+- CORS não protege o servidor.
+
+## senhas-no-spring
+- Não cifre: não deve ter volta.
+- A conta precisa ser lenta.
+- Cada senha leva um tempero próprio.
+- O rótulo permite trocar o algoritmo.
+- Recuse as que já vazaram.
+
+## injecao-em-java
+- O dado não pode virar ordem.
+- Nunca monte comando colando texto.
+- SQL usa parâmetros.
+- Programas externos recebem uma lista.
+- O que vai na página sai codificado.
+
+## desserializacao-insegura-em-java
+- Os bytes escolhem as classes.
+- O estrago ocorre antes do cast.
+- JSON com record é o caminho seguro.
+- Se for inevitável, filtre as classes.
+- Assine o que vai e volta.
+
+## arquivos-enviados-com-seguranca-em-java
+- Tamanho, tipo e nome, nessa ordem.
+- Imagem: abra e grave de novo.
+- Zip: conte o que sai, e não o que entra.
+- Zip: confira cada caminho.
+- Entregue em outro endereço.
+
+## log4shell
+- Um texto no log virava ordem.
+- Quase ninguém sabia que usava.
+- A correção foi rápida; achar, não.
+- Quem tinha lista respondeu em horas.
+- Saída bloqueada teria segurado muita coisa.
+
+## criptografia-com-jca
+- Nunca invente a sua cifra.
+- Peça AES-GCM pelo nome inteiro.
+- O número único nunca se repete.
+- A chave mora fora do código.
+- Trocar de chave precisa ser possível.
+
+## dependencias-vulneraveis-em-java
+- Gere a lista de peças a cada build.
+- Compare com as falhas conhecidas.
+- Nem toda falha afeta você.
+- Atualizar sempre é mais fácil.
+- Bloqueie o build só no grave.
