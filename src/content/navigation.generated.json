@@ -5761,6 +5761,28 @@
        "permissoes-de-arquivos-em-php": "Permissões de arquivos",
        "esconder-o-que-nao-precisa-aparecer-em-php": "Esconder o que não precisa aparecer"
       }
+     },
+     {
+      "label": "Módulo XIV",
+      "href": "/modulos/php-14",
+      "articles": {
+       "o-que-e-o-laravel": "O que é o Laravel",
+       "criar-um-projeto-laravel": "Criar um projeto",
+       "estrutura-de-pastas-do-laravel": "Estrutura de pastas do Laravel",
+       "ciclo-da-requisicao-no-laravel": "O ciclo da requisição no Laravel",
+       "artisan": "Artisan",
+       "rotas-no-laravel": "Rotas",
+       "controladores-no-laravel": "Controladores",
+       "middleware-no-laravel": "Middleware",
+       "blade": "Blade",
+       "componentes-do-blade": "Componentes do Blade",
+       "form-requests-no-laravel": "Validação com Form Requests",
+       "autenticacao-pronta-no-laravel": "Autenticação pronta",
+       "container-de-servicos": "Contêiner de serviços",
+       "provedores-de-servico-no-laravel": "Provedores de serviço",
+       "facades-no-laravel": "Facades",
+       "configuracao-e-ambiente-no-laravel": "Configuração e ambiente"
+      }
      }
     ]
    }

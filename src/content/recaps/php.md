@@ -1271,3 +1271,115 @@
 - Nada de `.sql`, `.zip`, `.bak`.
 - Painéis de depuração: só em casa.
 - Pergunte ao próprio site, de fora.
+
+## o-que-e-o-laravel
+- Framework: ele chama o seu código.
+- Traz rotas, telas, banco, login, filas.
+- Uma versão grande por ano.
+- Aprenda PHP antes: Laravel é PHP.
+- Convenções economizam decisões.
+
+## criar-um-projeto-laravel
+- `composer create-project laravel/laravel loja`.
+- Ou `laravel new loja`, que faz perguntas.
+- `php artisan serve` e abra a porta 8000.
+- O banco inicial é SQLite: um arquivo.
+- `.env` não vai para o Git.
+
+## estrutura-de-pastas-do-laravel
+- `routes/`: os endereços.
+- `app/`: o seu código.
+- `resources/views/`: as telas.
+- `database/`: tabelas e dados de teste.
+- `public/`: a única pasta com endereço.
+
+## ciclo-da-requisicao-no-laravel
+- Tudo entra por `public/index.php`.
+- `bootstrap/app.php` monta a aplicação.
+- Os provedores ligam as peças.
+- Middleware, rota, controlador.
+- E tudo é jogado fora no fim.
+
+## artisan
+- `php artisan list` mostra tudo.
+- `make:` cria arquivos no lugar certo.
+- `tinker` abre uma conversa com a aplicação.
+- `route:list` mostra os endereços.
+- Escreva os seus: `make:command`.
+
+## rotas-no-laravel
+- `Route::get('/flores', ...)`.
+- Parâmetro: `/flores/{flor}`.
+- Dê nome: `route('flores.ver', $flor)`.
+- O modelo no parâmetro já vem do banco.
+- `route:list` mostra o que existe.
+
+## controladores-no-laravel
+- Um controlador por assunto.
+- `Route::resource` cria sete rotas.
+- As dependências chegam sozinhas.
+- Magro: lê, chama, responde.
+- Uma ação só? `__invoke`.
+
+## middleware-no-laravel
+- Roda antes e depois da rota.
+- `$next($request)` passa adiante.
+- Não chamou o `$next`? Para ali.
+- `auth`, `throttle`, `verified` já vêm.
+- Registre em `bootstrap/app.php`.
+
+## blade
+- `{{ $nome }}` mostra, já escapado.
+- `{!! $html !!}` não escapa. Cuidado.
+- `@if`, `@foreach`, `@forelse`.
+- `@csrf` em todo formulário.
+- A tela só mostra. Não busca nem calcula.
+
+## componentes-do-blade
+- Um arquivo em `resources/views/components`.
+- Usa-se com `<x-nome>`.
+- `@props` diz o que ele recebe.
+- `$slot` é o que vai no meio.
+- O molde do site também é componente.
+
+## form-requests-no-laravel
+- `make:request` cria a classe.
+- `authorize()` diz quem pode.
+- `rules()` diz como deve vir.
+- Errou? Volta ao formulário, sozinho.
+- Use só o `validated()`.
+
+## autenticacao-pronta-no-laravel
+- `laravel new` oferece os kits.
+- Kits: React, Vue, Svelte e Livewire.
+- Por baixo: Fortify.
+- `Auth::attempt()` confere e abre a sessão.
+- `auth` protege a rota.
+
+## container-de-servicos
+- Você pede pelo tipo.
+- Classe comum: ele monta sozinho.
+- Interface: diga qual classe usar.
+- `bind`: uma nova a cada vez. `singleton`: a mesma.
+- No teste, troque a peça.
+
+## provedores-de-servico-no-laravel
+- `register`: só anota como criar.
+- `boot`: todos já existem, pode usar.
+- Lista em `bootstrap/providers.php`.
+- `AppServiceProvider` basta por muito tempo.
+- Roda em todo pedido: seja leve.
+
+## facades-no-laravel
+- `Cache::get()` não é estático.
+- Ele acha o objeto no contêiner e repassa.
+- Bom em rotas, comandos e telas.
+- Em regra de negócio, peça no construtor.
+- Nos testes: `Mail::fake()`.
+
+## configuracao-e-ambiente-no-laravel
+- `.env`: o que muda entre máquinas.
+- Pasta `config`: lê o `.env`, dá nome e padrão.
+- No código: `config('...')`, nunca `env()`.
+- Produção: `config:cache`.
+- `APP_DEBUG=false` na rua.
