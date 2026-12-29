@@ -9640,7 +9640,19 @@
       "label": "Módulo V",
       "href": "/modulos/prometheus-grafana-5",
       "articles": {
-       "promql": "PromQL"
+       "promql": "PromQL",
+       "vetor-instantaneo-e-de-intervalo": "Vetor instantâneo e vetor de intervalo",
+       "filtrar-por-labels": "Filtrar por labels",
+       "rate-irate-e-increase": "rate, irate e increase",
+       "agregacoes-em-promql": "sum, avg, max e by",
+       "topk-e-quantile": "topk e quantile",
+       "histogram-quantile": "histogram_quantile: calcular o p95",
+       "operacoes-entre-metricas": "Operações entre métricas",
+       "offset-em-promql": "offset e comparações com o passado",
+       "predict-linear": "predict_linear: prever o disco cheio",
+       "subqueries-em-promql": "Subqueries em PromQL",
+       "recording-rules": "Recording rules",
+       "erros-comuns-em-promql": "Erros comuns em PromQL"
       }
      },
      {

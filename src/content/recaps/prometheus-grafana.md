@@ -249,6 +249,90 @@
 - Se somar todas as séries não faz sentido, falta separar em duas métricas.
 - Trocar um nome publicado quebra painéis e alertas.
 
+## vetor-instantaneo-e-de-intervalo
+- Sem colchetes, você recebe o último valor de cada série.
+- Com colchetes, recebe todos os valores guardados na janela.
+- Funções como rate pedem a janela; gráficos e alertas pedem a foto.
+- A foto aceita um valor de até 5 minutos atrás.
+- Todo gráfico é uma sequência de fotos.
+
+## filtrar-por-labels
+- Igual, diferente, casa com, não casa com: são só quatro sinais.
+- A expressão regular precisa casar com o valor inteiro.
+- Vários filtros se somam, e todos precisam valer.
+- Rótulo que não existe é tratado como vazio.
+- Filtro errado não dá erro; devolve nada.
+
+## rate-irate-e-increase
+- rate dá a média por segundo na janela.
+- increase dá quanto cresceu na janela inteira.
+- irate usa só os dois últimos valores e treme muito.
+- A janela deve caber quatro visitas, no mínimo.
+- Reinício do servidor é descontado sozinho.
+
+## agregacoes-em-promql
+- Agregar é juntar várias séries em poucas.
+- by diz o que fica; without diz o que sai.
+- Para contador, primeiro rate, depois sum.
+- A média esconde o servidor ruim; o máximo o mostra.
+- count conta séries, e não acontecimentos.
+
+## topk-e-quantile
+- topk(3, …) fica com as três maiores séries.
+- Com by, são as maiores de cada grupo.
+- Em gráfico, a escolha é refeita a cada ponto.
+- quantile compara séries entre si.
+- histogram_quantile olha a distribuição dentro de um histograma.
+
+## histogram-quantile
+- A receita é histogram_quantile, sum by (le), rate.
+- Sem o le no by, o resultado é vazio.
+- O valor é uma estimativa dentro da faixa.
+- Se o p95 encosta na última faixa, você está cego.
+- Para um limite que interessa, conte quantos ficaram abaixo dele.
+
+## operacoes-entre-metricas
+- Duas séries formam par quando têm os mesmos rótulos.
+- Quem não acha par some, sem aviso.
+- on escolhe os rótulos do par; ignoring descarta alguns.
+- group_left permite muitos de um lado e um do outro.
+- Comparação filtra; com bool, devolve 0 ou 1.
+
+## offset-em-promql
+- offset 1w olha o mesmo instante, uma semana antes.
+- Ele vai colado no seletor, depois da janela.
+- Dividir hoje pela semana passada mostra o que é incomum.
+- Compare com o mesmo dia da semana, e não com ontem.
+- Só funciona se os dados antigos ainda estiverem guardados.
+
+## predict-linear
+- Ela traça uma reta pelos valores da janela e a estica.
+- O segundo número é quantos segundos à frente.
+- Valor previsto abaixo de zero quer dizer que enche antes.
+- Serve para gauges que andam em linha reta.
+- Combine com um limite para não alertar à toa.
+
+## subqueries-em-promql
+- Uma subquery refaz uma consulta várias vezes no passado.
+- A forma é [período:passo], colada depois da expressão.
+- Serve para max_over_time e avg_over_time de um rate.
+- O custo é o número de repetições.
+- Usada sempre? Vire recording rule.
+
+## recording-rules
+- Uma recording rule roda uma consulta e guarda o resultado como métrica.
+- O nome segue nível:métrica:operação.
+- As regras de um grupo rodam em ordem.
+- Grave somas de taxas; não grave percentis para somar depois.
+- O histórico começa quando a regra é criada.
+
+## erros-comuns-em-promql
+- Consulta errada quase nunca dá mensagem de erro.
+- Vazio não é zero, e alerta sobre vazio não dispara.
+- Rode de dentro para fora, uma camada por vez.
+- As horas do PromQL estão em UTC.
+- Média de porcentagens não é porcentagem.
+
 ## metricas-do-prometheus
 - São números com nome e rótulos, que o Prometheus busca na aplicação, em geral em `/metrics`.
 - Cada combinação de rótulos é uma série. Nunca use o id do usuário como rótulo.
