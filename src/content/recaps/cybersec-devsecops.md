@@ -968,6 +968,195 @@
 - Contenha primeiro as sessões, depois a senha, depois investigue.
 - A própria pessoa é a melhor testemunha; ligue para ela.
 
+## o-que-faz-o-blue-team
+- O trabalho se divide em preparar, vigiar, responder e melhorar.
+- Conhecer o normal da casa vale mais do que conhecer todos os ataques.
+- Quem defende tem a vantagem do terreno: pode mudar as regras.
+- Uma boa semana é aquela em que uma coisa ficou mais difícil de quebrar.
+- Meça o tempo para perceber e o tempo para conter.
+
+## soc-centro-de-operacoes-de-seguranca
+- SOC é uma função: alguém vigia, alguém decide, alguém responde.
+- Níveis servem para passar adiante com contexto, e não para empurrar.
+- Terceirizar a vigilância não terceiriza a responsabilidade.
+- Comece com horário comercial e plantão para o que é grave.
+- Reserve tempo para melhorar regras, ou a fila só cresce.
+
+## triagem-de-alertas-no-soc
+- Ordene a fila por gravidade e por importância da máquina.
+- Faça as mesmas cinco perguntas em todo alerta.
+- Fechar exige um motivo escrito que outra pessoa entenda.
+- Alarme falso repetido é tarefa de conserto, e não de paciência.
+- Na dúvida entre fechar e passar adiante, passe.
+
+## runbooks-e-playbooks-de-seguranca
+- Playbook orienta decisões; runbook lista passos exatos.
+- Comece pelos cinco casos que mais acontecem.
+- Escreva quem pode decidir, e não só o que fazer.
+- Quem nunca viu o sistema precisa conseguir seguir.
+- Teste com data marcada e corrija na mesma hora.
+
+## coletar-e-centralizar-logs
+- Envie os registros para fora da máquina no momento em que nascem.
+- Quem envia não pode ler nem apagar no destino.
+- Uma fila em disco segura os registros quando o destino cai.
+- O silêncio de uma máquina também é um alerta.
+- Decida quanto tempo guardar, e não guarde segredos nos logs.
+
+## siem
+- Um SIEM recebe, organiza, relaciona, avisa e guarda.
+- Sinais fracos de origens diferentes, juntos, viram um sinal forte.
+- Comece por perguntas que você quer responder, e depois ligue as fontes.
+- O preço costuma acompanhar o volume; escolha o que entra.
+- Sem dono para as regras, o SIEM vira um depósito caro.
+
+## edr-e-xdr
+- EDR registra o que os programas fazem e procura comportamento ruim.
+- A árvore de processos mostra quem chamou quem.
+- Isolar pela rede mantém a máquina ligada para investigar.
+- XDR junta computador, e-mail, identidade e rede no mesmo caso.
+- Máquina sem agente é ponto cego; meça a cobertura.
+
+## ids-e-ips
+- IDS recebe uma cópia do tráfego e avisa; IPS fica no caminho e bloqueia.
+- Um erro do IDS incomoda; um erro do IPS derruba serviço.
+- Comece avisando e só depois bloqueie, regra por regra.
+- Com tráfego cifrado, ainda se vê quem fala com quem.
+- Coloque o sensor onde os dados importantes passam.
+
+## mitre-attack
+- Tática é o objetivo; técnica é o jeito de alcançá-lo.
+- Cada técnica traz exemplos, formas de detectar e formas de reduzir.
+- Use para dar nome, achar buracos e priorizar.
+- Pintar a matriz inteira de verde não é a meta.
+- Comece pelas técnicas mais usadas contra organizações como a sua.
+
+## d3fend
+- D3FEND cataloga defesas técnicas em sete grupos.
+- O elo entre ataque e defesa é o artefato: o arquivo, a conta, a conexão.
+- Serve para comparar produtos sem depender do folheto.
+- Ajuda a ver se todas as suas defesas são do mesmo tipo.
+- Comece por três ataques prováveis e procure uma defesa de cada grupo.
+
+## gestao-de-vulnerabilidades-cve-cvss-e-epss
+- CVE é o nome da falha; CVSS mede gravidade, e não risco.
+- EPSS estima a chance de uso nos próximos trinta dias.
+- O que está no KEV e exposto na internet vem primeiro.
+- O contexto da sua casa muda a ordem mais do que a nota.
+- Correção só acaba quando alguém confere que funcionou.
+
+## backup-que-resiste-a-ransomware
+- O backup é o primeiro alvo de quem quer resgate.
+- A conta que grava só pode acrescentar, nunca apagar.
+- Mantenha pelo menos uma cópia fora do alcance da sua rede.
+- Restaurar é o teste; copiar é só a metade.
+- Meça quanto tempo leva para voltar de verdade.
+
+## honeypots
+- O engodo quase não gera alarme falso, porque não tem uso legítimo.
+- Comece por iscas simples: uma conta, um arquivo, uma porta.
+- Nada real dentro dele, e nenhuma ligação com o que importa.
+- Avise a própria equipe que testes internos podem dispará-lo.
+- Serve para perceber quem já entrou, e não para impedir.
+
+## spf-dkim-e-dmarc
+- SPF lista os servidores que podem enviar pelo domínio.
+- DKIM assina a mensagem; mudar uma letra invalida.
+- DMARC compara com o remetente visível e diz o que fazer.
+- Comece só observando e termine recusando.
+- Domínio que não envia e-mail também precisa dos registros.
+
+## proteger-navegadores-e-estacoes
+- Atualização automática e reinício valem mais do que qualquer produto.
+- Ninguém trabalha o dia todo como administrador.
+- Extensões leem tudo; permita só as aprovadas.
+- Sessões do navegador são o alvo, e não só a senha.
+- Configure uma vez, por política, e não máquina por máquina.
+
+## dlp-impedir-que-os-dados-saiam
+- Descubra primeiro onde estão os dados que importam.
+- Reconhecer um formato não basta; confira se o valor é válido.
+- Avise a pessoa na hora: a maioria dos casos é engano.
+- Bloqueie só o que é claro e grave.
+- O melhor controle é o dado que você não guardou.
+
+## regras-de-deteccao-com-sigma
+- Sigma descreve o que procurar, sem depender do produto.
+- Uma regra tem origem do log, seleção, exceção e condição.
+- Escreva a exceção com cuidado; é por ela que se escapa.
+- Teste com um caso que deve disparar e um que não deve.
+- Guarde as regras em Git, com revisão e histórico.
+
+## threat-hunting
+- A caça parte de uma hipótese, e não de um alerta.
+- Precisa de registros guardados e de saber o que é normal.
+- Não achar nada também é um resultado, se ficou escrito.
+- Toda caça deve deixar uma regra, um conserto ou um registro novo.
+- Duas horas por quinzena já bastam para começar.
+
+## inteligencia-de-ameacas
+- Inteligência é informação analisada que ajuda alguém a decidir.
+- Cada público precisa de um formato: direção, equipe, ferramenta.
+- Indicadores envelhecem rápido; comportamentos duram.
+- Listas prontas trazem erro, e podem bloquear gente boa.
+- Compartilhar com organizações parecidas é de graça e funciona.
+
+## resposta-a-incidentes
+- Prepare antes: papéis, telefones, decisões combinadas.
+- Conter vem antes de limpar, e entender vem junto.
+- Preserve evidências enquanto age.
+- Só restaure depois de fechar a porta de entrada.
+- Reveja sem procurar culpados e mude algo concreto.
+
+## pericia-digital-preservar-evidencias
+- Colete primeiro o que some primeiro: memória, conexões, processos.
+- Trabalhe na cópia e guarde o original sem mexer.
+- O hash prova que a cópia é igual e que nada mudou depois.
+- Anote quem pegou o quê, quando e por quê.
+- Em caso judicial, chame um perito antes de tocar.
+
+## seguranca-no-pipeline
+- Cada verificação tem um lugar certo no caminho.
+- Bloqueie só o que é novo, grave e bem explicado.
+- O pipeline tem chaves poderosas; proteja-o como produção.
+- Fixe ações de terceiros pelo código do commit.
+- Meça quanto tempo a segurança soma a cada mudança.
+
+## sast-dast-e-sca
+- SAST lê código; SCA confere bibliotecas; DAST testa a aplicação ligada.
+- Comece por SCA, que dá mais resultado com menos ajuste.
+- Os números de duas ferramentas não batem; entenda por quê.
+- Nenhum deles entende as regras do seu negócio.
+- Trate cada achado: corrigir, aceitar com motivo ou ajustar a regra.
+
+## segredos-fora-do-codigo
+- Apagar do arquivo não apaga do histórico.
+- Vazou? Revogue primeiro, limpe depois.
+- Barre antes do commit e confira de novo no servidor.
+- Entregue o segredo na hora de rodar, por um cofre.
+- O melhor segredo é o que não existe: credencial temporária.
+
+## cadeia-de-suprimentos-e-sbom
+- A maior parte do seu programa é código que você não escreveu.
+- O SBOM é a lista de ingredientes, com nome e versão.
+- Fixe versões e confira o hash de cada pacote.
+- Assinatura diz de onde veio, e não que é bom.
+- A lista só ajuda se for guardada e consultada.
+
+## seguranca-de-conteineres-e-kubernetes
+- Contêiner divide o núcleo com o servidor; não é uma máquina virtual.
+- Sem root, sem capacidades e com disco só de leitura já muda tudo.
+- No Kubernetes, aplique o perfil restrito por namespace.
+- Rede fechada por padrão, e aberta por necessidade.
+- Quem controla o Docker ou o cluster controla os servidores.
+
+## seguranca-na-nuvem
+- O provedor protege a base; configuração, acesso e dados são seus.
+- Na nuvem, a identidade é a nova parede.
+- Bloqueie acesso público na conta inteira e abra exceções.
+- Ligue a auditoria no primeiro dia e guarde em outra conta.
+- Alerta de gasto também é alerta de segurança.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.

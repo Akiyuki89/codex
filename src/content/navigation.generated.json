@@ -9906,6 +9906,39 @@
     }
    },
    {
+    "label": "Módulo XXI",
+    "href": "/modulos/cybersec-devsecops-21",
+    "articles": {
+     "o-que-faz-o-blue-team": "O que faz o Blue Team",
+     "soc-centro-de-operacoes-de-seguranca": "SOC: centro de operações de segurança",
+     "triagem-de-alertas-no-soc": "Um dia no SOC: triagem de alertas",
+     "runbooks-e-playbooks-de-seguranca": "Runbooks e playbooks",
+     "coletar-e-centralizar-logs": "Coletar e centralizar logs",
+     "siem": "SIEM",
+     "edr-e-xdr": "EDR e XDR",
+     "ids-e-ips": "IDS e IPS",
+     "mitre-attack": "MITRE ATT&CK",
+     "d3fend": "D3FEND: o mapa da defesa",
+     "gestao-de-vulnerabilidades-cve-cvss-e-epss": "Gestão de vulnerabilidades: CVE, CVSS e EPSS",
+     "backup-que-resiste-a-ransomware": "Backup que resiste a ransomware",
+     "honeypots": "Engodos: honeypots",
+     "spf-dkim-e-dmarc": "Defender o e-mail: SPF, DKIM e DMARC",
+     "proteger-navegadores-e-estacoes": "Proteger navegadores e estações",
+     "dlp-impedir-que-os-dados-saiam": "DLP: impedir que os dados saiam",
+     "regras-de-deteccao-com-sigma": "Escrever regras de detecção com Sigma",
+     "threat-hunting": "Threat hunting",
+     "inteligencia-de-ameacas": "Inteligência de ameaças",
+     "resposta-a-incidentes": "Resposta a incidentes",
+     "pericia-digital-preservar-evidencias": "Perícia digital: preservar evidências",
+     "seguranca-no-pipeline": "DevSecOps: segurança no pipeline",
+     "sast-dast-e-sca": "SAST, DAST e SCA",
+     "segredos-fora-do-codigo": "Segredos fora do código",
+     "cadeia-de-suprimentos-e-sbom": "Segurança da cadeia de suprimentos e SBOM",
+     "seguranca-de-conteineres-e-kubernetes": "Segurança de contêineres e Kubernetes",
+     "seguranca-na-nuvem": "Segurança na nuvem"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {
