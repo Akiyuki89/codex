@@ -5359,6 +5359,38 @@
        "repository-e-unit-of-work-em-java": "Repository e Unit of Work",
        "specification-em-java": "Specification"
       }
+     },
+     {
+      "label": "Módulo XXII",
+      "href": "/modulos/java-22",
+      "articles": {
+       "separar-regras-de-detalhes-em-java": "Por que separar regras de detalhes",
+       "regra-da-dependencia-em-java": "A regra da dependência",
+       "do-mvc-a-arquitetura-limpa-em-java": "Camadas: de MVC à arquitetura limpa",
+       "limpa-hexagonal-e-cebola-em-java": "Arquitetura limpa, hexagonal e cebola",
+       "quando-a-arquitetura-limpa-nao-compensa-em-java": "Quando a arquitetura limpa não compensa",
+       "entidades-sem-framework-em-java": "Entidades sem framework",
+       "objetos-de-valor-em-java": "Objetos de valor com records",
+       "casos-de-uso-em-java": "Casos de uso",
+       "portas-de-entrada-e-de-saida-em-java": "Portas de entrada e de saída",
+       "adaptadores-de-entrada-em-java": "Adaptadores de entrada: web, fila e terminal",
+       "adaptadores-de-saida-em-java": "Adaptadores de saída: banco e serviços",
+       "mapear-entre-camadas-em-java": "Mapear entre camadas",
+       "erros-entre-camadas-em-java": "Erros que atravessam camadas",
+       "transacoes-no-caso-de-uso-em-java": "Transações na borda do caso de uso",
+       "validacao-na-entrada-e-no-dominio-em-java": "Validação: na entrada e no domínio",
+       "pacotes-por-camada-ou-funcionalidade-em-java": "Estrutura de pacotes por camada ou por funcionalidade",
+       "arquitetura-em-modulos-do-gradle-em-java": "Projeto com vários módulos no Gradle",
+       "beans-fora-do-dominio-no-spring": "Configurar os beans fora do domínio",
+       "entidade-de-dominio-ou-jpa": "Entidade de domínio ou entidade JPA",
+       "proteger-camadas-com-archunit": "Proteger as camadas com ArchUnit",
+       "testar-casos-de-uso-sem-spring": "Testar casos de uso sem Spring",
+       "testar-adaptadores-em-java": "Testar adaptadores",
+       "trocar-o-banco-sem-tocar-nas-regras": "Trocar o banco sem tocar nas regras",
+       "migrar-para-arquitetura-limpa-em-java": "Migrar um projeto em camadas, passo a passo",
+       "exageros-da-arquitetura-limpa-em-java": "Exageros comuns da arquitetura limpa",
+       "pratica-pedidos-com-arquitetura-limpa-em-java": "Prática: pedidos com arquitetura limpa"
+      }
      }
     ]
    },

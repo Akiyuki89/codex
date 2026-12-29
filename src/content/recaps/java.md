@@ -2251,3 +2251,185 @@
 - O Predicate já faz isso.
 - Diga também por que não.
 - No banco, precisa virar SQL.
+
+## separar-regras-de-detalhes-em-java
+- Regra é o que existiria no papel.
+- Detalhe é o meio usado hoje.
+- Os dois mudam por motivos diferentes.
+- Misturados, um arrasta o outro.
+- Separar custa; veja se compensa.
+
+## regra-da-dependencia-em-java
+- As setas apontam para dentro.
+- Dentro ficam as regras; fora, os meios.
+- O import é a seta.
+- Precisa sair? Crie uma interface dentro.
+- Conferir é fácil e automático.
+
+## do-mvc-a-arquitetura-limpa-em-java
+- MVC separa a tela do resto.
+- Três camadas separam web, regras e banco.
+- Nelas, tudo depende do banco.
+- A limpa vira a última seta.
+- As três camadas ainda servem muito.
+
+## limpa-hexagonal-e-cebola-em-java
+- As três protegem as regras.
+- A hexagonal fala de portas.
+- A cebola fala de camadas.
+- A limpa juntou e batizou.
+- Escolha palavras e siga com elas.
+
+## quando-a-arquitetura-limpa-nao-compensa-em-java
+- Sem regras, não há o que proteger.
+- Conte as decisões, e não as tabelas.
+- Um sistema pode ter partes diferentes.
+- Comece simples, com as regras juntas.
+- Dá para crescer depois.
+
+## entidades-sem-framework-em-java
+- Uma entidade tem identidade.
+- Só Java, sem anotações.
+- Nada de setters.
+- Ela nasce válida e continua válida.
+- Os métodos têm nomes do negócio.
+
+## objetos-de-valor-em-java
+- Vale pelo conteúdo, e não por quem é.
+- Não muda; cria-se outro.
+- Confere ao nascer.
+- Leva junto as suas contas.
+- O record já compara por valor.
+
+## casos-de-uso-em-java
+- Uma ação do usuário, uma classe.
+- O nome é um verbo.
+- Ele coordena; quem decide é a entidade.
+- Recebe e devolve dados simples.
+- Lendo os nomes, entende-se o sistema.
+
+## portas-de-entrada-e-de-saida-em-java
+- Entrada é o que eu ofereço.
+- Saída é o que eu preciso.
+- As duas moram na aplicação.
+- Elas falam a língua do negócio.
+- A de entrada pode ser a própria classe.
+
+## adaptadores-de-entrada-em-java
+- Traduz o mundo para o caso de uso.
+- Traduz a resposta de volta.
+- Não tem regra nenhuma.
+- Vários podem usar o mesmo caso.
+- Cinco linhas costumam bastar.
+
+## adaptadores-de-saida-em-java
+- Cumpre uma porta da aplicação.
+- Fala a língua da tecnologia.
+- Não toma decisão de negócio.
+- Traduz dados e também erros.
+- Vários podem cumprir a mesma porta.
+
+## mapear-entre-camadas-em-java
+- Cada lado tem a sua forma.
+- Quem traduz é o adaptador.
+- O domínio não conhece os outros.
+- Copiar tudo igual é um aviso.
+- Escreva à mão até doer.
+
+## erros-entre-camadas-em-java
+- Erro de regra é resposta, e não acidente.
+- Erro técnico não vira frase da tela.
+- Quem está fora traduz.
+- A causa original vai junto.
+- Trate em um lugar só.
+
+## transacoes-no-caso-de-uso-em-java
+- Uma ação, uma transação.
+- Quem sabe o tamanho é o caso de uso.
+- O Spring pode embrulhar por fora.
+- Nada de rede lá dentro.
+- Aviso para fora vem depois.
+
+## validacao-na-entrada-e-no-dominio-em-java
+- Na entrada, a forma.
+- No domínio, o sentido.
+- A entrada é gentil: mostra tudo.
+- O domínio é firme: recusa e pronto.
+- Repetir um pouco é de propósito.
+
+## pacotes-por-camada-ou-funcionalidade-em-java
+- Por camada junta o que é parecido.
+- Por funcionalidade junta o que muda junto.
+- Assunto por fora, camada por dentro.
+- Sem public, o pacote se protege.
+- A pasta deve contar o que o sistema faz.
+
+## arquitetura-em-modulos-do-gradle-em-java
+- Cada módulo declara de quem depende.
+- O que não foi declarado não existe.
+- O erro aparece ao compilar.
+- Só recompila o que mudou.
+- Comece com três, e não com vinte.
+
+## beans-fora-do-dominio-no-spring
+- A classe não sabe que é um bean.
+- Um arquivo de montagem apresenta todos.
+- Esqueceu um? O programa não abre.
+- Dá para automatizar por convenção.
+- Aceitar @Service também é uma escolha.
+
+## entidade-de-dominio-ou-jpa
+- O JPA pede coisas à sua classe.
+- Uma classe só: menos código.
+- Duas: liberdade dos dois lados.
+- Separando, perde-se a vigilância automática.
+- Comece com uma, bem escrita.
+
+## proteger-camadas-com-archunit
+- O documento pede; o teste impede.
+- Poucas regras, com motivo escrito.
+- Proíba o que vem de fora também.
+- Em projeto antigo, congele o que já existe.
+- Quebrou? A conversa é antes do merge.
+
+## testar-casos-de-uso-sem-spring
+- Crie com new e pronto.
+- Um dublê em memória para cada porta.
+- Teste o que se vê, e não o caminho.
+- Cada regra da cantina, um teste.
+- Rápido o bastante para rodar sempre.
+
+## testar-adaptadores-em-java
+- Banco de verdade, e não de mentira.
+- Um contrato para todas as versões.
+- Ida e volta pega quase tudo.
+- Na web, teste a tradução.
+- Poucos testes, bem escolhidos.
+
+## trocar-o-banco-sem-tocar-nas-regras
+- Um adaptador novo, e nada mais.
+- O contrato prova que serve.
+- A troca acontece na montagem.
+- Os dados antigos são o trabalho de verdade.
+- Trocas pequenas são as que mais ocorrem.
+
+## migrar-para-arquitetura-limpa-em-java
+- Uma função por vez, e não o sistema.
+- Comece pela que mais dói.
+- Primeiro, um teste por fora.
+- Velho e novo convivem.
+- Pare quando parar de doer.
+
+## exageros-da-arquitetura-limpa-em-java
+- Camada que só repassa é peso.
+- Interface com um só cumpridor, talvez.
+- Cinco cópias iguais, com certeza.
+- O livro não conhece o seu projeto.
+- Apagar também é arquitetura.
+
+## pratica-pedidos-com-arquitetura-limpa-em-java
+- Comece pelas regras, com teste.
+- Depois os casos de uso.
+- Banco e web vêm por último.
+- Uma regra nova entra em um lugar.
+- Compare com o seu jeito de hoje.
