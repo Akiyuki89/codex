@@ -800,6 +800,104 @@
 - O NIST planeja desaconselhar RSA e curvas depois de 2030 e proibi-los em seus padrões depois de 2035.
 - Comece pelo inventário e por atualizar bibliotecas.
 
+## o-ciclo-de-vida-de-uma-conta
+- Conta tem começo, meio e fim, e cada passo precisa de um gatilho.
+- A fonte da verdade é o cadastro de pessoas, e não a memória da TI.
+- Quem muda de cargo ganha o novo acesso e perde o antigo.
+- Ao desligar, corte também sessões, tokens e chaves.
+- Compare as duas listas toda semana, de forma automática.
+
+## login-unico-saml-e-openid-connect
+- O provedor de identidade confere a pessoa; os aplicativos confiam nele.
+- SAML usa XML e é comum em empresas; OpenID Connect usa JSON e OAuth.
+- O aplicativo precisa conferir assinatura, emissor, destinatário, validade e pedido.
+- Um lugar só para proteger, e um lugar só para cair.
+- Sair de um sistema não garante sair de todos.
+
+## oauth-2-passo-a-passo
+- OAuth autoriza um aplicativo a agir por você, com limites.
+- O fluxo recomendado é o de código, com PKCE.
+- O código vale segundos e uma vez só.
+- O endereço de volta precisa ser idêntico ao cadastrado.
+- Para saber quem é a pessoa, use OpenID Connect, e não o token de acesso.
+
+## passkeys-por-dentro
+- Criar e entrar são duas cerimônias, ambas com desafio sorteado.
+- O servidor guarda só a chave pública.
+- O navegador escreve o endereço do site dentro do que é assinado.
+- Uma resposta repetida ou de outro site é recusada.
+- Passkey sincronizada facilita a vida; chave física serve melhor a administradores.
+
+## sessoes-e-tokens-guardar-renovar-e-revogar
+- No navegador, prefira cookie HttpOnly a guardar token em JavaScript.
+- Token de acesso curto, token de renovação trocado a cada uso.
+- Um token de renovação usado duas vezes derruba a família inteira.
+- Token que não consulta o servidor só morre quando vence.
+- Trocar senha ou fator encerra as outras sessões.
+
+## rbac-abac-e-rebac
+- RBAC olha o papel, ABAC olha a situação, ReBAC olha a ligação.
+- Comece por papéis e some condições só onde faltarem.
+- Papel demais é sinal de que falta um atributo.
+- A decisão mora em um lugar só do código, e nega por padrão.
+- Teste as negativas com o mesmo cuidado das permissões.
+
+## contas-privilegiadas-e-pam
+- Conta privilegiada é a que muda regras, apaga dados ou cria outras contas.
+- Quem administra tem duas contas, uma comum e uma de administração.
+- O poder é emprestado por minutos, com motivo e registro.
+- Contas de emergência existem, são testadas e disparam alerta.
+- Quem administra não pode apagar o próprio rastro.
+
+## contas-de-servico-e-identidade-de-maquinas
+- Cada programa tem a própria conta, com dono humano.
+- A melhor credencial é a que não existe parada em lugar nenhum.
+- Federação troca a chave guardada por um token curto e assinado.
+- A regra de confiança precisa ser exata, sem curinga frouxo.
+- Conta de serviço não entra por tela de login.
+
+## revisar-acessos-sem-enlouquecer
+- Revisar é perguntar a quem conhece o trabalho se o acesso ainda faz sentido.
+- Comece por acessos de alto impacto e sem uso.
+- Mostre o último uso e o motivo, em linguagem comum.
+- Combinações perigosas passam na frente de tudo.
+- Quem não responde perde o acesso, com aviso antes.
+
+## ataques-a-login-e-a-sessao-no-laboratorio
+- Cada tipo de insistência deixa um desenho próprio no log.
+- Contar só por conta ou só por endereço deixa passar os outros.
+- A senha reaproveitada é a causa mais comum; passkey a elimina.
+- Trave com atraso e prova extra, sem trancar o dono para fora.
+- O número da sessão precisa mudar no momento do login.
+
+## erros-comuns-em-oauth-e-saml
+- Quase todo erro é uma conferência que alguém esqueceu.
+- O endereço de volta se compara inteiro, letra por letra.
+- State e PKCE amarram a resposta ao pedido que você fez.
+- Em SAML, use só o pedaço do XML que a assinatura cobre.
+- Escreva um teste de recusa para cada item da lista.
+
+## cansaco-de-mfa-e-roubo-de-sessao
+- Aviso de aprovar pode ser vencido pela insistência.
+- Pedir para digitar o número da tela corta quase toda aprovação distraída.
+- Quem copia o cookie entra sem senha e sem MFA.
+- Passkey resolve o site falso; sessão curta e aparelho limpo resolvem o resto.
+- Aprovação depois de várias recusas é um alerta urgente.
+
+## recuperacao-de-conta-a-porta-dos-fundos
+- A recuperação é um login, e precisa ser tão forte quanto o principal.
+- O link é sorteado, dura minutos e serve uma vez.
+- A resposta é a mesma com conta ou sem conta.
+- Avise em todos os canais e segure ações graves por um tempo.
+- O suporte precisa de um roteiro que proteja também quem atende.
+
+## detectar-uma-conta-invadida
+- Quem entra com a senha certa parece a pessoa; o comportamento é que difere.
+- Some sinais fracos em uma janela curta, com pesos.
+- Regra de encaminhamento e fator novo são sinais fortes.
+- Contenha primeiro as sessões, depois a senha, depois investigue.
+- A própria pessoa é a melhor testemunha; ligue para ela.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.

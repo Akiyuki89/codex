@@ -9870,6 +9870,26 @@
     }
    },
    {
+    "label": "Módulo IX",
+    "href": "/modulos/cybersec-devsecops-9",
+    "articles": {
+     "o-ciclo-de-vida-de-uma-conta": "O ciclo de vida de uma conta",
+     "login-unico-saml-e-openid-connect": "Login único: SAML e OpenID Connect",
+     "oauth-2-passo-a-passo": "OAuth 2 passo a passo",
+     "passkeys-por-dentro": "Passkeys por dentro",
+     "sessoes-e-tokens-guardar-renovar-e-revogar": "Sessões e tokens: guardar, renovar e revogar",
+     "rbac-abac-e-rebac": "RBAC, ABAC e ReBAC",
+     "contas-privilegiadas-e-pam": "Contas privilegiadas e PAM",
+     "contas-de-servico-e-identidade-de-maquinas": "Contas de serviço e identidade de máquinas",
+     "revisar-acessos-sem-enlouquecer": "Revisar acessos sem enlouquecer",
+     "ataques-a-login-e-a-sessao-no-laboratorio": "Ataques a login e a sessão no laboratório",
+     "erros-comuns-em-oauth-e-saml": "Erros comuns em OAuth e SAML",
+     "cansaco-de-mfa-e-roubo-de-sessao": "Cansaço de MFA e roubo de sessão",
+     "recuperacao-de-conta-a-porta-dos-fundos": "Recuperação de conta: a porta dos fundos",
+     "detectar-uma-conta-invadida": "Detectar uma conta invadida"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {
