@@ -9824,6 +9824,30 @@
     }
    },
    {
+    "label": "Módulo VII",
+    "href": "/modulos/cybersec-devsecops-7",
+    "articles": {
+     "confidencialidade-integridade-e-disponibilidade": "Confidencialidade, integridade e disponibilidade",
+     "ameaca-vulnerabilidade-e-risco": "Ameaça, vulnerabilidade e risco",
+     "superficie-de-ataque": "Superfície de ataque",
+     "defesa-em-profundidade": "Defesa em profundidade",
+     "menor-privilegio": "Menor privilégio",
+     "zero-trust": "Zero Trust",
+     "seguranca-por-projeto-e-por-padrao": "Segurança por projeto e por padrão",
+     "mfa-e-passkeys": "Autenticação de vários fatores e passkeys",
+     "hash-sal-e-senhas": "Hash, sal e senhas",
+     "criptografia-simetrica-e-assimetrica": "Criptografia simétrica e assimétrica",
+     "assinatura-digital": "Assinatura digital",
+     "conscientizacao-das-pessoas": "Conscientização das pessoas",
+     "modelagem-de-ameacas-com-stride": "Modelagem de ameaças com STRIDE",
+     "arvores-de-ataque": "Árvores de ataque",
+     "desenhar-o-caminho-dos-dados": "Desenhar o caminho dos dados",
+     "iso-27001-nist-csf-e-cis-controls": "ISO 27001, NIST CSF e CIS Controls",
+     "lgpd": "LGPD",
+     "etica-e-lei-carolina-dieckmann": "Ética e lei: Lei Carolina Dieckmann"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {

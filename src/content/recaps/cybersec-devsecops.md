@@ -562,6 +562,132 @@
 - O compilador pode apagar uma limpeza de memória que ele julga inútil.
 - Com readelf, você confere as proteções de um programa sem executá-lo.
 
+## confidencialidade-integridade-e-disponibilidade
+- Confidencialidade é só ver quem pode.
+- Integridade é só mudar quem pode, e dar para perceber quando mudou.
+- Disponibilidade é funcionar na hora em que alguém precisa.
+- As três disputam entre si, e cada dado tem a sua prioridade.
+- A classificação transforma a conversa em regras que todos conseguem seguir.
+
+## ameaca-vulnerabilidade-e-risco
+- Ameaça é o que pode causar o dano; vulnerabilidade é a fraqueza que deixa.
+- Risco junta a chance de acontecer com o tamanho do estrago.
+- Uma falha grave em algo que ninguém alcança pode esperar mais do que uma média na porta da frente.
+- Todo risco tem um dono, uma resposta e uma data.
+- O que sobra depois do controle é o risco residual, e alguém precisa aceitá-lo.
+
+## superficie-de-ataque
+- Superfície de ataque é tudo o que aceita algo de fora: portas, telas, integrações, pessoas.
+- Não dá para proteger o que ninguém sabe que existe; comece pelo inventário.
+- Desligar vale mais do que proteger.
+- O endereço de teste esquecido costuma ser o mais fraco.
+- Meça a cada mês e pergunte o que apareceu.
+
+## defesa-em-profundidade
+- Toda proteção falha um dia; o plano começa depois dela.
+- Camadas boas falham por motivos diferentes.
+- Prevenir, perceber e recuperar são trabalhos distintos, e os três precisam existir.
+- Uma senha que abre todas as camadas transforma as camadas em uma só.
+- Teste cada camada com a anterior desligada.
+
+## menor-privilegio
+- Dê só o acesso necessário, para o trabalho de agora.
+- Programas também são usuários, e quase sempre têm poder demais.
+- Acesso temporário que expira sozinho evita a faxina que ninguém faz.
+- Nenhuma ação grave deve depender de uma pessoa só.
+- Teste também o que deve ser negado.
+
+## zero-trust
+- A rede em que você está não prova quem você é.
+- Cada acesso é decidido por pedido, com identidade, aparelho e ação.
+- Ações mais graves exigem provas mais fortes.
+- Negar explicando o motivo reduz atalhos e chamados.
+- É um caminho em etapas, e não um produto que se compra.
+
+## seguranca-por-projeto-e-por-padrao
+- Por projeto é pensar na proteção antes de construir.
+- Por padrão é sair da caixa já no modo seguro.
+- Uma configuração errada deve impedir o início, e não virar um aviso no log.
+- Quando a conferência falha, a resposta é não.
+- Escreva a exigência de segurança junto com o pedido da função.
+
+## mfa-e-passkeys
+- Fatores são de tipos diferentes: algo que você sabe, tem ou é.
+- Qualquer segundo fator é melhor do que só a senha.
+- Código digitado pode ser entregue a um site falso; passkey não.
+- A passkey assina um desafio, e só responde ao endereço certo.
+- A recuperação da conta precisa ser tão forte quanto o login.
+
+## hash-sal-e-senhas
+- O hash é um caminho só de ida, e a criptografia tem volta.
+- O sal faz senhas iguais virarem resumos diferentes.
+- Para senhas, o hash precisa ser lento de propósito.
+- Use uma biblioteca pronta de Argon2id, sem inventar receita.
+- Senha longa e nunca vazada vale mais do que trocar símbolos.
+
+## criptografia-simetrica-e-assimetrica
+- Na simétrica, a mesma chave fecha e abre.
+- Na assimétrica, a pública fecha e só a privada abre.
+- A simétrica é rápida; o problema dela é entregar a chave.
+- A combinação das duas se chama híbrida, e está no HTTPS.
+- Use o modo autenticado, que percebe quando mexeram no conteúdo.
+
+## assinatura-digital
+- A chave privada assina, e a pública confere.
+- Mudar uma vírgula no documento invalida a assinatura.
+- Assinar não esconde nada.
+- Uma trilha encadeada mostra alterações no meio, e precisa de uma cópia fora para mostrar o corte no fim.
+- No Brasil há três níveis de assinatura eletrônica, e o mais alto usa a ICP-Brasil.
+
+## conscientizacao-das-pessoas
+- O golpe usa pressa, medo, autoridade e vontade de ajudar.
+- O sinal mais confiável é o pedido fora do comum, e não o erro de português.
+- Confirme por outro canal, que você já conhecia.
+- Conte quantas pessoas avisam, e não só quantas clicam.
+- Barreiras técnicas e regras de dupla aprovação seguram quando alguém erra.
+
+## modelagem-de-ameacas-com-stride
+- Modelar ameaças é responder a quatro perguntas, a começar por o que estamos construindo.
+- STRIDE dá seis tipos de problema para procurar em cada parte.
+- Cada ameaça termina em um controle, um dono e um teste.
+- Junte quem desenvolve, quem opera e quem conhece o trabalho.
+- Refaça só o pedaço que mudou, sempre que o desenho mudar.
+
+## arvores-de-ataque
+- A raiz é o que não pode acontecer; os galhos são os caminhos.
+- OU significa que basta um; E significa que são precisos todos.
+- O caminho mais fácil decide a segurança do conjunto.
+- Ao fechar um galho, refaça a conta, porque o mais fácil muda de lugar.
+- Descreva os caminhos em alto nível; o objetivo é escolher controles.
+
+## desenhar-o-caminho-dos-dados
+- Desenhe quem usa, quem processa, onde fica guardado e o que passa entre eles.
+- Marque as fronteiras de confiança; é nelas que se confere.
+- Cada travessia responde a duas perguntas: está cifrada, e quem está do outro lado?
+- Backup, e-mail e planilha exportada também são caminhos.
+- Guarde o desenho como texto, junto do código.
+
+## iso-27001-nist-csf-e-cis-controls
+- A ISO 27001 descreve um sistema de gestão, e pode ser certificada.
+- O NIST CSF 2.0 organiza os resultados desejados em seis funções.
+- Os CIS Controls são uma lista prática e priorizada de ações.
+- Comece pelo grupo 1 dos CIS Controls e use o CSF para explicar à direção.
+- Certificado não é sinônimo de seguro; leia o escopo.
+
+## lgpd
+- Dado pessoal é informação de uma pessoa identificada ou que dá para identificar.
+- Todo uso precisa de finalidade e de uma das bases legais; consentimento é só uma delas.
+- Colete o mínimo, guarde pelo tempo necessário e apague.
+- Incidente com risco relevante se comunica à ANPD e às pessoas em três dias úteis.
+- A segurança vale desde a concepção do produto.
+
+## etica-e-lei-carolina-dieckmann
+- Invadir dispositivo de uso alheio é crime, com reclusão de 1 a 4 anos e multa.
+- Desde 2021, a lei não exige mais que uma proteção tenha sido quebrada.
+- Produzir ou distribuir programas com o intuito de permitir a invasão tem a mesma pena.
+- Autorização se prova por escrito, com escopo e prazo.
+- Ética começa onde a lei termina: não olhe o que não precisa e conte o que achou.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.
