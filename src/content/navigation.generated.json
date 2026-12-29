@@ -5576,6 +5576,26 @@
        "array-por-valor-ou-referencia": "Array por valor ou por referência",
        "boletim-da-turma-em-php": "Prática: boletim da turma"
       }
+     },
+     {
+      "label": "Módulo V",
+      "href": "/modulos/php-5",
+      "articles": {
+       "declarar-e-chamar-funcoes-em-php": "Declarar e chamar funções em PHP",
+       "tipos-em-parametros-e-retorno-em-php": "Tipos em parâmetros e no retorno",
+       "valores-padrao-e-argumentos-nomeados-em-php": "Valores padrão e argumentos nomeados",
+       "quantidade-variavel-de-argumentos-em-php": "Quantidade variável de argumentos",
+       "tipos-uniao-e-anulaveis-em-php": "Tipos união, interseção e anuláveis",
+       "passar-por-referencia-em-php": "Passar por referência em PHP",
+       "closures-em-php": "Funções anônimas e closures em PHP",
+       "funcoes-de-seta-em-php": "Funções de seta em PHP",
+       "callables-de-primeira-classe": "Callables de primeira classe em PHP",
+       "aplicacao-parcial-em-php": "Aplicação parcial de funções em PHP",
+       "operador-pipe-em-php": "O operador pipe (|>) do PHP",
+       "recursao-em-php": "Recursão em PHP",
+       "funcoes-puras-em-php": "Funções puras em PHP",
+       "calcular-o-frete-em-php": "Prática: calcular o frete"
+      }
      }
     ]
    }

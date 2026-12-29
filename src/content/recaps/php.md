@@ -354,3 +354,101 @@
 - Quem não tem nota é um caso à parte.
 - Ordene só para mostrar.
 - Confira à mão pelo menos um resultado.
+
+## declarar-e-chamar-funcoes-em-php
+- `function nome($entrada) { ... }`.
+- `return` devolve e encerra.
+- Declarar não executa: é preciso chamar.
+- Dentro, ela não vê as variáveis de fora.
+- O nome começa com um verbo.
+
+## tipos-em-parametros-e-retorno-em-php
+- O tipo vem antes do parâmetro.
+- O tipo de retorno vem depois de `:`.
+- `void`: não devolve nada.
+- `never`: nunca volta.
+- Use em toda função nova.
+
+## valores-padrao-e-argumentos-nomeados-em-php
+- `$cor = 'branca'` torna opcional.
+- Os opcionais vão no fim.
+- `cor: 'azul'` diz o nome na chamada.
+- Com nomes, a ordem não importa.
+- Renomear um parâmetro quebra quem usa.
+
+## quantidade-variavel-de-argumentos-em-php
+- `...$flores` recolhe o que vier.
+- Vira um array dentro da função.
+- Tem de ser o último parâmetro.
+- Pode ter tipo: `int ...$precos`.
+- Se já tem uma lista, receba um array.
+
+## tipos-uniao-e-anulaveis-em-php
+- `?string`: texto ou nada.
+- `int|string`: um ou outro.
+- `A&B`: os dois ao mesmo tempo.
+- `false` em retorno é comum em funções antigas.
+- Quanto menos opções, melhor.
+
+## passar-por-referencia-em-php
+- O normal é receber uma cópia.
+- `&$x` recebe a própria variável.
+- `sort` e `preg_match` fazem assim.
+- Prefira devolver o resultado.
+- Quem lê a chamada não vê o `&`.
+
+## closures-em-php
+- É uma função guardada em uma variável.
+- Chama-se com parênteses: `$dobrar(5)`.
+- `use ($x)` leva uma variável junto.
+- Leva o valor daquele momento.
+- Serve para entregar uma regra a outra função.
+
+## funcoes-de-seta-em-php
+- `fn ($x) => $x + 1`.
+- Uma expressão só, sem `return`.
+- Enxerga as variáveis de fora sozinha.
+- Mas só lê: não altera nada lá.
+- Perfeita para regras curtas.
+
+## callables-de-primeira-classe
+- `trim(...)` é a função, não a resposta.
+- Serve para funções e métodos.
+- O editor reconhece e renomeia.
+- Substitui o nome entre aspas.
+- Não precisa embrulhar em `fn`.
+
+## aplicacao-parcial-em-php
+- `?` guarda o lugar de um argumento.
+- `...` guarda todos os que faltam.
+- O resultado é uma função nova.
+- Combina muito com o pipe.
+- Só existe do PHP 8.6 em diante.
+
+## operador-pipe-em-php
+- `$x |> f(...)` é o mesmo que `f($x)`.
+- Lê-se na ordem em que acontece.
+- Cada etapa recebe um só valor.
+- Com `?`, encaixa funções de vários argumentos.
+- Existe desde o PHP 8.5.
+
+## recursao-em-php
+- A função chama a si mesma.
+- Precisa de um caso que pare.
+- Cada chamada trata um pedaço menor.
+- Ótima para árvores.
+- Para contar até dez, use um laço.
+
+## funcoes-puras-em-php
+- Mesma entrada, sempre a mesma saída.
+- Não grava, não imprime, não lê o relógio.
+- Testa-se em uma linha.
+- O mundo lá fora fica nas bordas.
+- Receba a data em vez de consultá-la.
+
+## calcular-o-frete-em-php
+- Escreva as regras em português primeiro.
+- Uma função para cada regra.
+- Confira os valores do limite.
+- As regras não sabem da tela.
+- Mudar um preço é mudar uma linha.
