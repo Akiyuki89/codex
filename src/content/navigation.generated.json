@@ -5719,6 +5719,26 @@
        "mongodb-com-php": "MongoDB com PHP",
        "agenda-de-contatos-em-php": "Prática: agenda de contatos"
       }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/php-12",
+      "articles": {
+       "por-que-testar-em-php": "Por que testar",
+       "primeiro-teste-com-phpunit": "O primeiro teste com PHPUnit",
+       "pest": "Pest",
+       "provedores-de-dados-em-php": "Provedores de dados",
+       "testar-excecoes-e-tempo-em-php": "Testar exceções e tempo",
+       "mocks-e-stubs-em-php": "Mocks e objetos falsos",
+       "quando-nao-usar-mocks-em-php": "Quando não usar mocks",
+       "testes-com-banco-de-verdade-em-php": "Testes com banco de verdade",
+       "testes-de-http-em-php": "Testes de HTTP",
+       "testes-no-navegador-em-php": "Testes no navegador",
+       "cobertura-de-testes-em-php": "Cobertura de testes",
+       "testes-de-mutacao-com-infection": "Testes de mutação com Infection",
+       "tdd-em-php": "TDD na prática",
+       "testar-a-arquitetura-em-php": "Testar a arquitetura"
+      }
      }
     ]
    }

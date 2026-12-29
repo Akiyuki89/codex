@@ -1061,3 +1061,101 @@
 - O banco recusa e-mail repetido.
 - A página só valida, chama e mostra.
 - Tudo o que sai é escapado.
+
+## por-que-testar-em-php
+- Teste é código que confere código.
+- Prepare, execute, confira.
+- Muitos rápidos, poucos lentos.
+- Serve para mudar sem medo.
+- Comece pelo que dá dinheiro.
+
+## primeiro-teste-com-phpunit
+- `composer require --dev phpunit/phpunit`.
+- A classe termina em `Test`.
+- Cada método com `test` é um teste.
+- `assertSame(esperado, veio)`.
+- Ponto passou, `F` falhou, `E` deu erro.
+
+## pest
+- Usa o PHPUnit por dentro.
+- `it('soma os itens', fn...)`.
+- `expect($x)->toBe(10)`.
+- Vem por padrão em projeto Laravel novo, se você escolher.
+- Os dois podem conviver.
+
+## provedores-de-dados-em-php
+- `#[DataProvider('casos')]` liga o teste à tabela.
+- O provedor é `public static`.
+- Dê nome a cada caso.
+- `#[TestWith([5, 800])]` para poucos.
+- Escolha os limites: 4, 5 e 6.
+
+## testar-excecoes-e-tempo-em-php
+- `expectException` vem antes da ação.
+- Confira a classe e os dados, não a frase.
+- O tempo entra pelo construtor.
+- PSR-20: `ClockInterface`.
+- `MockClock` anda quando você manda.
+
+## mocks-e-stubs-em-php
+- Stub: responde o que você combinou.
+- Fake: funciona de verdade, só que simples.
+- Mock: confere se foi chamado.
+- `createStub` e `createMock` no PHPUnit.
+- Só dá certo se a peça entra pelo construtor.
+
+## quando-nao-usar-mocks-em-php
+- Teste o que o código entrega, não como faz.
+- Imite só o que está fora do seu sistema.
+- Mais de três mocks? Reveja o desenho.
+- Não imite o banco: use um de verdade.
+- Reorganizou e o teste quebrou? Sinal ruim.
+
+## testes-com-banco-de-verdade-em-php
+- Use o mesmo banco da produção.
+- Cada teste em uma transação, desfeita no fim.
+- A tabela nasce das migrações.
+- O mesmo teste vale para o fake e o real.
+- Poucos: só o que tem SQL.
+
+## testes-de-http-em-php
+- Confere rota, validação, permissão e resposta juntas.
+- Olhe o código: 200, 404, 422, 403.
+- Laravel: `$this->postJson('/pedidos', [...])`.
+- Symfony: `WebTestCase`.
+- Sem framework: servidor embutido.
+
+## testes-no-navegador-em-php
+- Só ele testa o JavaScript junto.
+- Panther, Dusk ou o plugin do Pest.
+- Poucos: o caminho que dá dinheiro.
+- Espere pelo elemento, nunca pelo relógio.
+- Guarde a foto da tela quando falhar.
+
+## cobertura-de-testes-em-php
+- Mostra a linha que nenhum teste tocou.
+- Precisa de PCOV ou Xdebug.
+- `phpunit --coverage-text`.
+- Percorrer não é conferir.
+- Olhe o vermelho, não a porcentagem.
+
+## testes-de-mutacao-com-infection
+- Troca `>=` por `>`, `+` por `-`.
+- Algum teste falhou? Mutante morto.
+- Todos passaram? Mutante vivo: falta teste.
+- Mede a qualidade do teste.
+- Rode só no que mudou.
+
+## tdd-em-php
+- Vermelho: um teste que falha.
+- Verde: o mínimo para passar.
+- Arrume: com os testes protegendo.
+- Voltas curtas, de minutos.
+- O teste é o primeiro usuário do código.
+
+## testar-a-arquitetura-em-php
+- Quem pode usar quem, conferido por robô.
+- Pest: `arch()->expect(...)->not->toUse(...)`.
+- Fora do Pest: Deptrac.
+- Cinco regras bastam.
+- Sistema antigo: aceite o que há e barre o novo.
