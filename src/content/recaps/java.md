@@ -2839,3 +2839,73 @@
 - Bean é um objeto que o Spring cuida.
 - Artefato é o que o build produz.
 - Não achou? Use a busca do site.
+
+## loja-em-java
+- Primeiro, o que não pode acontecer.
+- Cada requisito tem um número ou um teste.
+- O pedido é aceito rápido; o cartão, cobrado depois.
+- Um só sistema, bem dividido.
+- Medir faz parte do projeto.
+
+## loja-em-java-dominio
+- Dinheiro é um tipo, em centavos.
+- Objeto inválido não chega a nascer.
+- Só o pedido muda a própria situação.
+- O preço é copiado para o pedido.
+- Nenhum `import` de framework.
+
+## loja-em-java-casos-de-uso
+- Um caso de uso, uma coisa que alguém quer.
+- A porta diz o que se precisa, e não como.
+- Pedido, aviso e estoque: tudo ou nada.
+- Chamada demorada fica fora da transação.
+- O estoque vem por último.
+
+## loja-em-java-banco
+- O banco é a última linha de defesa.
+- Conferir e descontar em um comando só.
+- Chave repetida: quem decide é o `unique`.
+- Uma consulta traz o pedido com os itens.
+- Tabela só muda por migração.
+
+## loja-em-java-api-e-seguranca
+- Tudo fechado; abre-se só o necessário.
+- Quem é o cliente vem da ficha, e nunca do corpo.
+- Pedido alheio responde 404.
+- A chave da compra é obrigatória.
+- Métricas em outra porta.
+
+## loja-em-java-pagamento-por-fila
+- O aviso nasce na mesma transação do pedido.
+- Entregar de novo é normal; cobrar de novo, não.
+- `skip locked` divide o trabalho entre cópias.
+- Falhou várias vezes? Fila de erros.
+- Prove com `kill -9`.
+
+## loja-em-java-testes
+- Muitos rápidos embaixo, poucos completos em cima.
+- Cada camada testa o que é dela.
+- Banco e fila de verdade, em contêiner.
+- Quebre a regra e veja o teste falhar.
+- Um teste não pode depender do outro.
+
+## loja-em-java-observabilidade-e-carga
+- Meça o que o cliente sente.
+- Alerta só para o que pede ação.
+- O número do pedido vai em todo log.
+- Ensaie com mais gente do que espera.
+- O teste de carga tem nota de corte.
+
+## loja-em-java-pipeline-e-publicacao
+- Teste vermelho não publica.
+- Uma imagem, um número de commit.
+- A imagem não leva segredo.
+- Duas cópias, trocadas uma por vez.
+- Voltar atrás é um comando já ensaiado.
+
+## loja-em-java-desempenho
+- Uma mudança por vez, medida duas vezes.
+- Tranque a linha disputada por último.
+- A tela rápida esconde a fila parada.
+- Guardar na memória só o que pode atrasar.
+- Pare quando o requisito estiver cumprido.

@@ -5479,6 +5479,22 @@
        "perguntas-de-entrevista-de-java": "Perguntas frequentes em entrevistas de Java",
        "glossario-de-java": "Glossário de Java"
       }
+     },
+     {
+      "label": "Módulo XXVIII",
+      "href": "/modulos/java-28",
+      "articles": {
+       "loja-em-java": "Loja em Java: o problema e os requisitos",
+       "loja-em-java-dominio": "Loja em Java: modelar o domínio",
+       "loja-em-java-casos-de-uso": "Loja em Java: casos de uso e portas",
+       "loja-em-java-banco": "Loja em Java: banco, migrações e adaptadores",
+       "loja-em-java-api-e-seguranca": "Loja em Java: a API e a segurança",
+       "loja-em-java-pagamento-por-fila": "Loja em Java: pagamento por fila, com outbox",
+       "loja-em-java-testes": "Loja em Java: testes em todas as camadas",
+       "loja-em-java-observabilidade-e-carga": "Loja em Java: observabilidade e carga",
+       "loja-em-java-pipeline-e-publicacao": "Loja em Java: pipeline e publicação",
+       "loja-em-java-desempenho": "Loja em Java: medir, melhorar e concluir"
+      }
      }
     ]
    },
