@@ -5618,6 +5618,33 @@
        "separar-a-pagina-da-logica": "Separar a página da lógica",
        "livro-de-visitas-em-php": "Prática: livro de visitas"
       }
+     },
+     {
+      "label": "Módulo VII",
+      "href": "/modulos/php-7",
+      "articles": {
+       "classes-e-objetos-em-php": "Classes e objetos em PHP",
+       "propriedades-e-metodos-em-php": "Propriedades e métodos em PHP",
+       "construtor-em-php": "Construtor e promoção de propriedades",
+       "visibilidade-em-php": "Visibilidade: public, protected e private",
+       "visibilidade-assimetrica-em-php": "Visibilidade assimétrica em PHP",
+       "readonly-em-php": "Propriedades readonly em PHP",
+       "property-hooks-em-php": "Property hooks em PHP",
+       "static-e-constantes-de-classe-em-php": "static e constantes de classe em PHP",
+       "heranca-em-php": "Herança em PHP",
+       "classes-abstratas-em-php": "Classes abstratas em PHP",
+       "interfaces-em-php": "Interfaces em PHP",
+       "traits-em-php": "Traits em PHP",
+       "composicao-em-vez-de-heranca-em-php": "Composição em vez de herança em PHP",
+       "enums-em-php": "Enums em PHP",
+       "objetos-de-valor-em-php": "Objetos de valor com readonly",
+       "clonar-com-mudancas-em-php": "Clonar com mudanças em PHP",
+       "metodos-magicos-em-php": "Métodos mágicos em PHP",
+       "atributos-em-php": "Atributos em PHP",
+       "reflexao-em-php": "Reflexão em PHP",
+       "classes-anonimas-em-php": "Classes anônimas em PHP",
+       "carrinho-de-compras-em-php": "Prática: carrinho de compras"
+      }
      }
     ]
    }

@@ -564,3 +564,150 @@
 - Grave com trava, uma linha por recado.
 - Tudo que aparece é escapado.
 - Teste também o que deve ser recusado.
+
+## classes-e-objetos-em-php
+- A classe é o molde; o objeto, a peça.
+- `new Vaso()` cria um objeto.
+- `$vaso->flor` acessa um dado.
+- Dois objetos são independentes.
+- Copiar a variável não copia o objeto.
+
+## propriedades-e-metodos-em-php
+- Propriedade é o que o objeto tem.
+- Método é o que o objeto faz.
+- Dê tipo a toda propriedade.
+- Sem valor inicial, ler dá erro.
+- A regra mora junto do dado.
+
+## construtor-em-php
+- `__construct` roda no `new`.
+- Exija ali tudo o que é obrigatório.
+- `public string $nome` no parâmetro já cria a propriedade.
+- Confira os valores ao nascer.
+- Construtor não consulta banco nem envia e-mail.
+
+## visibilidade-em-php
+- `public`: qualquer um.
+- `private`: só a própria classe.
+- `protected`: a classe e as filhas.
+- Comece com `private`.
+- O que é público vira promessa.
+
+## visibilidade-assimetrica-em-php
+- `public private(set) int $saldo`.
+- Ler é livre; escrever, só por dentro.
+- Substitui o `getSaldo()`.
+- Diferente de `readonly`: pode mudar várias vezes.
+- Existe desde o PHP 8.4.
+
+## readonly-em-php
+- Escreve-se uma vez, dentro da classe.
+- Depois, qualquer tentativa dá erro.
+- `readonly class` vale para todas.
+- Para mudar, crie outro objeto.
+- Um objeto lá dentro ainda pode mudar.
+
+## property-hooks-em-php
+- `get` roda ao ler.
+- `set` roda ao escrever.
+- Quem usa vê uma propriedade comum.
+- Pode nem guardar nada: só calcular.
+- Existe desde o PHP 8.4.
+
+## static-e-constantes-de-classe-em-php
+- `static` pertence à classe.
+- Acessa-se com `::`.
+- Constantes de classe dão nome a números.
+- Métodos de fábrica são o melhor uso.
+- Variável `static` é memória escondida.
+
+## heranca-em-php
+- `class Rosa extends Planta`.
+- A filha recebe tudo da mãe.
+- `parent::` chama a versão da mãe.
+- `#[Override]` confere que o método existe.
+- `final` proíbe herdar.
+
+## classes-abstratas-em-php
+- `abstract class` não aceita `new`.
+- Método abstrato não tem corpo.
+- A filha é obrigada a escrevê-lo.
+- O comum fica na mãe.
+- Só contrato, sem código? É interface.
+
+## interfaces-em-php
+- A interface lista métodos, sem corpo.
+- `implements` assina o contrato.
+- Uma classe pode assinar vários.
+- Peça a interface, e não a classe.
+- Facilita trocar e testar.
+
+## traits-em-php
+- `trait` guarda métodos para copiar.
+- `use` cola dentro da classe.
+- Uma classe pode usar vários.
+- Não é um tipo: não dá para pedir um.
+- Prefira passar um objeto.
+
+## composicao-em-vez-de-heranca-em-php
+- Herança diz “é um”; composição, “tem um”.
+- Cada peça faz uma coisa.
+- Troca-se a peça sem mexer no conjunto.
+- Evita a explosão de classes.
+- Na dúvida, componha.
+
+## enums-em-php
+- `enum Situacao { case Aberto; ... }`.
+- Só existem os casos listados.
+- Com valor: `case Aberto = 'aberto'`.
+- `from` converte; `tryFrom` não reclama.
+- Pode ter métodos.
+
+## objetos-de-valor-em-php
+- Representa um valor, e não uma coisa com vida.
+- Confere ao nascer.
+- Não muda: devolve outro.
+- Dois iguais valem o mesmo.
+- Tira regras repetidas do caminho.
+
+## clonar-com-mudancas-em-php
+- `clone $obj` faz uma cópia.
+- `clone($obj, ['cor' => 'azul'])` copia mudando.
+- Funciona até com `readonly`.
+- O que está dentro não é copiado.
+- A forma com mudanças é do PHP 8.5.
+
+## metodos-magicos-em-php
+- Começam com dois traços baixos.
+- Quem chama é o PHP, e não você.
+- `__toString`: virar texto.
+- `__invoke`: ser chamado como função.
+- `__get` e `__call` escondem erros.
+
+## atributos-em-php
+- Escreve-se `#[Nome(...)]` acima da coisa.
+- Sozinho, não faz nada.
+- Alguém precisa ler e agir.
+- São classes comuns.
+- Substituem anotações em comentários.
+
+## reflexao-em-php
+- `ReflectionClass` descreve uma classe.
+- Lista métodos, propriedades e tipos.
+- É a base da injeção automática.
+- Você raramente escreve; usa todo dia.
+- Não a use para furar o `private`.
+
+## classes-anonimas-em-php
+- `new class { ... }` cria e instancia.
+- Pode cumprir uma interface.
+- Boa para testes.
+- Se usar duas vezes, dê um nome.
+- Para um método só, uma função basta.
+
+## carrinho-de-compras-em-php
+- Comece pelas frases da loja.
+- Cada regra em um objeto só.
+- Os itens ficam fechados.
+- O desconto é uma peça trocável.
+- Confira com casos no limite.
