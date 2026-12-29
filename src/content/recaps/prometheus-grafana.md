@@ -109,6 +109,69 @@
 - Sem o cabeçalho Content-Type certo, o Prometheus 3 recusa a página.
 - Qualquer programa que devolve texto pode ser monitorado.
 
+## prometheus-com-docker-compose
+- Um arquivo descreve a API e o Prometheus, e um comando liga os dois.
+- Dentro do contêiner, localhost é o próprio contêiner. Use o nome do serviço.
+- Sem volume, o histórico some quando o contêiner é recriado.
+- Fixe a versão da imagem. Nunca use latest em servidor.
+- Publique a porta só em 127.0.0.1.
+
+## prometheus-no-linux-com-systemd
+- São dois arquivos executáveis e um de configuração.
+- Confira a soma SHA-256 antes de usar o que baixou.
+- Crie um usuário próprio, sem senha e sem login.
+- O systemd liga junto com a máquina e religa em caso de queda.
+- Faça-o escutar só em 127.0.0.1.
+
+## arquivo-prometheus-yml
+- global define os padrões. scrape_configs diz quem visitar.
+- rule_files aponta os arquivos de regras, e alerting diz para onde mandar os avisos.
+- O recuo é feito com espaços. Tab é erro.
+- promtool check config acha o erro sem ligar nada.
+- Guarde o arquivo no Git, e as senhas fora dele.
+
+## jobs-e-targets
+- Job é o papel. Target é cada cópia que cumpre aquele papel.
+- Vários alvos do mesmo programa ficam em um job só.
+- 15 a 30 segundos servem para quase tudo.
+- O tempo limite não pode passar do intervalo.
+- Use a janela de consulta com ao menos quatro coletas dentro.
+
+## service-discovery-no-prometheus
+- Lista escrita à mão serve enquanto as máquinas são fixas.
+- file_sd lê a lista de um arquivo e percebe mudanças sozinho.
+- Há descobertas prontas para Docker, Kubernetes, DNS, Consul e nuvens.
+- O que foi descoberto vem com rótulos que começam por __meta_.
+- O alvo que some da lista deixa de ser visitado, e não vira alerta.
+
+## relabeling
+- relabel_configs age antes da visita e escolhe os alvos.
+- metric_relabel_configs age depois da visita e escolhe as métricas.
+- keep fica só com o que combina. drop joga fora o que combina.
+- replace copia, corta e monta rótulos.
+- A expressão precisa combinar com o texto inteiro, e não com um pedaço.
+
+## retencao-no-prometheus
+- O padrão é guardar 15 dias.
+- Dá para limitar por tempo, por tamanho ou pelos dois. Vale o que chegar primeiro.
+- Séries vezes amostras por dia vezes bytes: essa é a conta do disco.
+- Os blocos velhos são apagados inteiros, e não valor por valor.
+- Meses e anos de histórico pedem armazenamento externo.
+
+## recarregar-o-prometheus
+- Recarregar troca alvos e regras sem parar de coletar.
+- Três jeitos: sinal HUP, pedido em /-/reload ou recarga automática.
+- Arquivo com erro é recusado, e a configuração antiga continua valendo.
+- Isso é perigoso em silêncio. Vigie prometheus_config_last_reload_successful.
+- Opções da linha de comando só mudam com reinício.
+
+## prometheus-operator-na-pratica
+- O operator é um programa que escreve e recarrega a configuração por você.
+- Prometheus, ServiceMonitor e PrometheusRule são objetos do Kubernetes.
+- O ServiceMonitor aponta para um Service, pelos rótulos.
+- Se o alvo não aparece, confira os rótulos e o nome da porta.
+- O pacote kube-prometheus-stack instala tudo junto.
+
 ## metricas-do-prometheus
 - São números com nome e rótulos, que o Prometheus busca na aplicação, em geral em `/metrics`.
 - Cada combinação de rótulos é uma série. Nunca use o id do usuário como rótulo.

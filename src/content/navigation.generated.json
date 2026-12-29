@@ -9605,6 +9605,21 @@
       }
      },
      {
+      "label": "Módulo III",
+      "href": "/modulos/prometheus-grafana-3",
+      "articles": {
+       "prometheus-com-docker-compose": "Instalar com Docker Compose",
+       "prometheus-no-linux-com-systemd": "Instalar no Linux com systemd",
+       "arquivo-prometheus-yml": "O arquivo prometheus.yml",
+       "jobs-e-targets": "Jobs, targets e intervalos de coleta",
+       "service-discovery-no-prometheus": "Service discovery",
+       "relabeling": "Relabeling",
+       "retencao-no-prometheus": "Retenção e armazenamento",
+       "recarregar-o-prometheus": "Recarregar a configuração sem parar",
+       "prometheus-operator-na-pratica": "Prometheus Operator no Kubernetes"
+      }
+     },
+     {
       "label": "Módulo V",
       "href": "/modulos/prometheus-grafana-5",
       "articles": {
