@@ -1782,3 +1782,129 @@
 - Por padrão, tudo roda na mesma hora.
 - Depois do commit, há outra etiqueta.
 - Se o programa cair, o evento se perde.
+
+## controladores-rest-no-spring
+- Uma etiqueta na classe, outra no método.
+- O objeto devolvido vira JSON.
+- O controlador só recebe e entrega.
+- A regra mora em outra classe.
+- O código 200 é o padrão.
+
+## rotas-e-parametros-no-spring
+- O caminho diz qual coisa.
+- Depois da interrogação, os ajustes.
+- O corpo leva os dados novos.
+- O Spring converte o texto em tipo.
+- Criou? Responda 201 e diga onde está.
+
+## dtos-e-mapstruct
+- DTO é o que entra e o que sai.
+- A entidade fica dentro de casa.
+- Escrever à mão é bom para poucos.
+- O MapStruct escreve o conversor ao compilar.
+- Campo esquecido deve parar a compilação.
+
+## validacao-no-spring
+- As regras ficam no DTO.
+- Sem @Valid, nada é conferido.
+- NotBlank é mais forte que NotNull.
+- Você pode criar a sua regra.
+- Formato aqui, regra de negócio lá dentro.
+
+## erros-padronizados-no-spring
+- Um lugar trata todos os erros.
+- O formato é sempre o mesmo.
+- 400 é culpa de quem pediu, 500 é sua.
+- O detalhe técnico fica no log.
+- Um código liga a resposta ao log.
+
+## paginacao-no-spring
+- Nenhuma lista sai inteira.
+- O servidor impõe um limite.
+- A ordem precisa ter desempate.
+- Contar o total custa caro.
+- Para listas enormes, use um cursor.
+
+## versionar-api-no-spring
+- Acrescentar campo não pede versão.
+- Tirar ou mudar o sentido pede.
+- O Spring escolhe o método pela versão.
+- A regra é uma só; muda a casca.
+- Toda versão velha tem data para sair.
+
+## openapi-no-spring
+- O arquivo é lido por gente e por máquinas.
+- Ele nasce dos seus controladores.
+- As regras de validação vão junto.
+- Você escreve só o que o código não diz.
+- Em produção, decida quem pode ver.
+
+## upload-e-download-no-spring
+- Limite o tamanho antes de tudo.
+- O nome original é só uma informação.
+- Confira o conteúdo, não a extensão.
+- Copie em pedaços, sem carregar inteiro.
+- Guarde fora da pasta do programa.
+
+## graphql-no-spring
+- O esquema vem primeiro.
+- Um só endereço para tudo.
+- Quem pede escolhe os campos.
+- BatchMapping evita o N mais 1.
+- Limite a profundidade dos pedidos.
+
+## grpc-em-java
+- O arquivo proto é o contrato.
+- O código dos dois lados é gerado.
+- A mensagem é binária e pequena.
+- Toda chamada tem um prazo.
+- Navegador não fala gRPC direto.
+
+## websocket-e-sse-no-spring
+- No SSE, só o servidor fala.
+- No WebSocket, os dois falam.
+- SSE é web comum e reconecta sozinho.
+- A conexão ocupa memória enquanto dura.
+- Com dois servidores, precisa de um meio-termo.
+
+## webflux
+- Mono traz um, Flux traz vários.
+- Nada acontece até alguém pedir.
+- Nunca bloqueie dentro dele.
+- Quem recebe controla o ritmo.
+- Threads virtuais resolvem a maioria dos casos.
+
+## thymeleaf
+- O modelo é um HTML comum.
+- Os atributos th preenchem os espaços.
+- O texto é protegido por padrão.
+- Depois de gravar, redirecione.
+- Para telas simples, basta.
+
+## restclient-do-spring
+- O RestClient é o atual.
+- Uma interface pode bastar.
+- Sempre defina os dois tempos limite.
+- 404 e 500 viram exceção.
+- O formato do outro não entra na sua regra.
+
+## resiliencia-no-spring
+- Primeiro, um tempo limite.
+- Tente de novo só o que pode repetir.
+- Espere mais a cada tentativa.
+- O disjuntor poupa os dois lados.
+- Tenha uma resposta reserva.
+
+## idempotencia-no-spring
+- Pedidos repetidos são normais.
+- Quem chama cria a chave.
+- A chave e o efeito vão na mesma transação.
+- A repetição recebe a mesma resposta.
+- Só o banco decide quem chegou primeiro.
+
+## pratica-api-de-biblioteca-em-java
+- Comece pelas regras, e não pelas telas.
+- O banco garante a regra mais importante.
+- Cada classe tem um trabalho.
+- Os erros têm todos a mesma cara.
+- Teste a corrida, e não só o caminho feliz.

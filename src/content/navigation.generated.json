@@ -5268,6 +5268,30 @@
        "aspectos-no-spring": "Programação orientada a aspectos",
        "eventos-no-spring": "Eventos da aplicação"
       }
+     },
+     {
+      "label": "Módulo XVIII",
+      "href": "/modulos/java-18",
+      "articles": {
+       "controladores-rest-no-spring": "O primeiro controlador",
+       "rotas-e-parametros-no-spring": "Rotas, parâmetros e corpo",
+       "dtos-e-mapstruct": "DTOs e mapeamento com MapStruct",
+       "validacao-no-spring": "Validação de dados",
+       "erros-padronizados-no-spring": "Tratamento global de erros",
+       "paginacao-no-spring": "Paginação, filtros e ordenação",
+       "versionar-api-no-spring": "Versionar a API",
+       "openapi-no-spring": "Documentar com OpenAPI",
+       "upload-e-download-no-spring": "Enviar e receber arquivos",
+       "graphql-no-spring": "GraphQL com Spring",
+       "grpc-em-java": "gRPC com Java",
+       "websocket-e-sse-no-spring": "WebSocket e eventos do servidor",
+       "webflux": "WebFlux, o lado reativo",
+       "thymeleaf": "Páginas no servidor com Thymeleaf",
+       "restclient-do-spring": "RestClient e interfaces HTTP",
+       "resiliencia-no-spring": "Tempo limite, nova tentativa e disjuntor",
+       "idempotencia-no-spring": "Idempotência em uma API Java",
+       "pratica-api-de-biblioteca-em-java": "Prática: API de uma biblioteca"
+      }
      }
     ]
    },
