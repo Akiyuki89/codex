@@ -2622,3 +2622,101 @@
 - Montar de novo o que não muda.
 - Buscar um por um.
 - Esperar em fila o que cabia junto.
+
+## imagem-docker-enxuta-para-java
+- A oficina não vai junto com o produto.
+- JRE basta para rodar.
+- O que muda pouco vem primeiro.
+- Nada roda como administrador.
+- Imagem menor tem menos para atacar.
+
+## memoria-e-cpu-em-conteineres-java
+- O limite vale para o processo todo.
+- Por padrão, o heap usa um quarto.
+- Passou do limite: morte sem aviso.
+- Sair com 137 quer dizer isso.
+- Na partida, a JVM quer CPU.
+
+## imagem-nativa-com-graalvm
+- Tudo é compilado antes de rodar.
+- Abre em milésimos de segundo.
+- Gasta pouca memória.
+- O que não foi visto não existe.
+- A compilação é lenta e pesada.
+
+## cds-e-cache-aot-no-spring
+- O trabalho repetido fica pronto.
+- O treino entra no Dockerfile.
+- O jar precisa estar aberto.
+- Mesma JVM, mesma imagem.
+- Custa espaço em disco.
+
+## pipeline-de-java-com-github-actions
+- Todo envio passa pela mesma vistoria.
+- O computador começa limpo.
+- O que falha cedo vem primeiro.
+- Uma imagem só, para todos os ambientes.
+- Permissão mínima para cada passo.
+
+## java-no-kubernetes
+- Você descreve o que quer; ele mantém.
+- Três sondas, três perguntas.
+- A sonda de partida dá tempo ao Java.
+- Memória com limite, CPU com folga.
+- Caiu uma cópia? Outra abre sozinha.
+
+## desligamento-gracioso-em-java
+- Primeiro vem um aviso; depois, a força.
+- Pare de receber gente nova.
+- Termine quem já está dentro.
+- Há um prazo, e ele acaba.
+- Escreva como se pudesse cair sempre.
+
+## publicar-java-sem-parar-o-sistema
+- A nova abre antes de a velha fechar.
+- Só recebe gente quem está pronto.
+- As duas versões convivem por um tempo.
+- O banco muda em etapas.
+- Voltar atrás precisa ser fácil.
+
+## java-em-funcoes-serverless
+- Paga-se pelo uso, e não pela espera.
+- A primeira chamada é a mais lenta.
+- O que é caro fica fora do método.
+- Uma função pequena não precisa de Spring.
+- Cuidado com as conexões do banco.
+
+## publicar-uma-biblioteca-java
+- Publicou, não dá para recolher.
+- O número conta o que mudou.
+- Público é promessa; o resto é seu.
+- Compilar não é a única forma de quebrar.
+- Poucas dependências.
+
+## atualizar-o-java-de-versao
+- Primeiro rode no novo; depois compile nele.
+- As bibliotecas vão na frente.
+- Quase tudo que quebra é porta fechada.
+- Um degrau LTS por vez.
+- Recursos novos ficam para depois.
+
+## atualizar-o-spring-boot
+- Cada versão tem cerca de um ano de vida.
+- Suba para a última do andar antes de mudar de andar.
+- Aviso de hoje é erro de amanhã.
+- Não fixe versões à mão.
+- Um degrau, uma publicação.
+
+## openrewrite
+- Ele entende o código, e não só o texto.
+- Uma receita, mil arquivos.
+- Veja antes de aplicar.
+- Os testes são o juiz.
+- Um pedido de mudança por receita.
+
+## sistema-java-antigo
+- Ele é feio porque funcionou por anos.
+- Faça rodar antes de opinar.
+- Fotografe o que ele faz hoje.
+- Troque um pedaço por vez.
+- Reescrever do zero quase nunca termina.

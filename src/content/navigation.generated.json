@@ -5430,6 +5430,26 @@
        "teste-de-carga-em-java": "Teste de carga",
        "erros-de-desempenho-comuns-em-java": "Erros de desempenho comuns em Java"
       }
+     },
+     {
+      "label": "Módulo XXV",
+      "href": "/modulos/java-25",
+      "articles": {
+       "imagem-docker-enxuta-para-java": "Imagem Docker enxuta para Java",
+       "memoria-e-cpu-em-conteineres-java": "Memória e CPU em contêineres",
+       "imagem-nativa-com-graalvm": "Imagem nativa com GraalVM",
+       "cds-e-cache-aot-no-spring": "CDS e cache AOT",
+       "pipeline-de-java-com-github-actions": "Pipeline com GitHub Actions",
+       "java-no-kubernetes": "Java no Kubernetes",
+       "desligamento-gracioso-em-java": "Desligamento gracioso",
+       "publicar-java-sem-parar-o-sistema": "Publicar sem parar o sistema",
+       "java-em-funcoes-serverless": "Java em funções serverless",
+       "publicar-uma-biblioteca-java": "Publicar uma biblioteca",
+       "atualizar-o-java-de-versao": "Atualizar o Java de versão",
+       "atualizar-o-spring-boot": "Atualizar o Spring Boot",
+       "openrewrite": "Reescritas automáticas com OpenRewrite",
+       "sistema-java-antigo": "Trabalhar em um sistema Java antigo"
+      }
      }
     ]
    },
