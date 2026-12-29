@@ -9592,7 +9592,16 @@
       "label": "Módulo II",
       "href": "/modulos/prometheus-grafana-2",
       "articles": {
-       "metricas-do-prometheus": "Métricas do Prometheus"
+       "arquitetura-do-prometheus": "A arquitetura do Prometheus",
+       "modelo-pull": "O modelo pull",
+       "metricas-do-prometheus": "Métricas do Prometheus",
+       "counter": "Counter",
+       "gauge": "Gauge",
+       "histogram-e-summary": "Histogram e Summary",
+       "histogramas-nativos": "Histogramas nativos",
+       "labels-e-series-temporais": "Labels e séries temporais",
+       "cardinalidade-no-prometheus": "Cardinalidade: o perigo dos labels",
+       "formato-de-exposicao": "O formato de exposição"
       }
      },
      {

@@ -190162,6 +190162,333 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "zelador-do-predio": {
+    title: "A ronda do zelador",
+    pieces: {
+      "lis": { label: "lista de alvos", width: 115 },
+      "col": { label: "coleta", width: 70 },
+      "mem": { label: "memória e diário", width: 140 },
+      "blo": { label: "bloco no disco", width: 120 },
+      "con": { label: "PromQL", width: 80 },
+      "ale": { label: "regras e alertas", width: 130 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Primeiro, a lista: quem devo visitar?",
+        places: { "lis": [180, 60, "lilas"], "col": [180, 180] },
+        links: [{ from: "lis", to: "col", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "A cada volta, ele lê os números e anota na memória e no diário.",
+        places: { "col": [80, 125, "lilas"], "mem": [250, 125, "lilas"] },
+        links: [{ from: "col", to: "mem", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "De duas em duas horas, a memória vira um bloco no disco.",
+        places: { "mem": [100, 60], "blo": [260, 180, "verde"] },
+        links: [{ from: "mem", to: "blo", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Do caderno saem as respostas e os alertas.",
+        places: { "mem": [180, 50], "con": [80, 180, "verde"], "ale": [260, 180, "verde"] },
+        links: [{ from: "mem", to: "con", tone: "verde" }, { from: "mem", to: "ale", tone: "verde" }],
+      },
+    ],
+  },
+  "chamada-na-sala": {
+    title: "A chamada na sala",
+    pieces: {
+      "pro": { label: "Prometheus", width: 100 },
+      "api": { label: "API", width: 60 },
+      "um": { label: "up = 1", width: 70 },
+      "zer": { label: "up = 0", width: 70 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A cada intervalo, o Prometheus faz a chamada.",
+        places: { "pro": [80, 125, "lilas"], "api": [280, 125] },
+        links: [{ from: "pro", to: "api", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "A API responde com os números. Presente: up vale 1.",
+        places: { "pro": [80, 60], "api": [280, 60, "verde"], "um": [80, 180, "verde"] },
+        links: [{ from: "api", to: "pro", tone: "verde" }, { from: "pro", to: "um", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "A API cai. Na chamada seguinte, ninguém responde.",
+        places: { "pro": [80, 60, "lilas"], "api": [280, 60, "erro"] },
+        links: [{ from: "pro", to: "api", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "A ausência vira dado na hora: up vale 0.",
+        places: { "pro": [80, 60], "api": [280, 60, "erro"], "zer": [80, 180, "erro"] },
+        links: [{ from: "pro", to: "zer", tone: "erro" }],
+      },
+    ],
+  },
+  "hodometro-do-carro": {
+    title: "O hodômetro do carro",
+    pieces: {
+      "a": { label: "20:00 → 1000", width: 110 },
+      "b": { label: "20:01 → 1600", width: 110 },
+      "dif": { label: "andou 600", width: 90 },
+      "tax": { label: "10 por segundo", width: 125 },
+      "zer": { label: "20:02 → 50", width: 95 },
+      "cer": { label: "reiniciou: soma 50", width: 155 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O valor sozinho não diz se o movimento é grande.",
+        places: { "a": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Dois momentos dão uma diferença.",
+        places: { "a": [80, 60], "b": [280, 60, "lilas"], "dif": [180, 180, "lilas"] },
+        links: [{ from: "a", to: "dif", tone: "lilas" }, { from: "b", to: "dif", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Dividida por 60 segundos, a diferença vira velocidade.",
+        places: { "dif": [80, 125], "tax": [260, 125, "verde"] },
+        links: [{ from: "dif", to: "tax", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Caiu para 50? Houve reinício. O rate conserta a conta.",
+        places: { "b": [80, 60], "zer": [280, 60, "erro"], "cer": [180, 180, "verde"] },
+        links: [{ from: "b", to: "cer", tone: "verde" }, { from: "zer", to: "cer", tone: "verde" }],
+      },
+    ],
+  },
+  "ponteiro-do-combustivel": {
+    title: "O ponteiro do combustível",
+    pieces: {
+      "f1": { label: "20:00 → 3", width: 85 },
+      "f2": { label: "20:15 → 4", width: 85 },
+      "pic": { label: "pico: 12", width: 75 },
+      "per": { label: "ninguém viu", width: 95 },
+      "his": { label: "conta cada lotação", width: 150 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O medidor mostra o agora. Três pizzas no forno.",
+        places: { "f1": [80, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "A próxima foto só vem depois.",
+        places: { "f1": [80, 125], "f2": [280, 125, "verde"] },
+        links: [{ from: "f1", to: "f2", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "No meio, o forno lotou e esvaziou.",
+        places: { "f1": [60, 60], "pic": [180, 60, "erro"], "f2": [300, 60], "per": [180, 180, "erro"] },
+        links: [{ from: "pic", to: "per", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Se o pico importa, conte as lotações com um counter.",
+        places: { "pic": [80, 125], "his": [250, 125, "verde"] },
+        links: [{ from: "pic", to: "his", tone: "verde" }],
+      },
+    ],
+  },
+  "peneiras-da-feira": {
+    title: "As peneiras da feira",
+    pieces: {
+      "med": { label: "medidas", width: 80 },
+      "b1": { label: "até 0,1 s: 265", width: 125 },
+      "b2": { label: "até 0,25 s: 296", width: 130 },
+      "p95": { label: "p95", width: 55 },
+      "mal": { label: "baldes ruins: 0,91", width: 145 },
+      "bem": { label: "baldes bons: 0,22", width: 145 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada pedido tem uma duração. Guardar todas sai caro.",
+        places: { "med": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "As peneiras contam quantas passam em cada limite.",
+        places: { "med": [180, 50], "b1": [90, 180, "lilas"], "b2": [260, 180, "lilas"] },
+        links: [{ from: "med", to: "b1", tone: "lilas" }, { from: "med", to: "b2", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Das contagens sai a estimativa do p95.",
+        places: { "b1": [90, 60], "b2": [260, 60], "p95": [180, 180, "verde"] },
+        links: [{ from: "b1", to: "p95", tone: "verde" }, { from: "b2", to: "p95", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Limites mal escolhidos erram muito. O certo era 0,21.",
+        places: { "mal": [100, 60, "erro"], "bem": [255, 180, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "copos-ou-proveta": {
+    title: "Copos ou proveta",
+    pieces: {
+      "cop": { label: "copos escolhidos", width: 135 },
+      "ser": { label: "48 séries", width: 85 },
+      "pro": { label: "proveta graduada", width: 135 },
+      "uma": { label: "4 séries", width: 75 },
+      "res": { label: "p95 de verdade", width: 120 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "No histograma comum, você escolhe os copos antes da festa.",
+        places: { "cop": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "E cada copo custa uma série.",
+        places: { "cop": [90, 125], "ser": [270, 125, "erro"] },
+        links: [{ from: "cop", to: "ser", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O nativo já vem graduado, e cabe em uma série só.",
+        places: { "pro": [90, 125, "lilas"], "uma": [270, 125, "verde"] },
+        links: [{ from: "pro", to: "uma", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Com risquinhos finos, a resposta fica mais perto do real.",
+        places: { "pro": [90, 60, "lilas"], "res": [250, 180, "verde"] },
+        links: [{ from: "pro", to: "res", tone: "verde" }],
+      },
+    ],
+  },
+  "prateleira-de-temperos": {
+    title: "A prateleira de temperos",
+    pieces: {
+      "nom": { label: "http_requests_total", width: 160 },
+      "s1": { label: "/cardapio 200", width: 120 },
+      "s2": { label: "/pedidos 201", width: 115 },
+      "s3": { label: "/pedidos 502", width: 115 },
+      "som": { label: "erros: 20", width: 85 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Uma métrica tem um nome só.",
+        places: { "nom": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Cada combinação de etiquetas é uma série.",
+        places: { "nom": [180, 40], "s1": [80, 125, "lilas"], "s2": [280, 125, "lilas"], "s3": [180, 205, "lilas"] },
+        links: [{ from: "nom", to: "s1", tone: "lilas" }, { from: "nom", to: "s2", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Dá para pegar só o que interessa.",
+        places: { "s1": [80, 60], "s2": [280, 60], "s3": [180, 125, "erro"], "som": [180, 205, "erro"] },
+        links: [{ from: "s3", to: "som", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Ou juntar tudo por rota, sem mudar o programa.",
+        places: { "s2": [90, 60, "verde"], "s3": [270, 60, "verde"], "som": [180, 125], "nom": [180, 205, "verde"] },
+        links: [{ from: "som", to: "nom", tone: "verde" }],
+      },
+    ],
+  },
+  "cardapio-de-combinacoes": {
+    title: "O cardápio de combinações",
+    pieces: {
+      "rot": { label: "20 rotas", width: 80 },
+      "sta": { label: "8 status", width: 80 },
+      "cen": { label: "160 séries", width: 90 },
+      "usu": { label: "10 mil usuários", width: 125 },
+      "mil": { label: "1,6 milhão", width: 95 },
+      "tra": { label: "sample_limit", width: 105 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Vinte rotas, oito status.",
+        places: { "rot": [90, 125, "lilas"], "sta": [270, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "As opções se multiplicam: 160 séries.",
+        places: { "rot": [90, 60], "sta": [270, 60], "cen": [180, 180, "verde"] },
+        links: [{ from: "rot", to: "cen", tone: "verde" }, { from: "sta", to: "cen", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Um rótulo de usuário multiplica tudo outra vez.",
+        places: { "cen": [90, 60], "usu": [260, 60, "erro"], "mil": [180, 180, "erro"] },
+        links: [{ from: "cen", to: "mil", tone: "erro" }, { from: "usu", to: "mil", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "A trava recusa o alvo que exagera, e os outros seguem.",
+        places: { "usu": [80, 125, "erro"], "tra": [270, 125, "verde"] },
+        links: [{ from: "usu", to: "tra", tone: "erro" }],
+      },
+    ],
+  },
+  "etiqueta-de-preco-do-mercado": {
+    title: "A etiqueta de preço",
+    pieces: {
+      "hel": { label: "HELP: a explicação", width: 155 },
+      "typ": { label: "TYPE: counter", width: 115 },
+      "nom": { label: "pedidos_total", width: 115 },
+      "rot": { label: "{canal=\"site\"}", width: 120 },
+      "val": { label: "1027", width: 55 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Primeiro, a explicação e o tipo.",
+        places: { "hel": [100, 125, "lilas"], "typ": [280, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Depois, o nome da métrica.",
+        places: { "hel": [100, 50], "typ": [280, 50], "nom": [180, 180, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Os rótulos dizem de qual série se fala.",
+        places: { "nom": [80, 125], "rot": [250, 125, "lilas"] },
+        links: [{ from: "nom", to: "rot", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "E o valor. Qualquer programa que escreve texto consegue.",
+        places: { "nom": [80, 60], "rot": [250, 60], "val": [180, 180, "verde"] },
+        links: [{ from: "rot", to: "val", tone: "verde" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

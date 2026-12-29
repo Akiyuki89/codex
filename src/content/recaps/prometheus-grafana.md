@@ -46,6 +46,69 @@
 - RED diz que o cliente sofre. USE diz qual peça está no limite.
 - Fila é o melhor sinal de saturação.
 
+## arquitetura-do-prometheus
+- É um único programa, sem banco externo e sem instalação complicada.
+- Descobre os alvos, busca, guarda, responde consultas e avalia regras.
+- O dado recente fica na memória, com cópia de segurança no diário, o WAL.
+- A cada duas horas, o que está na memória vira um bloco no disco.
+- Um Prometheus não conversa com outro. Cada um é independente.
+
+## modelo-pull
+- Pull: o Prometheus visita cada alvo no intervalo combinado.
+- O alvo só precisa mostrar uma página de texto em /metrics.
+- Visita que falha vira up igual a 0. É assim que se descobre a queda.
+- Cada coleta é uma foto. O que acontece entre duas fotos não aparece em um gauge.
+- Tarefa curta demais para ser visitada usa o Pushgateway.
+
+## counter
+- Counter só sobe, ou volta a zero quando o programa reinicia.
+- O valor em si não interessa. O que interessa é a velocidade com que ele cresce.
+- rate dá a média por segundo. increase dá o total no período.
+- Os dois percebem o reinício e corrigem a conta.
+- O nome termina em _total.
+
+## gauge
+- Gauge sobe e desce. O valor de agora já diz algo.
+- É uma foto: o pico entre duas coletas não aparece.
+- Para o período, use avg_over_time, max_over_time e min_over_time.
+- Não use rate em gauge. Para a variação, há delta e deriv.
+- Guardar a hora do último sucesso, e não os minutos passados, é o gauge mais útil.
+
+## histogram-e-summary
+- O histograma conta quantas medidas ficaram abaixo de cada limite.
+- Os baldes são acumulados: cada um inclui os menores.
+- O percentil é uma estimativa. Limite perto do valor importante, estimativa boa.
+- Histograma pode ser somado entre máquinas. Summary, não.
+- Na dúvida entre os dois, use histograma.
+
+## histogramas-nativos
+- Os limites são calculados por uma regra. Você não escolhe nada.
+- O histograma inteiro vira uma única série, em vez de uma por balde.
+- Liga-se com scrape_native_histograms no arquivo de configuração.
+- A consulta perde o _bucket e o le.
+- Dá para converter os histogramas antigos sem mexer nos programas.
+
+## labels-e-series-temporais
+- Série temporal é uma lista de pares de hora e valor.
+- Nome da métrica mais os rótulos identificam uma série.
+- Mudou um valor de rótulo, nasceu outra série.
+- instance e job são colocados pelo próprio Prometheus.
+- Rótulo bom é o que você usaria para filtrar ou agrupar.
+
+## cardinalidade-no-prometheus
+- Cardinalidade é quantas séries existem.
+- Os valores dos rótulos se multiplicam entre si, e não se somam.
+- O que cresce com clientes, pedidos ou endereços nunca é rótulo.
+- Em nosso teste, um rótulo de usuário levou a memória às alturas.
+- sample_limit recusa a visita inteira quando um alvo exagera.
+
+## formato-de-exposicao
+- Uma linha por série: nome, rótulos entre chaves, valor.
+- HELP explica, TYPE diz o tipo. As duas vêm antes dos valores.
+- promtool check metrics lê o texto e aponta deslizes.
+- Sem o cabeçalho Content-Type certo, o Prometheus 3 recusa a página.
+- Qualquer programa que devolve texto pode ser monitorado.
+
 ## metricas-do-prometheus
 - São números com nome e rótulos, que o Prometheus busca na aplicação, em geral em `/metrics`.
 - Cada combinação de rótulos é uma série. Nunca use o id do usuário como rótulo.
