@@ -4930,6 +4930,32 @@
        "comentarios-e-javadoc": "Comentários e Javadoc",
        "ler-uma-mensagem-de-erro-em-java": "Como ler uma mensagem de erro"
       }
+     },
+     {
+      "label": "Módulo II",
+      "href": "/modulos/java-2",
+      "articles": {
+       "variaveis-e-constantes-em-java": "Variáveis e constantes em Java",
+       "tipos-primitivos-em-java": "Tipos primitivos em Java",
+       "var-em-java": "var: quando o tipo é óbvio",
+       "tipos-por-valor-e-por-referencia-em-java": "Tipos por valor e por referência em Java",
+       "null-em-java": "null e o NullPointerException",
+       "operadores-aritmeticos-em-java": "Operadores aritméticos em Java",
+       "comparacao-e-logica-em-java": "Comparação e lógica em Java",
+       "incremento-atribuicao-e-precedencia-em-java": "Incremento, atribuição e precedência em Java",
+       "conversao-entre-tipos-em-java": "Conversão entre tipos em Java",
+       "estouro-de-inteiros-em-java": "Estouro de inteiros em Java",
+       "bigdecimal-em-java": "BigDecimal: dinheiro sem erro em Java",
+       "string-em-java": "String em Java e suas operações",
+       "string-nao-muda-em-java": "Por que a String não muda em Java",
+       "comparar-textos-em-java": "Comparar textos em Java: equals e ==",
+       "stringbuilder-em-java": "StringBuilder em Java",
+       "blocos-de-texto-em-java": "Blocos de texto em Java",
+       "formatar-valores-em-java": "Formatar valores em Java",
+       "ler-dados-do-teclado-em-java": "Ler dados do teclado em Java",
+       "argumentos-do-programa-em-java": "Argumentos do programa em Java",
+       "pratica-conta-do-restaurante-em-java": "Prática em Java: calculadora de conta do restaurante"
+      }
      }
     ]
    },

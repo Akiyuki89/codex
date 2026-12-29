@@ -88,3 +88,143 @@
 - Conserte sempre o primeiro erro e rode de novo.
 - No erro de execução, procure a primeira linha que cita o seu arquivo.
 - Erro é informação, e não bronca.
+
+## variaveis-e-constantes-em-java
+- Uma variável tem tipo, nome e valor.
+- O sinal de igual guarda; ele não pergunta.
+- Guardar um valor novo apaga o antigo.
+- final impede a troca.
+- Um bom nome diz o que está guardado.
+
+## tipos-primitivos-em-java
+- O tipo diz o que cabe na variável.
+- int guarda números inteiros do dia a dia.
+- long guarda inteiros enormes, e pede um L no fim.
+- double guarda números com vírgula, escritos com ponto.
+- boolean guarda só verdadeiro ou falso.
+
+## var-em-java
+- O Java descobre o tipo pelo valor à direita.
+- Depois de decidido, o tipo não muda.
+- Só funciona dentro de métodos e com valor na mesma linha.
+- Use quando o tipo salta aos olhos.
+- Escreva o tipo quando ele ajudar a entender.
+
+## tipos-por-valor-e-por-referencia-em-java
+- Copiar um primitivo copia o valor.
+- Copiar uma variável de objeto copia só o endereço.
+- Dois nomes para o mesmo objeto enxergam as mesmas mudanças.
+- Para ter dois objetos, peça uma cópia de verdade.
+- Texto é objeto, mas não muda, e por isso não causa esse susto.
+
+## null-em-java
+- null significa nenhum objeto.
+- Chamar algo em null lança NullPointerException.
+- A mensagem moderna diz qual variável estava vazia.
+- Confira antes de usar, ou não deixe o null nascer.
+- Primitivos nunca são null.
+
+## operadores-aritmeticos-em-java
+- Os sinais são mais, menos, asterisco, barra e porcentagem.
+- Inteiro dividido por inteiro dá inteiro.
+- O sinal de porcentagem devolve o resto da divisão.
+- Com um double na conta, o resultado tem parte quebrada.
+- O sinal de mais também junta textos.
+
+## comparacao-e-logica-em-java
+- Dois iguais comparam; um igual guarda.
+- E só é verdade se as duas partes forem.
+- OU é verdade se pelo menos uma for.
+- A exclamação inverte.
+- O Java para de avaliar quando a resposta já está decidida.
+
+## incremento-atribuicao-e-precedencia-em-java
+- total += 5 é o mesmo que total = total + 5.
+- i++ soma um; i-- tira um.
+- Sozinhos na linha, i++ e ++i fazem o mesmo.
+- Vezes e dividido vêm antes de mais e menos.
+- Parênteses vencem qualquer regra.
+
+## conversao-entre-tipos-em-java
+- int vira double sozinho, sem perda.
+- double para int precisa de cast e perde a parte quebrada.
+- Cast corta; Math.round arredonda.
+- Integer.parseInt transforma texto em número.
+- Texto que não é número causa NumberFormatException.
+
+## estouro-de-inteiros-em-java
+- O int vai até 2.147.483.647.
+- Um a mais, e ele vira o menor negativo.
+- O Java não avisa quando isso acontece.
+- long resolve a maioria dos casos.
+- Math.addExact e parentes lançam erro em vez de dar a volta.
+
+## bigdecimal-em-java
+- double não guarda 0,1 com exatidão.
+- Crie BigDecimal com texto entre aspas.
+- As contas são métodos, como add e multiply.
+- Ao dividir, diga quantas casas e como arredondar.
+- Compare com compareTo, e não com equals.
+
+## string-em-java
+- Texto vai entre aspas duplas, e o tipo é String.
+- A primeira letra está na posição zero.
+- substring corta; o fim não entra.
+- strip tira espaços das pontas; replace troca.
+- split parte o texto em pedaços; join junta.
+
+## string-nao-muda-em-java
+- Imutável é o que não muda depois de criado.
+- Métodos como replace criam um texto novo.
+- A variável pode passar a apontar para outro texto.
+- Por não mudar, o texto pode ser dividido com segurança.
+- O Java guarda uma cópia só dos textos escritos no código.
+
+## comparar-textos-em-java
+- Dois iguais perguntam se é o mesmo objeto.
+- equals pergunta se o conteúdo é igual.
+- equalsIgnoreCase não liga para maiúsculas.
+- compareTo diz quem vem antes na ordem.
+- Ponha o texto conhecido na frente para não tropeçar em null.
+
+## stringbuilder-em-java
+- É um rascunho de texto que pode ser alterado.
+- append acrescenta no fim.
+- toString entrega o texto pronto.
+- Vale a pena dentro de repetições.
+- Para duas ou três emendas, o sinal de mais basta.
+
+## blocos-de-texto-em-java
+- Abre com três aspas e pula de linha.
+- O texto sai como está escrito, com as quebras.
+- Aspas comuns podem aparecer sem barra.
+- O recuo é calculado pela linha mais à esquerda.
+- Com formatted você preenche lacunas.
+
+## formatar-valores-em-java
+- Formatar muda a aparência, e não o valor.
+- %s é texto, %d inteiro, %.2f duas casas.
+- Um número antes da letra reserva espaço e alinha.
+- Diga o idioma para sair vírgula, e não ponto.
+- NumberFormat escreve dinheiro com o símbolo certo.
+
+## ler-dados-do-teclado-em-java
+- IO.readln pergunta e devolve o que foi digitado.
+- O que chega é sempre texto.
+- Converta com Integer.parseInt ou new BigDecimal.
+- Em código antigo, o papel é do Scanner.
+- Nunca confie no que foi digitado sem conferir.
+
+## argumentos-do-programa-em-java
+- São as palavras escritas depois do nome do programa.
+- Chegam em args, na ordem, a partir da posição zero.
+- Todos são texto.
+- Confira a quantidade antes de usar.
+- Aspas mantêm juntas as palavras com espaço.
+
+## pratica-conta-do-restaurante-em-java
+- Comece escrevendo no papel o que entra e o que sai.
+- Faça uma versão pequena que funcione e cresça aos poucos.
+- Dinheiro em BigDecimal, pessoas em int.
+- O centavo que sobra precisa ir para alguém.
+- Teste com números fáceis de conferir de cabeça.
