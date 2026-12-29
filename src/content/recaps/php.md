@@ -2048,3 +2048,136 @@
 - O banco e a web vêm por último.
 - Conte os arquivos que mudaram, e por quê.
 - Tente sozinho antes de ler a solução.
+
+## linguagem-ubiqua-em-php
+- As mesmas palavras na conversa e no código.
+- Traduzir de cabeça é onde o erro entra.
+- Verbos do negócio, em vez de criar e atualizar.
+- Um glossário curto, junto do código.
+- Palavra com dois sentidos: há dois assuntos.
+
+## contextos-delimitados-em-php
+- Dentro da fronteira, cada palavra tem um sentido.
+- Cada contexto tem o seu modelo, mesmo que repita nomes.
+- Uma classe para todos cresce até ninguém entender.
+- Entre contextos, passe identidade e dados simples.
+- Fronteira de modelo não é, por si, fronteira de servidor.
+
+## agregados-e-invariantes-em-php
+- Invariante: regra que vale o tempo todo.
+- Agregado: o que precisa estar certo junto.
+- Só se entra pela raiz.
+- Pequeno: um agregado por transação.
+- Dois ao mesmo tempo: confira a versão.
+
+## eventos-de-dominio-em-php
+- Um fato do negócio, no passado.
+- A entidade anota. Quem publica é a borda.
+- Publique depois do commit.
+- Dados simples e a hora em que ocorreu.
+- Dentro do contexto é um. Para fora, outro.
+
+## servicos-de-dominio-em-php
+- Regra que não cabe em um objeto só.
+- Sem estado: recebe, calcula, devolve.
+- Só conhece o domínio.
+- Nome do negócio, e não “Manager”.
+- Primeiro tente pôr na entidade.
+
+## camada-anticorrupcao-em-php
+- O modelo dos outros fica do lado de fora.
+- Traduz nomes, tipos e ideias.
+- Dado estranho para na fronteira, com motivo.
+- Só ela muda se o outro mudar.
+- Guarde o original que não entendeu.
+
+## monolito-modular-em-php
+- Um deploy, um banco, módulos com fronteira.
+- Cada módulo expõe uma fachada pequena.
+- O resto é interno, e uma ferramenta vigia.
+- Um não lê a tabela do outro.
+- Dá quase tudo dos microsserviços, sem a rede.
+
+## cqrs-em-php
+- Escrita: regras, entidades, transação.
+- Leitura: SQL direto, linhas prontas para a tela.
+- No começo, o banco é o mesmo.
+- Tabela de leitura: pronta, e um pouco atrasada.
+- Não aplique ao sistema inteiro.
+
+## event-sourcing-em-php
+- O banco guarda fatos, e só acrescenta.
+- O estado é a soma dos fatos.
+- Responde “como estava na terça?”.
+- Fato gravado não se corrige: anula-se com outro.
+- Caro. Use em uma parte, com motivo.
+
+## saga-em-php
+- Entre sistemas não há `rollback`.
+- Cada passo tem uma compensação.
+- Falhou? Desfaça os feitos, de trás para a frente.
+- Anote cada passo: o programa pode cair no meio.
+- Desfazer também falha, e precisa repetir.
+
+## quando-ir-para-microsservicos-em-php
+- O ganho principal é times independentes.
+- O custo é a rede: demora, falha, repete.
+- Cada um com o seu banco, ou não são separados.
+- Separe um módulo que já é separado por dentro.
+- A maioria dos sistemas PHP não precisa.
+
+## consumir-apis-em-php
+- Use um cliente pronto, em vez de `curl` à mão.
+- Sempre defina tempo limite.
+- 404 e 500 também são respostas: trate.
+- Várias perguntas? Faça ao mesmo tempo.
+- Tudo atrás de uma classe sua.
+
+## tempo-limite-e-disjuntor-em-php
+- Tempo limite: a primeira, e obrigatória.
+- Nova tentativa: só para falha passageira.
+- Espere cada vez mais, com um pouco de sorteio.
+- Só repita o que pode ser repetido.
+- Disjuntor: parou de atender? Pare de ligar.
+
+## rabbitmq-com-php
+- `php-amqplib` é PHP puro, sem extensão.
+- Confirmação: o RabbitMQ diz que guardou.
+- Recibo, ou `ack`: você diz que terminou.
+- Sem recibo, a mensagem volta.
+- Falhou demais? Vai para a fila de erros.
+
+## kafka-com-php
+- O Kafka guarda. Ler não apaga.
+- Cada grupo tem o seu marcador de página.
+- A chave mantém a ordem de cada pedido.
+- Grave o marcador depois de processar.
+- Precisa da extensão `rdkafka`.
+
+## outbox-em-php
+- Banco e fila não têm transação em comum.
+- Grave o recado no banco, junto com o pedido.
+- Um processo à parte lê e publica.
+- O recado sai pelo menos uma vez.
+- Quem recebe precisa aguentar o repetido.
+
+## receber-webhooks-em-php
+- O endereço é público: qualquer um pode chamar.
+- Confira a assinatura sobre o corpo cru.
+- Recuse avisos velhos.
+- O mesmo aviso chega mais de uma vez.
+- Guarde, responda 2xx, e trabalhe depois.
+
+## graphql-com-php
+- O cliente escolhe os campos.
+- O esquema é o contrato.
+- Resolvedor: a função que busca um campo.
+- Junte as buscas, ou serão centenas de consultas.
+- Limite profundidade e custo antes de publicar.
+
+## grpc-com-php
+- O contrato é um arquivo `.proto`.
+- As classes são geradas, e não escritas.
+- Vai em binário, sobre HTTP/2.
+- PHP como cliente: extensão `grpc`.
+- PHP como servidor: precisa do RoadRunner.

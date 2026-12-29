@@ -5908,6 +5908,31 @@
        "exageros-da-arquitetura-limpa-em-php": "Exageros comuns da arquitetura limpa",
        "pratica-pedidos-com-arquitetura-limpa-em-php": "Prática: pedidos com arquitetura limpa"
       }
+     },
+     {
+      "label": "Módulo XX",
+      "href": "/modulos/php-20",
+      "articles": {
+       "linguagem-ubiqua-em-php": "Linguagem ubíqua",
+       "contextos-delimitados-em-php": "Contextos delimitados",
+       "agregados-e-invariantes-em-php": "Agregados e invariantes",
+       "eventos-de-dominio-em-php": "Eventos de domínio",
+       "servicos-de-dominio-em-php": "Serviços de domínio",
+       "camada-anticorrupcao-em-php": "Camada anticorrupção",
+       "monolito-modular-em-php": "Monólito modular em PHP",
+       "cqrs-em-php": "CQRS em PHP",
+       "event-sourcing-em-php": "Event sourcing",
+       "saga-em-php": "Saga: transações entre serviços",
+       "quando-ir-para-microsservicos-em-php": "Quando ir para microsserviços",
+       "consumir-apis-em-php": "Consumir APIs com Guzzle e HttpClient",
+       "tempo-limite-e-disjuntor-em-php": "Tempo limite, nova tentativa e disjuntor",
+       "rabbitmq-com-php": "RabbitMQ com PHP",
+       "kafka-com-php": "Kafka com PHP",
+       "outbox-em-php": "Outbox: gravar e publicar sem perder",
+       "receber-webhooks-em-php": "Receber webhooks com segurança",
+       "graphql-com-php": "GraphQL com PHP",
+       "grpc-com-php": "gRPC com PHP"
+      }
      }
     ]
    }
