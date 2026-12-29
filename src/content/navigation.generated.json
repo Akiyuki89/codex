@@ -4437,6 +4437,16 @@
       }
      }
     ]
+   },
+   {
+    "label": "Java",
+    "href": "/tecnologias/java",
+    "modules": []
+   },
+   {
+    "label": "PHP",
+    "href": "/tecnologias/php",
+    "modules": []
    }
   ],
   "modules": [

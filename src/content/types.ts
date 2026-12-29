@@ -40,6 +40,8 @@ export const trackSlugs = [
   "fastify",
   "nestjs",
   "adonisjs",
+  "java",
+  "php",
   "sass",
   "styled-components",
   "tailwindcss",

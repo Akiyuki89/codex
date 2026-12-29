@@ -6083,6 +6083,1831 @@ export const curriculum = {
       ],
     },
   ],
+  java: [
+    {
+      title: "Primeiros passos",
+      sections: [
+        {
+          title: "Conhecer o Java",
+          topics: [
+            { planned: "O que é o Java e onde ele é usado" },
+            { planned: "Como o Java funciona: código, bytecode e JVM" },
+            { planned: "JDK, JRE e JVM: quem é quem" },
+            { planned: "Versões e LTS: qual usar" },
+            { planned: "Distribuições do JDK" },
+          ],
+        },
+        {
+          title: "Preparar o computador",
+          topics: [
+            { planned: "Instalar o JDK" },
+            { planned: "Ter várias versões com o SDKMAN" },
+            { planned: "Escolher o editor: IntelliJ, VS Code e Eclipse" },
+          ],
+        },
+        {
+          title: "O primeiro programa",
+          topics: [
+            { planned: "Olá, mundo: do jeito clássico ao arquivo compacto" },
+            { planned: "Compilar e executar pelo terminal" },
+            { planned: "JShell: testar uma linha por vez" },
+            { planned: "Comentários e Javadoc" },
+            { planned: "Como ler uma mensagem de erro" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "A base da linguagem",
+      sections: [
+        {
+          title: "Guardar valores",
+          topics: [
+            { planned: "Variáveis e constantes" },
+            { planned: "Tipos primitivos" },
+            { planned: "var: quando o tipo é óbvio" },
+            { planned: "Tipos por valor e por referência" },
+            { planned: "null e o NullPointerException" },
+          ],
+        },
+        {
+          title: "Contas e comparações",
+          topics: [
+            { planned: "Operadores aritméticos" },
+            { planned: "Comparação e lógica" },
+            { planned: "Incremento, atribuição e precedência" },
+            { planned: "Conversão entre tipos" },
+            { planned: "Estouro de inteiros" },
+            { planned: "BigDecimal: dinheiro sem erro" },
+          ],
+        },
+        {
+          title: "Texto",
+          topics: [
+            { planned: "String e suas operações" },
+            { planned: "Por que a String não muda" },
+            { planned: "Comparar textos: equals e ==" },
+            { planned: "StringBuilder" },
+            { planned: "Blocos de texto" },
+            { planned: "Formatar valores" },
+          ],
+        },
+        {
+          title: "Conversar com a pessoa",
+          topics: [
+            { planned: "Ler dados do teclado" },
+            { planned: "Argumentos do programa" },
+            { planned: "Prática: calculadora de conta do restaurante" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Decidir e repetir",
+      sections: [
+        {
+          title: "Decisões",
+          topics: [
+            { planned: "if, else e else if" },
+            { planned: "Operador ternário" },
+            { planned: "switch clássico" },
+            { planned: "switch como expressão" },
+          ],
+        },
+        {
+          title: "Repetições",
+          topics: [
+            { planned: "while e do while" },
+            { planned: "for" },
+            { planned: "for-each" },
+            { planned: "break, continue e rótulos" },
+          ],
+        },
+        {
+          title: "Arrays",
+          topics: [
+            { planned: "Arrays de uma dimensão" },
+            { planned: "Arrays de várias dimensões" },
+            { planned: "A classe Arrays" },
+            { planned: "Prática: jogo da velha no terminal" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Métodos",
+      sections: [
+        {
+          title: "Escrever métodos",
+          topics: [
+            { planned: "Declarar e chamar um método" },
+            { planned: "Parâmetros e retorno" },
+            { planned: "Sobrecarga" },
+            { planned: "Quantidade variável de argumentos" },
+            { planned: "Escopo das variáveis" },
+          ],
+        },
+        {
+          title: "Pensar com métodos",
+          topics: [
+            { planned: "Java sempre passa por valor" },
+            { planned: "Recursão" },
+            { planned: "Dividir um problema em métodos pequenos" },
+            { planned: "Prática: validar um CPF" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Orientação a objetos",
+      sections: [
+        {
+          title: "Classes e objetos",
+          topics: [
+            { planned: "O que é uma classe e o que é um objeto" },
+            { planned: "Atributos e métodos" },
+            { planned: "Construtores" },
+            { planned: "this" },
+            { planned: "static: da classe, não do objeto" },
+            { planned: "Pacotes e importações" },
+          ],
+        },
+        {
+          title: "Os pilares",
+          topics: [
+            { planned: "Encapsulamento e modificadores de acesso" },
+            { planned: "Herança" },
+            { planned: "Polimorfismo" },
+            { planned: "Abstração" },
+          ],
+        },
+        {
+          title: "Contratos",
+          topics: [
+            { planned: "Classes abstratas" },
+            { planned: "Interfaces" },
+            { planned: "Métodos default e static em interfaces" },
+            { planned: "Interface ou classe abstrata" },
+          ],
+        },
+        {
+          title: "Fazer bem feito",
+          topics: [
+            { planned: "Composição em vez de herança" },
+            { planned: "equals e hashCode" },
+            { planned: "toString" },
+            { planned: "Classes imutáveis" },
+            { planned: "Classes internas, aninhadas e anônimas" },
+            { planned: "final em classes, métodos e atributos" },
+            { planned: "Prática: caixa de uma lanchonete" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Tipos modernos",
+      sections: [
+        {
+          title: "Modelar com precisão",
+          topics: [
+            { planned: "Enums" },
+            { planned: "Enums com comportamento" },
+            { planned: "Records" },
+            { planned: "Validar dados dentro do record" },
+            { planned: "Classes e interfaces seladas" },
+          ],
+        },
+        {
+          title: "Pattern matching",
+          topics: [
+            { planned: "instanceof com variável" },
+            { planned: "switch com padrões" },
+            { planned: "Desmontar records" },
+            { planned: "Padrões sem nome" },
+            { planned: "Modelar resultados sem herança bagunçada" },
+            { planned: "Prática: formas de pagamento" },
+          ],
+        },
+        {
+          title: "Metadados",
+          topics: [
+            { planned: "Anotações" },
+            { planned: "Criar a própria anotação" },
+            { planned: "Reflexão" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Genéricos e coleções",
+      sections: [
+        {
+          title: "Genéricos",
+          topics: [
+            { planned: "Por que existem os genéricos" },
+            { planned: "Classes e métodos genéricos" },
+            { planned: "Limites: extends e super" },
+            { planned: "Curingas e a regra PECS" },
+            { planned: "Apagamento de tipos" },
+          ],
+        },
+        {
+          title: "Coleções",
+          topics: [
+            { planned: "O mapa das coleções" },
+            { planned: "List: ArrayList e LinkedList" },
+            { planned: "Set: HashSet, LinkedHashSet e TreeSet" },
+            { planned: "Map: HashMap, LinkedHashMap e TreeMap" },
+            { planned: "Queue, Deque e PriorityQueue" },
+            { planned: "Coleções com ordem: SequencedCollection" },
+            { planned: "Coleções que não mudam" },
+          ],
+        },
+        {
+          title: "Usar bem",
+          topics: [
+            { planned: "Como o HashMap funciona por dentro" },
+            { planned: "Ordenar com Comparable e Comparator" },
+            { planned: "Iterar e remover sem erro" },
+            { planned: "Qual coleção escolher" },
+            { planned: "Prática: índice de palavras de um texto" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Programação funcional",
+      sections: [
+        {
+          title: "Funções como valores",
+          topics: [
+            { planned: "Expressões lambda" },
+            { planned: "Interfaces funcionais" },
+            { planned: "Function, Predicate, Consumer e Supplier" },
+            { planned: "Referências a métodos" },
+            { planned: "Compor funções" },
+          ],
+        },
+        {
+          title: "Streams",
+          topics: [
+            { planned: "O que é um stream" },
+            { planned: "Filtrar e transformar" },
+            { planned: "Achatar com flatMap" },
+            { planned: "Reduzir e somar" },
+            { planned: "Coletar e agrupar" },
+            { planned: "Streams de números" },
+            { planned: "Gatherers: etapas sob medida" },
+            { planned: "Streams paralelos: quando ajudam" },
+          ],
+        },
+        {
+          title: "Ausência de valor",
+          topics: [
+            { planned: "Optional" },
+            { planned: "Optional sem exageros" },
+            { planned: "Prática: relatório de vendas" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Erros e exceções",
+      sections: [
+        {
+          title: "Tratar",
+          topics: [
+            { planned: "O que é uma exceção" },
+            { planned: "try, catch e finally" },
+            { planned: "try-with-resources" },
+            { planned: "Checadas e não checadas" },
+            { planned: "Lançar e repassar" },
+          ],
+        },
+        {
+          title: "Desenhar",
+          topics: [
+            { planned: "Criar as próprias exceções" },
+            { planned: "Exceção ou resultado" },
+            { planned: "Mensagens que ajudam" },
+            { planned: "Onde tratar cada erro" },
+            { planned: "Erros comuns com exceções" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Datas, arquivos e dados",
+      sections: [
+        {
+          title: "Tempo",
+          topics: [
+            { planned: "A API java.time" },
+            { planned: "Fusos horários sem susto" },
+            { planned: "Duração e período" },
+            { planned: "Formatar e interpretar datas" },
+          ],
+        },
+        {
+          title: "Arquivos",
+          topics: [
+            { planned: "Path e Files" },
+            { planned: "Ler e escrever textos" },
+            { planned: "Arquivos grandes, linha a linha" },
+            { planned: "Fluxos de bytes e caracteres" },
+            { planned: "Codificação de caracteres" },
+          ],
+        },
+        {
+          title: "Formatos",
+          topics: [
+            { planned: "JSON com Jackson" },
+            { planned: "CSV e XML" },
+            { planned: "Expressões regulares" },
+            { planned: "Por que evitar a serialização nativa" },
+          ],
+        },
+        {
+          title: "Configuração e idioma",
+          topics: [
+            { planned: "Propriedades e variáveis de ambiente" },
+            { planned: "Mensagens em vários idiomas" },
+            { planned: "Prática: importar um extrato bancário" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto e ferramentas",
+      sections: [
+        {
+          title: "Construir",
+          topics: [
+            { planned: "O que faz uma ferramenta de build" },
+            { planned: "Maven: o pom.xml" },
+            { planned: "Maven: ciclo de vida e plugins" },
+            { planned: "Gradle com Kotlin DSL" },
+            { planned: "Maven ou Gradle" },
+            { planned: "Projetos com vários módulos" },
+          ],
+        },
+        {
+          title: "Dependências",
+          topics: [
+            { planned: "Escopos de dependência" },
+            { planned: "Conflitos de versão" },
+            { planned: "BOM: versões que combinam" },
+            { planned: "Atualizar dependências com segurança" },
+          ],
+        },
+        {
+          title: "Organizar",
+          topics: [
+            { planned: "Estrutura de pastas de um projeto" },
+            { planned: "Módulos do Java (JPMS)" },
+            { planned: "Gerar um JAR executável" },
+          ],
+        },
+        {
+          title: "Qualidade",
+          topics: [
+            { planned: "Formatação automática" },
+            { planned: "Checkstyle, SpotBugs e Error Prone" },
+            { planned: "Lombok: usar ou não" },
+            { planned: "Nulos sob controle com JSpecify" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Testes",
+      sections: [
+        {
+          title: "Testes de unidade",
+          topics: [
+            { planned: "Por que testar" },
+            { planned: "O primeiro teste com JUnit" },
+            { planned: "Preparar, agir e conferir" },
+            { planned: "Asserções legíveis com AssertJ" },
+            { planned: "Testes com parâmetros" },
+            { planned: "Testar exceções e tempo" },
+          ],
+        },
+        {
+          title: "Dublês",
+          topics: [
+            { planned: "Mockito" },
+            { planned: "Dublê, simulação e objeto falso" },
+            { planned: "Quando não usar mocks" },
+          ],
+        },
+        {
+          title: "Integração",
+          topics: [
+            { planned: "Testes com banco de verdade: Testcontainers" },
+            { planned: "Simular serviços externos com WireMock" },
+            { planned: "Testes de contrato" },
+          ],
+        },
+        {
+          title: "Confiar nos testes",
+          topics: [
+            { planned: "Cobertura com JaCoCo" },
+            { planned: "Testes de mutação com PIT" },
+            { planned: "Testes baseados em propriedades" },
+            { planned: "TDD em Java" },
+            { planned: "Testar a arquitetura com ArchUnit" },
+            { planned: "Prática: carrinho de compras guiado por testes" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Concorrência",
+      sections: [
+        {
+          title: "A base",
+          topics: [
+            { planned: "Processos, threads e tarefas" },
+            { planned: "Criar e encerrar threads" },
+            { planned: "Condição de corrida" },
+            { planned: "synchronized" },
+            { planned: "volatile e o modelo de memória" },
+            { planned: "Impasse: quando todos esperam" },
+          ],
+        },
+        {
+          title: "Ferramentas",
+          topics: [
+            { planned: "ExecutorService" },
+            { planned: "Locks e semáforos" },
+            { planned: "Variáveis atômicas" },
+            { planned: "Coleções concorrentes" },
+            { planned: "CompletableFuture" },
+            { planned: "Fork/Join" },
+          ],
+        },
+        {
+          title: "Threads virtuais",
+          topics: [
+            { planned: "O que são threads virtuais" },
+            { planned: "Migrar para threads virtuais" },
+            { planned: "Concorrência estruturada" },
+            { planned: "Scoped Values" },
+          ],
+        },
+        {
+          title: "Fazer bem feito",
+          topics: [
+            { planned: "Objetos seguros entre threads" },
+            { planned: "Interromper e respeitar o tempo limite" },
+            { planned: "Testar código concorrente" },
+            { planned: "Prática: consultar dez lojas ao mesmo tempo" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Por dentro da JVM",
+      sections: [
+        {
+          title: "Execução",
+          topics: [
+            { planned: "Carregamento de classes" },
+            { planned: "Bytecode com javap" },
+            { planned: "Interpretador e compilador JIT" },
+            { planned: "AOT: começar mais rápido" },
+          ],
+        },
+        {
+          title: "Memória",
+          topics: [
+            { planned: "Pilha, heap e metaspace" },
+            { planned: "Como o coletor de lixo trabalha" },
+            { planned: "G1, ZGC, Shenandoah e Serial" },
+            { planned: "Referências fracas e fantasmas" },
+            { planned: "Vazamento de memória em Java" },
+          ],
+        },
+        {
+          title: "Observar",
+          topics: [
+            { planned: "Parâmetros da JVM que importam" },
+            { planned: "Java Flight Recorder e Mission Control" },
+            { planned: "Ler um dump de threads" },
+            { planned: "Ler um dump de heap" },
+            { planned: "Falar com código nativo: a API FFM" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Banco de dados",
+      sections: [
+        {
+          title: "JDBC",
+          topics: [
+            { planned: "Conectar e consultar" },
+            { planned: "PreparedStatement contra injeção de SQL" },
+            { planned: "Transações" },
+            { planned: "Pool de conexões com HikariCP" },
+          ],
+        },
+        {
+          title: "JPA e Hibernate",
+          topics: [
+            { planned: "O que é um ORM" },
+            { planned: "Mapear uma entidade" },
+            { planned: "Relacionamentos" },
+            { planned: "Estados da entidade e o contexto de persistência" },
+            { planned: "Carregamento preguiçoso e o problema N+1" },
+            { planned: "JPQL e Criteria" },
+            { planned: "Trava otimista e pessimista" },
+            { planned: "Cache do Hibernate" },
+          ],
+        },
+        {
+          title: "Outros jeitos",
+          topics: [
+            { planned: "jOOQ: SQL com tipos" },
+            { planned: "MyBatis" },
+            { planned: "MongoDB com Java" },
+            { planned: "Redis com Java na prática" },
+          ],
+        },
+        {
+          title: "Evoluir o banco",
+          topics: [
+            { planned: "Migrações com Flyway" },
+            { planned: "Migrações com Liquibase" },
+            { planned: "Mudar o banco sem parar o sistema" },
+            { planned: "Prática: agenda de consultas médicas" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Java na web",
+      sections: [
+        {
+          title: "Fundamentos",
+          topics: [
+            { planned: "HTTP com o HttpClient do Java" },
+            { planned: "Um servidor simples, sem framework" },
+            { planned: "Servlets e o contêiner" },
+            { planned: "Do Java EE ao Jakarta EE" },
+          ],
+        },
+        {
+          title: "Escolher o framework",
+          topics: [
+            { planned: "Panorama: Spring, Quarkus, Micronaut e Jakarta EE" },
+            { planned: "Bloqueante, reativo ou threads virtuais" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Spring Boot: fundamentos",
+      sections: [
+        {
+          title: "O coração do Spring",
+          topics: [
+            { planned: "O que são o Spring e o Spring Boot" },
+            { planned: "Criar um projeto no Spring Initializr" },
+            { planned: "Inversão de controle e injeção de dependência" },
+            { planned: "Beans, componentes e configuração" },
+            { planned: "Escopo e ciclo de vida dos beans" },
+            { planned: "Autoconfiguração: a mágica explicada" },
+          ],
+        },
+        {
+          title: "Configurar",
+          topics: [
+            { planned: "application.yml e perfis" },
+            { planned: "Configuração com tipos" },
+            { planned: "Segredos fora do projeto" },
+          ],
+        },
+        {
+          title: "Produtividade",
+          topics: [
+            { planned: "DevTools e Docker Compose integrados" },
+            { planned: "Programação orientada a aspectos" },
+            { planned: "Eventos da aplicação" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Spring Boot: APIs",
+      sections: [
+        {
+          title: "APIs REST",
+          topics: [
+            { planned: "O primeiro controlador" },
+            { planned: "Rotas, parâmetros e corpo" },
+            { planned: "DTOs e mapeamento com MapStruct" },
+            { planned: "Validação de dados" },
+            { planned: "Tratamento global de erros" },
+            { planned: "Paginação, filtros e ordenação" },
+            { planned: "Versionar a API" },
+            { planned: "Documentar com OpenAPI" },
+            { planned: "Enviar e receber arquivos" },
+          ],
+        },
+        {
+          title: "Outros estilos",
+          topics: [
+            { planned: "GraphQL com Spring" },
+            { planned: "gRPC com Java" },
+            { planned: "WebSocket e eventos do servidor" },
+            { planned: "WebFlux: o lado reativo" },
+            { planned: "Páginas no servidor com Thymeleaf" },
+          ],
+        },
+        {
+          title: "Consumir",
+          topics: [
+            { planned: "RestClient e interfaces HTTP" },
+            { planned: "Tempo limite, nova tentativa e disjuntor" },
+            { planned: "Idempotência em uma API Java" },
+            { planned: "Prática: API de uma biblioteca" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Spring Boot: dados e integração",
+      sections: [
+        {
+          title: "Dados",
+          topics: [
+            { planned: "Spring Data JPA" },
+            { planned: "Consultas derivadas e personalizadas" },
+            { planned: "Projeções e especificações" },
+            { planned: "@Transactional sem armadilhas" },
+            { planned: "Auditoria de registros" },
+            { planned: "Várias fontes de dados" },
+          ],
+        },
+        {
+          title: "Desempenho e tarefas",
+          topics: [
+            { planned: "Cache com Spring" },
+            { planned: "Tarefas agendadas" },
+            { planned: "Métodos assíncronos" },
+            { planned: "Lotes com Spring Batch" },
+          ],
+        },
+        {
+          title: "Mensagens",
+          topics: [
+            { planned: "RabbitMQ com Spring" },
+            { planned: "Kafka com Spring" },
+            { planned: "Outbox: gravar e publicar sem perder" },
+            { planned: "Consumidor idempotente e fila de erros" },
+          ],
+        },
+        {
+          title: "Testar",
+          topics: [
+            { planned: "Testes por fatias" },
+            { planned: "Testes de ponta a ponta no Spring" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        {
+          title: "Spring Security",
+          topics: [
+            { planned: "Como a cadeia de filtros funciona" },
+            { planned: "Autenticação com sessão" },
+            { planned: "JWT em uma API" },
+            { planned: "OAuth 2 e OpenID Connect" },
+            { planned: "Passkeys com Spring" },
+            { planned: "Autorização por papel e por método" },
+            { planned: "CORS e CSRF" },
+          ],
+        },
+        {
+          title: "Código seguro",
+          topics: [
+            { planned: "Guardar senhas direito" },
+            { planned: "Injeção: SQL, comandos e expressões" },
+            { planned: "Desserialização insegura" },
+            { planned: "Validar arquivos enviados" },
+            { planned: "Log4Shell: a lição das dependências" },
+            { planned: "Criptografia com a JCA" },
+            { planned: "Análise de dependências no build" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Princípios e padrões",
+      sections: [
+        {
+          title: "Código limpo",
+          topics: [
+            { planned: "Nomes, métodos e classes pequenos" },
+            { planned: "Coesão e acoplamento" },
+            { planned: "DRY, KISS e YAGNI" },
+            { planned: "Refatorar com segurança" },
+            { planned: "Maus cheiros comuns em Java" },
+          ],
+        },
+        {
+          title: "SOLID em Java",
+          topics: [
+            { planned: "Responsabilidade única" },
+            { planned: "Aberto e fechado" },
+            { planned: "Substituição de Liskov" },
+            { planned: "Segregação de interfaces" },
+            { planned: "Inversão de dependência" },
+          ],
+        },
+        {
+          title: "Padrões em Java",
+          topics: [
+            { planned: "Factory e Builder" },
+            { planned: "Singleton e por que evitar" },
+            { planned: "Strategy com lambdas" },
+            { planned: "Decorator e Proxy" },
+            { planned: "Adapter e Facade" },
+            { planned: "Observer e eventos" },
+            { planned: "Template Method e Chain of Responsibility" },
+            { planned: "Repository e Unit of Work" },
+            { planned: "Specification" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Arquitetura limpa em Java",
+      sections: [
+        {
+          title: "As ideias",
+          topics: [
+            { planned: "Por que separar regras de detalhes" },
+            { planned: "A regra da dependência" },
+            { planned: "Camadas: de MVC à arquitetura limpa" },
+            { planned: "Arquitetura limpa, hexagonal e cebola" },
+            { planned: "Quando ela não compensa" },
+          ],
+        },
+        {
+          title: "As peças",
+          topics: [
+            { planned: "Entidades sem framework" },
+            { planned: "Objetos de valor com records" },
+            { planned: "Casos de uso" },
+            { planned: "Portas de entrada e de saída" },
+            { planned: "Adaptadores de entrada: web, fila e terminal" },
+            { planned: "Adaptadores de saída: banco e serviços" },
+            { planned: "Mapear entre camadas" },
+            { planned: "Erros que atravessam camadas" },
+            { planned: "Transações na borda do caso de uso" },
+            { planned: "Validação: na entrada e no domínio" },
+          ],
+        },
+        {
+          title: "Montar com Spring",
+          topics: [
+            { planned: "Estrutura de pacotes por camada ou por funcionalidade" },
+            { planned: "Projeto com vários módulos no Gradle" },
+            { planned: "Configurar os beans fora do domínio" },
+            { planned: "Entidade de domínio ou entidade JPA" },
+            { planned: "Proteger as camadas com ArchUnit" },
+          ],
+        },
+        {
+          title: "Testar e evoluir",
+          topics: [
+            { planned: "Testar casos de uso sem Spring" },
+            { planned: "Testar adaptadores" },
+            { planned: "Trocar o banco sem tocar nas regras" },
+            { planned: "Migrar um projeto em camadas, passo a passo" },
+            { planned: "Exageros comuns da arquitetura limpa" },
+            { planned: "Prática: pedidos com arquitetura limpa" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Domínio e sistemas maiores",
+      sections: [
+        {
+          title: "DDD em Java",
+          topics: [
+            { planned: "Linguagem ubíqua" },
+            { planned: "Contextos delimitados" },
+            { planned: "Agregados e invariantes" },
+            { planned: "Eventos de domínio" },
+            { planned: "Serviços de domínio" },
+            { planned: "Camada anticorrupção" },
+          ],
+        },
+        {
+          title: "Formas de organizar",
+          topics: [
+            { planned: "Monólito modular com Spring Modulith" },
+            { planned: "Quando ir para microsserviços" },
+            { planned: "CQRS em Java" },
+            { planned: "Event sourcing" },
+            { planned: "Saga: transações entre serviços" },
+          ],
+        },
+        {
+          title: "Microsserviços na prática",
+          topics: [
+            { planned: "API Gateway" },
+            { planned: "Descoberta e configuração" },
+            { planned: "Resiliência com Resilience4j" },
+            { planned: "Comunicação síncrona ou por eventos" },
+            { planned: "Contratos entre serviços" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Observar e acelerar",
+      sections: [
+        {
+          title: "Observabilidade",
+          topics: [
+            { planned: "Logs com SLF4J e Logback" },
+            { planned: "Logs estruturados e contexto" },
+            { planned: "Métricas com Micrometer" },
+            { planned: "Rastreamento com OpenTelemetry" },
+            { planned: "Actuator: saúde da aplicação" },
+          ],
+        },
+        {
+          title: "Desempenho",
+          topics: [
+            { planned: "Medir antes de otimizar" },
+            { planned: "Microbenchmarks com JMH" },
+            { planned: "Perfis de CPU e memória" },
+            { planned: "Ajustar pool, threads e conexões" },
+            { planned: "Teste de carga" },
+            { planned: "Erros de desempenho comuns em Java" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Entregar",
+      sections: [
+        {
+          title: "Empacotar",
+          topics: [
+            { planned: "Imagem Docker enxuta para Java" },
+            { planned: "Memória e CPU em contêineres" },
+            { planned: "Imagem nativa com GraalVM" },
+            { planned: "CDS e cache AOT" },
+          ],
+        },
+        {
+          title: "Publicar",
+          topics: [
+            { planned: "Pipeline com GitHub Actions" },
+            { planned: "Java no Kubernetes" },
+            { planned: "Desligamento gracioso" },
+            { planned: "Publicar sem parar o sistema" },
+            { planned: "Java em funções serverless" },
+            { planned: "Publicar uma biblioteca" },
+          ],
+        },
+        {
+          title: "Manter",
+          topics: [
+            { planned: "Atualizar o Java de versão" },
+            { planned: "Atualizar o Spring Boot" },
+            { planned: "Reescritas automáticas com OpenRewrite" },
+            { planned: "Trabalhar em um sistema Java antigo" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Outros caminhos",
+      sections: [
+        {
+          title: "Frameworks",
+          topics: [
+            { planned: "Quarkus" },
+            { planned: "Micronaut" },
+            { planned: "Jakarta EE na prática" },
+            { planned: "Vert.x e programação reativa" },
+          ],
+        },
+        {
+          title: "Além da API",
+          topics: [
+            { planned: "Ferramentas de terminal com Picocli" },
+            { planned: "Aplicativos de mesa com JavaFX" },
+            { planned: "Inteligência artificial com Spring AI e LangChain4j" },
+            { planned: "Kotlin e Java lado a lado no back-end" },
+            { planned: "O futuro: Valhalla, Amber e Loom" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Consulta rápida",
+      sections: [
+        {
+          title: "Colar na parede",
+          topics: [
+            { planned: "Cheat sheet da linguagem Java" },
+            { planned: "Cheat sheet de coleções e streams" },
+            { planned: "Cheat sheet de Maven e Gradle" },
+            { planned: "Cheat sheet do Spring Boot" },
+            { planned: "Cheat sheet de anotações do JPA" },
+            { planned: "Cheat sheet de diagnóstico da JVM" },
+            { planned: "Perguntas frequentes em entrevistas de Java" },
+            { planned: "Glossário de Java" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "Loja com arquitetura limpa",
+          topics: [
+            { planned: "O problema e os requisitos" },
+            { planned: "Modelar o domínio" },
+            { planned: "Casos de uso e portas" },
+            { planned: "Banco, migrações e adaptadores" },
+            { planned: "A API e a segurança" },
+            { planned: "Pagamento por fila, com outbox" },
+            { planned: "Testes em todas as camadas" },
+            { planned: "Observabilidade e carga" },
+            { planned: "Pipeline e publicação" },
+            { planned: "Medir, melhorar e concluir" },
+          ],
+        },
+      ],
+    },
+  ],
+  php: [
+    {
+      title: "Primeiros passos",
+      sections: [
+        {
+          title: "Conhecer o PHP",
+          topics: [
+            { planned: "O que é o PHP e onde ele é usado" },
+            { planned: "O PHP de hoje e a fama de ontem" },
+            { planned: "Como o PHP responde a uma página" },
+            { planned: "Versões e tempo de suporte" },
+          ],
+        },
+        {
+          title: "Preparar o computador",
+          topics: [
+            { planned: "Instalar o PHP" },
+            { planned: "PHP com Docker" },
+            { planned: "Escolher o editor: PhpStorm e VS Code" },
+            { planned: "O servidor embutido" },
+          ],
+        },
+        {
+          title: "O primeiro programa",
+          topics: [
+            { planned: "Olá, mundo: no terminal e no navegador" },
+            { planned: "PHP misturado ao HTML" },
+            { planned: "O modo interativo" },
+            { planned: "Comentários e PHPDoc" },
+            { planned: "Como ler um erro do PHP" },
+            { planned: "O php.ini" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "A base da linguagem",
+      sections: [
+        {
+          title: "Guardar valores",
+          topics: [
+            { planned: "Variáveis" },
+            { planned: "Constantes" },
+            { planned: "Tipos do PHP" },
+            { planned: "null, isset e empty" },
+            { planned: "Conversão automática de tipos" },
+            { planned: "declare(strict_types=1)" },
+          ],
+        },
+        {
+          title: "Contas e comparações",
+          topics: [
+            { planned: "Operadores aritméticos" },
+            { planned: "== ou ===" },
+            { planned: "Operadores lógicos" },
+            { planned: "O operador nave espacial" },
+            { planned: "Coalescência nula" },
+            { planned: "Números com casas decimais: BCMath" },
+          ],
+        },
+        {
+          title: "Texto",
+          topics: [
+            { planned: "Aspas simples e aspas duplas" },
+            { planned: "Funções de texto" },
+            { planned: "Heredoc e nowdoc" },
+            { planned: "Acentos e a extensão mbstring" },
+            { planned: "Formatar números e textos" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Decidir e repetir",
+      sections: [
+        {
+          title: "Decisões",
+          topics: [
+            { planned: "if, elseif e else" },
+            { planned: "Operador ternário" },
+            { planned: "switch" },
+            { planned: "match" },
+          ],
+        },
+        {
+          title: "Repetições",
+          topics: [
+            { planned: "while e do while" },
+            { planned: "for" },
+            { planned: "foreach" },
+            { planned: "break e continue" },
+            { planned: "Prática: tabuada em HTML" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Arrays",
+      sections: [
+        {
+          title: "Usar arrays",
+          topics: [
+            { planned: "Listas" },
+            { planned: "Arrays associativos" },
+            { planned: "Arrays dentro de arrays" },
+            { planned: "Desestruturar" },
+            { planned: "Espalhar com três pontos" },
+          ],
+        },
+        {
+          title: "Transformar",
+          topics: [
+            { planned: "map, filter e reduce" },
+            { planned: "Ordenar" },
+            { planned: "Procurar e testar" },
+            { planned: "Juntar, cortar e dividir" },
+            { planned: "Array por valor ou por referência" },
+            { planned: "Prática: boletim da turma" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Funções",
+      sections: [
+        {
+          title: "Escrever funções",
+          topics: [
+            { planned: "Declarar e chamar" },
+            { planned: "Tipos em parâmetros e retorno" },
+            { planned: "Valores padrão e argumentos nomeados" },
+            { planned: "Quantidade variável de argumentos" },
+            { planned: "Tipos união, interseção e anuláveis" },
+            { planned: "Passar por referência" },
+          ],
+        },
+        {
+          title: "Funções como valores",
+          topics: [
+            { planned: "Funções anônimas e closures" },
+            { planned: "Funções de seta" },
+            { planned: "Callables de primeira classe" },
+            { planned: "Aplicação parcial de funções" },
+            { planned: "O operador pipe" },
+            { planned: "Recursão" },
+            { planned: "Funções puras" },
+            { planned: "Prática: calcular o frete" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "PHP na web",
+      sections: [
+        {
+          title: "Receber",
+          topics: [
+            { planned: "O ciclo de uma requisição" },
+            { planned: "GET e POST" },
+            { planned: "Formulários" },
+            { planned: "Validar e filtrar" },
+            { planned: "Enviar arquivos" },
+          ],
+        },
+        {
+          title: "Responder",
+          topics: [
+            { planned: "Códigos e cabeçalhos" },
+            { planned: "Redirecionar sem reenviar o formulário" },
+            { planned: "Escapar a saída contra XSS" },
+            { planned: "Responder JSON" },
+          ],
+        },
+        {
+          title: "Lembrar",
+          topics: [
+            { planned: "Cookies" },
+            { planned: "Sessões" },
+            { planned: "Mensagens que aparecem uma vez" },
+          ],
+        },
+        {
+          title: "Organizar",
+          topics: [
+            { planned: "Um único ponto de entrada" },
+            { planned: "Um roteador simples" },
+            { planned: "Separar a página da lógica" },
+            { planned: "Prática: livro de visitas" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Orientação a objetos",
+      sections: [
+        {
+          title: "Classes e objetos",
+          topics: [
+            { planned: "Classes e objetos" },
+            { planned: "Propriedades e métodos" },
+            { planned: "Construtor e promoção de propriedades" },
+            { planned: "Visibilidade" },
+            { planned: "Visibilidade assimétrica" },
+            { planned: "Propriedades readonly" },
+            { planned: "Property hooks" },
+            { planned: "static e constantes de classe" },
+          ],
+        },
+        {
+          title: "Reaproveitar",
+          topics: [
+            { planned: "Herança" },
+            { planned: "Classes abstratas" },
+            { planned: "Interfaces" },
+            { planned: "Traits" },
+            { planned: "Composição em vez de herança" },
+          ],
+        },
+        {
+          title: "Tipos ricos",
+          topics: [
+            { planned: "Enums" },
+            { planned: "Objetos de valor com readonly" },
+            { planned: "Clonar com mudanças" },
+            { planned: "Métodos mágicos" },
+            { planned: "Atributos" },
+            { planned: "Reflexão" },
+            { planned: "Classes anônimas" },
+            { planned: "Prática: carrinho de compras" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Erros e exceções",
+      sections: [
+        {
+          title: "Tratar",
+          topics: [
+            { planned: "Erros e exceções no PHP" },
+            { planned: "try, catch e finally" },
+            { planned: "Lançar e repassar" },
+            { planned: "Exceções próprias" },
+          ],
+        },
+        {
+          title: "Em produção",
+          topics: [
+            { planned: "Tratador global de erros" },
+            { planned: "Mostrar em casa, registrar na rua" },
+            { planned: "Exceção ou resultado" },
+            { planned: "Depurar com o Xdebug" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Composer e organização",
+      sections: [
+        {
+          title: "Composer",
+          topics: [
+            { planned: "O que é o Composer" },
+            { planned: "composer.json e composer.lock" },
+            { planned: "Versões e restrições" },
+            { planned: "Scripts e plugins" },
+          ],
+        },
+        {
+          title: "Organizar",
+          topics: [
+            { planned: "Namespaces" },
+            { planned: "Carregamento automático com PSR-4" },
+            { planned: "As PSRs que importam" },
+            { planned: "Estrutura de pastas de um projeto" },
+          ],
+        },
+        {
+          title: "Qualidade",
+          topics: [
+            { planned: "PHP CS Fixer e Pint" },
+            { planned: "PHPStan e Psalm" },
+            { planned: "Genéricos com PHPDoc" },
+            { planned: "Rector: modernizar em lote" },
+            { planned: "Criar e publicar um pacote" },
+            { planned: "Auditoria de dependências" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Datas, arquivos e dados",
+      sections: [
+        {
+          title: "Tempo",
+          topics: [
+            { planned: "DateTimeImmutable" },
+            { planned: "Fusos horários" },
+            { planned: "Intervalos e durações" },
+            { planned: "Carbon" },
+          ],
+        },
+        {
+          title: "Arquivos",
+          topics: [
+            { planned: "Ler e escrever" },
+            { planned: "Arquivos grandes com generators" },
+            { planned: "Streams" },
+            { planned: "Iteradores" },
+          ],
+        },
+        {
+          title: "Formatos",
+          topics: [
+            { planned: "JSON" },
+            { planned: "CSV, XML e planilhas" },
+            { planned: "Expressões regulares" },
+            { planned: "Gerar PDF e imagens" },
+            { planned: "Variáveis de ambiente e .env" },
+            { planned: "Prática: importar um extrato bancário" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Banco de dados",
+      sections: [
+        {
+          title: "PDO",
+          topics: [
+            { planned: "Conectar com PDO" },
+            { planned: "Consultas preparadas contra injeção de SQL" },
+            { planned: "Buscar resultados" },
+            { planned: "Transações" },
+            { planned: "Repositório com PDO" },
+          ],
+        },
+        {
+          title: "ORM",
+          topics: [
+            { planned: "O que é um ORM" },
+            { planned: "Doctrine: entidades e mapeamento" },
+            { planned: "Doctrine: Unit of Work" },
+            { planned: "Active Record ou Data Mapper" },
+            { planned: "O problema N+1" },
+            { planned: "Migrações" },
+          ],
+        },
+        {
+          title: "Outros bancos",
+          topics: [
+            { planned: "Redis com PHP" },
+            { planned: "MongoDB com PHP" },
+            { planned: "Prática: agenda de contatos" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Testes",
+      sections: [
+        {
+          title: "Testes de unidade",
+          topics: [
+            { planned: "Por que testar" },
+            { planned: "O primeiro teste com PHPUnit" },
+            { planned: "Pest" },
+            { planned: "Provedores de dados" },
+            { planned: "Testar exceções e tempo" },
+          ],
+        },
+        {
+          title: "Dublês e integração",
+          topics: [
+            { planned: "Mocks e objetos falsos" },
+            { planned: "Quando não usar mocks" },
+            { planned: "Testes com banco de verdade" },
+            { planned: "Testes de HTTP" },
+            { planned: "Testes no navegador" },
+          ],
+        },
+        {
+          title: "Confiar nos testes",
+          topics: [
+            { planned: "Cobertura" },
+            { planned: "Testes de mutação com Infection" },
+            { planned: "TDD em PHP" },
+            { planned: "Testar a arquitetura" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        {
+          title: "Código seguro",
+          topics: [
+            { planned: "password_hash e senhas" },
+            { planned: "Injeção de SQL" },
+            { planned: "XSS e a política de conteúdo" },
+            { planned: "CSRF" },
+            { planned: "Sessões seguras" },
+            { planned: "Inclusão de arquivos e caminhos" },
+            { planned: "Desserialização insegura" },
+            { planned: "Validar arquivos enviados" },
+          ],
+        },
+        {
+          title: "Identidade",
+          topics: [
+            { planned: "Login do zero, para entender" },
+            { planned: "JWT em PHP" },
+            { planned: "OAuth 2 e OpenID Connect" },
+            { planned: "Passkeys em PHP" },
+            { planned: "Criptografia com libsodium" },
+          ],
+        },
+        {
+          title: "Servidor",
+          topics: [
+            { planned: "Endurecer o php.ini" },
+            { planned: "Permissões de arquivos" },
+            { planned: "Esconder o que não precisa aparecer" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Laravel: fundamentos",
+      sections: [
+        {
+          title: "Começar",
+          topics: [
+            { planned: "O que é o Laravel" },
+            { planned: "Criar um projeto" },
+            { planned: "Estrutura de pastas do Laravel" },
+            { planned: "O ciclo da requisição no Laravel" },
+            { planned: "Artisan" },
+          ],
+        },
+        {
+          title: "Web",
+          topics: [
+            { planned: "Rotas" },
+            { planned: "Controladores" },
+            { planned: "Middleware" },
+            { planned: "Blade" },
+            { planned: "Componentes do Blade" },
+            { planned: "Validação com Form Requests" },
+            { planned: "Autenticação pronta" },
+          ],
+        },
+        {
+          title: "O motor",
+          topics: [
+            { planned: "Contêiner de serviços" },
+            { planned: "Provedores de serviço" },
+            { planned: "Facades" },
+            { planned: "Configuração e ambiente" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Laravel: dados",
+      sections: [
+        {
+          title: "Eloquent",
+          topics: [
+            { planned: "Migrações, seeders e factories" },
+            { planned: "Modelos do Eloquent" },
+            { planned: "Relacionamentos" },
+            { planned: "Carregamento antecipado e N+1" },
+            { planned: "Escopos, casts e acessores" },
+            { planned: "Coleções" },
+            { planned: "Consultas avançadas" },
+            { planned: "Transações no Laravel" },
+            { planned: "Observadores e eventos de modelo" },
+            { planned: "Exclusão lógica" },
+            { planned: "Paginação" },
+            { planned: "Busca com Scout" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Laravel: além do básico",
+      sections: [
+        {
+          title: "APIs",
+          topics: [
+            { planned: "API com recursos" },
+            { planned: "Autenticação com Sanctum e Passport" },
+            { planned: "Limite de requisições" },
+            { planned: "Versionar e documentar" },
+            { planned: "Idempotência em uma API PHP" },
+          ],
+        },
+        {
+          title: "Tarefas",
+          topics: [
+            { planned: "Filas e jobs" },
+            { planned: "Horizon" },
+            { planned: "Tarefas agendadas" },
+            { planned: "Eventos e ouvintes" },
+            { planned: "Notificações e e-mails" },
+            { planned: "Cache" },
+            { planned: "Armazenamento de arquivos" },
+          ],
+        },
+        {
+          title: "Interfaces",
+          topics: [
+            { planned: "Livewire" },
+            { planned: "Inertia com React ou Vue" },
+            { planned: "Tempo real com Reverb" },
+            { planned: "Painéis com Filament" },
+          ],
+        },
+        {
+          title: "Cuidar",
+          topics: [
+            { planned: "Autorização com gates e policies" },
+            { planned: "Testar no Laravel" },
+            { planned: "Telescope, Pulse e depuração" },
+            { planned: "Octane" },
+            { planned: "Prática: sistema de chamados" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Symfony",
+      sections: [
+        {
+          title: "Fundamentos",
+          topics: [
+            { planned: "O que é o Symfony" },
+            { planned: "Criar um projeto Symfony" },
+            { planned: "Rotas e controladores" },
+            { planned: "Injeção de dependência e autowiring" },
+            { planned: "Twig" },
+            { planned: "Formulários e validação" },
+          ],
+        },
+        {
+          title: "Avançar",
+          topics: [
+            { planned: "Doctrine no Symfony" },
+            { planned: "Segurança no Symfony" },
+            { planned: "Messenger: filas e mensagens" },
+            { planned: "Console" },
+            { planned: "Eventos" },
+            { planned: "API Platform" },
+            { planned: "Componentes fora do Symfony" },
+            { planned: "Laravel ou Symfony" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Princípios e padrões",
+      sections: [
+        {
+          title: "Código limpo",
+          topics: [
+            { planned: "Nomes, funções e classes pequenas" },
+            { planned: "Coesão e acoplamento" },
+            { planned: "DRY, KISS e YAGNI" },
+            { planned: "Refatorar com segurança" },
+            { planned: "Maus cheiros comuns em PHP" },
+          ],
+        },
+        {
+          title: "SOLID em PHP",
+          topics: [
+            { planned: "Responsabilidade única" },
+            { planned: "Aberto e fechado" },
+            { planned: "Substituição de Liskov" },
+            { planned: "Segregação de interfaces" },
+            { planned: "Inversão de dependência" },
+          ],
+        },
+        {
+          title: "Padrões em PHP",
+          topics: [
+            { planned: "Factory e Builder" },
+            { planned: "Singleton e por que evitar" },
+            { planned: "Strategy" },
+            { planned: "Decorator" },
+            { planned: "Adapter e Facade" },
+            { planned: "Observer e eventos" },
+            { planned: "Repository" },
+            { planned: "Pipeline e middleware" },
+            { planned: "Specification" },
+            { planned: "Action e Service: onde pôr a regra" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Arquitetura limpa em PHP",
+      sections: [
+        {
+          title: "As ideias",
+          topics: [
+            { planned: "Por que separar regras de detalhes" },
+            { planned: "A regra da dependência" },
+            { planned: "Do MVC à arquitetura limpa" },
+            { planned: "Arquitetura limpa, hexagonal e cebola" },
+            { planned: "Quando ela não compensa" },
+          ],
+        },
+        {
+          title: "As peças",
+          topics: [
+            { planned: "Entidades sem framework" },
+            { planned: "Objetos de valor" },
+            { planned: "Casos de uso" },
+            { planned: "DTOs de entrada e saída" },
+            { planned: "Portas: interfaces do domínio" },
+            { planned: "Adaptadores de entrada: web, fila e terminal" },
+            { planned: "Adaptadores de saída: banco e serviços" },
+            { planned: "Mapear entre camadas" },
+            { planned: "Erros que atravessam camadas" },
+            { planned: "Transações na borda do caso de uso" },
+            { planned: "Validação: na entrada e no domínio" },
+          ],
+        },
+        {
+          title: "Montar no projeto",
+          topics: [
+            { planned: "Estrutura de pastas e namespaces" },
+            { planned: "Arquitetura limpa com PHP puro" },
+            { planned: "Arquitetura limpa no Laravel" },
+            { planned: "Arquitetura limpa no Symfony" },
+            { planned: "Eloquent atrás de um repositório" },
+            { planned: "Proteger as camadas com o Deptrac" },
+          ],
+        },
+        {
+          title: "Testar e evoluir",
+          topics: [
+            { planned: "Testar casos de uso sem framework" },
+            { planned: "Testar adaptadores" },
+            { planned: "Trocar o banco sem tocar nas regras" },
+            { planned: "Migrar um projeto MVC, passo a passo" },
+            { planned: "Exageros comuns da arquitetura limpa" },
+            { planned: "Prática: pedidos com arquitetura limpa" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Domínio e sistemas maiores",
+      sections: [
+        {
+          title: "DDD em PHP",
+          topics: [
+            { planned: "Linguagem ubíqua" },
+            { planned: "Contextos delimitados" },
+            { planned: "Agregados e invariantes" },
+            { planned: "Eventos de domínio" },
+            { planned: "Serviços de domínio" },
+            { planned: "Camada anticorrupção" },
+          ],
+        },
+        {
+          title: "Formas de organizar",
+          topics: [
+            { planned: "Monólito modular em PHP" },
+            { planned: "CQRS em PHP" },
+            { planned: "Event sourcing" },
+            { planned: "Saga: transações entre serviços" },
+            { planned: "Quando ir para microsserviços" },
+          ],
+        },
+        {
+          title: "Integrar",
+          topics: [
+            { planned: "Consumir APIs com Guzzle e HttpClient" },
+            { planned: "Tempo limite, nova tentativa e disjuntor" },
+            { planned: "RabbitMQ com PHP" },
+            { planned: "Kafka com PHP" },
+            { planned: "Outbox: gravar e publicar sem perder" },
+            { planned: "Receber webhooks com segurança" },
+            { planned: "GraphQL com PHP" },
+            { planned: "gRPC com PHP" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Por dentro do PHP",
+      sections: [
+        {
+          title: "Execução",
+          topics: [
+            { planned: "Do código ao opcode" },
+            { planned: "OPcache" },
+            { planned: "JIT" },
+            { planned: "Memória, cópia na escrita e coletor de lixo" },
+            { planned: "Ponteiros fracos" },
+            { planned: "Objetos preguiçosos" },
+          ],
+        },
+        {
+          title: "Servir",
+          topics: [
+            { planned: "PHP-FPM por dentro" },
+            { planned: "Nginx ou Apache com PHP" },
+            { planned: "FrankenPHP" },
+            { planned: "Processos que ficam ligados" },
+          ],
+        },
+        {
+          title: "Concorrência",
+          topics: [
+            { planned: "Generators e corrotinas" },
+            { planned: "Fibers" },
+            { planned: "Swoole e OpenSwoole" },
+            { planned: "ReactPHP e AMPHP" },
+            { planned: "Processos em paralelo" },
+            { planned: "Escrever uma extensão" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Observar e acelerar",
+      sections: [
+        {
+          title: "Observabilidade",
+          topics: [
+            { planned: "Logs com Monolog" },
+            { planned: "Logs estruturados e contexto" },
+            { planned: "Métricas de uma aplicação PHP" },
+            { planned: "Rastreamento com OpenTelemetry" },
+          ],
+        },
+        {
+          title: "Desempenho",
+          topics: [
+            { planned: "Medir antes de otimizar" },
+            { planned: "Perfis com Xdebug, SPX e Blackfire" },
+            { planned: "Ajustar o PHP-FPM" },
+            { planned: "Ajustar o OPcache" },
+            { planned: "Cache em camadas" },
+            { planned: "Teste de carga" },
+            { planned: "Erros de desempenho comuns em PHP" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Entregar",
+      sections: [
+        {
+          title: "Empacotar",
+          topics: [
+            { planned: "Imagem Docker enxuta para PHP" },
+            { planned: "Contêiner com Nginx e PHP-FPM" },
+            { planned: "Processos de fila em contêiner" },
+          ],
+        },
+        {
+          title: "Publicar",
+          topics: [
+            { planned: "Pipeline com GitHub Actions" },
+            { planned: "Publicar sem parar o sistema" },
+            { planned: "Migrações em produção" },
+            { planned: "PHP no Kubernetes" },
+            { planned: "Hospedagem compartilhada, VPS ou nuvem" },
+            { planned: "PHP em funções serverless" },
+          ],
+        },
+        {
+          title: "Manter",
+          topics: [
+            { planned: "Atualizar o PHP de versão" },
+            { planned: "Atualizar o Laravel e o Symfony" },
+            { planned: "Trabalhar em um sistema PHP antigo" },
+            { planned: "Trocar aos poucos: o padrão figueira" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Outros caminhos",
+      sections: [
+        {
+          title: "Ecossistema",
+          topics: [
+            { planned: "WordPress para quem programa" },
+            { planned: "Criar um plugin de WordPress" },
+            { planned: "WooCommerce, Magento e lojas em PHP" },
+            { planned: "Slim e microframeworks" },
+            { planned: "CodeIgniter, Yii e CakePHP" },
+          ],
+        },
+        {
+          title: "Além da web",
+          topics: [
+            { planned: "Ferramentas de terminal com PHP" },
+            { planned: "Robôs de coleta com responsabilidade" },
+            { planned: "Inteligência artificial com PHP" },
+            { planned: "Aplicativos de mesa e celular com NativePHP" },
+            { planned: "O futuro do PHP" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Consulta rápida",
+      sections: [
+        {
+          title: "Colar na parede",
+          topics: [
+            { planned: "Cheat sheet da linguagem PHP" },
+            { planned: "Cheat sheet de arrays e textos" },
+            { planned: "Cheat sheet do Composer" },
+            { planned: "Cheat sheet do Laravel e do Artisan" },
+            { planned: "Cheat sheet do Eloquent" },
+            { planned: "Cheat sheet de configuração do php.ini" },
+            { planned: "Perguntas frequentes em entrevistas de PHP" },
+            { planned: "Glossário de PHP" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "Clínica com arquitetura limpa",
+          topics: [
+            { planned: "O problema e os requisitos" },
+            { planned: "Modelar o domínio" },
+            { planned: "Casos de uso e portas" },
+            { planned: "Banco, migrações e adaptadores" },
+            { planned: "A API e a segurança" },
+            { planned: "Lembretes por fila, com outbox" },
+            { planned: "Testes em todas as camadas" },
+            { planned: "Observabilidade e carga" },
+            { planned: "Pipeline e publicação" },
+            { planned: "Medir, melhorar e concluir" },
+          ],
+        },
+      ],
+    },
+  ],
 
   // Bibliotecas e Complementos
   sass: [

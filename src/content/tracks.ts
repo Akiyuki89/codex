@@ -222,6 +222,28 @@ export const tracks: Record<TrackSlug, Track> = {
     aliases: ["Adonis", "Adonis.js", "Adonis 7"],
     keywords: ["Lucid", "VineJS", "Edge", "MVC", "TypeScript"],
   },
+  java: {
+    slug: "java",
+    title: "Java",
+    domain: "back-end",
+    description: "A linguagem e o ecossistema de sistemas grandes, do primeiro programa ao Spring e à arquitetura limpa.",
+    intro:
+      "O Java move bancos, lojas e serviços que não podem parar. O caminho começa na linguagem, passa pela JVM, pelos testes e pelo Spring Boot, e chega a sistemas organizados com arquitetura limpa e domínio bem modelado.",
+    prerequisites: ["http", "sql"],
+    aliases: ["Java SE", "OpenJDK"],
+    keywords: ["JVM", "JDK", "Spring", "Spring Boot", "Maven", "Gradle", "Hibernate", "orientação a objetos"],
+  },
+  php: {
+    slug: "php",
+    title: "PHP",
+    domain: "back-end",
+    description: "A linguagem que nasceu para a web, do primeiro script ao Laravel, ao Symfony e à arquitetura limpa.",
+    intro:
+      "O PHP responde a boa parte da web, e o de hoje tem tipos, enums e ferramentas de qualidade. O caminho começa na linguagem, passa pela segurança e pelos testes, e chega ao Laravel, ao Symfony e a projetos com arquitetura limpa.",
+    prerequisites: ["html", "http", "sql"],
+    aliases: ["PHP 8"],
+    keywords: ["Laravel", "Symfony", "Composer", "Eloquent", "Doctrine", "WordPress", "PDO"],
+  },
   sass: {
     slug: "sass",
     title: "Sass/SCSS",
