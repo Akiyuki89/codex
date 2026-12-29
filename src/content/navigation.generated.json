@@ -9713,6 +9713,22 @@
   "items": [],
   "modules": [
    {
+    "label": "Módulo I",
+    "href": "/modulos/cybersec-devsecops-1",
+    "articles": {
+     "o-que-e-ciberseguranca": "O que é cibersegurança",
+     "quem-ataca-e-por-que": "Quem ataca e por quê",
+     "como-um-ataque-acontece": "Como um ataque acontece, do começo ao fim",
+     "atacar-para-defender": "Atacar para defender: como este curso funciona",
+     "as-areas-da-ciberseguranca": "As áreas da cibersegurança",
+     "hacker-cracker-e-pesquisador": "Hacker, cracker e pesquisador de segurança",
+     "o-que-a-lei-brasileira-permite-e-proibe": "O que a lei brasileira permite e proíbe",
+     "autorizacao-por-escrito": "Autorização por escrito: a sua primeira ferramenta",
+     "as-suas-contas-o-seu-celular-e-a-sua-casa": "As suas contas, o seu celular e a sua casa",
+     "o-que-a-internet-ja-sabe-sobre-voce": "O que a internet já sabe sobre você"
+    }
+   },
+   {
     "label": "Módulo II",
     "href": "/modulos/cybersec-devsecops-2",
     "articles": {

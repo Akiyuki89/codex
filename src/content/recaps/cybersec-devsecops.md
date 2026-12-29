@@ -1,3 +1,73 @@
+## o-que-e-ciberseguranca
+- Cibersegurança protege pessoas, dados e serviços que dependem de computadores.
+- O trabalho nunca termina, porque tudo em volta muda.
+- Envolve tecnologia, processos e pessoas, na mesma medida.
+- Prevenir, perceber e se recuperar são três partes do mesmo trabalho.
+- Comece por saber o que você tem e o que não pode perder.
+
+## quem-ataca-e-por-que
+- A maior parte dos ataques busca dinheiro e varre a internet inteira.
+- Ser pequeno não protege; ser difícil protege.
+- Dentro de casa há descuido muito mais do que maldade.
+- Pense em quem se interessaria por você, com que tempo e recurso.
+- Descubra primeiro o que aconteceu; quem foi quase nunca muda o conserto.
+
+## como-um-ataque-acontece
+- Um ataque passa por várias etapas, e cada uma deixa rastro.
+- A entrada quase nunca é o objetivo final.
+- Entre entrar e causar o estrago há um intervalo, e ele é a sua chance.
+- O MITRE ATT&CK dá nome às etapas e às técnicas.
+- Para cada etapa, pergunte o que impede e o que avisa.
+
+## atacar-para-defender
+- O curso explica por que cada falha existe, como aparece e como se corrige.
+- Não há passo a passo de invasão; a prática ofensiva fica em plataformas próprias.
+- Siga a ordem da base se está começando, e pule à vontade se já conhece.
+- Leia, faça, anote e explique com as suas palavras.
+- Tudo que se pratica é no seu laboratório, com alvos seus.
+
+## as-areas-da-ciberseguranca
+- Red team testa, blue team defende, purple team junta os dois.
+- Há muito trabalho de construir, organizar e ensinar, além de atacar e defender.
+- A maior porta de entrada costuma ser a defesa.
+- Escolha pelo dia a dia que agrada, e não pelo nome bonito.
+- A mesma pessoa muda de área várias vezes na vida.
+
+## hacker-cracker-e-pesquisador
+- Hacker, na origem, é quem gosta de entender e reinventar coisas.
+- O que torna um ato criminoso é a falta de autorização, e não a técnica.
+- Chapéu cinza acha que ajuda sem pedir licença, e corre risco de verdade.
+- Pesquisador avisa quem pode corrigir e dá tempo.
+- Escreva pesquisador ou invasor quando quiser ser claro.
+
+## o-que-a-lei-brasileira-permite-e-proibe
+- Estudar segurança e ter ferramentas é permitido; o uso é que pode ser crime.
+- Acessar sistema de outra pessoa sem autorização é crime, com ou sem senha.
+- A falta de aviso de proibido não é permissão.
+- Dados pessoais que você encontra trazem deveres.
+- Em dúvida, não faça; pergunte ao dono ou a um advogado.
+
+## autorizacao-por-escrito
+- Sem papel, não há teste; conversa não conta.
+- Quem assina precisa ter poder sobre o sistema.
+- O escopo diz o que está dentro e o que está fora.
+- Nuvem e fornecedores têm regras próprias, e podem precisar autorizar também.
+- Combine o telefone de emergência e a hora de parar.
+
+## as-suas-contas-o-seu-celular-e-a-sua-casa
+- Comece pelo e-mail, que abre a porta de todas as outras contas.
+- Gerenciador de senhas e passkeys acabam com a senha repetida.
+- Atualize e proteja o celular pensando em roubo com a tela aberta.
+- Backup que nunca foi testado é só uma esperança.
+- Troque a senha do roteador e ponha visitas em outra rede.
+
+## o-que-a-internet-ja-sabe-sobre-voce
+- Pedaços inofensivos, juntos, contam muito sobre você.
+- Procure o seu nome, os seus e-mails e o seu CPF nos lugares certos.
+- Dado vazado não volta; o que muda é a sua defesa em volta dele.
+- Feche o que ninguém precisa ver e apague contas esquecidas.
+- Pesquise só sobre você, ou com permissão da pessoa.
+
 ## o-que-um-sistema-operacional-protege
 - O sistema operacional fica entre os programas e a máquina, e decide cada pedido.
 - Ele protege quatro coisas: memória, arquivos, aparelhos e rede.

@@ -15848,26 +15848,26 @@ export const curriculum = {
         {
           title: "O mapa",
           topics: [
-            { planned: "O que é cibersegurança" },
-            { planned: "Quem ataca e por quê" },
-            { planned: "Como um ataque acontece, do começo ao fim" },
-            { planned: "Atacar para defender: como este curso funciona" },
-            { planned: "As áreas da cibersegurança" },
+            "o-que-e-ciberseguranca",
+            "quem-ataca-e-por-que",
+            "como-um-ataque-acontece",
+            "atacar-para-defender",
+            "as-areas-da-ciberseguranca",
           ],
         },
         {
           title: "As regras do jogo",
           topics: [
-            { planned: "Hacker, cracker e pesquisador de segurança" },
-            { planned: "O que a lei brasileira permite e proíbe" },
-            { planned: "Autorização por escrito: a sua primeira ferramenta" },
+            "hacker-cracker-e-pesquisador",
+            "o-que-a-lei-brasileira-permite-e-proibe",
+            "autorizacao-por-escrito",
           ],
         },
         {
           title: "Proteja a si mesmo primeiro",
           topics: [
-            { planned: "As suas contas, o seu celular e a sua casa" },
-            { planned: "O que a internet já sabe sobre você" },
+            "as-suas-contas-o-seu-celular-e-a-sua-casa",
+            "o-que-a-internet-ja-sabe-sobre-voce",
           ],
         },
       ],
