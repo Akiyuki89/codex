@@ -5521,6 +5521,29 @@
        "ler-um-erro-do-php": "Como ler um erro do PHP",
        "php-ini": "O php.ini"
       }
+     },
+     {
+      "label": "Módulo II",
+      "href": "/modulos/php-2",
+      "articles": {
+       "variaveis-em-php": "Variáveis em PHP",
+       "constantes-em-php": "Constantes em PHP",
+       "tipos-do-php": "Os tipos do PHP",
+       "null-isset-e-empty": "null, isset e empty no PHP",
+       "conversao-de-tipos-em-php": "Conversão automática de tipos no PHP",
+       "declare-strict-types": "declare(strict_types=1)",
+       "operadores-aritmeticos-em-php": "Contas no PHP: operadores aritméticos",
+       "igualdade-no-php": "== ou ===: igualdade no PHP",
+       "operadores-logicos-em-php": "Operadores lógicos no PHP: e, ou, não",
+       "operador-nave-espacial": "O operador nave espacial (<=>)",
+       "coalescencia-nula-em-php": "Coalescência nula: ?? e ?->",
+       "bcmath": "Números com casas decimais: BCMath",
+       "aspas-no-php": "Aspas simples e aspas duplas no PHP",
+       "funcoes-de-texto-em-php": "Funções de texto no PHP",
+       "heredoc-e-nowdoc": "Heredoc e nowdoc: textos de várias linhas",
+       "mbstring": "Acentos e a extensão mbstring",
+       "formatar-numeros-e-textos-em-php": "Formatar números e textos no PHP"
+      }
      }
     ]
    }

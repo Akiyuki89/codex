@@ -95,3 +95,122 @@
 - Em casa, mostre os erros; na rua, só registre.
 - Mudou? Reinicie o servidor.
 - `php -d` testa um ajuste sem mexer no arquivo.
+
+## variaveis-em-php
+- Toda variável começa com `$`.
+- `=` guarda; não quer dizer “igual”.
+- O valor pode mudar quando você quiser.
+- `$preco` e `$Preco` são duas variáveis.
+- Usar sem criar dá aviso.
+
+## constantes-em-php
+- `const FRETE_GRATIS_A_PARTIR = 100;`.
+- Sem cifrão, em maiúsculas.
+- Mudar depois dá erro.
+- Dá nome a um número misterioso.
+- Senha não é constante: vai no ambiente.
+
+## tipos-do-php
+- Texto é `string`; número inteiro é `int`.
+- Número com vírgula é `float`.
+- `bool` só tem dois: `true` e `false`.
+- `array` guarda vários; `null` é nada.
+- `var_dump` mostra o tipo e o valor.
+
+## null-isset-e-empty
+- `null` é a ausência de valor.
+- `isset`: existe e não é `null`?
+- `empty`: não existe, ou é “vazio”?
+- `empty('0')` responde sim.
+- Para valor padrão, use `??`.
+
+## conversao-de-tipos-em-php
+- `'10' + 5` vira 15.
+- `'10' . 5` vira `'105'`.
+- `(int) '12 rosas'` vira 12, sem avisar.
+- `'rosas' + 1` é erro.
+- Para dado de fora, valide em vez de converter.
+
+## declare-strict-types
+- É a primeira linha depois de `<?php`.
+- Vale para as chamadas feitas naquele arquivo.
+- Sem ela, `'12'` entra onde se pede `int`.
+- Com ela, vira `TypeError`.
+- Ponha em todo arquivo novo.
+
+## operadores-aritmeticos-em-php
+- Somar, subtrair, multiplicar e dividir, como na calculadora.
+- `%` é o resto da divisão.
+- `intdiv` divide sem casas decimais.
+- Vezes e dividir vêm antes de mais e menos.
+- Na dúvida, use parênteses.
+
+## igualdade-no-php
+- `===`: mesmo valor e mesmo tipo.
+- `==`: converte e depois compara.
+- `!==` é o “diferente” estrito.
+- Um `=` só não compara: guarda.
+- `in_array` pede o terceiro argumento.
+
+## operadores-logicos-em-php
+- `&&`: os dois precisam ser verdade.
+- `||`: basta um.
+- `!`: inverte.
+- Ele para assim que sabe a resposta.
+- Evite `and` e `or`.
+
+## operador-nave-espacial
+- Devolve -1, 0 ou 1.
+- Serve para ordenar com `usort`.
+- `$a <=> $b`: do menor ao maior.
+- `$b <=> $a`: do maior ao menor.
+- Com listas, compara item a item.
+
+## coalescencia-nula-em-php
+- `$a ?? 'padrão'`: se não houver, use o padrão.
+- Não dá aviso de chave inexistente.
+- `??=` guarda só se estiver vazio.
+- `?->` para antes de chamar no nada.
+- Zero e texto vazio não acionam o padrão.
+
+## bcmath
+- `float` guarda uma aproximação.
+- Para dinheiro, guarde centavos em `int`.
+- Ou use `BcMath\Number`, com precisão exata.
+- O valor entra como texto: `'0.1'`.
+- Arredonde uma vez, no fim.
+
+## aspas-no-php
+- `"Olá, $nome"` troca a variável.
+- `'Olá, $nome'` mostra o cifrão.
+- `.` junta dois textos.
+- Chaves para casos difíceis: `"{$x['a']}"`.
+- `\n` só pula linha nas duplas.
+
+## funcoes-de-texto-em-php
+- `trim` tira os espaços das pontas.
+- `str_contains` responde se tem ou não.
+- `str_replace` troca.
+- `explode` divide; `implode` junta.
+- Elas devolvem um texto novo: guarde.
+
+## heredoc-e-nowdoc
+- `<<<TEXTO` abre; `TEXTO;` fecha.
+- Heredoc troca as variáveis.
+- Nowdoc, com aspas simples, não troca nada.
+- O recuo do fechamento é descontado.
+- Aspas entram sem barra.
+
+## mbstring
+- Uma letra com acento ocupa dois bytes.
+- `strlen` conta bytes; `mb_strlen`, letras.
+- Cortar com `substr` pode partir uma letra.
+- Use UTF-8 em tudo: arquivo, página e banco.
+- Para ordenar com acento, use `Collator`.
+
+## formatar-numeros-e-textos-em-php
+- `number_format($v, 2, ',', '.')` para reais.
+- `sprintf` monta um texto com lacunas.
+- `%s` texto, `%d` inteiro, `%.2f` decimais.
+- `%05d` completa com zeros.
+- Formate só na hora de mostrar.
