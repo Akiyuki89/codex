@@ -2118,3 +2118,136 @@
 - Nem toda falha afeta você.
 - Atualizar sempre é mais fácil.
 - Bloqueie o build só no grave.
+
+## codigo-limpo-em-java
+- O nome diz para que serve.
+- Um método faz uma coisa.
+- Saia cedo dos casos especiais.
+- Um número solto pede um nome.
+- Comentário explica o porquê.
+
+## coesao-e-acoplamento-em-java
+- Coesão é estar junto por um motivo.
+- Acoplamento é o quanto um sabe do outro.
+- Zero acoplamento não existe.
+- Peça, e não vasculhe.
+- Mudança que se espalha é o sintoma.
+
+## dry-kiss-e-yagni-em-java
+- DRY fala de regras, e não de linhas.
+- Repetir duas vezes é aceitável.
+- Simples não é o mais curto.
+- O futuro raramente vem como previsto.
+- Apagar é mais difícil que acrescentar.
+
+## refatorar-com-seguranca-em-java
+- O comportamento não muda.
+- Primeiro, um teste do que existe.
+- Um passo, testa, outro passo.
+- Deixe a IDE fazer o trabalho.
+- Nunca junto com uma mudança de regra.
+
+## maus-cheiros-em-java
+- Cheiro é pista, e não prova.
+- O mesmo switch em três lugares.
+- Texto e número fazendo papel de tudo.
+- Uma mudança que mexe em dez arquivos.
+- Comece pelo que você mais altera.
+
+## responsabilidade-unica-em-java
+- Um motivo para mudar, e não um método.
+- Pergunte quem pede cada mudança.
+- Conta de um lado, papel do outro.
+- Sem banco, a regra se testa sozinha.
+- Separar demais também atrapalha.
+
+## aberto-e-fechado-em-java
+- Aberto para crescer, fechado para mexer.
+- Um caso novo é um arquivo novo.
+- O Spring junta as peças em uma lista.
+- Adivinhar onde vai crescer dá errado.
+- Com classes seladas, o switch é seguro.
+
+## substituicao-de-liskov-em-java
+- O filho cumpre a promessa do pai.
+- Não peça mais, nem entregue menos.
+- O compilador não confere promessas.
+- Lançar "não suportado" é um sinal.
+- Um teste único, para todos os filhos.
+
+## segregacao-de-interfaces-em-java
+- Interface é de quem usa, e não de quem faz.
+- Método vazio denuncia promessa demais.
+- Uma classe pode cumprir várias.
+- Com um método só, cabe uma lambda.
+- Dublês de teste ficam minúsculos.
+
+## inversao-de-dependencia-em-java
+- A regra não conhece o banco.
+- A regra escreve a promessa.
+- O detalhe cumpre a promessa.
+- Receber pronto é injeção.
+- Não inverta o que nunca muda.
+
+## factory-e-builder-em-java
+- Uma fábrica tem nome; o construtor, não.
+- Ela pode devolver um objeto já pronto.
+- O Builder monta por partes.
+- A conferência fica no fim, no build.
+- Com três campos, use o construtor.
+
+## singleton-em-java
+- Um só objeto, acessível de qualquer lugar.
+- O problema é a segunda parte.
+- Um teste suja o outro.
+- Crie um e passe adiante.
+- Se precisar mesmo, use enum.
+
+## strategy-com-lambdas-em-java
+- O passo que varia vira um parâmetro.
+- Com um método só, use lambda.
+- Lista fixa de opções: enum.
+- Precisa de outros objetos: bean.
+- Você já usa em todo sort.
+
+## decorator-e-proxy-em-java
+- Os dois embrulham com a mesma cara.
+- O Decorator acrescenta um comportamento.
+- O Proxy decide se e quando chamar.
+- A ordem dos embrulhos importa.
+- O Spring faz isso o tempo todo.
+
+## adapter-e-facade-em-java
+- O Adapter traduz uma cara para outra.
+- O Facade esconde a confusão.
+- O estranho para na borda.
+- Traduza também os erros.
+- Trocar de fornecedor muda um arquivo.
+
+## observer-em-java
+- Avise o fato, e não a ordem.
+- Quem avisa não conhece os ouvintes.
+- Um ouvinte com erro não derruba os outros.
+- Quem se inscreve precisa poder sair.
+- Se precisa da resposta, não é evento.
+
+## template-method-e-chain-em-java
+- No Template, a ordem é fixa.
+- Só as lacunas mudam.
+- Uma lambda preenche sem herança.
+- Na corrente, cada um decide se passa.
+- Decida o que acontece no fim da fila.
+
+## repository-e-unit-of-work-em-java
+- O repositório fala a língua do negócio.
+- Ele esconde se é banco ou memória.
+- A unidade de trabalho junta as mudanças.
+- Ou grava tudo, ou nada.
+- O JPA já faz a segunda parte.
+
+## specification-em-java
+- Uma pergunta de sim ou não, com nome.
+- Junte com e, ou, não.
+- O Predicate já faz isso.
+- Diga também por que não.
+- No banco, precisa virar SQL.

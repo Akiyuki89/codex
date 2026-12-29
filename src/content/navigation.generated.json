@@ -5334,6 +5334,31 @@
        "criptografia-com-jca": "Criptografia com a JCA",
        "dependencias-vulneraveis-em-java": "Análise de dependências no build"
       }
+     },
+     {
+      "label": "Módulo XXI",
+      "href": "/modulos/java-21",
+      "articles": {
+       "codigo-limpo-em-java": "Nomes, métodos e classes pequenos",
+       "coesao-e-acoplamento-em-java": "Coesão e acoplamento",
+       "dry-kiss-e-yagni-em-java": "DRY, KISS e YAGNI",
+       "refatorar-com-seguranca-em-java": "Refatorar com segurança",
+       "maus-cheiros-em-java": "Maus cheiros comuns em Java",
+       "responsabilidade-unica-em-java": "Responsabilidade única",
+       "aberto-e-fechado-em-java": "Aberto e fechado",
+       "substituicao-de-liskov-em-java": "Substituição de Liskov",
+       "segregacao-de-interfaces-em-java": "Segregação de interfaces",
+       "inversao-de-dependencia-em-java": "Inversão de dependência",
+       "factory-e-builder-em-java": "Factory e Builder",
+       "singleton-em-java": "Singleton e por que evitar",
+       "strategy-com-lambdas-em-java": "Strategy com lambdas",
+       "decorator-e-proxy-em-java": "Decorator e Proxy",
+       "adapter-e-facade-em-java": "Adapter e Facade",
+       "observer-em-java": "Observer e eventos",
+       "template-method-e-chain-em-java": "Template Method e Chain of Responsibility",
+       "repository-e-unit-of-work-em-java": "Repository e Unit of Work",
+       "specification-em-java": "Specification"
+      }
      }
     ]
    },
