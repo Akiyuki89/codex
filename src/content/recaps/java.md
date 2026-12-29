@@ -1698,3 +1698,87 @@
 - Virtual: código simples, espera barata.
 - Reativo ainda ganha em fluxos contínuos.
 - O banco continua sendo o limite.
+
+## o-que-e-spring-boot
+- Spring liga as peças do programa.
+- Boot traz tudo já combinado.
+- O servidor vem dentro.
+- Um arquivo, um comando para rodar.
+- Você ainda precisa entender o que há embaixo.
+
+## spring-initializr
+- O endereço é start.spring.io.
+- Escolha pouco no começo.
+- O zip traz tudo, até o Maven.
+- As versões vêm combinadas.
+- As suas classes ficam abaixo da principal.
+
+## inversao-de-controle-no-spring
+- Não crie o que você usa, receba.
+- Peça pelo construtor.
+- O Spring acha e entrega.
+- Com uma interface, dá para trocar.
+- No teste, você mesmo entrega.
+
+## beans-no-spring
+- Bean é objeto cuidado pelo Spring.
+- @Component para classes suas.
+- @Bean para classes dos outros.
+- @Service e @Repository dizem o papel.
+- Dois que servem? Diga qual.
+
+## escopo-dos-beans-no-spring
+- O padrão é um só para todos.
+- Muitas threads o usam juntas.
+- Então ele não guarda dado de ninguém.
+- Há um momento para abrir e outro para fechar.
+- Outros escopos são raros.
+
+## autoconfiguracao-do-spring-boot
+- É um monte de "se".
+- Se a biblioteca está aqui, configure.
+- Se a pessoa já fez, não mexa.
+- Dá para ver a decisão de cada uma.
+- As propriedades ajustam sem código.
+
+## configuracao-e-perfis-no-spring
+- O código é o mesmo em todo lugar.
+- Os valores mudam por fora.
+- Um arquivo comum e um por ambiente.
+- Variável de ambiente ganha do arquivo.
+- O perfil ativo aparece no log.
+
+## configuracao-com-tipos-no-spring
+- Um record por assunto.
+- Os tipos são conferidos.
+- Dá para exigir limites.
+- Erro aparece ao abrir, não no meio do dia.
+- Tempo e tamanho têm unidade.
+
+## segredos-fora-do-projeto-no-spring
+- O repositório guarda o nome, nunca o valor.
+- Variável de ambiente é o mínimo.
+- Arquivo montado é melhor.
+- Cofre troca a senha sozinho.
+- Vazou? Troque a senha, não apague o commit.
+
+## devtools-e-docker-compose-no-spring
+- DevTools reinicia quando o código muda.
+- É mais rápido que abrir de novo.
+- O Compose sobe o banco para você.
+- A senha do banco local vem do Compose.
+- Nenhum dos dois vai para produção.
+
+## aspectos-no-spring
+- Serve para o que se repete em volta.
+- O Spring põe um embrulho no bean.
+- A chamada passa pelo embrulho.
+- Chamada de dentro não passa.
+- Use pouco, e com nome claro.
+
+## eventos-no-spring
+- O evento conta um fato que já aconteceu.
+- Quem publica não sabe quem ouve.
+- Por padrão, tudo roda na mesma hora.
+- Depois do commit, há outra etiqueta.
+- Se o programa cair, o evento se perde.

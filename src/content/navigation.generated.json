@@ -5250,6 +5250,24 @@
        "spring-quarkus-ou-micronaut": "Panorama: Spring, Quarkus, Micronaut e Jakarta EE",
        "bloqueante-reativo-ou-threads-virtuais": "Bloqueante, reativo ou threads virtuais"
       }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/java-17",
+      "articles": {
+       "o-que-e-spring-boot": "O que são o Spring e o Spring Boot",
+       "spring-initializr": "Criar um projeto no Spring Initializr",
+       "inversao-de-controle-no-spring": "Inversão de controle e injeção de dependência",
+       "beans-no-spring": "Beans, componentes e configuração",
+       "escopo-dos-beans-no-spring": "Escopo e ciclo de vida dos beans",
+       "autoconfiguracao-do-spring-boot": "Autoconfiguração: a mágica explicada",
+       "configuracao-e-perfis-no-spring": "application.yml e perfis",
+       "configuracao-com-tipos-no-spring": "Configuração com tipos",
+       "segredos-fora-do-projeto-no-spring": "Segredos fora do projeto",
+       "devtools-e-docker-compose-no-spring": "DevTools e Docker Compose integrados",
+       "aspectos-no-spring": "Programação orientada a aspectos",
+       "eventos-no-spring": "Eventos da aplicação"
+      }
      }
     ]
    },
