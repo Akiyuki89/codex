@@ -851,3 +851,73 @@
 - Quem calcula não imprime.
 - Trate o dia sem vendas.
 - Compare com a conta feita à mão.
+
+## o-que-e-uma-excecao-em-java
+- Interrompe o caminho normal na hora.
+- Sobe de método em método até ser tratada.
+- Se ninguém trata, o programa termina.
+- É um objeto, com tipo, mensagem e origem.
+- Error é grave demais para tratar; Exception, não.
+
+## try-catch-em-java
+- try: tente isto.
+- catch: se falhar desse jeito, faça aquilo.
+- finally: no fim, com erro ou sem.
+- Capture o tipo mais específico possível.
+- Deixe no try só o que pode falhar.
+
+## try-with-resources-em-java
+- O que se abre nos parênteses é fechado no fim.
+- Fecha também quando há exceção.
+- Fecha na ordem contrária à de abertura.
+- Vale para tudo que é AutoCloseable.
+- Substitui o finally com close.
+
+## checadas-e-nao-checadas-em-java
+- Checada: o compilador cobra uma decisão.
+- Não checada: herda de RuntimeException.
+- Decida entre tratar e declarar com throws.
+- Lambdas comuns não deixam passar checadas.
+- Projetos novos usam mais as não checadas.
+
+## lancar-e-repassar-excecoes-em-java
+- throw lança; throws avisa que pode lançar.
+- Confira os dados no começo do método.
+- IllegalArgumentException é para dado errado.
+- IllegalStateException é para a hora errada.
+- Ao trocar de exceção, passe a original.
+
+## criar-excecoes-em-java
+- É uma classe que estende RuntimeException.
+- O nome diz o problema na língua do negócio.
+- Leve os dados que ajudam a tratar.
+- Aceite a causa no construtor.
+- Só crie se alguém for tratar de modo diferente.
+
+## erro-tambem-e-resposta-em-java
+- Pergunte se quem chama já conta com isso.
+- Esperado: devolva um resultado.
+- Inesperado: lance uma exceção.
+- Resultado aparece no tipo; exceção, não.
+- Escolha um jeito por tipo de problema e mantenha.
+
+## mensagens-de-erro-que-ajudam-em-java
+- O que se esperava, o que veio, onde.
+- Escreva para quem vai consertar.
+- A mensagem do cliente é outra.
+- Nunca ponha senha, cartão ou CPF.
+- Evite culpar quem lê.
+
+## onde-tratar-cada-erro-em-java
+- Só capture se puder fazer algo.
+- O meio do caminho deixa passar.
+- Na borda, um tratador geral registra e responde.
+- Em uma lista, um item ruim não derruba o resto.
+- Tentar de novo só vale para falha passageira.
+
+## erros-comuns-com-excecoes-em-java
+- catch vazio é o pior de todos.
+- Perder a causa apaga a pista principal.
+- Capturar geral esconde defeitos.
+- Exceção não é um if.
+- Use este artigo como lista de revisão.

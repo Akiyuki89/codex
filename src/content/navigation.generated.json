@@ -5081,6 +5081,22 @@
        "optional-sem-exageros-em-java": "Optional sem exageros em Java",
        "pratica-relatorio-de-vendas-em-java": "Prática em Java: relatório de vendas"
       }
+     },
+     {
+      "label": "Módulo IX",
+      "href": "/modulos/java-9",
+      "articles": {
+       "o-que-e-uma-excecao-em-java": "O que é uma exceção em Java",
+       "try-catch-em-java": "try, catch e finally em Java",
+       "try-with-resources-em-java": "try-with-resources em Java",
+       "checadas-e-nao-checadas-em-java": "Exceções checadas e não checadas em Java",
+       "lancar-e-repassar-excecoes-em-java": "Lançar e repassar exceções em Java",
+       "criar-excecoes-em-java": "Criar as próprias exceções em Java",
+       "erro-tambem-e-resposta-em-java": "Exceção ou resultado em Java",
+       "mensagens-de-erro-que-ajudam-em-java": "Mensagens de erro que ajudam em Java",
+       "onde-tratar-cada-erro-em-java": "Onde tratar cada erro em Java",
+       "erros-comuns-com-excecoes-em-java": "Erros comuns com exceções em Java"
+      }
      }
     ]
    },
