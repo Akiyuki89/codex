@@ -2181,3 +2181,115 @@
 - Vai em binário, sobre HTTP/2.
 - PHP como cliente: extensão `grpc`.
 - PHP como servidor: precisa do RoadRunner.
+
+## do-codigo-ao-opcode-em-php
+- O PHP não executa o texto que você escreve.
+- Texto, pedaços, árvore, instruções: nessa ordem.
+- Opcode é uma instrução pequena da máquina virtual.
+- Erro de sintaxe impede o arquivo inteiro de rodar.
+- Por padrão, o trabalho se repete a cada execução.
+
+## opcache-em-php
+- Guarda os opcodes na memória compartilhada.
+- A segunda visita pula a leitura e a tradução.
+- Em produção, sempre ligado.
+- Sem conferir a data, o arquivo novo não aparece sozinho.
+- Ele guarda o programa, e não as respostas.
+
+## jit-do-php
+- Transforma opcodes quentes em código do processador.
+- Vem desligado; liga com uma opção.
+- Brilha em conta pesada e laço longo.
+- Página que espera o banco quase não muda.
+- Só ligue depois de medir com o seu site.
+
+## copy-on-write-e-referencias-em-php
+- Copiar um array não duplica nada na hora.
+- A cópia de verdade acontece na primeira escrita.
+- Cada valor sabe quantos olham para ele.
+- Chegou a zero, a memória é devolvida.
+- Objetos em círculo precisam do coletor.
+
+## ponteiros-fracos-em-php
+- Apontar para um objeto costuma mantê-lo vivo.
+- A referência fraca olha, sem segurar.
+- WeakMap: uma anotação por objeto, que some com ele.
+- Útil em processos que ficam ligados.
+- Em uma página comum, raramente faz falta.
+
+## objetos-preguicosos-em-php
+- O objeto existe, e a montagem espera.
+- Tocar em uma propriedade dispara a montagem.
+- Ghost: o próprio objeto se completa.
+- Proxy: um representante chama o de verdade.
+- Quem usa são os frameworks; você raramente escreve.
+
+## php-fpm-por-dentro
+- Um mestre comanda vários trabalhadores.
+- Cada trabalhador atende uma visita por vez.
+- Todos ocupados? A próxima visita espera na fila.
+- Quantos cabem depende da memória, e não da vontade.
+- Mudou a configuração: recarregue o serviço.
+
+## nginx-com-php-fpm
+- O servidor web entrega imagens e CSS sozinho.
+- O que não é arquivo vai para o index.php.
+- Só o index.php é executado, e nenhum outro.
+- A raiz do site é a pasta public.
+- 502: o PHP não respondeu. 504: demorou demais.
+
+## frankenphp
+- Um programa no lugar de dois.
+- HTTPS sai sozinho, se o domínio aponta para ele.
+- Modo comum: troca direta pelo FPM.
+- Modo worker: o sistema carrega uma vez só.
+- No worker, o que sobra de uma visita aparece na outra.
+
+## php-de-longa-duracao
+- O que fica na memória vaza para a próxima pessoa.
+- Conexões morrem enquanto o processo espera.
+- Memória que só cresce acaba.
+- O código novo só entra quando o processo reinicia.
+- Termine o que começou antes de desligar.
+
+## generators-e-corrotinas-em-php
+- `yield` pausa a função e entrega um valor.
+- As variáveis de dentro continuam lá na volta.
+- `send` entrega um valor para dentro da pausa.
+- Várias tarefas pausáveis podem se revezar.
+- Revezar não é fazer ao mesmo tempo.
+
+## fibers-em-php
+- Uma Fiber pausa sem mudar as funções do caminho.
+- Quem decide quando ela volta é o seu código.
+- Ela não faz nada ficar assíncrono sozinha.
+- O ganho vem de esperar por várias coisas juntas.
+- No dia a dia, use uma biblioteca que use Fibers.
+
+## swoole-e-openswoole
+- É uma extensão em C, instalada à parte.
+- Traz o próprio servidor HTTP e WebSocket.
+- Faz `sleep`, rede e banco pausarem sozinhos.
+- Uma variável global é dividida entre visitas simultâneas.
+- São dois projetos separados desde 2021.
+
+## reactphp-e-amphp
+- São bibliotecas, instaladas com o Composer.
+- Um laço de eventos acorda quem tem novidade.
+- AMPHP: `async` e `await`.
+- ReactPHP: promessas, e também `async` e `await`.
+- Uma chamada que bloqueia para tudo.
+
+## processos-em-paralelo-em-php
+- Um processo PHP usa um núcleo por vez.
+- Processos separados não dividem variáveis.
+- `proc_open` liga outro programa e lê a resposta.
+- `pcntl_fork` duplica o processo atual.
+- No servidor web, use uma fila.
+
+## escrever-uma-extensao-do-php
+- Extensão é código em C que o PHP carrega.
+- `strlen` e `json_encode` são feitas assim.
+- Um erro ali derruba o processo inteiro.
+- `phpize` prepara, `make` compila.
+- Quase sempre, um pacote em PHP basta.

@@ -5933,6 +5933,28 @@
        "graphql-com-php": "GraphQL com PHP",
        "grpc-com-php": "gRPC com PHP"
       }
+     },
+     {
+      "label": "Módulo XXI",
+      "href": "/modulos/php-21",
+      "articles": {
+       "do-codigo-ao-opcode-em-php": "Do código ao opcode",
+       "opcache-em-php": "OPcache",
+       "jit-do-php": "JIT",
+       "copy-on-write-e-referencias-em-php": "Memória, cópia na escrita e coletor de lixo",
+       "ponteiros-fracos-em-php": "Ponteiros fracos",
+       "objetos-preguicosos-em-php": "Objetos preguiçosos",
+       "php-fpm-por-dentro": "PHP-FPM por dentro",
+       "nginx-com-php-fpm": "Nginx ou Apache com PHP",
+       "frankenphp": "FrankenPHP",
+       "php-de-longa-duracao": "Processos que ficam ligados",
+       "generators-e-corrotinas-em-php": "Generators e corrotinas",
+       "fibers-em-php": "Fibers",
+       "swoole-e-openswoole": "Swoole e OpenSwoole",
+       "reactphp-e-amphp": "ReactPHP e AMPHP",
+       "processos-em-paralelo-em-php": "Processos em paralelo",
+       "escrever-uma-extensao-do-php": "Escrever uma extensão"
+      }
      }
     ]
    }
