@@ -1159,3 +1159,115 @@
 - Fora do Pest: Deptrac.
 - Cinco regras bastam.
 - Sistema antigo: aceite o que há e barre o novo.
+
+## senhas-com-password-hash
+- `password_hash($senha, PASSWORD_DEFAULT)`.
+- `password_verify($senha, $hash)`.
+- O sal vem junto, sozinho.
+- Nunca `md5` nem `sha256` para senha.
+- `password_needs_rehash` moderniza aos poucos.
+
+## injecao-de-sql-em-php
+- Valor vai em `?`. Sempre.
+- Nome de coluna não pode ir em `?`: use uma lista sua.
+- `DB::raw` com variável é o mesmo problema.
+- O banco tem de dizer “não” também.
+- Erro de sintaxe no registro é sinal.
+
+## xss-e-csp-em-php
+- Escape conforme o lugar onde o texto entra.
+- HTML de terceiros: limpador, não `strip_tags`.
+- CSP: só roda script com o número do dia.
+- Comece em modo de relatório.
+- Sem `onclick` nem script solto na página.
+
+## csrf-em-php
+- O navegador manda o cookie sozinho.
+- A sua página leva uma ficha secreta.
+- Compare com `hash_equals`.
+- `SameSite=Lax` ajuda muito.
+- GET nunca muda nada.
+
+## proteger-sessao-e-cookies-em-php
+- Entrou na conta? Número novo.
+- Cookie: `Secure`, `HttpOnly`, `SameSite`.
+- Recuse números que você não criou.
+- Dois prazos: parado e total.
+- Trocar a senha derruba as outras sessões.
+
+## inclusao-de-arquivos-e-caminhos-em-php
+- Nunca `include` com texto de fora.
+- Use uma lista: nome → arquivo.
+- Melhor ainda: número → banco → arquivo.
+- `realpath`, e confira se está dentro da pasta.
+- Compare com a barra no fim.
+
+## desserializacao-insegura-em-php
+- `unserialize` cria objetos.
+- Alguns métodos rodam sozinhos: `__destruct`, `__wakeup`.
+- Texto de fora? JSON.
+- Tem de usar? `allowed_classes: false`.
+- Guardou fora? Assine.
+
+## upload-sem-surpresas-em-php
+- `$_FILES['foto']['type']` é palavra de quem enviou.
+- Olhe o conteúdo, com `finfo`.
+- Imagem: refaça e guarde a sua cópia.
+- Nome seu, sorteado.
+- Fora da pasta pública, sem executar.
+
+## login-do-zero-em-php
+- Uma só mensagem: “e-mail ou senha não conferem”.
+- O mesmo tempo para e-mail que não existe.
+- Limite de tentativas por conta e por endereço.
+- Número de sessão novo ao entrar.
+- Link de recuperação: sorteado, curto e de uso único.
+
+## jwt-em-php
+- Três partes: cabeçalho, dados, assinatura.
+- Os dados são legíveis por qualquer um.
+- Confira assinatura, prazo, emissor e destino.
+- Não dá para cancelar: prazo curto.
+- Site comum? Prefira a sessão.
+
+## oauth-2-e-openid-connect-em-php
+- OAuth 2: permissão. OpenID Connect: identidade.
+- A pessoa digita a senha só no Google.
+- `state`: a volta é minha.
+- PKCE: o código só serve para mim.
+- Confira a ficha: emissor, destino, `nonce`.
+
+## passkeys-em-php
+- O aparelho cria duas chaves.
+- A pública fica com você; a privada não sai de lá.
+- Cada entrada é um desafio novo, assinado.
+- A chave só responde ao seu endereço.
+- Tenha sempre um segundo caminho.
+
+## criptografia-com-libsodium-em-php
+- Vai precisar ler de volta? Criptografe.
+- Só conferir? É hash, não criptografia.
+- Chave: 32 bytes sorteados, fora do código.
+- Um nonce novo a cada vez.
+- Mexeram no texto? Ele não abre.
+
+## endurecer-o-php-ini
+- Comece do `php.ini-production`.
+- Erro no registro, nunca na tela.
+- Esconda a versão.
+- Limites baixos, e altos só onde precisa.
+- Confira com um programa, não com os olhos.
+
+## permissoes-de-arquivos-em-php
+- O código pertence a quem publica.
+- O PHP só lê o código.
+- O PHP só escreve em `storage` e `cache`.
+- O `.env` ninguém mais lê: `640`.
+- `777` nunca.
+
+## esconder-o-que-nao-precisa-aparecer-em-php
+- A raiz do site é `public/`, e só ela.
+- Dentro dela, um único `.php`.
+- Nada de `.sql`, `.zip`, `.bak`.
+- Painéis de depuração: só em casa.
+- Pergunte ao próprio site, de fora.

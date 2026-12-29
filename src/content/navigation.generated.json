@@ -5739,6 +5739,28 @@
        "tdd-em-php": "TDD na prática",
        "testar-a-arquitetura-em-php": "Testar a arquitetura"
       }
+     },
+     {
+      "label": "Módulo XIII",
+      "href": "/modulos/php-13",
+      "articles": {
+       "senhas-com-password-hash": "password_hash e senhas",
+       "injecao-de-sql-em-php": "Injeção de SQL",
+       "xss-e-csp-em-php": "XSS e a política de conteúdo",
+       "csrf-em-php": "CSRF",
+       "proteger-sessao-e-cookies-em-php": "Sessões seguras",
+       "inclusao-de-arquivos-e-caminhos-em-php": "Inclusão de arquivos e caminhos",
+       "desserializacao-insegura-em-php": "Desserialização insegura",
+       "upload-sem-surpresas-em-php": "Validar arquivos enviados",
+       "login-do-zero-em-php": "Login do zero, para entender",
+       "jwt-em-php": "JWT em PHP",
+       "oauth-2-e-openid-connect-em-php": "OAuth 2 e OpenID Connect",
+       "passkeys-em-php": "Passkeys em PHP",
+       "criptografia-com-libsodium-em-php": "Criptografia com libsodium",
+       "endurecer-o-php-ini": "Endurecer o php.ini",
+       "permissoes-de-arquivos-em-php": "Permissões de arquivos",
+       "esconder-o-que-nao-precisa-aparecer-em-php": "Esconder o que não precisa aparecer"
+      }
      }
     ]
    }
