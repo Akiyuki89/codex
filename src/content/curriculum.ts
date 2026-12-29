@@ -6652,17 +6652,17 @@ export const curriculum = {
         {
           title: "Fundamentos",
           topics: [
-            { planned: "HTTP com o HttpClient do Java" },
-            { planned: "Um servidor simples, sem framework" },
-            { planned: "Servlets e o contêiner" },
-            { planned: "Do Java EE ao Jakarta EE" },
+            "httpclient-do-java",
+            "servidor-http-sem-framework-em-java",
+            "servlets",
+            "do-java-ee-ao-jakarta-ee",
           ],
         },
         {
           title: "Escolher o framework",
           topics: [
-            { planned: "Panorama: Spring, Quarkus, Micronaut e Jakarta EE" },
-            { planned: "Bloqueante, reativo ou threads virtuais" },
+            "spring-quarkus-ou-micronaut",
+            "bloqueante-reativo-ou-threads-virtuais",
           ],
         },
       ],

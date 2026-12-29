@@ -5238,6 +5238,18 @@
        "mudar-o-banco-sem-parar-em-java": "Mudar o banco sem parar o sistema",
        "pratica-agenda-de-consultas-em-java": "Prática: agenda de consultas médicas"
       }
+     },
+     {
+      "label": "Módulo XVI",
+      "href": "/modulos/java-16",
+      "articles": {
+       "httpclient-do-java": "HTTP com o HttpClient do Java",
+       "servidor-http-sem-framework-em-java": "Um servidor simples, sem framework",
+       "servlets": "Servlets e o contêiner",
+       "do-java-ee-ao-jakarta-ee": "Do Java EE ao Jakarta EE",
+       "spring-quarkus-ou-micronaut": "Panorama: Spring, Quarkus, Micronaut e Jakarta EE",
+       "bloqueante-reativo-ou-threads-virtuais": "Bloqueante, reativo ou threads virtuais"
+      }
      }
     ]
    },

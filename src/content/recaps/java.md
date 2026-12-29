@@ -1656,3 +1656,45 @@
 - O erro do banco vira uma resposta do sistema.
 - Um pool atende vinte pessoas.
 - O teste é todo mundo junto.
+
+## httpclient-do-java
+- Já vem no Java, sem biblioteca.
+- Um cliente só, reaproveitado.
+- Sempre com tempo limite.
+- Resposta 404 não é exceção.
+- Confira o número antes de ler.
+
+## servidor-http-sem-framework-em-java
+- Um servidor escuta em uma porta.
+- Para cada endereço, uma função.
+- Ela lê o pedido e escreve a resposta.
+- Tudo o mais o framework faz por você.
+- Bom para aprender e para ferramentas pequenas.
+
+## servlets
+- O contêiner recebe, o servlet responde.
+- Há um objeto só para todos os pedidos.
+- Por isso, nada de campos que mudam.
+- Filtros rodam antes e depois.
+- Spring MVC é um servlet enorme.
+
+## do-java-ee-ao-jakarta-ee
+- São combinados, não um programa.
+- Vários servidores cumprem os mesmos.
+- Em 2020, javax virou jakarta.
+- Não misture os dois.
+- Há ferramenta que troca por você.
+
+## spring-quarkus-ou-micronaut
+- Todos criam APIs e falam com bancos.
+- Spring tem a maior comunidade.
+- Quarkus e Micronaut preparam mais ao compilar.
+- Partida rápida importa em alguns casos.
+- Na dúvida, comece com Spring Boot.
+
+## bloqueante-reativo-ou-threads-virtuais
+- Bloqueante: uma thread parada por espera.
+- Reativo: ninguém para, e o código muda.
+- Virtual: código simples, espera barata.
+- Reativo ainda ganha em fluxos contínuos.
+- O banco continua sendo o limite.
