@@ -1852,3 +1852,199 @@
 - Service: um grupo de operações parecidas.
 - Regra de um objeto fica no objeto.
 - A mesma ação serve à web, à fila e ao terminal.
+
+## separar-regras-de-detalhes-em-php
+- Regra: existiria mesmo sem computador.
+- Detalhe: como o computador a cumpre.
+- Misturados, um muda e quebra o outro.
+- Separados, a regra se testa sozinha.
+- Separar custa. Vale quando há regras.
+
+## regra-da-dependencia-em-php
+- As dependências apontam para dentro.
+- Dentro: as regras. Fora: banco, web, framework.
+- Quem está dentro não cita quem está fora.
+- Precisa de algo de fora? Peça por uma interface.
+- Confira lendo as linhas `use`.
+
+## do-mvc-a-arquitetura-limpa-em-php
+- MVC separa tela de dados.
+- Ele não diz onde fica a regra.
+- Controller gordo, depois model gordo.
+- Service ajuda, mas ainda cita o banco.
+- A interface é o passo que vira a seta.
+
+## limpa-hexagonal-e-cebola-em-php
+- As três: regras no meio, setas para dentro.
+- Hexagonal (2005): dentro, fora e as portas.
+- Cebola (2008): camadas em volta do domínio.
+- Limpa (2012): junta as duas, e dá nomes.
+- Escolha um vocabulário e fique nele.
+
+## quando-a-arquitetura-limpa-nao-compensa-em-php
+- Sem regras, não há o que proteger.
+- Cadastro puro: use o framework como ele quer.
+- O custo é em arquivos e em tradução.
+- Dá para aplicar em uma parte só.
+- O sinal: a regra dói para testar ou se repete.
+
+## dominio-puro-em-php
+- Entidade: tem identidade, e muda com o tempo.
+- Nasce válida, ou não nasce.
+- Ações com nome, em vez de `set`.
+- Não sabe se salvar.
+- Só getters e setters: modelo anêmico.
+
+## objetos-de-valor-no-dominio-em-php
+- Importa o conteúdo, e não quem é.
+- Imutável: mudar é criar outro.
+- A validação mora no construtor.
+- Dá nome ao que era `int` e `string`.
+- No banco, continua sendo uma coluna.
+
+## casos-de-uso-em-php
+- Uma classe por intenção de alguém.
+- Ele coordena. Quem decide é o domínio.
+- Só conhece interfaces e o domínio.
+- Não sabe se veio da web ou do terminal.
+- A pasta vira o índice do sistema.
+
+## dtos-de-entrada-e-saida-em-php
+- DTO: uma classe só com dados.
+- Entrada diz o que o caso de uso precisa.
+- Saída diz o que a borda pode mostrar.
+- Array não tem nome nem tipo.
+- Devolver a entidade abre a porta para mudá-la.
+
+## portas-em-php
+- Porta: o que o caso de uso precisa.
+- Escrita na língua da loja.
+- Mora do lado de quem pede.
+- Pequena: só o que é usado.
+- Nada de fora nos tipos do contrato.
+
+## adaptadores-de-entrada-em-php
+- Traduz o pedido de fora para o DTO.
+- Chama um caso de uso.
+- Traduz a resposta e os erros de volta.
+- Nenhuma regra da loja aqui.
+- Web, fila e terminal: o mesmo miolo.
+
+## adaptadores-de-saida-em-php
+- Implementa uma porta da aplicação.
+- Fala SQL, HTTP, SMTP. Só ele.
+- Traduz os erros de fora.
+- Pode haver vários para a mesma porta.
+- Um arquivo só decide qual usar.
+
+## mapear-entre-camadas-em-php
+- Cada lado tem o seu formato.
+- Mapear é copiar de um para o outro.
+- Fica do lado de fora.
+- À mão é claro, e o PHPStan confere.
+- Um campo esquecido é o erro clássico: teste ida e volta.
+
+## erros-entre-camadas-em-php
+- Recusa: a loja disse não. Mostre o motivo.
+- Não achei: o que se pediu não existe.
+- Defeito: algo quebrou. Registre, e peça desculpas.
+- O domínio nunca fala em 404.
+- A tradução fica em um lugar, na borda.
+
+## transacoes-no-caso-de-uso-em-php
+- Um caso de uso, uma transação.
+- O repositório não sabe onde ela termina.
+- O caso de uso pede “tudo ou nada” por uma porta.
+- E-mail, HTTP e fila ficam fora.
+- Curta: ela segura linhas do banco.
+
+## validar-na-entrada-em-php
+- Na borda: formato. É uma data? Tem arroba?
+- No domínio: regra. A loja aceita essa data?
+- A borda junta todos os erros de uma vez.
+- O domínio para no primeiro, e nunca confia.
+- O banco é a última cerca.
+
+## organizar-por-camada-ou-por-assunto-em-php
+- Por camada: tudo do mesmo tipo junto.
+- Por assunto: tudo do mesmo tema junto.
+- Prefira assunto por fora, camada por dentro.
+- O namespace repete a pasta. Sempre.
+- Pasta `Shared` pequena, ou vira depósito.
+
+## arquitetura-limpa-com-php-puro
+- Nada escondido: cada `new` está à vista.
+- `montar.php` cria as peças.
+- `index.php` recebe, encontra a rota e responde.
+- O miolo é o mesmo dos frameworks.
+- Serve para aprender. Em produção, use um framework.
+
+## arquitetura-limpa-no-laravel
+- `app/` é do Laravel, `src/` é da loja.
+- Um provedor liga cada porta ao adaptador.
+- O Form Request cuida do formato.
+- `bootstrap/app.php` traduz os erros.
+- Só onde há regra. O resto, do jeito do Laravel.
+
+## arquitetura-limpa-no-symfony
+- O contêiner acha a única classe de cada porta.
+- Duas classes para a mesma porta: escolha com um alias.
+- O domínio não é serviço: fica de fora.
+- `#[MapRequestPayload]` lê e valida a entrada.
+- Um ouvinte traduz as exceções.
+
+## eloquent-atras-de-um-repositorio
+- O modelo Eloquent representa a linha.
+- A entidade representa o pedido.
+- O repositório traduz um no outro.
+- O modelo nunca sai de `Infra`.
+- Custa: some boa parte da mágica.
+
+## proteger-camadas-com-deptrac
+- Lê o código, sem executar.
+- Você declara as camadas e quem pode citar quem.
+- Uma violação faz o comando falhar.
+- Rode na integração contínua.
+- Projeto antigo: congele as dívidas e proíba as novas.
+
+## testar-casos-de-uso-em-php
+- Troque as portas por versões em memória.
+- O relógio é parado na hora que você quiser.
+- Confira o resultado, e não quais métodos foram chamados.
+- O nome do teste é a regra, em português.
+- Milhares por segundo: rode a cada mudança.
+
+## testar-adaptadores-em-php
+- O adaptador é tradução: teste com o outro lado de verdade.
+- Um contrato, várias implementações.
+- Se todas passam, uma pode substituir a outra.
+- Poucos testes, e lentos. Tudo bem.
+- Serviço de fora: respostas gravadas.
+
+## trocar-o-banco-em-php
+- No código: uma linha de configuração, ou um adaptador.
+- Nos dados: copiar, conferir, virar a chave.
+- O teste de contrato diz se o novo serve.
+- As surpresas são de tipo, ordem e concorrência.
+- Guarde o caminho de volta.
+
+## migrar-para-arquitetura-limpa-em-php
+- Nunca reescreva tudo.
+- Escolha uma ação, a que mais dói.
+- Primeiro a foto, depois a mudança.
+- Cinco passos, cada um vai para produção.
+- O velho e o novo convivem por meses.
+
+## exageros-da-arquitetura-limpa-em-php
+- Interface com uma só implementação, para uma conta pura.
+- Caso de uso que só chama o repositório.
+- Quatro classes iguais para a mesma coisa.
+- Pastas e sufixos por obrigação.
+- Apagar camada também é refatorar.
+
+## pratica-pedidos-com-arquitetura-limpa-em-php
+- Comece pela regra, em português.
+- Teste, domínio, caso de uso, nessa ordem.
+- O banco e a web vêm por último.
+- Conte os arquivos que mudaram, e por quê.
+- Tente sozinho antes de ler a solução.

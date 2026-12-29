@@ -5874,6 +5874,40 @@
        "specification-em-php": "Specification",
        "action-e-service-em-php": "Action e Service: onde pôr a regra"
       }
+     },
+     {
+      "label": "Módulo XIX",
+      "href": "/modulos/php-19",
+      "articles": {
+       "separar-regras-de-detalhes-em-php": "Por que separar regras de detalhes",
+       "regra-da-dependencia-em-php": "A regra da dependência",
+       "do-mvc-a-arquitetura-limpa-em-php": "Do MVC à arquitetura limpa",
+       "limpa-hexagonal-e-cebola-em-php": "Arquitetura limpa, hexagonal e cebola",
+       "quando-a-arquitetura-limpa-nao-compensa-em-php": "Quando ela não compensa",
+       "dominio-puro-em-php": "Entidades sem framework",
+       "objetos-de-valor-no-dominio-em-php": "Objetos de valor no domínio",
+       "casos-de-uso-em-php": "Casos de uso",
+       "dtos-de-entrada-e-saida-em-php": "DTOs de entrada e saída",
+       "portas-em-php": "Portas: interfaces do domínio",
+       "adaptadores-de-entrada-em-php": "Adaptadores de entrada: web, fila e terminal",
+       "adaptadores-de-saida-em-php": "Adaptadores de saída: banco e serviços",
+       "mapear-entre-camadas-em-php": "Mapear entre camadas",
+       "erros-entre-camadas-em-php": "Erros que atravessam camadas",
+       "transacoes-no-caso-de-uso-em-php": "Transações na borda do caso de uso",
+       "validar-na-entrada-em-php": "Validação: na entrada e no domínio",
+       "organizar-por-camada-ou-por-assunto-em-php": "Estrutura de pastas e namespaces",
+       "arquitetura-limpa-com-php-puro": "Arquitetura limpa com PHP puro",
+       "arquitetura-limpa-no-laravel": "Arquitetura limpa no Laravel",
+       "arquitetura-limpa-no-symfony": "Arquitetura limpa no Symfony",
+       "eloquent-atras-de-um-repositorio": "Eloquent atrás de um repositório",
+       "proteger-camadas-com-deptrac": "Proteger as camadas com o Deptrac",
+       "testar-casos-de-uso-em-php": "Testar casos de uso sem framework",
+       "testar-adaptadores-em-php": "Testar adaptadores",
+       "trocar-o-banco-em-php": "Trocar o banco sem tocar nas regras",
+       "migrar-para-arquitetura-limpa-em-php": "Migrar um projeto MVC, passo a passo",
+       "exageros-da-arquitetura-limpa-em-php": "Exageros comuns da arquitetura limpa",
+       "pratica-pedidos-com-arquitetura-limpa-em-php": "Prática: pedidos com arquitetura limpa"
+      }
      }
     ]
    }
