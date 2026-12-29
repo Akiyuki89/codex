@@ -5699,6 +5699,26 @@
        "variaveis-de-ambiente-em-php": "Variáveis de ambiente e .env",
        "importar-um-extrato-bancario-em-php": "Prática: importar um extrato bancário"
       }
+     },
+     {
+      "label": "Módulo XI",
+      "href": "/modulos/php-11",
+      "articles": {
+       "conectar-com-pdo": "Conectar com PDO",
+       "consultas-preparadas-contra-injecao-de-sql": "Consultas preparadas contra injeção de SQL",
+       "buscar-resultados-com-pdo": "Buscar resultados",
+       "transacoes-em-php": "Transações",
+       "repositorio-com-pdo": "Repositório com PDO",
+       "o-que-e-um-orm-em-php": "O que é um ORM",
+       "doctrine-entidades-e-mapeamento": "Doctrine: entidades e mapeamento",
+       "doctrine-unit-of-work": "Doctrine: Unit of Work",
+       "active-record-ou-data-mapper": "Active Record ou Data Mapper",
+       "problema-n-mais-1-em-php": "O problema N+1",
+       "migracoes-em-php": "Migrações",
+       "redis-com-php": "Redis com PHP",
+       "mongodb-com-php": "MongoDB com PHP",
+       "agenda-de-contatos-em-php": "Prática: agenda de contatos"
+      }
      }
     ]
    }

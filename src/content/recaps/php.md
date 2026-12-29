@@ -963,3 +963,101 @@
 - Tudo vira objeto na entrada.
 - Importar duas vezes não duplica.
 - O relatório diz o que foi recusado.
+
+## conectar-com-pdo
+- PDO já vem com o PHP.
+- DSN: tipo, servidor e nome do banco.
+- Usuário e senha vêm do ambiente.
+- Erros viram exceção desde o PHP 8.
+- Uma conexão por página basta.
+
+## consultas-preparadas-contra-injecao-de-sql
+- Nunca cole variável dentro do SQL.
+- `prepare` com `:nome`; `execute` com os valores.
+- O valor é sempre dado, nunca comando.
+- Nome de coluna não aceita `:nome`: use uma lista.
+- `IN (...)` precisa de um sinal para cada.
+
+## buscar-resultados-com-pdo
+- `fetch()`: a próxima, ou `false`.
+- `fetchAll()`: todas de uma vez.
+- `fetchColumn()`: um valor só.
+- `foreach` na consulta: uma por vez.
+- Peça as colunas pelo nome, uma a uma.
+
+## transacoes-em-php
+- `beginTransaction`: começa.
+- `commit`: vale tudo.
+- `rollBack`: não vale nada.
+- Curta, e sem internet no meio.
+- Dois compradores: `UPDATE ... WHERE qtd >= n`.
+
+## repositorio-com-pdo
+- O SQL mora em uma classe por assunto.
+- Entra objeto, sai objeto.
+- O programa depende da interface.
+- No teste, um repositório na memória.
+- Métodos com nome de negócio.
+
+## o-que-e-um-orm-em-php
+- Objetos de um lado, tabelas do outro.
+- O ORM escreve o SQL repetitivo.
+- Eloquent vem no Laravel; Doctrine, no Symfony.
+- Você ainda precisa saber SQL.
+- Relatório pesado: SQL direto.
+
+## doctrine-entidades-e-mapeamento
+- Entidade é uma classe sua, com identidade.
+- `#[ORM\Entity]` e `#[ORM\Column]` mapeiam.
+- `ManyToOne` guarda a chave.
+- Regras ficam nos métodos da classe.
+- O banco não muda sozinho: use migrações.
+
+## doctrine-unit-of-work
+- Ele vigia os objetos que entregou.
+- `flush` compara e grava a diferença.
+- Uma transação para o conjunto.
+- O mesmo número é sempre o mesmo objeto.
+- Em tarefa longa, `clear()` de vez em quando.
+
+## active-record-ou-data-mapper
+- Active Record: `$pedido->save()`.
+- Data Mapper: `$gerente->flush()`.
+- O primeiro é rápido de começar.
+- O segundo protege regras complexas.
+- Nenhum é “o certo”.
+
+## problema-n-mais-1-em-php
+- 1 consulta para a lista, N para os detalhes.
+- Aparece quando há consulta dentro de laço.
+- Solução: buscar tudo em duas idas.
+- Laravel: `with('cliente')`.
+- Conte as consultas de cada tela.
+
+## migracoes-em-php
+- Um arquivo por mudança, com data no nome.
+- O banco guarda quais já rodaram.
+- Nunca edite uma que já foi publicada.
+- Mudança perigosa vai em etapas.
+- Rode no deploy, uma vez só.
+
+## redis-com-php
+- Guarda na memória: muito rápido.
+- Cada chave pode ter prazo de validade.
+- `INCR` conta sem erro, mesmo com mil ao mesmo tempo.
+- É cópia ou é passageiro: o banco é a verdade.
+- Extensão `redis` ou biblioteca Predis.
+
+## mongodb-com-php
+- Guarda documentos, parecidos com JSON.
+- Uma ficha pode ter lista e outra ficha dentro.
+- Não exige as mesmas colunas em todas.
+- Extensão `mongodb` e a biblioteca do Composer.
+- Dúvida entre ele e SQL? Comece com SQL.
+
+## agenda-de-contatos-em-php
+- Quatro operações: criar, ler, mudar, apagar.
+- O repositório guarda todo o SQL.
+- O banco recusa e-mail repetido.
+- A página só valida, chama e mostra.
+- Tudo o que sai é escapado.
