@@ -5413,6 +5413,23 @@
        "comunicacao-sincrona-ou-por-eventos-em-java": "Comunicação síncrona ou por eventos",
        "contratos-entre-servicos-em-java": "Contratos entre serviços"
       }
+     },
+     {
+      "label": "Módulo XXIV",
+      "href": "/modulos/java-24",
+      "articles": {
+       "logs-com-slf4j-e-logback": "Logs com SLF4J e Logback",
+       "logs-estruturados-em-java": "Logs estruturados e contexto",
+       "metricas-com-micrometer": "Métricas com Micrometer",
+       "rastreamento-com-opentelemetry-em-java": "Rastreamento com OpenTelemetry",
+       "actuator-saude-da-aplicacao": "Actuator: saúde da aplicação",
+       "medir-antes-de-otimizar-em-java": "Medir antes de otimizar",
+       "medir-com-jmh": "Microbenchmarks com JMH",
+       "perfis-de-cpu-e-memoria-em-java": "Perfis de CPU e memória",
+       "ajustar-pool-threads-e-conexoes-em-java": "Ajustar pool, threads e conexões",
+       "teste-de-carga-em-java": "Teste de carga",
+       "erros-de-desempenho-comuns-em-java": "Erros de desempenho comuns em Java"
+      }
      }
     ]
    },

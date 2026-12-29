@@ -2545,3 +2545,80 @@
 - Quebrou? O build avisa antes.
 - Acrescentar é seguro; tirar, não.
 - Leia só o que você usa.
+
+## logs-com-slf4j-e-logback
+- Log é escrito para quem investiga.
+- O nível diz a importância.
+- Use `{}`, e não o sinal de mais.
+- A exceção vai por último, inteira.
+- Senha e cartão nunca entram.
+
+## logs-estruturados-em-java
+- Frase é boa para gente; campo, para máquina.
+- O contexto entra em todas as linhas.
+- Um número junta a história inteira.
+- Limpe o contexto ao terminar.
+- Ele não atravessa threads sozinho.
+
+## metricas-com-micrometer
+- Contador só sobe.
+- Medidor sobe e desce.
+- Cronômetro guarda quantos e quanto.
+- A média esconde quem sofre.
+- Etiqueta com valor infinito derruba o painel.
+
+## rastreamento-com-opentelemetry-em-java
+- Um rastro é a viagem inteira.
+- Um trecho é uma parada dela.
+- O número viaja no cabeçalho HTTP.
+- No Spring Boot 4, é um starter.
+- Guarde uma parte, e não tudo.
+
+## actuator-saude-da-aplicacao
+- Vivo é uma pergunta; pronto é outra.
+- Não está vivo? Reiniciam.
+- Não está pronto? Param de mandar gente.
+- O banco não entra no “vivo”.
+- Só a saúde fica à mostra.
+
+## medir-antes-de-otimizar-em-java
+- Sem meta, não há quando parar.
+- Procure a parte maior.
+- Acelerar o que é pequeno não aparece.
+- Uma mudança por vez.
+- Sem antes e depois, não foi otimização.
+
+## medir-com-jmh
+- As primeiras voltas são lentas.
+- O que ninguém usa, a JVM apaga.
+- Várias rodadas, em processos novos.
+- Leia o erro junto da nota.
+- Pequeno demais pode não importar.
+
+## perfis-de-cpu-e-memoria-em-java
+- Perfil é uma pilha de fotos.
+- Largura é tempo; altura é só chamada.
+- Procure o platô no topo.
+- CPU e espera são perguntas diferentes.
+- Meça no servidor, com movimento real.
+
+## ajustar-pool-threads-e-conexoes-em-java
+- O recurso real é o processador, ou o disco.
+- Além dele, só cresce a fila.
+- Conexões = chegadas por segundo x duração.
+- Prefira a fila do lado de fora.
+- Tempo limite de dentro menor que o de fora.
+
+## teste-de-carga-em-java
+- Descubra o limite em um dia calmo.
+- Mande gente em ritmo constante.
+- Olhe o percentil e as falhas.
+- Depois do limite, a fila explode.
+- Só teste o que é seu.
+
+## erros-de-desempenho-comuns-em-java
+- Procurar em lista dentro de laço.
+- Milhões de caixas onde cabiam números.
+- Montar de novo o que não muda.
+- Buscar um por um.
+- Esperar em fila o que cabia junto.
