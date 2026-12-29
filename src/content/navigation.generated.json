@@ -5659,6 +5659,26 @@
        "excecao-ou-resultado-em-php": "Exceção ou resultado",
        "depurar-com-xdebug": "Depurar com o Xdebug"
       }
+     },
+     {
+      "label": "Módulo IX",
+      "href": "/modulos/php-9",
+      "articles": {
+       "o-que-e-o-composer": "O que é o Composer",
+       "composer-json-e-composer-lock": "composer.json e composer.lock",
+       "versoes-e-restricoes-no-composer": "Versões e restrições",
+       "scripts-e-plugins-do-composer": "Scripts e plugins",
+       "namespaces-em-php": "Namespaces",
+       "carregamento-automatico-com-psr-4": "Carregamento automático com PSR-4",
+       "as-psrs-que-importam": "As PSRs que importam",
+       "estrutura-de-pastas-de-um-projeto-php": "Estrutura de pastas de um projeto",
+       "php-cs-fixer-e-pint": "PHP CS Fixer e Pint",
+       "phpstan-e-psalm": "PHPStan e Psalm",
+       "genericos-com-phpdoc": "Genéricos com PHPDoc",
+       "rector-modernizar-em-lote": "Rector: modernizar em lote",
+       "publicar-um-pacote-php": "Criar e publicar um pacote",
+       "auditoria-de-dependencias-em-php": "Auditoria de dependências"
+      }
      }
     ]
    }

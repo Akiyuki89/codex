@@ -767,3 +767,101 @@
 - `xdebug.mode=debug` liga.
 - O editor escuta; o PHP liga para ele.
 - Nunca em produção.
+
+## o-que-e-o-composer
+- Biblioteca é código pronto, feito por outros.
+- `composer require nome` baixa e anota.
+- Baixa também o que a biblioteca precisa.
+- Tudo cai na pasta `vendor`.
+- `vendor` não vai para o Git.
+
+## composer-json-e-composer-lock
+- `composer.json`: o desejo.
+- `composer.lock`: o que veio, com a versão exata.
+- `install` obedece ao lock.
+- `update` ignora o lock e o reescreve.
+- Os dois vão para o Git.
+
+## versoes-e-restricoes-no-composer
+- `3.14.2`: maior, menor, correção.
+- Maior mudou: pode quebrar.
+- `^3.2`: de 3.2 até antes da 4.
+- `~3.2.1`: de 3.2.1 até antes da 3.3.
+- Sem limite em cima é perigoso.
+
+## scripts-e-plugins-do-composer
+- `scripts` dá apelido a comandos.
+- `composer conferir` roda todos em ordem.
+- Para no primeiro que falhar.
+- Alguns rodam sozinhos, após instalar.
+- Plugin só roda se você autorizar.
+
+## namespaces-em-php
+- `namespace Floricultura\Pedidos;` no topo.
+- Nome completo: `Floricultura\Pedidos\Pedido`.
+- `use` permite escrever só `Pedido`.
+- `as` troca o apelido.
+- `\strlen` começa da raiz.
+
+## carregamento-automatico-com-psr-4
+- Um prefixo aponta para uma pasta.
+- O resto do nome é o caminho.
+- Maiúsculas contam no Linux.
+- Mudou o `composer.json`: `composer dump-autoload`.
+- Em produção: `-o`.
+
+## as-psrs-que-importam
+- PSR: um combinado escrito, com número.
+- PSR-4: onde ficam as classes.
+- PER Coding Style: como formatar.
+- PSR-3, 6, 7, 11, 15, 18, 20: interfaces.
+- Dependa da interface, troque a peça.
+
+## estrutura-de-pastas-de-um-projeto-php
+- `public`: a única que a internet alcança.
+- `src`: as suas classes.
+- `tests`: os testes.
+- `config` e `.env`: ajustes e segredos.
+- `vendor` e `var`: fora do Git.
+
+## php-cs-fixer-e-pint
+- Arrumam espaços, chaves e ordem dos `use`.
+- Pint é o CS Fixer pronto para usar.
+- `--test` só aponta; sem ele, conserta.
+- Regras em um arquivo, no Git.
+- Aparência, e não defeito.
+
+## phpstan-e-psalm
+- Lê o código, sem executar.
+- Níveis de 0 a 10 no PHPStan.
+- Comece baixo e suba.
+- `baseline` congela os erros antigos.
+- PHPStan ou Psalm: um basta.
+
+## genericos-com-phpdoc
+- `list<Pedido>`: lista de pedidos.
+- `array<string, int>`: chave texto, valor inteiro.
+- `array{nome: string, qtd: int}`: ficha com campos.
+- `@template T`: um tipo a preencher.
+- O PHP ignora; o PHPStan confere.
+
+## rector-modernizar-em-lote
+- Lê o código e o reescreve.
+- Regras por versão do PHP e do framework.
+- `--dry-run` mostra sem mexer.
+- Uma regra por commit.
+- Testes antes, sempre.
+
+## publicar-um-pacote-php
+- Um pacote é uma pasta com `composer.json`.
+- `type: library` e um `autoload`.
+- A versão é uma etiqueta do Git.
+- Teste antes com repositório `path`.
+- Publicar é prometer não quebrar.
+
+## auditoria-de-dependencias-em-php
+- `composer audit` compara com a lista de falhas.
+- O Composer atual já recusa versão com falha.
+- Confira todo dia, e não só ao instalar.
+- Pacote abandonado também é aviso.
+- Menos dependências, menos risco.
