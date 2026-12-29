@@ -1712,3 +1712,143 @@
 - Active Record contra Data Mapper.
 - O time e as vagas pesam mais que tudo.
 - A sua regra não deveria saber qual é.
+
+## nomes-funcoes-e-classes-pequenas-em-php
+- O nome diz para que serve.
+- Uma função, uma coisa.
+- Saia cedo: menos `if` dentro de `if`.
+- Número solto ganha um nome.
+- Comentário explica o porquê.
+
+## coesao-e-acoplamento-em-php
+- Coesão: as partes de uma classe têm a ver entre si?
+- Acoplamento: quanto uma sabe da outra?
+- Queremos alta coesão, baixo acoplamento.
+- Cuidado com `$a->b()->c()->d()`.
+- Zero acoplamento não existe.
+
+## dry-kiss-e-yagni-em-php
+- DRY: uma regra, um lugar.
+- Código parecido não é regra repetida.
+- KISS: o mais simples que resolve.
+- YAGNI: ainda não precisa.
+- Na dúvida, espere a terceira vez.
+
+## refatorar-com-seguranca-em-php
+- Por fora, nada muda.
+- Sem teste? Fotografe o comportamento antes.
+- Um passo pequeno, testes, commit.
+- Refatorar ou acrescentar. Nunca os dois juntos.
+- Deixe as ferramentas trabalharem.
+
+## maus-cheiros-em-php
+- Cheiro não é defeito: é um aviso.
+- Classe de mil linhas.
+- Array com chaves mágicas.
+- `if` pelo tipo, em vários lugares.
+- Comece pelo arquivo que mais muda.
+
+## responsabilidade-unica-em-php
+- Um motivo para mudar, e não “uma função”.
+- Pergunte: quem pede a mudança?
+- Contador, estoquista e cliente são três.
+- O `e` no nome entrega.
+- Dividir demais também atrapalha.
+
+## aberto-e-fechado-em-php
+- Novidade entra em arquivo novo.
+- O que já foi testado não se abre.
+- Uma interface no ponto que varia.
+- Um `match` completo também serve.
+- Só onde já variou.
+
+## substituicao-de-liskov-em-php
+- O filho cumpre tudo que o pai prometeu.
+- Não pede mais, não entrega menos.
+- `throw new NaoSuportado` é o sinal.
+- `if ($x instanceof Filho)` é outro.
+- O mesmo teste roda em todos.
+
+## segregacao-de-interfaces-em-php
+- Interface pequena, um papel.
+- Quem usa decide o que ela tem.
+- Uma classe pode cumprir várias.
+- `A&B` pede os dois papéis.
+- Nome de papel: `BuscaFlores`.
+
+## inversao-de-dependencia-em-php
+- Injetar: receber de fora.
+- Inverter: a regra é dona da interface.
+- `new` de um serviço no meio da regra: grude.
+- Quem monta tudo fica em um lugar só.
+- Sem contêiner também funciona.
+
+## factory-e-builder-em-php
+- Construtor com nome: `Dinheiro::emReais('5,50')`.
+- Fábrica: escolhe qual classe criar.
+- Builder: monta aos poucos.
+- Parâmetros nomeados dispensam muito builder.
+- Nos testes, o builder brilha.
+
+## singleton-em-php
+- `X::getInstance()` de qualquer lugar.
+- É um global com roupa de classe.
+- A dependência fica escondida.
+- Um teste suja o outro.
+- “Uma só” quem decide é quem monta.
+
+## strategy-em-php
+- Mesma pergunta, respostas diferentes.
+- Uma interface com um método.
+- Quem usa não sabe qual recebeu.
+- Em PHP, uma closure já serve.
+- Alguém ainda precisa escolher.
+
+## decorator-em-php
+- Mesma interface, por fora e por dentro.
+- Recebe o outro no construtor.
+- Faz algo antes ou depois.
+- Empilham-se em qualquer ordem.
+- A ordem muda o resultado.
+
+## adapter-e-facade-em-php
+- Adapter: traduz para a sua interface.
+- Facade: uma porta simples para algo complicado.
+- O nome do fornecedor só aparece lá dentro.
+- Traduza os erros também.
+- A Facade do Laravel é outra coisa.
+
+## observer-em-php
+- Quem avisa não conhece quem ouve.
+- O aviso é um objeto, no passado.
+- Ouvinte novo não abre o código antigo.
+- Um que falha não deve derrubar os outros.
+- PSR-14 é o contrato comum.
+
+## repository-em-php
+- Parece uma coleção na memória.
+- Métodos com nome de pergunta.
+- Devolve objetos seus, e não linhas.
+- Uma versão em memória para os testes.
+- Repositório genérico é um banco com outro nome.
+
+## pipeline-e-middleware-em-php
+- Pipeline: a saída de uma é a entrada da outra.
+- O `|>` do PHP 8.5 faz isso com funções.
+- Middleware: cada um chama o próximo.
+- E pode não chamar, e responder ali.
+- PSR-15 é o contrato comum.
+
+## specification-em-php
+- Uma pergunta de sim ou não.
+- A classe tem o nome da regra.
+- Combina com `e`, `ou`, `não`.
+- Dá para dizer por que não.
+- Uma regra só? Um método basta.
+
+## action-e-service-em-php
+- Controlador: traduz a web, e só.
+- Action: uma classe, uma ação, um verbo.
+- Service: um grupo de operações parecidas.
+- Regra de um objeto fica no objeto.
+- A mesma ação serve à web, à fila e ao terminal.

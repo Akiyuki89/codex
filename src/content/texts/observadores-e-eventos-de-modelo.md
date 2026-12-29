@@ -2,7 +2,7 @@
 >
 > O Eloquent avisa em cada momento da vida de um registro: vai ser criado, foi criado, mudou, foi apagado. Um **observador** é uma classe que escuta esses avisos.
 
-> [!analogia] A campainha da porta
+> [!analogia] O sininho e o barbante
 >
 > A porta da loja tem um sininho. Entrou alguém, ele toca. O Nino não precisa vigiar. Ótimo. Um dia, o neto pendura no mesmo barbante uma luz, um rádio e o alarme do forno. Agora, quando o carteiro entra, o forno apita, e ninguém sabe por quê. O barbante **não se vê** da rua.
 

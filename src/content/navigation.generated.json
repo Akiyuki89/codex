@@ -5848,6 +5848,32 @@
        "componentes-do-symfony-avulsos": "Componentes fora do Symfony",
        "laravel-ou-symfony": "Laravel ou Symfony"
       }
+     },
+     {
+      "label": "Módulo XVIII",
+      "href": "/modulos/php-18",
+      "articles": {
+       "nomes-funcoes-e-classes-pequenas-em-php": "Nomes, funções e classes pequenas",
+       "coesao-e-acoplamento-em-php": "Coesão e acoplamento",
+       "dry-kiss-e-yagni-em-php": "DRY, KISS e YAGNI",
+       "refatorar-com-seguranca-em-php": "Refatorar com segurança",
+       "maus-cheiros-em-php": "Maus cheiros comuns em PHP",
+       "responsabilidade-unica-em-php": "Responsabilidade única",
+       "aberto-e-fechado-em-php": "Aberto e fechado",
+       "substituicao-de-liskov-em-php": "Substituição de Liskov",
+       "segregacao-de-interfaces-em-php": "Segregação de interfaces",
+       "inversao-de-dependencia-em-php": "Inversão de dependência",
+       "factory-e-builder-em-php": "Factory e Builder",
+       "singleton-em-php": "Singleton e por que evitar",
+       "strategy-em-php": "Strategy",
+       "decorator-em-php": "Decorator",
+       "adapter-e-facade-em-php": "Adapter e Facade",
+       "observer-em-php": "Observer e eventos",
+       "repository-em-php": "Repository",
+       "pipeline-e-middleware-em-php": "Pipeline e middleware",
+       "specification-em-php": "Specification",
+       "action-e-service-em-php": "Action e Service: onde pôr a regra"
+      }
      }
     ]
    }
