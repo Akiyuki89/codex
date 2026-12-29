@@ -5596,6 +5596,28 @@
        "funcoes-puras-em-php": "Funções puras em PHP",
        "calcular-o-frete-em-php": "Prática: calcular o frete"
       }
+     },
+     {
+      "label": "Módulo VI",
+      "href": "/modulos/php-6",
+      "articles": {
+       "ciclo-de-uma-requisicao-em-php": "O ciclo de uma requisição em PHP",
+       "get-e-post-em-php": "GET e POST em PHP",
+       "formularios-em-php": "Formulários em PHP",
+       "validar-e-filtrar-em-php": "Validar e filtrar dados em PHP",
+       "enviar-arquivos-em-php": "Enviar arquivos em PHP",
+       "codigos-e-cabecalhos-em-php": "Códigos de resposta e cabeçalhos em PHP",
+       "redirecionar-sem-reenviar-o-formulario": "Redirecionar sem reenviar o formulário",
+       "escapar-a-saida-contra-xss": "Escapar a saída contra XSS",
+       "responder-json-em-php": "Responder JSON em PHP",
+       "cookies-em-php": "Cookies em PHP",
+       "sessoes-em-php": "Sessões em PHP",
+       "mensagens-que-aparecem-uma-vez": "Mensagens que aparecem uma vez",
+       "um-unico-ponto-de-entrada": "Um único ponto de entrada",
+       "roteador-simples-em-php": "Um roteador simples em PHP",
+       "separar-a-pagina-da-logica": "Separar a página da lógica",
+       "livro-de-visitas-em-php": "Prática: livro de visitas"
+      }
      }
     ]
    }

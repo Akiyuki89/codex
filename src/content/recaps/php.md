@@ -452,3 +452,115 @@
 - Confira os valores do limite.
 - As regras não sabem da tela.
 - Mudar um preço é mudar uma linha.
+
+## ciclo-de-uma-requisicao-em-php
+- O navegador pede; o PHP responde.
+- `$_SERVER` conta o que foi pedido.
+- `$_GET` e `$_POST` trazem os dados.
+- O que você escreve vira a resposta.
+- Acabou, o PHP esquece tudo.
+
+## get-e-post-em-php
+- GET busca; POST muda.
+- GET aparece no endereço.
+- POST vai no corpo da mensagem.
+- Nunca apague com um link GET.
+- Os dois chegam como texto.
+
+## formularios-em-php
+- O `name` do campo vira a chave.
+- Sem `name`, o campo não é enviado.
+- Caixa desmarcada não manda nada.
+- Se der erro, devolva o que foi digitado.
+- Um aviso ao lado de cada campo.
+
+## validar-e-filtrar-em-php
+- Valide no servidor, sempre.
+- `filter_var` confere números, e-mails e URLs.
+- Defina o que é aceito, e recuse o resto.
+- Validar não é escapar.
+- Devolva todos os erros de uma vez.
+
+## enviar-arquivos-em-php
+- O formulário pede `enctype="multipart/form-data"`.
+- O arquivo chega em `$_FILES`.
+- Olhe primeiro o campo `error`.
+- Descubra o tipo pelo conteúdo.
+- O nome quem dá é você.
+
+## codigos-e-cabecalhos-em-php
+- 200 deu certo; 404 não existe; 500 quebrei.
+- 4xx é erro de quem pediu; 5xx, seu.
+- `http_response_code(404)`.
+- `header('Nome: valor')`.
+- Os dois vêm antes de qualquer saída.
+
+## redirecionar-sem-reenviar-o-formulario
+- Recebeu um POST e gravou? Redirecione.
+- `header('Location: ...', true, 303)`.
+- Logo depois, `exit`.
+- Recarregar passa a ser inofensivo.
+- Nunca redirecione para um endereço que veio de fora.
+
+## escapar-a-saida-contra-xss
+- Escape na hora de mostrar.
+- `htmlspecialchars` troca cinco sinais.
+- Todo dado, mesmo o que veio do banco.
+- Sempre com aspas em volta do atributo.
+- Dentro de `<script>`, a regra é outra.
+
+## responder-json-em-php
+- `json_encode` transforma array em texto.
+- Mande `Content-Type: application/json`.
+- O corpo recebido vem de `php://input`.
+- Use sempre `JSON_THROW_ON_ERROR`.
+- Responda erros em JSON também.
+
+## cookies-em-php
+- O servidor manda; o navegador devolve.
+- `setcookie` antes de qualquer saída.
+- Só aparece em `$_COOKIE` no próximo pedido.
+- A pessoa pode ler e mudar.
+- Use `httponly`, `secure` e `samesite`.
+
+## sessoes-em-php
+- `session_start()` no começo da página.
+- Leia e escreva em `$_SESSION`.
+- O navegador leva só um código.
+- Trocou de nível? `session_regenerate_id(true)`.
+- Ao sair, apague de verdade.
+
+## mensagens-que-aparecem-uma-vez
+- Guarde na sessão antes de redirecionar.
+- Mostre na página seguinte.
+- Apague ao ler.
+- Duas funções bastam.
+- Também serve para devolver erros do formulário.
+
+## um-unico-ponto-de-entrada
+- Um `index.php` recebe tudo.
+- Só a pasta `public` fica à vista.
+- O endereço deixa de ser um arquivo.
+- O que vale para todos fica em um lugar.
+- Laravel e Symfony funcionam assim.
+
+## roteador-simples-em-php
+- Uma rota liga ação e caminho a uma função.
+- `{id}` marca a parte que varia.
+- Caminho errado: 404. Ação errada: 405.
+- Escreva um para aprender.
+- Em produção, use um pronto.
+
+## separar-a-pagina-da-logica
+- Quem decide não escreve HTML.
+- Quem mostra não consulta o banco.
+- Uma função `pagina()` junta os dois.
+- A moldura fica em um arquivo só.
+- O modelo recebe só o que precisa.
+
+## livro-de-visitas-em-php
+- Três arquivos: porta, regras e página.
+- Valide, grave, avise, redirecione.
+- Grave com trava, uma linha por recado.
+- Tudo que aparece é escapado.
+- Teste também o que deve ser recusado.
