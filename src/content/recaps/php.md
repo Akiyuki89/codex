@@ -214,3 +214,66 @@
 - `%s` texto, `%d` inteiro, `%.2f` decimais.
 - `%05d` completa com zeros.
 - Formate só na hora de mostrar.
+
+## if-elseif-else-em-php
+- `if` roda o bloco se for verdade.
+- `elseif` é a próxima pergunta.
+- `else` pega o que sobrou.
+- Só um dos blocos roda.
+- Trate os casos ruins primeiro e saia.
+
+## operador-ternario-em-php
+- `pergunta ? se sim : se não`.
+- Ele devolve um valor.
+- Bom para escolher entre dois textos.
+- Não ponha um dentro do outro.
+- Para `null`, prefira `??`.
+
+## switch-em-php
+- Compara um valor com vários casos.
+- Cada caso termina com `break`.
+- `default` pega o que sobrou.
+- Ele compara com `==`, e converte.
+- Em código novo, prefira o `match`.
+
+## match-em-php
+- Devolve um valor.
+- Compara com `===`.
+- Não precisa de `break`.
+- Caso esquecido vira erro.
+- `match (true)` aceita condições.
+
+## while-e-do-while-em-php
+- `while` pergunta antes de cada volta.
+- `do while` faz uma vez e depois pergunta.
+- Algo dentro do laço precisa mudar.
+- Laço sem fim trava a página.
+- Para listas, use `foreach`.
+
+## for-em-php
+- `for (início; condição; passo)`.
+- Use quando sabe o número de voltas.
+- Pode contar para trás ou de dois em dois.
+- Cuidado com um a mais ou a menos.
+- Para percorrer lista, é `foreach`.
+
+## foreach-em-php
+- `foreach ($lista as $item)`.
+- Com a chave: `as $chave => $valor`.
+- Lista vazia: nenhuma volta, nenhum erro.
+- Mexer no `$item` não mexe na lista.
+- Com `&`, muda; e exige `unset` depois.
+
+## break-e-continue-em-php
+- `break` sai do laço.
+- `continue` pula para a próxima volta.
+- Achou? Pare de procurar.
+- `break 2` sai de dois laços.
+- Dentro de função, `return` é mais claro.
+
+## tabuada-em-html-com-php
+- Dois laços: linhas e colunas.
+- O número vem do endereço: `?numero=7`.
+- O que vem de fora é conferido.
+- Primeiro as contas, depois a página.
+- Cresça aos poucos, testando cada passo.

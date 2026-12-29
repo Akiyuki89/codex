@@ -5544,6 +5544,21 @@
        "mbstring": "Acentos e a extensão mbstring",
        "formatar-numeros-e-textos-em-php": "Formatar números e textos no PHP"
       }
+     },
+     {
+      "label": "Módulo III",
+      "href": "/modulos/php-3",
+      "articles": {
+       "if-elseif-else-em-php": "if, elseif e else no PHP",
+       "operador-ternario-em-php": "Operador ternário no PHP",
+       "switch-em-php": "switch no PHP",
+       "match-em-php": "match no PHP",
+       "while-e-do-while-em-php": "while e do while no PHP",
+       "for-em-php": "for no PHP",
+       "foreach-em-php": "foreach no PHP",
+       "break-e-continue-em-php": "break e continue no PHP",
+       "tabuada-em-html-com-php": "Prática: tabuada em HTML"
+      }
      }
     ]
    }
