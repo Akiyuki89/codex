@@ -228,3 +228,87 @@
 - Dinheiro em BigDecimal, pessoas em int.
 - O centavo que sobra precisa ir para alguém.
 - Teste com números fáceis de conferir de cabeça.
+
+## if-else-em-java
+- if executa o bloco só quando a pergunta dá true.
+- else executa quando a pergunta dá false.
+- else if testa mais um caso, na ordem.
+- Só um dos blocos é executado.
+- Coloque o caso mais específico primeiro.
+
+## operador-ternario-em-java
+- A forma é pergunta, interrogação, valor do sim, dois pontos, valor do não.
+- Ele devolve um valor, que você guarda ou mostra.
+- Serve para escolhas curtas.
+- Não encaixe um dentro do outro.
+- Se for para fazer coisas, use if.
+
+## switch-classico-em-java
+- Bom quando um valor pode ser uma de várias opções fixas.
+- Cada case termina com break.
+- Sem break, a execução continua no próximo caso.
+- default é o senão.
+- Aprenda a ler; para escrever, prefira a forma nova.
+
+## switch-como-expressao-em-java
+- A seta liga o caso à resposta.
+- Não existe break, nem escorregão.
+- O switch inteiro vira um valor, que você guarda.
+- Vários valores cabem no mesmo caso, com vírgula.
+- Se faltar caso, o programa não compila.
+
+## while-e-do-while-em-java
+- while pergunta antes de cada volta.
+- do while faz e só depois pergunta.
+- Algo dentro do bloco precisa mudar a resposta.
+- Se nada muda, o laço nunca termina.
+- Use quando não souber quantas voltas serão.
+
+## for-em-java
+- São três partes, separadas por ponto e vírgula.
+- Começo, enquanto e passo.
+- A variável só existe dentro do laço.
+- Contar a partir de zero é o costume.
+- Um for dentro de outro percorre linhas e colunas.
+
+## for-each-em-java
+- Leia os dois pontos como “em”.
+- Ele visita todos os itens, na ordem.
+- Não há posição, e por isso não há como errar a posição.
+- Trocar a variável não altera o array.
+- Precisa da posição? Volte ao for comum.
+
+## break-continue-e-rotulos-em-java
+- break encerra o laço ali.
+- continue abandona só a volta atual.
+- Os dois agem no laço mais próximo.
+- Um rótulo dá nome ao laço de fora.
+- Muitas vezes, um método com return é mais claro.
+
+## arrays-em-java
+- Todos os itens têm o mesmo tipo.
+- A primeira posição é a zero; a última é o tamanho menos um.
+- O tamanho é decidido na criação e não muda.
+- Um array novo já vem preenchido com zeros, false ou null.
+- Para listas que crescem, use ArrayList.
+
+## arrays-de-varias-dimensoes-em-java
+- Uma tabela é uma fila de filas.
+- Primeiro a linha, depois a coluna.
+- Dois laços, um dentro do outro, visitam tudo.
+- As linhas podem ter tamanhos diferentes.
+- Use Arrays.deepToString para mostrar.
+
+## a-classe-arrays-em-java
+- toString mostra os itens.
+- sort ordena o próprio array.
+- equals compara item a item.
+- copyOf e copyOfRange fazem cópias.
+- binarySearch só funciona em array ordenado.
+
+## pratica-jogo-da-velha-em-java
+- O tabuleiro é uma tabela de três por três.
+- Construa em partes que já rodam: desenhar, jogar, vencer, encerrar.
+- Confira a jogada antes de aceitar.
+- São oito jeitos de vencer: três linhas, três colunas e duas diagonais.
+- Empate é tabuleiro cheio sem vencedor.

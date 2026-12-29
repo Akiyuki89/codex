@@ -4956,6 +4956,24 @@
        "argumentos-do-programa-em-java": "Argumentos do programa em Java",
        "pratica-conta-do-restaurante-em-java": "Prática em Java: calculadora de conta do restaurante"
       }
+     },
+     {
+      "label": "Módulo III",
+      "href": "/modulos/java-3",
+      "articles": {
+       "if-else-em-java": "if, else e else if em Java",
+       "operador-ternario-em-java": "Operador ternário em Java",
+       "switch-classico-em-java": "switch clássico em Java",
+       "switch-como-expressao-em-java": "switch como expressão em Java",
+       "while-e-do-while-em-java": "while e do while em Java",
+       "for-em-java": "for em Java",
+       "for-each-em-java": "for-each em Java",
+       "break-continue-e-rotulos-em-java": "break, continue e rótulos em Java",
+       "arrays-em-java": "Arrays de uma dimensão em Java",
+       "arrays-de-varias-dimensoes-em-java": "Arrays de várias dimensões em Java",
+       "a-classe-arrays-em-java": "A classe Arrays em Java",
+       "pratica-jogo-da-velha-em-java": "Prática em Java: jogo da velha no terminal"
+      }
      }
     ]
    },
