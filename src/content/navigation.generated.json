@@ -5645,6 +5645,20 @@
        "classes-anonimas-em-php": "Classes anônimas em PHP",
        "carrinho-de-compras-em-php": "Prática: carrinho de compras"
       }
+     },
+     {
+      "label": "Módulo VIII",
+      "href": "/modulos/php-8",
+      "articles": {
+       "erros-e-excecoes-no-php": "Erros e exceções no PHP",
+       "try-catch-e-finally-em-php": "try, catch e finally",
+       "lancar-e-repassar-em-php": "Lançar e repassar",
+       "excecoes-proprias-em-php": "Exceções próprias",
+       "tratador-global-de-erros-em-php": "Tratador global de erros",
+       "mostrar-em-casa-registrar-na-rua-em-php": "Mostrar em casa, registrar na rua",
+       "excecao-ou-resultado-em-php": "Exceção ou resultado",
+       "depurar-com-xdebug": "Depurar com o Xdebug"
+      }
      }
     ]
    }

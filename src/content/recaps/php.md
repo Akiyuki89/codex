@@ -711,3 +711,59 @@
 - Os itens ficam fechados.
 - O desconto é uma peça trocável.
 - Confira com casos no limite.
+
+## erros-e-excecoes-no-php
+- Aviso: o programa continua, talvez errado.
+- Exceção: o programa para, se ninguém tratar.
+- `Error`: erro do código.
+- `Exception`: situação do mundo.
+- Os dois são `Throwable`.
+
+## try-catch-e-finally-em-php
+- `try`: tente isto.
+- `catch`: se falhar assim, faça aquilo.
+- `finally`: sempre, com falha ou sem.
+- Pegue só o que sabe resolver.
+- `catch` vazio esconde defeito.
+
+## lancar-e-repassar-em-php
+- `throw new ...` interrompe na hora.
+- Lance cedo, perto do problema.
+- `throw;` sozinho não existe: use `throw $e`.
+- `previous` guarda a causa.
+- `?? throw` cabe em uma linha.
+
+## excecoes-proprias-em-php
+- `final class SemEstoque extends DomainException`.
+- O nome já diz o problema.
+- Leva dados, e não só texto.
+- Uma mãe comum junta a família.
+- Crie quando alguém vai tratar diferente.
+
+## tratador-global-de-erros-em-php
+- `set_exception_handler`: exceção que ninguém pegou.
+- `set_error_handler`: avisos.
+- `register_shutdown_function`: o último suspiro.
+- Registra tudo, mostra pouco.
+- Um número liga a tela ao registro.
+
+## mostrar-em-casa-registrar-na-rua-em-php
+- Em casa: `display_errors=On`.
+- Na rua: `display_errors=Off` e `log_errors=On`.
+- `error_reporting=E_ALL` nos dois.
+- Registre com nível e contexto.
+- Segredo não entra no registro.
+
+## excecao-ou-resultado-em-php
+- Raro ou defeito: exceção.
+- Comum e esperado: devolva a resposta.
+- `null` serve para “não achei”.
+- `false` misturado com valor engana.
+- Escolha por operação, e não por moda.
+
+## depurar-com-xdebug
+- Ponto de parada: o programa congela ali.
+- Ande linha a linha e veja as variáveis.
+- `xdebug.mode=debug` liga.
+- O editor escuta; o PHP liga para ele.
+- Nunca em produção.

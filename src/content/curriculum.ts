@@ -7295,19 +7295,19 @@ export const curriculum = {
         {
           title: "Tratar",
           topics: [
-            { planned: "Erros e exceções no PHP" },
-            { planned: "try, catch e finally" },
-            { planned: "Lançar e repassar" },
-            { planned: "Exceções próprias" },
+            "erros-e-excecoes-no-php",
+            "try-catch-e-finally-em-php",
+            "lancar-e-repassar-em-php",
+            "excecoes-proprias-em-php",
           ],
         },
         {
           title: "Em produção",
           topics: [
-            { planned: "Tratador global de erros" },
-            { planned: "Mostrar em casa, registrar na rua" },
-            { planned: "Exceção ou resultado" },
-            { planned: "Depurar com o Xdebug" },
+            "tratador-global-de-erros-em-php",
+            "mostrar-em-casa-registrar-na-rua-em-php",
+            "excecao-ou-resultado-em-php",
+            "depurar-com-xdebug",
           ],
         },
       ],
