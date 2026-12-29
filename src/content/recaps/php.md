@@ -2461,3 +2461,73 @@
 - Troca-se uma página por vez.
 - Deu errado? A rota volta em segundos.
 - Só termina quando o antigo é apagado.
+
+## wordpress-para-quem-programa
+- Nunca altere os arquivos do próprio WordPress.
+- Ação: faça algo neste momento.
+- Filtro: receba um valor e devolva outro.
+- Tema cuida da aparência, plugin cuida do que faz.
+- Plugin velho é a porta de entrada mais comum.
+
+## plugin-de-wordpress
+- Um arquivo com um comentário no topo já é plugin.
+- Prefixo ou namespace em tudo.
+- Um tipo de conteúdo próprio por assunto.
+- Permissão, nonce, limpeza: nessa ordem.
+- Ao desinstalar, não deixe sujeira.
+
+## lojas-em-php
+- Não escreva uma loja do zero para vender rosas.
+- WooCommerce: pequena e média, em cima do WordPress.
+- Magento: catálogo enorme e equipe própria.
+- Sylius e Bagisto: loja como parte de um sistema.
+- Cartão nunca passa pelo seu servidor.
+
+## slim-e-microframeworks
+- Rota, middleware e nada mais.
+- Você escolhe banco, telas e validação.
+- Feito sobre padrões: as peças se trocam.
+- Bom para API pequena e webhook.
+- Se você está montando um Laravel, use o Laravel.
+
+## codeigniter-yii-e-cakephp
+- Você vai encontrá-los em empresas reais.
+- A ideia é a mesma: rota, controlador, modelo, tela.
+- CodeIgniter: leve e direto.
+- Yii: gera telas de cadastro.
+- CakePHP: tudo por convenção de nomes.
+
+## ferramentas-de-terminal-com-php
+- PHP roda bem fora da web.
+- Dado vai para uma saída, aviso para outra.
+- Código zero é sucesso; o resto é erro.
+- Peça confirmação antes de apagar.
+- Um PHAR leva tudo em um arquivo.
+
+## robos-de-coleta-em-php
+- Existe uma API? Use a API.
+- Leia o robots.txt e os termos antes.
+- Diga quem é o robô e vá devagar.
+- Guarde o que já leu.
+- Dado pessoal público ainda é dado pessoal.
+
+## ia-com-php
+- O modelo roda fora; o PHP conversa por HTTP.
+- A resposta pode estar errada com cara de certa.
+- Peça um formato e confira mesmo assim.
+- Texto do cliente é dado, e nunca ordem.
+- O modelo sugere, e o seu código decide.
+
+## nativephp
+- O PHP viaja dentro do aplicativo.
+- Funciona sem internet.
+- É Laravel: rotas, telas e banco que você conhece.
+- O código vai para a mão do usuário: nada de segredos.
+- Para iPhone, ainda é preciso um Mac.
+
+## futuro-do-php
+- Uma versão por ano, em novembro.
+- Toda mudança passa por uma proposta pública e um voto.
+- Aprovado é diferente de discutido.
+- O PHP 9 vai cobrar os avisos de hoje.
+- A melhor preparação é ficar em dia.

@@ -5991,6 +5991,22 @@
        "sistema-php-antigo": "Trabalhar em um sistema PHP antigo",
        "padrao-figueira-em-php": "Trocar aos poucos: o padrão figueira"
       }
+     },
+     {
+      "label": "Módulo XXIV",
+      "href": "/modulos/php-24",
+      "articles": {
+       "wordpress-para-quem-programa": "WordPress para quem programa",
+       "plugin-de-wordpress": "Criar um plugin de WordPress",
+       "lojas-em-php": "WooCommerce, Magento e lojas em PHP",
+       "slim-e-microframeworks": "Slim e microframeworks",
+       "codeigniter-yii-e-cakephp": "CodeIgniter, Yii e CakePHP",
+       "ferramentas-de-terminal-com-php": "Ferramentas de terminal com PHP",
+       "robos-de-coleta-em-php": "Robôs de coleta com responsabilidade",
+       "ia-com-php": "Inteligência artificial com PHP",
+       "nativephp": "Aplicativos de mesa e celular com NativePHP",
+       "futuro-do-php": "O futuro do PHP"
+      }
      }
     ]
    }
