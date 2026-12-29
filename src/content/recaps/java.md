@@ -1516,3 +1516,143 @@
 - A Arena cuida da memória de fora.
 - Acesso fora do limite vira exceção.
 - Substitui o antigo JNI.
+
+## jdbc-em-java
+- JDBC é o combinado, o driver é quem fala.
+- A conexão precisa de endereço, usuário e senha.
+- O ResultSet anda uma linha por vez.
+- Tudo dentro de um try, para fechar.
+- Hibernate e outros usam JDBC por baixo.
+
+## preparedstatement
+- A interrogação é um lugar para um valor.
+- O valor nunca é lido como SQL.
+- Nunca junte texto do usuário com +.
+- Nome de coluna não pode ser parâmetro.
+- De quebra, o banco aproveita o plano.
+
+## transacoes-em-java
+- Uma transação junta vários comandos em um.
+- commit confirma, rollback desfaz.
+- O padrão do JDBC confirma a cada comando.
+- Transação curta, sempre.
+- Nada de chamar outro serviço no meio dela.
+
+## hikaricp
+- Conexões são abertas antes e reaproveitadas.
+- close() devolve, não fecha.
+- Pool pequeno costuma ser melhor.
+- Quem não acha vaga espera, com prazo.
+- Faltou conexão? Procure quem não devolveu.
+
+## o-que-e-um-orm-em-java
+- ORM liga classe a tabela.
+- JPA é o combinado, Hibernate é quem cumpre.
+- Ele escreve o SQL repetitivo.
+- Você ainda precisa entender SQL.
+- Para relatórios, SQL direto é melhor.
+
+## mapear-uma-entidade-com-jpa
+- @Entity marca a classe.
+- @Id marca a chave.
+- O banco pode gerar o número.
+- Enum se grava como texto.
+- Deixe um construtor vazio, protegido.
+
+## relacionamentos-com-jpa
+- Quem tem a chave estrangeira manda.
+- mappedBy diz "a ligação está do outro lado".
+- Tudo LAZY, sempre.
+- cascade só de pai para filho.
+- Ajuste os dois lados em um método.
+
+## estados-da-entidade-no-jpa
+- Nova, gerenciada, solta ou removida.
+- Gerenciada: mudou, gravou.
+- O contexto guarda uma cópia só de cada linha.
+- Solta não grava e não busca listas.
+- merge devolve outro objeto.
+
+## n-mais-1-no-hibernate
+- LAZY busca só quando alguém olha.
+- Olhar dentro de um laço é uma consulta por volta.
+- JOIN FETCH traz tudo de uma vez.
+- EAGER não resolve, só espalha.
+- Conte as consultas de cada tela.
+
+## jpql-e-criteria
+- JPQL fala de classes e campos.
+- Parâmetros sempre com dois pontos.
+- Peça records quando não for mudar nada.
+- Criteria serve para filtros que variam.
+- SQL nativo continua disponível.
+
+## travas-otimista-e-pessimista-no-jpa
+- Sem trava, a última gravação apaga a outra.
+- @Version é uma linha e resolve quase tudo.
+- Otimista confere no fim.
+- Pessimista segura a linha.
+- Quem perde precisa de uma boa mensagem.
+
+## cache-do-hibernate
+- O primeiro nível é o próprio contexto.
+- O segundo é dividido por todas as transações.
+- Bom para o que muda pouco e se lê muito.
+- Cada servidor tem o seu.
+- Conserte a consulta antes.
+
+## jooq
+- Ele lê o banco e gera classes.
+- O código parece SQL.
+- Coluna errada não compila.
+- Não há contexto nem mágica.
+- Ótimo para relatórios.
+
+## mybatis
+- O SQL é seu, em texto.
+- Uma interface vira o acesso ao banco.
+- Use #{ }, e não ${ }.
+- XML para consultas grandes.
+- Comum em sistemas com SQL antigo.
+
+## mongodb-com-java
+- O documento guarda tudo junto.
+- Records viram documentos sozinhos.
+- Filtros se montam com métodos.
+- Crie índices, como em qualquer banco.
+- Um cliente para o programa inteiro.
+
+## redis-com-java-na-pratica
+- Guarda chave e valor na memória.
+- Toda chave de cache tem prazo.
+- Procure no cache, depois no banco.
+- INCR conta sem corrida.
+- O programa precisa viver sem ele.
+
+## flyway
+- Uma mudança, um arquivo, um número.
+- O banco guarda o que já recebeu.
+- Arquivo aplicado não se edita.
+- Errou? Escreva outro.
+- A mesma ordem em todo lugar.
+
+## liquibase
+- Uma lista de mudanças, na ordem escrita.
+- Cada uma tem autor e identificador.
+- Pode trazer o jeito de desfazer.
+- Aceita SQL, XML, YAML e JSON.
+- Olhe a licença da versão 5.
+
+## mudar-o-banco-sem-parar-em-java
+- Duas versões do programa convivem.
+- Primeiro acrescente, por último retire.
+- Copie os dados aos poucos.
+- Cuidado com comandos que travam a tabela.
+- Um passo por entrega.
+
+## pratica-agenda-de-consultas-em-java
+- Migração cria a tabela e a regra.
+- A regra do horário mora no banco.
+- O erro do banco vira uma resposta do sistema.
+- Um pool atende vinte pessoas.
+- O teste é todo mundo junto.

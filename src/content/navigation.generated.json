@@ -5212,6 +5212,32 @@
        "dump-de-heap-em-java": "Ler um dump de heap",
        "api-ffm-do-java": "Falar com código nativo: a API FFM"
       }
+     },
+     {
+      "label": "Módulo XV",
+      "href": "/modulos/java-15",
+      "articles": {
+       "jdbc-em-java": "JDBC: conectar e consultar",
+       "preparedstatement": "PreparedStatement contra injeção de SQL",
+       "transacoes-em-java": "Transações em Java",
+       "hikaricp": "Pool de conexões com HikariCP",
+       "o-que-e-um-orm-em-java": "O que é um ORM",
+       "mapear-uma-entidade-com-jpa": "Mapear uma entidade",
+       "relacionamentos-com-jpa": "Relacionamentos",
+       "estados-da-entidade-no-jpa": "Estados da entidade e o contexto de persistência",
+       "n-mais-1-no-hibernate": "Carregamento preguiçoso e o problema N+1",
+       "jpql-e-criteria": "JPQL e Criteria",
+       "travas-otimista-e-pessimista-no-jpa": "Trava otimista e pessimista",
+       "cache-do-hibernate": "Cache do Hibernate",
+       "jooq": "jOOQ: SQL com tipos",
+       "mybatis": "MyBatis",
+       "mongodb-com-java": "MongoDB com Java",
+       "redis-com-java-na-pratica": "Redis com Java na prática",
+       "flyway": "Migrações com Flyway",
+       "liquibase": "Migrações com Liquibase",
+       "mudar-o-banco-sem-parar-em-java": "Mudar o banco sem parar o sistema",
+       "pratica-agenda-de-consultas-em-java": "Prática: agenda de consultas médicas"
+      }
      }
     ]
    },
