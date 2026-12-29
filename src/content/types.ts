@@ -148,6 +148,7 @@ export type CodeLanguage =
   | "Jinja"
   | "Diff"
   | "PromQL"
+  | "LogQL"
   | "Bicep"
   | "XML"
   | "KQL"

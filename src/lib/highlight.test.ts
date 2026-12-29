@@ -19,3 +19,16 @@ it("colore sem mudar o código, só com classes que têm cor", async () => {
 it("escapa o que poderia virar HTML", async () => {
   expect(await highlight({ language: "Texto", code: "<b>&</b>" })).toBe("&lt;b&gt;&amp;&lt;/b&gt;");
 });
+
+it("PromQL tem funções, rótulos e janelas coloridos", async () => {
+  const html = await highlight({
+    language: "PromQL",
+    code: 'sum by (rota) (rate(http_requests_total{status=~"5.."}[5m])) > 0.05 # erros',
+  });
+  expect(html).toContain('<i class="c-function">sum </i><i class="c-keyword">by</i>');
+  expect(html).toContain('<i class="c-function">rate</i>');
+  expect(html).toContain('<i class="c-string-expression">"5.."</i>');
+  expect(html).toContain('<i class="c-constant">5m</i>');
+  expect(html).toContain('<i class="c-constant">0.05 </i>');
+  expect(html).toContain('<i class="c-comment"># erros</i>');
+});

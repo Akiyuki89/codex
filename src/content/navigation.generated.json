@@ -9576,6 +9576,19 @@
     "href": "/tecnologias/prometheus-grafana",
     "modules": [
      {
+      "label": "Módulo I",
+      "href": "/modulos/prometheus-grafana-1",
+      "articles": {
+       "o-que-e-observabilidade": "O que é observabilidade",
+       "monitoramento-e-observabilidade": "Monitoramento e observabilidade: a diferença",
+       "metricas-logs-e-traces": "Métricas, logs e traces",
+       "prometheus-e-grafana-quem-faz-o-que": "Prometheus e Grafana: quem faz o quê",
+       "sli-slo-e-sla-na-pratica": "SLI, SLO e SLA",
+       "quatro-sinais-de-ouro": "Os quatro sinais de ouro",
+       "metodos-red-e-use": "Os métodos RED e USE"
+      }
+     },
+     {
       "label": "Módulo II",
       "href": "/modulos/prometheus-grafana-2",
       "articles": {

@@ -49,6 +49,7 @@ const languages: Record<string, CodeLanguage> = {
   diff: "Diff",
   http: "HTTP",
   promql: "PromQL",
+  logql: "LogQL",
   bicep: "Bicep",
   xml: "XML",
   kql: "KQL",

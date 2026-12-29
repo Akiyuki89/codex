@@ -13498,13 +13498,13 @@ export const curriculum = {
       sections: [
         {
           topics: [
-            { planned: "O que é observabilidade" },
-            { planned: "Monitoramento e observabilidade: a diferença" },
-            { planned: "Métricas, logs e traces" },
-            { planned: "Prometheus e Grafana: quem faz o quê" },
-            { planned: "SLI, SLO e SLA" },
-            { planned: "Os quatro sinais de ouro" },
-            { planned: "Os métodos RED e USE" },
+            "o-que-e-observabilidade",
+            "monitoramento-e-observabilidade",
+            "metricas-logs-e-traces",
+            "prometheus-e-grafana-quem-faz-o-que",
+            "sli-slo-e-sla-na-pratica",
+            "quatro-sinais-de-ouro",
+            "metodos-red-e-use",
           ],
         },
       ],

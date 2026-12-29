@@ -68,6 +68,7 @@ import { flutterDart } from "./concepts/flutter-dart";
 import { cybersec } from "./concepts/cybersec";
 import { java } from "./concepts/java";
 import { php } from "./concepts/php";
+import { prometheusGrafana } from "./concepts/prometheus-grafana";
 import { projetosIntegradores } from "./concepts/projetos-integradores";
 import { condicionais, lacos } from "./concepts/logica";
 import { funcional, poo } from "./concepts/paradigmas";
@@ -164,6 +165,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...cybersec,
   ...java,
   ...php,
+  ...prometheusGrafana,
   ...projetosIntegradores,
 };
 

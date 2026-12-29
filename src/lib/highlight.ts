@@ -1,8 +1,9 @@
 import { createCssVariablesTheme, createHighlighter, type BundledLanguage } from "shiki";
 import type { CodeLanguage, CodeSample } from "@/content/types";
+import { promqlGrammar } from "./promql-grammar";
 
 /** Nome de cada linguagem no Shiki. As ausentes aparecem sem cores. */
-const grammars: Partial<Record<CodeLanguage, BundledLanguage>> = {
+const grammars: Partial<Record<CodeLanguage, BundledLanguage | "promql">> = {
   TypeScript: "typescript",
   TSX: "tsx",
   JavaScript: "javascript",
@@ -43,11 +44,16 @@ const grammars: Partial<Record<CodeLanguage, BundledLanguage>> = {
   Bicep: "bicep",
   XML: "xml",
   KQL: "kusto",
+  PromQL: "promql",
+  LogQL: "promql",
 };
 
 /** As cores ficam em `globals.css`, nas classes `c-*`. */
 const theme = createCssVariablesTheme({ name: "codex", variablePrefix: "--codigo-" });
-const highlighter = createHighlighter({ themes: [theme], langs: Object.values(grammars) });
+const highlighter = createHighlighter({
+  themes: [theme],
+  langs: [...Object.values(grammars).filter((name) => name !== "promql"), promqlGrammar],
+});
 
 const escapes: Record<string, string> = { "&": "&amp;", "<": "&lt;", ">": "&gt;" };
 const escapeHtml = (text: string) => text.replace(/[&<>]/g, (character) => escapes[character]);
@@ -61,7 +67,7 @@ const tokenName = (color = "") => color.match(/--codigo-token-(?!parameter)([a-z
  */
 export async function highlight({ code, language }: CodeSample): Promise<string> {
   const lang = grammars[language] ?? "text";
-  const lines = (await highlighter).codeToTokensBase(code, { lang, theme });
+  const lines = (await highlighter).codeToTokensBase(code, { lang: lang as BundledLanguage, theme });
 
   const runs: { name?: string; content: string }[] = [];
   lines.flatMap((tokens, line) => (line > 0 ? [{ content: "\n", color: "" }, ...tokens] : tokens)).forEach(({ content, color }) => {

@@ -189910,6 +189910,258 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "forno-com-janelinha": {
+    title: "O forno com janelinha",
+    pieces: {
+      "sol": { label: "Sol", width: 60 },
+      "forno": { label: "programa", width: 90 },
+      "metr": { label: "métrica: /pedidos lento", width: 200 },
+      "log": { label: "log: pedido e61f", width: 145 },
+      "trace": { label: "trace: banco 1434 ms", width: 170 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "“O site está lento.” Sem janelinha, só resta adivinhar.",
+        places: { "sol": [70, 125], "forno": [260, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "A métrica mostra a rota que demora.",
+        places: { "sol": [70, 60], "forno": [260, 60, "erro"], "metr": [180, 180, "lilas"] },
+        links: [{ from: "forno", to: "metr", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O log entrega um pedido lento, com o número do trace.",
+        places: { "sol": [70, 60], "forno": [260, 60, "erro"], "log": [180, 180, "lilas"] },
+        links: [{ from: "forno", to: "log", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O trace aponta a etapa: a cobrança no banco.",
+        places: { "sol": [70, 60], "forno": [260, 60], "trace": [180, 180, "verde"] },
+        links: [{ from: "forno", to: "trace", tone: "verde" }, { from: "sol", to: "forno", tone: "neutro" }],
+      },
+    ],
+  },
+  "alarme-e-detetive": {
+    title: "O alarme de fumaça e o detetive",
+    pieces: {
+      "vig": { label: "vigia: está no ar?", width: 150 },
+      "api": { label: "API", width: 60 },
+      "ok": { label: "tudo certo", width: 95 },
+      "cli": { label: "cliente: 502", width: 105 },
+      "per": { label: "que rota falha?", width: 130 },
+      "res": { label: "/pedidos, 502", width: 120 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O vigia só conhece uma pergunta: a API responde?",
+        places: { "vig": [100, 125, "lilas"], "api": [290, 125] },
+        links: [{ from: "vig", to: "api", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Responde. Para ele, está tudo certo.",
+        places: { "vig": [100, 60], "api": [290, 60], "ok": [100, 180, "verde"] },
+        links: [{ from: "vig", to: "ok", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Só que os clientes não conseguem comprar.",
+        places: { "ok": [100, 60, "verde"], "api": [290, 60], "cli": [290, 180, "erro"] },
+        links: [{ from: "api", to: "cli", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Com rótulos nos dados, dá para fazer outra pergunta.",
+        places: { "per": [100, 60, "lilas"], "api": [290, 60], "res": [200, 180, "verde"] },
+        links: [{ from: "per", to: "res", tone: "verde" }, { from: "api", to: "res", tone: "verde" }],
+      },
+    ],
+  },
+  "caixa-comanda-e-motoboy": {
+    title: "O caixa, a comanda e o motoboy",
+    pieces: {
+      "ped": { label: "1 pedido", width: 80 },
+      "met": { label: "métrica: 212", width: 105 },
+      "log": { label: "log: calabresa, 201", width: 160 },
+      "tra": { label: "trace: 4 etapas", width: 130 },
+      "mil": { label: "1000 pedidos", width: 115 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um pedido passa pela API.",
+        places: { "ped": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "A métrica soma um. Os detalhes somem.",
+        places: { "ped": [180, 50], "met": [80, 180, "verde"] },
+        links: [{ from: "ped", to: "met", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O log guarda o acontecimento, e o trace, o caminho.",
+        places: { "ped": [180, 50], "log": [95, 180, "lilas"], "tra": [275, 180, "lilas"] },
+        links: [{ from: "ped", to: "log", tone: "lilas" }, { from: "ped", to: "tra", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Mil pedidos: logs e traces crescem, e a métrica fica do mesmo tamanho.",
+        places: { "mil": [180, 40], "met": [180, 110, "verde"], "log": [95, 200, "erro"], "tra": [275, 200, "erro"] },
+        links: [{ from: "mil", to: "met", tone: "verde" }],
+      },
+    ],
+  },
+  "contador-e-cartaz": {
+    title: "O contador e o cartaz",
+    pieces: {
+      "api": { label: "API", width: 60 },
+      "prom": { label: "Prometheus", width: 100 },
+      "graf": { label: "Grafana", width: 80 },
+      "sol": { label: "Sol", width: 55 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A API deixa os números à disposição em /metrics.",
+        places: { "api": [60, 60, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O Prometheus vai até ela, busca e anota no caderno.",
+        places: { "api": [60, 60], "prom": [250, 60, "lilas"] },
+        links: [{ from: "prom", to: "api", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O Grafana pergunta ao Prometheus e desenha.",
+        places: { "api": [60, 60], "prom": [250, 60], "graf": [250, 180, "lilas"] },
+        links: [{ from: "graf", to: "prom", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Sol olha o painel e decide.",
+        places: { "api": [60, 60], "prom": [250, 60], "graf": [250, 180, "verde"], "sol": [80, 180, "verde"] },
+        links: [{ from: "sol", to: "graf", tone: "verde" }],
+      },
+    ],
+  },
+  "pizza-em-40-minutos": {
+    title: "Pizza em 40 minutos",
+    pieces: {
+      "sli": { label: "SLI: 97% no prazo", width: 145 },
+      "slo": { label: "SLO: meta de 98%", width: 145 },
+      "sla": { label: "SLA: 1 h ou é grátis", width: 170 },
+      "orc": { label: "sobra de 2%", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O cronômetro mede. Isso é o SLI.",
+        places: { "sli": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "A equipe tem uma meta interna, o SLO.",
+        places: { "sli": [95, 60], "slo": [260, 180, "lilas"] },
+        links: [{ from: "sli", to: "slo", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O folheto promete menos do que a meta. É o SLA.",
+        places: { "sli": [95, 40], "slo": [180, 120], "sla": [250, 205, "lilas"] },
+        links: [{ from: "slo", to: "sla", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O que falta para 100% é o orçamento de erro.",
+        places: { "slo": [95, 60], "orc": [260, 180, "verde"] },
+        links: [{ from: "slo", to: "orc", tone: "verde" }],
+      },
+    ],
+  },
+  "sinais-vitais-do-servico": {
+    title: "Os sinais vitais",
+    pieces: {
+      "lat": { label: "latência: 0,81 s", width: 135 },
+      "tra": { label: "tráfego: 14 por s", width: 145 },
+      "err": { label: "erros: 5%", width: 90 },
+      "sat": { label: "saturação: 92%", width: 125 },
+      "ban": { label: "banco lento", width: 105 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Quanto demora? O pedido está lento.",
+        places: { "lat": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O movimento é o normal de sexta. Não é excesso de gente.",
+        places: { "lat": [90, 60, "erro"], "tra": [260, 60, "verde"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Uma parte falha, e o forno está quase cheio.",
+        places: { "lat": [90, 60, "erro"], "tra": [260, 60, "verde"], "err": [90, 180, "erro"], "sat": [260, 180, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Juntos, os quatro apontam para fora da API.",
+        places: { "lat": [90, 40, "erro"], "tra": [265, 40, "verde"], "err": [90, 200, "erro"], "sat": [265, 200, "lilas"], "ban": [180, 120, "erro"] },
+        links: [{ from: "lat", to: "ban", tone: "erro" }, { from: "err", to: "ban", tone: "erro" }],
+      },
+    ],
+  },
+  "salao-e-cozinha": {
+    title: "O salão e a cozinha",
+    pieces: {
+      "sal": { label: "serviço: API", width: 105 },
+      "red": { label: "taxa, erros, duração", width: 165 },
+      "for": { label: "recurso: forno", width: 115 },
+      "use": { label: "uso, fila, falhas", width: 145 },
+      "dor": { label: "cliente espera", width: 115 },
+      "pec": { label: "forno lotado", width: 105 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Quem atende gente é serviço. Usa RED.",
+        places: { "sal": [80, 60, "lilas"], "red": [230, 180, "lilas"] },
+        links: [{ from: "sal", to: "red", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "O que pode acabar é recurso. Usa USE.",
+        places: { "for": [80, 60, "lilas"], "use": [230, 180, "lilas"] },
+        links: [{ from: "for", to: "use", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Comece pelo RED: o cliente está sofrendo?",
+        places: { "red": [110, 60, "lilas"], "dor": [250, 180, "erro"] },
+        links: [{ from: "red", to: "dor", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Depois, o USE ajuda a achar a peça.",
+        places: { "dor": [80, 60, "erro"], "use": [260, 60, "lilas"], "pec": [180, 180, "verde"] },
+        links: [{ from: "dor", to: "pec", tone: "neutro" }, { from: "use", to: "pec", tone: "verde" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

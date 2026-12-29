@@ -1,3 +1,51 @@
+## o-que-e-observabilidade
+- Observabilidade é responder perguntas sobre o sistema sem abrir nem parar o programa.
+- O programa precisa contar o que faz. Quem não emite dados não pode ser observado.
+- Métrica diz que algo está errado e onde. Log e trace ajudam a chegar ao porquê.
+- Boa investigação vai afunilando: sistema, rota, pedido, etapa.
+
+## monitoramento-e-observabilidade
+- Monitoramento responde a perguntas que você escreveu antes.
+- Observabilidade deixa fazer perguntas novas com dados que já existem.
+- Um não substitui o outro: o monitoramento avisa, a observabilidade explica.
+- “O servidor está no ar” não quer dizer “o cliente consegue comprar”.
+- Rótulos nos dados, como rota e motivo, são o que permite perguntar depois.
+
+## metricas-logs-e-traces
+- Métrica é número somado ao longo do tempo. Barata, e boa para avisar.
+- Log é o registro de um acontecimento. Rico em detalhe, e pesa mais.
+- Trace é o caminho de um pedido, etapa por etapa, com o tempo de cada uma.
+- O trace_id escrito no log liga os dois.
+- Comece por métricas e logs, e some traces quando houver vários serviços.
+
+## prometheus-e-grafana-quem-faz-o-que
+- O Prometheus busca métricas, guarda e responde a consultas.
+- O Grafana desenha. Ele lê os dados de onde estão e, em geral, não os guarda.
+- Quem avisa é o Alertmanager, com base nas regras do Prometheus.
+- Exporter é o tradutor para programas que não falam a língua do Prometheus.
+- Dá para usar um sem o outro.
+
+## sli-slo-e-sla-na-pratica
+- SLI é a medida: eventos bons divididos por eventos válidos.
+- SLO é a meta interna para essa medida, em um prazo.
+- SLA é a promessa ao cliente, com consequência se falhar.
+- O que falta para 100% é o orçamento de erro, e ele pode ser gasto.
+- Cada nove a mais corta por dez o tempo de falha permitido.
+
+## quatro-sinais-de-ouro
+- Latência: quanto demora. Separe a das respostas boas e a das falhas.
+- Tráfego: quanto movimento chega.
+- Erros: que parte dá errado.
+- Saturação: quão cheio está o recurso que acaba primeiro.
+- Os três primeiros mostram o que o cliente sente. O quarto avisa antes.
+
+## metodos-red-e-use
+- RED vale para serviços: taxa, erros e duração.
+- USE vale para recursos: utilização, saturação e erros.
+- Serviço é o que recebe pedidos. Recurso é o que pode acabar.
+- RED diz que o cliente sofre. USE diz qual peça está no limite.
+- Fila é o melhor sinal de saturação.
+
 ## metricas-do-prometheus
 - São números com nome e rótulos, que o Prometheus busca na aplicação, em geral em `/metrics`.
 - Cada combinação de rótulos é uma série. Nunca use o id do usuário como rótulo.
