@@ -5501,7 +5501,28 @@
    {
     "label": "PHP",
     "href": "/tecnologias/php",
-    "modules": []
+    "modules": [
+     {
+      "label": "Módulo I",
+      "href": "/modulos/php-1",
+      "articles": {
+       "o-que-e-o-php": "O que é o PHP e onde ele é usado",
+       "php-de-hoje-e-fama-de-ontem": "O PHP de hoje e a fama de ontem",
+       "como-o-php-responde-a-uma-pagina": "Como o PHP responde a uma página",
+       "versoes-do-php": "Versões e tempo de suporte do PHP",
+       "instalar-o-php": "Instalar o PHP",
+       "php-com-docker": "PHP com Docker",
+       "escolher-o-editor-para-php": "Escolher o editor: PhpStorm e VS Code",
+       "servidor-embutido-do-php": "O servidor embutido do PHP",
+       "ola-mundo-em-php": "Olá, mundo: no terminal e no navegador",
+       "php-misturado-ao-html": "PHP misturado ao HTML",
+       "modo-interativo-do-php": "O modo interativo do PHP",
+       "comentarios-e-phpdoc": "Comentários e PHPDoc",
+       "ler-um-erro-do-php": "Como ler um erro do PHP",
+       "php-ini": "O php.ini"
+      }
+     }
+    ]
    }
   ],
   "modules": [
