@@ -4974,6 +4974,21 @@
        "a-classe-arrays-em-java": "A classe Arrays em Java",
        "pratica-jogo-da-velha-em-java": "Prática em Java: jogo da velha no terminal"
       }
+     },
+     {
+      "label": "Módulo IV",
+      "href": "/modulos/java-4",
+      "articles": {
+       "declarar-e-chamar-metodos-em-java": "Declarar e chamar um método em Java",
+       "parametros-e-retorno-em-java": "Parâmetros e retorno em Java",
+       "sobrecarga-em-java": "Sobrecarga de métodos em Java",
+       "varargs-em-java": "Quantidade variável de argumentos em Java",
+       "escopo-das-variaveis-em-java": "Escopo das variáveis em Java",
+       "java-sempre-passa-por-valor": "Java sempre passa por valor",
+       "recursao-em-java": "Recursão em Java",
+       "dividir-um-problema-em-metodos-em-java": "Dividir um problema em métodos pequenos em Java",
+       "pratica-validar-cpf-em-java": "Prática em Java: validar um CPF"
+      }
      }
     ]
    },

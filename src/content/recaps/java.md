@@ -312,3 +312,66 @@
 - Confira a jogada antes de aceitar.
 - São oito jeitos de vencer: três linhas, três colunas e duas diagonais.
 - Empate é tabuleiro cheio sem vencedor.
+
+## declarar-e-chamar-metodos-em-java
+- Método é um conjunto de ordens com um nome.
+- Declarar é ensinar; chamar é mandar fazer.
+- void quer dizer que ele não devolve nada.
+- O nome é um verbo, como mostrar ou calcular.
+- Consertou em um lugar, consertou em todos.
+
+## parametros-e-retorno-em-java
+- O que entra vai entre parênteses, com tipo e nome.
+- O tipo antes do nome do método diz o que sai.
+- return entrega o valor e encerra o método.
+- Devolver um valor é diferente de mostrá-lo na tela.
+- A ordem dos valores na chamada importa.
+
+## sobrecarga-em-java
+- Mesmo nome, parâmetros diferentes.
+- O Java escolhe pelo número e pelo tipo dos valores.
+- Mudar só o retorno não basta.
+- Serve para oferecer valores padrão.
+- Todos devem fazer a mesma coisa, em essência.
+
+## varargs-em-java
+- Escreva três pontos depois do tipo.
+- Dentro do método, chega um array.
+- Zero valores também vale.
+- Só pode haver um, e ele fica por último.
+- Já vem sendo usado por String.format e List.of.
+
+## escopo-das-variaveis-em-java
+- A variável vive entre a criação e o fim do bloco.
+- Um método não enxerga as variáveis do outro.
+- Para levar um valor, use parâmetro e retorno.
+- Crie o mais perto possível de onde vai usar.
+- Variável que acumula nasce fora do laço.
+
+## java-sempre-passa-por-valor
+- O parâmetro é uma cópia do que você entregou.
+- Trocar o parâmetro não afeta a variável de fora.
+- Com objeto, a cópia é do endereço, e o objeto é o mesmo.
+- Mexer no objeto por dentro aparece do lado de fora.
+- Na dúvida, devolva um valor novo.
+
+## recursao-em-java
+- Precisa de um caso simples, que responde na hora.
+- Cada chamada resolve um problema um pouco menor.
+- Sem o caso simples, a pilha estoura.
+- Tudo que é recursivo dá para fazer com laço.
+- Brilha em coisas dentro de coisas, como pastas.
+
+## dividir-um-problema-em-metodos-em-java
+- Comece pelos nomes, como se os métodos já existissem.
+- Cada método faz uma coisa só.
+- Separe quem pergunta, quem calcula e quem mostra.
+- Comentário explicando um trecho costuma ser um método pedindo para nascer.
+- Mude aos poucos, rodando a cada passo.
+
+## pratica-validar-cpf-em-java
+- Limpe o texto: só interessam os números.
+- Recuse o que não tem 11 dígitos ou tem todos iguais.
+- O primeiro verificador usa pesos de 10 a 2.
+- O segundo usa pesos de 11 a 2 e inclui o primeiro.
+- CPF válido na conta pode não existir de verdade.
