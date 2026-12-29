@@ -2293,3 +2293,80 @@
 - Um erro ali derruba o processo inteiro.
 - `phpize` prepara, `make` compila.
 - Quase sempre, um pacote em PHP basta.
+
+## logs-com-monolog
+- Log é o diário do sistema.
+- Cada linha tem um nível de gravidade.
+- O destino é configuração, e não código espalhado.
+- Detalhe só interessa quando algo deu errado.
+- Senha e cartão nunca vão para o log.
+
+## logs-estruturados-em-php
+- Uma linha, um objeto JSON.
+- Frase fixa, dados em campos.
+- O mesmo número em todas as linhas da visita.
+- O número viaja para a fila e para os outros serviços.
+- Um filtro cobre o que é sensível.
+
+## metricas-em-php
+- Métrica é número ao longo do tempo.
+- Contador só sobe, medidor sobe e desce.
+- Histograma mostra a distribuição, e não só a média.
+- O PHP esquece tudo: guarde no APCu ou no Redis.
+- Nunca use o número do cliente como etiqueta.
+
+## opentelemetry-e-registros-em-php
+- Um rastro é a história de uma visita.
+- Cada passo é um span, com início e fim.
+- Spans se encaixam uns dentro dos outros.
+- Um cabeçalho leva o rastro ao próximo sistema.
+- Guarde uma amostra, e não tudo.
+
+## medir-antes-de-otimizar-em-php
+- Sem medida, otimizar é palpite.
+- Comece pela página inteira, e não pela linha.
+- Repita muitas vezes e olhe o percentil.
+- Mude uma coisa de cada vez.
+- Pare quando estiver bom o bastante.
+
+## perfis-com-xdebug-e-spx
+- O perfil divide o tempo por função.
+- Tempo próprio: gasto ali dentro.
+- Tempo total: ali e em tudo o que ela chamou.
+- Muitas chamadas pequenas também somam.
+- O próprio perfilador atrasa: compare proporções.
+
+## ajustar-o-php-fpm
+- Primeiro a memória, depois o processador.
+- Página que espera pede mais trabalhadores.
+- Página que calcula não ganha além dos núcleos.
+- O slowlog diz em que linha a visita parou.
+- Limite do banco e limite do FPM andam juntos.
+
+## ajustar-o-opcache
+- Cache cheio volta a traduzir arquivos.
+- Três limites: memória, arquivos e textos.
+- Olhe o estado antes de aumentar.
+- Desligar a conferência de datas ajuda pouco e cobra disciplina.
+- Pré-carga é a última coisa a tentar.
+
+## cache-em-php
+- Quanto mais perto, mais rápido e menor.
+- Todo valor guardado precisa de um prazo.
+- Mudou a origem? Apague a cópia.
+- Muita gente pedindo o mesmo valor vencido derruba o banco.
+- Cache é o último remédio para consulta ruim.
+
+## teste-de-carga-em-php
+- Simula muitas pessoas usando ao mesmo tempo.
+- Só no que é seu, e com aviso à equipe.
+- Suba aos poucos até achar o limite.
+- Olhe erros e percentil, e não só o total.
+- O gargalo muda de lugar quando você conserta.
+
+## erros-de-desempenho-em-php
+- Quase sempre é o banco ou a rede.
+- Consulta dentro de laço é o campeão.
+- Trabalho demorado vai para a fila.
+- Buscar tudo para usar pouco custa duas vezes.
+- Trocar aspas não acelera nada.

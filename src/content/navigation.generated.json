@@ -5955,6 +5955,23 @@
        "processos-em-paralelo-em-php": "Processos em paralelo",
        "escrever-uma-extensao-do-php": "Escrever uma extensão"
       }
+     },
+     {
+      "label": "Módulo XXII",
+      "href": "/modulos/php-22",
+      "articles": {
+       "logs-com-monolog": "Logs com Monolog",
+       "logs-estruturados-em-php": "Logs estruturados e contexto",
+       "metricas-em-php": "Métricas de uma aplicação PHP",
+       "opentelemetry-e-registros-em-php": "Rastreamento com OpenTelemetry",
+       "medir-antes-de-otimizar-em-php": "Medir antes de otimizar",
+       "perfis-com-xdebug-e-spx": "Perfis com Xdebug, SPX e Blackfire",
+       "ajustar-o-php-fpm": "Ajustar o PHP-FPM",
+       "ajustar-o-opcache": "Ajustar o OPcache",
+       "cache-em-php": "Cache em camadas",
+       "teste-de-carga-em-php": "Teste de carga",
+       "erros-de-desempenho-em-php": "Erros de desempenho comuns em PHP"
+      }
      }
     ]
    }
