@@ -9848,6 +9848,28 @@
     }
    },
    {
+    "label": "Módulo VIII",
+    "href": "/modulos/cybersec-devsecops-8",
+    "articles": {
+     "aes-e-modos-de-operacao": "AES e os modos de operação",
+     "criptografia-autenticada": "Criptografia autenticada: AES-GCM e ChaCha20",
+     "rsa-e-curvas-elipticas": "RSA e curvas elípticas",
+     "diffie-hellman": "Combinar uma chave em público: Diffie-Hellman",
+     "hmac-provar-quem-escreveu": "HMAC: provar quem escreveu",
+     "numeros-aleatorios-de-verdade": "Números aleatórios de verdade",
+     "argon2-scrypt-e-bcrypt": "Argon2, scrypt e bcrypt",
+     "aperto-de-maos-do-tls-1-3": "O aperto de mãos do TLS 1.3",
+     "autoridades-certificadoras-e-pki": "Autoridades certificadoras e PKI",
+     "a-sua-propria-autoridade-certificadora": "A sua própria autoridade certificadora",
+     "mtls": "mTLS: os dois lados mostram o documento",
+     "criptografia-de-ponta-a-ponta": "Criptografia de ponta a ponta",
+     "guardar-e-trocar-chaves-kms-e-hsm": "Guardar e trocar chaves: KMS e HSM",
+     "erros-comuns-ao-usar-criptografia": "Erros comuns ao usar criptografia",
+     "criptografia-mal-usada-no-laboratorio": "Atacar criptografia mal usada no laboratório",
+     "criptografia-pos-quantica": "Computadores quânticos e criptografia pós-quântica"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {

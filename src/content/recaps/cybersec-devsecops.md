@@ -688,6 +688,118 @@
 - Autorização se prova por escrito, com escopo e prazo.
 - Ética começa onde a lei termina: não olhe o que não precisa e conte o que achou.
 
+## aes-e-modos-de-operacao
+- O AES embaralha blocos de 16 bytes com uma chave de 128, 192 ou 256 bits.
+- O modo de operação diz como tratar uma mensagem maior do que um bloco.
+- No ECB, blocos iguais saem iguais, e o desenho aparece.
+- CBC e CTR escondem o desenho, e não percebem alteração.
+- Em sistemas novos, use um modo autenticado, como o GCM.
+
+## criptografia-autenticada
+- Criptografia autenticada esconde o conteúdo e denuncia alteração.
+- O número único nunca se repete com a mesma chave.
+- Dados associados prendem o pacote ao seu lugar, como a linha certa da tabela.
+- AES-GCM voa com ajuda do processador; ChaCha20 vai bem sem ela.
+- Se a conferência falha, nada é entregue, nem um pedaço.
+
+## rsa-e-curvas-elipticas
+- As duas se apoiam em contas fáceis de fazer e difíceis de desfazer.
+- RSA de 3072 bits e curva de 256 bits têm força parecida.
+- Curvas criam chaves na hora e assinam muito mais rápido.
+- RSA ainda ganha para conferir.
+- Um computador quântico grande quebraria as duas; planeje a troca.
+
+## diffie-hellman
+- Cada lado sorteia um segredo e publica só o resultado de uma conta.
+- Juntando o próprio segredo com o público do outro, os dois chegam ao mesmo valor.
+- Uma chave nova por conversa protege o passado, mesmo se a chave do servidor vazar.
+- O resultado passa por uma derivação antes de virar chave.
+- Sozinho, não diz com quem você está falando; precisa de assinatura ou certificado.
+
+## hmac-provar-quem-escreveu
+- Hash puro qualquer um recalcula; HMAC exige a chave.
+- Confira sobre os bytes exatos que chegaram, antes de interpretar.
+- Compare em tempo constante.
+- Junte a hora e recuse repetições.
+- Quem confere também consegue criar; para provar a terceiros, use assinatura.
+
+## numeros-aleatorios-de-verdade
+- O gerador comum serve para jogos e simulações, e nunca para segredos.
+- Com a mesma semente, sai a mesma sequência.
+- Use o gerador do sistema, como secrets, crypto ou getrandom.
+- Meça em bits quantas possibilidades existem.
+- Código curto precisa de prazo e limite de tentativas.
+
+## argon2-scrypt-e-bcrypt
+- Para senhas novas, Argon2id é a primeira escolha.
+- Memória cara atrapalha quem usa placas de vídeo para adivinhar.
+- Regule medindo no seu servidor, com a carga de um dia cheio.
+- O bcrypt só considera 72 bytes.
+- Troque de parâmetro no próximo login de cada pessoa.
+
+## aperto-de-maos-do-tls-1-3
+- O cliente já manda a metade da chave na primeira mensagem.
+- A partir do ServerHello, tudo segue cifrado, inclusive o certificado.
+- O CertificateVerify prova que o servidor tem a chave privada.
+- O Finished confere se alguém mexeu na conversa.
+- Dados em 0-RTT podem ser repetidos; use só para leituras.
+
+## autoridades-certificadoras-e-pki
+- PKI é o conjunto de regras, pessoas e chaves que faz um certificado valer.
+- A confiança começa em uma lista de raízes que vem com o sistema.
+- Qualquer CA da lista pode emitir para qualquer domínio; por isso existem controles públicos.
+- Certificate Transparency permite vigiar o que foi emitido em seu nome.
+- O registro CAA diz quais CAs podem emitir para você.
+
+## a-sua-propria-autoridade-certificadora
+- Uma CA própria serve para nomes internos, laboratório e mTLS.
+- Separe a raiz, guardada fora da rede, da intermediária, que trabalha.
+- Restrinja os nomes que a CA pode assinar.
+- Emita com prazo curto e uso definido.
+- Treine a revogação antes de precisar dela.
+
+## mtls
+- No mTLS, cliente e servidor apresentam certificado e provam ter a chave.
+- Serve bem entre sistemas, e mal para o público em geral.
+- Estar autenticado não basta; confira também quem pode fazer o quê.
+- Confie só na sua CA, nunca na lista pública.
+- Prazo curto exige renovação automática e aviso.
+
+## criptografia-de-ponta-a-ponta
+- No HTTPS, o servidor lê; de ponta a ponta, só os aparelhos leem.
+- Trocar de chave a cada mensagem protege o que já passou.
+- Comparar o número de segurança descobre alguém no meio.
+- Quem falou com quem, e quando, continua visível ao serviço.
+- Backup na nuvem pode abrir o que a conversa fechou.
+
+## guardar-e-trocar-chaves-kms-e-hsm
+- A chave não pode morar ao lado do dado que ela protege.
+- No envelope, uma chave mestra fecha as chaves dos dados.
+- Trocar a mestra não obriga a cifrar os arquivos de novo.
+- O HSM usa a chave sem nunca entregá-la.
+- Apagar uma chave é apagar tudo o que ela fechou.
+
+## erros-comuns-ao-usar-criptografia
+- O algoritmo raramente é o problema; o uso é.
+- Codificar não é cifrar, e cifrar não é autenticar.
+- Chave no código é o erro mais comum e o mais fácil de achar.
+- Prefira bibliotecas que não deixam escolher errado.
+- Grave a versão do formato para conseguir trocar depois.
+
+## criptografia-mal-usada-no-laboratorio
+- Dados cifrados deixam sinais, como blocos iguais e números repetidos.
+- Um auditor lê uma cópia dos seus registros e aponta esses sinais, sem precisar da chave.
+- O melhor teste é o negativo: altere e exija a recusa.
+- Mensagens de erro diferentes contam o que aconteceu lá dentro.
+- A prática ofensiva fica nas plataformas feitas para isso.
+
+## criptografia-pos-quantica
+- Um computador quântico grande quebraria RSA e curvas; AES-256 e SHA-256 resistem.
+- O risco já existe para segredos que precisam durar muitos anos.
+- ML-KEM combina chaves; ML-DSA e SLH-DSA assinam.
+- O NIST planeja desaconselhar RSA e curvas depois de 2030 e proibi-los em seus padrões depois de 2035.
+- Comece pelo inventário e por atualizar bibliotecas.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.
