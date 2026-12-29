@@ -464,6 +464,104 @@
 - Procure senhas e tokens nas notas antes de compartilhar.
 - Um relatório bom diz o risco, a prova e a correção.
 
+## logs-com-grep-awk-e-jq
+- O grep acha linhas, o awk entende colunas e o jq entende JSON.
+- Buscar um número solto no log conta o que não devia; aponte a coluna certa.
+- Agrupe e ordene para o estranho aparecer.
+- O jq para na primeira linha quebrada, e a contagem sai errada.
+- Confira sempre a contagem por um segundo caminho.
+
+## automatizar-seguranca-com-bash
+- Um script de defesa só lê, avisa e termina com um código de saída útil.
+- set -euo pipefail faz o script parar em erros que passariam calados, mas não em todos.
+- Aspas em volta de toda variável evitam que um nome vire vários, ou vire comando.
+- O dois-traços separa opções de nomes de arquivo.
+- Passe o ShellCheck em todo script antes de agendar.
+
+## expressoes-regulares-para-seguranca
+- Use regex para dizer como o texto deve ser, e recuse o resto.
+- Valide o texto inteiro com fullmatch, e não só um pedaço.
+- Escape o ponto e evite o ponto-asterisco.
+- Repetição dentro de repetição pode travar o servidor: isso é ReDoS.
+- Regex confere o formato; o sentido precisa de outra checagem.
+
+## python-para-seguranca
+- Cada ferramenta tem o seu ambiente virtual, com versões travadas e resumos conferidos.
+- Um erro engolido é um falso está tudo bem; conte e mostre o que não foi lido.
+- Chame programas com uma lista de argumentos, tempo máximo e check.
+- Para segredos, use secrets, e nunca random.
+- assert não protege nada, porque some com uma opção.
+
+## sockets-em-python
+- Um socket é a ponta de uma conversa de rede.
+- Aberta, recusada e silêncio são três respostas diferentes, com causas diferentes.
+- Sem tempo máximo, um lado calado prende o programa para sempre.
+- O TCP entrega um fluxo de bytes, sem separar as mensagens.
+- Um servidor limita o tamanho e o tempo do que recebe.
+
+## verificador-de-portas-do-laboratorio
+- A pergunta útil não é o que está aberto, e sim o que está aberto sem ninguém ter combinado.
+- A lista esperada fica no Git, e cada porta tem um motivo.
+- O script recusa qualquer endereço fora do laboratório.
+- Porta que falta também é problema: pode ser um serviço caído.
+- O ss mostra a verdade de dentro; o script mostra o que se alcança.
+
+## sites-e-apis-com-python
+- Todo pedido leva um tempo máximo, porque o requests não define nenhum.
+- raise_for_status impede que um erro seja lido como resposta boa.
+- Nunca desligue a verificação do certificado; ensine qual autoridade aceitar.
+- O token vem do ambiente, e não do código.
+- Se o endereço vem de outra pessoa, compare com uma lista de destinos permitidos.
+
+## pacotes-com-scapy
+- O Scapy abre um pacote em camadas, e cada camada tem campos com nome.
+- Aqui ele lê capturas gravadas do próprio laboratório.
+- Para arquivos grandes, leia um pacote por vez com PcapReader.
+- Muitas portas tentadas sem resposta e muitos nomes longos no DNS são sinais para investigar.
+- Uma captura pode ter senhas e conversas; trate como dado sensível.
+
+## analisar-logs-com-python
+- Leia uma linha por vez, e o tamanho do arquivo deixa de importar.
+- Uma janela deslizante conta eventos por período sem guardar o log inteiro.
+- O alerta mais valioso é o acerto depois de muitos erros.
+- Conte as linhas que não entendeu, em vez de ignorar em silêncio.
+- Mostre texto de fora com repr para não deixar que ele invente linhas.
+
+## integridade-de-arquivos-com-python
+- O resumo SHA-256 muda inteiro quando um único byte muda.
+- Tamanho e data não provam nada, porque podem ser mantidos.
+- Compare também o que apareceu, o que sumiu e as permissões.
+- O manifesto precisa de um selo, com a chave longe da máquina vigiada.
+- No Debian e no Ubuntu, dpkg --verify confere os arquivos dos pacotes.
+
+## ler-codigo-procurando-falhas
+- Comece pelas entradas e siga o dado até onde ele faz alguma coisa.
+- Dado e comando precisam viajar separados, na consulta e no terminal.
+- Um caminho de arquivo se confere depois de resolvido.
+- A falha mais comum em sistemas prontos é uma linha que não está lá: a permissão.
+- Ferramentas acham padrões; pessoas acham regras esquecidas.
+
+## ler-uma-prova-de-conceito
+- Prova de conceito é um programa que demonstra uma falha, escrito por alguém que você não conhece.
+- Para se defender, quase sempre bastam a versão e o aviso oficial.
+- Leia sem executar: importações, textos longos, comandos e endereços.
+- Decodifique o que estiver escondido apenas como texto.
+- Se precisar mesmo rodar, só em máquina descartável, sem rede e com autorização.
+
+## nocoes-de-c-e-memoria
+- Um vetor em C não sabe o próprio tamanho; quem copia precisa conferir.
+- Escrever além do espaço estraga o que estava ao lado.
+- Usar memória já devolvida é ler o armário de outra pessoa.
+- O AddressSanitizer aponta a linha exata do erro durante os testes.
+- As proteções do compilador interrompem o programa; quem corrige é o código.
+
+## nocoes-de-assembly
+- Assembly mostra uma instrução do processador por linha.
+- Registradores são as poucas gavetas dentro do próprio processador.
+- Um if vira uma comparação e um salto, ou nem isso.
+- O compilador pode apagar uma limpeza de memória que ele julga inútil.
+- Com readelf, você confere as proteções de um programa sem executá-lo.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.

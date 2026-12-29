@@ -9804,6 +9804,26 @@
     }
    },
    {
+    "label": "Módulo VI",
+    "href": "/modulos/cybersec-devsecops-6",
+    "articles": {
+     "logs-com-grep-awk-e-jq": "Encontrar agulhas em logs com grep, awk e jq",
+     "automatizar-seguranca-com-bash": "Automatizar tarefas de segurança com Bash",
+     "expressoes-regulares-para-seguranca": "Expressões regulares para segurança",
+     "python-para-seguranca": "Python para segurança: o essencial",
+     "sockets-em-python": "Sockets em Python: conversar com uma porta",
+     "verificador-de-portas-do-laboratorio": "Um verificador de portas para o seu laboratório",
+     "sites-e-apis-com-python": "Conversar com sites e APIs usando Python",
+     "pacotes-com-scapy": "Ler e montar pacotes com Scapy",
+     "analisar-logs-com-python": "Analisar logs com Python",
+     "integridade-de-arquivos-com-python": "Verificar a integridade de arquivos com Python",
+     "ler-codigo-procurando-falhas": "Ler código procurando falhas",
+     "ler-uma-prova-de-conceito": "Ler uma prova de conceito antes de rodar",
+     "nocoes-de-c-e-memoria": "Noções de C e memória",
+     "nocoes-de-assembly": "Noções de Assembly"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {
