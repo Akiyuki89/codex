@@ -5292,6 +5292,28 @@
        "idempotencia-no-spring": "Idempotência em uma API Java",
        "pratica-api-de-biblioteca-em-java": "Prática: API de uma biblioteca"
       }
+     },
+     {
+      "label": "Módulo XIX",
+      "href": "/modulos/java-19",
+      "articles": {
+       "spring-data-jpa": "Spring Data JPA",
+       "consultas-no-spring-data": "Consultas derivadas e personalizadas",
+       "projecoes-e-especificacoes-no-spring": "Projeções e especificações",
+       "transactional-no-spring": "@Transactional sem armadilhas",
+       "auditoria-no-spring-data": "Auditoria de registros",
+       "varias-fontes-de-dados-no-spring": "Várias fontes de dados",
+       "cache-no-spring": "Cache com Spring",
+       "tarefas-agendadas-no-spring": "Tarefas agendadas",
+       "metodos-assincronos-no-spring": "Métodos assíncronos",
+       "spring-batch": "Lotes com Spring Batch",
+       "rabbitmq-com-spring": "RabbitMQ com Spring",
+       "kafka-com-spring": "Kafka com Spring",
+       "outbox-no-spring": "Outbox, gravar e publicar sem perder",
+       "filas-de-erro-no-spring": "Consumidor idempotente e fila de erros",
+       "testes-por-fatias-no-spring": "Testes por fatias",
+       "testes-de-ponta-a-ponta-no-spring": "Testes de ponta a ponta no Spring"
+      }
      }
     ]
    },

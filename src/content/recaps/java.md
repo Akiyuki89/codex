@@ -1908,3 +1908,115 @@
 - Cada classe tem um trabalho.
 - Os erros têm todos a mesma cara.
 - Teste a corrida, e não só o caminho feliz.
+
+## spring-data-jpa
+- Uma interface já basta.
+- Buscar, gravar e apagar vêm prontos.
+- Quem trabalha é o Hibernate.
+- Gravar nem sempre precisa de save.
+- As consultas continuam sob sua responsabilidade.
+
+## consultas-no-spring-data
+- findBy mais o campo já funciona.
+- O nome é conferido ao abrir.
+- Mais de duas condições? Use @Query.
+- JOIN FETCH evita o N mais 1.
+- Mudança em massa pede @Modifying.
+
+## projecoes-e-especificacoes-no-spring
+- Traga só o que vai mostrar.
+- Um record serve de projeção.
+- Projeção é para ler, não para mudar.
+- Cada filtro é um pedaço de encaixe.
+- Filtro vazio não atrapalha.
+
+## transactional-no-spring
+- Um método, uma transação.
+- Exceção comum desfaz tudo.
+- Exceção checada não desfaz.
+- Chamada de dentro não abre nada.
+- Nada de rede lá dentro.
+
+## auditoria-no-spring-data
+- Quatro campos respondem quase tudo.
+- O Spring preenche; ninguém esquece.
+- Ele só vê o que passa pelo Hibernate.
+- Para o histórico inteiro, use o Envers.
+- Auditoria não é log.
+
+## varias-fontes-de-dados-no-spring
+- Cada banco tem a sua fonte.
+- Uma é a principal.
+- Cada uma tem as suas conexões.
+- Uma transação não cobre as duas.
+- Pense antes: talvez não precise.
+
+## cache-no-spring
+- Guarde o que é caro e muda pouco.
+- Uma etiqueta guarda, outra joga fora.
+- Todo cache tem prazo e tamanho.
+- O cache local não é dividido.
+- Meça antes de pôr.
+
+## tarefas-agendadas-no-spring
+- Uma etiqueta e um horário.
+- Diga sempre o fuso.
+- Dois servidores, duas execuções.
+- Uma exceção não para as próximas.
+- A tarefa deve poder repetir.
+
+## metodos-assincronos-no-spring
+- A chamada volta na hora.
+- O trabalho segue em outra thread.
+- A transação e o usuário não vão junto.
+- Um erro ali ninguém vê.
+- Se o programa cair, o trabalho some.
+
+## spring-batch
+- Ler, tratar, gravar, em pedaços.
+- Cada pedaço é uma transação.
+- O banco guarda até onde foi.
+- Falhou? Continua, não recomeça.
+- Para poucos registros, é demais.
+
+## rabbitmq-com-spring
+- A fila separa quem pede de quem faz.
+- A mensagem espera, mesmo sem ninguém.
+- Só sai da fila quando o trabalho termina.
+- Mande um record em JSON.
+- A mesma mensagem pode chegar duas vezes.
+
+## kafka-com-spring
+- A mensagem não some ao ser lida.
+- Cada grupo tem o seu marcador.
+- A chave mantém a ordem.
+- As partições limitam os leitores.
+- Repetição acontece: prepare-se.
+
+## outbox-no-spring
+- Banco e fila não têm transação juntos.
+- O aviso vira uma linha no banco.
+- Um carteiro lê e publica.
+- Pode entregar duas vezes; nunca zero.
+- O Spring Modulith já traz pronto.
+
+## filas-de-erro-no-spring
+- Anote o número de cada mensagem feita.
+- A anotação vai na mesma transação.
+- Tente de novo algumas vezes, com pausa.
+- Depois, tire do caminho.
+- Alguém precisa olhar a fila de erros.
+
+## testes-por-fatias-no-spring
+- Regra de negócio não precisa do Spring.
+- Uma fatia testa a costura.
+- A da web confere rotas e códigos.
+- A de dados confere as consultas.
+- O banco do teste é o mesmo da vida real.
+
+## testes-de-ponta-a-ponta-no-spring
+- Sobe tudo, com porta de verdade.
+- O teste age como um cliente.
+- O banco é real e começa limpo.
+- Poucos: só os caminhos que importam.
+- Aqui, desfazer sozinho não funciona.
