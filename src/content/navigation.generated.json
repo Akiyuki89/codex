@@ -5059,6 +5059,28 @@
        "qual-colecao-escolher-em-java": "Qual coleção escolher em Java",
        "pratica-indice-de-palavras-em-java": "Prática em Java: índice de palavras de um texto"
       }
+     },
+     {
+      "label": "Módulo VIII",
+      "href": "/modulos/java-8",
+      "articles": {
+       "expressoes-lambda-em-java": "Expressões lambda em Java",
+       "interfaces-funcionais-em-java": "Interfaces funcionais em Java",
+       "function-predicate-consumer-e-supplier": "Function, Predicate, Consumer e Supplier em Java",
+       "referencias-a-metodos-em-java": "Referências a métodos em Java",
+       "compor-funcoes-em-java": "Compor funções em Java",
+       "o-que-e-um-stream-em-java": "O que é um stream em Java",
+       "filtrar-e-transformar-com-streams": "Filtrar e transformar com streams em Java",
+       "achatar-com-flatmap-em-java": "Achatar com flatMap em Java",
+       "reduzir-e-somar-com-streams": "Reduzir e somar com streams em Java",
+       "coletar-e-agrupar-com-streams": "Coletar e agrupar com streams em Java",
+       "streams-de-numeros-em-java": "Streams de números em Java",
+       "gatherers-em-java": "Gatherers em Java: etapas sob medida",
+       "streams-paralelos-em-java": "Streams paralelos em Java: quando ajudam",
+       "optional-em-java": "Optional em Java",
+       "optional-sem-exageros-em-java": "Optional sem exageros em Java",
+       "pratica-relatorio-de-vendas-em-java": "Prática em Java: relatório de vendas"
+      }
      }
     ]
    },

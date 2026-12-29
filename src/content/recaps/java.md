@@ -739,3 +739,115 @@
 - Limpe a palavra antes de guardar.
 - Ordene os pares pelo valor.
 - Tire as palavras que não dizem nada.
+
+## expressoes-lambda-em-java
+- Antes da seta, o que entra; depois, o que se faz.
+- Uma expressão só dispensa chaves e return.
+- Ela não roda ao ser escrita, e sim ao ser chamada.
+- Só enxerga variáveis que não mudam.
+- Passou de três linhas, vire um método com nome.
+
+## interfaces-funcionais-em-java
+- Tem exatamente um método sem corpo.
+- A lambda é o corpo que faltava.
+- Pode ter métodos default à vontade.
+- @FunctionalInterface pede para o Java conferir.
+- Procure uma pronta antes de criar a sua.
+
+## function-predicate-consumer-e-supplier
+- Function recebe um e devolve outro.
+- Predicate recebe um e responde sim ou não.
+- Consumer recebe e não devolve.
+- Supplier não recebe e devolve.
+- Operator é quando entra e sai o mesmo tipo.
+
+## referencias-a-metodos-em-java
+- Produto::nome é o mesmo que p -> p.nome().
+- Serve quando a lambda só repassa.
+- Funciona com construtor: ArrayList::new.
+- Dê nome à regra e passe o nome.
+- Se ficar menos claro, use a lambda.
+
+## compor-funcoes-em-java
+- Predicados se juntam com and, or e negate.
+- andThen faz uma função depois da outra.
+- compose faz antes, e confunde mais.
+- Cada peça pode ser testada sozinha.
+- Uma lista de regras é uma lista de funções.
+
+## o-que-e-um-stream-em-java
+- Fonte, etapas do meio e uma etapa final.
+- Você diz o que quer, e não como percorrer.
+- Sem etapa final, nada acontece.
+- Cada item passa por todas as etapas antes do próximo.
+- Não altera a lista de origem e só serve uma vez.
+
+## filtrar-e-transformar-com-streams
+- filter: entra e sai o mesmo, só que menos.
+- map: mesma quantidade, outra coisa.
+- sorted ordena, distinct tira repetidos.
+- limit e skip cortam as pontas.
+- Filtre antes de fazer o que é caro.
+
+## achatar-com-flatmap-em-java
+- map daria uma lista de listas.
+- flatMap dá uma lista única.
+- A função devolve um stream para cada item.
+- Quem não tem nada devolve um stream vazio.
+- Pense nele como dois for, um dentro do outro.
+
+## reduzir-e-somar-com-streams
+- reduce junta dois a dois até sobrar um.
+- O primeiro valor é o neutro: zero para soma.
+- Para int, mapToInt com sum é mais simples.
+- Para dinheiro, reduce com BigDecimal::add.
+- Sem valor inicial, volta um Optional.
+
+## coletar-e-agrupar-com-streams
+- toList é o encaixotador mais comum.
+- groupingBy separa em grupos por uma chave.
+- Um segundo coletor diz o que fazer com cada grupo.
+- partitioningBy separa em dois: sim e não.
+- toMap exige chaves sem repetição.
+
+## streams-de-numeros-em-java
+- range não inclui o fim; rangeClosed inclui.
+- sum, average, min e max vêm prontos.
+- summaryStatistics dá tudo de uma vez.
+- boxed volta para objetos.
+- average devolve algo que pode estar vazio.
+
+## gatherers-em-java
+- windowFixed corta em grupos de tamanho fixo.
+- windowSliding olha vizinhos.
+- scan mostra os totais parciais.
+- São etapas do meio, e não do fim.
+- Existem desde o Java 24.
+
+## streams-paralelos-em-java
+- parallelStream divide o trabalho.
+- Só compensa com muitos itens e conta pesada.
+- Alterar algo de fora dá resultado errado.
+- Todos dividem o mesmo grupo de trabalhadores.
+- Meça antes e depois.
+
+## optional-em-java
+- Diz no tipo que pode não haver resposta.
+- orElse dá um valor no lugar.
+- orElseThrow cai com uma mensagem sua.
+- map transforma só se houver algo.
+- Nunca devolva null no lugar de um Optional.
+
+## optional-sem-exageros-em-java
+- Bom no retorno de um método que pode não achar.
+- Em parâmetro, faça dois métodos.
+- Lista vazia já diz que não há nada.
+- isPresent seguido de get é um if disfarçado.
+- Em atributos, prefira outro desenho.
+
+## pratica-relatorio-de-vendas-em-java
+- Uma pergunta, um método.
+- Cada método recebe a lista e devolve um valor.
+- Quem calcula não imprime.
+- Trate o dia sem vendas.
+- Compare com a conta feita à mão.
