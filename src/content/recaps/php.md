@@ -277,3 +277,80 @@
 - O que vem de fora é conferido.
 - Primeiro as contas, depois a página.
 - Cresça aos poucos, testando cada passo.
+
+## listas-em-php
+- `$flores = ['rosa', 'lírio'];`.
+- A primeira posição é a zero.
+- `$flores[] = 'cravo'` põe no fim.
+- `count` diz quantos há.
+- Ler posição que não existe dá aviso.
+
+## arrays-associativos-em-php
+- `['rosa' => 5, 'lírio' => 8]`.
+- Pega-se pelo nome: `$precos['rosa']`.
+- Chave repetida: a última vence.
+- A ordem em que entrou é mantida.
+- Dados de um assunto só pedem uma classe.
+
+## arrays-dentro-de-arrays-em-php
+- Um array pode conter outros.
+- Leia da esquerda para a direita.
+- Dois níveis pedem dois `foreach`.
+- `array_column` tira uma coluna.
+- Três níveis é sinal de alerta.
+
+## desestruturar-em-php
+- `[$a, $b] = $lista` por posição.
+- `['nome' => $n] = $dados` pela chave.
+- Pule itens com vírgulas vazias.
+- Funciona dentro do `foreach`.
+- Troca dois valores sem ajudante.
+
+## espalhar-com-tres-pontos-em-php
+- `[...$a, ...$b]` junta dois arrays.
+- Funciona com chaves; a última vence.
+- Copia e acrescenta em uma linha.
+- Em uma chamada, vira argumentos.
+- O array original não muda.
+
+## map-filter-e-reduce-em-php
+- `array_map`: um para cada um.
+- `array_filter`: fica só quem passa.
+- `array_reduce`: todos viram um.
+- Os três devolvem um array novo.
+- `array_filter` mantém as chaves antigas.
+
+## ordenar-arrays-em-php
+- `sort` ordena e renumera.
+- `asort` ordena mantendo as chaves.
+- `ksort` ordena pelas chaves.
+- `usort` usa a sua regra.
+- Todas mudam o próprio array.
+
+## procurar-em-arrays-no-php
+- `in_array($x, $lista, true)`: está?
+- `array_search`: em que chave?
+- `array_find`: o primeiro que serve.
+- `array_any` e `array_all`: algum? todos?
+- Procurar muito? Transforme em chaves.
+
+## juntar-cortar-e-dividir-arrays-em-php
+- `array_merge` junta.
+- `array_slice` copia um pedaço.
+- `array_splice` arranca um pedaço.
+- `array_chunk` reparte em grupos.
+- `array_unique` tira os repetidos.
+
+## array-por-valor-ou-referencia
+- Array é copiado ao atribuir.
+- A função mexe na cópia dela.
+- A cópia só acontece quando alguém altera.
+- `&` faz os dois nomes serem o mesmo.
+- Prefira devolver um array novo.
+
+## boletim-da-turma-em-php
+- Comece pelo formato dos dados.
+- Uma função para cada pergunta.
+- Quem não tem nota é um caso à parte.
+- Ordene só para mostrar.
+- Confira à mão pelo menos um resultado.

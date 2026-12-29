@@ -5559,6 +5559,23 @@
        "break-e-continue-em-php": "break e continue no PHP",
        "tabuada-em-html-com-php": "Prática: tabuada em HTML"
       }
+     },
+     {
+      "label": "Módulo IV",
+      "href": "/modulos/php-4",
+      "articles": {
+       "listas-em-php": "Listas em PHP",
+       "arrays-associativos-em-php": "Arrays associativos em PHP",
+       "arrays-dentro-de-arrays-em-php": "Arrays dentro de arrays",
+       "desestruturar-em-php": "Desestruturar arrays em PHP",
+       "espalhar-com-tres-pontos-em-php": "Espalhar arrays com três pontos",
+       "map-filter-e-reduce-em-php": "map, filter e reduce no PHP",
+       "ordenar-arrays-em-php": "Ordenar arrays em PHP",
+       "procurar-em-arrays-no-php": "Procurar e testar em arrays",
+       "juntar-cortar-e-dividir-arrays-em-php": "Juntar, cortar e dividir arrays",
+       "array-por-valor-ou-referencia": "Array por valor ou por referência",
+       "boletim-da-turma-em-php": "Prática: boletim da turma"
+      }
      }
     ]
    }
