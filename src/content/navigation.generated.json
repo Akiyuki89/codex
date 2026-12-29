@@ -5166,6 +5166,32 @@
        "archunit": "Testar a arquitetura com ArchUnit",
        "pratica-carrinho-com-testes-em-java": "Prática: carrinho de compras guiado por testes"
       }
+     },
+     {
+      "label": "Módulo XIII",
+      "href": "/modulos/java-13",
+      "articles": {
+       "threads-em-java": "Processos, threads e tarefas",
+       "criar-threads-em-java": "Criar e encerrar threads",
+       "condicao-de-corrida-em-java": "Condição de corrida",
+       "synchronized-em-java": "synchronized",
+       "volatile-em-java": "volatile e o modelo de memória",
+       "impasse-em-java": "Impasse: quando todos esperam",
+       "executorservice": "ExecutorService",
+       "locks-e-semaforos-em-java": "Locks e semáforos",
+       "variaveis-atomicas-em-java": "Variáveis atômicas",
+       "colecoes-concorrentes-em-java": "Coleções concorrentes",
+       "completablefuture": "CompletableFuture",
+       "fork-join-em-java": "Fork/Join",
+       "threads-virtuais": "O que são threads virtuais",
+       "migrar-para-threads-virtuais": "Migrar para threads virtuais",
+       "concorrencia-estruturada-em-java": "Concorrência estruturada",
+       "scoped-values": "Scoped Values",
+       "objetos-seguros-entre-threads-em-java": "Objetos seguros entre threads",
+       "interromper-threads-em-java": "Interromper e respeitar o tempo limite",
+       "testar-codigo-concorrente-em-java": "Testar código concorrente",
+       "pratica-consultar-lojas-em-java": "Prática: consultar dez lojas ao mesmo tempo"
+      }
      }
     ]
    },

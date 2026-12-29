@@ -1278,3 +1278,143 @@
 - Os casos de erro também são regras.
 - Dinheiro em centavos.
 - No fim, a lista de testes explica o carrinho.
+
+## threads-em-java
+- Processo é o programa aberto.
+- Thread é quem executa as linhas.
+- Tarefa é o trabalho a fazer.
+- Vale a pena quando há espera ou conta pesada.
+- Threads dividem a mesma memória.
+
+## criar-threads-em-java
+- A tarefa costuma ser uma lambda.
+- start começa outra thread.
+- run não começa nada.
+- join espera terminar.
+- No dia a dia, use um executor.
+
+## condicao-de-corrida-em-java
+- contador++ são três passos.
+- Outra thread entra no meio.
+- Às vezes dá certo, e isso engana.
+- Dado que muda e é dividido precisa de cuidado.
+- A melhor saída é não dividir.
+
+## synchronized-em-java
+- Uma chave, uma pessoa por vez.
+- A chave é um objeto.
+- Leitura e escrita usam a mesma chave.
+- Trecho protegido curto.
+- Nunca espere a rede com a chave na mão.
+
+## volatile-em-java
+- Cada thread pode trabalhar com uma cópia.
+- volatile obriga a olhar o valor de verdade.
+- Serve para avisos de ligado e desligado.
+- Não resolve contador++.
+- Trava e atômico já incluem essa garantia.
+
+## impasse-em-java
+- Cada um segura o que o outro quer.
+- Não há erro, só silêncio.
+- O jstack mostra quem espera quem.
+- Pegue as travas sempre na mesma ordem.
+- Uma trava só evita o problema.
+
+## executorservice
+- Separe a tarefa de quem a executa.
+- submit devolve um Future.
+- get espera o resultado, ou lança o erro.
+- Feche com try-with-resources.
+- Contas pesadas: um por núcleo.
+
+## locks-e-semaforos-em-java
+- Lock: um por vez, com opção de desistir.
+- unlock sempre no finally.
+- tryLock espera só um tempo.
+- Semáforo: até N por vez.
+- Na dúvida, synchronized.
+
+## variaveis-atomicas-em-java
+- incrementAndGet no lugar de ++.
+- Atômico quer dizer que ninguém entra no meio.
+- compareAndSet: troca só se não mudou.
+- LongAdder para contar muito.
+- Vale para um valor, e não para dois juntos.
+
+## colecoes-concorrentes-em-java
+- HashMap dividido entre threads perde dados.
+- ConcurrentHashMap é a troca natural.
+- merge e compute fazem tudo em um passo.
+- BlockingQueue liga quem produz a quem consome.
+- CopyOnWrite: lê muito, muda pouco.
+
+## completablefuture
+- supplyAsync começa a tarefa.
+- thenApply continua com o resultado.
+- thenCombine junta dois.
+- exceptionally trata o erro.
+- Com threads virtuais, use bem menos.
+
+## fork-join-em-java
+- Partir, resolver, juntar.
+- Para contas, e não para espera.
+- Quem termina ajuda quem está atrasado.
+- Os streams paralelos usam isto por dentro.
+- Meça antes de adotar.
+
+## threads-virtuais
+- Leves: dá para criar uma por tarefa.
+- Ao esperar, liberam a thread de verdade.
+- O código continua em linhas simples.
+- Ótimas para rede e banco.
+- Não aceleram contas.
+
+## migrar-para-threads-virtuais
+- Troque o executor das tarefas de espera.
+- O tamanho da equipe era um limite escondido.
+- Ponha o limite onde ele pertence.
+- Cuidado com objetos caros por thread.
+- Meça antes e depois.
+
+## concorrencia-estruturada-em-java
+- Um bloco com começo e fim.
+- fork abre uma subtarefa.
+- join espera todas.
+- Uma falhou, as irmãs param.
+- No Java 25 ainda é prévia.
+
+## scoped-values
+- where(chave, valor).run(...) define o trecho.
+- Dentro dele, get() lê em qualquer método.
+- Acabou o trecho, o valor some.
+- Ninguém muda no meio.
+- Substitui a maior parte dos ThreadLocal.
+
+## objetos-seguros-entre-threads-em-java
+- Imutável é seguro de graça.
+- Variável local não é dividida.
+- Se muda e é dividido, uma trava só para tudo.
+- Não devolva a lista de dentro.
+- Leia a documentação da classe.
+
+## interromper-threads-em-java
+- interrupt é um pedido.
+- Quem está esperando recebe InterruptedException.
+- Quem está calculando precisa olhar a bandeira.
+- Nunca engula a exceção.
+- Toda espera tem tempo limite.
+
+## testar-codigo-concorrente-em-java
+- Teste a regra sem threads.
+- Uma largada junta aumenta o aperto.
+- Repita muitas vezes.
+- Passar não prova que está certo.
+- sleep em teste é defeito futuro.
+
+## pratica-consultar-lojas-em-java
+- Uma thread virtual por loja.
+- Cada resposta vira um resultado: preço ou motivo.
+- Tempo limite para o conjunto.
+- Quem não respondeu é cancelado.
+- Falha de uma não derruba as outras.
