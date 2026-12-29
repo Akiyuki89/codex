@@ -5097,6 +5097,28 @@
        "onde-tratar-cada-erro-em-java": "Onde tratar cada erro em Java",
        "erros-comuns-com-excecoes-em-java": "Erros comuns com exceções em Java"
       }
+     },
+     {
+      "label": "Módulo X",
+      "href": "/modulos/java-10",
+      "articles": {
+       "api-java-time": "A API java.time",
+       "fusos-horarios-em-java": "Fusos horários sem susto em Java",
+       "duracao-e-periodo-em-java": "Duração e período em Java",
+       "formatar-e-interpretar-datas-em-java": "Formatar e interpretar datas em Java",
+       "path-e-files-em-java": "Path e Files em Java",
+       "ler-e-escrever-textos-em-java": "Ler e escrever textos em Java",
+       "arquivos-grandes-em-java": "Arquivos grandes, linha a linha em Java",
+       "fluxos-de-bytes-e-caracteres-em-java": "Fluxos de bytes e caracteres em Java",
+       "codificacao-de-caracteres-em-java": "Codificação de caracteres em Java",
+       "json-com-jackson": "JSON com Jackson",
+       "csv-e-xml-em-java": "CSV e XML em Java",
+       "expressoes-regulares-em-java": "Expressões regulares em Java",
+       "evitar-serializacao-nativa-em-java": "Por que evitar a serialização nativa do Java",
+       "propriedades-e-variaveis-de-ambiente-em-java": "Propriedades e variáveis de ambiente em Java",
+       "mensagens-em-varios-idiomas-em-java": "Mensagens em vários idiomas em Java",
+       "pratica-importar-extrato-em-java": "Prática em Java: importar um extrato bancário"
+      }
      }
     ]
    },

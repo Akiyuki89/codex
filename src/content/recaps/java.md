@@ -921,3 +921,115 @@
 - Capturar geral esconde defeitos.
 - Exceção não é um if.
 - Use este artigo como lista de revisão.
+
+## api-java-time
+- LocalDate é só o dia; LocalTime, só a hora.
+- LocalDateTime junta os dois, sem fuso.
+- Instant é um ponto exato no tempo do mundo.
+- Os objetos não mudam: guarde o que volta.
+- Esqueça Date e Calendar.
+
+## fusos-horarios-em-java
+- Instant é o mesmo para todos.
+- O fuso só entra na hora de mostrar.
+- Use nomes de lugar, e não números.
+- O servidor pode estar em outro fuso.
+- Compromisso futuro guarda também o lugar.
+
+## duracao-e-periodo-em-java
+- Duration é tempo de relógio.
+- Period é tempo de calendário.
+- ChronoUnit.DAYS.between conta dias corridos.
+- Um dia nem sempre tem 24 horas.
+- Idade é Period, em anos.
+
+## formatar-e-interpretar-datas-em-java
+- d é dia, M é mês, u é ano.
+- H é hora, m é minuto: maiúscula importa.
+- format escreve; parse lê.
+- Para guardar e trocar, use o formato ISO.
+- Texto de fora pode falhar: trate.
+
+## path-e-files-em-java
+- Path é só o endereço; nada precisa existir.
+- Files cria, copia, move, apaga e lista.
+- resolve junta partes do caminho.
+- O caminho relativo parte de onde o programa rodou.
+- Conferir e depois agir pode falhar no meio.
+
+## ler-e-escrever-textos-em-java
+- readString traz o arquivo inteiro.
+- readAllLines traz uma lista de linhas.
+- writeString apaga o que havia.
+- APPEND acrescenta no fim.
+- Para não perder dados, grave ao lado e troque.
+
+## arquivos-grandes-em-java
+- readString traz tudo; lines traz aos poucos.
+- Files.lines precisa do try com parênteses.
+- Não junte tudo em uma lista no fim.
+- Escreva com BufferedWriter.
+- Guarde a conta, e não as linhas.
+
+## fluxos-de-bytes-e-caracteres-em-java
+- Todo arquivo é feito de bytes.
+- InputStream lê bytes; Reader lê letras.
+- Foto, áudio e zip são bytes.
+- transferTo copia tudo sem laço.
+- Envolva em um buffer quando ler aos poucos.
+
+## codificacao-de-caracteres-em-java
+- Quem escreveu e quem lê precisam usar a mesma tabela.
+- UTF-8 é a escolha para tudo.
+- Desde o Java 18, é o padrão.
+- Dois símbolos no lugar de um acento: tabela errada.
+- length não conta o que o olho vê.
+
+## json-com-jackson
+- writeValueAsString: objeto vira texto.
+- readValue: texto vira objeto.
+- Os nomes dos campos precisam bater.
+- Crie um mapper e use em todo o programa.
+- Confira os valores depois de ler.
+
+## csv-e-xml-em-java
+- CSV é uma linha por registro, com separador.
+- No Brasil, o separador costuma ser ponto e vírgula.
+- Aspas protegem o separador dentro do texto.
+- XML tem etiquetas de abrir e fechar.
+- Desligue o DOCTYPE ao ler XML de fora.
+
+## expressoes-regulares-em-java
+- Descreve o formato, e não o texto exato.
+- matches confere o texto inteiro.
+- find procura pedaços dentro dele.
+- Parênteses capturam uma parte.
+- Compile uma vez e guarde.
+
+## evitar-serializacao-nativa-em-java
+- Serializar é transformar objeto em bytes.
+- Ler bytes de fora pode criar objetos que você não pediu.
+- O formato só serve ao Java e quebra com mudanças.
+- Prefira JSON com uma classe definida.
+- Se for obrigatório, ponha um filtro.
+
+## propriedades-e-variaveis-de-ambiente-em-java
+- Configuração fica fora do código.
+- getenv lê variáveis de ambiente.
+- Properties lê arquivos chave=valor.
+- Senhas nunca vão para o Git.
+- Confira tudo no começo e falhe cedo.
+
+## mensagens-em-varios-idiomas-em-java
+- Locale diz idioma e país.
+- Um arquivo de textos para cada idioma.
+- O código usa a chave, e nunca a frase.
+- MessageFormat encaixa valores e plurais.
+- Datas e dinheiro também mudam.
+
+## pratica-importar-extrato-em-java
+- Uma linha ruim não derruba o arquivo.
+- Cada linha vira um objeto conferido.
+- Dinheiro em BigDecimal, com a vírgula tratada.
+- Conte e mostre o que foi recusado.
+- Importar duas vezes não pode dobrar os valores.
