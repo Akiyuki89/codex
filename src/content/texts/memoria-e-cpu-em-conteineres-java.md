@@ -24,7 +24,7 @@ limite   4 GB, 4 núcleos: heap de 1024 MB, coletor G1
 Duas surpresas:
 
 - O heap fica com **um quarto** do limite. Com 512 MB pagos, o seu programa usa 128
-- Com menos de 2 núcleos, ou pouco menos de 2 GB, ela escolhe o coletor **Serial**, e não o G1. É uma boa escolha para programa pequeno, desde que você saiba
+- Com menos de 2 núcleos, ou pouco menos de 2 GB, ela escolhe o coletor **Serial**, e não o G1. É uma boa escolha para programa pequeno, desde que você saiba. (Do Java 27 em diante, o padrão é o G1 em qualquer tamanho.)
 
 ## Repartir
 

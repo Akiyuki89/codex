@@ -2720,3 +2720,66 @@
 - Fotografe o que ele faz hoje.
 - Troque um pedaço por vez.
 - Reescrever do zero quase nunca termina.
+
+## quarkus
+- Decide ao montar, e não ao abrir.
+- Usa os padrões do Jakarta EE.
+- Salvou o arquivo, a mudança já vale.
+- O Panache encurta o acesso ao banco.
+- O que ninguém usa é retirado.
+
+## micronaut
+- O compilador liga as peças.
+- Quase nenhuma reflexão.
+- A consulta errada não compila.
+- O jeito lembra o do Spring.
+- A comunidade é menor.
+
+## jakarta-ee-na-pratica
+- É um conjunto de regras, e não um programa.
+- O servidor traz a implementação.
+- O seu arquivo fica minúsculo.
+- Trocar de servidor é possível.
+- Parte dele você já usa no Spring.
+
+## vertx-e-programacao-reativa
+- Uma thread cuida de milhares.
+- A regra é uma: nunca pare a thread.
+- Quem espera deixa um recado.
+- Parou o laço, parou todo mundo.
+- Threads virtuais cobrem muitos desses casos.
+
+## ferramentas-de-terminal-com-picocli
+- Você descreve o comando com anotações.
+- A ajuda se escreve sozinha.
+- Erro de digitação ganha sugestão.
+- O código de saída conta se deu certo.
+- Saída limpa combina com outros programas.
+
+## aplicativos-de-mesa-com-javafx
+- O palco é a janela.
+- A cena é o que está nela.
+- Cada peça é um nó da árvore.
+- Uma ligação mantém dois valores iguais.
+- Trabalho demorado, fora da thread da tela.
+
+## ia-com-spring-ai-e-langchain4j
+- O modelo lê e escreve texto; as regras são suas.
+- Ele não conhece os seus dados.
+- Entregue o trecho certo com a pergunta.
+- Ele pede; o seu código decide e executa.
+- Trate a resposta como entrada de estranho.
+
+## kotlin-e-java-no-back-end
+- As duas viram o mesmo bytecode.
+- Uma chama a outra diretamente.
+- O nulo é a maior diferença.
+- Na fronteira, o nulo volta a escapar.
+- Java novo diminuiu a distância.
+
+## futuro-do-java
+- Grandes mudanças chegam em pedaços.
+- Primeiro em teste, depois para valer.
+- Amber cuida da escrita.
+- Loom cuida da espera.
+- Valhalla cuida da memória.

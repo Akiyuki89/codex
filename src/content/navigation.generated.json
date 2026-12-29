@@ -5450,6 +5450,21 @@
        "openrewrite": "Reescritas automáticas com OpenRewrite",
        "sistema-java-antigo": "Trabalhar em um sistema Java antigo"
       }
+     },
+     {
+      "label": "Módulo XXVI",
+      "href": "/modulos/java-26",
+      "articles": {
+       "quarkus": "Quarkus",
+       "micronaut": "Micronaut",
+       "jakarta-ee-na-pratica": "Jakarta EE na prática",
+       "vertx-e-programacao-reativa": "Vert.x e programação reativa",
+       "ferramentas-de-terminal-com-picocli": "Ferramentas de terminal com Picocli",
+       "aplicativos-de-mesa-com-javafx": "Aplicativos de mesa com JavaFX",
+       "ia-com-spring-ai-e-langchain4j": "Inteligência artificial com Spring AI e LangChain4j",
+       "kotlin-e-java-no-back-end": "Kotlin e Java lado a lado no back-end",
+       "futuro-do-java": "O futuro: Valhalla, Amber e Loom"
+      }
      }
     ]
    },
