@@ -172,6 +172,83 @@
 - Se o alvo não aparece, confira os rótulos e o nome da porta.
 - O pacote kube-prometheus-stack instala tudo junto.
 
+## o-que-e-um-exporter
+- Exporter pergunta a um sistema e mostra as respostas em /metrics.
+- Use para o que não é seu: banco, sistema operacional, equipamento.
+- Se o código é seu, instrumente direto. Não precisa de tradutor.
+- up igual a 1 diz que o exporter vive, e não o sistema por trás dele.
+- Dê a ele um usuário que só lê.
+
+## node-exporter
+- Um programa só, um por máquina, na porta 9100.
+- Uso de processador é 1 menos o tempo ocioso.
+- Olhe MemAvailable, e não MemFree. O Linux usa a sobra como cache.
+- Para o disco, a pergunta certa é quando enche, e não quanto tem.
+- A pasta textfile mostra métricas dos seus scripts.
+
+## cadvisor
+- Node Exporter olha a máquina. cAdvisor olha cada contêiner.
+- No Kubernetes, ele já vem dentro do kubelet.
+- Memória: use working_set, que é o que conta para o limite.
+- Processador no limite não derruba, freia. Chama-se throttling.
+- Memória no limite derruba o contêiner na hora.
+
+## kube-state-metrics
+- cAdvisor mede consumo. kube-state-metrics conta a situação dos objetos.
+- Compare o pedido com o entregue para achar réplica faltando.
+- Reinício é contador. Use increase.
+- Muitas métricas valem sempre 1, e a informação está nos rótulos.
+- Um só por cluster basta.
+
+## blackbox-exporter
+- Ele testa por fora, sem saber nada do que há dentro.
+- probe_success vale 1 quando o teste passou.
+- O relabeling manda o endereço do site como parâmetro.
+- Dá para avisar semanas antes de o certificado vencer.
+- Teste a partir de outro lugar, e não da mesma máquina.
+
+## exporters-de-postgresql-redis-e-nginx
+- No PostgreSQL, crie um usuário com o papel pg_monitor, que só lê.
+- Banco: conexões perto do limite, cache e bloqueios.
+- Redis: memória, acertos e chaves expulsas.
+- Nginx aberto só conta conexões e pedidos. Status e tempo vêm do log.
+- Olhe pg_up, redis_up e nginx_up, além do up.
+
+## instrumentar-api-em-nodejs
+- A biblioteca oficial é a prom-client.
+- Um middleware mede todas as rotas de uma vez.
+- Use o modelo da rota, e não o endereço que chegou.
+- collectDefaultMetrics traz memória, event loop e coleta de lixo.
+- Some uma ou duas métricas de negócio.
+
+## instrumentar-em-python-go-e-java
+- As três bibliotecas têm Counter, Gauge e Histogram com a mesma ideia.
+- Go já traz goroutines e coleta de lixo sem configuração.
+- Em Java com Spring, use o Micrometer, que escreve no mesmo formato.
+- Em Python com vários processos, é preciso o modo multiprocesso.
+- O nome da métrica deve ser igual em todas as linguagens da casa.
+
+## criar-um-exporter
+- Procure um pronto antes de escrever o seu.
+- Pergunte ao sistema na hora da visita, e não em um laço à parte.
+- Se o sistema não responder, mostre up igual a 0 e nada mais.
+- Nunca repita o último valor conhecido como se fosse atual.
+- Ponha um tempo limite menor que o da visita.
+
+## pushgateway
+- Serve para tarefas curtas, que não ficam no ar para serem visitadas.
+- Ela guarda o último valor até alguém apagar.
+- Envie a hora do último sucesso, e alerte pela idade.
+- Use honor_labels na coleta.
+- Não use para driblar rede fechada nem para serviços que ficam no ar.
+
+## nomes-de-metricas
+- De quem é, o que mede e em que unidade, nessa ordem.
+- Segundos e bytes, sempre. Quem converte é o painel.
+- Contador termina em _total.
+- Se somar todas as séries não faz sentido, falta separar em duas métricas.
+- Trocar um nome publicado quebra painéis e alertas.
+
 ## metricas-do-prometheus
 - São números com nome e rótulos, que o Prometheus busca na aplicação, em geral em `/metrics`.
 - Cada combinação de rótulos é uma série. Nunca use o id do usuário como rótulo.

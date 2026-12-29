@@ -190817,6 +190817,402 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "interprete-da-reuniao": {
+    title: "O intérprete da reunião",
+    pieces: {
+      "pro": { label: "Prometheus", width: 100 },
+      "exp": { label: "exporter", width: 85 },
+      "sis": { label: "PostgreSQL", width: 100 },
+      "up": { label: "pg_up 0", width: 75 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O Prometheus e o banco não falam a mesma língua.",
+        places: { "pro": [80, 125], "sis": [280, 125] },
+        links: [{ from: "pro", to: "sis", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "O exporter senta no meio.",
+        places: { "pro": [70, 180], "exp": [180, 60, "lilas"], "sis": [290, 180] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Ele pergunta ao banco e traduz a resposta.",
+        places: { "pro": [70, 180], "exp": [180, 60, "lilas"], "sis": [290, 180] },
+        links: [{ from: "pro", to: "exp", tone: "lilas" }, { from: "exp", to: "sis", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Se o banco calar, o intérprete avisa.",
+        places: { "pro": [70, 180], "exp": [180, 60, "verde"], "up": [180, 125, "erro"], "sis": [290, 180, "erro"] },
+        links: [{ from: "exp", to: "pro", tone: "verde" }],
+      },
+    ],
+  },
+  "painel-do-servidor": {
+    title: "O painel do servidor",
+    pieces: {
+      "kern": { label: "/proc e /sys", width: 120 },
+      "exp": { label: "Node Exporter", width: 125 },
+      "cpu": { label: "processador", width: 110 },
+      "mem": { label: "memória", width: 75 },
+      "dis": { label: "disco", width: 60 },
+      "pro": { label: "Prometheus", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O Linux já mede tudo e anota em arquivos.",
+        places: { "kern": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O Node Exporter lê esses arquivos a cada visita.",
+        places: { "kern": [180, 190], "exp": [180, 80, "lilas"] },
+        links: [{ from: "kern", to: "exp", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Cada mostrador vira um grupo de métricas.",
+        places: { "exp": [180, 50], "cpu": [75, 160, "verde"], "mem": [185, 160, "verde"], "dis": [280, 160, "verde"] },
+        links: [{ from: "exp", to: "cpu", tone: "verde" }, { from: "exp", to: "mem", tone: "verde" }, { from: "exp", to: "dis", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O Prometheus recolhe e guarda o histórico.",
+        places: { "exp": [90, 125], "pro": [260, 125, "verde"] },
+        links: [{ from: "exp", to: "pro", tone: "verde" }],
+      },
+    ],
+  },
+  "medidor-de-cada-apartamento": {
+    title: "O medidor de cada apartamento",
+    pieces: {
+      "pre": { label: "prédio", width: 65 },
+      "a1": { label: "recibos", width: 75 },
+      "a2": { label: "relatorios", width: 90 },
+      "cad": { label: "cAdvisor", width: 85 },
+      "lim": { label: "limite", width: 65 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A conta do prédio veio alta. De quem é?",
+        places: { "pre": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O cAdvisor põe um medidor em cada contêiner.",
+        places: { "cad": [180, 50, "lilas"], "a1": [90, 180], "a2": [270, 180] },
+        links: [{ from: "cad", to: "a1", tone: "lilas" }, { from: "cad", to: "a2", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "recibos bate no teto de CPU e fica esperando.",
+        places: { "a1": [100, 160, "erro"], "lim": [100, 70, "erro"], "a2": [270, 160] },
+        links: [{ from: "a1", to: "lim", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "relatorios passa do teto de memória e é derrubado.",
+        places: { "a1": [100, 160], "a2": [260, 160, "erro"], "lim": [260, 70, "erro"] },
+        links: [{ from: "a2", to: "lim", tone: "erro" }],
+      },
+    ],
+  },
+  "chamada-do-acampamento": {
+    title: "A chamada do acampamento",
+    pieces: {
+      "lis": { label: "lista: 2", width: 80 },
+      "pre": { label: "presentes: 0", width: 105 },
+      "ksm": { label: "kube-state-metrics", width: 160 },
+      "api": { label: "API do cluster", width: 125 },
+      "ale": { label: "alerta", width: 65 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A API do cluster guarda o que foi pedido e o que existe.",
+        places: { "api": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O kube-state-metrics lê e conta.",
+        places: { "api": [180, 190], "ksm": [180, 80, "lilas"] },
+        links: [{ from: "ksm", to: "api", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Ele compara a lista com quem está presente.",
+        places: { "ksm": [180, 40], "lis": [90, 150, "verde"], "pre": [255, 150, "erro"] },
+        links: [{ from: "ksm", to: "lis", tone: "verde" }, { from: "ksm", to: "pre", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Faltam duas cópias. É hora de avisar.",
+        places: { "lis": [90, 70], "pre": [255, 70, "erro"], "ale": [180, 180, "erro"] },
+        links: [{ from: "lis", to: "ale", tone: "erro" }, { from: "pre", to: "ale", tone: "erro" }],
+      },
+    ],
+  },
+  "cliente-misterioso": {
+    title: "O cliente misterioso",
+    pieces: {
+      "pro": { label: "Prometheus", width: 100 },
+      "bla": { label: "Blackbox", width: 85 },
+      "loj": { label: "site", width: 50 },
+      "ok": { label: "probe_success 1", width: 135 },
+      "nao": { label: "probe_success 0", width: 135 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Por dentro da loja, tudo parece bem.",
+        places: { "loj": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O Prometheus manda alguém entrar como cliente.",
+        places: { "pro": [65, 125], "bla": [200, 125, "lilas"] },
+        links: [{ from: "pro", to: "bla", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Ele abre a página, cronometra e olha o certificado.",
+        places: { "bla": [90, 125, "lilas"], "loj": [270, 125, "verde"], "ok": [180, 200, "verde"] },
+        links: [{ from: "bla", to: "loj", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Se a porta estiver trancada, só ele percebe.",
+        places: { "bla": [90, 125, "lilas"], "loj": [270, 125, "erro"], "nao": [180, 200, "erro"] },
+        links: [{ from: "bla", to: "loj", tone: "erro" }],
+      },
+    ],
+  },
+  "tres-medicos-tres-exames": {
+    title: "Três médicos, três exames",
+    pieces: {
+      "pro": { label: "Prometheus", width: 100 },
+      "pg": { label: "postgres_exporter", width: 145 },
+      "re": { label: "redis_exporter", width: 125 },
+      "ng": { label: "nginx-exporter", width: 125 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada sistema tem o seu especialista.",
+        places: { "pg": [180, 50, "lilas"], "re": [180, 125, "lilas"], "ng": [180, 200, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O do banco olha cache, conexões e travas.",
+        places: { "pg": [180, 80, "verde"], "re": [90, 190], "ng": [260, 190] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "O do Redis olha memória e acertos. O do nginx, conexões.",
+        places: { "pg": [180, 50], "re": [90, 160, "verde"], "ng": [260, 160, "verde"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Todos entregam o laudo no mesmo formato.",
+        places: { "pg": [250, 50], "re": [260, 125], "ng": [260, 200], "pro": [75, 125, "verde"] },
+        links: [{ from: "pg", to: "pro", tone: "verde" }, { from: "re", to: "pro", tone: "verde" }, { from: "ng", to: "pro", tone: "verde" }],
+      },
+    ],
+  },
+  "catraca-do-onibus": {
+    title: "A catraca do ônibus",
+    pieces: {
+      "ped": { label: "pedido", width: 65 },
+      "mid": { label: "middleware", width: 100 },
+      "rota": { label: "/pedidos/:id", width: 120 },
+      "num": { label: "8123, 8124…", width: 115 },
+      "met": { label: "métricas", width: 80 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Todo pedido passa pela mesma catraca.",
+        places: { "ped": [80, 125, "lilas"], "mid": [230, 125, "lilas"] },
+        links: [{ from: "ped", to: "mid", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Ela liga o cronômetro e deixa seguir até a rota.",
+        places: { "mid": [90, 125, "lilas"], "rota": [260, 125] },
+        links: [{ from: "mid", to: "rota", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Na saída, para o cronômetro e anota o modelo da rota.",
+        places: { "rota": [260, 70], "mid": [90, 70, "lilas"], "met": [90, 190, "verde"] },
+        links: [{ from: "rota", to: "mid", tone: "verde" }, { from: "mid", to: "met", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Anotar o número de cada pedido criaria séries sem fim.",
+        places: { "num": [90, 125, "erro"], "met": [260, 125, "erro"] },
+        links: [{ from: "num", to: "met", tone: "erro" }],
+      },
+    ],
+  },
+  "tres-cozinhas-uma-receita": {
+    title: "Três cozinhas, uma receita",
+    pieces: {
+      "py": { label: "Python", width: 65 },
+      "go": { label: "Go", width: 35 },
+      "ja": { label: "Java", width: 50 },
+      "nome": { label: "mesmo nome", width: 100 },
+      "con": { label: "uma consulta", width: 115 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Três cozinhas, cada uma com o seu fogão.",
+        places: { "py": [80, 125], "go": [180, 125], "ja": [280, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "As peças são as mesmas: criar, observar e mostrar.",
+        places: { "py": [80, 125, "lilas"], "go": [180, 125, "lilas"], "ja": [280, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Todas usam o mesmo nome e os mesmos rótulos.",
+        places: { "py": [80, 190], "go": [180, 190], "ja": [280, 190], "nome": [180, 70, "verde"] },
+        links: [{ from: "py", to: "nome", tone: "verde" }, { from: "go", to: "nome", tone: "verde" }, { from: "ja", to: "nome", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Uma consulta só responde pelas três.",
+        places: { "nome": [180, 70], "con": [180, 180, "verde"] },
+        links: [{ from: "nome", to: "con", tone: "verde" }],
+      },
+    ],
+  },
+  "bilhete-na-porta-da-geladeira": {
+    title: "O bilhete na porta da geladeira",
+    pieces: {
+      "for": { label: "forno", width: 55 },
+      "exp": { label: "exporter", width: 85 },
+      "pro": { label: "Prometheus", width: 100 },
+      "gra": { label: "344 graus", width: 95 },
+      "sem": { label: "forno_up 0", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O forno mostra o número em um formato que ninguém lê.",
+        places: { "for": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Na visita, o exporter pergunta e copia.",
+        places: { "pro": [70, 60, "lilas"], "exp": [180, 125, "lilas"], "for": [290, 190] },
+        links: [{ from: "pro", to: "exp", tone: "lilas" }, { from: "exp", to: "for", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O bilhete sai na unidade certa.",
+        places: { "exp": [100, 125, "lilas"], "gra": [255, 125, "verde"] },
+        links: [{ from: "exp", to: "gra", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Forno mudo: o bilhete diz sem leitura, e não o número velho.",
+        places: { "for": [290, 60, "erro"], "exp": [180, 125, "lilas"], "sem": [80, 190, "erro"] },
+        links: [{ from: "exp", to: "sem", tone: "erro" }],
+      },
+    ],
+  },
+  "caixa-de-correio": {
+    title: "A caixa de correio",
+    pieces: {
+      "tar": { label: "tarefa das 2h", width: 120 },
+      "cx": { label: "Pushgateway", width: 110 },
+      "pro": { label: "Prometheus", width: 100 },
+      "val": { label: "212 pedidos", width: 110 },
+      "ida": { label: "idade", width: 55 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A tarefa dura 4 segundos. A visita não a encontra.",
+        places: { "tar": [90, 125, "erro"], "pro": [270, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Então ela deixa a carta na caixa antes de sair.",
+        places: { "tar": [80, 60, "lilas"], "cx": [180, 160, "lilas"] },
+        links: [{ from: "tar", to: "cx", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O Prometheus recolhe quando passa.",
+        places: { "cx": [100, 125], "pro": [260, 125, "verde"] },
+        links: [{ from: "cx", to: "pro", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "A carta velha continua lá. Por isso, olhe a idade.",
+        places: { "cx": [180, 50], "val": [90, 160, "erro"], "ida": [270, 160, "verde"] },
+        links: [{ from: "cx", to: "val", tone: "erro" }, { from: "cx", to: "ida", tone: "verde" }],
+      },
+    ],
+  },
+  "rotulo-do-remedio": {
+    title: "O rótulo do remédio",
+    pieces: {
+      "a": { label: "pizzaria", width: 80 },
+      "b": { label: "forno", width: 55 },
+      "c": { label: "celsius", width: 70 },
+      "ms": { label: "espera_ms", width: 90 },
+      "s": { label: "espera_seconds", width: 130 },
+      "tot": { label: "_total", width: 65 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um bom nome diz de quem é.",
+        places: { "a": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Diz também o que mede e em que unidade.",
+        places: { "a": [70, 125], "b": [175, 125, "lilas"], "c": [280, 125, "lilas"] },
+        links: [{ from: "a", to: "b", tone: "lilas" }, { from: "b", to: "c", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Tempo é sempre em segundos. Quem converte é o painel.",
+        places: { "ms": [90, 125, "erro"], "s": [250, 125, "verde"] },
+        links: [{ from: "ms", to: "s", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Contador termina em _total, e todo mundo entende.",
+        places: { "tot": [180, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

@@ -9620,6 +9620,23 @@
       }
      },
      {
+      "label": "Módulo IV",
+      "href": "/modulos/prometheus-grafana-4",
+      "articles": {
+       "o-que-e-um-exporter": "O que é um exporter",
+       "node-exporter": "Node Exporter",
+       "cadvisor": "cAdvisor: métricas de contêineres",
+       "kube-state-metrics": "kube-state-metrics",
+       "blackbox-exporter": "Blackbox Exporter: testar de fora",
+       "exporters-de-postgresql-redis-e-nginx": "Exporters de PostgreSQL, Redis e Nginx",
+       "instrumentar-api-em-nodejs": "Instrumentar uma API em Node.js",
+       "instrumentar-em-python-go-e-java": "Instrumentar em Python, Go e Java",
+       "criar-um-exporter": "Criar o seu exporter",
+       "pushgateway": "Pushgateway: quando usar",
+       "nomes-de-metricas": "Nomes de métricas e unidades"
+      }
+     },
+     {
       "label": "Módulo V",
       "href": "/modulos/prometheus-grafana-5",
       "articles": {
