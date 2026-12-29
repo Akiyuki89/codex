@@ -1859,7 +1859,7 @@ export const php = {
     keywords: ["csp php", "content security policy nonce", "xss php", "html sanitizer php", "script inline bloqueado"],
     summary: "Escapar é a primeira barreira. A segunda é uma lista, enviada ao navegador, dizendo quais scripts podem rodar.",
     authored: true,
-    related: ["escapar-a-saida-contra-xss", "cabecalhos-de-seguranca", "same-origin-policy-e-cors"],
+    related: ["escapar-a-saida-contra-xss", "cabecalhos-de-seguranca", "same-origin-policy-e-cors", "separar-a-pagina-da-logica"],
   },
   "csrf-em-php": {
     slug: "csrf-em-php",
@@ -1870,7 +1870,7 @@ export const php = {
     keywords: ["csrf php", "token csrf", "419 page expired", "samesite csrf", "hash_equals", "sec-fetch-site"],
     summary: "Outro site faz o navegador da pessoa enviar um pedido ao seu, já com a sessão dela. A defesa é uma ficha que só a sua página tem.",
     authored: true,
-    related: ["formularios-em-php", "proteger-sessao-e-cookies-em-php", "cookies-em-php"],
+    related: ["same-origin-policy-e-cors", "formularios-em-php", "proteger-sessao-e-cookies-em-php", "cookies-em-php"],
   },
   "proteger-sessao-e-cookies-em-php": {
     slug: "proteger-sessao-e-cookies-em-php",
@@ -1892,7 +1892,7 @@ export const php = {
     keywords: ["path traversal php", "include dinamico php", "local file inclusion php", "realpath seguro", "download de arquivo php seguro"],
     summary: "O endereço escolhe um arquivo, e alguém pede um que não estava no cardápio. A defesa é não montar caminho com texto de fora.",
     authored: true,
-    related: ["ler-e-escrever-arquivos-em-php", "roteador-simples-em-php", "upload-sem-surpresas-em-php"],
+    related: ["um-unico-ponto-de-entrada", "ler-e-escrever-arquivos-em-php", "roteador-simples-em-php", "upload-sem-surpresas-em-php"],
   },
   "desserializacao-insegura-em-php": {
     slug: "desserializacao-insegura-em-php",
@@ -1936,7 +1936,7 @@ export const php = {
     keywords: ["jwt php", "firebase php-jwt", "validar jwt php", "refresh token php", "jwt ou sessao php"],
     summary: "Uma ficha assinada que diz quem é a pessoa. Quem recebe confere a assinatura, sem consultar ninguém. Nem para cancelar.",
     authored: true,
-    related: ["jwt-usos-e-cuidados", "oauth-2-e-openid-connect-em-php", "proteger-sessao-e-cookies-em-php"],
+    related: ["jwt-usos-e-cuidados", "oauth-2-e-openid-connect-em-php", "proteger-sessao-e-cookies-em-php", "oauth-2-passo-a-passo"],
   },
   "oauth-2-e-openid-connect-em-php": {
     slug: "oauth-2-e-openid-connect-em-php",
