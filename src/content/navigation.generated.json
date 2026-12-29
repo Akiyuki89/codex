@@ -5036,6 +5036,29 @@
        "criar-uma-anotacao-em-java": "Criar a própria anotação em Java",
        "reflexao-em-java": "Reflexão em Java"
       }
+     },
+     {
+      "label": "Módulo VII",
+      "href": "/modulos/java-7",
+      "articles": {
+       "por-que-existem-os-genericos-em-java": "Por que existem os genéricos em Java",
+       "classes-e-metodos-genericos-em-java": "Classes e métodos genéricos em Java",
+       "limites-extends-e-super-em-java": "Limites em genéricos no Java: extends e super",
+       "curingas-e-pecs-em-java": "Curingas e a regra PECS em Java",
+       "apagamento-de-tipos-em-java": "Apagamento de tipos em Java",
+       "mapa-das-colecoes-em-java": "O mapa das coleções em Java",
+       "list-em-java": "List em Java: ArrayList e LinkedList",
+       "set-em-java": "Set em Java: HashSet, LinkedHashSet e TreeSet",
+       "map-em-java": "Map em Java: HashMap, LinkedHashMap e TreeMap",
+       "queue-deque-e-priorityqueue-em-java": "Queue, Deque e PriorityQueue em Java",
+       "sequencedcollection-em-java": "Coleções com ordem em Java: SequencedCollection",
+       "colecoes-que-nao-mudam-em-java": "Coleções que não mudam em Java",
+       "como-o-hashmap-funciona-por-dentro": "Como o HashMap funciona por dentro",
+       "ordenar-com-comparable-e-comparator-em-java": "Ordenar com Comparable e Comparator em Java",
+       "iterar-e-remover-sem-erro-em-java": "Iterar e remover sem erro em Java",
+       "qual-colecao-escolher-em-java": "Qual coleção escolher em Java",
+       "pratica-indice-de-palavras-em-java": "Prática em Java: índice de palavras de um texto"
+      }
      }
     ]
    },

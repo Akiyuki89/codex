@@ -620,3 +620,122 @@
 - É assim que Spring, JUnit e Jackson trabalham.
 - Troca erro de compilação por erro rodando.
 - Prefira interface sempre que der.
+
+## por-que-existem-os-genericos-em-java
+- List<String> é uma lista de textos, e só de textos.
+- O engano aparece ao compilar, e não com o cliente olhando.
+- Ao tirar da caixa, já vem com o tipo certo.
+- Não aceita int, só Integer.
+- Lista sem os sinais é jeito antigo: evite.
+
+## classes-e-metodos-genericos-em-java
+- A letra T é um tipo que será escolhido depois.
+- Na classe, a letra vem logo após o nome.
+- No método, vem antes do tipo de retorno.
+- O Java quase sempre descobre o tipo sozinho.
+- Só crie quando houver mais de um uso real.
+
+## limites-extends-e-super-em-java
+- Sem limite, T só sabe o que todo objeto sabe.
+- T extends X quer dizer que ele é um X.
+- Vale para classe e para interface, com a mesma palavra.
+- Dá para exigir mais de uma coisa, com &.
+- super só aparece em curingas.
+
+## curingas-e-pecs-em-java
+- Lista de Bebida não é lista de Produto.
+- ? extends X serve para tirar X da lista.
+- ? super X serve para pôr X na lista.
+- PECS é produtor extends, consumidor super.
+- Em variáveis e retornos, evite o curinga.
+
+## apagamento-de-tipos-em-java
+- O compilador confere e depois apaga.
+- Rodando, List<String> e List<Integer> são só listas.
+- Por isso não existe new T().
+- Quem precisa do tipo recebe a classe como parâmetro.
+- Foi o preço de não quebrar código antigo.
+
+## mapa-das-colecoes-em-java
+- List guarda em ordem e aceita repetidos.
+- Set não aceita repetidos.
+- Map liga uma chave a um valor.
+- Queue atende na ordem de chegada.
+- Declare com a interface; crie com a classe.
+
+## list-em-java
+- Cresce sozinha e aceita repetidos.
+- get(i) pega pela posição, que começa em zero.
+- ArrayList é a escolha padrão.
+- LinkedList quase nunca compensa.
+- remove de número tira pela posição.
+
+## set-em-java
+- Pôr de novo o que já está não faz nada.
+- add devolve false quando já existia.
+- HashSet não promete ordem.
+- LinkedHashSet lembra a ordem de entrada.
+- TreeSet mantém em ordem crescente.
+
+## map-em-java
+- put guarda; get busca pela chave.
+- Pôr de novo a mesma chave troca o valor.
+- get de chave que não existe devolve null.
+- getOrDefault e merge evitam ifs.
+- A ordem depende da classe escolhida.
+
+## queue-deque-e-priorityqueue-em-java
+- Fila: o primeiro a entrar é o primeiro a sair.
+- Pilha: o último a entrar é o primeiro a sair.
+- ArrayDeque serve para as duas.
+- PriorityQueue entrega sempre o menor.
+- poll devolve null se estiver vazia.
+
+## sequencedcollection-em-java
+- getFirst e getLast pegam as pontas.
+- reversed mostra ao contrário, sem copiar.
+- Vale para listas, deques, LinkedHashSet e TreeSet.
+- Nos mapas, há firstEntry e lastEntry.
+- Vazia, getFirst cai com erro.
+
+## colecoes-que-nao-mudam-em-java
+- List.of, Set.of e Map.of criam já travadas.
+- Tentar mudar cai com UnsupportedOperationException.
+- Não aceitam null.
+- copyOf faz uma cópia travada.
+- unmodifiableList é só um vidro na frente.
+
+## como-o-hashmap-funciona-por-dentro
+- O hashCode da chave escolhe a gaveta.
+- Dentro da gaveta, o equals decide.
+- Duas chaves na mesma gaveta é uma colisão, e é normal.
+- Quando enche, ele dobra as gavetas.
+- Hash ruim transforma o mapa em lista.
+
+## ordenar-com-comparable-e-comparator-em-java
+- Comparator.comparing diz por qual campo ordenar.
+- thenComparing desempata.
+- reversed inverte.
+- Comparable é uma ordem só, dentro da classe.
+- Nunca subtraia para comparar.
+
+## iterar-e-remover-sem-erro-em-java
+- Mexer na coleção durante o for-each causa erro.
+- removeIf resolve em uma linha.
+- O Iterator permite remover o atual.
+- Pode-se montar uma lista nova com o que fica.
+- O erro nem sempre aparece, e isso é pior.
+
+## qual-colecao-escolher-em-java
+- A pergunta mais frequente decide.
+- ArrayList e HashMap resolvem a maioria.
+- Linked quando a ordem de entrada importa.
+- Tree quando precisa estar ordenado sempre.
+- Com poucos itens, qualquer uma serve.
+
+## pratica-indice-de-palavras-em-java
+- Map para ligar palavra a informação.
+- Set para as linhas sem repetir.
+- Limpe a palavra antes de guardar.
+- Ordene os pares pelo valor.
+- Tire as palavras que não dizem nada.
