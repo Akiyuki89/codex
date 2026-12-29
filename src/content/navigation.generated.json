@@ -5465,6 +5465,20 @@
        "kotlin-e-java-no-back-end": "Kotlin e Java lado a lado no back-end",
        "futuro-do-java": "O futuro: Valhalla, Amber e Loom"
       }
+     },
+     {
+      "label": "Módulo XXVII",
+      "href": "/modulos/java-27",
+      "articles": {
+       "cheat-sheet-de-java": "Cheat sheet da linguagem Java",
+       "cheat-sheet-de-colecoes-e-streams-em-java": "Cheat sheet de coleções e streams",
+       "cheat-sheet-de-maven-e-gradle": "Cheat sheet de Maven e Gradle",
+       "cheat-sheet-do-spring-boot": "Cheat sheet do Spring Boot",
+       "cheat-sheet-de-anotacoes-do-jpa": "Cheat sheet de anotações do JPA",
+       "cheat-sheet-de-diagnostico-da-jvm": "Cheat sheet de diagnóstico da JVM",
+       "perguntas-de-entrevista-de-java": "Perguntas frequentes em entrevistas de Java",
+       "glossario-de-java": "Glossário de Java"
+      }
      }
     ]
    },

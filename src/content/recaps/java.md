@@ -2783,3 +2783,59 @@
 - Amber cuida da escrita.
 - Loom cuida da espera.
 - Valhalla cuida da memória.
+
+## cheat-sheet-de-java
+- `equals` para textos e objetos; `==` só para primitivos e enums.
+- Dinheiro em centavos inteiros ou `BigDecimal`.
+- `record` para dados, `sealed` para “é um destes”.
+- `var` quando o tipo está na cara.
+- Feche o que abre com `try (...)`.
+
+## cheat-sheet-de-colecoes-e-streams-em-java
+- Na dúvida: `ArrayList` e `HashMap`.
+- `List.of` não muda e não aceita nulo.
+- `merge` conta; `computeIfAbsent` agrupa.
+- `toList()` devolve lista que não muda.
+- Um stream só é usado uma vez.
+
+## cheat-sheet-de-maven-e-gradle
+- Use sempre o `mvnw` ou o `gradlew` do projeto.
+- `verify` testa tudo; `install` quase nunca faz falta.
+- A árvore mostra quem trouxe o quê.
+- A lista de versões mora em um lugar só.
+- `clean` é remédio, e não hábito.
+
+## cheat-sheet-do-spring-boot
+- Peça o que precisa pelo construtor.
+- `@Valid` na entrada, sempre.
+- `@Transactional` no serviço, e não no controlador.
+- Segredo vem do ambiente.
+- Não abriu? Leia o último `Caused by`.
+
+## cheat-sheet-de-anotacoes-do-jpa
+- `LAZY` em todo relacionamento.
+- Enum sempre como `STRING`.
+- Quem tem a chave estrangeira manda.
+- `@Version` protege de edição dupla.
+- Leia o SQL gerado.
+
+## cheat-sheet-de-diagnostico-da-jvm
+- `jcmd` faz quase tudo.
+- Guarde as provas antes de reiniciar.
+- Três dumps de threads, com dez segundos entre eles.
+- O dump de heap pausa e traz dados pessoais.
+- Uma mudança por vez.
+
+## perguntas-de-entrevista-de-java
+- Responda em uma frase; depois dê um exemplo.
+- Diga onde já usou.
+- “Não sei, eu descobriria assim” é boa resposta.
+- Pense em voz alta no exercício.
+- Leve perguntas suas.
+
+## glossario-de-java
+- Uma frase por termo, sem outro termo difícil.
+- JDK faz, JVM roda.
+- Bean é um objeto que o Spring cuida.
+- Artefato é o que o build produz.
+- Não achou? Use a busca do site.
