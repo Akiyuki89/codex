@@ -4989,6 +4989,33 @@
        "dividir-um-problema-em-metodos-em-java": "Dividir um problema em métodos pequenos em Java",
        "pratica-validar-cpf-em-java": "Prática em Java: validar um CPF"
       }
+     },
+     {
+      "label": "Módulo V",
+      "href": "/modulos/java-5",
+      "articles": {
+       "classes-e-objetos-em-java": "O que é uma classe e o que é um objeto em Java",
+       "atributos-e-metodos-em-java": "Atributos e métodos em Java",
+       "construtores-em-java": "Construtores em Java",
+       "this-em-java": "this em Java",
+       "static-em-java": "static em Java: da classe, não do objeto",
+       "pacotes-e-importacoes-em-java": "Pacotes e importações em Java",
+       "encapsulamento-em-java": "Encapsulamento e modificadores de acesso em Java",
+       "heranca-em-java": "Herança em Java",
+       "polimorfismo-em-java": "Polimorfismo em Java",
+       "abstracao-em-java": "Abstração em Java",
+       "classes-abstratas-em-java": "Classes abstratas em Java",
+       "interfaces-em-java": "Interfaces em Java",
+       "metodos-default-em-interfaces-java": "Métodos default e static em interfaces no Java",
+       "interface-ou-classe-abstrata-em-java": "Interface ou classe abstrata em Java",
+       "composicao-em-vez-de-heranca-em-java": "Composição em vez de herança em Java",
+       "equals-e-hashcode-em-java": "equals e hashCode em Java",
+       "tostring-em-java": "toString em Java",
+       "classes-imutaveis-em-java": "Classes imutáveis em Java",
+       "classes-internas-em-java": "Classes internas, aninhadas e anônimas em Java",
+       "final-em-java": "final em classes, métodos e atributos no Java",
+       "pratica-caixa-da-lanchonete-em-java": "Prática em Java: caixa de uma lanchonete"
+      }
      }
     ]
    },

@@ -375,3 +375,150 @@
 - O primeiro verificador usa pesos de 10 a 2.
 - O segundo usa pesos de 11 a 2 e inclui o primeiro.
 - CPF válido na conta pode não existir de verdade.
+
+## classes-e-objetos-em-java
+- Classe é o molde; objeto é o que sai dele.
+- Cada objeto guarda os próprios valores.
+- A palavra new cria um objeto novo.
+- Objeto junta dados com o que se faz com eles.
+- Instância é outro nome para objeto.
+
+## atributos-e-metodos-em-java
+- Atributo é um dado que mora no objeto.
+- Método de objeto usa os atributos dele.
+- Atributo sem valor começa em zero, false ou null.
+- Quem tem o dado deve fazer a conta com ele.
+- Atributo vive com o objeto; variável local, só no método.
+
+## construtores-em-java
+- Tem o mesmo nome da classe e nenhum retorno.
+- Roda uma vez, na criação.
+- Serve para exigir o que é obrigatório.
+- Ao escrever um, o vazio automático some.
+- Recuse valores impossíveis ali mesmo.
+
+## this-em-java
+- this é o próprio objeto que está agindo.
+- this.nome é o atributo; nome sozinho é o parâmetro.
+- Só é obrigatório quando os nomes se repetem.
+- Devolver this permite encadear chamadas.
+- Em método static não existe this.
+
+## static-em-java
+- Atributo comum, um por objeto; static, um para todos.
+- Método static não precisa de objeto para ser chamado.
+- Ele não enxerga atributos de objeto nem this.
+- Bom para constantes e contas que só dependem da entrada.
+- Atributo static que muda é uma fonte de problemas.
+
+## pacotes-e-importacoes-em-java
+- O pacote organiza e evita nomes repetidos.
+- Ele precisa bater com a pasta do arquivo.
+- import evita escrever o nome completo.
+- Classes de java.lang não precisam de import.
+- Organize por assunto, e não por tipo de classe.
+
+## encapsulamento-em-java
+- Atributos são private, por regra.
+- Ofereça ações com sentido, e não um setter para cada dado.
+- private é só a classe; public é todo mundo.
+- Sem palavra nenhuma, vale para o mesmo pacote.
+- Comece fechado e abra só o que precisar.
+
+## heranca-em-java
+- extends quer dizer é um tipo de.
+- A filha ganha atributos e métodos da mãe.
+- super chama o construtor ou o método da mãe.
+- @Override avisa que se está trocando um método.
+- Só existe uma mãe por classe.
+
+## polimorfismo-em-java
+- A mesma chamada faz coisas diferentes conforme o objeto.
+- Quem decide é o objeto, e não o tipo da variável.
+- Troca uma pilha de ifs por classes.
+- Um tipo novo entra sem mexer no código antigo.
+- Sobrescrever é trocar o método da mãe.
+
+## abstracao-em-java
+- Escolha só o que importa para este problema.
+- Mostre o quê; esconda o como.
+- A mesma coisa vira classes diferentes em sistemas diferentes.
+- Abstração boa permite trocar o motor sem trocar o volante.
+- Cedo demais, ela atrapalha.
+
+## classes-abstratas-em-java
+- Não dá para criar um objeto dela com new.
+- Método abstrato é uma lacuna sem corpo.
+- A filha é obrigada a preencher as lacunas.
+- O que é comum já vem pronto na mãe.
+- Bom para passos fixos com um pedaço que varia.
+
+## interfaces-em-java
+- A interface diz o quê; a classe diz o como.
+- implements é assinar o contrato.
+- Uma classe pode assinar vários.
+- Quem usa depende do contrato, e não de quem o cumpre.
+- Isso permite trocar uma peça, inclusive nos testes.
+
+## metodos-default-em-interfaces-java
+- default dá um corpo ao método da interface.
+- Quem assina ganha o método sem escrever nada.
+- Nasceu para crescer sem quebrar quem já assinou.
+- static na interface é uma função de apoio.
+- Conflito entre duas interfaces, a classe resolve.
+
+## interface-ou-classe-abstrata-em-java
+- Comece pela interface.
+- Classe abstrata, quando há dados e código em comum.
+- Várias interfaces, uma mãe só.
+- As duas podem trabalhar juntas.
+- A pergunta é: sabe fazer, ou é um?
+
+## composicao-em-vez-de-heranca-em-java
+- Composição é ter um; herança é ser um.
+- As peças podem ser trocadas com o programa rodando.
+- Evita uma classe para cada combinação.
+- Mudar a peça não quebra quem a usa.
+- Herança continua boa quando a frase é um é verdadeira.
+
+## equals-e-hashcode-em-java
+- Sem equals seu, só o mesmo objeto é igual a si.
+- Escreveu equals, escreva hashCode com os mesmos atributos.
+- Iguais precisam ter o mesmo hashCode.
+- HashSet e HashMap dependem disso.
+- Um record já traz os dois prontos.
+
+## tostring-em-java
+- É chamado sozinho ao imprimir ou juntar com texto.
+- O padrão mostra o nome da classe e um código.
+- Serve para quem programa, em mensagens e no depurador.
+- Não ponha senhas nem dados pessoais nele.
+- Records e enums já trazem um útil.
+
+## classes-imutaveis-em-java
+- Atributos private final e nenhum método que altere.
+- Para mudar, devolva um objeto novo.
+- Copie as listas ao receber.
+- Pode ser compartilhado sem medo.
+- Um record é o jeito mais curto de começar.
+
+## classes-internas-em-java
+- Aninhada com static não depende de um objeto de fora.
+- Interna sem static carrega o objeto que a criou.
+- Anônima é feita na hora, sem nome, para um uso.
+- Com um método só, a lambda substitui a anônima.
+- Serve para peças que só fazem sentido ali.
+
+## final-em-java
+- Em variável, só recebe valor uma vez.
+- Em atributo, precisa ser preenchido no construtor.
+- Em método, a filha não pode trocar.
+- Em classe, ninguém herda dela.
+- Não congela o que está dentro do objeto.
+
+## pratica-caixa-da-lanchonete-em-java
+- Comece pela história, e dela tire as classes.
+- Cada regra mora no objeto que tem os dados.
+- O que varia vira interface.
+- O caixa não conhece os detalhes de ninguém.
+- Teste também o que deveria ser recusado.
