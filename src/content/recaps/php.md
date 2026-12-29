@@ -2370,3 +2370,94 @@
 - Trabalho demorado vai para a fila.
 - Buscar tudo para usar pouco custa duas vezes.
 - Trocar aspas não acelera nada.
+
+## imagem-docker-enxuta-para-php
+- Uma etapa monta, outra vai ao servidor.
+- Composer, Git e testes ficam para trás.
+- Dependências antes do código: o cache agradece.
+- Rode com um usuário sem poderes.
+- Segredo nunca entra na imagem.
+
+## conteiner-com-nginx-e-php-fpm
+- Um contêiner para cada programa.
+- Eles se acham pelo nome do serviço.
+- O Nginx precisa só da pasta pública.
+- Verificação de saúde evita abrir cedo demais.
+- A porta fica só no seu computador.
+
+## filas-em-conteiner-php
+- Mesma imagem, outro comando.
+- Um processo por contêiner, sem Supervisor.
+- A imagem do FPM manda parar com outro sinal.
+- Dê tempo para a tarefa terminar.
+- Mais trabalho? Mais cópias.
+
+## pipeline-github-actions-php
+- Rápido primeiro, demorado depois.
+- Os mesmos comandos do seu computador.
+- Duas versões do PHP ao mesmo tempo.
+- Permissão mínima, segredo fora do arquivo.
+- Vermelho bloqueia a entrada na principal.
+
+## publicar-sem-parar-em-php
+- Copiar por cima mistura duas versões.
+- Monte a versão nova ao lado, e troque um atalho.
+- Recarregue o PHP, sem desligar.
+- Volte trocando o atalho de novo.
+- O banco precisa servir às duas versões.
+
+## migracoes-em-producao-php
+- O banco precisa servir ao código velho e ao novo.
+- Primeiro acrescente, depois remova.
+- Uma trava parada segura todos atrás dela.
+- Índice em tabela grande: sempre concorrente.
+- Preencher dados é tarefa à parte, aos poucos.
+
+## php-no-kubernetes
+- Nginx e PHP-FPM no mesmo pod.
+- A fila é outro Deployment, com a mesma imagem.
+- Só recebe visitas quem responde à pergunta de saúde.
+- A migração roda uma vez, antes da troca.
+- Nada importante fica no disco do pod.
+
+## hospedagem-para-php
+- A pergunta é quem cuida do servidor.
+- Hospedagem compartilhada ainda serve para site simples.
+- VPS dá liberdade e deveres.
+- Plataforma custa mais e poupa horas.
+- Cópia de segurança é sempre sua.
+
+## php-serverless
+- O servidor existe, e não é problema seu.
+- Paga-se por visita e por tempo.
+- A primeira visita após uma pausa é mais lenta.
+- Disco temporário, tempo limitado.
+- Ótimo para trabalho em rajadas.
+
+## atualizar-o-php-de-versao
+- Uma versão sem suporte não recebe correção de segurança.
+- `Deprecated` é um aviso com anos de antecedência.
+- Zere os avisos antes de subir.
+- Rode os testes nas duas versões.
+- Suba a versão e o código em dias diferentes.
+
+## atualizar-laravel-e-symfony
+- Atualização pequena, toda semana.
+- Atualização grande, com o guia oficial ao lado.
+- Laravel: uma versão grande por ano.
+- Symfony: chegue à última menor, sem avisos, e suba.
+- Um commit para cada passo.
+
+## sistema-php-antigo
+- Ele paga as contas: respeito antes de reforma.
+- Primeiro, conseguir rodar e voltar atrás.
+- Fotografe o comportamento antes de mudar.
+- Melhore só onde precisa mexer.
+- Não prometa reescrever tudo.
+
+## padrao-figueira-em-php
+- O novo cresce em volta do antigo.
+- Uma porta única decide quem atende.
+- Troca-se uma página por vez.
+- Deu errado? A rota volta em segundos.
+- Só termina quando o antigo é apagado.

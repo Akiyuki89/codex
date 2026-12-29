@@ -5972,6 +5972,25 @@
        "teste-de-carga-em-php": "Teste de carga",
        "erros-de-desempenho-em-php": "Erros de desempenho comuns em PHP"
       }
+     },
+     {
+      "label": "Módulo XXIII",
+      "href": "/modulos/php-23",
+      "articles": {
+       "imagem-docker-enxuta-para-php": "Imagem Docker enxuta para PHP",
+       "conteiner-com-nginx-e-php-fpm": "Contêiner com Nginx e PHP-FPM",
+       "filas-em-conteiner-php": "Processos de fila em contêiner",
+       "pipeline-github-actions-php": "Pipeline com GitHub Actions",
+       "publicar-sem-parar-em-php": "Publicar sem parar o sistema",
+       "migracoes-em-producao-php": "Migrações em produção",
+       "php-no-kubernetes": "PHP no Kubernetes",
+       "hospedagem-para-php": "Hospedagem compartilhada, VPS ou nuvem",
+       "php-serverless": "PHP em funções serverless",
+       "atualizar-o-php-de-versao": "Atualizar o PHP de versão",
+       "atualizar-laravel-e-symfony": "Atualizar o Laravel e o Symfony",
+       "sistema-php-antigo": "Trabalhar em um sistema PHP antigo",
+       "padrao-figueira-em-php": "Trocar aos poucos: o padrão figueira"
+      }
      }
     ]
    }
