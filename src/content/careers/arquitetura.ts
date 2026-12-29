@@ -1,0 +1,415 @@
+import { shared } from "./shared";
+import type { Career } from "./types";
+
+export const arquitetura: Career[] = [
+  {
+    slug: "arquiteto-de-software",
+    title: "Arquiteto de Software",
+    aliases: ["Arquiteta de Software", "Software Architect", "Arquiteto de Sistemas"],
+    keywords: ["arquitetura", "decisões", "trade-offs"],
+    summary: "Decide como um sistema se divide em partes e como elas conversam.",
+    purpose:
+      "Algumas decisões custam pouco hoje e muito para desfazer depois. A função existe para tomar essas com calma, por escrito, e deixar o resto livre para os times.",
+    tasks: [
+      "Desenhar as partes e os limites",
+      "Comparar opções com custo e risco",
+      "Registrar decisões e motivos",
+      "Fazer protótipos do que é incerto",
+      "Acompanhar se a prática seguiu o desenho",
+    ],
+    entry: "Chega depois de anos construindo e mantendo sistemas. Não é cargo de entrada.",
+    path: [
+      shared.arquitetura,
+      {
+        title: "Estilos de arquitetura",
+        goal: "Conhecer as formas comuns e o preço de cada uma.",
+        steps: [
+          "arquitetura-de-software-2",
+          "introducao-a-arquitetura-mvc",
+          "conceitos-da-hexagonal",
+          "monolito-e-microsservicos",
+          "arquitetura-orientada-a-eventos",
+          "introducao-a-arquitetura-multi-tenant",
+        ],
+      },
+      {
+        title: "Quando algo falha",
+        goal: "Projetar contando com a queda.",
+        steps: ["circuit-breaker", "idempotencia", "cqrs-no-nestjs", "sagas", "outbox-e-inbox", "chaos-engineering"],
+      },
+      {
+        title: "Números",
+        goal: "Defender uma decisão com medida.",
+        steps: [
+          "as-5-variaveis",
+          "percentis-de-latencia",
+          "cache",
+          "consultas-n-mais-1",
+          "rpo-e-rto-no-banco",
+          "loja-em-8-segundos",
+        ],
+        project: "loja-em-8-segundos",
+      },
+      {
+        title: "Decidir e registrar",
+        goal: "Convencer sem impor.",
+        steps: [
+          "architecture-decision-records",
+          "request-for-comments",
+          "one-way-two-way-doors",
+          "architecture-review-board",
+          "lei-de-conway",
+          "pragmatismo-arquitetural",
+        ],
+      },
+      {
+        title: "Mudar o que existe",
+        goal: "Trocar a peça com o sistema no ar.",
+        steps: ["arquitetura-de-software-4", "anti-corruption-layer", "progressive-delivery", "sebo-sem-parar"],
+        project: "sebo-sem-parar",
+      },
+    ],
+    similar: [
+      { career: "arquiteto-de-solucoes", difference: "junta vários sistemas para um cliente ou negócio" },
+      { career: "tech-lead", difference: "cuida do time e da entrega no dia a dia" },
+      { career: "staff-engineer", difference: "influencia vários times, com menos foco em desenho" },
+    ],
+  },
+  {
+    slug: "arquiteto-de-solucoes",
+    title: "Arquiteto de Soluções",
+    aliases: ["Arquiteta de Soluções", "Solutions Architect"],
+    keywords: ["proposta", "cliente", "integração", "nuvem"],
+    summary: "Monta a combinação de sistemas, serviços e nuvem que atende a uma necessidade do negócio.",
+    purpose:
+      "O cliente chega com um problema, um prazo e um orçamento. Esta função traduz isso em um desenho viável, com o que comprar, o que construir e quanto vai custar.",
+    tasks: [
+      "Ouvir a área de negócio",
+      "Desenhar a solução de ponta a ponta",
+      "Estimar custo e prazo",
+      "Apresentar para públicos diferentes",
+      "Apoiar os times durante a construção",
+    ],
+    entry: "Vem de desenvolvimento, infraestrutura ou pré-vendas, com alguns anos de estrada.",
+    path: [
+      shared.web,
+      shared.arquitetura,
+      {
+        title: "Peças de nuvem",
+        goal: "Conhecer os blocos prontos e as diferenças entre provedores.",
+        steps: ["o-que-e-computacao-em-nuvem", "aws", "gcp-1", "azure-1", "iam-na-aws", "amazon-s3", "aws-lambda"],
+      },
+      {
+        title: "Ligar tudo",
+        goal: "Escolher como os sistemas conversam.",
+        steps: [
+          "api-gateway",
+          "arquitetura-orientada-a-eventos",
+          "grpc-ou-rest",
+          "rabbitmq-ou-kafka",
+          "nuvem-hibrida-no-gcp",
+        ],
+      },
+      {
+        title: "Custo e risco",
+        goal: "Dizer o preço e o que pode dar errado.",
+        steps: [
+          "finops",
+          "architecture-framework-do-gcp",
+          "azure-well-architected",
+          "risk-management",
+          "recuperacao-de-desastres",
+        ],
+      },
+      {
+        title: "Explicar",
+        goal: "Fazer a decisão ser entendida.",
+        steps: ["working-backwards", "pr-faq", "wardley-mapping", "architecture-decision-records", "azure-15"],
+      },
+    ],
+    similar: [
+      { career: "arquiteto-de-software", difference: "desenha um sistema por dentro" },
+      { career: "arquiteto-de-nuvem", difference: "aprofunda a parte de infraestrutura" },
+      { career: "engenheiro-de-vendas", difference: "apresenta a solução antes da compra" },
+    ],
+  },
+  {
+    slug: "arquiteto-de-nuvem",
+    title: "Arquiteto de Nuvem",
+    aliases: ["Arquiteta de Nuvem", "Cloud Architect"],
+    keywords: ["AWS", "Azure", "Google Cloud", "infraestrutura"],
+    summary: "Projeta como a empresa usa a nuvem: contas, redes, segurança, custo e recuperação.",
+    purpose:
+      "Criar um servidor leva um minuto, e mil servidores sem plano viram conta alta e porta aberta. A função define o terreno onde os times constroem.",
+    tasks: [
+      "Desenhar a organização de contas e redes",
+      "Definir padrões de segurança",
+      "Planejar recuperação de desastre",
+      "Rever custo com os times",
+      "Escolher entre serviço pronto e próprio",
+    ],
+    entry: "Vem de infraestrutura ou engenharia de nuvem. As certificações dos provedores ajudam na seleção.",
+    path: [
+      shared.redes,
+      {
+        title: "Uma nuvem a fundo",
+        goal: "Dominar um provedor antes do segundo.",
+        steps: ["aws", "gcp", "azure", "gcp-1", "hierarquia-do-azure", "azure-3"],
+      },
+      {
+        title: "Identidade e regras",
+        goal: "Dizer quem pode o quê, desde o início.",
+        steps: [
+          "iam-na-aws",
+          "azure-2",
+          "gcp-2",
+          "workload-identity-federation",
+          "azure-policy",
+          "responsabilidade-compartilhada-no-azure",
+        ],
+      },
+      {
+        title: "Tudo como código",
+        goal: "Reproduzir o ambiente inteiro a partir do Git.",
+        steps: ["infraestrutura-como-codigo", "estado-do-terraform", "terraform", "gcp-12", "azure-12"],
+      },
+      {
+        title: "Não parar",
+        goal: "Sobreviver à queda de uma região.",
+        steps: [
+          "alta-disponibilidade-no-gcp",
+          "azure-site-recovery",
+          "recuperacao-de-desastre-no-gcp",
+          "rpo-e-rto-no-banco",
+          "azure-chaos-studio",
+        ],
+      },
+      {
+        title: "Custo",
+        goal: "Pagar pelo que se usa.",
+        steps: [
+          "finops",
+          "custos-no-azure",
+          "otimizacao-de-custos-no-gcp",
+          "custos-do-kubernetes",
+          "projeto-final-azure",
+        ],
+        project: "projeto-final-azure",
+      },
+    ],
+    similar: [
+      { career: "engenheiro-de-nuvem", difference: "constrói e opera o que foi projetado" },
+      { career: "arquiteto-de-solucoes", difference: "olha além da infraestrutura" },
+    ],
+  },
+  {
+    slug: "arquiteto-de-dados",
+    title: "Arquiteto de Dados",
+    aliases: ["Arquiteta de Dados", "Data Architect"],
+    keywords: ["modelagem", "governança", "data lake", "data warehouse"],
+    summary: "Define onde cada dado mora, que forma tem e quem pode usá-lo.",
+    purpose:
+      "Quando cada área guarda clientes de um jeito, ninguém sabe quantos existem. A função cria a organização que faz os números baterem.",
+    tasks: [
+      "Modelar os dados da empresa",
+      "Escolher tecnologias de armazenamento",
+      "Definir padrões e donos",
+      "Desenhar o caminho dos dados",
+      "Cuidar de privacidade e retenção",
+    ],
+    entry: "Vem de banco de dados, engenharia de dados ou BI.",
+    path: [
+      shared.sql,
+      {
+        title: "Bancos por dentro",
+        goal: "Saber o que cada tipo de banco faz bem.",
+        steps: [
+          "postgresql",
+          "mongodb",
+          "modelagem-de-documentos",
+          "redis",
+          "desnormalizacao",
+          "isolamento-de-transacoes",
+        ],
+      },
+      {
+        title: "Dados em movimento",
+        goal: "Levar dados de um lado a outro sem perder.",
+        steps: [
+          "replicacao-logica",
+          "arquitetura-orientada-a-eventos",
+          "datastream-e-dataform",
+          "azure-data-factory",
+          "cloud-composer",
+        ],
+      },
+      {
+        title: "Grandes volumes",
+        goal: "Organizar bilhões de linhas.",
+        steps: [
+          "bigquery",
+          "particao-e-cluster-no-bigquery",
+          "azure-data-lake-storage",
+          "microsoft-fabric",
+          "postgresql-13",
+        ],
+      },
+      {
+        title: "Governança",
+        goal: "Dar dono, qualidade e limite ao dado.",
+        steps: [
+          "governanca-de-dados-no-gcp",
+          "data-governance-council",
+          "lgpd",
+          "contratos-de-dados-com-pandera",
+          "dataops",
+        ],
+      },
+      {
+        title: "Decidir",
+        goal: "Registrar e defender escolhas.",
+        steps: ["architecture-decision-records", "rpo-e-rto-no-banco", "custo-do-bigquery", "wardley-mapping"],
+      },
+    ],
+    similar: [
+      { career: "engenheiro-de-dados", difference: "constrói os caminhos" },
+      { career: "dba", difference: "opera e afina os bancos" },
+    ],
+  },
+  {
+    slug: "arquiteto-de-seguranca",
+    title: "Arquiteto de Segurança",
+    aliases: ["Arquiteta de Segurança", "Security Architect"],
+    keywords: ["Zero Trust", "controles", "padrões"],
+    summary: "Projeta as proteções da empresa como um conjunto, e não como peças soltas.",
+    purpose:
+      "Comprar dez produtos não forma uma defesa. Esta função decide onde cada barreira fica, o que acontece quando uma falha e como provar que funciona.",
+    tasks: [
+      "Modelar ameaças de sistemas novos",
+      "Definir padrões de identidade e criptografia",
+      "Revisar desenhos de outros times",
+      "Escolher controles pelo risco",
+      "Acompanhar exceções",
+    ],
+    entry: "Vem de engenharia de segurança, infraestrutura ou desenvolvimento.",
+    path: [
+      shared.seguranca,
+      shared.redes,
+      {
+        title: "Identidade no centro",
+        goal: "Tratar cada acesso como uma decisão.",
+        steps: [
+          "zero-trust",
+          "login-unico-saml-e-openid-connect",
+          "rbac-abac-e-rebac",
+          "contas-privilegiadas-e-pam",
+          "conditional-access-e-mfa",
+        ],
+      },
+      {
+        title: "Criptografia certa",
+        goal: "Escolher bem e guardar melhor ainda.",
+        steps: [
+          "cybersec-devsecops-8",
+          "autoridades-certificadoras-e-pki",
+          "mtls",
+          "guardar-e-trocar-chaves-kms-e-hsm",
+          "criptografia-pos-quantica",
+        ],
+      },
+      {
+        title: "Nuvem e aplicação",
+        goal: "Levar os mesmos princípios para onde o sistema mora.",
+        steps: [
+          "seguranca-na-nuvem",
+          "seguranca-de-conteineres-e-kubernetes",
+          "seguranca-por-projeto-e-por-padrao",
+          "cadeia-de-suprimentos-e-sbom",
+        ],
+      },
+      {
+        title: "Provar e governar",
+        goal: "Ligar controle, risco e evidência.",
+        steps: [
+          "mitre-attack",
+          "d3fend",
+          "iso-27001-nist-csf-e-cis-controls",
+          "security-steering-committee",
+          "risk-management",
+        ],
+      },
+    ],
+    similar: [
+      { career: "engenheiro-de-seguranca", difference: "constrói e opera os controles" },
+      { career: "ciso", difference: "responde pela estratégia e pelo risco" },
+    ],
+  },
+  {
+    slug: "arquiteto-corporativo",
+    title: "Arquiteto Corporativo",
+    aliases: ["Arquiteta Corporativa", "Enterprise Architect"],
+    keywords: ["TOGAF", "estratégia", "portfólio"],
+    summary: "Liga a estratégia da empresa ao conjunto de sistemas que ela tem e deveria ter.",
+    purpose:
+      "Empresas grandes acumulam centenas de sistemas repetidos. A função mostra o mapa, aponta o que desligar e evita que cada área compre a mesma coisa.",
+    tasks: [
+      "Manter o mapa de sistemas e capacidades",
+      "Definir padrões entre áreas",
+      "Planejar a troca de sistemas antigos",
+      "Aconselhar a direção",
+      "Medir o custo do conjunto",
+    ],
+    entry: "Chega depois de arquitetura de software ou de soluções, com vivência de negócio.",
+    path: [
+      {
+        title: "Ver o todo",
+        goal: "Ler uma empresa como um sistema.",
+        steps: [
+          "wardley-mapping",
+          "lei-de-conway",
+          "value-stream-mapping",
+          "theory-of-constraints",
+          "conceitos-do-ddd",
+        ],
+      },
+      {
+        title: "Governar",
+        goal: "Decidir em conjunto, com regras claras.",
+        steps: [
+          "it-governance",
+          "federated-governance",
+          "architecture-review-board",
+          "cobit-2019",
+          "decision-rights-framework",
+        ],
+      },
+      {
+        title: "Planejar anos",
+        goal: "Ligar investimento e resultado.",
+        steps: [
+          "strategic-roadmaps",
+          "balanced-scorecard",
+          "lean-portfolio-management",
+          "technology-business-management",
+          "okrs",
+        ],
+      },
+      {
+        title: "Modernizar",
+        goal: "Tirar o antigo sem parar o negócio.",
+        steps: ["arquitetura-de-software-4", "anti-corruption-layer", "cloud-adoption-framework", "sebo-sem-parar"],
+      },
+      {
+        title: "Conversar com a direção",
+        goal: "Trocar jargão por consequência.",
+        steps: ["o-jogo-dos-tronos", "quarterly-business-review", "risk-management", "noventa-dias-de-lideranca"],
+        project: "noventa-dias-de-lideranca",
+      },
+    ],
+    beyond: ["TOGAF e ArchiMate, comuns em vagas de empresas grandes"],
+    similar: [
+      { career: "arquiteto-de-solucoes", difference: "resolve uma necessidade por vez" },
+      { career: "gestor-de-ti", difference: "responde pela área inteira" },
+    ],
+  },
+];

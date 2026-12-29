@@ -1,5 +1,475 @@
 [
  {
+  "slug": "formacoes",
+  "title": "Formações",
+  "label": "Formações",
+  "itemsLabel": "Grupos",
+  "href": "/formacoes",
+  "items": [
+   {
+    "label": "Desenvolvimento",
+    "href": "/formacoes#desenvolvimento",
+    "modules": [
+     {
+      "label": "Engenheiro de Software",
+      "href": "/formacoes/engenheiro-de-software",
+      "articles": {}
+     },
+     {
+      "label": "Desenvolvedor Front-End",
+      "href": "/formacoes/desenvolvedor-front-end",
+      "articles": {}
+     },
+     {
+      "label": "Desenvolvedor Back-End",
+      "href": "/formacoes/desenvolvedor-back-end",
+      "articles": {}
+     },
+     {
+      "label": "Desenvolvedor Full Stack",
+      "href": "/formacoes/desenvolvedor-full-stack",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de Design Systems",
+      "href": "/formacoes/engenheiro-de-design-systems",
+      "articles": {}
+     },
+     {
+      "label": "Desenvolvedor Criativo e 3D para a web",
+      "href": "/formacoes/desenvolvedor-criativo",
+      "articles": {}
+     },
+     {
+      "label": "Desenvolvedor de Jogos",
+      "href": "/formacoes/desenvolvedor-de-jogos",
+      "articles": {}
+     },
+     {
+      "label": "Programador de Sistemas",
+      "href": "/formacoes/programador-de-sistemas",
+      "articles": {}
+     },
+     {
+      "label": "Desenvolvedor de Sistemas Embarcados e IoT",
+      "href": "/formacoes/desenvolvedor-de-sistemas-embarcados",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de Integrações e APIs",
+      "href": "/formacoes/engenheiro-de-integracoes",
+      "articles": {}
+     },
+     {
+      "label": "Desenvolvedor Low-Code",
+      "href": "/formacoes/desenvolvedor-low-code",
+      "articles": {}
+     },
+     {
+      "label": "Desenvolvedor de Sistemas Corporativos (ERP)",
+      "href": "/formacoes/desenvolvedor-de-sistemas-corporativos",
+      "articles": {}
+     },
+     {
+      "label": "Desenvolvedor Blockchain",
+      "href": "/formacoes/desenvolvedor-blockchain",
+      "articles": {}
+     }
+    ]
+   },
+   {
+    "label": "Aplicativos",
+    "href": "/formacoes#aplicativos",
+    "modules": [
+     {
+      "label": "Desenvolvedor Android",
+      "href": "/formacoes/desenvolvedor-android",
+      "articles": {}
+     },
+     {
+      "label": "Desenvolvedor iOS",
+      "href": "/formacoes/desenvolvedor-ios",
+      "articles": {}
+     },
+     {
+      "label": "Desenvolvedor Mobile Multiplataforma",
+      "href": "/formacoes/desenvolvedor-mobile-multiplataforma",
+      "articles": {}
+     }
+    ]
+   },
+   {
+    "label": "Arquitetura",
+    "href": "/formacoes#arquitetura",
+    "modules": [
+     {
+      "label": "Arquiteto de Software",
+      "href": "/formacoes/arquiteto-de-software",
+      "articles": {}
+     },
+     {
+      "label": "Arquiteto de Soluções",
+      "href": "/formacoes/arquiteto-de-solucoes",
+      "articles": {}
+     },
+     {
+      "label": "Arquiteto de Nuvem",
+      "href": "/formacoes/arquiteto-de-nuvem",
+      "articles": {}
+     },
+     {
+      "label": "Arquiteto de Dados",
+      "href": "/formacoes/arquiteto-de-dados",
+      "articles": {}
+     },
+     {
+      "label": "Arquiteto de Segurança",
+      "href": "/formacoes/arquiteto-de-seguranca",
+      "articles": {}
+     },
+     {
+      "label": "Arquiteto Corporativo",
+      "href": "/formacoes/arquiteto-corporativo",
+      "articles": {}
+     }
+    ]
+   },
+   {
+    "label": "Dados",
+    "href": "/formacoes#dados",
+    "modules": [
+     {
+      "label": "Analista de Dados",
+      "href": "/formacoes/analista-de-dados",
+      "articles": {}
+     },
+     {
+      "label": "Analista de BI",
+      "href": "/formacoes/analista-de-bi",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de Dados",
+      "href": "/formacoes/engenheiro-de-dados",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de Analytics",
+      "href": "/formacoes/analytics-engineer",
+      "articles": {}
+     },
+     {
+      "label": "Cientista de Dados",
+      "href": "/formacoes/cientista-de-dados",
+      "articles": {}
+     },
+     {
+      "label": "Administrador de Banco de Dados (DBA)",
+      "href": "/formacoes/dba",
+      "articles": {}
+     }
+    ]
+   },
+   {
+    "label": "Inteligência artificial",
+    "href": "/formacoes#inteligencia-artificial",
+    "modules": [
+     {
+      "label": "Engenheiro de Machine Learning",
+      "href": "/formacoes/engenheiro-de-machine-learning",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de IA",
+      "href": "/formacoes/engenheiro-de-ia",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de MLOps",
+      "href": "/formacoes/engenheiro-de-mlops",
+      "articles": {}
+     },
+     {
+      "label": "Pesquisador de IA",
+      "href": "/formacoes/pesquisador-de-ia",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de Visão Computacional",
+      "href": "/formacoes/engenheiro-de-visao-computacional",
+      "articles": {}
+     }
+    ]
+   },
+   {
+    "label": "Infraestrutura e operação",
+    "href": "/formacoes#infraestrutura",
+    "modules": [
+     {
+      "label": "Analista de Suporte Técnico",
+      "href": "/formacoes/analista-de-suporte",
+      "articles": {}
+     },
+     {
+      "label": "Administrador de Sistemas",
+      "href": "/formacoes/administrador-de-sistemas",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de Redes",
+      "href": "/formacoes/engenheiro-de-redes",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro DevOps",
+      "href": "/formacoes/devops",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de Confiabilidade (SRE)",
+      "href": "/formacoes/sre",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de Plataforma",
+      "href": "/formacoes/engenheiro-de-plataforma",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de Nuvem",
+      "href": "/formacoes/engenheiro-de-nuvem",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de Observabilidade",
+      "href": "/formacoes/engenheiro-de-observabilidade",
+      "articles": {}
+     },
+     {
+      "label": "Analista de FinOps",
+      "href": "/formacoes/analista-de-finops",
+      "articles": {}
+     }
+    ]
+   },
+   {
+    "label": "Segurança",
+    "href": "/formacoes#seguranca",
+    "modules": [
+     {
+      "label": "Analista de SOC",
+      "href": "/formacoes/analista-de-soc",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de Segurança",
+      "href": "/formacoes/engenheiro-de-seguranca",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de Detecção",
+      "href": "/formacoes/engenheiro-de-deteccao",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro DevSecOps",
+      "href": "/formacoes/engenheiro-devsecops",
+      "articles": {}
+     },
+     {
+      "label": "Especialista em Segurança de Aplicações (AppSec)",
+      "href": "/formacoes/especialista-em-appsec",
+      "articles": {}
+     },
+     {
+      "label": "Pentester",
+      "href": "/formacoes/pentester",
+      "articles": {}
+     },
+     {
+      "label": "Especialista em Red Team",
+      "href": "/formacoes/especialista-red-team",
+      "articles": {}
+     },
+     {
+      "label": "Especialista em Resposta a Incidentes",
+      "href": "/formacoes/especialista-em-resposta-a-incidentes",
+      "articles": {}
+     },
+     {
+      "label": "Perito Digital",
+      "href": "/formacoes/perito-digital",
+      "articles": {}
+     },
+     {
+      "label": "Analista de Malware",
+      "href": "/formacoes/analista-de-malware",
+      "articles": {}
+     },
+     {
+      "label": "Analista de Inteligência de Ameaças",
+      "href": "/formacoes/analista-de-inteligencia-de-ameacas",
+      "articles": {}
+     },
+     {
+      "label": "Especialista em Identidade e Acesso (IAM)",
+      "href": "/formacoes/especialista-em-identidade",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de Segurança em Nuvem",
+      "href": "/formacoes/engenheiro-de-seguranca-em-nuvem",
+      "articles": {}
+     },
+     {
+      "label": "Especialista em Segurança Industrial (OT) e IoT",
+      "href": "/formacoes/especialista-em-seguranca-industrial",
+      "articles": {}
+     },
+     {
+      "label": "Analista de GRC",
+      "href": "/formacoes/analista-de-grc",
+      "articles": {}
+     },
+     {
+      "label": "Encarregado de Dados (DPO)",
+      "href": "/formacoes/encarregado-de-dados",
+      "articles": {}
+     }
+    ]
+   },
+   {
+    "label": "Qualidade",
+    "href": "/formacoes#qualidade",
+    "modules": [
+     {
+      "label": "Analista de Qualidade (QA)",
+      "href": "/formacoes/analista-de-qualidade",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de Automação de Testes (SDET)",
+      "href": "/formacoes/engenheiro-de-testes",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de Performance",
+      "href": "/formacoes/engenheiro-de-performance",
+      "articles": {}
+     },
+     {
+      "label": "Especialista em Acessibilidade Digital",
+      "href": "/formacoes/especialista-em-acessibilidade",
+      "articles": {}
+     }
+    ]
+   },
+   {
+    "label": "Produto, design e negócio",
+    "href": "/formacoes#produto",
+    "modules": [
+     {
+      "label": "Gerente de Produto",
+      "href": "/formacoes/product-manager",
+      "articles": {}
+     },
+     {
+      "label": "Product Owner",
+      "href": "/formacoes/product-owner",
+      "articles": {}
+     },
+     {
+      "label": "Designer de Produto (UX/UI)",
+      "href": "/formacoes/designer-de-produto",
+      "articles": {}
+     },
+     {
+      "label": "Analista de Negócios",
+      "href": "/formacoes/analista-de-negocios",
+      "articles": {}
+     },
+     {
+      "label": "Analista de Sistemas",
+      "href": "/formacoes/analista-de-sistemas",
+      "articles": {}
+     },
+     {
+      "label": "Redator Técnico",
+      "href": "/formacoes/redator-tecnico",
+      "articles": {}
+     },
+     {
+      "label": "Developer Advocate (DevRel)",
+      "href": "/formacoes/developer-advocate",
+      "articles": {}
+     },
+     {
+      "label": "Gestor de Tráfego e Growth",
+      "href": "/formacoes/gestor-de-trafego",
+      "articles": {}
+     },
+     {
+      "label": "Engenheiro de Vendas (Pré-vendas)",
+      "href": "/formacoes/engenheiro-de-vendas",
+      "articles": {}
+     }
+    ]
+   },
+   {
+    "label": "Liderança e ensino",
+    "href": "/formacoes#lideranca",
+    "modules": [
+     {
+      "label": "Tech Lead",
+      "href": "/formacoes/tech-lead",
+      "articles": {}
+     },
+     {
+      "label": "Staff e Principal Engineer",
+      "href": "/formacoes/staff-engineer",
+      "articles": {}
+     },
+     {
+      "label": "Gerente de Engenharia",
+      "href": "/formacoes/gerente-de-engenharia",
+      "articles": {}
+     },
+     {
+      "label": "Gerente de Projetos",
+      "href": "/formacoes/gerente-de-projetos",
+      "articles": {}
+     },
+     {
+      "label": "Agilista e Scrum Master",
+      "href": "/formacoes/agilista",
+      "articles": {}
+     },
+     {
+      "label": "Gestor de TI e CIO",
+      "href": "/formacoes/gestor-de-ti",
+      "articles": {}
+     },
+     {
+      "label": "CTO",
+      "href": "/formacoes/cto",
+      "articles": {}
+     },
+     {
+      "label": "CISO",
+      "href": "/formacoes/ciso",
+      "articles": {}
+     },
+     {
+      "label": "Professor de Tecnologia",
+      "href": "/formacoes/professor-de-tecnologia",
+      "articles": {}
+     }
+    ]
+   }
+  ],
+  "modules": []
+ },
+ {
   "slug": "fundamentos-da-programacao",
   "title": "Fundamentos da Programação",
   "label": "Fundamentos",

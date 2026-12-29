@@ -46,7 +46,8 @@ export function pagesOf(area: NavArea): string[] {
   const modules = [...area.modules, ...area.items.flatMap((item) => item.modules)];
   return [
     area.href,
-    ...area.items.map((item) => item.href),
+    // Os grupos de formações são trechos de uma página, e não páginas.
+    ...area.items.map((item) => item.href).filter((href) => !href.includes("#")),
     ...modules.flatMap(({ href, articles }) => [href, ...Object.keys(articles).map(articleHref)]),
   ];
 }

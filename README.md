@@ -43,13 +43,15 @@ O programa segue do **básico ao avançado** e fica em `src/content/curriculum.t
 
 ```
 src/
-  app/                  rotas: /, /dominios (áreas), /tecnologias, /modulos, /conceitos, /indice-a-z, /sobre e 404
+  app/                  rotas: /, /formacoes (profissões), /dominios (áreas), /tecnologias, /modulos, /conceitos, /indice-a-z, /sobre e 404
   content/              catálogo: única fonte da navegação, busca, destaques e páginas
     curriculum.ts       módulos, seções e tópicos, na ordem de estudo
     types.ts            slugs de áreas e tecnologias e formato de áreas, tecnologias e artigos
     texts/              artigos de texto livre, em Markdown
     domains.ts          áreas
     tracks.ts           tecnologias e seus módulos
+    careers/            formações: profissões, etapas e passos de cada trilha
+    career-steps.ts     transforma cada passo em título e link
     concepts/           artigos, agrupados por assunto
     catalog.ts          junta tudo e gera o índice da busca, servido em /busca.json
     navigation.ts       monta o menu e a trilha a partir do catálogo
@@ -119,6 +121,10 @@ Para apontar para um artigo que mora em outro módulo, use `{ reference: "slug",
 A numeração é automática. As seções continuam a contagem de um módulo para o outro, e os tópicos recomeçam em cada seção. Um módulo sem nenhum artigo aparece como “Em preparação” e não ganha página.
 
 Uma tecnologia nova precisa de um slug em `trackSlugs` (`types.ts`), uma entrada em `tracks.ts` com os pré-requisitos em `prerequisites`, e ao menos um módulo em `curriculum.ts`. Sem nenhum artigo, ela aparece como “em preparação”. Uma área nova usa `domainSlugs`, `domains.ts` e um ícone em `sidebar-nav.tsx`.
+
+## Acrescentar uma formação
+
+Em `src/content/careers/`, abra o arquivo do grupo e acrescente um item. Cada etapa de `path` tem um título, o objetivo e uma lista de passos. Um passo é o slug de uma tecnologia (`react`), de um módulo (`react-4`) ou de um artigo (`use-state`). Etapas comuns a várias profissões ficam em `shared.ts`. Um módulo ainda sem artigos aparece como “em preparação” e ganha o link sozinho quando for publicado. Os testes acusam passo sem página.
 
 ## Associar um novo diagrama
 

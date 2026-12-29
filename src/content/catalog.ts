@@ -70,6 +70,7 @@ import { projetosIntegradores } from "./concepts/projetos-integradores";
 import { condicionais, lacos } from "./concepts/logica";
 import { funcional, poo } from "./concepts/paradigmas";
 import { author } from "./about";
+import { careerFamilies, careerHref, CAREERS_HREF } from "./careers";
 import { curriculum, type ModuleOutline } from "./curriculum";
 import { domains } from "./domains";
 import { tracks } from "./tracks";
@@ -390,6 +391,22 @@ export const searchIndex: SearchEntry[] = [
       keywords: [owner.title],
     };
   }),
+  ...careerFamilies.flatMap(({ title, careers }) => careers.map((career): SearchEntry => ({
+    href: careerHref(career.slug),
+    title: career.title,
+    kind: "formacao",
+    domain: `Formações em ${title}`,
+    aliases: career.aliases,
+    keywords: career.keywords,
+  }))),
+  {
+    href: CAREERS_HREF,
+    title: "Formações",
+    kind: "pagina",
+    domain: "Biblioteca",
+    aliases: ["Profissões", "Carreiras", "Trilhas de estudo"],
+    keywords: ["profissão", "carreira", "trilha", "roadmap", "vaga", "qual área escolher"],
+  },
   {
     href: "/indice-a-z",
     title: "Índice A–Z",

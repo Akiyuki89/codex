@@ -11,6 +11,7 @@ import {
   Crown,
   Database,
   Gauge,
+  GraduationCap,
   Info,
   type LucideIcon,
   Network,
@@ -24,11 +25,12 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { navigationTree } from "@/content/navigation-tree";
-import type { DomainSlug } from "@/content/types";
+import type { AreaSlug } from "@/content/navigation";
 import { ABOUT_PAGE, findPlace, INDEX_PAGE } from "@/lib/trail";
 import { LogoMark } from "./logo";
 
-const icons: Record<DomainSlug, LucideIcon> = {
+const icons: Record<AreaSlug, LucideIcon> = {
+  formacoes: GraduationCap,
   "fundamentos-da-programacao": Braces,
   "front-end": AppWindow,
   "desenvolvimento-mobile": Smartphone,
@@ -63,7 +65,7 @@ export function SidebarNav({ collapsible = false, onNavigate }: SidebarNavProps)
 
   // Só uma área fica aberta. A escolha manual vale até a próxima navegação,
   // quando volta a abrir a área da página atual.
-  const [choice, setChoice] = useState<{ pathname: string; area?: DomainSlug }>();
+  const [choice, setChoice] = useState<{ pathname: string; area?: AreaSlug }>();
   const openArea = choice?.pathname === pathname ? choice.area : currentArea;
 
   // A barra de rolagem fica oculta, então o item da página atual precisa aparecer sozinho.

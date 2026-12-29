@@ -141,7 +141,7 @@ describe("searchEntries", () => {
     ["golang", "Linguagem Go"],
     ["variantes", "Variantes do Programador"],
     ["lideranca", "Manual da Idempotência do Rei"],
-    ["cio", "Manual da Idempotência do Rei"],
+    ["cio", "Gestor de TI e CIO"],
     ["lider para liderados", "O Comandante e sua Tropa"],
     ["jogo dos tronos", "O Jogo dos Tronos"],
     ["cinco variaveis", "As 5 Variáveis"],

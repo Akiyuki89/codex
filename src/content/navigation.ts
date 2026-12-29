@@ -7,7 +7,11 @@ import {
   tracksOf,
   type Module,
 } from "./catalog";
+import { CAREERS_HREF, careerFamilies, careerHref, familyHref } from "./careers";
 import type { DomainSlug } from "./types";
+
+/** As áreas da biblioteca e a página de formações, que abre o menu. */
+export type AreaSlug = DomainSlug | "formacoes";
 
 export interface NavModule {
   /** Ex.: “Módulo IV”. */
@@ -25,7 +29,7 @@ export interface NavItem {
 }
 
 export interface NavArea {
-  slug: DomainSlug;
+  slug: AreaSlug;
   title: string;
   /** Nome no menu, que pode ser mais curto que o título. */
   label: string;
@@ -46,11 +50,7 @@ const navModules = (modules: Module[]): NavModule[] =>
       articles: Object.fromEntries(articles.map(({ slug, title }) => [slug, title])),
     }));
 
-/**
- * O menu e a trilha saem do catálogo: não há links para manter à mão.
- * No navegador, use `navigation-tree.ts`: importar este arquivo levaria o catálogo inteiro junto.
- */
-export const navigation: NavArea[] = allDomains.map((domain) => ({
+const domainAreas = allDomains.map((domain): NavArea => ({
   slug: domain.slug,
   title: domain.title,
   label: domain.menuLabel ?? domain.title,
@@ -63,3 +63,24 @@ export const navigation: NavArea[] = allDomains.map((domain) => ({
   })),
   modules: navModules(generalModulesOf(domain.slug)),
 }));
+
+/** Cada grupo é um trecho da página de formações, e cada profissão ocupa o lugar de um módulo. */
+const careersArea: NavArea = {
+  slug: "formacoes",
+  title: "Formações",
+  label: "Formações",
+  itemsLabel: "Grupos",
+  href: CAREERS_HREF,
+  items: careerFamilies.map(({ slug, title, careers }) => ({
+    label: title,
+    href: familyHref(slug),
+    modules: careers.map((career) => ({ label: career.title, href: careerHref(career.slug), articles: {} })),
+  })),
+  modules: [],
+};
+
+/**
+ * O menu e a trilha saem do catálogo: não há links para manter à mão.
+ * No navegador, use `navigation-tree.ts`: importar este arquivo levaria o catálogo inteiro junto.
+ */
+export const navigation: NavArea[] = [careersArea, ...domainAreas];

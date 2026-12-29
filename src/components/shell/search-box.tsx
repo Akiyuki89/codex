@@ -15,6 +15,7 @@ const messages = {
 const kinds: Partial<Record<SearchEntry["kind"], string>> = {
   dominio: "Área",
   tecnologia: "Tecnologia",
+  formacao: "Formação",
   modulo: "Módulo",
   pagina: "Página",
 };

@@ -4,6 +4,8 @@ import { visuals } from "@/components/diagrams/registry";
 import { allConcepts, allDomains, allTracks, concepts, features, generalModulesOf, linkTo, modulesOf, publishedModules, searchIndex, stepOf, tracksOf } from "./catalog";
 import { domains } from "./domains";
 import { navigation } from "./navigation";
+import { resolveStep } from "./career-steps";
+import { allCareers, careerFamilies, findCareer, tastes } from "./careers";
 import { cardFor, cardsOf, headingId, headingsOf, parseTree, readText, textSlugs, type TreeNode } from "./texts";
 import { tracks } from "./tracks";
 import { curriculum } from "./curriculum";
@@ -19,7 +21,7 @@ describe("integridade do catálogo", () => {
       expect(item.slug).toBe(key);
       expect(item.slug).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
     }
-    expect(hrefs.size).toBe(allConcepts.length + allDomains.length + allTracks.length + publishedModules.length + 2);
+    expect(hrefs.size).toBe(allConcepts.length + allDomains.length + allTracks.length + publishedModules.length + allCareers.length + 3);
   });
 
   it("não deixa área vazia nem visual sem registro", () => {
@@ -30,8 +32,7 @@ describe("integridade do catálogo", () => {
   });
 
   it("só tem links para rotas existentes", () => {
-    expect(navigation).toHaveLength(domainSlugs.length);
-    expect(navigation.map((area) => area.slug)).toEqual(domainSlugs);
+    expect(navigation.map((area) => area.slug)).toEqual(["formacoes", ...domainSlugs]);
     const links = navigation.flatMap(pagesOf);
     expect(new Set([...links, "/indice-a-z", "/sobre"])).toEqual(hrefs);
     links.forEach((href) => expect(hrefs.has(href), href).toBe(true));
@@ -96,6 +97,26 @@ describe("integridade do catálogo", () => {
       articles.forEach((concept) => expect(concept.track ?? concept.domain, concept.slug).toBe(trail));
     });
     allTracks.forEach((track) => expect(curriculum[track.slug].length, track.slug).toBeGreaterThan(0));
+  });
+
+  it("leva cada passo das formações a uma página que existe", () => {
+    expect(new Set(allCareers.map(({ slug }) => slug)).size).toBe(allCareers.length);
+    const slugs = [...allCareers, ...careerFamilies].map(({ slug }) => slug);
+    slugs.forEach((slug) => expect(slug).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/));
+    for (const { slug, path, similar } of allCareers) {
+      expect(path.length, slug).toBeGreaterThan(2);
+      expect(new Set(path.map(({ title }) => title)).size, slug).toBe(path.length);
+      for (const { title, steps, project } of path) {
+        expect(new Set(steps).size, `${slug}: ${title}`).toBe(steps.length);
+        if (project) expect(steps).toContain(project);
+        for (const step of steps) {
+          const { href } = resolveStep(step);
+          if (href) expect(hrefs.has(href), `${slug}: ${step}`).toBe(true);
+        }
+      }
+      similar.forEach(({ career }) => expect(career !== slug && findCareer(career), `${slug}: ${career}`).toBeTruthy());
+    }
+    tastes.forEach(({ careers }) => careers.forEach((slug) => expect(findCareer(slug), slug).toBeDefined()));
   });
 
   it("numera módulos, seções e tópicos", () => {

@@ -264,6 +264,82 @@
     color: var(--verde);
   }
 
+  /* Um gosto e as formações que combinam com ele. */
+  .gosto {
+    display: grid;
+    gap: 2px 20px;
+    padding: 10px 16px;
+    align-items: baseline;
+
+    & + & {
+      border-top: 1px solid var(--linha);
+    }
+
+    @media (width >= 48rem) {
+      grid-template-columns: 17rem minmax(0, 1fr);
+      padding-inline: 20px;
+    }
+  }
+
+  /* Passos de uma etapa: duas colunas quando há espaço. */
+  .passos {
+    @media (width >= 64rem) {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+
+      > li:nth-child(2) {
+        border-top: 0;
+      }
+
+      > li:nth-child(even) {
+        border-left: 1px solid var(--linha);
+      }
+
+      > li:last-child:nth-child(odd) {
+        grid-column: span 2;
+      }
+    }
+  }
+
+  /* Etapas de uma formação, ligadas por uma linha. */
+  .trilha > li {
+    position: relative;
+    border-left: 1px solid var(--linha-forte);
+    margin-left: 17px;
+    padding: 3px 0 36px 34px;
+
+    @media (width < 40rem) {
+      margin-left: 0;
+      border-left: 0;
+      padding-left: 0;
+    }
+  }
+
+  .trilha > li:last-child {
+    border-left-color: transparent;
+    padding-bottom: 0;
+  }
+
+  .trilha-numero {
+    position: absolute;
+    top: 0;
+    left: -18px;
+    display: grid;
+    width: 35px;
+    height: 35px;
+    place-items: center;
+    border: 1px solid var(--verde);
+    border-radius: 99px;
+    background: var(--fundo);
+    font-weight: 700;
+    color: var(--verde);
+
+    @media (width < 40rem) {
+      position: static;
+      margin-bottom: 8px;
+    }
+  }
+
   /* Tópicos planejados de um módulo em preparação, dentro da lista de módulos. */
   .planejados {
     border-top: 1px solid var(--linha);

@@ -2,7 +2,7 @@ export interface SearchEntry {
   /** Também serve de identificador único. */
   href: string;
   title: string;
-  kind: "conceito" | "tecnologia" | "dominio" | "modulo" | "pagina";
+  kind: "conceito" | "tecnologia" | "formacao" | "dominio" | "modulo" | "pagina";
   /** Nome do domínio exibido junto ao resultado. */
   domain: string;
   aliases: readonly string[];

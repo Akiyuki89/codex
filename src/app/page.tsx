@@ -2,6 +2,7 @@ import type { ComponentType } from "react";
 import { BigOThumb } from "@/components/diagrams/big-o-thumb";
 import { EventsThumb } from "@/components/diagrams/events-thumb";
 import { visuals } from "@/components/diagrams/registry";
+import { CareersBanner } from "@/components/home/careers-banner";
 import { DomainCard } from "@/components/home/domain-card";
 import { FeatureCard } from "@/components/home/feature-card";
 import { Hero } from "@/components/home/hero";
@@ -30,7 +31,9 @@ export default function HomePage() {
     <>
       <Hero />
 
-      <section aria-labelledby="dominios" className="@container">
+      <CareersBanner />
+
+      <section aria-labelledby="dominios" className="@container mt-6">
         <SectionTitle id="dominios">Explore por área</SectionTitle>
         <ul className="mt-[14px] grid gap-[15px] @min-[600px]:grid-cols-6">
           {allDomains.map((domain, index) => (

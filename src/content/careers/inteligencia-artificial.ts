@@ -1,0 +1,375 @@
+import { shared } from "./shared";
+import type { Career } from "./types";
+
+export const inteligenciaArtificial: Career[] = [
+  {
+    slug: "engenheiro-de-machine-learning",
+    title: "Engenheiro de Machine Learning",
+    aliases: ["Engenheira de Machine Learning", "ML Engineer"],
+    keywords: ["modelos", "produção", "PyTorch"],
+    summary: "Leva modelos de aprendizado de máquina do caderno de testes para um sistema que funciona todo dia.",
+    purpose:
+      "Um modelo que acerta no computador de quem o criou ainda não ajuda ninguém. A função o transforma em serviço rápido, vigiado e fácil de atualizar.",
+    tasks: [
+      "Treinar e empacotar modelos",
+      "Criar serviços de previsão",
+      "Acelerar a resposta",
+      "Vigiar a queda de qualidade",
+      "Trabalhar com ciência de dados e back-end",
+    ],
+    entry: "Vem de software ou de ciência de dados. Precisa dos dois lados.",
+    path: [
+      shared.python,
+      shared.estatistica,
+      {
+        title: "Modelos clássicos",
+        goal: "Resolver a maioria dos problemas com o simples.",
+        steps: [
+          "machine-learning-5",
+          "pipeline-do-scikit-learn",
+          "machine-learning-6",
+          "validacao-cruzada",
+          "consistencia-entre-treino-e-producao",
+        ],
+      },
+      {
+        title: "Redes neurais",
+        goal: "Entender o treino de ponta a ponta.",
+        steps: [
+          "backpropagation",
+          "tensores-no-pytorch",
+          "loop-de-treinamento",
+          "depurar-o-treino-de-redes",
+          "treinar-mais-rapido-na-gpu",
+          "machine-learning-8",
+        ],
+      },
+      {
+        title: "Colocar no ar",
+        goal: "Servir previsões com prazo.",
+        steps: [
+          "servir-modelos-com-fastapi",
+          "operar-um-servico-de-modelo",
+          "batching-e-kv-cache",
+          "onnx-e-vllm",
+          "medir-inferencia",
+        ],
+      },
+      shared.conteineres,
+      {
+        title: "Continuar bom",
+        goal: "Perceber quando o mundo mudou.",
+        steps: [
+          "drift-e-observabilidade-de-modelos",
+          "registro-de-modelos",
+          "ci-cd-e-treino-continuo",
+          "qualidade-e-incidentes-em-ml",
+          "machine-learning-17",
+        ],
+        project: "machine-learning-17",
+      },
+    ],
+    similar: [
+      { career: "cientista-de-dados", difference: "decide qual modelo e por quê" },
+      { career: "engenheiro-de-mlops", difference: "constrói a esteira que todos usam" },
+    ],
+  },
+  {
+    slug: "engenheiro-de-ia",
+    title: "Engenheiro de IA",
+    aliases: ["Engenheira de IA", "AI Engineer", "Engenheiro de LLM", "Engenheiro de Prompt", "Prompt Engineer"],
+    keywords: ["LLM", "RAG", "agentes", "chatbot"],
+    summary: "Constrói produtos com modelos de linguagem prontos: buscas, assistentes e agentes.",
+    purpose:
+      "Os grandes modelos já existem. O trabalho aqui é ligá-los aos dados certos, medir as respostas, limitar o que podem fazer e controlar o custo.",
+    tasks: [
+      "Montar busca em documentos",
+      "Escrever e testar instruções",
+      "Criar conjuntos de avaliação",
+      "Dar ferramentas ao modelo com limites",
+      "Acompanhar custo, demora e erros",
+    ],
+    entry: "Quem já programa entra bem por aqui. Matemática ajuda e pode vir depois.",
+    path: [
+      shared.logica,
+      {
+        title: "Como um modelo escreve",
+        goal: "Entender o que ele faz e onde inventa.",
+        steps: [
+          "tokenizacao-de-texto",
+          "embeddings",
+          "atencao-em-transformers",
+          "geracao-de-texto-em-llms",
+          "custo-em-tokens",
+          "familias-de-transformers",
+        ],
+      },
+      {
+        title: "Pedir bem",
+        goal: "Receber respostas que um programa consegue usar.",
+        steps: [
+          "prompts-para-llms",
+          "saidas-estruturadas-de-llms",
+          "pratica-extrair-campos-de-tickets",
+          "diagnosticar-erros-de-llm",
+        ],
+      },
+      {
+        title: "Responder com os seus dados",
+        goal: "Buscar antes de escrever, e citar a fonte.",
+        steps: [
+          "o-que-e-rag",
+          "chunking",
+          "candidatos-da-busca-hibrida",
+          "reranking",
+          "citacoes-e-fundamentacao",
+          "machine-learning-10",
+        ],
+      },
+      {
+        title: "Medir",
+        goal: "Trocar “parece bom” por número.",
+        steps: [
+          "conjunto-de-avaliacao-para-rag",
+          "metricas-de-busca",
+          "juiz-llm-e-ragas",
+          "medir-abstencao",
+          "machine-learning-11",
+        ],
+      },
+      {
+        title: "Agentes e ferramentas",
+        goal: "Dar poder com freio.",
+        steps: [
+          "chamada-de-ferramentas-e-mcp",
+          "execucao-segura-de-ferramentas",
+          "controle-de-agentes-de-ia",
+          "pratica-fluxo-fixo-ou-agente",
+        ],
+      },
+      {
+        title: "Segurança e entrega",
+        goal: "Publicar sem vazar dado de um cliente para outro.",
+        steps: [
+          "seguranca-de-sistemas-com-llm",
+          "autorizacao-no-rag",
+          "cybersec-devsecops-20",
+          "projeto-copiloto-de-documentacao",
+        ],
+        project: "projeto-copiloto-de-documentacao",
+      },
+    ],
+    similar: [
+      { career: "engenheiro-de-machine-learning", difference: "treina e serve modelos próprios" },
+      { career: "pesquisador-de-ia", difference: "cria técnicas novas" },
+    ],
+  },
+  {
+    slug: "engenheiro-de-mlops",
+    title: "Engenheiro de MLOps",
+    aliases: ["Engenheira de MLOps", "LLMOps", "ML Platform Engineer"],
+    keywords: ["MLflow", "esteira", "treino contínuo"],
+    summary: "Constrói a esteira que treina, testa, publica e vigia modelos.",
+    purpose:
+      "Dez modelos cuidados à mão já são demais. A função padroniza o caminho, para que qualquer pessoa da equipe repita um treino e volte uma versão.",
+    tasks: [
+      "Automatizar treino e publicação",
+      "Guardar versões de dados e modelos",
+      "Vigiar desempenho e custo",
+      "Administrar máquinas com GPU",
+      "Criar modelos de projeto para a equipe",
+    ],
+    entry: "Vem de DevOps, dados ou machine learning.",
+    path: [
+      shared.python,
+      shared.conteineres,
+      shared.kubernetes,
+      {
+        title: "Ciclo de um modelo",
+        goal: "Entender o que está sendo operado.",
+        steps: [
+          "generalizacao-e-overfitting",
+          "treino-validacao-e-teste",
+          "matriz-de-confusao-precisao-e-recall",
+          "reproducao-de-experimentos",
+          "mlops",
+        ],
+      },
+      {
+        title: "A esteira",
+        goal: "Repetir o treino com um comando.",
+        steps: [
+          "rastrear-experimentos-com-mlflow",
+          "registro-de-modelos",
+          "pipelines-de-treino",
+          "feature-store",
+          "ci-cd-e-treino-continuo",
+        ],
+      },
+      {
+        title: "Na nuvem",
+        goal: "Usar o que o provedor já entrega.",
+        steps: [
+          "vertex-ai",
+          "mlops-na-vertex-ai",
+          "azure-machine-learning",
+          "projeto-operacao-na-aws-com-nestjs-e-python",
+        ],
+      },
+      {
+        title: "Vigiar",
+        goal: "Saber que piorou antes do cliente.",
+        steps: [
+          "drift-e-observabilidade-de-modelos",
+          "implantar-modelos",
+          "governanca-de-modelos",
+          "medir-inferencia",
+          "logs-metricas-e-traces",
+        ],
+      },
+    ],
+    similar: [
+      { career: "devops", difference: "faz o mesmo para software comum" },
+      { career: "engenheiro-de-machine-learning", difference: "constrói os modelos" },
+    ],
+  },
+  {
+    slug: "pesquisador-de-ia",
+    title: "Pesquisador de IA",
+    aliases: ["Pesquisadora de IA", "AI Researcher", "Research Scientist"],
+    keywords: ["artigos", "experimentos", "aprendizado profundo"],
+    summary: "Cria e testa técnicas novas de aprendizado de máquina e publica o que descobriu.",
+    purpose:
+      "Os avanços que viram produto em dois anos começam em um experimento que ninguém tinha feito. A função formula hipóteses e mostra, com rigor, se elas se sustentam.",
+    tasks: [
+      "Ler e reproduzir artigos",
+      "Projetar experimentos justos",
+      "Treinar em muitas máquinas",
+      "Escrever e apresentar resultados",
+      "Orientar outras pessoas",
+    ],
+    entry: "Em geral pede mestrado ou doutorado. Reproduzir um artigo conhecido é um ótimo começo.",
+    path: [
+      {
+        title: "Matemática a fundo",
+        goal: "Ler uma equação e dizer o que ela faz.",
+        steps: [
+          "machine-learning-3",
+          "gradiente-e-regra-da-cadeia",
+          "entropia-e-divergencia-kl",
+          "maxima-verossimilhanca",
+          "svd-e-minimos-quadrados",
+          "matematica",
+        ],
+      },
+      shared.python,
+      {
+        title: "Redes por dentro",
+        goal: "Construir sem biblioteca antes de usar uma.",
+        steps: [
+          "perceptron",
+          "pratica-xor-em-numpy",
+          "backpropagation",
+          "bloco-transformer",
+          "treinar-um-decoder-pequeno",
+          "machine-learning-9",
+        ],
+      },
+      {
+        title: "Experimentos honestos",
+        goal: "Provar que o ganho veio da ideia.",
+        steps: [
+          "curvas-de-aprendizado-e-ablacao",
+          "pratica-tres-ablacoes",
+          "incerteza-na-comparacao-de-modelos",
+          "reproduzir-pesquisa-em-ml",
+          "pratica-reproduzir-uma-tabela",
+        ],
+      },
+      {
+        title: "Fronteiras",
+        goal: "Escolher um tema e ir fundo.",
+        steps: [
+          "rlhf-e-dpo",
+          "algoritmos-de-aprendizado-por-reforco",
+          "redes-neurais-em-grafos",
+          "modelos-multimodais",
+          "machine-learning-14",
+        ],
+      },
+      {
+        title: "Escala",
+        goal: "Treinar o que não cabe em uma placa.",
+        steps: ["memoria-no-treino-distribuido", "paralelismo-de-treino", "projeto-modelo-de-linguagem-de-laboratorio"],
+        project: "projeto-modelo-de-linguagem-de-laboratorio",
+      },
+    ],
+    beyond: ["Inglês para ler e escrever artigos", "LaTeX"],
+    similar: [
+      { career: "cientista-de-dados", difference: "aplica técnicas a um negócio" },
+      { career: "engenheiro-de-ia", difference: "monta produtos com o que já existe" },
+    ],
+  },
+  {
+    slug: "engenheiro-de-visao-computacional",
+    title: "Engenheiro de Visão Computacional",
+    aliases: ["Engenheira de Visão Computacional", "Computer Vision Engineer"],
+    keywords: ["imagem", "vídeo", "detecção", "OCR"],
+    summary: "Ensina programas a entender imagens e vídeos.",
+    purpose:
+      "Contar peças na esteira, ler uma nota fiscal, achar uma mancha em um exame. A função transforma pixels em informação, com cuidado redobrado quando há rostos.",
+    tasks: [
+      "Reunir e rotular imagens",
+      "Treinar e avaliar modelos",
+      "Rodar em câmera ou celular",
+      "Lidar com luz, ângulo e sujeira",
+      "Avaliar privacidade e viés",
+    ],
+    entry: "Vem de machine learning ou de processamento de sinais.",
+    path: [
+      shared.python,
+      {
+        title: "Imagem é número",
+        goal: "Manipular imagens como tabelas.",
+        steps: ["arrays-no-numpy", "transformacoes-lineares-para-ml", "convolucao-e-imagens", "probabilidade"],
+      },
+      {
+        title: "Redes para imagens",
+        goal: "Classificar, achar e recortar.",
+        steps: [
+          "machine-learning-8",
+          "cnn-resnet-e-vision-transformer",
+          "deteccao-e-segmentacao-de-imagens",
+          "pratica-classificar-imagens-proprias",
+          "modelos-multimodais",
+        ],
+      },
+      {
+        title: "Dados bons",
+        goal: "Cuidar do que a rede vê no treino.",
+        steps: [
+          "rotulagem-de-dados",
+          "classes-desbalanceadas",
+          "regularizacao-em-redes-neurais",
+          "analise-de-erros-em-ml",
+          "pratica-revisar-vinte-erros",
+        ],
+      },
+      {
+        title: "Na câmera",
+        goal: "Responder a tempo em um aparelho pequeno.",
+        steps: ["onnx-e-vllm", "medir-inferencia", "cpp", "servir-modelos-com-fastapi"],
+      },
+      {
+        title: "Rostos e pessoas",
+        goal: "Saber o que não fazer.",
+        steps: ["equidade-em-modelos", "privacidade-de-dados-em-ml", "lgpd", "ai-governance-council"],
+      },
+    ],
+    beyond: ["OpenCV, a biblioteca clássica da área"],
+    similar: [
+      { career: "engenheiro-de-machine-learning", difference: "trabalha com qualquer tipo de dado" },
+      { career: "desenvolvedor-de-sistemas-embarcados", difference: "cuida do aparelho em volta da câmera" },
+    ],
+  },
+];
