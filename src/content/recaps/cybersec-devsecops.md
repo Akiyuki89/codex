@@ -373,6 +373,97 @@
 - Um JWT não se cancela sozinho: use prazos curtos.
 - Para o login de um site comum, a sessão com cookie costuma ser melhor.
 
+## o-que-e-uma-maquina-virtual
+- A máquina virtual tem núcleo, disco e rede próprios.
+- O hipervisor tipo 1 roda direto no hardware; o tipo 2 roda como programa no seu sistema.
+- A CPU precisa oferecer VT-x ou AMD-V, e a opção precisa estar ligada no firmware.
+- Reserve recursos com folga para o anfitrião, que é quem segura todo o resto.
+- O isolamento é forte, mas não perfeito: atualize o hipervisor e feche os atalhos entre os dois lados.
+
+## virtualbox-e-vmware
+- Os dois criam máquinas virtuais no computador de estudo; escolha um e aprenda bem.
+- O VirtualBox é livre no pacote base; o VMware Workstation Pro é gratuito, com cadastro.
+- A máquina de teste nasce sem rede externa, sem pasta compartilhada e sem área de transferência.
+- Descrever a máquina em comandos deixa o laboratório repetível.
+- Atualize o hipervisor assim que sair uma correção de segurança.
+
+## rede-isolada-para-estudos
+- Rede interna: as máquinas virtuais só se falam entre si.
+- Host-only acrescenta o seu computador à conversa.
+- O NAT esconde a VM de quem está fora, mas deixa a VM alcançar a internet e a sua rede.
+- Em ponte, a VM vira mais um aparelho da casa; não use com máquinas de teste.
+- Isolamento se prova com teste dos dois lados, e de novo depois de cada mudança.
+
+## snapshots-voltar-no-tempo
+- Tire o snapshot antes da mudança, com um nome que diga o que ele contém.
+- Restaurar volta tudo: arquivos, configurações da máquina e, se ela estava ligada, a memória.
+- Copie as suas anotações para fora antes de restaurar.
+- Snapshot não é backup, porque depende do mesmo disco.
+- Para cada estudo, use um clone descartável de uma base limpa.
+
+## conteineres-no-laboratorio
+- O contêiner divide o núcleo do sistema com o anfitrião; a máquina virtual tem o seu.
+- Use contêineres para serviços e aplicações de treino; use VM para o que não é confiável.
+- Uma rede internal deixa o contêiner sem saída.
+- Tire as capacidades e limite memória e processos.
+- Nunca use privileged nem monte o socket do Docker em um alvo.
+
+## kali-linux
+- O Kali é um Debian com ferramentas de auditoria e diagnóstico já reunidas.
+- Baixe do site oficial e confira a assinatura e o resumo da imagem.
+- Use em máquina virtual, com conta comum, senha trocada e snapshot limpo.
+- Não é o sistema do dia a dia, e a própria equipe do Kali diz isso.
+- Ter a ferramenta não dá permissão para usá-la nos sistemas dos outros.
+
+## alvos-feitos-para-treinar
+- Um alvo de treino é vulnerável de verdade; trate como material perigoso.
+- O alvo fica só em rede interna, sem porta publicada e sem saída.
+- Uma porta de entrada separada, no loopback, dá acesso só ao seu computador.
+- Um script confere a contenção antes de cada estudo.
+- Se o seu computador não dá conta do isolamento, use uma plataforma pronta.
+
+## laboratorio-de-windows-e-active-directory
+- O mínimo útil é um controlador de domínio e um cliente, em rede interna.
+- A Microsoft oferece versões de avaliação: 180 dias no Server 2025 e 90 no Windows 11 Enterprise.
+- O DNS é a peça que mais falha; o cliente precisa perguntar ao controlador.
+- Restaure todas as máquinas do domínio juntas.
+- Para treinar só as ideias, o Samba faz um domínio em um Linux pequeno.
+
+## laboratorio-de-defesa
+- O laboratório tem quatro papéis: estação, alvo, sensor e coletor.
+- O registro sai da máquina que o produziu e vai para outro lugar na hora.
+- Um alarme de teste, inofensivo, prova que o caminho inteiro funciona.
+- Duas fontes que contam a mesma história valem mais do que uma.
+- Comece pequeno; um SIEM completo pede uma máquina só para ele.
+
+## regras-do-laboratorio
+- Teste só o que é seu ou o que o dono autorizou por escrito.
+- No Brasil, invadir dispositivo de uso alheio é crime, com pena de reclusão de 1 a 4 anos.
+- O escopo diz o que pode, o que não pode, quando e a quem avisar.
+- O que passar pela sua mão e for de outra pessoa não se guarda nem se mostra.
+- Achou uma falha por acaso? Pare, anote e avise o dono.
+
+## tryhackme-hack-the-box-e-ctfs
+- As plataformas entregam alvo, isolamento e permissão no mesmo pacote.
+- Para começar do zero, TryHackMe; para web, PortSwigger Academy; para desafios sem guia, Hack The Box.
+- Um CTF é uma competição de enigmas, em que cada resposta é uma bandeira.
+- Existem trilhas de defesa, com logs e investigação.
+- Conecte-se de uma VM separada e respeite as regras de publicação.
+
+## como-resolver-um-ctf
+- Guarde o original e trabalhe em uma cópia.
+- Descreva o que você tem antes de tentar resolver.
+- Conte e ordene: o raro costuma ser a pista.
+- Escreva a hipótese antes de testar, e marque um tempo para mudar de caminho.
+- O texto final conta o raciocínio, inclusive o que não funcionou.
+
+## anotar-e-documentar
+- Anote durante, e não depois: data, comando, resultado e o que você concluiu.
+- Separe o que você viu do que você acha.
+- Guarde evidências com resumo SHA-256, fora da máquina de teste.
+- Procure senhas e tokens nas notas antes de compartilhar.
+- Um relatório bom diz o risco, a prova e a correção.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.

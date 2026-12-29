@@ -9785,6 +9785,25 @@
     }
    },
    {
+    "label": "Módulo V",
+    "href": "/modulos/cybersec-devsecops-5",
+    "articles": {
+     "o-que-e-uma-maquina-virtual": "O que é uma máquina virtual",
+     "virtualbox-e-vmware": "VirtualBox e VMware",
+     "rede-isolada-para-estudos": "Rede isolada para estudos",
+     "snapshots-voltar-no-tempo": "Snapshots: voltar no tempo",
+     "conteineres-no-laboratorio": "Contêineres no laboratório",
+     "kali-linux": "Kali Linux",
+     "alvos-feitos-para-treinar": "Alvos feitos para treinar: DVWA, Juice Shop e Metasploitable",
+     "laboratorio-de-windows-e-active-directory": "Um laboratório de Windows e Active Directory",
+     "laboratorio-de-defesa": "Um laboratório de defesa: SIEM, sensores e vítimas",
+     "regras-do-laboratorio": "Regras do laboratório: só ataque o que é seu",
+     "tryhackme-hack-the-box-e-ctfs": "TryHackMe, Hack The Box e CTFs",
+     "como-resolver-um-ctf": "Como resolver um CTF sem se perder",
+     "anotar-e-documentar": "Anotar e documentar"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {
