@@ -2587,3 +2587,73 @@
 - OPcache: guarda o código já traduzido.
 - ORM: liga tabelas a objetos.
 - LTS: versão com suporte longo.
+
+## clinica-em-php
+- Antes do código, a lista do que não pode acontecer.
+- Cada requisito tem um teste ou um número.
+- As regras em PHP puro; o Laravel por fora.
+- O lembrete sai por fila, e o pedido não espera.
+- O que ficou de fora também está escrito.
+
+## clinica-em-php-dominio
+- Período é um tipo, e sabe se cruza com outro.
+- Encostar não é cruzar.
+- A hora chega de fora, por parâmetro.
+- A consulta só muda por métodos com nome.
+- Nenhum `use` de framework.
+
+## clinica-em-php-casos-de-uso
+- Um caso de uso, uma ação, uma classe.
+- A porta diz o quê, e nunca o como.
+- Consulta e avisos na mesma transação.
+- O código do pedido vem de quem pede.
+- Pergunta simples não precisa de caso de uso.
+
+## clinica-em-php-banco
+- O PostgreSQL tem um tipo período.
+- A regra contra cruzar fica na tabela.
+- Certo no papel pode travar com gente de verdade.
+- Uma fila por médico resolve a disputa.
+- O erro do banco vira um erro da aplicação.
+
+## clinica-em-php-api-e-seguranca
+- PUT com o código do cliente pode repetir.
+- O dono vem da ficha, e nunca do corpo.
+- O que não é seu responde 404.
+- Cada olhada da recepção fica registrada.
+- Entrar tem limite por conta e por endereço.
+
+## clinica-em-php-lembretes-por-fila
+- O aviso é uma linha na mesma transação.
+- Agendar é escrever uma data na linha.
+- O carteiro leva só o que está na hora.
+- Repetir é esperado; entregar duas vezes, não.
+- Na hora de enviar, confira se ainda vale.
+
+## clinica-em-php-testes
+- Regras se testam sem banco.
+- SQL se testa no banco de verdade.
+- Um falso na memória não prova concorrência.
+- Relógio parado, resultado sempre igual.
+- Todo defeito encontrado vira um teste.
+
+## clinica-em-php-observabilidade-e-carga
+- Cada pedido tem um código, do começo ao fim.
+- Meça o que dói no paciente.
+- O alarme fala português e diz onde olhar.
+- Log não guarda nome nem telefone.
+- Carga com ritmo fixo, e não com gente fixa.
+
+## clinica-em-php-pipeline-e-publicacao
+- Confira do mais rápido ao mais lento.
+- A imagem é uma só, com vários comandos.
+- Migração termina antes de o resto ligar.
+- O endereço do contêiner muda a cada troca.
+- Ligue o novo ao lado antes de desligar o velho.
+
+## clinica-em-php-desempenho
+- Uma mudança por vez, com o mesmo teste.
+- A maior parte do ganho não veio do código.
+- Abrir conexão custava mais que consultar.
+- A versão mais rápida tem um preço diário.
+- Pare quando a meta tem folga.

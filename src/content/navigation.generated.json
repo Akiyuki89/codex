@@ -6021,6 +6021,22 @@
        "perguntas-de-entrevista-de-php": "Perguntas frequentes em entrevistas de PHP",
        "glossario-de-php": "Glossário de PHP"
       }
+     },
+     {
+      "label": "Módulo XXVI",
+      "href": "/modulos/php-26",
+      "articles": {
+       "clinica-em-php": "Clínica em PHP: o problema e os requisitos",
+       "clinica-em-php-dominio": "Clínica em PHP: modelar o domínio",
+       "clinica-em-php-casos-de-uso": "Clínica em PHP: casos de uso e portas",
+       "clinica-em-php-banco": "Clínica em PHP: banco, migrações e adaptadores",
+       "clinica-em-php-api-e-seguranca": "Clínica em PHP: a API e a segurança",
+       "clinica-em-php-lembretes-por-fila": "Clínica em PHP: lembretes por fila, com outbox",
+       "clinica-em-php-testes": "Clínica em PHP: testes em todas as camadas",
+       "clinica-em-php-observabilidade-e-carga": "Clínica em PHP: observabilidade e carga",
+       "clinica-em-php-pipeline-e-publicacao": "Clínica em PHP: pipeline e publicação",
+       "clinica-em-php-desempenho": "Clínica em PHP: medir, melhorar e concluir"
+      }
      }
     ]
    }
