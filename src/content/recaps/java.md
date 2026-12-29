@@ -1152,3 +1152,129 @@
 - As anotações sozinhas só informam.
 - NullAway transforma o aviso em erro.
 - Dá para adotar pacote por pacote.
+
+## por-que-testar-em-java
+- Teste é código que confere código.
+- Roda igual hoje e daqui a um ano.
+- Protege o que já funcionava.
+- Muitos pequenos, alguns médios, poucos grandes.
+- Um teste que nunca falhou ainda não provou nada.
+
+## primeiro-teste-com-junit
+- Uma dependência com escopo test.
+- A classe fica em src/test/java.
+- Cada @Test é um caso.
+- assertEquals: esperado primeiro.
+- mvn test roda todos.
+
+## preparar-agir-e-conferir-em-java
+- Preparar: a situação antes.
+- Agir: uma chamada só.
+- Conferir: o que devia ter mudado.
+- Um motivo para falhar por teste.
+- @BeforeEach guarda o preparo repetido.
+
+## assertj
+- Tudo começa com assertThat.
+- A IDE sugere o que dá para conferir.
+- Ótimo para listas e textos.
+- A mensagem de erro já traz o diagnóstico.
+- Use junto com o JUnit.
+
+## testes-com-parametros-em-java
+- @ParameterizedTest no lugar de @Test.
+- @CsvSource é uma tabela dentro do teste.
+- Cada linha roda e falha sozinha.
+- Escolha os valores das bordas.
+- Mesma regra, valores diferentes.
+
+## testar-excecoes-e-tempo-em-java
+- assertThatThrownBy confere o tipo e a mensagem.
+- Teste também o que deve dar errado.
+- Receba o relógio de fora.
+- Clock.fixed para o tempo.
+- Sem Thread.sleep em teste.
+
+## mockito
+- mock cria o objeto de mentira.
+- when(...).thenReturn(...) ensina a resposta.
+- verify confere se a chamada aconteceu.
+- @Mock e @InjectMocks poupam linhas.
+- Simule o que está fora do seu controle.
+
+## tipos-de-dubles-em-java
+- Dublê é o nome geral.
+- Stub responde o combinado.
+- Mock confere se foi chamado.
+- Fake funciona de verdade, simplificado.
+- Um fake bem feito serve a muitos testes.
+
+## quando-nao-usar-mocks-em-java
+- Teste o resultado, e não os passos.
+- Objetos simples se usam de verdade.
+- Simule só a borda do sistema.
+- Muitos mocks pedem outro desenho.
+- Não simule o que não é seu.
+
+## testcontainers-em-java
+- Usa o Docker da sua máquina.
+- É o mesmo banco da produção.
+- Começa limpo e some no fim.
+- Um banco para vários testes.
+- O Failsafe roda esses testes no verify.
+
+## wiremock
+- Um servidor falso, no seu computador.
+- Você combina pedido e resposta.
+- O código faz HTTP de verdade.
+- Dá para simular erro e lentidão.
+- O endereço vem de configuração.
+
+## testes-de-contrato-em-java
+- O contrato é um arquivo dos dois lados.
+- Quem usa escreve o que precisa.
+- Quem oferece prova que entrega.
+- Campo a mais pode, campo a menos não.
+- Vale quando os lados mudam em ritmos diferentes.
+
+## cobertura-com-jacoco
+- Cobertura é por onde os testes passaram.
+- Vermelho é aviso de verdade.
+- Verde não garante nada.
+- Olhe os ramos, e não só as linhas.
+- Não persiga 100%.
+
+## testes-de-mutacao-com-pit
+- Mutante é uma cópia com um defeito pequeno.
+- Teste falhou: mutante morto, ótimo.
+- Teste passou: mutante vivo, falta conferir algo.
+- Mostra o que a cobertura esconde.
+- Use só nas regras importantes, porque demora.
+
+## testes-baseados-em-propriedades-em-java
+- Em vez de exemplos, uma regra geral.
+- A ferramenta inventa os valores.
+- Achou um erro, ela reduz ao menor caso.
+- Ótimo para contas e conversões.
+- Completa os exemplos, não substitui.
+
+## tdd-em-java
+- Vermelho: um teste que falha.
+- Verde: o mínimo para passar.
+- Arrumar: melhorar sem mudar o resultado.
+- Um passo pequeno por vez.
+- O teste vira a primeira pessoa a usar o código.
+
+## archunit
+- Arquitetura escrita em documento é esquecida.
+- O ArchUnit lê as classes compiladas.
+- A regra é quase uma frase em inglês.
+- Roda junto com os outros testes.
+- Comece com duas ou três regras.
+
+## pratica-carrinho-com-testes-em-java
+- A lista de casos vem antes do código.
+- Cada volta acrescenta uma regra.
+- Os casos de erro também são regras.
+- Dinheiro em centavos.
+- No fim, a lista de testes explica o carrinho.

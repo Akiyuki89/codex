@@ -5142,6 +5142,30 @@
        "lombok": "Lombok: usar ou não",
        "jspecify": "Nulos sob controle com JSpecify"
       }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/java-12",
+      "articles": {
+       "por-que-testar-em-java": "Por que testar",
+       "primeiro-teste-com-junit": "O primeiro teste com JUnit",
+       "preparar-agir-e-conferir-em-java": "Preparar, agir e conferir",
+       "assertj": "Asserções legíveis com AssertJ",
+       "testes-com-parametros-em-java": "Testes com parâmetros",
+       "testar-excecoes-e-tempo-em-java": "Testar exceções e tempo",
+       "mockito": "Mockito",
+       "tipos-de-dubles-em-java": "Dublê, simulação e objeto falso",
+       "quando-nao-usar-mocks-em-java": "Quando não usar mocks",
+       "testcontainers-em-java": "Testes com banco de verdade: Testcontainers",
+       "wiremock": "Simular serviços externos com WireMock",
+       "testes-de-contrato-em-java": "Testes de contrato",
+       "cobertura-com-jacoco": "Cobertura com JaCoCo",
+       "testes-de-mutacao-com-pit": "Testes de mutação com PIT",
+       "testes-baseados-em-propriedades-em-java": "Testes baseados em propriedades",
+       "tdd-em-java": "TDD em Java",
+       "archunit": "Testar a arquitetura com ArchUnit",
+       "pratica-carrinho-com-testes-em-java": "Prática: carrinho de compras guiado por testes"
+      }
      }
     ]
    },
