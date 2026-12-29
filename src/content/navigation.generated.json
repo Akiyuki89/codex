@@ -5119,6 +5119,29 @@
        "mensagens-em-varios-idiomas-em-java": "Mensagens em vários idiomas em Java",
        "pratica-importar-extrato-em-java": "Prática em Java: importar um extrato bancário"
       }
+     },
+     {
+      "label": "Módulo XI",
+      "href": "/modulos/java-11",
+      "articles": {
+       "ferramentas-de-build-em-java": "O que faz uma ferramenta de build",
+       "maven-o-pom-xml": "Maven: o pom.xml",
+       "maven-ciclo-de-vida-e-plugins": "Maven: ciclo de vida e plugins",
+       "gradle-com-kotlin-dsl": "Gradle com Kotlin DSL",
+       "maven-ou-gradle": "Maven ou Gradle",
+       "projetos-com-varios-modulos-em-java": "Projetos com vários módulos",
+       "escopos-de-dependencia-em-java": "Escopos de dependência",
+       "conflitos-de-versao-em-java": "Conflitos de versão",
+       "bom-do-maven": "BOM: versões que combinam",
+       "atualizar-dependencias-em-java": "Atualizar dependências com segurança",
+       "estrutura-de-pastas-em-java": "Estrutura de pastas de um projeto",
+       "modulos-do-java": "Módulos do Java (JPMS)",
+       "jar-executavel-em-java": "Gerar um JAR executável",
+       "formatacao-automatica-em-java": "Formatação automática",
+       "checkstyle-spotbugs-e-error-prone": "Checkstyle, SpotBugs e Error Prone",
+       "lombok": "Lombok: usar ou não",
+       "jspecify": "Nulos sob controle com JSpecify"
+      }
      }
     ]
    },

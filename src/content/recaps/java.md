@@ -1033,3 +1033,122 @@
 - Dinheiro em BigDecimal, com a vírgula tratada.
 - Conte e mostre o que foi recusado.
 - Importar duas vezes não pode dobrar os valores.
+
+## ferramentas-de-build-em-java
+- Build é transformar código em algo que roda.
+- À mão, são vários comandos e muita chance de esquecer um.
+- A ferramenta baixa as bibliotecas por você.
+- O mesmo comando funciona em qualquer computador.
+- Em Java, as duas mais usadas são Maven e Gradle.
+
+## maven-o-pom-xml
+- Um pom.xml na raiz de cada projeto.
+- groupId, artifactId e version identificam.
+- release diz para qual Java compilar.
+- Uma dependência são três linhas.
+- O que falta no arquivo vem de um padrão.
+
+## maven-ciclo-de-vida-e-plugins
+- compile, test, package, verify, install, deploy.
+- Pedir uma fase roda todas as de trás.
+- Cada fase chama um ou mais plugins.
+- verify é o comando do dia a dia.
+- O wrapper garante o mesmo Maven para todos.
+
+## gradle-com-kotlin-dsl
+- Dois arquivos: settings e build.
+- O arquivo é código Kotlin.
+- Cada trabalho é uma tarefa.
+- UP-TO-DATE quer dizer que nada mudou.
+- Use sempre o ./gradlew do projeto.
+
+## maven-ou-gradle
+- As duas usam as mesmas pastas e bibliotecas.
+- Maven: arquivo declarado, sem surpresas.
+- Gradle: arquivo de código, muito ajustável.
+- No Android, é Gradle.
+- Na dúvida, comece com Maven.
+
+## projetos-com-varios-modulos-em-java
+- Um pom pai lista os módulos.
+- Cada módulo é um projeto pequeno.
+- Um módulo só enxerga quem ele declarou.
+- O Maven calcula a ordem.
+- Poucos módulos, com motivo claro.
+
+## escopos-de-dependencia-em-java
+- compile: usada em todo lugar. É o padrão.
+- test: só nos testes, não vai no pacote.
+- provided: quem roda o programa já tem.
+- runtime: só na hora de rodar.
+- O menor escopo que funciona é o certo.
+
+## conflitos-de-versao-em-java
+- Só uma versão de cada biblioteca entra.
+- O Maven fica com a mais próxima do seu pom.
+- O Gradle fica com a mais nova.
+- NoSuchMethodError é o sintoma clássico.
+- dependency:tree mostra quem trouxe o quê.
+
+## bom-do-maven
+- Uma lista de versões feita por quem publica.
+- Você importa uma vez.
+- As dependências ficam sem version.
+- Atualizar vira trocar um número.
+- Não confunda com SBOM.
+
+## atualizar-dependencias-em-java
+- Pequeno e frequente dói menos.
+- O primeiro número avisa que algo quebra.
+- Leia as notas da versão.
+- Um robô pode abrir os pedidos.
+- Sem testes, atualizar é torcer.
+
+## estrutura-de-pastas-em-java
+- main é o que vai para o cliente.
+- test fica no seu computador.
+- resources guarda o que não é código.
+- target e build são descartáveis.
+- Pacotes por assunto crescem melhor.
+
+## modulos-do-java
+- exports mostra um pacote.
+- requires pede outro módulo.
+- O que não foi exportado fica trancado.
+- O próprio Java é feito de módulos.
+- A maioria dos sistemas não precisa.
+
+## jar-executavel-em-java
+- JAR é um zip com classes.
+- O manifesto diz qual classe tem o main.
+- O JAR comum não leva as bibliotecas.
+- O shade junta tudo em um arquivo.
+- Quem recebe ainda precisa ter Java.
+
+## formatacao-automatica-em-java
+- Uma ferramenta decide o estilo.
+- apply arruma, check confere.
+- O servidor recusa o que está fora.
+- As mudanças no Git ficam pequenas.
+- Escolher é mais importante que o estilo.
+
+## checkstyle-spotbugs-e-error-prone
+- Checkstyle olha o texto.
+- SpotBugs olha o arquivo compilado.
+- Error Prone avisa enquanto compila.
+- Comece pelo Error Prone.
+- Aviso ignorado vira paisagem.
+
+## lombok
+- Uma anotação gera vários métodos.
+- O código gerado não aparece no arquivo.
+- Records cobrem boa parte dos casos.
+- @Data em entidade de banco é armadilha.
+- Em projeto novo, comece sem.
+
+## jspecify
+- @NullMarked: aqui nada é null, salvo aviso.
+- @Nullable marca a exceção.
+- As anotações sozinhas só informam.
+- NullAway transforma o aviso em erro.
+- Dá para adotar pacote por pacote.
