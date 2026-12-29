@@ -2433,3 +2433,115 @@
 - Banco e web vêm por último.
 - Uma regra nova entra em um lugar.
 - Compare com o seu jeito de hoje.
+
+## linguagem-ubiqua-em-java
+- Uma palavra, um sentido só.
+- A mesma na conversa e no código.
+- Quem define é quem trabalha ali.
+- Mudou a palavra? Mude o código.
+- Dúvida sobre um nome é dúvida sobre a regra.
+
+## contextos-delimitados-em-java
+- Uma palavra só tem um sentido por contexto.
+- Cada contexto tem as suas classes.
+- Repetir um nome aqui é normal.
+- Eles se falam por um número.
+- A fronteira costuma seguir as pessoas.
+
+## agregados-e-invariantes-em-java
+- Invariante é o que vale sempre.
+- O agregado protege as suas.
+- Só a raiz é acessível de fora.
+- Salva-se e trava-se inteiro.
+- Quanto menor, melhor.
+
+## eventos-de-dominio-em-java
+- É um fato, com o verbo no passado.
+- Quem o cria é o agregado.
+- Quem publica é a aplicação, ao salvar.
+- Um agregado avisa o outro assim.
+- Fato não se muda nem se recusa.
+
+## servicos-de-dominio-em-java
+- Primeiro, tente pôr na entidade.
+- Se envolve duas, pode ser um serviço.
+- Ele decide; o caso de uso coordena.
+- Não guarda nada entre chamadas.
+- Muitos serviços, entidades vazias.
+
+## camada-anticorrupcao-em-java
+- O estranho para na fronteira.
+- A tradução é de ideias, e não só de nomes.
+- O que não faz sentido é recusado ali.
+- Um lugar só para cada vizinho.
+- Bom para substituir um sistema aos poucos.
+
+## spring-modulith
+- Um só programa, com paredes de verdade.
+- Cada pacote de primeiro nível é um módulo.
+- Subpacote é assunto interno.
+- Um teste acusa quem pulou o muro.
+- Eventos ficam guardados até dar certo.
+
+## quando-ir-para-microsservicos-em-java
+- Cada chamada vira uma viagem pela rede.
+- O ganho principal é de equipes.
+- Sem módulos claros, não comece.
+- Saia um serviço por vez.
+- Monitorar vem antes de dividir.
+
+## cqrs-em-java
+- Comando muda; consulta só lê.
+- A leitura pode pular o domínio.
+- Comece com o mesmo banco.
+- Uma cópia pronta é o segundo passo.
+- Cópia atrasa; mostre isso na tela.
+
+## event-sourcing-em-java
+- Guarda-se o que aconteceu.
+- O estado é calculado.
+- Nada se apaga; corrige-se com outro fato.
+- Dá para ver qualquer dia do passado.
+- É caro: use onde a história importa.
+
+## saga-em-java
+- Cada passo é uma transação local.
+- Para cada passo, um jeito de desfazer.
+- Desfazer é fazer o contrário.
+- O que não tem volta fica por último.
+- Anote onde parou.
+
+## api-gateway-com-spring
+- Quem está fora vê um endereço só.
+- Ele encaminha pelo caminho.
+- Login e limite moram bem ali.
+- Regra de negócio, nunca.
+- Se ele cai, tudo cai.
+
+## descoberta-e-configuracao-no-spring-cloud
+- Endereço fixo não combina com cópias.
+- Cada um se apresenta ao abrir.
+- Quem chama usa o nome.
+- Configuração mora fora do pacote.
+- No Kubernetes, isso já vem pronto.
+
+## resilience4j
+- O tempo limite vem antes de tudo.
+- Repetir só o que pode dar certo.
+- O disjuntor poupa quem já caiu.
+- A divisória impede de afundar junto.
+- A ordem entre elas importa.
+
+## comunicacao-sincrona-ou-por-eventos-em-java
+- Precisa da resposta agora? Ligue.
+- Basta que aconteça? Deixe recado.
+- Ligar amarra os dois ao mesmo tempo.
+- Recado aceita que o outro esteja fora.
+- Levar o dado junto evita a pergunta.
+
+## contratos-entre-servicos-em-java
+- Quem usa escreve o que precisa.
+- Quem serve roda essa lista.
+- Quebrou? O build avisa antes.
+- Acrescentar é seguro; tirar, não.
+- Leia só o que você usa.

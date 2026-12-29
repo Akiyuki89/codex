@@ -5391,6 +5391,28 @@
        "exageros-da-arquitetura-limpa-em-java": "Exageros comuns da arquitetura limpa",
        "pratica-pedidos-com-arquitetura-limpa-em-java": "Prática: pedidos com arquitetura limpa"
       }
+     },
+     {
+      "label": "Módulo XXIII",
+      "href": "/modulos/java-23",
+      "articles": {
+       "linguagem-ubiqua-em-java": "Linguagem ubíqua",
+       "contextos-delimitados-em-java": "Contextos delimitados",
+       "agregados-e-invariantes-em-java": "Agregados e invariantes",
+       "eventos-de-dominio-em-java": "Eventos de domínio",
+       "servicos-de-dominio-em-java": "Serviços de domínio",
+       "camada-anticorrupcao-em-java": "Camada anticorrupção",
+       "spring-modulith": "Monólito modular com Spring Modulith",
+       "quando-ir-para-microsservicos-em-java": "Quando ir para microsserviços",
+       "cqrs-em-java": "CQRS em Java",
+       "event-sourcing-em-java": "Event sourcing",
+       "saga-em-java": "Saga: transações entre serviços",
+       "api-gateway-com-spring": "API Gateway",
+       "descoberta-e-configuracao-no-spring-cloud": "Descoberta e configuração",
+       "resilience4j": "Resiliência com Resilience4j",
+       "comunicacao-sincrona-ou-por-eventos-em-java": "Comunicação síncrona ou por eventos",
+       "contratos-entre-servicos-em-java": "Contratos entre serviços"
+      }
      }
     ]
    },
