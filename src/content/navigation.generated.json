@@ -5828,6 +5828,26 @@
        "laravel-octane": "Octane",
        "sistema-de-chamados-em-laravel": "Prática: sistema de chamados"
       }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/php-17",
+      "articles": {
+       "o-que-e-o-symfony": "O que é o Symfony",
+       "criar-um-projeto-symfony": "Criar um projeto Symfony",
+       "rotas-e-controllers-no-symfony": "Rotas e controladores",
+       "injecao-de-dependencia-no-symfony": "Injeção de dependência e autowiring",
+       "twig": "Twig",
+       "formularios-e-validacao-no-symfony": "Formulários e validação",
+       "doctrine-no-symfony": "Doctrine no Symfony",
+       "seguranca-no-symfony": "Segurança no Symfony",
+       "messenger-no-symfony": "Messenger: filas e mensagens",
+       "console-no-symfony": "Console",
+       "eventos-no-symfony": "Eventos",
+       "api-platform": "API Platform",
+       "componentes-do-symfony-avulsos": "Componentes fora do Symfony",
+       "laravel-ou-symfony": "Laravel ou Symfony"
+      }
      }
     ]
    }

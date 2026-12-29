@@ -1614,3 +1614,101 @@
 - Responder avisa a outra parte, pela fila.
 - Uma tarefa vigia os prazos.
 - Os testes contam a história.
+
+## o-que-e-o-symfony
+- Dezenas de componentes independentes.
+- Juntos, formam o framework.
+- O Laravel usa vários deles.
+- Tudo é escrito, quase nada é mágico.
+- Versão nova a cada seis meses; LTS a cada dois anos.
+
+## criar-um-projeto-symfony
+- `composer create-project symfony/skeleton`.
+- Com `webapp`, vem o completo.
+- Flex: instala o pacote e a configuração.
+- `config/`, `src/`, `templates/`, `public/`.
+- `.env` vai para o Git. Segredo, não.
+
+## rotas-e-controllers-no-symfony
+- `#[Route]` em cima do método.
+- O método devolve uma `Response`.
+- O tipo do parâmetro diz o que você quer.
+- `#[MapRequestPayload]` converte e valida.
+- `debug:router` mostra tudo.
+
+## injecao-de-dependencia-no-symfony
+- Peça pelo tipo, no construtor.
+- Tudo em `src/` já é serviço.
+- Interface com uma classe só: automático.
+- Duas classes? Diga qual, com um atributo.
+- O contêiner é compilado: erro aparece antes.
+
+## twig
+- Dois sinais: `{{ mostra }}` e `{% faz %}`.
+- Tudo sai escapado.
+- `extends` e `block` para o esqueleto.
+- Filtros: `{{ nome|upper }}`.
+- Não dá para escrever PHP. É de propósito.
+
+## formularios-e-validacao-no-symfony
+- As regras ficam no objeto.
+- O `FormType` diz quais campos existem.
+- `handleRequest`, `isSubmitted`, `isValid`.
+- CSRF já vem ligado.
+- Preencha um DTO, e não a entidade.
+
+## doctrine-no-symfony
+- `make:entity` escreve a classe.
+- `make:migration` compara classe e banco.
+- Consultas moram no repositório.
+- `Flor $flor` no método já vem do banco.
+- `persist` só para o que é novo.
+
+## seguranca-no-symfony
+- Firewall: como se entra em cada área.
+- Provider: de onde vêm as pessoas.
+- Papel: `ROLE_GERENTE`, uma regra larga.
+- Voter: a regra sobre este pedido.
+- `#[IsGranted]` em cima do método.
+
+## messenger-no-symfony
+- Mensagem: uma classe só com dados.
+- Handler: quem faz.
+- O “transport” diz por onde ela viaja.
+- `messenger:consume` é o trabalhador.
+- Na mensagem, vai o número, e não a entidade.
+
+## console-no-symfony
+- Uma classe com `#[AsCommand]`.
+- Parâmetros do método viram argumentos.
+- `SymfonyStyle` deixa bonito.
+- Devolva 0 se deu certo.
+- `--ensaio` antes de mexer.
+
+## eventos-no-symfony
+- `#[AsEventListener]` em cima do método.
+- `kernel.request`, `kernel.exception`, `kernel.response`.
+- Os seus eventos são classes comuns.
+- `priority` decide a ordem.
+- Tudo acontece na hora, e não em fila.
+
+## api-platform
+- `#[ApiResource]` cria as rotas.
+- Documentação OpenAPI pronta em `/api`.
+- Provider traz; processor grava.
+- Um DTO na porta, e não a entidade.
+- Só as operações que você quer.
+
+## componentes-do-symfony-avulsos
+- Cada um é um pacote separado.
+- `finder`, `process`, `string`, `lock`, `console`…
+- Nenhum exige o framework.
+- Antes de escrever o seu, procure ali.
+- Uma peça por necessidade. Não leve a caixa.
+
+## laravel-ou-symfony
+- Laravel: anda rápido, muito já decidido.
+- Symfony: explícito, configurável, constante.
+- Active Record contra Data Mapper.
+- O time e as vagas pesam mais que tudo.
+- A sua regra não deveria saber qual é.
