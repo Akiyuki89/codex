@@ -275,6 +275,104 @@
 - Intervalos muito regulares e envios fora do comum são os primeiros sinais a procurar.
 - Coletar antes do NAT mantém o endereço verdadeiro de cada máquina.
 
+## como-o-navegador-conversa-com-o-servidor
+- O cliente sempre começa: um pedido, uma resposta.
+- O HTTP não tem memória; cada pedido precisa se explicar por inteiro.
+- Antes do pedido vêm o DNS, a conexão TCP e o TLS.
+- O que vem depois do `#` não sai do navegador; o que vem depois do `?` vai para o log.
+- Tudo o que chega do cliente pode ter sido alterado, e quem confere é o servidor.
+
+## metodos-e-codigos-de-status
+- `GET` só lê; quem muda alguma coisa é `POST`, `PUT`, `PATCH` ou `DELETE`.
+- 2xx deu certo, 3xx mudou de lugar, 4xx o pedido tem problema, 5xx o servidor falhou.
+- 401 quer dizer que não sei quem é você; 403, que sei, mas você não pode.
+- Muitos 401, 404 ou 429 de um mesmo lugar merecem uma olhada.
+- Só redirecione para destinos de uma lista sua.
+
+## cabecalhos-http
+- Cabeçalho é um par de nome e valor que acompanha o pedido ou a resposta.
+- `Host`, `User-Agent`, `Referer` e `X-Forwarded-For` são escritos pelo cliente, e não provam nada.
+- Página com dado pessoal sai com `Cache-Control: no-store`.
+- Não anuncie a versão do servidor, mas atualize mesmo assim.
+- Nunca monte um cabeçalho com texto do usuário sem conferir.
+
+## cookies-e-sessoes
+- O cookie guarda só um número sorteado; os dados da sessão ficam no servidor.
+- `HttpOnly` esconde do JavaScript, `Secure` exige HTTPS e `SameSite` segura pedidos de outros sites.
+- Troque o número da sessão no login e apague a sessão no servidor ao sair.
+- CSRF é outro site usando o seu navegador; confira a origem de tudo o que altera dados.
+- `SameSite` ajuda muito, mas não substitui a conferência no servidor.
+
+## apis-rest-para-quem-defende
+- Em REST, o endereço diz a coisa e o método diz a ação.
+- A API responde a qualquer programa, e não só à sua tela.
+- Aceite só os campos da lista e recuse o resto.
+- Devolva só os campos necessários; esconder na tela não protege.
+- Limite tamanho, quantidade e frequência dos pedidos.
+
+## ver-requisicoes-no-devtools
+- Abra com F12 e deixe aberto antes de carregar a página.
+- A aba Rede mostra pedidos; a Aplicação, os cookies; o Console, os bloqueios.
+- Para o CORS e o CSP, a explicação está no Console, e não no código da página.
+- Um arquivo HAR ou um comando copiado pode levar a sua sessão junto.
+- Use nos seus sistemas ou onde houver autorização.
+
+## requisicoes-a-mao-com-curl
+- `-I` mostra os cabeçalhos, `-v` mostra a conversa inteira e `-L` segue os redirecionamentos.
+- O curl não aplica CORS nem CSP: ele mostra o que o servidor entrega a qualquer programa.
+- `-k` desliga a conferência do certificado; corrija o certificado em vez de usá-lo.
+- Senha e token na linha de comando ficam no histórico; use um arquivo protegido.
+- O que você confere à mão, um script confere todo dia.
+
+## codificacoes-url-base64-e-html
+- Codificar não é cifrar: qualquer pessoa desfaz, sem senha.
+- Na URL, `%C3%A3` é uma letra; no Base64, o `=` do fim é só enchimento.
+- XSS acontece quando o texto de alguém vira parte da página.
+- Codifique na saída, conforme o lugar: HTML, atributo, URL ou JavaScript.
+- Use o que o framework já faz, e deixe o CSP como segunda barreira.
+
+## https-e-tls
+- O TLS dá três garantias: identidade, sigilo e integridade.
+- Aceite só TLS 1.2 e 1.3.
+- O redirecionamento para HTTPS ainda deixa o primeiro pedido exposto; o HSTS cobre as visitas seguintes.
+- O cadeado protege o caminho, e não diz se o site é honesto.
+- Confira com `openssl s_client` o que o servidor aceita de verdade.
+
+## certificados-tls
+- O certificado diz: esta chave pertence a este domínio, até esta data.
+- O navegador confia em poucas raízes, e o servidor precisa enviar a cadeia até elas.
+- Os três erros comuns são vencimento, nome errado e cadeia incompleta.
+- Desde 15 de março de 2026, um certificado público vale no máximo 200 dias, e o prazo ainda vai cair.
+- Automatize a renovação e vigie o vencimento por fora.
+
+## same-origin-policy-e-cors
+- Origem é esquema, domínio e porta; se um muda, a origem é outra.
+- A política de mesma origem impede um site de ler a resposta de outro.
+- O CORS abre exceções; ele não é uma proteção a mais.
+- Compare a origem com uma lista exata, e nunca devolva a que chegou sem conferir.
+- CORS não substitui autenticação nem proteção contra CSRF.
+
+## cabecalhos-de-seguranca
+- HSTS manda usar só HTTPS; comece com um prazo curto.
+- CSP diz de onde a página pode carregar código, e barra o que não estiver na lista.
+- `frame-ancestors` impede que outro site ponha o seu em uma moldura.
+- Comece o CSP em modo de relatório, leia os avisos e só então bloqueie.
+- No Nginx, um `add_header` dentro de um `location` descarta os de fora.
+
+## autenticacao-e-autorizacao
+- Autenticação responde quem é você; autorização, o que você pode.
+- Estar logado não dá direito a ver qualquer registro.
+- Confira o dono do registro no servidor, em toda rota.
+- No login, use a mesma resposta para todo erro, limite as tentativas e ofereça segundo fator.
+- Registre cada negativa: é ali que o abuso aparece primeiro.
+
+## jwt-usos-e-cuidados
+- O JWT é assinado, e não escondido: não ponha segredo dentro.
+- Confira assinatura, algoritmo, prazo, emissor e destinatário, sempre com uma biblioteca.
+- O algoritmo aceito vem da sua configuração, e nunca do token.
+- Um JWT não se cancela sozinho: use prazos curtos.
+- Para o login de um site comum, a sessão com cookie costuma ser melhor.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.

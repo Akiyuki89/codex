@@ -9765,6 +9765,26 @@
     }
    },
    {
+    "label": "Módulo IV",
+    "href": "/modulos/cybersec-devsecops-4",
+    "articles": {
+     "como-o-navegador-conversa-com-o-servidor": "Como o navegador conversa com o servidor",
+     "metodos-e-codigos-de-status": "Métodos e códigos de status",
+     "cabecalhos-http": "Cabeçalhos",
+     "cookies-e-sessoes": "Cookies e sessões",
+     "apis-rest-para-quem-defende": "APIs REST",
+     "ver-requisicoes-no-devtools": "Ver requisições no DevTools",
+     "requisicoes-a-mao-com-curl": "Fazer requisições à mão com curl",
+     "codificacoes-url-base64-e-html": "Codificações: URL, Base64 e HTML",
+     "https-e-tls": "HTTPS e TLS",
+     "certificados-tls": "Certificados",
+     "same-origin-policy-e-cors": "Same-Origin Policy e CORS",
+     "cabecalhos-de-seguranca": "Cabeçalhos de segurança: CSP, HSTS e outros",
+     "autenticacao-e-autorizacao": "Autenticação e autorização",
+     "jwt-usos-e-cuidados": "JWT: usos e cuidados"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {
