@@ -1418,3 +1418,101 @@
 - Tempo limite para o conjunto.
 - Quem não respondeu é cancelado.
 - Falha de uma não derruba as outras.
+
+## carregamento-de-classes-em-java
+- A classe só entra na memória quando é usada.
+- Quem busca é o ClassLoader.
+- Ele pergunta primeiro ao de cima.
+- O bloco static roda uma vez só.
+- Classe que sumiu é erro de entrega, não de código.
+
+## bytecode-com-javap
+- O .class guarda bytecode.
+- javap -c mostra as instruções.
+- A JVM trabalha com uma pilha de valores.
+- Muita facilidade da linguagem vira código comum.
+- Serve para tirar dúvidas, não para otimizar.
+
+## interpretador-e-jit-do-java
+- No começo, a JVM interpreta linha a linha.
+- O que se repete é compilado.
+- São dois compiladores: um apressado, outro caprichoso.
+- Ela aposta e volta atrás quando erra.
+- A primeira medida nunca vale.
+
+## aot-em-java
+- AOT é fazer antes o que se faria na hora.
+- Uma execução de treino gera um arquivo.
+- As próximas começam lendo esse arquivo.
+- O código não muda.
+- Mudou o jar, refaça o treino.
+
+## pilha-heap-e-metaspace
+- A pilha guarda os métodos em andamento.
+- O heap guarda os objetos.
+- O metaspace guarda as classes.
+- Cada thread tem a sua pilha.
+- Cada área tem o seu próprio erro.
+
+## coletor-de-lixo-em-java
+- Vive quem pode ser alcançado.
+- O resto é apagado sozinho.
+- Quase todo objeto morre cedo.
+- Por isso há área jovem e área velha.
+- Não chame System.gc().
+
+## g1-zgc-shenandoah-e-serial
+- G1 é o equilíbrio e o padrão.
+- ZGC e Shenandoah têm paradas minúsculas.
+- Serial é o mais simples e leve.
+- Parallel termina o trabalho mais cedo.
+- Mudar é uma opção na linha de comando.
+
+## referencias-fracas-em-java
+- A referência comum segura o objeto.
+- A fraca aponta sem segurar.
+- get() pode devolver null.
+- Cleaner avisa que o objeto se foi.
+- Para cache, prefira limite e prazo.
+
+## vazamento-de-memoria-em-java
+- Vazar em Java é guardar sem querer.
+- O sinal é o piso que sobe.
+- Coleção static sem limite é a causa número um.
+- Quem registra precisa desregistrar.
+- Reiniciar esconde, não conserta.
+
+## parametros-da-jvm
+- Comece com quase nada.
+- O heap padrão é um quarto da memória.
+- Em contêiner, use porcentagem.
+- Deixe folga além do heap.
+- Peça o dump para quando faltar memória.
+
+## java-flight-recorder
+- Vem no JDK, sem instalar nada.
+- Grava métodos, memória, travas e esperas.
+- Custa muito pouco.
+- jfr view responde no terminal.
+- O Mission Control mostra em gráficos.
+
+## dump-de-threads-em-java
+- É uma foto, com nome e estado.
+- Tire três, com alguns segundos entre elas.
+- Procure as suas classes no rastro.
+- Muitas paradas no mesmo ponto é a pista.
+- Impasse é apontado no fim.
+
+## dump-de-heap-em-java
+- O histograma é a contagem rápida.
+- O dump é a cópia completa.
+- Procure quem segura, não quem ocupa.
+- Tirar a cópia para o programa.
+- O arquivo contém dados de verdade.
+
+## api-ffm-do-java
+- Chama funções de bibliotecas em C.
+- O Linker traduz a chamada.
+- A Arena cuida da memória de fora.
+- Acesso fora do limite vira exceção.
+- Substitui o antigo JNI.

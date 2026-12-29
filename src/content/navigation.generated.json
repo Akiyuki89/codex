@@ -5192,6 +5192,26 @@
        "testar-codigo-concorrente-em-java": "Testar código concorrente",
        "pratica-consultar-lojas-em-java": "Prática: consultar dez lojas ao mesmo tempo"
       }
+     },
+     {
+      "label": "Módulo XIV",
+      "href": "/modulos/java-14",
+      "articles": {
+       "carregamento-de-classes-em-java": "Carregamento de classes",
+       "bytecode-com-javap": "Bytecode com javap",
+       "interpretador-e-jit-do-java": "Interpretador e compilador JIT",
+       "aot-em-java": "AOT: começar mais rápido",
+       "pilha-heap-e-metaspace": "Pilha, heap e metaspace",
+       "coletor-de-lixo-em-java": "Como o coletor de lixo trabalha",
+       "g1-zgc-shenandoah-e-serial": "G1, ZGC, Shenandoah e Serial",
+       "referencias-fracas-em-java": "Referências fracas e fantasmas",
+       "vazamento-de-memoria-em-java": "Vazamento de memória em Java",
+       "parametros-da-jvm": "Parâmetros da JVM que importam",
+       "java-flight-recorder": "Java Flight Recorder e Mission Control",
+       "dump-de-threads-em-java": "Ler um dump de threads",
+       "dump-de-heap-em-java": "Ler um dump de heap",
+       "api-ffm-do-java": "Falar com código nativo: a API FFM"
+      }
      }
     ]
    },
