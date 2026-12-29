@@ -522,3 +522,101 @@
 - O que varia vira interface.
 - O caixa não conhece os detalhes de ninguém.
 - Teste também o que deveria ser recusado.
+
+## enums-em-java
+- É um tipo com poucos valores, todos conhecidos.
+- Erro de digitação vira erro de compilação.
+- Compare com ==, sem medo.
+- values() dá todos; valueOf() acha pelo nome.
+- Não guarde a posição, guarde o nome.
+
+## enums-com-comportamento-em-java
+- Enum pode ter atributos, construtor e métodos.
+- O construtor é chamado na própria lista.
+- Os atributos devem ser final.
+- Cada valor pode ter a sua versão do método.
+- EnumMap é o mapa feito para eles.
+
+## records-em-java
+- Uma linha cria atributos, construtor, equals, hashCode e toString.
+- Os valores não mudam depois de criado.
+- Lê-se com nome(), sem get.
+- Dois com os mesmos valores são iguais.
+- Pode ter métodos, mas não outros atributos.
+
+## validar-dados-dentro-do-record
+- O construtor compacto não repete os parâmetros.
+- Recuse o que não faz sentido.
+- Arrume o texto ali mesmo, como tirar espaços.
+- Copie as listas que chegarem.
+- Depois disso, ninguém precisa conferir de novo.
+
+## classes-seladas-em-java
+- sealed fecha a lista de quem herda.
+- permits escreve essa lista.
+- No mesmo arquivo, permits pode ser omitido.
+- O switch passa a cobrar todos os casos.
+- É um enum em que cada opção tem dados próprios.
+
+## instanceof-com-variavel-em-java
+- instanceof responde se o objeto é daquele tipo.
+- Com um nome no fim, ele já entrega o objeto convertido.
+- null nunca é instância de nada.
+- O nome vale onde a pergunta deu sim.
+- Muitos em sequência pedem switch ou polimorfismo.
+
+## switch-com-padroes-em-java
+- Cada case pode ser um tipo com um nome.
+- when acrescenta uma condição ao caso.
+- A ordem importa: o mais específico primeiro.
+- Com tipo selado, não precisa de default.
+- case null trata a ausência ali mesmo.
+
+## desmontar-records-em-java
+- Escreva o record com nomes no lugar dos valores.
+- Os nomes viram variáveis prontas.
+- Dá para abrir um record dentro de outro.
+- Pode-se usar var para não repetir o tipo.
+- Serve em instanceof e em switch.
+
+## padroes-sem-nome-em-java
+- _ ocupa o lugar sem criar nome.
+- Pode aparecer várias vezes na mesma linha.
+- Vale em padrões, catch, laços e lambdas.
+- Avisa a quem lê que foi de propósito.
+- Existe de verdade desde o Java 22.
+
+## modelar-resultados-em-java
+- Uma interface selada lista os desfechos.
+- Cada desfecho é um record com os seus dados.
+- O switch cobra que todos sejam tratados.
+- Bom para o que é esperado que dê errado.
+- Exceção continua para o que ninguém esperava.
+
+## pratica-formas-de-pagamento-em-java
+- Records para os dados de cada forma.
+- Selada para fechar a lista.
+- Resultado com os desfechos possíveis.
+- Um método por operação, com switch.
+- Acrescente uma forma e siga os erros.
+
+## anotacoes-em-java
+- Começam com arroba e ficam antes do que marcam.
+- São informação, e não ordem.
+- O compilador lê algumas, como @Override.
+- Ferramentas como Spring e JUnit leem as delas.
+- Podem levar valores entre parênteses.
+
+## criar-uma-anotacao-em-java
+- Declara-se com @interface.
+- @Target diz onde pode ser colada.
+- @Retention diz até quando ela dura.
+- Sem RUNTIME, o programa rodando não a vê.
+- Sem um leitor, ela não faz nada.
+
+## reflexao-em-java
+- O programa pergunta a uma classe o que ela tem.
+- Dá para criar objetos e chamar métodos pelo nome.
+- É assim que Spring, JUnit e Jackson trabalham.
+- Troca erro de compilação por erro rodando.
+- Prefira interface sempre que der.

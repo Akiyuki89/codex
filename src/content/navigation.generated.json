@@ -5016,6 +5016,26 @@
        "final-em-java": "final em classes, métodos e atributos no Java",
        "pratica-caixa-da-lanchonete-em-java": "Prática em Java: caixa de uma lanchonete"
       }
+     },
+     {
+      "label": "Módulo VI",
+      "href": "/modulos/java-6",
+      "articles": {
+       "enums-em-java": "Enums em Java",
+       "enums-com-comportamento-em-java": "Enums com comportamento em Java",
+       "records-em-java": "Records em Java",
+       "validar-dados-dentro-do-record": "Validar dados dentro do record",
+       "classes-seladas-em-java": "Classes e interfaces seladas em Java",
+       "instanceof-com-variavel-em-java": "instanceof com variável em Java",
+       "switch-com-padroes-em-java": "switch com padrões em Java",
+       "desmontar-records-em-java": "Desmontar records em Java",
+       "padroes-sem-nome-em-java": "Padrões e variáveis sem nome em Java",
+       "modelar-resultados-em-java": "Modelar resultados sem herança bagunçada em Java",
+       "pratica-formas-de-pagamento-em-java": "Prática em Java: formas de pagamento",
+       "anotacoes-em-java": "Anotações em Java",
+       "criar-uma-anotacao-em-java": "Criar a própria anotação em Java",
+       "reflexao-em-java": "Reflexão em Java"
+      }
      }
     ]
    },
