@@ -5679,6 +5679,26 @@
        "publicar-um-pacote-php": "Criar e publicar um pacote",
        "auditoria-de-dependencias-em-php": "Auditoria de dependências"
       }
+     },
+     {
+      "label": "Módulo X",
+      "href": "/modulos/php-10",
+      "articles": {
+       "datetimeimmutable": "DateTimeImmutable",
+       "fusos-horarios-em-php": "Fusos horários",
+       "intervalos-e-duracoes-em-php": "Intervalos e durações",
+       "carbon": "Carbon",
+       "ler-e-escrever-arquivos-em-php": "Ler e escrever arquivos",
+       "arquivos-grandes-com-generators": "Arquivos grandes com generators",
+       "streams-em-php": "Streams",
+       "iteradores-em-php": "Iteradores",
+       "json-em-php": "JSON em PHP",
+       "csv-xml-e-planilhas-em-php": "CSV, XML e planilhas",
+       "expressoes-regulares-em-php": "Expressões regulares",
+       "gerar-pdf-e-imagens-em-php": "Gerar PDF e imagens",
+       "variaveis-de-ambiente-em-php": "Variáveis de ambiente e .env",
+       "importar-um-extrato-bancario-em-php": "Prática: importar um extrato bancário"
+      }
      }
     ]
    }

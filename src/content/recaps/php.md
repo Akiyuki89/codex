@@ -865,3 +865,101 @@
 - Confira todo dia, e não só ao instalar.
 - Pacote abandonado também é aviso.
 - Menos dependências, menos risco.
+
+## datetimeimmutable
+- `new DateTimeImmutable()` é agora.
+- `format('d/m/Y')` mostra.
+- `modify('+3 days')` devolve outra.
+- Compare com `<`, `>` e `==`.
+- `createFromFormat` lê o formato que você disser.
+
+## fusos-horarios-em-php
+- Um instante, vários relógios.
+- Guarde em UTC.
+- Mostre no fuso da pessoa.
+- Use `America/Sao_Paulo`, e não `-03:00`.
+- Compromisso futuro guarda o lugar.
+
+## intervalos-e-duracoes-em-php
+- `$a->diff($b)` diz a diferença.
+- `->days` é o total de dias.
+- `P1M` é um mês; `PT30M`, trinta minutos.
+- `DatePeriod` percorre datas.
+- `Time\Duration`: tempo exato, do 8.6.
+
+## carbon
+- Estende `DateTimeImmutable`.
+- `addWeekdays(3)`, `isWeekend()`, `startOfMonth()`.
+- `diffForHumans()`: “há 5 minutos”.
+- `setTestNow()` congela o relógio.
+- Prefira `CarbonImmutable`.
+
+## ler-e-escrever-arquivos-em-php
+- `file_get_contents` lê tudo.
+- `file_put_contents` grava tudo, por cima.
+- `FILE_APPEND` acrescenta.
+- Use caminho inteiro, com `__DIR__`.
+- Grave em um temporário e renomeie.
+
+## arquivos-grandes-com-generators
+- `yield` entrega um valor e pausa.
+- O `foreach` pede o próximo.
+- Só um item na memória por vez.
+- Dá para encadear.
+- Só se percorre uma vez.
+
+## streams-em-php
+- Um stream é um cano por onde passam bytes.
+- `php://input`: o corpo do pedido.
+- `php://memory`: arquivo de mentira.
+- `stream_copy_to_stream` liga dois canos.
+- Todo cano de rede precisa de limite de tempo.
+
+## iteradores-em-php
+- `IteratorAggregate`: um método, e o `foreach` funciona.
+- `Countable`: `count($objeto)` funciona.
+- `iterable` aceita array ou iterador.
+- O PHP traz iteradores prontos (SPL).
+- `yield from` repassa outra lista.
+
+## json-em-php
+- `json_encode`: do PHP para texto.
+- `json_decode($t, true)`: do texto para array.
+- Sempre com `JSON_THROW_ON_ERROR`.
+- Dinheiro vai em centavos.
+- O que chega precisa ser conferido.
+
+## csv-xml-e-planilhas-em-php
+- CSV: uma linha por registro, campos separados.
+- No Brasil, o separador costuma ser `;`.
+- `fgetcsv` e `fputcsv`, nunca `explode`.
+- XML: etiquetas dentro de etiquetas.
+- `.xlsx`: use biblioteca.
+
+## expressoes-regulares-em-php
+- `preg_match`: tem este formato?
+- `preg_match_all`: todas as vezes.
+- `preg_replace`: troca.
+- `^` e `$` prendem no começo e no fim.
+- `(?<nome>...)` guarda um pedaço com nome.
+
+## gerar-pdf-e-imagens-em-php
+- PDF: escreva HTML e converta.
+- Dompdf: simples, sem JavaScript.
+- Navegador de verdade: fiel, e pesado.
+- GD: corta, reduz e converte imagens.
+- Os dois são lentos: faça fora da página.
+
+## variaveis-de-ambiente-em-php
+- O código é igual em todo lugar; a configuração, não.
+- `getenv('NOME')` lê uma variável.
+- `.env` serve para a sua máquina.
+- `.env` fora do Git; `.env.example` dentro.
+- Confira tudo ao ligar o programa.
+
+## importar-um-extrato-bancario-em-php
+- Uma linha ruim não derruba as outras.
+- Cada etapa é uma função.
+- Tudo vira objeto na entrada.
+- Importar duas vezes não duplica.
+- O relatório diz o que foi recusado.
