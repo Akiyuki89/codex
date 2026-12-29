@@ -4911,7 +4911,27 @@
    {
     "label": "Java",
     "href": "/tecnologias/java",
-    "modules": []
+    "modules": [
+     {
+      "label": "Módulo I",
+      "href": "/modulos/java-1",
+      "articles": {
+       "o-que-e-o-java": "O que é o Java e onde ele é usado",
+       "como-o-java-funciona": "Como o Java funciona: código, bytecode e JVM",
+       "jdk-jre-e-jvm": "JDK, JRE e JVM: quem é quem",
+       "versoes-e-lts-do-java": "Versões e LTS: qual Java usar",
+       "distribuicoes-do-jdk": "Distribuições do JDK",
+       "instalar-o-jdk": "Instalar o JDK",
+       "varias-versoes-do-java-com-sdkman": "Ter várias versões com o SDKMAN",
+       "escolher-o-editor-para-java": "Escolher o editor: IntelliJ, VS Code e Eclipse",
+       "ola-mundo-em-java": "Olá, mundo: do jeito clássico ao arquivo compacto",
+       "compilar-e-executar-java-pelo-terminal": "Compilar e executar pelo terminal",
+       "jshell": "JShell: testar uma linha por vez",
+       "comentarios-e-javadoc": "Comentários e Javadoc",
+       "ler-uma-mensagem-de-erro-em-java": "Como ler uma mensagem de erro"
+      }
+     }
+    ]
    },
    {
     "label": "PHP",
