@@ -9659,7 +9659,17 @@
       "label": "Módulo VI",
       "href": "/modulos/prometheus-grafana-6",
       "articles": {
-       "alertas-no-prometheus": "Alertas no Prometheus"
+       "alertas-no-prometheus": "Alertas no Prometheus",
+       "escrever-regra-de-alerta": "Escrever uma regra de alerta",
+       "for-labels-e-annotations": "for, labels e annotations",
+       "instalar-o-alertmanager": "Instalar o Alertmanager",
+       "rotas-e-receivers": "Rotas e receivers",
+       "agrupar-silenciar-e-inibir": "Agrupar, silenciar e inibir",
+       "alertas-no-slack-email-e-pagerduty": "Enviar para Slack, e-mail e PagerDuty",
+       "alertar-pelo-sintoma": "Alertar pelo sintoma",
+       "alertas-por-error-budget": "Alertas por consumo de error budget",
+       "testar-alertas-com-promtool": "Testar regras com promtool",
+       "fadiga-de-alertas": "Fadiga de alertas"
       }
      },
      {

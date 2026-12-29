@@ -333,6 +333,76 @@
 - As horas do PromQL estão em UTC.
 - Média de porcentagens não é porcentagem.
 
+## escrever-regra-de-alerta
+- Um alerta é uma consulta com um limite.
+- Se a consulta devolve linhas, cada linha é um alerta.
+- Ele passa por inativo, pendente e disparado.
+- O Prometheus decide; quem envia é o Alertmanager.
+- Confira o arquivo com promtool antes de recarregar.
+
+## for-labels-e-annotations
+- for evita avisar por um soluço.
+- keep_firing_for evita o abre e fecha.
+- labels identificam e encaminham; annotations explicam.
+- Nunca ponha o valor em um label.
+- Um bom texto diz o que houve, quanto e o que fazer.
+
+## instalar-o-alertmanager
+- O Prometheus descobre; o Alertmanager avisa.
+- Ele é um programa separado, na porta 9093.
+- O arquivo tem uma rota e pelo menos um destino.
+- Mande um alerta de teste antes de confiar.
+- Vários Prometheus podem usar o mesmo Alertmanager.
+
+## rotas-e-receivers
+- A rota de cima é o destino de quem não casou com nada.
+- As de baixo são testadas em ordem, e a primeira que casa vence.
+- continue: true faz testar as próximas também.
+- Uma rota herda o que não redefine.
+- Teste com amtool config routes test.
+
+## agrupar-silenciar-e-inibir
+- Agrupar junta alertas parecidos em uma mensagem.
+- group_wait espera a primeira; group_interval, as novidades; repeat_interval, a repetição.
+- Silenciar é calar de propósito, por um tempo.
+- Inibir cala um alerta quando outro mais grave explica.
+- Todo silêncio precisa de prazo e motivo.
+
+## alertas-no-slack-email-e-pagerduty
+- Telefone para o que não pode esperar; chat para o resto.
+- E-mail serve para resumo, e não para urgência.
+- A mensagem padrão é ruim; escreva um modelo.
+- A senha fica em arquivo separado, fora do Git.
+- send_resolved avisa quando acabou.
+
+## alertar-pelo-sintoma
+- Sintoma é o que o cliente sente.
+- Causa é o que você descobre depois, no painel.
+- Poucos alertas de sintoma cobrem muitas causas.
+- A exceção é o que vai virar sintoma com hora marcada.
+- Se não há o que fazer agora, não é alerta.
+
+## alertas-por-error-budget
+- O orçamento é quanto se pode falhar no mês sem quebrar a promessa.
+- Burn rate é a velocidade com que ele está sendo gasto.
+- Burn rate 1 gasta tudo exatamente no fim do período.
+- Rápido acorda gente; lento abre uma tarefa.
+- Duas janelas juntas evitam alerta atrasado e alerta que não apaga.
+
+## testar-alertas-com-promtool
+- promtool test rules roda regras contra dados inventados.
+- Você escreve as séries e o que espera em cada minuto.
+- Teste também o caso em que não deve disparar.
+- Uma hora de dados é testada em milésimos de segundo.
+- Coloque no CI, junto do check rules.
+
+## fadiga-de-alertas
+- Alerta ignorado é pior do que alerta inexistente.
+- Meça quantos tocam e quantos levaram a uma ação.
+- Teste o limite contra o passado antes de ligar.
+- Apagar regra é trabalho útil.
+- Uma meta comum é no máximo dois chamados por plantão.
+
 ## metricas-do-prometheus
 - São números com nome e rótulos, que o Prometheus busca na aplicação, em geral em `/metrics`.
 - Cada combinação de rótulos é uma série. Nunca use o id do usuário como rótulo.
