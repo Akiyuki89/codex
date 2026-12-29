@@ -5783,6 +5783,24 @@
        "facades-no-laravel": "Facades",
        "configuracao-e-ambiente-no-laravel": "Configuração e ambiente"
       }
+     },
+     {
+      "label": "Módulo XV",
+      "href": "/modulos/php-15",
+      "articles": {
+       "migracoes-seeders-e-factories-no-laravel": "Migrações, seeders e factories",
+       "eloquent-e-active-record": "Modelos do Eloquent",
+       "relacionamentos-no-eloquent": "Relacionamentos",
+       "carregamento-antecipado-no-eloquent": "Carregamento antecipado e N+1",
+       "escopos-casts-e-acessores-no-eloquent": "Escopos, casts e acessores",
+       "colecoes-do-laravel": "Coleções",
+       "consultas-avancadas-no-laravel": "Consultas avançadas",
+       "transacoes-no-laravel": "Transações",
+       "observadores-e-eventos-de-modelo": "Observadores e eventos de modelo",
+       "exclusao-logica-no-laravel": "Exclusão lógica",
+       "paginacao-no-laravel": "Paginação",
+       "busca-com-scout": "Busca com Scout"
+      }
      }
     ]
    }

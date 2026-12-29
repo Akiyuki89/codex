@@ -1383,3 +1383,87 @@
 - No código: `config('...')`, nunca `env()`.
 - Produção: `config:cache`.
 - `APP_DEBUG=false` na rua.
+
+## migracoes-seeders-e-factories-no-laravel
+- Migração: a forma das tabelas.
+- Seeder: dados que precisam existir.
+- Factory: dados inventados, aos montes.
+- `migrate:fresh --seed` recomeça do zero, em casa.
+- Migração já publicada não se edita.
+
+## eloquent-e-active-record
+- `Flor::find(3)` devolve um objeto.
+- `$flor->save()` grava só o que mudou.
+- `create()` precisa do `Fillable`.
+- `findOrFail` responde 404 sozinho.
+- Diga o nome da tabela em português.
+
+## relacionamentos-no-eloquent
+- Quem tem a coluna `_id` usa `belongsTo`.
+- O outro lado usa `hasMany`.
+- Muitos com muitos: tabela do meio.
+- `$p->itens` traz; `$p->itens()` monta consulta.
+- Chave estrangeira no banco, sempre.
+
+## carregamento-antecipado-no-eloquent
+- Relação dentro de laço: desconfie.
+- `with('cliente')` traz tudo em duas idas.
+- Peça só as colunas que usa.
+- `withCount` conta sem trazer.
+- Em casa, proíba o carregamento preguiçoso.
+
+## escopos-casts-e-acessores-no-eloquent
+- Escopo: um filtro com nome.
+- Cast: o tipo certo ao ler e ao gravar.
+- Acessor: um campo calculado.
+- `status` vira um enum, `entrega_em` vira data.
+- Escopo global: cuidado, ele se esconde.
+
+## colecoes-do-laravel
+- `collect($lista)`, ou o resultado do Eloquent.
+- Cada método devolve outra coleção.
+- `map`, `filter`, `groupBy`, `sum`, `pluck`.
+- Dá para fazer no banco? Faça no banco.
+- Muita coisa? `lazy()`.
+
+## consultas-avancadas-no-laravel
+- `when()` para o filtro que pode não vir.
+- Subconsulta em vez de laço.
+- `upsert` grava centenas de uma vez.
+- `toRawSql()` mostra o que vai sair.
+- SQL direto não é derrota.
+
+## transacoes-no-laravel
+- `DB::transaction(fn)`: deu erro, desfaz.
+- Exceção engolida lá dentro confirma.
+- Estoque: baixe com condição.
+- `lockForUpdate` segura a linha.
+- E-mail e fila só depois de confirmar.
+
+## observadores-e-eventos-de-modelo
+- `creating` antes, `created` depois.
+- `#[ObservedBy(...)]` no modelo.
+- Bom para: identificador, histórico, limpar cache.
+- Mudança em massa não dispara.
+- Regra do negócio não mora aqui.
+
+## exclusao-logica-no-laravel
+- `use SoftDeletes` e a coluna `deleted_at`.
+- As consultas escondem os apagados.
+- `withTrashed()` mostra; `restore()` devolve.
+- Índice único não sabe disso.
+- Pedido de exclusão da LGPD: apague de verdade.
+
+## paginacao-no-laravel
+- `paginate(20)`: números e total.
+- `simplePaginate(20)`: só anterior e próxima.
+- `cursorPaginate(20)`: rápida sempre.
+- A ordem tem de ser única.
+- `withQueryString()` mantém os filtros.
+
+## busca-com-scout
+- `Searchable` no modelo.
+- `Flor::search('roza')->get()`.
+- Motores: banco, Meilisearch, Typesense, Algolia.
+- O índice é uma cópia. Ela pode atrasar.
+- Comece pelo banco.
