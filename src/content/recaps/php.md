@@ -2531,3 +2531,59 @@
 - Aprovado é diferente de discutido.
 - O PHP 9 vai cobrar os avisos de hoje.
 - A melhor preparação é ficar em dia.
+
+## cheat-sheet-da-linguagem-php
+- `declare(strict_types=1)` no alto de todo arquivo.
+- `===` sempre; `==` quase nunca.
+- Dinheiro em centavos, com `int`.
+- `match` no lugar do `switch`.
+- `readonly` para dados, `enum` para listas fechadas.
+
+## cheat-sheet-de-arrays-e-textos-em-php
+- `map` recebe a função primeiro; `filter`, por último.
+- `array_filter` deixa buracos nas chaves.
+- `sort` muda o próprio array.
+- Texto com acento pede `mb_`.
+- `in_array` com `true` no fim, sempre.
+
+## cheat-sheet-do-composer
+- `install` obedece ao lock; `update` muda o lock.
+- O lock vai para o Git; a pasta vendor, não.
+- Atualize um pacote por vez.
+- `why` e `why-not` explicam quase todo conflito.
+- Em produção: `--no-dev` e autoload otimizado.
+
+## cheat-sheet-do-laravel-e-do-artisan
+- `make:model -mfsc` cria a família inteira.
+- `route:list` mostra o que existe de verdade.
+- `env()` só dentro da pasta config.
+- `optimize` ao publicar, `optimize:clear` ao depurar.
+- `queue:restart` depois de todo deploy.
+
+## cheat-sheet-do-eloquent
+- Relação usada em laço pede `with`.
+- `withCount` conta sem trazer as linhas.
+- `exists()` no lugar de `count() > 0`.
+- `chunkById` ou `lazyById` para tabela grande.
+- Mudança em massa não dispara eventos do modelo.
+
+## cheat-sheet-do-php-ini
+- `php --ini` diz qual arquivo vale.
+- Terminal e site podem ter arquivos diferentes.
+- Em produção, erro vai para o log, nunca para a tela.
+- `post_max_size` precisa ser maior que o arquivo enviado.
+- Mudou? Reinicie o PHP-FPM.
+
+## perguntas-de-entrevista-de-php
+- Responda, dê um exemplo e diga o limite.
+- “Não sei, eu procuraria assim” é uma boa resposta.
+- `==` contra `===` ainda cai.
+- Injeção de SQL, XSS e CSRF: saiba os três.
+- Leve uma história sua de erro e conserto.
+
+## glossario-de-php
+- PSR: um acordo de estilo entre projetos.
+- FPM: o programa que mantém o PHP pronto para o site.
+- OPcache: guarda o código já traduzido.
+- ORM: liga tabelas a objetos.
+- LTS: versão com suporte longo.

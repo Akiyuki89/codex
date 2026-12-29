@@ -6007,6 +6007,20 @@
        "nativephp": "Aplicativos de mesa e celular com NativePHP",
        "futuro-do-php": "O futuro do PHP"
       }
+     },
+     {
+      "label": "Módulo XXV",
+      "href": "/modulos/php-25",
+      "articles": {
+       "cheat-sheet-da-linguagem-php": "Cheat sheet da linguagem PHP",
+       "cheat-sheet-de-arrays-e-textos-em-php": "Cheat sheet de arrays e textos em PHP",
+       "cheat-sheet-do-composer": "Cheat sheet do Composer",
+       "cheat-sheet-do-laravel-e-do-artisan": "Cheat sheet do Laravel e do Artisan",
+       "cheat-sheet-do-eloquent": "Cheat sheet do Eloquent",
+       "cheat-sheet-do-php-ini": "Cheat sheet de configuração do php.ini",
+       "perguntas-de-entrevista-de-php": "Perguntas frequentes em entrevistas de PHP",
+       "glossario-de-php": "Glossário de PHP"
+      }
      }
     ]
    }
