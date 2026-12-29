@@ -1283,6 +1283,83 @@
 - Cada semana acrescenta uma peça.
 - O relatório é o que mostra o seu trabalho a alguém.
 
+## uma-caca-comeca-com-uma-pergunta
+- A hipótese precisa poder estar errada.
+- Escreva autor, comportamento, lugar e evidência.
+- Confira se o registro existe antes de começar.
+- Há três jeitos de caçar: por hipótese, por costume e com modelo.
+- Não achar nada só vale se você sabe o que olhou.
+
+## cacar-persistencia
+- Persistência é um jeito de continuar depois de reiniciar ou trocar a senha.
+- Todo sistema tem uma lista finita de lugares que iniciam programas.
+- Compare servidores iguais e comece pelo que aparece uma vez só.
+- Conta, chave e token também são persistência.
+- Achou um? Procure outros antes de remover.
+
+## cacar-movimentacao-lateral
+- O invasor raramente cai direto na máquina que quer.
+- Cada salto usa uma credencial válida, então a senha certa não tranquiliza.
+- Olhe o trio: conta, origem e destino.
+- Um caminho novo é comum; vários emendados, não.
+- Segmentar a rede reduz os caminhos possíveis.
+
+## cacar-conversas-com-servidores-de-comando
+- O programa invasor costuma chamar para fora, em vez de esperar.
+- Ritmo regular sozinho não acusa: atualizadores também têm.
+- Some ritmo, tamanho e raridade do destino.
+- Conteúdo cifrado não esconde o ritmo.
+- Bloquear a saída por padrão quebra a conversa.
+
+## da-caca-a-deteccao-permanente
+- Uma caça repetida à mão pela terceira vez deveria ser uma regra.
+- Teste a regra no passado antes de ligá-la no presente.
+- Escolha o limite pelo que ele acha e pelo que ele custa.
+- Exceção precisa de motivo, dono e data.
+- Nem toda caça vira alerta: algumas viram conserto ou relatório.
+
+## indicadores-ip-dominio-e-hash
+- Indicador é um rastro técnico que já apareceu em um ataque.
+- Hash é preciso e frágil; IP muda de dono; domínio dura um pouco mais.
+- Todo indicador precisa de contexto, fonte, confiança e vencimento.
+- Limpe a lista antes de usar: vencidos, internos e compartilhados.
+- Procure no passado, e não só daqui para a frente.
+
+## taticas-tecnicas-e-procedimentos
+- Tática responde por quê; técnica, como; procedimento, exatamente como.
+- Comportamento dura mais do que endereço e arquivo.
+- Uma boa detecção mira a técnica, e não um procedimento só.
+- Escreva em frases com verbo, e depois ponha o código do ATT&CK.
+- A mesma técnica pode servir a mais de uma tática.
+
+## misp-stix-e-taxii
+- STIX descreve ameaças em JSON, com objetos ligados entre si.
+- TAXII é a API que transporta esses objetos.
+- MISP é um programa livre para guardar, relacionar e trocar.
+- A marcação TLP diz até onde a informação pode ir.
+- Comece com um grupo pequeno e de confiança.
+
+## o-modelo-diamante-e-a-kill-chain
+- A kill chain tem sete fases, em ordem.
+- Interromper uma fase atrapalha as seguintes.
+- O diamante tem quatro pontas ligadas.
+- Conhecida uma ponta, as linhas sugerem o que procurar.
+- Os dois simplificam; o ATT&CK traz os detalhes.
+
+## ler-um-relatorio-de-ameaca-e-agir
+- Comece por quem foi atingido e com quais produtos.
+- Separe o que foi visto do que foi suposto.
+- Tire do texto comportamentos, e não só endereços.
+- Termine em poucas tarefas com dono.
+- Descartar um relatório também é um resultado; anote por quê.
+
+## grupos-conhecidos-e-a-armadilha-da-atribuicao
+- Atribuir é ligar um ataque a uma pessoa, grupo ou país.
+- Pistas podem ser plantadas para acusar outro.
+- Cada empresa dá um nome diferente ao mesmo grupo.
+- Diga sempre com quanta confiança você afirma.
+- Para defender, o comportamento importa mais do que o nome.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.

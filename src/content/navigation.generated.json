@@ -10443,6 +10443,23 @@
     }
    },
    {
+    "label": "Módulo XXIII",
+    "href": "/modulos/cybersec-devsecops-23",
+    "articles": {
+     "uma-caca-comeca-com-uma-pergunta": "Uma caça começa com uma pergunta",
+     "cacar-persistencia": "Caçar persistência",
+     "cacar-movimentacao-lateral": "Caçar movimentação lateral",
+     "cacar-conversas-com-servidores-de-comando": "Caçar conversas com servidores de comando",
+     "da-caca-a-deteccao-permanente": "Da caça à detecção permanente",
+     "indicadores-ip-dominio-e-hash": "Indicadores: IP, domínio e hash",
+     "taticas-tecnicas-e-procedimentos": "Táticas, técnicas e procedimentos",
+     "misp-stix-e-taxii": "MISP, STIX e TAXII",
+     "o-modelo-diamante-e-a-kill-chain": "O modelo diamante e a kill chain",
+     "ler-um-relatorio-de-ameaca-e-agir": "Ler um relatório de ameaça e agir",
+     "grupos-conhecidos-e-a-armadilha-da-atribuicao": "Grupos conhecidos e a armadilha da atribuição"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {
