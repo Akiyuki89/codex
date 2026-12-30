@@ -25,13 +25,13 @@ curva ambar: 3.4-0.25*(x+1.5)
 
 ## As formas da reta
 
-| Forma | Equação | Boa para |
-| --- | --- | --- |
-| [ponto e $m$](/conceitos/achar-a-equacao-de-uma-reta) | $y - y_0 = m(x - x_0)$ | montar |
-| [reduzida](/conceitos/equacao-reduzida-da-reta) | $y = mx + n$ | desenhar |
-| [geral](/conceitos/equacao-geral-da-reta) | $ax + by + c = 0$ | distância |
-| [segmentária](/conceitos/equacao-segmentaria-da-reta) | $\frac{x}{p} + \frac{y}{q} = 1$ | cortes |
-| [paramétrica](/conceitos/equacoes-parametricas-da-reta) | $P_0 + t\,\vec{v}$ | movimento |
+| Forma | Equação |
+| --- | --- |
+| [ponto e $m$](/conceitos/achar-a-equacao-de-uma-reta), para montar | $y - y_0 = m(x - x_0)$ |
+| [reduzida](/conceitos/equacao-reduzida-da-reta), para desenhar | $y = mx + n$ |
+| [geral](/conceitos/equacao-geral-da-reta), para distâncias | $ax + by + c = 0$ |
+| [segmentária](/conceitos/equacao-segmentaria-da-reta), para os cortes | $\frac{x}{p} + \frac{y}{q} = 1$ |
+| [paramétrica](/conceitos/equacoes-parametricas-da-reta), para movimento | $P_0 + t\,\vec{v}$ |
 
 $$
 m = \frac{y_2 - y_1}{x_2 - x_1} = \tan\theta = -\frac{a}{b}

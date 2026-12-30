@@ -1667,6 +1667,102 @@
 - Circunferência é a fórmula da distância ao quadrado.
 - Para comparar com o raio, use a distância até o centro.
 
+## de-onde-vem-as-conicas
+- São as curvas que aparecem quando um plano corta um cone.
+- Corte deitado: circunferência. Um pouco inclinado: elipse.
+- Paralelo ao lado do cone: parábola. Mais em pé: hipérbole.
+- Todas têm equação do segundo grau.
+
+## elipse
+- A soma das distâncias aos dois focos é sempre a mesma.
+- Na equação há uma soma igual a 1.
+- As raízes dos números de baixo são os meios-eixos.
+- É uma circunferência esticada em uma direção.
+
+## focos-e-eixos-da-elipse
+- O eixo maior passa pelos focos.
+- Na elipse, a² é igual a b² mais c², com a sendo o maior.
+- O número maior de baixo mostra em que eixo estão os focos.
+- O barbante mede o eixo maior inteiro.
+
+## hiperbole
+- A diferença das distâncias aos focos é constante.
+- Na equação há uma subtração igual a 1.
+- O termo positivo mostra para que lado ela abre.
+- Aqui c² é a² mais b²: os focos ficam por fora dos vértices.
+
+## assintotas-da-hiperbole
+- São as diagonais do retângulo de lados 2a e 2b.
+- Troque o 1 por 0 na equação e elas aparecem.
+- A curva chega perto, mas não toca.
+- Quando a é igual a b, elas se cruzam em ângulo reto.
+
+## parabola-foco-e-diretriz
+- O foco é um ponto; a diretriz é uma reta do outro lado.
+- Todo ponto da curva está à mesma distância dos dois.
+- O vértice fica no meio do caminho entre eles.
+- Na forma x² = 4py, p é a distância do vértice ao foco.
+
+## excentricidade
+- Vale c dividido por a.
+- Zero é círculo; entre 0 e 1, elipse; 1, parábola; acima de 1, hipérbole.
+- Mede a forma, e não o tamanho.
+- Também é a razão entre a distância ao foco e à diretriz.
+
+## reta-tangente-a-uma-conica
+- Um x de cada x² vira o x do ponto; o outro continua letra.
+- Um termo sozinho vira a média do valor do ponto com a letra.
+- O ponto precisa estar na curva.
+- Derivação implícita dá o mesmo resultado.
+
+## propriedades-de-reflexao-das-conicas
+- Ao refletir, o ângulo de entrada é igual ao de saída, medido na tangente.
+- Elipse: de um foco para o outro.
+- Parábola: do foco para fora em linhas paralelas, e vice-versa.
+- Hipérbole: o raio que mira um foco é desviado para o outro.
+
+## translacao-de-eixos
+- Mover a curva h para a direita troca x por x menos h.
+- O sinal parece invertido: menos leva para a direita.
+- Tamanho, forma e excentricidade ficam iguais.
+- Mudar a origem é olhar a mesma curva de outro lugar.
+
+## conicas-fora-da-origem
+- Junte os termos em x, junte os em y e ponha os coeficientes em evidência.
+- Complete os dois quadrados, compensando do outro lado.
+- Divida para o outro lado ficar 1.
+- Na parábola só uma letra tem quadrado.
+
+## rotacao-de-eixos
+- O termo xy aparece quando a cônica está inclinada.
+- As fórmulas de giro usam o seno e o cosseno do ângulo.
+- O ângulo certo faz o termo xy sumir.
+- Quando os coeficientes de x² e y² são iguais, o ângulo é 45 graus.
+
+## reconhecer-uma-conica-pela-equacao
+- Sem termo xy, basta olhar os sinais de x² e y².
+- Com termo xy, calcule B² menos 4AC.
+- Negativo: elipse. Zero: parábola. Positivo: hipérbole.
+- Confira se a figura não é um caso degenerado.
+
+## conicas-em-coordenadas-polares
+- A origem fica no foco, e não no centro.
+- Uma fórmula serve para as quatro cônicas.
+- O número junto do cosseno é a excentricidade, desde que haja 1 no outro termo.
+- O ângulo zero dá o ponto mais próximo do foco.
+
+## orbitas-dos-planetas
+- A órbita é uma elipse, e o Sol está em um foco, não no centro.
+- Perto do Sol o planeta corre; longe, vai devagar.
+- Áreas iguais em tempos iguais.
+- O quadrado do ano é proporcional ao cubo do tamanho da órbita.
+
+## cheat-sheet-de-conicas
+- Elipse soma, hipérbole subtrai, parábola empata.
+- Na elipse c² subtrai; na hipérbole c² soma.
+- Do outro lado do igual tem de haver 1.
+- Com termo xy, use B² menos 4AC.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.

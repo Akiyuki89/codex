@@ -165,7 +165,7 @@ export const retasECircunferencias = {
     keywords: ["geral", "completar quadrados", "centro", "raio", "circunferência", "expandida"],
     summary: "A reduzida com os parênteses abertos. Completar quadrados fecha de novo e devolve centro e raio.",
     authored: true,
-    related: ["equacao-reduzida-da-circunferencia", "equacoes-do-segundo-grau"],
+    related: ["equacao-reduzida-da-circunferencia", "equacoes-do-segundo-grau", "reconhecer-uma-conica-pela-equacao", "conicas-fora-da-origem"],
   },
   "ponto-e-circunferencia": {
     slug: "ponto-e-circunferencia",
@@ -198,7 +198,7 @@ export const retasECircunferencias = {
     keywords: ["tangente", "circunferência", "raio perpendicular", "ponto externo", "encosta", "equação"],
     summary: "O raio e a tangente se encontram em ângulo reto. Dessa frase saem todas as contas.",
     authored: true,
-    related: ["reta-e-circunferencia", "retas-perpendiculares", "reta-tangente-e-reta-normal"],
+    related: ["reta-e-circunferencia", "retas-perpendiculares", "reta-tangente-e-reta-normal", "reta-tangente-a-uma-conica"],
   },
   "duas-circunferencias": {
     slug: "duas-circunferencias",
@@ -231,6 +231,6 @@ export const retasECircunferencias = {
     keywords: ["fórmulas", "resumo", "reta", "circunferência", "consulta", "distância", "tangente", "paralela"],
     summary: "Todas as formas da reta, da circunferência e dos encontros entre elas, em uma página.",
     authored: true,
-    related: ["cheat-sheet-de-vetores", "achar-a-equacao-de-uma-reta", "equacao-reduzida-da-circunferencia"],
+    related: ["cheat-sheet-de-vetores", "cheat-sheet-de-conicas", "achar-a-equacao-de-uma-reta", "equacao-reduzida-da-circunferencia"],
   },
 } satisfies ConceptMap;

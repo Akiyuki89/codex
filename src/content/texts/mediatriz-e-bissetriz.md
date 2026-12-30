@@ -55,7 +55,7 @@ Os quadrados se cancelam dos dois lados, e sobra $12x + 8y = 72$, isto é, $3x +
 
 > [!atencao] Lugar geométrico
 >
-> É o nome de “todos os pontos que cumprem uma regra”. Escreve-se a regra com $x$ e $y$, simplifica-se, e a figura aparece. A [circunferência](/conceitos/equacao-reduzida-da-circunferencia) e as cônicas nascem assim.
+> É o nome de “todos os pontos que cumprem uma regra”. Escreve-se a regra com $x$ e $y$, simplifica-se, e a figura aparece. A [circunferência](/conceitos/equacao-reduzida-da-circunferencia) e as [cônicas](/conceitos/de-onde-vem-as-conicas) nascem assim.
 
 ## Achar a bissetriz
 

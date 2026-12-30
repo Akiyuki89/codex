@@ -73,7 +73,7 @@ $2x^2 + 2y^2 - 8x + 12y - 6 = 0$. **Divida tudo por 2 antes**: $x^2 + y^2 - 4x +
 
 Três exigências:
 
-1. $x^2$ e $y^2$ com o **mesmo** coeficiente. $x^2 + 4y^2 = 9$ é uma elipse.
+1. $x^2$ e $y^2$ com o **mesmo** coeficiente. $x^2 + 4y^2 = 9$ é uma [elipse](/conceitos/elipse).
 2. **Sem** termo $xy$.
 3. $r^2 > 0$.
 

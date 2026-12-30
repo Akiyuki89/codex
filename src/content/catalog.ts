@@ -30,6 +30,7 @@ import { calculo4 } from "./concepts/calculo-4";
 import { equacoesDiferenciais } from "./concepts/equacoes-diferenciais";
 import { pontosEVetoresNoPlano } from "./concepts/pontos-e-vetores-no-plano";
 import { retasECircunferencias } from "./concepts/retas-e-circunferencias";
+import { conicas } from "./concepts/conicas";
 import { mensageria } from "./concepts/mensageria";
 import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
@@ -160,6 +161,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...redis,
   ...matematica,
   ...preCalculo,
+  ...conicas,
   ...retasECircunferencias,
   ...pontosEVetoresNoPlano,
   ...equacoesDiferenciais,

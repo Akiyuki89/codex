@@ -10398,6 +10398,32 @@
       }
      },
      {
+      "label": "Submódulo III.3",
+      "href": "/modulos/matematica-3-3",
+      "parent": {
+       "label": "Módulo III",
+       "href": "/modulos/matematica-3"
+      },
+      "articles": {
+       "de-onde-vem-as-conicas": "De onde vêm as cônicas",
+       "elipse": "Elipse",
+       "focos-e-eixos-da-elipse": "Focos e eixos da elipse",
+       "hiperbole": "Hipérbole",
+       "assintotas-da-hiperbole": "Assíntotas da hipérbole",
+       "parabola-foco-e-diretriz": "Parábola: foco e diretriz",
+       "excentricidade": "Excentricidade",
+       "reta-tangente-a-uma-conica": "Reta tangente a uma cônica",
+       "propriedades-de-reflexao-das-conicas": "Propriedades de reflexão das cônicas",
+       "translacao-de-eixos": "Translação de eixos",
+       "conicas-fora-da-origem": "Cônicas fora da origem",
+       "rotacao-de-eixos": "Rotação de eixos",
+       "reconhecer-uma-conica-pela-equacao": "Reconhecer uma cônica pela equação",
+       "conicas-em-coordenadas-polares": "Cônicas em coordenadas polares",
+       "orbitas-dos-planetas": "Órbitas dos planetas",
+       "cheat-sheet-de-conicas": "Cheat sheet de cônicas"
+      }
+     },
+     {
       "label": "Módulo V",
       "href": "/modulos/matematica-5",
       "articles": {
