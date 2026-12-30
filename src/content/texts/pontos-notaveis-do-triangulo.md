@@ -79,7 +79,7 @@ Duas sempre se cruzam. A terceira é a surpresa. Nas mediatrizes, veja: no cruza
 
 > [!sim] As áreas contam o peso
 >
-> $G$ parte o triângulo em três de áreas iguais. $I$, em três proporcionais aos lados. Todos os “centros” são pesos nos cantos: coordenadas baricêntricas.
+> $G$ parte o triângulo em três de áreas iguais. $I$, em três proporcionais aos lados. Todos os “centros” são pesos nos cantos: [coordenadas baricêntricas](/conceitos/coordenadas-baricentricas).
 
 ## Treine
 

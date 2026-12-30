@@ -65,7 +65,7 @@ $$
 
 ## Dois espelhos seguidos
 
-Reflita em um ponto $M$ e depois em outro, $N$. O resultado é $2N - (2M - P) = P + 2(N - M)$: uma **translação**, pelo dobro da distância entre os dois. $P$ nem importa: tudo anda igual.
+Reflita em um ponto $M$ e depois em outro, $N$. O resultado é $2N - (2M - P) = P + 2(N - M)$: uma **[translação](/conceitos/translacao-de-figuras)**, pelo dobro da distância entre os dois. $P$ nem importa: tudo anda igual.
 
 > [!sim] Simetria central é meia-volta
 >

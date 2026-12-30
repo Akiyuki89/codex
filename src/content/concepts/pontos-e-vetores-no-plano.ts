@@ -253,7 +253,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["simétrico", "espelho", "reflexão", "origem", "eixo", "ponto médio", "central"],
     summary: "O outro lado do espelho. Trocar um sinal, dois sinais, ou dar o mesmo passo de novo.",
     authored: true,
-    related: ["ponto-medio", "simetrico-em-relacao-a-uma-reta", "pontos-e-coordenadas"],
+    related: ["ponto-medio", "simetrico-em-relacao-a-uma-reta", "reflexao-de-figuras", "pontos-e-coordenadas"],
   },
   "area-de-um-poligono-por-coordenadas": {
     slug: "area-de-um-poligono-por-coordenadas",

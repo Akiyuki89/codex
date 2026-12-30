@@ -33,7 +33,7 @@ retangulo ambar: 4.5 2.25 2.25 2.25
 retangulo ambar: 6.75 0 2.25 2.25
 ```
 
-Repita mais algumas vezes e aparece o triângulo de Sierpinski, um fractal.
+Repita mais algumas vezes e aparece o triângulo de Sierpinski, um [fractal](/conceitos/fractais).
 
 ## Um exemplo
 

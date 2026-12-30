@@ -10445,6 +10445,53 @@
       }
      },
      {
+      "label": "Submódulo III.4",
+      "href": "/modulos/matematica-3-4",
+      "parent": {
+       "label": "Módulo III",
+       "href": "/modulos/matematica-3"
+      },
+      "articles": {
+       "cicloide": "Cicloide: o caminho da roda",
+       "epicicloides-e-hipocicloides": "Epicicloides e hipocicloides",
+       "astroide": "Astroide",
+       "evolvente": "Evolvente: o barbante que se desenrola",
+       "espirais": "Espirais",
+       "rosaceas": "Rosáceas",
+       "cardioide-e-limacons": "Cardioide e limaçons",
+       "lemniscata": "Lemniscata",
+       "catenaria": "Catenária: a corrente pendurada",
+       "curvas-de-lissajous": "Curvas de Lissajous",
+       "helice": "Hélice",
+       "fractais": "Fractais: curvas sem fim",
+       "cheat-sheet-de-curvas-famosas": "Cheat sheet de curvas famosas"
+      }
+     },
+     {
+      "label": "Submódulo III.5",
+      "href": "/modulos/matematica-3-5",
+      "parent": {
+       "label": "Módulo III",
+       "href": "/modulos/matematica-3"
+      },
+      "articles": {
+       "isometrias": "O que é uma isometria",
+       "translacao-de-figuras": "Translação de figuras",
+       "rotacao-de-figuras": "Rotação de figuras por coordenadas",
+       "reflexao-de-figuras": "Reflexão de figuras por coordenadas",
+       "reflexao-com-deslizamento": "Reflexão com deslizamento",
+       "os-quatro-movimentos-do-plano": "Os quatro movimentos do plano",
+       "homotetia": "Homotetia",
+       "semelhancas-do-plano": "Semelhanças do plano",
+       "inversao-em-uma-circunferencia": "Inversão em uma circunferência",
+       "simetrias-de-uma-figura": "Simetrias de uma figura",
+       "mosaicos": "Mosaicos e papéis de parede",
+       "geometria-com-numeros-complexos": "Geometria com números complexos",
+       "coordenadas-baricentricas": "Coordenadas baricêntricas",
+       "cheat-sheet-de-transformacoes-geometricas": "Cheat sheet de transformações geométricas"
+      }
+     },
+     {
       "label": "Submódulo III.6",
       "href": "/modulos/matematica-3-6",
       "parent": {

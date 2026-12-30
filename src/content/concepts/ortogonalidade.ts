@@ -110,7 +110,7 @@ export const ortogonalidade = {
     keywords: ["ortogonal", "matriz", "rotação", "reflexão", "transposta", "inversa", "preserva", "isometria"],
     summary: "Giram e espelham sem deformar nada. E a inversa delas é só virar a tabela.",
     authored: true,
-    related: ["bases-ortonormais", "rotacao-com-matrizes", "decomposicao-qr"],
+    related: ["bases-ortonormais", "rotacao-com-matrizes", "decomposicao-qr", "isometrias"],
   },
   "projecao-ortogonal": {
     slug: "projecao-ortogonal",

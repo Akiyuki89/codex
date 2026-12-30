@@ -2909,6 +2909,168 @@
 - SVD: gira, estica, gira.
 - Cortar camadas da SVD dá o melhor resumo possível.
 
+## cicloide
+- É o caminho de um ponto da borda de uma roda que rola.
+- x = r(t − sen t) e y = r(1 − cos t).
+- Um arco tem comprimento 8r e área de três rodas.
+- É a rampa em que a bolinha chega mais depressa.
+
+## epicicloides-e-hipocicloides
+- Epicicloide: a roda pequena rola por fora.
+- Hipocicloide: rola por dentro.
+- A razão entre os raios dá o número de bicos.
+- Razão de números inteiros fecha a curva; irracional nunca fecha.
+
+## astroide
+- Tem equação x elevado a 2/3 mais y elevado a 2/3 igual a constante.
+- É uma roda girando dentro de outra quatro vezes maior.
+- Uma escada escorregando encosta nela o tempo todo.
+- Perímetro 6a, área três oitavos de pi a².
+
+## evolvente
+- A ponta do fio esticado que sai do carretel.
+- O fio é sempre tangente ao círculo e mede o arco desenrolado.
+- A distância entre duas voltas é a circunferência do carretel.
+- Dentes de engrenagem têm essa forma.
+
+## espirais
+- Arquimedes: r = aθ, a mesma distância a cada volta.
+- Logarítmica: r cresce pelo mesmo fator a cada volta.
+- A logarítmica corta todos os raios com o mesmo ângulo.
+- Ampliar a logarítmica é o mesmo que girá-la.
+
+## rosaceas
+- A equação é r = a cos(kθ).
+- Com k ímpar, k pétalas; com k par, o dobro.
+- O a é o tamanho da pétala.
+- Raio negativo é o que explica a diferença.
+
+## cardioide-e-limacons
+- Limaçon: r = b + a cos θ.
+- Com a = b, é a cardioide, com um bico no centro.
+- Com b menor, aparece um laço por dentro.
+- É a moeda que rola em volta de outra igual.
+
+## lemniscata
+- Produto das distâncias a dois focos constante.
+- Em polares: r² = a² cos 2θ.
+- É um caso das ovais de Cassini.
+- Cada laço tem área a²/2, sem pi.
+
+## catenaria
+- É o cosseno hiperbólico: y = a cosh(x/a).
+- Não é parábola, embora perto do fundo quase não se note.
+- Ponte pênsil, com peso no tabuleiro, é parábola.
+- De cabeça para baixo, é o arco que só sente compressão.
+
+## curvas-de-lissajous
+- x é um seno e y é outro, com ritmos diferentes.
+- A razão entre os ritmos se conta nos laços.
+- Ritmos iguais dão reta, elipse ou círculo, conforme a fase.
+- Se a razão é irracional, a curva nunca fecha.
+
+## helice
+- É girar e subir ao mesmo tempo.
+- O passo é quanto sobe por volta.
+- Desenrolada, é a hipotenusa de um triângulo.
+- É o caminho mais curto sobre o cilindro.
+
+## fractais
+- Cada pedaço é uma cópia menor do todo.
+- A curva de Koch tem comprimento infinito e cerca uma área finita.
+- Dimensão: logaritmo das cópias dividido pelo da redução.
+- Mandelbrot sai de repetir uma conta com números complexos.
+
+## cheat-sheet-de-curvas-famosas
+- Curvas que rolam: centro que anda mais ponto que gira.
+- Curvas em polares: a distância depende do ângulo.
+- Curvas da natureza: forças ou ritmos em equilíbrio.
+- Reconheça pela origem, não pela fórmula.
+
+## isometrias
+- Conserva a distância entre dois pontos quaisquer.
+- Por isso conserva também ângulos, áreas e formas.
+- Em coordenadas: uma matriz ortogonal mais um deslocamento.
+- Três pontos dizem tudo sobre a isometria.
+
+## translacao-de-figuras
+- Some (h, k) a todos os pontos.
+- Nenhum ponto fica parado, a não ser que não se mova nada.
+- Na equação, troque x por x − h e y por y − k.
+- Duas translações seguidas somam os vetores.
+
+## rotacao-de-figuras
+- 90 graus: (x, y) vira (−y, x).
+- Ângulo qualquer: cosseno e seno misturam x e y.
+- Centro fora da origem: tire, gire, devolva.
+- Só o centro fica parado.
+
+## reflexao-de-figuras
+- Os pontos do espelho não se mexem.
+- Eixo x: troca o sinal do y. Reta y = x: troca as letras.
+- Reta com ângulo α pela origem: usa cosseno e seno de 2α.
+- Dois espelhos que se cruzam fazem um giro do dobro do ângulo.
+
+## reflexao-com-deslizamento
+- Refletir em uma reta e deslizar na direção dela.
+- A ordem dos dois não importa.
+- Nenhum ponto fica parado.
+- Feita duas vezes, vira uma translação.
+
+## os-quatro-movimentos-do-plano
+- Toda isometria do plano é uma dessas quatro.
+- Duas perguntas decidem: virou do avesso? Algum ponto parou?
+- Cada uma é feita de um, dois ou três espelhos.
+- No espaço, há seis, com o movimento de parafuso.
+
+## homotetia
+- Cada ponto anda na linha que o liga ao centro.
+- As distâncias são multiplicadas por k; as áreas, por k².
+- Ângulos e direções não mudam.
+- Razão negativa passa para o outro lado do centro.
+
+## semelhancas-do-plano
+- Multiplica todas as distâncias pelo mesmo número.
+- É uma isometria seguida de uma homotetia.
+- Conserva ângulos e proporções.
+- Se a razão não é 1, sempre há exatamente um ponto parado.
+
+## inversao-em-uma-circunferencia
+- O ponto vai para a mesma direção, com distâncias que se multiplicam em r².
+- A borda fica parada; o centro vai para o infinito.
+- Círculo que passa pelo centro vira reta.
+- Os ângulos entre curvas não mudam.
+
+## simetrias-de-uma-figura
+- Simetria é um movimento que deixa a figura igual.
+- O polígono regular de n lados tem 2n: n giros e n espelhos.
+- Não fazer nada conta como uma.
+- Duas simetrias seguidas dão outra simetria.
+
+## mosaicos
+- Em volta de cada ponto os ângulos somam 360 graus.
+- Só três polígonos regulares ladrilham sozinhos.
+- Todo triângulo e todo quadrilátero ladrilham.
+- Existem 17 tipos de simetria de papel de parede.
+
+## geometria-com-numeros-complexos
+- O ponto (x, y) é o número x + yi.
+- Somar é transladar.
+- Multiplicar gira pelo ângulo e amplia pelo módulo.
+- Multiplicar por i é girar 90 graus.
+
+## coordenadas-baricentricas
+- O ponto é uma média dos cantos, com pesos que somam 1.
+- Cada peso é a fração da área do triângulo oposto.
+- Todos positivos: o ponto está dentro.
+- Servem para espalhar cor, altura ou luz pelo triângulo.
+
+## cheat-sheet-de-transformacoes-geometricas
+- Fora da origem: tire o centro, transforme, devolva.
+- Na equação de uma curva, entra o movimento ao contrário.
+- Determinante negativo: virou do avesso.
+- Área muda com o quadrado da razão.
+
 ## erros-de-arredondamento
 - Um número comum no computador tem cerca de 16 algarismos.
 - Cada conta erra um pouquinho, na última casa.

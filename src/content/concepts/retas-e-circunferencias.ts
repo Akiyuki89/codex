@@ -264,7 +264,7 @@ export const retasECircunferencias = {
     keywords: ["simétrico", "reta", "reflexão", "pé da perpendicular", "espelho", "axial", "caminho mais curto"],
     summary: "Ande reto até o espelho e continue a mesma distância do outro lado.",
     authored: true,
-    related: ["simetrico-de-um-ponto", "distancia-de-ponto-a-reta", "retas-perpendiculares"],
+    related: ["simetrico-de-um-ponto", "distancia-de-ponto-a-reta", "reflexao-de-figuras", "retas-perpendiculares"],
   },
   "pontos-notaveis-do-triangulo": {
     slug: "pontos-notaveis-do-triangulo",
@@ -308,6 +308,6 @@ export const retasECircunferencias = {
     keywords: ["potência", "ponto", "eixo radical", "secante", "tangente", "cordas", "circunferência"],
     summary: "Trace qualquer reta por um ponto e corte a roda. O produto das duas distâncias nunca muda.",
     authored: true,
-    related: ["ponto-e-circunferencia", "reta-tangente-a-circunferencia", "duas-circunferencias"],
+    related: ["ponto-e-circunferencia", "reta-tangente-a-circunferencia", "duas-circunferencias", "inversao-em-uma-circunferencia"],
   },
 } satisfies ConceptMap;
