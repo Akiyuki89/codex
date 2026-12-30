@@ -11858,6 +11858,31 @@
     }
    },
    {
+    "label": "Módulo XXVIII",
+    "href": "/modulos/cybersec-devsecops-28",
+    "articles": {
+     "desenhar-uma-esteira-segura": "Desenhar uma esteira segura",
+     "barrar-segredos-antes-do-commit": "Barrar segredos antes do commit",
+     "sast-sem-afogar-o-time": "SAST sem afogar o time",
+     "sca-a-biblioteca-vulneravel": "SCA: a biblioteca vulnerável",
+     "dast-contra-o-ambiente-de-teste": "DAST contra o ambiente de teste",
+     "analisar-terraform-e-manifestos": "Analisar Terraform e manifestos",
+     "escanear-e-assinar-imagens": "Escanear e assinar imagens",
+     "quando-quebrar-o-build": "Quando quebrar o build",
+     "como-se-invade-um-pipeline": "Como se invade um pipeline",
+     "trocar-chaves-fixas-por-oidc": "Trocar chaves fixas por OIDC",
+     "sbom-na-pratica": "SBOM na prática",
+     "slsa-de-onde-veio-este-arquivo": "SLSA: de onde veio este arquivo",
+     "sigstore-e-cosign": "Sigstore e Cosign",
+     "pacotes-falsos-typosquatting-e-confusao-de-dependencia": "Pacotes falsos: typosquatting e confusão de dependência",
+     "vex-vulneravel-mas-nao-exploravel": "VEX: vulnerável, mas não explorável",
+     "politica-como-codigo-com-opa-e-kyverno": "Política como código com OPA e Kyverno",
+     "trocar-segredos-sem-parar-nada": "Trocar segredos sem parar nada",
+     "juntar-os-achados-e-priorizar": "Juntar os achados e priorizar",
+     "missao-uma-esteira-que-barra-cinco-ataques": "Missão: uma esteira que barra cinco ataques"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {

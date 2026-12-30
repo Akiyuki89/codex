@@ -1773,6 +1773,139 @@
 - Responda em poucos dias, mesmo sem solução.
 - Agradeça quem avisa, ainda que esteja enganado.
 
+## desenhar-uma-esteira-segura
+- Rápido primeiro, demorado depois.
+- Cada etapa responde a uma pergunta só.
+- O que foi testado é o que vai ao ar.
+- Quem constrói não tem a chave de publicar.
+- Até dez minutos, ou o time contorna.
+
+## barrar-segredos-antes-do-commit
+- O lugar mais barato é antes do commit.
+- O gancho local ajuda; ele pode ser pulado.
+- A esteira repete a conferência, sem exceção.
+- Ensine a ferramenta o formato das suas chaves.
+- Vazou? Troque primeiro, limpe depois.
+
+## sast-sem-afogar-o-time
+- Cobre só o código novo; o antigo vira plano.
+- Poucas regras, de alta certeza, para começar.
+- Toda mensagem diz como consertar.
+- Exceção tem motivo escrito e revisão.
+- Teste a regra com casos bons e ruins.
+
+## sca-a-biblioteca-vulneravel
+- Confere o que está travado, inclusive as indiretas.
+- Rode no pedido de mudança e também todo dia.
+- A mesma falha tem vários nomes; junte-os.
+- Três perguntas: tem correção, é usada, é explorada?
+- Biblioteca nova é o melhor momento de barrar.
+
+## dast-contra-o-ambiente-de-teste
+- Olha de fora, como um visitante faria.
+- Só no ambiente de teste, que é seu.
+- Comece pelo modo passivo, que só observa.
+- Dê a ele um usuário e a lista de rotas.
+- O que ele acha costuma ser configuração.
+
+## analisar-terraform-e-manifestos
+- Infraestrutura é código: dá para revisar antes.
+- Uma linha errada vale para cem máquinas.
+- As regras prontas cobrem o comum, não a sua casa.
+- Confira o plano, e não só os arquivos.
+- Verifique também o que já está no ar.
+
+## escanear-e-assinar-imagens
+- Apagar em outra camada não apaga nada.
+- Menos programas dentro, menos avisos.
+- Escaneie antes de publicar e depois, todo dia.
+- Assine o digest, e nunca a etiqueta.
+- Assinar só serve se alguém conferir.
+
+## quando-quebrar-o-build
+- Barre o que é novo, certo, grave e tem conserto.
+- O resto avisa, com prazo.
+- Exceção tem dono, motivo e data de validade.
+- Deve haver uma saída de emergência, registrada.
+- Meça quantas vezes barrou à toa.
+
+## como-se-invade-um-pipeline
+- A esteira é produção: tem chaves e publica.
+- Etiqueta muda de lugar; o número completo, não.
+- Código de estranho nunca roda perto de segredo.
+- Observe saídas de rede e execuções fora de hora.
+- Se suspeitar, troque todas as chaves que ela via.
+
+## trocar-chaves-fixas-por-oidc
+- Chave que não existe não vaza.
+- A esteira prova quem é, e recebe acesso curto.
+- A nuvem confere emissor, destino, sujeito e prazo.
+- Condição larga demais entrega acesso a estranhos.
+- Migre um trabalho por vez e apague a chave.
+
+## sbom-na-pratica
+- A lista serve para responder rápido, e não para enfeitar.
+- Gere na construção, a cada versão.
+- Guarde junto do que ela descreve.
+- Compare duas: o que entrou de novo?
+- Lista velha engana mais que lista nenhuma.
+
+## slsa-de-onde-veio-este-arquivo
+- Proveniência é a certidão de nascimento do arquivo.
+- Diz o código, a máquina e o hash do resultado.
+- Quem assina é a esteira, e não a pessoa.
+- Nível maior: mais difícil de falsificar.
+- Só protege se alguém conferir antes de usar.
+
+## sigstore-e-cosign
+- A identidade assina; não há chave para perder.
+- O certificado vale dez minutos.
+- O caderno público prova a hora da assinatura.
+- Ao conferir, diga QUEM deveria ter assinado.
+- O que vai ao caderno público fica para sempre.
+
+## pacotes-falsos-typosquatting-e-confusao-de-dependencia
+- Instalar um pacote é executar código de estranhos.
+- Copie o nome da documentação, nunca da memória.
+- Nome interno precisa de dono também lá fora.
+- Uma fonte por pacote, dita com todas as letras.
+- Scripts de instalação desligados por padrão.
+
+## vex-vulneravel-mas-nao-exploravel
+- Ter a peça é diferente de estar em perigo.
+- São quatro situações, com nomes fixos.
+- “Não afetado” exige um motivo da lista.
+- A afirmação vale para uma versão do produto.
+- Errar aqui esconde um problema de verdade.
+
+## politica-como-codigo-com-opa-e-kyverno
+- A regra vira arquivo, com revisão e teste.
+- A mesma regra vale na esteira e na entrada.
+- Comece avisando; só depois recuse.
+- A mensagem diz como consertar.
+- Se o porteiro cair, o que acontece? Decida antes.
+
+## trocar-segredos-sem-parar-nada
+- Por um tempo, a velha e a nova valem juntas.
+- A ordem é criar, distribuir, conferir e desligar.
+- Desligue só quando ninguém mais usar a velha.
+- No vazamento, a pressa vence o conforto.
+- Treine em dia calmo: na crise, será automático.
+
+## juntar-os-achados-e-priorizar
+- Um lugar só, com o mesmo formato.
+- A mesma falha, vista por três, é uma.
+- Exposição e exploração pesam mais que a nota.
+- Todo item tem dono e data.
+- Agrupe pelo conserto, e não pela falha.
+
+## missao-uma-esteira-que-barra-cinco-ataques
+- Junta as peças do módulo em um só lugar.
+- Roda inteira no seu computador.
+- Cada barreira pega um tipo de problema.
+- A mudança boa precisa passar, e rápido.
+- Uma esteira verde não é prova de segurança.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.
