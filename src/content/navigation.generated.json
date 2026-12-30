@@ -11733,6 +11733,34 @@
     }
    },
    {
+    "label": "Módulo XI",
+    "href": "/modulos/cybersec-devsecops-11",
+    "articles": {
+     "o-que-e-malware": "O que é malware",
+     "virus-e-worms": "Vírus e worms",
+     "trojan": "Trojan",
+     "ransomware-como-funciona-e-como-resistir": "Ransomware",
+     "spyware-keylogger-e-infostealer": "Spyware, keylogger e infostealer",
+     "adware": "Adware",
+     "rootkit-e-bootkit": "Rootkit e bootkit",
+     "botnets": "Botnets",
+     "malware-sem-arquivo-fileless": "Malware sem arquivo (fileless)",
+     "mineradores-escondidos": "Mineradores escondidos",
+     "malware-de-celular": "Malware de celular",
+     "wiper-feito-so-para-destruir": "Wiper: feito só para destruir",
+     "como-um-malware-chega-ate-voce": "Como um malware chega até você",
+     "como-um-malware-fala-com-o-dono": "Como um malware fala com o dono",
+     "sinais-de-infeccao": "Sinais de infecção",
+     "antivirus-assinatura-e-comportamento": "Antivírus: assinatura e comportamento",
+     "analise-segura-em-sandbox-visao-geral": "Análise segura em sandbox: visão geral",
+     "regras-yara": "Regras YARA",
+     "o-que-fazer-se-for-infectado": "O que fazer se for infectado",
+     "casos-que-marcaram-wannacry-notpetya-e-stuxnet": "Casos que marcaram: WannaCry, NotPetya e Stuxnet",
+     "o-negocio-do-ransomware": "O negócio do ransomware",
+     "o-caso-solarwinds-e-o-caso-xz": "O caso SolarWinds e o caso XZ"
+    }
+   },
+   {
     "label": "Módulo XXI",
     "href": "/modulos/cybersec-devsecops-21",
     "articles": {

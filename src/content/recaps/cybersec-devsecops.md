@@ -1150,6 +1150,160 @@
 - Comece pela que cobre mais.
 - Revise quando o sistema mudar.
 
+## o-que-e-malware
+- Vírus é só um dos tipos.
+- Um mesmo programa junta vários papéis.
+- Pergunte: chega como, faz o quê, fica onde?
+- O nome muda; o comportamento, menos.
+- A maioria só faz o que a sua conta pode.
+
+## virus-e-worms
+- Vírus gruda em um arquivo.
+- Worm passa de máquina a máquina.
+- Sem ninguém clicar, minutos bastam.
+- Corrigir quase todas protege as outras.
+- Separar a rede limita o estrago.
+
+## trojan
+- A própria pessoa abre a porta.
+- Ele pode fazer o que prometeu, também.
+- Baixe da origem, nunca do anúncio.
+- O resumo confere se nada mudou.
+- A assinatura confere de quem é.
+
+## ransomware-como-funciona-e-como-resistir
+- O trancamento é o fim da história.
+- Antes, copiam os dados para fora.
+- Procuram e apagam as cópias primeiro.
+- Escrever muito e rápido é o sinal.
+- Cópia fora do alcance decide tudo.
+
+## spyware-keylogger-e-infostealer
+- Quietos de propósito.
+- O infostealer entra, copia e sai.
+- Sessão roubada passa pelo MFA.
+- Encerre sessões antes de trocar senha.
+- Limpe a máquina antes de tudo isso.
+
+## adware
+- Vive de anúncio e de desvio de busca.
+- Costuma vir junto de programa grátis.
+- Extensão vê tudo o que o navegador vê.
+- A boa de ontem pode ser vendida amanhã.
+- Menos extensões, menos portas.
+
+## rootkit-e-bootkit
+- O sistema responde o que ele quer.
+- Compare o de dentro com o de fora.
+- Bootkit carrega antes do sistema.
+- Secure Boot confere cada etapa.
+- Na dúvida, reinstale; não limpe.
+
+## botnets
+- Muitos aparelhos, um comando.
+- O dono raramente nota algo.
+- Câmera e roteador são os preferidos.
+- Olhe o que sai, e não só o que entra.
+- Reiniciar tira; corrigir impede a volta.
+
+## malware-sem-arquivo-fileless
+- As ferramentas usadas são legítimas.
+- O estranho é a combinação.
+- Quase sempre sobra algum rastro.
+- Registre o texto dos scripts.
+- Tire o que ninguém usa.
+
+## mineradores-escondidos
+- O sintoma é consumo constante.
+- Na nuvem, o sintoma é a fatura.
+- Ele se disfarça com nome de sistema.
+- Matar o processo não resolve.
+- Quem entrou para minerar entrou.
+
+## malware-de-celular
+- Instale só pela loja oficial.
+- Acessibilidade é a permissão mais perigosa.
+- Ninguém sério manda APK por mensagem.
+- Atualize o sistema, sempre.
+- Celular sem atualização não serve para banco.
+
+## wiper-feito-so-para-destruir
+- O objetivo é o dano.
+- Às vezes finge ser resgate.
+- Ataca também as cópias.
+- Reconstruir é a única saída.
+- A ordem de volta se decide antes.
+
+## como-um-malware-chega-ate-voce
+- Quase tudo entra por seis portas.
+- A maioria pede ajuda de alguém.
+- Falha antiga entra mais que falha nova.
+- Conta comum diminui o estrago.
+- Os seus registros mostram a sua porta.
+
+## como-um-malware-fala-com-o-dono
+- Quem liga é a máquina de dentro.
+- Parece navegação comum.
+- O ritmo e a novidade denunciam.
+- Servidor não precisa navegar.
+- Saída negada por padrão corta o fio.
+
+## sinais-de-infeccao
+- Lentidão sozinha não prova nada.
+- Proteção desligada sozinha é grave.
+- Contas dão sinal antes da máquina.
+- Compare com ontem e com a vizinha.
+- Dois sinais juntos pedem ação.
+
+## antivirus-assinatura-e-comportamento
+- Assinatura é rápida e quase não erra.
+- Um byte diferente já a engana.
+- Comportamento pega o inédito.
+- E também acusa gente inocente.
+- Desligado, nenhum dos dois ajuda.
+
+## analise-segura-em-sandbox-visao-geral
+- Um computador descartável e vigiado.
+- Responde o que ele fez, naquele dia.
+- Nada aconteceu não quer dizer limpo.
+- Serviço público mostra o arquivo a todos.
+- Pesquise pelo resumo antes de enviar.
+
+## regras-yara
+- Descreve arquivos, não atividades.
+- Tem três partes: meta, strings, condition.
+- Peça vários detalhes juntos.
+- Confira o tipo antes dos trechos.
+- Teste contra os arquivos bons.
+
+## o-que-fazer-se-for-infectado
+- Corte a rede, não a energia.
+- As contas vêm antes da máquina.
+- Use outro aparelho para trocar senhas.
+- Reinstalar é mais confiável que limpar.
+- Descubra a porta antes de voltar.
+
+## casos-que-marcaram-wannacry-notpetya-e-stuxnet
+- WannaCry usou falha já corrigida.
+- NotPetya fingiu querer resgate.
+- Stuxnet estragou máquinas de verdade.
+- Os três andaram sozinhos.
+- As lições continuam as mesmas.
+
+## o-negocio-do-ransomware
+- Quem escreve não é quem invade.
+- O acesso é vendido pronto.
+- Em 2025, só 28% das vítimas pagaram.
+- Pagar não devolve o que foi copiado.
+- Quem volta sozinho tira o lucro.
+
+## o-caso-solarwinds-e-o-caso-xz
+- SolarWinds: a esteira foi adulterada.
+- XZ: a pessoa de confiança era o ataque.
+- Os dois arquivos eram assinados.
+- Um segundo aparelho e meio segundo denunciaram.
+- Curiosidade é um controle de segurança.
+
 ## o-que-faz-o-blue-team
 - O trabalho se divide em preparar, vigiar, responder e melhorar.
 - Conhecer o normal da casa vale mais do que conhecer todos os ataques.
