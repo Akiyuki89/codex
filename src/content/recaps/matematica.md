@@ -467,6 +467,288 @@
 - Em trigonometria, o círculo de raio 1 dá quase tudo de graça.
 - Na dúvida sobre uma fórmula, teste com números pequenos.
 
+## o-que-e-o-calculo
+- A derivada responde: neste instante, com que rapidez isto muda?
+- A integral responde: somando todas as mudancinhas, quanto deu no total?
+- Uma desfaz a outra, e esse é o teorema mais importante da matéria.
+- O truque das duas é o limite: cortar em pedaços cada vez menores.
+
+## o-que-e-um-limite
+- O limite olha para os vizinhos do ponto, nunca para o ponto.
+- Pode haver limite sem haver função no ponto, e os dois podem ser diferentes.
+- Na tabela, chegue perto pelos dois lados e veja para onde os resultados vão.
+- No gráfico, ande com o dedo pela curva até o ponto e leia a altura.
+
+## limites-laterais
+- O sinal de menos embaixo da seta é pela esquerda; o de mais, pela direita.
+- O limite existe só quando os dois laterais existem e são iguais.
+- Use laterais em funções por partes, módulos e denominadores que zeram.
+- O sinalzinho não fala se o número é negativo: fala de que lado se chega.
+
+## propriedades-dos-limites
+- O limite da soma é a soma dos limites. Vale também para diferença, produto e potência.
+- Constante que multiplica sai para fora.
+- Na divisão, o limite de baixo não pode ser zero.
+- Só vale se cada limite existir e for um número. Com infinito, não.
+
+## calcular-limites
+- Primeiro, sempre substitua. Se der um número, acabou.
+- Deu 0/0 com polinômios? Fatore e corte.
+- Deu 0/0 com raiz? Multiplique pelo conjugado.
+- Fração dentro de fração? Junte tudo em uma só.
+
+## indeterminacoes
+- Indeterminado não é impossível: é falta de informação.
+- São sete: 0/0, ∞/∞, 0·∞, ∞−∞, 1^∞, 0^0 e ∞^0.
+- Há um cabo de guerra, e o resultado depende de quem puxa mais forte.
+- 1/∞ é 0, e ∞+∞ é ∞: essas não são indeterminações.
+
+## limites-infinitos
+- Número diferente de zero dividido por algo que vai a zero explode.
+- O sinal da explosão é a única dúvida: teste um valor de cada lado.
+- Onde a função explode há uma assíntota vertical.
+- Se o de cima também zera, pode ser só um buraco.
+
+## limites-no-infinito
+- Constante dividida por algo que cresce sem parar vai para zero.
+- Em polinômios, só o termo de maior grau conta.
+- Em frações, compare os graus de cima e de baixo.
+- A curva pode cruzar uma assíntota horizontal; a vertical, nunca.
+
+## teorema-do-confronto
+- Prenda a função difícil entre duas fáceis. Se as duas vão para L, ela também vai.
+- O caso mais comum é seno ou cosseno, que ficam sempre entre −1 e 1.
+- Algo que vai a zero, vezes algo limitado, vai a zero.
+- As duas de fora precisam ter o mesmo limite, senão nada se conclui.
+
+## limites-fundamentais
+- sen x sobre x vai para 1 quando x vai a zero, com x em radianos.
+- (1 + 1/x) elevado a x vai para e, cerca de 2,718.
+- (e^x − 1) sobre x vai para 1.
+- Para usar, faça aparecer embaixo o mesmo que está dentro da função.
+
+## definicao-formal-de-limite
+- Épsilon é a tolerância na saída, escolhida pelo adversário.
+- Delta é a distância permitida na entrada, que você escolhe em resposta.
+- O limite é L se você sempre consegue responder, por menor que seja o épsilon.
+- Para provar, comece pelo erro na saída e force aparecer |x − a|.
+
+## funcao-continua
+- Contínua em um ponto: o valor existe, o limite existe, e os dois são iguais.
+- Polinômios, exponenciais, seno e cosseno são contínuos em todo lugar.
+- Soma, produto e composta de contínuas são contínuas; divisão também, onde não zera embaixo.
+- Onde a função é contínua, calcular limite é só substituir.
+
+## tipos-de-descontinuidade
+- Removível: o limite existe; é só um ponto errado ou faltando.
+- Salto: os dois laterais existem, mas são diferentes.
+- Infinita: pelo menos um lado explode.
+- Oscilante: a função treme sem parar e não vai para lugar nenhum.
+
+## teorema-do-valor-intermediario
+- Função contínua em [a, b] passa por todas as alturas entre f(a) e f(b).
+- Se f muda de sinal, há uma raiz no meio.
+- Ele garante que existe, mas não diz onde nem quantas.
+- Cortar o intervalo ao meio várias vezes localiza a raiz.
+
+## teorema-de-weierstrass
+- Contínua em intervalo fechado: tem máximo e tem mínimo.
+- Sem uma das duas condições, pode não haver nenhum.
+- O máximo pode estar nas pontas ou no meio.
+- Ele garante que vale a pena procurar; as derivadas fazem a busca.
+
+## taxa-de-variacao
+- Taxa média: quanto mudou a saída dividido por quanto mudou a entrada.
+- No gráfico, é a inclinação da reta que corta a curva em dois pontos.
+- Taxa instantânea: o limite da média quando o intervalo encolhe a zero.
+- A unidade é sempre a da saída dividida pela da entrada.
+
+## o-que-e-a-derivada
+- Derivada no ponto é um número: a inclinação da curva ali.
+- Derivada como função dá essa inclinação para cada x.
+- Positiva, a curva sobe; negativa, desce; zero, está plana.
+- f'(x), y' e dy/dx são a mesma coisa.
+
+## derivada-pela-definicao
+- Quatro passos: trocar x por x+h, subtrair, dividir por h, encolher h.
+- A substituição direta sempre dá 0/0: é preciso cortar o h antes.
+- Com raiz, use o conjugado; com fração, junte tudo.
+- Depois de entender, use as regras de derivação no dia a dia.
+
+## reta-tangente-e-reta-normal
+- A inclinação da tangente é a derivada no ponto.
+- Equação: y − f(a) = f'(a)·(x − a).
+- A normal é perpendicular: inclinação −1 dividido por f'(a).
+- Faltou o ponto ou a inclinação? Calcule um e depois o outro.
+
+## quando-a-derivada-nao-existe
+- Não há derivada em quinas, em descontinuidades e onde a tangente fica em pé.
+- Derivável implica contínua. Contínua não implica derivável.
+- Em funções por partes, emende os valores e também as inclinações.
+- Teste: compare a inclinação pela esquerda e pela direita.
+
+## grafico-da-derivada
+- A altura no gráfico da derivada é a inclinação no gráfico da função.
+- Topos e vales da função viram zeros da derivada.
+- Onde a função sobe, a derivada está acima do eixo.
+- Onde a função é mais íngreme, a derivada tem um topo ou um vale.
+
+## propriedades-das-derivadas
+- Derivada de constante é zero.
+- Constante que multiplica sai para fora.
+- Derivada da soma é a soma das derivadas; da diferença, a diferença.
+- Produto, divisão e composta têm regra própria: não basta derivar cada pedaço.
+
+## regra-da-potencia
+- Derivada de xⁿ: o expoente desce multiplicando e diminui 1.
+- Raízes e frações entram na regra depois de virar expoente.
+- Vale para qualquer expoente fixo, inclusive negativo e fracionário.
+- Não vale quando o x está no expoente: 2ˣ é outra história.
+
+## regra-do-produto
+- (f·g)' = f'·g + f·g'.
+- Deriva a primeira e repete a segunda; depois repete a primeira e deriva a segunda.
+- Não é o produto das derivadas.
+- Com três funções, são três parcelas: cada uma é derivada uma vez.
+
+## regra-do-quociente
+- (f/g)' = (f'·g − f·g') / g².
+- A ordem importa: começa derivando o de cima.
+- O de baixo vai ao quadrado e não é derivado ali.
+- Se o de baixo é constante ou um termo só, simplifique antes.
+
+## regra-da-cadeia
+- Derive a de fora, mantendo o de dentro intacto.
+- Multiplique pela derivada do de dentro.
+- Com três camadas, são três fatores, de fora para dentro.
+- Esquecer a derivada de dentro é o erro número um do Cálculo.
+
+## derivada-da-exponencial-e-do-logaritmo
+- A derivada de eˣ é eˣ. A altura é igual à inclinação.
+- A derivada de ln x é 1/x.
+- Em outra base, aparece ln a: multiplicando na exponencial, dividindo no logaritmo.
+- Com algo dentro: u' vezes e^u, e u' sobre u.
+
+## derivadas-trigonometricas
+- (sen x)' = cos x e (cos x)' = −sen x.
+- (tg x)' = sec² x, que é 1 dividido por cos² x.
+- Funções com “co” no nome têm sinal de menos na derivada.
+- Tudo isso só vale com x em radianos.
+
+## derivada-da-funcao-inversa
+- A inclinação da inversa é 1 dividido pela inclinação da original.
+- Cuidado com o ponto: a original é avaliada em x, a inversa em y.
+- (arctg x)' = 1/(1 + x²).
+- (arcsen x)' = 1/√(1 − x²).
+
+## derivacao-implicita
+- Derive os dois lados em relação a x.
+- Cada vez que derivar um y, multiplique por y'.
+- Junte os termos com y' e isole.
+- A resposta pode ter x e y: para usar, é preciso o ponto inteiro.
+
+## derivacao-logaritmica
+- Tire ln dos dois lados, abra com as propriedades e derive.
+- À esquerda sempre aparece y'/y.
+- É obrigatória quando há x na base e no expoente.
+- Também é um atalho para produtos e divisões compridos.
+
+## derivadas-de-ordem-superior
+- A segunda derivada é a derivada da derivada.
+- Primeira: sobe ou desce. Segunda: está ganhando ou perdendo força.
+- Um polinômio de grau n zera depois de n+1 derivadas.
+- Escreve-se f'', f''' e, da quarta em diante, f⁽⁴⁾.
+
+## tabela-de-derivadas
+- São poucas funções básicas; o resto é montagem com as regras.
+- Se há algo dentro, multiplique pela derivada do de dentro.
+- Reescreva raízes e frações como potências antes de olhar a tabela.
+- Lida ao contrário, a tabela vira a das integrais.
+
+## teorema-de-fermat-e-pontos-criticos
+- Ponto crítico: a derivada é zero ou não existe.
+- Todo topo ou vale no interior do intervalo é um ponto crítico.
+- O contrário é falso: x³ em 0 tem derivada zero e não é topo nem vale.
+- O teorema dá candidatos; outro teste escolhe os culpados.
+
+## teorema-de-rolle
+- Contínua em [a, b], derivável no meio e f(a) = f(b): existe um ponto com derivada zero.
+- Faltou uma das três condições, não há garantia.
+- Entre duas raízes de uma função lisa há sempre uma raiz da derivada.
+- É o caso especial do teorema do valor médio.
+
+## teorema-do-valor-medio
+- Existe um ponto em que a taxa instantânea é igual à taxa média do intervalo.
+- No desenho: uma tangente paralela à reta que liga as pontas.
+- Consequência: derivada zero em todo o intervalo significa função constante.
+- Outra: derivadas iguais significam funções que diferem por uma constante.
+
+## regra-de-lhopital
+- Só vale para 0/0 e ∞/∞. Confira antes, todas as vezes.
+- Derive em cima e embaixo separadamente. Não é a regra do quociente.
+- Pode repetir enquanto continuar indeterminado.
+- As outras formas viram fração antes: 0·∞, ∞−∞ e as potências.
+
+## crescimento-e-decrescimento
+- Derivada positiva em um intervalo: a função cresce ali.
+- Derivada negativa: decresce.
+- O sinal só pode trocar em pontos críticos ou onde a função não existe.
+- Teste um número em cada intervalo; um basta.
+
+## maximos-e-minimos
+- Local: melhor que os vizinhos. Global: melhor que todos.
+- Em intervalo fechado: compare os pontos críticos e as pontas.
+- Teste da segunda derivada: positiva, vale; negativa, topo; zero, não decide.
+- Fora de intervalo fechado, veja também os limites nas bordas.
+
+## concavidade-e-ponto-de-inflexao
+- f'' positiva: côncava para cima, forma de tigela.
+- f'' negativa: côncava para baixo, forma de boné.
+- Inflexão é onde a concavidade troca; f'' zero sozinho não basta.
+- Na inflexão, a inclinação é a maior ou a menor da vizinhança.
+
+## esbocar-graficos-com-derivadas
+- Domínio, interceptos, simetria, assíntotas, f', f'' e desenho, nessa ordem.
+- A primeira derivada dá subidas, descidas, topos e vales.
+- A segunda dá a forma: tigela ou boné.
+- Marque os pontos importantes primeiro e ligue depois.
+
+## problemas-de-otimizacao
+- Escreva o que quer melhorar como função e a restrição como equação.
+- Use a restrição para ficar com uma variável só.
+- Ache o intervalo que faz sentido, derive e compare.
+- Responda a pergunta com unidade, e não só o valor de x.
+
+## taxas-relacionadas
+- Escreva a fórmula que liga as quantidades em qualquer instante.
+- Derive os dois lados em relação ao tempo: toda letra que varia ganha uma taxa.
+- Só depois de derivar, troque os números do instante.
+- O sinal da taxa diz se cresce ou diminui.
+
+## velocidade-e-aceleracao
+- Velocidade é a derivada da posição; aceleração, a derivada da velocidade.
+- O sinal da velocidade é o sentido do movimento.
+- Mesmo sinal, velocidade e aceleração: ganha rapidez. Sinais opostos: freia.
+- Parou não quer dizer sem aceleração: a bola no topo ainda é puxada.
+
+## aproximacao-linear
+- Perto de a: f(x) ≈ f(a) + f'(a)·(x − a).
+- Escolha um a perto, em que a conta seja fácil.
+- A diferencial dy = f'(x)·dx estima o quanto a saída muda.
+- Quanto mais longe do ponto e mais torta a curva, maior o erro.
+
+## metodo-de-newton
+- Próximo chute = chute atual − f(x)/f'(x).
+- Cada passo troca a curva pela tangente e vê onde ela corta o eixo.
+- Perto da raiz, as casas certas dobram a cada volta.
+- Falha se a tangente é deitada ou se o chute inicial é ruim.
+
+## cheat-sheet-de-limites-e-derivadas
+- Limite: para onde vai. Derivada: com que rapidez muda.
+- 0/0 pede trabalho; número sobre 0 explode; número sobre ∞ some.
+- f' dá sobe e desce; f'' dá tigela e boné.
+- Todo teorema tem condições: confira antes de usar.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.

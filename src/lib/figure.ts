@@ -11,6 +11,10 @@
  * `| texto @ x y` põe um rótulo. Cada `passo:` abre um quadro, e o que vem antes do primeiro
  * aparece em todos. Com `controle: a -3 3 1 0.5` (nome, mínimo, máximo, início, passo), a pessoa
  * escolhe o valor de `a`, e `leitura: y = {a}x²` mostra a fórmula com ele.
+ *
+ * `soma(conta,inicio,fim)` soma a conta para k de início a fim: serve para séries e retângulos.
+ * Em 3D (`superficie`, `curva3`, `seta3`…), `vista: 35 25` diz o giro e a altura de quem olha, em
+ * graus, e pode usar um controle. O plano passa a ser o da tela, com o zero no meio dos eixos.
  */
 
 export type Expression = number | string | { operation: string; parts: Expression[] };
@@ -34,6 +38,9 @@ const functions: Record<string, (...values: number[]) => number> = {
   teto: Math.ceil,
   sinal: Math.sign,
   resto: (value, divisor) => value - divisor * Math.floor(value / divisor),
+  fat: (value) => Array.from({ length: value }, (_, index) => index + 1).reduce((total, factor) => total * factor, 1),
+  // A soma repete a primeira conta, então não recebe os valores prontos: ver evaluate.
+  soma: () => NaN,
 };
 
 const constants: Scope = { pi: Math.PI, e: Math.E };
@@ -95,6 +102,12 @@ export function evaluate(expression: Expression, scope: Scope = {}): number {
     return value;
   }
   const { operation, parts } = expression;
+  if (operation === "soma") {
+    const [first, last] = [parts[1], parts[2]].map((part) => Math.round(evaluate(part, scope)));
+    let total = 0;
+    for (let k = first; k <= last; k++) total += evaluate(parts[0], { ...scope, k });
+    return total;
+  }
   const [a, b] = parts.map((part) => evaluate(part, scope));
   if (operation === "+") return a + b;
   if (operation === "-") return a - b;
@@ -120,6 +133,22 @@ const shapes = {
   disco: [3, 3],
   arco: [5, 5], // centro, raio, ângulo inicial e final em graus
   texto: [2, 2],
+  entre: [4, 4], // duas contas com x, e o intervalo: pinta o espaço entre as curvas
+  retangulos: [5, 5], // conta com x, intervalo, quantidade e onde medir a altura (0 esquerda, 0.5 meio, 1 direita)
+  trapezios: [4, 4], // conta com x, intervalo e quantidade
+  pontos: [3, 3], // conta com k, primeiro e último k: os termos de uma sequência
+  nivel: [2, 9], // conta com x e y, e as alturas: curvas de nível
+  campo: [3, 3], // duas contas com x e y, e a distância entre as setas
+  direcoes: [2, 2], // conta com x e y que dá a inclinação, e a distância entre os traços
+  superficie: [5, 5], // altura z com x e y, e os intervalos de x e de y
+  superficie3: [7, 7], // x, y e z com u e v, e os intervalos de u e de v
+  curva3: [5, 5], // x, y e z com t, e o intervalo de t
+  poligono3: [9, 36],
+  ponto3: [3, 3],
+  segmento3: [6, 6],
+  tracejado3: [6, 6],
+  seta3: [6, 6],
+  eixos3: [3, 3], // tamanho dos eixos x, y e z
 } as const;
 
 export type ShapeKind = keyof typeof shapes;
@@ -154,6 +183,8 @@ export interface Figure {
   /** Os números do eixo x aparecem como frações de π. */
   inPi: boolean;
   controls: FigureControl[];
+  /** Giro e altura de quem olha uma figura em 3D, em graus. */
+  view: [Expression, Expression];
   readout?: string;
   frames: { caption: string; shapes: FigureShape[] }[];
 }
@@ -188,14 +219,24 @@ export function parseFigure(source: string): Figure {
       const [least, most] = shapes[name as ShapeKind];
       if (values.length < least || values.length > most) throw new Error(`Quantidade de valores errada: ${line}`);
       const [text, place] = label?.split(/\s*@\s*/) ?? [];
-      (frames.at(-1)?.shapes ?? common).push({
+      const target = frames.at(-1)?.shapes ?? common;
+      if (name === "eixos3") {
+        // Três setas, com o nome na ponta.
+        values.forEach((length, axis) => {
+          const tip: Expression[] = [0, 0, 0];
+          tip[axis] = length;
+          target.push({ kind: "seta3", tone: tone as FigureTone, values: [0, 0, 0, ...tip], label: "xyz"[axis] });
+        });
+        continue;
+      }
+      target.push({
         kind: name as ShapeKind,
         tone: tone as FigureTone,
         values,
         ...(text && { label: text }),
         ...(place && { labelAt: place.split(/\s+/).map(parseExpression) as [Expression, Expression] }),
       });
-    } else if (["titulo", "plano", "altura", "eixos", "marcas", "leitura"].includes(name)) {
+    } else if (["titulo", "plano", "altura", "eixos", "marcas", "vista", "leitura"].includes(name)) {
       settings[name] = rest;
     } else {
       throw new Error(`Linha de figura desconhecida: ${line}`);
@@ -219,6 +260,7 @@ export function parseFigure(source: string): Figure {
     marks,
     inPi: settings.marcas?.includes("pi") ?? false,
     controls,
+    view: (settings.vista ?? "35 25").split(/\s+/).map(parseExpression) as Figure["view"],
     readout: settings.leitura,
     frames: frames.length ? frames.map((frame) => ({ ...frame, shapes: [...common, ...frame.shapes] })) : [{ caption: "", shapes: common }],
   };
@@ -249,6 +291,30 @@ export interface Drawing {
 }
 
 const samples = 240;
+const surfaceLines = 16;
+
+/** Uma curva de nível: em cada quadradinho da grade, liga os lados em que a altura passa pelo valor. */
+function contour(height: (x: number, y: number) => number, level: number, [x1, x2]: Point, [y1, y2]: Point): [Point, Point][] {
+  const cells = 56;
+  const [dx, dy] = [(x2 - x1) / cells, (y2 - y1) / cells];
+  // O desvio minúsculo evita que o valor caia bem em cima de um canto.
+  const grid = Array.from({ length: cells + 1 }, (_, column) => Array.from({ length: cells + 1 }, (_, row) => height(x1 + column * dx, y1 + row * dy) - level + 1e-9));
+  const pieces: [Point, Point][] = [];
+  for (let column = 0; column < cells; column++) {
+    for (let row = 0; row < cells; row++) {
+      const corners = [[0, 0], [1, 0], [1, 1], [0, 1]];
+      const values = corners.map(([right, up]) => grid[column + right][row + up]);
+      const crossings = corners.flatMap(([right, up], index): Point[] => {
+        const next = (index + 1) % 4;
+        if (values[index] > 0 === values[next] > 0 || !Number.isFinite(values[index] + values[next])) return [];
+        const part = values[index] / (values[index] - values[next]);
+        return [[x1 + (column + right + (corners[next][0] - right) * part) * dx, y1 + (row + up + (corners[next][1] - up) * part) * dy]];
+      });
+      for (let index = 0; index + 1 < crossings.length; index += 2) pieces.push([crossings[index], crossings[index + 1]]);
+    }
+  }
+  return pieces;
+}
 
 /** Transforma uma forma do plano em desenho. */
 export function drawShape(figure: Figure, { kind, tone, values, label, labelAt }: FigureShape, scope: Scope): Drawing {
@@ -282,6 +348,18 @@ export function drawShape(figure: Figure, { kind, tone, values, label, labelAt }
       const angle = ((from + ((to - from) * index) / 72) * Math.PI) / 180;
       return [cx + radius * Math.cos(angle), cy + radius * Math.sin(angle)];
     });
+
+  /** Pontos da grade em que cabem as setas de um campo. */
+  const cells = (step: number): Point[] => {
+    const along = ([from, to]: Point) => Array.from({ length: Math.floor((to - from) / step + 1e-9) + 1 }, (_, index) => from + ((to - from) % step) / 2 + index * step);
+    return along(figure.x).flatMap((x) => along(figure.y).map((y): Point => [x, y]));
+  };
+  /** Do espaço para o plano da tela. */
+  const flatten = ([x, y, z]: number[]): Point => {
+    const [turn, tilt] = figure.view.map((part) => (evaluate(part, scope) * Math.PI) / 180);
+    return [y * Math.cos(turn) - x * Math.sin(turn), z * Math.cos(tilt) - (x * Math.cos(turn) + y * Math.sin(turn)) * Math.sin(tilt)];
+  };
+  const triples = () => values.flatMap((_, index) => (index % 3 ? [] : [flatten([0, 1, 2].map((axis) => numberAt(index + axis)))]));
 
   const drawing: Drawing = { kind, tone };
   let place: Point = [0, 0];
@@ -321,6 +399,88 @@ export function drawShape(figure: Figure, { kind, tone, values, label, labelAt }
     drawing.path = line([[x, y], [x + width, y], [x + width, y + height], [x, y + height]], true);
     place = [x + width / 2, y + height / 2];
     offset = [0, 0];
+  } else if (kind === "entre") {
+    const xs = between(numberAt(2), numberAt(3));
+    const [upper, lower] = [0, 1].map((index) => xs.map((x): Point => [x, evaluate(values[index], { ...scope, x })]));
+    drawing.path = line([...upper, ...lower.toReversed()], true);
+    place = [upper[samples / 2][0], (upper[samples / 2][1] + lower[samples / 2][1]) / 2];
+    offset = [0, 0];
+  } else if (kind === "retangulos" || kind === "trapezios") {
+    const [from, to, count] = [numberAt(1), numberAt(2), Math.round(numberAt(3))];
+    const width = (to - from) / count;
+    const heightAt = (x: number) => evaluate(values[0], { ...scope, x });
+    drawing.path = Array.from({ length: count }, (_, index) => {
+      const x = from + index * width;
+      const [left, right] = kind === "trapezios" ? [heightAt(x), heightAt(x + width)] : Array(2).fill(heightAt(x + width * numberAt(4)));
+      return line([[x, 0], [x, left], [x + width, right], [x + width, 0]], true);
+    }).join("");
+    place = [(from + to) / 2, 0];
+  } else if (kind === "pontos") {
+    const [first, last] = [Math.round(numberAt(1)), Math.round(numberAt(2))];
+    drawing.path = Array.from({ length: last - first + 1 }, (_, index) => {
+      const [px, py] = at([first + index, evaluate(values[0], { ...scope, k: first + index })]);
+      return `M${round(px - 3.2)} ${py}a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0Z`;
+    }).join("");
+  } else if (kind === "nivel") {
+    const height = (x: number, y: number) => evaluate(values[0], { ...scope, x, y });
+    drawing.path = values.slice(1).flatMap((level) => contour(height, evaluate(level, scope), figure.x, figure.y)).map((piece) => line(piece)).join("");
+  } else if (kind === "campo") {
+    const step = numberAt(2);
+    const arrows = cells(step).map(([x, y]) => ({ x, y, vector: [0, 1].map((index) => evaluate(values[index], { ...scope, x, y })) }));
+    const longest = Math.max(...arrows.map(({ vector: [p, q] }) => Math.hypot(p, q)).filter(Number.isFinite), 1e-9);
+    drawing.path = arrows.map(({ x, y, vector: [p, q] }) => {
+      const size = Math.hypot(p, q);
+      if (!Number.isFinite(size) || size < longest * 1e-3) return "";
+      // A raiz deixa ver as setas pequenas sem perder a ordem de tamanho.
+      const scale = (0.86 * step * Math.sqrt(size / longest)) / size;
+      const [[ax, ay], [bx, by]] = [at([x, y]), at([x + p * scale, y + q * scale])];
+      const angle = Math.atan2(by - ay, bx - ax);
+      const wing = (turn: number) => `${round(bx - 5 * Math.cos(angle + turn))} ${round(by - 5 * Math.sin(angle + turn))}`;
+      return `M${ax} ${ay}L${bx} ${by}M${wing(0.5)}L${bx} ${by}L${wing(-0.5)}`;
+    }).join("");
+  } else if (kind === "direcoes") {
+    const step = numberAt(1);
+    drawing.path = cells(step).map(([x, y]) => {
+      const slope = evaluate(values[0], { ...scope, x, y });
+      const run = Number.isFinite(slope) ? (0.33 * step) / Math.hypot(1, slope) : 0;
+      const rise = Number.isFinite(slope) ? run * slope : 0.33 * step;
+      return line([[x - run, y - rise], [x + run, y + rise]]);
+    }).join("");
+  } else if (kind === "superficie" || kind === "superficie3") {
+    const flat = kind === "superficie";
+    const [u1, u2, v1, v2] = [0, 1, 2, 3].map((index) => numberAt(index + (flat ? 1 : 3)));
+    const grid = Array.from({ length: surfaceLines + 1 }, (_, row) =>
+      Array.from({ length: surfaceLines + 1 }, (_, column) => {
+        const [u, v] = [u1 + ((u2 - u1) * row) / surfaceLines, v1 + ((v2 - v1) * column) / surfaceLines];
+        return flatten(flat ? [u, v, evaluate(values[0], { ...scope, x: u, y: v })] : [0, 1, 2].map((axis) => evaluate(values[axis], { ...scope, u, v })));
+      }),
+    );
+    drawing.path = grid.slice(1).flatMap((row, index) => row.slice(1).map((point, column) => line([grid[index][column], grid[index][column + 1], point, row[column]], true))).join("");
+    place = grid[surfaceLines / 2][surfaceLines / 2];
+  } else if (kind === "curva3") {
+    const points = between(numberAt(3), numberAt(4)).map((t) => flatten([0, 1, 2].map((axis) => evaluate(values[axis], { ...scope, t }))));
+    drawing.path = line(points);
+    place = points[samples / 2];
+  } else if (kind === "ponto3") {
+    [place] = triples();
+    drawing.at = at(place);
+    offset = [0, -13];
+  } else if (kind === "poligono3") {
+    const points = triples();
+    drawing.path = line(points, true);
+    place = [0, 1].map((axis) => points.reduce((total, point) => total + point[axis], 0) / points.length) as Point;
+    offset = [0, 0];
+  } else if (kind === "segmento3" || kind === "tracejado3" || kind === "seta3") {
+    const [from, to] = triples();
+    drawing.path = line([from, to]);
+    place = [(from[0] + to[0]) / 2, (from[1] + to[1]) / 2];
+    if (kind === "seta3") {
+      const [[ax, ay], [bx, by]] = [at(from), at(to)];
+      const length = Math.hypot(bx - ax, by - ay) || 1;
+      drawing.arrow = { at: [bx, by], angle: round((Math.atan2(by - ay, bx - ax) * 180) / Math.PI) };
+      place = to;
+      offset = [((bx - ax) / length) * 12, ((by - ay) / length) * 12];
+    }
   } else {
     const [cx, cy, radius] = [0, 1, 2].map(numberAt);
     const [from, to] = kind === "arco" ? [numberAt(3), numberAt(4)] : [0, 360];

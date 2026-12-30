@@ -17,6 +17,8 @@ describe("contas das figuras", () => {
     ["raiz(16)+abs(-3)", 7],
     ["resto(-1,5)", 4],
     ["sen(pi/2)", 1],
+    ["fat(4)", 24],
+    ["soma(1/2^k,0,x)", 1.875],
   ])("%s", (source, result) => expect(evaluate(parseExpression(source), { x: 3 })).toBeCloseTo(result));
 
   it.each(["2+", "2**3", "(1", "raíz(4)", "gama(2)", ""])("recusa %j", (source) => expect(() => parseExpression(source)).toThrow());
@@ -25,6 +27,13 @@ describe("contas das figuras", () => {
     expect(fillText("y = {a}x + {b}", { a: 1.5, b: -2 })).toBe("y = 1,5x − 2");
     expect(axisMarks([-Math.PI, Math.PI], Math.PI / 2, true).map(({ text }) => text)).toEqual(["−π", "−π/2", "π/2", "π"]);
   });
+});
+
+it("desenha séries, campos, níveis e superfícies", () => {
+  const figure = parseFigure("titulo: t\nplano: -2 2 -2 2\npontos verde: 1/k 1 2\nretangulos verde: x^2 0 1 4 1\nnivel lilas: x^2+y^2 1\ncampo verde: -y x 1\ndirecoes neutro: x 1\nsuperficie verde: x*y -1 1 -1 1\neixos3: 1 1 1");
+  const drawings = figure.frames[0].shapes.map((shape) => drawShape(figure, shape, {}));
+  expect(drawings.map(({ path }) => path?.match(/M/g)?.length)).toEqual([2, 4, expect.any(Number), 48, 25, 256, 1, 1, 1]);
+  expect(drawings.at(-1)?.label?.text).toBe("z");
 });
 
 /** Cada passo, e os controles no início e nas pontas. */

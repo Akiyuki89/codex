@@ -22,6 +22,7 @@ import { javascript } from "./concepts/javascript";
 import { lua } from "./concepts/lua";
 import { matematica } from "./concepts/matematica";
 import { preCalculo } from "./concepts/pre-calculo";
+import { calculo1 } from "./concepts/calculo-1";
 import { mensageria } from "./concepts/mensageria";
 import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
@@ -152,6 +153,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...redis,
   ...matematica,
   ...preCalculo,
+  ...calculo1,
   ...trafegoPago,
   ...python,
   ...cpp,

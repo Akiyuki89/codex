@@ -27,7 +27,18 @@ const colors: Record<FigureTone, string> = {
   erro: "var(--erro)",
 };
 
-const filled: Drawing["kind"][] = ["area", "poligono", "retangulo", "disco"];
+const strokes: Partial<Record<Drawing["kind"], number>> = {
+  curva: 2.4,
+  parametrica: 2.4,
+  curva3: 2.4,
+  nivel: 1.6,
+  campo: 1.3,
+  direcoes: 1.5,
+  superficie: 0.6,
+  superficie3: 0.6,
+};
+
+const filled: Drawing["kind"][] = ["area", "poligono", "retangulo", "disco", "entre", "retangulos", "trapezios", "pontos", "superficie", "superficie3", "poligono3"];
 
 function Axes({ figure }: { figure: Figure }) {
   const { x, y, axes, marks, inPi, height } = figure;
@@ -87,10 +98,10 @@ function Shape({ kind, tone, path, at, arrow }: Drawing) {
         className="tracado"
         d={path}
         fill={isFilled ? color : "none"}
-        fillOpacity={0.16}
+        fillOpacity={kind === "pontos" ? 1 : 0.16}
         stroke={color}
-        strokeWidth={kind === "curva" || kind === "parametrica" ? 2.4 : isFilled ? 1.4 : 1.8}
-        strokeDasharray={kind === "tracejado" ? "5 5" : undefined}
+        strokeWidth={strokes[kind] ?? (isFilled ? 1.4 : 1.8)}
+        strokeDasharray={kind === "tracejado" || kind === "tracejado3" ? "5 5" : undefined}
         strokeLinejoin="round"
         strokeLinecap="round"
       />
