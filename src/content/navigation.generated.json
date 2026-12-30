@@ -11962,6 +11962,25 @@
     }
    },
    {
+    "label": "Módulo XX",
+    "href": "/modulos/cybersec-devsecops-20",
+    "articles": {
+     "o-top-10-de-llms-da-owasp": "O Top 10 de LLMs da OWASP",
+     "prompt-injection-direta-e-indireta": "Prompt injection direta e indireta",
+     "vazar-o-que-o-modelo-nao-devia-contar": "Vazar o que o modelo não devia contar",
+     "envenenar-dados-e-documentos-do-rag": "Envenenar dados e documentos do RAG",
+     "o-top-10-de-agentes-da-owasp": "O Top 10 de agentes da OWASP",
+     "agentes-com-ferramentas-demais": "Agentes com ferramentas demais",
+     "enganar-modelos-de-imagem": "Enganar modelos de imagem",
+     "separar-instrucao-de-dado": "Separar instrução de dado",
+     "dar-pouco-poder-ao-agente": "Dar pouco poder ao agente",
+     "filtrar-a-saida-antes-de-usar": "Filtrar a saída antes de usar",
+     "testar-uma-ia-como-um-red-team": "Testar uma IA como um Red Team",
+     "ia-para-defender-triagem-e-resumo-de-alertas": "IA para defender: triagem e resumo de alertas",
+     "missao-um-assistente-que-nao-entrega-o-cofre": "Missão: um assistente que não entrega o cofre"
+    }
+   },
+   {
     "label": "Módulo XXI",
     "href": "/modulos/cybersec-devsecops-21",
     "articles": {

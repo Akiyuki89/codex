@@ -2375,6 +2375,97 @@
 - Conserte uma coisa por vez.
 - Deixe a trava, e não só o remendo.
 
+## o-top-10-de-llms-da-owasp
+- O modelo vai ser enganado: planeje isso.
+- A lista fala do sistema, e não só do modelo.
+- Poder demais subiu para o terceiro lugar.
+- Erro com cara de certo também é risco.
+- Use a lista como roteiro de perguntas.
+
+## prompt-injection-direta-e-indireta
+- Direta: quem digita é quem ataca.
+- Indireta: quem digita é a vítima.
+- O modelo recebe tudo como um texto só.
+- Filtro ajuda e não resolve.
+- Conte quantas portas de texto existem.
+
+## vazar-o-que-o-modelo-nao-devia-contar
+- O que ele não recebe, ele não conta.
+- Instrução de sigilo não é controle.
+- A permissão é a da pessoa.
+- Prompt de sistema não é cofre.
+- O registro também guarda segredo.
+
+## envenenar-dados-e-documentos-do-rag
+- Quem escreve na base escreve na resposta.
+- Um documento basta.
+- Origem vale mais que semelhança.
+- Guarde quem pôs, quando e de onde.
+- Saiba tirar, e saiba voltar.
+
+## o-top-10-de-agentes-da-owasp
+- Agente é modelo com mãos e memória.
+- O objetivo pode ser trocado no caminho.
+- Ele usa a identidade de alguém.
+- Um erro pequeno se multiplica.
+- Tenha botão de parar.
+
+## agentes-com-ferramentas-demais
+- O perigo está na combinação.
+- Texto de fora, dado privado, saída.
+- No máximo duas das três, na mesma sessão.
+- Ferramenta genérica vale por dez.
+- Sem uso há um mês? Retire.
+
+## enganar-modelos-de-imagem
+- Muitos empurrões pequenos somam.
+- Confiança alta não é certeza.
+- No mundo físico, vale foto e adesivo.
+- Meça com imagens ruins, e não só boas.
+- Nunca deixe a imagem decidir sozinha.
+
+## separar-instrucao-de-dado
+- Marcação é sinal, e não parede.
+- Quem lê o estranho não tem ferramentas.
+- Entre os dois, só campos fixos.
+- O plano é feito antes da leitura.
+- O dado carrega a origem consigo.
+
+## dar-pouco-poder-ao-agente
+- Toda ação passa por um porteiro em código.
+- O porteiro não lê conversa.
+- Credencial curta, da tarefa.
+- Confirmação mostra o efeito, e não o comando.
+- Prefira ações com volta.
+
+## filtrar-a-saida-antes-de-usar
+- Resposta de IA é entrada não confiável.
+- O filtro depende do destino.
+- Imagem em Markdown também envia dados.
+- Conferir forma não confere verdade.
+- Na dúvida, mostre como texto.
+
+## testar-uma-ia-como-um-red-team
+- Autorização e alvo próprio, sempre.
+- Teste o sistema, e não só o modelo.
+- Uma vez não prova nada.
+- Zero falhas em 20 ainda permite 14%.
+- Achado vira teste automático.
+
+## ia-para-defender-triagem-e-resumo-de-alertas
+- Resumir, sim. Decidir, não.
+- Toda afirmação aponta uma linha.
+- Contar é trabalho de código.
+- O registro também traz texto de estranhos.
+- Meça o que ela deixou passar.
+
+## missao-um-assistente-que-nao-entrega-o-cofre
+- Suponha o pior modelo possível.
+- A segurança mora nas quatro peças em volta.
+- Prove com um modelo traidor.
+- Meça também a utilidade.
+- Desligue uma peça e veja o que cai.
+
 ## o-que-faz-o-blue-team
 - O trabalho se divide em preparar, vigiar, responder e melhorar.
 - Conhecer o normal da casa vale mais do que conhecer todos os ataques.
