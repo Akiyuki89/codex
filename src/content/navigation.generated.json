@@ -10330,6 +10330,43 @@
       }
      },
      {
+      "label": "Módulo III",
+      "href": "/modulos/matematica-3",
+      "articles": {}
+     },
+     {
+      "label": "Submódulo III.1",
+      "href": "/modulos/matematica-3-1",
+      "parent": {
+       "label": "Módulo III",
+       "href": "/modulos/matematica-3"
+      },
+      "articles": {
+       "o-que-e-geometria-analitica": "O que é geometria analítica",
+       "pontos-e-coordenadas": "Pontos e coordenadas",
+       "distancia-entre-dois-pontos": "Distância entre dois pontos",
+       "ponto-medio": "Ponto médio",
+       "dividir-um-segmento": "Dividir um segmento em partes",
+       "baricentro-de-um-triangulo": "Baricentro de um triângulo",
+       "area-de-triangulo-por-coordenadas": "Área de triângulo por coordenadas",
+       "tres-pontos-alinhados": "Três pontos alinhados",
+       "o-que-e-um-vetor": "O que é um vetor",
+       "componentes-de-um-vetor": "Componentes de um vetor",
+       "somar-e-subtrair-vetores": "Somar e subtrair vetores",
+       "multiplicar-vetor-por-numero": "Multiplicar um vetor por um número",
+       "propriedades-das-operacoes-com-vetores": "Propriedades das operações com vetores",
+       "modulo-de-um-vetor": "Módulo de um vetor",
+       "vetor-unitario": "Vetor unitário",
+       "produto-escalar": "Produto escalar",
+       "propriedades-do-produto-escalar": "Propriedades do produto escalar",
+       "angulo-entre-vetores": "Ângulo entre vetores",
+       "vetores-paralelos-e-perpendiculares": "Vetores paralelos e perpendiculares",
+       "projecao-de-um-vetor-em-outro": "Projeção de um vetor em outro",
+       "desigualdade-de-cauchy-schwarz": "Desigualdade triangular e de Cauchy-Schwarz",
+       "cheat-sheet-de-vetores": "Cheat sheet de vetores"
+      }
+     },
+     {
       "label": "Módulo V",
       "href": "/modulos/matematica-5",
       "articles": {

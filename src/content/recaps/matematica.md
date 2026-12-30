@@ -1409,6 +1409,138 @@
 - Laplace para saltos, pancadas e condições iniciais.
 - Sem fórmula: campo de direções e Runge-Kutta.
 
+## o-que-e-geometria-analitica
+- Cada ponto do desenho ganha um endereço: dois números.
+- Cada figura ganha uma equação: a regra que todos os pontos dela obedecem.
+- Problema de desenho vira conta, e a conta não depende do olho.
+- Vale nos dois sentidos: da figura para a equação e da equação para a figura.
+
+## pontos-e-coordenadas
+- O primeiro número anda de lado; o segundo, para cima ou para baixo.
+- A ordem importa: trocar os dois números muda o lugar.
+- Os sinais dizem em qual dos quatro quadrantes o ponto está.
+- Refletir em um eixo é trocar o sinal da outra coordenada.
+
+## distancia-entre-dois-pontos
+- Subtraia as coordenadas: são os dois catetos.
+- Eleve ao quadrado, some e tire a raiz.
+- A ordem dos pontos não importa, porque o quadrado apaga o sinal.
+- Some primeiro e tire a raiz depois, nunca o contrário.
+
+## ponto-medio
+- É a média dos x e a média dos y.
+- Some as coordenadas; quem subtrai é a distância.
+- Sabendo o meio e uma ponta, acha-se a outra ponta: dobre o meio e tire a que você tem.
+- As diagonais de um paralelogramo se cortam no ponto médio.
+
+## dividir-um-segmento
+- O ponto é a saída mais uma fração do caminho todo.
+- Fração 0 é a saída, 1 é a chegada, e 0,5 é o meio.
+- Razão 2 para 1 quer dizer duas partes de três, e não a metade.
+- Acima de 1 ou abaixo de 0, o ponto sai do segmento.
+
+## baricentro-de-um-triangulo
+- É a média dos três x e a média dos três y.
+- É onde as três medianas se cruzam.
+- Ele divide cada mediana em 2 para 1, com o pedaço maior do lado do vértice.
+- Corta o triângulo em três partes de mesma área.
+
+## area-de-triangulo-por-coordenadas
+- Leve um vértice para a origem e use os outros dois.
+- A área é metade de uma multiplicação em xis.
+- Resultado negativo só indica o sentido da volta: tire o sinal.
+- O cadarço faz o mesmo para qualquer polígono.
+
+## tres-pontos-alinhados
+- Faça as duas setas que saem do mesmo ponto.
+- Multiplique em xis: se der zero, estão alinhados.
+- Zero quer dizer triângulo sem área.
+- Dois pontos estão sempre alinhados; a pergunta só começa no terceiro.
+
+## o-que-e-um-vetor
+- Um vetor guarda três coisas: tamanho, direção e sentido.
+- Ele é um movimento, e não um lugar.
+- Duas setas iguais em lugares diferentes são o mesmo vetor.
+- Número sozinho é escalar: temperatura, preço, idade.
+
+## componentes-de-um-vetor
+- Componentes são a parte horizontal e a parte vertical da seta.
+- Entre dois pontos: chegada menos saída.
+- Com tamanho e ângulo: cosseno para o lado, seno para cima.
+- Os vetores i e j são os passos de tamanho 1 em cada eixo.
+
+## somar-e-subtrair-vetores
+- Some x com x e y com y.
+- No desenho, encaixe o começo de um na ponta do outro.
+- A ordem não muda o resultado.
+- A diferença u menos v aponta da ponta de v para a ponta de u.
+
+## multiplicar-vetor-por-numero
+- Multiplique cada componente pelo número.
+- Maior que 1 estica; entre 0 e 1 encolhe.
+- Negativo inverte o sentido.
+- O resultado fica sempre na mesma reta do original.
+
+## propriedades-das-operacoes-com-vetores
+- A ordem da soma não importa, nem o agrupamento.
+- O vetor nulo não muda nada; o oposto desfaz.
+- Número se distribui sobre soma de vetores, e vetor sobre soma de números.
+- Por isso dá para isolar um vetor como se isola o x.
+
+## modulo-de-um-vetor
+- Raiz da soma dos quadrados das componentes.
+- Só o vetor nulo tem módulo zero.
+- Esticar por k multiplica o módulo pelo valor absoluto de k.
+- A distância entre dois pontos é o módulo da diferença.
+
+## vetor-unitario
+- Divida cada componente pelo módulo.
+- O resultado aponta para o mesmo lado e mede 1.
+- Suas componentes são o cosseno e o seno do ângulo.
+- Tamanho vezes unitário devolve o vetor original.
+
+## produto-escalar
+- Multiplique x com x, y com y, e some.
+- O resultado é um número, e não um vetor.
+- Positivo: apontam para o mesmo lado. Negativo: lados contrários.
+- Zero: são perpendiculares.
+
+## propriedades-do-produto-escalar
+- A ordem não importa e ele se distribui na soma.
+- Um vetor vezes ele mesmo dá o módulo ao quadrado.
+- Zero não obriga nenhum dos dois a ser zero.
+- Não se corta um vetor dos dois lados da igualdade.
+
+## angulo-entre-vetores
+- Divida o produto escalar pelo produto dos módulos.
+- O resultado é o cosseno, sempre entre -1 e 1.
+- O ângulo entre dois vetores vai de 0 a 180 graus.
+- Esticar as setas não muda o ângulo.
+
+## vetores-paralelos-e-perpendiculares
+- Paralelos: a conta em xis dá zero.
+- Perpendiculares: o produto escalar dá zero.
+- Para virar 90 graus, troque os números e o sinal de um deles.
+- São testes diferentes; não troque um pelo outro.
+
+## projecao-de-um-vetor-em-outro
+- Produto escalar dividido pelo quadrado do módulo dá o quanto esticar o segundo vetor.
+- A projeção fica na direção do vetor que recebe a sombra.
+- O que sobra é perpendicular.
+- Sombra mais sobra devolvem o vetor original.
+
+## desigualdade-de-cauchy-schwarz
+- O produto escalar nunca passa do produto dos tamanhos.
+- O módulo da soma nunca passa da soma dos módulos.
+- Há igualdade só quando as setas têm a mesma direção; na triangular, também o mesmo sentido.
+- É o que garante que o cosseno do ângulo fique entre -1 e 1.
+
+## cheat-sheet-de-vetores
+- Distância subtrai; ponto médio soma.
+- Vetor entre dois pontos: chegada menos saída.
+- Escalar zero: perpendicular. Xis zero: paralelo ou alinhado.
+- Projeção: quanto de um vetor vai na direção do outro.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.
