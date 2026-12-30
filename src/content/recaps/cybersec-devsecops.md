@@ -2221,6 +2221,62 @@
 - Incidente longo tem turno e hora de dormir.
 - Pedir ajuda cedo é parte do trabalho.
 
+## cheat-sheet-de-nmap-e-redes
+- Só na sua rede, ou com autorização escrita.
+- Aberta, fechada e filtrada são diferentes.
+- Olhe por dentro e por fora, e compare.
+- Guarde a varredura de hoje para amanhã.
+- Nome, rota, porta e aplicação, nessa ordem.
+
+## cheat-sheet-de-testes-em-aplicacoes-web
+- Teste a sua aplicação, em ambiente de teste.
+- Autorização primeiro, falha elegante depois.
+- Pergunte ao servidor, nunca à tela.
+- Cada achado vira um teste automático.
+- O conserto na raiz vale mais que o filtro.
+
+## cheat-sheet-de-linux-e-windows-para-investigacao
+- Primeiro o que some, depois o que fica.
+- Anote a hora de cada comando.
+- Grave a saída em outro lugar.
+- Compare com uma máquina saudável.
+- Máquina invadida pode mentir para você.
+
+## cheat-sheet-de-resposta-a-incidentes
+- Respire, anote a hora, chame alguém.
+- Conter vem antes de entender tudo.
+- Isole da rede, não desligue da tomada.
+- Uma pessoa decide, outra anota.
+- O prazo da ANPD é de três dias úteis.
+
+## cheat-sheet-de-cabecalhos-e-configuracoes-seguras
+- Copie, entenda e só então aplique.
+- CSP entra primeiro em modo de aviso.
+- HSTS longo é difícil de desfazer.
+- No SSH, teste antes de fechar a janela.
+- Confira de fora, no ambiente real.
+
+## portas-e-servicos-mais-comuns
+- Para a internet, quase só 80 e 443.
+- Banco de dados nunca fica exposto.
+- Acesso remoto passa por VPN ou portal.
+- O número é um costume, não uma garantia.
+- Porta desconhecida merece um dono.
+
+## eventos-do-windows-que-importam
+- Muitos só aparecem se você ligar antes.
+- O tipo de entrada muda o sentido do 4624.
+- O 1102 quase nunca é inocente.
+- Olhe a sequência, não o número solto.
+- Guarde fora da máquina que gerou.
+
+## glossario-de-ciberseguranca
+- Uma frase por termo, sem jargão.
+- Agrupado por assunto, não só por letra.
+- O nome em inglês vem junto.
+- Cada grupo leva aos artigos.
+- Não entendeu? Pergunte, todo mundo pergunta.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.

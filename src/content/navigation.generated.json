@@ -11952,6 +11952,20 @@
     }
    },
    {
+    "label": "Módulo XXXIII",
+    "href": "/modulos/cybersec-devsecops-33",
+    "articles": {
+     "cheat-sheet-de-nmap-e-redes": "Cheat sheet de Nmap e redes",
+     "cheat-sheet-de-testes-em-aplicacoes-web": "Cheat sheet de testes em aplicações web",
+     "cheat-sheet-de-linux-e-windows-para-investigacao": "Cheat sheet de Linux e Windows para investigação",
+     "cheat-sheet-de-resposta-a-incidentes": "Cheat sheet de resposta a incidentes",
+     "cheat-sheet-de-cabecalhos-e-configuracoes-seguras": "Cheat sheet de cabeçalhos e configurações seguras",
+     "portas-e-servicos-mais-comuns": "Portas e serviços mais comuns",
+     "eventos-do-windows-que-importam": "Eventos do Windows que importam",
+     "glossario-de-ciberseguranca": "Glossário de cibersegurança"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {

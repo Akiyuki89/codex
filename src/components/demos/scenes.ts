@@ -199149,6 +199149,292 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "volta-do-zelador": {
+    title: "A volta do zelador",
+    pieces: {
+      "zel": { label: "zelador", width: 68 },
+      "abe": { label: "aberta", width: 62 },
+      "tra": { label: "trancada", width: 74 },
+      "sil": { label: "silêncio", width: 70 },
+      "ont": { label: "ontem", width: 56 },
+      "hoj": { label: "hoje", width: 50 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Ele empurra cada porta do prédio.",
+        places: { "zel": [80, 125, "lilas"], "abe": [270, 50, "erro"], "tra": [270, 125, "verde"], "sil": [270, 200] },
+        links: [{ from: "zel", to: "abe", tone: "neutro" }, { from: "zel", to: "tra", tone: "neutro" }, { from: "zel", to: "sil", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Anota o que achou hoje.",
+        places: { "zel": [90, 125, "lilas"], "hoj": [260, 125] },
+        links: [{ from: "zel", to: "hoj", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "E compara com a folha de ontem.",
+        places: { "ont": [90, 125], "hoj": [260, 125, "lilas"] },
+        links: [{ from: "ont", to: "hoj", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "A diferença é a notícia.",
+        places: { "hoj": [90, 125], "abe": [260, 125, "erro"] },
+        links: [{ from: "hoj", to: "abe", tone: "erro" }],
+      },
+    ],
+  },
+  "vistoria-da-creche": {
+    title: "A vistoria da creche",
+    pieces: {
+      "voc": { label: "você", width: 52 },
+      "por": { label: "portão", width: 62 },
+      "bus": { label: "quem busca?", width: 94 },
+      "lis": { label: "lista curta", width: 92 },
+      "arr": { label: "arrumado", width: 76 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Não é para derrubar a grade.",
+        places: { "voc": [90, 125], "por": [260, 125, "lilas"] },
+        links: [{ from: "voc", to: "por", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "A pergunta que importa é outra.",
+        places: { "voc": [90, 125], "bus": [255, 125, "erro"] },
+        links: [{ from: "voc", to: "bus", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Você sai com uma lista curta.",
+        places: { "bus": [90, 125], "lis": [260, 125, "lilas"] },
+        links: [{ from: "bus", to: "lis", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "E com o nome de quem arruma.",
+        places: { "lis": [90, 125], "arr": [260, 125, "verde"] },
+        links: [{ from: "lis", to: "arr", tone: "verde" }],
+      },
+    ],
+  },
+  "chegada-do-bombeiro": {
+    title: "A chegada do bombeiro",
+    pieces: {
+      "den": { label: "há alguém?", width: 90 },
+      "que": { label: "está quente?", width: 100 },
+      "por": { label: "porta forçada", width: 107 },
+      "agu": { label: "a água", width: 62 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Primeiro, quem está dentro.",
+        places: { "den": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Depois, o que está acontecendo.",
+        places: { "den": [90, 125], "que": [260, 125, "lilas"] },
+        links: [{ from: "den", to: "que", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Então, por onde entraram.",
+        places: { "que": [90, 125], "por": [255, 125, "lilas"] },
+        links: [{ from: "que", to: "por", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "A água apaga o fogo e as pistas.",
+        places: { "agu": [90, 125, "erro"], "por": [255, 125, "erro"] },
+        links: [{ from: "agu", to: "por", tone: "erro" }],
+      },
+    ],
+  },
+  "cartao-da-geladeira": {
+    title: "O cartão na geladeira",
+    pieces: {
+      "cal": { label: "dia calmo", width: 78 },
+      "car": { label: "o cartão", width: 70 },
+      "noi": { label: "2h da manhã", width: 96 },
+      "lin": { label: "primeira linha", width: 115 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Alguém calmo escreve o cartão.",
+        places: { "cal": [90, 125, "verde"], "car": [260, 125, "verde"] },
+        links: [{ from: "cal", to: "car", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "Na noite ruim, ninguém pensa bem.",
+        places: { "noi": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Basta ler a primeira linha.",
+        places: { "noi": [90, 60], "car": [260, 60, "verde"], "lin": [180, 180, "verde"] },
+        links: [{ from: "noi", to: "car", tone: "neutro" }, { from: "car", to: "lin", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "E ligar para o número certo.",
+        places: { "lin": [180, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "ajustes-do-banco": {
+    title: "Os ajustes do banco",
+    pieces: {
+      "ban": { label: "o banco", width: 70 },
+      "esp": { label: "espelhos", width: 74 },
+      "cin": { label: "cinto", width: 56 },
+      "fai": { label: "mudar de faixa", width: 115 },
+      "via": { label: "viagem", width: 64 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O carro anda sem ajustar nada.",
+        places: { "via": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Até a hora de mudar de faixa.",
+        places: { "via": [90, 125], "fai": [255, 125, "erro"] },
+        links: [{ from: "via", to: "fai", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Um minuto antes, na mesma ordem.",
+        places: { "ban": [65, 125, "verde"], "esp": [180, 125, "verde"], "cin": [292, 125, "verde"] },
+        links: [{ from: "ban", to: "esp", tone: "verde" }, { from: "esp", to: "cin", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "E a viagem segue tranquila.",
+        places: { "cin": [90, 125, "verde"], "via": [260, 125, "verde"] },
+        links: [{ from: "cin", to: "via", tone: "verde" }],
+      },
+    ],
+  },
+  "painel-do-elevador": {
+    title: "O painel do elevador",
+    pieces: {
+      "vis": { label: "visita", width: 60 },
+      "ter": { label: "térreo", width: 62 },
+      "cir": { label: "cirurgia", width: 70 },
+      "cra": { label: "crachá", width: 62 },
+      "bot": { label: "botão sem nome", width: 115 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada botão leva a um lugar.",
+        places: { "ter": [90, 125, "verde"], "cir": [260, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "A visita vai até a recepção.",
+        places: { "vis": [90, 125], "ter": [260, 125, "verde"] },
+        links: [{ from: "vis", to: "ter", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Para a cirurgia, só com crachá.",
+        places: { "vis": [65, 125], "cra": [180, 125, "lilas"], "cir": [292, 125, "verde"] },
+        links: [{ from: "vis", to: "cra", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "E um botão sem nome pede dono.",
+        places: { "bot": [180, 125, "erro"] },
+        links: [],
+      },
+    ],
+  },
+  "radio-dos-bombeiros": {
+    title: "O rádio dos bombeiros",
+    pieces: {
+      "rad": { label: "o rádio", width: 66 },
+      "mil": { label: "mil códigos", width: 92 },
+      "pou": { label: "os que importam", width: 123 },
+      "cor": { label: "todos correm", width: 100 },
+      "seq": { label: "a sequência", width: 92 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O rádio fala o dia inteiro.",
+        places: { "rad": [90, 125], "mil": [260, 125] },
+        links: [{ from: "rad", to: "mil", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Poucos códigos fazem correr.",
+        places: { "mil": [90, 125], "pou": [255, 125, "lilas"] },
+        links: [{ from: "mil", to: "pou", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Um deles, e a equipe sai.",
+        places: { "pou": [95, 125, "erro"], "cor": [265, 125, "verde"] },
+        links: [{ from: "pou", to: "cor", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Juntos, contam a história.",
+        places: { "seq": [180, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "caderninho-da-viagem": {
+    title: "O caderninho da viagem",
+    pieces: {
+      "pal": { label: "palavra nova", width: 100 },
+      "cad": { label: "caderninho", width: 86 },
+      "pad": { label: "a padaria", width: 78 },
+      "con": { label: "a conversa", width: 84 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Na primeira semana, tudo é novo.",
+        places: { "pal": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Você anota do seu jeito.",
+        places: { "pal": [90, 125], "cad": [260, 125, "lilas"] },
+        links: [{ from: "pal", to: "cad", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "E já consegue pedir o pão.",
+        places: { "cad": [90, 125], "pad": [260, 125, "verde"] },
+        links: [{ from: "cad", to: "pad", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Depois, nem abre o caderno.",
+        places: { "pad": [90, 125, "verde"], "con": [260, 125, "verde"] },
+        links: [{ from: "pad", to: "con", tone: "verde" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {
