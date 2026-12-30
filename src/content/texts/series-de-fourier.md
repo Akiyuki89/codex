@@ -58,7 +58,7 @@ $\frac{2}{n\pi}(1 - \cos n\pi)$
 $n$ par: 0. $n$ ímpar: $\frac{4}{n\pi}$
 
 $$
-\frac{4}{\pi}\left(\operatorname{sen} x + \frac{\operatorname{sen} 3x}{3} + \frac{\operatorname{sen} 5x}{5} + \cdots\right)
+\frac{4}{\pi}\left(\operatorname{sen} x + \tfrac{\operatorname{sen} 3x}{3} + \tfrac{\operatorname{sen} 5x}{5} + \cdots\right)
 $$
 
 > [!sim] Use a simetria primeiro

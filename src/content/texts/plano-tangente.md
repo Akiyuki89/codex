@@ -83,7 +83,7 @@ $$
 
 > [!nao] Deixar x e y dentro das inclinações
 >
-> $z = 7 + (2x + 3y)(x - 1) + \ldots$ **não é plano**: tem $x^2$. Calcule as parciais **no ponto** antes de montar.
+> $7 + (2x + 3y)(x - 1) + \ldots$ **não é plano**: tem $x^2$. Calcule as parciais **no ponto** antes de montar.
 
 > [!atencao] Encostar em um ponto só
 >

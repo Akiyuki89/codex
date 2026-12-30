@@ -37,7 +37,7 @@ ponto ambar: 0 0
 
 ### 1. Derive duas vezes
 
-$f''(x) = 12x^2 - 24x = 12x(x - 2)$
+$12x^2 - 24x = 12x(x - 2)$
 
 ### 2. Zeros
 
