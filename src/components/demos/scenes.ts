@@ -195837,6 +195837,508 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "tenda-das-abelhas": {
+    title: "A tenda das abelhas",
+    pieces: {
+      "amo": { label: "amostra", width: 75 },
+      "lab": { label: "laboratório", width: 95 },
+      "rede": { label: "rede", width: 45 },
+      "sna": { label: "snapshot limpo", width: 125 },
+      "tes": { label: "teste", width: 50 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A amostra só entra em um lugar fechado.",
+        places: { "amo": [80, 125, "erro"], "lab": [260, 125, "lilas"] },
+        links: [{ from: "amo", to: "lab", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Antes, cada parede é testada.",
+        places: { "tes": [80, 125, "lilas"], "lab": [260, 125] },
+        links: [{ from: "tes", to: "lab", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Uma porta esquecida, e ela alcança a rede.",
+        places: { "lab": [90, 125], "rede": [270, 125, "erro"] },
+        links: [{ from: "lab", to: "rede", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "No fim, tudo volta ao ponto limpo.",
+        places: { "lab": [90, 125], "sna": [260, 125, "verde"] },
+        links: [{ from: "lab", to: "sna", tone: "verde" }],
+      },
+    ],
+  },
+  "boneco-de-treino": {
+    title: "O boneco de treino",
+    pieces: {
+      "seu": { label: "seu programa", width: 105 },
+      "eic": { label: "EICAR", width: 55 },
+      "des": { label: "desafios", width: 75 },
+      "sal": { label: "salas on-line", width: 110 },
+      "rea": { label: "malware real", width: 105 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O primeiro degrau é inofensivo.",
+        places: { "seu": [180, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Depois, testes e desafios prontos.",
+        places: { "seu": [70, 60], "eic": [185, 60, "verde"], "des": [295, 60, "verde"] },
+        links: [{ from: "seu", to: "eic", tone: "verde" }, { from: "eic", to: "des", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Muita gente vai longe com salas on-line.",
+        places: { "des": [90, 125], "sal": [260, 125, "verde"] },
+        links: [{ from: "des", to: "sal", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O perigo de verdade é o último degrau.",
+        places: { "sal": [90, 125], "rea": [260, 125, "erro"] },
+        links: [{ from: "sal", to: "rea", tone: "erro" }],
+      },
+    ],
+  },
+  "pacote-sem-remetente": {
+    title: "O pacote sem remetente",
+    pieces: {
+      "arq": { label: "fatura.pdf", width: 90 },
+      "fil": { label: "é um programa", width: 115 },
+      "has": { label: "hash", width: 45 },
+      "tex": { label: "textos", width: 60 },
+      "hip": { label: "hipótese", width: 75 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O nome diz que é um documento.",
+        places: { "arq": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O começo do arquivo diz outra coisa.",
+        places: { "arq": [90, 125], "fil": [260, 125, "erro"] },
+        links: [{ from: "arq", to: "fil", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O hash e os textos, sem executar nada.",
+        places: { "fil": [180, 50], "has": [90, 190, "lilas"], "tex": [270, 190, "lilas"] },
+        links: [{ from: "fil", to: "has", tone: "lilas" }, { from: "fil", to: "tex", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Com isso, já dá para escrever uma hipótese.",
+        places: { "tex": [90, 125], "hip": [260, 125, "verde"] },
+        links: [{ from: "tex", to: "hip", tone: "verde" }],
+      },
+    ],
+  },
+  "planta-do-apartamento": {
+    title: "A planta do apartamento",
+    pieces: {
+      "cab": { label: "cabeçalho", width: 85 },
+      "tx": { label: ".text: executa", width: 115 },
+      "ro": { label: ".rodata: lê", width: 95 },
+      "da": { label: ".data: escreve", width: 115 },
+      "rx": { label: "escreve e executa", width: 138 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O cabeçalho é a planta do programa.",
+        places: { "cab": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Cada parte tem uma função e uma permissão.",
+        places: { "cab": [70, 125], "tx": [270, 45], "ro": [270, 125], "da": [270, 205] },
+        links: [{ from: "cab", to: "tx", tone: "lilas" }, { from: "cab", to: "ro", tone: "lilas" }, { from: "cab", to: "da", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O que se escreve não deveria ser executado.",
+        places: { "rx": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Com as partes certas, segue a análise.",
+        places: { "tx": [80, 125, "verde"], "da": [280, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "mala-a-vacuo": {
+    title: "A mala a vácuo",
+    pieces: {
+      "abe": { label: "aberto: 6,1", width: 95 },
+      "fec": { label: "fechado: 7,9", width: 100 },
+      "tex": { label: "textos", width: 60 },
+      "xor": { label: "chave 0x5a", width: 95 },
+      "nom": { label: "nome aberto", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um programa comum tem textos legíveis.",
+        places: { "abe": [90, 125], "tex": [270, 125, "verde"] },
+        links: [{ from: "abe", to: "tex", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "Empacotado, os textos somem e a entropia sobe.",
+        places: { "fec": [90, 125, "erro"], "tex": [270, 125] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Um disfarce simples cede ao testar as chaves.",
+        places: { "xor": [90, 125, "lilas"], "nom": [260, 125, "verde"] },
+        links: [{ from: "xor", to: "nom", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Nos difíceis, espere ele se abrir sozinho.",
+        places: { "fec": [90, 125], "nom": [260, 125, "verde"] },
+        links: [{ from: "fec", to: "nom", tone: "verde" }],
+      },
+    ],
+  },
+  "cartao-musical": {
+    title: "O cartão musical",
+    pieces: {
+      "doc": { label: "documento", width: 90 },
+      "mac": { label: "macro ao abrir", width: 115 },
+      "mod": { label: "modelo externo", width: 120 },
+      "fer": { label: "olevba", width: 60 },
+      "lid": { label: "lido, sem abrir", width: 123 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Abrir o documento já aperta o botão.",
+        places: { "doc": [90, 125], "mac": [260, 125, "erro"] },
+        links: [{ from: "doc", to: "mac", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Mesmo sem macro, ele pode buscar algo fora.",
+        places: { "doc": [90, 125], "mod": [260, 125, "erro"] },
+        links: [{ from: "doc", to: "mod", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "A ferramenta lê por dentro, com ele fechado.",
+        places: { "fer": [90, 125, "lilas"], "doc": [260, 125] },
+        links: [{ from: "fer", to: "doc", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Você sabe o que há antes de decidir.",
+        places: { "doc": [90, 125], "lid": [260, 125, "verde"] },
+        links: [{ from: "doc", to: "lid", tone: "verde" }],
+      },
+    ],
+  },
+  "gato-e-a-farinha": {
+    title: "O gato e a farinha",
+    pieces: {
+      "ant": { label: "antes", width: 50 },
+      "rod": { label: "roda", width: 45 },
+      "dep": { label: "depois", width: 60 },
+      "arq": { label: ".leitor.conf", width: 100 },
+      "por": { label: "porta 8099", width: 90 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Primeiro, uma lista de como estava.",
+        places: { "ant": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O programa roda, com tudo sendo anotado.",
+        places: { "ant": [80, 125], "rod": [260, 125, "erro"] },
+        links: [{ from: "ant", to: "rod", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Depois, a diferença entre as listas.",
+        places: { "dep": [90, 125, "lilas"], "arq": [260, 125, "erro"] },
+        links: [{ from: "dep", to: "arq", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "E a porta em que ele bateu, sem resposta.",
+        places: { "rod": [90, 125], "por": [260, 125, "erro"] },
+        links: [{ from: "rod", to: "por", tone: "erro" }],
+      },
+    ],
+  },
+  "telefone-de-brinquedo": {
+    title: "O telefone de brinquedo",
+    pieces: {
+      "amo": { label: "amostra", width: 75 },
+      "int": { label: "internet", width: 70 },
+      "fal": { label: "servidor falso", width: 115 },
+      "ped": { label: "pedido completo", width: 130 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A amostra quer ligar para fora.",
+        places: { "amo": [90, 125, "erro"], "int": [270, 125] },
+        links: [{ from: "amo", to: "int", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Dentro do laboratório, quem atende é você.",
+        places: { "amo": [90, 125], "fal": [260, 125, "lilas"] },
+        links: [{ from: "amo", to: "fal", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Ela conta tudo, achando que é o dono.",
+        places: { "fal": [90, 125], "ped": [255, 125, "verde"] },
+        links: [{ from: "fal", to: "ped", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Mude a resposta e veja o que ela faz.",
+        places: { "fal": [90, 125, "lilas"], "amo": [270, 125] },
+        links: [{ from: "fal", to: "amo", tone: "lilas" }],
+      },
+    ],
+  },
+  "receita-a-partir-do-bolo": {
+    title: "A receita a partir do bolo",
+    pieces: {
+      "tex": { label: "texto conhecido", width: 125 },
+      "fun": { label: "FUN_001012c9", width: 115 },
+      "nom": { label: "desfaz_disfarce", width: 125 },
+      "qua": { label: "quem chama", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Comece por um texto que você já viu.",
+        places: { "tex": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Ele leva à função que o usa.",
+        places: { "tex": [90, 125], "fun": [260, 125, "erro"] },
+        links: [{ from: "tex", to: "fun", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Entendeu? Troque o nome dela.",
+        places: { "fun": [85, 125], "nom": [260, 125, "verde"] },
+        links: [{ from: "fun", to: "nom", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O nome certo ilumina quem chama.",
+        places: { "nom": [90, 125, "verde"], "qua": [270, 125, "verde"] },
+        links: [{ from: "nom", to: "qua", tone: "verde" }],
+      },
+    ],
+  },
+  "brincadeira-de-estatua": {
+    title: "Estátua!",
+    pieces: {
+      "rod": { label: "rodando", width: 75 },
+      "par": { label: "parada em avisa", width: 130 },
+      "mem": { label: "nome aberto", width: 100 },
+      "men": { label: "-1 vira 0", width: 85 },
+      "out": { label: "outro caminho", width: 115 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Rodando, tudo passa rápido demais.",
+        places: { "rod": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "A parada congela no instante certo.",
+        places: { "rod": [80, 125], "par": [250, 125, "lilas"] },
+        links: [{ from: "rod", to: "par", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Na mão dele, o segredo já aberto.",
+        places: { "par": [95, 125], "mem": [275, 125, "verde"] },
+        links: [{ from: "par", to: "mem", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Trocar a resposta mostra o outro caminho.",
+        places: { "men": [90, 125, "lilas"], "out": [260, 125, "verde"] },
+        links: [{ from: "men", to: "out", tone: "verde" }],
+      },
+    ],
+  },
+  "retrato-de-quem-levou": {
+    title: "O retrato falado",
+    pieces: {
+      "ana": { label: "análise", width: 65 },
+      "sis": { label: "do sistema", width: 90 },
+      "pro": { label: "só dela", width: 65 },
+      "ale": { label: "alerta", width: 60 },
+      "par": { label: "empresa parada", width: 120 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A análise tem dezenas de nomes e endereços.",
+        places: { "ana": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Separe o que qualquer máquina tem.",
+        places: { "ana": [80, 125], "sis": [270, 60], "pro": [270, 190, "lilas"] },
+        links: [{ from: "ana", to: "sis", tone: "lilas" }, { from: "ana", to: "pro", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Bloquear algo comum para a empresa.",
+        places: { "sis": [90, 125, "erro"], "par": [260, 125, "erro"] },
+        links: [{ from: "sis", to: "par", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O que é só dela vira um bom alerta.",
+        places: { "pro": [90, 125, "verde"], "ale": [260, 125, "verde"] },
+        links: [{ from: "pro", to: "ale", tone: "verde" }],
+      },
+    ],
+  },
+  "descricao-do-onibus": {
+    title: "A descrição do ônibus",
+    pieces: {
+      "rui": { label: "regra ruim", width: 90 },
+      "boa": { label: "regra boa", width: 85 },
+      "fam": { label: "2 da família", width: 100 },
+      "bon": { label: "17 arquivos bons", width: 130 },
+      "zer": { label: "nenhum arquivo bom", width: 150 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um texto comum acha a amostra...",
+        places: { "rui": [80, 125], "fam": [260, 125, "verde"] },
+        links: [{ from: "rui", to: "fam", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "...e acusa meio sistema junto.",
+        places: { "rui": [80, 125, "erro"], "bon": [260, 125, "erro"] },
+        links: [{ from: "rui", to: "bon", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Traços raros, combinados, acham a família.",
+        places: { "boa": [80, 125, "verde"], "fam": [260, 125, "verde"] },
+        links: [{ from: "boa", to: "fam", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "E calam diante dos arquivos honestos.",
+        places: { "boa": [80, 125, "verde"], "zer": [255, 125, "verde"] },
+        links: [{ from: "boa", to: "zer", tone: "verde" }],
+      },
+    ],
+  },
+  "bilhete-do-gato": {
+    title: "O bilhete do gato",
+    pieces: {
+      "res": { label: "resumo", width: 65 },
+      "dir": { label: "direção", width: 65 },
+      "ind": { label: "indicadores", width: 95 },
+      "ope": { label: "quem opera", width: 95 },
+      "det": { label: "detalhes", width: 75 },
+      "out": { label: "outro analista", width: 115 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O resumo responde a quem decide.",
+        places: { "res": [90, 125, "lilas"], "dir": [260, 125, "verde"] },
+        links: [{ from: "res", to: "dir", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "Os indicadores servem a quem opera.",
+        places: { "ind": [90, 125, "lilas"], "ope": [260, 125, "verde"] },
+        links: [{ from: "ind", to: "ope", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Os detalhes convencem outro analista.",
+        places: { "det": [90, 125, "lilas"], "out": [260, 125, "verde"] },
+        links: [{ from: "det", to: "out", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Cada um lê a sua parte e pode parar.",
+        places: { "res": [80, 60, "verde"], "ind": [280, 60, "verde"], "det": [180, 190, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "cofrinho-sem-chave": {
+    title: "O cofrinho sem chave",
+    pieces: {
+      "rel": { label: "relogio", width: 65 },
+      "hor": { label: "mostra a hora", width: 110 },
+      "tre": { label: "treino.txt", width: 85 },
+      "cuc": { label: "avisa o cuco", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Rodando, ele só mostra a hora.",
+        places: { "rel": [90, 125], "hor": [260, 125, "verde"] },
+        links: [{ from: "rel", to: "hor", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "Os textos falavam de um arquivo estranho.",
+        places: { "rel": [90, 125], "tre": [260, 125, "lilas"] },
+        links: [{ from: "rel", to: "tre", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Com o arquivo no lugar, o segredo aparece.",
+        places: { "tre": [90, 125, "lilas"], "cuc": [260, 125, "erro"] },
+        links: [{ from: "tre", to: "cuc", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Parado e rodando: as duas partes se completam.",
+        places: { "hor": [90, 125, "verde"], "cuc": [260, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

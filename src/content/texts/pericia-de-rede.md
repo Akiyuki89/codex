@@ -23,7 +23,7 @@ Se ninguém gravou, não há perícia de rede. Decida **hoje** o que se grava, e
 
 ## Um caso
 
-Vinte segundos de tráfego de um laboratório, gravados na própria máquina. Tudo se passa em `127.0.0.1`:
+Dezesseis segundos de tráfego de um laboratório, gravados na própria máquina. Tudo se passa em `127.0.0.1`:
 
 ### Primeiro, o tamanho do problema
 

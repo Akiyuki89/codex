@@ -11818,6 +11818,26 @@
     }
    },
    {
+    "label": "Módulo XXVI",
+    "href": "/modulos/cybersec-devsecops-26",
+    "articles": {
+     "um-laboratorio-que-nao-vaza": "Um laboratório que não vaza",
+     "conseguir-amostras-seguras-para-estudo": "Conseguir amostras seguras para estudo",
+     "analise-estatica-strings-hash-e-cabecalhos": "Análise estática: strings, hash e cabeçalhos",
+     "arquivos-pe-e-elf": "Arquivos PE e ELF",
+     "empacotados-e-ofuscados": "Empacotados e ofuscados",
+     "documentos-e-scripts-maliciosos": "Documentos e scripts maliciosos",
+     "analise-dinamica-arquivos-processos-e-rede": "Análise dinâmica: arquivos, processos e rede",
+     "fingir-a-internet": "Fingir a internet",
+     "ler-assembly-com-o-ghidra": "Ler Assembly com o Ghidra",
+     "usar-um-depurador": "Usar um depurador",
+     "extrair-indicadores": "Extrair indicadores",
+     "escrever-yara-que-nao-erra": "Escrever YARA que não erra",
+     "o-relatorio-de-analise": "O relatório de análise",
+     "missao-desmontar-uma-amostra-inofensiva": "Missão: desmontar uma amostra inofensiva"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {

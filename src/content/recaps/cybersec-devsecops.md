@@ -1577,6 +1577,104 @@
 - Duas fontes valem mais que uma.
 - A melhor resposta inclui o que não se sabe.
 
+## um-laboratorio-que-nao-vaza
+- Use uma máquina virtual, e nunca o seu computador.
+- Rede sem saída, provada com teste.
+- Snapshot limpo antes; volta a ele depois.
+- Sem pasta, área de transferência nem conta compartilhada.
+- Contêiner não basta para código malicioso de verdade.
+
+## conseguir-amostras-seguras-para-estudo
+- Comece com programas inofensivos feitos para treino.
+- O EICAR testa o antivírus sem risco algum.
+- Repositórios reais só depois do laboratório provado.
+- Guarde trancado, sem poder executar, com o hash.
+- Nunca pratique com o arquivo de um colega.
+
+## analise-estatica-strings-hash-e-cabecalhos
+- Olhar sem executar é o primeiro passo, sempre.
+- O comando file diz o que é, apesar do nome.
+- Pesquise o hash; não envie o arquivo.
+- Textos dentro do programa contam a intenção.
+- Pouco texto legível também é uma pista.
+
+## arquivos-pe-e-elf
+- PE é o formato do Windows; ELF, o do Linux.
+- O cabeçalho é um mapa das partes do programa.
+- Código, dados e textos ficam em seções separadas.
+- Seção com escrita e execução juntas é estranha.
+- A data de compilação ajuda e pode ser forjada.
+
+## empacotados-e-ofuscados
+- Empacotar é comprimir o programa e abrir na memória.
+- Entropia perto de 8 indica compressão ou criptografia.
+- Poucos textos e poucas importações são sinais.
+- Disfarces simples se desfazem com dez linhas.
+- Se o programa abre a si mesmo, deixe-o abrir.
+
+## documentos-e-scripts-maliciosos
+- Leia o arquivo com ferramenta, sem abrir no programa.
+- Macro que roda ao abrir é o primeiro sinal.
+- Documento também busca coisas em outro endereço.
+- No PDF, procure ações automáticas e JavaScript.
+- Desfaça as camadas de um script sem executá-lo.
+
+## analise-dinamica-arquivos-processos-e-rede
+- Só execute depois de provar as paredes.
+- Fotografe antes, rode, fotografe depois.
+- Olhe arquivos, processos e rede ao mesmo tempo.
+- O sistema também se mexe; conheça o ruído.
+- Nada aconteceu? Falta tempo, rede ou um gatilho.
+
+## fingir-a-internet
+- Sem resposta, muitos programas ficam quietos.
+- Um servidor falso responde a tudo, dentro do laboratório.
+- Comece pelo DNS: é a primeira pergunta.
+- Anote o pedido inteiro; ele vira indicador.
+- Mude a resposta e veja o que muda.
+
+## ler-assembly-com-o-ghidra
+- Descompilador propõe C a partir das instruções.
+- Comece por um texto ou função conhecida, e não pela main.
+- Renomear é o trabalho; ler vem de graça.
+- O C mostrado é um palpite; na dúvida, leia o Assembly.
+- Pare quando a sua pergunta estiver respondida.
+
+## usar-um-depurador
+- O depurador executa; só use no laboratório.
+- Ponto de parada congela no lugar escolhido.
+- Deixe o programa abrir os próprios segredos.
+- Registradores guardam os parâmetros da função.
+- Mudar uma resposta revela o outro caminho.
+
+## extrair-indicadores
+- Indicador é algo que se pode procurar.
+- Separe o que é da amostra do que é do sistema.
+- Escreva endereços de um jeito que não vira link.
+- Diga a confiança e a validade de cada um.
+- Comportamento dura mais do que hash.
+
+## escrever-yara-que-nao-erra
+- YARA descreve arquivos por textos, bytes e condições.
+- Um texto comum sozinho acusa meio mundo.
+- Combine traços raros e exija mais de um.
+- Teste em arquivos bons antes de publicar.
+- Teste também em uma versão nova da amostra.
+
+## o-relatorio-de-analise
+- Primeiro parágrafo: o que é e o que fazer hoje.
+- Escreva para três leitores, em partes separadas.
+- Marque o que foi observado e o que é suposição.
+- Diga o que não foi testado.
+- Um relatório curto lido vale mais que um longo guardado.
+
+## missao-desmontar-uma-amostra-inofensiva
+- A amostra só fala com a própria máquina.
+- Compile sem ler o código, ou peça a alguém.
+- Formule uma hipótese antes de executar.
+- Se nada acontecer, procure a condição.
+- Termine com regra testada e uma página de relatório.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.
