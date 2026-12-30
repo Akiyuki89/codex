@@ -93,7 +93,7 @@ Este módulo é a régua do passarinho, em linha reta. Existem outras:
 - **do táxi:** $|a| + |b|$, andando por quarteirões;
 - **do rei do xadrez:** o maior entre $|a|$ e $|b|$, porque o rei anda na diagonal de graça.
 
-Para $(3, 4)$, as três dão 5, 7 e 4. Todas são réguas honestas, e cada problema pede a sua. O assunto continua em Normas.
+Para $(3, 4)$, as três dão 5, 7 e 4. Todas são réguas honestas, e cada problema pede a sua. O assunto continua em [Normas](/conceitos/normas-de-vetores).
 
 ## Treine
 

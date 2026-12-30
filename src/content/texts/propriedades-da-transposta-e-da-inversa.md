@@ -106,7 +106,7 @@ $$
 
 ## Quando a inversa é a transposta
 
-Existem matrizes em que $A^{-1} = A^T$. Inverter, que dava um trabalhão, vira só trocar linhas por colunas. São as ortogonais, que giram e espelham sem deformar.
+Existem matrizes em que $A^{-1} = A^T$. Inverter, que dava um trabalhão, vira só trocar linhas por colunas. São as [ortogonais](/conceitos/matrizes-ortogonais), que giram e espelham sem deformar.
 
 ## Treine
 

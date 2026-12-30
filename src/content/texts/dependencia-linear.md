@@ -103,7 +103,7 @@ Com vetores LI, cada resultado tem **uma só** receita. Com LD, há infinitas: s
 
 **Em um cadastro:** idade e ano de nascimento são a mesma informação. Preço, quantidade e total: o terceiro depende dos outros dois, embora não de um jeito linear.
 
-**Em estatística,** colunas quase dependentes atrapalham o ajuste de uma reta: o computador não sabe a qual delas dar o crédito.
+**Em estatística,** colunas quase dependentes atrapalham o [ajuste de uma reta](/conceitos/ajustar-uma-reta-aos-dados): o computador não sabe a qual delas dar o crédito.
 
 ## Treine
 

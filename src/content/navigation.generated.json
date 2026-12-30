@@ -10590,6 +10590,37 @@
       }
      },
      {
+      "label": "Submódulo IV.5",
+      "href": "/modulos/matematica-4-5",
+      "parent": {
+       "label": "Módulo IV",
+       "href": "/modulos/matematica-4"
+      },
+      "articles": {
+       "produto-interno": "Produto interno",
+       "propriedades-do-produto-interno": "Propriedades do produto interno",
+       "produto-interno-de-funcoes": "Produto interno de funções",
+       "normas-de-vetores": "Normas",
+       "similaridade-do-cosseno": "Similaridade do cosseno",
+       "matriz-de-gram": "Matriz de Gram",
+       "vetores-ortogonais": "Vetores ortogonais",
+       "complemento-ortogonal": "Complemento ortogonal",
+       "bases-ortonormais": "Bases ortonormais",
+       "matrizes-ortogonais": "Matrizes ortogonais",
+       "projecao-ortogonal": "Projeção ortogonal",
+       "distancia-a-um-subespaco": "Distância de um ponto a um subespaço",
+       "processo-de-gram-schmidt": "Processo de Gram-Schmidt",
+       "decomposicao-qr": "Decomposição QR",
+       "reflexoes-de-householder": "Reflexões de Householder e giros de Givens",
+       "minimos-quadrados": "Mínimos quadrados",
+       "ajustar-uma-reta-aos-dados": "Ajustar uma reta aos dados",
+       "ajustar-outras-curvas": "Ajustar outras curvas aos dados",
+       "regularizacao-de-minimos-quadrados": "Regularização: segurar os coeficientes",
+       "transformada-discreta-de-fourier": "Transformada discreta de Fourier",
+       "cheat-sheet-de-ortogonalidade": "Cheat sheet de ortogonalidade"
+      }
+     },
+     {
       "label": "Módulo V",
       "href": "/modulos/matematica-5",
       "articles": {

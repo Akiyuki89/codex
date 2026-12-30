@@ -63,7 +63,7 @@ Tamanho antes: $\sqrt{20}$. Depois: igual
 
 - **Tamanhos e ângulos:** a figura não deforma.
 - **Área e orientação:** $\det = \cos^2\theta + \operatorname{sen}^2\theta = 1$.
-- As colunas são perpendiculares e unitárias: é uma matriz ortogonal.
+- As colunas são perpendiculares e unitárias: é uma [matriz ortogonal](/conceitos/matrizes-ortogonais).
 
 Daí a inversa de graça: girar de $-\theta$ é **transpor**. $R^{-1} = R^T$.
 

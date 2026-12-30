@@ -22,7 +22,7 @@ export const geometriaNoEspaco = {
     keywords: ["distância", "espaço", "3d", "diagonal", "caixa", "pitágoras", "três dimensões"],
     summary: "Pitágoras duas vezes: uma no chão, outra subindo. A fórmula só ganha mais um quadrado.",
     authored: true,
-    related: ["distancia-entre-dois-pontos", "coordenadas-em-3d", "esfera"],
+    related: ["distancia-entre-dois-pontos", "coordenadas-em-3d", "esfera", "normas-de-vetores"],
   },
   "vetores-em-3d": {
     slug: "vetores-em-3d",

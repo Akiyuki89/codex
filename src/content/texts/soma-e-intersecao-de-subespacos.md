@@ -73,7 +73,7 @@ Exemplos conhecidos:
 - o plano é a soma direta dos dois eixos;
 - toda matriz quadrada se parte, de um só jeito, em [simétrica mais antissimétrica](/conceitos/tipos-de-matrizes);
 - toda função se parte em par mais ímpar;
-- um subespaço e o seu complemento ortogonal.
+- um subespaço e o seu [complemento ortogonal](/conceitos/complemento-ortogonal).
 
 **Quando não é direta:** com dois planos em 3D, um vetor da reta comum pode ser posto em um ou em outro. Há infinitas divisões.
 

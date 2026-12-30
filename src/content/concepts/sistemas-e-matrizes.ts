@@ -44,7 +44,7 @@ export const sistemasEMatrizes = {
     keywords: ["aplicações", "gráficos", "busca", "inteligência artificial", "onde usa", "google", "jogos", "imagens"],
     summary: "O jogo, o buscador, o filtro da foto e a inteligência artificial fazem a mesma conta: matriz vezes vetor.",
     authored: true,
-    related: ["por-que-estudar-algebra-linear", "rotacao-com-matrizes"],
+    related: ["por-que-estudar-algebra-linear", "similaridade-do-cosseno", "rotacao-com-matrizes"],
   },
   "o-que-e-um-sistema-linear": {
     slug: "o-que-e-um-sistema-linear",
@@ -187,7 +187,7 @@ export const sistemasEMatrizes = {
     keywords: ["transposta", "transpor", "linhas", "colunas", "simétrica", "diagonal", "espelhar"],
     summary: "Deite as colunas e levante as linhas. É o espelho da matriz na diagonal.",
     authored: true,
-    related: ["tipos-de-matrizes", "propriedades-da-transposta-e-da-inversa"],
+    related: ["tipos-de-matrizes", "propriedades-da-transposta-e-da-inversa", "produto-interno", "matrizes-ortogonais"],
   },
   "matriz-inversa": {
     slug: "matriz-inversa",
@@ -220,7 +220,7 @@ export const sistemasEMatrizes = {
     keywords: ["inversa do produto", "transposta do produto", "propriedades", "ordem invertida", "regras"],
     summary: "Nas duas, o produto vira ao contrário. É a regra da meia e do sapato.",
     authored: true,
-    related: ["matriz-transposta", "matriz-inversa", "propriedades-das-operacoes-com-matrizes"],
+    related: ["matriz-transposta", "matriz-inversa", "propriedades-das-operacoes-com-matrizes", "matrizes-ortogonais"],
   },
   "matrizes-elementares": {
     slug: "matrizes-elementares",

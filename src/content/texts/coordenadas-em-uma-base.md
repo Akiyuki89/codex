@@ -76,7 +76,7 @@ $$
 c_1 = \vec{v} \cdot \vec{b}_1 \qquad c_2 = \vec{v} \cdot \vec{b}_2
 $$
 
-**$\vec{b}_1 = (0,6;\; 0,8)$ e $\vec{b}_2 = (-0,8;\; 0,6)$, com $\vec{v} = (5, 5)$:** $c_1 = 7$ e $c_2 = -1$. Confira: $7(0,6;\; 0,8) - (-0,8;\; 0,6) = (5, 5)$ ✓. São as bases ortonormais.
+**$\vec{b}_1 = (0,6;\; 0,8)$ e $\vec{b}_2 = (-0,8;\; 0,6)$, com $\vec{v} = (5, 5)$:** $c_1 = 7$ e $c_2 = -1$. Confira: $7(0,6;\; 0,8) - (-0,8;\; 0,6) = (5, 5)$ ✓. São as [bases ortonormais](/conceitos/bases-ortonormais).
 
 ## O que não depende da base
 

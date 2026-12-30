@@ -154,7 +154,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["módulo", "norma", "tamanho", "comprimento", "magnitude", "pitágoras", "vetor"],
     summary: "O tamanho da seta. É Pitágoras com as duas componentes, e nunca dá negativo.",
     authored: true,
-    related: ["distancia-entre-dois-pontos", "vetor-unitario", "produto-escalar"],
+    related: ["distancia-entre-dois-pontos", "vetor-unitario", "produto-escalar", "normas-de-vetores"],
   },
   "vetor-unitario": {
     slug: "vetor-unitario",
@@ -176,7 +176,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["produto escalar", "ponto", "dot", "interno", "multiplicar vetores", "concordância", "ângulo"],
     summary: "Multiplica duas setas e devolve um número: quanto elas concordam. Zero quer dizer ângulo reto.",
     authored: true,
-    related: ["propriedades-do-produto-escalar", "angulo-entre-vetores", "projecao-de-um-vetor-em-outro"],
+    related: ["propriedades-do-produto-escalar", "angulo-entre-vetores", "projecao-de-um-vetor-em-outro", "produto-interno"],
   },
   "propriedades-do-produto-escalar": {
     slug: "propriedades-do-produto-escalar",
@@ -187,7 +187,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["propriedades", "produto escalar", "comutativa", "distributiva", "módulo ao quadrado", "regras"],
     summary: "Funciona quase como multiplicação de números, com três diferenças que derrubam muita gente.",
     authored: true,
-    related: ["produto-escalar", "angulo-entre-vetores", "propriedades-das-operacoes-com-vetores"],
+    related: ["produto-escalar", "angulo-entre-vetores", "propriedades-das-operacoes-com-vetores", "propriedades-do-produto-interno"],
   },
   "angulo-entre-vetores": {
     slug: "angulo-entre-vetores",
@@ -198,7 +198,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["ângulo", "vetores", "cosseno", "arco cosseno", "produto escalar", "fórmula"],
     summary: "Produto escalar dividido pelos dois tamanhos dá o cosseno. Dele, a calculadora tira o ângulo.",
     authored: true,
-    related: ["produto-escalar", "vetores-paralelos-e-perpendiculares", "cosseno-de-um-angulo"],
+    related: ["produto-escalar", "vetores-paralelos-e-perpendiculares", "cosseno-de-um-angulo", "similaridade-do-cosseno"],
   },
   "vetores-paralelos-e-perpendiculares": {
     slug: "vetores-paralelos-e-perpendiculares",
@@ -220,7 +220,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["projeção", "sombra", "componente", "direção", "perpendicular", "decompor", "vetor"],
     summary: "A sombra que uma seta faz na outra, com o sol a pino. Mostra quanto de um vetor vai na direção do outro.",
     authored: true,
-    related: ["produto-escalar", "distancia-de-ponto-a-reta", "vetor-unitario"],
+    related: ["produto-escalar", "distancia-de-ponto-a-reta", "projecao-ortogonal", "vetor-unitario"],
   },
   "desigualdade-de-cauchy-schwarz": {
     slug: "desigualdade-de-cauchy-schwarz",

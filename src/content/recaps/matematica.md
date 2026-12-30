@@ -2309,6 +2309,132 @@
 - Encadear é multiplicar, da direita para a esquerda.
 - Núcleo mais imagem dão a dimensão da entrada.
 
+## produto-interno
+- Em listas: multiplique casa com casa e some.
+- Dele saem tamanho, distância e ângulo.
+- Pode ter pesos, desde que sejam positivos.
+- Existe também para funções, matrizes e polinômios.
+
+## propriedades-do-produto-interno
+- Simétrico: trocar a ordem não muda.
+- Linear: distribui sobre somas, e números saem para fora.
+- Positivo: um vetor consigo mesmo dá positivo, e zero só no zero.
+- Quem cumpre as três tem direito a toda a geometria.
+
+## produto-interno-de-funcoes
+- Multiplique as funções e integre no intervalo.
+- Dando zero, são ortogonais.
+- Senos e cossenos de frequências diferentes são ortogonais.
+- Por isso se pode separar um som em notas.
+
+## normas-de-vetores
+- L2 é a régua comum: raiz da soma dos quadrados.
+- L1 soma os valores absolutos: a distância do táxi.
+- L infinito pega só o maior valor.
+- Toda norma é positiva, estica com o vetor e cumpre a desigualdade triangular.
+
+## similaridade-do-cosseno
+- É o cosseno do ângulo entre dois vetores.
+- Perto de 1, mesmo assunto; perto de 0, nada a ver.
+- Não liga para o comprimento: texto longo e curto podem empatar.
+- Com vetores já normalizados, é só o produto interno.
+
+## matriz-de-gram
+- Cada casa é o produto interno de dois vetores da lista.
+- Com os vetores nas colunas de A, é A transposta vezes A.
+- É simétrica e nunca dá número negativo ao ser testada.
+- Determinante zero: os vetores são dependentes.
+
+## vetores-ortogonais
+- Ortogonais: produto interno igual a zero.
+- Vale Pitágoras, em qualquer dimensão.
+- Vetores ortogonais não nulos são sempre independentes.
+- O zero é ortogonal a todos.
+
+## complemento-ortogonal
+- São os vetores perpendiculares a todos os do subespaço.
+- Basta testar contra uma base.
+- As dimensões dos dois somam a do espaço.
+- O núcleo de uma matriz é o complemento das suas linhas.
+
+## bases-ortonormais
+- Ortonormal: perpendiculares entre si e todos de tamanho 1.
+- Cada coordenada é um produto interno.
+- Tamanhos e ângulos se calculam direto com as coordenadas.
+- Qualquer base pode ser transformada em uma ortonormal.
+
+## matrizes-ortogonais
+- As colunas formam uma base ortonormal.
+- A inversa é a transposta.
+- Preservam tamanhos, distâncias e ângulos.
+- Determinante 1 é rotação; -1 tem um espelho no meio.
+
+## projecao-ortogonal
+- É o ponto do subespaço mais próximo do vetor.
+- O erro é perpendicular ao subespaço.
+- Com base ortogonal, some as projeções em cada vetor.
+- Sem base ortogonal, resolva as equações normais.
+
+## distancia-a-um-subespaco
+- Distância é o tamanho do erro da projeção.
+- Pitágoras dá um atalho: tamanho ao quadrado menos o da projeção.
+- Se o complemento for menor, projete nele.
+- Reta ou plano fora da origem: subtraia um ponto antes.
+
+## processo-de-gram-schmidt
+- O primeiro vetor fica como está.
+- De cada seguinte, subtraia as projeções nos que já estão prontos.
+- No fim, divida cada um pelo tamanho.
+- Sobrou zero? Aquele vetor era dependente.
+
+## decomposicao-qr
+- Q tem colunas ortonormais; R é triangular superior.
+- É Gram-Schmidt com as contas guardadas.
+- R sai de Q transposta vezes A.
+- Resolver sistemas e mínimos quadrados fica mais seguro.
+
+## reflexoes-de-householder
+- Householder: um espelho que joga o vetor em cima de um eixo.
+- O espelho é perpendicular à diferença entre o vetor e o destino.
+- Givens: um giro em duas coordenadas, que zera uma casa só.
+- Ambos são ortogonais e não aumentam o erro.
+
+## minimos-quadrados
+- Quando não há solução, procura-se o menor erro.
+- A resposta vem de A transposta A x igual a A transposta b.
+- O erro é perpendicular a todas as colunas.
+- Para contas delicadas, use QR em vez de montar A transposta A.
+
+## ajustar-uma-reta-aos-dados
+- Cada ponto dá uma equação; juntas, são impossíveis.
+- As equações normais são só duas, com somas dos dados.
+- A reta sempre passa pelo ponto médio dos dados.
+- Olhe os erros: se têm desenho, a reta não serve.
+
+## ajustar-outras-curvas
+- O modelo pode ser curvo, desde que seja linear nos coeficientes.
+- Cada ingrediente da fórmula vira uma coluna.
+- Exponenciais se resolvem tirando o logaritmo antes.
+- Curva demais decora os pontos e erra na previsão.
+
+## regularizacao-de-minimos-quadrados
+- Soma-se ao erro uma multa pelo tamanho dos coeficientes.
+- Ridge usa quadrados e encolhe todos.
+- Lasso usa valores absolutos e zera alguns.
+- A multa também conserta sistemas instáveis.
+
+## transformada-discreta-de-fourier
+- É uma mudança de base: de instantes para frequências.
+- Cada coeficiente é um produto interno com uma onda.
+- As ondas são ortogonais, então a volta é quase a mesma conta.
+- A versão rápida, FFT, torna isso instantâneo.
+
+## cheat-sheet-de-ortogonalidade
+- Produto interno zero é ângulo reto.
+- Projetar é achar o mais próximo; o erro sai perpendicular.
+- Base ortonormal dispensa sistemas.
+- Sem solução exata, use as equações normais.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.

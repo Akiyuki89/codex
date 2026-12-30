@@ -88,7 +88,7 @@ export const transformacoesLineares = {
     keywords: ["rotação", "girar", "matriz", "ângulo", "seno", "cosseno", "3d", "euler"],
     summary: "Cosseno na diagonal, seno fora, um deles com menos. As colunas dizem para onde foram as setas.",
     authored: true,
-    related: ["matriz-de-uma-transformacao", "rotacao-de-eixos", "coordenadas-homogeneas"],
+    related: ["matriz-de-uma-transformacao", "matrizes-ortogonais", "rotacao-de-eixos", "coordenadas-homogeneas"],
   },
   "cisalhamento": {
     slug: "cisalhamento",
@@ -110,7 +110,7 @@ export const transformacoesLineares = {
     keywords: ["projeção", "matriz", "sombra", "reta", "idempotente", "plano", "p ao quadrado"],
     summary: "A sombra também é uma matriz. E fazer sombra da sombra não muda nada.",
     authored: true,
-    related: ["projecao-de-um-vetor-em-outro", "matriz-inversa", "nucleo-e-imagem"],
+    related: ["projecao-de-um-vetor-em-outro", "projecao-ortogonal", "matriz-inversa", "nucleo-e-imagem"],
   },
   "compor-e-desfazer-transformacoes": {
     slug: "compor-e-desfazer-transformacoes",

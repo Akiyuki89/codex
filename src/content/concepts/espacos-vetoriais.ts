@@ -55,7 +55,7 @@ export const espacosVetoriais = {
     keywords: ["soma", "interseção", "soma direta", "dimensão", "subespaço", "união"],
     summary: "O que há em comum entre dois subespaços é um subespaço. A união não é, e a soma é o conserto dela.",
     authored: true,
-    related: ["subespacos-vetoriais", "dimensao-de-um-espaco-vetorial", "dois-planos"],
+    related: ["subespacos-vetoriais", "dimensao-de-um-espaco-vetorial", "dois-planos", "complemento-ortogonal"],
   },
   "conjunto-gerador": {
     slug: "conjunto-gerador",

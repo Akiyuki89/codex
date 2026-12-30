@@ -85,7 +85,7 @@ $$
 
 ## Precisa mesmo do ângulo?
 
-Muitas vezes, não. O cosseno sozinho já serve de nota: perto de 1, muito parecidos; perto de 0, nada a ver. Buscadores e sistemas de recomendação usam essa nota para comparar textos, transformados em listas de números. O nome é similaridade do cosseno.
+Muitas vezes, não. O cosseno sozinho já serve de nota: perto de 1, muito parecidos; perto de 0, nada a ver. Buscadores e sistemas de recomendação usam essa nota para comparar textos, transformados em listas de números. O nome é [similaridade do cosseno](/conceitos/similaridade-do-cosseno).
 
 > [!sim] E para que lado?
 >

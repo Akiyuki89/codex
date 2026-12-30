@@ -88,7 +88,7 @@ $$
 A^TA = \begin{pmatrix} 10 & 2 \\ 2 & 5 \end{pmatrix}
 $$
 
-Leia o resultado: 10 é a primeira coluna vezes ela mesma, 5 é a segunda com ela mesma, e 2 é uma com a outra. $A^TA$ é a **tabela de todos os produtos escalares** entre as colunas. Tamanhos na diagonal, ângulos fora dela. Esta matriz volta nos mínimos quadrados e na SVD.
+Leia o resultado: 10 é a primeira coluna vezes ela mesma, 5 é a segunda com ela mesma, e 2 é uma com a outra. $A^TA$ é a **tabela de todos os produtos escalares** entre as colunas. Tamanhos na diagonal, ângulos fora dela. Esta matriz volta nos [mínimos quadrados](/conceitos/minimos-quadrados) e na SVD.
 
 ## Para que ela serve, de verdade
 

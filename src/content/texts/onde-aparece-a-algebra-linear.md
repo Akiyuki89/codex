@@ -25,7 +25,7 @@ A placa de vídeo existe para isso: repetir essa conta bilhões de vezes por seg
 
 ## 2. Buscar o parecido
 
-Cada texto vira uma lista de números que resume o **assunto**. “Como trocar pneu” e “furou a roda do carro” têm palavras diferentes e listas parecidas: as setas apontam quase para o **mesmo lado**. A busca calcula o cosseno entre a sua pergunta e cada texto, e mostra os maiores.
+Cada texto vira uma lista de números que resume o **assunto**. “Como trocar pneu” e “furou a roda do carro” têm palavras diferentes e listas parecidas: as setas apontam quase para o **mesmo lado**. A busca calcula o [cosseno](/conceitos/similaridade-do-cosseno) entre a sua pergunta e cada texto, e mostra os maiores.
 
 | Setas | Cosseno | Assuntos |
 | --- | --- | --- |
@@ -75,7 +75,7 @@ E a pergunta ao contrário, “saíram 70 lanches e 80 sucos, quantos combos de 
 - **Engenharia:** as forças em cada barra de uma ponte.
 - **Economia:** quanto aço uma fábrica de carros pede, e quanto carvão o aço pede.
 - **GPS:** achar você a partir de quatro satélites.
-- **Estatística:** a reta que melhor passa por mil pontos tortos.
+- **Estatística:** a [reta que melhor passa](/conceitos/ajustar-uma-reta-aos-dados) por mil pontos tortos.
 
 ## Treine
 

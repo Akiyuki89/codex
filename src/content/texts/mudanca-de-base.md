@@ -98,7 +98,7 @@ $$
 P = \begin{pmatrix} \cos\theta & -\operatorname{sen}\theta \\ \operatorname{sen}\theta & \cos\theta \end{pmatrix}
 $$
 
-São as fórmulas de [rotação de eixos](/conceitos/rotacao-de-eixos) das cônicas. E a inversa é a transposta, porque a base é ortonormal.
+São as fórmulas de [rotação de eixos](/conceitos/rotacao-de-eixos) das cônicas. E a inversa é a transposta, porque a base é [ortonormal](/conceitos/bases-ortonormais).
 
 ## Mover o objeto ou a câmera
 

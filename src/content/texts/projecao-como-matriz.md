@@ -92,7 +92,7 @@ $$
 P = A(A^TA)^{-1}A^T
 $$
 
-É a mesma fórmula, com matriz no lugar de vetor: a divisão virou inversa. Ela é o coração dos mínimos quadrados, e a dedução está em projeção ortogonal.
+É a mesma fórmula, com matriz no lugar de vetor: a divisão virou inversa. Ela é o coração dos [mínimos quadrados](/conceitos/minimos-quadrados), e a dedução está em [projeção ortogonal](/conceitos/projecao-ortogonal).
 
 **Se o plano é dado pela normal unitária $\hat{n}$**, há um atalho: $P = I - \hat{n}\,\hat{n}^T$. Tire a parte que sai do plano.
 

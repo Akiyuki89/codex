@@ -117,7 +117,7 @@ São três equações soltas: $x = 3$, $y = 2$, $z = \frac{1}{2}$. Diagonal **j�
 
 ## Outras que você vai encontrar
 
-- **Ortogonal:** gira sem deformar.
+- **[Ortogonal](/conceitos/matrizes-ortogonais):** gira sem deformar.
 - **De [permutação](/conceitos/matrizes-elementares):** só troca a ordem.
 - **Esparsa:** quase tudo zero.
 - **Positiva definida:** faz o papel de um número positivo.

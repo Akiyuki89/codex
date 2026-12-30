@@ -96,7 +96,7 @@ Dois a dois se encontram, e os três juntos, não. Parece uma barraca. É o caso
 
 Com 2 equações e 5 letras, há no máximo 2 pivôs, então sobram ao menos 3 letras. **Nunca** haverá solução única: ou nenhuma, ou infinitas.
 
-E com mais equações que letras, como 5 equações em 2 letras? Em geral se contradizem. É o que acontece com medidas reais: cinco pontos quase em linha, e nenhuma reta passa por todos. A saída é procurar a **menos errada**: os mínimos quadrados.
+E com mais equações que letras, como 5 equações em 2 letras? Em geral se contradizem. É o que acontece com medidas reais: cinco pontos quase em linha, e nenhuma reta passa por todos. A saída é procurar a **menos errada**: os [mínimos quadrados](/conceitos/minimos-quadrados).
 
 ## Os nomes da escola
 

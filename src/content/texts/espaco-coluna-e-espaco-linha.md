@@ -68,7 +68,7 @@ Os dois têm a **mesma dimensão**: o número de pivôs. Parece coincidência, e
 
 ## O que o espaço linha enxerga
 
-Se $\vec{x}$ é perpendicular a **todas** as linhas, $A\vec{x}$ faz um [produto escalar](/conceitos/produto-escalar) zero com cada uma: dá $\vec{0}$. A matriz não percebe esse $\vec{x}$. O espaço linha é a parte visível, e o [núcleo](/conceitos/nucleo-de-uma-matriz), a invisível. As duas se completam em ângulo reto: é o complemento ortogonal.
+Se $\vec{x}$ é perpendicular a **todas** as linhas, $A\vec{x}$ faz um [produto escalar](/conceitos/produto-escalar) zero com cada uma: dá $\vec{0}$. A matriz não percebe esse $\vec{x}$. O espaço linha é a parte visível, e o [núcleo](/conceitos/nucleo-de-uma-matriz), a invisível. As duas se completam em ângulo reto: é o [complemento ortogonal](/conceitos/complemento-ortogonal).
 
 > [!sim] O teste sem sistema
 >
