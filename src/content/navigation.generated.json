@@ -11798,6 +11798,26 @@
     }
    },
    {
+    "label": "Módulo XXV",
+    "href": "/modulos/cybersec-devsecops-25",
+    "articles": {
+     "cadeia-de-custodia": "Cadeia de custódia",
+     "copiar-um-disco-sem-alterar-nada": "Copiar um disco sem alterar nada",
+     "ordem-de-volatilidade": "Ordem de volatilidade",
+     "sistema-de-arquivos-e-arquivos-apagados": "Sistema de arquivos e arquivos apagados",
+     "linha-do-tempo-com-plaso": "Linha do tempo com Plaso",
+     "rastros-no-windows": "Rastros no Windows",
+     "rastros-no-linux": "Rastros no Linux",
+     "memoria-com-volatility": "Memória com Volatility",
+     "navegador-e-mail-e-documentos": "Navegador, e-mail e documentos",
+     "pericia-de-rede": "Perícia de rede",
+     "pericia-na-nuvem": "Perícia na nuvem",
+     "pericia-em-celulares": "Perícia em celulares: o que é possível",
+     "o-laudo-que-se-sustenta": "O laudo que se sustenta",
+     "missao-o-computador-que-sabia-demais": "Missão: o computador que sabia demais"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {

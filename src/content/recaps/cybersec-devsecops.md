@@ -1479,6 +1479,104 @@
 - O relatório cabe em uma página.
 - A solução está no fim; tente antes.
 
+## cadeia-de-custodia
+- Anote quem pegou, quando, onde e por quê.
+- Calcule o hash antes de qualquer outra coisa.
+- Lacre com número; lacre rompido se registra.
+- Cada passagem de mão é uma linha nova.
+- Buraco na história enfraquece a prova inteira.
+
+## copiar-um-disco-sem-alterar-nada
+- Copie o disco inteiro, inclusive o espaço vazio.
+- Use um bloqueador de escrita no original.
+- O hash do original e o da cópia têm de bater.
+- Trabalhe na segunda cópia, nunca no original.
+- Disco criptografado e ligado: copie antes de desligar.
+
+## ordem-de-volatilidade
+- Comece pelo que some mais rápido.
+- Memória e conexões vêm antes do disco.
+- Colher também altera; anote o que você fez.
+- Leve suas ferramentas e grave fora da máquina.
+- Registros com prazo curto somem mesmo com tudo ligado.
+
+## sistema-de-arquivos-e-arquivos-apagados
+- Apagar risca o índice; o conteúdo fica até ser coberto.
+- O espaço livre é onde moram os apagados.
+- Pare de usar o disco para não cobrir nada.
+- Sem índice, procura-se pelo formato do arquivo.
+- Em SSD, a recuperação quase nunca funciona.
+
+## linha-do-tempo-com-plaso
+- Plaso junta datas de registros, arquivos e navegadores.
+- Primeiro extrai para um arquivo; depois, filtra e exporta.
+- Corte por hora; uma máquina gera milhões de linhas.
+- Data de cópia engana; prefira a imagem do disco.
+- Extraia uma vez só; filtre quantas vezes quiser.
+
+## rastros-no-windows
+- Comece pela pergunta, e não pela lista de arquivos.
+- 4624 é entrada; o tipo diz se foi local ou remota.
+- Prefetch mostra execução; Amcache, presença.
+- O arquivo baixado carrega a marca de onde veio.
+- O registro apagado também deixa um evento.
+
+## rastros-no-linux
+- Leia da cópia do disco, e não do servidor ligado.
+- Entradas: auth.log e wtmp.
+- Para voltar: contas, chaves, cron e systemd.
+- Compare os programas com o pacote original.
+- Histórico do terminal é pista fraca.
+
+## memoria-com-volatility
+- A memória some ao desligar; copie antes.
+- Volatility lê a cópia e remonta processos e conexões.
+- pslist segue a lista; psscan procura em tudo.
+- O que está em um e não no outro merece atenção.
+- A cópia da memória contém senhas; proteja-a.
+
+## navegador-e-mail-e-documentos
+- O histórico do navegador é um banco SQLite.
+- Cada programa conta o tempo a partir de um ano diferente.
+- Leia os carimbos do e-mail de baixo para cima.
+- Só confie no carimbo que o seu servidor pôs.
+- Metadados ajudam, e qualquer um pode editá-los.
+
+## pericia-de-rede
+- Fluxo é a conta de telefone; pacote é a gravação.
+- Comece pelo resumo das conversas.
+- Intervalos iguais demais sugerem um programa.
+- Sem criptografia, dá para recuperar o arquivo.
+- Com TLS, ainda sobram nomes, tamanhos e horários.
+
+## pericia-na-nuvem
+- Você investiga registros e cópias, e não aparelhos.
+- O prazo dos registros é curto; salve-os no primeiro dia.
+- Máquina suspeita: snapshot e isolamento, sem apagar.
+- Siga a chave: tudo na nuvem é uma chamada de API.
+- O que não estava ligado antes não existe.
+
+## pericia-em-celulares
+- Celular moderno trancado é um cofre de verdade.
+- Aparelho ligado e já destravado uma vez guarda mais.
+- A cópia de segurança é, muitas vezes, a melhor fonte.
+- Mexer no celular alheio exige consentimento ou juiz.
+- Mensagem apagada raramente volta.
+
+## o-laudo-que-se-sustenta
+- Outra pessoa, com o mesmo material, chega ao mesmo resultado.
+- Separe o que foi visto do que você conclui.
+- Diga o que não foi possível verificar.
+- Escreva para quem não é da área.
+- Cada afirmação aponta para a prova dela.
+
+## missao-o-computador-que-sabia-demais
+- Tudo é inventado e cabe em 8 MB.
+- Comece pelo hash e trabalhe em uma cópia.
+- Confira o que o arquivo é, e não a terminação do nome.
+- Duas fontes valem mais que uma.
+- A melhor resposta inclui o que não se sabe.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.
