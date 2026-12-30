@@ -11701,6 +11701,38 @@
     }
    },
    {
+    "label": "Módulo X",
+    "href": "/modulos/cybersec-devsecops-10",
+    "articles": {
+     "owasp-top-10": "OWASP Top 10",
+     "o-top-10-de-2025-item-por-item": "O Top 10 de 2025, item por item",
+     "cwe-o-catalogo-dos-erros": "CWE: o catálogo dos erros",
+     "phishing-e-engenharia-social": "Phishing e engenharia social",
+     "golpe-do-falso-chefe-e-da-falsa-fatura": "Golpe do falso chefe e da falsa fatura",
+     "golpes-brasileiros-pix-whatsapp-e-falsa-central": "Golpes brasileiros: Pix, WhatsApp e falsa central",
+     "golpes-com-deepfake": "Golpes com deepfake",
+     "ataques-a-senhas-e-credential-stuffing": "Ataques a senhas e credential stuffing",
+     "sql-injection-entender-e-fechar": "SQL injection",
+     "cross-site-scripting-xss": "Cross-Site Scripting (XSS)",
+     "cross-site-request-forgery-csrf": "Cross-Site Request Forgery (CSRF)",
+     "quebra-de-controle-de-acesso-e-idor": "Quebra de controle de acesso e IDOR",
+     "ssrf-o-servidor-que-busca-demais": "SSRF",
+     "injecao-de-comandos": "Injeção de comandos",
+     "path-traversal": "Path traversal",
+     "upload-de-arquivos-maliciosos": "Upload de arquivos maliciosos",
+     "desserializacao-insegura": "Desserialização insegura",
+     "prompt-injection-e-ataques-a-sistemas-com-ia": "Prompt injection e ataques a sistemas com IA",
+     "man-in-the-middle": "Man-in-the-middle",
+     "envenenamento-de-dns-e-arp": "Envenenamento de DNS e ARP",
+     "dos-e-ddos": "DoS e DDoS",
+     "pontos-de-acesso-wi-fi-falsos": "Pontos de acesso Wi-Fi falsos",
+     "estouro-de-memoria-buffer-overflow": "Estouro de memória: o que é um buffer overflow",
+     "ataques-a-cadeia-de-suprimentos": "Ataques à cadeia de suprimentos",
+     "zero-day": "Zero-day",
+     "como-se-defender-de-cada-um": "Como se defender de cada um: resumo"
+    }
+   },
+   {
     "label": "Módulo XXI",
     "href": "/modulos/cybersec-devsecops-21",
     "articles": {

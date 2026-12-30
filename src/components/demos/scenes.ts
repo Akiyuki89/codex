@@ -199435,6 +199435,926 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "cartaz-do-pediatra": {
+    title: "O cartaz do pediatra",
+    pieces: {
+      "car": { label: "o cartaz", width: 74 },
+      "tom": { label: "tomada", width: 66 },
+      "pan": { label: "panela", width: 64 },
+      "jan": { label: "janela", width: 64 },
+      "cas": { label: "a casa", width: 62 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Há mil jeitos de se machucar.",
+        places: { "cas": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O cartaz mostra os dez mais comuns.",
+        places: { "car": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "A família olha esses primeiro.",
+        places: { "tom": [65, 125, "verde"], "pan": [180, 125, "verde"], "jan": [292, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "E depois o resto da casa.",
+        places: { "car": [90, 125, "verde"], "cas": [260, 125, "verde"] },
+        links: [{ from: "car", to: "cas", tone: "verde" }],
+      },
+    ],
+  },
+  "volta-na-feira": {
+    title: "A volta na feira",
+    pieces: {
+      "avo": { label: "a avó", width: 56 },
+      "tom": { label: "tomate", width: 64 },
+      "pei": { label: "peixe", width: 58 },
+      "bal": { label: "balança", width: 70 },
+      "sac": { label: "a sacola", width: 74 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A avó para em cada barraca.",
+        places: { "avo": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Aperta um, cheira o outro.",
+        places: { "tom": [90, 125, "verde"], "pei": [260, 125, "erro"] },
+        links: [{ from: "tom", to: "pei", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Na terceira, confere a balança.",
+        places: { "avo": [90, 125], "bal": [260, 125, "lilas"] },
+        links: [{ from: "avo", to: "bal", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "No fim da rua, a sacola está boa.",
+        places: { "sac": [180, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "defeitos-da-costureira": {
+    title: "O dicionário da costureira",
+    pieces: {
+      "ves": { label: "um vestido", width: 90 },
+      "bai": { label: "bainha torta", width: 100 },
+      "sei": { label: "seis iguais", width: 92 },
+      "maq": { label: "a máquina", width: 86 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Chega um vestido com defeito.",
+        places: { "ves": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Ela anota o tipo do defeito.",
+        places: { "ves": [90, 125], "bai": [260, 125, "lilas"] },
+        links: [{ from: "ves", to: "bai", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Na semana, foram seis iguais.",
+        places: { "bai": [90, 125, "lilas"], "sei": [260, 125, "erro"] },
+        links: [{ from: "bai", to: "sei", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Conserta a máquina, e acabou.",
+        places: { "maq": [180, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "fantasia-de-entregador": {
+    title: "A fantasia de entregador",
+    pieces: {
+      "ent": { label: "boné e caixa", width: 100 },
+      "por": { label: "o porteiro", width: 85 },
+      "pre": { label: "pressa", width: 60 },
+      "lig": { label: "liga e confirma", width: 123 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Boné, caixa e pressa.",
+        places: { "ent": [90, 125], "pre": [260, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O porteiro abre sem pensar.",
+        places: { "ent": [90, 125, "erro"], "por": [260, 125] },
+        links: [{ from: "ent", to: "por", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Hoje ele para um minuto.",
+        places: { "por": [90, 125], "lig": [260, 125, "lilas"] },
+        links: [{ from: "por", to: "lig", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Ninguém pediu entrega nenhuma.",
+        places: { "por": [180, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "conta-do-aluguel": {
+    title: "A conta do aluguel",
+    pieces: {
+      "rec": { label: "o recado", width: 74 },
+      "con": { label: "conta nova", width: 84 },
+      "voc": { label: "você", width: 52 },
+      "ant": { label: "seu Antônio", width: 92 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Chega um recado: mudou a conta.",
+        places: { "rec": [90, 125], "con": [260, 125, "erro"] },
+        links: [{ from: "rec", to: "con", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Tudo combina: valor, dia, jeito.",
+        places: { "rec": [180, 125] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Você liga para o número antigo.",
+        places: { "voc": [90, 125], "ant": [260, 125, "verde"] },
+        links: [{ from: "voc", to: "ant", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Ele não mandou recado nenhum.",
+        places: { "rec": [90, 125, "erro"], "ant": [260, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "falso-fiscal-do-gas": {
+    title: "O falso fiscal do gás",
+    pieces: {
+      "fis": { label: "o fiscal", width: 72 },
+      "cel": { label: "dona Célia", width: 84 },
+      "cta": { label: "a conta de gás", width: 115 },
+      "emp": { label: "a empresa", width: 84 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Prancheta, colete e pressa.",
+        places: { "fis": [90, 125, "erro"], "cel": [260, 125] },
+        links: [{ from: "fis", to: "cel", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Ela fecha a porta.",
+        places: { "cel": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Acha o número na conta antiga.",
+        places: { "cel": [90, 125], "cta": [260, 125, "lilas"] },
+        links: [{ from: "cel", to: "cta", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "E liga: não há fiscal na rua.",
+        places: { "cel": [90, 125, "verde"], "emp": [260, 125, "verde"] },
+        links: [{ from: "cel", to: "emp", tone: "verde" }],
+      },
+    ],
+  },
+  "imitador-de-auditorio": {
+    title: "O imitador",
+    pieces: {
+      "voz": { label: "a voz", width: 54 },
+      "pla": { label: "a plateia", width: 77 },
+      "ctr": { label: "o contrato", width: 84 },
+      "doc": { label: "documento", width: 86 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A voz é igual à do cantor.",
+        places: { "voz": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "A plateia jura que é ele.",
+        places: { "voz": [90, 125], "pla": [260, 125, "erro"] },
+        links: [{ from: "voz", to: "pla", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Mas voz não assina contrato.",
+        places: { "voz": [90, 125, "erro"], "ctr": [260, 125] },
+        links: [{ from: "voz", to: "ctr", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Para assinar, pedem documento.",
+        places: { "doc": [90, 125, "verde"], "ctr": [260, 125, "verde"] },
+        links: [{ from: "doc", to: "ctr", tone: "verde" }],
+      },
+    ],
+  },
+  "chaves-no-parque": {
+    title: "O molho de chaves",
+    pieces: {
+      "mol": { label: "o molho", width: 72 },
+      "cas": { label: "a casa", width: 60 },
+      "loj": { label: "a loja", width: 58 },
+      "car": { label: "o carro", width: 64 },
+      "um": { label: "uma por porta", width: 112 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Alguém acha um molho de chaves.",
+        places: { "mol": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Experimenta em cada portão.",
+        places: { "mol": [65, 125], "cas": [180, 125, "erro"], "loj": [292, 125, "erro"] },
+        links: [{ from: "mol", to: "cas", tone: "erro" }, { from: "cas", to: "loj", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "A mesma chave abria tudo.",
+        places: { "cas": [65, 125, "erro"], "loj": [180, 125, "erro"], "car": [292, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Uma por porta, e o achado não serve.",
+        places: { "um": [180, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "bolo-com-instrucao": {
+    title: "O bolo com a instrução",
+    pieces: {
+      "ped": { label: "o pedido", width: 74 },
+      "con": { label: "confeiteiro", width: 92 },
+      "bol": { label: "“…em azul”", width: 90 },
+      "txt": { label: "o que escrever", width: 115 },
+      "cor": { label: "a cor", width: 52 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Tudo dito em uma frase só.",
+        places: { "ped": [90, 125], "con": [260, 125] },
+        links: [{ from: "ped", to: "con", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "E o bolo vem com a instrução.",
+        places: { "con": [90, 125], "bol": [260, 125, "erro"] },
+        links: [{ from: "con", to: "bol", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Agora o pedido tem dois campos.",
+        places: { "txt": [90, 125, "verde"], "cor": [260, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "O que é texto fica sendo texto.",
+        places: { "txt": [90, 125, "verde"], "con": [260, 125, "verde"] },
+        links: [{ from: "txt", to: "con", tone: "verde" }],
+      },
+    ],
+  },
+  "recorte-no-jornal": {
+    title: "O recorte no jornal",
+    pieces: {
+      "jor": { label: "o jornal", width: 72 },
+      "rec": { label: "o recorte", width: 78 },
+      "lei": { label: "quem lê", width: 70 },
+      "vid": { label: "sob o vidro", width: 92 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O jornal fica na mesa, aberto.",
+        places: { "jor": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Alguém cola um recorte no meio.",
+        places: { "rec": [90, 125, "erro"], "jor": [260, 125] },
+        links: [{ from: "rec", to: "jor", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Quem lê acredita no jornal.",
+        places: { "jor": [90, 125, "erro"], "lei": [260, 125, "erro"] },
+        links: [{ from: "jor", to: "lei", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Sob o vidro, ninguém cola nada.",
+        places: { "vid": [90, 125, "verde"], "lei": [260, 125, "verde"] },
+        links: [{ from: "vid", to: "lei", tone: "verde" }],
+      },
+    ],
+  },
+  "papel-no-meio-da-pilha": {
+    title: "O papel no meio da pilha",
+    pieces: {
+      "pil": { label: "a pilha", width: 62 },
+      "mar": { label: "Marta", width: 60 },
+      "int": { label: "folha a mais", width: 100 },
+      "car": { label: "o carimbo", width: 80 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Vinte folhas para assinar.",
+        places: { "pil": [90, 125], "mar": [260, 125] },
+        links: [{ from: "pil", to: "mar", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "No meio, uma que ela não pediu.",
+        places: { "int": [90, 125, "erro"], "mar": [260, 125, "erro"] },
+        links: [{ from: "int", to: "mar", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "As dela têm um carimbo próprio.",
+        places: { "car": [90, 125, "lilas"], "pil": [260, 125, "verde"] },
+        links: [{ from: "car", to: "pil", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Sem o carimbo, a folha volta.",
+        places: { "int": [90, 125, "erro"], "car": [260, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "ficha-da-chapelaria": {
+    title: "A ficha da chapelaria",
+    pieces: {
+      "pes": { label: "a pessoa", width: 74 },
+      "ate": { label: "atendente", width: 80 },
+      "c41": { label: "casaco 41", width: 82 },
+      "fic": { label: "a ficha", width: 62 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "“Quarenta e um, por favor.”",
+        places: { "pes": [90, 125], "ate": [260, 125] },
+        links: [{ from: "pes", to: "ate", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "O cabide existe, e ele entrega.",
+        places: { "ate": [90, 125, "erro"], "c41": [260, 125, "erro"] },
+        links: [{ from: "ate", to: "c41", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Agora ele pede a ficha.",
+        places: { "ate": [90, 125, "lilas"], "fic": [260, 125, "lilas"] },
+        links: [{ from: "ate", to: "fic", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "É a 40: o casaco 41 fica.",
+        places: { "fic": [90, 125, "verde"], "c41": [260, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "ajudante-prestativo": {
+    title: "O ajudante prestativo",
+    pieces: {
+      "ped": { label: "quem pede", width: 80 },
+      "aju": { label: "ajudante", width: 76 },
+      "s3": { label: "sala 3", width: 58 },
+      "cof": { label: "o cofre", width: 62 },
+      "lis": { label: "lista curta", width: 92 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Quem pede está do lado de fora.",
+        places: { "ped": [90, 125], "aju": [260, 125] },
+        links: [{ from: "ped", to: "aju", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "O ajudante busca na sala 3.",
+        places: { "aju": [90, 125], "s3": [260, 125, "verde"] },
+        links: [{ from: "aju", to: "s3", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "E também no cofre, se pedirem.",
+        places: { "aju": [90, 125, "erro"], "cof": [260, 125, "erro"] },
+        links: [{ from: "aju", to: "cof", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Com uma lista, só vai onde pode.",
+        places: { "aju": [65, 125], "lis": [180, 125, "verde"], "s3": [292, 125, "verde"] },
+        links: [{ from: "aju", to: "lis", tone: "verde" }, { from: "lis", to: "s3", tone: "verde" }],
+      },
+    ],
+  },
+  "linha-a-mais-na-lista": {
+    title: "A linha a mais",
+    pieces: {
+      "lis": { label: "a lista", width: 62 },
+      "men": { label: "o menino", width: 78 },
+      "com": { label: "comida", width: 66 },
+      "cha": { label: "a chave", width: 66 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A mãe escreveu a lista.",
+        places: { "lis": [90, 125], "men": [260, 125] },
+        links: [{ from: "lis", to: "men", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Alguém somou uma linha.",
+        places: { "cha": [90, 125, "erro"], "lis": [260, 125, "erro"] },
+        links: [{ from: "cha", to: "lis", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O menino cumpria tudo.",
+        places: { "men": [90, 125], "cha": [260, 125, "erro"] },
+        links: [{ from: "men", to: "cha", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Agora ele só compra comida.",
+        places: { "men": [90, 125, "verde"], "com": [260, 125, "verde"] },
+        links: [{ from: "men", to: "com", tone: "verde" }],
+      },
+    ],
+  },
+  "volta-duas-portas": {
+    title: "Volta duas portas",
+    pieces: {
+      "cor": { label: "corredor azul", width: 107 },
+      "gui": { label: "o guia", width: 58 },
+      "coz": { label: "a cozinha", width: 80 },
+      "map": { label: "olha o mapa", width: 98 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A visita só vale no corredor azul.",
+        places: { "cor": [180, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "“Volte duas portas e vire.”",
+        places: { "gui": [90, 125], "coz": [260, 125, "erro"] },
+        links: [{ from: "gui", to: "coz", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Antes de andar, o guia vê o mapa.",
+        places: { "gui": [90, 125], "map": [260, 125, "lilas"] },
+        links: [{ from: "gui", to: "map", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Acaba fora do azul: não vai.",
+        places: { "map": [90, 125, "lilas"], "cor": [260, 125, "verde"] },
+        links: [{ from: "map", to: "cor", tone: "verde" }],
+      },
+    ],
+  },
+  "pote-de-sorvete": {
+    title: "O pote de sorvete",
+    pieces: {
+      "eti": { label: "a etiqueta", width: 85 },
+      "pot": { label: "o pote", width: 60 },
+      "fei": { label: "feijão", width: 60 },
+      "abr": { label: "abrir antes", width: 92 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Está escrito: napolitano.",
+        places: { "eti": [90, 125], "pot": [260, 125] },
+        links: [{ from: "eti", to: "pot", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Dentro, feijão congelado.",
+        places: { "pot": [90, 125], "fei": [260, 125, "erro"] },
+        links: [{ from: "pot", to: "fei", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "A regra da casa: abrir antes.",
+        places: { "abr": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Aí sim, uma etiqueta nova.",
+        places: { "abr": [90, 125, "verde"], "eti": [260, 125, "verde"] },
+        links: [{ from: "abr", to: "eti", tone: "verde" }],
+      },
+    ],
+  },
+  "presente-que-se-monta": {
+    title: "O presente que se monta",
+    pieces: {
+      "cai": { label: "a caixa", width: 62 },
+      "rob": { label: "o robozinho", width: 92 },
+      "fer": { label: "ferramentas", width: 94 },
+      "pec": { label: "só as peças", width: 92 },
+      "voc": { label: "você", width: 52 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Chega uma caixa de alguém.",
+        places: { "cai": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Sai um robô e pega o martelo.",
+        places: { "cai": [65, 125], "rob": [180, 125, "erro"], "fer": [292, 125, "erro"] },
+        links: [{ from: "cai", to: "rob", tone: "erro" }, { from: "rob", to: "fer", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Melhor pedir só as peças.",
+        places: { "pec": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Quem monta é você.",
+        places: { "pec": [90, 125, "verde"], "voc": [260, 125, "verde"] },
+        links: [{ from: "pec", to: "voc", tone: "verde" }],
+      },
+    ],
+  },
+  "carta-em-voz-alta": {
+    title: "A carta em voz alta",
+    pieces: {
+      "avo": { label: "o avô", width: 54 },
+      "net": { label: "o neto", width: 60 },
+      "car": { label: "a carta", width: 62 },
+      "cai": { label: "a caixa", width: 62 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "“Leia para mim.”",
+        places: { "avo": [90, 125], "net": [260, 125] },
+        links: [{ from: "avo", to: "net", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "A carta manda buscar a caixa.",
+        places: { "car": [90, 125, "erro"], "net": [260, 125, "erro"] },
+        links: [{ from: "car", to: "net", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O neto só lê, e avisa.",
+        places: { "net": [90, 125, "verde"], "avo": [260, 125, "lilas"] },
+        links: [{ from: "net", to: "avo", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Quem decide é o avô.",
+        places: { "avo": [90, 125, "verde"], "cai": [260, 125] },
+        links: [],
+      },
+    ],
+  },
+  "vizinho-leva-e-traz": {
+    title: "O vizinho leva e traz",
+    pieces: {
+      "voc": { label: "você", width: 52 },
+      "viz": { label: "o vizinho", width: 77 },
+      "pri": { label: "a prima", width: 66 },
+      "per": { label: "a pergunta", width: 84 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada lado acha que fala direto.",
+        places: { "voc": [90, 125], "pri": [260, 125] },
+        links: [{ from: "voc", to: "pri", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Mas é ele quem leva e traz.",
+        places: { "voc": [65, 125], "viz": [180, 125, "erro"], "pri": [292, 125] },
+        links: [{ from: "voc", to: "viz", tone: "erro" }, { from: "viz", to: "pri", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Uma pergunta que só ela responde.",
+        places: { "voc": [90, 125], "per": [260, 125, "lilas"] },
+        links: [{ from: "voc", to: "per", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Ele não sabe, e tudo aparece.",
+        places: { "per": [90, 125, "verde"], "viz": [260, 125, "erro"] },
+        links: [],
+      },
+    ],
+  },
+  "placa-de-rua-virada": {
+    title: "A placa de rua virada",
+    pieces: {
+      "voc": { label: "você", width: 52 },
+      "pla": { label: "a placa", width: 64 },
+      "cer": { label: "rua certa", width: 78 },
+      "err": { label: "rua errada", width: 86 },
+      "num": { label: "olha o número", width: 107 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Você segue a placa.",
+        places: { "voc": [65, 125], "pla": [180, 125], "cer": [292, 125] },
+        links: [{ from: "voc", to: "pla", tone: "neutro" }, { from: "pla", to: "cer", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Alguém virou a placa.",
+        places: { "voc": [65, 125], "pla": [180, 125, "erro"], "err": [292, 125, "erro"] },
+        links: [{ from: "voc", to: "pla", tone: "neutro" }, { from: "pla", to: "err", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Antes de entrar, olhe o número.",
+        places: { "err": [90, 125, "erro"], "num": [260, 125, "lilas"] },
+        links: [{ from: "err", to: "num", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Não é a casa: você volta.",
+        places: { "num": [90, 125, "verde"], "cer": [260, 125, "verde"] },
+        links: [{ from: "num", to: "cer", tone: "verde" }],
+      },
+    ],
+  },
+  "trote-na-pizzaria": {
+    title: "O trote na pizzaria",
+    pieces: {
+      "fam": { label: "a família", width: 78 },
+      "piz": { label: "a pizzaria", width: 85 },
+      "tro": { label: "200 trotes", width: 84 },
+      "fic": { label: "uma por vez", width: 92 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Uma família quer jantar.",
+        places: { "fam": [90, 125], "piz": [260, 125, "verde"] },
+        links: [{ from: "fam", to: "piz", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "Duzentos trotes ao mesmo tempo.",
+        places: { "tro": [90, 60, "erro"], "fam": [90, 185], "piz": [260, 125, "erro"] },
+        links: [{ from: "tro", to: "piz", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Agora, cada número tem um limite.",
+        places: { "tro": [65, 125], "fic": [180, 125, "lilas"], "piz": [292, 125] },
+        links: [{ from: "tro", to: "fic", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "E a família consegue ligar.",
+        places: { "fam": [90, 125, "verde"], "piz": [260, 125, "verde"] },
+        links: [{ from: "fam", to: "piz", tone: "verde" }],
+      },
+    ],
+  },
+  "guarda-sol-igual": {
+    title: "O guarda-sol igual",
+    pieces: {
+      "voc": { label: "você", width: 52 },
+      "gua": { label: "o guarda-sol", width: 100 },
+      "bar": { label: "a barraca", width: 78 },
+      "don": { label: "o dono", width: 60 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O nome e a cor são os mesmos.",
+        places: { "gua": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Você senta sem olhar.",
+        places: { "voc": [90, 125], "gua": [260, 125, "erro"] },
+        links: [{ from: "voc", to: "gua", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Um nome qualquer pessoa pinta.",
+        places: { "gua": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Reconheça o dono, e não a placa.",
+        places: { "voc": [65, 125], "don": [180, 125, "lilas"], "bar": [292, 125, "verde"] },
+        links: [{ from: "voc", to: "don", tone: "lilas" }, { from: "don", to: "bar", tone: "verde" }],
+      },
+    ],
+  },
+  "jarra-e-copo": {
+    title: "A jarra e o copo",
+    pieces: {
+      "jar": { label: "a jarra", width: 62 },
+      "cop": { label: "o copo", width: 60 },
+      "bil": { label: "o bilhete", width: 77 },
+      "olh": { label: "olhar a borda", width: 107 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A jarra enche o copo.",
+        places: { "jar": [90, 125], "cop": [260, 125, "verde"] },
+        links: [{ from: "jar", to: "cop", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "E continua servindo.",
+        places: { "jar": [90, 125], "cop": [260, 125, "erro"] },
+        links: [{ from: "jar", to: "cop", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O excesso molha o vizinho.",
+        places: { "cop": [90, 125, "erro"], "bil": [260, 125, "erro"] },
+        links: [{ from: "cop", to: "bil", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Quem serve precisa ver a borda.",
+        places: { "jar": [65, 125], "olh": [180, 125, "lilas"], "cop": [292, 125, "verde"] },
+        links: [{ from: "jar", to: "olh", tone: "lilas" }, { from: "olh", to: "cop", tone: "verde" }],
+      },
+    ],
+  },
+  "fermento-da-padaria": {
+    title: "O fermento da padaria",
+    pieces: {
+      "fer": { label: "o fermento", width: 84 },
+      "p1": { label: "padaria 1", width: 77 },
+      "p2": { label: "padaria 2", width: 77 },
+      "p3": { label: "padaria 3", width: 77 },
+      "tes": { label: "uma fornada", width: 94 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Todas compram do mesmo lugar.",
+        places: { "fer": [90, 125], "p1": [260, 45], "p2": [260, 125], "p3": [260, 205] },
+        links: [{ from: "fer", to: "p1", tone: "neutro" }, { from: "fer", to: "p2", tone: "neutro" }, { from: "fer", to: "p3", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Um lote ruim estraga as três.",
+        places: { "fer": [90, 125, "erro"], "p1": [260, 45, "erro"], "p2": [260, 125, "erro"], "p3": [260, 205, "erro"] },
+        links: [{ from: "fer", to: "p1", tone: "erro" }, { from: "fer", to: "p2", tone: "erro" }, { from: "fer", to: "p3", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Teste antes, em pouca massa.",
+        places: { "fer": [90, 125], "tes": [260, 125, "lilas"] },
+        links: [{ from: "fer", to: "tes", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Saiu ruim? O resto não usa.",
+        places: { "tes": [90, 125, "erro"], "p1": [260, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "cadeado-e-caneta": {
+    title: "O cadeado e a caneta",
+    pieces: {
+      "bic": { label: "a bicicleta", width: 92 },
+      "cad": { label: "o cadeado", width: 80 },
+      "can": { label: "a caneta", width: 74 },
+      "rod": { label: "roda amarrada", width: 107 },
+      "vig": { label: "lugar vigiado", width: 107 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O cadeado mais vendido.",
+        places: { "cad": [90, 125, "verde"], "bic": [260, 125] },
+        links: [{ from: "cad", to: "bic", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "Um dia, a caneta o abre.",
+        places: { "can": [90, 125, "erro"], "cad": [260, 125, "erro"] },
+        links: [{ from: "can", to: "cad", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Quem só tinha ele perdeu.",
+        places: { "cad": [90, 125, "erro"], "bic": [260, 125, "erro"] },
+        links: [{ from: "cad", to: "bic", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Com outras camadas, ela fica.",
+        places: { "rod": [90, 60, "verde"], "vig": [90, 185, "verde"], "bic": [260, 125, "verde"] },
+        links: [{ from: "rod", to: "bic", tone: "verde" }, { from: "vig", to: "bic", tone: "verde" }],
+      },
+    ],
+  },
+  "casa-do-bebe": {
+    title: "A casa pronta para o bebê",
+    pieces: {
+      "per": { label: "300 perigos", width: 92 },
+      "tom": { label: "tomadas", width: 68 },
+      "arm": { label: "armários", width: 74 },
+      "esc": { label: "escada", width: 60 },
+      "cas": { label: "casa pronta", width: 92 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Há centenas de perigos.",
+        places: { "per": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Três travas, em um sábado.",
+        places: { "tom": [65, 125, "lilas"], "arm": [180, 125, "lilas"], "esc": [292, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Cada uma evita muitos.",
+        places: { "arm": [90, 125, "verde"], "per": [260, 125] },
+        links: [{ from: "arm", to: "per", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O que sobra, você vigia.",
+        places: { "cas": [180, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

@@ -968,6 +968,188 @@
 - Contenha primeiro as sessões, depois a senha, depois investigue.
 - A própria pessoa é a melhor testemunha; ligue para ela.
 
+## owasp-top-10
+- Dez categorias de risco, e não dez falhas.
+- Feita com dados e com voto da comunidade.
+- Serve para começar a conversa.
+- Não é norma nem certificado.
+- Para testar a fundo, use o ASVS.
+
+## o-top-10-de-2025-item-por-item
+- O mesmo portal, dez olhares.
+- Cada item tem causa, sinal e correção.
+- Negar por padrão resolve boa parte.
+- O A10 mora no que você não testou.
+- Um defeito costuma tocar vários itens.
+
+## cwe-o-catalogo-dos-erros
+- CVE é o caso; CWE é o tipo de erro.
+- O código 79 é sempre XSS.
+- Há famílias: do geral ao específico.
+- A lista de 2026 olha também a exploração.
+- Conte os seus e ataque a causa.
+
+## phishing-e-engenharia-social
+- O alvo é a pressa, não a inteligência.
+- Pare quando houver urgência e segredo.
+- Leia o endereço de trás para frente.
+- Passkey não funciona em site falso.
+- Avisar rápido vale mais do que não errar.
+
+## golpe-do-falso-chefe-e-da-falsa-fatura
+- Quase nunca há vírus ou link.
+- A conta de e-mail pode ser a verdadeira.
+- Dado bancário só muda após ligação.
+- Ligue para o número que você já tinha.
+- As primeiras horas decidem o dinheiro.
+
+## golpes-brasileiros-pix-whatsapp-e-falsa-central
+- Banco não pede transferência de segurança.
+- Desligue e ligue você, para o cartão.
+- Código de seis números não se conta.
+- Pix errado se devolve pelo botão.
+- Peça o MED na primeira hora.
+
+## golpes-com-deepfake
+- Ver e ouvir deixou de ser prova.
+- Defeitos na imagem somem a cada ano.
+- Confirme por outro canal, já conhecido.
+- Combine uma palavra em casa e no trabalho.
+- Decisão grande nunca cabe em uma ligação.
+
+## ataques-a-senhas-e-credential-stuffing
+- O reuso é o combustível.
+- Cada ataque deixa um rastro diferente.
+- Tamanho vale mais do que símbolo.
+- Compare com vazamentos ao cadastrar.
+- Passkey elimina a categoria inteira.
+
+## sql-injection-entender-e-fechar
+- A causa é misturar dado com comando.
+- Um apóstrofo inocente já denuncia.
+- Parâmetro resolve a raiz.
+- Nome de coluna exige lista fixa.
+- Conta fraca no banco limita o estrago.
+
+## cross-site-scripting-xss
+- O navegador confia na página inteira.
+- Texto precisa ser mostrado como texto.
+- Cada lugar da página tem o seu escape.
+- Prefira textContent a innerHTML.
+- CSP segura o que escapou.
+
+## cross-site-request-forgery-csrf
+- O navegador manda o cookie sozinho.
+- O outro site não lê, mas consegue pedir.
+- SameSite corta a maior parte.
+- Token prova que a página é a sua.
+- GET nunca pode mudar nada.
+
+## quebra-de-controle-de-acesso-e-idor
+- Entrar não é poder.
+- Quem pede escolhe o número.
+- A conferência é por registro, no servidor.
+- Coloque o dono dentro da consulta.
+- Teste com duas contas, sempre.
+
+## ssrf-o-servidor-que-busca-demais
+- O servidor está dentro; a pessoa, fora.
+- Prefira lista de destinos permitidos.
+- Confira o endereço IP, não só o nome.
+- Redirecionamento precisa ser conferido também.
+- A saída da rede é a segunda barreira.
+
+## injecao-de-comandos
+- O shell interpreta sinais especiais.
+- Passe uma lista, e não uma frase.
+- Melhor ainda: use a biblioteca.
+- Traço no começo vira opção.
+- Servidor web abrindo shell é alarme.
+
+## path-traversal
+- Dois pontinhos sobem uma pasta.
+- Resolva primeiro, confira depois.
+- Comparar começo de texto engana.
+- Atalho dentro da pasta também sai dela.
+- Um número no lugar do nome elimina tudo.
+
+## upload-de-arquivos-maliciosos
+- Extensão e tipo vêm de quem envia.
+- Confira os primeiros bytes.
+- Gere o nome do arquivo.
+- Guarde fora da pasta do site.
+- Refazer a imagem limpa o que sobrou.
+
+## desserializacao-insegura
+- Serializar é virar texto ou bytes.
+- Certos formatos carregam instruções.
+- Abrir um pickle estranho é executar.
+- Troque por JSON com conferência.
+- Se precisar manter, assine.
+
+## prompt-injection-e-ataques-a-sistemas-com-ia
+- Para o modelo, tudo é texto.
+- A ordem pode vir em um documento.
+- Não existe filtro que resolva sozinho.
+- Limite o que ele alcança e faz.
+- Ação grave pede uma pessoa.
+
+## man-in-the-middle
+- Quem está no meio lê, muda e repassa.
+- Cifrar sem conferir quem é não basta.
+- O aviso do navegador é o alarme.
+- Desligar a conferência desliga a defesa.
+- Passkey resiste até ao site espelho.
+
+## envenenamento-de-dns-e-arp
+- ARP acredita em qualquer resposta.
+- Endereço do roteador não muda sozinho.
+- O switch tem a proteção, desligada.
+- DNSSEC assina a resposta.
+- HTTPS segura quando a agenda mente.
+
+## dos-e-ddos
+- DoS vem de um; DDoS, de milhares.
+- Volume se resolve antes do seu link.
+- Pedido caro derruba com pouca força.
+- Limite por pessoa protege as outras.
+- Às vezes é só um dia de matrícula.
+
+## pontos-de-acesso-wi-fi-falsos
+- O nome da rede não prova nada.
+- O celular entra sozinho onde já entrou.
+- HTTPS reduziu muito o estrago.
+- Conferir o certificado protege a empresa.
+- Compare o ar com o inventário.
+
+## estouro-de-memoria-buffer-overflow
+- C não confere o tamanho por você.
+- O excesso cai no que estiver ao lado.
+- O vizinho pode ser o endereço de volta.
+- Proteções transformam invasão em queda.
+- Linguagem com conferência evita na raiz.
+
+## ataques-a-cadeia-de-suprimentos
+- O alvo é quem você confia.
+- Uma peça alcança milhares de sistemas.
+- Travar versão evita a surpresa da madrugada.
+- Esperar alguns dias filtra muito.
+- Saber o que usa define a resposta.
+
+## zero-day
+- Zero dias para o fabricante corrigir.
+- Raro contra você; comum contra gigantes.
+- O n-day atinge muito mais gente.
+- Camadas seguram o que não se conhece.
+- Prepare a pergunta “temos isso?”.
+
+## como-se-defender-de-cada-um
+- As causas são poucas e se repetem.
+- Uma defesa costuma servir a vários ataques.
+- Cada defesa pede um sinal ao lado.
+- Comece pela que cobre mais.
+- Revise quando o sistema mudar.
+
 ## o-que-faz-o-blue-team
 - O trabalho se divide em preparar, vigiar, responder e melhorar.
 - Conhecer o normal da casa vale mais do que conhecer todos os ataques.
