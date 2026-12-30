@@ -1,18 +1,22 @@
+import type { Element, ElementContent } from "hast";
 import { ArrowRight, Check, ChevronDown, Crosshair, Crown, ExternalLink, FileCode, Folder, Lightbulb, Puzzle, TriangleAlert, X, type LucideIcon } from "lucide-react";
 import Link from "next/link";
 import { Children, isValidElement, type ReactElement, type ReactNode } from "react";
 import ReactMarkdown, { type Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { ScenePlayer } from "@/components/demos";
+import remarkMath from "remark-math";
+import { FigurePlayer, ScenePlayer } from "@/components/demos";
 import { scenes, type SceneId } from "@/components/demos/scenes";
 import type { VisualId } from "@/components/diagrams/ids";
 import { visuals } from "@/components/diagrams/registry";
 import { SectionTitle } from "@/components/section-title";
 import { headingId, splitHeading } from "@/content/texts";
 import type { CodeLanguage } from "@/content/types";
+import { parseFigure } from "@/lib/figure";
 import { CodeExample } from "./code-example";
 import { FileControls } from "./file-controls";
 import { FileTree } from "./file-tree";
+import { Formula } from "./formula";
 import { RichText } from "./rich-text";
 import { structure, type Tone } from "./structure";
 
@@ -64,7 +68,7 @@ const languages: Record<string, CodeLanguage> = {
   text: "Texto",
 };
 
-const callouts: Record<Tone, { Icon: LucideIcon; className: string; color: string }> = {
+const callouts: Record<Exclude<Tone, "resposta">, { Icon: LucideIcon; className: string; color: string }> = {
   definicao: { Icon: Lightbulb, className: "border-verde/45 bg-verde-fundo text-[19px] leading-8 text-texto", color: "text-verde" },
   analogia: { Icon: Puzzle, className: "border-linha-forte bg-superficie", color: "text-lilas" },
   sim: { Icon: Check, className: "border-verde/45 bg-verde-fundo", color: "text-verde" },
@@ -87,7 +91,20 @@ function textOf(node: ReactNode): string {
   return isValidElement<{ children?: ReactNode }>(node) ? textOf(node.props.children) : "";
 }
 
-function Callout({ tone, title, children }: { tone: Tone; title: string; children: ReactNode }) {
+/** `> [!resposta] Resolução` fica fechada até a pessoa tentar sozinha. */
+function Answer({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <details className="group rounded-cartao border border-linha bg-superficie">
+      <summary className="flex min-h-[52px] cursor-pointer list-none items-center justify-between gap-3 rounded-cartao px-5 font-semibold text-verde [&::-webkit-details-marker]:hidden">
+        {title}
+        <ChevronDown size={19} aria-hidden="true" className="shrink-0 transition-[rotate] duration-(--duracao) group-open:rotate-180" />
+      </summary>
+      <div className="space-y-3 border-t border-linha p-5">{children}</div>
+    </details>
+  );
+}
+
+function Callout({ tone, title, children }: { tone: Exclude<Tone, "resposta">; title: string; children: ReactNode }) {
   const { Icon, className, color } = callouts[tone];
   return (
     <div data-aviso={tone} className={`flex min-w-0 gap-3.5 rounded-cartao border p-5 ${className}`}>
@@ -180,6 +197,15 @@ function FileSummary({ path, children }: { path: string; children: ReactNode }) 
   );
 }
 
+const cellText = (node: ElementContent): string => (node.type === "text" ? node.value : node.type === "element" ? node.children.map(cellText).join("") : "");
+
+/** Tabela só com valores curtos, como uma tabela-verdade: cabe inteira no celular. */
+function isShortTable(table: Element) {
+  const cells = (node: ElementContent): ElementContent[] =>
+    node.type !== "element" ? [] : ["td", "th"].includes(node.tagName) ? [node] : node.children.flatMap(cells);
+  return cells(table).every((cell) => cellText(cell).length <= 26);
+}
+
 const components: Components = {
   h2: ({ children }) => {
     const { letter, title, subtitle } = splitHeading(textOf(children));
@@ -215,7 +241,8 @@ const components: Components = {
   ),
   blockquote: ({ node, children }) => {
     const { dataTone, dataTitle } = node?.properties ?? {};
-    if (dataTone) return <Callout tone={dataTone as Tone} title={String(dataTitle)}>{children}</Callout>;
+    if (dataTone === "resposta") return <Answer title={String(dataTitle) || "Ver a resposta"}>{children}</Answer>;
+    if (dataTone) return <Callout tone={dataTone as keyof typeof callouts} title={String(dataTitle)}>{children}</Callout>;
     return <blockquote className="border-l-[3px] border-lilas py-0.5 pl-4 text-texto">{children}</blockquote>;
   },
   a: ({ href = "", children }) => {
@@ -229,7 +256,8 @@ const components: Components = {
       </a>
     );
   },
-  code: ({ children }) => <RichText>{`\`${textOf(children)}\``}</RichText>,
+  code: ({ className, children }) =>
+    className?.includes("math-inline") ? <Formula>{textOf(children)}</Formula> : <RichText>{`\`${textOf(children)}\``}</RichText>,
   pre: ({ children }) => {
     const blocks = Children.toArray(children)
       .filter((child): child is ReactElement<CodeProps> => isValidElement(child))
@@ -240,6 +268,8 @@ const components: Components = {
         live: props["data-live"],
       }));
     const [{ name, code, file }] = blocks;
+    if (name.includes("math-display")) return <Formula block>{code}</Formula>;
+    if (name === "figura") return <FigurePlayer figure={parseFigure(code)} />;
     if (name === "arvore") return <FileTree source={code} article={file} />;
     if (name === "fluxo") return <Flow steps={code.split("\n")} />;
     if (name === "ramos") {
@@ -286,13 +316,16 @@ const components: Components = {
     });
     return <CodeExample samples={samples} />;
   },
-  table: ({ children }) => <div className="tabela rola"><table>{children}</table></div>,
+  table: ({ node, children }) => (
+    <div className={`tabela rola ${node && isShortTable(node) ? "tabela-curta" : ""}`}><table>{children}</table></div>
+  ),
 };
 
-export function Markdown({ children }: { children: string }) {
+/** `math` lê `$x^2$` como fórmula. Nos outros textos, o cifrão é dinheiro ou código. */
+export function Markdown({ children, math }: { children: string; math?: boolean }) {
   return (
     <div className="mt-8 space-y-5">
-      <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[structure]} components={components}>
+      <ReactMarkdown remarkPlugins={math ? [remarkGfm, remarkMath] : [remarkGfm]} rehypePlugins={[structure]} components={components}>
         {children}
       </ReactMarkdown>
     </div>

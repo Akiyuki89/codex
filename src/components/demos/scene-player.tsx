@@ -1,8 +1,9 @@
 "use client";
 
-import { Check, Pause, Play, RotateCcw, X } from "lucide-react";
+import { Check, X } from "lucide-react";
 import type { CSSProperties } from "react";
 import { pieceHeight, stage, type Frame, type Piece, type Scene, type SceneLink, type SceneTone } from "./scene";
+import { StepList } from "./step-list";
 import { usePlayback } from "./use-playback";
 
 const stepDuration = 3800;
@@ -101,8 +102,6 @@ export function ScenePlayer({ scene }: { scene: Scene }) {
   const { index, last, playing, stageRef, goTo } = usePlayback(frames.length, stepDuration);
   const frame = frames[index];
 
-  const finished = index === last;
-  const [Icon, action] = playing ? [Pause, "Pausar"] : finished ? [RotateCcw, "Repetir"] : [Play, "Reproduzir"];
   const ordered = Object.entries(scene.pieces).sort(([, a], [, b]) => Number(b.group ?? false) - Number(a.group ?? false));
 
   return (
@@ -129,41 +128,11 @@ export function ScenePlayer({ scene }: { scene: Scene }) {
           </g>
         </svg>
       </div>
-      <div className="flex flex-col p-3">
-        <ol className="mb-3 space-y-1">
-          {frames.map(({ caption, good }, step) => (
-            <li key={caption}>
-              <button
-                type="button"
-                aria-current={step === index ? "step" : undefined}
-                onClick={() => goTo(step, false)}
-                className="relative flex w-full gap-3 overflow-hidden rounded-lg p-2.5 text-left text-[15px] leading-[22px] text-texto-2 hover:bg-superficie-2 aria-[current]:bg-superficie-2 aria-[current]:text-texto"
-              >
-                <span
-                  aria-hidden="true"
-                  className={`grid size-[22px] shrink-0 place-items-center rounded-full border text-[12px] font-bold ${
-                    scene.neutral ? "border-lilas text-lilas" : good ? "border-verde text-verde" : "border-erro text-erro"
-                  }`}
-                >
-                  {step + 1}
-                </span>
-                {caption}
-                {playing && step === index && (
-                  <span aria-hidden="true" className="progresso" style={{ animationDuration: `${stepDuration}ms` }} />
-                )}
-              </button>
-            </li>
-          ))}
-        </ol>
-        <button
-          type="button"
-          onClick={() => goTo(finished ? 0 : index, !playing)}
-          className="mt-auto flex min-h-10 items-center justify-center gap-2 rounded-lg border border-linha-forte px-4 text-[15px] font-semibold text-texto hover:border-verde hover:text-verde"
-        >
-          <Icon size={17} aria-hidden="true" />
-          {action}
-        </button>
-      </div>
+      <StepList
+        steps={frames.map(({ caption, good }) => ({ caption, mark: scene.neutral ? "neutro" : good ? "sim" : "nao" }))}
+        duration={stepDuration}
+        {...{ index, last, playing, goTo }}
+      />
     </div>
   );
 }

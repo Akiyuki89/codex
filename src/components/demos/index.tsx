@@ -17,4 +17,5 @@ export const InsertionSortDemo = dynamic(() => import("./sort-demo").then((file)
 export const ShellSortDemo = dynamic(() => import("./sort-demo").then((file) => file.ShellSortDemo));
 export const MergeSortDemo = dynamic(() => import("./sort-demo").then((file) => file.MergeSortDemo));
 export const QuickSortDemo = dynamic(() => import("./sort-demo").then((file) => file.QuickSortDemo));
+export const FigurePlayer = dynamic(() => import("./figure-player").then((file) => file.FigurePlayer));
 export const ScenePlayer = dynamic(() => import("./scene-player").then((file) => file.ScenePlayer));

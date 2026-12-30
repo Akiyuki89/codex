@@ -534,10 +534,10 @@ export const tracks: Record<TrackSlug, Track> = {
     slug: "matematica",
     title: "Matemática",
     domain: "variantes-do-programador",
-    description: "A base para raciocinar sobre código e dados.",
+    description: "Do zero ao avançado, com fórmulas e figuras, sem código.",
     intro:
-      "A programação usa uma parte pequena e muito prática da matemática. Aqui ela aparece ligada a condições, algoritmos e sistemas.",
-    prerequisites: ["variaveis-e-tipos", "lacos-de-repeticao"],
+      "A matemática explicada desde o começo, em português claro. Cada fórmula vem com o motivo, uma figura que se mexe, exemplos resolvidos e exercícios com resposta.",
+    prerequisites: [],
     aliases: ["Math"],
     keywords: ["cálculo", "lógica", "números", "estatística"],
   },

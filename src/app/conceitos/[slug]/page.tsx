@@ -178,7 +178,7 @@ export default async function ConceptPage({ params }: PageProps<"/conceitos/[slu
           <Contents items={contents} compact />
         </header>
 
-        {"authored" in concept ? <Markdown>{text!}</Markdown> : <GuidedBody concept={concept} />}
+        {"authored" in concept ? <Markdown math={concept.track === "matematica"}>{text!}</Markdown> : <GuidedBody concept={concept} />}
 
         <nav aria-label="Ordem de estudo" className="mt-10 grid gap-3 sm:grid-cols-2">
           {previous && <StepLink href={conceptHref(previous.slug)} title={previous.title} direction="previous" />}

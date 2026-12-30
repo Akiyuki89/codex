@@ -2,7 +2,7 @@ import type { Element, ElementContent, Root, RootContent } from "hast";
 import { fileId } from "@/content/texts";
 
 /** Tipos de aviso, escritos em Markdown como `> [!sim] Use quando:`. */
-export const tones = ["definicao", "analogia", "sim", "nao", "atencao", "tatica", "dominio"] as const;
+export const tones = ["definicao", "analogia", "sim", "nao", "atencao", "tatica", "dominio", "resposta"] as const;
 export type Tone = (typeof tones)[number];
 
 type Node = RootContent | ElementContent;
