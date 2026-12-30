@@ -44,7 +44,7 @@ export const sistemasEMatrizes = {
     keywords: ["aplicações", "gráficos", "busca", "inteligência artificial", "onde usa", "google", "jogos", "imagens"],
     summary: "O jogo, o buscador, o filtro da foto e a inteligência artificial fazem a mesma conta: matriz vezes vetor.",
     authored: true,
-    related: ["por-que-estudar-algebra-linear", "similaridade-do-cosseno", "rotacao-com-matrizes"],
+    related: ["por-que-estudar-algebra-linear", "pagerank-como-autovetor", "similaridade-do-cosseno", "rotacao-com-matrizes"],
   },
   "o-que-e-um-sistema-linear": {
     slug: "o-que-e-um-sistema-linear",
@@ -143,7 +143,7 @@ export const sistemasEMatrizes = {
     keywords: ["identidade", "diagonal", "triangular", "quadrada", "simétrica", "nula", "linha", "coluna", "antissimétrica"],
     summary: "Algumas matrizes têm desenho próprio. Reconhecer o desenho economiza metade das contas.",
     authored: true,
-    related: ["o-que-e-uma-matriz", "matriz-transposta", "determinante-por-escalonamento"],
+    related: ["o-que-e-uma-matriz", "matriz-transposta", "determinante-por-escalonamento", "teorema-espectral"],
   },
   "soma-e-multiplo-de-matrizes": {
     slug: "soma-e-multiplo-de-matrizes",
@@ -286,7 +286,7 @@ export const sistemasEMatrizes = {
     keywords: ["binet", "produto", "transposta", "inversa", "trocar linhas", "propriedades", "linha multiplicada"],
     summary: "O que cada jogada faz com o número, e por que o determinante do produto é o produto dos determinantes.",
     authored: true,
-    related: ["o-que-o-determinante-mede", "determinante-por-escalonamento", "teorema-da-matriz-inversivel"],
+    related: ["o-que-o-determinante-mede", "determinante-por-escalonamento", "propriedades-dos-autovalores", "teorema-da-matriz-inversivel"],
   },
   "determinante-por-escalonamento": {
     slug: "determinante-por-escalonamento",

@@ -91,7 +91,7 @@ No exemplo, $A + C = 7$ antes e $6 + 1 = 7$ depois. $B^2 - 4AC = 16 - 40 = -24$ 
 
 > [!sim] Atalho com as impressões digitais
 >
-> Sem o $XY$, os coeficientes novos $A'$ e $C'$ somam 7 e multiplicam 6. São **6 e 1**. Nenhuma troca de letra foi feita. Em Álgebra Linear esses dois números ganham nome: autovalores.
+> Sem o $XY$, os coeficientes novos $A'$ e $C'$ somam 7 e multiplicam 6. São **6 e 1**. Nenhuma troca de letra foi feita. Em Álgebra Linear esses dois números ganham nome: [autovalores](/conceitos/autovalores-e-autovetores).
 
 ## Treine
 

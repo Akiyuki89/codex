@@ -2435,6 +2435,162 @@
 - Base ortonormal dispensa sistemas.
 - Sem solução exata, use as equações normais.
 
+## autovalores-e-autovetores
+- Autovetor: a seta que não sai da própria reta.
+- Autovalor: quanto ela esticou.
+- Autovalor negativo vira a seta; zero a esmaga.
+- O vetor zero nunca é autovetor; o autovalor zero pode.
+
+## polinomio-caracteristico
+- Subtraia lambda de cada casa da diagonal.
+- Iguale o determinante a zero e ache as raízes.
+- Em 2x2: lambda² menos traço vezes lambda mais determinante.
+- Para matrizes grandes, o computador usa outro método.
+
+## autoespacos-e-multiplicidade
+- Autoespaço: todos os autovetores de um autovalor, mais o zero.
+- Algébrica: quantas vezes ele é raiz.
+- Geométrica: quantas direções independentes ele tem.
+- A geométrica é no mínimo 1 e nunca passa da algébrica.
+
+## propriedades-dos-autovalores
+- A soma dos autovalores é o traço.
+- O produto é o determinante.
+- Potência, inversa e soma com kI agem direto em cada um.
+- Somar ou multiplicar duas matrizes não soma nem multiplica autovalores.
+
+## autovalores-complexos
+- Autovalor complexo significa giro.
+- O módulo é o quanto cresce a cada volta de conta.
+- O ângulo é o quanto gira.
+- Em matrizes reais, vêm sempre aos pares conjugados.
+
+## subespacos-invariantes
+- Invariante: a transformação leva o subespaço para dentro dele mesmo.
+- Uma reta invariante é a direção de um autovetor.
+- Dois invariantes que se completam partem o problema em dois.
+- Na base certa, a matriz fica em blocos.
+
+## teorema-de-cayley-hamilton
+- Toda matriz quadrada zera o seu polinômio característico.
+- O número solto ganha uma identidade ao lado.
+- Potências altas viram combinações das baixas.
+- A inversa sai do mesmo truque.
+
+## polinomio-minimo
+- É o polinômio de menor grau que zera a matriz.
+- Divide o característico e tem as mesmas raízes.
+- Raízes todas simples: a matriz é diagonalizável.
+- Ache testando do menor para o maior.
+
+## quando-da-para-diagonalizar
+- É preciso ter n autovetores independentes.
+- n autovalores diferentes garantem isso.
+- Com repetidos, confira se cada um tem direções suficientes.
+- Simétricas sempre diagonalizam.
+
+## diagonalizar-uma-matriz
+- D leva os autovalores; P leva os autovetores nas colunas.
+- A ordem tem de ser a mesma nas duas.
+- Confira com AP igual a PD, sem inverter nada.
+- P não é única: cada autovetor pode ser esticado.
+
+## potencias-de-matrizes
+- A elevada a k é P vezes D elevada a k vezes P inversa.
+- Elevar a diagonal é elevar cada número.
+- No longo prazo, o maior autovalor manda.
+- Todos menores que 1 em módulo: tudo vai a zero.
+
+## teorema-espectral
+- Toda simétrica real tem autovalores reais.
+- Autovetores de autovalores diferentes são perpendiculares.
+- Ela se escreve como Q D Q transposta.
+- Age esticando ao longo de eixos em ângulo reto.
+
+## matrizes-hermitianas-e-unitarias
+- Nos complexos, vire a tabela e troque o sinal de cada i.
+- Hermitiana: igual à própria transposta conjugada; autovalores reais.
+- Unitária: a inversa é a transposta conjugada; preserva tamanhos.
+- São a linguagem da física quântica.
+
+## forma-de-jordan
+- Toda matriz quadrada tem uma, nos complexos.
+- É quase diagonal, com alguns 1 logo acima.
+- Cada bloco tem um só autovetor verdadeiro.
+- O bloco cresce como k vezes lambda elevado a k.
+
+## exponencial-de-uma-matriz
+- Define-se pela mesma série do e elevado a x.
+- Com diagonal, é só aplicar em cada número.
+- Resolve de uma vez os sistemas de equações diferenciais lineares.
+- A de um giro infinitesimal é a rotação.
+
+## circulos-de-gershgorin
+- Um círculo por linha: centro na diagonal.
+- O raio é a soma dos módulos do resto da linha.
+- Todo autovalor está em algum dos círculos.
+- Nenhum círculo toca o zero: a matriz tem inversa.
+
+## quociente-de-rayleigh
+- Divide v A v pelo tamanho de v ao quadrado.
+- Em um autovetor, dá exatamente o autovalor.
+- Fica sempre entre o menor e o maior autovalor.
+- Um erro no vetor vira um erro muito menor no número.
+
+## metodo-da-potencia
+- Multiplique, ajuste o tamanho, repita.
+- Converge para o autovetor do maior autovalor em módulo.
+- A velocidade depende da razão entre o segundo e o primeiro.
+- Com a inversa, acha o menor; com deslocamento, o que você quiser.
+
+## algoritmo-qr
+- Faça A igual a QR e depois calcule RQ.
+- Os autovalores não mudam de um passo ao outro.
+- A parte de baixo vai a zero e a diagonal mostra a resposta.
+- É o método que os programas usam de verdade.
+
+## fibonacci-com-matrizes
+- Cada passo da sequência é uma multiplicação por matriz.
+- O maior autovalor é o número de ouro.
+- Diagonalizar dá a fórmula de Binet.
+- O mesmo truque resolve qualquer recorrência linear.
+
+## sistemas-dinamicos-discretos
+- O estado de amanhã é uma matriz vezes o de hoje.
+- Autovalores menores que 1 levam ao equilíbrio.
+- Um maior que 1 leva à explosão.
+- Complexos fazem o sistema dar voltas.
+
+## cadeias-de-markov
+- Cada coluna diz para onde se vai a partir de um estado, e soma 1.
+- O próximo passo só depende do estado atual.
+- A distribuição estacionária é o autovetor do autovalor 1.
+- No longo prazo, o começo é esquecido.
+
+## teorema-de-perron-frobenius
+- Matriz de números positivos tem um maior autovalor, real e positivo.
+- O autovetor dele pode ser escolhido todo positivo.
+- Nenhum outro autovetor é todo positivo.
+- Ele fica entre a menor e a maior soma de linha.
+
+## pagerank-como-autovetor
+- Cada página reparte a própria nota entre os links que tem.
+- A lista de notas é o autovetor do autovalor 1.
+- Com 15% de chance, o visitante pula para uma página qualquer.
+- Calcula-se repetindo a multiplicação umas cinquenta vezes.
+
+## modos-de-vibracao
+- Um modo é um jeito de balançar em que tudo se move no mesmo ritmo.
+- Os modos são os autovetores; as frequências vêm dos autovalores.
+- Qualquer movimento é uma mistura de modos.
+- Empurrar na frequência natural faz o balanço crescer: é a ressonância.
+
+## cheat-sheet-de-autovalores
+- Autovetor não muda de direção; autovalor é o quanto estica.
+- Soma dos autovalores é o traço; produto é o determinante.
+- Base de autovetores: a matriz fica diagonal.
+- Simétrica: tudo real e em ângulo reto.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.

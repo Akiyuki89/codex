@@ -43,7 +43,7 @@ Só em $d = 0,5$ as setas se alinham e a matriz adoece. Aí falha tudo de uma ve
 
 10. Pontos diferentes vão para lugares diferentes.
 11. Todo lugar é alcançado.
-12. Zero **não** é autovalor.
+12. Zero **não** é [autovalor](/conceitos/autovalores-e-autovetores).
 
 E valem as mesmas para as **linhas**, porque $\det A^T = \det A$.
 

@@ -69,7 +69,7 @@ $$
 x_j = \frac{1}{n}\sum_{k} X_k\,\omega^{jk}
 $$
 
-A matriz $F$ das ondas, dividida por $\sqrt{n}$, é a versão complexa de uma [matriz ortogonal](/conceitos/matrizes-ortogonais): **unitária**. Nada se perde na ida.
+A matriz $F$ das ondas, dividida por $\sqrt{n}$, é a versão complexa de uma [matriz ortogonal](/conceitos/matrizes-ortogonais): **[unitária](/conceitos/matrizes-hermitianas-e-unitarias)**. Nada se perde na ida.
 
 > [!nao] Os espelhos no fim da lista
 >

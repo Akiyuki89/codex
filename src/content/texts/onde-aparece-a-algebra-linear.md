@@ -32,7 +32,7 @@ Cada texto vira uma lista de números que resume o **assunto**. “Como trocar p
 | mesma direção | perto de 1 | parecidos |
 | ângulo reto | 0 | nada a ver |
 
-Uma ideia mais antiga também é de álgebra linear: descobrir as páginas **mais importantes** pelos links, como um autovetor.
+Uma ideia mais antiga também é de álgebra linear: descobrir as páginas **mais importantes** pelos links, como um [autovetor](/conceitos/pagerank-como-autovetor).
 
 ## 3. Imagens
 

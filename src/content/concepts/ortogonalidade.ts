@@ -154,7 +154,7 @@ export const ortogonalidade = {
     keywords: ["qr", "decomposição", "ortogonal", "triangular", "gram-schmidt", "mínimos quadrados"],
     summary: "Toda matriz com colunas independentes é um giro perfeito vezes uma escada.",
     authored: true,
-    related: ["processo-de-gram-schmidt", "matrizes-ortogonais", "minimos-quadrados"],
+    related: ["processo-de-gram-schmidt", "matrizes-ortogonais", "minimos-quadrados", "algoritmo-qr"],
   },
   "reflexoes-de-householder": {
     slug: "reflexoes-de-householder",

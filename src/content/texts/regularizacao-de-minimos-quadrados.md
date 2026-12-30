@@ -49,7 +49,7 @@ Mudar um centésimo em um dado virou $(-1, 3)$ em $(1, 1)$: a solução pura é 
 
 ## Por que sempre tem solução
 
-$A^TA$ pode ser singular, e $A^TA + \lambda I$ **nunca** é, para $\lambda > 0$: soma-se $\lambda$ a todos os autovalores, e nenhum fica zero.
+$A^TA$ pode ser singular, e $A^TA + \lambda I$ **nunca** é, para $\lambda > 0$: soma-se $\lambda$ a todos os [autovalores](/conceitos/propriedades-dos-autovalores), e nenhum fica zero.
 
 ## Ridge ou lasso
 

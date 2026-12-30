@@ -131,7 +131,7 @@ $$
 
 **Para que $k$ o determinante de $\begin{pmatrix} k & 2 \\ 8 & k \end{pmatrix}$ é zero?**
 
-$k^2 - 16 = 0$, então $k = 4$ ou $k = -4$. Só nesses dois valores a matriz perde a inversa. É essa conta que acha os autovalores.
+$k^2 - 16 = 0$, então $k = 4$ ou $k = -4$. Só nesses dois valores a matriz perde a inversa. É essa conta que acha os [autovalores](/conceitos/polinomio-caracteristico).
 
 ## Onde você já viu
 

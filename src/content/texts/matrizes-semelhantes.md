@@ -64,7 +64,7 @@ Isto **não muda** entre semelhantes:
 | [determinante](/conceitos/propriedades-dos-determinantes) | $3$ e $3$ |
 | traço, a soma da diagonal | $4$ e $4$ |
 | posto | $2$ e $2$ |
-| autovalores | $3$ e $1$ |
+| [autovalores](/conceitos/autovalores-e-autovetores) | $3$ e $1$ |
 
 São propriedades **da transformação**. Faz sentido: quanto a área cresce não depende dos eixos que você desenhou.
 
@@ -86,11 +86,11 @@ A semelhança funciona como parentesco:
 - se $A$ é de $B$, $B$ é de $A$;
 - se $A$ é de $B$ e $B$ de $C$, $A$ é de $C$.
 
-Cada família é **uma** transformação, com todas as suas fotos. A pergunta natural é: qual o membro mais simples de cada família? Se houver um **diagonal**, a matriz é diagonalizável. Se não, o melhor possível é a forma de Jordan.
+Cada família é **uma** transformação, com todas as suas fotos. A pergunta natural é: qual o membro mais simples de cada família? Se houver um **diagonal**, a matriz é [diagonalizável](/conceitos/quando-da-para-diagonalizar). Se não, o melhor possível é a [forma de Jordan](/conceitos/forma-de-jordan).
 
 ## Potências ficam fáceis
 
-$A = PBP^{-1}$. Então $A^2 = PBP^{-1}PBP^{-1} = PB^2P^{-1}$: o miolo se cancela. Em geral, $A^n = PB^nP^{-1}$. Com $B$ diagonal, $B^{100}$ é elevar dois números à 100. É como se calculam potências de matrizes.
+$A = PBP^{-1}$. Então $A^2 = PBP^{-1}PBP^{-1} = PB^2P^{-1}$: o miolo se cancela. Em geral, $A^n = PB^nP^{-1}$. Com $B$ diagonal, $B^{100}$ é elevar dois números à 100. É como se calculam [potências de matrizes](/conceitos/potencias-de-matrizes).
 
 ## Treine
 

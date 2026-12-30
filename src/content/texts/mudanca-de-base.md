@@ -110,7 +110,7 @@ A mesma matriz tem duas leituras. Em uma, o **vetor** se move e a grade fica. Na
 
 ## E as matrizes, mudam?
 
-Também. Se uma transformação é $A$ nos eixos comuns, na base $B$ ela é $P^{-1}AP$: traduza, transforme, traduza de volta. É o assunto das [matrizes semelhantes](/conceitos/matrizes-semelhantes), e o caminho para a diagonalização.
+Também. Se uma transformação é $A$ nos eixos comuns, na base $B$ ela é $P^{-1}AP$: traduza, transforme, traduza de volta. É o assunto das [matrizes semelhantes](/conceitos/matrizes-semelhantes), e o caminho para a [diagonalização](/conceitos/diagonalizar-uma-matriz).
 
 ## Treine
 

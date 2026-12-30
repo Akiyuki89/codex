@@ -95,7 +95,7 @@ A base é $(-1, 1, 0)$ e $(-1, 0, 1)$.
 
 ## Por que trocar de base?
 
-Porque o problema pode ser torto e a base, não. Um navio que balança tem contas horríveis nos eixos norte-sul, e simples nos eixos **do navio**. Uma [elipse girada](/conceitos/rotacao-de-eixos) fica limpa nos eixos dela. Metade da álgebra linear é achar a base em que o problema **fica fácil**: é o que faz a diagonalização.
+Porque o problema pode ser torto e a base, não. Um navio que balança tem contas horríveis nos eixos norte-sul, e simples nos eixos **do navio**. Uma [elipse girada](/conceitos/rotacao-de-eixos) fica limpa nos eixos dela. Metade da álgebra linear é achar a base em que o problema **fica fácil**: é o que faz a [diagonalização](/conceitos/diagonalizar-uma-matriz).
 
 ## Treine
 

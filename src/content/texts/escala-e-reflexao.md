@@ -91,7 +91,7 @@ $$
 
 ## Como reconhecer
 
-Uma reflexão tem três marcas: $\det = -1$; feita duas vezes, dá $I$; e não muda tamanhos. Seus autovetores são a própria reta, que fica, e a perpendicular, que inverte.
+Uma reflexão tem três marcas: $\det = -1$; feita duas vezes, dá $I$; e não muda tamanhos. Seus [autovetores](/conceitos/autovalores-e-autovetores) são a própria reta, que fica, e a perpendicular, que inverte.
 
 ## Treine
 

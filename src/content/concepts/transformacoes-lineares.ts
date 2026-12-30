@@ -99,7 +99,7 @@ export const transformacoesLineares = {
     keywords: ["cisalhamento", "inclinar", "shear", "itálico", "baralho", "área", "matriz"],
     summary: "Empurre o topo do baralho para o lado. A pilha inclina, e a quantidade de cartas não muda.",
     authored: true,
-    related: ["escala-e-reflexao", "propriedades-dos-determinantes", "matrizes-elementares"],
+    related: ["escala-e-reflexao", "propriedades-dos-determinantes", "matrizes-elementares", "quando-da-para-diagonalizar"],
   },
   "projecao-como-matriz": {
     slug: "projecao-como-matriz",
@@ -143,7 +143,7 @@ export const transformacoesLineares = {
     keywords: ["semelhantes", "mudança de base", "p inversa a p", "mesma transformação", "traço", "determinante"],
     summary: "Duas fotos do mesmo objeto, de ângulos diferentes. Os números mudam, a transformação não.",
     authored: true,
-    related: ["mudanca-de-base", "matriz-de-uma-transformacao"],
+    related: ["mudanca-de-base", "diagonalizar-uma-matriz", "propriedades-dos-autovalores", "matriz-de-uma-transformacao"],
   },
   "cheat-sheet-de-transformacoes-lineares": {
     slug: "cheat-sheet-de-transformacoes-lineares",

@@ -10621,6 +10621,42 @@
       }
      },
      {
+      "label": "Submódulo IV.6",
+      "href": "/modulos/matematica-4-6",
+      "parent": {
+       "label": "Módulo IV",
+       "href": "/modulos/matematica-4"
+      },
+      "articles": {
+       "autovalores-e-autovetores": "Autovalores e autovetores, com desenho",
+       "polinomio-caracteristico": "Polinômio característico",
+       "autoespacos-e-multiplicidade": "Autoespaços e multiplicidade",
+       "propriedades-dos-autovalores": "Propriedades dos autovalores",
+       "autovalores-complexos": "Autovalores complexos",
+       "subespacos-invariantes": "Subespaços invariantes",
+       "teorema-de-cayley-hamilton": "Teorema de Cayley-Hamilton",
+       "polinomio-minimo": "Polinômio mínimo",
+       "quando-da-para-diagonalizar": "Quando dá para diagonalizar",
+       "diagonalizar-uma-matriz": "Diagonalizar uma matriz, passo a passo",
+       "potencias-de-matrizes": "Potências de matrizes",
+       "teorema-espectral": "Matrizes simétricas e o teorema espectral",
+       "matrizes-hermitianas-e-unitarias": "Matrizes hermitianas e unitárias",
+       "forma-de-jordan": "Forma de Jordan",
+       "exponencial-de-uma-matriz": "Exponencial de uma matriz",
+       "circulos-de-gershgorin": "Círculos de Gershgorin",
+       "quociente-de-rayleigh": "Quociente de Rayleigh",
+       "metodo-da-potencia": "Método da potência",
+       "algoritmo-qr": "Algoritmo QR",
+       "fibonacci-com-matrizes": "Fibonacci com matrizes",
+       "sistemas-dinamicos-discretos": "Sistemas que evoluem passo a passo",
+       "cadeias-de-markov": "Cadeias de Markov",
+       "teorema-de-perron-frobenius": "Matrizes positivas e Perron-Frobenius",
+       "pagerank-como-autovetor": "PageRank como autovetor",
+       "modos-de-vibracao": "Modos de vibração",
+       "cheat-sheet-de-autovalores": "Cheat sheet de autovalores"
+      }
+     },
+     {
       "label": "Módulo V",
       "href": "/modulos/matematica-5",
       "articles": {

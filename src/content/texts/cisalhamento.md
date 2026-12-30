@@ -84,7 +84,7 @@ E para desfazer, $-k$. Empurrar de volta.
 
 ## O teimoso
 
-O cisalhamento é o exemplo clássico de matriz que **não** se diagonaliza. Só uma direção fica no lugar, a horizontal, e faltaria outra para montar uma base. Guarde $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ na memória: ela aparece em toda prova sobre autovetores.
+O cisalhamento é o exemplo clássico de matriz que **não** se [diagonaliza](/conceitos/quando-da-para-diagonalizar). Só uma direção fica no lugar, a horizontal, e faltaria outra para montar uma base. Guarde $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ na memória: ela aparece em toda prova sobre [autovetores](/conceitos/autovalores-e-autovetores).
 
 ## Treine
 

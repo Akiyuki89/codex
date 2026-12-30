@@ -132,7 +132,7 @@ export const conicas = {
     keywords: ["rotação", "girar", "termo xy", "ângulo", "eixos", "cônica girada", "cotangente"],
     summary: "O termo xy denuncia uma curva torta. Gire os eixos no ângulo certo e ele desaparece.",
     authored: true,
-    related: ["translacao-de-eixos", "rotacao-com-matrizes", "hiperbole"],
+    related: ["translacao-de-eixos", "rotacao-com-matrizes", "hiperbole", "teorema-espectral"],
   },
   "reconhecer-uma-conica-pela-equacao": {
     slug: "reconhecer-uma-conica-pela-equacao",
