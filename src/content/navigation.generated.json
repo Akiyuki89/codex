@@ -11842,6 +11842,42 @@
     }
    },
    {
+    "label": "Módulo XV",
+    "href": "/modulos/cybersec-devsecops-15",
+    "articles": {
+     "montar-o-alvo-e-o-proxy": "Montar o alvo e o proxy",
+     "entender-a-aplicacao-antes-de-testar": "Entender a aplicação antes de testar",
+     "sql-injection-do-erro-ao-banco-no-laboratorio": "SQL injection: do erro ao banco, no laboratório",
+     "sql-injection-as-cegas": "SQL injection às cegas",
+     "consertar-sql-injection-de-verdade": "Consertar SQL injection de verdade",
+     "nosql-injection": "NoSQL injection",
+     "xss-refletido-armazenado-e-no-dom": "XSS refletido, armazenado e no DOM",
+     "consertar-xss-escapar-sanear-e-csp": "Consertar XSS: escapar, sanear e CSP",
+     "injecao-de-modelos-no-servidor-ssti": "Injeção de modelos no servidor (SSTI)",
+     "xxe-quando-o-xml-busca-arquivos": "XXE: quando o XML busca arquivos",
+     "path-traversal-e-inclusao-de-arquivos-no-laboratorio": "Path traversal e inclusão de arquivos no laboratório",
+     "upload-seguro-do-formulario-ao-disco": "Upload seguro, do formulário ao disco",
+     "idor-no-laboratorio-trocar-um-numero": "IDOR no laboratório: trocar um número",
+     "autorizacao-que-nao-se-esquece": "Autorização que não se esquece",
+     "atacar-e-consertar-o-fluxo-de-senha": "Atacar e consertar o fluxo de senha",
+     "atacar-e-consertar-jwt": "Atacar e consertar JWT",
+     "csrf-no-laboratorio-e-samesite": "CSRF no laboratório e SameSite",
+     "cors-mal-configurado": "CORS mal configurado",
+     "ssrf-no-laboratorio-e-a-rede-interna": "SSRF no laboratório e a rede interna",
+     "desserializacao-insegura-no-laboratorio": "Desserialização insegura no laboratório",
+     "condicoes-de-corrida-gastar-o-mesmo-saldo-duas-vezes": "Condições de corrida: gastar o mesmo saldo duas vezes",
+     "falhas-de-logica-comprar-por-valor-negativo": "Falhas de lógica: comprar por valor negativo",
+     "cache-e-cabecalhos-envenenar-e-proteger": "Cache e cabeçalhos: envenenar e proteger",
+     "request-smuggling-dois-servidores-duas-leituras": "Request smuggling: dois servidores, duas leituras",
+     "poluicao-de-prototipo-no-javascript": "Poluição de protótipo no JavaScript",
+     "websocket-testar-e-proteger": "WebSocket: testar e proteger",
+     "waf-o-que-ele-pega-e-o-que-nao-pega": "WAF: o que ele pega e o que não pega",
+     "limite-de-tentativas-que-funciona": "Limite de tentativas que funciona",
+     "logs-que-ajudam-no-dia-do-ataque": "Logs que ajudam no dia do ataque",
+     "missao-invadir-e-consertar-uma-loja": "Missão: invadir e consertar uma loja"
+    }
+   },
+   {
     "label": "Módulo XXI",
     "href": "/modulos/cybersec-devsecops-21",
     "articles": {

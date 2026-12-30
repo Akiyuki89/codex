@@ -1745,6 +1745,216 @@
 - Endereço vazio é uma ótima isca.
 - O que importa é o que veio depois.
 
+## montar-o-alvo-e-o-proxy
+- O alvo é vulnerável de propósito.
+- Só em 127.0.0.1, nunca na rede.
+- Sem saída para a internet.
+- Navegador separado para testes.
+- Prove o isolamento; não suponha.
+
+## entender-a-aplicacao-antes-de-testar
+- Primeiro use, depois teste.
+- Quem é quem, e o que cada um pode?
+- O que vale dinheiro, nota ou segredo?
+- Toda etapa pode ser pulada ou repetida.
+- Cada seta do desenho vira um teste.
+
+## sql-injection-do-erro-ao-banco-no-laboratorio
+- O apóstrofo de um nome já denuncia.
+- A mensagem de erro é um professor.
+- A conta do banco define o estrago.
+- Quatro elos, quatro cortes.
+- O erro no registro é um alarme de graça.
+
+## sql-injection-as-cegas
+- Esconder o erro não fecha a falha.
+- Uma diferença pequena já é resposta.
+- Um bit por vez, com paciência.
+- O rastro é o volume, e não o conteúdo.
+- Tempo máximo por consulta ajuda muito.
+
+## consertar-sql-injection-de-verdade
+- Parâmetro em tudo, sem exceção.
+- Nome de coluna vem de uma lista.
+- Escapar à mão não é conserto.
+- Ache com máquina, conserte com gente.
+- A esteira impede a volta.
+
+## nosql-injection
+- Sem SQL não quer dizer sem injeção.
+- O perigo é o tipo do valor.
+- Espera texto? Recuse objeto.
+- Esquema na porta de entrada.
+- Nunca código vindo de fora na consulta.
+
+## xss-refletido-armazenado-e-no-dom
+- Refletido: vem no pedido, volta na página.
+- Armazenado: fica no banco e atinge todos.
+- No DOM: o próprio JavaScript monta.
+- Siga da entrada até a saída.
+- Teste com um negrito, e nada mais.
+
+## consertar-xss-escapar-sanear-e-csp
+- Escape na saída, e não na entrada.
+- Cada lugar da página pede um escape.
+- Formatação passa por lista de permitidos.
+- Endereço de link também se confere.
+- A CSP é o cinto, e não o freio.
+
+## injecao-de-modelos-no-servidor-ssti
+- Modelo é código; lacuna é dado.
+- Nunca monte o modelo com texto de fora.
+- O escape de HTML não ajuda aqui.
+- Usuário precisa de modelo? Dê lacunas fixas.
+- Roda no servidor: o estrago é maior.
+
+## xxe-quando-o-xml-busca-arquivos
+- XML tem abreviações: as entidades.
+- Uma entidade pode apontar para fora.
+- Quem busca é o seu servidor.
+- Proíba o DOCTYPE inteiro.
+- DOCX, SVG e SAML também são XML.
+
+## path-traversal-e-inclusao-de-arquivos-no-laboratorio
+- Ler é uma falha; incluir é pior.
+- Quem pede escolhe; não escreve caminho.
+- Uma barra que falta no Nginx abre a pasta.
+- O sistema pode fechar por fora.
+- Três camadas, um teste para cada.
+
+## upload-seguro-do-formulario-ao-disco
+- Aceite poucos tipos, e pequenos.
+- O nome original é só enfeite.
+- Quarentena antes de publicar.
+- Some o ZIP antes de abrir.
+- Sirva de outro endereço, para baixar.
+
+## idor-no-laboratorio-trocar-um-numero
+- Duas contas de teste, nunca de gente real.
+- Ler, mudar, apagar e baixar: teste os quatro.
+- Um caso basta para provar.
+- 404 responde melhor que 403.
+- A defesa esquecida mora no anexo.
+
+## autorizacao-que-nao-se-esquece
+- Negar é o padrão; abrir é explícito.
+- Rota sem regra não sobe.
+- Uma função decide, em um lugar só.
+- O banco confere de novo.
+- O dono da tabela escapa da regra. Cuidado.
+
+## atacar-e-consertar-o-fluxo-de-senha
+- A resposta não conta se a conta existe.
+- Nem o texto, nem o tempo.
+- O link vale uma vez, por pouco tempo.
+- Trocou a senha? Derrube as sessões.
+- O endereço do link é fixo, não do pedido.
+
+## atacar-e-consertar-jwt
+- Ler não é conferir.
+- Quem escolhe o algoritmo é você.
+- Emissor, destino, tipo e prazo.
+- O `kid` só escolhe entre chaves suas.
+- Cada recusa vira um teste.
+
+## csrf-no-laboratorio-e-samesite
+- O cookie vai junto, sem perguntar.
+- Escreva `SameSite`; não confie no padrão.
+- `Lax` deixa passar navegação com GET.
+- Subdomínio é o mesmo site.
+- Pergunte ao pedido de onde ele veio.
+
+## cors-mal-configurado
+- CORS afrouxa; não protege.
+- Refletir a origem é aceitar todas.
+- Lista exata, comparada inteira.
+- Nunca aceite `null`.
+- `Vary: Origin` ou o cache mistura.
+
+## ssrf-no-laboratorio-e-a-rede-interna
+- Conferir uma vez não basta.
+- Todo desvio é um endereço novo.
+- O nome pode mudar de número no meio.
+- A lista do que pode é curta.
+- A rede é a segunda fechadura.
+
+## desserializacao-insegura-no-laboratorio
+- Alguns formatos guardam instruções.
+- O começo do texto entrega o formato.
+- JSON com esquema resolve quase tudo.
+- YAML: só o leitor seguro.
+- Assinar é ponte, e não destino.
+
+## condicoes-de-corrida-gastar-o-mesmo-saldo-duas-vezes
+- Ler e depois gravar deixa um vão.
+- Dois cliques bastam; não precisa de ataque.
+- Uma linha de SQL que confere e grava.
+- O banco recusa saldo negativo.
+- Cada compra tem um número que não repete.
+
+## falhas-de-logica-comprar-por-valor-negativo
+- O pedido é válido; a ideia é que não é.
+- O preço vem do servidor, sempre.
+- Todo número tem mínimo e máximo.
+- Escreva o que nunca pode acontecer.
+- Ferramenta não conhece a sua regra.
+
+## cache-e-cabecalhos-envenenar-e-proteger
+- Cache responde pela chave, e só por ela.
+- Fora da chave, dentro da resposta: perigo.
+- Página pessoal não entra no cache.
+- Ignore cabeçalhos que você não usa.
+- Teste com duas pessoas diferentes.
+
+## request-smuggling-dois-servidores-duas-leituras
+- O problema é onde o pedido termina.
+- Duas marcas de fim, duas opiniões.
+- Pedido ambíguo se recusa, não se conserta.
+- HTTP/2 até o fim tira a dúvida.
+- Teste só com a ferramenta e a autorização.
+
+## poluicao-de-prototipo-no-javascript
+- Objetos herdam de um ancestral comum.
+- Mudou o ancestral, mudaram todos.
+- O culpado costuma ser um “merge”.
+- Use Map para chaves de fora.
+- Valide o corpo antes de juntar.
+
+## websocket-testar-e-proteger
+- O CORS não vale para WebSocket.
+- Confira a origem na abertura.
+- Entrou não quer dizer que pode tudo.
+- A sessão acabou? A conversa também.
+- Cada mensagem é uma entrada de fora.
+
+## waf-o-que-ele-pega-e-o-que-nao-pega
+- Ele conhece formatos, não intenções.
+- Comece só avisando.
+- Cada falso alarme vira exceção pequena.
+- IDOR e lógica passam direto.
+- Remendo tem data para sair.
+
+## limite-de-tentativas-que-funciona
+- Pergunte: limite de quê, por quem?
+- Só por IP pune a escola toda.
+- Só por conta tranca a vítima fora.
+- Some as chaves e cresça a espera.
+- O contador precisa ser atômico.
+
+## logs-que-ajudam-no-dia-do-ataque
+- Registre decisões, não só erros.
+- Quem, o quê, qual objeto, resultado.
+- Um número liga tudo de um pedido.
+- Segredo nunca; dado pessoal, o mínimo.
+- Ensaie as perguntas antes.
+
+## missao-invadir-e-consertar-uma-loja
+- Primeiro use, depois leia, depois teste.
+- Uma prova para cada defeito.
+- A prova falha antes e passa depois.
+- Conserte a causa, não o caso.
+- Termine com um relatório curto.
+
 ## o-que-faz-o-blue-team
 - O trabalho se divide em preparar, vigiar, responder e melhorar.
 - Conhecer o normal da casa vale mais do que conhecer todos os ataques.
