@@ -198222,6 +198222,362 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "cortador-de-grama": {
+    title: "O cortador de grama do vizinho",
+    pieces: {
+      "viz": { label: "o vizinho", width: 80 },
+      "cor": { label: "cortador", width: 72 },
+      "noi": { label: "alguém à noite", width: 115 },
+      "cid": { label: "a cidade", width: 72 },
+      "cad": { label: "cadeado", width: 70 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O cortador dorme sem cadeado.",
+        places: { "viz": [90, 125], "cor": [260, 125, "lilas"] },
+        links: [{ from: "viz", to: "cor", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "De madrugada, outra pessoa o usa.",
+        places: { "noi": [90, 125, "erro"], "cor": [260, 125, "erro"] },
+        links: [{ from: "noi", to: "cor", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Ele trabalha pela cidade inteira.",
+        places: { "cor": [90, 125, "erro"], "cid": [260, 125, "erro"] },
+        links: [{ from: "cor", to: "cid", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Um cadeado simples já resolve.",
+        places: { "cad": [180, 60, "verde"], "cor": [180, 170, "verde"] },
+        links: [{ from: "cad", to: "cor", tone: "verde" }],
+      },
+    ],
+  },
+  "casa-mobiliada": {
+    title: "A casa mobiliada para alugar",
+    pieces: {
+      "anu": { label: "o anúncio", width: 80 },
+      "cha": { label: "chave no tapete", width: 123 },
+      "jan": { label: "janela solta", width: 100 },
+      "voc": { label: "você abre", width: 77 },
+      "ass": { label: "casa lacrada", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O anúncio diz que é segura.",
+        places: { "anu": [180, 110, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Na visita, você abre os armários.",
+        places: { "voc": [180, 60], "anu": [180, 170] },
+        links: [{ from: "voc", to: "anu", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "A chave e a janela aparecem.",
+        places: { "voc": [180, 45], "cha": [90, 170, "erro"], "jan": [265, 170, "erro"] },
+        links: [{ from: "voc", to: "cha", tone: "erro" }, { from: "voc", to: "jan", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Com lacre, ninguém troca a casa.",
+        places: { "voc": [90, 110, "verde"], "ass": [260, 110, "verde"] },
+        links: [{ from: "voc", to: "ass", tone: "verde" }],
+      },
+    ],
+  },
+  "mural-dos-professores": {
+    title: "O mural da sala dos professores",
+    pieces: {
+      "est": { label: "um estranho", width: 92 },
+      "mur": { label: "o mural", width: 70 },
+      "por": { label: "porteiro", width: 70 },
+      "hor": { label: "a horta", width: 66 },
+      "reg": { label: "regra", width: 58 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A sala fica aberta, sem crachá.",
+        places: { "est": [80, 125, "erro"], "mur": [270, 125] },
+        links: [{ from: "est", to: "mur", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "O recado falso abre o portão.",
+        places: { "mur": [90, 125, "erro"], "por": [260, 125, "erro"] },
+        links: [{ from: "mur", to: "por", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Agora cada um tem o seu canto.",
+        places: { "hor": [75, 60, "verde"], "reg": [180, 125, "verde"], "mur": [285, 190, "verde"] },
+        links: [{ from: "hor", to: "reg", tone: "verde" }, { from: "reg", to: "mur", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "A horta não manda no portão.",
+        places: { "hor": [70, 125], "reg": [180, 125, "verde"], "por": [295, 125, "verde"] },
+        links: [{ from: "hor", to: "reg", tone: "erro" }],
+      },
+    ],
+  },
+  "canil-do-hotel": {
+    title: "O canil do hotel para cães",
+    pieces: {
+      "tra": { label: "tratador", width: 74 },
+      "por": { label: "portão", width: 64 },
+      "cao": { label: "os cães", width: 66 },
+      "coz": { label: "cozinha", width: 70 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Tratador e cães, cada um do seu lado.",
+        places: { "tra": [75, 125, "lilas"], "por": [180, 125], "cao": [290, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O tratador entra quando precisa.",
+        places: { "tra": [75, 125, "verde"], "por": [180, 125, "verde"], "cao": [290, 125, "verde"] },
+        links: [{ from: "tra", to: "por", tone: "verde" }, { from: "por", to: "cao", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Os cães não chegam à cozinha.",
+        places: { "cao": [75, 125], "por": [180, 125, "lilas"], "coz": [290, 125, "verde"] },
+        links: [{ from: "cao", to: "por", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Um cão doente fica no canil.",
+        places: { "cao": [75, 125, "erro"], "por": [180, 125, "verde"], "coz": [290, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "panela-de-pressao": {
+    title: "A panela de pressão",
+    pieces: {
+      "fog": { label: "painel digital", width: 115 },
+      "pan": { label: "a panela", width: 74 },
+      "val": { label: "válvula", width: 64 },
+      "err": { label: "ordem errada", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O painel controla a chama.",
+        places: { "fog": [90, 125, "lilas"], "pan": [265, 125] },
+        links: [{ from: "fog", to: "pan", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Chega uma ordem errada.",
+        places: { "err": [90, 60, "erro"], "fog": [90, 180, "erro"], "pan": [265, 180] },
+        links: [{ from: "err", to: "fog", tone: "erro" }, { from: "fog", to: "pan", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "A pressão sobe sem parar.",
+        places: { "pan": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "A válvula abre sozinha, sem rede.",
+        places: { "val": [180, 60, "verde"], "pan": [180, 170, "verde"] },
+        links: [{ from: "val", to: "pan", tone: "verde" }],
+      },
+    ],
+  },
+  "balcao-da-padaria": {
+    title: "O balcão da padaria",
+    pieces: {
+      "rua": { label: "a rua", width: 58 },
+      "bal": { label: "balcão", width: 62 },
+      "for": { label: "o forno", width: 66 },
+      "pao": { label: "pão", width: 48 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O forno fica nos fundos.",
+        places: { "rua": [65, 125], "bal": [180, 125, "lilas"], "for": [295, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O padeiro deixa o pão no balcão.",
+        places: { "for": [295, 125, "verde"], "bal": [180, 125, "verde"], "pao": [180, 50, "verde"] },
+        links: [{ from: "for", to: "bal", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O cliente pega no balcão.",
+        places: { "rua": [65, 125, "verde"], "bal": [180, 125, "verde"] },
+        links: [{ from: "rua", to: "bal", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Ninguém entra até o forno.",
+        places: { "rua": [80, 125, "erro"], "for": [280, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "chiado-na-curva": {
+    title: "O chiado na curva",
+    pieces: {
+      "car": { label: "o carro", width: 66 },
+      "nor": { label: "som de sempre", width: 107 },
+      "chi": { label: "chiado novo", width: 92 },
+      "enc": { label: "encosta", width: 70 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Anos ouvindo o mesmo barulho.",
+        places: { "car": [90, 125], "nor": [255, 125, "verde"] },
+        links: [{ from: "car", to: "nor", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "Ninguém precisa abrir o motor.",
+        places: { "nor": [180, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Um dia aparece um som novo.",
+        places: { "car": [90, 125], "chi": [255, 125, "erro"] },
+        links: [{ from: "car", to: "chi", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Ele encosta e confere.",
+        places: { "chi": [90, 125, "erro"], "enc": [255, 125, "verde"] },
+        links: [{ from: "chi", to: "enc", tone: "verde" }],
+      },
+    ],
+  },
+  "porta-dupla-do-viveiro": {
+    title: "A porta dupla do viveiro",
+    pieces: {
+      "voc": { label: "visita", width: 60 },
+      "um": { label: "porta 1", width: 66 },
+      "dois": { label: "porta 2", width: 66 },
+      "pas": { label: "pássaros", width: 78 },
+      "car": { label: "carona", width: 64 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Uma porta só, um dia fica aberta.",
+        places: { "voc": [80, 125], "um": [180, 125, "erro"], "pas": [280, 125, "erro"] },
+        links: [{ from: "voc", to: "um", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Com duas, a primeira abre.",
+        places: { "voc": [60, 125], "um": [170, 125, "lilas"], "dois": [280, 125] },
+        links: [{ from: "voc", to: "um", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Ela fecha antes da segunda abrir.",
+        places: { "um": [80, 125, "verde"], "voc": [180, 125], "dois": [280, 125, "verde"] },
+        links: [{ from: "voc", to: "dois", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "A carona fica entre as duas.",
+        places: { "um": [80, 125, "verde"], "car": [180, 125, "erro"], "dois": [280, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "papagaio-do-navio": {
+    title: "O papagaio na porta do navio",
+    pieces: {
+      "gua": { label: "o guarda", width: 74 },
+      "pap": { label: "papagaio", width: 78 },
+      "ouv": { label: "quem ouviu", width: 88 },
+      "per": { label: "pergunta nova", width: 107 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A resposta é sempre a mesma.",
+        places: { "gua": [90, 60], "pap": [270, 60, "lilas"], "ouv": [180, 180] },
+        links: [{ from: "pap", to: "gua", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Quem ouviu ontem repete hoje.",
+        places: { "gua": [90, 60, "erro"], "ouv": [180, 180, "erro"] },
+        links: [{ from: "ouv", to: "gua", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Agora a pergunta muda todo dia.",
+        places: { "gua": [90, 60, "verde"], "per": [260, 60, "verde"] },
+        links: [{ from: "gua", to: "per", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Repetir ontem não serve mais.",
+        places: { "per": [260, 60, "verde"], "ouv": [180, 180, "erro"] },
+        links: [],
+      },
+    ],
+  },
+  "carrossel-do-parque": {
+    title: "O carrossel do parque",
+    pieces: {
+      "vol": { label: "volante", width: 66 },
+      "cab": { label: "a cabine", width: 74 },
+      "mot": { label: "motor", width: 60 },
+      "gat": { label: "porta", width: 56 },
+      "tel": { label: "tela do carro", width: 107 },
+      "fre": { label: "freio", width: 54 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A criança gira o volante.",
+        places: { "vol": [90, 125, "lilas"], "mot": [265, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Só a cabine move o carrossel.",
+        places: { "cab": [90, 125, "verde"], "mot": [265, 125, "verde"] },
+        links: [{ from: "cab", to: "mot", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "No carro, a tela não chega ao freio.",
+        places: { "tel": [75, 125, "lilas"], "gat": [190, 125, "verde"], "fre": [295, 125, "verde"] },
+        links: [{ from: "tel", to: "gat", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "E toda ordem passa pela porta.",
+        places: { "gat": [90, 125, "verde"], "fre": [265, 125, "verde"] },
+        links: [{ from: "gat", to: "fre", tone: "verde" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

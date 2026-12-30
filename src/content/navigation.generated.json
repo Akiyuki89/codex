@@ -11908,6 +11908,22 @@
     }
    },
    {
+    "label": "Módulo XXX",
+    "href": "/modulos/cybersec-devsecops-30",
+    "articles": {
+     "por-que-cameras-e-roteadores-sao-alvos": "Por que câmeras e roteadores são alvos",
+     "olhar-um-firmware-por-dentro": "Olhar um firmware por dentro",
+     "mqtt-e-bluetooth-riscos-e-protecao": "MQTT e Bluetooth: riscos e proteção",
+     "uma-rede-separada-para-as-coisas": "Uma rede separada para as coisas",
+     "scada-e-clp-quando-o-ataque-mexe-no-mundo": "SCADA e CLP: quando o ataque mexe no mundo",
+     "o-modelo-purdue": "O modelo Purdue",
+     "vigiar-sem-parar-a-fabrica": "Vigiar sem parar a fábrica",
+     "seguranca-fisica-portas-crachas-e-pendrives": "Segurança física: portas, crachás e pendrives",
+     "rfid-e-nfc": "RFID e NFC",
+     "carros-e-drones-visao-geral": "Carros e drones: visão geral"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {

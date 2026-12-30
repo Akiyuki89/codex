@@ -18815,26 +18815,26 @@ export const curriculum = {
         {
           title: "Coisas conectadas",
           topics: [
-            { planned: "Por que câmeras e roteadores são alvos" },
-            { planned: "Olhar um firmware por dentro" },
-            { planned: "MQTT e Bluetooth: riscos e proteção" },
-            { planned: "Uma rede separada para as coisas" },
+            "por-que-cameras-e-roteadores-sao-alvos",
+            "olhar-um-firmware-por-dentro",
+            "mqtt-e-bluetooth-riscos-e-protecao",
+            "uma-rede-separada-para-as-coisas",
           ],
         },
         {
           title: "Indústria",
           topics: [
-            { planned: "SCADA e CLP: quando o ataque mexe no mundo" },
-            { planned: "O modelo Purdue" },
-            { planned: "Vigiar sem parar a fábrica" },
+            "scada-e-clp-quando-o-ataque-mexe-no-mundo",
+            "o-modelo-purdue",
+            "vigiar-sem-parar-a-fabrica",
           ],
         },
         {
           title: "Físico e rádio",
           topics: [
-            { planned: "Segurança física: portas, crachás e pendrives" },
-            { planned: "RFID e NFC" },
-            { planned: "Carros e drones: visão geral" },
+            "seguranca-fisica-portas-crachas-e-pendrives",
+            "rfid-e-nfc",
+            "carros-e-drones-visao-geral",
           ],
         },
       ],

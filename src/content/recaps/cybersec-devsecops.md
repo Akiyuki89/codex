@@ -2039,6 +2039,76 @@
 - Combinem uma regra para pagamentos.
 - Uma folha na parede vale por um manual.
 
+## por-que-cameras-e-roteadores-sao-alvos
+- Toda "coisa conectada" é um computador.
+- Ela fica ligada sempre e ninguém olha.
+- A senha de fábrica é a porta mais usada.
+- O dono raramente percebe o abuso.
+- Lista, senha, atualização e rede própria.
+
+## olhar-um-firmware-por-dentro
+- Firmware é o sistema inteiro em um arquivo.
+- Dá para abrir e ler sem executar.
+- Procure contas, chaves, portas e versões.
+- Senha dentro do arquivo é senha pública.
+- Assinatura impede a troca por um falso.
+
+## mqtt-e-bluetooth-riscos-e-protecao
+- MQTT é um mural central de recados.
+- Sem senha, qualquer um lê e escreve.
+- Cada aparelho só acessa o seu assunto.
+- No Bluetooth, o perigo mora no pareamento.
+- Atualize também o fone e o teclado.
+
+## uma-rede-separada-para-as-coisas
+- Coisas de um lado, pessoas do outro.
+- Quem inicia a conversa faz a diferença.
+- Comece proibindo e libere o necessário.
+- Regra sem teste é só intenção.
+- Em casa, a rede de convidados já ajuda.
+
+## scada-e-clp-quando-o-ataque-mexe-no-mundo
+- CLP lê sensores e mexe em válvulas.
+- SCADA é a tela de quem opera.
+- Aqui a ordem é pessoas, processo, dados.
+- Muitos protocolos antigos não pedem senha.
+- A última barreira é física, de propósito.
+
+## o-modelo-purdue
+- Os andares vão do motor ao escritório.
+- Cada andar só conversa com o vizinho.
+- Entre fábrica e escritório há uma sala.
+- Nada atravessa a sala sem parar nela.
+- Zonas e conduítes detalham o desenho.
+
+## vigiar-sem-parar-a-fabrica
+- Escutar não atrapalha a máquina.
+- Rede industrial é repetitiva, e isso ajuda.
+- Aprenda o normal antes de procurar o estranho.
+- Ler é comum, escrever é raro.
+- Todo alerta precisa de dono e telefone.
+
+## seguranca-fisica-portas-crachas-e-pendrives
+- Quem toca na máquina pula muitas defesas.
+- Pense em camadas, da rua ao servidor.
+- Gentileza na porta é a falha mais comum.
+- Pendrive achado vai para a TI, fechado.
+- O registro dos crachás conta histórias.
+
+## rfid-e-nfc
+- O cartão não tem pilha, o leitor alimenta.
+- Número fixo é nome, e nome se repete.
+- Cartão bom prova que sabe um segredo.
+- MIFARE Classic já foi quebrado, troque.
+- Pagamento usa um código novo por compra.
+
+## carros-e-drones-visao-geral
+- Conte as portas de entrada do aparelho.
+- A tela de música não manda no freio.
+- A chave que abre de longe pede distância.
+- Atualização precisa de assinatura e versão.
+- Drone tem regra de voo e de privacidade.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.
