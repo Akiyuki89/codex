@@ -500,6 +500,8 @@
   }
 
   .tabela {
+    /* Segura a rolagem aqui dentro: sem isto, uma tabela larga empurra a página no celular. */
+    position: relative;
     border: 1px solid var(--linha);
     border-radius: var(--raio);
   }
