@@ -529,6 +529,76 @@
 - O detalhe fica em linhas fechadas ou em abas.
 - O que ninguém olhou em três meses sai.
 
+## variaveis-em-dashboards
+- Variável é uma lacuna que a pessoa preenche no alto da página.
+- label_values busca as opções no Prometheus.
+- Com várias escolhas, a consulta usa =~ no lugar de =.
+- A escolha vai no endereço, então o link já vem filtrado.
+- $__rate_interval é uma variável que vem pronta.
+
+## paineis-e-linhas-repetidos
+- Repetir é criar uma cópia do painel para cada valor da variável.
+- A opção fica em Repeat options, no editor do painel.
+- Edita-se só o original; as cópias acompanham.
+- Uma linha repetida leva todos os quadros de dentro dela.
+- Fixe o mínimo e o máximo, ou as cópias enganam.
+
+## anotacoes-no-grafana
+- Anotação marca no gráfico o momento de um evento.
+- A esteira de entrega pode criar uma a cada deploy.
+- Uma consulta também gera anotações, como em reinícios.
+- As marcas aparecem em todos os gráficos de tempo da página.
+- Anote mudanças, e não tudo que acontece.
+
+## links-entre-dashboards
+- Dashboard link fica no alto; panel link, no quadro; data link, no ponto.
+- O data link sabe em que série você clicou.
+- Leve sempre o período junto.
+- A variável de destino vai no endereço, com var- na frente.
+- Um link para o runbook vale mais do que dez quadros.
+
+## alertas-do-grafana
+- O Grafana avalia a consulta e avisa, sem precisar do Alertmanager.
+- Serve para qualquer fonte, não só o Prometheus.
+- Uma regra tem consulta, condição, espera e destino.
+- Resposta vazia é o estado No Data, e ele também avisa.
+- Escolha um dos dois sistemas e fique nele.
+
+## provisionamento-do-grafana
+- Provisionar é configurar por arquivos lidos ao iniciar.
+- Há uma pasta para cada coisa: fontes, dashboards, alertas e plugins.
+- O dashboard em arquivo não pode ser salvo pela tela.
+- Mudou o arquivo, a página muda em segundos.
+- Um YAML errado impede o Grafana de subir.
+
+## dashboards-como-codigo-no-grafana
+- Um dashboard é um JSON, e um programa pode escrevê-lo.
+- Funções evitam repetir unidade, limites e cores.
+- O SDK oficial atende Go, TypeScript, Python, Java e PHP.
+- Dá para testar: nenhum painel sem título ou sem unidade.
+- Git Sync liga uma pasta do Grafana a um repositório.
+
+## grafana-com-terraform
+- O provider grafana fala com a API do Grafana.
+- Serve também para o Grafana Cloud, onde não há arquivos.
+- plan mostra o que mudaria; apply muda.
+- Mexeu pela tela, o próximo plan acusa.
+- O token fica em variável de ambiente, nunca no arquivo.
+
+## plugins-do-grafana
+- Há três tipos: fontes de dados, painéis e aplicativos.
+- Todo plugin roda com acesso ao seu Grafana.
+- A assinatura diz quem fez e que ninguém alterou.
+- No Docker, declare os plugins em vez de instalar à mão.
+- Fixe a versão, ou o próximo início traz outra.
+
+## paineis-de-biblioteca-no-grafana
+- Painel de biblioteca é um quadro guardado uma vez e usado em várias páginas.
+- Mudou nele, mudou em todas.
+- Antes de salvar, o Grafana mostra quem será afetado.
+- Unlink transforma em cópia independente.
+- As variáveis precisam existir em cada página que o usa.
+
 ## metricas-do-prometheus
 - São números com nome e rótulos, que o Prometheus busca na aplicação, em geral em `/metrics`.
 - Cada combinação de rótulos é uma série. Nunca use o id do usuário como rótulo.

@@ -9704,6 +9704,22 @@
       }
      },
      {
+      "label": "Módulo IX",
+      "href": "/modulos/prometheus-grafana-9",
+      "articles": {
+       "variaveis-em-dashboards": "Variáveis em dashboards",
+       "paineis-e-linhas-repetidos": "Painéis e linhas repetidos",
+       "anotacoes-no-grafana": "Anotações",
+       "links-entre-dashboards": "Links entre dashboards",
+       "alertas-do-grafana": "Alertas do Grafana",
+       "provisionamento-do-grafana": "Provisionamento por arquivo",
+       "dashboards-como-codigo-no-grafana": "Dashboards como código",
+       "grafana-com-terraform": "Grafana com Terraform",
+       "plugins-do-grafana": "Plugins",
+       "paineis-de-biblioteca-no-grafana": "Bibliotecas de painéis"
+      }
+     },
+     {
       "label": "Módulo XV",
       "href": "/modulos/prometheus-grafana-15",
       "articles": {

@@ -192692,6 +192692,360 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "formulario-com-lacuna": {
+    title: "O formulário com lacuna",
+    pieces: {
+      "con": { label: "instance=~\"$loja\"", width: 138 },
+      "cai": { label: "Loja: loja-1", width: 100 },
+      "pro": { label: "instance=~\"loja-1\"", width: 145 },
+      "dua": { label: "(loja-1 ou loja-2)", width: 145 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A consulta tem uma lacuna: o nome da variável.",
+        places: { "con": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "A pessoa escolhe na caixinha do alto.",
+        places: { "cai": [180, 60, "lilas"], "con": [180, 170] },
+        links: [{ from: "cai", to: "con", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O Grafana preenche e só então pergunta ao Prometheus.",
+        places: { "con": [90, 80], "pro": [250, 170, "verde"] },
+        links: [{ from: "con", to: "pro", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Com várias marcadas, as opções vão juntas. Use =~.",
+        places: { "con": [90, 80, "lilas"], "dua": [250, 170, "verde"] },
+        links: [{ from: "con", to: "dua", tone: "verde" }],
+      },
+    ],
+  },
+  "carimbo-de-estrela": {
+    title: "O carimbo",
+    pieces: {
+      "ori": { label: "painel: $loja", width: 107 },
+      "l1": { label: "loja-1", width: 60 },
+      "l2": { label: "loja-2", width: 60 },
+      "l3": { label: "loja-3", width: 60 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Você desenha um painel só, com a variável no título.",
+        places: { "ori": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O Grafana faz uma cópia para cada loja.",
+        places: { "ori": [180, 60, "lilas"], "l1": [80, 180, "verde"], "l2": [180, 180, "verde"], "l3": [280, 180, "verde"] },
+        links: [{ from: "ori", to: "l1", tone: "verde" }, { from: "ori", to: "l2", tone: "verde" }, { from: "ori", to: "l3", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Mudou o original, mudam todas.",
+        places: { "ori": [180, 60, "erro"], "l1": [80, 180, "erro"], "l2": [180, 180, "erro"], "l3": [280, 180, "erro"] },
+        links: [{ from: "ori", to: "l1", tone: "erro" }, { from: "ori", to: "l2", tone: "erro" }, { from: "ori", to: "l3", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Fixe o eixo, ou alturas iguais enganam.",
+        places: { "ori": [180, 60], "l1": [80, 180, "verde"], "l2": [180, 160, "verde"], "l3": [280, 200, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "album-com-legenda": {
+    title: "O álbum com legenda",
+    pieces: {
+      "gra": { label: "demora sobe às 20h05", width: 160 },
+      "per": { label: "o que mudou?", width: 100 },
+      "est": { label: "esteira de entrega", width: 145 },
+      "ano": { label: "deploy 1.8.0", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O gráfico mostra quando, e não por quê.",
+        places: { "gra": [180, 90, "erro"], "per": [180, 170] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "A esteira avisa o Grafana a cada versão nova.",
+        places: { "est": [90, 125, "lilas"], "ano": [270, 125, "lilas"] },
+        links: [{ from: "est", to: "ano", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "A marca aparece sobre todos os gráficos.",
+        places: { "gra": [180, 60], "ano": [180, 170, "verde"] },
+        links: [{ from: "ano", to: "gra", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Agora se sabe onde olhar primeiro.",
+        places: { "ano": [90, 125, "verde"], "gra": [260, 125, "verde"] },
+        links: [{ from: "ano", to: "gra", tone: "verde" }],
+      },
+    ],
+  },
+  "placas-do-hospital": {
+    title: "As placas do hospital",
+    pieces: {
+      "ger": { label: "visão geral", width: 92 },
+      "loj": { label: "detalhe da loja-1", width: 138 },
+      "log": { label: "logs das 20h05", width: 115 },
+      "run": { label: "runbook", width: 70 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Na visão geral, a loja 1 está vermelha.",
+        places: { "ger": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O clique leva a loja e o horário junto.",
+        places: { "ger": [80, 125], "loj": [250, 125, "lilas"] },
+        links: [{ from: "ger", to: "loj", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Dali, os logs do mesmo momento.",
+        places: { "ger": [80, 50], "loj": [180, 125], "log": [270, 200, "lilas"] },
+        links: [{ from: "ger", to: "loj", tone: "neutro" }, { from: "loj", to: "log", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "E o runbook, a um clique.",
+        places: { "log": [90, 125], "run": [260, 125, "verde"] },
+        links: [{ from: "log", to: "run", tone: "verde" }],
+      },
+    ],
+  },
+  "ronda-do-vigia": {
+    title: "O vigia que ronda",
+    pieces: {
+      "gra": { label: "Grafana", width: 70 },
+      "con": { label: "consulta", width: 75 },
+      "lim": { label: "acima de 5%?", width: 105 },
+      "pla": { label: "plantão", width: 70 },
+      "naf": { label: "sem resposta", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A cada intervalo, o Grafana faz a consulta.",
+        places: { "gra": [90, 125, "lilas"], "con": [260, 125] },
+        links: [{ from: "gra", to: "con", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Passou do limite? Espera para ver se continua.",
+        places: { "con": [90, 125], "lim": [250, 125, "lilas"] },
+        links: [{ from: "con", to: "lim", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Continuou: o aviso sai para o contact point.",
+        places: { "lim": [90, 125, "erro"], "pla": [260, 125, "erro"] },
+        links: [{ from: "lim", to: "pla", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Resposta vazia não é zero. Decida antes o que ela quer dizer.",
+        places: { "con": [90, 125], "naf": [250, 125, "erro"] },
+        links: [{ from: "con", to: "naf", tone: "erro" }],
+      },
+    ],
+  },
+  "manual-de-montagem": {
+    title: "O manual de montagem",
+    pieces: {
+      "arq": { label: "arquivos no Git", width: 123 },
+      "gra": { label: "Grafana", width: 70 },
+      "nov": { label: "outro, igual", width: 100 },
+      "tel": { label: "salvar pela tela", width: 130 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O manual são os arquivos.",
+        places: { "arq": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Ao iniciar, o Grafana lê tudo e fica pronto.",
+        places: { "arq": [90, 125, "lilas"], "gra": [270, 125, "verde"] },
+        links: [{ from: "arq", to: "gra", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Outro servidor, os mesmos arquivos, o mesmo resultado.",
+        places: { "arq": [80, 125, "lilas"], "gra": [270, 70, "verde"], "nov": [270, 180, "verde"] },
+        links: [{ from: "arq", to: "gra", tone: "verde" }, { from: "arq", to: "nov", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Pela tela, a mudança é recusada. Mude o arquivo.",
+        places: { "tel": [90, 60, "erro"], "gra": [270, 125], "arq": [90, 190, "verde"] },
+        links: [{ from: "arq", to: "gra", tone: "verde" }],
+      },
+    ],
+  },
+  "molde-do-biscoito": {
+    title: "O molde do biscoito",
+    pieces: {
+      "blo": { label: "blocos da casa", width: 115 },
+      "lis": { label: "lista de serviços", width: 138 },
+      "pro": { label: "programa", width: 75 },
+      "j1": { label: "pedidos.json", width: 100 },
+      "j2": { label: "pagamentos.json", width: 123 },
+      "tes": { label: "teste", width: 50 },
+      "gra": { label: "Grafana", width: 70 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O padrão mora em um lugar só: unidade, limites, cores.",
+        places: { "blo": [180, 80, "lilas"], "lis": [180, 170] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O programa junta os blocos com a lista.",
+        places: { "blo": [90, 70], "lis": [90, 180], "pro": [270, 125, "lilas"] },
+        links: [{ from: "blo", to: "pro", tone: "lilas" }, { from: "lis", to: "pro", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Sai um arquivo para cada serviço, todos iguais no padrão.",
+        places: { "pro": [80, 125], "j1": [260, 70, "verde"], "j2": [260, 180, "verde"] },
+        links: [{ from: "pro", to: "j1", tone: "verde" }, { from: "pro", to: "j2", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O teste confere antes de publicar.",
+        places: { "j1": [70, 125], "tes": [180, 125, "lilas"], "gra": [290, 125, "verde"] },
+        links: [{ from: "j1", to: "tes", tone: "lilas" }, { from: "tes", to: "gra", tone: "verde" }],
+      },
+    ],
+  },
+  "decorador-com-a-planta": {
+    title: "O decorador com a planta",
+    pieces: {
+      "pla": { label: "main.tf", width: 65 },
+      "plan": { label: "plan", width: 50 },
+      "gra": { label: "Grafana", width: 70 },
+      "bet": { label: "mudança pela tela", width: 138 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O arquivo diz como as coisas devem ser.",
+        places: { "pla": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O plan compara com o que existe, sem mudar nada.",
+        places: { "pla": [80, 180], "plan": [180, 70, "lilas"], "gra": [280, 180] },
+        links: [{ from: "pla", to: "plan", tone: "neutro" }, { from: "gra", to: "plan", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "O apply faz só o que falta.",
+        places: { "pla": [90, 125, "lilas"], "gra": [270, 125, "verde"] },
+        links: [{ from: "pla", to: "gra", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Mexeram pela tela? O próximo plan acusa.",
+        places: { "bet": [90, 190, "erro"], "gra": [270, 190], "plan": [180, 70, "lilas"] },
+        links: [{ from: "bet", to: "gra", tone: "erro" }, { from: "gra", to: "plan", tone: "lilas" }],
+      },
+    ],
+  },
+  "aparelho-na-cozinha": {
+    title: "Os aparelhos da cozinha",
+    pieces: {
+      "gra": { label: "Grafana", width: 70 },
+      "cai": { label: "já vem na caixa", width: 123 },
+      "ass": { label: "plugin assinado", width: 123 },
+      "des": { label: "sem assinatura", width: 115 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Muita coisa já vem instalada. Olhe antes.",
+        places: { "gra": [90, 125], "cai": [250, 125, "verde"] },
+        links: [{ from: "cai", to: "gra", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "Falta algo? O catálogo tem plugins assinados.",
+        places: { "gra": [90, 125], "ass": [250, 125, "lilas"] },
+        links: [{ from: "ass", to: "gra", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O Grafana confere o autor e se algo foi alterado.",
+        places: { "gra": [180, 60, "lilas"], "ass": [90, 180, "verde"], "des": [270, 180, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "O desconhecido fica na porta.",
+        places: { "gra": [90, 125], "ass": [260, 70, "verde"], "des": [260, 180, "erro"] },
+        links: [{ from: "ass", to: "gra", tone: "verde" }],
+      },
+    ],
+  },
+  "relogio-da-estacao": {
+    title: "O relógio da estação",
+    pieces: {
+      "rel": { label: "painel de biblioteca", width: 161 },
+      "a": { label: "plantão", width: 70 },
+      "b": { label: "reunião", width: 70 },
+      "c": { label: "loja", width: 50 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O quadro fica guardado uma vez só.",
+        places: { "rel": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Cada página aponta para ele.",
+        places: { "rel": [180, 60, "lilas"], "a": [80, 190], "b": [180, 190], "c": [280, 190] },
+        links: [{ from: "a", to: "rel", tone: "neutro" }, { from: "b", to: "rel", tone: "neutro" }, { from: "c", to: "rel", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Corrigiu o original, as três mudam.",
+        places: { "rel": [180, 60, "verde"], "a": [80, 190, "verde"], "b": [180, 190, "verde"], "c": [280, 190, "verde"] },
+        links: [{ from: "rel", to: "a", tone: "verde" }, { from: "rel", to: "b", tone: "verde" }, { from: "rel", to: "c", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Apagar é recusado enquanto alguém usa.",
+        places: { "rel": [180, 60, "erro"], "a": [80, 190], "b": [180, 190], "c": [280, 190] },
+        links: [{ from: "a", to: "rel", tone: "erro" }, { from: "b", to: "rel", tone: "erro" }, { from: "c", to: "rel", tone: "erro" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {
