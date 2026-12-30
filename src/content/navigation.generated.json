@@ -9750,6 +9750,21 @@
       }
      },
      {
+      "label": "Módulo XII",
+      "href": "/modulos/prometheus-grafana-12",
+      "articles": {
+       "target-fora-do-ar": "Target fora do ar: o que olhar",
+       "metricas-que-somem": "Métricas que somem",
+       "consultas-lentas-no-prometheus": "Consultas lentas",
+       "series-mais-pesadas": "Achar as séries mais pesadas",
+       "memoria-do-prometheus": "Memória do Prometheus",
+       "observar-o-prometheus": "Observar o próprio Prometheus",
+       "relogio-e-atraso-no-prometheus": "Problemas de relógio e atraso",
+       "investigar-um-incidente": "Investigar um incidente passo a passo",
+       "post-mortem-sem-culpados": "Post-mortem sem culpados"
+      }
+     },
+     {
       "label": "Módulo XV",
       "href": "/modulos/prometheus-grafana-15",
       "articles": {

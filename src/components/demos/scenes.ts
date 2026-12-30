@@ -193689,6 +193689,328 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "entregador-na-portaria": {
+    title: "O entregador na portaria",
+    pieces: {
+      "pro": { label: "Prometheus", width: 90 },
+      "nom": { label: "nome não existe", width: 123 },
+      "rec": { label: "recusado: sem ninguém", width: 168 },
+      "sil": { label: "sem resposta: firewall", width: 176 },
+      "up": { label: "up = 0", width: 65 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A visita falhou. O bilhete diz por quê.",
+        places: { "pro": [90, 125], "up": [260, 125, "erro"] },
+        links: [{ from: "pro", to: "up", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "O nome não existe: digitação, ou rede do Docker.",
+        places: { "pro": [80, 125], "nom": [250, 125, "erro"] },
+        links: [{ from: "pro", to: "nom", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Recusou na hora: a máquina existe, o programa não.",
+        places: { "pro": [65, 125], "rec": [240, 125, "erro"] },
+        links: [{ from: "pro", to: "rec", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Silêncio até acabar o tempo: desconfie da rede.",
+        places: { "pro": [65, 125], "sil": [240, 125, "erro"] },
+        links: [{ from: "pro", to: "sil", tone: "erro" }],
+      },
+    ],
+  },
+  "cadeira-vazia": {
+    title: "A cadeira vazia",
+    pieces: {
+      "con": { label: "consulta", width: 75 },
+      "vaz": { label: "vazio: não sei", width: 115 },
+      "zer": { label: "zero: nenhum", width: 105 },
+      "a": { label: "alvo caiu", width: 80 },
+      "b": { label: "ainda não nasceu", width: 130 },
+      "c": { label: "janela curta", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Zero é uma medida. Vazio é a falta dela.",
+        places: { "zer": [90, 125, "verde"], "vaz": [260, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Pode ser que o alvo tenha caído.",
+        places: { "vaz": [180, 60], "a": [180, 180, "erro"] },
+        links: [{ from: "vaz", to: "a", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Ou que ninguém tenha usado aquele label ainda.",
+        places: { "vaz": [180, 60], "b": [180, 180, "lilas"] },
+        links: [{ from: "vaz", to: "b", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Ou a janela só tem uma amostra. Descasque a consulta.",
+        places: { "con": [90, 125], "c": [260, 125, "lilas"] },
+        links: [{ from: "con", to: "c", tone: "lilas" }],
+      },
+    ],
+  },
+  "notas-do-supermercado": {
+    title: "As notas do supermercado",
+    pieces: {
+      "gra": { label: "gráfico de 8 dias", width: 138 },
+      "tud": { label: "todas as amostras", width: 138 },
+      "fil": { label: "só /pedidos", width: 92 },
+      "rec": { label: "recording rule", width: 115 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada ponto do gráfico relê milhares de amostras.",
+        places: { "gra": [90, 125], "tud": [260, 125, "erro"] },
+        links: [{ from: "gra", to: "tud", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Filtre cedo: menos séries, menos leitura.",
+        places: { "gra": [90, 125], "fil": [260, 125, "lilas"] },
+        links: [{ from: "gra", to: "fil", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Pergunta repetida? Guarde a conta pronta.",
+        places: { "tud": [90, 125], "rec": [260, 125, "lilas"] },
+        links: [{ from: "tud", to: "rec", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O gráfico lê só os totais anotados.",
+        places: { "rec": [90, 125, "verde"], "gra": [260, 125, "verde"] },
+        links: [{ from: "rec", to: "gra", tone: "verde" }],
+      },
+    ],
+  },
+  "armazenamento-do-celular": {
+    title: "O armazenamento do celular",
+    pieces: {
+      "tot": { label: "total de séries", width: 123 },
+      "ent": { label: "entregas: 2.400", width: 123 },
+      "for": { label: "forno: 120", width: 85 },
+      "lab": { label: "qual label?", width: 92 },
+      "bai": { label: "só por bairro: 40", width: 138 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O total cresceu. Não procure série por série.",
+        places: { "tot": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "A lista pronta mostra a maior na hora.",
+        places: { "ent": [180, 70, "erro"], "for": [180, 180] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Pergunte qual label multiplica.",
+        places: { "ent": [90, 125, "erro"], "lab": [260, 125, "lilas"] },
+        links: [{ from: "ent", to: "lab", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Sem o que ninguém consulta, sobra pouco.",
+        places: { "ent": [90, 125], "bai": [255, 125, "verde"] },
+        links: [{ from: "ent", to: "bai", tone: "verde" }],
+      },
+    ],
+  },
+  "bancada-e-deposito": {
+    title: "A bancada e o depósito",
+    pieces: {
+      "ser": { label: "séries ativas", width: 107 },
+      "mem": { label: "memória", width: 70 },
+      "dis": { label: "disco", width: 50 },
+      "wal": { label: "diário: WAL", width: 92 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "As séries ativas ficam na bancada, a memória.",
+        places: { "ser": [90, 125], "mem": [260, 125, "lilas"] },
+        links: [{ from: "ser", to: "mem", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "A cada duas horas, o pronto vai para o disco.",
+        places: { "mem": [90, 125, "lilas"], "dis": [260, 125] },
+        links: [{ from: "mem", to: "dis", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Mais séries ao mesmo tempo: a bancada lota.",
+        places: { "ser": [90, 125, "erro"], "mem": [260, 125, "erro"] },
+        links: [{ from: "ser", to: "mem", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Reiniciar relê o diário, e a bancada enche de novo.",
+        places: { "wal": [90, 125], "mem": [260, 125, "erro"] },
+        links: [{ from: "wal", to: "mem", tone: "erro" }],
+      },
+    ],
+  },
+  "chave-do-vigia": {
+    title: "A chave do vigia",
+    pieces: {
+      "pro": { label: "Prometheus", width: 90 },
+      "ale": { label: "Alertmanager", width: 105 },
+      "fora": { label: "serviço de fora", width: 123 },
+      "tel": { label: "plantão", width: 70 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um alerta toca sempre, de propósito.",
+        places: { "pro": [90, 125, "lilas"], "ale": [260, 125] },
+        links: [{ from: "pro", to: "ale", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Ele sai da sua rede e bate o ponto lá fora.",
+        places: { "ale": [90, 125], "fora": [260, 125, "verde"] },
+        links: [{ from: "ale", to: "fora", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O Prometheus caiu, e o batimento parou.",
+        places: { "pro": [80, 70, "erro"], "ale": [180, 125], "fora": [275, 190, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "É o serviço de fora que percebe a falta e liga.",
+        places: { "fora": [90, 125, "lilas"], "tel": [260, 125, "erro"] },
+        links: [{ from: "fora", to: "tel", tone: "erro" }],
+      },
+    ],
+  },
+  "testemunhas-e-relogios": {
+    title: "As testemunhas e os relógios",
+    pieces: {
+      "alv": { label: "alvo", width: 45 },
+      "pro": { label: "Prometheus", width: 90 },
+      "val": { label: "valor, sem hora", width: 123 },
+      "hor": { label: "valor com hora errada", width: 168 },
+      "rec": { label: "recusada", width: 75 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Na coleta comum, o alvo só diz o valor.",
+        places: { "alv": [60, 125], "val": [170, 125, "lilas"], "pro": [285, 125, "verde"] },
+        links: [{ from: "alv", to: "val", tone: "neutro" }, { from: "val", to: "pro", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "Quem carimba a hora é o Prometheus. Um relógio só.",
+        places: { "pro": [180, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Se o alvo manda a hora, o relógio dele passa a valer.",
+        places: { "alv": [60, 125], "hor": [220, 125, "erro"] },
+        links: [{ from: "alv", to: "hor", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Muito velha ou do futuro, a amostra vai fora.",
+        places: { "hor": [110, 125, "erro"], "rec": [280, 125, "erro"] },
+        links: [{ from: "hor", to: "rec", tone: "erro" }],
+      },
+    ],
+  },
+  "adivinhe-quem-e": {
+    title: "Adivinhe quem é",
+    pieces: {
+      "tud": { label: "pedidos falhando", width: 130 },
+      "loj": { label: "só a loja 1", width: 92 },
+      "gra": { label: "só ao gravar", width: 100 },
+      "ver": { label: "versão? igual", width: 107 },
+      "dis": { label: "disco enchendo", width: 115 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Uma pergunta boa derruba metade das hipóteses.",
+        places: { "tud": [90, 125, "erro"], "loj": [260, 125, "lilas"] },
+        links: [{ from: "tud", to: "loj", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Ler funciona. Gravar, não.",
+        places: { "loj": [90, 125], "gra": [260, 125, "lilas"] },
+        links: [{ from: "loj", to: "gra", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "A versão é a mesma nas duas. Pista falsa.",
+        places: { "gra": [90, 125], "ver": [260, 125, "erro"] },
+        links: [{ from: "gra", to: "ver", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "O que só a gravação usa? O disco.",
+        places: { "gra": [90, 125], "dis": [260, 125, "verde"] },
+        links: [{ from: "gra", to: "dis", tone: "verde" }],
+      },
+    ],
+  },
+  "investigacao-do-aviao": {
+    title: "A investigação do avião",
+    pieces: {
+      "err": { label: "alguém errou", width: 105 },
+      "por": { label: "por que foi possível?", width: 168 },
+      "a1": { label: "log sem prazo", width: 110 },
+      "a2": { label: "disco sem aviso", width: 123 },
+      "ac": { label: "ação, dono, prazo", width: 138 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Parar em “alguém errou” não ensina nada.",
+        places: { "err": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Pergunte por que o erro foi possível.",
+        places: { "err": [180, 60], "por": [180, 180, "lilas"] },
+        links: [{ from: "err", to: "por", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Aparecem as condições que se somaram.",
+        places: { "por": [180, 60, "lilas"], "a1": [90, 180], "a2": [260, 180] },
+        links: [{ from: "por", to: "a1", tone: "neutro" }, { from: "por", to: "a2", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Cada uma vira uma ação, com dono e prazo.",
+        places: { "a1": [90, 70], "a2": [260, 70], "ac": [180, 180, "verde"] },
+        links: [{ from: "a1", to: "ac", tone: "verde" }, { from: "a2", to: "ac", tone: "verde" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

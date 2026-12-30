@@ -725,6 +725,69 @@
 - Prometheus é para acompanhar; o fechamento vem do banco.
 - Quatro ou cinco bastam.
 
+## target-fora-do-ar
+- up igual a 0 quer dizer: não consegui coletar.
+- O programa pode estar ótimo e o caminho, quebrado.
+- A coluna Error, em Status e Target health, diz o motivo.
+- Teste de dentro da máquina do Prometheus, e não da sua.
+- Alvo que sumiu da lista não gera up igual a 0.
+
+## metricas-que-somem
+- Vazio quer dizer não sei; zero quer dizer nenhum.
+- Quando o alvo cai, as séries dele somem na hora.
+- Uma série só nasce quando o label é usado pela primeira vez.
+- rate precisa de pelo menos duas amostras na janela.
+- Compare a consulta em pedaços, de dentro para fora.
+
+## consultas-lentas-no-prometheus
+- O custo é o número de amostras lidas, não o tamanho do texto.
+- stats=all mostra quantas foram.
+- Filtre cedo e olhe períodos menores.
+- Recording rule troca milhares de amostras por uma linha pronta.
+- O log de consultas aponta a culpada.
+
+## series-mais-pesadas
+- Comece pela página TSDB status, no menu Status.
+- Depois pergunte qual label multiplica a métrica.
+- count by __name__ separa por métrica; by job, por origem.
+- Séries que nascem e morrem o dia todo pesam mais do que parecem.
+- Antes de descartar, veja se alguém consulta.
+
+## memoria-do-prometheus
+- A memória depende das séries ativas, e pouco da retenção.
+- Conte alguns kilobytes por série, e deixe folga.
+- As duas últimas horas ficam na memória.
+- Consultas grandes causam picos em cima disso.
+- Reiniciar não cura; ele relê tudo ao voltar.
+
+## observar-o-prometheus
+- O silêncio dos alertas pode ser um defeito do sistema de alertas.
+- O Prometheus publica métricas sobre ele mesmo.
+- Um alerta que toca sempre prova que o caminho funciona.
+- Alguém de fora precisa notar quando ele para.
+- Regra que falha não grita: conta em uma métrica.
+
+## relogio-e-atraso-no-prometheus
+- Na coleta comum, vale o relógio do Prometheus.
+- O relógio do alvo importa quando ele manda a hora junto.
+- Amostra muito velha ou do futuro é recusada.
+- node_time_seconds mostra a diferença de cada máquina.
+- O último ponto do gráfico quase sempre está incompleto.
+
+## investigar-um-incidente
+- Primeiro devolva o serviço, depois procure a causa.
+- Pergunte quem, desde quando, onde e o que mudou.
+- Compare o doente com o saudável ao lado.
+- Cada consulta deve descartar metade das hipóteses.
+- Anote hora e resultado enquanto investiga.
+
+## post-mortem-sem-culpados
+- Post-mortem é um texto para aprender, e não para punir.
+- Descreva o que a pessoa sabia na hora em que decidiu.
+- O impacto vai em números de cliente.
+- Poucas ações, cada uma com dono e prazo.
+- Escreva em até cinco dias, enquanto se lembra.
+
 ## metricas-do-prometheus
 - São números com nome e rótulos, que o Prometheus busca na aplicação, em geral em `/metrics`.
 - Cada combinação de rótulos é uma série. Nunca use o id do usuário como rótulo.
