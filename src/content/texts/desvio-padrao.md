@@ -55,7 +55,7 @@ A última coluna é a [desigualdade de Chebyshev](/conceitos/desigualdades-de-ma
 
 > [!atencao] Desvio padrão não é erro padrão
 >
-> O **desvio** padrão diz quanto as **pessoas** diferem umas das outras, e não diminui com mais dados. O erro padrão diz quanto a **média** pode estar errada, e diminui. Muito gráfico usa um fingindo ser o outro.
+> O **desvio** padrão diz quanto as **pessoas** diferem umas das outras, e não diminui com mais dados. O [erro padrão](/conceitos/erro-padrao) diz quanto a **média** pode estar errada, e diminui. Muito gráfico usa um fingindo ser o outro.
 
 ## Truque para estimar de cabeça
 

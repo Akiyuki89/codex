@@ -66,7 +66,7 @@ export const distribuicoes = {
     keywords: ["hipergeométrica", "sem reposição", "amostra", "lote", "urna", "população finita"],
     summary: "Quantos dos bons vêm em um punhado tirado sem devolver.",
     authored: true,
-    related: ["probabilidade-com-combinatoria", "distribuicao-binomial", "combinacao"],
+    related: ["probabilidade-com-combinatoria", "distribuicao-binomial", "combinacao", "tamanho-da-amostra"],
   },
   "distribuicao-de-poisson": {
     slug: "distribuicao-de-poisson",
@@ -88,7 +88,7 @@ export const distribuicoes = {
     keywords: ["multinomial", "categorias", "votos", "várias opções", "dado"],
     summary: "A binomial quando cada tentativa tem três ou mais respostas possíveis.",
     authored: true,
-    related: ["coeficiente-multinomial", "distribuicao-binomial", "tabela-de-contingencia"],
+    related: ["coeficiente-multinomial", "distribuicao-binomial", "teste-qui-quadrado", "tabela-de-contingencia"],
   },
   "distribuicao-normal": {
     slug: "distribuicao-normal",
@@ -143,7 +143,7 @@ export const distribuicoes = {
     keywords: ["aproximação", "binomial", "normal", "correção de continuidade", "de moivre"],
     summary: "Somar 60 barras da binomial dá trabalho. Com n grande, a curva normal faz quase a mesma conta.",
     authored: true,
-    related: ["distribuicao-binomial", "tabela-da-normal", "teorema-central-do-limite"],
+    related: ["distribuicao-binomial", "tabela-da-normal", "teorema-central-do-limite", "teste-para-proporcoes"],
   },
   "normal-em-duas-dimensoes": {
     slug: "normal-em-duas-dimensoes",
@@ -242,7 +242,7 @@ export const distribuicoes = {
     keywords: ["qui-quadrado", "chi-quadrado", "graus de liberdade", "soma de quadrados", "variância"],
     summary: "O que sai quando se somam quadrados de normais. É a régua para dizer se um desvio é grande demais.",
     authored: true,
-    related: ["distribuicao-t-de-student", "distribuicao-gama", "transformar-uma-variavel-aleatoria"],
+    related: ["teste-qui-quadrado", "distribuicao-t-de-student", "distribuicao-gama", "transformar-uma-variavel-aleatoria"],
   },
   "distribuicao-t-de-student": {
     slug: "distribuicao-t-de-student",
@@ -253,7 +253,7 @@ export const distribuicoes = {
     keywords: ["t de student", "amostra pequena", "graus de liberdade", "cauda", "gosset"],
     summary: "A normal com um desconto por você não conhecer o desvio de verdade.",
     authored: true,
-    related: ["distribuicao-normal", "distribuicao-qui-quadrado"],
+    related: ["distribuicao-normal", "intervalo-com-a-t-de-student", "teste-para-uma-media", "distribuicao-qui-quadrado"],
   },
   "distribuicao-f": {
     slug: "distribuicao-f",
@@ -264,7 +264,7 @@ export const distribuicoes = {
     keywords: ["distribuição f", "fisher", "snedecor", "razão", "variâncias", "anova"],
     summary: "A régua para comparar dois espalhamentos dividindo um pelo outro.",
     authored: true,
-    related: ["distribuicao-qui-quadrado", "distribuicao-t-de-student", "regressao-com-varias-variaveis"],
+    related: ["anova", "distribuicao-qui-quadrado", "distribuicao-t-de-student", "regressao-com-varias-variaveis"],
   },
   "qual-distribuicao-usar": {
     slug: "qual-distribuicao-usar",
@@ -286,6 +286,6 @@ export const distribuicoes = {
     keywords: ["resumo", "tabela", "fórmulas", "distribuições", "média", "variância", "cola"],
     summary: "Fórmula, média e variância de todas as distribuições, com as ligações entre elas.",
     authored: true,
-    related: ["qual-distribuicao-usar", "cheat-sheet-de-variaveis-aleatorias", "teorema-central-do-limite"],
+    related: ["qual-distribuicao-usar", "cheat-sheet-de-variaveis-aleatorias", "teorema-central-do-limite", "cheat-sheet-de-estatistica-inferencial"],
   },
 } satisfies ConceptMap;

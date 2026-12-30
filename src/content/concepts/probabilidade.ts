@@ -165,7 +165,7 @@ export const probabilidade = {
     keywords: ["teste", "positivo", "falso positivo", "sensibilidade", "especificidade", "exame", "taxa-base", "alarme"],
     summary: "Um exame que acerta 99% deu positivo. Por que você provavelmente não tem a doença.",
     authored: true,
-    related: ["teorema-de-bayes", "probabilidade-condicional", "pratica-teste-com-classe-rara"],
+    related: ["teorema-de-bayes", "probabilidade-condicional", "erros-tipo-1-e-tipo-2", "pratica-teste-com-classe-rara"],
   },
   "problema-do-aniversario": {
     slug: "problema-do-aniversario",

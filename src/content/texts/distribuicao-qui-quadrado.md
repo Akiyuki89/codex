@@ -53,7 +53,7 @@ Repare em $\nu = 1$: $3{,}84 = 1{,}96^2$. É a [normal](/conceitos/regra-68-95-9
 
 ## Onde ela trabalha
 
-**1. Comparar contagens com o esperado.** No teste qui-quadrado, cada parcela $\frac{(O - E)^2}{E}$ é quase um $Z^2$. Some e veja se passou da tabela.
+**1. Comparar contagens com o esperado.** No [teste qui-quadrado](/conceitos/teste-qui-quadrado), cada parcela $\frac{(O - E)^2}{E}$ é quase um $Z^2$. Some e veja se passou da tabela.
 
 **2. Falar da variância.** Se os dados são normais, com variância $\sigma^2$ e variância amostral $s^2$:
 

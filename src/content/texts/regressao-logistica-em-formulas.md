@@ -74,7 +74,7 @@ A chance vai de 0 a 1. As odds, de 0 a infinito. O **logit**, de $-\infty$ a $+\
 
 ## De onde saem a e b
 
-Mínimos quadrados não é o melhor aqui. Usa-se a máxima verossimilhança: os valores que tornam os “sim” e “não” observados **mais prováveis**. Não há fórmula fechada, e o computador vai subindo o morro até o topo.
+Mínimos quadrados não é o melhor aqui. Usa-se a [máxima verossimilhança](/conceitos/maxima-verossimilhanca-em-formulas): os valores que tornam os “sim” e “não” observados **mais prováveis**. Não há fórmula fechada, e o computador vai subindo o morro até o topo.
 
 > [!sim] Regra rápida
 >

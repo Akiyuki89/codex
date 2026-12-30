@@ -11063,6 +11063,42 @@
       }
      },
      {
+      "label": "Submódulo V.8",
+      "href": "/modulos/matematica-5-8",
+      "parent": {
+       "label": "Módulo V",
+       "href": "/modulos/matematica-5"
+      },
+      "articles": {
+       "tipos-de-amostragem": "Tipos de amostragem",
+       "erro-padrao": "Erro padrão",
+       "estimadores": "Estimadores: viés e variância",
+       "por-que-dividir-por-n-menos-1": "Por que dividir por n − 1",
+       "maxima-verossimilhanca-em-formulas": "Máxima verossimilhança em fórmulas",
+       "metodo-dos-momentos": "Método dos momentos",
+       "intervalo-de-confianca": "Intervalo de confiança",
+       "intervalo-com-a-t-de-student": "Intervalo com a t de Student",
+       "margem-de-erro-das-pesquisas": "Margem de erro das pesquisas",
+       "tamanho-da-amostra": "Tamanho da amostra",
+       "bootstrap-em-estatistica": "Bootstrap",
+       "teste-de-hipoteses": "Teste de hipóteses",
+       "valor-p": "Valor-p",
+       "erros-tipo-1-e-tipo-2": "Erros tipo I e tipo II",
+       "poder-de-um-teste": "Poder de um teste",
+       "teste-para-uma-media": "Teste t para uma média",
+       "comparar-duas-medias": "Comparar duas médias",
+       "teste-pareado": "Teste pareado",
+       "teste-para-proporcoes": "Teste para proporções",
+       "teste-qui-quadrado": "Teste qui-quadrado",
+       "anova": "ANOVA",
+       "testes-nao-parametricos": "Testes não paramétricos",
+       "tamanho-do-efeito": "Tamanho do efeito",
+       "comparacoes-multiplas": "Comparações múltiplas",
+       "qual-teste-usar": "Qual teste usar",
+       "cheat-sheet-de-estatistica-inferencial": "Cheat sheet de estatística inferencial"
+      }
+     },
+     {
       "label": "Módulo VI",
       "href": "/modulos/matematica-6",
       "articles": {

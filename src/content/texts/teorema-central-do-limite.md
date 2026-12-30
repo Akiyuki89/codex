@@ -54,7 +54,7 @@ Não foi preciso saber o formato da distribuição dos pesos.
 | soma de $n$ | $n\mu$ | $\sigma\sqrt{n}$ |
 | média de $n$ | $\mu$ | $\frac{\sigma}{\sqrt{n}}$ |
 
-O segundo é o **erro padrão**, a peça central dos intervalos e testes.
+O segundo é o **[erro padrão](/conceitos/erro-padrao)**, a peça central dos intervalos e testes.
 
 ## Quantos são “muitos”?
 

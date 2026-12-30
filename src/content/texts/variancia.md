@@ -57,7 +57,7 @@ Se esses cinco valores fossem a **população toda**, a divisão seria por 5: $4
 
 > [!nao] Por que n − 1?
 >
-> A média da amostra está sempre no meio dos dados dela, mais perto deles do que a média verdadeira. Os quadrados saem um pouco pequenos, e dividir por $n - 1$ corrige. A prova está em por que dividir por n − 1.
+> A média da amostra está sempre no meio dos dados dela, mais perto deles do que a média verdadeira. Os quadrados saem um pouco pequenos, e dividir por $n - 1$ corrige. A prova está em [por que dividir por n − 1](/conceitos/por-que-dividir-por-n-menos-1).
 
 ## O atalho
 

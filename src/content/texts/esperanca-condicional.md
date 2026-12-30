@@ -75,7 +75,7 @@ $$
 \text{Var}(X) = E\big(\text{Var}(X \mid Y)\big) + \text{Var}\big(E(X \mid Y)\big)
 $$
 
-**Total = dentro dos grupos + entre os grupos.** Se os grupos têm médias muito diferentes, saber o grupo explica quase tudo. É a conta por trás da ANOVA e do [R²](/conceitos/coeficiente-de-determinacao).
+**Total = dentro dos grupos + entre os grupos.** Se os grupos têm médias muito diferentes, saber o grupo explica quase tudo. É a conta por trás da [ANOVA](/conceitos/anova) e do [R²](/conceitos/coeficiente-de-determinacao).
 
 > [!atencao] E(X
 >

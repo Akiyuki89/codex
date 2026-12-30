@@ -75,7 +75,7 @@ $12 + 1{,}645 \cdot 2 \approx 15{,}3$ km/L
 | 95% | $1{,}96$ |
 | 99% | $2{,}576$ |
 
-Eles voltam em todo intervalo de confiança.
+Eles voltam em todo [intervalo de confiança](/conceitos/intervalo-de-confianca).
 
 > [!atencao] Que tabela é a sua?
 >

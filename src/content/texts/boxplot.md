@@ -145,4 +145,4 @@ O A é o mais rápido. O C é mais lento e **previsível**. O B tem mediana boa,
 
 > [!resposta] Ver a resposta
 >
-> Grupos bem diferentes. Um teste confirma.
+> Grupos bem diferentes. Um [teste](/conceitos/comparar-duas-medias) confirma.

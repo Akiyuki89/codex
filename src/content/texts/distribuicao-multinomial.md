@@ -68,7 +68,7 @@ No exemplo, entre A e B: $-10 \cdot 0{,}5 \cdot 0{,}3 = -1{,}5$.
 
 > [!sim] Para que serve de verdade
 >
-> Quando os dados são contagens por categoria e você tem um palpite para as chances, a multinomial diz se o palpite é razoável. Na prática se usa um atalho dela, o teste qui-quadrado.
+> Quando os dados são contagens por categoria e você tem um palpite para as chances, a multinomial diz se o palpite é razoável. Na prática se usa um atalho dela, o [teste qui-quadrado](/conceitos/teste-qui-quadrado).
 
 ## Treine
 

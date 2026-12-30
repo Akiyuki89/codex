@@ -77,7 +77,7 @@ texto lilas: 7.4 1.4 | taxa: beta
 
 > [!sim] Sempre compare com os dados
 >
-> Faça o histograma, desenhe a distribuição por cima e olhe as **pontas**. É lá que os modelos errados se entregam. O teste qui-quadrado transforma esse olhar em número.
+> Faça o histograma, desenhe a distribuição por cima e olhe as **pontas**. É lá que os modelos errados se entregam. O [teste qui-quadrado](/conceitos/teste-qui-quadrado) transforma esse olhar em número.
 
 ## Treine
 

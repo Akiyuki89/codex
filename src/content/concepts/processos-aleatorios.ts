@@ -33,7 +33,7 @@ export const processosAleatorios = {
     keywords: ["teorema central", "tcl", "normal", "média", "soma", "sino", "amostra"],
     summary: "Some ou tire a média de muitas coisas independentes e o resultado tem formato de sino, venha de onde vier.",
     authored: true,
-    related: ["distribuicao-normal", "soma-de-variaveis-aleatorias", "lei-dos-grandes-numeros"],
+    related: ["distribuicao-normal", "erro-padrao", "soma-de-variaveis-aleatorias", "lei-dos-grandes-numeros"],
   },
   "simulacao-de-monte-carlo": {
     slug: "simulacao-de-monte-carlo",
@@ -44,7 +44,7 @@ export const processosAleatorios = {
     keywords: ["monte carlo", "simulação", "sorteio", "estimar", "pi", "integral", "aleatório"],
     summary: "Se a conta é difícil demais, sorteie milhares de vezes e conte.",
     authored: true,
-    related: ["lei-dos-grandes-numeros", "probabilidade-geometrica", "transformar-uma-variavel-aleatoria"],
+    related: ["lei-dos-grandes-numeros", "probabilidade-geometrica", "transformar-uma-variavel-aleatoria", "bootstrap-em-estatistica"],
   },
   "passeio-aleatorio": {
     slug: "passeio-aleatorio",

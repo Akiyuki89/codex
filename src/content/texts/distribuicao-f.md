@@ -64,7 +64,7 @@ Com mais dados embaixo, o limite cai: fica mais fácil perceber uma diferença.
 
 ## Para que serve de verdade
 
-Comparar duas máquinas é o uso menos comum. O principal está na ANOVA: dividir o espalhamento **entre** grupos pelo espalhamento **dentro** deles. Se as médias forem iguais, as duas medidas estimam a mesma coisa e o F fica perto de 1.
+Comparar duas máquinas é o uso menos comum. O principal está na [ANOVA](/conceitos/anova): dividir o espalhamento **entre** grupos pelo espalhamento **dentro** deles. Se as médias forem iguais, as duas medidas estimam a mesma coisa e o F fica perto de 1.
 
 Na [regressão](/conceitos/regressao-com-varias-variaveis), o F compara o que o modelo **explica** com o que **sobra**.
 

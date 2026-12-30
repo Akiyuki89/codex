@@ -78,7 +78,7 @@ $$
 n_{ef} \approx n\,\frac{1 - \phi}{1 + \phi}
 $$
 
-Para $\phi = 0{,}8$: $100 \cdot \frac{0{,}2}{1{,}8} \approx 11$. O erro padrão de verdade é **3 vezes** maior do que a fórmula comum diz.
+Para $\phi = 0{,}8$: $100 \cdot \frac{0{,}2}{1{,}8} \approx 11$. O [erro padrão](/conceitos/erro-padrao) de verdade é **3 vezes** maior do que a fórmula comum diz.
 
 > [!atencao] O erro mais comum com dados no tempo
 >

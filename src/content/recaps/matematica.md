@@ -4209,6 +4209,160 @@
 - Andar junto não prova causa.
 - No tempo, compare com o mesmo período do ano anterior.
 
+## tipos-de-amostragem
+- Aleatória simples: todos com a mesma chance.
+- Estratificada: um sorteio dentro de cada grupo.
+- Por conglomerados: sorteiam-se blocos inteiros.
+- De conveniência: quem estava por perto, e por isso arriscada.
+
+## erro-padrao
+- É o desvio padrão da média, e não dos dados.
+- Vale o desvio dividido pela raiz de n.
+- Para cair pela metade, precisa de quatro vezes mais dados.
+- Não corrige amostra torta.
+
+## estimadores
+- Estimador é a receita; estimativa é o número que saiu.
+- Viés: o quanto ele erra em média.
+- Variância: o quanto ele balança de uma amostra para outra.
+- Um pouco de viés pode valer a pena se a variância cair bastante.
+
+## por-que-dividir-por-n-menos-1
+- A média da amostra é o ponto mais perto dos dados: os desvios saem pequenos.
+- Dividir por n menos 1 compensa exatamente, em média.
+- Com n desvios que somam zero, só n menos 1 são livres.
+- Com amostras grandes, tanto faz.
+
+## maxima-verossimilhanca-em-formulas
+- Escreva a chance dos dados como função do parâmetro.
+- Procure o valor que deixa essa chance máxima.
+- Use o logaritmo para transformar produto em soma.
+- Verossimilhança não é a probabilidade do parâmetro.
+
+## metodo-dos-momentos
+- Iguale a média teórica à média da amostra.
+- Se há dois parâmetros, use também a variância.
+- É rápido e sem derivadas.
+- Pode dar resposta impossível, e costuma balançar mais.
+
+## intervalo-de-confianca
+- Estimativa, mais ou menos 1,96 vez o erro padrão.
+- Os 95% são a taxa de acerto do método, e não deste intervalo.
+- Mais confiança deixa a faixa mais larga; mais dados, mais estreita.
+- Diga sempre o intervalo junto com a estimativa.
+
+## intervalo-com-a-t-de-student
+- Troque o 1,96 pelo valor da tabela t.
+- Os graus de liberdade são n menos 1.
+- Com poucos dados, o intervalo fica bem mais largo.
+- Os dados devem ser mais ou menos simétricos.
+
+## margem-de-erro-das-pesquisas
+- Com 95%, a margem é perto de 1 dividido pela raiz de n.
+- Duas mil pessoas dão cerca de 2 pontos.
+- A margem da diferença entre dois candidatos é quase o dobro.
+- Ela não inclui amostra torta nem gente que muda de ideia.
+
+## tamanho-da-amostra
+- Escolha a margem e a confiança antes de coletar.
+- Para proporção sem palpite, use 50%.
+- Metade da margem custa quatro vezes mais dados.
+- Arredonde sempre para cima e conte com quem não vai responder.
+
+## bootstrap-em-estatistica
+- Sorteie n dados da própria amostra, com reposição.
+- Calcule a medida e repita milhares de vezes.
+- O espalhamento dos resultados é o erro padrão.
+- Serve para mediana, correlação e o que não tem fórmula.
+
+## teste-de-hipoteses
+- A hipótese nula diz que não há efeito: é só acaso.
+- Calcule quão estranhos seriam os dados se ela fosse verdade.
+- Estranhos demais: rejeite a nula.
+- Não rejeitar não é provar que não há efeito.
+
+## valor-p
+- É calculado supondo que a hipótese nula é verdadeira.
+- Pequeno: os dados combinam mal com o acaso.
+- Não é a chance de a hipótese nula ser verdade.
+- Não diz o tamanho nem a importância do efeito.
+
+## erros-tipo-1-e-tipo-2
+- Tipo I: alarme falso. A chance dele é alfa.
+- Tipo II: não ver um efeito real. A chance dele é beta.
+- Baixar alfa aumenta beta, com os mesmos dados.
+- Só mais dados diminuem os dois.
+
+## poder-de-um-teste
+- Poder é 1 menos beta; o costume é buscar 80%.
+- Cresce com o efeito e com a quantidade de dados.
+- Por grupo, cerca de 16 dividido pelo efeito ao quadrado.
+- Estudo fraco, quando acha algo, exagera o tamanho.
+
+## teste-para-uma-media
+- Distância até a referência, dividida pelo erro padrão.
+- Compare com a tabela t, com n menos 1 graus.
+- Os dados devem ser independentes e sem extremos fortes.
+
+## comparar-duas-medias
+- Diferença das médias dividida pelo erro padrão da diferença.
+- As variâncias se somam, mesmo na subtração.
+- Use a versão de Welch: não exige espalhamentos iguais.
+- Mostre o intervalo da diferença.
+
+## teste-pareado
+- Calcule a diferença de cada par.
+- Depois é um teste t comum, com a média das diferenças.
+- Elimina as diferenças entre pessoas e ganha poder.
+- Não quebre os pares nem misture as listas.
+
+## teste-para-proporcoes
+- O erro padrão de uma proporção já sai da própria proporção.
+- Para comparar duas, junte os grupos para estimar o erro.
+- Precisa de pelo menos uns 10 casos de cada tipo.
+- Com poucos dados, conte pela binomial.
+
+## teste-qui-quadrado
+- Para cada célula: diferença ao quadrado, dividida pelo esperado. Some tudo.
+- Trabalhe com contagens, nunca com porcentagens.
+- Cada esperado deve ser pelo menos 5.
+- Diz que há associação, sem dizer o tamanho.
+
+## anova
+- F é a variação entre os grupos dividida pela variação dentro deles.
+- F perto de 1: os grupos parecem iguais.
+- Um F grande diz que algum difere, sem dizer qual.
+- Depois, compare os pares com correção.
+
+## testes-nao-parametricos
+- Trocam os valores pela posição na fila.
+- Resistem a extremos e a formatos estranhos.
+- Permutação: embaralhe os grupos e veja o que o acaso faria.
+- Perdem pouco poder quando os dados são normais.
+
+## tamanho-do-efeito
+- d de Cohen: diferença das médias dividida pelo desvio.
+- 0,2 é pequeno, 0,5 é médio e 0,8 é grande, por costume.
+- Mostre também na unidade original: minutos, reais, casos.
+- Com muitos dados, até efeitos inúteis são significativos.
+
+## comparacoes-multiplas
+- Com 20 testes a 5%, há 64% de chance de algum alarme falso.
+- Bonferroni: divida o alfa pelo número de testes.
+- Benjamini-Hochberg: controla a parte falsa das descobertas.
+- Conte todos os testes que você fez, até os que não mostrou.
+
+## qual-teste-usar
+- A resposta é uma medida ou uma categoria?
+- Quantos grupos você compara?
+- São as mesmas pessoas ou pessoas diferentes?
+- Escolha o teste antes de ver os dados.
+
+## cheat-sheet-de-estatistica-inferencial
+- Tudo é estimativa dividida por erro padrão.
+- Intervalo: estimativa mais ou menos o valor crítico vezes o erro padrão.
+- Diga o tamanho, o intervalo e só então o valor-p.
+
 ## arremesso-previsto
 - Um motor gráfico pequeno, feito do zero, leva pontos do espaço para a tela.
 - Um previsor faz o caminho contrário: dos pontos na tela, descobre o arremesso.

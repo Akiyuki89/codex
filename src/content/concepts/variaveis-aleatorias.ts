@@ -99,7 +99,7 @@ export const variaveisAleatorias = {
     keywords: ["propriedades", "variância", "soma", "constante", "independentes", "raiz de n"],
     summary: "Somar um número não muda o espalhamento, multiplicar muda ao quadrado, e somas independentes somam variâncias.",
     authored: true,
-    related: ["variancia-de-uma-variavel-aleatoria", "covariancia", "propriedades-do-valor-esperado"],
+    related: ["variancia-de-uma-variavel-aleatoria", "covariancia", "erro-padrao", "propriedades-do-valor-esperado"],
   },
   "funcao-geradora-de-momentos": {
     slug: "funcao-geradora-de-momentos",

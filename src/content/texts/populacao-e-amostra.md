@@ -252,7 +252,7 @@ Letra **grega** para o que é verdade e ninguém vê. Letra **latina** para o qu
 
 ## O que muda e o que não muda
 
-$\mu$ é um número só, parado. $\bar{x}$ **muda a cada amostra**. Se você ouvir 100 pessoas hoje e outras 100 amanhã, as médias serão diferentes, e nenhuma está “errada”. O quanto elas balançam é o erro padrão.
+$\mu$ é um número só, parado. $\bar{x}$ **muda a cada amostra**. Se você ouvir 100 pessoas hoje e outras 100 amanhã, as médias serão diferentes, e nenhuma está “errada”. O quanto elas balançam é o [erro padrão](/conceitos/erro-padrao).
 
 ## Tamanho de quê?
 

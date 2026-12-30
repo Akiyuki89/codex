@@ -92,7 +92,7 @@ $$
 - Variância das médias: $\frac{(4-6)^2 + (8-6)^2}{2} = 4$.
 - Total: $\sigma^2 = 5$, desvio $2{,}24$.
 
-Cada turma é bem homogênea. Juntas, parecem espalhadas. Essa divisão entre “dentro” e “entre” é a semente da ANOVA.
+Cada turma é bem homogênea. Juntas, parecem espalhadas. Essa divisão entre “dentro” e “entre” é a semente da [ANOVA](/conceitos/anova).
 
 > [!nao] O que não passa
 >

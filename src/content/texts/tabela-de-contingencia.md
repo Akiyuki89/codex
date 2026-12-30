@@ -81,7 +81,7 @@ $$
 E = \frac{\text{total da linha} \cdot \text{total da coluna}}{\text{total geral}}
 $$
 
-Para vacinados doentes: $\frac{600 \cdot 50}{700} \approx 42{,}9$, contra 30 observados. Se a distância é grande demais para ser sorte, quem diz é o teste qui-quadrado.
+Para vacinados doentes: $\frac{600 \cdot 50}{700} \approx 42{,}9$, contra 30 observados. Se a distância é grande demais para ser sorte, quem diz é o [teste qui-quadrado](/conceitos/teste-qui-quadrado).
 
 ## Treine
 

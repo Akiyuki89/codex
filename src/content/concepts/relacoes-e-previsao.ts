@@ -33,7 +33,7 @@ export const relacoesEPrevisao = {
     keywords: ["spearman", "postos", "ranking", "ordem", "monótona", "kendall"],
     summary: "Troque os valores pela posição na fila e calcule a correlação. Serve para curvas e para rankings.",
     authored: true,
-    related: ["correlacao-de-pearson", "mediana", "tipos-de-variaveis-estatisticas"],
+    related: ["correlacao-de-pearson", "mediana", "testes-nao-parametricos", "tipos-de-variaveis-estatisticas"],
   },
   "correlacao-nao-e-causa": {
     slug: "correlacao-nao-e-causa",
@@ -55,7 +55,7 @@ export const relacoesEPrevisao = {
     keywords: ["contingência", "cruzada", "categorias", "risco relativo", "odds ratio", "chances", "associação"],
     summary: "Cruzar duas categorias em uma tabela e comparar as porcentagens certas.",
     authored: true,
-    related: ["probabilidade-condicional", "paradoxo-de-simpson", "tabela-de-frequencias"],
+    related: ["teste-qui-quadrado", "probabilidade-condicional", "paradoxo-de-simpson", "tabela-de-frequencias"],
   },
   "paradoxo-de-simpson": {
     slug: "paradoxo-de-simpson",
@@ -99,7 +99,7 @@ export const relacoesEPrevisao = {
     keywords: ["r quadrado", "r²", "explicado", "variação", "qualidade do ajuste", "ajustado"],
     summary: "Que fração do sobe e desce de y a reta conseguiu explicar.",
     authored: true,
-    related: ["residuos-da-regressao", "correlacao-de-pearson", "regressao-com-varias-variaveis"],
+    related: ["residuos-da-regressao", "correlacao-de-pearson", "regressao-com-varias-variaveis", "anova"],
   },
   "regressao-a-media": {
     slug: "regressao-a-media",
@@ -132,7 +132,7 @@ export const relacoesEPrevisao = {
     keywords: ["logística", "sigmoide", "logit", "odds", "sim ou não", "probabilidade", "classificação"],
     summary: "Quando a resposta é sim ou não, a reta vira uma curva em S que dá uma probabilidade.",
     authored: true,
-    related: ["chance-e-odds", "regressao-logistica", "reta-de-regressao"],
+    related: ["chance-e-odds", "regressao-logistica", "reta-de-regressao", "maxima-verossimilhanca-em-formulas"],
   },
   "series-temporais": {
     slug: "series-temporais",
@@ -165,7 +165,7 @@ export const relacoesEPrevisao = {
     keywords: ["autocorrelação", "defasagem", "lag", "acf", "autorregressivo", "memória", "série"],
     summary: "A correlação de uma série com ela mesma atrasada: quanto o ontem ajuda a prever o hoje.",
     authored: true,
-    related: ["series-temporais", "correlacao-de-pearson", "passeio-aleatorio"],
+    related: ["series-temporais", "correlacao-de-pearson", "passeio-aleatorio", "erro-padrao"],
   },
   "cheat-sheet-de-relacoes-e-previsao": {
     slug: "cheat-sheet-de-relacoes-e-previsao",
@@ -176,6 +176,6 @@ export const relacoesEPrevisao = {
     keywords: ["resumo", "correlação", "regressão", "fórmulas", "série temporal", "cola"],
     summary: "Correlação, regressão e séries no tempo, com as fórmulas e um exemplo só.",
     authored: true,
-    related: ["correlacao-de-pearson", "reta-de-regressao", "series-temporais"],
+    related: ["correlacao-de-pearson", "reta-de-regressao", "series-temporais", "cheat-sheet-de-estatistica-inferencial"],
   },
 } satisfies ConceptMap;

@@ -14,12 +14,12 @@ Os $b$ são os que deixam mínima a soma dos quadrados dos [resíduos](/conceito
 
 ```figura
 titulo: Duas pistas, um plano
-plano: -4.6 4.6 -2.6 5.4
+plano: -0.8 7.4 -1.4 7.6
 altura: 320
 eixos: nenhum
-vista: 40 20
-controle: b1 0 1 0.6 0.1
-controle: b2 0 1 0.4 0.1
+vista: -60 16
+controle: b1 0 0.8 0.6 0.1
+controle: b2 0 0.8 0.4 0.1
 leitura: um a mais na pista x soma {b1}; um a mais na pista y soma {b2}
 eixos3 neutro: 4.8 4.8 4.8
 superficie verde: 0.3+b1*x+b2*y 0 4 0 4
@@ -63,7 +63,7 @@ Altura em cm **e** altura em polegadas no mesmo modelo: impossível dividir o cr
 
 ## O coeficiente é de verdade?
 
-O programa mostra cada $b$ com o seu erro padrão. Divida:
+O programa mostra cada $b$ com o seu [erro padrão](/conceitos/erro-padrao). Divida:
 
 $$
 t = \frac{b}{EP(b)}

@@ -11,7 +11,7 @@ export const estatisticaDescritiva = {
     keywords: ["estatística", "dados", "o que é", "descritiva", "inferencial", "introdução"],
     summary: "A arte de resumir muitos números em poucos e de falar do todo olhando só uma parte.",
     authored: true,
-    related: ["populacao-e-amostra", "probabilidade", "media-aritmetica"],
+    related: ["populacao-e-amostra", "probabilidade", "media-aritmetica", "teste-de-hipoteses"],
   },
   "populacao-e-amostra": {
     slug: "populacao-e-amostra",
@@ -22,7 +22,7 @@ export const estatisticaDescritiva = {
     keywords: ["população", "amostra", "censo", "parâmetro", "estatística", "representativa"],
     summary: "O todo que interessa e o pedaço que você consegue medir.",
     authored: true,
-    related: ["o-que-e-estatistica"],
+    related: ["tipos-de-amostragem", "o-que-e-estatistica", "erro-padrao"],
   },
   "tipos-de-variaveis-estatisticas": {
     slug: "tipos-de-variaveis-estatisticas",
@@ -33,7 +33,7 @@ export const estatisticaDescritiva = {
     keywords: ["qualitativa", "quantitativa", "nominal", "ordinal", "discreta", "contínua", "escala"],
     summary: "Categoria, ordem, contagem ou medida: o tipo do dado decide quais contas fazem sentido.",
     authored: true,
-    related: ["qual-grafico-usar", "tabela-de-frequencias", "variavel-aleatoria"],
+    related: ["qual-grafico-usar", "tabela-de-frequencias", "variavel-aleatoria", "qual-teste-usar"],
   },
   "tabela-de-frequencias": {
     slug: "tabela-de-frequencias",
@@ -132,7 +132,7 @@ export const estatisticaDescritiva = {
     keywords: ["variância", "quadrado", "espalhamento", "n menos 1", "soma dos quadrados"],
     summary: "A média dos quadrados das distâncias até a média.",
     authored: true,
-    related: ["desvio-padrao", "variancia-de-uma-variavel-aleatoria", "propriedades-da-variancia"],
+    related: ["desvio-padrao", "variancia-de-uma-variavel-aleatoria", "por-que-dividir-por-n-menos-1", "propriedades-da-variancia"],
   },
   "desvio-padrao": {
     slug: "desvio-padrao",
@@ -143,7 +143,7 @@ export const estatisticaDescritiva = {
     keywords: ["desvio padrão", "espalhamento", "raiz da variância", "sigma", "dispersão"],
     summary: "A distância típica até a média, na mesma unidade dos dados.",
     authored: true,
-    related: ["variancia", "regra-68-95-99-7", "coeficiente-de-variacao"],
+    related: ["variancia", "regra-68-95-99-7", "erro-padrao", "coeficiente-de-variacao"],
   },
   "propriedades-da-media-e-do-desvio": {
     slug: "propriedades-da-media-e-do-desvio",
@@ -220,7 +220,7 @@ export const estatisticaDescritiva = {
     keywords: ["boxplot", "caixa", "bigodes", "quartis", "comparar grupos", "cinco números"],
     summary: "Uma caixa e dois bigodes resumem os dados em cinco números, ótimos para comparar grupos.",
     authored: true,
-    related: ["quartis-e-percentis", "valores-atipicos", "histograma"],
+    related: ["quartis-e-percentis", "valores-atipicos", "histograma", "anova"],
   },
   "qual-grafico-usar": {
     slug: "qual-grafico-usar",

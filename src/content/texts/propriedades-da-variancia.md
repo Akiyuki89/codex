@@ -76,7 +76,7 @@ $$
 \sigma_{\text{média}} = \frac{\sigma}{\sqrt{n}}
 $$
 
-Quatro vezes mais dados dão **metade** do erro. Essa linha sustenta toda a estatística: é o erro padrão.
+Quatro vezes mais dados dão **metade** do erro. Essa linha sustenta toda a estatística: é o [erro padrão](/conceitos/erro-padrao).
 
 > [!atencao] 2X não é X + X'
 >
