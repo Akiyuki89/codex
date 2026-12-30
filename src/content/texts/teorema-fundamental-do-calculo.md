@@ -112,7 +112,7 @@ $$
 
 Antes dele, havia **dois** assuntos separados. Um era o problema das tangentes: inclinação, velocidade. O outro, muito mais antigo, o problema das áreas. Ninguém tinha motivo para achar que se conheciam. Isaac Barrow, professor de Newton, percebeu a ligação em linguagem geométrica. Newton e Leibniz entenderam que ela era uma **máquina**.
 
-A ideia é mais geral do que parece. “Somar as mudanças no interior dá a diferença na **borda**.” Aqui, o interior é um intervalo, e a borda, dois pontos. Em uma região do plano, a borda é uma curva, e o teorema se chama Green. Em um sólido, a borda é uma superfície, e se chama Gauss. São todos o mesmo teorema, crescendo de dimensão.
+A ideia é mais geral do que parece. “Somar as mudanças no interior dá a diferença na **borda**.” Aqui, o interior é um intervalo, e a borda, dois pontos. Em uma região do plano, a borda é uma curva, e o teorema se chama [Green](/conceitos/teorema-de-green). Em um sólido, a borda é uma superfície, e se chama [Gauss](/conceitos/teorema-de-gauss). São todos [o mesmo teorema](/conceitos/um-teorema-so), crescendo de dimensão.
 
 ## Treine
 

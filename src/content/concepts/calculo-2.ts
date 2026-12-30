@@ -231,7 +231,7 @@ export const calculo2 = {
     keywords: ["superfície", "revolução", "área lateral", "pintar", "girar", "esfera", "4πr²"],
     summary: "Quanta tinta para pintar o vaso? O comprimento de arco dando uma volta completa.",
     authored: true,
-    related: ["comprimento-de-arco", "volume-por-discos", "centro-de-massa"],
+    related: ["comprimento-de-arco", "volume-por-discos", "superficies-parametricas", "centro-de-massa"],
   },
   "integral-de-uma-taxa": {
     slug: "integral-de-uma-taxa",
@@ -253,7 +253,7 @@ export const calculo2 = {
     keywords: ["trabalho", "força", "mola", "hooke", "energia", "joule", "bombear água"],
     summary: "Força vezes distância só serve se a força não muda. Quando muda, some pedacinhos.",
     authored: true,
-    related: ["integral-de-uma-taxa", "integral-definida"],
+    related: ["integral-de-uma-taxa", "integral-definida", "integral-de-linha-de-um-campo-vetorial"],
   },
   "centro-de-massa": {
     slug: "centro-de-massa",

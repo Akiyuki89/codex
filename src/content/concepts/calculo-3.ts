@@ -55,7 +55,7 @@ export const calculo3 = {
     keywords: ["paramétrica", "vetorial", "hélice", "parametrizar", "velocidade", "tangente", "r(t)"],
     summary: "Em vez de “y em função de x”, a posição em cada instante. É assim que se descreve um voo.",
     authored: true,
-    related: ["velocidade-e-aceleracao", "comprimento-de-arco", "radianos"],
+    related: ["velocidade-e-aceleracao", "comprimento-de-arco", "integral-de-linha-de-um-campo-escalar", "radianos"],
   },
   "derivadas-parciais": {
     slug: "derivadas-parciais",
@@ -77,7 +77,7 @@ export const calculo3 = {
     keywords: ["schwarz", "clairaut", "mista", "segunda ordem", "fxy", "simetria"],
     summary: "Derivar em x e depois em y, ou o contrário: o resultado é o mesmo, e isso é um teorema.",
     authored: true,
-    related: ["derivadas-parciais", "teste-da-hessiana", "derivadas-de-ordem-superior"],
+    related: ["derivadas-parciais", "teste-da-hessiana", "derivadas-de-ordem-superior", "campos-conservativos"],
   },
   "plano-tangente": {
     slug: "plano-tangente",
@@ -286,7 +286,7 @@ export const calculo3 = {
     keywords: ["aplicações", "massa", "centro de massa", "inércia", "probabilidade", "média", "volume"],
     summary: "Peso, equilíbrio, giro, chance e média: a mesma soma de pedacinhos, com significados diferentes.",
     authored: true,
-    related: ["centro-de-massa", "integrais-triplas", "integrais-duplas"],
+    related: ["centro-de-massa", "integrais-triplas", "integrais-duplas", "superficies-parametricas"],
   },
   "cheat-sheet-de-varias-variaveis": {
     slug: "cheat-sheet-de-varias-variaveis",
@@ -297,6 +297,6 @@ export const calculo3 = {
     keywords: ["fórmulas", "resumo", "cálculo 3", "consulta", "parciais", "gradiente", "hessiana", "jacobiano"],
     summary: "Parciais, gradiente, hessiana, Lagrange e os elementos de área e volume, em uma página.",
     authored: true,
-    related: ["gradiente-de-uma-funcao", "teste-da-hessiana", "coordenadas-cilindricas-e-esfericas"],
+    related: ["gradiente-de-uma-funcao", "teste-da-hessiana", "coordenadas-cilindricas-e-esfericas", "cheat-sheet-de-calculo-vetorial"],
   },
 } satisfies ConceptMap;

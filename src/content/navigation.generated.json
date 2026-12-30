@@ -10250,6 +10250,28 @@
       }
      },
      {
+      "label": "Módulo VI",
+      "href": "/modulos/matematica-6",
+      "articles": {
+       "campos-vetoriais": "Campos vetoriais",
+       "integral-de-linha-de-um-campo-escalar": "Integral de linha de uma função",
+       "integral-de-linha-de-um-campo-vetorial": "Integral de linha de um campo: trabalho",
+       "campos-conservativos": "Campos conservativos e função potencial",
+       "teorema-fundamental-das-integrais-de-linha": "Teorema fundamental das integrais de linha",
+       "teorema-de-green": "Teorema de Green",
+       "divergente": "Divergente",
+       "rotacional": "Rotacional",
+       "propriedades-do-operador-nabla": "Propriedades do operador nabla e o laplaciano",
+       "superficies-parametricas": "Superfícies paramétricas e sua área",
+       "integrais-de-superficie": "Integrais de superfície",
+       "fluxo-de-um-campo": "Fluxo de um campo por uma superfície",
+       "teorema-de-stokes": "Teorema de Stokes",
+       "teorema-de-gauss": "Teorema da divergência, ou de Gauss",
+       "um-teorema-so": "Os grandes teoremas são um só",
+       "cheat-sheet-de-calculo-vetorial": "Cheat sheet de cálculo vetorial"
+      }
+     },
+     {
       "label": "Módulo IX",
       "href": "/modulos/matematica-9",
       "articles": {

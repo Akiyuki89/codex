@@ -84,7 +84,7 @@ Por Schwarz, ela é **simétrica**. Ela faz o papel da segunda derivada e decide
 
 Existe uma função em que as mistas são diferentes, a de **Peano**: $f(x, y) = xy\frac{x^2 - y^2}{x^2 + y^2}$, com valor 0 na origem. Ali, $f_{xy} = -1$ e $f_{yx} = 1$. As mistas existem, mas não são contínuas, e a condição do teorema faz falta.
 
-O teorema também serve de **detector**. Alguém lhe dá $P = 2xy$ e $Q = 3x$ e afirma que são as parciais de uma função. Se fossem, $\frac{\partial P}{\partial y}$ seria igual a $\frac{\partial Q}{\partial x}$. Mas $2x \neq 3$. A função **não existe**. Com uma conta de uma linha, descobre-se se um campo é conservativo ou se uma equação é exata.
+O teorema também serve de **detector**. Alguém lhe dá $P = 2xy$ e $Q = 3x$ e afirma que são as parciais de uma função. Se fossem, $\frac{\partial P}{\partial y}$ seria igual a $\frac{\partial Q}{\partial x}$. Mas $2x \neq 3$. A função **não existe**. Com uma conta de uma linha, descobre-se se um [campo é conservativo](/conceitos/campos-conservativos) ou se uma equação é exata.
 
 Na termodinâmica, a mesma igualdade troca medidas dificílimas por medidas fáceis. As **relações de Maxwell**, que permitem descobrir como a entropia muda medindo só pressão e temperatura, são o teorema de Schwarz, aplicado quatro vezes.
 

@@ -1175,6 +1175,102 @@
 - Polares e cilíndricas levam r; esféricas, ρ² sen φ.
 - Para montar limites: desenhe, e só depois escreva.
 
+## campos-vetoriais
+- Entra um ponto, sai um vetor.
+- Serve para velocidade de um fluido e para forças.
+- As linhas de fluxo são os caminhos de quem se deixa levar.
+- Todo gradiente é um campo, mas nem todo campo é um gradiente.
+
+## integral-de-linha-de-um-campo-escalar
+- Soma a função em cada pedacinho de comprimento da curva.
+- Com f = 1, dá o comprimento. Com f = densidade, a massa do fio.
+- Troque ds pela velocidade vezes dt.
+- O resultado não depende do sentido em que se anda.
+
+## integral-de-linha-de-um-campo-vetorial
+- Em cada passo, conta só a parte da força na direção do movimento.
+- A favor soma, contra subtrai, de lado não conta.
+- Inverter o sentido troca o sinal.
+- Em geral, o resultado depende do caminho.
+
+## campos-conservativos
+- O campo é o gradiente de alguma função, chamada potencial.
+- Teste no plano: derivada de Q em x igual à de P em y.
+- Dar a volta e retornar ao início soma zero.
+- O teste só garante a resposta em regiões sem furos.
+
+## teorema-fundamental-das-integrais-de-linha
+- Trabalho é o potencial na chegada menos o potencial na partida.
+- O caminho no meio não importa.
+- Em curva fechada, dá zero.
+- Só vale para campos conservativos.
+
+## teorema-de-green
+- Integral na borda fechada vira integral dupla na região.
+- Dentro da dupla vai Q derivado em x menos P derivado em y.
+- Sentido positivo: a região fica à sua esquerda.
+- Serve também para medir área andando só pela borda.
+
+## divergente
+- É um número por ponto: a soma das parciais de cada componente na sua variável.
+- Positivo: fonte. Negativo: ralo. Zero: tudo o que entra sai.
+- Não depende da força do campo, mas de como ela muda.
+- Água tem divergente zero em toda parte.
+
+## rotacional
+- Mede o giro local: quanto uma rodinha giraria naquele ponto.
+- No plano é um número; no espaço, um vetor no eixo do giro.
+- Rotacional zero, sem furos na região: campo conservativo.
+- Correnteza reta pode ter giro, e redemoinho pode não ter.
+
+## propriedades-do-operador-nabla
+- Nabla é a lista das derivadas parciais, tratada como vetor.
+- Rotacional de gradiente é zero. Divergente de rotacional é zero.
+- Laplaciano é o divergente do gradiente.
+- Laplaciano positivo: o ponto está abaixo da média dos vizinhos.
+
+## superficies-parametricas
+- Curva usa um parâmetro; superfície usa dois.
+- As derivadas parciais dão duas setas tangentes.
+- O produto vetorial delas dá a perpendicular e a área do pedacinho.
+- Na esfera, o fator é R² sen φ.
+
+## integrais-de-superficie
+- Soma a função em cada pedacinho da superfície.
+- Troque dS pelo fator de esticamento vezes du dv.
+- Com f = 1, dá a área. Com densidade, a massa da casca.
+- Não depende do lado da superfície.
+
+## fluxo-de-um-campo
+- Conta só a parte do campo perpendicular à superfície.
+- De frente é máximo; de lado, zero.
+- É preciso escolher um lado: a orientação.
+- Em superfícies fechadas, o padrão é a normal para fora.
+
+## teorema-de-stokes
+- Circulação na borda é o fluxo do rotacional pela superfície.
+- Só a borda importa: troque a superfície por uma mais fácil.
+- A orientação segue a regra da mão direita.
+- Em superfície fechada, sem borda, dá zero.
+
+## teorema-de-gauss
+- Fluxo para fora de uma superfície fechada é a integral tripla do divergente.
+- Troca seis faces por uma conta só.
+- Só vale para superfície fechada, com normal para fora.
+- Divergente zero: tudo o que entra sai.
+
+## um-teorema-so
+- Em todos: a soma da derivada no interior é a função na borda.
+- Muda só a dimensão: segmento, curva, região, superfície, sólido.
+- Para escolher, veja se há borda e qual derivada aparece.
+- Borda de borda é vazia, e daí saem as identidades que dão zero.
+
+## cheat-sheet-de-calculo-vetorial
+- Trabalho usa o campo na direção do caminho; fluxo, na perpendicular.
+- Conservativo: ache o potencial e faça chegada menos partida.
+- Curva fechada: Green ou Stokes. Casca fechada: Gauss.
+- Confira orientação e pontos ruins antes de responder.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.
