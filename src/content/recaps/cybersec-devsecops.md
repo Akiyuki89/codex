@@ -1675,6 +1675,104 @@
 - Se nada acontecer, procure a condição.
 - Termine com regra testada e uma página de relatório.
 
+## seguranca-no-ciclo-de-desenvolvimento
+- Mudar no papel é barato; mudar em produção, caro.
+- Cada fase tem uma pergunta de segurança.
+- Nem toda tarefa precisa de análise; escolha as sensíveis.
+- Comece com três hábitos, e não com trinta.
+- O que não tem dono e data não acontece.
+
+## requisitos-de-seguranca-e-asvs
+- Um requisito bom pode ser reprovado.
+- O ASVS já escreveu centenas deles para você.
+- Escolha o nível pelo estrago possível.
+- Ligue cada requisito a um teste.
+- Escreva também o que não pode acontecer.
+
+## modelar-ameacas-com-o-time
+- Quem construiu participa; ameaça não se terceiriza.
+- Desenhe em dez minutos, mesmo feio.
+- Uma pergunta por seta do desenho.
+- Cada ameaça sai com uma decisão e um dono.
+- Guarde junto do código e reveja quando mudar.
+
+## padroes-seguros-por-padrao
+- O jeito fácil precisa ser o jeito seguro.
+- Elimine o tipo de falha, e não cada falha.
+- O inseguro pode existir, com nome que assusta.
+- Quem esquece de configurar fica protegido.
+- Meça quantos usam a peça da casa.
+
+## validar-entradas-e-codificar-saidas
+- Na entrada, aceite o que se espera; recuse o resto.
+- Na saída, codifique para o lugar de destino.
+- Validar não substitui codificar, nem o contrário.
+- Valide no servidor; no navegador é só gentileza.
+- Não conserte entrada errada: recuse e explique.
+
+## tratar-erros-sem-contar-segredos
+- Para fora, mensagem simples e um código.
+- Para dentro, o detalhe inteiro, com o mesmo código.
+- Na dúvida, a porta fica fechada.
+- Mensagens diferentes contam quem tem conta.
+- O tempo de resposta também fala.
+
+## guardar-segredos-na-aplicacao
+- O melhor segredo é o que não existe.
+- Arquivo montado vaza menos que variável de ambiente.
+- Embrulhe o valor para ele não se imprimir.
+- Aceite dois segredos durante a troca.
+- Cada ambiente e cada serviço com o seu.
+
+## memoria-segura-por-que-rust-ajuda
+- Em C, quem programa cuida da memória na mão.
+- Usar um espaço já devolvido é falha clássica e grave.
+- Rust recusa esse erro antes de o programa existir.
+- Python, Java e Go também protegem, de outro jeito.
+- Rust não impede erro de lógica nem de permissão.
+
+## dependencias-escolher-e-atualizar
+- Pergunte primeiro se você precisa dela.
+- Olhe quem mantém, e não só as estrelas.
+- Trave versão e hash em um arquivo.
+- Atualize pouco e sempre, com testes.
+- Versão recém-lançada pode esperar uns dias.
+
+## revisao-de-codigo-com-olhos-de-seguranca
+- Comece pela pergunta: quem pode chamar isto?
+- O perigo maior costuma ser o que falta.
+- Siga o dado, da entrada até o fim.
+- Mudança pequena recebe revisão melhor.
+- Comente o código, com motivo e sugestão.
+
+## fuzzing-jogar-lixo-ate-quebrar
+- Milhares de entradas estranhas, geradas sozinhas.
+- Comece de um exemplo bom e estrague aos poucos.
+- Procure travas, quedas e respostas impossíveis.
+- Toda entrada que quebra vira um teste fixo.
+- Use no que lê dados de estranhos.
+
+## testes-de-seguranca-automatizados
+- Teste o que não pode acontecer.
+- Uma tabela cobre papéis, ações e respostas.
+- Rota nova sem linha na tabela reprova.
+- Toda falha corrigida ganha o seu teste.
+- São rápidos: rodam a cada mudança.
+
+## security-champions
+- É alguém do time, com interesse no assunto.
+- Voluntário, com tempo reservado de verdade.
+- Ponte: leva dúvidas, traz novidades.
+- Não vira o culpado por toda falha.
+- Reconheça em público e na avaliação.
+
+## programa-de-recompensa-e-canal-de-denuncia
+- Primeiro o canal; o dinheiro vem depois, se vier.
+- Dois campos bastam no security.txt: contato e validade.
+- Diga o que pode ser testado e prometa não processar.
+- Responda em poucos dias, mesmo sem solução.
+- Agradeça quem avisa, ainda que esteja enganado.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.

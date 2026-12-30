@@ -11838,6 +11838,26 @@
     }
    },
    {
+    "label": "Módulo XXVII",
+    "href": "/modulos/cybersec-devsecops-27",
+    "articles": {
+     "seguranca-no-ciclo-de-desenvolvimento": "Segurança no ciclo de desenvolvimento",
+     "requisitos-de-seguranca-e-asvs": "Requisitos de segurança e ASVS",
+     "modelar-ameacas-com-o-time": "Modelar ameaças com o time",
+     "padroes-seguros-por-padrao": "Padrões seguros por padrão",
+     "validar-entradas-e-codificar-saidas": "Validar entradas e codificar saídas",
+     "tratar-erros-sem-contar-segredos": "Tratar erros sem contar segredos",
+     "guardar-segredos-na-aplicacao": "Guardar segredos na aplicação",
+     "memoria-segura-por-que-rust-ajuda": "Memória segura: por que Rust ajuda",
+     "dependencias-escolher-e-atualizar": "Dependências: escolher e atualizar",
+     "revisao-de-codigo-com-olhos-de-seguranca": "Revisão de código com olhos de segurança",
+     "fuzzing-jogar-lixo-ate-quebrar": "Fuzzing: jogar lixo até quebrar",
+     "testes-de-seguranca-automatizados": "Testes de segurança automatizados",
+     "security-champions": "Security champions",
+     "programa-de-recompensa-e-canal-de-denuncia": "Programa de recompensa e canal de denúncia de falhas"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {
