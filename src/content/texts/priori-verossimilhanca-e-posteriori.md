@@ -29,7 +29,7 @@ texto ambar: 7.2 0.36 | dados
 
 ## Passo a passo: o gato
 
-| Lugar | Antes | Barulho | Produto | Depois |
+| Lugar | Antes | Som | Produto | Depois |
 | --- | --- | --- | --- | --- |
 | sala | 0,6 | 0,1 | 0,06 | 22% |
 | cozinha | 0,3 | 0,7 | 0,21 | 77% |
@@ -47,7 +47,7 @@ $0{,}272$
 
 $\frac{0{,}21}{0{,}272} \approx 77\%$
 
-A coluna “barulho” **não soma 1**, e nem precisa: são chances do barulho em situações diferentes.
+A coluna “som” **não soma 1**, e nem precisa: são chances de ouvir a panela em situações diferentes.
 
 ## Normal com normal: a média das certezas
 
