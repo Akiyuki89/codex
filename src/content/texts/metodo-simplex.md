@@ -1,6 +1,6 @@
 > [!definicao]
 >
-> O **simplex** resolve problemas de programação linear: maximizar uma conta linear respeitando limites lineares. Ele pula de **canto em canto** da região permitida, sempre melhorando.
+> O **simplex** resolve problemas de [programação linear](/conceitos/programacao-linear): maximizar uma conta linear respeitando limites lineares. Ele pula de **canto em canto** da região permitida, sempre melhorando.
 
 > [!analogia] Subir a montanha pelas arestas
 >

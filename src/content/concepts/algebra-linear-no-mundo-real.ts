@@ -59,7 +59,7 @@ export const algebraLinearNoMundoReal = {
   },
   "modelo-de-leontief": {
     slug: "modelo-de-leontief",
-    title: "\"Economia de Leontief: quem compra de quem\"",
+    title: "Economia de Leontief: quem compra de quem",
     domain: "variantes-do-programador",
     track: "matematica",
     aliases: ["Modelo de Leontief", "Matriz insumo-produto", "Modelo insumo-produto", "Input-output"],
@@ -77,7 +77,7 @@ export const algebraLinearNoMundoReal = {
     keywords: ["simplex", "programação linear", "folga", "vértice", "pivô", "ótimo", "dualidade", "preço sombra"],
     summary: "Ande de canto em canto, sempre subindo. Quando nenhum vizinho é melhor, você chegou ao topo.",
     authored: true,
-    related: ["escalonamento", "forma-escalonada-reduzida", "montar-um-sistema"],
+    related: ["programacao-linear", "escalonamento", "forma-escalonada-reduzida", "montar-um-sistema"],
   },
   "braco-de-robo-com-matrizes": {
     slug: "braco-de-robo-com-matrizes",

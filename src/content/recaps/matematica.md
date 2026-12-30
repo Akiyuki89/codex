@@ -1541,6 +1541,42 @@
 - Escalar zero: perpendicular. Xis zero: paralelo ou alinhado.
 - Projeção: quanto de um vetor vai na direção do outro.
 
+## simetrico-de-um-ponto
+- No eixo x, troca o sinal do y. No eixo y, o do x.
+- Na origem, trocam os dois sinais.
+- Na reta y = x, as coordenadas trocam de lugar.
+- Em torno de um ponto M, é duas vezes M menos P.
+
+## area-de-um-poligono-por-coordenadas
+- Liste os vértices em ordem, dando a volta.
+- Multiplique em cruz, some, subtraia e divida por dois.
+- O sinal diz o sentido da volta.
+- Serve para polígono torto, desde que as bordas não se cruzem.
+
+## lugar-geometrico
+- Lugar geométrico: todos os pontos que obedecem a uma regra, e só eles.
+- Chame o ponto de (x, y) e traduza a regra em equação.
+- Simplifique até reconhecer a figura.
+- Confira se nenhum ponto entrou de penetra ao elevar ao quadrado.
+
+## provar-teoremas-com-coordenadas
+- Ponha os eixos onde a figura fica mais simples.
+- Use letras, não números: a prova tem de servir para todos os casos.
+- Traduza o que se sabe e o que se quer provar.
+- A conta faz o resto, e o zero no fim é a prova.
+
+## vetor-entre-dois-pontos
+- De A até B: B menos A, casa por casa.
+- De B até A é o mesmo, com o sinal trocado.
+- O tamanho do vetor é a distância entre os pontos.
+- Somar em sequência emenda o caminho: AB mais BC é AC.
+
+## forcas-e-velocidades-como-vetores
+- Forças no mesmo corpo se somam como setas.
+- Parado ou em velocidade constante: a soma das forças é zero.
+- Decompor é trocar uma seta inclinada por duas nos eixos.
+- Escolha os eixos ao longo do movimento e a conta encolhe.
+
 ## inclinacao-e-coeficiente-angular
 - É a subida dividida pelo avanço.
 - Positivo sobe, negativo desce, zero é deitada.
@@ -1667,6 +1703,48 @@
 - Circunferência é a fórmula da distância ao quadrado.
 - Para comparar com o raio, use a distância até o centro.
 
+## feixe-de-retas
+- Feixe concorrente: todas as retas por um mesmo ponto.
+- Feixe paralelo: todas com a mesma inclinação.
+- Misturar duas equações dá uma reta pelo cruzamento delas.
+- Isso evita calcular o ponto de encontro.
+
+## distancia-entre-retas-paralelas
+- Mede-se na perpendicular.
+- Qualquer ponto de uma serve, e dá o mesmo.
+- Com a e b iguais nas duas, há uma fórmula direta.
+- Se as retas se cruzam, a distância é zero.
+
+## simetrico-em-relacao-a-uma-reta
+- Ache o pé da perpendicular, o ponto da reta mais perto.
+- O simétrico é duas vezes o pé menos o ponto.
+- Com a equação geral, há um passo direto na direção (a, b).
+- Serve para achar o caminho mais curto que toca uma parede.
+
+## pontos-notaveis-do-triangulo
+- Baricentro: medianas, ponto de equilíbrio.
+- Circuncentro: mediatrizes, à mesma distância dos três cantos.
+- Incentro: bissetrizes, à mesma distância dos três lados.
+- Ortocentro: alturas. Com o baricentro e o circuncentro, forma a reta de Euler.
+
+## programacao-linear
+- Cada limite é um semiplano; juntos, formam um polígono.
+- O lucro é uma família de retas paralelas.
+- A melhor escolha está sempre em um vértice.
+- Com muitas letras, o simplex anda de vértice em vértice.
+
+## equacoes-parametricas-da-circunferencia
+- Centro mais raio vezes (cosseno, seno).
+- O parâmetro é o ângulo, visto do centro.
+- Cortar o intervalo do ângulo desenha um arco.
+- Trocar o ângulo pelo tempo descreve um movimento.
+
+## potencia-de-um-ponto
+- Ponha o ponto na equação da circunferência: o número que sai é a potência.
+- Positiva fora, zero na borda, negativa dentro.
+- É o produto das distâncias até os dois cortes, para qualquer reta.
+- Os pontos com a mesma potência para duas rodas formam uma reta.
+
 ## de-onde-vem-as-conicas
 - São as curvas que aparecem quando um plano corta um cone.
 - Corte deitado: circunferência. Um pouco inclinado: elipse.
@@ -1762,6 +1840,54 @@
 - Na elipse c² subtrai; na hipérbole c² soma.
 - Do outro lado do igual tem de haver 1.
 - Com termo xy, use B² menos 4AC.
+
+## hiperbole-equilatera
+- As assíntotas são perpendiculares.
+- Com a = b, a equação é x² − y² = a².
+- Girada de 45 graus, vira xy = k.
+- É o gráfico de duas grandezas inversamente proporcionais.
+
+## desenhar-conicas-com-barbante
+- Barbante preso em dois pregos desenha a elipse.
+- Régua e barbante desenham a hipérbole.
+- Dobrar o papel levando a borda até um ponto forma a parábola.
+- Cada dobra é uma reta tangente.
+
+## equacoes-parametricas-das-conicas
+- Elipse: a cosseno, b seno.
+- Hipérbole: a sobre cosseno, b tangente; ou com cosh e senh.
+- Parábola: x livre, ou (2pt, pt²).
+- O ângulo da elipse não é o ângulo visto do centro.
+
+## reta-e-conica
+- Uma reta corta uma cônica em no máximo dois pontos.
+- Substitua e olhe o delta: dois, um ou nenhum.
+- Se o quadrado some, a reta é paralela a uma assíntota ou ao eixo.
+- O meio da corda sai da soma das raízes, sem achar os pontos.
+
+## area-e-perimetro-da-elipse
+- Área: pi vezes a vezes b.
+- Vem de esticar um círculo.
+- O perímetro não tem fórmula exata com contas comuns.
+- A de Ramanujan erra menos que um milésimo por cento nos casos usuais.
+
+## conicas-degeneradas
+- São os cortes do cone que passam pela ponta.
+- Duas retas que se cruzam, duas paralelas, uma só, um ponto, ou vazio.
+- Completar quadrados revela: olhe o número que sobra.
+- Um determinante 3 por 3 igual a zero denuncia todas.
+
+## conica-por-cinco-pontos
+- A equação geral tem seis letras, e só a proporção importa: sobram cinco.
+- Cada ponto dá uma equação linear.
+- Dá para montar com produtos de retas, sem sistema grande.
+- Se quatro pontos estão alinhados, a cônica não é única.
+
+## intersecao-de-duas-conicas
+- São no máximo quatro pontos.
+- Só com quadrados: troque x² e y² por letras e o sistema fica linear.
+- Duas circunferências: subtraia e sobra uma reta.
+- No caso geral, procure uma mistura que se quebre em retas.
 
 ## coordenadas-em-3d
 - Um ponto no espaço tem três coordenadas.

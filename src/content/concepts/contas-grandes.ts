@@ -26,7 +26,7 @@ export const contasGrandes = {
   },
   "numero-de-condicao": {
     slug: "numero-de-condicao",
-    title: "\"Número de condição: quando o erro cresce\"",
+    title: "Número de condição: quando o erro cresce",
     domain: "variantes-do-programador",
     track: "matematica",
     aliases: ["Número de condição", "Matriz mal condicionada", "Condicionamento", "Matriz de Hilbert"],
@@ -37,7 +37,7 @@ export const contasGrandes = {
   },
   "metodos-iterativos-para-sistemas": {
     slug: "metodos-iterativos-para-sistemas",
-    title: "\"Métodos iterativos: Jacobi e Gauss-Seidel\"",
+    title: "Métodos iterativos: Jacobi e Gauss-Seidel",
     domain: "variantes-do-programador",
     track: "matematica",
     aliases: ["Método de Jacobi", "Método de Gauss-Seidel", "Métodos iterativos para sistemas lineares"],
