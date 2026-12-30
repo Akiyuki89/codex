@@ -202862,6 +202862,503 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "terrenos-da-familia": {
+    title: "Os terrenos da família",
+    pieces: {
+      "avo": { label: "o avô", width: 50 },
+      "l1": { label: "lote 1", width: 54 },
+      "l2": { label: "lote 2", width: 54 },
+      "l3": { label: "lote 3", width: 54 },
+      "bar": { label: "a barraca", width: 77 },
+      "cer": { label: "a cerca", width: 64 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O avô contou de dois lotes.",
+        places: { "avo": [90, 125], "l1": [260, 60, "verde"], "l2": [260, 190, "verde"] },
+        links: [{ from: "avo", to: "l1", tone: "neutro" }, { from: "avo", to: "l2", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Há um terceiro, sem cerca.",
+        places: { "l3": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Alguém monta uma barraca ali.",
+        places: { "bar": [90, 125, "erro"], "l3": [260, 125, "erro"] },
+        links: [{ from: "bar", to: "l3", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Cerque ou venda, mas saiba dele.",
+        places: { "cer": [90, 125, "verde"], "l3": [260, 125, "verde"] },
+        links: [{ from: "cer", to: "l3", tone: "verde" }],
+      },
+    ],
+  },
+  "proclamas-na-porta": {
+    title: "Os proclamas na porta",
+    pieces: {
+      "noi": { label: "os noivos", width: 77 },
+      "por": { label: "na porta", width: 70 },
+      "viz": { label: "um vizinho", width: 85 },
+      "rua": { label: "a rua toda", width: 85 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Os nomes vão para a porta.",
+        places: { "noi": [90, 125], "por": [260, 125] },
+        links: [{ from: "noi", to: "por", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Se algo está errado, alguém avisa.",
+        places: { "por": [90, 125], "viz": [260, 125, "verde"] },
+        links: [{ from: "por", to: "viz", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "E a rua inteira também lê.",
+        places: { "por": [90, 125], "rua": [260, 125, "lilas"] },
+        links: [{ from: "por", to: "rua", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Leia você primeiro.",
+        places: { "noi": [90, 125, "verde"], "por": [260, 125, "verde"] },
+        links: [{ from: "noi", to: "por", tone: "verde" }],
+      },
+    ],
+  },
+  "achados-e-perdidos": {
+    title: "Achados e perdidos",
+    pieces: {
+      "cai": { label: "a caixa", width: 62 },
+      "cas": { label: "um casaco", width: 80 },
+      "cad": { label: "o caderno", width: 77 },
+      "sex": { label: "toda sexta", width: 85 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A caixa fica aberta.",
+        places: { "cai": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Tem casaco e tem caderno.",
+        places: { "cai": [90, 125], "cas": [260, 60], "cad": [260, 190, "erro"] },
+        links: [{ from: "cai", to: "cas", tone: "neutro" }, { from: "cai", to: "cad", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O caderno traz um telefone.",
+        places: { "cad": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Esvazie toda sexta.",
+        places: { "sex": [90, 125, "verde"], "cai": [260, 125, "verde"] },
+        links: [{ from: "sex", to: "cai", tone: "verde" }],
+      },
+    ],
+  },
+  "carro-do-mapa": {
+    title: "O carro do mapa",
+    pieces: {
+      "car": { label: "o carro", width: 62 },
+      "rua": { label: "a sua rua", width: 77 },
+      "fot": { label: "a foto", width: 54 },
+      "gar": { label: "a garagem", width: 77 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O carro passa e fotografa.",
+        places: { "car": [90, 125], "rua": [260, 125] },
+        links: [{ from: "car", to: "rua", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "A garagem estava aberta.",
+        places: { "fot": [90, 125, "lilas"], "gar": [260, 125, "erro"] },
+        links: [{ from: "fot", to: "gar", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Qualquer pessoa vê a foto.",
+        places: { "fot": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Feche, e olhe a foto também.",
+        places: { "fot": [90, 125], "gar": [260, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "verso-da-foto": {
+    title: "O verso da foto",
+    pieces: {
+      "fre": { label: "a frente", width: 69 },
+      "ver": { label: "o verso", width: 64 },
+      "end": { label: "o endereço", width: 84 },
+      "ami": { label: "quem recebe", width: 92 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Na frente, duas crianças.",
+        places: { "fre": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "No verso, a lápis, a rua.",
+        places: { "ver": [90, 125, "lilas"], "end": [260, 125, "erro"] },
+        links: [{ from: "ver", to: "end", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O verso viaja junto.",
+        places: { "fre": [90, 60], "ver": [90, 190, "erro"], "ami": [260, 125] },
+        links: [{ from: "fre", to: "ami", tone: "neutro" }, { from: "ver", to: "ami", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Apague antes de mandar.",
+        places: { "ver": [180, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "caderneta-que-sumiu": {
+    title: "A caderneta que sumiu",
+    pieces: {
+      "cad": { label: "a caderneta", width: 92 },
+      "pal": { label: "a palavra", width: 77 },
+      "por": { label: "o portão", width: 69 },
+      "ala": { label: "o alarme", width: 69 },
+      "out": { label: "outra palavra", width: 107 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A caderneta sumiu da padaria.",
+        places: { "cad": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Nela, a palavra combinada.",
+        places: { "cad": [90, 125, "erro"], "pal": [260, 125] },
+        links: [{ from: "cad", to: "pal", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "A mesma do portão e do alarme.",
+        places: { "pal": [90, 125, "erro"], "por": [260, 60, "erro"], "ala": [260, 190, "erro"] },
+        links: [{ from: "pal", to: "por", tone: "erro" }, { from: "pal", to: "ala", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Uma palavra para cada coisa.",
+        places: { "out": [90, 125, "verde"], "por": [260, 125, "verde"] },
+        links: [{ from: "out", to: "por", tone: "verde" }],
+      },
+    ],
+  },
+  "torneiras-da-casa": {
+    title: "As torneiras da casa",
+    pieces: {
+      "enc": { label: "o encanador", width: 92 },
+      "coz": { label: "cozinha", width: 66 },
+      "ban": { label: "banheiro", width: 72 },
+      "jar": { label: "a do jardim", width: 92 },
+      "par": { label: "a parede", width: 72 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Ele testa as que você mostrou.",
+        places: { "enc": [90, 125], "coz": [260, 60, "verde"], "ban": [260, 190, "verde"] },
+        links: [{ from: "enc", to: "coz", tone: "verde" }, { from: "enc", to: "ban", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "Tudo certo, por meses.",
+        places: { "coz": [90, 125, "verde"], "ban": [260, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "A parede aparece molhada.",
+        places: { "jar": [90, 125, "erro"], "par": [260, 125, "erro"] },
+        links: [{ from: "jar", to: "par", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Pergunte por todas.",
+        places: { "enc": [90, 125, "lilas"], "jar": [260, 125, "verde"] },
+        links: [{ from: "enc", to: "jar", tone: "lilas" }],
+      },
+    ],
+  },
+  "sotaque-no-telefone": {
+    title: "O sotaque no telefone",
+    pieces: {
+      "pap": { label: "“Recepção”", width: 86 },
+      "ram": { label: "o ramal", width: 64 },
+      "voz": { label: "“cozinha!”", width: 85 },
+      "cal": { label: "calado", width: 58 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "No ramal está escrito Recepção.",
+        places: { "pap": [90, 125], "ram": [260, 125] },
+        links: [{ from: "pap", to: "ram", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "A voz diz outra coisa.",
+        places: { "ram": [90, 125], "voz": [260, 125, "lilas"] },
+        links: [{ from: "ram", to: "voz", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Acredite na voz.",
+        places: { "pap": [90, 125, "erro"], "voz": [260, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Alguns esperam você falar.",
+        places: { "cal": [180, 125, "lilas"] },
+        links: [],
+      },
+    ],
+  },
+  "quatro-porteiros": {
+    title: "Os quatro porteiros",
+    pieces: {
+      "p1": { label: "conta quem mora", width: 123 },
+      "p2": { label: "chave velha", width: 92 },
+      "p3": { label: "grita a senha", width: 107 },
+      "p4": { label: "entrega a planta", width: 130 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O primeiro conta quem mora ali.",
+        places: { "p1": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O segundo aceita chave velha.",
+        places: { "p2": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "O terceiro grita a sua senha.",
+        places: { "p3": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "E o quarto entrega a planta.",
+        places: { "p4": [180, 125, "erro"] },
+        links: [],
+      },
+    ],
+  },
+  "mapa-do-supermercado": {
+    title: "O mapa do supermercado",
+    pieces: {
+      "fol": { label: "o folheto", width: 77 },
+      "pe": { label: "a pé", width: 48 },
+      "cam": { label: "a câmera", width: 72 },
+      "por": { label: "uma porta", width: 77 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O folheto mostra os corredores.",
+        places: { "fol": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "A pé, acha-se mais.",
+        places: { "fol": [90, 125], "pe": [260, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "A câmera mostra outra entrada.",
+        places: { "cam": [90, 125, "lilas"], "por": [260, 125, "erro"] },
+        links: [{ from: "cam", to: "por", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Junte os três e pergunte.",
+        places: { "fol": [65, 125, "verde"], "pe": [180, 125, "verde"], "cam": [292, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "antes-da-chuva": {
+    title: "Antes da chuva",
+    pieces: {
+      "fio": { label: "o fio solto", width: 92 },
+      "tel": { label: "a telha", width: 62 },
+      "por": { label: "a porta", width: 62 },
+      "hoj": { label: "hoje", width: 48 },
+      "sab": { label: "sábado", width: 60 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Três coisas a consertar.",
+        places: { "fio": [65, 125], "tel": [180, 125], "por": [292, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O fio é hoje.",
+        places: { "hoj": [90, 125, "erro"], "fio": [260, 125, "erro"] },
+        links: [{ from: "hoj", to: "fio", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "A telha, antes da chuva.",
+        places: { "sab": [90, 125, "lilas"], "tel": [260, 125, "lilas"] },
+        links: [{ from: "sab", to: "tel", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "A porta pode ranger mais um pouco.",
+        places: { "por": [180, 125] },
+        links: [],
+      },
+    ],
+  },
+  "contar-as-ovelhas": {
+    title: "Contar as ovelhas",
+    pieces: {
+      "tri": { label: "trinta", width: 54 },
+      "ove": { label: "a Mimosa", width: 72 },
+      "cab": { label: "uma cabra", width: 78 },
+      "cer": { label: "na cerca", width: 70 },
+      "nom": { label: "os nomes", width: 74 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Trinta na ida, trinta na volta.",
+        places: { "tri": [180, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Uma delas é a cabra do vizinho.",
+        places: { "tri": [90, 125], "cab": [260, 125, "erro"] },
+        links: [{ from: "tri", to: "cab", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "E a Mimosa ficou na cerca.",
+        places: { "ove": [90, 125, "erro"], "cer": [260, 125, "erro"] },
+        links: [{ from: "ove", to: "cer", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Conte nomes, e não cabeças.",
+        places: { "nom": [180, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "vitrine-a-noite": {
+    title: "A vitrine à noite",
+    pieces: {
+      "joi": { label: "as joias", width: 69 },
+      "vit": { label: "a vitrine", width: 77 },
+      "cof": { label: "o cofre", width: 62 },
+      "fot": { label: "uma foto", width: 69 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "De dia, tudo à mostra.",
+        places: { "joi": [90, 125], "vit": [260, 125] },
+        links: [{ from: "joi", to: "vit", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Às sete, vai para o cofre.",
+        places: { "joi": [90, 125, "verde"], "cof": [260, 125, "verde"] },
+        links: [{ from: "joi", to: "cof", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Na vitrine fica só a foto.",
+        places: { "fot": [90, 125, "lilas"], "vit": [260, 125] },
+        links: [{ from: "fot", to: "vit", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Ninguém quebra vidro por ela.",
+        places: { "fot": [180, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "passos-no-cascalho": {
+    title: "Os passos no cascalho",
+    pieces: {
+      "rua": { label: "a rua", width: 50 },
+      "gen": { label: "gente", width: 54 },
+      "cas": { label: "o cascalho", width: 85 },
+      "pas": { label: "dois passos", width: 92 },
+      "aco": { label: "acorda", width: 62 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Na rua passa gente o dia todo.",
+        places: { "gen": [90, 125], "rua": [260, 125] },
+        links: [{ from: "gen", to: "rua", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Ninguém se levanta por isso.",
+        places: { "rua": [180, 125] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "No cascalho, dois passos.",
+        places: { "pas": [90, 125, "erro"], "cas": [260, 125, "lilas"] },
+        links: [{ from: "pas", to: "cas", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "E a casa inteira acorda.",
+        places: { "cas": [90, 125, "lilas"], "aco": [260, 125, "verde"] },
+        links: [{ from: "cas", to: "aco", tone: "verde" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

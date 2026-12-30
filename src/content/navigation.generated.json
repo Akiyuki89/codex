@@ -11822,6 +11822,26 @@
     }
    },
    {
+    "label": "Módulo XIV",
+    "href": "/modulos/cybersec-devsecops-14",
+    "articles": {
+     "descobrir-dominios-e-subdominios": "Descobrir domínios e subdomínios",
+     "certificados-publicos-contam-segredos": "Certificados públicos contam segredos",
+     "buscas-avancadas-e-o-que-ficou-esquecido": "Buscas avançadas e o que ficou esquecido",
+     "shodan-e-censys-o-que-esta-exposto": "Shodan e Censys: o que está exposto",
+     "metadados-em-fotos-e-documentos": "Metadados em fotos e documentos",
+     "vazamentos-conferir-se-a-empresa-esta-neles": "Vazamentos: conferir se a empresa está neles",
+     "varredura-com-nmap-no-laboratorio": "Varredura com Nmap no laboratório",
+     "descobrir-versoes-e-servicos": "Descobrir versões e serviços",
+     "enumerar-smb-ssh-ftp-e-snmp": "Enumerar SMB, SSH, FTP e SNMP",
+     "mapear-uma-aplicacao-web": "Mapear uma aplicação web",
+     "do-achado-a-prioridade": "Do achado à prioridade",
+     "inventario-nao-se-defende-o-que-nao-se-conhece": "Inventário: não se defende o que não se conhece",
+     "reduzir-o-que-aparece-de-fora": "Reduzir o que aparece de fora",
+     "perceber-que-alguem-esta-olhando": "Perceber que alguém está olhando"
+    }
+   },
+   {
     "label": "Módulo XXI",
     "href": "/modulos/cybersec-devsecops-21",
     "articles": {

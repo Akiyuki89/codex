@@ -1647,6 +1647,104 @@
 - Uma certificação prática basta para começar.
 - O dia a dia tem mais escrita que invasão.
 
+## descobrir-dominios-e-subdominios
+- O nome sobrevive ao sistema.
+- A lista completa está na sua zona DNS.
+- Apontar para o vazio é um convite.
+- Apague o nome antes do serviço.
+- Todo nome tem dono e motivo.
+
+## certificados-publicos-contam-segredos
+- Emitiu, publicou: é automático.
+- O livro não se apaga.
+- Nome de servidor não pode ser segredo.
+- Monitore os do seu domínio.
+- Certificado inesperado é alerta de verdade.
+
+## buscas-avancadas-e-o-que-ficou-esquecido
+- Quatro operadores bastam.
+- Sempre com o seu domínio na busca.
+- Tirar do ar vem antes de tirar da busca.
+- robots.txt anuncia, e não esconde.
+- “Qualquer um com o link” é público.
+
+## shodan-e-censys-o-que-esta-exposto
+- Procuram máquinas, e não páginas.
+- Olhar a ficha não toca no alvo.
+- Pergunte pelos seus endereços.
+- A foto pode ter semanas.
+- Fechar a porta vale mais que sair da lista.
+
+## metadados-em-fotos-e-documentos
+- Todo arquivo tem uma parte que não se vê.
+- Foto pode trazer o endereço.
+- Documento traz nomes e pastas.
+- Limpe na publicação, e não na lembrança.
+- Tarja por cima não apaga o texto.
+
+## vazamentos-conferir-se-a-empresa-esta-neles
+- Vazou lá, e dói aqui.
+- Consulte pelo domínio, com prova de posse.
+- Senha antiga trocada é caso encerrado.
+- Vindo de infostealer é urgente.
+- Nunca baixe a lista vazada.
+
+## varredura-com-nmap-no-laboratorio
+- O padrão cobre as mil mais comuns.
+- UDP é lento e quase sempre esquecido.
+- Escutar em 127.0.0.1 é diferente de 0.0.0.0.
+- Registre o comando junto do resultado.
+- O que não foi perguntado não foi visto.
+
+## descobrir-versoes-e-servicos
+- Porta conhecida não garante o serviço.
+- Quem fala primeiro se apresenta.
+- A versão do cartaz pode estar velha.
+- Por dentro, o pacote diz a verdade.
+- Desconhecido é prioridade, e não rodapé.
+
+## enumerar-smb-ssh-ftp-e-snmp
+- SMB mostra pastas e usuários.
+- SSH mostra o que aceita.
+- FTP mostra tudo, inclusive a senha.
+- SNMP com “public” entrega o mapa.
+- Leia a configuração; é mais rápido.
+
+## mapear-uma-aplicacao-web
+- Três fontes: código, navegação, registro.
+- O que só existe em uma merece pergunta.
+- Anote quem pode, e não só o endereço.
+- Rota velha continua atendendo.
+- O mapa envelhece a cada versão.
+
+## do-achado-a-prioridade
+- Alcançável, usada, valiosa, fácil.
+- A nota da ferramenta desempata.
+- O barato e grave vai primeiro.
+- A capacidade da semana é um número.
+- O que ficou de fora tem dono e data.
+
+## inventario-nao-se-defende-o-que-nao-se-conhece
+- Nenhuma fonte sozinha basta.
+- A diferença entre elas é o achado.
+- Sem dono, não há conserto.
+- Inclua nuvem, contas e contratos.
+- Atualiza sozinho, ou morre.
+
+## reduzir-o-que-aparece-de-fora
+- Desligar ganha de proteger.
+- Painel de administração nunca na internet.
+- Saída também é porta.
+- Confira de fora, e não na regra.
+- Cada exceção vence.
+
+## perceber-que-alguem-esta-olhando
+- De fora: conte, e não alerte.
+- De dentro: alerte sempre.
+- Vertical, horizontal e lento.
+- Endereço vazio é uma ótima isca.
+- O que importa é o que veio depois.
+
 ## o-que-faz-o-blue-team
 - O trabalho se divide em preparar, vigiar, responder e melhorar.
 - Conhecer o normal da casa vale mais do que conhecer todos os ataques.
