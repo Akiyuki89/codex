@@ -11,7 +11,7 @@ export const tensores = {
     keywords: ["hadamard", "elemento", "casa a casa", "máscara", "schur", "pontual"],
     summary: "Multiplicar casa com casa, como todo mundo tenta no começo. Existe, tem nome e serve para muita coisa.",
     authored: true,
-    related: ["multiplicacao-de-matrizes", "soma-e-multiplo-de-matrizes", "matrizes-positivas-definidas"],
+    related: ["multiplicacao-de-matrizes", "soma-e-multiplo-de-matrizes", "rede-neural-em-matrizes", "matrizes-positivas-definidas"],
   },
   "produto-de-kronecker": {
     slug: "produto-de-kronecker",
@@ -88,7 +88,7 @@ export const tensores = {
     keywords: ["regra da cadeia", "jacobiana", "retropropagação", "backpropagation", "gradiente", "camadas"],
     summary: "Derivada de uma sequência de etapas é um produto de matrizes. Multiplicar de trás para a frente é o segredo das redes neurais.",
     authored: true,
-    related: ["derivadas-com-vetores-e-matrizes", "jacobiano", "multiplicar-matrizes-mais-rapido"],
+    related: ["derivadas-com-vetores-e-matrizes", "jacobiano", "rede-neural-em-matrizes", "multiplicar-matrizes-mais-rapido"],
   },
   "cheat-sheet-de-tensores": {
     slug: "cheat-sheet-de-tensores",

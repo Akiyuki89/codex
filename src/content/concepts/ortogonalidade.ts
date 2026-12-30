@@ -55,7 +55,7 @@ export const ortogonalidade = {
     keywords: ["cosseno", "similaridade", "semelhança", "textos", "busca", "ângulo", "embeddings", "recomendação"],
     summary: "Compare direções e esqueça os tamanhos. É assim que se acha o texto parecido.",
     authored: true,
-    related: ["angulo-entre-vetores", "produto-interno", "embeddings"],
+    related: ["angulo-entre-vetores", "produto-interno", "palavras-como-vetores", "embeddings"],
   },
   "matriz-de-gram": {
     slug: "matriz-de-gram",

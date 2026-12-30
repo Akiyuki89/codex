@@ -83,8 +83,8 @@ $$
 $$
 
 - **Foto:** recortar uma pessoa do fundo é uma máscara. Escurecer as bordas é uma máscara de números entre 0 e 1.
-- **Notas que faltam:** em recomendação, o erro só conta onde há nota.
-- **Redes neurais:** a derivada da ativação entra casa a casa, e portões decidem o que passa.
+- **Notas que faltam:** em [recomendação](/conceitos/sistemas-de-recomendacao-com-matrizes), o erro só conta onde há nota.
+- **[Redes neurais](/conceitos/rede-neural-em-matrizes):** a derivada da ativação entra casa a casa, e portões decidem o que passa.
 
 > [!sim] Diagonal faz o mesmo em vetores
 >

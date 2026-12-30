@@ -88,7 +88,7 @@ $$
 (I - A)^{-1} = I + A + A^2 + A^3 + \dots
 $$
 
-É a soma da [progressão geométrica](/conceitos/serie-geometrica), com matrizes. Na economia de Leontief, cada parcela é uma rodada de compras.
+É a soma da [progressão geométrica](/conceitos/serie-geometrica), com matrizes. Na [economia de Leontief](/conceitos/modelo-de-leontief), cada parcela é uma rodada de compras.
 
 ## Treine
 

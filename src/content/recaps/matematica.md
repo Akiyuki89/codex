@@ -2765,6 +2765,60 @@
 - Derivada de x A x, simétrica, é 2Ax.
 - Cadeia: multiplique as jacobianas, começando pelo fim.
 
+## palavras-como-vetores
+- Palavras que aparecem nos mesmos contextos ganham vetores parecidos.
+- A proximidade se mede pelo cosseno.
+- Relações como gênero ou país-capital viram direções.
+- Os vetores herdam também os preconceitos dos textos.
+
+## rede-neural-em-matrizes
+- Cada camada é uma transformação afim seguida de uma dobra.
+- Sem a dobra, mil camadas valem uma só.
+- Os números das matrizes é que são aprendidos.
+- Aprender é descer pela derivada do erro.
+
+## atencao-em-matrizes
+- Cada palavra faz uma pergunta, mostra uma etiqueta e guarda um conteúdo.
+- Produto escalar mede quanto a pergunta combina com cada etiqueta.
+- As notas viram pesos que somam 1.
+- A saída é a média dos conteúdos com esses pesos.
+
+## sistemas-de-recomendacao-com-matrizes
+- Pessoas nas linhas, filmes nas colunas, notas nas casas.
+- Cada pessoa e cada filme ganham um vetor curto.
+- A nota prevista é o produto escalar dos dois.
+- Só se cobra erro onde há nota de verdade.
+
+## laplaciana-de-um-grafo
+- É a diagonal dos graus menos a matriz de ligações.
+- Mede a soma dos quadrados das diferenças entre vizinhos.
+- Quantos autovalores zero: quantos pedaços separados.
+- O sinal do segundo autovetor sugere onde cortar.
+
+## modelo-de-leontief
+- Cada coluna diz quanto um setor gasta dos outros para produzir 1.
+- Produção é consumo interno mais o que vai para as pessoas.
+- A resposta é a inversa de I menos A vezes a demanda.
+- Essa inversa soma todas as rodadas de compras.
+
+## metodo-simplex
+- O melhor resultado está sempre em um canto da região.
+- Variáveis de folga transformam limites em equações.
+- Cada passo troca uma letra que entra por uma que sai.
+- Acaba quando nenhum aumento é mais possível.
+
+## braco-de-robo-com-matrizes
+- Ângulos das juntas para posição da mão: cinemática direta, um produto de matrizes.
+- Posição desejada para ângulos: cinemática inversa, bem mais difícil.
+- A jacobiana liga velocidade das juntas à da mão.
+- Braço esticado é um ponto em que o robô trava.
+
+## cheat-sheet-de-algebra-linear
+- Matriz é uma transformação escrita em números.
+- As colunas dizem para onde vão as setas básicas.
+- Quase tudo é: resolver, projetar, achar direções próprias ou desmontar.
+- Na dúvida, desenhe em duas dimensões.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.

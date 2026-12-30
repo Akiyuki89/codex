@@ -77,7 +77,7 @@ export const decomposicoes = {
     keywords: ["posto baixo", "aproximação", "eckart-young", "truncar", "svd", "lora", "compressão"],
     summary: "Fique com as primeiras camadas da SVD e jogue o resto. Ninguém consegue fazer melhor com tão pouco.",
     authored: true,
-    related: ["decomposicao-em-valores-singulares", "comprimir-imagem-com-svd", "pca"],
+    related: ["decomposicao-em-valores-singulares", "comprimir-imagem-com-svd", "pca", "sistemas-de-recomendacao-com-matrizes"],
   },
   "comprimir-imagem-com-svd": {
     slug: "comprimir-imagem-com-svd",

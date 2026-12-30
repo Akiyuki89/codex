@@ -10716,6 +10716,25 @@
       }
      },
      {
+      "label": "Submódulo IV.10",
+      "href": "/modulos/matematica-4-10",
+      "parent": {
+       "label": "Módulo IV",
+       "href": "/modulos/matematica-4"
+      },
+      "articles": {
+       "palavras-como-vetores": "Palavras como vetores",
+       "rede-neural-em-matrizes": "Uma rede neural em matrizes",
+       "atencao-em-matrizes": "Atenção em matrizes",
+       "sistemas-de-recomendacao-com-matrizes": "Sistemas de recomendação",
+       "laplaciana-de-um-grafo": "Laplaciana de um grafo",
+       "modelo-de-leontief": "\"Economia de Leontief: quem compra de quem\"",
+       "metodo-simplex": "Método simplex",
+       "braco-de-robo-com-matrizes": "Braço de robô com matrizes",
+       "cheat-sheet-de-algebra-linear": "Cheat sheet de álgebra linear"
+      }
+     },
+     {
       "label": "Módulo V",
       "href": "/modulos/matematica-5",
       "articles": {

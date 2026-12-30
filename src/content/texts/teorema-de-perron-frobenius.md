@@ -62,7 +62,7 @@ Frobenius estendeu: zeros são permitidos, desde que se consiga ir de qualquer �
 | [Markov](/conceitos/cadeias-de-markov) | a fração de tempo em cada estado |
 | [PageRank](/conceitos/pagerank-como-autovetor) | a importância de cada página |
 | [população](/conceitos/sistemas-dinamicos-discretos) | a proporção entre idades |
-| economia | os preços em equilíbrio |
+| [economia](/conceitos/modelo-de-leontief) | os preços em equilíbrio |
 
 Em todos, uma resposta **negativa** não faria sentido. O teorema garante que ela não aparece, e que não há duas respostas em disputa.
 

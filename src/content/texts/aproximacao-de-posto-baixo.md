@@ -91,7 +91,7 @@ Uma $m \times n$ guarda $mn$ números. Com $k$ camadas, são $k(m + n + 1)$.
 ## Onde está
 
 - **Limpar ruído:** o padrão fica nas primeiras camadas; o chiado se espalha pelas últimas.
-- **[Imagens](/conceitos/comprimir-imagem-com-svd)** e **recomendações**.
+- **[Imagens](/conceitos/comprimir-imagem-com-svd)** e **[recomendações](/conceitos/sistemas-de-recomendacao-com-matrizes)**.
 - **LoRA:** para ajustar um modelo de linguagem gigante, em vez de mudar a matriz inteira, aprende-se uma correção de posto 8 ou 16. Cabe em um computador comum.
 
 ## Treine

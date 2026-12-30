@@ -253,7 +253,7 @@ export const autovalores = {
     keywords: ["perron", "frobenius", "positiva", "dominante", "irredutível", "ranking", "crescimento"],
     summary: "Uma tabela só de números positivos tem um líder incontestável, e ele também é todo positivo.",
     authored: true,
-    related: ["cadeias-de-markov", "pagerank-como-autovetor", "metodo-da-potencia"],
+    related: ["cadeias-de-markov", "pagerank-como-autovetor", "metodo-da-potencia", "modelo-de-leontief"],
   },
   "pagerank-como-autovetor": {
     slug: "pagerank-como-autovetor",

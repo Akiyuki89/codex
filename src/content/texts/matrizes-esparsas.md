@@ -95,7 +95,7 @@ Mesma matriz, mesma resposta. Os programas gastam tempo só escolhendo a ordem, 
 
 ## Zero ou não sei?
 
-Na tabela de notas de filmes, a casa vazia não é nota zero: é **desconhecida**. Tratar como zero diria que todos detestam o que não viram. É o cuidado central dos sistemas de recomendação.
+Na tabela de notas de filmes, a casa vazia não é nota zero: é **desconhecida**. Tratar como zero diria que todos detestam o que não viram. É o cuidado central dos [sistemas de recomendação](/conceitos/sistemas-de-recomendacao-com-matrizes).
 
 ## Treine
 
