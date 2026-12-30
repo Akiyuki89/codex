@@ -11775,6 +11775,29 @@
     }
    },
    {
+    "label": "Módulo XXIV",
+    "href": "/modulos/cybersec-devsecops-24",
+    "articles": {
+     "plano-de-resposta-a-incidentes": "O plano de resposta",
+     "papeis-e-contatos-no-incidente": "Quem faz o quê: papéis e contatos",
+     "exercicios-de-mesa": "Treinar com exercícios de mesa",
+     "confirmar-um-incidente": "Confirmar: é incidente mesmo?",
+     "conter-sem-destruir-as-provas": "Conter sem destruir as provas",
+     "erradicar-e-recuperar": "Erradicar e recuperar",
+     "linha-do-tempo-do-ataque": "A linha do tempo do ataque",
+     "comunicar-um-incidente": "Falar com clientes, imprensa e autoridades",
+     "comunicar-a-anpd": "Comunicar à ANPD",
+     "ransomware-as-primeiras-horas": "Ransomware: as primeiras horas",
+     "conta-de-e-mail-invadida": "Conta de e-mail invadida",
+     "servidor-web-invadido": "Servidor web invadido",
+     "funcionario-mal-intencionado": "Funcionário mal-intencionado",
+     "fornecedor-invadido": "Fornecedor invadido",
+     "aprender-sem-procurar-culpados": "Aprender sem procurar culpados",
+     "mttd-e-mttr": "Medir a resposta: MTTD e MTTR",
+     "missao-um-incidente-do-alerta-ao-relatorio": "Missão: um incidente do alerta ao relatório"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {

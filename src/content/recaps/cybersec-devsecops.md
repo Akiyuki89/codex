@@ -1360,6 +1360,125 @@
 - Diga sempre com quanta confiança você afirma.
 - Para defender, o comportamento importa mais do que o nome.
 
+## plano-de-resposta-a-incidentes
+- O plano decide antes o que ninguém consegue decidir com medo.
+- Duas páginas lidas valem mais do que quarenta guardadas.
+- Níveis de gravidade dizem quem acordar.
+- Autorize por escrito quem pode desligar o quê.
+- Guarde uma cópia fora dos sistemas que podem cair.
+
+## papeis-e-contatos-no-incidente
+- Uma pessoa coordena, e ela não investiga.
+- Papel não é cargo; troca de dono no meio do incidente.
+- Quem registra é tão importante quanto quem conserta.
+- Turnos evitam que o cansaço crie o segundo incidente.
+- Os contatos de fora se combinam antes.
+
+## exercicios-de-mesa
+- Ninguém mexe em computador; só se conversa e decide.
+- A história chega em pedaços, e cada um complica.
+- O objetivo é achar buraco no plano, não na pessoa.
+- Leve a direção, porque as decisões difíceis são dela.
+- Termine com três consertos, com dono e data.
+
+## confirmar-um-incidente
+- Evento é o que aconteceu; incidente é o que faz mal.
+- Procure uma explicação comum e tente derrubá-la.
+- Duas fontes independentes valem mais do que uma.
+- Não espere 100% de certeza para declarar.
+- Declarar cedo e cancelar depois é barato.
+
+## conter-sem-destruir-as-provas
+- Conter é impedir que piore, e não consertar.
+- Isole da rede com a máquina ligada.
+- Colha primeiro o que some: processos, conexões, memória.
+- Se está cifrando arquivos, a pressa vence.
+- Contenha tudo que se conhece de uma vez.
+
+## erradicar-e-recuperar
+- Erradicar é tirar a causa, e não só o sintoma.
+- Máquina que teve administrador invadido se reinstala.
+- O backup pode conter a porta dos fundos.
+- Volte por etapas, com vigilância dobrada.
+- Troque as senhas depois de limpar, e não antes.
+
+## linha-do-tempo-do-ataque
+- A linha do tempo é o documento central do incidente.
+- Converta tudo para um fuso só antes de ordenar.
+- Meça o erro de cada relógio.
+- Separe a hora do fato da hora em que você soube.
+- O primeiro evento que você acha quase nunca é o primeiro.
+
+## comunicar-um-incidente
+- Uma voz só, com fatos conferidos.
+- Diga o que ainda não sabe, com hora para voltar.
+- Dê uma tarefa clara a quem foi afetado.
+- Avise as pessoas antes de elas lerem na internet.
+- Nunca minimize o que ainda pode crescer.
+
+## comunicar-a-anpd
+- Comunica-se quando há risco ou dano relevante às pessoas.
+- O prazo é de três dias úteis, para a ANPD e para os titulares.
+- Conta a partir de saber que dados pessoais foram afetados.
+- Falta informação? Comunique e complete em até vinte dias úteis.
+- Todo incidente com dados se registra, comunicado ou não.
+
+## ransomware-as-primeiras-horas
+- Isole primeiro, e proteja o backup antes de tudo.
+- Não apague os arquivos cifrados nem o bilhete.
+- Quase sempre os dados também foram copiados.
+- Descubra quando começou, para saber de onde restaurar.
+- Pagar não garante nada e pode ter consequência legal.
+
+## conta-de-e-mail-invadida
+- Encerre as sessões, porque a senha nova não faz isso sozinha.
+- Procure regras, encaminhamentos e aplicativos autorizados.
+- Confira os dados de recuperação e o segundo fator.
+- O e-mail abre as outras contas; veja quais.
+- Avise quem recebeu mensagens dela.
+
+## servidor-web-invadido
+- Tire do ar com uma página simples, e guarde a cópia.
+- Compare o que está publicado com o que está no Git.
+- Procure no log quem pediu o arquivo estranho primeiro.
+- Trate como vazadas todas as senhas daquele servidor.
+- Republique do zero, depois de fechar a entrada.
+
+## funcionario-mal-intencionado
+- A maior parte dos casos internos é descuido, e não maldade.
+- Investigue o fato, e não a pessoa.
+- Envolva jurídico e recursos humanos antes de olhar.
+- Compare com o trabalho de quem tem a mesma função.
+- Tirar o acesso no dia da saída evita muita coisa.
+
+## fornecedor-invadido
+- O incidente é dele, e o risco pode ser seu.
+- Descubra onde ele tem acesso antes de pedir explicação.
+- Troque as chaves sem esperar a confirmação.
+- Pacote de código também é fornecedor.
+- O contrato decide em quanto tempo você fica sabendo.
+
+## aprender-sem-procurar-culpados
+- Quem tem medo de punição avisa mais tarde.
+- Pergunte o que tornou o erro fácil.
+- Trate a sorte como um problema a resolver.
+- Poucas mudanças, com dono, data e prova.
+- Conte a história para quem não estava.
+
+## mttd-e-mttr
+- MTTD é o tempo até perceber; MTTR, até responder.
+- Combine onde começa e onde termina cada medida.
+- Um caso enorme distorce a média; mostre a mediana.
+- Separe por tipo de incidente e por quem descobriu.
+- Meta de tempo não pode premiar quem fecha sem investigar.
+
+## missao-um-incidente-do-alerta-ao-relatorio
+- Gere os arquivos no seu computador e trabalhe só neles.
+- Responda uma pergunta antes de abrir a próxima.
+- Anote o que sabe, o que acha e o que não sabe.
+- O relatório cabe em uma página.
+- A solução está no fim; tente antes.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.
