@@ -85,7 +85,7 @@ $$
 f \text{ contínua em } [a, b] \quad\Rightarrow\quad \text{a imagem é exatamente } [m, M]
 $$
 
-A sombra de um intervalo fechado, por uma função contínua, é **outro intervalo fechado**. Não se rasga, não perde as pontas, não foge para o infinito. Quase todos os teoremas grandes do Cálculo, do [valor médio](/conceitos/teorema-do-valor-medio) ao fundamental, usam esse fato em algum passo da prova.
+A sombra de um intervalo fechado, por uma função contínua, é **outro intervalo fechado**. Não se rasga, não perde as pontas, não foge para o infinito. Quase todos os teoremas grandes do Cálculo, do [valor médio](/conceitos/teorema-do-valor-medio) ao [fundamental](/conceitos/teorema-fundamental-do-calculo), usam esse fato em algum passo da prova.
 
 ## Treine
 

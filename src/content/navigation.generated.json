@@ -10161,6 +10161,37 @@
       }
      },
      {
+      "label": "Módulo III",
+      "href": "/modulos/matematica-3",
+      "articles": {
+       "o-que-e-a-integral": "O que é a integral",
+       "antiderivadas": "Antiderivadas: a derivada ao contrário",
+       "somas-de-riemann": "Somas de Riemann",
+       "integral-definida": "Integral definida",
+       "propriedades-das-integrais": "Propriedades das integrais",
+       "teorema-fundamental-do-calculo": "Teorema fundamental do cálculo",
+       "teorema-do-valor-medio-para-integrais": "Teorema do valor médio para integrais",
+       "tabela-de-integrais": "Tabela de integrais",
+       "integracao-por-substituicao": "Integração por substituição",
+       "integracao-por-partes": "Integração por partes",
+       "integrais-trigonometricas": "Integrais de potências de seno e cosseno",
+       "substituicao-trigonometrica": "Substituição trigonométrica",
+       "fracoes-parciais": "Frações parciais",
+       "qual-tecnica-de-integracao-usar": "Qual técnica de integração usar",
+       "integrais-improprias": "Integrais impróprias",
+       "integracao-numerica": "Integração numérica: trapézios e Simpson",
+       "area-entre-curvas": "Área entre curvas",
+       "volume-por-discos": "Volume de sólidos: discos e arruelas",
+       "volume-por-cascas": "Volume de sólidos: cascas cilíndricas",
+       "comprimento-de-arco": "Comprimento de arco",
+       "area-de-superficie-de-revolucao": "Área de superfície de revolução",
+       "integral-de-uma-taxa": "Integral de uma taxa: deslocamento e acúmulo",
+       "trabalho-de-uma-forca-variavel": "Trabalho de uma força variável",
+       "centro-de-massa": "Centro de massa",
+       "cheat-sheet-de-integrais": "Cheat sheet de integrais"
+      }
+     },
+     {
       "label": "Módulo IX",
       "href": "/modulos/matematica-9",
       "articles": {

@@ -11,7 +11,7 @@ export const calculo1 = {
     keywords: ["cálculo", "derivada", "integral", "limite", "newton", "leibniz", "mudança", "acúmulo"],
     summary: "A matemática do que muda. Duas perguntas, uma ideia e o mapa de tudo o que vem pela frente.",
     authored: true,
-    related: ["o-que-e-um-limite", "o-que-e-a-derivada", "a-ideia-de-limite"],
+    related: ["o-que-e-um-limite", "o-que-e-a-derivada", "o-que-e-a-integral", "a-ideia-de-limite"],
   },
   "o-que-e-um-limite": {
     slug: "o-que-e-um-limite",
@@ -264,7 +264,7 @@ export const calculo1 = {
     keywords: ["produto", "multiplicação", "derivada do produto", "leibniz", "duas funções"],
     summary: "Uma muda e a outra espera, depois trocam. Com o desenho do retângulo que cresce.",
     authored: true,
-    related: ["propriedades-das-derivadas", "regra-do-quociente", "regra-da-cadeia"],
+    related: ["propriedades-das-derivadas", "regra-do-quociente", "integracao-por-partes", "regra-da-cadeia"],
   },
   "regra-do-quociente": {
     slug: "regra-do-quociente",
@@ -286,7 +286,7 @@ export const calculo1 = {
     keywords: ["cadeia", "composta", "derivada de dentro", "derivada de fora", "função dentro de função"],
     summary: "A derivada de uma função dentro de outra: deriva por fora, copia o de dentro e multiplica pela derivada de dentro.",
     authored: true,
-    related: ["funcao-composta", "propriedades-das-derivadas", "derivacao-implicita"],
+    related: ["funcao-composta", "propriedades-das-derivadas", "derivacao-implicita", "integracao-por-substituicao"],
   },
   "derivada-da-exponencial-e-do-logaritmo": {
     slug: "derivada-da-exponencial-e-do-logaritmo",
@@ -363,7 +363,7 @@ export const calculo1 = {
     keywords: ["tabela", "fórmulas", "derivadas", "consulta", "lista", "formulário"],
     summary: "Todas as derivadas que você precisa ter à mão, com o jeito certo de usar quando há algo dentro.",
     authored: true,
-    related: ["propriedades-das-derivadas", "regra-da-cadeia", "cheat-sheet-de-limites-e-derivadas"],
+    related: ["propriedades-das-derivadas", "regra-da-cadeia", "tabela-de-integrais", "cheat-sheet-de-limites-e-derivadas"],
   },
   "teorema-de-fermat-e-pontos-criticos": {
     slug: "teorema-de-fermat-e-pontos-criticos",
@@ -396,7 +396,7 @@ export const calculo1 = {
     keywords: ["valor médio", "lagrange", "tvm", "velocidade média", "secante", "tangente paralela"],
     summary: "Em algum instante, a velocidade foi exatamente igual à média. O teorema por trás do radar de trecho.",
     authored: true,
-    related: ["teorema-de-rolle", "taxa-de-variacao", "crescimento-e-decrescimento"],
+    related: ["teorema-de-rolle", "taxa-de-variacao", "crescimento-e-decrescimento", "antiderivadas"],
   },
   "regra-de-lhopital": {
     slug: "regra-de-lhopital",
@@ -484,7 +484,7 @@ export const calculo1 = {
     keywords: ["posição", "velocidade", "aceleração", "movimento", "queda livre", "física", "s(t)", "v(t)"],
     summary: "O movimento contado por uma função e suas duas primeiras derivadas.",
     authored: true,
-    related: ["derivadas-de-ordem-superior", "taxa-de-variacao", "derivadas-trigonometricas"],
+    related: ["derivadas-de-ordem-superior", "taxa-de-variacao", "integral-de-uma-taxa", "derivadas-trigonometricas"],
   },
   "aproximacao-linear": {
     slug: "aproximacao-linear",
@@ -517,6 +517,6 @@ export const calculo1 = {
     keywords: ["fórmulas", "resumo", "cálculo 1", "consulta", "limites", "derivadas", "teoremas", "formulário"],
     summary: "Cálculo 1 inteiro em uma página: propriedades, regras, teoremas e o que cada sinal quer dizer.",
     authored: true,
-    related: ["propriedades-dos-limites", "propriedades-das-derivadas", "tabela-de-derivadas"],
+    related: ["propriedades-dos-limites", "propriedades-das-derivadas", "tabela-de-derivadas", "cheat-sheet-de-integrais"],
   },
 } satisfies ConceptMap;

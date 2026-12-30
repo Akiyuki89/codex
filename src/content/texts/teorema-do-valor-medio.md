@@ -61,7 +61,7 @@ O teorema raramente é usado para achar o $c$. Ele serve para provar fatos que �
 
 **2. Derivada zero em todo o intervalo quer dizer constante.** Pela mesma conta, $f(x_2) - f(x_1) = 0$.
 
-**3. Mesma derivada quer dizer a mesma função, a menos de uma constante.** Se $f' = g'$, então $(f - g)' = 0$, e $f - g$ é constante. É daqui que vem o “$+\,C$” das integrais.
+**3. Mesma derivada quer dizer a mesma função, a menos de uma constante.** Se $f' = g'$, então $(f - g)' = 0$, e $f - g$ é constante. É daqui que vem o “$+\,C$” das [integrais](/conceitos/antiderivadas).
 
 **4. Derivada limitada controla o quanto a função anda.** Se $\lvert f' \rvert \le M$, então:
 

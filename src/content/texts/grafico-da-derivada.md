@@ -90,7 +90,7 @@ Se você recebe o gráfico de $f'$, traduza cada altura em inclinação:
 
 > [!atencao] A altura inicial se perde
 >
-> $x^2$ e $x^2 + 10$ têm a mesma derivada. Pelo gráfico de $f'$ dá para desenhar a **forma** de $f$, mas não a que altura ela está. Esse é o “mais C” das antiderivadas.
+> $x^2$ e $x^2 + 10$ têm a mesma derivada. Pelo gráfico de $f'$ dá para desenhar a **forma** de $f$, mas não a que altura ela está. Esse é o “mais C” das [antiderivadas](/conceitos/antiderivadas).
 
 ## Cada derivada desce um degrau
 

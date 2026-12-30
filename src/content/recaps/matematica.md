@@ -749,6 +749,156 @@
 - f' dá sobe e desce; f'' dá tigela e boné.
 - Todo teorema tem condições: confira antes de usar.
 
+## o-que-e-a-integral
+- A integral soma pedacinhos: altura vezes uma largura minúscula, muitas vezes.
+- No gráfico, é a área entre a curva e o eixo.
+- No dia a dia, é o total acumulado de algo que varia.
+- O símbolo é um S esticado, de soma; o dx é a largura do pedacinho.
+
+## antiderivadas
+- Antiderivada de f é uma função F cuja derivada é f.
+- São infinitas, todas iguais a menos de uma constante: por isso o + C.
+- Para potências: some 1 ao expoente e divida pelo novo expoente.
+- Toda resposta se confere derivando.
+
+## somas-de-riemann
+- Corte o intervalo em n pedaços de largura (b − a)/n.
+- Em cada um, a altura é o valor da função em algum ponto do pedaço.
+- Some altura vezes largura. Depois faça n crescer sem parar.
+- Esquerda, direita ou meio: no limite, tanto faz.
+
+## integral-definida
+- Tem dois limites, embaixo e em cima, e dá um número.
+- Acima do eixo soma; abaixo do eixo desconta.
+- Integral zero não quer dizer função zero: os pedaços podem se cancelar.
+- Para a área de verdade, separe nos zeros e use o módulo.
+
+## propriedades-das-integrais
+- Constante sai para fora; a integral da soma é a soma das integrais.
+- Trocar os limites de lugar troca o sinal.
+- Dá para emendar: de a até c é de a até b mais de b até c.
+- Função ímpar em intervalo simétrico dá zero; par dá o dobro da metade.
+
+## teorema-fundamental-do-calculo
+- Para calcular a área: ache a antiderivada e faça F(b) − F(a).
+- A derivada da área acumulada até x é a altura da curva em x.
+- Se o limite de cima é uma função, multiplique pela derivada dela.
+- Exige função contínua no intervalo.
+
+## teorema-do-valor-medio-para-integrais
+- Valor médio: a integral dividida pelo tamanho do intervalo.
+- É a altura do retângulo com a mesma área e a mesma base.
+- Uma função contínua atinge o seu valor médio em algum ponto.
+- Não é a média das pontas, salvo em retas.
+
+## tabela-de-integrais
+- É a tabela de derivadas lida da direita para a esquerda.
+- Com ax + b dentro, divida o resultado por a.
+- 1/x dá logaritmo; 1/(1+x²) dá arco tangente.
+- Confira sempre derivando a resposta.
+
+## integracao-por-substituicao
+- É a regra da cadeia ao contrário.
+- Escolha u como o pedaço de dentro; a derivada dele deve estar por perto.
+- Troque tudo, inclusive o dx. Nenhum x pode sobrar.
+- Em integral definida, troque também os limites.
+
+## integracao-por-partes
+- ∫ u dv = u·v − ∫ v du: a regra do produto ao contrário.
+- Escolha como u o que fica mais simples ao derivar.
+- LIATE ajuda: logaritmo, inversa, algébrica, trigonométrica, exponencial.
+- Às vezes repete duas vezes; às vezes a integral original volta, e se isola.
+
+## integrais-trigonometricas
+- Um expoente ímpar: separe um fator, troque o resto e substitua.
+- Todos pares: use as fórmulas do ângulo metade.
+- A ferramenta de troca é sen² + cos² = 1.
+- Para tangente e secante, a troca é sec² = 1 + tg².
+
+## substituicao-trigonometrica
+- a² − x²: troque x por a·sen θ.
+- a² + x²: troque x por a·tg θ.
+- x² − a²: troque x por a·sec θ.
+- No fim, desenhe o triângulo para voltar a x.
+
+## fracoes-parciais
+- Só vale com grau de cima menor que o de baixo; se não for, divida antes.
+- Fator simples: A sobre o fator. Repetido: uma fração para cada potência.
+- Fator do segundo grau sem raízes: Ax + B em cima.
+- Para achar as letras, substitua as raízes.
+
+## qual-tecnica-de-integracao-usar
+- Primeiro arrume com álgebra; metade das integrais acaba aí.
+- Depois tente substituição, sempre antes das outras.
+- Produto de tipos diferentes: partes. Fração de polinômios: parciais.
+- Raiz de quadrados: troca trigonométrica. Nada serviu: numérica.
+
+## integrais-improprias
+- Troque o infinito por uma letra, integre e faça o limite.
+- Limite finito: converge. Senão, diverge.
+- ∫ de 1 a ∞ de 1/x^p converge só para p maior que 1.
+- Se a função explode no meio, parta a integral ali.
+
+## integracao-numerica
+- Trapézios: pontas com peso 1, meio com peso 2, vezes h/2.
+- Simpson: pesos 1, 4, 2, 4, …, 1, vezes h/3; n precisa ser par.
+- Dobrar n divide o erro do trapézio por 4 e o de Simpson por 16.
+- Serve também para tabelas de medidas, sem fórmula nenhuma.
+
+## area-entre-curvas
+- Área = integral de (curva de cima menos curva de baixo).
+- Os limites são os pontos em que as curvas se cruzam.
+- Se elas trocam de posição, separe em pedaços.
+- Às vezes é mais fácil fatiar deitado: direita menos esquerda, em y.
+
+## volume-por-discos
+- Volume = integral da área da fatia.
+- Girou em torno do eixo x: cada fatia é um disco de raio f(x).
+- Com buraco no meio: disco de fora menos disco de dentro.
+- Subtraia os quadrados, e não o quadrado da diferença.
+
+## volume-por-cascas
+- Cada casca, aberta, é uma folha: comprimento 2πr, altura h, espessura dx.
+- Volume = integral de 2π · raio · altura.
+- Fatias paralelas ao eixo de giro dão cascas; perpendiculares, discos.
+- Os dois métodos dão o mesmo volume; escolha o da conta menor.
+
+## comprimento-de-arco
+- Cada pedacinho da curva é a hipotenusa de um triângulo minúsculo.
+- L = integral da raiz de 1 mais a derivada ao quadrado.
+- Quase nunca tem fórmula: use Simpson.
+- Em curva paramétrica, some os quadrados das duas derivadas.
+
+## area-de-superficie-de-revolucao
+- Cada pedacinho da curva, ao girar, vira uma fita.
+- Área da fita: 2π · raio · comprimento do pedacinho.
+- Use o comprimento inclinado ds, e não dx.
+- A esfera sai daí: 4πr².
+
+## integral-de-uma-taxa
+- A integral de uma taxa é a variação total.
+- Valor final = valor inicial + integral da taxa.
+- Entra e sai ao mesmo tempo: integre a diferença.
+- Deslocamento usa v; distância usa o módulo de v.
+
+## trabalho-de-uma-forca-variavel
+- Trabalho = integral da força ao longo do caminho.
+- No gráfico, é a área embaixo da força.
+- Mola: força k·x, trabalho k·x²/2.
+- Para bombear água, some fatias: peso da fatia vezes a altura que ela sobe.
+
+## centro-de-massa
+- É a média das posições, em que cada uma pesa conforme a massa.
+- Em x: integral de x·f(x), dividida pela área.
+- Em y: integral de f(x)²/2, dividida pela área.
+- Um eixo de simetria sempre passa pelo centro de massa.
+
+## cheat-sheet-de-integrais
+- Definida dá número; indefinida dá função e leva + C.
+- F(b) − F(a): o coração de tudo.
+- Substituição para cadeia, partes para produto, parciais para fração.
+- Para montar uma aplicação: escreva um pedacinho e some.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.
