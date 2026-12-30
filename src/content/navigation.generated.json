@@ -10657,6 +10657,28 @@
       }
      },
      {
+      "label": "Submódulo IV.7",
+      "href": "/modulos/matematica-4-7",
+      "parent": {
+       "label": "Módulo IV",
+       "href": "/modulos/matematica-4"
+      },
+      "articles": {
+       "formas-quadraticas": "Formas quadráticas",
+       "matrizes-positivas-definidas": "Matrizes positivas definidas",
+       "conicas-com-autovalores": "Cônicas e quádricas com autovalores",
+       "decomposicao-de-cholesky": "Decomposição de Cholesky",
+       "decomposicao-em-valores-singulares": "Decomposição em valores singulares (SVD)",
+       "calcular-uma-svd": "Calcular uma SVD, passo a passo",
+       "aproximacao-de-posto-baixo": "Aproximar por uma matriz mais simples",
+       "comprimir-imagem-com-svd": "Comprimir uma imagem com SVD",
+       "pseudoinversa": "Pseudoinversa",
+       "decomposicao-polar": "Decomposição polar",
+       "qual-decomposicao-usar": "Qual decomposição usar",
+       "cheat-sheet-de-decomposicoes": "Cheat sheet de decomposições"
+      }
+     },
+     {
       "label": "Módulo V",
       "href": "/modulos/matematica-5",
       "articles": {

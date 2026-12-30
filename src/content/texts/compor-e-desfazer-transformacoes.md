@@ -99,7 +99,7 @@ Um boneco tem ombro, braço, antebraço, mão. A posição do dedo é o produto 
 
 ## Partir em vez de juntar
 
-O caminho contrário é o tema do fim do módulo: dada uma matriz, escrevê-la como sequência de movimentos simples. Toda matriz, sem exceção, é **girar, esticar nos eixos, girar**. É a SVD.
+O caminho contrário é o tema do fim do módulo: dada uma matriz, escrevê-la como sequência de movimentos simples. Toda matriz, sem exceção, é **girar, esticar nos eixos, girar**. É a [SVD](/conceitos/decomposicao-em-valores-singulares).
 
 ## Treine
 

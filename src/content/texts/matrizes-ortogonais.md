@@ -78,7 +78,7 @@ No espaço, com $\det = 1$, é sempre um giro em torno de **algum** eixo, por ma
 
 ## Por que o computador as adora
 
-Contas arredondadas acumulam erro. Uma matriz comum pode **ampliar** esse erro mil vezes. A ortogonal não amplia nada: ela preserva tamanhos, inclusive o tamanho do erro. Por isso os métodos mais confiáveis são montados com elas: [QR](/conceitos/decomposicao-qr), [Householder](/conceitos/reflexoes-de-householder), SVD.
+Contas arredondadas acumulam erro. Uma matriz comum pode **ampliar** esse erro mil vezes. A ortogonal não amplia nada: ela preserva tamanhos, inclusive o tamanho do erro. Por isso os métodos mais confiáveis são montados com elas: [QR](/conceitos/decomposicao-qr), [Householder](/conceitos/reflexoes-de-householder), [SVD](/conceitos/decomposicao-em-valores-singulares).
 
 > [!sim] Retangulares com colunas ortonormais
 >

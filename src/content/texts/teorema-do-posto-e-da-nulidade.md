@@ -84,7 +84,7 @@ Junte as linhas, com $A^T$. Com $A$ de tamanho $m \times n$ e posto $r$:
 | coluna | $\mathbb{R}^m$ | $r$ |
 | núcleo de $A^T$ | $\mathbb{R}^m$ | $m - r$ |
 
-Os dois da entrada se completam em ângulo reto, e os dois da saída também. É o retrato completo de uma matriz, e na SVD aparece uma base para cada um.
+Os dois da entrada se completam em ângulo reto, e os dois da saída também. É o retrato completo de uma matriz, e na [SVD](/conceitos/decomposicao-em-valores-singulares) aparece uma base para cada um.
 
 ## Conferir em um exemplo
 

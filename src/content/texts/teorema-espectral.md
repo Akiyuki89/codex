@@ -77,11 +77,11 @@ $$
 A = \lambda_1\vec{q}_1\vec{q}_1^{\,T} + \lambda_2\vec{q}_2\vec{q}_2^{\,T} + \dots
 $$
 
-É a **decomposição espectral**. Se um $\lambda$ é minúsculo, a fatia dele pode ser jogada fora. Daí nascem a [PCA](/conceitos/pca) e a compressão.
+É a **decomposição espectral**. Se um $\lambda$ é minúsculo, a fatia dele pode ser jogada fora. Daí nascem a [PCA](/conceitos/pca) e a [compressão](/conceitos/aproximacao-de-posto-baixo).
 
 ## Por que tanta coisa é simétrica
 
-“O quanto A influi em B é o quanto B influi em A.” Distâncias entre cidades, [correlações](/conceitos/matriz-de-gram), forças entre molas, amizades em uma rede, [segundas derivadas](/conceitos/teste-da-hessiana). E $A^TA$ é simétrica para **qualquer** $A$, o que leva à SVD.
+“O quanto A influi em B é o quanto B influi em A.” Distâncias entre cidades, [correlações](/conceitos/matriz-de-gram), forças entre molas, amizades em uma rede, [segundas derivadas](/conceitos/teste-da-hessiana). E $A^TA$ é simétrica para **qualquer** $A$, o que leva à [SVD](/conceitos/decomposicao-em-valores-singulares).
 
 > [!sim] O nome “espectral”
 >

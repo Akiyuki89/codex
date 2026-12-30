@@ -64,7 +64,7 @@ A vantagem: o produto vetorial só existe em 3D. Gram dá a área de dois vetore
 
 ## Sempre positiva
 
-Para qualquer $\vec{x}$: $\vec{x}^T(A^TA)\vec{x} = \lVert A\vec{x} \rVert^2 \geq 0$. Um quadrado nunca é negativo. Por isso toda matriz de Gram é positiva, e positiva **definida** quando os vetores são independentes. Também vale a volta: toda matriz positiva é a Gram de alguém.
+Para qualquer $\vec{x}$: $\vec{x}^T(A^TA)\vec{x} = \lVert A\vec{x} \rVert^2 \geq 0$. Um quadrado nunca é negativo. Por isso toda matriz de Gram é [positiva](/conceitos/matrizes-positivas-definidas), e positiva **definida** quando os vetores são independentes. Também vale a volta: toda matriz positiva é a Gram de alguém.
 
 > [!nao] $A^TA$ e $AA^T$ não são a mesma
 >

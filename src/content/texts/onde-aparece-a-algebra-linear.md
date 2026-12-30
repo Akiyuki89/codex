@@ -36,7 +36,7 @@ Uma ideia mais antiga também é de álgebra linear: descobrir as páginas **mai
 
 ## 3. Imagens
 
-Uma foto em tons de cinza **já é** uma matriz: cada número é o brilho de um ponto. Clarear é multiplicar por um número. Borrar é trocar cada ponto pela média dos vizinhos. E dá para guardar a foto com muito menos números, jogando fora o que o olho não nota: é a compressão com SVD.
+Uma foto em tons de cinza **já é** uma matriz: cada número é o brilho de um ponto. Clarear é multiplicar por um número. Borrar é trocar cada ponto pela média dos vizinhos. E dá para guardar a foto com muito menos números, jogando fora o que o olho não nota: é a [compressão com SVD](/conceitos/comprimir-imagem-com-svd).
 
 ## 4. Inteligência artificial
 

@@ -2591,6 +2591,78 @@
 - Base de autovetores: a matriz fica diagonal.
 - Simétrica: tudo real e em ângulo reto.
 
+## formas-quadraticas
+- Só tem termos de grau 2: quadrados e produtos cruzados.
+- Escreve-se com uma matriz simétrica no meio.
+- O coeficiente de xy se divide em duas metades.
+- Os sinais dos autovalores dizem o formato.
+
+## matrizes-positivas-definidas
+- É simétrica, e a forma quadrática dela é sempre positiva fora do zero.
+- Equivale a ter todos os autovalores positivos.
+- Teste na mão: os determinantes dos cantos são todos positivos.
+- Garante um mínimo único e contas estáveis.
+
+## conicas-com-autovalores
+- Monte a matriz simétrica dos termos de grau 2.
+- Os autovetores são os eixos da curva.
+- Semieixo: um sobre a raiz do autovalor.
+- Mesmos sinais, elipse; sinais trocados, hipérbole.
+
+## decomposicao-de-cholesky
+- Vale só para simétricas positivas definidas.
+- Escreve A como L vezes L transposta, com L triangular.
+- Custa metade da LU e não precisa trocar linhas.
+- Raiz de número negativo no meio: a matriz não era positiva.
+
+## decomposicao-em-valores-singulares
+- Vale para toda matriz, até as retangulares.
+- V gira, Sigma estica, U gira de novo.
+- Os valores singulares são os semieixos da elipse em que o círculo vira.
+- Quantos não são zero: esse é o posto.
+
+## calcular-uma-svd
+- Os autovalores de A transposta A são os quadrados dos valores singulares.
+- Os autovetores dela são as colunas de V.
+- Cada u é A vezes v dividido pelo valor singular.
+- Confira com A v igual a sigma u.
+
+## aproximacao-de-posto-baixo
+- Guarde os k maiores valores singulares e apague os outros.
+- É a melhor aproximação possível com posto k.
+- O erro é exatamente o que foi apagado.
+- Funciona bem quando os valores caem depressa.
+
+## comprimir-imagem-com-svd
+- Cada ponto da imagem é um número entre 0 e 255.
+- Cada camada é um padrão de linhas vezes um de colunas.
+- As primeiras camadas dão as formas; as últimas, os detalhes.
+- Bordas retas pedem poucas camadas; diagonais pedem muitas.
+
+## pseudoinversa
+- Existe para toda matriz, até retangular.
+- Pela SVD: inverta os valores não nulos e deixe os zeros.
+- Sistema impossível: dá mínimos quadrados.
+- Sistema com infinitas soluções: dá a de menor tamanho.
+
+## decomposicao-polar
+- Escreve A como Q vezes P: giro vezes esticada.
+- Imita a forma polar dos complexos.
+- Sai pronta da SVD.
+- Q é a matriz ortogonal mais próxima de A.
+
+## qual-decomposicao-usar
+- Sistema quadrado comum: LU.
+- Simétrica positiva: Cholesky.
+- Mínimos quadrados: QR.
+- Repetir muitas vezes: diagonalize. Dúvida, posto ou resumo: SVD.
+
+## cheat-sheet-de-decomposicoes
+- Sinais dos autovalores dizem se é tigela, morro ou sela.
+- Cholesky é a raiz das positivas.
+- SVD: gira, estica, gira.
+- Cortar camadas da SVD dá o melhor resumo possível.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.

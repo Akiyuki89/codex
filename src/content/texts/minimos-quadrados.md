@@ -67,7 +67,7 @@ Há um preço: um valor absurdo **puxa** muito. Veja [normas](/conceitos/normas-
 
 ## Quando a resposta é única
 
-Se as colunas de $A$ são **independentes**, $A^TA$ tem inversa, e a solução é uma só. Se não, há infinitas igualmente boas, e a pseudoinversa escolhe a menor.
+Se as colunas de $A$ são **independentes**, $A^TA$ tem inversa, e a solução é uma só. Se não, há infinitas igualmente boas, e a [pseudoinversa](/conceitos/pseudoinversa) escolhe a menor.
 
 > [!nao] Não multiplique por A inversa
 >

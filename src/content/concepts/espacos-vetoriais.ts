@@ -165,7 +165,7 @@ export const espacosVetoriais = {
     keywords: ["posto", "rank", "pivôs", "característica", "informação", "independentes", "posto completo"],
     summary: "Quantas informações de verdade a tabela tem. É só contar os pivôs.",
     authored: true,
-    related: ["espaco-coluna-e-espaco-linha", "teorema-do-posto-e-da-nulidade", "quantas-solucoes-tem-um-sistema"],
+    related: ["espaco-coluna-e-espaco-linha", "teorema-do-posto-e-da-nulidade", "quantas-solucoes-tem-um-sistema", "comprimir-imagem-com-svd"],
   },
   "teorema-do-posto-e-da-nulidade": {
     slug: "teorema-do-posto-e-da-nulidade",

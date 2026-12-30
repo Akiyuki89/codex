@@ -82,13 +82,13 @@ $$
 
 Nove números feitos de seis. A tabuada é assim: posto 1.
 
-Em uma matriz $1000 \times 1000$ de posto 1, um **milhão** de números cabe em **dois mil**. E uma de posto 20 cabe em 40 mil. É a ideia por trás de comprimir imagens e de ajustar grandes modelos de linguagem mudando poucos números.
+Em uma matriz $1000 \times 1000$ de posto 1, um **milhão** de números cabe em **dois mil**. E uma de posto 20 cabe em 40 mil. É a ideia por trás de [comprimir imagens](/conceitos/comprimir-imagem-com-svd) e de ajustar grandes modelos de linguagem mudando poucos números.
 
 ## Na vida real, quase
 
 > [!atencao] Posto e ruído
 >
-> Meça de novo a matriz do exemplo, com pequenos erros: $5,001$ no lugar de $5$. O posto exato vira 3. A **informação** continua sendo 2. Na prática se conta quantas direções são grandes e quantas são só ruído, com os valores singulares.
+> Meça de novo a matriz do exemplo, com pequenos erros: $5,001$ no lugar de $5$. O posto exato vira 3. A **informação** continua sendo 2. Na prática se conta quantas direções são grandes e quantas são só ruído, com os [valores singulares](/conceitos/decomposicao-em-valores-singulares).
 
 ## Treine
 

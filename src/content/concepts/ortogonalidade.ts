@@ -66,7 +66,7 @@ export const ortogonalidade = {
     keywords: ["gram", "ata", "produtos internos", "tabela", "determinante", "volume", "independência"],
     summary: "A tabela de todos os produtos internos entre alguns vetores. Ela sabe tamanhos, ângulos e volumes.",
     authored: true,
-    related: ["matriz-transposta", "produto-interno", "minimos-quadrados"],
+    related: ["matriz-transposta", "produto-interno", "minimos-quadrados", "matrizes-positivas-definidas"],
   },
   "vetores-ortogonais": {
     slug: "vetores-ortogonais",

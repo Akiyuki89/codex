@@ -83,7 +83,7 @@ Uma folha, centro $(1, 0, 2)$
 
 ## Com termos misturados
 
-Se aparecer $xy$, $xz$ ou $yz$, a quádrica está **girada**. No plano, um ângulo resolvia. No espaço, monta-se uma matriz 3 por 3 e procuram-se os [autovalores](/conceitos/autovalores-e-autovetores): são os três coeficientes depois de endireitar, e os sinais deles entram na mesma tabela. É a ligação com as formas quadráticas.
+Se aparecer $xy$, $xz$ ou $yz$, a quádrica está **girada**. No plano, um ângulo resolvia. No espaço, monta-se uma matriz 3 por 3 e procuram-se os [autovalores](/conceitos/autovalores-e-autovetores): são os três coeficientes depois de endireitar, e os sinais deles entram na mesma tabela. É a ligação com as [formas quadráticas](/conceitos/formas-quadraticas).
 
 ## Por que só essas?
 

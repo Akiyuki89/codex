@@ -78,7 +78,7 @@ Em todos, valem [as mesmas regras](/conceitos/propriedades-do-produto-interno), 
 
 ## Escrito com matriz
 
-$\langle \vec{u}, \vec{v} \rangle = \vec{u}^{\,T}\vec{v}$. Com pesos, entra uma matriz no meio: $\vec{u}^{\,T}W\vec{v}$. Para dar certo, $W$ tem de ser simétrica e positiva definida.
+$\langle \vec{u}, \vec{v} \rangle = \vec{u}^{\,T}\vec{v}$. Com pesos, entra uma matriz no meio: $\vec{u}^{\,T}W\vec{v}$. Para dar certo, $W$ tem de ser simétrica e [positiva definida](/conceitos/matrizes-positivas-definidas).
 
 > [!atencao] Notações
 >

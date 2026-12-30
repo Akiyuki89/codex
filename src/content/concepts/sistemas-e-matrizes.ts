@@ -242,7 +242,7 @@ export const sistemasEMatrizes = {
     keywords: ["lu", "decomposição", "fatoração", "triangular", "escalonamento", "plu", "resolver sistemas"],
     summary: "Guarde o escalonamento em duas matrizes triangulares e resolva cem sistemas pelo preço de um.",
     authored: true,
-    related: ["escalonamento", "matrizes-elementares"],
+    related: ["escalonamento", "matrizes-elementares", "qual-decomposicao-usar", "decomposicao-de-cholesky"],
   },
   "o-que-o-determinante-mede": {
     slug: "o-que-o-determinante-mede",

@@ -132,7 +132,7 @@ export const autovalores = {
     keywords: ["teorema espectral", "simétrica", "ortogonal", "autovalores reais", "diagonalização", "eixos"],
     summary: "A melhor notícia da álgebra linear. Simétrica tem autovalores reais e autovetores em ângulo reto, sempre.",
     authored: true,
-    related: ["diagonalizar-uma-matriz", "matrizes-ortogonais", "pca"],
+    related: ["diagonalizar-uma-matriz", "matrizes-ortogonais", "formas-quadraticas", "pca"],
   },
   "matrizes-hermitianas-e-unitarias": {
     slug: "matrizes-hermitianas-e-unitarias",
@@ -187,7 +187,7 @@ export const autovalores = {
     keywords: ["rayleigh", "quociente", "máximo", "mínimo", "autovalor", "simétrica", "estimar", "otimização"],
     summary: "Dê um palpite de autovetor e ele devolve um ótimo palpite de autovalor. O topo da montanha é o maior deles.",
     authored: true,
-    related: ["teorema-espectral", "metodo-da-potencia", "multiplicadores-de-lagrange"],
+    related: ["teorema-espectral", "metodo-da-potencia", "formas-quadraticas", "multiplicadores-de-lagrange"],
   },
   "metodo-da-potencia": {
     slug: "metodo-da-potencia",
