@@ -117,7 +117,7 @@ Só a exponencial faz isso: $y = C e^{kx}$. Então, sempre que a frase valer, vo
 - **material radioativo**: $k < 0$, quanto mais há, mais se desintegra;
 - **remédio no sangue**: o corpo elimina uma fração por hora.
 
-Isso é uma equação diferencial: a incógnita não é um número, é uma função. E você acabou de resolver a mais importante delas.
+Isso é uma [equação diferencial](/conceitos/o-que-e-uma-equacao-diferencial): a incógnita não é um número, é uma função. E você acabou de resolver a mais importante delas.
 
 E por que só ela? Suponha que $y' = ky$. Olhe para $\frac{y}{e^{kx}}$ e derive pelo quociente. O de cima dá $kye^{kx} - yke^{kx} = 0$. Derivada zero quer dizer **constante**. Logo, $y = Ce^{kx}$. Não há outra.
 

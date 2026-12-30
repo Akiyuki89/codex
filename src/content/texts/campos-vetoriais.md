@@ -83,7 +83,7 @@ ponto ambar: 0.4*exp(tempo) 2.2*exp(-tempo)
 
 O campo é $(x, -y)$: estica na horizontal e aperta na vertical. A folha segue $x = 0,4e^t$, $y = 2,2e^{-t}$. Multiplique os dois: $xy = 0,88$, sempre. O caminho é uma [hipérbole](/conceitos/funcoes-racionais).
 
-Achar essas curvas é resolver uma equação diferencial.
+Achar essas curvas é resolver uma [equação diferencial](/conceitos/o-que-e-uma-equacao-diferencial).
 
 ## Todo gradiente é um campo
 

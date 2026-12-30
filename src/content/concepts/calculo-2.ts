@@ -143,7 +143,7 @@ export const calculo2 = {
     keywords: ["frações parciais", "decomposição", "racional", "denominador", "fatorar", "logaritmo"],
     summary: "Desfazer a soma de frações: uma fração impossível vira duas ou três fáceis.",
     authored: true,
-    related: ["divisao-de-polinomios", "expressoes-algebricas-e-fatoracao", "tabela-de-integrais"],
+    related: ["divisao-de-polinomios", "expressoes-algebricas-e-fatoracao", "tabela-de-integrais", "equacao-logistica"],
   },
   "qual-tecnica-de-integracao-usar": {
     slug: "qual-tecnica-de-integracao-usar",
@@ -242,7 +242,7 @@ export const calculo2 = {
     keywords: ["taxa", "acúmulo", "deslocamento", "distância", "variação total", "vazão", "torneira"],
     summary: "Sabe a rapidez com que algo muda? Integre e descubra o quanto mudou no total.",
     authored: true,
-    related: ["velocidade-e-aceleracao", "teorema-fundamental-do-calculo", "integral-definida"],
+    related: ["velocidade-e-aceleracao", "teorema-fundamental-do-calculo", "integral-definida", "o-que-e-uma-equacao-diferencial"],
   },
   "trabalho-de-uma-forca-variavel": {
     slug: "trabalho-de-uma-forca-variavel",
@@ -253,7 +253,7 @@ export const calculo2 = {
     keywords: ["trabalho", "força", "mola", "hooke", "energia", "joule", "bombear água"],
     summary: "Força vezes distância só serve se a força não muda. Quando muda, some pedacinhos.",
     authored: true,
-    related: ["integral-de-uma-taxa", "integral-definida", "integral-de-linha-de-um-campo-vetorial"],
+    related: ["integral-de-uma-taxa", "integral-definida", "integral-de-linha-de-um-campo-vetorial", "massa-mola-e-amortecimento"],
   },
   "centro-de-massa": {
     slug: "centro-de-massa",

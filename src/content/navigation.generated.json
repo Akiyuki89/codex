@@ -10272,6 +10272,35 @@
       }
      },
      {
+      "label": "Módulo VII",
+      "href": "/modulos/matematica-7",
+      "articles": {
+       "o-que-e-uma-equacao-diferencial": "O que é uma equação diferencial",
+       "campo-de-direcoes": "Campo de direções",
+       "teorema-de-existencia-e-unicidade": "Teorema de existência e unicidade",
+       "equacoes-separaveis": "Equações separáveis",
+       "crescimento-e-decaimento-exponencial": "Crescimento e decaimento exponencial",
+       "equacao-logistica": "Equação logística: crescimento com limite",
+       "equacoes-lineares-de-primeira-ordem": "Equações lineares de primeira ordem e o fator integrante",
+       "equacoes-exatas": "Equações exatas",
+       "substituicoes-em-equacoes-diferenciais": "Substituições: homogêneas e Bernoulli",
+       "equacoes-lineares-homogeneas-de-segunda-ordem": "Equações lineares homogêneas de segunda ordem",
+       "massa-mola-e-amortecimento": "Massa, mola e amortecimento",
+       "coeficientes-a-determinar": "Coeficientes a determinar",
+       "variacao-de-parametros": "Variação de parâmetros",
+       "ressonancia": "Oscilação forçada e ressonância",
+       "sistemas-de-equacoes-diferenciais": "Sistemas de equações diferenciais",
+       "transformada-de-laplace": "Transformada de Laplace",
+       "propriedades-da-transformada-de-laplace": "Propriedades da transformada de Laplace",
+       "resolver-equacoes-com-laplace": "Resolver equações com Laplace",
+       "series-de-fourier": "Séries de Fourier",
+       "equacoes-diferenciais-parciais": "Equações diferenciais parciais: calor e onda",
+       "metodo-de-euler": "Método de Euler",
+       "runge-kutta": "Método de Runge-Kutta",
+       "cheat-sheet-de-equacoes-diferenciais": "Cheat sheet de equações diferenciais"
+      }
+     },
+     {
       "label": "Módulo IX",
       "href": "/modulos/matematica-9",
       "articles": {

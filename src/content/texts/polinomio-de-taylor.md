@@ -105,7 +105,7 @@ $$
 f(x) \approx f(a) + \frac{f''(a)}{2}(x - a)^2
 $$
 
-Ou seja: **todo vale liso, visto de perto, é uma parábola**. A energia de uma mola é uma parábola. Então tudo o que está em equilíbrio, uma ponte, uma molécula, um prato que balança, se comporta, para pequenos empurrões, como uma mola. É por isso que o mesmo movimento de vaivém aparece no universo inteiro. Não é coincidência: é o segundo termo de Taylor.
+Ou seja: **todo vale liso, visto de perto, é uma parábola**. A energia de uma mola é uma parábola. Então tudo o que está em equilíbrio, uma ponte, uma molécula, um prato que balança, se comporta, para pequenos empurrões, como uma mola. É por isso que o mesmo [movimento de vaivém](/conceitos/massa-mola-e-amortecimento) aparece no universo inteiro. Não é coincidência: é o segundo termo de Taylor.
 
 ## Treine
 

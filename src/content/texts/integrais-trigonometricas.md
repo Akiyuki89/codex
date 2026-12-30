@@ -125,7 +125,7 @@ $$
 
 Ondas de frequências diferentes dão **zero**. É como se fossem perpendiculares. Isso permite uma mágica: receba um som misturado, multiplique pela onda de frequência 440 e integre. Tudo o que **não** é 440 some. O resultado diz quanto daquela nota há no som.
 
-Repita para cada frequência, e a mistura está separada. Essa é a base das séries de Fourier, e do afinador do celular, do MP3 e do Wi-Fi. Tudo sai de uma integral que qualquer estudante de Cálculo 2 resolve.
+Repita para cada frequência, e a mistura está separada. Essa é a base das [séries de Fourier](/conceitos/series-de-fourier), e do afinador do celular, do MP3 e do Wi-Fi. Tudo sai de uma integral que qualquer estudante de Cálculo 2 resolve.
 
 ## Treine
 

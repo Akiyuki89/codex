@@ -198,7 +198,7 @@ export const seriesInfinitas = {
     keywords: ["aplicações", "usos", "limite com série", "integral sem fórmula", "calculadora", "soma"],
     summary: "Limites sem L'Hôpital, integrais sem fórmula, somas exatas e o botão da calculadora.",
     authored: true,
-    related: ["series-de-taylor-e-maclaurin", "regra-de-lhopital", "integracao-numerica"],
+    related: ["series-de-taylor-e-maclaurin", "regra-de-lhopital", "integracao-numerica", "equacoes-diferenciais-parciais"],
   },
   "cheat-sheet-de-series": {
     slug: "cheat-sheet-de-series",

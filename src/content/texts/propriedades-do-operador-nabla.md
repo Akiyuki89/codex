@@ -97,7 +97,7 @@ retangulo neutro: -1.5 -0.5 1 1 | 5
 | $< 0$ | mais quente que em volta | vai cair |
 | $= 0$ | na média | fica |
 
-Por isso ele aparece nas equações do calor e da onda.
+Por isso ele aparece nas [equações do calor e da onda](/conceitos/equacoes-diferenciais-parciais).
 
 **$f = x^2 + 3y^2$:** $\nabla^2 f = 2 + 6 = 8$. **$f = x^2 - y^2$:** $2 - 2 = 0$. Uma função com laplaciano zero se chama **harmônica**.
 

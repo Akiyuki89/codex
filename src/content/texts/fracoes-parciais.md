@@ -107,7 +107,7 @@ Cada pedaço tem o seu destino: fator simples dá **logaritmo**, repetido dá **
 
 Pelo teorema fundamental da álgebra, qualquer polinômio com coeficientes reais se fatora em pedaços de grau 1 e 2. Logo, qualquer fração de polinômios se quebra nas parcelas da tabela, e todas têm integral conhecida. Conclusão: **toda** função racional tem antiderivada com fórmula. É uma das poucas famílias com essa garantia.
 
-E há uma aplicação que decide epidemias. A equação logística descreve uma população que cresce até um limite. Para resolvê-la, é preciso integrar $\frac{1}{P(1 - P)}$. Frações parciais:
+E há uma aplicação que decide epidemias. A [equação logística](/conceitos/equacao-logistica) descreve uma população que cresce até um limite. Para resolvê-la, é preciso integrar $\frac{1}{P(1 - P)}$. Frações parciais:
 
 $$
 \frac{1}{P(1 - P)} = \frac{1}{P} + \frac{1}{1 - P}

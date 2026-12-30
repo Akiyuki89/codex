@@ -102,7 +102,7 @@ $$
 v = -A\omega\operatorname{sen}(\omega t) \qquad\qquad a = -A\omega^2\cos(\omega t) = -\omega^2 s
 $$
 
-A aceleração é sempre **contrária** à posição, e proporcional a ela. Quanto mais longe do centro, mais forte o puxão de volta. Essa frase, $s'' = -\omega^2 s$, descreve toda oscilação.
+A aceleração é sempre **contrária** à posição, e proporcional a ela. Quanto mais longe do centro, mais forte o puxão de volta. Essa frase, $s'' = -\omega^2 s$, descreve toda [oscilação](/conceitos/massa-mola-e-amortecimento).
 
 ## Indo mais fundo: a frase que fundou a física
 

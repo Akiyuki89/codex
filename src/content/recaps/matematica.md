@@ -1271,6 +1271,144 @@
 - Curva fechada: Green ou Stokes. Casca fechada: Gauss.
 - Confira orientação e pontos ruins antes de responder.
 
+## o-que-e-uma-equacao-diferencial
+- A incógnita não é um número: é uma função inteira.
+- A ordem é a da maior derivada que aparece.
+- A solução geral tem constantes; a condição inicial escolhe uma.
+- Conferir é fácil: derive e substitua.
+
+## campo-de-direcoes
+- A equação dá a inclinação em cada ponto do plano.
+- Desenhe tracinhos e siga: aparece a solução.
+- Onde a derivada é zero, há equilíbrio.
+- Estável atrai as soluções vizinhas; instável afasta.
+
+## teorema-de-existencia-e-unicidade
+- Se f e a derivada de f em y são contínuas, a solução existe e é única.
+- Por isso curvas-solução não se cruzam.
+- A garantia vale perto do ponto inicial, não para sempre.
+- Sem as condições, pode haver várias respostas para o mesmo começo.
+
+## equacoes-separaveis
+- Serve quando y' é um produto de uma função de x por uma de y.
+- Separe, integre os dois lados, ponha um só C, isole y.
+- Antes de dividir por y, veja se y = 0 é solução.
+- O resfriamento do café é o exemplo clássico.
+
+## crescimento-e-decaimento-exponencial
+- y' = ky dá y igual ao valor inicial vezes e^kt.
+- k positivo cresce; k negativo decai.
+- Tempo para dobrar, ou cair à metade: ln 2 dividido por k.
+- Regra dos 70: a 7% ao ano, dobra em cerca de 10 anos.
+
+## equacao-logistica
+- O fator (1 − P/M) freia o crescimento perto do limite.
+- M é a capacidade: o equilíbrio estável.
+- O crescimento é mais rápido em M/2.
+- Começo de curva em S e exponencial são quase iguais.
+
+## equacoes-lineares-de-primeira-ordem
+- Forma padrão: y' + p(x)y = q(x), com coeficiente 1 em y'.
+- Fator integrante: e elevado à integral de p.
+- Depois de multiplicar, a esquerda é (μy)'.
+- Resposta: parte que some mais parte que fica.
+
+## equacoes-exatas
+- Forma: M dx + N dy = 0.
+- É exata quando a derivada de M em y é igual à de N em x.
+- A solução é F(x, y) = C, com F achada integrando.
+- Se não é exata, às vezes um fator integrante conserta.
+
+## substituicoes-em-equacoes-diferenciais
+- Só aparece y/x: use v = y/x, e fica separável.
+- Bernoulli, com y^n à direita: use u = y^(1−n), e fica linear.
+- Só aparece ax + by: chame de u.
+- No fim, volte para y.
+
+## equacoes-lineares-homogeneas-de-segunda-ordem
+- Troque y'' por r², y' por r e y por 1, e ache as raízes.
+- Duas raízes reais: soma de duas exponenciais.
+- Raiz dupla: multiplique a segunda por x.
+- Raízes complexas: exponencial vezes seno e cosseno.
+
+## massa-mola-e-amortecimento
+- mx'' + cx' + kx = 0: inércia, freio e mola.
+- Sem freio, balança para sempre, com frequência raiz de k/m.
+- Pouco freio balança e some; muito freio volta devagar.
+- O ponto exato entre os dois é o amortecimento crítico.
+
+## coeficientes-a-determinar
+- Solução completa: homogênea mais particular.
+- A particular imita o lado direito: polinômio, exponencial, seno.
+- Se o chute já resolve a homogênea, multiplique por x.
+- As condições iniciais entram só no fim, na soma inteira.
+
+## variacao-de-parametros
+- Comece pela homogênea e troque as constantes por funções.
+- As derivadas dessas funções saem de um sistema com o wronskiano.
+- Funciona para qualquer g contínua, mesmo com coeficientes variáveis.
+- O preço: duas integrais, que podem ser difíceis.
+
+## ressonancia
+- Todo sistema com mola tem uma frequência natural.
+- Empurrado nesse ritmo, a amplitude cresce muito.
+- Sem freio, cresce sem parar; com freio, chega a um pico.
+- Ritmos quase iguais causam batimento.
+
+## sistemas-de-equacoes-diferenciais
+- Cada incógnita tem a sua equação, e uma depende da outra.
+- No plano de fase, a solução é um caminho que segue as setas.
+- Os autovalores da matriz dizem se é nó, sela, espiral ou centro.
+- Toda equação de segunda ordem é um sistema de primeira.
+
+## transformada-de-laplace
+- É uma integral que transforma f(t) em F(s).
+- Quase sempre se usa a tabela, e não a integral.
+- Para voltar, separe em frações simples e leia a tabela ao contrário.
+- Transforma equação diferencial em equação comum.
+
+## propriedades-da-transformada-de-laplace
+- Derivada: s vezes F menos o valor inicial.
+- Multiplicar por e^at desloca o s.
+- Atrasar no tempo multiplica por e^−as.
+- Produto em s é convolução em t.
+
+## resolver-equacoes-com-laplace
+- Três passos: transformar, isolar Y, voltar.
+- As condições iniciais entram logo no começo.
+- Ótima para forças que ligam, desligam ou batem.
+- Os polos de Y dizem como a solução se comporta.
+
+## series-de-fourier
+- Escreve uma função periódica como soma de senos e cossenos.
+- Cada coeficiente é uma integral que mede quanto há daquela frequência.
+- Função par só tem cossenos; ímpar, só senos.
+- Nos saltos, a série vai para o meio e passa um pouco do ponto.
+
+## equacoes-diferenciais-parciais
+- A incógnita depende de duas ou mais variáveis.
+- Calor: a velocidade de mudança é proporcional à curvatura. Alisa tudo.
+- Onda: a aceleração é proporcional à curvatura. Viaja e vibra.
+- Separar variáveis e somar senos resolve as duas.
+
+## metodo-de-euler
+- Novo y é o y antigo mais o passo vezes a inclinação.
+- Passo pela metade, erro pela metade.
+- Simples de entender e pouco preciso.
+- Passo grande demais pode fazer a conta explodir.
+
+## runge-kutta
+- Em vez de uma inclinação por passo, usa a média de quatro.
+- As do meio valem o dobro: pesos 1, 2, 2, 1.
+- Passo pela metade, erro dezesseis vezes menor.
+- Funciona igual em sistemas.
+
+## cheat-sheet-de-equacoes-diferenciais
+- Primeira ordem: separa? é linear? é exata? tem substituição?
+- Segunda ordem: raízes da característica, depois a particular.
+- Laplace para saltos, pancadas e condições iniciais.
+- Sem fórmula: campo de direções e Runge-Kutta.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.

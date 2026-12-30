@@ -44,7 +44,7 @@ export const calculo4 = {
     keywords: ["conservativo", "potencial", "independência do caminho", "gradiente", "teste"],
     summary: "Campos em que só importam a partida e a chegada. Como reconhecer e como achar a função escondida.",
     authored: true,
-    related: ["teorema-fundamental-das-integrais-de-linha", "gradiente-de-uma-funcao", "rotacional"],
+    related: ["teorema-fundamental-das-integrais-de-linha", "gradiente-de-uma-funcao", "rotacional", "equacoes-exatas"],
   },
   "teorema-fundamental-das-integrais-de-linha": {
     slug: "teorema-fundamental-das-integrais-de-linha",
@@ -99,7 +99,7 @@ export const calculo4 = {
     keywords: ["nabla", "del", "laplaciano", "identidades", "gradiente", "divergente", "rotacional", "propriedades"],
     summary: "Um símbolo só, três usos. E o laplaciano, que compara cada ponto com os vizinhos.",
     authored: true,
-    related: ["gradiente-de-uma-funcao", "divergente", "rotacional"],
+    related: ["gradiente-de-uma-funcao", "divergente", "rotacional", "equacoes-diferenciais-parciais"],
   },
   "superficies-parametricas": {
     slug: "superficies-parametricas",
