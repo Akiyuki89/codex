@@ -154,6 +154,8 @@ export const inteligenciaArtificial: Career[] = [
           "seguranca-de-sistemas-com-llm",
           "autorizacao-no-rag",
           "cybersec-devsecops-20",
+          "separar-instrucao-de-dado",
+          "dar-pouco-poder-ao-agente",
           "projeto-copiloto-de-documentacao",
         ],
         project: "projeto-copiloto-de-documentacao",

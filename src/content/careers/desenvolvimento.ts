@@ -160,6 +160,18 @@ export const desenvolvimento: Career[] = [
         steps: ["nodejs", "servidor-http-no-node", "nestjs-1", "nestjs-2", "express-6", "api-do-tempo"],
         project: "api-do-tempo",
       },
+      {
+        title: "Caminho Java",
+        goal: "O mesmo servidor, na linguagem de bancos e grandes empresas.",
+        steps: ["java-1", "java-5", "java-11", "java-17", "java-18", "java-22", "java-28"],
+        project: "java-28",
+      },
+      {
+        title: "Caminho PHP",
+        goal: "O mesmo servidor, na linguagem de boa parte dos sites.",
+        steps: ["php-1", "php-6", "php-7", "php-14", "php-15", "php-19", "php-26"],
+        project: "php-26",
+      },
       shared.sql,
       shared.seguro,
       {
@@ -178,7 +190,10 @@ export const desenvolvimento: Career[] = [
       shared.conteineres,
       shared.observar,
     ],
-    beyond: ["Outra linguagem de servidor, como Java, PHP, Go ou C#, conforme as vagas da sua região"],
+    beyond: [
+      "Escolher UM caminho para começar: JavaScript, Java ou PHP. O segundo fica muito mais fácil",
+      "Outra linguagem de servidor, como Go ou C#, conforme as vagas da sua região",
+    ],
     similar: [
       { career: "engenheiro-de-dados", difference: "move dados entre sistemas, em vez de atender telas" },
       { career: "devops", difference: "cuida de onde o servidor roda" },

@@ -780,7 +780,16 @@ export const seguranca: Career[] = [
           "detectar-uma-conta-invadida",
           "recuperacao-de-conta-a-porta-dos-fundos",
           "sessoes-e-tokens-guardar-renovar-e-revogar",
+        ],
+      },
+      {
+        title: "Domínio e nuvem",
+        goal: "Cuidar do Active Directory e do Entra ID.",
+        steps: [
           "cybersec-devsecops-18",
+          "contas-em-camadas-tiering",
+          "laps-e-senhas-de-administrador-local",
+          "entra-id-a-identidade-na-nuvem",
         ],
       },
     ],
@@ -836,7 +845,15 @@ export const seguranca: Career[] = [
       {
         title: "Vigiar",
         goal: "Perceber e responder.",
-        steps: ["gcp-10", "azure-10", "defender-for-cloud", "microsoft-sentinel", "cybersec-devsecops-19"],
+        steps: [
+          "gcp-10",
+          "azure-10",
+          "defender-for-cloud",
+          "microsoft-sentinel",
+          "cybersec-devsecops-19",
+          "chave-vazada-os-primeiros-minutos",
+          "conta-de-aterrissagem-segura-landing-zone",
+        ],
       },
     ],
     similar: [
