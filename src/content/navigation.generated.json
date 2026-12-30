@@ -11898,6 +11898,28 @@
     }
    },
    {
+    "label": "Módulo XVII",
+    "href": "/modulos/cybersec-devsecops-17",
+    "articles": {
+     "servico-exposto-e-senha-padrao": "Serviço exposto e senha padrão",
+     "vulnerabilidade-conhecida-do-cve-ao-laboratorio": "Vulnerabilidade conhecida: do CVE ao laboratório",
+     "shell-reverso-entender-para-detectar": "Shell reverso: entender para detectar",
+     "enumerar-um-linux-por-dentro": "Enumerar um Linux por dentro",
+     "escalar-privilegios-no-linux-sudo-e-suid": "Escalar privilégios no Linux: sudo e SUID",
+     "escalar-privilegios-no-linux-cron-path-e-capabilities": "Escalar privilégios no Linux: cron, PATH e capabilities",
+     "fechar-os-caminhos-no-linux": "Fechar os caminhos no Linux",
+     "enumerar-um-windows-por-dentro": "Enumerar um Windows por dentro",
+     "escalar-privilegios-no-windows-servicos-e-permissoes": "Escalar privilégios no Windows: serviços e permissões",
+     "credenciais-na-memoria-e-como-protege-las": "Credenciais na memória e como protegê-las",
+     "fechar-os-caminhos-no-windows": "Fechar os caminhos no Windows",
+     "tuneis-e-pivo-no-laboratorio": "Túneis e pivô no laboratório",
+     "ataques-na-rede-local-e-como-trava-los": "Ataques na rede local e como travá-los",
+     "wi-fi-auditar-a-sua-propria-rede": "Wi-Fi: auditar a sua própria rede",
+     "persistencia-onde-o-invasor-se-esconde": "Persistência: onde o invasor se esconde",
+     "missao-de-uma-porta-aberta-ao-administrador-e-a-correcao": "Missão: de uma porta aberta ao administrador, e a correção"
+    }
+   },
+   {
     "label": "Módulo XXI",
     "href": "/modulos/cybersec-devsecops-21",
     "articles": {

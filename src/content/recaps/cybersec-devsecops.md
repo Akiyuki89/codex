@@ -2053,6 +2053,118 @@
 - Diga o que não foi olhado.
 - Deixe a revisão rodando sozinha.
 
+## servico-exposto-e-senha-padrao
+- Porta aberta por acaso é a mais usada.
+- Escutar em tudo é o padrão de muita coisa.
+- Senha de fábrica é informação pública.
+- Banco e painel nunca olham para a rua.
+- Exame diário, com lista do esperado.
+
+## vulnerabilidade-conhecida-do-cve-ao-laboratorio
+- Leia o aviso do fabricante, não a manchete.
+- Três perguntas: temos? alcança? já exploram?
+- A distribuição corrige sem mudar o número.
+- O registro de mudanças é a prova.
+- Prova de conceito só em máquina descartável.
+
+## shell-reverso-entender-para-detectar
+- A ligação sai de dentro.
+- Firewall só de entrada não vê.
+- O sinal: entrada e saída presas à rede.
+- Servidor web não abre terminal.
+- Saída por lista resolve quase tudo.
+
+## enumerar-um-linux-por-dentro
+- Dez perguntas, sempre as mesmas.
+- Olhe com os olhos de um usuário comum.
+- Segredo legível é o achado número um.
+- O retrato de hoje explica o de amanhã.
+- Enumerar faz barulho; aproveite.
+
+## escalar-privilegios-no-linux-sudo-e-suid
+- Emprestar um programa é emprestar tudo que ele faz.
+- Editor com sudo é administrador completo.
+- Curinga na regra é porta aberta.
+- Todo SUID precisa de motivo.
+- Compare com a lista de ontem.
+
+## escalar-privilegios-no-linux-cron-path-e-capabilities
+- Confira o arquivo, a pasta e o caminho todo.
+- Em tarefa de root, caminho completo.
+- PATH com pasta gravável engana.
+- Capability é um pedaço do root.
+- Alguns pedaços valem o inteiro.
+
+## fechar-os-caminhos-no-linux
+- Atualizar vem antes de tudo.
+- O serviço só enxerga o que usa.
+- O systemd dá nota ao isolamento.
+- Uma mudança por vez, com volta.
+- O que não se confere volta a abrir.
+
+## enumerar-um-windows-por-dentro
+- Oito perguntas dão o retrato.
+- Só leitura: nada muda na máquina.
+- Quem é administrador local, e por quê?
+- Compare com uma máquina igual.
+- Ligue o registro que você vai querer.
+
+## escalar-privilegios-no-windows-servicos-e-permissoes
+- O alvo é quem roda como SYSTEM.
+- Quatro donos: programa, pasta, configuração e registro.
+- Caminho com espaço pede aspas.
+- Instalador que eleva todo mundo: desligue.
+- O vilão costuma ser um programa de terceiros.
+
+## credenciais-na-memoria-e-como-protege-las
+- A comodidade deixa provas na memória.
+- O risco cresce com quem entrou ali.
+- Credential Guard tira o segredo do alcance.
+- Administrador de domínio não entra em estação.
+- Acesso ao LSASS é alerta alto.
+
+## fechar-os-caminhos-no-windows
+- Pessoa comum não é administradora.
+- Linha de base pronta, depois ajustes.
+- Avisar antes de bloquear.
+- Controle de programas é a trava mais forte.
+- Meça o que está valendo.
+
+## tuneis-e-pivo-no-laboratorio
+- Túnel é uma conversa dentro de outra.
+- A ponte usa a confiança da máquina do meio.
+- SSH encaminha por padrão; limite.
+- Conversa longa e constante chama atenção.
+- Segmentar sem regra é só desenho.
+
+## ataques-na-rede-local-e-como-trava-los
+- A rede local foi feita para amigos.
+- Quem pergunta alto, qualquer um responde.
+- Desligue LLMNR, NetBIOS e IPv6 sem dono.
+- Assinar o SMB corta o repasse.
+- O switch pode ser o fiscal.
+
+## wi-fi-auditar-a-sua-propria-rede
+- Audite só a rede que é sua.
+- Escutar basta para quase tudo.
+- WPS desligado, sem discussão.
+- Senha longa vale mais que troca mensal.
+- Visitante, câmera e secretaria não se misturam.
+
+## persistencia-onde-o-invasor-se-esconde
+- Persistência usa recursos normais do sistema.
+- Cinco famílias cobrem quase tudo.
+- Vigie a mudança, não o estado.
+- Achou um? Procure o segundo.
+- Contas e nuvem também persistem.
+
+## missao-de-uma-porta-aberta-ao-administrador-e-a-correcao
+- Um ataque é uma corrente de coisas comuns.
+- Desenhe tudo antes de consertar.
+- Corte o elo que aparece em mais caminhos.
+- Prove cada corte.
+- Deixe um alarme em cada elo restante.
+
 ## o-que-faz-o-blue-team
 - O trabalho se divide em preparar, vigiar, responder e melhorar.
 - Conhecer o normal da casa vale mais do que conhecer todos os ataques.
