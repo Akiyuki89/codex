@@ -96,7 +96,7 @@ A matriz tem duas vidas, e é bom conhecer as duas desde já.
 
 **Como tabela,** ela guarda: preços por loja, notas por aluno, distâncias entre cidades.
 
-**Como máquina,** ela age: entra um vetor, sai outro. A matriz $\begin{pmatrix} 2 & 0 \\ 0 & 1 \end{pmatrix}$ recebe $(x, y)$ e devolve $(2x, y)$: estica na horizontal. É a visão das transformações.
+**Como máquina,** ela age: entra um vetor, sai outro. A matriz $\begin{pmatrix} 2 & 0 \\ 0 & 1 \end{pmatrix}$ recebe $(x, y)$ e devolve $(2x, y)$: estica na horizontal. É a visão das [transformações](/conceitos/matriz-de-uma-transformacao).
 
 ```figura
 titulo: A máquina em ação

@@ -42,7 +42,7 @@ O quadradinho cinza tem área 1. O verde é o que a matriz faz com ele. As duas 
 - **Esticar** 2 na horizontal e 3 na vertical: $\det = 6$.
 - **Girar**: $\det = 1$. Girar não muda área.
 - **Espelhar**: $\det = -1$.
-- **Cisalhar**, como empurrar um baralho de lado: $\det = 1$. A base e a altura são as mesmas.
+- **[Cisalhar](/conceitos/cisalhamento)**, como empurrar um baralho de lado: $\det = 1$. A base e a altura são as mesmas.
 
 ## Passo a passo
 

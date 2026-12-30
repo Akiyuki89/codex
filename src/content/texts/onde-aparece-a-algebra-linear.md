@@ -19,7 +19,7 @@ poligono verde: 0 0 e*cos(g*pi/180) e*sen(g*pi/180) e*(cos(g*pi/180)-1.6*sen(g*p
 
 ## 1. Jogos e desenhos
 
-Um personagem são milhares de pontos. Para ele virar a cabeça, **cada ponto** da cabeça é multiplicado pela mesma matriz de rotação. Andar, crescer e aparecer em [perspectiva](/conceitos/projecao-em-perspectiva) são outras matrizes.
+Um personagem são milhares de pontos. Para ele virar a cabeça, **cada ponto** da cabeça é multiplicado pela mesma matriz de [rotação](/conceitos/rotacao-com-matrizes). Andar, crescer e aparecer em [perspectiva](/conceitos/projecao-em-perspectiva) são outras matrizes.
 
 A placa de vídeo existe para isso: repetir essa conta bilhões de vezes por segundo.
 
@@ -49,7 +49,7 @@ E repete. Os números das matrizes são o que ela **aprendeu**. Um modelo de lin
 
 > [!nao] Por que a dobra?
 >
-> Sem ela, cem camadas valeriam uma só: matriz vezes matriz é outra matriz. É a dobra que deixa a rede aprender coisas que não são lineares.
+> Sem ela, cem camadas valeriam uma só: matriz vezes matriz é [outra matriz](/conceitos/compor-e-desfazer-transformacoes). É a dobra que deixa a rede aprender coisas que não são lineares.
 
 ## Uma conta de verdade, bem pequena
 

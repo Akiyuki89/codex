@@ -10536,6 +10536,30 @@
       }
      },
      {
+      "label": "Submódulo IV.3",
+      "href": "/modulos/matematica-4-3",
+      "parent": {
+       "label": "Módulo IV",
+       "href": "/modulos/matematica-4"
+      },
+      "articles": {
+       "o-que-e-uma-transformacao-linear": "O que é uma transformação linear",
+       "propriedades-das-transformacoes-lineares": "Propriedades das transformações lineares",
+       "matriz-de-uma-transformacao": "Matriz de uma transformação",
+       "nucleo-e-imagem": "Núcleo e imagem",
+       "teorema-do-nucleo-e-da-imagem": "Teorema do núcleo e da imagem",
+       "isomorfismos": "Transformações injetoras, sobrejetoras e isomorfismos",
+       "escala-e-reflexao": "Escala e reflexão",
+       "rotacao-com-matrizes": "Rotação com matrizes",
+       "cisalhamento": "Cisalhamento",
+       "projecao-como-matriz": "Projeção como matriz",
+       "compor-e-desfazer-transformacoes": "Compor e desfazer transformações",
+       "transformacoes-afins": "Transformações afins",
+       "matrizes-semelhantes": "Matrizes semelhantes",
+       "cheat-sheet-de-transformacoes-lineares": "Cheat sheet de transformações lineares"
+      }
+     },
+     {
       "label": "Módulo V",
       "href": "/modulos/matematica-5",
       "articles": {

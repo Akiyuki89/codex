@@ -2225,6 +2225,90 @@
 - Uma escada responde quase tudo: conte pivôs e livres.
 - Posto mais nulidade é o número de colunas.
 
+## o-que-e-uma-transformacao-linear
+- Transformar a soma dá a soma dos transformados.
+- Transformar o dobro dá o dobro do transformado.
+- Na figura: retas seguem retas, paralelas seguem paralelas, a origem fica.
+- Se zero não vai para zero, não é linear.
+
+## propriedades-das-transformacoes-lineares
+- Uma mistura vai para a mesma mistura dos transformados.
+- Basta conhecer o destino dos vetores de uma base.
+- Zero vai em zero; oposto vai em oposto.
+- Somar, multiplicar por número e encadear dá outra linear.
+
+## matriz-de-uma-transformacao
+- Primeira coluna: para onde vai (1, 0). Segunda: para onde vai (0, 1).
+- Toda transformação linear entre espaços de listas é uma matriz.
+- O tamanho é saída por entrada.
+- Outra base dá outra matriz para a mesma transformação.
+
+## nucleo-e-imagem
+- Núcleo: tudo o que vai para o zero. Mora na entrada.
+- Imagem: todos os resultados possíveis. Mora na saída.
+- Os dois são subespaços.
+- Com a matriz na mão, são o espaço nulo e o espaço coluna.
+
+## teorema-do-nucleo-e-da-imagem
+- Dimensão do núcleo mais dimensão da imagem é a dimensão da entrada.
+- Não importa o tamanho do espaço de chegada.
+- Para dimensão menor na chegada, algo sempre some.
+- Entre dimensões iguais, não perder e alcançar tudo é a mesma coisa.
+
+## isomorfismos
+- Injetora: entradas diferentes, saídas diferentes. Núcleo só com o zero.
+- Sobrejetora: toda saída é alcançada. Imagem igual ao espaço.
+- Isomorfismo: as duas, e então há volta.
+- Dois espaços são isomorfos quando têm a mesma dimensão.
+
+## escala-e-reflexao
+- Escala: matriz diagonal, um fator para cada eixo.
+- Fator maior que 1 estica, entre 0 e 1 encolhe, negativo espelha.
+- Reflexão tem determinante -1 e, feita duas vezes, volta ao começo.
+- Reflexão em uma reta qualquer usa o dobro do ângulo dela.
+
+## rotacao-com-matrizes
+- Girar no plano: cos, menos sen, sen, cos.
+- Tamanhos, ângulos e áreas não mudam; o determinante é 1.
+- Desfazer é girar ao contrário, que é a transposta.
+- Em 3D a ordem dos giros importa.
+
+## cisalhamento
+- Um eixo fica parado e o resto escorrega paralelo a ele.
+- Quanto mais longe do eixo, maior o escorregão.
+- Área não muda: determinante 1.
+- É a matriz da jogada “somar múltiplo de uma linha”.
+
+## projecao-como-matriz
+- Projetar na reta de direção u: u vezes u transposta, dividido pelo tamanho ao quadrado.
+- Aplicar duas vezes dá o mesmo que uma.
+- O determinante é zero: não há volta.
+- O que sobra é I menos P, a projeção na perpendicular.
+
+## compor-e-desfazer-transformacoes
+- A composta de duas lineares é linear, e a matriz é o produto.
+- Lê-se da direita para a esquerda.
+- Mudar a ordem muda o resultado.
+- Para desfazer, inverta cada uma e a ordem.
+
+## transformacoes-afins
+- Multiplica por uma matriz e soma um vetor fixo.
+- Retas e paralelas continuam; a origem pode sair do lugar.
+- Com uma linha a mais, vira uma matriz só.
+- Três pontos e seus destinos definem uma transformação afim do plano.
+
+## matrizes-semelhantes
+- B é semelhante a A se B é P inversa vezes A vezes P.
+- São a mesma transformação, escrita em bases diferentes.
+- Determinante, traço, posto e autovalores são iguais.
+- O objetivo é achar a base em que a matriz fica simples.
+
+## cheat-sheet-de-transformacoes-lineares
+- Colunas são os destinos dos vetores da base.
+- Linear: zero fica no zero, somas e múltiplos passam por dentro.
+- Encadear é multiplicar, da direita para a esquerda.
+- Núcleo mais imagem dão a dimensão da entrada.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.

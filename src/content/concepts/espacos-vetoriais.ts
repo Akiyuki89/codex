@@ -132,7 +132,7 @@ export const espacosVetoriais = {
     keywords: ["mudança de base", "matriz", "transição", "trocar", "coordenadas", "de b para c"],
     summary: "Uma matriz que traduz endereços de uma grade para outra. É um dicionário.",
     authored: true,
-    related: ["coordenadas-em-uma-base", "rotacao-de-eixos", "matriz-inversa"],
+    related: ["coordenadas-em-uma-base", "matrizes-semelhantes", "rotacao-de-eixos", "matriz-inversa"],
   },
   "espaco-coluna-e-espaco-linha": {
     slug: "espaco-coluna-e-espaco-linha",
@@ -143,7 +143,7 @@ export const espacosVetoriais = {
     keywords: ["espaço coluna", "espaço linha", "imagem", "alcance", "base", "pivô", "ax = b"],
     summary: "O espaço coluna é tudo o que a matriz consegue produzir. O espaço linha é tudo o que ela enxerga.",
     authored: true,
-    related: ["nucleo-de-uma-matriz", "posto-de-uma-matriz", "conjunto-gerador"],
+    related: ["nucleo-de-uma-matriz", "posto-de-uma-matriz", "conjunto-gerador", "nucleo-e-imagem"],
   },
   "nucleo-de-uma-matriz": {
     slug: "nucleo-de-uma-matriz",
@@ -154,7 +154,7 @@ export const espacosVetoriais = {
     keywords: ["núcleo", "espaço nulo", "kernel", "ax = 0", "anula", "livres", "base do núcleo"],
     summary: "Tudo o que a matriz transforma em zero. É a informação que ela joga fora.",
     authored: true,
-    related: ["sistemas-homogeneos", "espaco-coluna-e-espaco-linha", "teorema-do-posto-e-da-nulidade"],
+    related: ["sistemas-homogeneos", "espaco-coluna-e-espaco-linha", "teorema-do-posto-e-da-nulidade", "nucleo-e-imagem"],
   },
   "posto-de-uma-matriz": {
     slug: "posto-de-uma-matriz",
@@ -176,7 +176,7 @@ export const espacosVetoriais = {
     keywords: ["posto", "nulidade", "teorema", "colunas", "livres", "pivôs", "soma"],
     summary: "O que passa mais o que se perde é igual ao que entrou. Nada some da conta.",
     authored: true,
-    related: ["posto-de-uma-matriz", "nucleo-de-uma-matriz", "dimensao-de-um-espaco-vetorial"],
+    related: ["posto-de-uma-matriz", "nucleo-de-uma-matriz", "teorema-do-nucleo-e-da-imagem", "dimensao-de-um-espaco-vetorial"],
   },
   "cheat-sheet-de-espacos-vetoriais": {
     slug: "cheat-sheet-de-espacos-vetoriais",

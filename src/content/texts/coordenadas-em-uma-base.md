@@ -91,7 +91,7 @@ Já o **comprimento** calculado com $\sqrt{c_1^2 + c_2^2}$ só dá certo em base
 
 > [!sim] Tudo vira lista de números
 >
-> Escolhida uma base, um polinômio, uma matriz, qualquer vetor de um espaço de dimensão $n$ vira uma lista de $n$ números. É por isso que basta estudar $\mathbb{R}^n$: os outros são ele com outra roupa.
+> Escolhida uma base, um polinômio, uma matriz, qualquer vetor de um espaço de dimensão $n$ vira uma lista de $n$ números. É por isso que basta estudar $\mathbb{R}^n$: os outros são ele com [outra roupa](/conceitos/isomorfismos).
 
 ## Endereços com significado
 

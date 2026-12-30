@@ -31,7 +31,7 @@ A folha verde está na altura $W = 1$: é o plano “de verdade”. Cada reta pe
 
 ## O problema que isto resolve
 
-Girar e esticar se fazem **multiplicando** por uma matriz. Deslocar, não: é uma soma. Duas operações diferentes, e o encadeamento vira bagunça.
+Girar e esticar se fazem **multiplicando** por uma [matriz](/conceitos/rotacao-com-matrizes). Deslocar, não: é uma soma. Duas operações diferentes, e o encadeamento vira bagunça.
 
 Com o 1 no fim, a soma se esconde na multiplicação:
 

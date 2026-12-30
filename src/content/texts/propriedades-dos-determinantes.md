@@ -103,7 +103,7 @@ O último engloba os dois primeiros: o determinante é zero **exatamente** quand
 
 ## AB e BA são diferentes, os determinantes não
 
-$\det(AB) = \det A \cdot \det B = \det(BA)$. Os números comutam, mesmo que as matrizes não. Um caso muito usado: $\det(P^{-1}AP) = \det A$. Olhar a mesma transformação em outra base não muda o quanto ela aumenta as áreas.
+$\det(AB) = \det A \cdot \det B = \det(BA)$. Os números comutam, mesmo que as matrizes não. Um caso muito usado: $\det(P^{-1}AP) = \det A$. Olhar a mesma transformação em [outra base](/conceitos/matrizes-semelhantes) não muda o quanto ela aumenta as áreas.
 
 ## Treine
 

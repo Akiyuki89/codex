@@ -44,7 +44,7 @@ export const sistemasEMatrizes = {
     keywords: ["aplicações", "gráficos", "busca", "inteligência artificial", "onde usa", "google", "jogos", "imagens"],
     summary: "O jogo, o buscador, o filtro da foto e a inteligência artificial fazem a mesma conta: matriz vezes vetor.",
     authored: true,
-    related: ["por-que-estudar-algebra-linear"],
+    related: ["por-que-estudar-algebra-linear", "rotacao-com-matrizes"],
   },
   "o-que-e-um-sistema-linear": {
     slug: "o-que-e-um-sistema-linear",
@@ -132,7 +132,7 @@ export const sistemasEMatrizes = {
     keywords: ["matriz", "linhas", "colunas", "ordem", "elemento", "aij", "tabela", "tamanho"],
     summary: "Uma tabela de números com endereço. Também é uma máquina que recebe um vetor e devolve outro.",
     authored: true,
-    related: ["escalares-vetores-matrizes-e-tensores", "tipos-de-matrizes", "soma-e-multiplo-de-matrizes"],
+    related: ["escalares-vetores-matrizes-e-tensores", "tipos-de-matrizes", "soma-e-multiplo-de-matrizes", "matriz-de-uma-transformacao"],
   },
   "tipos-de-matrizes": {
     slug: "tipos-de-matrizes",
@@ -165,7 +165,7 @@ export const sistemasEMatrizes = {
     keywords: ["multiplicação", "produto", "matriz", "linha vezes coluna", "matriz vezes vetor", "tamanho", "ordem"],
     summary: "Linha da primeira com coluna da segunda. Parece estranho até ver que é uma máquina ligada na outra.",
     authored: true,
-    related: ["produto-escalar", "propriedades-das-operacoes-com-matrizes", "sistema-como-matriz"],
+    related: ["produto-escalar", "propriedades-das-operacoes-com-matrizes", "compor-e-desfazer-transformacoes", "sistema-como-matriz"],
   },
   "propriedades-das-operacoes-com-matrizes": {
     slug: "propriedades-das-operacoes-com-matrizes",
@@ -176,7 +176,7 @@ export const sistemasEMatrizes = {
     keywords: ["propriedades", "comutativa", "associativa", "distributiva", "ab diferente de ba", "identidade", "lei do corte"],
     summary: "Quase tudo funciona como nos números. O que não funciona é justamente o que derruba nas provas.",
     authored: true,
-    related: ["multiplicacao-de-matrizes", "propriedades-da-transposta-e-da-inversa", "matriz-inversa"],
+    related: ["multiplicacao-de-matrizes", "propriedades-da-transposta-e-da-inversa", "matriz-inversa", "compor-e-desfazer-transformacoes"],
   },
   "matriz-transposta": {
     slug: "matriz-transposta",
@@ -198,7 +198,7 @@ export const sistemasEMatrizes = {
     keywords: ["inversa", "inversível", "invertível", "singular", "desfazer", "dividir por matriz", "determinante"],
     summary: "A máquina que desfaz outra. Nem toda matriz tem: se ela esmagou informação, não há volta.",
     authored: true,
-    related: ["calcular-a-matriz-inversa", "propriedades-da-transposta-e-da-inversa", "teorema-da-matriz-inversivel"],
+    related: ["calcular-a-matriz-inversa", "propriedades-da-transposta-e-da-inversa", "teorema-da-matriz-inversivel", "compor-e-desfazer-transformacoes"],
   },
   "calcular-a-matriz-inversa": {
     slug: "calcular-a-matriz-inversa",
@@ -319,7 +319,7 @@ export const sistemasEMatrizes = {
     keywords: ["inversível", "condições", "equivalentes", "determinante", "posto", "núcleo", "singular", "teorema"],
     summary: "Uma dúzia de perguntas diferentes com sempre a mesma resposta. Responda uma e ganhe as outras.",
     authored: true,
-    related: ["matriz-inversa", "posto-de-uma-matriz", "nucleo-de-uma-matriz"],
+    related: ["matriz-inversa", "posto-de-uma-matriz", "nucleo-de-uma-matriz", "isomorfismos"],
   },
   "cheat-sheet-de-matrizes-e-sistemas": {
     slug: "cheat-sheet-de-matrizes-e-sistemas",

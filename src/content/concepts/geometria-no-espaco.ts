@@ -286,7 +286,7 @@ export const geometriaNoEspaco = {
     keywords: ["homogêneas", "w", "quarta coordenada", "4x4", "translação", "matriz", "gráficos", "ponto e vetor"],
     summary: "Um número a mais no fim do ponto. Com ele, mover, girar e fazer perspectiva viram a mesma conta.",
     authored: true,
-    related: ["projecao-em-perspectiva", "translacao-de-eixos"],
+    related: ["transformacoes-afins", "projecao-em-perspectiva", "rotacao-com-matrizes", "translacao-de-eixos"],
   },
   "normal-de-uma-superficie": {
     slug: "normal-de-uma-superficie",
@@ -319,7 +319,7 @@ export const geometriaNoEspaco = {
     keywords: ["perspectiva", "câmera", "ponto de fuga", "projeção", "ortográfica", "profundidade", "tela", "3d"],
     summary: "Divida pela distância. Essa conta faz o longe ficar pequeno e transforma um mundo 3D em tela plana.",
     authored: true,
-    related: ["coordenadas-homogeneas", "triangulos-e-semelhanca", "intersecao-de-raio-com-objetos"],
+    related: ["coordenadas-homogeneas", "triangulos-e-semelhanca", "intersecao-de-raio-com-objetos", "projecao-como-matriz"],
   },
   "cheat-sheet-de-geometria-no-espaco": {
     slug: "cheat-sheet-de-geometria-no-espaco",

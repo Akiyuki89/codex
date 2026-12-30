@@ -81,7 +81,7 @@ A segunda linha pega muita gente: $x^2 + (-x^2) = 0$, que não tem grau 2. A som
 
 ## Derivar é linear
 
-$(f + g)' = f' + g'$ e $(kf)' = kf'$. Logo, a [derivada](/conceitos/propriedades-das-derivadas) é uma transformação linear, e em $P_2$ ela tem uma **matriz**:
+$(f + g)' = f' + g'$ e $(kf)' = kf'$. Logo, a [derivada](/conceitos/propriedades-das-derivadas) é uma [transformação linear](/conceitos/o-que-e-uma-transformacao-linear), e em $P_2$ ela tem uma **matriz**:
 
 $$
 \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 2 \\ 0 & 0 & 0 \end{pmatrix}\begin{pmatrix} 2 \\ -3 \\ 5 \end{pmatrix} = \begin{pmatrix} -3 \\ 10 \\ 0 \end{pmatrix}

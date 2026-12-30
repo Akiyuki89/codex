@@ -73,7 +73,7 @@ $$
 X(\cos\theta, \operatorname{sen}\theta) + Y(-\operatorname{sen}\theta, \cos\theta)
 $$
 
-São as fórmulas da definição, lidas uma coordenada de cada vez. Guardadas em uma tabela 2 por 2, viram a matriz de rotação.
+São as fórmulas da definição, lidas uma coordenada de cada vez. Guardadas em uma tabela 2 por 2, viram a [matriz de rotação](/conceitos/rotacao-com-matrizes).
 
 > [!nao] Girar a curva ou os eixos
 >

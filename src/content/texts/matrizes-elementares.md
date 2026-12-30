@@ -89,7 +89,7 @@ $$
 
 É por isso que o [método com a identidade ao lado](/conceitos/calcular-a-matriz-inversa) funciona: a direita vai guardando $E_k \cdots E_1 I$.
 
-E desfazendo: **toda matriz inversível é um produto de elementares**. Qualquer transformação reversível do espaço, por complicada que seja, é uma sequência de trocas, esticadas e cisalhamentos.
+E desfazendo: **toda matriz inversível é um produto de elementares**. Qualquer transformação reversível do espaço, por complicada que seja, é uma sequência de trocas, esticadas e [cisalhamentos](/conceitos/cisalhamento).
 
 ## Embaralhar: permutação
 
