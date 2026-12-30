@@ -65,7 +65,7 @@ $$
 A(\vec{u} + \vec{v}) = A\vec{u} + A\vec{v} = \vec{0} + \vec{0} = \vec{0}
 $$
 
-Em um sistema comum isso **falha**: $\vec{b} + \vec{b} = 2\vec{b}$. Só o zero tem essa graça. Por isso as soluções de um homogêneo formam uma reta, um plano ou algo maior, **sempre passando pela origem**. Esse conjunto é o núcleo da matriz.
+Em um sistema comum isso **falha**: $\vec{b} + \vec{b} = 2\vec{b}$. Só o zero tem essa graça. Por isso as soluções de um homogêneo formam uma reta, um plano ou algo maior, **sempre passando pela origem**. Esse conjunto é o [núcleo](/conceitos/nucleo-de-uma-matriz) da matriz.
 
 ## A ligação com o sistema comum
 

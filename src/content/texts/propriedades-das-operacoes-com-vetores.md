@@ -103,7 +103,7 @@ O lado oposto, do meio de $DA$ ao meio de $CD$, dá $\frac{C + D}{2} - \frac{D +
 
 ## Indo mais fundo: as regras viram a definição
 
-Matemáticos notaram que essas oito regras também valem para polinômios, para funções e para listas de mil números. Então inverteram a conversa: **vetor é tudo aquilo que obedece às oito regras**. Essa é a ideia de espaço vetorial.
+Matemáticos notaram que essas oito regras também valem para polinômios, para funções e para listas de mil números. Então inverteram a conversa: **vetor é tudo aquilo que obedece às oito regras**. Essa é a ideia de [espaço vetorial](/conceitos/regras-de-um-espaco-vetorial).
 
 ## Treine
 

@@ -2123,6 +2123,108 @@
 - Inversa e transposta do produto invertem a ordem.
 - Determinante zero: sem inversa.
 
+## o-que-e-um-espaco-vetorial
+- É um conjunto em que se pode somar e multiplicar por número.
+- O resultado sempre continua dentro do conjunto.
+- O zero tem de estar lá.
+- O plano, o espaço e listas de qualquer tamanho são espaços vetoriais.
+
+## regras-de-um-espaco-vetorial
+- Quatro regras tratam da soma e quatro da multiplicação por número.
+- Delas saem todos os resultados da matéria.
+- Para listas de números, todas valem sem esforço.
+- Em um subconjunto de um espaço conhecido, só é preciso testar três coisas.
+
+## polinomios-e-funcoes-como-vetores
+- Somar polinômios é somar coeficientes, como em qualquer lista.
+- Polinômio de grau até 2 tem três coordenadas.
+- Funções também se somam e se esticam: são vetores.
+- Derivar é uma operação linear, e pode virar matriz.
+
+## subespacos-vetoriais
+- Teste: tem o zero, é fechado para a soma e fechado para múltiplos.
+- Todo subespaço passa pela origem.
+- No plano: a origem, as retas pela origem e o próprio plano.
+- Soluções de sistemas homogêneos são sempre subespaços.
+
+## soma-e-intersecao-de-subespacos
+- A interseção é sempre um subespaço.
+- A união quase nunca é.
+- A soma junta tudo o que se faz com um vetor de cada.
+- Dimensão da soma: some as duas e desconte a interseção.
+
+## conjunto-gerador
+- O gerado é o conjunto de todas as misturas.
+- Ele é sempre um subespaço.
+- Um vetor está nele se o sistema da receita tiver solução.
+- Vetor repetido ou paralelo não aumenta o alcance.
+
+## dependencia-linear
+- Dependentes: pelo menos um é mistura dos outros.
+- Independentes: cada um traz algo novo.
+- Se a única mistura que dá zero é a de coeficientes zero, são independentes.
+- O vetor nulo no meio já torna o conjunto dependente.
+
+## como-testar-independencia-linear
+- Coluna sem pivô: dependentes. Pivô em todas: independentes.
+- Se a matriz for quadrada, o determinante responde.
+- As colunas com pivô apontam um subconjunto independente.
+- A solução do sistema homogêneo mostra a relação entre eles.
+
+## base-de-um-espaco-vetorial
+- Base é um conjunto que gera tudo e é independente.
+- Cada vetor tem uma única receita na base.
+- A canônica tem um 1 e o resto zero.
+- Há infinitas bases, todas com a mesma quantidade de vetores.
+
+## dimensao-de-um-espaco-vetorial
+- É o número de vetores de qualquer base.
+- Todas as bases do mesmo espaço têm a mesma quantidade.
+- Cada equação homogênea nova tira uma dimensão, se for independente.
+- A dimensão é o número de letras livres.
+
+## coordenadas-em-uma-base
+- Coordenadas são os números da receita naquela base.
+- O vetor não muda; o endereço, sim.
+- Para achar, resolva um sistema.
+- Em base ortonormal, basta um produto escalar para cada coordenada.
+
+## mudanca-de-base
+- As colunas são os vetores da base antiga escritos na nova.
+- Traduzir de volta é usar a inversa.
+- Entre duas bases quaisquer, passe pela canônica.
+- O vetor continua no lugar; só o endereço muda.
+
+## espaco-coluna-e-espaco-linha
+- Espaço coluna: as misturas das colunas, ou seja, todos os Ax.
+- O sistema tem solução só se b está no espaço coluna.
+- Base do coluna: as colunas originais que têm pivô.
+- Base do linha: as linhas não nulas da escada.
+
+## nucleo-de-uma-matriz
+- É o conjunto das soluções de Ax = 0.
+- Sempre contém o zero; se só tiver ele, nada se perde.
+- Cada letra livre dá um vetor da base.
+- Somar algo do núcleo à entrada não muda a saída.
+
+## posto-de-uma-matriz
+- É o número de pivôs da escada.
+- É o número de linhas independentes, e também de colunas.
+- Nunca passa do menor lado da matriz.
+- Posto baixo quer dizer muita repetição, e isso permite comprimir.
+
+## teorema-do-posto-e-da-nulidade
+- Posto mais nulidade é o número de colunas.
+- Cada coluna tem pivô ou é livre; não há terceira opção.
+- Sabendo um dos dois, o outro sai por subtração.
+- Mais colunas que linhas: algo sempre se perde.
+
+## cheat-sheet-de-espacos-vetoriais
+- Subespaço: tem o zero, fecha na soma, fecha nos múltiplos.
+- Base: gera e não sobra. Dimensão: quantos são.
+- Uma escada responde quase tudo: conte pivôs e livres.
+- Posto mais nulidade é o número de colunas.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.

@@ -93,7 +93,7 @@ Sem conhecer **nenhum** número das matrizes.
 
 - Uma linha ou coluna nula.
 - Duas linhas iguais: troque-as, e o sinal devia mudar, mas a matriz é a mesma. Só o zero é igual ao próprio oposto.
-- Uma linha que é mistura das outras.
+- Uma linha que é [mistura das outras](/conceitos/dependencia-linear).
 
 O último engloba os dois primeiros: o determinante é zero **exatamente** quando as linhas têm alguma repetição de informação.
 

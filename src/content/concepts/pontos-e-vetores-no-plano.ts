@@ -143,7 +143,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["propriedades", "vetores", "comutativa", "associativa", "distributiva", "neutro", "oposto", "regras"],
     summary: "Vetores obedecem às mesmas oito regras que os números já obedeciam. Por isso a álgebra continua funcionando.",
     authored: true,
-    related: ["somar-e-subtrair-vetores", "multiplicar-vetor-por-numero", "propriedades-do-produto-escalar"],
+    related: ["somar-e-subtrair-vetores", "multiplicar-vetor-por-numero", "propriedades-do-produto-escalar", "regras-de-um-espaco-vetorial"],
   },
   "modulo-de-um-vetor": {
     slug: "modulo-de-um-vetor",

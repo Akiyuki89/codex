@@ -26,7 +26,7 @@ Só em $d = 0,5$ as setas se alinham e a matriz adoece. Aí falha tudo de uma ve
 1. $A$ tem inversa.
 2. $\det A \neq 0$.
 3. A forma reduzida de $A$ é a identidade.
-4. $A$ tem $n$ pivôs. O posto é $n$.
+4. $A$ tem $n$ pivôs. O [posto](/conceitos/posto-de-uma-matriz) é $n$.
 
 **Sobre sistemas**
 
@@ -35,9 +35,9 @@ Só em $d = 0,5$ as setas se alinham e a matriz adoece. Aí falha tudo de uma ve
 
 **Sobre as colunas**
 
-7. São independentes: nenhuma é mistura das outras.
-8. Geram o espaço todo.
-9. Formam uma base.
+7. São [independentes](/conceitos/dependencia-linear): nenhuma é mistura das outras.
+8. [Geram](/conceitos/conjunto-gerador) o espaço todo.
+9. Formam uma [base](/conceitos/base-de-um-espaco-vetorial).
 
 **Sobre a transformação**
 

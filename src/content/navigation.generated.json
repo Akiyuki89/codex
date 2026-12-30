@@ -10509,6 +10509,33 @@
       }
      },
      {
+      "label": "Submódulo IV.2",
+      "href": "/modulos/matematica-4-2",
+      "parent": {
+       "label": "Módulo IV",
+       "href": "/modulos/matematica-4"
+      },
+      "articles": {
+       "o-que-e-um-espaco-vetorial": "O que é um espaço vetorial",
+       "regras-de-um-espaco-vetorial": "As regras de um espaço vetorial",
+       "polinomios-e-funcoes-como-vetores": "Polinômios e funções como vetores",
+       "subespacos-vetoriais": "Subespaços",
+       "soma-e-intersecao-de-subespacos": "Soma e interseção de subespaços",
+       "conjunto-gerador": "Conjunto gerador",
+       "dependencia-linear": "Dependência linear: vetores que sobram",
+       "como-testar-independencia-linear": "Como testar a independência linear",
+       "base-de-um-espaco-vetorial": "Base de um espaço vetorial",
+       "dimensao-de-um-espaco-vetorial": "Dimensão",
+       "coordenadas-em-uma-base": "Coordenadas em uma base",
+       "mudanca-de-base": "Mudança de base",
+       "espaco-coluna-e-espaco-linha": "Espaço coluna e espaço linha",
+       "nucleo-de-uma-matriz": "Núcleo de uma matriz",
+       "posto-de-uma-matriz": "Posto de uma matriz",
+       "teorema-do-posto-e-da-nulidade": "Teorema do posto e da nulidade",
+       "cheat-sheet-de-espacos-vetoriais": "Cheat sheet de espaços vetoriais"
+      }
+     },
+     {
       "label": "Módulo V",
       "href": "/modulos/matematica-5",
       "articles": {

@@ -33,7 +33,7 @@ export const sistemasEMatrizes = {
     keywords: ["combinação linear", "mistura", "receita", "vetor", "coeficientes", "somar", "múltiplos"],
     summary: "Misture vetores como quem segue uma receita: um tanto deste, um tanto daquele, e some.",
     authored: true,
-    related: ["multiplicar-vetor-por-numero", "sistema-como-matriz"],
+    related: ["multiplicar-vetor-por-numero", "conjunto-gerador", "dependencia-linear", "sistema-como-matriz"],
   },
   "onde-aparece-a-algebra-linear": {
     slug: "onde-aparece-a-algebra-linear",
@@ -99,7 +99,7 @@ export const sistemasEMatrizes = {
     keywords: ["reduzida", "gauss-jordan", "rref", "variável livre", "pivô", "parâmetro", "solução geral"],
     summary: "Continue limpando para cima também. A resposta aparece escrita, e as letras livres ficam à vista.",
     authored: true,
-    related: ["escalonamento", "quantas-solucoes-tem-um-sistema", "calcular-a-matriz-inversa"],
+    related: ["escalonamento", "quantas-solucoes-tem-um-sistema", "nucleo-de-uma-matriz", "calcular-a-matriz-inversa"],
   },
   "quantas-solucoes-tem-um-sistema": {
     slug: "quantas-solucoes-tem-um-sistema",
@@ -110,7 +110,7 @@ export const sistemasEMatrizes = {
     keywords: ["uma solução", "nenhuma", "infinitas", "impossível", "indeterminado", "determinado", "classificar", "pivôs"],
     summary: "Conte os pivôs e as letras. Só há três finais possíveis, e a escada mostra qual é.",
     authored: true,
-    related: ["escalonamento", "forma-escalonada-reduzida", "dois-planos"],
+    related: ["escalonamento", "forma-escalonada-reduzida", "posto-de-uma-matriz", "dois-planos"],
   },
   "sistemas-homogeneos": {
     slug: "sistemas-homogeneos",
@@ -121,7 +121,7 @@ export const sistemasEMatrizes = {
     keywords: ["homogêneo", "trivial", "ax = 0", "zero", "letras livres", "núcleo"],
     summary: "Tudo igual a zero. Zero sempre resolve, e a pergunta é se existe alguma outra resposta.",
     authored: true,
-    related: ["quantas-solucoes-tem-um-sistema", "equacoes-lineares-homogeneas-de-segunda-ordem"],
+    related: ["quantas-solucoes-tem-um-sistema", "nucleo-de-uma-matriz", "dependencia-linear", "equacoes-lineares-homogeneas-de-segunda-ordem"],
   },
   "o-que-e-uma-matriz": {
     slug: "o-que-e-uma-matriz",
@@ -319,7 +319,7 @@ export const sistemasEMatrizes = {
     keywords: ["inversível", "condições", "equivalentes", "determinante", "posto", "núcleo", "singular", "teorema"],
     summary: "Uma dúzia de perguntas diferentes com sempre a mesma resposta. Responda uma e ganhe as outras.",
     authored: true,
-    related: ["matriz-inversa"],
+    related: ["matriz-inversa", "posto-de-uma-matriz", "nucleo-de-uma-matriz"],
   },
   "cheat-sheet-de-matrizes-e-sistemas": {
     slug: "cheat-sheet-de-matrizes-e-sistemas",

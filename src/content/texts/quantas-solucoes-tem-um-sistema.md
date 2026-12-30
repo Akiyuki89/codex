@@ -41,7 +41,7 @@ Com $n$ letras, compare o número de pivôs:
 2. Senão, há $n$ pivôs? **Uma.**
 3. Senão, há menos que $n$? Infinitas, com $n - \text{pivôs}$ letras livres.
 
-O número de pivôs tem nome, posto, e a regra se chama teorema de Rouché-Capelli.
+O número de pivôs tem nome, [posto](/conceitos/posto-de-uma-matriz), e a regra se chama teorema de Rouché-Capelli.
 
 ## Passo a passo
 

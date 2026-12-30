@@ -77,7 +77,7 @@ Resolvendo, $a = 3$ e $b = 2$. Confira: $(6, 3) + (-2, 4) = (4, 7)$.
 | duas não paralelas | um plano |
 | três fora do mesmo plano | o espaço |
 
-A segunda linha é a que pega: a segunda seta **não acrescentou nada**. É como ter duas latas da mesma tinta. O conjunto de tudo o que se alcança tem nome, conjunto gerador, e a lata repetida também: dependência linear.
+A segunda linha é a que pega: a segunda seta **não acrescentou nada**. É como ter duas latas da mesma tinta. O conjunto de tudo o que se alcança tem nome, [conjunto gerador](/conceitos/conjunto-gerador), e a lata repetida também: [dependência linear](/conceitos/dependencia-linear).
 
 > [!nao] Receita impossível
 >
