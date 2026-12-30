@@ -1955,6 +1955,104 @@
 - Conserte a causa, não o caso.
 - Termine com um relatório curto.
 
+## o-top-10-de-apis-da-owasp
+- API não tem tela para esconder erro.
+- Três dos dez são níveis de permissão.
+- A edição vigente é a de 2023.
+- Inventário também é segurança.
+- Comece pelo objeto, pelo campo e pela função.
+
+## mapear-uma-api-sem-documentacao
+- O registro já tem o mapa.
+- Troque números por `{id}` e agrupe.
+- Rota sem contrato é a sombra.
+- Contrato sem uso é o entulho.
+- Mapa que não se atualiza vira mentira.
+
+## bola-o-objeto-que-nao-e-seu
+- O número veio do cliente: duvide.
+- Confira a corrente inteira, elo por elo.
+- Lista também precisa de filtro.
+- UUID esconde, não autoriza.
+- Tarefa em fila esquece quem pediu.
+
+## dados-demais-na-resposta
+- A tela esconde; a resposta entrega.
+- Liste o que sai, nunca o que não sai.
+- Um campo novo não pode vazar sozinho.
+- Cada papel, uma forma de resposta.
+- Erro também é resposta.
+
+## atribuicao-em-massa-o-campo-que-ninguem-esperava
+- O formulário é sugestão; o pedido é livre.
+- Nunca copie o corpo inteiro para o objeto.
+- Campo a mais é erro, e não silêncio.
+- Uma forma por ação, não uma por tabela.
+- Quem muda permissão usa outra rota.
+
+## consumo-sem-limite
+- Pergunte: quanto custa um pedido?
+- Todo tamanho precisa de máximo.
+- Limite por custo, não só por quantidade.
+- SMS e IA cobram por uso.
+- O alarme de gasto toca antes do teto.
+
+## graphql-testar-e-proteger
+- Um endereço, infinitas perguntas.
+- Permissão mora no campo, não na rota.
+- Meça a pergunta antes de responder.
+- App próprio? Só perguntas conhecidas.
+- Esconder o mapa não é proteção.
+
+## chaves-de-api-criar-guardar-e-trocar
+- Chave identifica programa, não pessoa.
+- Mostre uma vez, guarde o resumo.
+- Prefixo ajuda a achar vazamento.
+- Pouco poder, com data para vencer.
+- Dentro do aplicativo não é segredo.
+
+## como-se-testa-um-aplicativo-de-celular
+- O aparelho é do outro lado.
+- Quatro partes: pacote, aparelho, rede e servidor.
+- Use uma versão de teste do seu app.
+- O servidor não confia no aplicativo.
+- Comece sempre pela API.
+
+## o-que-se-acha-dentro-de-um-apk
+- APK é um ZIP com nome bonito.
+- Embaralhar nomes não esconde textos.
+- Segredo no pacote é segredo publicado.
+- O manifesto diz quais portas estão abertas.
+- Examine o seu antes que outro examine.
+
+## guardar-dados-no-aparelho-com-seguranca
+- O dado mais seguro é o que não ficou.
+- A chave mora no cofre do aparelho.
+- Backup, foto da tela e log também guardam.
+- Sair apaga de verdade.
+- O servidor pode encerrar à distância.
+
+## interceptar-o-trafego-do-seu-proprio-aplicativo
+- Só o seu app, no seu aparelho.
+- Teste aceita o proxy; produção não.
+- Uma configuração resolve sem gambiarra.
+- Fixar certificado tem custo alto.
+- Olhe também com quem mais ele fala.
+
+## masvs-a-regua-dos-aplicativos-moveis
+- MASVS diz o quê; MASTG diz como testar.
+- São oito grupos de controles.
+- Resiliência é extra, não base.
+- “Não se aplica” precisa de motivo.
+- Sem prova, a resposta é não.
+
+## missao-revisar-um-aplicativo-de-ponta-a-ponta
+- Quatro exames, um parecer.
+- Nem todo achado impede a publicação.
+- Separe o que trava do que espera.
+- Diga o que não foi olhado.
+- Deixe a revisão rodando sozinha.
+
 ## o-que-faz-o-blue-team
 - O trabalho se divide em preparar, vigiar, responder e melhorar.
 - Conhecer o normal da casa vale mais do que conhecer todos os ataques.

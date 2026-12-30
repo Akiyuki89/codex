@@ -11878,6 +11878,26 @@
     }
    },
    {
+    "label": "Módulo XVI",
+    "href": "/modulos/cybersec-devsecops-16",
+    "articles": {
+     "o-top-10-de-apis-da-owasp": "O Top 10 de APIs da OWASP",
+     "mapear-uma-api-sem-documentacao": "Mapear uma API sem documentação",
+     "bola-o-objeto-que-nao-e-seu": "BOLA: o objeto que não é seu",
+     "dados-demais-na-resposta": "Dados demais na resposta",
+     "atribuicao-em-massa-o-campo-que-ninguem-esperava": "Atribuição em massa: o campo que ninguém esperava",
+     "consumo-sem-limite": "Consumo sem limite",
+     "graphql-testar-e-proteger": "GraphQL: testar e proteger",
+     "chaves-de-api-criar-guardar-e-trocar": "Chaves de API: criar, guardar e trocar",
+     "como-se-testa-um-aplicativo-de-celular": "Como se testa um aplicativo de celular",
+     "o-que-se-acha-dentro-de-um-apk": "O que se acha dentro de um APK",
+     "guardar-dados-no-aparelho-com-seguranca": "Guardar dados no aparelho com segurança",
+     "interceptar-o-trafego-do-seu-proprio-aplicativo": "Interceptar o tráfego do seu próprio aplicativo",
+     "masvs-a-regua-dos-aplicativos-moveis": "MASVS: a régua dos aplicativos móveis",
+     "missao-revisar-um-aplicativo-de-ponta-a-ponta": "Missão: revisar um aplicativo de ponta a ponta"
+    }
+   },
+   {
     "label": "Módulo XXI",
     "href": "/modulos/cybersec-devsecops-21",
     "articles": {
