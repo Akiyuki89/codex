@@ -844,6 +844,90 @@
 - Mande esse log para fora da máquina.
 - O registro completo de auditoria é da edição paga.
 
+## dimensionar-o-prometheus
+- Séries, intervalo e retenção definem quase tudo.
+- O disco segue as amostras; a memória segue as séries.
+- Conte de um a dois bytes por amostra.
+- Um servidor comum aguenta milhões de séries.
+- Escale primeiro para cima, depois para os lados.
+
+## alta-disponibilidade-do-prometheus
+- Rode dois Prometheus iguais, coletando os mesmos alvos.
+- Eles não se conhecem nem trocam dados.
+- O Alertmanager junta os avisos repetidos.
+- Tire o label de réplica antes de enviar o alerta.
+- Os dados do tempo parado não voltam sozinhos.
+
+## federacao-no-prometheus
+- O endereço /federate entrega o último valor das séries.
+- O servidor de cima coleta só os totais.
+- Escolha as séries com match, de preferência recording rules.
+- honor_labels preserva os labels de origem.
+- Para levar tudo, use remote write ou Thanos.
+
+## remote-write
+- O Prometheus envia o que coleta, quase na hora.
+- O diário em disco segura os dados se o destino cair.
+- Ele aguenta cerca de duas horas de queda.
+- Escolha o que enviar com write_relabel_configs.
+- Vigie a fila e as amostras recusadas.
+
+## thanos
+- O Thanos não substitui o Prometheus, fica em volta dele.
+- O sidecar mora ao lado de cada um e envia os blocos.
+- O Query recebe a pergunta e consulta todos.
+- Réplicas viram uma linha só na resposta.
+- O histórico fica em armazenamento de objetos.
+
+## grafana-mimir
+- O Mimir recebe por remote write e guarda em objetos.
+- Cada inquilino só vê os próprios dados.
+- Começa em um processo e se divide depois.
+- Traz limites por inquilino contra explosões.
+- Compensa em escala grande ou com muitos times.
+
+## victoriametrics
+- É um banco de métricas em um único programa.
+- Aceita remote write e também coleta sozinho.
+- Responde PromQL, com algumas contas diferentes.
+- Costuma gastar menos memória e disco.
+- Compare com os seus dados antes de mudar.
+
+## metricas-de-longo-prazo-no-s3
+- O S3 guarda arquivos a poucos centavos por gigabyte.
+- O Prometheus não escreve nele sozinho.
+- Dados antigos podem ser resumidos sem perder a história.
+- O resumo deixa a consulta longa rápida, e não o disco menor.
+- Quem apaga é o compactador, e não uma regra do balde.
+
+## grafana-em-alta-disponibilidade
+- O Grafana guarda tudo em um banco próprio.
+- De fábrica é SQLite, um arquivo que não se divide.
+- Com PostgreSQL ou MySQL, várias cópias trabalham juntas.
+- Todas precisam da mesma secret_key.
+- Os alertas pedem uma configuração a mais.
+
+## backup-de-dashboards
+- Backup é o que você já restaurou uma vez.
+- A API entrega cada dashboard em JSON.
+- Copie também pastas, alertas e contatos.
+- Senhas não saem na exportação; guarde-as no cofre.
+- Se tudo nasce do Git, o Git já é o backup.
+
+## observabilidade-completa-de-uma-api
+- Uma pasta no Git descreve o observatório inteiro.
+- Cada peça tem um arquivo de configuração curto.
+- Dois alertas de sintoma valem mais do que vinte de causa.
+- O projeto termina quando uma falha provocada avisa.
+- Comece pequeno; as outras peças entram depois.
+
+## cheat-sheet-de-promql
+- Contador sempre passa por rate ou increase.
+- Primeiro rate, depois sum.
+- Em histogramas, mantenha o le ao somar.
+- A janela deve ter ao menos quatro coletas.
+- Vazio não é zero.
+
 ## metricas-do-prometheus
 - São números com nome e rótulos, que o Prometheus busca na aplicação, em geral em `/metrics`.
 - Cada combinação de rótulos é uma série. Nunca use o id do usuário como rótulo.

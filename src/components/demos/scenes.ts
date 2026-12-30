@@ -194296,6 +194296,434 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "caixa-dagua-da-casa": {
+    title: "A caixa d'água da casa",
+    pieces: {
+      "ser": { label: "séries", width: 60 },
+      "int": { label: "intervalo", width: 80 },
+      "ret": { label: "dias guardados", width: 125 },
+      "dis": { label: "disco", width: 50 },
+      "mem": { label: "memória", width: 70 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Séries e intervalo dizem quantas amostras chegam.",
+        places: { "ser": [90, 125, "lilas"], "int": [260, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Vezes os dias guardados, dá o disco.",
+        places: { "ret": [90, 125], "dis": [260, 125, "verde"] },
+        links: [{ from: "ret", to: "dis", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "A memória só olha para as séries.",
+        places: { "ser": [90, 125, "lilas"], "mem": [260, 125, "lilas"] },
+        links: [{ from: "ser", to: "mem", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Guardar mais tempo enche o disco, não a memória.",
+        places: { "ret": [80, 60], "dis": [270, 60, "erro"], "mem": [270, 190, "verde"] },
+        links: [{ from: "ret", to: "dis", tone: "erro" }],
+      },
+    ],
+  },
+  "dois-goleiros": {
+    title: "Os dois goleiros",
+    pieces: {
+      "api": { label: "API", width: 40 },
+      "a": { label: "Prometheus A", width: 115 },
+      "b": { label: "Prometheus B", width: 115 },
+      "am": { label: "Alertmanager", width: 115 },
+      "um": { label: "um aviso", width: 80 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Os dois coletam os mesmos alvos, sem se conhecer.",
+        places: { "api": [60, 125], "a": [250, 60, "lilas"], "b": [250, 190, "lilas"] },
+        links: [{ from: "api", to: "a", tone: "lilas" }, { from: "api", to: "b", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "A API caiu. Os dois avisam.",
+        places: { "a": [80, 60, "erro"], "b": [80, 190, "erro"], "am": [270, 125] },
+        links: [{ from: "a", to: "am", tone: "erro" }, { from: "b", to: "am", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O Alertmanager vê avisos iguais e manda um.",
+        places: { "am": [90, 125, "lilas"], "um": [260, 125, "verde"] },
+        links: [{ from: "am", to: "um", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Se A morre, B já estava trabalhando.",
+        places: { "a": [80, 60, "erro"], "b": [80, 190, "verde"], "am": [270, 125] },
+        links: [{ from: "b", to: "am", tone: "verde" }],
+      },
+    ],
+  },
+  "fechamento-de-caixa": {
+    title: "O fechamento de caixa",
+    pieces: {
+      "cen": { label: "loja centro", width: 92 },
+      "pra": { label: "loja praia", width: 85 },
+      "tot": { label: "só os totais", width: 100 },
+      "glo": { label: "Prometheus global", width: 145 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada loja guarda o próprio detalhe.",
+        places: { "cen": [90, 125, "lilas"], "pra": [260, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Uma regra calcula poucos totais.",
+        places: { "cen": [90, 125], "tot": [260, 125, "lilas"] },
+        links: [{ from: "cen", to: "tot", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O global coleta esses totais de cada uma.",
+        places: { "cen": [75, 60], "pra": [75, 190], "glo": [260, 125, "verde"] },
+        links: [{ from: "cen", to: "glo", tone: "verde" }, { from: "pra", to: "glo", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Levar tudo derrubaria os dois lados.",
+        places: { "cen": [90, 125, "erro"], "glo": [260, 125, "erro"] },
+        links: [{ from: "cen", to: "glo", tone: "erro" }],
+      },
+    ],
+  },
+  "diario-com-carbono": {
+    title: "O diário com papel-carbono",
+    pieces: {
+      "pro": { label: "Prometheus", width: 90 },
+      "wal": { label: "diário em disco", width: 125 },
+      "cen": { label: "central", width: 65 },
+      "tot": { label: "sem buraco", width: 95 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada amostra é anotada e segue para o central.",
+        places: { "pro": [90, 125], "cen": [260, 125, "verde"] },
+        links: [{ from: "pro", to: "cen", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "O central caiu. As amostras esperam no diário.",
+        places: { "pro": [60, 60], "wal": [200, 60, "lilas"], "cen": [200, 190, "erro"] },
+        links: [{ from: "pro", to: "wal", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Ele voltou. O que faltava é enviado, em ordem.",
+        places: { "wal": [90, 125, "lilas"], "cen": [260, 125, "verde"] },
+        links: [{ from: "wal", to: "cen", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "No fim, os dois têm os mesmos pontos.",
+        places: { "cen": [90, 125, "verde"], "tot": [260, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "rede-de-bibliotecas": {
+    title: "A rede de bibliotecas",
+    pieces: {
+      "que": { label: "Query", width: 60 },
+      "a": { label: "réplica A", width: 80 },
+      "b": { label: "réplica B", width: 80 },
+      "bal": { label: "balde: histórico", width: 130 },
+      "um": { label: "uma resposta", width: 105 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Você pergunta em um balcão só.",
+        places: { "que": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Ele pergunta às duas réplicas.",
+        places: { "que": [80, 125, "lilas"], "a": [260, 60], "b": [260, 190] },
+        links: [{ from: "que", to: "a", tone: "lilas" }, { from: "que", to: "b", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "E busca o passado no balde.",
+        places: { "que": [90, 125, "lilas"], "bal": [260, 125] },
+        links: [{ from: "que", to: "bal", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "As cópias viram uma resposta só.",
+        places: { "a": [80, 60], "b": [80, 190], "um": [260, 125, "verde"] },
+        links: [{ from: "a", to: "um", tone: "verde" }, { from: "b", to: "um", tone: "verde" }],
+      },
+    ],
+  },
+  "guarda-moveis": {
+    title: "O guarda-móveis",
+    pieces: {
+      "cen": { label: "centro", width: 60 },
+      "pra": { label: "praia", width: 50 },
+      "mim": { label: "Mimir", width: 55 },
+      "bc": { label: "boxe do centro", width: 120 },
+      "bp": { label: "boxe da praia", width: 115 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada loja envia para o mesmo lugar.",
+        places: { "cen": [80, 60], "pra": [80, 190], "mim": [270, 125, "lilas"] },
+        links: [{ from: "cen", to: "mim", tone: "lilas" }, { from: "pra", to: "mim", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Dentro dele, cada uma tem o seu boxe.",
+        places: { "bc": [90, 125, "lilas"], "bp": [260, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "O centro só alcança o que é dele.",
+        places: { "cen": [80, 60], "bc": [250, 60, "verde"], "bp": [250, 190] },
+        links: [{ from: "cen", to: "bc", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Uma explosão na praia para no limite dela.",
+        places: { "pra": [80, 190], "bp": [250, 190, "erro"], "bc": [250, 60, "verde"] },
+        links: [{ from: "pra", to: "bp", tone: "erro" }],
+      },
+    ],
+  },
+  "mala-do-comissario": {
+    title: "A mala do comissário",
+    pieces: {
+      "pro": { label: "Prometheus", width: 90 },
+      "vm": { label: "VictoriaMetrics", width: 125 },
+      "dad": { label: "mesmos dados", width: 115 },
+      "fra": { label: "68,28", width: 55 },
+      "int": { label: "68", width: 40 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Os mesmos dados vão para os dois.",
+        places: { "dad": [80, 125], "pro": [270, 60], "vm": [270, 190, "lilas"] },
+        links: [{ from: "dad", to: "pro", tone: "neutro" }, { from: "dad", to: "vm", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Ele ocupou menos memória e disco no teste.",
+        places: { "pro": [90, 125], "vm": [260, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "A mesma conta sai diferente: um estima as bordas.",
+        places: { "pro": [90, 125], "fra": [260, 125, "lilas"] },
+        links: [{ from: "pro", to: "fra", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O outro subtrai o que viu. Confira seus alertas.",
+        places: { "vm": [90, 125], "int": [260, 125, "lilas"] },
+        links: [{ from: "vm", to: "int", tone: "lilas" }],
+      },
+    ],
+  },
+  "album-da-familia": {
+    title: "O álbum da família",
+    pieces: {
+      "blo": { label: "97 blocos", width: 85 },
+      "com": { label: "compactador", width: 105 },
+      "pou": { label: "poucos", width: 75 },
+      "res": { label: "resumo de 5 min", width: 130 },
+      "ano": { label: "gráfico de 1 ano", width: 130 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "De duas em duas horas, um bloco novo no balde.",
+        places: { "blo": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O compactador junta os pequenos.",
+        places: { "blo": [60, 125], "com": [175, 125, "lilas"], "pou": [293, 125] },
+        links: [{ from: "blo", to: "com", tone: "lilas" }, { from: "com", to: "pou", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "E cria um resumo que mantém o máximo e a média.",
+        places: { "com": [90, 125, "lilas"], "res": [260, 125, "verde"] },
+        links: [{ from: "com", to: "res", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O gráfico longo lê o resumo e abre rápido.",
+        places: { "res": [90, 125, "verde"], "ano": [260, 125, "verde"] },
+        links: [{ from: "res", to: "ano", tone: "verde" }],
+      },
+    ],
+  },
+  "dois-balcoes": {
+    title: "Os dois balcões",
+    pieces: {
+      "bal": { label: "balanceador", width: 100 },
+      "g1": { label: "Grafana 1", width: 80 },
+      "g2": { label: "Grafana 2", width: 80 },
+      "ban": { label: "banco", width: 60 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O balanceador divide os pedidos.",
+        places: { "bal": [80, 125, "lilas"], "g1": [260, 60], "g2": [260, 190] },
+        links: [{ from: "bal", to: "g1", tone: "lilas" }, { from: "bal", to: "g2", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Os dois guardam tudo no mesmo banco.",
+        places: { "g1": [80, 60], "g2": [80, 190], "ban": [260, 125, "verde"] },
+        links: [{ from: "g1", to: "ban", tone: "verde" }, { from: "g2", to: "ban", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O primeiro caiu. O segundo atende.",
+        places: { "bal": [80, 125], "g1": [260, 60, "erro"], "g2": [260, 190, "verde"] },
+        links: [{ from: "bal", to: "g2", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "A sessão estava no banco: ninguém entra de novo.",
+        places: { "g2": [90, 125, "verde"], "ban": [260, 125, "verde"] },
+        links: [{ from: "g2", to: "ban", tone: "verde" }],
+      },
+    ],
+  },
+  "caderno-de-receitas": {
+    title: "O caderno de receitas",
+    pieces: {
+      "gra": { label: "Grafana", width: 75 },
+      "arq": { label: "arquivos no Git", width: 125 },
+      "nov": { label: "Grafana vazio", width: 115 },
+      "igu": { label: "conteúdo igual", width: 120 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um programa copia cada dashboard para um arquivo.",
+        places: { "gra": [90, 125], "arq": [260, 125, "lilas"] },
+        links: [{ from: "gra", to: "arq", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "A instalação se perdeu.",
+        places: { "gra": [90, 125, "erro"], "arq": [260, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Em uma nova, os arquivos voltam.",
+        places: { "arq": [90, 125, "lilas"], "nov": [260, 125, "verde"] },
+        links: [{ from: "arq", to: "nov", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Comparar é o que prova que o backup presta.",
+        places: { "nov": [90, 125], "igu": [260, 125, "verde"] },
+        links: [{ from: "nov", to: "igu", tone: "verde" }],
+      },
+    ],
+  },
+  "simulado-do-observatorio": {
+    title: "O simulado de incêndio",
+    pieces: {
+      "api": { label: "API falhando", width: 105 },
+      "pro": { label: "Prometheus", width: 90 },
+      "ale": { label: "Alertmanager", width: 115 },
+      "cha": { label: "chat", width: 45 },
+      "lok": { label: "Loki: o motivo", width: 115 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A falha é de propósito.",
+        places: { "api": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O Prometheus percebe pelos números.",
+        places: { "api": [90, 125, "erro"], "pro": [260, 125, "lilas"] },
+        links: [{ from: "api", to: "pro", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O aviso chega ao chat sem ninguém olhar.",
+        places: { "pro": [55, 125], "ale": [190, 125, "lilas"], "cha": [320, 125, "verde"] },
+        links: [{ from: "pro", to: "ale", tone: "lilas" }, { from: "ale", to: "cha", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "E o log já guardou o motivo.",
+        places: { "cha": [90, 125, "verde"], "lok": [260, 125, "verde"] },
+        links: [{ from: "cha", to: "lok", tone: "verde" }],
+      },
+    ],
+  },
+  "livrinho-do-turista": {
+    title: "O livrinho do turista",
+    pieces: {
+      "con": { label: "contador", width: 75 },
+      "rat": { label: "rate", width: 45 },
+      "sum": { label: "sum by", width: 60 },
+      "res": { label: "resposta", width: 75 },
+      "his": { label: "mantenha o le", width: 115 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Contador nunca aparece cru.",
+        places: { "con": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Primeiro o rate, série por série.",
+        places: { "con": [90, 125], "rat": [260, 125, "lilas"] },
+        links: [{ from: "con", to: "rat", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Depois a soma, pelos labels que interessam.",
+        places: { "rat": [60, 125], "sum": [180, 125, "lilas"], "res": [300, 125, "verde"] },
+        links: [{ from: "rat", to: "sum", tone: "lilas" }, { from: "sum", to: "res", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Em histogramas, a soma conserva o le.",
+        places: { "sum": [90, 125], "his": [260, 125, "lilas"] },
+        links: [{ from: "sum", to: "his", tone: "lilas" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

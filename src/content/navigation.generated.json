@@ -9779,6 +9779,24 @@
       }
      },
      {
+      "label": "Módulo XIV",
+      "href": "/modulos/prometheus-grafana-14",
+      "articles": {
+       "dimensionar-o-prometheus": "Dimensionar o Prometheus",
+       "alta-disponibilidade-do-prometheus": "Alta disponibilidade com duas réplicas",
+       "federacao-no-prometheus": "Federação",
+       "remote-write": "Remote write",
+       "thanos": "Thanos",
+       "grafana-mimir": "Grafana Mimir",
+       "victoriametrics": "VictoriaMetrics",
+       "metricas-de-longo-prazo-no-s3": "Armazenamento de longo prazo em S3",
+       "grafana-em-alta-disponibilidade": "Grafana em alta disponibilidade",
+       "backup-de-dashboards": "Backup de dashboards",
+       "observabilidade-completa-de-uma-api": "Projeto: observabilidade completa de uma API",
+       "cheat-sheet-de-promql": "Cheat sheet de PromQL"
+      }
+     },
+     {
       "label": "Módulo XV",
       "href": "/modulos/prometheus-grafana-15",
       "articles": {
