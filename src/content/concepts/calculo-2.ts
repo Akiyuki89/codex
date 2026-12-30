@@ -165,7 +165,7 @@ export const calculo2 = {
     keywords: ["imprópria", "infinito", "converge", "diverge", "assíntota", "comparação", "p-integral"],
     summary: "Uma figura infinitamente comprida pode ter área finita. Quando sim, quando não e como calcular.",
     authored: true,
-    related: ["limites-no-infinito", "integral-definida", "limites-infinitos"],
+    related: ["limites-no-infinito", "teste-da-integral", "integral-definida", "limites-infinitos"],
   },
   "integracao-numerica": {
     slug: "integracao-numerica",

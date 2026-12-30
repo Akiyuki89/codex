@@ -80,7 +80,7 @@ $$
 f^{(n)}(x) = \frac{(-1)^n \, n!}{x^{n + 1}}
 $$
 
-E, em $x^n$, a derivada de ordem $n$ é $n!$, um número. Guarde esse fato: ele constrói o polinômio de Taylor.
+E, em $x^n$, a derivada de ordem $n$ é $n!$, um número. Guarde esse fato: ele constrói o [polinômio de Taylor](/conceitos/polinomio-de-taylor).
 
 ## Indo mais fundo: a terceira derivada na política
 

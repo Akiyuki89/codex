@@ -352,7 +352,7 @@ export const calculo1 = {
     keywords: ["segunda derivada", "terceira", "n-ésima", "ordem superior", "f duas linhas"],
     summary: "Derivar a derivada. A segunda diz se a mudança está acelerando ou freando.",
     authored: true,
-    related: ["concavidade-e-ponto-de-inflexao", "velocidade-e-aceleracao", "o-que-e-a-derivada"],
+    related: ["concavidade-e-ponto-de-inflexao", "velocidade-e-aceleracao", "polinomio-de-taylor", "o-que-e-a-derivada"],
   },
   "tabela-de-derivadas": {
     slug: "tabela-de-derivadas",
@@ -495,7 +495,7 @@ export const calculo1 = {
     keywords: ["aproximação", "linearização", "diferencial", "dy", "estimar", "raiz sem calculadora", "erro"],
     summary: "Trocar a curva pela reta tangente para fazer contas difíceis de cabeça.",
     authored: true,
-    related: ["reta-tangente-e-reta-normal", "metodo-de-newton"],
+    related: ["reta-tangente-e-reta-normal", "polinomio-de-taylor", "metodo-de-newton"],
   },
   "metodo-de-newton": {
     slug: "metodo-de-newton",

@@ -899,6 +899,120 @@
 - Substituição para cadeia, partes para produto, parciais para fração.
 - Para montar uma aplicação: escreva um pedacinho e some.
 
+## limite-de-uma-sequencia
+- Converge: os termos se aproximam de um número só. Diverge: qualquer outro caso.
+- Calcula-se como um limite no infinito, com n no lugar de x.
+- Sequência que só sobe e tem um teto sempre converge.
+- rⁿ vai a zero quando r está entre −1 e 1.
+
+## o-que-e-uma-serie
+- Série é a soma de todos os termos de uma sequência.
+- O valor é o limite das somas parciais.
+- Termos indo a zero é necessário, mas não basta.
+- Não confunda a lista dos termos com a lista das somas.
+
+## serie-geometrica
+- Converge só se a razão está entre −1 e 1.
+- Soma = primeiro termo dividido por 1 menos a razão.
+- O “a” é o primeiro termo de verdade; confira onde o índice começa.
+- Dízimas, juros e remédios são séries geométricas.
+
+## series-telescopicas
+- Escreva cada termo como uma diferença entre vizinhos.
+- Na soma parcial, o meio se cancela; ficam o começo e o fim.
+- Faça o limite do que sobrou.
+- Frações parciais costumam revelar a diferença escondida.
+
+## serie-harmonica-e-series-p
+- 1 + 1/2 + 1/3 + … diverge, apesar de os termos irem a zero.
+- 1/n^p converge só se p for maior que 1.
+- É a régua com que se comparam quase todas as outras séries.
+- Na harmônica, somar até 10 mil dá menos de 10.
+
+## propriedades-das-series
+- Se os termos não vão a zero, a série diverge. Fim.
+- Se vão a zero, este teste não diz nada.
+- Séries convergentes podem ser somadas e multiplicadas por número.
+- Convergente mais divergente dá divergente.
+
+## teste-da-integral
+- Vale se a função é positiva, contínua e decrescente a partir de algum ponto.
+- A série e a integral têm o mesmo destino: as duas convergem ou as duas divergem.
+- Os valores não são iguais; só o destino é.
+- Também dá quantos termos bastam para a precisão desejada.
+
+## teste-da-comparacao
+- Só para séries de termos positivos.
+- Menor que convergente converge; maior que divergente diverge.
+- No limite: se a razão dos termos vai a um número positivo, o destino é o mesmo.
+- Para achar com quem comparar, fique com os termos mais fortes.
+
+## teste-de-leibniz
+- Série alternada: os sinais trocam a cada termo.
+- Converge se os tamanhos diminuem e vão a zero.
+- O erro é menor que o primeiro termo deixado de fora.
+- A harmônica diverge; a harmônica alternada converge para ln 2.
+
+## convergencia-absoluta
+- Absoluta: converge até com todos os sinais positivos.
+- Condicional: converge, mas só por causa dos cancelamentos.
+- Absoluta implica convergente. A volta não vale.
+- Só na absoluta a ordem dos termos não muda a soma.
+
+## teste-da-razao-e-da-raiz
+- Calcule o limite de |a(n+1)/a(n)|: menor que 1 converge, maior que 1 diverge.
+- Se der exatamente 1, o teste não decide.
+- É o melhor para fatorial e exponencial.
+- Tudo elevado a n: use o teste da raiz.
+
+## qual-teste-de-convergencia-usar
+- Primeiro, sempre: os termos vão a zero?
+- Geométrica ou série p: resposta imediata.
+- Fatorial ou expoente n: razão ou raiz.
+- Polinômios e raízes: comparação. Sinais trocados: módulo, depois Leibniz.
+
+## series-de-potencias
+- É um polinômio com infinitos termos, centrado em um ponto.
+- Converge em um intervalo simétrico em torno do centro.
+- O raio sai do teste da razão.
+- As pontas do intervalo se testam à parte, uma por uma.
+
+## derivar-e-integrar-series
+- Derivar e integrar termo a termo é permitido dentro do raio.
+- O raio não muda; só as pontas podem mudar.
+- Da geométrica saem o logaritmo e o arco tangente.
+- Para achar o + C, use o valor no centro.
+
+## polinomio-de-taylor
+- Grau 1 copia altura e inclinação: é a reta tangente.
+- Cada grau a mais copia mais uma derivada.
+- O coeficiente de grau k é a k-ésima derivada dividida por k!.
+- É ótimo perto do centro e piora ao se afastar.
+
+## series-de-taylor-e-maclaurin
+- É o polinômio de Taylor com infinitos termos. Centrada em 0, chama-se Maclaurin.
+- Exponencial, seno e cosseno: valem para todo x.
+- Quase nunca se calcula do zero: use séries prontas e troque o x.
+- Delas sai a fórmula de Euler.
+
+## erro-da-aproximacao-de-taylor
+- O erro tem a cara do próximo termo, com a derivada em um ponto desconhecido.
+- Troque a derivada desconhecida pelo maior valor que ela pode ter.
+- Em séries alternadas, use o primeiro termo deixado de fora.
+- O fatorial embaixo faz o erro despencar.
+
+## usos-das-series
+- Em limites 0/0, troque cada função pelos primeiros termos.
+- Integrais sem fórmula viram séries, termo a termo.
+- Somas infinitas se reconhecem como funções conhecidas.
+- Aproximações da física são séries cortadas.
+
+## cheat-sheet-de-series
+- Termos não vão a zero: diverge. Vão a zero: ainda não se sabe.
+- Geométrica: |r| menor que 1. Série p: p maior que 1.
+- Razão para fatorial e exponencial; comparação para polinômios.
+- Taylor: derivada de ordem n, dividida por n!, vezes (x − a)ⁿ.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.

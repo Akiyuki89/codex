@@ -24,6 +24,7 @@ import { matematica } from "./concepts/matematica";
 import { preCalculo } from "./concepts/pre-calculo";
 import { calculo1 } from "./concepts/calculo-1";
 import { calculo2 } from "./concepts/calculo-2";
+import { seriesInfinitas } from "./concepts/series-infinitas";
 import { mensageria } from "./concepts/mensageria";
 import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
@@ -154,6 +155,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...redis,
   ...matematica,
   ...preCalculo,
+  ...seriesInfinitas,
   ...calculo2,
   ...calculo1,
   ...trafegoPago,

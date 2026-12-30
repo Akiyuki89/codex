@@ -10192,6 +10192,31 @@
       }
      },
      {
+      "label": "Módulo IV",
+      "href": "/modulos/matematica-4",
+      "articles": {
+       "limite-de-uma-sequencia": "Limite de uma sequência",
+       "o-que-e-uma-serie": "O que é uma série infinita",
+       "serie-geometrica": "Série geométrica",
+       "series-telescopicas": "Séries telescópicas",
+       "serie-harmonica-e-series-p": "Série harmônica e séries p",
+       "propriedades-das-series": "Propriedades das séries e teste da divergência",
+       "teste-da-integral": "Teste da integral",
+       "teste-da-comparacao": "Teste da comparação",
+       "teste-de-leibniz": "Séries alternadas e o teste de Leibniz",
+       "convergencia-absoluta": "Convergência absoluta e condicional",
+       "teste-da-razao-e-da-raiz": "Teste da razão e teste da raiz",
+       "qual-teste-de-convergencia-usar": "Qual teste de convergência usar",
+       "series-de-potencias": "Séries de potências e raio de convergência",
+       "derivar-e-integrar-series": "Derivar e integrar séries",
+       "polinomio-de-taylor": "Polinômio de Taylor",
+       "series-de-taylor-e-maclaurin": "Séries de Taylor e Maclaurin",
+       "erro-da-aproximacao-de-taylor": "Erro da aproximação de Taylor",
+       "usos-das-series": "Para que servem as séries",
+       "cheat-sheet-de-series": "Cheat sheet de séries"
+      }
+     },
+     {
       "label": "Módulo IX",
       "href": "/modulos/matematica-9",
       "articles": {
