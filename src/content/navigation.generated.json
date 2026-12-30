@@ -9736,6 +9736,20 @@
       }
      },
      {
+      "label": "Módulo XI",
+      "href": "/modulos/prometheus-grafana-11",
+      "articles": {
+       "nomear-metricas-sem-dor": "Nomear métricas e labels",
+       "evitar-cardinalidade-alta": "Evitar cardinalidade alta",
+       "dashboards-demais": "Dashboards demais",
+       "alertas-que-ninguem-le": "Alertas que ninguém lê",
+       "padronizar-entre-times": "Padronizar entre times",
+       "documentar-com-runbooks": "Documentar com runbooks",
+       "percentis-sem-engano": "Média esconde problema: use percentis",
+       "metricas-de-negocio": "Métricas de negócio"
+      }
+     },
+     {
       "label": "Módulo XV",
       "href": "/modulos/prometheus-grafana-15",
       "articles": {

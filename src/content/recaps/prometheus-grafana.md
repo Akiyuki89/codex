@@ -669,6 +669,62 @@
 - O plano grátis basta para estudar e para projetos pequenos.
 - Meça as suas séries antes de decidir.
 
+## nomear-metricas-sem-dor
+- Um nome ruim fica caro no dia em que alguém o usa.
+- Nome diz o que e em que unidade; label diz qual deles.
+- O mesmo conceito com o mesmo label em todos os serviços.
+- promtool check metrics revisa sozinho.
+- Para renomear, publique os dois nomes por um tempo.
+
+## evitar-cardinalidade-alta
+- Cada combinação de labels é uma série que ocupa memória.
+- Pergunte quantos valores o label pode ter em um ano.
+- Troque o valor livre por uma lista fechada.
+- sample_limit corta o alvo que passou do combinado.
+- Um alerta avisa quando as séries crescem de repente.
+
+## dashboards-demais
+- Página demais é o mesmo que página nenhuma.
+- Cada dashboard precisa de um dono e de uma pergunta.
+- Três níveis bastam: visão geral, serviço e detalhe.
+- Um script acha os que consultam métricas que não existem.
+- Arquive primeiro; apague meses depois.
+
+## alertas-que-ninguem-le
+- Alerta sem ação ensina a ignorar todos.
+- Para cada um, pergunte o que a pessoa vai fazer.
+- Rode a regra no passado antes de ligá-la.
+- Conte por mês quantas vezes cada um tocou.
+- Apagar alerta é trabalho, e dos bons.
+
+## padronizar-entre-times
+- Padrão bom cabe em uma página.
+- O ganho é um dashboard e um alerta que servem para todos.
+- Entregue uma biblioteca pronta, e não um documento.
+- Um teste na esteira confere o contrato.
+- Exceção é permitida, com motivo escrito.
+
+## documentar-com-runbooks
+- Runbook é a página que diz o que fazer quando um alerta toca.
+- Escreva para quem nunca viu o sistema, às 3h da manhã.
+- Primeiro o impacto, depois como parar o sangramento.
+- O link vai dentro do alerta, em runbook_url.
+- Quem atende corrige a página no dia seguinte.
+
+## percentis-sem-engano
+- A média mistura todos e não descreve ninguém.
+- p95 é o tempo que 95 de cada 100 não ultrapassam.
+- Separe por rota antes de calcular qualquer coisa.
+- Nunca tire a média de percentis.
+- Com poucos pedidos, o p99 é só um cliente.
+
+## metricas-de-negocio
+- Métrica de negócio conta o que a empresa faz, não o que o servidor gasta.
+- Ela pega problemas que nenhuma métrica técnica vê.
+- Compare com a mesma hora da semana passada.
+- Prometheus é para acompanhar; o fechamento vem do banco.
+- Quatro ou cinco bastam.
+
 ## metricas-do-prometheus
 - São números com nome e rótulos, que o Prometheus busca na aplicação, em geral em `/metrics`.
 - Cada combinação de rótulos é uma série. Nunca use o id do usuário como rótulo.

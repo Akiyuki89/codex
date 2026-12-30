@@ -13688,14 +13688,14 @@ export const curriculum = {
       sections: [
         {
           topics: [
-            { planned: "Nomear métricas e labels" },
-            { planned: "Evitar cardinalidade alta" },
-            { planned: "Dashboards demais" },
-            { planned: "Alertas que ninguém lê" },
-            { planned: "Padronizar entre times" },
-            { planned: "Documentar com runbooks" },
-            { planned: "Média esconde problema: use percentis" },
-            { planned: "Métricas de negócio" },
+            "nomear-metricas-sem-dor",
+            "evitar-cardinalidade-alta",
+            "dashboards-demais",
+            "alertas-que-ninguem-le",
+            "padronizar-entre-times",
+            "documentar-com-runbooks",
+            "percentis-sem-engano",
+            "metricas-de-negocio",
           ],
         },
       ],

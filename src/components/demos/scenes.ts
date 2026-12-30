@@ -193404,6 +193404,291 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "nome-da-rua": {
+    title: "O nome da rua",
+    pieces: {
+      "vel": { label: "nome velho", width: 85 },
+      "nov": { label: "nome novo", width: 85 },
+      "pai": { label: "30 gráficos", width: 92 },
+      "vaz": { label: "gráficos vazios", width: 123 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Trinta gráficos apontam para o nome antigo.",
+        places: { "vel": [90, 125], "pai": [260, 125] },
+        links: [{ from: "pai", to: "vel", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Trocar de uma vez: tudo fica vazio, sem nenhum erro.",
+        places: { "nov": [90, 125, "lilas"], "vaz": [260, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Publique os dois nomes por um tempo.",
+        places: { "vel": [90, 70], "nov": [90, 180, "lilas"], "pai": [260, 125] },
+        links: [{ from: "pai", to: "vel", tone: "neutro" }, { from: "pai", to: "nov", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Mudados todos os usos, tire a placa velha.",
+        places: { "nov": [90, 125, "verde"], "pai": [260, 125, "verde"] },
+        links: [{ from: "pai", to: "nov", tone: "verde" }],
+      },
+    ],
+  },
+  "chaveiro-do-zelador": {
+    title: "O chaveiro do zelador",
+    pieces: {
+      "rot": { label: "rota: 10 valores", width: 130 },
+      "cli": { label: "cliente: 400 mil", width: 130 },
+      "pro": { label: "Prometheus", width: 90 },
+      "lim": { label: "sample_limit", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Poucos valores: o molho é leve.",
+        places: { "rot": [90, 125, "verde"], "pro": [265, 125, "verde"] },
+        links: [{ from: "rot", to: "pro", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "Um label com o cliente, e o molho explode.",
+        places: { "cli": [90, 125, "erro"], "pro": [265, 125, "erro"] },
+        links: [{ from: "cli", to: "pro", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "A trava recusa quem passou do combinado.",
+        places: { "cli": [75, 70, "erro"], "lim": [180, 125, "lilas"], "pro": [285, 185, "verde"] },
+        links: [{ from: "cli", to: "lim", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Só aquele programa fica de fora. Os outros seguem.",
+        places: { "cli": [90, 70, "erro"], "rot": [90, 180, "verde"], "pro": [265, 180, "verde"] },
+        links: [{ from: "rot", to: "pro", tone: "verde" }],
+      },
+    ],
+  },
+  "gaveta-de-cabos": {
+    title: "A gaveta de cabos",
+    pieces: {
+      "qua": { label: "400 dashboards", width: 115 },
+      "qual": { label: "qual abrir?", width: 92 },
+      "ger": { label: "visão geral", width: 92 },
+      "ser": { label: "página por serviço", width: 145 },
+      "det": { label: "detalhe", width: 65 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Na hora do aperto, o tempo vai embora procurando.",
+        places: { "qua": [90, 125, "erro"], "qual": [260, 125, "erro"] },
+        links: [{ from: "qual", to: "qua", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Três níveis bastam. O primeiro diz se há problema.",
+        places: { "ger": [180, 60, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "O segundo é um modelo só, para todos os serviços.",
+        places: { "ger": [180, 50], "ser": [180, 130, "lilas"] },
+        links: [{ from: "ger", to: "ser", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O terceiro explica por quê.",
+        places: { "ger": [180, 40], "ser": [180, 120], "det": [180, 200, "verde"] },
+        links: [{ from: "ger", to: "ser", tone: "neutro" }, { from: "ser", to: "det", tone: "verde" }],
+      },
+    ],
+  },
+  "menino-e-o-lobo": {
+    title: "O menino e o lobo",
+    pieces: {
+      "reg": { label: "regra nova", width: 85 },
+      "pas": { label: "oito dias atrás", width: 123 },
+      "m1": { label: "1%: 459 min", width: 95 },
+      "m5": { label: "5% por 10 min: 13 min", width: 170 },
+      "pla": { label: "plantão", width: 70 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Antes de ligar a regra, rode-a no passado.",
+        places: { "reg": [90, 125, "lilas"], "pas": [250, 125] },
+        links: [{ from: "reg", to: "pas", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Com 1%, sete horas de alarme à toa.",
+        places: { "pas": [90, 125], "m1": [260, 125, "erro"] },
+        links: [{ from: "pas", to: "m1", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Com 5% por dez minutos, só o incidente de verdade.",
+        places: { "pas": [80, 125], "m5": [245, 125, "verde"] },
+        links: [{ from: "pas", to: "m5", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Agora, quando tocar, alguém levanta.",
+        places: { "m5": [110, 125, "verde"], "pla": [280, 125, "verde"] },
+        links: [{ from: "m5", to: "pla", tone: "verde" }],
+      },
+    ],
+  },
+  "tomada-e-pratos": {
+    title: "A tomada e os pratos",
+    pieces: {
+      "s1": { label: "pedidos", width: 70 },
+      "s2": { label: "pagamento", width: 80 },
+      "s3": { label: "entrega", width: 70 },
+      "con": { label: "contrato", width: 75 },
+      "das": { label: "um dashboard", width: 105 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada equipe mede do seu jeito.",
+        places: { "s1": [80, 70], "s2": [180, 125], "s3": [280, 180] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O contrato combina só o encaixe.",
+        places: { "s1": [75, 60], "s2": [180, 60], "s3": [285, 60], "con": [180, 180, "lilas"] },
+        links: [{ from: "s1", to: "con", tone: "lilas" }, { from: "s2", to: "con", tone: "lilas" }, { from: "s3", to: "con", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O conferente da esteira diz o que falta.",
+        places: { "s2": [90, 125, "erro"], "con": [260, 125, "lilas"] },
+        links: [{ from: "con", to: "s2", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Quem segue ganha dashboard e alerta de graça.",
+        places: { "s1": [75, 60, "verde"], "s2": [180, 60, "verde"], "s3": [285, 60, "verde"], "das": [180, 180, "verde"] },
+        links: [{ from: "das", to: "s1", tone: "verde" }, { from: "das", to: "s2", tone: "verde" }, { from: "das", to: "s3", tone: "verde" }],
+      },
+    ],
+  },
+  "cartao-da-poltrona": {
+    title: "O cartão da poltrona",
+    pieces: {
+      "ale": { label: "PedidosFalhando", width: 130 },
+      "run": { label: "runbook", width: 70 },
+      "con": { label: "confirme", width: 75 },
+      "par": { label: "volte a versão", width: 115 },
+      "inv": { label: "investigue", width: 85 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O alerta chega com o link da página.",
+        places: { "ale": [90, 125, "erro"], "run": [260, 125, "lilas"] },
+        links: [{ from: "ale", to: "run", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Primeiro, confirme com uma consulta pronta.",
+        places: { "run": [90, 125], "con": [260, 125, "lilas"] },
+        links: [{ from: "run", to: "con", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Depois, pare o sangramento.",
+        places: { "con": [90, 125], "par": [260, 125, "verde"] },
+        links: [{ from: "con", to: "par", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Só então procure a causa.",
+        places: { "par": [90, 125, "verde"], "inv": [260, 125] },
+        links: [{ from: "par", to: "inv", tone: "neutro" }],
+      },
+    ],
+  },
+  "rio-de-um-metro": {
+    title: "O rio de um metro",
+    pieces: {
+      "med": { label: "média: 165 ms", width: 110 },
+      "car": { label: "cardápio: 69 ms", width: 123 },
+      "ped": { label: "pedidos: 707 ms", width: 123 },
+      "p95": { label: "p95: 2.480 ms", width: 110 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A placa na beira do rio: tudo tranquilo.",
+        places: { "med": [180, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Por rota, os pedidos estão quatro vezes piores.",
+        places: { "med": [180, 50], "car": [85, 180, "verde"], "ped": [270, 180, "erro"] },
+        links: [{ from: "med", to: "car", tone: "neutro" }, { from: "med", to: "ped", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "E um em cada vinte espera muito mais.",
+        places: { "ped": [180, 60], "p95": [180, 180, "erro"] },
+        links: [{ from: "ped", to: "p95", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "São esses que desistem. Olhe para eles.",
+        places: { "p95": [180, 125, "erro"] },
+        links: [],
+      },
+    ],
+  },
+  "loja-iluminada-e-vazia": {
+    title: "A loja iluminada e vazia",
+    pieces: {
+      "cpu": { label: "CPU: normal", width: 92 },
+      "err": { label: "erros: zero", width: 92 },
+      "ven": { label: "vendas: zero", width: 100 },
+      "sem": { label: "semana passada: 1.940", width: 168 },
+      "tel": { label: "plantão", width: 70 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Os painéis técnicos estão todos verdes.",
+        places: { "cpu": [90, 125, "verde"], "err": [260, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Mas ninguém está comprando.",
+        places: { "cpu": [90, 60, "verde"], "err": [260, 60, "verde"], "ven": [180, 180, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "A comparação com a semana passada mostra o buraco.",
+        places: { "ven": [75, 125, "erro"], "sem": [240, 125, "lilas"] },
+        links: [{ from: "sem", to: "ven", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O alerta de vendas pega o que os outros não veem.",
+        places: { "ven": [90, 125, "erro"], "tel": [260, 125, "verde"] },
+        links: [{ from: "ven", to: "tel", tone: "verde" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {
