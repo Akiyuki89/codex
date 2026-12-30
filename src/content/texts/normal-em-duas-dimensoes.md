@@ -64,7 +64,7 @@ $70 + 1{,}2 \cdot 10 = 82$ kg
 
 $10\sqrt{1 - 0{,}36} = 8$ kg
 
-Quem está 2 desvios acima na altura está, em média, só 1,2 acima no peso. É a regressão à média.
+Quem está 2 desvios acima na altura está, em média, só 1,2 acima no peso. É a [regressão à média](/conceitos/regressao-a-media).
 
 ## Longe, mas em que direção?
 

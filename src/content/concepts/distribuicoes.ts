@@ -88,7 +88,7 @@ export const distribuicoes = {
     keywords: ["multinomial", "categorias", "votos", "várias opções", "dado"],
     summary: "A binomial quando cada tentativa tem três ou mais respostas possíveis.",
     authored: true,
-    related: ["coeficiente-multinomial", "distribuicao-binomial"],
+    related: ["coeficiente-multinomial", "distribuicao-binomial", "tabela-de-contingencia"],
   },
   "distribuicao-normal": {
     slug: "distribuicao-normal",
@@ -264,7 +264,7 @@ export const distribuicoes = {
     keywords: ["distribuição f", "fisher", "snedecor", "razão", "variâncias", "anova"],
     summary: "A régua para comparar dois espalhamentos dividindo um pelo outro.",
     authored: true,
-    related: ["distribuicao-qui-quadrado", "distribuicao-t-de-student"],
+    related: ["distribuicao-qui-quadrado", "distribuicao-t-de-student", "regressao-com-varias-variaveis"],
   },
   "qual-distribuicao-usar": {
     slug: "qual-distribuicao-usar",

@@ -67,11 +67,11 @@ $$
 
 > [!sim] Pesos que envelhecem
 >
-> Para seguir algo que muda, dê mais peso ao recente: 50% para hoje, 25% para ontem, 12,5% para anteontem... É a suavização exponencial.
+> Para seguir algo que muda, dê mais peso ao recente: 50% para hoje, 25% para ontem, 12,5% para anteontem... É a [suavização exponencial](/conceitos/medias-moveis-e-suavizacao).
 
 > [!nao] Trocar os pesos muda o vencedor
 >
-> O hospital A pode ter resultado melhor em **cada** tipo de paciente e pior no total, só porque atende mais casos graves. É o paradoxo de Simpson.
+> O hospital A pode ter resultado melhor em **cada** tipo de paciente e pior no total, só porque atende mais casos graves. É o [paradoxo de Simpson](/conceitos/paradoxo-de-simpson).
 
 ## Treine
 

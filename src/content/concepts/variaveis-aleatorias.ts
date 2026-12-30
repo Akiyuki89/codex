@@ -143,7 +143,7 @@ export const variaveisAleatorias = {
     keywords: ["esperança condicional", "média condicional", "torre", "esperança total", "previsão"],
     summary: "A média de X quando já se sabe Y. É a melhor previsão que se pode fazer com o que se sabe.",
     authored: true,
-    related: ["valor-esperado", "probabilidade-total", "distribuicao-conjunta"],
+    related: ["valor-esperado", "probabilidade-total", "distribuicao-conjunta", "reta-de-regressao"],
   },
   "covariancia": {
     slug: "covariancia",
@@ -154,7 +154,7 @@ export const variaveisAleatorias = {
     keywords: ["covariância", "juntas", "sinal", "correlação", "matriz", "variação conjunta"],
     summary: "Mede se duas variáveis sobem juntas, se uma sobe quando a outra desce, ou nenhuma das duas coisas.",
     authored: true,
-    related: ["variaveis-independentes", "propriedades-da-variancia", "matrizes-positivas-definidas"],
+    related: ["correlacao-de-pearson", "variaveis-independentes", "propriedades-da-variancia", "matrizes-positivas-definidas"],
   },
   "soma-de-variaveis-aleatorias": {
     slug: "soma-de-variaveis-aleatorias",

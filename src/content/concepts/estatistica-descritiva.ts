@@ -66,7 +66,7 @@ export const estatisticaDescritiva = {
     keywords: ["ponderada", "pesos", "nota", "provas", "média de médias", "preço médio"],
     summary: "Quando uns valem mais do que outros, cada um entra com o seu peso.",
     authored: true,
-    related: ["media-aritmetica", "valor-esperado", "centro-de-massa"],
+    related: ["media-aritmetica", "valor-esperado", "paradoxo-de-simpson", "centro-de-massa"],
   },
   "medias-geometrica-e-harmonica": {
     slug: "medias-geometrica-e-harmonica",
@@ -231,7 +231,7 @@ export const estatisticaDescritiva = {
     keywords: ["gráfico", "barras", "linhas", "pizza", "dispersão", "escolher", "visualização"],
     summary: "Comece pela pergunta: comparar, acompanhar no tempo, ver a forma ou relacionar.",
     authored: true,
-    related: ["graficos-que-enganam", "histograma", "tipos-de-variaveis-estatisticas"],
+    related: ["graficos-que-enganam", "histograma", "grafico-de-dispersao", "tipos-de-variaveis-estatisticas"],
   },
   "graficos-que-enganam": {
     slug: "graficos-que-enganam",
@@ -242,7 +242,7 @@ export const estatisticaDescritiva = {
     keywords: ["enganar", "eixo cortado", "escala", "mentira", "manipulação", "duplo eixo", "3d"],
     summary: "Os truques mais comuns para fazer um número pequeno parecer enorme, e como se defender.",
     authored: true,
-    related: ["qual-grafico-usar"],
+    related: ["qual-grafico-usar", "correlacao-nao-e-causa", "paradoxo-de-simpson"],
   },
   "cheat-sheet-de-estatistica-descritiva": {
     slug: "cheat-sheet-de-estatistica-descritiva",
@@ -253,6 +253,6 @@ export const estatisticaDescritiva = {
     keywords: ["resumo", "tabela", "fórmulas", "média", "desvio", "quartis", "cola"],
     summary: "Todas as medidas de centro, posição, espalhamento e formato, com um exemplo só do começo ao fim.",
     authored: true,
-    related: ["media-mediana-ou-moda", "desvio-padrao", "boxplot"],
+    related: ["media-mediana-ou-moda", "desvio-padrao", "boxplot", "cheat-sheet-de-relacoes-e-previsao"],
   },
 } satisfies ConceptMap;

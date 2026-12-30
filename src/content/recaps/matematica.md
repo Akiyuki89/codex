@@ -4113,6 +4113,102 @@
 - Dados tortos pedem mediana e IQR; em sino, média e desvio.
 - Faça o gráfico antes das contas.
 
+## grafico-de-dispersao
+- Cada ponto é um par de medidas da mesma pessoa ou objeto.
+- Olhe quatro coisas: direção, forma, força e pontos fora.
+- A causa suspeita vai no eixo x.
+- Desenhe a nuvem antes de calcular qualquer coisa.
+
+## correlacao-de-pearson
+- Vai de menos 1 a 1; zero é sem relação linear.
+- O sinal diz a direção; o tamanho diz a força.
+- Só enxerga retas: uma parábola pode dar zero.
+- Um único ponto distante pode criar ou destruir a correlação.
+
+## correlacao-de-spearman
+- É a correlação de Pearson calculada com as posições.
+- Mede se uma cresce quando a outra cresce, em reta ou não.
+- Resiste a valores extremos.
+- Serve para dados ordinais, como notas de satisfação.
+
+## correlacao-nao-e-causa
+- Andar junto pode ser causa, causa invertida, causa comum, seleção ou acaso.
+- Pergunte sempre: que terceira coisa explicaria as duas?
+- O sorteio de um experimento é o melhor remédio.
+- Correlação ainda serve para prever, mesmo sem causa.
+
+## tabela-de-contingencia
+- Cada célula conta quem está nas duas categorias.
+- Compare porcentagens dentro de cada linha, e não contagens.
+- Risco relativo: a divisão de dois riscos.
+- Razão de chances: a divisão de duas odds.
+
+## paradoxo-de-simpson
+- Uma tendência pode se inverter quando os grupos são somados.
+- Acontece quando os grupos têm tamanhos muito diferentes.
+- Procure a variável que decide quem cai em cada grupo.
+- O total ou os grupos? Depende da história da causa.
+
+## reta-de-regressao
+- A inclinação é a soma dos produtos dos desvios sobre a soma dos quadrados de x.
+- A reta sempre passa pelo ponto das médias.
+- A inclinação diz quanto y muda, em média, quando x sobe 1.
+- Não confie nela fora da faixa dos dados.
+
+## residuos-da-regressao
+- Resíduo é o valor real menos o previsto.
+- Na reta de mínimos quadrados, eles somam zero.
+- Um bom gráfico de resíduos parece ruído, sem desenho.
+- Curva, funil ou onda indicam um modelo errado.
+
+## coeficiente-de-determinacao
+- Compara o erro da reta com o erro de chutar sempre a média.
+- Vai de 0 a 1 na regressão comum; 0,85 é 85% da variação explicada.
+- Na reta simples, é o quadrado do r.
+- Sempre sobe quando se acrescentam variáveis, até inúteis.
+
+## regressao-a-media
+- Resultado é habilidade mais sorte; os extremos tiveram sorte.
+- Na próxima vez a habilidade fica, e a sorte é sorteada de novo.
+- O valor previsto é r vezes o desvio de antes.
+- Cuidado: qualquer tratamento dado aos piores parece funcionar.
+
+## regressao-com-varias-variaveis
+- Cada coeficiente é o efeito de uma variável com as outras paradas.
+- Categorias entram como zero ou um.
+- Variáveis quase iguais brigam e deixam os coeficientes instáveis.
+- Um coeficiente vale a pena se for grande perto do seu erro.
+
+## regressao-logistica-em-formulas
+- A saída é uma probabilidade, sempre entre 0 e 1.
+- O que é linear é o logaritmo das odds.
+- Cada unidade a mais em x multiplica as odds por e elevado a b.
+- O ponto do meio, com 50%, está em menos a sobre b.
+
+## series-temporais
+- Três partes: tendência, sazonalidade e ruído.
+- Compare com o mesmo período do ano anterior.
+- A ordem importa: não embaralhe os dados.
+- O palpite de comparação é repetir o último valor.
+
+## medias-moveis-e-suavizacao
+- Média móvel: a média dos últimos k valores.
+- Janela maior: mais lisa e mais atrasada.
+- Suavização exponencial: novo é uma parte do dado mais o resto do valor antigo.
+- Para eliminar a semana, use janela de 7 dias.
+
+## autocorrelacao
+- Compara a série com uma cópia dela atrasada.
+- Um pico na defasagem 7 ou 12 denuncia um ciclo.
+- Ruído puro tem autocorrelação perto de zero.
+- Dados dependentes valem menos do que parecem.
+
+## cheat-sheet-de-relacoes-e-previsao
+- Primeiro a nuvem, depois o número.
+- A inclinação diz quanto muda; o R² diz quanto explica.
+- Andar junto não prova causa.
+- No tempo, compare com o mesmo período do ano anterior.
+
 ## arremesso-previsto
 - Um motor gráfico pequeno, feito do zero, leva pontos do espaço para a tela.
 - Um previsor faz o caminho contrário: dos pontos na tela, descobre o arremesso.

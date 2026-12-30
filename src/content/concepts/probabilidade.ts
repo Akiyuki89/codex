@@ -88,7 +88,7 @@ export const probabilidade = {
     keywords: ["odds", "chance", "razão", "aposta", "razão de chances", "risco relativo", "casa de apostas"],
     summary: "“3 para 1” e “75%” dizem a mesma coisa. Como passar de um jeito para o outro.",
     authored: true,
-    related: ["probabilidade", "teorema-de-bayes"],
+    related: ["probabilidade", "teorema-de-bayes", "regressao-logistica-em-formulas", "tabela-de-contingencia"],
   },
   "probabilidade-condicional": {
     slug: "probabilidade-condicional",
@@ -143,7 +143,7 @@ export const probabilidade = {
     keywords: ["probabilidade total", "média ponderada", "casos", "partição", "misturar grupos"],
     summary: "Separe em grupos, calcule a chance em cada um e faça a média, com o peso do tamanho do grupo.",
     authored: true,
-    related: ["arvore-de-probabilidades", "teorema-de-bayes", "media-ponderada"],
+    related: ["arvore-de-probabilidades", "teorema-de-bayes", "media-ponderada", "paradoxo-de-simpson"],
   },
   "teorema-de-bayes": {
     slug: "teorema-de-bayes",
@@ -198,7 +198,7 @@ export const probabilidade = {
     keywords: ["falácia", "apostador", "memória", "sequência", "roleta", "cara ou coroa", "mão quente"],
     summary: "Depois de cinco caras, a coroa não está “devendo”. O acaso não tem memória.",
     authored: true,
-    related: ["eventos-independentes", "lei-dos-grandes-numeros", "ruina-do-apostador"],
+    related: ["eventos-independentes", "lei-dos-grandes-numeros", "ruina-do-apostador", "regressao-a-media"],
   },
   "ruina-do-apostador": {
     slug: "ruina-do-apostador",

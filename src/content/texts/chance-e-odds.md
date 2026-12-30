@@ -70,7 +70,7 @@ $\frac{0{,}111}{0{,}25} \approx 0{,}44$
 
 > [!sim] Por que alguém usaria odds
 >
-> Para [atualizar com Bayes](/conceitos/teorema-de-bayes), basta multiplicar a odds. E o logaritmo dela vai de $-\infty$ a $+\infty$, perfeito para a regressão logística.
+> Para [atualizar com Bayes](/conceitos/teorema-de-bayes), basta multiplicar a odds. E o logaritmo dela vai de $-\infty$ a $+\infty$, perfeito para a [regressão logística](/conceitos/regressao-logistica-em-formulas).
 
 ## Treine
 

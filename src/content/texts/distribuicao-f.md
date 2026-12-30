@@ -66,7 +66,7 @@ Com mais dados embaixo, o limite cai: fica mais fácil perceber uma diferença.
 
 Comparar duas máquinas é o uso menos comum. O principal está na ANOVA: dividir o espalhamento **entre** grupos pelo espalhamento **dentro** deles. Se as médias forem iguais, as duas medidas estimam a mesma coisa e o F fica perto de 1.
 
-Na regressão, o F compara o que o modelo **explica** com o que **sobra**.
+Na [regressão](/conceitos/regressao-com-varias-variaveis), o F compara o que o modelo **explica** com o que **sobra**.
 
 > [!atencao] A ordem dos graus importa
 >

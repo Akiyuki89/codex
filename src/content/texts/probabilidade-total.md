@@ -69,7 +69,7 @@ Se 60% disseram sim: $0{,}6 = 0{,}5 \cdot p + 0{,}5 \cdot 1$. Então $p = 20\%$.
 
 > [!atencao] Média sem peso
 >
-> A média simples das chances só está certa quando os grupos têm o **mesmo tamanho**. Esse erro está por trás do paradoxo de Simpson.
+> A média simples das chances só está certa quando os grupos têm o **mesmo tamanho**. Esse erro está por trás do [paradoxo de Simpson](/conceitos/paradoxo-de-simpson).
 
 > [!sim] Confira
 >

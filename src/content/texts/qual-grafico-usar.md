@@ -60,7 +60,7 @@ ponto verde: 8.8 6.2
 | como mudou no tempo? | linha |
 | qual a forma? | [histograma](/conceitos/histograma) |
 | os grupos diferem? | [boxplot](/conceitos/boxplot) |
-| uma acompanha a outra? | dispersão |
+| uma acompanha a outra? | [dispersão](/conceitos/grafico-de-dispersao) |
 | que parte do todo? | barras empilhadas |
 | três medidas juntas? | dispersão com cor ou tamanho |
 | só dois ou três números? | **nenhum**: escreva |

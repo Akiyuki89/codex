@@ -1,0 +1,109 @@
+> [!definicao]
+>
+> A **autocorrelação** de defasagem $k$ é a [correlação](/conceitos/correlacao-de-pearson) entre a série e ela mesma, $k$ passos antes:
+
+$$
+r_k = \frac{\sum_t (y_t - \bar{y})(y_{t-k} - \bar{y})}{\sum_t (y_t - \bar{y})^2}
+$$
+
+> [!analogia] O eco
+>
+> Bata palmas em um salão vazio e escute: a palma volta depois de um instante, mais fraca. Compare o som com ele mesmo atrasado, e o ponto em que tudo “encaixa” diz o tamanho do salão. A autocorrelação procura o **eco** nos dados.
+
+```figura
+titulo: Quanto dura a memória
+plano: -0.8 12.8 -1.15 1.15
+altura: 250
+marcas: 1 0.5
+controle: f -0.9 0.9 0.7 0.1
+leitura: hoje = {f} × ontem + novidade: depois de 5 passos, sobra {f^5}
+retangulos verde: abs(f)^x*((1+sinal(f))/2+(1-sinal(f))/2*cos(pi*x)) -0.5 12.5 13 0.5
+```
+
+## Passo a passo
+
+**Série: 2, 4, 6, 4, 2, 4, 6, 4 (média 4).**
+
+### 1. Desvios
+
+$-2, 0, 2, 0, -2, 0, 2, 0$
+
+### 2. Soma dos quadrados
+
+$16$
+
+### 3. Defasagem 2: multiplique cada um pelo de dois antes
+
+$-4, 0, -4, 0, -4, 0$: soma $-12$
+
+### 4. Divida
+
+$r_2 = -0{,}75$: dois passos depois, está do lado **oposto**
+
+### 5. Defasagem 4
+
+$4 + 0 + 4 + 0 = 8$: $r_4 = 0{,}5$, volta ao mesmo lado
+
+O ciclo é de 4 passos, e a autocorrelação achou.
+
+## Ler o gráfico das defasagens
+
+| Desenho | Quer dizer |
+| --- | --- |
+| tudo perto de zero | ruído: nada a prever |
+| cai aos poucos | memória curta |
+| cai muito devagar | tendência: use diferenças |
+| picos em 12, 24, 36 | ciclo anual |
+| alterna o sinal | compensa: alto, baixo, alto |
+
+O que passa de $\pm\frac{2}{\sqrt{n}}$ dificilmente é acaso. Com 100 dados, $\pm 0{,}2$.
+
+## O modelo que se apoia em si mesmo
+
+O **autorregressivo** mais simples, AR(1):
+
+$$
+y_t = \phi\,y_{t-1} + \text{novidade}_t
+$$
+
+- $\phi = 0$: ruído puro.
+- $\phi = 0{,}7$: lembra um pouco. $r_k = 0{,}7^k$.
+- $\phi = 1$: [passeio aleatório](/conceitos/passeio-aleatorio). A memória não acaba nunca.
+
+## Por que isso importa na estatística toda
+
+Cem temperaturas medidas **minuto a minuto** quase não trazem novidade: a das 10h01 é igual à das 10h00. Com autocorrelação $\phi$, cem dados valem por apenas
+
+$$
+n_{ef} \approx n\,\frac{1 - \phi}{1 + \phi}
+$$
+
+Para $\phi = 0{,}8$: $100 \cdot \frac{0{,}2}{1{,}8} \approx 11$. O erro padrão de verdade é **3 vezes** maior do que a fórmula comum diz.
+
+> [!atencao] O erro mais comum com dados no tempo
+>
+> Usar testes feitos para dados independentes em medidas seguidas. Tudo parece significativo. Confira a autocorrelação dos [resíduos](/conceitos/residuos-da-regressao): se há desenho, as margens de erro estão pequenas demais.
+
+> [!sim] Fora das séries
+>
+> A mesma ideia acha o tom de uma nota musical, o batimento do coração em um relógio de pulso e vizinhos parecidos em um mapa (autocorrelação espacial).
+
+## Treine
+
+**1.** Temperatura de cada hora: em que defasagem há um pico forte?
+
+> [!resposta] Ver a resposta
+>
+> 24.
+
+**2.** AR(1) com $\phi = 0{,}5$. $r_3$?
+
+> [!resposta] Ver a resposta
+>
+> $0{,}125$.
+
+**3.** Com $n = 400$, a partir de que valor $r_k$ chama atenção?
+
+> [!resposta] Ver a resposta
+>
+> $\frac{2}{20} = 0{,}1$.

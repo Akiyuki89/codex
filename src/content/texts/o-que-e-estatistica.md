@@ -58,7 +58,7 @@ Se o passo 2 for malfeito, nenhuma conta dos passos seguintes conserta.
 | --- | --- |
 | qual o centro? | [média](/conceitos/media-aritmetica), [mediana](/conceitos/mediana) |
 | quanto varia? | [desvio padrão](/conceitos/desvio-padrao) |
-| uma coisa acompanha a outra? | correlação |
+| uma coisa acompanha a outra? | [correlação](/conceitos/correlacao-de-pearson) |
 | qual a margem de erro? | intervalo de confiança |
 | foi acaso? | teste de hipóteses |
 

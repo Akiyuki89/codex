@@ -61,7 +61,7 @@ $0{,}3$
 
 > [!sim] Onde ela está sem avisar
 >
-> A previsão “70% de chance de chuva”, a resposta de um classificador, a vida ou a morte de um paciente em um estudo. A regressão logística nada mais é do que uma Bernoulli cujo $p$ depende dos dados.
+> A previsão “70% de chance de chuva”, a resposta de um classificador, a vida ou a morte de um paciente em um estudo. A [regressão logística](/conceitos/regressao-logistica-em-formulas) nada mais é do que uma Bernoulli cujo $p$ depende dos dados.
 
 ## Treine
 

@@ -11037,6 +11037,32 @@
       }
      },
      {
+      "label": "Submódulo V.7",
+      "href": "/modulos/matematica-5-7",
+      "parent": {
+       "label": "Módulo V",
+       "href": "/modulos/matematica-5"
+      },
+      "articles": {
+       "grafico-de-dispersao": "Gráfico de dispersão",
+       "correlacao-de-pearson": "Correlação de Pearson",
+       "correlacao-de-spearman": "Correlação de Spearman",
+       "correlacao-nao-e-causa": "Correlação não é causa",
+       "tabela-de-contingencia": "Tabela de contingência",
+       "paradoxo-de-simpson": "Paradoxo de Simpson",
+       "reta-de-regressao": "Reta de regressão",
+       "residuos-da-regressao": "Resíduos",
+       "coeficiente-de-determinacao": "Coeficiente de determinação (R²)",
+       "regressao-a-media": "Regressão à média",
+       "regressao-com-varias-variaveis": "Regressão com várias variáveis",
+       "regressao-logistica-em-formulas": "Regressão logística em fórmulas",
+       "series-temporais": "Séries temporais",
+       "medias-moveis-e-suavizacao": "Médias móveis e suavização",
+       "autocorrelacao": "Autocorrelação",
+       "cheat-sheet-de-relacoes-e-previsao": "Cheat sheet de relações e previsão"
+      }
+     },
+     {
       "label": "Módulo VI",
       "href": "/modulos/matematica-6",
       "articles": {
