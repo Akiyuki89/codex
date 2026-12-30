@@ -66,7 +66,7 @@ export const contasGrandes = {
     keywords: ["esparsa", "zeros", "memória", "armazenamento", "grafo", "preenchimento", "gigante"],
     summary: "Quando quase tudo é zero, guarde só o que não é. Uma tabela impossível passa a caber no celular.",
     authored: true,
-    related: ["metodos-iterativos-para-sistemas", "gradiente-conjugado", "decomposicao-lu"],
+    related: ["matriz-de-adjacencia", "metodos-iterativos-para-sistemas", "gradiente-conjugado", "decomposicao-lu"],
   },
   "multiplicar-matrizes-mais-rapido": {
     slug: "multiplicar-matrizes-mais-rapido",
@@ -77,7 +77,7 @@ export const contasGrandes = {
     keywords: ["strassen", "multiplicação", "rápida", "custo", "cúbico", "blocos", "ordem", "parênteses"],
     summary: "Sete multiplicações onde todos usavam oito. A partir daí, a pergunta de quão rápido dá para ir ainda está aberta.",
     authored: true,
-    related: ["multiplicacao-de-matrizes", "decomposicao-lu", "matrizes-esparsas"],
+    related: ["multiplicacao-de-matrizes", "matrizes-em-blocos", "decomposicao-lu", "matrizes-esparsas"],
   },
   "cheat-sheet-de-contas-grandes": {
     slug: "cheat-sheet-de-contas-grandes",

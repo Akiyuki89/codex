@@ -44,7 +44,7 @@ export const autovalores = {
     keywords: ["propriedades", "traço", "determinante", "soma", "produto", "inversa", "potência", "transposta"],
     summary: "Soma, produto, potência, inversa. O que acontece com os autovalores sem refazer conta nenhuma.",
     authored: true,
-    related: ["autovalores-e-autovetores", "polinomio-caracteristico", "matrizes-semelhantes"],
+    related: ["autovalores-e-autovetores", "polinomio-caracteristico", "matrizes-semelhantes", "traco-de-uma-matriz"],
   },
   "autovalores-complexos": {
     slug: "autovalores-complexos",
@@ -66,7 +66,7 @@ export const autovalores = {
     keywords: ["invariante", "subespaço", "bloco", "eixo", "plano", "decompor", "triangular em blocos"],
     summary: "Um lugar de onde a transformação não deixa sair. Quem entra ali dentro fica ali dentro.",
     authored: true,
-    related: ["autoespacos-e-multiplicidade", "subespacos-vetoriais", "forma-de-jordan"],
+    related: ["autoespacos-e-multiplicidade", "subespacos-vetoriais", "matrizes-em-blocos", "forma-de-jordan"],
   },
   "teorema-de-cayley-hamilton": {
     slug: "teorema-de-cayley-hamilton",
@@ -154,7 +154,7 @@ export const autovalores = {
     keywords: ["jordan", "bloco", "defeituosa", "generalizado", "canônica", "não diagonalizável"],
     summary: "Quando não dá para diagonalizar, isto é o mais perto que se chega. Uns poucos números 1 sobram ao lado.",
     authored: true,
-    related: ["quando-da-para-diagonalizar", "autoespacos-e-multiplicidade", "polinomio-minimo"],
+    related: ["quando-da-para-diagonalizar", "autoespacos-e-multiplicidade", "polinomio-minimo", "matrizes-idempotentes-e-nilpotentes"],
   },
   "exponencial-de-uma-matriz": {
     slug: "exponencial-de-uma-matriz",
@@ -264,7 +264,7 @@ export const autovalores = {
     keywords: ["pagerank", "google", "ranking", "páginas", "links", "autovetor", "markov", "amortecimento"],
     summary: "A página é importante se páginas importantes apontam para ela. Isso é um autovetor, e fundou o Google.",
     authored: true,
-    related: ["cadeias-de-markov", "metodo-da-potencia", "teorema-de-perron-frobenius"],
+    related: ["cadeias-de-markov", "metodo-da-potencia", "teorema-de-perron-frobenius", "matriz-de-adjacencia"],
   },
   "modos-de-vibracao": {
     slug: "modos-de-vibracao",

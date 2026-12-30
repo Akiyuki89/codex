@@ -88,7 +88,7 @@ export const ortogonalidade = {
     keywords: ["complemento", "perpendicular", "subespaço", "núcleo", "linhas", "dimensão", "soma direta"],
     summary: "Tudo o que é perpendicular a um subespaço inteiro. Os dois juntos completam o espaço.",
     authored: true,
-    related: ["vetores-ortogonais", "projecao-ortogonal", "soma-e-intersecao-de-subespacos"],
+    related: ["vetores-ortogonais", "quatro-subespacos-fundamentais", "projecao-ortogonal", "soma-e-intersecao-de-subespacos"],
   },
   "bases-ortonormais": {
     slug: "bases-ortonormais",
@@ -198,7 +198,7 @@ export const ortogonalidade = {
     keywords: ["ajuste", "curva", "parábola", "polinômio", "exponencial", "regressão múltipla", "sobreajuste", "logaritmo"],
     summary: "Parábola, onda ou várias causas ao mesmo tempo: mude as colunas e use o mesmo método.",
     authored: true,
-    related: ["ajustar-uma-reta-aos-dados", "minimos-quadrados", "regularizacao-de-minimos-quadrados"],
+    related: ["ajustar-uma-reta-aos-dados", "minimos-quadrados", "interpolacao-polinomial", "regularizacao-de-minimos-quadrados"],
   },
   "regularizacao-de-minimos-quadrados": {
     slug: "regularizacao-de-minimos-quadrados",

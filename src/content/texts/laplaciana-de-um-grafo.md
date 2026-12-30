@@ -1,6 +1,6 @@
 > [!definicao]
 >
-> A **laplaciana** de um grafo é $L = D - A$: $D$ é a diagonal com o número de vizinhos de cada ponto, e $A$ a matriz de adjacência.
+> A **laplaciana** de um grafo é $L = D - A$: $D$ é a diagonal com o número de vizinhos de cada ponto, e $A$ a [matriz de adjacência](/conceitos/matriz-de-adjacencia).
 
 $$
 \vec{x}^{\,T}L\vec{x} = \sum_{\text{ligações } i - j} (x_i - x_j)^2

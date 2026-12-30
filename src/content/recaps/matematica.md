@@ -2123,6 +2123,66 @@
 - Inversa e transposta do produto invertem a ordem.
 - Determinante zero: sem inversa.
 
+## sistemas-com-parametro
+- Parâmetro é um número que ainda não foi escolhido.
+- Determinante diferente de zero: solução única.
+- Nos valores que zeram, teste um por um escalonando.
+- Nunca divida pela letra sem separar o caso em que ela é zero.
+
+## montar-um-sistema
+- Dê nome ao que o problema pergunta, com unidade.
+- Cada frase com um total vira uma equação.
+- Confira se cada equação soma coisas da mesma espécie.
+- No fim, leia a resposta de volta na história.
+
+## interpolacao-polinomial
+- Dois pontos dão uma reta; três, uma parábola; n, grau n menos 1.
+- O polinômio existe e é único, se os x são diferentes.
+- Lagrange escreve a resposta direto.
+- Muitos pontos igualmente espaçados fazem a curva balançar nas pontas.
+
+## circuitos-e-redes-de-fluxo
+- Em cada nó, a soma do que entra é a do que sai.
+- Em cada volta do circuito, as subidas e quedas de tensão se cancelam.
+- Letras livres são voltas em que o fluxo pode circular.
+- Resultado negativo só quer dizer sentido contrário.
+
+## traco-de-uma-matriz
+- É a soma dos números da diagonal principal.
+- Só existe para matriz quadrada.
+- Dentro do traço, dá para girar a ordem do produto.
+- É igual à soma dos autovalores.
+
+## matrizes-em-blocos
+- Corte linhas e colunas e cada pedaço vira uma casa.
+- Multiplica-se do mesmo jeito, respeitando a ordem.
+- Blocos na diagonal são problemas separados.
+- O complemento de Schur é o pivô, em versão de bloco.
+
+## matriz-de-adjacencia
+- Um na casa i, j se i está ligado a j.
+- Sem direção, a matriz é simétrica.
+- A potência k conta os caminhos de k passos.
+- A soma da linha é o número de vizinhos.
+
+## equacoes-com-matrizes
+- Somar e subtrair dos dois lados: igual a sempre.
+- Para tirar A, multiplique pela inversa, do lado certo.
+- XA e AX são problemas diferentes.
+- Pôr X em evidência exige que ele esteja sempre do mesmo lado.
+
+## cifra-de-hill
+- Letras viram números de 0 a 25.
+- Cifrar é multiplicar por uma matriz e guardar o resto por 26.
+- Decifrar é multiplicar pela inversa, também com resto 26.
+- É linear, e por isso fácil de quebrar.
+
+## determinante-de-vandermonde
+- Cada linha tem 1, x, x ao quadrado, e assim por diante.
+- O determinante é o produto de todas as diferenças.
+- É zero só quando dois números são iguais.
+- Garante que a interpolação sempre tem solução única.
+
 ## o-que-e-um-espaco-vetorial
 - É um conjunto em que se pode somar e multiplicar por número.
 - O resultado sempre continua dentro do conjunto.
@@ -2225,6 +2285,48 @@
 - Uma escada responde quase tudo: conte pivôs e livres.
 - Posto mais nulidade é o número de colunas.
 
+## espaco-das-matrizes
+- Matrizes do mesmo formato somam e esticam: são vetores.
+- A dimensão é linhas vezes colunas.
+- Toda quadrada é uma simétrica mais uma antissimétrica.
+- Traço zero é subespaço; determinante zero, não.
+
+## completar-uma-base
+- Todo conjunto independente pode ser completado até virar base.
+- De todo gerador se pode tirar uma base.
+- Para completar, junte os vetores dos eixos e escalone.
+- As colunas com pivô são as que ficam.
+
+## quatro-subespacos-fundamentais
+- Na entrada: espaço linha e núcleo, perpendiculares.
+- Na saída: espaço coluna e núcleo da transposta, perpendiculares.
+- As dimensões são r, n menos r, r e m menos r.
+- A matriz leva o espaço linha para o espaço coluna sem perder nada.
+
+## funcionais-lineares-e-espaco-dual
+- Funcional: transformação linear que devolve um número.
+- Em coordenadas, é uma linha multiplicando uma coluna.
+- O conjunto deles é o espaço dual, de mesma dimensão.
+- A base dual lê as coordenadas, uma por uma.
+
+## espaco-quociente
+- Dois vetores são iguais se a diferença deles está em U.
+- Cada ponto do quociente é uma cópia inteira de U.
+- A dimensão é a do espaço menos a de U.
+- É a imagem de uma transformação com núcleo U.
+
+## espacos-com-zeros-e-uns
+- Só existem 0 e 1, e 1 mais 1 dá 0.
+- Somar é o “ou exclusivo” dos computadores.
+- Cada vetor é o próprio oposto.
+- Um espaço de dimensão k tem exatamente 2 elevado a k vetores.
+
+## codigo-de-hamming
+- As mensagens válidas formam o núcleo de uma matriz binária.
+- Multiplique o que chegou: deu zero, está certo.
+- Deu outra coisa: o resultado é o endereço do erro.
+- Corrige um bit trocado em cada sete.
+
 ## o-que-e-uma-transformacao-linear
 - Transformar a soma dá a soma dos transformados.
 - Transformar o dobro dá o dobro do transformado.
@@ -2308,6 +2410,24 @@
 - Linear: zero fica no zero, somas e múltiplos passam por dentro.
 - Encadear é multiplicar, da direita para a esquerda.
 - Núcleo mais imagem dão a dimensão da entrada.
+
+## matriz-em-outras-bases
+- Aplique a transformação em cada vetor da base de entrada.
+- Escreva o resultado em coordenadas da base de saída.
+- Cada resposta é uma coluna.
+- Na base certa, a tabela fica quase toda de zeros.
+
+## girar-em-torno-de-um-eixo
+- O pedaço ao longo do eixo fica parado.
+- O pedaço perpendicular gira em um plano.
+- A fórmula de Rodrigues junta tudo.
+- Da matriz se lê o ângulo pelo traço e o eixo pelo autovetor de 1.
+
+## matrizes-idempotentes-e-nilpotentes
+- Idempotente: ao quadrado dá ela mesma. É projeção.
+- Involutiva: ao quadrado dá a identidade. É espelho.
+- Nilpotente: alguma potência dá zero. É escorregador.
+- Os autovalores são só 0 e 1, só 1 e -1, e só 0.
 
 ## produto-interno
 - Em listas: multiplique casa com casa e some.

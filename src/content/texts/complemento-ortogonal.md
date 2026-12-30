@@ -73,7 +73,7 @@ $$
 \text{núcleo de } A = (\text{espaço linha})^\perp
 $$
 
-E, trocando $A$ por $A^T$, o núcleo de $A^T$ é o complemento do espaço **coluna**. São os quatro subespaços, em dois pares perpendiculares.
+E, trocando $A$ por $A^T$, o núcleo de $A^T$ é o complemento do espaço **coluna**. São os [quatro subespaços](/conceitos/quatro-subespacos-fundamentais), em dois pares perpendiculares.
 
 ## Quando não há solução
 

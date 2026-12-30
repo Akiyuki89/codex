@@ -55,7 +55,7 @@ export const algebraLinearNoMundoReal = {
     keywords: ["laplaciana", "grafo", "fiedler", "agrupamento", "espectral", "rede", "corte", "difusão"],
     summary: "Uma matriz que mede o quanto vizinhos discordam. O segundo autovetor parte a rede no lugar mais fraco.",
     authored: true,
-    related: ["teorema-espectral", "modos-de-vibracao", "matrizes-esparsas"],
+    related: ["matriz-de-adjacencia", "teorema-espectral", "modos-de-vibracao", "matrizes-esparsas"],
   },
   "modelo-de-leontief": {
     slug: "modelo-de-leontief",
@@ -66,7 +66,7 @@ export const algebraLinearNoMundoReal = {
     keywords: ["leontief", "economia", "insumo", "produto", "setores", "demanda", "produção", "inversa"],
     summary: "Para fazer pão é preciso trigo, para o trigo é preciso diesel, para o diesel... Uma inversa soma a cadeia inteira.",
     authored: true,
-    related: ["matriz-inversa", "normas-de-matrizes", "teorema-de-perron-frobenius"],
+    related: ["matriz-inversa", "normas-de-matrizes", "montar-um-sistema", "teorema-de-perron-frobenius"],
   },
   "metodo-simplex": {
     slug: "metodo-simplex",
@@ -77,7 +77,7 @@ export const algebraLinearNoMundoReal = {
     keywords: ["simplex", "programação linear", "folga", "vértice", "pivô", "ótimo", "dualidade", "preço sombra"],
     summary: "Ande de canto em canto, sempre subindo. Quando nenhum vizinho é melhor, você chegou ao topo.",
     authored: true,
-    related: ["escalonamento", "forma-escalonada-reduzida"],
+    related: ["escalonamento", "forma-escalonada-reduzida", "montar-um-sistema"],
   },
   "braco-de-robo-com-matrizes": {
     slug: "braco-de-robo-com-matrizes",

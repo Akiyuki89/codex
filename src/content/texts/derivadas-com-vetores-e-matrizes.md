@@ -73,7 +73,7 @@ As [equações normais](/conceitos/minimos-quadrados), agora sem desenho. Com a 
 
 A segunda é a mais usada em inteligência artificial. **Confira em uma casa:** $\vec{a}^{\,T}X\vec{b} = \sum a_ix_{ij}b_j$. A derivada por $x_{23}$ é $a_2b_3$, que é a casa $(2, 3)$ de $\vec{a}\,\vec{b}^{\,T}$ ✓.
 
-A última: perto da identidade, $\det(I + tE) \approx 1 + t\operatorname{tr}(E)$. A derivada do determinante é o traço.
+A última: perto da identidade, $\det(I + tE) \approx 1 + t\operatorname{tr}(E)$. A derivada do determinante é o [traço](/conceitos/traco-de-uma-matriz).
 
 > [!nao] Dois costumes de arrumação
 >

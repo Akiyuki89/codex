@@ -38,7 +38,7 @@ segmento neutro: 7.6 1.8 8.6 1.8 | k @ 8.6 2.3
 | $a_ib_j$ | [produto externo](/conceitos/produto-tensorial), uma matriz |
 | $A_{ij}x_j$ | matriz vezes vetor |
 | $A_{ij}B_{jk}$ | produto de matrizes |
-| $A_{ii}$ | traço |
+| $A_{ii}$ | [traço](/conceitos/traco-de-uma-matriz) |
 | $A_{ij}B_{ij}$ | soma de $A \odot B$ |
 | $x_iA_{ij}x_j$ | [forma quadrática](/conceitos/formas-quadraticas) |
 
@@ -98,7 +98,7 @@ A última seria um laço chato em outra notação. Aqui, o $b$ aparece nos dois 
 
 > [!atencao] Em cima e embaixo
 >
-> Na física, há índices em cima, $v^i$, e embaixo, $w_i$, e só se soma um de cada. É para lembrar que vetores e funcionais mudam de base de jeitos opostos. Em base ortonormal, não faz diferença.
+> Na física, há índices em cima, $v^i$, e embaixo, $w_i$, e só se soma um de cada. É para lembrar que [vetores e funcionais](/conceitos/funcionais-lineares-e-espaco-dual) mudam de base de jeitos opostos. Em base ortonormal, não faz diferença.
 
 ## Treine
 

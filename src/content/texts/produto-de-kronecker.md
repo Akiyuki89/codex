@@ -75,7 +75,7 @@ $$
 \operatorname{vec}(AXB) = (B^T \otimes A)\operatorname{vec}(X)
 $$
 
-Uma equação com matrizes como $AX + XB = C$, que não se resolve isolando $X$, vira um sistema comum:
+Uma [equação com matrizes](/conceitos/equacoes-com-matrizes) como $AX + XB = C$, que não se resolve isolando $X$, vira um sistema comum:
 
 $$
 (I \otimes A + B^T \otimes I)\operatorname{vec}(X) = \operatorname{vec}(C)

@@ -61,7 +61,7 @@ $P = \begin{pmatrix} 1 & 1 \\ -1 & 0 \end{pmatrix}$, $J = \begin{pmatrix} 2 & 1 
 
 ## Potências
 
-Separe $J = \lambda I + N$, com $N$ só os números 1. $N$ se anula quando elevada ao tamanho do bloco, e a conta para logo:
+Separe $J = \lambda I + N$, com $N$ só os números 1. $N$ [se anula](/conceitos/matrizes-idempotentes-e-nilpotentes) quando elevada ao tamanho do bloco, e a conta para logo:
 
 $$
 \begin{pmatrix} \lambda & 1 \\ 0 & \lambda \end{pmatrix}^k = \begin{pmatrix} \lambda^k & k\lambda^{k-1} \\ 0 & \lambda^k \end{pmatrix}

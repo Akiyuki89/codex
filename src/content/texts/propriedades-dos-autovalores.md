@@ -106,4 +106,4 @@ Para uma matriz quadrada, estas frases dizem a mesma coisa:
 
 > [!resposta] Ver a resposta
 >
-> $\lambda^2 = \lambda$: só $0$ e $1$. É uma projeção.
+> $\lambda^2 = \lambda$: só $0$ e $1$. É uma [projeção](/conceitos/matrizes-idempotentes-e-nilpotentes).

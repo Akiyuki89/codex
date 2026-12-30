@@ -88,7 +88,7 @@ O mesmo com potências, $y = Cx^p$: $\ln y = \ln C + p\ln x$.
 
 ## Curva demais
 
-Com 6 pontos e um polinômio de grau 5, o erro é **zero**: ele passa por todos. E entre os pontos, enlouquece. Ele decorou os dados, com ruído e tudo, em vez de aprender o jeito. É o **sobreajuste**.
+Com 6 pontos e um polinômio de grau 5, o erro é **zero**: ele [passa por todos](/conceitos/interpolacao-polinomial). E entre os pontos, enlouquece. Ele decorou os dados, com ruído e tudo, em vez de aprender o jeito. É o **sobreajuste**.
 
 | Modelo | Nos dados | Em dados novos |
 | --- | --- | --- |

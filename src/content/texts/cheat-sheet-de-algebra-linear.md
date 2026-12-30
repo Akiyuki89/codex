@@ -76,7 +76,7 @@ Para $A$ quadrada, ou valem **todas**, ou nenhuma:
 
 | Problema | Use |
 | --- | --- |
-| misturas, circuitos, trocas | sistemas |
+| misturas, circuitos, trocas | [sistemas](/conceitos/montar-um-sistema) |
 | dados com erro | [ajuste](/conceitos/ajustar-uma-reta-aos-dados) |
 | “e daqui a 20 anos?” | [autovalores](/conceitos/sistemas-dinamicos-discretos) |
 | girar, mover, desenhar | [transformações](/conceitos/matriz-de-uma-transformacao) |

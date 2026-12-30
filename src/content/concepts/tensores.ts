@@ -22,7 +22,7 @@ export const tensores = {
     keywords: ["kronecker", "blocos", "vec", "grade", "qubits", "ampliar", "equações matriciais"],
     summary: "Cada casa de uma matriz vira uma cópia inteira da outra. Bonito, enorme e cheio de zeros úteis.",
     authored: true,
-    related: ["produto-tensorial", "matrizes-esparsas"],
+    related: ["matrizes-em-blocos", "equacoes-com-matrizes", "produto-tensorial", "matrizes-esparsas"],
   },
   "convolucao-como-matriz": {
     slug: "convolucao-como-matriz",

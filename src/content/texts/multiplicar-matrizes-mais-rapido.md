@@ -54,7 +54,7 @@ $$
 \begin{aligned} \text{linha 1:}\; & m_1 + m_4 - m_5 + m_7, \\ & m_3 + m_5 \\ \text{linha 2:}\; & m_2 + m_4, \\ & m_1 - m_2 + m_3 + m_6 \end{aligned}
 $$
 
-Ele nunca troca a ordem de um produto. Por isso as letras podem ser **blocos**, matrizes também. Aplique dentro de si mesmo: em tamanho $n$, são cerca de $n^{2,81}$ multiplicações.
+Ele nunca troca a ordem de um produto. Por isso as letras podem ser **[blocos](/conceitos/matrizes-em-blocos)**, matrizes também. Aplique dentro de si mesmo: em tamanho $n$, são cerca de $n^{2,81}$ multiplicações.
 
 | $n$ | Escola | Strassen |
 | --- | --- | --- |

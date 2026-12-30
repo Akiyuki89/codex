@@ -101,4 +101,4 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $A^2 = 0$: é nilpotente.
+> $A^2 = 0$: é [nilpotente](/conceitos/matrizes-idempotentes-e-nilpotentes).

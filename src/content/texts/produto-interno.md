@@ -71,7 +71,7 @@ Também é um produto interno, legítimo. Nele, “perpendicular” e “tamanho
 ## Em outros espaços
 
 - **[Funções](/conceitos/produto-interno-de-funcoes):** $\int f(x)g(x)\,dx$. A soma virou integral.
-- **Matrizes:** multiplique casa com casa e some tudo.
+- **[Matrizes](/conceitos/espaco-das-matrizes):** multiplique casa com casa e some tudo.
 - **Polinômios:** some $p \cdot q$ em alguns pontos escolhidos.
 
 Em todos, valem [as mesmas regras](/conceitos/propriedades-do-produto-interno), e portanto as mesmas consequências: Pitágoras, projeção, Cauchy-Schwarz.
