@@ -3389,10 +3389,271 @@
 - Quase tudo é: resolver, projetar, achar direções próprias ou desmontar.
 - Na dúvida, desenhe em duas dimensões.
 
+## o-que-e-analise-combinatoria
+- Combinatória responde a perguntas do tipo “de quantos jeitos?”.
+- Contar um por um funciona com 6 casos e falha com 6 milhões.
+- As duas perguntas de sempre: a ordem importa? Pode repetir?
+- Ela é a base da probabilidade.
+
+## principio-da-contagem
+- Etapas em sequência: multiplique as opções de cada uma.
+- Escreva um risquinho para cada etapa e o número de opções em cima.
+- Se não pode repetir, cada etapa tem uma opção a menos.
+- Comece pela etapa que tem mais exigências.
+
+## somar-ou-multiplicar
+- Fazer uma coisa e depois outra: multiplique.
+- Fazer uma coisa ou outra: some.
+- Só some casos que não têm nada em comum.
+- Problema difícil vira soma de casos fáceis.
+
+## contar-pelo-contrario
+- Quero = total menos não quero.
+- “Pelo menos um” quase sempre pede este truque.
+- O contrário de “pelo menos um” é “nenhum”.
+- O contrário de “todos” é “falta ao menos um”.
+
+## fatorial
+- n! é n vezes todos os inteiros menores até 1.
+- 0! vale 1, porque existe um jeito de não arrumar nada.
+- Cada fatorial contém o anterior: 5! é 5 vezes 4!.
+- Em fração, abra o maior até cancelar com o menor.
+
+## permutacao
+- Permutar é pôr todos em ordem.
+- São n fatorial jeitos quando todos são diferentes.
+- Anagrama é uma permutação das letras.
+- Se há letras iguais, é preciso dividir.
+
+## permutacao-com-repeticao
+- Conte como se tudo fosse diferente e divida pelas trocas invisíveis.
+- Para cada grupo de iguais, divida pelo fatorial do tamanho dele.
+- BANANA tem 60 anagramas, e não 720.
+
+## permutacao-circular
+- Na mesa redonda, prenda uma pessoa e organize as outras.
+- São (n − 1) fatorial jeitos.
+- Colar ou pulseira pode ser virado, então divida por 2.
+
+## arranjo
+- Arranjo: escolhe alguns, e a ordem importa.
+- Multiplique para baixo a partir de n, tantas vezes quantos forem os lugares.
+- Cargos, pódios e senhas sem repetição são arranjos.
+- Se pode repetir, é n elevado ao número de lugares.
+
+## combinacao
+- Combinação: escolhe alguns, e a ordem não importa.
+- É o arranjo dividido pelas ordens do grupo escolhido.
+- Grupos, comissões, duplas e loterias são combinações.
+- Mega-Sena: mais de 50 milhões de jogos possíveis.
+
+## arranjo-ou-combinacao
+- Troque dois escolhidos: mudou, é arranjo; não mudou, é combinação.
+- Cargo, pódio, senha e fila: a ordem importa.
+- Grupo, dupla, comissão e loteria: a ordem não importa.
+- O arranjo é sempre p fatorial vezes a combinação.
+
+## propriedades-das-combinacoes
+- Escolher quem entra é o mesmo que escolher quem fica fora.
+- Dois vizinhos somados dão o número de baixo: relação de Stifel.
+- A linha inteira soma 2 elevado a n.
+- Escolher ninguém ou todo mundo tem um jeito só.
+
+## combinacao-com-repeticao
+- Cada pedido vira uma fila de estrelas e barras.
+- São p estrelas (os itens) e n menos 1 barras (as divisórias).
+- Serve para contar soluções inteiras de x + y + z = total.
+- Se cada um deve receber ao menos 1, entregue antes.
+
+## contagem-com-restricoes
+- Juntos: grude em um bloco e permute o bloco por dentro.
+- Separados: arrume os outros e ponha os brigados nos vãos.
+- Lugar obrigatório: resolva primeiro.
+- Ordem fixa entre alguns: divida pelas ordens deles.
+
+## triangulo-de-pascal
+- Linha n, posição p: é o número de combinações de n, p a p.
+- Cada número é a soma dos dois de cima.
+- Cada linha soma uma potência de 2.
+- Descer uma coluna somando dá o número na diagonal seguinte.
+
+## coeficiente-multinomial
+- Conta os jeitos de separar n pessoas em grupos com tamanho certo.
+- É n fatorial dividido pelos fatoriais dos grupos.
+- Se os grupos não têm nome, divida também pelas trocas entre eles.
+- São os coeficientes de (a + b + c) elevado a n.
+
+## contar-caminhos-em-uma-grade
+- Cada caminho é uma palavra com letras D (direita) e C (cima).
+- Escolha em quais passos se sobe: é uma combinação.
+- Para passar por uma esquina, multiplique os dois trechos.
+- Para evitar uma esquina, tire do total.
+
+## principio-da-casa-dos-pombos
+- Mais objetos que gavetas: alguma gaveta repete.
+- Para garantir, imagine o pior azar possível e some um.
+- Na versão forte, divida e arredonde para cima.
+- Ele prova que existe, sem dizer onde.
+
+## inclusao-e-exclusao
+- Dois grupos: some e tire a interseção.
+- Três grupos: some, tire os pares, devolva o trio.
+- Os sinais alternam: mais, menos, mais, menos.
+- No diagrama de Venn, comece pelo centro.
+
+## desarranjos
+- Desarranjo é a ordem em que ninguém fica no próprio lugar.
+- Os primeiros são 0, 1, 2, 9, 44, 265.
+- Um atalho é dividir n fatorial por e e arredondar.
+- A chance fica perto de 37%, com 10 ou com 10 mil pessoas.
+
+## contar-com-recorrencia
+- Pergunte: qual foi o último passo?
+- Cada resposta possível leva a um caso menor.
+- Some os casos e comece pelos valores que dá para listar.
+- A equação característica transforma a regra em fórmula direta.
+
+## numeros-de-catalan
+- A sequência é 1, 1, 2, 5, 14, 42, 132.
+- Conta as filas de abre e fecha em que nunca se fecha antes de abrir.
+- A fórmula divide a combinação do meio por n + 1.
+- Vários problemas diferentes têm a mesma resposta.
+
+## particoes-e-numeros-de-stirling
+- Stirling conta as divisões de n pessoas em k grupos não vazios sem nome.
+- Quem chega entra em um dos k grupos ou abre um novo.
+- Bell é a soma: todas as divisões possíveis.
+- Se os grupos têm nome, multiplique por k fatorial.
+
+## funcoes-geradoras
+- O expoente diz a quantidade, e o coeficiente diz de quantos jeitos.
+- Cada etapa vira um polinômio.
+- Multiplicar os polinômios combina as etapas.
+- O x é só um cabide: ninguém calcula o valor dele.
+
+## cheat-sheet-de-analise-combinatoria
+- Ordem importa? Repete? Usa todos? Essas perguntas escolhem a fórmula.
+- E multiplica, ou soma, pelo menos um vai pelo contrário.
+- Contou cada coisa k vezes? Divida por k.
+- Confira sempre com um caso pequeno.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
-- Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.
-- O acaso não compensa: depois de cinco caras, a próxima ainda é meio a meio.
+- Com casos igualmente prováveis, divida os favoráveis pelos possíveis.
+- Também é a fração das vezes em que algo acontece a longo prazo.
+- Dois resultados possíveis não querem dizer 50% para cada um.
+
+## espaco-amostral-e-eventos
+- Espaço amostral é a lista de todos os resultados possíveis.
+- Evento é um pedaço dessa lista.
+- Escolha uma lista em que todos tenham a mesma chance.
+- Duas moedas têm quatro resultados, e não três.
+
+## propriedades-da-probabilidade
+- Nenhuma chance é negativa, e tudo junto soma 1.
+- A chance de não acontecer é 1 menos a de acontecer.
+- Se um evento está dentro de outro, a chance dele é menor ou igual.
+- Detalhe a mais nunca aumenta a chance.
+
+## probabilidade-da-uniao
+- Para “ou”, some e tire a interseção.
+- Se não podem ocorrer juntos, basta somar.
+- “Ou” na matemática inclui os dois ao mesmo tempo.
+
+## probabilidade-de-pelo-menos-um
+- Pelo menos um é 1 menos nenhum.
+- Nenhum, em tentativas independentes, é uma multiplicação.
+- Com chance de 1 em n, em n tentativas acontece ao menos uma vez em cerca de 63% dos casos.
+- Para achar quantas tentativas, use logaritmo.
+
+## probabilidade-com-combinatoria
+- Conte os possíveis com uma combinação, e os favoráveis com outra.
+- Use o mesmo critério de ordem em cima e embaixo.
+- Escolher dos bons e dos ruins é uma multiplicação de combinações.
+
+## probabilidade-geometrica
+- Divida a medida favorável pela medida total.
+- Um ponto exato tem chance zero, mas não é impossível.
+- Duas horas ao acaso viram um ponto em um quadrado.
+- Dá para estimar pi atirando dardos.
+
+## chance-e-odds
+- Odds é a chance de acontecer dividida pela de não acontecer.
+- Para voltar, divida a odds por ela mais 1.
+- Odds 1 quer dizer meio a meio.
+- Risco relativo e razão de odds só se parecem quando o evento é raro.
+
+## probabilidade-condicional
+- “Dado B” quer dizer: olhe só para onde B aconteceu.
+- Divida a chance dos dois pela chance do que já se sabe.
+- A chance de A dado B não é a de B dado A.
+- Se B não muda a chance de A, são independentes.
+
+## arvore-de-probabilidades
+- Os galhos que saem do mesmo ponto somam 1.
+- Pelo caminho, multiplique.
+- Entre caminhos diferentes, some.
+- Do segundo galho em diante, as chances são condicionais.
+
+## eventos-independentes
+- Independentes: saber de um não muda a chance do outro.
+- Só neste caso se multiplica direto.
+- Devolvendo a carta ao baralho, há independência; sem devolver, não.
+- Três eventos podem ser independentes aos pares e não serem em trio.
+
+## independentes-ou-exclusivos
+- Exclusivos: se um aconteceu, o outro é impossível.
+- Independentes: se um aconteceu, o outro continua igual.
+- Exclusivos somam no “ou”; independentes multiplicam no “e”.
+- Dois eventos possíveis e exclusivos são sempre dependentes.
+
+## probabilidade-total
+- Divida o mundo em casos que não se misturam e cobrem tudo.
+- Multiplique a chance do caso pela chance dentro dele.
+- Some todos os casos.
+- O resultado fica entre a menor e a maior das chances.
+
+## teorema-de-bayes
+- Bayes inverte a probabilidade condicional.
+- Comece com a chance antes do sinal e atualize com ele.
+- Use números inteiros, como mil pessoas: a conta fica óbvia.
+- Em odds, atualizar é só multiplicar.
+
+## teste-positivo-e-falso-positivo
+- Sensibilidade: acerta quem tem. Especificidade: acerta quem não tem.
+- Doença rara faz os falsos positivos ganharem dos verdadeiros.
+- Um segundo exame independente muda tudo.
+- O negativo costuma ser muito confiável.
+
+## problema-do-aniversario
+- Conte os pares, e não as pessoas: 23 pessoas são 253 pares.
+- Calcule a chance de todos diferentes e tire de 1.
+- Com 23 passa de 50%, e com 57 passa de 99%.
+- Colisões começam perto da raiz do número de opções.
+
+## problema-de-monty-hall
+- Sua primeira escolha acerta 1 em 3, e isso não muda.
+- Trocar ganha sempre que você errou de primeira: 2 em 3.
+- O apresentador sabe onde está o carro, e isso é informação.
+- Se ele abrisse ao acaso, trocar não adiantaria.
+
+## falacia-do-apostador
+- A moeda não lembra dos lançamentos anteriores.
+- Sequências longas são normais, e quase todos se espantam com elas.
+- A lei dos grandes números dilui o excesso, sem compensar.
+- Se a sequência for longa demais, desconfie da moeda.
+
+## ruina-do-apostador
+- Em jogo justo, a chance de chegar à meta é o que você tem dividido pela meta.
+- Uma vantagem pequena da casa vira quase certeza em muitas rodadas.
+- Contra um adversário com dinheiro infinito, a ruína é certa em jogo justo.
+- Dobrar a aposta a cada perda não muda isso.
+
+## cheat-sheet-de-probabilidade
+- “Ou” soma e tira o repetido; “e” multiplica.
+- “Pelo menos um” vai pelo contrário.
+- “Sabendo que” reduz o mundo.
+- Passou de 1, está errado.
 
 ## arremesso-previsto
 - Um motor gráfico pequeno, feito do zero, leva pontos do espaço para a tela.

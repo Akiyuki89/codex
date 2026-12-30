@@ -10852,8 +10852,71 @@
      {
       "label": "Módulo V",
       "href": "/modulos/matematica-5",
+      "articles": {}
+     },
+     {
+      "label": "Submódulo V.1",
+      "href": "/modulos/matematica-5-1",
+      "parent": {
+       "label": "Módulo V",
+       "href": "/modulos/matematica-5"
+      },
       "articles": {
-       "probabilidade": "Probabilidade"
+       "o-que-e-analise-combinatoria": "O que é análise combinatória",
+       "principio-da-contagem": "Princípio da contagem",
+       "somar-ou-multiplicar": "Somar ou multiplicar",
+       "contar-pelo-contrario": "Contar pelo contrário",
+       "fatorial": "Fatorial",
+       "permutacao": "Permutação",
+       "permutacao-com-repeticao": "Permutação com repetição",
+       "permutacao-circular": "Permutação circular",
+       "arranjo": "Arranjo",
+       "combinacao": "Combinação",
+       "arranjo-ou-combinacao": "Arranjo ou combinação: qual usar",
+       "propriedades-das-combinacoes": "Propriedades das combinações",
+       "combinacao-com-repeticao": "Combinação com repetição",
+       "contagem-com-restricoes": "Contagem com restrições",
+       "triangulo-de-pascal": "Triângulo de Pascal",
+       "coeficiente-multinomial": "Coeficiente multinomial",
+       "contar-caminhos-em-uma-grade": "Contar caminhos em uma grade",
+       "principio-da-casa-dos-pombos": "Princípio da casa dos pombos",
+       "inclusao-e-exclusao": "Inclusão e exclusão",
+       "desarranjos": "Desarranjos: ninguém no lugar certo",
+       "contar-com-recorrencia": "Contar com recorrência",
+       "numeros-de-catalan": "Números de Catalan",
+       "particoes-e-numeros-de-stirling": "Partições e números de Stirling",
+       "funcoes-geradoras": "Funções geradoras",
+       "cheat-sheet-de-analise-combinatoria": "Cheat sheet de análise combinatória"
+      }
+     },
+     {
+      "label": "Submódulo V.2",
+      "href": "/modulos/matematica-5-2",
+      "parent": {
+       "label": "Módulo V",
+       "href": "/modulos/matematica-5"
+      },
+      "articles": {
+       "probabilidade": "O que é probabilidade",
+       "espaco-amostral-e-eventos": "Espaço amostral e eventos",
+       "propriedades-da-probabilidade": "Propriedades da probabilidade",
+       "probabilidade-da-uniao": "Probabilidade da união",
+       "probabilidade-de-pelo-menos-um": "Probabilidade de pelo menos um",
+       "probabilidade-com-combinatoria": "Probabilidade com combinatória",
+       "probabilidade-geometrica": "Probabilidade geométrica",
+       "chance-e-odds": "Chance e odds",
+       "probabilidade-condicional": "Probabilidade condicional",
+       "arvore-de-probabilidades": "Árvore de probabilidades",
+       "eventos-independentes": "Eventos independentes",
+       "independentes-ou-exclusivos": "Independentes ou exclusivos",
+       "probabilidade-total": "Probabilidade total",
+       "teorema-de-bayes": "Teorema de Bayes",
+       "teste-positivo-e-falso-positivo": "Teste positivo e falso positivo",
+       "problema-do-aniversario": "Problema do aniversário",
+       "problema-de-monty-hall": "Problema de Monty Hall",
+       "falacia-do-apostador": "Falácia do apostador",
+       "ruina-do-apostador": "Ruína do apostador",
+       "cheat-sheet-de-probabilidade": "Cheat sheet de probabilidade"
       }
      },
      {

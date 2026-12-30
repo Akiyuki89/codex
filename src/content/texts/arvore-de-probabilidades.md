@@ -1,0 +1,114 @@
+> [!definicao]
+>
+> A **árvore de probabilidades** desenha um experimento em etapas. Cada galho leva a sua chance, **sabendo** o que aconteceu antes. A chance de um caminho é o **produto** dos galhos dele.
+
+$$
+P(A \cap B \cap C) = P(A) \cdot P(B \mid A) \cdot P(C \mid A \cap B)
+$$
+
+> [!analogia] A água no jardim
+>
+> Um litro de água entra pelo cano. Na primeira divisão, 60% vão para um lado e 40% para o outro. Em cada lado, há outra divisão. Quanta água chega a cada canteiro? Multiplique as divisões do caminho: $60\%$ de $30\%$ é $18\%$. E, no fim, os canteiros somam o litro inteiro.
+
+```figura
+titulo: Duas bolas, sem devolver
+plano: -0.3 9.6 -0.4 6.4
+altura: 300
+eixos: nenhum
+passo: A urna tem 3 verdes e 2 lilases. Primeira bola: 3/5 ou 2/5.
+segmento verde: 0.3 3 3.2 4.6
+segmento lilas: 0.3 3 3.2 1.4
+disco verde: 3.5 4.7 0.3
+disco lilas: 3.5 1.3 0.3
+texto verde: 1.4 4.4 | 3/5
+texto lilas: 1.4 1.6 | 2/5
+passo: Sobraram 4 bolas. Os galhos mudam conforme a primeira.
+segmento neutro: 0.3 3 3.2 4.6
+segmento neutro: 0.3 3 3.2 1.4
+disco verde: 3.5 4.7 0.3
+disco lilas: 3.5 1.3 0.3
+segmento verde: 3.8 4.8 6.2 5.6
+segmento lilas: 3.8 4.6 6.2 3.8
+segmento verde: 3.8 1.4 6.2 2.2
+segmento lilas: 3.8 1.2 6.2 0.4
+texto verde: 4.9 5.7 | 2/4
+texto lilas: 4.9 3.7 | 2/4
+texto verde: 4.9 2.3 | 3/4
+texto lilas: 4.9 0.3 | 1/4
+passo: Multiplique em cada caminho. As quatro pontas somam 1.
+segmento neutro: 0.3 3 3.2 4.6
+segmento neutro: 0.3 3 3.2 1.4
+disco verde: 3.5 4.7 0.3
+disco lilas: 3.5 1.3 0.3
+segmento neutro: 3.8 4.8 6.2 5.6
+segmento neutro: 3.8 4.6 6.2 3.8
+segmento neutro: 3.8 1.4 6.2 2.2
+segmento neutro: 3.8 1.2 6.2 0.4
+disco verde: 6.5 5.6 0.3
+disco lilas: 6.5 3.8 0.3
+disco verde: 6.5 2.2 0.3
+disco lilas: 6.5 0.4 0.3
+texto ambar: 8.2 5.6 | 6/20
+texto ambar: 8.2 3.8 | 6/20
+texto ambar: 8.2 2.2 | 6/20
+texto ambar: 8.2 0.4 | 2/20
+```
+
+## Usar a árvore
+
+Com a urna da figura:
+
+**Duas bolas verdes?** Um caminho só: $\frac{3}{5} \cdot \frac{2}{4} = \frac{6}{20} = 30\%$.
+
+**Uma de cada cor?** Dois caminhos: $\frac{6}{20} + \frac{6}{20} = 60\%$.
+
+**Duas iguais?** $\frac{6}{20} + \frac{2}{20} = 40\%$.
+
+## Com e sem devolver
+
+| | Segunda etapa |
+| --- | --- |
+| **Devolvendo** a bola | igual à primeira |
+| **Sem devolver** | um a menos no total |
+
+Devolvendo: $\frac{3}{5} \cdot \frac{3}{5} = 36\%$ para duas verdes. Sem devolver, 30%.
+
+## A árvore que para no meio
+
+**Um jogador bate até 3 pênaltis e para no primeiro erro. Acerta 80% de cada. Chance de fazer exatamente 2 gols?**
+
+O caminho é acerta, acerta, erra: $0{,}8 \cdot 0{,}8 \cdot 0{,}2 = 12{,}8\%$.
+
+Nem todos os galhos precisam ter o mesmo comprimento. Mas as pontas continuam somando 1:
+
+$$
+0{,}2 + 0{,}16 + 0{,}128 + 0{,}512 = 1
+$$
+
+> [!sim] Confira em dois lugares
+>
+> Em cada ponto, os galhos que saem somam 1. No fim, as pontas somam 1. Se as duas coisas valem, a árvore está bem montada.
+
+> [!atencao] Escrever a chance errada no segundo galho
+>
+> No segundo nível vai $P(B \mid A)$, a chance **já sabendo** da primeira etapa. Não é $P(B)$, e não é $P(A \cap B)$. A interseção só aparece na ponta, depois de multiplicar.
+
+## Treine
+
+**1.** Chove em 30% dos dias. Com chuva, Ana se atrasa em 50% deles; sem chuva, em 10%. Chance de um dia com chuva **e** atraso?
+
+> [!resposta] Ver a resposta
+>
+> $0{,}3 \cdot 0{,}5 = 15\%$.
+
+**2.** Na mesma história, chance de atraso em um dia qualquer?
+
+> [!resposta] Ver a resposta
+>
+> $0{,}15 + 0{,}7 \cdot 0{,}1 = 22\%$.
+
+**3.** Três moedas: qual a chance de CCK, nessa ordem?
+
+> [!resposta] Ver a resposta
+>
+> $\frac{1}{8}$.

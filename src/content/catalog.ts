@@ -20,7 +20,6 @@ import { css } from "./concepts/css";
 import { html } from "./concepts/html";
 import { javascript } from "./concepts/javascript";
 import { lua } from "./concepts/lua";
-import { matematica } from "./concepts/matematica";
 import { preCalculo } from "./concepts/pre-calculo";
 import { calculo1 } from "./concepts/calculo-1";
 import { calculo2 } from "./concepts/calculo-2";
@@ -44,6 +43,8 @@ import { algebraLinearNoMundoReal } from "./concepts/algebra-linear-no-mundo-rea
 import { curvasFamosas } from "./concepts/curvas-famosas";
 import { transformacoesGeometricas } from "./concepts/transformacoes-geometricas";
 import { geometriaComputacional } from "./concepts/geometria-computacional";
+import { combinatoria } from "./concepts/combinatoria";
+import { probabilidade } from "./concepts/probabilidade";
 import { mensageria } from "./concepts/mensageria";
 import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
@@ -172,8 +173,9 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...opentelemetry,
   ...githubActions,
   ...redis,
-  ...matematica,
   ...preCalculo,
+  ...probabilidade,
+  ...combinatoria,
   ...geometriaComputacional,
   ...transformacoesGeometricas,
   ...curvasFamosas,
