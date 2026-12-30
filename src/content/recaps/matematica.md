@@ -3911,6 +3911,71 @@
 - Poisson e exponencial são duas vistas do mesmo processo.
 - Quase todas viram normal quando o tamanho cresce.
 
+## desigualdades-de-markov-e-chebyshev
+- Markov: passar de k vezes a média tem chance de no máximo 1 em k.
+- Chebyshev: a mais de k desvios fica no máximo 1 em k ao quadrado.
+- Valem para qualquer formato, e por isso são folgadas.
+- São a chave da prova da lei dos grandes números.
+
+## lei-dos-grandes-numeros
+- A média de muitas repetições se aproxima do valor esperado.
+- Vale também para a frequência de um evento.
+- O erro cai com a raiz de n, devagar.
+- Ela dilui os desvios antigos, sem compensar.
+
+## teorema-central-do-limite
+- A média de muitos dados é quase normal, mesmo que os dados não sejam.
+- O centro é a média, e o desvio cai com a raiz de n.
+- Uns 30 dados costumam bastar; com dados muito tortos, mais.
+- É a razão de a normal aparecer em toda a estatística.
+
+## simulacao-de-monte-carlo
+- Sorteie o problema muitas vezes e tire a média.
+- O erro cai com a raiz do número de sorteios.
+- Resolve integrais, filas, riscos e jogos sem fórmula.
+- Dê sempre a margem de erro junto com a resposta.
+
+## passeio-aleatorio
+- Cada passo é para um lado ou para o outro, ao acaso.
+- A posição média é o ponto de partida.
+- A distância típica cresce com a raiz do número de passos.
+- Em uma ou duas dimensões, ele sempre volta; em três, nem sempre.
+
+## processo-de-poisson
+- Eventos independentes, com taxa constante, um de cada vez.
+- Contar em um intervalo dá Poisson; medir a espera dá exponencial.
+- Juntar dois processos soma as taxas.
+- Separar por sorteio divide a taxa.
+
+## filas-e-lei-de-little
+- Little: quantos dentro é igual a taxa de chegada vezes tempo lá dentro.
+- Vale para qualquer fila estável, sem supor distribuição.
+- A espera explode quando o uso chega perto de 100%.
+- Uma fila única com vários caixas ganha de várias filas.
+
+## movimento-browniano
+- É o limite do passeio aleatório com passos minúsculos.
+- Em um tempo t, o deslocamento é normal com variância t.
+- É contínuo e não tem inclinação em ponto nenhum.
+- Descreve difusão de partículas e modelos de preços.
+
+## martingais
+- Martingal: a média do próximo valor, sabendo tudo, é o valor atual.
+- Nenhuma hora boa de parar muda a média, com dinheiro e tempo limitados.
+- O teorema da parada resolve problemas difíceis em uma linha.
+- Dobrar a aposta troca muitos ganhos pequenos por uma perda enorme.
+
+## entropia-e-surpresa
+- Quanto mais raro o evento, maior a surpresa.
+- A surpresa é o logaritmo de 1 sobre a chance.
+- Entropia é a surpresa média, em bits.
+- Máxima quando tudo é igualmente provável; zero quando há certeza.
+
+## cheat-sheet-de-processos-aleatorios
+- A média gruda no valor esperado, com erro de sigma sobre raiz de n.
+- O sino aparece em somas e médias.
+- Escolha o processo pela memória: nenhuma, só o agora, ou o valor atual como média.
+
 ## arremesso-previsto
 - Um motor gráfico pequeno, feito do zero, leva pontos do espaço para a tela.
 - Um previsor faz o caminho contrário: dos pontos na tela, descobre o arremesso.

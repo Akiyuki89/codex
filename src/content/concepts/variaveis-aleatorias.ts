@@ -55,7 +55,7 @@ export const variaveisAleatorias = {
     keywords: ["valor esperado", "esperança", "média", "ganho médio", "jogo justo", "loteria", "seguro"],
     summary: "A média que se obtém repetindo o sorteio muitas e muitas vezes.",
     authored: true,
-    related: ["propriedades-do-valor-esperado", "variancia-de-uma-variavel-aleatoria"],
+    related: ["propriedades-do-valor-esperado", "variancia-de-uma-variavel-aleatoria", "lei-dos-grandes-numeros"],
   },
   "propriedades-do-valor-esperado": {
     slug: "propriedades-do-valor-esperado",
@@ -88,7 +88,7 @@ export const variaveisAleatorias = {
     keywords: ["variância", "desvio padrão", "dispersão", "risco", "quadrado", "média"],
     summary: "Mede o quanto os resultados fogem da média. Dois jogos com o mesmo ganho médio podem ter riscos opostos.",
     authored: true,
-    related: ["valor-esperado", "propriedades-da-variancia"],
+    related: ["valor-esperado", "propriedades-da-variancia", "desigualdades-de-markov-e-chebyshev"],
   },
   "propriedades-da-variancia": {
     slug: "propriedades-da-variancia",
@@ -110,7 +110,7 @@ export const variaveisAleatorias = {
     keywords: ["momentos", "geradora", "mgf", "derivada", "exponencial", "soma de variáveis"],
     summary: "Uma função só que guarda média, variância e tudo mais, e entrega cada um com uma derivada.",
     authored: true,
-    related: ["funcoes-geradoras", "valor-esperado", "variancia-de-uma-variavel-aleatoria"],
+    related: ["funcoes-geradoras", "valor-esperado", "variancia-de-uma-variavel-aleatoria", "teorema-central-do-limite"],
   },
   "distribuicao-conjunta": {
     slug: "distribuicao-conjunta",
@@ -165,7 +165,7 @@ export const variaveisAleatorias = {
     keywords: ["soma", "convolução", "dados", "independentes", "distribuição da soma", "triângulo"],
     summary: "Para achar a distribuição da soma, junte todos os pares que dão aquele total.",
     authored: true,
-    related: ["funcoes-geradoras", "propriedades-do-valor-esperado", "convolucao-como-matriz"],
+    related: ["funcoes-geradoras", "teorema-central-do-limite", "propriedades-do-valor-esperado", "convolucao-como-matriz"],
   },
   "transformar-uma-variavel-aleatoria": {
     slug: "transformar-uma-variavel-aleatoria",
@@ -176,7 +176,7 @@ export const variaveisAleatorias = {
     keywords: ["transformar", "mudança de variável", "inversa", "jacobiano", "simular", "sorteio"],
     summary: "Se você conhece X, como fica a distribuição de X ao quadrado, da raiz dele ou do logaritmo.",
     authored: true,
-    related: ["funcao-de-distribuicao-acumulada", "funcao-inversa", "jacobiano"],
+    related: ["funcao-de-distribuicao-acumulada", "funcao-inversa", "jacobiano", "simulacao-de-monte-carlo"],
   },
   "cheat-sheet-de-variaveis-aleatorias": {
     slug: "cheat-sheet-de-variaveis-aleatorias",

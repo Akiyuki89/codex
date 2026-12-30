@@ -66,7 +66,7 @@ Mexa no controle da figura: com 30 minutos de paciência, a chance passa para 75
 
 ## Estimar pi com dardos
 
-Em um quadrado de lado 2, desenhe o círculo de raio 1. A chance de um dardo cair no círculo é $\frac{\pi}{4} \approx 78{,}5\%$. Atire milhares, veja a fração que caiu dentro e multiplique por 4. É a simulação de Monte Carlo.
+Em um quadrado de lado 2, desenhe o círculo de raio 1. A chance de um dardo cair no círculo é $\frac{\pi}{4} \approx 78{,}5\%$. Atire milhares, veja a fração que caiu dentro e multiplique por 4. É a [simulação de Monte Carlo](/conceitos/simulacao-de-monte-carlo).
 
 > [!atencao] Chance zero não é impossível
 >

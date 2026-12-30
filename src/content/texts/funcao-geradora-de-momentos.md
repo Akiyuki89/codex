@@ -83,7 +83,7 @@ $$
 
 **Somar duas Poisson:** $e^{\lambda(e^t-1)} \cdot e^{\mu(e^t-1)} = e^{(\lambda+\mu)(e^t-1)}$. É a geradora de uma Poisson com taxa $\lambda + \mu$. Como a geradora identifica a distribuição, está provado: **soma de Poisson é Poisson**. Uma linha.
 
-O mesmo truque mostra que soma de normais é normal, e é o coração da prova do teorema central do limite.
+O mesmo truque mostra que soma de normais é normal, e é o coração da prova do [teorema central do limite](/conceitos/teorema-central-do-limite).
 
 > [!atencao] Primeiro derive, depois ponha zero
 >

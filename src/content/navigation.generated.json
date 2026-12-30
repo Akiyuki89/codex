@@ -10983,6 +10983,27 @@
       }
      },
      {
+      "label": "Submódulo V.5",
+      "href": "/modulos/matematica-5-5",
+      "parent": {
+       "label": "Módulo V",
+       "href": "/modulos/matematica-5"
+      },
+      "articles": {
+       "desigualdades-de-markov-e-chebyshev": "Desigualdades de Markov e Chebyshev",
+       "lei-dos-grandes-numeros": "Lei dos grandes números",
+       "teorema-central-do-limite": "Teorema central do limite",
+       "simulacao-de-monte-carlo": "Simulação de Monte Carlo",
+       "passeio-aleatorio": "Passeio aleatório",
+       "processo-de-poisson": "Processo de Poisson",
+       "filas-e-lei-de-little": "Filas e a lei de Little",
+       "movimento-browniano": "Movimento browniano",
+       "martingais": "Martingais: o jogo justo",
+       "entropia-e-surpresa": "Entropia: medir a surpresa",
+       "cheat-sheet-de-processos-aleatorios": "Cheat sheet de processos aleatórios"
+      }
+     },
+     {
       "label": "Módulo VI",
       "href": "/modulos/matematica-6",
       "articles": {

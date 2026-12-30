@@ -77,7 +77,7 @@ export const distribuicoes = {
     keywords: ["poisson", "chegadas", "por hora", "eventos raros", "taxa", "lambda", "contagem"],
     summary: "Quantas vezes algo acontece em um intervalo, quando se conhece só a média.",
     authored: true,
-    related: ["distribuicao-exponencial", "distribuicao-binomial", "distribuicao-binomial-negativa"],
+    related: ["processo-de-poisson", "distribuicao-exponencial", "distribuicao-binomial", "distribuicao-binomial-negativa"],
   },
   "distribuicao-multinomial": {
     slug: "distribuicao-multinomial",
@@ -99,7 +99,7 @@ export const distribuicoes = {
     keywords: ["normal", "gauss", "gaussiana", "sino", "média", "desvio", "curva"],
     summary: "A curva em forma de sino que aparece quando muitas pequenas causas se somam.",
     authored: true,
-    related: ["escore-z", "regra-68-95-99-7", "tabela-da-normal"],
+    related: ["escore-z", "regra-68-95-99-7", "teorema-central-do-limite", "tabela-da-normal"],
   },
   "regra-68-95-99-7": {
     slug: "regra-68-95-99-7",
@@ -143,7 +143,7 @@ export const distribuicoes = {
     keywords: ["aproximação", "binomial", "normal", "correção de continuidade", "de moivre"],
     summary: "Somar 60 barras da binomial dá trabalho. Com n grande, a curva normal faz quase a mesma conta.",
     authored: true,
-    related: ["distribuicao-binomial", "tabela-da-normal"],
+    related: ["distribuicao-binomial", "tabela-da-normal", "teorema-central-do-limite"],
   },
   "normal-em-duas-dimensoes": {
     slug: "normal-em-duas-dimensoes",
@@ -176,7 +176,7 @@ export const distribuicoes = {
     keywords: ["exponencial", "tempo de espera", "taxa", "falha", "sem memória", "meia-vida"],
     summary: "Quanto tempo até a próxima ligação, o próximo cliente ou a próxima falha.",
     authored: true,
-    related: ["distribuicao-de-poisson", "distribuicao-geometrica", "distribuicao-de-weibull"],
+    related: ["distribuicao-de-poisson", "processo-de-poisson", "distribuicao-geometrica", "distribuicao-de-weibull"],
   },
   "distribuicao-gama": {
     slug: "distribuicao-gama",
@@ -231,7 +231,7 @@ export const distribuicoes = {
     keywords: ["pareto", "80/20", "lei de potência", "cauda pesada", "riqueza", "zipf", "extremos"],
     summary: "Poucos têm quase tudo. A distribuição das fortunas, das visualizações e do tamanho das cidades.",
     authored: true,
-    related: ["distribuicao-log-normal"],
+    related: ["distribuicao-log-normal", "lei-dos-grandes-numeros"],
   },
   "distribuicao-qui-quadrado": {
     slug: "distribuicao-qui-quadrado",
@@ -286,6 +286,6 @@ export const distribuicoes = {
     keywords: ["resumo", "tabela", "fórmulas", "distribuições", "média", "variância", "cola"],
     summary: "Fórmula, média e variância de todas as distribuições, com as ligações entre elas.",
     authored: true,
-    related: ["qual-distribuicao-usar", "cheat-sheet-de-variaveis-aleatorias"],
+    related: ["qual-distribuicao-usar", "cheat-sheet-de-variaveis-aleatorias", "teorema-central-do-limite"],
   },
 } satisfies ConceptMap;

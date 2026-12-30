@@ -77,7 +77,7 @@ $$
 
 > [!atencao] t não conserta tudo
 >
-> Ela supõe dados **normais** (ou quase). Com 5 dados muito tortos, a t também erra. Com 40, o teorema central do limite já ajuda.
+> Ela supõe dados **normais** (ou quase). Com 5 dados muito tortos, a t também erra. Com 40, o [teorema central do limite](/conceitos/teorema-central-do-limite) já ajuda.
 
 ## Treine
 

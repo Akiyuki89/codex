@@ -81,7 +81,7 @@ Algumas somas continuam na mesma família:
 
 > [!sim] Por que o sino aparece sempre
 >
-> Na figura, um dado é plano, dois fazem um triângulo, três já curvam. Continue e, seja qual for a distribuição do começo (com variância finita), a soma vira a curva normal. É o teorema central do limite.
+> Na figura, um dado é plano, dois fazem um triângulo, três já curvam. Continue e, seja qual for a distribuição do começo (com variância finita), a soma vira a curva normal. É o [teorema central do limite](/conceitos/teorema-central-do-limite).
 
 ## Treine
 

@@ -63,7 +63,7 @@ Há três fontes, e as três obedecem às mesmas regras:
 - **Frequência:** de 10 000 peças, 120 saíram com defeito. Estimamos $1{,}2\%$.
 - **Grau de confiança:** “há 70% de chance de chuva”. Mede o quanto se acredita, com a informação que se tem.
 
-A ligação entre as duas primeiras é a lei dos grandes números: repetindo muito, a frequência chega perto da probabilidade.
+A ligação entre as duas primeiras é a [lei dos grandes números](/conceitos/lei-dos-grandes-numeros): repetindo muito, a frequência chega perto da probabilidade.
 
 > [!atencao] “Ou acontece ou não, então é 50%”
 >

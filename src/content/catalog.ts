@@ -47,6 +47,7 @@ import { combinatoria } from "./concepts/combinatoria";
 import { probabilidade } from "./concepts/probabilidade";
 import { variaveisAleatorias } from "./concepts/variaveis-aleatorias";
 import { distribuicoes } from "./concepts/distribuicoes";
+import { processosAleatorios } from "./concepts/processos-aleatorios";
 import { mensageria } from "./concepts/mensageria";
 import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
@@ -176,6 +177,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...githubActions,
   ...redis,
   ...preCalculo,
+  ...processosAleatorios,
   ...distribuicoes,
   ...variaveisAleatorias,
   ...probabilidade,

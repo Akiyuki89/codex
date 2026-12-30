@@ -41,7 +41,7 @@ E veja: CCCCCC e CCCCCK têm a **mesma** chance, $\frac{1}{64}$. A segunda só p
 
 Vai, e sem compensar nada. Comece com 5 caras. Depois, 100 lançamentos com 50 e 50. Total: 55 caras em 105, ou 52,4%. O excesso de 5 **continua lá**. Ele só ficou pequeno perto do total.
 
-É isso que diz a lei dos grandes números: a porcentagem se aproxima por **diluição**.
+É isso que diz a [lei dos grandes números](/conceitos/lei-dos-grandes-numeros): a porcentagem se aproxima por **diluição**.
 
 ## Sequências são normais
 

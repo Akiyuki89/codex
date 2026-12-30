@@ -11,7 +11,7 @@ export const probabilidade = {
     keywords: ["probabilidade", "chance", "acaso", "favoráveis", "possíveis", "frequência", "risco"],
     summary: "Um número entre 0 e 1 que mede a chance de algo acontecer.",
     authored: true,
-    related: ["espaco-amostral-e-eventos", "propriedades-da-probabilidade", "o-que-e-analise-combinatoria"],
+    related: ["espaco-amostral-e-eventos", "propriedades-da-probabilidade", "o-que-e-analise-combinatoria", "lei-dos-grandes-numeros"],
   },
   "espaco-amostral-e-eventos": {
     slug: "espaco-amostral-e-eventos",
@@ -77,7 +77,7 @@ export const probabilidade = {
     keywords: ["geométrica", "área", "comprimento", "alvo", "encontro", "buffon", "contínua"],
     summary: "Quando não dá para contar casos, meça: comprimento sobre comprimento, área sobre área.",
     authored: true,
-    related: ["espaco-amostral-e-eventos", "distribuicao-uniforme-continua", "funcao-densidade"],
+    related: ["espaco-amostral-e-eventos", "distribuicao-uniforme-continua", "simulacao-de-monte-carlo", "funcao-densidade"],
   },
   "chance-e-odds": {
     slug: "chance-e-odds",
@@ -187,7 +187,7 @@ export const probabilidade = {
     keywords: ["monty hall", "três portas", "trocar", "bode", "carro", "apresentador"],
     summary: "Três portas, um carro. O apresentador abre uma porta com bode. Trocar dobra a sua chance.",
     authored: true,
-    related: ["probabilidade-condicional", "teorema-de-bayes", "arvore-de-probabilidades"],
+    related: ["probabilidade-condicional", "teorema-de-bayes", "arvore-de-probabilidades", "simulacao-de-monte-carlo"],
   },
   "falacia-do-apostador": {
     slug: "falacia-do-apostador",
@@ -198,7 +198,7 @@ export const probabilidade = {
     keywords: ["falácia", "apostador", "memória", "sequência", "roleta", "cara ou coroa", "mão quente"],
     summary: "Depois de cinco caras, a coroa não está “devendo”. O acaso não tem memória.",
     authored: true,
-    related: ["eventos-independentes", "ruina-do-apostador"],
+    related: ["eventos-independentes", "lei-dos-grandes-numeros", "ruina-do-apostador"],
   },
   "ruina-do-apostador": {
     slug: "ruina-do-apostador",
@@ -209,7 +209,7 @@ export const probabilidade = {
     keywords: ["ruína", "apostador", "cassino", "falência", "passeio aleatório", "banca"],
     summary: "Mesmo em jogo justo, quem tem pouco dinheiro quebra antes. Com a casa levando vantagem, quebra quase sempre.",
     authored: true,
-    related: ["cadeias-de-markov", "falacia-do-apostador"],
+    related: ["passeio-aleatorio", "cadeias-de-markov", "falacia-do-apostador", "martingais"],
   },
   "cheat-sheet-de-probabilidade": {
     slug: "cheat-sheet-de-probabilidade",

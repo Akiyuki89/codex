@@ -23,13 +23,23 @@ curva lilas: 0.3989/raiz(m)*exp(-(x-m)^2/(2*m)) 0 30.9
 | Nome | $P(X = k)$ | Média |
 | --- | --- | --- |
 | [Bernoulli](/conceitos/distribuicao-de-bernoulli) | $p$ ou $1-p$ | $p$ |
-| [Binomial](/conceitos/distribuicao-binomial) | $\binom{n}{k}p^kq^{n-k}$ | $np$ |
 | [Geométrica](/conceitos/distribuicao-geometrica) | $q^{k-1}p$ | $\frac{1}{p}$ |
-| [Negativa](/conceitos/distribuicao-binomial-negativa) | $\binom{k-1}{r-1}p^rq^{k-r}$ | $\frac{r}{p}$ |
 | [Poisson](/conceitos/distribuicao-de-poisson) | $\frac{e^{-\lambda}\lambda^k}{k!}$ | $\lambda$ |
 | [Uniforme](/conceitos/distribuicao-uniforme-discreta) | $\frac{1}{n}$ | $\frac{a+b}{2}$ |
 
-Aqui $q = 1 - p$. A [hipergeométrica](/conceitos/distribuicao-hipergeometrica) tem fórmula mais larga:
+Aqui $q = 1 - p$. A [binomial](/conceitos/distribuicao-binomial), com média $np$:
+
+$$
+P(X = k) = \binom{n}{k}p^kq^{n-k}
+$$
+
+A [binomial negativa](/conceitos/distribuicao-binomial-negativa), com média $\frac{r}{p}$:
+
+$$
+P(X = k) = \binom{k-1}{r-1}p^rq^{k-r}
+$$
+
+A [hipergeométrica](/conceitos/distribuicao-hipergeometrica) tem fórmula mais larga:
 
 $$
 P(X = k) = \frac{\binom{K}{k}\binom{N-K}{n-k}}{\binom{N}{n}} \qquad E(X) = \frac{nK}{N}
@@ -43,11 +53,11 @@ $$
 | --- | --- | --- |
 | [Uniforme](/conceitos/distribuicao-uniforme-continua) | $\frac{1}{b-a}$ | $\frac{a+b}{2}$ |
 | [Exponencial](/conceitos/distribuicao-exponencial) | $\lambda e^{-\lambda x}$ | $\frac{1}{\lambda}$ |
-| [Gama](/conceitos/distribuicao-gama) | $\propto x^{k-1}e^{-\lambda x}$ | $\frac{k}{\lambda}$ |
-| [Beta](/conceitos/distribuicao-beta) | $\propto x^{a-1}(1-x)^{b-1}$ | $\frac{a}{a+b}$ |
 | [Normal](/conceitos/distribuicao-normal) | $\propto e^{-z^2/2}$ | $\mu$ |
 
 O sinal $\propto$ quer dizer “proporcional a”: falta só a constante que faz a área dar 1.
+
+A [gama](/conceitos/distribuicao-gama), com média $\frac{k}{\lambda}$, tem densidade $\propto x^{k-1}e^{-\lambda x}$. A [beta](/conceitos/distribuicao-beta), com média $\frac{a}{a+b}$, tem $\propto x^{a-1}(1-x)^{b-1}$.
 
 **Variâncias:** uniforme $\frac{(b-a)^2}{12}$, exponencial $\frac{1}{\lambda^2}$, gama $\frac{k}{\lambda^2}$, normal $\sigma^2$.
 

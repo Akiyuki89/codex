@@ -68,7 +68,7 @@ A barra do 60 é um retângulo de largura 1, de $59{,}5$ a $60{,}5$. Se a curva 
 
 > [!sim] Por que dá certo
 >
-> A binomial é a **soma** de $n$ zeros e uns. Soma de muitas parcelas independentes vira normal, pelo teorema central do limite. Este caso foi descoberto antes do geral, por De Moivre, em 1733.
+> A binomial é a **soma** de $n$ zeros e uns. Soma de muitas parcelas independentes vira normal, pelo [teorema central do limite](/conceitos/teorema-central-do-limite). Este caso foi descoberto antes do geral, por De Moivre, em 1733.
 
 ## Treine
 
