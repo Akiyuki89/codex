@@ -88,7 +88,7 @@ export const geometriaNoEspaco = {
     keywords: ["produto misto", "volume", "paralelepípedo", "tetraedro", "coplanares", "determinante", "três vetores"],
     summary: "Três setas formam uma caixa torta. Um número só diz o volume dela, e zero avisa que ela está amassada.",
     authored: true,
-    related: ["produto-vetorial", "area-com-produto-vetorial"],
+    related: ["produto-vetorial", "area-com-produto-vetorial", "o-que-o-determinante-mede", "calcular-determinantes"],
   },
   "retas-no-espaco": {
     slug: "retas-no-espaco",
@@ -154,7 +154,7 @@ export const geometriaNoEspaco = {
     keywords: ["dois planos", "interseção", "reta", "paralelos", "perpendiculares", "normal", "ângulo"],
     summary: "Duas paredes se encontram em uma quina, que é uma reta. Se as normais apontam igual, nunca se encontram.",
     authored: true,
-    related: ["equacao-do-plano", "retas-no-espaco", "angulos-no-espaco"],
+    related: ["equacao-do-plano", "retas-no-espaco", "angulos-no-espaco", "quantas-solucoes-tem-um-sistema"],
   },
   "angulos-no-espaco": {
     slug: "angulos-no-espaco",

@@ -77,7 +77,7 @@ Sem triângulos, há dois caminhos:
 
 > [!atencao] Esticar estraga a normal
 >
-> Achate uma bola na vertical. Se você achatar as normais junto, elas deixam de ser perpendiculares. As normais se transformam ao **contrário**: onde a superfície encolhe, a normal cresce. Em matrizes, usa-se a inversa da transposta.
+> Achate uma bola na vertical. Se você achatar as normais junto, elas deixam de ser perpendiculares. As normais se transformam ao **contrário**: onde a superfície encolhe, a normal cresce. Em matrizes, usa-se a [inversa](/conceitos/matriz-inversa) da [transposta](/conceitos/matriz-transposta).
 
 ## O espelho
 

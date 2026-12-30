@@ -1943,6 +1943,186 @@
 - Distâncias quase sempre dividem pelo tamanho de uma normal.
 - Quádrica: conte as letras ao quadrado e os sinais.
 
+## por-que-estudar-algebra-linear
+- Estuda vetores, matrizes e as transformações entre eles.
+- Linear quer dizer: dobrar a entrada dobra a saída, e somar entradas soma saídas.
+- Serve para lidar com muitas incógnitas de uma vez.
+- É a base de gráficos, buscadores, estatística e inteligência artificial.
+
+## escalares-vetores-matrizes-e-tensores
+- Escalar é um número; vetor, uma lista; matriz, uma tabela.
+- Tensor é o nome geral: a pilha de tabelas é o próximo passo.
+- O número de índices diz qual deles é.
+- O tamanho de cada direção se chama formato.
+
+## combinacao-linear
+- Multiplique cada vetor por um número e some tudo.
+- Os números se chamam coeficientes: são as medidas da receita.
+- Achar os coeficientes é resolver um sistema.
+- Dois vetores que não são paralelos alcançam o plano inteiro.
+
+## onde-aparece-a-algebra-linear
+- Girar um personagem é multiplicar os pontos dele por uma matriz.
+- Buscar é comparar direções de vetores.
+- Uma rede neural é uma fila de matrizes com dobras no meio.
+- Placas de vídeo são máquinas de multiplicar matrizes.
+
+## o-que-e-um-sistema-linear
+- Várias equações, as mesmas letras, todas valendo ao mesmo tempo.
+- Linear: cada letra aparece só multiplicada por número.
+- Duas letras, retas. Três letras, planos.
+- A solução precisa caber em todas as equações.
+
+## sistema-como-matriz
+- Os coeficientes formam a matriz A; o lado direito, o vetor b.
+- Letra que falta entra como zero.
+- Matriz aumentada é A com b colado ao lado.
+- Ax = b pergunta: que mistura das colunas de A dá b?
+
+## operacoes-elementares
+- Trocar duas linhas de lugar.
+- Multiplicar uma linha por um número que não seja zero.
+- Somar a uma linha um múltiplo de outra.
+- Todas podem ser desfeitas, e por isso a solução não muda.
+
+## escalonamento
+- Crie zeros embaixo do pivô, coluna por coluna.
+- A última linha fica com uma letra só: resolva e suba.
+- Se o pivô for zero, troque de linha.
+- Serve para qualquer tamanho de sistema.
+
+## forma-escalonada-reduzida
+- Todo pivô vale 1 e é o único número da coluna dele.
+- Colunas com pivô são letras presas; sem pivô, livres.
+- Cada letra livre vira um parâmetro da resposta.
+- Cada matriz tem uma forma reduzida só.
+
+## quantas-solucoes-tem-um-sistema
+- Linha com zeros e um número à direita: nenhuma solução.
+- Um pivô para cada letra: uma solução.
+- Letra sem pivô, e sem contradição: infinitas.
+- Nunca há exatamente duas.
+
+## sistemas-homogeneos
+- O lado direito é todo zero.
+- A solução nula sempre existe e se chama trivial.
+- Se houver letra livre, há infinitas outras.
+- Somar ou esticar soluções dá mais soluções.
+
+## o-que-e-uma-matriz
+- Uma matriz tem linhas deitadas e colunas em pé.
+- O tamanho se diz linhas por colunas, nessa ordem.
+- Cada número tem endereço: primeiro a linha, depois a coluna.
+- Duas matrizes são iguais só se tudo for igual, no mesmo lugar.
+
+## tipos-de-matrizes
+- Quadrada tem o mesmo número de linhas e colunas.
+- A identidade é o número 1 das matrizes: não muda nada.
+- Diagonal e triangular têm muitos zeros, e zeros são contas a menos.
+- Simétrica é igual ao seu reflexo na diagonal.
+
+## soma-e-multiplo-de-matrizes
+- Só se somam matrizes do mesmo tamanho.
+- Cada casa se soma com a casa do mesmo endereço.
+- Um número na frente multiplica todas as casas.
+- Uma equação com matrizes se resolve como uma equação comum, enquanto só houver soma.
+
+## multiplicacao-de-matrizes
+- Cada casa é o produto escalar de uma linha com uma coluna.
+- Só existe se as colunas da primeira igualam as linhas da segunda.
+- O resultado tem as linhas da primeira e as colunas da segunda.
+- Multiplicar matrizes é encadear máquinas, da direita para a esquerda.
+
+## propriedades-das-operacoes-com-matrizes
+- Trocar a ordem do produto muda o resultado.
+- Reagrupar pode, distribuir pode.
+- Produto zero não obriga nenhuma das duas a ser zero.
+- Não se cancela uma matriz como se cancela um número.
+
+## matriz-transposta
+- A linha 1 vira a coluna 1, e assim por diante.
+- Uma matriz m por n passa a ser n por m.
+- Transpor duas vezes volta ao começo.
+- Uma matriz igual à sua transposta é simétrica.
+
+## matriz-inversa
+- Uma matriz vezes a sua inversa dá a identidade.
+- Só quadradas podem ter, e nem todas têm.
+- Na 2 por 2: troque a diagonal, inverta os sinais das outras e divida pelo determinante.
+- Determinante zero quer dizer sem inversa.
+
+## calcular-a-matriz-inversa
+- Escreva a matriz e a identidade lado a lado.
+- Faça as mesmas operações de linha nas duas.
+- Quando a esquerda virar identidade, a direita é a inversa.
+- Apareceu uma linha de zeros à esquerda: não há inversa.
+
+## propriedades-da-transposta-e-da-inversa
+- Transposta do produto: transponha e inverta a ordem.
+- Inversa do produto: inverta e troque a ordem.
+- Transposta da soma é a soma das transpostas; com a inversa isso não vale.
+- Transpor e inverter podem ser feitos em qualquer ordem.
+
+## matrizes-elementares
+- Faça a jogada na identidade e terá a matriz dela.
+- Multiplicar pela esquerda faz a jogada nas linhas.
+- Toda matriz elementar tem inversa: a jogada contrária.
+- Toda matriz inversível é um produto de elementares.
+
+## decomposicao-lu
+- U é a escada; L guarda os números usados para chegar nela.
+- Depois disso, cada sistema novo custa só duas substituições.
+- Se um pivô der zero, troque linhas antes: é a versão PLU.
+- É o que as bibliotecas de cálculo fazem por dentro.
+
+## o-que-o-determinante-mede
+- É o número pelo qual a área de qualquer figura é multiplicada.
+- Em 3D, é o volume que se multiplica.
+- Sinal negativo: a figura foi virada do avesso, como no espelho.
+- Zero: o plano virou uma reta ou um ponto, e não há volta.
+
+## calcular-determinantes
+- 2 por 2: diagonal principal menos a outra.
+- 3 por 3: repita as duas primeiras colunas e use as diagonais.
+- As que descem somam; as que sobem subtraem.
+- A regra das diagonais não vale para 4 por 4.
+
+## cofatores-e-teorema-de-laplace
+- Menor: o determinante que sobra ao apagar uma linha e uma coluna.
+- Cofator: o menor com o sinal do tabuleiro de xadrez.
+- O determinante é a soma de cada número da fila vezes o seu cofator.
+- Vale para qualquer linha ou coluna: pegue a que tem mais zeros.
+
+## propriedades-dos-determinantes
+- Trocar duas linhas troca o sinal.
+- Multiplicar uma linha multiplica o determinante; a matriz toda, uma vez por linha.
+- Somar múltiplo de outra linha não muda nada.
+- Determinante do produto é o produto dos determinantes.
+
+## determinante-por-escalonamento
+- Triangular: o determinante é o produto da diagonal.
+- Somar múltiplo de linha não altera nada.
+- Cada troca de linhas inverte o sinal.
+- Pivô faltando na diagonal: determinante zero.
+
+## regra-de-cramer
+- Cada letra é uma divisão de dois determinantes.
+- Embaixo, sempre o da matriz original.
+- Em cima, o da matriz com a coluna da letra trocada pelo lado direito.
+- Só funciona se o determinante de baixo não for zero.
+
+## teorema-da-matriz-inversivel
+- Para matriz quadrada, todas as condições valem juntas ou falham juntas.
+- Determinante diferente de zero é a mais conhecida.
+- Pivô em toda coluna é a que se verifica na prática.
+- Zero só vem do zero: nada se perde.
+
+## cheat-sheet-de-matrizes-e-sistemas
+- Escalone e conte os pivôs: eles dizem quantas soluções há.
+- Produto: linha com coluna, e a ordem importa.
+- Inversa e transposta do produto invertem a ordem.
+- Determinante zero: sem inversa.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.

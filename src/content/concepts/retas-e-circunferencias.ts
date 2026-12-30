@@ -99,7 +99,7 @@ export const retasECircunferencias = {
     keywords: ["interseção", "cruzamento", "concorrentes", "sistema", "encontro", "ponto", "retas"],
     summary: "O ponto que obedece às duas equações ao mesmo tempo. Cruzar retas é resolver um sistema.",
     authored: true,
-    related: ["sistemas-de-equacoes", "retas-paralelas", "equacoes-parametricas-da-reta"],
+    related: ["sistemas-de-equacoes", "retas-paralelas", "equacoes-parametricas-da-reta", "o-que-e-um-sistema-linear"],
   },
   "angulo-entre-duas-retas": {
     slug: "angulo-entre-duas-retas",

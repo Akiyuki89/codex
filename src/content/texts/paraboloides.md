@@ -71,7 +71,7 @@ titulo: Só retas, e ficou curvo
 plano: -3.6 3.6 -3 3
 altura: igual
 eixos: nenhum
-vista: 65 30
+vista: 12 40
 controle: k -1.6 1.6 0.6 0.2
 leitura: z = xy/1.5, com x = {k}: uma reta
 superficie lilas: x*y/1.5 -1.8 1.8 -1.8 1.8

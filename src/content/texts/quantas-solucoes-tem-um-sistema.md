@@ -1,0 +1,131 @@
+> [!definicao]
+>
+> Depois de [escalonar](/conceitos/escalonamento), um sistema cai em um de três casos:
+
+- **uma** solução: há pivô em **todas** as letras;
+- **infinitas**: falta pivô em alguma letra, e não há contradição;
+- **nenhuma**: aparece uma linha $0 = $ número diferente de zero.
+
+> [!analogia] Marcar um jantar
+>
+> “Pode ser qualquer dia desta semana.” Infinitas opções: falta decidir. “Só na quinta, às 20h.” **Uma.** “Eu só posso na quinta.” “E eu, qualquer dia menos quinta.” **Nenhuma**: as exigências brigam. Todo sistema linear termina como uma dessas conversas.
+
+```figura
+titulo: Mude um número e o final muda
+plano: -4 6 -3 5
+altura: igual
+controle: a -1 3 1 0.5
+controle: b 0 8 6 1
+leitura: x + 2y = 4   e   {a}x + 2y = {b}   (a = 1: paralelas; b = 4 também: iguais)
+nivel neutro: x+2*y 4
+nivel verde: a*x+2*y b
+```
+
+Com $a$ diferente de 1, sempre se cruzam. Com $a = 1$, são paralelas. E com $a = 1$ e $b = 4$, uma fica em cima da outra.
+
+## Ler a escada
+
+| Última linha da escada | Final |
+| --- | --- |
+| $0\;0\;3 \mid 6$ | uma |
+| $0\;0\;0 \mid 0$ | infinitas |
+| $0\;0\;0 \mid 2$ | nenhuma |
+
+**Vale para 3 letras.** No caso geral, o que manda é a contagem de pivôs, a seguir.
+
+## A regra geral: conte
+
+Com $n$ letras, compare o número de pivôs:
+
+1. Há pivô na coluna da **direita**, a de $\vec{b}$? Nenhuma solução.
+2. Senão, há $n$ pivôs? **Uma.**
+3. Senão, há menos que $n$? Infinitas, com $n - \text{pivôs}$ letras livres.
+
+O número de pivôs tem nome, posto, e a regra se chama teorema de Rouché-Capelli.
+
+## Passo a passo
+
+**Para que $k$ o sistema $x + 2y = 3$, $2x + 4y = k$ tem solução?**
+
+### 1. Elimine
+
+$L_2 - 2L_1$
+
+### 2. Nova linha
+
+$0x + 0y = k - 6$
+
+### 3. Se k = 6
+
+$0 = 0$: **infinitas**
+
+### 4. Se não
+
+contradição: **nenhuma**
+
+Aqui nunca há solução única, qualquer que seja o $k$: as duas retas são paralelas.
+
+## Com três planos
+
+```figura
+titulo: Três planos sem nenhum ponto comum
+plano: -3.8 4 -2.8 3.4
+altura: igual
+eixos: nenhum
+vista: 20 18
+passo: Dois planos se cruzam em uma linha.
+poligono3 verde: -2.4 -2.2 -1 2.4 -2.2 -1 2.4 2.2 -1 -2.4 2.2 -1
+poligono3 lilas: -2.4 -2 -1.4 2.4 -2 -1.4 2.4 0.7 2.6 -2.4 0.7 2.6
+segmento3 ambar: -2.4 -1.73 -1 2.4 -1.73 -1
+passo: O terceiro corta cada um em outra linha. São três quinas, e nunca as três juntas.
+poligono3 verde: -2.4 -2.2 -1 2.4 -2.2 -1 2.4 2.2 -1 -2.4 2.2 -1
+poligono3 lilas: -2.4 -2 -1.4 2.4 -2 -1.4 2.4 0.7 2.6 -2.4 0.7 2.6
+poligono3 neutro: -2.4 2 -1.4 2.4 2 -1.4 2.4 -0.7 2.6 -2.4 -0.7 2.6
+segmento3 ambar: -2.4 -1.73 -1 2.4 -1.73 -1
+segmento3 ambar: -2.4 1.73 -1 2.4 1.73 -1
+segmento3 ambar: -2.4 0 1.56 2.4 0 1.56
+```
+
+Dois a dois se encontram, e os três juntos, não. Parece uma barraca. É o caso que engana: nenhum plano é paralelo a outro, e **mesmo assim** não há solução.
+
+> [!nao] Mesmo número de equações e letras não garante nada
+>
+> Três equações com três letras **costumam** ter uma solução. Só a escada confirma. A terceira pode ser cópia das outras duas, ou brigar com elas.
+
+## Mais letras que equações
+
+Com 2 equações e 5 letras, há no máximo 2 pivôs, então sobram ao menos 3 letras. **Nunca** haverá solução única: ou nenhuma, ou infinitas.
+
+E com mais equações que letras, como 5 equações em 2 letras? Em geral se contradizem. É o que acontece com medidas reais: cinco pontos quase em linha, e nenhuma reta passa por todos. A saída é procurar a **menos errada**: os mínimos quadrados.
+
+## Os nomes da escola
+
+| Sigla | Nome | Soluções |
+| --- | --- | --- |
+| SPD | possível e determinado | uma |
+| SPI | possível e indeterminado | infinitas |
+| SI | impossível | nenhuma |
+
+## Por que não existe “duas”
+
+Se $\vec{p}$ e $\vec{q}$ são soluções, o meio do caminho também é: $A \cdot \frac{\vec{p} + \vec{q}}{2} = \frac{\vec{b} + \vec{b}}{2} = \vec{b}$. E o meio do meio, e assim por diante. Duas soluções já trazem a reta inteira.
+
+## Treine
+
+**1.** $x + y = 2$ e $3x + 3y = 6$.
+
+> [!resposta] Ver a resposta
+>
+> $0 = 0$: **infinitas**, $(2 - t, t)$.
+
+**2.** A escada tem 3 pivôs, 5 letras e nenhuma contradição. Quantas livres?
+
+> [!resposta] Ver a resposta
+>
+> $5 - 3 = 2$.
+
+**3.** Para que $a$ o sistema $x + y = 1$, $ax + 2y = 3$ tem solução única?
+
+> [!resposta] Ver a resposta
+>
+> $L_2 - aL_1$: $(2 - a)y = 3 - a$. Para todo $a \neq 2$.

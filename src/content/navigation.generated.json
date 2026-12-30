@@ -10464,6 +10464,51 @@
       }
      },
      {
+      "label": "Módulo IV",
+      "href": "/modulos/matematica-4",
+      "articles": {}
+     },
+     {
+      "label": "Submódulo IV.1",
+      "href": "/modulos/matematica-4-1",
+      "parent": {
+       "label": "Módulo IV",
+       "href": "/modulos/matematica-4"
+      },
+      "articles": {
+       "por-que-estudar-algebra-linear": "Por que estudar álgebra linear",
+       "escalares-vetores-matrizes-e-tensores": "Escalares, vetores, matrizes e tensores",
+       "combinacao-linear": "Combinação linear",
+       "onde-aparece-a-algebra-linear": "Onde aparece: gráficos, busca e IA",
+       "o-que-e-um-sistema-linear": "O que é um sistema linear",
+       "sistema-como-matriz": "Escrever um sistema como matriz",
+       "operacoes-elementares": "Operações elementares",
+       "escalonamento": "Escalonamento",
+       "forma-escalonada-reduzida": "Forma escalonada reduzida",
+       "quantas-solucoes-tem-um-sistema": "Sistemas com uma, nenhuma ou infinitas soluções",
+       "sistemas-homogeneos": "Sistemas homogêneos",
+       "o-que-e-uma-matriz": "O que é uma matriz",
+       "tipos-de-matrizes": "Tipos de matrizes",
+       "soma-e-multiplo-de-matrizes": "Soma e múltiplo de matrizes",
+       "multiplicacao-de-matrizes": "Multiplicação de matrizes",
+       "propriedades-das-operacoes-com-matrizes": "Propriedades das operações com matrizes",
+       "matriz-transposta": "Matriz transposta",
+       "matriz-inversa": "Matriz inversa",
+       "calcular-a-matriz-inversa": "Calcular a matriz inversa",
+       "propriedades-da-transposta-e-da-inversa": "Propriedades da transposta e da inversa",
+       "matrizes-elementares": "Matrizes elementares",
+       "decomposicao-lu": "Decomposição LU",
+       "o-que-o-determinante-mede": "O que o determinante mede",
+       "calcular-determinantes": "Calcular determinantes 2×2 e 3×3",
+       "cofatores-e-teorema-de-laplace": "Cofatores e teorema de Laplace",
+       "propriedades-dos-determinantes": "Propriedades dos determinantes",
+       "determinante-por-escalonamento": "Determinante por escalonamento",
+       "regra-de-cramer": "Regra de Cramer",
+       "teorema-da-matriz-inversivel": "Teorema da matriz inversível",
+       "cheat-sheet-de-matrizes-e-sistemas": "Cheat sheet de matrizes e sistemas"
+      }
+     },
+     {
       "label": "Módulo V",
       "href": "/modulos/matematica-5",
       "articles": {

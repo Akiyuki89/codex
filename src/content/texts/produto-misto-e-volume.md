@@ -54,7 +54,7 @@ $|17| = 17$
 
 ## É um determinante
 
-Empilhe os três vetores e o produto misto é o determinante 3 por 3:
+Empilhe os três vetores e o produto misto é o [determinante](/conceitos/calcular-determinantes) 3 por 3:
 
 $$
 \begin{vmatrix} 1 & 2 & 4 \\ 2 & 0 & 1 \\ 0 & 3 & 1 \end{vmatrix} = 17

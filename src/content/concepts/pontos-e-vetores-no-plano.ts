@@ -77,7 +77,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["área", "triângulo", "determinante", "cadarço", "shoelace", "polígono", "coordenadas"],
     summary: "Sem base nem altura: só com os três endereços dá para calcular a área, inclusive a de um terreno torto.",
     authored: true,
-    related: ["tres-pontos-alinhados", "baricentro-de-um-triangulo", "area-com-produto-vetorial"],
+    related: ["tres-pontos-alinhados", "baricentro-de-um-triangulo", "o-que-o-determinante-mede", "area-com-produto-vetorial"],
   },
   "tres-pontos-alinhados": {
     slug: "tres-pontos-alinhados",
@@ -132,7 +132,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["escalar", "multiplicação", "esticar", "encolher", "inverter", "oposto", "múltiplo"],
     summary: "O número estica, encolhe ou vira a seta de ponta-cabeça. A linha em que ela está continua a mesma.",
     authored: true,
-    related: ["somar-e-subtrair-vetores", "vetor-unitario", "vetores-paralelos-e-perpendiculares"],
+    related: ["somar-e-subtrair-vetores", "vetor-unitario", "vetores-paralelos-e-perpendiculares", "combinacao-linear"],
   },
   "propriedades-das-operacoes-com-vetores": {
     slug: "propriedades-das-operacoes-com-vetores",

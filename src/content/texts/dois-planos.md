@@ -73,7 +73,7 @@ Quando as **normais** são perpendiculares: $\vec{n}_1 \cdot \vec{n}_2 = 0$. Par
 
 ## Três planos
 
-Junte mais um, e aparecem todos os finais possíveis de um sistema de três equações:
+Junte mais um, e aparecem todos os finais possíveis de um [sistema](/conceitos/quantas-solucoes-tem-um-sistema) de três equações:
 
 | Os três planos | Soluções |
 | --- | --- |

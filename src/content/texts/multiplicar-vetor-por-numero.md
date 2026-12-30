@@ -86,7 +86,7 @@ $$
 2\vec{u} + 3\vec{v} = (5, 3)
 $$
 
-Mudando o 2 e o 3, chega-se a **qualquer** ponto do plano. Isso se chama combinação linear e é a semente da Álgebra Linear inteira.
+Mudando o 2 e o 3, chega-se a **qualquer** ponto do plano. Isso se chama [combinação linear](/conceitos/combinacao-linear) e é a semente da Álgebra Linear inteira.
 
 > [!sim] Pense em receita
 >

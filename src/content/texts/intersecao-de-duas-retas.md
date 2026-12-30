@@ -93,7 +93,7 @@ $$
 x = \frac{c_1 b_2 - c_2 b_1}{D} \qquad y = \frac{a_1 c_2 - a_2 c_1}{D}
 $$
 
-No exemplo, $D = 2 \cdot (-1) - 5 \cdot 3 = -17$ e $x = \frac{-13 - 21}{-17} = 2$. Se $D = 0$, são paralelas ou iguais. É a regra de Cramer, e é o que o computador faz.
+No exemplo, $D = 2 \cdot (-1) - 5 \cdot 3 = -17$ e $x = \frac{-13 - 21}{-17} = 2$. Se $D = 0$, são paralelas ou iguais. É a [regra de Cramer](/conceitos/regra-de-cramer), e é o que o computador faz.
 
 ## Segmentos não são retas
 

@@ -32,6 +32,7 @@ import { pontosEVetoresNoPlano } from "./concepts/pontos-e-vetores-no-plano";
 import { retasECircunferencias } from "./concepts/retas-e-circunferencias";
 import { conicas } from "./concepts/conicas";
 import { geometriaNoEspaco } from "./concepts/geometria-no-espaco";
+import { sistemasEMatrizes } from "./concepts/sistemas-e-matrizes";
 import { mensageria } from "./concepts/mensageria";
 import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
@@ -162,6 +163,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...redis,
   ...matematica,
   ...preCalculo,
+  ...sistemasEMatrizes,
   ...geometriaNoEspaco,
   ...conicas,
   ...retasECircunferencias,

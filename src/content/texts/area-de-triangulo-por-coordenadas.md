@@ -104,7 +104,7 @@ $\frac{|6k - 0|}{2} = 15$, então $|6k| = 30$ e $k = 5$ **ou** $k = -5$. São do
 
 ## Indo mais fundo: por que o xis
 
-A caixa que envolve o paralelogramo de lados $(a, b)$ e $(c, d)$ mede $(a + c)$ por $(b + d)$. Tirando as sobras e simplificando, tudo se cancela, menos $ad - bc$. Essa conta em xis tem nome: é um **determinante**. Ele volta em Álgebra Linear como medidor de área, e em 3D como medidor de volume.
+A caixa que envolve o paralelogramo de lados $(a, b)$ e $(c, d)$ mede $(a + c)$ por $(b + d)$. Tirando as sobras e simplificando, tudo se cancela, menos $ad - bc$. Essa conta em xis tem nome: é um **determinante**. Ele volta em Álgebra Linear como [medidor de área](/conceitos/o-que-o-determinante-mede), e em 3D como medidor de volume.
 
 ## Treine
 
