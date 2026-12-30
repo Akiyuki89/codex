@@ -11,7 +11,7 @@ export const estatisticaInferencial = {
     keywords: ["amostragem", "aleatória", "estratificada", "conglomerado", "sistemática", "conveniência", "cota"],
     summary: "Quem você escolhe para medir decide se a resposta vale alguma coisa.",
     authored: true,
-    related: ["populacao-e-amostra", "erro-padrao", "margem-de-erro-das-pesquisas"],
+    related: ["populacao-e-amostra", "vieses-nos-dados", "erro-padrao", "margem-de-erro-das-pesquisas"],
   },
   "erro-padrao": {
     slug: "erro-padrao",
@@ -55,7 +55,7 @@ export const estatisticaInferencial = {
     keywords: ["máxima verossimilhança", "mle", "likelihood", "log-verossimilhança", "estimar"],
     summary: "Entre todas as explicações possíveis, fique com a que torna mais provável o que você viu.",
     authored: true,
-    related: ["metodo-dos-momentos", "maxima-verossimilhanca", "estimadores"],
+    related: ["metodo-dos-momentos", "maxima-verossimilhanca", "estimadores", "priori-verossimilhanca-e-posteriori"],
   },
   "metodo-dos-momentos": {
     slug: "metodo-dos-momentos",
@@ -77,7 +77,7 @@ export const estatisticaInferencial = {
     keywords: ["intervalo de confiança", "95%", "margem", "erro", "estimativa", "confiança"],
     summary: "Em vez de um número só, uma faixa fabricada por um método que acerta 95% das vezes.",
     authored: true,
-    related: ["erro-padrao", "intervalo-com-a-t-de-student", "margem-de-erro-das-pesquisas"],
+    related: ["erro-padrao", "intervalo-com-a-t-de-student", "margem-de-erro-das-pesquisas", "intervalo-de-credibilidade"],
   },
   "intervalo-com-a-t-de-student": {
     slug: "intervalo-com-a-t-de-student",
@@ -99,7 +99,7 @@ export const estatisticaInferencial = {
     keywords: ["margem de erro", "pesquisa", "eleição", "empate técnico", "proporção", "dois pontos"],
     summary: "De onde vem o “dois pontos para mais ou para menos” e o que ele não conta.",
     authored: true,
-    related: ["intervalo-de-confianca", "tamanho-da-amostra", "tipos-de-amostragem"],
+    related: ["intervalo-de-confianca", "tamanho-da-amostra", "tipos-de-amostragem", "vieses-nos-dados"],
   },
   "tamanho-da-amostra": {
     slug: "tamanho-da-amostra",
@@ -110,7 +110,7 @@ export const estatisticaInferencial = {
     keywords: ["tamanho da amostra", "quantos", "n", "cálculo amostral", "margem", "precisão"],
     summary: "Quantos dados coletar: decida o erro que você aceita e isole o n.",
     authored: true,
-    related: ["erro-padrao", "margem-de-erro-das-pesquisas", "poder-de-um-teste"],
+    related: ["erro-padrao", "margem-de-erro-das-pesquisas", "poder-de-um-teste", "teste-a-b"],
   },
   "bootstrap-em-estatistica": {
     slug: "bootstrap-em-estatistica",
@@ -143,7 +143,7 @@ export const estatisticaInferencial = {
     keywords: ["valor-p", "p-valor", "0,05", "significância", "probabilidade", "acaso"],
     summary: "A chance de ver algo tão estranho quanto o que você viu, se tudo fosse só acaso.",
     authored: true,
-    related: ["teste-de-hipoteses", "tamanho-do-efeito"],
+    related: ["teste-de-hipoteses", "p-hacking", "fator-de-bayes", "tamanho-do-efeito"],
   },
   "erros-tipo-1-e-tipo-2": {
     slug: "erros-tipo-1-e-tipo-2",
@@ -165,7 +165,7 @@ export const estatisticaInferencial = {
     keywords: ["poder", "potência", "beta", "tamanho da amostra", "efeito", "detectar"],
     summary: "A chance de perceber um efeito que existe. Calcule antes de gastar dinheiro com o estudo.",
     authored: true,
-    related: ["erros-tipo-1-e-tipo-2", "tamanho-da-amostra", "tamanho-do-efeito"],
+    related: ["erros-tipo-1-e-tipo-2", "tamanho-da-amostra", "tamanho-do-efeito", "teste-a-b"],
   },
   "teste-para-uma-media": {
     slug: "teste-para-uma-media",
@@ -209,7 +209,7 @@ export const estatisticaInferencial = {
     keywords: ["proporção", "porcentagem", "z", "comparar", "conversão", "duas proporções"],
     summary: "A diferença entre 12% e 15% é real ou é sorte?",
     authored: true,
-    related: ["teste-qui-quadrado", "margem-de-erro-das-pesquisas", "aproximar-a-binomial-pela-normal"],
+    related: ["teste-a-b", "teste-qui-quadrado", "margem-de-erro-das-pesquisas", "aproximar-a-binomial-pela-normal"],
   },
   "teste-qui-quadrado": {
     slug: "teste-qui-quadrado",
@@ -264,7 +264,7 @@ export const estatisticaInferencial = {
     keywords: ["comparações múltiplas", "bonferroni", "fdr", "falsas descobertas", "muitos testes", "holm"],
     summary: "Faça vinte testes e um vai dar certo por sorte. Como cobrar por cada tentativa.",
     authored: true,
-    related: ["valor-p", "anova", "probabilidade-de-pelo-menos-um"],
+    related: ["p-hacking", "valor-p", "anova", "probabilidade-de-pelo-menos-um"],
   },
   "qual-teste-usar": {
     slug: "qual-teste-usar",

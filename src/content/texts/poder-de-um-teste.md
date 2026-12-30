@@ -72,7 +72,7 @@ $2 \cdot \left(\frac{2{,}8}{0{,}5}\right)^2 = 2 \cdot 31{,}36 \approx 63$
 
 > [!nao] E proporções?
 >
-> Para passar de 10% para 12% de conversão, o ruído é grande e o efeito, minúsculo: são quase **4 mil por grupo**. É o susto de todo primeiro teste A/B.
+> Para passar de 10% para 12% de conversão, o ruído é grande e o efeito, minúsculo: são quase **4 mil por grupo**. É o susto de todo primeiro [teste A/B](/conceitos/teste-a-b).
 
 ## Treine
 

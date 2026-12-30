@@ -74,7 +74,7 @@ Os graus de liberdade dele saem de uma fórmula feia, e o programa calcula. Para
 
 > [!nao] Diferença não é efeito
 >
-> Se os alunos **escolheram** o método, os do A podem já ser melhores. Só o sorteio permite dizer que foi o método.
+> Se os alunos **escolheram** o método, os do A podem já ser melhores. Só o [sorteio](/conceitos/experimento-controlado) permite dizer que foi o método.
 
 ## Treine
 

@@ -76,7 +76,7 @@ número, cinco grupos: **ANOVA**, com o logaritmo do salário
 
 > [!atencao] Escolher depois de ver
 >
-> Fazer cinco testes e mostrar o que deu $p < 0{,}05$ não é escolher: é p-hacking. Escreva o teste **antes** de coletar.
+> Fazer cinco testes e mostrar o que deu $p < 0{,}05$ não é escolher: é [p-hacking](/conceitos/p-hacking). Escreva o teste **antes** de coletar.
 
 > [!nao] Quase todos são o mesmo
 >

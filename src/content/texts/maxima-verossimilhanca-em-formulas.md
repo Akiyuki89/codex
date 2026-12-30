@@ -75,7 +75,7 @@ Na moeda, isso dá $0{,}145$, igual à fórmula do [erro padrão](/conceitos/err
 
 > [!atencao] Não é a chance do parâmetro
 >
-> $L(0{,}7) = 0{,}267$ **não** significa “26,7% de chance de a moeda ser 0,7”. É a chance dos **dados**, se a moeda fosse 0,7. Para falar da chance do parâmetro, é preciso uma priori.
+> $L(0{,}7) = 0{,}267$ **não** significa “26,7% de chance de a moeda ser 0,7”. É a chance dos **dados**, se a moeda fosse 0,7. Para falar da chance do parâmetro, é preciso uma [priori](/conceitos/priori-verossimilhanca-e-posteriori).
 
 > [!nao] Com poucos dados, exagera
 >

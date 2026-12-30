@@ -187,7 +187,7 @@ export const distribuicoes = {
     keywords: ["gama", "erlang", "soma de esperas", "forma", "taxa", "função gama"],
     summary: "Quanto tempo até o terceiro, o quinto ou o décimo evento.",
     authored: true,
-    related: ["distribuicao-exponencial", "distribuicao-qui-quadrado", "distribuicao-binomial-negativa"],
+    related: ["distribuicao-exponencial", "distribuicao-qui-quadrado", "distribuicao-binomial-negativa", "atualizar-uma-taxa-com-a-beta"],
   },
   "distribuicao-beta": {
     slug: "distribuicao-beta",
@@ -198,7 +198,7 @@ export const distribuicoes = {
     keywords: ["beta", "proporção", "porcentagem", "taxa de conversão", "bayes", "entre 0 e 1"],
     summary: "A distribuição para porcentagens desconhecidas: o que você acha de uma taxa depois de ver alguns dados.",
     authored: true,
-    related: ["distribuicao-binomial", "distribuicao-uniforme-continua"],
+    related: ["atualizar-uma-taxa-com-a-beta", "distribuicao-binomial", "estatistica-bayesiana", "distribuicao-uniforme-continua"],
   },
   "distribuicao-log-normal": {
     slug: "distribuicao-log-normal",
@@ -231,7 +231,7 @@ export const distribuicoes = {
     keywords: ["pareto", "80/20", "lei de potência", "cauda pesada", "riqueza", "zipf", "extremos"],
     summary: "Poucos têm quase tudo. A distribuição das fortunas, das visualizações e do tamanho das cidades.",
     authored: true,
-    related: ["distribuicao-log-normal", "media-mediana-ou-moda", "lei-dos-grandes-numeros"],
+    related: ["distribuicao-log-normal", "media-mediana-ou-moda", "lei-dos-grandes-numeros", "lei-de-benford"],
   },
   "distribuicao-qui-quadrado": {
     slug: "distribuicao-qui-quadrado",

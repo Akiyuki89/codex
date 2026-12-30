@@ -75,7 +75,7 @@ $0{,}03 \le 0{,}03$: $k = 3$
 
 > [!atencao] Os testes escondidos
 >
-> Olhou por idade, por sexo, por região, com e sem os atípicos, e contou só o que deu certo? Você fez **20** testes. É o p-hacking, muitas vezes sem má intenção.
+> Olhou por idade, por sexo, por região, com e sem os atípicos, e contou só o que deu certo? Você fez **20** testes. É o [p-hacking](/conceitos/p-hacking), muitas vezes sem má intenção.
 
 > [!sim] O salmão morto
 >

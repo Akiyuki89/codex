@@ -154,7 +154,7 @@ export const probabilidade = {
     keywords: ["bayes", "inverter", "condicional", "priori", "posteriori", "evidência", "causa"],
     summary: "Como sair de “qual a chance do sinal, dada a causa” e chegar em “qual a chance da causa, dado o sinal”.",
     authored: true,
-    related: ["teste-positivo-e-falso-positivo", "probabilidade-total", "probabilidade-condicional-e-bayes"],
+    related: ["teste-positivo-e-falso-positivo", "probabilidade-total", "estatistica-bayesiana", "probabilidade-condicional-e-bayes"],
   },
   "teste-positivo-e-falso-positivo": {
     slug: "teste-positivo-e-falso-positivo",

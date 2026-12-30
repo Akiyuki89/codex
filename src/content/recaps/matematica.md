@@ -4363,6 +4363,83 @@
 - Intervalo: estimativa mais ou menos o valor crítico vezes o erro padrão.
 - Diga o tamanho, o intervalo e só então o valor-p.
 
+## estatistica-bayesiana
+- Probabilidade é o tamanho da sua certeza, e muda com os dados.
+- Opinião nova é proporcional à antiga vezes a chance dos dados.
+- A resposta é uma distribuição inteira, e não um número só.
+- Com muitos dados, a opinião inicial deixa de importar.
+
+## priori-verossimilhanca-e-posteriori
+- Priori: a opinião antes dos dados.
+- Verossimilhança: o quanto cada valor explica os dados.
+- Posteriori: a multiplicação das duas, ajustada para somar 1.
+- Muitos dados pesam mais do que a priori.
+
+## atualizar-uma-taxa-com-a-beta
+- Comece com uma Beta(a, b), que resume o que você já achava.
+- Some os sucessos em a e as falhas em b.
+- A média nova fica entre o palpite antigo e a taxa observada.
+- Começar com (1, 1) é não ter opinião.
+
+## intervalo-de-credibilidade
+- É um pedaço da posteriori com 95% da área.
+- Pode ser lido como chance de o valor estar ali.
+- Corte 2,5% de cada ponta, ou pegue os valores mais prováveis.
+- Depende da priori.
+
+## fator-de-bayes
+- Divida a chance dos dados em uma hipótese pela chance na outra.
+- Odds de depois é igual a odds de antes vezes o fator.
+- Fatores de evidências independentes se multiplicam.
+- Pode apoiar a hipótese nula, coisa que o valor-p não faz.
+
+## filtro-de-spam-com-bayes
+- Cada palavra tem um peso: a chance dela em spam sobre a chance em e-mail normal.
+- Multiplique os pesos e as odds iniciais.
+- O ingênuo é fingir que as palavras são independentes.
+- Some 1 às contagens para nunca multiplicar por zero.
+
+## experimento-controlado
+- O sorteio deixa os grupos iguais em tudo, até no que ninguém mediu.
+- O grupo de controle mostra o que aconteceria de qualquer jeito.
+- Cego: quem recebe não sabe. Duplo-cego: quem avalia também não.
+- Decida antes o que vai medir e quantos vai incluir.
+
+## teste-a-b
+- Sorteie cada pessoa para A ou B e mantenha-a lá.
+- Calcule o tamanho da amostra antes de começar.
+- Não pare no primeiro dia em que der significativo.
+- Olhe também o que não pode piorar.
+
+## variavel-de-confusao
+- É uma causa comum do tratamento e do resultado.
+- Compare iguais com iguais: dentro de cada faixa.
+- Só dá para ajustar o que foi medido.
+- Não ajuste por consequências do tratamento.
+
+## vieses-nos-dados
+- Pergunte sempre: quem não está aqui?
+- Sobrevivência: só vemos os que deram certo.
+- Mais dados não consertam viés.
+- Conserte a coleta, e não a conta.
+
+## p-hacking
+- Tentar várias análises e mostrar só a que deu certo.
+- Cada escolha feita depois de ver os dados é uma tentativa extra.
+- O remédio é escrever o plano antes.
+- Confirme em dados novos.
+
+## lei-de-benford
+- O 1 lidera com 30%; o 9 aparece em menos de 5%.
+- A chance do dígito d é o logaritmo de 1 mais 1 sobre d.
+- Vale para dados que atravessam várias ordens de grandeza.
+- Números inventados costumam falhar no teste.
+
+## cheat-sheet-de-probabilidade-e-estatistica
+- Contar, calcular a chance, resumir, relacionar, estimar e decidir.
+- Quase tudo encolhe com a raiz de n.
+- Antes da conta: de onde vieram os dados?
+
 ## arremesso-previsto
 - Um motor gráfico pequeno, feito do zero, leva pontos do espaço para a tela.
 - Um previsor faz o caminho contrário: dos pontos na tela, descobre o arremesso.

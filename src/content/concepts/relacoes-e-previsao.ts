@@ -44,7 +44,7 @@ export const relacoesEPrevisao = {
     keywords: ["causa", "causalidade", "espúria", "correlação", "terceira variável", "confusão"],
     summary: "Duas coisas podem andar juntas por cinco motivos, e só um deles é “a primeira causa a segunda”.",
     authored: true,
-    related: ["correlacao-de-pearson", "paradoxo-de-simpson"],
+    related: ["variavel-de-confusao", "experimento-controlado", "correlacao-de-pearson", "paradoxo-de-simpson"],
   },
   "tabela-de-contingencia": {
     slug: "tabela-de-contingencia",
@@ -66,7 +66,7 @@ export const relacoesEPrevisao = {
     keywords: ["simpson", "paradoxo", "agregar", "subgrupos", "inversão", "confusão"],
     summary: "Um tratamento pode ganhar em todos os grupos e perder no total.",
     authored: true,
-    related: ["media-ponderada", "tabela-de-contingencia", "correlacao-nao-e-causa"],
+    related: ["variavel-de-confusao", "media-ponderada", "tabela-de-contingencia", "correlacao-nao-e-causa"],
   },
   "reta-de-regressao": {
     slug: "reta-de-regressao",
@@ -110,7 +110,7 @@ export const relacoesEPrevisao = {
     keywords: ["regressão à média", "extremo", "sorte", "galton", "retorno", "segundo ano"],
     summary: "Depois de um resultado excepcional, o próximo costuma ser mais comum, sem que nada tenha mudado.",
     authored: true,
-    related: ["reta-de-regressao", "correlacao-nao-e-causa", "falacia-do-apostador"],
+    related: ["reta-de-regressao", "experimento-controlado", "correlacao-nao-e-causa", "falacia-do-apostador"],
   },
   "regressao-com-varias-variaveis": {
     slug: "regressao-com-varias-variaveis",
@@ -121,7 +121,7 @@ export const relacoesEPrevisao = {
     keywords: ["regressão múltipla", "várias variáveis", "coeficientes", "controlar", "colinearidade", "dummy"],
     summary: "Prever com várias pistas ao mesmo tempo e separar o que é de cada uma.",
     authored: true,
-    related: ["reta-de-regressao", "coeficiente-de-determinacao", "minimos-quadrados"],
+    related: ["reta-de-regressao", "coeficiente-de-determinacao", "minimos-quadrados", "variavel-de-confusao"],
   },
   "regressao-logistica-em-formulas": {
     slug: "regressao-logistica-em-formulas",

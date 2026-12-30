@@ -97,7 +97,7 @@ $\frac{0{,}6}{0{,}05} = 12$
 
 $\frac{1}{4} \cdot 12 = 3$: 3 para 1, ou 75%
 
-Chegou um segundo sinal, independente? Multiplique de novo. É assim que funciona um filtro de spam.
+Chegou um segundo sinal, independente? Multiplique de novo. É assim que funciona um [filtro de spam](/conceitos/filtro-de-spam-com-bayes).
 
 > [!atencao] Esquecer a priori
 >

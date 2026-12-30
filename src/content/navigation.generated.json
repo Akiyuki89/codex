@@ -11099,6 +11099,29 @@
       }
      },
      {
+      "label": "Submódulo V.9",
+      "href": "/modulos/matematica-5-9",
+      "parent": {
+       "label": "Módulo V",
+       "href": "/modulos/matematica-5"
+      },
+      "articles": {
+       "estatistica-bayesiana": "Estatística bayesiana",
+       "priori-verossimilhanca-e-posteriori": "Priori, verossimilhança e posteriori",
+       "atualizar-uma-taxa-com-a-beta": "Atualizar uma taxa com a beta",
+       "intervalo-de-credibilidade": "Intervalo de credibilidade",
+       "fator-de-bayes": "Fator de Bayes",
+       "filtro-de-spam-com-bayes": "Filtro de spam com Bayes",
+       "experimento-controlado": "Experimento controlado",
+       "teste-a-b": "Teste A/B em fórmulas",
+       "variavel-de-confusao": "Variável de confusão",
+       "vieses-nos-dados": "Vieses nos dados",
+       "p-hacking": "P-hacking",
+       "lei-de-benford": "Lei de Benford",
+       "cheat-sheet-de-probabilidade-e-estatistica": "Cheat sheet de probabilidade e estatística"
+      }
+     },
+     {
       "label": "Módulo VI",
       "href": "/modulos/matematica-6",
       "articles": {

@@ -47,7 +47,7 @@ $-40$, com o resto igual
 
 $300 + 1500 + 400 - 200 = 2000$
 
-A expressão entre aspas do passo 1 é a alma do assunto: “**com o resto parado**”. É assim que se desconta uma variável de confusão que foi medida.
+A expressão entre aspas do passo 1 é a alma do assunto: “**com o resto parado**”. É assim que se desconta uma [variável de confusão](/conceitos/variavel-de-confusao) que foi medida.
 
 > [!atencao] O coeficiente muda quando entra outra variável
 >

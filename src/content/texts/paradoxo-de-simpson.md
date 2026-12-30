@@ -111,7 +111,7 @@ No passo 4, cada tratamento é aplicado à **mesma** mistura de pacientes. O par
 
 Não. Depende de **o que a variável é** na história:
 
-- **Gravidade vem antes** e influencia a escolha do tratamento: separe. É uma confusão.
+- **Gravidade vem antes** e influencia a escolha do tratamento: separe. É uma [confusão](/conceitos/variavel-de-confusao).
 - **A variável é consequência** do tratamento (a pressão arterial **depois** do remédio que baixa a pressão): **não** separe. Você estaria descontando justamente o efeito.
 
 Os números são idênticos nos dois casos. Quem decide é o conhecimento do assunto, e não a tabela.

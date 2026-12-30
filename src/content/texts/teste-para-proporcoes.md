@@ -72,7 +72,7 @@ no limite exato: $p \approx 5\%$. Colete mais
 
 > [!atencao] Não pare quando der certo
 >
-> Olhar o resultado todo dia e parar na primeira vez em que $z > 1{,}96$ faz o alarme falso saltar de 5% para mais de 20%. Fixe o $n$ antes. Veja teste A/B.
+> Olhar o resultado todo dia e parar na primeira vez em que $z > 1{,}96$ faz o alarme falso saltar de 5% para mais de 20%. Fixe o $n$ antes. Veja [teste A/B](/conceitos/teste-a-b).
 
 > [!sim] É o mesmo que o qui-quadrado
 >

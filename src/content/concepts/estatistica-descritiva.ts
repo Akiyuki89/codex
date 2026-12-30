@@ -22,7 +22,7 @@ export const estatisticaDescritiva = {
     keywords: ["população", "amostra", "censo", "parâmetro", "estatística", "representativa"],
     summary: "O todo que interessa e o pedaço que você consegue medir.",
     authored: true,
-    related: ["tipos-de-amostragem", "o-que-e-estatistica", "erro-padrao"],
+    related: ["tipos-de-amostragem", "o-que-e-estatistica", "erro-padrao", "vieses-nos-dados"],
   },
   "tipos-de-variaveis-estatisticas": {
     slug: "tipos-de-variaveis-estatisticas",
@@ -242,7 +242,7 @@ export const estatisticaDescritiva = {
     keywords: ["enganar", "eixo cortado", "escala", "mentira", "manipulação", "duplo eixo", "3d"],
     summary: "Os truques mais comuns para fazer um número pequeno parecer enorme, e como se defender.",
     authored: true,
-    related: ["qual-grafico-usar", "correlacao-nao-e-causa", "paradoxo-de-simpson"],
+    related: ["qual-grafico-usar", "correlacao-nao-e-causa", "vieses-nos-dados", "paradoxo-de-simpson"],
   },
   "cheat-sheet-de-estatistica-descritiva": {
     slug: "cheat-sheet-de-estatistica-descritiva",

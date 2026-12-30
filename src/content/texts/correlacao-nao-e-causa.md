@@ -34,7 +34,7 @@ tracejado neutro: 3.6 2 6.4 2
 
 **2. B causa A.** Onde há mais bombeiros, o incêndio é maior. Eles não puseram fogo.
 
-**3. C causa os dois.** Sorvete e afogamentos sobem juntos, por causa do **calor**. É a variável de confusão.
+**3. C causa os dois.** Sorvete e afogamentos sobem juntos, por causa do **calor**. É a [variável de confusão](/conceitos/variavel-de-confusao).
 
 **4. Seleção.** Entre os atores famosos, talento e beleza parecem opostos. Não são: quem não tinha **nenhum** dos dois não ficou famoso e sumiu dos dados.
 
@@ -60,7 +60,7 @@ quem fuma mais adoece mais
 
 ### 5. Alguém já mexeu em A?
 
-um experimento vale mais do que mil correlações
+um [experimento](/conceitos/experimento-controlado) vale mais do que mil correlações
 
 ## Por que o experimento resolve
 

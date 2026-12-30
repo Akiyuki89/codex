@@ -63,7 +63,7 @@ A vida nos premia por punir e nos pune por premiar.
 - **O técnico novo:** contratado depois de seis derrotas seguidas.
 - **O segundo disco,** o segundo filme, o segundo ano do novato.
 
-Tudo isso pode ter efeito de verdade. A comparação “antes e depois” é que **não prova**. Por isso se usa um grupo de controle: ele também regride, e a diferença entre os dois é o efeito real.
+Tudo isso pode ter efeito de verdade. A comparação “antes e depois” é que **não prova**. Por isso se usa um [grupo de controle](/conceitos/experimento-controlado): ele também regride, e a diferença entre os dois é o efeito real.
 
 > [!atencao] Não é a falácia do apostador
 >

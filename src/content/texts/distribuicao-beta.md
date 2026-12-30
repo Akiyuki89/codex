@@ -57,7 +57,7 @@ $\frac{7}{22} \approx 31{,}8\%$
 
 $\sqrt{\frac{7 \cdot 15}{22^2 \cdot 23}} \approx 9{,}7$ pontos
 
-A taxa está em torno de 32%, e 15% ou 50% ainda são possíveis. Por que somar funciona está em atualizar uma taxa com a beta.
+A taxa está em torno de 32%, e 15% ou 50% ainda são possíveis. Por que somar funciona está em [atualizar uma taxa com a beta](/conceitos/atualizar-uma-taxa-com-a-beta).
 
 ## Os restaurantes
 

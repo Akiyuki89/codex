@@ -81,7 +81,7 @@ Quer **100%** de confiança? “A média está entre menos infinito e mais infin
 
 > [!nao] Na prática, a diferença importa?
 >
-> Se você não sabia nada antes, agir como se a primeira frase fosse verdade costuma dar certo. Quem quer dizê-la com rigor usa o intervalo de credibilidade.
+> Se você não sabia nada antes, agir como se a primeira frase fosse verdade costuma dar certo. Quem quer dizê-la com rigor usa o [intervalo de credibilidade](/conceitos/intervalo-de-credibilidade).
 
 ## O que ele não cobre
 
