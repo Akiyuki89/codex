@@ -15972,19 +15972,19 @@ export const curriculum = {
             {
               title: "Erros",
               topics: [
-                { planned: "Erros de arredondamento" },
-                { planned: "Normas de matrizes" },
-                { planned: "Número de condição: quando o erro cresce" },
+                "erros-de-arredondamento",
+                "normas-de-matrizes",
+                "numero-de-condicao",
               ],
             },
             {
               title: "Métodos",
               topics: [
-                { planned: "Métodos iterativos: Jacobi e Gauss-Seidel" },
-                { planned: "Gradiente conjugado" },
-                { planned: "Matrizes esparsas" },
-                { planned: "Multiplicar matrizes mais rápido" },
-                { planned: "Cheat sheet de contas grandes" },
+                "metodos-iterativos-para-sistemas",
+                "gradiente-conjugado",
+                "matrizes-esparsas",
+                "multiplicar-matrizes-mais-rapido",
+                "cheat-sheet-de-contas-grandes",
               ],
             },
           ],

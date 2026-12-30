@@ -81,7 +81,7 @@ Triangular se resolve subindo a escada. Ortogonal se inverte virando a tabela. D
 
 ## E quando a matriz é enorme
 
-Com milhões de linhas e quase tudo zero, decompor enche a memória de números que antes eram zero. Aí se usam métodos iterativos, que nunca mexem na matriz.
+Com milhões de linhas e quase tudo zero, decompor enche a memória de números que antes eram zero. Aí se usam [métodos iterativos](/conceitos/metodos-iterativos-para-sistemas), que nunca mexem na matriz.
 
 ## Treine
 

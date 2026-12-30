@@ -77,7 +77,7 @@ Essa é a matriz de uma fila de molas, e aparece em todo problema de calor e de 
 ## Por que todo mundo gosta
 
 - **Tem inversa**, também positiva definida.
-- $q(\vec{x}) = \frac{1}{2}\vec{x}^{\,T}A\vec{x} - \vec{b} \cdot \vec{x}$ tem **um único mínimo**, na solução de $A\vec{x} = \vec{b}$. Resolver um sistema vira descer uma tigela: é o gradiente conjugado.
+- $q(\vec{x}) = \frac{1}{2}\vec{x}^{\,T}A\vec{x} - \vec{b} \cdot \vec{x}$ tem **um único mínimo**, na solução de $A\vec{x} = \vec{b}$. Resolver um sistema vira descer uma tigela: é o [gradiente conjugado](/conceitos/gradiente-conjugado).
 - Define um [produto interno](/conceitos/produto-interno) com pesos.
 - Escalonar não precisa trocar linhas.
 

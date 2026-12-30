@@ -66,7 +66,7 @@ Cada $|v_j|$ é no máximo $|v_i|$. Divida por $|v_i|$: $|\lambda - a_{ii}| \leq
 
 Se em cada linha a diagonal é **maior** que a soma do resto, em módulo, nenhum disco chega ao zero. Então zero não é autovalor, e a matriz **tem inversa**. Chama-se matriz de **diagonal dominante**.
 
-$\begin{pmatrix} 10 & 2 & -3 \\ 1 & 8 & 4 \\ 2 & 2 & -7 \end{pmatrix}$: $5 < 10$, $5 < 8$, $4 < 7$. Tem inversa, sem calcular o determinante. E os métodos iterativos convergem nela.
+$\begin{pmatrix} 10 & 2 & -3 \\ 1 & 8 & 4 \\ 2 & 2 & -7 \end{pmatrix}$: $5 < 10$, $5 < 8$, $4 < 7$. Tem inversa, sem calcular o determinante. E os [métodos iterativos](/conceitos/metodos-iterativos-para-sistemas) convergem nela.
 
 > [!sim] Tente também pelas colunas
 >

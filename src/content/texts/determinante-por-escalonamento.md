@@ -83,7 +83,7 @@ Se em algum momento não há pivô para a diagonal, um dos números dela é 0, e
 
 > [!atencao] O número pode explodir
 >
-> Em uma matriz $100 \times 100$ comum, o determinante pode ter mais de 100 algarismos, ou ser minúsculo sem que a matriz tenha problema. $0,1 \cdot I$ de tamanho 100 tem $\det = 10^{-100}$, e é perfeitamente inversível. Para saber se uma matriz está **perto** de não ter inversa, o que serve é o número de condição.
+> Em uma matriz $100 \times 100$ comum, o determinante pode ter mais de 100 algarismos, ou ser minúsculo sem que a matriz tenha problema. $0,1 \cdot I$ de tamanho 100 tem $\det = 10^{-100}$, e é perfeitamente inversível. Para saber se uma matriz está **perto** de não ter inversa, o que serve é o [número de condição](/conceitos/numero-de-condicao).
 
 ## Treine
 

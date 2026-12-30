@@ -63,9 +63,9 @@ Existe um esquadro na entrada ($\vec{v}$) que vai parar em um esquadro na saída
 ## O que ela conta de graça
 
 - **[Posto](/conceitos/posto-de-uma-matriz):** quantos $\sigma_i \neq 0$.
-- **Esticão máximo:** $\sigma_1$. É a norma da matriz.
+- **Esticão máximo:** $\sigma_1$. É a [norma](/conceitos/normas-de-matrizes) da matriz.
 - **Volume:** $|\det A| = \sigma_1\sigma_2\cdots\sigma_n$.
-- **Número de condição:** $\frac{\sigma_1}{\sigma_n}$.
+- **[Número de condição](/conceitos/numero-de-condicao):** $\frac{\sigma_1}{\sigma_n}$.
 - **Os quatro subespaços:** as colunas de $U$ e de $V$ dão uma base ortonormal de cada.
 
 ## Os tamanhos

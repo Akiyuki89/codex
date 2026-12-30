@@ -79,7 +79,7 @@ Uma $3 \times 3$ só com $\lambda = 2$ tem três formas possíveis: três blocos
 
 > [!nao] Bonita no papel, ruim no computador
 >
-> Mude um número na 15ª casa e o autovalor duplo vira dois simples: o 1 do bloco some. Como todo número no computador tem arredondamento, programas sérios não calculam Jordan. Usam a forma de Schur, $QTQ^*$, triangular.
+> Mude um número na 15ª casa e o autovalor duplo vira dois simples: o 1 do bloco some. Como todo número no computador tem [arredondamento](/conceitos/erros-de-arredondamento), programas sérios não calculam Jordan. Usam a forma de Schur, $QTQ^*$, triangular.
 
 ## Treine
 

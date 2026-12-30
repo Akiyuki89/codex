@@ -91,7 +91,7 @@ Trocando cada frase pela negação, tem-se a lista da matriz **singular**: $\det
 
 ## Quase singular
 
-No papel, o determinante é zero ou não é. No computador, há matrizes que **quase** são singulares: as colunas são quase paralelas. Um errinho em $\vec{b}$ vira um erro enorme em $\vec{x}$. O nome dessa doença em grau leve é mau condicionamento.
+No papel, o determinante é zero ou não é. No computador, há matrizes que **quase** são singulares: as colunas são quase paralelas. Um errinho em $\vec{b}$ vira um erro enorme em $\vec{x}$. O nome dessa doença em grau leve é [mau condicionamento](/conceitos/numero-de-condicao).
 
 ## Treine
 

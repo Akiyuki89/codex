@@ -176,7 +176,7 @@ export const autovalores = {
     keywords: ["gershgorin", "discos", "estimar", "autovalores", "diagonal dominante", "localizar"],
     summary: "Descubra em que região estão os autovalores só olhando para a tabela, sem resolver nada.",
     authored: true,
-    related: ["autovalores-e-autovetores", "autovalores-complexos", "metodo-da-potencia"],
+    related: ["autovalores-e-autovetores", "metodos-iterativos-para-sistemas", "autovalores-complexos", "metodo-da-potencia"],
   },
   "quociente-de-rayleigh": {
     slug: "quociente-de-rayleigh",

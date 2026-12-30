@@ -122,7 +122,7 @@ O final aparece **sozinho**, sem perguntar antes. É outra vantagem do método.
 
 ## Quanto custa
 
-Para $n$ equações com $n$ letras, são cerca de $\frac{2}{3}n^3$ contas. Com 3, uma folha de papel. Com 1.000, uns 670 milhões, e um computador faz em um piscar. Com 1 milhão, vira um problema sério, e se usam métodos iterativos.
+Para $n$ equações com $n$ letras, são cerca de $\frac{2}{3}n^3$ contas. Com 3, uma folha de papel. Com 1.000, uns 670 milhões, e um computador faz em um piscar. Com 1 milhão, vira um problema sério, e se usam [métodos iterativos](/conceitos/metodos-iterativos-para-sistemas).
 
 > [!atencao] O pivô pequeno
 >

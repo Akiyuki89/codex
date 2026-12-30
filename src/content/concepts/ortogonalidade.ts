@@ -44,7 +44,7 @@ export const ortogonalidade = {
     keywords: ["norma", "l1", "l2", "máximo", "manhattan", "euclidiana", "tamanho", "distância"],
     summary: "Há mais de um jeito de medir tamanho. Voar em linha reta, andar pelas ruas ou olhar só o maior passo.",
     authored: true,
-    related: ["modulo-de-um-vetor", "produto-interno", "regularizacao-de-minimos-quadrados"],
+    related: ["modulo-de-um-vetor", "produto-interno", "normas-de-matrizes", "regularizacao-de-minimos-quadrados"],
   },
   "similaridade-do-cosseno": {
     slug: "similaridade-do-cosseno",
@@ -165,7 +165,7 @@ export const ortogonalidade = {
     keywords: ["householder", "givens", "reflexão", "rotação", "zeros", "qr", "espelho", "estável"],
     summary: "Escolha o espelho certo e uma coluna inteira vira zeros de uma vez. É assim que os programas fazem a QR.",
     authored: true,
-    related: ["decomposicao-qr", "escala-e-reflexao", "matrizes-ortogonais"],
+    related: ["decomposicao-qr", "escala-e-reflexao", "matrizes-ortogonais", "erros-de-arredondamento"],
   },
   "minimos-quadrados": {
     slug: "minimos-quadrados",
@@ -209,7 +209,7 @@ export const ortogonalidade = {
     keywords: ["regularização", "ridge", "lasso", "l1", "l2", "sobreajuste", "coeficientes", "lambda", "estabilidade"],
     summary: "Cobre um preço por coeficiente grande. O ajuste piora um pouco nos dados e melhora muito fora deles.",
     authored: true,
-    related: ["minimos-quadrados", "ajustar-outras-curvas", "normas-de-vetores"],
+    related: ["minimos-quadrados", "ajustar-outras-curvas", "normas-de-vetores", "numero-de-condicao"],
   },
   "transformada-discreta-de-fourier": {
     slug: "transformada-discreta-de-fourier",

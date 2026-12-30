@@ -75,7 +75,7 @@ Se as colunas de $A$ são **independentes**, $A^TA$ tem inversa, e a solução �
 
 ## No computador, QR
 
-Com $A = QR$, as equações normais viram $R\hat{x} = Q^T\vec{b}$. Dá no mesmo, com menos erro. Montar $A^TA$ **eleva ao quadrado** a sensibilidade do problema: se a original perdia 5 algarismos, ela perde 10.
+Com $A = QR$, as equações normais viram $R\hat{x} = Q^T\vec{b}$. Dá no mesmo, com menos erro. Montar $A^TA$ **eleva ao quadrado** a [sensibilidade](/conceitos/numero-de-condicao) do problema: se a original perdia 5 algarismos, ela perde 10.
 
 > [!sim] Pesos
 >

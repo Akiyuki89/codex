@@ -10679,6 +10679,24 @@
       }
      },
      {
+      "label": "Submódulo IV.8",
+      "href": "/modulos/matematica-4-8",
+      "parent": {
+       "label": "Módulo IV",
+       "href": "/modulos/matematica-4"
+      },
+      "articles": {
+       "erros-de-arredondamento": "Erros de arredondamento",
+       "normas-de-matrizes": "Normas de matrizes",
+       "numero-de-condicao": "\"Número de condição: quando o erro cresce\"",
+       "metodos-iterativos-para-sistemas": "\"Métodos iterativos: Jacobi e Gauss-Seidel\"",
+       "gradiente-conjugado": "Gradiente conjugado",
+       "matrizes-esparsas": "Matrizes esparsas",
+       "multiplicar-matrizes-mais-rapido": "Multiplicar matrizes mais rápido",
+       "cheat-sheet-de-contas-grandes": "Cheat sheet de contas grandes"
+      }
+     },
+     {
       "label": "Módulo V",
       "href": "/modulos/matematica-5",
       "articles": {

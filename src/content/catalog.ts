@@ -38,6 +38,7 @@ import { transformacoesLineares } from "./concepts/transformacoes-lineares";
 import { ortogonalidade } from "./concepts/ortogonalidade";
 import { autovalores } from "./concepts/autovalores";
 import { decomposicoes } from "./concepts/decomposicoes";
+import { contasGrandes } from "./concepts/contas-grandes";
 import { mensageria } from "./concepts/mensageria";
 import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
@@ -168,6 +169,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...redis,
   ...matematica,
   ...preCalculo,
+  ...contasGrandes,
   ...decomposicoes,
   ...autovalores,
   ...ortogonalidade,

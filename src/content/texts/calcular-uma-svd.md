@@ -49,7 +49,11 @@ $A(-1, 1) = (-3, 1)$: $\vec{u}_2 = \frac{1}{\sqrt{10}}(-3, 1)$
 Junte:
 
 $$
-U = \frac{1}{\sqrt{10}}\begin{pmatrix} 1 & -3 \\ 3 & 1 \end{pmatrix} \qquad V^T = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & 1 \\ -1 & 1 \end{pmatrix}
+U = \frac{1}{\sqrt{10}}\begin{pmatrix} 1 & -3 \\ 3 & 1 \end{pmatrix}
+$$
+
+$$
+V^T = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & 1 \\ -1 & 1 \end{pmatrix}
 $$
 
 $$

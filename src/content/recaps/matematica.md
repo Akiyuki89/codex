@@ -2663,6 +2663,54 @@
 - SVD: gira, estica, gira.
 - Cortar camadas da SVD dá o melhor resumo possível.
 
+## erros-de-arredondamento
+- Um número comum no computador tem cerca de 16 algarismos.
+- Cada conta erra um pouquinho, na última casa.
+- Subtrair números quase iguais apaga os algarismos bons.
+- Trocar a ordem ou a fórmula costuma resolver.
+
+## normas-de-matrizes
+- A norma de uma matriz é o maior esticão que ela dá.
+- Norma 1: maior soma de coluna; norma infinito: maior soma de linha.
+- Norma 2: o maior valor singular.
+- Frobenius: raiz da soma dos quadrados de todas as casas.
+
+## numero-de-condicao
+- É o maior esticão dividido pelo menor.
+- 1 é perfeito; um milhão perde uns 6 algarismos.
+- A culpa é do problema, não do método.
+- Retas quase paralelas são o desenho do caso ruim.
+
+## metodos-iterativos-para-sistemas
+- Isole uma letra em cada equação e recalcule sem parar.
+- Jacobi usa os valores velhos; Gauss-Seidel já usa os novos.
+- Diagonal dominante garante que converge.
+- Pare quando a mudança ficar pequena.
+
+## gradiente-conjugado
+- Vale para simétricas positivas definidas.
+- Resolver Ax = b é achar o mínimo de uma tigela.
+- Cada direção é escolhida para não estragar as anteriores.
+- Com n incógnitas, acaba em no máximo n passos.
+
+## matrizes-esparsas
+- Esparsa: a grande maioria das casas é zero.
+- Guarda-se só linha, coluna e valor do que não é zero.
+- Multiplicar por vetor custa só o número de casas cheias.
+- Inverter ou decompor pode encher tudo de novo.
+
+## multiplicar-matrizes-mais-rapido
+- O jeito da escola custa n ao cubo.
+- Strassen troca oito multiplicações por sete e ganha em tamanhos grandes.
+- A ordem dos parênteses pode mudar o custo em cem vezes.
+- Trabalhar em blocos aproveita a memória rápida.
+
+## cheat-sheet-de-contas-grandes
+- Cuidado com a subtração de números quase iguais.
+- A condição diz quantos algarismos você perde.
+- Grande e cheia: decomponha. Grande e vazia: itere.
+- Nunca calcule a inversa.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.
