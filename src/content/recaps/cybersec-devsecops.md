@@ -2284,6 +2284,97 @@
 - Todas as chaves mudam.
 - O plano não pode morar no domínio.
 
+## quem-cuida-do-que-responsabilidade-compartilhada
+- O provedor cuida da nuvem.
+- Você cuida do que põe nela.
+- A linha muda em cada serviço.
+- Dado, identidade e configuração são sempre seus.
+- Linha sem dono é onde se cai.
+
+## como-se-invade-uma-conta-de-nuvem
+- A porta é a identidade, não o firewall.
+- Cinco etapas, do acesso ao prejuízo.
+- Cada etapa deixa registro.
+- Mineração é o barulho; dado é o silêncio.
+- Corte cedo e perceba no meio.
+
+## permissoes-demais-no-iam
+- Negação explícita sempre vence.
+- Algumas permissões dão outras.
+- `PassRole` é emprestar o crachá.
+- Corte pelo que não foi usado.
+- Um teto limita até o administrador.
+
+## armazenamento-aberto-por-engano
+- Público pode ser por política, por lista ou por link.
+- A trava vale para a conta inteira.
+- “Só quem tem o link” é público.
+- Site público passa por uma CDN.
+- Ligue o registro de leitura antes.
+
+## o-servico-de-metadados-e-o-ssrf
+- A máquina pega a credencial em um endereço local.
+- Um programa enganado pode buscá-la por outro.
+- A versão 2 exige dois passos.
+- Exija na conta, não por máquina.
+- O papel pequeno limita o estrago.
+
+## chave-vazada-os-primeiros-minutos
+- Desative primeiro, apague depois.
+- Sessões nascidas da chave continuam vivas.
+- Apagar do Git não resolve.
+- Procure o que ela criou.
+- O melhor plano é não ter chave fixa.
+
+## logs-da-nuvem-cloudtrail-e-parentes
+- Mandar fica registrado. Ler, só se você pedir.
+- Noventa dias somem depressa.
+- Outra conta, sem permissão de apagar.
+- Um resumo encadeado mostra adulteração.
+- Oito alertas para começar.
+
+## cspm-achar-a-configuracao-errada
+- Leitura contínua, comparada a uma régua.
+- Quatrocentos avisos não são quatrocentos problemas.
+- Combinações valem mais que severidade.
+- Conserte no código, e não no console.
+- Exceção tem dono e prazo.
+
+## conta-de-aterrissagem-segura-landing-zone
+- A conta é a parede mais forte.
+- Travas ficam acima do administrador.
+- Quatro contas bastam para começar.
+- Conta nova já nasce certa.
+- A raiz fica no envelope.
+
+## fuga-de-conteiner-no-laboratorio
+- Contêiner é um processo com paredes finas.
+- A maioria das fugas é configuração.
+- Privilegiado é a máquina com outro nome.
+- O soquete do Docker vale root.
+- Falhas de verdade existem: atualize.
+
+## como-se-invade-um-cluster
+- O alvo é a API do cluster.
+- Todo pod nasce com um crachá.
+- Criar pod pode valer administrador.
+- Ler segredos é ler todos do espaço.
+- Rede aberta entre pods é o padrão.
+
+## detectar-em-tempo-real-com-falco
+- Olha as chamadas ao núcleo.
+- Contêiner é previsível: aproveite.
+- Regra tem condição, texto e prioridade.
+- Exceção estreita, com motivo.
+- Avisar não é impedir.
+
+## missao-proteger-um-cluster-furado
+- Comece pelo que está exposto.
+- Escreva a regra antes do conserto.
+- Prove: recusa o ruim, aceita o bom.
+- Conserte uma coisa por vez.
+- Deixe a trava, e não só o remendo.
+
 ## o-que-faz-o-blue-team
 - O trabalho se divide em preparar, vigiar, responder e melhorar.
 - Conhecer o normal da casa vale mais do que conhecer todos os ataques.

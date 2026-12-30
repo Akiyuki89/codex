@@ -11943,6 +11943,25 @@
     }
    },
    {
+    "label": "Módulo XIX",
+    "href": "/modulos/cybersec-devsecops-19",
+    "articles": {
+     "quem-cuida-do-que-responsabilidade-compartilhada": "Quem cuida do quê: responsabilidade compartilhada",
+     "como-se-invade-uma-conta-de-nuvem": "Como se invade uma conta de nuvem",
+     "permissoes-demais-no-iam": "Permissões demais no IAM",
+     "armazenamento-aberto-por-engano": "Armazenamento aberto por engano",
+     "o-servico-de-metadados-e-o-ssrf": "O serviço de metadados e o SSRF",
+     "chave-vazada-os-primeiros-minutos": "Chave vazada: os primeiros minutos",
+     "logs-da-nuvem-cloudtrail-e-parentes": "Logs da nuvem: CloudTrail e parentes",
+     "cspm-achar-a-configuracao-errada": "CSPM: achar a configuração errada",
+     "conta-de-aterrissagem-segura-landing-zone": "Conta de aterrissagem segura (landing zone)",
+     "fuga-de-conteiner-no-laboratorio": "Fuga de contêiner no laboratório",
+     "como-se-invade-um-cluster": "Como se invade um cluster",
+     "detectar-em-tempo-real-com-falco": "Detectar em tempo real com Falco",
+     "missao-proteger-um-cluster-furado": "Missão: proteger um cluster furado"
+    }
+   },
+   {
     "label": "Módulo XXI",
     "href": "/modulos/cybersec-devsecops-21",
     "articles": {
