@@ -11938,6 +11938,20 @@
     }
    },
    {
+    "label": "Módulo XXXII",
+    "href": "/modulos/cybersec-devsecops-32",
+    "articles": {
+     "por-onde-comecar-sem-experiencia": "Por onde começar sem experiência",
+     "um-plano-de-estudos-de-doze-meses": "Um plano de estudos de doze meses",
+     "portfolio-laboratorio-relatorios-e-ctfs": "Portfólio: laboratório, relatórios e CTFs",
+     "certificacoes-da-entrada-ao-avancado": "Certificações, da entrada ao avançado",
+     "ingles-comunidade-e-eventos-no-brasil": "Inglês, comunidade e eventos no Brasil",
+     "curriculo-e-entrevista-tecnica": "Currículo e entrevista técnica",
+     "trabalhar-por-conta-propria": "Trabalhar por conta própria",
+     "saude-mental-em-plantoes-e-incidentes": "Saúde mental em plantões e incidentes"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {

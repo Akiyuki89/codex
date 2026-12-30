@@ -18868,19 +18868,19 @@ export const curriculum = {
         {
           title: "Entrar",
           topics: [
-            { planned: "Por onde começar sem experiência" },
-            { planned: "Um plano de estudos de doze meses" },
-            { planned: "Portfólio: laboratório, relatórios e CTFs" },
-            { planned: "Certificações, da entrada ao avançado" },
-            { planned: "Inglês, comunidade e eventos no Brasil" },
+            "por-onde-comecar-sem-experiencia",
+            "um-plano-de-estudos-de-doze-meses",
+            "portfolio-laboratorio-relatorios-e-ctfs",
+            "certificacoes-da-entrada-ao-avancado",
+            "ingles-comunidade-e-eventos-no-brasil",
           ],
         },
         {
           title: "Crescer",
           topics: [
-            { planned: "Currículo e entrevista técnica" },
-            { planned: "Trabalhar por conta própria" },
-            { planned: "Saúde mental em plantões e incidentes" },
+            "curriculo-e-entrevista-tecnica",
+            "trabalhar-por-conta-propria",
+            "saude-mental-em-plantoes-e-incidentes",
           ],
         },
       ],

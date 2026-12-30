@@ -2165,6 +2165,62 @@
 - O conferidor não revela a resposta.
 - Travou por vinte minutos? Leia a dica.
 
+## por-onde-comecar-sem-experiencia
+- Segurança é a segunda camada de algo.
+- O que você já sabe conta, dê nome a isso.
+- Suporte, redes e desenvolvimento levam lá.
+- Escolha uma área para os seis primeiros meses.
+- Candidate-se antes de se sentir pronto.
+
+## um-plano-de-estudos-de-doze-meses
+- Poucas horas certas vencem muitas soltas.
+- Três meses de base antes da ferramenta.
+- Cada mês termina com algo pronto.
+- Metade do tempo é fazer, não assistir.
+- Semanas de folga já entram na conta.
+
+## portfolio-laboratorio-relatorios-e-ctfs
+- Três projetos bastam, se bem contados.
+- Mostre o problema antes da ferramenta.
+- Conte também o que deu errado.
+- Nada de dado, alvo ou segredo real.
+- A primeira tela do README decide.
+
+## certificacoes-da-entrada-ao-avancado
+- Certificação prova base, não experiência.
+- Uma de entrada basta para começar.
+- Some prova, estudo, câmbio e renovação.
+- Leia as vagas da sua cidade antes de pagar.
+- Confira a versão da prova no site oficial.
+
+## ingles-comunidade-e-eventos-no-brasil
+- Ler inglês técnico vem antes de falar.
+- Duzentas palavras cobrem muita coisa.
+- Evento bom para começar é o pequeno.
+- Ajudar é o jeito mais fácil de entrar.
+- Uma palestra curta abre muitas portas.
+
+## curriculo-e-entrevista-tecnica
+- Uma página, com verbo e resultado.
+- Adapte as palavras a cada anúncio.
+- Só escreva o que consegue explicar.
+- Pense em voz alta na pergunta difícil.
+- Você também está entrevistando a empresa.
+
+## trabalhar-por-conta-propria
+- Sem contrato e autorização, não comece.
+- Venda um resultado, e não horas de medo.
+- Preço inclui imposto, férias e silêncio.
+- Consultoria não cabe no MEI.
+- Guarde pouco dado do cliente, e apague.
+
+## saude-mental-em-plantoes-e-incidentes
+- Gente cansada erra mais, isso é técnico.
+- Plantão é escala, não disponibilidade eterna.
+- Conte quantas vezes o telefone acorda alguém.
+- Incidente longo tem turno e hora de dormir.
+- Pedir ajuda cedo é parte do trabalho.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.

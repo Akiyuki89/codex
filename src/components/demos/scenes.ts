@@ -198863,6 +198863,292 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "porta-da-cozinha": {
+    title: "A porta da cozinha",
+    pieces: {
+      "voc": { label: "você", width: 52 },
+      "fre": { label: "porta da frente", width: 123 },
+      "coz": { label: "cozinha", width: 68 },
+      "fog": { label: "o fogão", width: 66 },
+      "che": { label: "chef", width: 50 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A placa pede experiência.",
+        places: { "voc": [80, 125], "fre": [250, 125, "erro"] },
+        links: [{ from: "voc", to: "fre", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Há outra porta, nos fundos.",
+        places: { "voc": [90, 125], "coz": [260, 125, "verde"] },
+        links: [{ from: "voc", to: "coz", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Lá dentro se aprende olhando.",
+        places: { "coz": [90, 125], "fog": [260, 125, "lilas"] },
+        links: [{ from: "coz", to: "fog", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Um dia o fogão é seu.",
+        places: { "fog": [90, 125, "verde"], "che": [260, 125, "verde"] },
+        links: [{ from: "fog", to: "che", tone: "verde" }],
+      },
+    ],
+  },
+  "uma-musica-por-mes": {
+    title: "Uma música por mês",
+    pieces: {
+      "tud": { label: "aprender tudo", width: 107 },
+      "mar": { label: "parou em março", width: 115 },
+      "uma": { label: "uma música", width: 84 },
+      "fes": { label: "a festa", width: 62 },
+      "out": { label: "outra música", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Querer tudo não tem fim.",
+        places: { "tud": [90, 125, "erro"], "mar": [255, 125, "erro"] },
+        links: [{ from: "tud", to: "mar", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Uma música cabe em um mês.",
+        places: { "uma": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "A data faz o treino acontecer.",
+        places: { "uma": [90, 125], "fes": [260, 125, "verde"] },
+        links: [{ from: "uma", to: "fes", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "No mês seguinte, outra.",
+        places: { "fes": [90, 125, "verde"], "out": [260, 125, "lilas"] },
+        links: [{ from: "fes", to: "out", tone: "neutro" }],
+      },
+    ],
+  },
+  "pasta-do-marceneiro": {
+    title: "A pasta do marceneiro",
+    pieces: {
+      "ser": { label: "o serrote", width: 77 },
+      "tre": { label: "três móveis", width: 92 },
+      "por": { label: "por que fiz", width: 92 },
+      "err": { label: "o que errei", width: 92 },
+      "con": { label: "contratado", width: 84 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Ninguém contrata pelo serrote.",
+        places: { "ser": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Três fotos boas já contam.",
+        places: { "tre": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Com a frase que explica cada uma.",
+        places: { "tre": [80, 125], "por": [270, 60, "verde"], "err": [270, 190, "verde"] },
+        links: [{ from: "tre", to: "por", tone: "verde" }, { from: "tre", to: "err", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "A conversa anda sozinha.",
+        places: { "tre": [90, 125, "verde"], "con": [260, 125, "verde"] },
+        links: [{ from: "tre", to: "con", tone: "verde" }],
+      },
+    ],
+  },
+  "touca-de-natacao": {
+    title: "A touca da natação",
+    pieces: {
+      "tou": { label: "touca azul", width: 85 },
+      "rai": { label: "raia certa", width: 85 },
+      "sal": { label: "salva-vidas", width: 92 },
+      "agu": { label: "na água", width: 66 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A touca diz em que raia entrar.",
+        places: { "tou": [90, 125, "lilas"], "rai": [260, 125, "verde"] },
+        links: [{ from: "tou", to: "rai", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Ela poupa tempo do professor.",
+        places: { "rai": [180, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Mas não faz um salva-vidas.",
+        places: { "tou": [90, 125, "erro"], "sal": [260, 125] },
+        links: [{ from: "tou", to: "sal", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Para isso, é preciso nadar.",
+        places: { "agu": [90, 125, "verde"], "sal": [260, 125, "verde"] },
+        links: [{ from: "agu", to: "sal", tone: "verde" }],
+      },
+    ],
+  },
+  "campinho-do-bairro": {
+    title: "O campinho do bairro",
+    pieces: {
+      "gra": { label: "na grade", width: 72 },
+      "bol": { label: "buscar a bola", width: 107 },
+      "tim": { label: "no time", width: 66 },
+      "nom": { label: "seu nome", width: 76 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "No começo, você só olha.",
+        places: { "gra": [180, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Um dia, pedem uma ajuda.",
+        places: { "gra": [90, 125], "bol": [260, 125, "lilas"] },
+        links: [{ from: "gra", to: "bol", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Depois falta um no time.",
+        places: { "bol": [90, 125], "tim": [260, 125, "verde"] },
+        links: [{ from: "bol", to: "tim", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "E já sabem o seu nome.",
+        places: { "tim": [90, 125, "verde"], "nom": [260, 125, "verde"] },
+        links: [{ from: "tim", to: "nom", tone: "verde" }],
+      },
+    ],
+  },
+  "teste-para-o-coral": {
+    title: "O teste para o coral",
+    pieces: {
+      "not": { label: "uma nota", width: 74 },
+      "voz": { label: "sua voz", width: 66 },
+      "err": { label: "nota errada", width: 92 },
+      "aju": { label: "ajusta", width: 62 },
+      "sim": { label: "terça, às 19h", width: 107 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Tocam uma nota, você repete.",
+        places: { "not": [90, 125, "lilas"], "voz": [260, 125, "verde"] },
+        links: [{ from: "not", to: "voz", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "A próxima é mais difícil.",
+        places: { "not": [90, 125, "lilas"], "err": [260, 125, "erro"] },
+        links: [{ from: "not", to: "err", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Importa o que você faz depois.",
+        places: { "err": [90, 125], "aju": [260, 125, "verde"] },
+        links: [{ from: "err", to: "aju", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Ela escolhe com quem ensaiar.",
+        places: { "aju": [90, 125, "verde"], "sim": [260, 125, "verde"] },
+        links: [{ from: "aju", to: "sim", tone: "verde" }],
+      },
+    ],
+  },
+  "chaveiro-do-bairro": {
+    title: "O chaveiro do bairro",
+    pieces: {
+      "ped": { label: "alguém pede", width: 92 },
+      "doc": { label: "documento", width: 82 },
+      "por": { label: "a porta", width: 64 },
+      "cop": { label: "cópia da chave", width: 115 },
+      "con": { label: "confiança", width: 78 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Primeiro, prove que a casa é sua.",
+        places: { "ped": [90, 125], "doc": [260, 125, "lilas"] },
+        links: [{ from: "ped", to: "doc", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Só então ele abre a porta.",
+        places: { "doc": [90, 125, "verde"], "por": [260, 125, "verde"] },
+        links: [{ from: "doc", to: "por", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Ele não fica com cópia.",
+        places: { "cop": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "E é por isso que o chamam.",
+        places: { "por": [90, 125], "con": [260, 125, "verde"] },
+        links: [{ from: "por", to: "con", tone: "verde" }],
+      },
+    ],
+  },
+  "goleiro-sem-reserva": {
+    title: "O goleiro sem reserva",
+    pieces: {
+      "gol": { label: "goleiro", width: 66 },
+      "um": { label: "1 partida", width: 77 },
+      "cin": { label: "5 seguidas", width: 85 },
+      "atr": { label: "cai atrasado", width: 100 },
+      "res": { label: "reserva", width: 66 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Uma partida, com prazer.",
+        places: { "gol": [90, 125, "verde"], "um": [260, 125] },
+        links: [{ from: "gol", to: "um", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "Cinco seguidas, sem descanso.",
+        places: { "gol": [90, 125], "cin": [260, 125, "erro"] },
+        links: [{ from: "gol", to: "cin", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "A bola é a mesma, o corpo não.",
+        places: { "cin": [90, 125], "atr": [260, 125, "erro"] },
+        links: [{ from: "cin", to: "atr", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Quem resolve é o banco.",
+        places: { "res": [90, 125, "verde"], "gol": [260, 125, "verde"] },
+        links: [{ from: "res", to: "gol", tone: "verde" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {
