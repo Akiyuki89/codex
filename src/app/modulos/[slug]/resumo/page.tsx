@@ -5,12 +5,12 @@ import { Contents } from "@/components/article/contents";
 import { RichText } from "@/components/article/rich-text";
 import { StepLink } from "@/components/article/step-link";
 import { SectionTitle } from "@/components/section-title";
-import { conceptHref, findModule, moduleSlugs, ownerOf, stepOf, twoDigits } from "@/content/catalog";
+import { conceptHref, findModule, ownerOf, recapSlugs, stepOf, twoDigits } from "@/content/catalog";
 import { recapsOf } from "@/content/recaps";
 
 export const dynamicParams = false;
 
-export const generateStaticParams = () => moduleSlugs.map((slug) => ({ slug }));
+export const generateStaticParams = () => recapSlugs.map((slug) => ({ slug }));
 
 export async function generateMetadata({ params }: PageProps<"/modulos/[slug]/resumo">): Promise<Metadata> {
   const currentModule = findModule((await params).slug);

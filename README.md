@@ -87,7 +87,7 @@ Recursos visuais do texto livre:
 - Um bloco ```` ```demonstracao ```` com o nome de um visual interativo de `src/components/diagrams/registry.tsx`, como `eventos`, mostra a demonstração com os controles dela. Em ```` ```diagrama ````, o mesmo registro fornece um desenho sem controles, como `isolamento-pool`.
 - `> [!resposta] Título` cria uma resposta fechada, que a pessoa abre com um clique. Serve para exercícios.
 - Nos artigos da trilha de Matemática, `$a^2$` vira fórmula no meio do texto, e um bloco entre linhas `$$`, uma fórmula em destaque. Dinheiro se escreve `R\$ 10`. `\verde{}`, `\lilas{}`, `\ambar{}` e `\erro{}` pintam uma parte da fórmula com a cor usada na figura. Nas outras trilhas, `$` continua um caractere comum.
-- Um bloco ```` ```figura ```` desenha gráficos e formas, com passos (`passo: legenda`) ou controles deslizantes (`controle: a -3 3 1 0.5`). O formato está em `src/lib/figure.ts`. Os testes conferem se os rótulos cabem no quadro e não se cobrem.
+- Um bloco ```` ```figura ```` desenha gráficos e formas, com passos (`passo: legenda`) ou controles deslizantes (`controle: a -3 3 1 0.5`). O formato está em `src/lib/figure.ts`. Além de curvas e polígonos, há retângulos de Riemann, área entre curvas, curvas de nível, campos vetoriais, campos de direções e superfícies em 3D, que giram com o mouse ou o dedo. Os testes conferem se os rótulos cabem no quadro e não se cobrem.
 - Em `## S — Single Responsibility Principle`, a letra vira um selo. Um bloco ```` ```letras ````, com um desses títulos por linha, cria atalhos para as seções.
 - Blocos de código seguidos, com o nome do arquivo depois da linguagem (```` ```ts app.module.ts ````), viram abas.
 - Os artigos de Design Patterns têm três seções, nesta ordem: Definição, Código de exemplo e Animação de exemplo.
@@ -119,6 +119,8 @@ javascript: [
 ],
 ```
 
+Para dividir um assunto grande, troque `sections` por `submodules`, uma lista de módulos completos: `{ title: "Cálculo", submodules: [{ title: "Cálculo 1", sections: [...] }] }`. O módulo ganha uma página que lista os submódulos, e cada um tem a sua página e o seu resumo (`/modulos/matematica-2` e `/modulos/matematica-2-1`).
+
 Para apontar para um artigo que mora em outro módulo, use `{ reference: "slug", title: "Título" }`.
 
 A numeração é automática. As seções continuam a contagem de um módulo para o outro, e os tópicos recomeçam em cada seção. Um módulo sem nenhum artigo aparece como “Em preparação” e não ganha página.
@@ -127,7 +129,7 @@ Uma tecnologia nova precisa de um slug em `trackSlugs` (`types.ts`), uma entrada
 
 ## Acrescentar uma formação
 
-Em `src/content/careers/`, abra o arquivo do grupo e acrescente um item. Cada etapa de `path` tem um título, o objetivo e uma lista de passos. Um passo é o slug de uma tecnologia (`react`), de um módulo (`react-4`) ou de um artigo (`use-state`). Etapas comuns a várias profissões ficam em `shared.ts`. Um módulo ainda sem artigos aparece como “em preparação” e ganha o link sozinho quando for publicado. Os testes acusam passo sem página.
+Em `src/content/careers/`, abra o arquivo do grupo e acrescente um item. Cada etapa de `path` tem um título, o objetivo e uma lista de passos. Um passo é o slug de uma tecnologia (`react`), de um módulo (`react-4`), de um submódulo (`matematica-2-1`) ou de um artigo (`use-state`). Etapas comuns a várias profissões ficam em `shared.ts`. Um módulo ainda sem artigos aparece como “em preparação” e ganha o link sozinho quando for publicado. Os testes acusam passo sem página.
 
 ## Associar um novo diagrama
 

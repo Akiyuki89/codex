@@ -1,7 +1,7 @@
 import type { ConceptSlug, TrackSlug, TrailSlug } from "../types";
 
 /** Um passo da trilha: tecnologia, módulo (como `react-4`) ou artigo. */
-export type StepSlug = TrackSlug | ConceptSlug | `${TrailSlug}-${number}`;
+export type StepSlug = TrackSlug | ConceptSlug | `${TrailSlug}-${number}` | `${TrailSlug}-${number}-${number}`;
 
 export interface Stage {
   title: string;

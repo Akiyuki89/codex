@@ -5,6 +5,7 @@ import {
   modulesOf,
   trackHref,
   tracksOf,
+  withSubmodules,
   type Module,
 } from "./catalog";
 import { CAREERS_HREF, careerFamilies, careerHref, familyHref } from "./careers";
@@ -17,6 +18,8 @@ export interface NavModule {
   /** Ex.: “Módulo IV”. */
   label: string;
   href: string;
+  /** O módulo que contém este submódulo. */
+  parent?: { label: string; href: string };
   /** Título de cada artigo, pelo slug. */
   articles: Record<string, string>;
 }
@@ -42,12 +45,14 @@ export interface NavArea {
 
 /** Só os módulos publicados, que são os que têm página. */
 const navModules = (modules: Module[]): NavModule[] =>
-  modules
+  withSubmodules(modules)
     .filter((module) => module.articles.length > 0)
-    .map(({ label, href, articles }) => ({
+    .map(({ label, href, parent, submodules, articles }) => ({
       label,
       href,
-      articles: Object.fromEntries(articles.map(({ slug, title }) => [slug, title])),
+      ...(parent && { parent: { label: parent.label, href: parent.href } }),
+      // Os artigos ficam só no submódulo, para cada um ter um lugar.
+      articles: submodules.length > 0 ? {} : Object.fromEntries(articles.map(({ slug, title }) => [slug, title])),
     }));
 
 const domainAreas = allDomains.map((domain): NavArea => ({

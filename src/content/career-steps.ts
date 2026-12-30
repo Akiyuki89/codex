@@ -1,4 +1,4 @@
-import { articlesOf, concepts, conceptHref, findTrack, modulesOf, ownerOf, stepOf, trackHref } from "./catalog";
+import { articlesOf, concepts, conceptHref, findTrack, modulesOf, ownerOf, stepOf, trackHref, withSubmodules } from "./catalog";
 import type { Career, StepSlug } from "./careers/types";
 import type { ConceptSlug, TrailSlug } from "./types";
 
@@ -20,8 +20,9 @@ export function resolveStep(slug: StepSlug): PathStep {
   const concept = concepts[slug as ConceptSlug];
   if (concept) return { title: concept.title, context: ownerOf(stepOf(concept).module).title, href: conceptHref(concept.slug) };
 
-  const trail = slug.slice(0, slug.lastIndexOf("-")) as TrailSlug;
-  const found = modulesOf(trail)?.find(({ href }) => href === `/modulos/${slug}`);
+  // “matematica-2” é um módulo, e “matematica-2-1”, um submódulo.
+  const trail = slug.replace(/(-\d+){1,2}$/, "") as TrailSlug;
+  const found = withSubmodules(modulesOf(trail) ?? []).find(({ href }) => href === `/modulos/${slug}`);
   if (!found) throw new Error(`Passo de formação sem página: ${slug}`);
   return {
     title: found.title,

@@ -81,7 +81,7 @@ import { condicionais, lacos } from "./concepts/logica";
 import { funcional, poo } from "./concepts/paradigmas";
 import { author } from "./about";
 import { careerFamilies, careerHref, CAREERS_HREF } from "./careers";
-import { curriculum, type ModuleOutline } from "./curriculum";
+import { curriculum, type ModuleGroupOutline, type ModuleOutline } from "./curriculum";
 import { domains } from "./domains";
 import { tracks } from "./tracks";
 import {
@@ -207,10 +207,14 @@ export interface Module {
   href: string;
   trail: TrailSlug;
   title: string;
-  /** Ex.: “Módulo IV”. */
+  /** Ex.: “Módulo IV”, ou “Submódulo IV.2”. */
   label: string;
+  /** Vazio no módulo dividido em submódulos. */
   sections: Section[];
-  /** Artigos publicados. Sem nenhum, o módulo aparece na lista, mas não tem página. */
+  submodules: Module[];
+  /** O módulo que contém este submódulo. */
+  parent?: Module;
+  /** Artigos publicados, inclusive os dos submódulos. Sem nenhum, o módulo aparece na lista, mas não tem página. */
   articles: Concept[];
 }
 
@@ -218,9 +222,9 @@ function buildModules(trail: TrailSlug): Module[] {
   let moduleNumber = 0;
   let sectionNumber = 0;
   // O tipo comum evita que o TypeScript combine os tipos literais de todos os módulos.
-  const outlines: readonly ModuleOutline<ConceptSlug>[] = curriculum[trail];
-  return outlines.map((outline) => {
-    moduleNumber = outline.number ?? moduleNumber + 1;
+  const outlines: readonly (ModuleOutline<ConceptSlug> | ModuleGroupOutline<ConceptSlug>)[] = curriculum[trail];
+
+  function buildModule(outline: ModuleOutline<ConceptSlug>, number: string, label: string, parent?: Module): Module {
     const sections = outline.sections.map((section): Section => {
       let topicNumber = 0;
       const topics = section.topics.map((topic): Topic => {
@@ -236,13 +240,35 @@ function buildModules(trail: TrailSlug): Module[] {
       return { title: section.title, subtitle: section.subtitle, number: (sectionNumber += 1), topics };
     });
     return {
+      href: `/modulos/${trail}-${number}`,
+      trail,
+      title: outline.title,
+      label,
+      sections,
+      submodules: [],
+      parent,
+      articles: sections.flatMap((section) => section.topics.flatMap((topic) => (topic.isReference ? [] : topic.concept ?? []))),
+    };
+  }
+
+  return outlines.map((outline) => {
+    moduleNumber = ("number" in outline ? outline.number : undefined) ?? moduleNumber + 1;
+    const roman = toRoman(moduleNumber);
+    if (!("submodules" in outline)) return buildModule(outline, `${moduleNumber}`, `Módulo ${roman}`);
+    const group: Module = {
       href: `/modulos/${trail}-${moduleNumber}`,
       trail,
       title: outline.title,
-      label: `Módulo ${toRoman(moduleNumber)}`,
-      sections,
-      articles: sections.flatMap((section) => section.topics.flatMap((topic) => (topic.isReference ? [] : topic.concept ?? []))),
+      label: `Módulo ${roman}`,
+      sections: [],
+      submodules: [],
+      articles: [],
     };
+    group.submodules = outline.submodules.map((submodule, index) =>
+      buildModule(submodule, `${moduleNumber}-${index + 1}`, `Submódulo ${roman}.${index + 1}`, group),
+    );
+    group.articles = group.submodules.flatMap(({ articles }) => articles);
+    return group;
   });
 }
 
@@ -254,22 +280,30 @@ export function modulesOf(trail: TrailSlug): Module[] {
   return modules[trail];
 }
 
-/** Módulos com ao menos um artigo, que são os que têm página. */
-export const publishedModules: Module[] = Object.values(modules)
-  .flat()
-  .filter((module) => module.articles.length > 0);
+/** Cada módulo seguido dos seus submódulos. */
+export const withSubmodules = (list: Module[]): Module[] => list.flatMap((module) => [module, ...module.submodules]);
+
+/** Módulos e submódulos com ao menos um artigo, que são os que têm página. */
+export const publishedModules: Module[] = withSubmodules(Object.values(modules).flat()).filter(
+  (module) => module.articles.length > 0,
+);
+
+/** Os que guardam os próprios tópicos: deixa de fora os módulos divididos em submódulos. */
+export const topicModules: Module[] = publishedModules.filter(({ submodules }) => submodules.length === 0);
 
 const slugOfModule = ({ href }: Module) => href.split("/").pop()!;
 export const moduleSlugs: string[] = publishedModules.map(slugOfModule);
+/** Só os módulos com tópicos têm resumo. */
+export const recapSlugs: string[] = topicModules.map(slugOfModule);
 export const findModule = (slug: string) => publishedModules.find((module) => slugOfModule(module) === slug);
 
 /** Página que fecha o módulo, com o essencial de cada tópico. */
 export const recapHref = (module: Module) => `${module.href}/resumo`;
 
 /** Todos os artigos, na ordem de estudo. */
-export const allConcepts: Concept[] = publishedModules.flatMap((module) => module.articles);
+export const allConcepts: Concept[] = topicModules.flatMap((module) => module.articles);
 
-const moduleByConcept = new Map(publishedModules.flatMap((module) => module.articles.map((concept) => [concept, module])));
+const moduleByConcept = new Map(topicModules.flatMap((module) => module.articles.map((concept) => [concept, module])));
 
 export const domainHref = (slug: DomainSlug) => `/dominios/${slug}`;
 export const trackHref = (slug: TrackSlug) => `/tecnologias/${slug}`;

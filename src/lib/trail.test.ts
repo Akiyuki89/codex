@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { concepts } from "@/content/catalog";
 import { navigation } from "@/content/navigation";
 import { crumbsFor, findPlace } from "./trail";
 
@@ -19,6 +20,9 @@ describe("trilha de navegação", () => {
     ["/modulos/javascript-2", ["Fundamentos da Programação", "JavaScript", "Módulo II"]],
     ["/modulos/javascript-2/resumo", ["Fundamentos da Programação", "JavaScript", "Módulo II", "Resumo"]],
     ["/conceitos/funcoes", ["Fundamentos da Programação", "JavaScript", "Módulo II", "Funções"]],
+    ["/modulos/matematica-2", ["Variantes do Programador", "Matemática", "Módulo II"]],
+    ["/modulos/matematica-2-1", ["Variantes do Programador", "Matemática", "Módulo II", "Submódulo II.1"]],
+    ["/conceitos/propriedades-dos-limites", ["Variantes do Programador", "Matemática", "Módulo II", "Submódulo II.1", concepts["propriedades-dos-limites"].title]],
     ["/conceitos/raci", ["Manual da Idempotência do Rei", "Módulo VI", "RACI"]],
   ])("%s", (pathname, expected) => {
     expect(labels(pathname)).toEqual(expected);

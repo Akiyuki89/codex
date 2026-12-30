@@ -12,6 +12,8 @@
  *   `{ article: "slug", unnumbered: true }`.
  * - `{ reference: "slug", title: "Título" }` aponta para um artigo que mora em outro módulo.
  * - Módulos recebem números romanos em sequência. `number` recomeça a contagem.
+ * - `{ title, submodules: [...] }` junta módulos do mesmo assunto em um só, com página própria.
+ *   Cada submódulo é um módulo completo: tem página, seções e resumo.
  * - As seções são numeradas de forma contínua entre os módulos. Sem `title`, os
  *   tópicos ficam direto no módulo.
  */
@@ -39,6 +41,12 @@ export interface ModuleOutline<Slug extends string = string> {
     subtitle?: string;
     topics: readonly (Slug | PlannedTopic | OpeningArticle<Slug> | ReferenceTopic<Slug>)[];
   }[];
+}
+
+/** Módulo dividido em submódulos. Ele não tem tópicos soltos. */
+export interface ModuleGroupOutline<Slug extends string = string> {
+  title: string;
+  submodules: readonly ModuleOutline<Slug>[];
 }
 
 /** Uma chave para cada tecnologia e para cada área com conceitos gerais. */
@@ -15037,522 +15045,712 @@ export const curriculum = {
       ],
     },
     {
-      title: "Cálculo 1: Limites e Derivadas",
-      sections: [
+      title: "Cálculo",
+      submodules: [
         {
-          title: "Limites",
-          topics: [
-            "o-que-e-o-calculo",
-            "o-que-e-um-limite",
-            "limites-laterais",
-            "propriedades-dos-limites",
-            "calcular-limites",
-            "indeterminacoes",
-            "limites-infinitos",
-            "limites-no-infinito",
-            "teorema-do-confronto",
-            "limites-fundamentais",
-            "definicao-formal-de-limite",
+          title: "Cálculo 1: Limites e Derivadas",
+          sections: [
+            {
+              title: "Limites",
+              topics: [
+                "o-que-e-o-calculo",
+                "o-que-e-um-limite",
+                "limites-laterais",
+                "propriedades-dos-limites",
+                "calcular-limites",
+                "indeterminacoes",
+                "limites-infinitos",
+                "limites-no-infinito",
+                "teorema-do-confronto",
+                "limites-fundamentais",
+                "definicao-formal-de-limite",
+              ],
+            },
+            {
+              title: "Continuidade",
+              topics: [
+                "funcao-continua",
+                "tipos-de-descontinuidade",
+                "teorema-do-valor-intermediario",
+                "teorema-de-weierstrass",
+              ],
+            },
+            {
+              title: "A Derivada",
+              topics: [
+                "taxa-de-variacao",
+                "o-que-e-a-derivada",
+                "derivada-pela-definicao",
+                "reta-tangente-e-reta-normal",
+                "quando-a-derivada-nao-existe",
+                "grafico-da-derivada",
+              ],
+            },
+            {
+              title: "Regras de Derivação",
+              topics: [
+                "propriedades-das-derivadas",
+                "regra-da-potencia",
+                "regra-do-produto",
+                "regra-do-quociente",
+                "regra-da-cadeia",
+                "derivada-da-exponencial-e-do-logaritmo",
+                "derivadas-trigonometricas",
+                "derivada-da-funcao-inversa",
+                "derivacao-implicita",
+                "derivacao-logaritmica",
+                "derivadas-de-ordem-superior",
+                "tabela-de-derivadas",
+              ],
+            },
+            {
+              title: "Teoremas das Derivadas",
+              topics: [
+                "teorema-de-fermat-e-pontos-criticos",
+                "teorema-de-rolle",
+                "teorema-do-valor-medio",
+                "regra-de-lhopital",
+              ],
+            },
+            {
+              title: "Para que Servem as Derivadas",
+              topics: [
+                "crescimento-e-decrescimento",
+                "maximos-e-minimos",
+                "concavidade-e-ponto-de-inflexao",
+                "esbocar-graficos-com-derivadas",
+                "problemas-de-otimizacao",
+                "taxas-relacionadas",
+                "velocidade-e-aceleracao",
+                "aproximacao-linear",
+                "metodo-de-newton",
+                "cheat-sheet-de-limites-e-derivadas",
+              ],
+            },
           ],
         },
         {
-          title: "Continuidade",
-          topics: [
-            "funcao-continua",
-            "tipos-de-descontinuidade",
-            "teorema-do-valor-intermediario",
-            "teorema-de-weierstrass",
+          title: "Cálculo 2: Integrais",
+          sections: [
+            {
+              title: "A Integral",
+              topics: [
+                "o-que-e-a-integral",
+                "antiderivadas",
+                "somas-de-riemann",
+                "integral-definida",
+                "propriedades-das-integrais",
+                "teorema-fundamental-do-calculo",
+                "teorema-do-valor-medio-para-integrais",
+                "tabela-de-integrais",
+              ],
+            },
+            {
+              title: "Técnicas de Integração",
+              topics: [
+                "integracao-por-substituicao",
+                "integracao-por-partes",
+                "integrais-trigonometricas",
+                "substituicao-trigonometrica",
+                "fracoes-parciais",
+                "qual-tecnica-de-integracao-usar",
+                "integrais-improprias",
+                "integracao-numerica",
+              ],
+            },
+            {
+              title: "Para que Servem as Integrais",
+              topics: [
+                "area-entre-curvas",
+                "volume-por-discos",
+                "volume-por-cascas",
+                "comprimento-de-arco",
+                "area-de-superficie-de-revolucao",
+                "integral-de-uma-taxa",
+                "trabalho-de-uma-forca-variavel",
+                "centro-de-massa",
+                "cheat-sheet-de-integrais",
+              ],
+            },
           ],
         },
         {
-          title: "A Derivada",
-          topics: [
-            "taxa-de-variacao",
-            "o-que-e-a-derivada",
-            "derivada-pela-definicao",
-            "reta-tangente-e-reta-normal",
-            "quando-a-derivada-nao-existe",
-            "grafico-da-derivada",
+          title: "Sequências e Séries Infinitas",
+          sections: [
+            {
+              title: "Somar Infinitos Números",
+              topics: [
+                "limite-de-uma-sequencia",
+                "o-que-e-uma-serie",
+                "serie-geometrica",
+                "series-telescopicas",
+                "serie-harmonica-e-series-p",
+                "propriedades-das-series",
+              ],
+            },
+            {
+              title: "Testes de Convergência",
+              topics: [
+                "teste-da-integral",
+                "teste-da-comparacao",
+                "teste-de-leibniz",
+                "convergencia-absoluta",
+                "teste-da-razao-e-da-raiz",
+                "qual-teste-de-convergencia-usar",
+              ],
+            },
+            {
+              title: "Funções como Séries",
+              topics: [
+                "series-de-potencias",
+                "derivar-e-integrar-series",
+                "polinomio-de-taylor",
+                "series-de-taylor-e-maclaurin",
+                "erro-da-aproximacao-de-taylor",
+                "usos-das-series",
+                "cheat-sheet-de-series",
+              ],
+            },
           ],
         },
         {
-          title: "Regras de Derivação",
-          topics: [
-            "propriedades-das-derivadas",
-            "regra-da-potencia",
-            "regra-do-produto",
-            "regra-do-quociente",
-            "regra-da-cadeia",
-            "derivada-da-exponencial-e-do-logaritmo",
-            "derivadas-trigonometricas",
-            "derivada-da-funcao-inversa",
-            "derivacao-implicita",
-            "derivacao-logaritmica",
-            "derivadas-de-ordem-superior",
-            "tabela-de-derivadas",
+          title: "Cálculo 3: Várias Variáveis",
+          sections: [
+            {
+              title: "Funções de Várias Variáveis",
+              topics: [
+                "funcoes-de-varias-variaveis",
+                "curvas-de-nivel",
+                "superficies-mais-comuns",
+                "limites-em-varias-variaveis",
+                "curvas-parametricas-e-funcoes-vetoriais",
+              ],
+            },
+            {
+              title: "Derivadas em Várias Variáveis",
+              topics: [
+                "derivadas-parciais",
+                "derivadas-parciais-de-segunda-ordem",
+                "plano-tangente",
+                "diferencial-total",
+                "regra-da-cadeia-em-varias-variaveis",
+                "derivada-direcional",
+                "gradiente-de-uma-funcao",
+                "teorema-da-funcao-implicita",
+              ],
+            },
+            {
+              title: "Otimização em Várias Variáveis",
+              topics: [
+                "pontos-criticos-em-varias-variaveis",
+                "teste-da-hessiana",
+                "maximos-e-minimos-em-uma-regiao",
+                "multiplicadores-de-lagrange",
+                "gradiente-descendente-no-calculo",
+              ],
+            },
+            {
+              title: "Integrais Múltiplas",
+              topics: [
+                "integrais-duplas",
+                "teorema-de-fubini",
+                "integrais-duplas-em-regioes-gerais",
+                "integrais-duplas-em-coordenadas-polares",
+                "integrais-triplas",
+                "coordenadas-cilindricas-e-esfericas",
+                "jacobiano",
+                "aplicacoes-de-integrais-multiplas",
+                "cheat-sheet-de-varias-variaveis",
+              ],
+            },
           ],
         },
         {
-          title: "Teoremas das Derivadas",
-          topics: [
-            "teorema-de-fermat-e-pontos-criticos",
-            "teorema-de-rolle",
-            "teorema-do-valor-medio",
-            "regra-de-lhopital",
+          title: "Cálculo 4: Cálculo Vetorial",
+          sections: [
+            {
+              title: "Campos e Curvas",
+              topics: [
+                "campos-vetoriais",
+                "integral-de-linha-de-um-campo-escalar",
+                "integral-de-linha-de-um-campo-vetorial",
+                "campos-conservativos",
+                "teorema-fundamental-das-integrais-de-linha",
+                "teorema-de-green",
+              ],
+            },
+            {
+              title: "Divergente e Rotacional",
+              topics: [
+                "divergente",
+                "rotacional",
+                "propriedades-do-operador-nabla",
+              ],
+            },
+            {
+              title: "Superfícies",
+              topics: [
+                "superficies-parametricas",
+                "integrais-de-superficie",
+                "fluxo-de-um-campo",
+                "teorema-de-stokes",
+                "teorema-de-gauss",
+                "um-teorema-so",
+                "cheat-sheet-de-calculo-vetorial",
+              ],
+            },
           ],
         },
         {
-          title: "Para que Servem as Derivadas",
-          topics: [
-            "crescimento-e-decrescimento",
-            "maximos-e-minimos",
-            "concavidade-e-ponto-de-inflexao",
-            "esbocar-graficos-com-derivadas",
-            "problemas-de-otimizacao",
-            "taxas-relacionadas",
-            "velocidade-e-aceleracao",
-            "aproximacao-linear",
-            "metodo-de-newton",
-            "cheat-sheet-de-limites-e-derivadas",
+          title: "Equações Diferenciais",
+          sections: [
+            {
+              title: "Primeiros Passos",
+              topics: [
+                "o-que-e-uma-equacao-diferencial",
+                "campo-de-direcoes",
+                "teorema-de-existencia-e-unicidade",
+              ],
+            },
+            {
+              title: "Equações de Primeira Ordem",
+              topics: [
+                "equacoes-separaveis",
+                "crescimento-e-decaimento-exponencial",
+                "equacao-logistica",
+                "equacoes-lineares-de-primeira-ordem",
+                "equacoes-exatas",
+                "substituicoes-em-equacoes-diferenciais",
+              ],
+            },
+            {
+              title: "Equações de Segunda Ordem",
+              topics: [
+                "equacoes-lineares-homogeneas-de-segunda-ordem",
+                "massa-mola-e-amortecimento",
+                "coeficientes-a-determinar",
+                "variacao-de-parametros",
+                "ressonancia",
+                "sistemas-de-equacoes-diferenciais",
+              ],
+            },
+            {
+              title: "Transformadas e Séries",
+              topics: [
+                "transformada-de-laplace",
+                "propriedades-da-transformada-de-laplace",
+                "resolver-equacoes-com-laplace",
+                "series-de-fourier",
+                "equacoes-diferenciais-parciais",
+              ],
+            },
+            {
+              title: "Métodos Numéricos",
+              topics: [
+                "metodo-de-euler",
+                "runge-kutta",
+                "cheat-sheet-de-equacoes-diferenciais",
+              ],
+            },
           ],
         },
       ],
     },
     {
-      title: "Cálculo 2: Integrais",
-      sections: [
+      title: "Geometria Analítica",
+      submodules: [
         {
-          title: "A Integral",
-          topics: [
-            "o-que-e-a-integral",
-            "antiderivadas",
-            "somas-de-riemann",
-            "integral-definida",
-            "propriedades-das-integrais",
-            "teorema-fundamental-do-calculo",
-            "teorema-do-valor-medio-para-integrais",
-            "tabela-de-integrais",
+          title: "Pontos e Vetores no Plano",
+          sections: [
+            {
+              title: "Pontos e Distâncias",
+              topics: [
+                { planned: "O que é geometria analítica" },
+                { planned: "Pontos e coordenadas" },
+                { planned: "Distância entre dois pontos" },
+                { planned: "Ponto médio" },
+                { planned: "Dividir um segmento em partes" },
+                { planned: "Baricentro de um triângulo" },
+                { planned: "Área de triângulo por coordenadas" },
+                { planned: "Três pontos alinhados" },
+              ],
+            },
+            {
+              title: "Vetores",
+              topics: [
+                { planned: "O que é um vetor" },
+                { planned: "Componentes de um vetor" },
+                { planned: "Somar e subtrair vetores" },
+                { planned: "Multiplicar um vetor por um número" },
+                { planned: "Propriedades das operações com vetores" },
+                { planned: "Módulo de um vetor" },
+                { planned: "Vetor unitário" },
+              ],
+            },
+            {
+              title: "Produto Escalar",
+              topics: [
+                { planned: "Produto escalar" },
+                { planned: "Propriedades do produto escalar" },
+                { planned: "Ângulo entre vetores" },
+                { planned: "Vetores paralelos e perpendiculares" },
+                { planned: "Projeção de um vetor em outro" },
+                { planned: "Desigualdade triangular e de Cauchy-Schwarz" },
+                { planned: "Cheat sheet de vetores" },
+              ],
+            },
           ],
         },
         {
-          title: "Técnicas de Integração",
-          topics: [
-            "integracao-por-substituicao",
-            "integracao-por-partes",
-            "integrais-trigonometricas",
-            "substituicao-trigonometrica",
-            "fracoes-parciais",
-            "qual-tecnica-de-integracao-usar",
-            "integrais-improprias",
-            "integracao-numerica",
-          ],
-        },
-        {
-          title: "Para que Servem as Integrais",
-          topics: [
-            "area-entre-curvas",
-            "volume-por-discos",
-            "volume-por-cascas",
-            "comprimento-de-arco",
-            "area-de-superficie-de-revolucao",
-            "integral-de-uma-taxa",
-            "trabalho-de-uma-forca-variavel",
-            "centro-de-massa",
-            "cheat-sheet-de-integrais",
-          ],
-        },
-      ],
-    },
-    {
-      title: "Sequências e Séries Infinitas",
-      sections: [
-        {
-          title: "Somar Infinitos Números",
-          topics: [
-            "limite-de-uma-sequencia",
-            "o-que-e-uma-serie",
-            "serie-geometrica",
-            "series-telescopicas",
-            "serie-harmonica-e-series-p",
-            "propriedades-das-series",
-          ],
-        },
-        {
-          title: "Testes de Convergência",
-          topics: [
-            "teste-da-integral",
-            "teste-da-comparacao",
-            "teste-de-leibniz",
-            "convergencia-absoluta",
-            "teste-da-razao-e-da-raiz",
-            "qual-teste-de-convergencia-usar",
-          ],
-        },
-        {
-          title: "Funções como Séries",
-          topics: [
-            "series-de-potencias",
-            "derivar-e-integrar-series",
-            "polinomio-de-taylor",
-            "series-de-taylor-e-maclaurin",
-            "erro-da-aproximacao-de-taylor",
-            "usos-das-series",
-            "cheat-sheet-de-series",
-          ],
-        },
-      ],
-    },
-    {
-      title: "Cálculo 3: Várias Variáveis",
-      sections: [
-        {
-          title: "Funções de Várias Variáveis",
-          topics: [
-            "funcoes-de-varias-variaveis",
-            "curvas-de-nivel",
-            "superficies-mais-comuns",
-            "limites-em-varias-variaveis",
-            "curvas-parametricas-e-funcoes-vetoriais",
-          ],
-        },
-        {
-          title: "Derivadas em Várias Variáveis",
-          topics: [
-            "derivadas-parciais",
-            "derivadas-parciais-de-segunda-ordem",
-            "plano-tangente",
-            "diferencial-total",
-            "regra-da-cadeia-em-varias-variaveis",
-            "derivada-direcional",
-            "gradiente-de-uma-funcao",
-            "teorema-da-funcao-implicita",
-          ],
-        },
-        {
-          title: "Otimização em Várias Variáveis",
-          topics: [
-            "pontos-criticos-em-varias-variaveis",
-            "teste-da-hessiana",
-            "maximos-e-minimos-em-uma-regiao",
-            "multiplicadores-de-lagrange",
-            "gradiente-descendente-no-calculo",
-          ],
-        },
-        {
-          title: "Integrais Múltiplas",
-          topics: [
-            "integrais-duplas",
-            "teorema-de-fubini",
-            "integrais-duplas-em-regioes-gerais",
-            "integrais-duplas-em-coordenadas-polares",
-            "integrais-triplas",
-            "coordenadas-cilindricas-e-esfericas",
-            "jacobiano",
-            "aplicacoes-de-integrais-multiplas",
-            "cheat-sheet-de-varias-variaveis",
-          ],
-        },
-      ],
-    },
-    {
-      title: "Cálculo 4: Cálculo Vetorial",
-      sections: [
-        {
-          title: "Campos e Curvas",
-          topics: [
-            "campos-vetoriais",
-            "integral-de-linha-de-um-campo-escalar",
-            "integral-de-linha-de-um-campo-vetorial",
-            "campos-conservativos",
-            "teorema-fundamental-das-integrais-de-linha",
-            "teorema-de-green",
-          ],
-        },
-        {
-          title: "Divergente e Rotacional",
-          topics: [
-            "divergente",
-            "rotacional",
-            "propriedades-do-operador-nabla",
-          ],
-        },
-        {
-          title: "Superfícies",
-          topics: [
-            "superficies-parametricas",
-            "integrais-de-superficie",
-            "fluxo-de-um-campo",
-            "teorema-de-stokes",
-            "teorema-de-gauss",
-            "um-teorema-so",
-            "cheat-sheet-de-calculo-vetorial",
-          ],
-        },
-      ],
-    },
-    {
-      title: "Equações Diferenciais",
-      sections: [
-        {
-          title: "Primeiros Passos",
-          topics: [
-            "o-que-e-uma-equacao-diferencial",
-            "campo-de-direcoes",
-            "teorema-de-existencia-e-unicidade",
-          ],
-        },
-        {
-          title: "Equações de Primeira Ordem",
-          topics: [
-            "equacoes-separaveis",
-            "crescimento-e-decaimento-exponencial",
-            "equacao-logistica",
-            "equacoes-lineares-de-primeira-ordem",
-            "equacoes-exatas",
-            "substituicoes-em-equacoes-diferenciais",
-          ],
-        },
-        {
-          title: "Equações de Segunda Ordem",
-          topics: [
-            "equacoes-lineares-homogeneas-de-segunda-ordem",
-            "massa-mola-e-amortecimento",
-            "coeficientes-a-determinar",
-            "variacao-de-parametros",
-            "ressonancia",
-            "sistemas-de-equacoes-diferenciais",
-          ],
-        },
-        {
-          title: "Transformadas e Séries",
-          topics: [
-            "transformada-de-laplace",
-            "propriedades-da-transformada-de-laplace",
-            "resolver-equacoes-com-laplace",
-            "series-de-fourier",
-            "equacoes-diferenciais-parciais",
-          ],
-        },
-        {
-          title: "Métodos Numéricos",
-          topics: [
-            "metodo-de-euler",
-            "runge-kutta",
-            "cheat-sheet-de-equacoes-diferenciais",
-          ],
-        },
-      ],
-    },
-    {
-      title: "Geometria Analítica e Álgebra Linear",
-      sections: [
-        {
-          title: "Fundamentos no plano cartesiano",
-          topics: [
-            { planned: "Pontos e coordenadas" },
-            { planned: "Distância entre dois pontos" },
-            { planned: "Ponto médio" },
-            { planned: "Área de triângulo por coordenadas" },
-          ],
-        },
-        {
-          title: "Vetores na geometria",
-          topics: [
-            { planned: "O que é um vetor" },
-            { planned: "Somar vetores e multiplicar por número" },
-            { planned: "Módulo e vetor unitário" },
-            { planned: "Produto escalar" },
-            { planned: "Ângulo entre vetores" },
-            { planned: "Projeção de um vetor em outro" },
-          ],
-        },
-        {
-          title: "Estudo da reta",
-          topics: [
-            { planned: "Inclinação" },
-            { planned: "Equação reduzida e equação geral" },
-            { planned: "Equação paramétrica" },
-            { planned: "Retas paralelas e perpendiculares" },
-            { planned: "Distância de um ponto a uma reta" },
-          ],
-        },
-        {
-          title: "Circunferência",
-          topics: [
-            { planned: "Equação da circunferência" },
-            { planned: "Reta e circunferência" },
-            { planned: "Duas circunferências" },
+          title: "Retas e Circunferências",
+          sections: [
+            {
+              title: "A Reta",
+              topics: [
+                { planned: "Inclinação e coeficiente angular" },
+                { planned: "Equação reduzida da reta" },
+                { planned: "Equação geral da reta" },
+                { planned: "Equação segmentária da reta" },
+                { planned: "Equações paramétricas da reta" },
+                { planned: "Achar a equação de uma reta" },
+              ],
+            },
+            {
+              title: "Retas Entre Si",
+              topics: [
+                { planned: "Retas paralelas" },
+                { planned: "Retas perpendiculares" },
+                { planned: "Interseção de duas retas" },
+                { planned: "Ângulo entre duas retas" },
+                { planned: "Distância de um ponto a uma reta" },
+                { planned: "Mediatriz e bissetriz" },
+                { planned: "Semiplanos: a reta como fronteira" },
+              ],
+            },
+            {
+              title: "Circunferência",
+              topics: [
+                { planned: "Equação reduzida da circunferência" },
+                { planned: "Equação geral da circunferência" },
+                { planned: "Ponto e circunferência" },
+                { planned: "Reta e circunferência" },
+                { planned: "Reta tangente à circunferência" },
+                { planned: "Duas circunferências" },
+                { planned: "Circunferência por três pontos" },
+                { planned: "Cheat sheet de retas e circunferências" },
+              ],
+            },
           ],
         },
         {
           title: "Cônicas",
-          topics: [
-            { planned: "Elipse" },
-            { planned: "Hipérbole" },
-            { planned: "Parábola" },
-            { planned: "Reconhecer uma cônica pela equação" },
+          sections: [
+            {
+              title: "Elipse, Hipérbole e Parábola",
+              topics: [
+                { planned: "De onde vêm as cônicas" },
+                { planned: "Elipse" },
+                { planned: "Focos e eixos da elipse" },
+                { planned: "Hipérbole" },
+                { planned: "Assíntotas da hipérbole" },
+                { planned: "Parábola: foco e diretriz" },
+                { planned: "Excentricidade" },
+                { planned: "Reta tangente a uma cônica" },
+                { planned: "Propriedades de reflexão das cônicas" },
+              ],
+            },
+            {
+              title: "Mover e Reconhecer",
+              topics: [
+                { planned: "Translação de eixos" },
+                { planned: "Cônicas fora da origem" },
+                { planned: "Rotação de eixos" },
+                { planned: "Reconhecer uma cônica pela equação" },
+                { planned: "Cônicas em coordenadas polares" },
+                { planned: "Órbitas dos planetas" },
+                { planned: "Cheat sheet de cônicas" },
+              ],
+            },
           ],
         },
         {
-          title: "Geometria no espaço",
-          topics: [
-            { planned: "Coordenadas em 3D" },
-            { planned: "Vetores em 3D" },
-            { planned: "Equação do plano" },
-            { planned: "Retas no espaço" },
+          title: "Geometria no Espaço",
+          sections: [
+            {
+              title: "Coordenadas e Vetores em 3D",
+              topics: [
+                { planned: "Coordenadas em 3D" },
+                { planned: "Distância no espaço" },
+                { planned: "Vetores em 3D" },
+                { planned: "Ângulos diretores" },
+                { planned: "Produto vetorial" },
+                { planned: "Propriedades do produto vetorial" },
+                { planned: "Área com produto vetorial" },
+                { planned: "Produto misto e volume" },
+                { reference: "coordenadas-cilindricas-e-esfericas", title: "Coordenadas cilíndricas e esféricas" },
+              ],
+            },
+            {
+              title: "Retas e Planos",
+              topics: [
+                { planned: "Retas no espaço" },
+                { planned: "Vetor normal e equação do plano" },
+                { planned: "Plano por três pontos" },
+                { planned: "Duas retas no espaço" },
+                { planned: "Reta e plano" },
+                { planned: "Dois planos" },
+                { planned: "Ângulos no espaço" },
+                { planned: "Distância de um ponto a um plano" },
+                { planned: "Distância entre retas reversas" },
+              ],
+            },
+            {
+              title: "Superfícies",
+              topics: [
+                { planned: "Esfera" },
+                { planned: "Cilindros e cones" },
+                { planned: "Superfícies de revolução" },
+                { planned: "Elipsoide" },
+                { planned: "Paraboloides" },
+                { planned: "Hiperboloides" },
+                { planned: "Reconhecer uma quádrica" },
+              ],
+            },
+            {
+              title: "Geometria na Tela",
+              topics: [
+                { reference: "curvas-parametricas-e-funcoes-vetoriais", title: "Curvas paramétricas" },
+                { planned: "Curvas de Bézier" },
+                { planned: "Coordenadas homogêneas" },
+                { planned: "Normal de uma superfície em 3D" },
+                { planned: "Interseção de raio com objetos" },
+                { planned: "Projeção em perspectiva" },
+                { planned: "Cheat sheet de geometria no espaço" },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Álgebra Linear",
+      submodules: [
+        {
+          title: "Sistemas, Matrizes e Determinantes",
+          sections: [
+            {
+              title: "Primeiros Passos",
+              topics: [
+                { planned: "Por que estudar álgebra linear" },
+                { planned: "Escalares, vetores, matrizes e tensores" },
+                { planned: "Combinação linear" },
+                { planned: "Onde aparece: gráficos, busca e IA" },
+              ],
+            },
+            {
+              title: "Sistemas Lineares",
+              topics: [
+                { planned: "O que é um sistema linear" },
+                { planned: "Escrever um sistema como matriz" },
+                { planned: "Operações elementares" },
+                { planned: "Escalonamento" },
+                { planned: "Forma escalonada reduzida" },
+                { planned: "Sistemas com uma, nenhuma ou infinitas soluções" },
+                { planned: "Sistemas homogêneos" },
+              ],
+            },
+            {
+              title: "Matrizes",
+              topics: [
+                { planned: "O que é uma matriz" },
+                { planned: "Tipos de matrizes" },
+                { planned: "Soma e múltiplo de matrizes" },
+                { planned: "Multiplicação de matrizes" },
+                { planned: "Propriedades das operações com matrizes" },
+                { planned: "Matriz transposta" },
+                { planned: "Matriz inversa" },
+                { planned: "Calcular a matriz inversa" },
+                { planned: "Propriedades da transposta e da inversa" },
+                { planned: "Matrizes elementares" },
+                { planned: "Decomposição LU" },
+              ],
+            },
+            {
+              title: "Determinantes",
+              topics: [
+                { planned: "O que o determinante mede" },
+                { planned: "Calcular determinantes 2×2 e 3×3" },
+                { planned: "Cofatores e teorema de Laplace" },
+                { planned: "Propriedades dos determinantes" },
+                { planned: "Determinante por escalonamento" },
+                { planned: "Regra de Cramer" },
+                { planned: "Teorema da matriz inversível" },
+                { planned: "Cheat sheet de matrizes e sistemas" },
+              ],
+            },
           ],
         },
         {
-          title: "Posições relativas",
-          topics: [
-            { planned: "Duas retas no espaço" },
-            { planned: "Reta e plano" },
-            { planned: "Dois planos" },
-            { planned: "Distâncias no espaço" },
+          title: "Espaços Vetoriais",
+          sections: [
+            {
+              title: "A Ideia de Espaço",
+              topics: [
+                { planned: "O que é um espaço vetorial" },
+                { planned: "As regras de um espaço vetorial" },
+                { planned: "Polinômios e funções como vetores" },
+                { planned: "Subespaços" },
+                { planned: "Soma e interseção de subespaços" },
+                { planned: "Conjunto gerador" },
+              ],
+            },
+            {
+              title: "Base e Dimensão",
+              topics: [
+                { planned: "Dependência linear: vetores que sobram" },
+                { planned: "Como testar a independência linear" },
+                { planned: "Base de um espaço vetorial" },
+                { planned: "Dimensão" },
+                { planned: "Coordenadas em uma base" },
+                { planned: "Mudança de base" },
+              ],
+            },
+            {
+              title: "Os Espaços de Uma Matriz",
+              topics: [
+                { planned: "Espaço coluna e espaço linha" },
+                { planned: "Núcleo de uma matriz" },
+                { planned: "Posto de uma matriz" },
+                { planned: "Teorema do posto e da nulidade" },
+                { planned: "Cheat sheet de espaços vetoriais" },
+              ],
+            },
           ],
         },
         {
-          title: "Produtos vetoriais",
-          topics: [
-            { planned: "Produto vetorial" },
-            { planned: "Área com produto vetorial" },
-            { planned: "Produto misto e volume" },
-            { planned: "Normal de uma superfície em 3D" },
+          title: "Transformações Lineares",
+          sections: [
+            {
+              title: "A Ideia",
+              topics: [
+                { planned: "O que é uma transformação linear" },
+                { planned: "Propriedades das transformações lineares" },
+                { planned: "Matriz de uma transformação" },
+                { planned: "Núcleo e imagem" },
+                { planned: "Teorema do núcleo e da imagem" },
+                { planned: "Transformações injetoras, sobrejetoras e isomorfismos" },
+              ],
+            },
+            {
+              title: "Mover Figuras",
+              topics: [
+                { planned: "Escala e reflexão" },
+                { planned: "Rotação com matrizes" },
+                { planned: "Cisalhamento" },
+                { planned: "Projeção como matriz" },
+                { planned: "Compor e desfazer transformações" },
+                { planned: "Transformações afins" },
+                { planned: "Matrizes semelhantes" },
+                { planned: "Cheat sheet de transformações lineares" },
+              ],
+            },
           ],
         },
         {
-          title: "Mudança de referencial",
-          topics: [
-            { planned: "Translação de eixos" },
-            { planned: "Rotação de eixos" },
-            { planned: "Coordenadas homogêneas" },
+          title: "Ortogonalidade",
+          sections: [
+            {
+              title: "Medir Tamanhos e Ângulos",
+              topics: [
+                { planned: "Produto interno" },
+                { planned: "Propriedades do produto interno" },
+                { planned: "Normas" },
+                { planned: "Similaridade do cosseno" },
+                { planned: "Vetores ortogonais" },
+                { planned: "Complemento ortogonal" },
+              ],
+            },
+            {
+              title: "Projetar e Ajustar",
+              topics: [
+                { planned: "Bases ortonormais" },
+                { planned: "Matrizes ortogonais" },
+                { planned: "Projeção ortogonal" },
+                { planned: "Processo de Gram-Schmidt" },
+                { planned: "Decomposição QR" },
+                { planned: "Mínimos quadrados" },
+                { planned: "Ajustar uma reta aos dados" },
+                { planned: "Cheat sheet de ortogonalidade" },
+              ],
+            },
           ],
         },
         {
-          title: "Superfícies quádricas",
-          topics: [
-            { planned: "Esfera e elipsoide" },
-            { planned: "Paraboloides" },
-            { planned: "Hiperboloides" },
-            { planned: "Cones e cilindros" },
+          title: "Autovalores e Autovetores",
+          sections: [
+            {
+              title: "A Ideia",
+              topics: [
+                { planned: "Autovalores e autovetores, com desenho" },
+                { planned: "Polinômio característico" },
+                { planned: "Autoespaços e multiplicidade" },
+                { planned: "Propriedades dos autovalores" },
+                { planned: "Autovalores complexos" },
+                { planned: "Teorema de Cayley-Hamilton" },
+              ],
+            },
+            {
+              title: "Diagonalização",
+              topics: [
+                { planned: "Quando dá para diagonalizar" },
+                { planned: "Diagonalizar uma matriz, passo a passo" },
+                { planned: "Potências de matrizes" },
+                { planned: "Matrizes simétricas e o teorema espectral" },
+                { planned: "Forma de Jordan" },
+                { planned: "Exponencial de uma matriz" },
+              ],
+            },
+            {
+              title: "Para que Servem",
+              topics: [
+                { planned: "Cadeias de Markov" },
+                { planned: "Método da potência" },
+                { planned: "PageRank como autovetor" },
+                { planned: "Cheat sheet de autovalores" },
+              ],
+            },
           ],
         },
         {
-          title: "Tópicos avançados de Geometria Analítica",
-          topics: [
-            { planned: "Curvas paramétricas" },
-            { planned: "Curvas de Bézier" },
-            { planned: "Coordenadas cilíndricas e esféricas" },
-            { planned: "Interseção de raio com objetos" },
-          ],
-        },
-        {
-          title: "Fundamentos da Álgebra Linear",
-          topics: [
-            { planned: "Por que estudar álgebra linear" },
-            { planned: "Escalares, vetores, matrizes e tensores" },
-            { planned: "Combinação linear" },
-            { planned: "Onde aparece: gráficos, busca e IA" },
-          ],
-        },
-        {
-          title: "Sistemas lineares",
-          topics: [
-            { planned: "O que é um sistema linear" },
-            { planned: "Escalonamento" },
-            { planned: "Sistemas com uma, nenhuma ou infinitas soluções" },
-            { planned: "Decomposição LU" },
-          ],
-        },
-        {
-          title: "Matrizes",
-          topics: [
-            { planned: "Tipos de matrizes" },
-            { planned: "Soma e multiplicação" },
-            { planned: "Transposta" },
-            { planned: "Matriz inversa" },
-            { planned: "Matriz como transformação" },
-          ],
-        },
-        {
-          title: "Determinantes",
-          topics: [
-            { planned: "O que o determinante mede" },
-            { planned: "Calcular 2×2 e 3×3" },
-            { planned: "Propriedades" },
-            { planned: "Regra de Cramer" },
-          ],
-        },
-        {
-          title: "Espaços vetoriais",
-          topics: [
-            { planned: "O que é um espaço vetorial" },
-            { planned: "Subespaços" },
-            { planned: "Conjunto gerador" },
-            { planned: "Base e dimensão" },
-          ],
-        },
-        {
-          title: "Dependência e independência linear",
-          topics: [
-            { planned: "Vetores que sobram" },
-            { planned: "Como testar" },
-            { planned: "Posto de uma matriz" },
-          ],
-        },
-        {
-          title: "Transformações lineares",
-          topics: [
-            { planned: "O que é uma transformação linear" },
-            { planned: "Matriz de uma transformação" },
-            { planned: "Núcleo e imagem" },
-            { planned: "Rotação, escala e cisalhamento" },
-          ],
-        },
-        {
-          title: "Produto interno e ortogonalidade",
-          topics: [
-            { planned: "Produto interno" },
-            { planned: "Normas" },
-            { planned: "Vetores ortogonais" },
-            { planned: "Similaridade do cosseno" },
-          ],
-        },
-        {
-          title: "Ortogonalização",
-          topics: [
-            { planned: "Projeção ortogonal" },
-            { planned: "Processo de Gram-Schmidt" },
-            { planned: "Decomposição QR" },
-            { planned: "Mínimos quadrados" },
-          ],
-        },
-        {
-          title: "Autovalores e autovetores",
-          topics: [
-            { planned: "A ideia, com desenho" },
-            { planned: "Polinômio característico" },
-            { planned: "Método da potência" },
-            { planned: "PageRank como autovetor" },
-          ],
-        },
-        {
-          title: "Diagonalização",
-          topics: [
-            { planned: "Quando dá para diagonalizar" },
-            { planned: "Potências de matrizes" },
-            { planned: "Matrizes simétricas" },
-          ],
-        },
-        {
-          title: "Tópicos avançados de Álgebra Linear",
-          topics: [
-            { planned: "Decomposição em valores singulares (SVD)" },
-            { reference: "pca", title: "PCA" },
-            { planned: "Formas quadráticas" },
-            { planned: "Matrizes positivas definidas" },
-            { planned: "Matrizes esparsas" },
-            { planned: "Cheat sheet de álgebra linear" },
+          title: "Decomposições e Aplicações",
+          sections: [
+            {
+              title: "Formas Quadráticas",
+              topics: [
+                { planned: "Formas quadráticas" },
+                { planned: "Matrizes positivas definidas" },
+                { planned: "Decomposição de Cholesky" },
+              ],
+            },
+            {
+              title: "Valores Singulares",
+              topics: [
+                { planned: "Decomposição em valores singulares (SVD)" },
+                { planned: "Comprimir uma imagem com SVD" },
+                { planned: "Pseudoinversa" },
+                { reference: "pca", title: "PCA" },
+              ],
+            },
+            {
+              title: "Contas Grandes",
+              topics: [
+                { planned: "Número de condição: quando o erro cresce" },
+                { planned: "Métodos iterativos: Jacobi e Gauss-Seidel" },
+                { planned: "Matrizes esparsas" },
+                { planned: "Qual decomposição usar" },
+                { planned: "Cheat sheet de álgebra linear" },
+              ],
+            },
           ],
         },
       ],
@@ -19460,4 +19658,4 @@ export const curriculum = {
       ],
     },
   ],
-} as const satisfies Record<string, readonly ModuleOutline[]>;
+} as const satisfies Record<string, readonly (ModuleOutline | ModuleGroupOutline)[]>;

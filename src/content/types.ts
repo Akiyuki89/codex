@@ -85,7 +85,11 @@ type Curriculum = typeof curriculum;
 /** Uma trilha pertence a uma tecnologia ou reúne os conceitos gerais de uma área. */
 export type TrailSlug = keyof Curriculum;
 /** O slug de um artigo é cadastrado em `curriculum.ts`, no lugar em que ele é estudado. */
-type CurriculumTopic = Curriculum[TrailSlug][number]["sections"][number]["topics"][number];
+type CurriculumModule = Curriculum[TrailSlug][number];
+type TopicModule =
+  | Extract<CurriculumModule, { sections: unknown }>
+  | Extract<CurriculumModule, { submodules: unknown }>["submodules"][number];
+type CurriculumTopic = TopicModule["sections"][number]["topics"][number];
 export type ConceptSlug = Extract<CurriculumTopic, string> | Extract<CurriculumTopic, { article: string }>["article"];
 
 export interface Domain {

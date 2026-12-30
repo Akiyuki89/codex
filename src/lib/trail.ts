@@ -71,6 +71,7 @@ export function crumbsFor(areas: NavArea[], pathname: string): Crumb[] {
   const { area, item, module: navModule, article } = place;
   const crumbs: Crumb[] = [{ label: area.title, href: area.href }];
   if (item) crumbs.push({ label: item.label, href: item.href });
+  if (navModule?.parent) crumbs.push(navModule.parent);
   if (navModule) crumbs.push({ label: navModule.label, href: navModule.href });
   if (article) crumbs.push({ label: article });
   return crumbs.map(({ label, href }) => (href === pathname ? { label } : { label, href }));

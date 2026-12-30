@@ -30,16 +30,19 @@ function PlannedTopics({ sections }: { sections: Section[] }) {
   );
 }
 
-/** Módulos na ordem de estudo. Os que ainda não têm artigos abrem ali mesmo e mostram os tópicos planejados. */
+/** Módulos, ou os submódulos de um deles, na ordem de estudo. Os que ainda não têm artigos abrem ali mesmo e mostram os tópicos planejados. */
 export function ModuleList({ modules }: { modules: Module[] }) {
   return (
     <ol className="mt-5 space-y-2.5">
       {modules.map((module) => {
         const count = module.articles.length;
-        const canOpen = count === 0 && module.sections.some(({ topics }) => topics.length > 0);
+        const isGroup = module.submodules.length > 0;
+        const canOpen = count === 0 && (isGroup || module.sections.some(({ topics }) => topics.length > 0));
         const sections = module.sections.filter((section) => section.title);
         // Sem seções com título, a prévia mostra os tópicos.
-        const outline = sections.length > 0 ? sections : module.sections.flatMap((section) => section.topics);
+        const outline = isGroup
+          ? module.submodules.map(({ title }) => ({ title }))
+          : sections.length > 0 ? sections : module.sections.flatMap((section) => section.topics);
         const content = (
           <>
             <span className={`text-[14px] leading-6 font-semibold sm:pt-px ${count > 0 ? "text-verde" : ""}`}>{module.label}</span>
@@ -49,7 +52,7 @@ export function ModuleList({ modules }: { modules: Module[] }) {
                 <span
                   className={`mt-1 text-[15px] leading-6 text-texto-2 ${
                     // A prévia dos tópicos some ao abrir, para não repetir a lista logo abaixo.
-                    sections.length > 0 ? "block max-sm:line-clamp-3" : "line-clamp-2 [[open]>summary_&]:hidden"
+                    isGroup || sections.length > 0 ? "block max-sm:line-clamp-3" : "line-clamp-2 [[open]>summary_&]:hidden"
                   }`}
                 >
                   {outlineOf(outline)}
@@ -71,7 +74,9 @@ export function ModuleList({ modules }: { modules: Module[] }) {
             </span>
           </>
         );
-        const layout = "grid grid-cols-[1fr_auto] gap-x-5 gap-y-1 px-4 py-4 sm:grid-cols-[5.75rem_minmax(0,1fr)_auto] sm:px-5";
+        const layout = `grid grid-cols-[1fr_auto] gap-x-5 gap-y-1 px-4 py-4 sm:px-5 ${
+          module.parent ? "sm:grid-cols-[7rem_minmax(0,1fr)_auto]" : "sm:grid-cols-[5.75rem_minmax(0,1fr)_auto]"
+        }`;
         return (
           <li key={module.href}>
             {count > 0 ? (
@@ -79,7 +84,11 @@ export function ModuleList({ modules }: { modules: Module[] }) {
             ) : canOpen ? (
               <details className="ficha border-dashed text-texto-2">
                 <summary className={`cursor-pointer list-none rounded-cartao [&::-webkit-details-marker]:hidden ${layout}`}>{content}</summary>
-                <PlannedTopics sections={module.sections} />
+                {isGroup ? (
+                  <div className="px-3 pb-3 sm:px-4 sm:pb-4"><ModuleList modules={module.submodules} /></div>
+                ) : (
+                  <PlannedTopics sections={module.sections} />
+                )}
               </details>
             ) : (
               <div className={`rounded-cartao border border-dashed border-linha text-texto-2 ${layout}`}>{content}</div>

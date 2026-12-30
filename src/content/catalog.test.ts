@@ -136,6 +136,16 @@ describe("integridade do catálogo", () => {
     expect(performance[0].sections[1].topics[3].concept).toBe(concepts["percentis-de-latencia"]);
   });
 
+  it("junta os submódulos em um módulo", () => {
+    const [preCalculus, calculus] = modulesOf("matematica");
+    expect(calculus).toMatchObject({ title: "Cálculo", label: "Módulo II", href: "/modulos/matematica-2", sections: [] });
+    expect(calculus.submodules[1]).toMatchObject({ label: "Submódulo II.2", href: "/modulos/matematica-2-2", parent: calculus });
+    expect(calculus.articles).toEqual(calculus.submodules.flatMap(({ articles }) => articles));
+    // O estudo atravessa os submódulos sem interrupção.
+    expect(stepOf(preCalculus.articles.at(-1)!).next).toBe(calculus.articles[0]);
+    expect(stepOf(calculus.submodules[0].articles.at(-1)!).next).toBe(calculus.submodules[1].articles[0]);
+  });
+
   it("não tem pré-requisitos circulares", () => {
     const visit = (slug: TrackSlug, path: TrackSlug[]) => {
       expect(path, [...path, slug].join(" → ")).not.toContain(slug);

@@ -10110,6 +10110,15 @@
      {
       "label": "Módulo II",
       "href": "/modulos/matematica-2",
+      "articles": {}
+     },
+     {
+      "label": "Submódulo II.1",
+      "href": "/modulos/matematica-2-1",
+      "parent": {
+       "label": "Módulo II",
+       "href": "/modulos/matematica-2"
+      },
       "articles": {
        "o-que-e-o-calculo": "O que é o Cálculo",
        "o-que-e-um-limite": "O que é um limite",
@@ -10161,8 +10170,12 @@
       }
      },
      {
-      "label": "Módulo III",
-      "href": "/modulos/matematica-3",
+      "label": "Submódulo II.2",
+      "href": "/modulos/matematica-2-2",
+      "parent": {
+       "label": "Módulo II",
+       "href": "/modulos/matematica-2"
+      },
       "articles": {
        "o-que-e-a-integral": "O que é a integral",
        "antiderivadas": "Antiderivadas: a derivada ao contrário",
@@ -10192,8 +10205,12 @@
       }
      },
      {
-      "label": "Módulo IV",
-      "href": "/modulos/matematica-4",
+      "label": "Submódulo II.3",
+      "href": "/modulos/matematica-2-3",
+      "parent": {
+       "label": "Módulo II",
+       "href": "/modulos/matematica-2"
+      },
       "articles": {
        "limite-de-uma-sequencia": "Limite de uma sequência",
        "o-que-e-uma-serie": "O que é uma série infinita",
@@ -10217,8 +10234,12 @@
       }
      },
      {
-      "label": "Módulo V",
-      "href": "/modulos/matematica-5",
+      "label": "Submódulo II.4",
+      "href": "/modulos/matematica-2-4",
+      "parent": {
+       "label": "Módulo II",
+       "href": "/modulos/matematica-2"
+      },
       "articles": {
        "funcoes-de-varias-variaveis": "Funções de várias variáveis",
        "curvas-de-nivel": "Curvas de nível",
@@ -10250,8 +10271,12 @@
       }
      },
      {
-      "label": "Módulo VI",
-      "href": "/modulos/matematica-6",
+      "label": "Submódulo II.5",
+      "href": "/modulos/matematica-2-5",
+      "parent": {
+       "label": "Módulo II",
+       "href": "/modulos/matematica-2"
+      },
       "articles": {
        "campos-vetoriais": "Campos vetoriais",
        "integral-de-linha-de-um-campo-escalar": "Integral de linha de uma função",
@@ -10272,8 +10297,12 @@
       }
      },
      {
-      "label": "Módulo VII",
-      "href": "/modulos/matematica-7",
+      "label": "Submódulo II.6",
+      "href": "/modulos/matematica-2-6",
+      "parent": {
+       "label": "Módulo II",
+       "href": "/modulos/matematica-2"
+      },
       "articles": {
        "o-que-e-uma-equacao-diferencial": "O que é uma equação diferencial",
        "campo-de-direcoes": "Campo de direções",
@@ -10301,15 +10330,15 @@
       }
      },
      {
-      "label": "Módulo IX",
-      "href": "/modulos/matematica-9",
+      "label": "Módulo V",
+      "href": "/modulos/matematica-5",
       "articles": {
        "probabilidade": "Probabilidade"
       }
      },
      {
-      "label": "Módulo X",
-      "href": "/modulos/matematica-10",
+      "label": "Módulo VI",
+      "href": "/modulos/matematica-6",
       "articles": {
        "arremesso-previsto": "Do ponto na tela à previsão: o desafio",
        "arremesso-previsto-vetores-e-matrizes": "Do ponto na tela à previsão: vetores e matrizes",

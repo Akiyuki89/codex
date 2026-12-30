@@ -804,7 +804,8 @@
     transition: rotate var(--duracao);
   }
 
-  .ficha[open] .ficha-seta {
+  /* Só a seta da própria ficha: um módulo aberto pode ter submódulos fechados. */
+  .ficha[open] > summary .ficha-seta {
     rotate: 180deg;
   }
 
