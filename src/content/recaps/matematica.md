@@ -4440,6 +4440,60 @@
 - Quase tudo encolhe com a raiz de n.
 - Antes da conta: de onde vieram os dados?
 
+## exercicios-de-base-do-pre-calculo
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Desconto em cima de desconto: multiplique, não some.
+- Na inequação, multiplicar por negativo vira o sinal.
+- Módulo é distância: quase sempre dá duas respostas.
+
+## exercicios-de-funcoes
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Domínio: não divida por zero nem tire raiz de negativo.
+- Na composta, comece sempre pela função de dentro.
+- Mexer dentro do parêntese anda para o lado contrário do sinal.
+
+## exercicios-de-familias-de-funcoes
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Soma igual por passo é reta. Multiplicação igual por passo é exponencial.
+- Logaritmo responde qual é o expoente.
+- Depois de resolver um logaritmo, confira se não sobrou log de negativo.
+
+## exercicios-de-angulos-e-triangulos
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Faça o desenho antes da conta, sempre.
+- Pitágoras só vale com ângulo de 90 graus.
+- Sem ângulo reto, use a lei dos senos ou a dos cossenos.
+
+## exercicios-do-ciclo-trigonometrico
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Meia volta são 180 graus, ou pi radianos.
+- Ângulo grande: tire voltas inteiras primeiro.
+- Cosseno é o quanto anda para o lado, e seno, para cima.
+
+## exercicios-de-ondas
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Linha do meio: média entre o topo e o fundo.
+- Amplitude: metade da distância entre o topo e o fundo.
+- Período: dois pi dividido pelo número que multiplica o x.
+
+## exercicios-de-identidades-trigonometricas
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Travou em uma identidade? Troque tudo por seno e cosseno.
+- Seno da soma não é a soma dos senos.
+- Nunca divida os dois lados por seno ou cosseno: some solução.
+
+## exercicios-de-sequencias-provas-e-numeros
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Do primeiro ao décimo termo são nove passos, não dez.
+- Para derrubar uma afirmação, basta um contraexemplo.
+- Potência enorme em resto: procure o ciclo.
+
+## exercicios-de-polinomios-sistemas-e-polares
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Resto da divisão por x menos a: troque x por a.
+- Achou a solução do sistema? Confira nas duas equações.
+- Em polares, veja o quadrante antes de confiar no arco tangente.
+
 ## arremesso-previsto
 - Um motor gráfico pequeno, feito do zero, leva pontos do espaço para a tela.
 - Um previsor faz o caminho contrário: dos pontos na tela, descobre o arremesso.

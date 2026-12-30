@@ -16414,6 +16414,538 @@ export const curriculum = {
       ],
     },
     {
+      title: "Matemática Discreta",
+      submodules: [
+        {
+          title: "Lógica",
+          sections: [
+            {
+              title: "Verdadeiro ou Falso",
+              topics: [
+                { planned: "O que é matemática discreta" },
+                { planned: "Proposições" },
+                { planned: "E, ou e não" },
+                { planned: "Se… então" },
+                { planned: "Se, e somente se" },
+                { planned: "Tabela-verdade" },
+                { planned: "Lógica booleana" },
+              ],
+            },
+            {
+              title: "Raciocinar sem Tropeçar",
+              topics: [
+                { planned: "Equivalências lógicas" },
+                { planned: "Leis de De Morgan" },
+                { planned: "Recíproca, inversa e contrapositiva" },
+                { planned: "Tautologia e contradição" },
+                { planned: "Argumentos válidos" },
+                { planned: "Falácias lógicas" },
+              ],
+            },
+            {
+              title: "Para Todo e Existe",
+              topics: [
+                { planned: "Predicados" },
+                { planned: "Para todo e existe" },
+                { planned: "Negar para todo e existe" },
+                { planned: "Um quantificador dentro do outro" },
+              ],
+            },
+            {
+              title: "Lógica nos Circuitos",
+              topics: [
+                { planned: "Álgebra booleana" },
+                { planned: "Portas lógicas" },
+                { planned: "Formas normais" },
+                { planned: "Mapa de Karnaugh" },
+                { planned: "O problema da satisfação (SAT)" },
+                { planned: "Cheat sheet de lógica" },
+              ],
+            },
+          ],
+        },
+        {
+          title: "Demonstrações",
+          sections: [
+            {
+              title: "Como Provar",
+              topics: [
+                { planned: "O que é uma demonstração" },
+                { planned: "Tipos de demonstração" },
+                { planned: "Prova direta" },
+                { planned: "Prova pela contrapositiva" },
+                { planned: "Prova por absurdo" },
+                { planned: "Prova por casos" },
+                { planned: "Contraexemplo" },
+                { planned: "Existência e unicidade" },
+              ],
+            },
+            {
+              title: "Indução e Invariantes",
+              topics: [
+                { planned: "Indução matemática" },
+                { planned: "Indução forte" },
+                { planned: "Indução em estruturas" },
+                { planned: "Princípio da boa ordenação" },
+                { planned: "Invariantes" },
+                { planned: "Princípio do extremo" },
+                { planned: "Erros comuns em demonstrações" },
+                { planned: "Cheat sheet de demonstrações" },
+              ],
+            },
+          ],
+        },
+        {
+          title: "Conjuntos, Relações e Funções",
+          sections: [
+            {
+              title: "Conjuntos",
+              topics: [
+                { planned: "Conjuntos e operações" },
+                { planned: "Conjunto das partes" },
+                { planned: "Produto cartesiano" },
+                { planned: "Leis dos conjuntos" },
+                { planned: "Provar que dois conjuntos são iguais" },
+                { planned: "Paradoxo de Russell" },
+              ],
+            },
+            {
+              title: "Relações",
+              topics: [
+                { planned: "O que é uma relação" },
+                { planned: "Reflexiva, simétrica e transitiva" },
+                { planned: "Relação de equivalência" },
+                { planned: "Classes de equivalência" },
+                { planned: "Relação de ordem" },
+                { planned: "Diagrama de Hasse" },
+                { planned: "Compor relações" },
+                { planned: "Fecho de uma relação" },
+              ],
+            },
+            {
+              title: "Funções e o Infinito",
+              topics: [
+                { planned: "Injetora, sobrejetora e bijetora" },
+                { planned: "Contar com pares perfeitos" },
+                { planned: "Infinitos que dá para listar" },
+                { planned: "A diagonal de Cantor" },
+                { planned: "Cheat sheet de conjuntos e relações" },
+              ],
+            },
+          ],
+        },
+        {
+          title: "Recursão e Recorrências",
+          sections: [
+            {
+              title: "Definir com a Própria Definição",
+              topics: [
+                { planned: "O que é recursão" },
+                { planned: "Torre de Hanói" },
+                { planned: "Fibonacci e a razão áurea" },
+                { planned: "O problema de Josephus" },
+                { planned: "Contar com recorrência" },
+              ],
+            },
+            {
+              title: "Achar a Fórmula",
+              topics: [
+                { planned: "Desenrolar uma recorrência" },
+                { planned: "Recorrências lineares" },
+                { planned: "Quando sobra um termo" },
+                { planned: "Funções geradoras" },
+              ],
+            },
+            {
+              title: "Medir o Crescimento",
+              topics: [
+                { planned: "Notação O, Ômega e Teta" },
+                { planned: "Comparar crescimentos" },
+                { planned: "Dividir para conquistar" },
+                { planned: "Teorema mestre" },
+                { planned: "Cheat sheet de recorrências" },
+              ],
+            },
+          ],
+        },
+        {
+          title: "Grafos",
+          sections: [
+            {
+              title: "Pontos e Ligações",
+              topics: [
+                { planned: "O que é um grafo" },
+                { planned: "Grau de um vértice" },
+                { planned: "O aperto de mãos" },
+                { planned: "Grafos famosos" },
+                { planned: "Grafos dirigidos" },
+                { planned: "Grafos com pesos" },
+                { planned: "Grafo em forma de matriz" },
+                { planned: "Grafos iguais com desenhos diferentes" },
+              ],
+            },
+            {
+              title: "Andar pelo Grafo",
+              topics: [
+                { planned: "Passeio, trilha, caminho e ciclo" },
+                { planned: "Grafos conexos" },
+                { planned: "Pontes e pontos de corte" },
+                { planned: "As pontes de Königsberg" },
+                { planned: "Caminho e circuito de Euler" },
+                { planned: "Ciclo de Hamilton" },
+                { planned: "Menor caminho" },
+                { planned: "Algoritmo de Dijkstra" },
+                { planned: "O caixeiro-viajante" },
+              ],
+            },
+            {
+              title: "Colorir e Desenhar",
+              topics: [
+                { planned: "Grafos bipartidos" },
+                { planned: "Colorir um grafo" },
+                { planned: "Número cromático" },
+                { planned: "Grafos planares" },
+                { planned: "Fórmula de Euler para grafos" },
+                { planned: "Teorema das quatro cores" },
+              ],
+            },
+            {
+              title: "Combinar e Transportar",
+              topics: [
+                { planned: "Emparelhamento" },
+                { planned: "Teorema de Hall" },
+                { planned: "Casamentos estáveis" },
+                { planned: "Ordenação topológica" },
+                { planned: "Fluxo máximo" },
+                { planned: "Corte mínimo" },
+                { planned: "Cheat sheet de grafos" },
+              ],
+            },
+          ],
+        },
+        {
+          title: "Árvores",
+          sections: [
+            {
+              title: "A Ideia",
+              topics: [
+                { planned: "O que é uma árvore" },
+                { planned: "Propriedades das árvores" },
+                { planned: "Árvore com raiz" },
+                { planned: "Árvores binárias" },
+                { planned: "Percorrer uma árvore" },
+              ],
+            },
+            {
+              title: "Escolher as Ligações",
+              topics: [
+                { planned: "Árvore geradora" },
+                { planned: "Árvore geradora mínima" },
+                { planned: "Algoritmo de Kruskal" },
+                { planned: "Algoritmo de Prim" },
+                { planned: "Fórmula de Cayley" },
+              ],
+            },
+            {
+              title: "Usar",
+              topics: [
+                { planned: "Código de Huffman" },
+                { planned: "Quantas perguntas bastam" },
+                { planned: "Árvores de jogo" },
+                { planned: "Cheat sheet de árvores" },
+              ],
+            },
+          ],
+        },
+        {
+          title: "Discreta no Mundo Real",
+          sections: [
+            {
+              title: "Problemas de Verdade",
+              topics: [
+                { planned: "Montar horários com cores" },
+                { planned: "Redes de amigos e seis graus" },
+                { planned: "Sudoku é um grafo" },
+                { planned: "Dividir tarefas entre pessoas" },
+              ],
+            },
+            {
+              title: "Códigos que se Consertam",
+              topics: [
+                { planned: "Dígito verificador" },
+                { planned: "Bit de paridade" },
+                { planned: "Distância de Hamming" },
+                { planned: "Código de Hamming" },
+                { planned: "Cheat sheet de matemática discreta" },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Exercícios",
+      submodules: [
+        {
+          title: "Exercícios de Pré-Cálculo",
+          sections: [
+            {
+              title: "Base e Funções",
+              topics: [
+                "exercicios-de-base-do-pre-calculo",
+                "exercicios-de-funcoes",
+                "exercicios-de-familias-de-funcoes",
+              ],
+            },
+            {
+              title: "Trigonometria",
+              topics: [
+                "exercicios-de-angulos-e-triangulos",
+                "exercicios-do-ciclo-trigonometrico",
+                "exercicios-de-ondas",
+                "exercicios-de-identidades-trigonometricas",
+              ],
+            },
+            {
+              title: "Raciocínio",
+              topics: [
+                "exercicios-de-sequencias-provas-e-numeros",
+                "exercicios-de-polinomios-sistemas-e-polares",
+              ],
+            },
+          ],
+        },
+        {
+          title: "Exercícios de Cálculo",
+          sections: [
+            {
+              title: "Cálculo 1",
+              topics: [
+                { planned: "Exercícios de limites" },
+                { planned: "Exercícios de continuidade" },
+                { planned: "Exercícios da ideia de derivada" },
+                { planned: "Exercícios de regras de derivação" },
+                { planned: "Exercícios de teoremas das derivadas" },
+                { planned: "Exercícios de aplicações da derivada" },
+              ],
+            },
+            {
+              title: "Cálculo 2",
+              topics: [
+                { planned: "Exercícios da ideia de integral" },
+                { planned: "Exercícios de técnicas de integração" },
+                { planned: "Exercícios de aplicações da integral" },
+              ],
+            },
+            {
+              title: "Séries",
+              topics: [
+                { planned: "Exercícios de somas infinitas" },
+                { planned: "Exercícios de testes de convergência" },
+                { planned: "Exercícios de funções como séries" },
+              ],
+            },
+            {
+              title: "Cálculo 3",
+              topics: [
+                { planned: "Exercícios de funções de várias variáveis" },
+                { planned: "Exercícios de derivadas parciais" },
+                { planned: "Exercícios de otimização em várias variáveis" },
+                { planned: "Exercícios de integrais múltiplas" },
+              ],
+            },
+            {
+              title: "Cálculo 4",
+              topics: [
+                { planned: "Exercícios de campos e curvas" },
+                { planned: "Exercícios de divergente e rotacional" },
+                { planned: "Exercícios de integrais de superfície" },
+              ],
+            },
+            {
+              title: "Equações Diferenciais",
+              topics: [
+                { planned: "Exercícios de primeiros passos em EDO" },
+                { planned: "Exercícios de EDO de primeira ordem" },
+                { planned: "Exercícios de EDO de segunda ordem" },
+                { planned: "Exercícios de transformadas e séries" },
+                { planned: "Exercícios de métodos numéricos" },
+              ],
+            },
+          ],
+        },
+        {
+          title: "Exercícios de Geometria Analítica",
+          sections: [
+            {
+              title: "Plano e Vetores",
+              topics: [
+                { planned: "Exercícios de pontos e distâncias" },
+                { planned: "Exercícios de vetores no plano" },
+                { planned: "Exercícios de produto escalar" },
+              ],
+            },
+            {
+              title: "Retas e Circunferências",
+              topics: [
+                { planned: "Exercícios de equações da reta" },
+                { planned: "Exercícios de posições entre retas" },
+                { planned: "Exercícios de regiões do plano" },
+                { planned: "Exercícios de circunferência" },
+              ],
+            },
+            {
+              title: "Cônicas e Curvas",
+              topics: [
+                { planned: "Exercícios de elipse, hipérbole e parábola" },
+                { planned: "Exercícios de retas e medidas nas cônicas" },
+                { planned: "Exercícios de reconhecer cônicas" },
+                { planned: "Exercícios de curvas que rolam" },
+                { planned: "Exercícios de curvas em polares" },
+                { planned: "Exercícios de curvas da natureza" },
+              ],
+            },
+            {
+              title: "Transformações",
+              topics: [
+                { planned: "Exercícios de movimentos rígidos" },
+                { planned: "Exercícios de mudar de tamanho" },
+                { planned: "Exercícios de outras lentes" },
+              ],
+            },
+            {
+              title: "Espaço e Tela",
+              topics: [
+                { planned: "Exercícios de vetores em 3D" },
+                { planned: "Exercícios de retas e planos" },
+                { planned: "Exercícios de medidas no espaço" },
+                { planned: "Exercícios de superfícies redondas" },
+                { planned: "Exercícios de quádricas" },
+                { planned: "Exercícios de desenhar na tela" },
+                { planned: "Exercícios de geometria computacional" },
+              ],
+            },
+          ],
+        },
+        {
+          title: "Exercícios de Álgebra Linear",
+          sections: [
+            {
+              title: "Sistemas e Matrizes",
+              topics: [
+                { planned: "Exercícios de primeiros sistemas" },
+                { planned: "Exercícios de escalonamento" },
+                { planned: "Exercícios de usar sistemas" },
+                { planned: "Exercícios de matrizes" },
+                { planned: "Exercícios de matriz inversa e LU" },
+                { planned: "Exercícios de determinantes" },
+              ],
+            },
+            {
+              title: "Espaços e Transformações",
+              topics: [
+                { planned: "Exercícios da ideia de espaço vetorial" },
+                { planned: "Exercícios de base e dimensão" },
+                { planned: "Exercícios de espaços de uma matriz" },
+                { planned: "Exercícios de espaços mais a fundo" },
+                { planned: "Exercícios de transformações lineares" },
+                { planned: "Exercícios de mover figuras com matrizes" },
+              ],
+            },
+            {
+              title: "Ortogonalidade",
+              topics: [
+                { planned: "Exercícios de tamanhos e ângulos" },
+                { planned: "Exercícios de projeções" },
+                { planned: "Exercícios de mínimos quadrados" },
+              ],
+            },
+            {
+              title: "Autovalores e Decomposições",
+              topics: [
+                { planned: "Exercícios da ideia de autovalor" },
+                { planned: "Exercícios de diagonalização" },
+                { planned: "Exercícios de estimar autovalores" },
+                { planned: "Exercícios de usos dos autovalores" },
+                { planned: "Exercícios de formas quadráticas" },
+                { planned: "Exercícios de valores singulares" },
+              ],
+            },
+            {
+              title: "Computador e Mundo Real",
+              topics: [
+                { planned: "Exercícios de erros de conta" },
+                { planned: "Exercícios de métodos para contas grandes" },
+                { planned: "Exercícios de outros produtos" },
+                { planned: "Exercícios de tensores" },
+                { planned: "Exercícios de derivar com matrizes" },
+                { planned: "Exercícios de álgebra na inteligência artificial" },
+                { planned: "Exercícios de redes, economia e máquinas" },
+              ],
+            },
+          ],
+        },
+        {
+          title: "Exercícios de Probabilidade e Estatística",
+          sections: [
+            {
+              title: "Combinatória",
+              topics: [
+                { planned: "Exercícios de contar sem listar" },
+                { planned: "Exercícios de ordem e escolha" },
+                { planned: "Exercícios de Pascal e caminhos" },
+                { planned: "Exercícios de contagem avançada" },
+              ],
+            },
+            {
+              title: "Probabilidade",
+              topics: [
+                { planned: "Exercícios de bases da probabilidade" },
+                { planned: "Exercícios de probabilidade condicional" },
+                { planned: "Exercícios de probabilidades que surpreendem" },
+              ],
+            },
+            {
+              title: "Variáveis e Distribuições",
+              topics: [
+                { planned: "Exercícios da ideia de variável aleatória" },
+                { planned: "Exercícios de valor esperado e variância" },
+                { planned: "Exercícios de duas variáveis juntas" },
+                { planned: "Exercícios de distribuições para contar" },
+                { planned: "Exercícios da curva normal" },
+                { planned: "Exercícios de distribuições para medir" },
+                { planned: "Exercícios de distribuições para testar" },
+                { planned: "Exercícios de grandes números" },
+                { planned: "Exercícios do acaso no tempo" },
+              ],
+            },
+            {
+              title: "Descrever e Prever",
+              topics: [
+                { planned: "Exercícios de coletar dados" },
+                { planned: "Exercícios de medidas de centro" },
+                { planned: "Exercícios de medidas de espalhamento" },
+                { planned: "Exercícios de gráficos estatísticos" },
+                { planned: "Exercícios de correlação" },
+                { planned: "Exercícios de regressão" },
+                { planned: "Exercícios de dados no tempo" },
+              ],
+            },
+            {
+              title: "Concluir",
+              topics: [
+                { planned: "Exercícios de amostra e população" },
+                { planned: "Exercícios de intervalos de confiança" },
+                { planned: "Exercícios de testes de hipóteses" },
+                { planned: "Exercícios de estatística bayesiana" },
+                { planned: "Exercícios de experimentos" },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
       title: "Projeto integrador",
       sections: [
         {

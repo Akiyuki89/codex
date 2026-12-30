@@ -11122,8 +11122,32 @@
       }
      },
      {
-      "label": "Módulo VI",
-      "href": "/modulos/matematica-6",
+      "label": "Módulo VII",
+      "href": "/modulos/matematica-7",
+      "articles": {}
+     },
+     {
+      "label": "Submódulo VII.1",
+      "href": "/modulos/matematica-7-1",
+      "parent": {
+       "label": "Módulo VII",
+       "href": "/modulos/matematica-7"
+      },
+      "articles": {
+       "exercicios-de-base-do-pre-calculo": "Exercícios de base",
+       "exercicios-de-funcoes": "Exercícios de funções",
+       "exercicios-de-familias-de-funcoes": "Exercícios de famílias de funções",
+       "exercicios-de-angulos-e-triangulos": "Exercícios de ângulos e triângulos",
+       "exercicios-do-ciclo-trigonometrico": "Exercícios do ciclo trigonométrico",
+       "exercicios-de-ondas": "Exercícios de ondas",
+       "exercicios-de-identidades-trigonometricas": "Exercícios de identidades e equações trigonométricas",
+       "exercicios-de-sequencias-provas-e-numeros": "Exercícios de sequências, provas e números",
+       "exercicios-de-polinomios-sistemas-e-polares": "Exercícios de polinômios, sistemas e polares"
+      }
+     },
+     {
+      "label": "Módulo VIII",
+      "href": "/modulos/matematica-8",
       "articles": {
        "arremesso-previsto": "Do ponto na tela à previsão: o desafio",
        "arremesso-previsto-vetores-e-matrizes": "Do ponto na tela à previsão: vetores e matrizes",

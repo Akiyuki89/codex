@@ -1,0 +1,178 @@
+> [!analogia] Trocar notas de dinheiro
+>
+> Uma nota de 100 e duas de 50 valem o mesmo, com cara diferente. **Identidade** é essa troca: outra cara, mesmo valor, **sempre**. **Equação** é outra pergunta: “em que ângulos isto dá certo?”. Saiba qual das duas você está resolvendo.
+
+## Aquecimento
+
+**1.** $\operatorname{sen} \theta = \dfrac{7}{25}$, com $\theta$ agudo. Quanto vale $\cos \theta$?
+
+> [!resposta] Ver a resolução
+>
+> $\operatorname{sen}^2 + \cos^2 = 1$, então $\cos^2 \theta = 1 - \frac{49}{625} = \frac{576}{625}$.
+>
+> Ângulo agudo tem cosseno positivo: $\cos \theta = \frac{24}{25}$.
+
+**2.** Simplifique $\dfrac{\operatorname{sen} x}{\tg x}$.
+
+> [!resposta] Ver a resolução
+>
+> Troque a tangente por $\frac{\operatorname{sen} x}{\cos x}$.
+>
+> $$
+> \operatorname{sen} x \cdot \frac{\cos x}{\operatorname{sen} x} = \cos x
+> $$
+
+**3.** $\operatorname{sen}(30° + 60°)$ é igual a $\operatorname{sen} 30° + \operatorname{sen} 60°$?
+
+> [!resposta] Ver a resolução
+>
+> O primeiro é $\operatorname{sen} 90° = 1$.
+>
+> O segundo é $0,5 + 0,87 = 1,37$.
+>
+> **Não.** O seno nem pode passar de 1.
+
+**4.** Resolva $\operatorname{sen} x = \dfrac{1}{2}$ entre $0°$ e $360°$.
+
+> [!resposta] Ver a resolução
+>
+> Um ângulo é $30°$.
+>
+> O seno também é positivo no 2º quadrante: $180° - 30° = 150°$.
+>
+> $x = 30°$ ou $x = 150°$.
+
+**5.** Quanto é $\operatorname{sen} 22,5° \cdot \cos 22,5°$?
+
+> [!resposta] Ver a resolução
+>
+> $\operatorname{sen} 2x = 2\operatorname{sen} x \cos x$, então o produto é **metade** do seno do dobro.
+>
+> $\frac{\operatorname{sen} 45°}{2} = \frac{\sqrt{2}}{4} \approx 0,354$
+
+## Para firmar
+
+**6.** Prove que $\dfrac{1}{\cos^2 x} - 1 = \tg^2 x$.
+
+> [!resposta] Ver a resolução
+>
+> Junte em uma fração só: $\frac{1 - \cos^2 x}{\cos^2 x}$.
+>
+> Em cima é $\operatorname{sen}^2 x$, pela relação fundamental.
+>
+> $\frac{\operatorname{sen}^2 x}{\cos^2 x} = \tg^2 x$. Pronto.
+
+**7.** Calcule o valor exato de $\operatorname{sen} 105°$.
+
+> [!resposta] Ver a resolução
+>
+> $105° = 60° + 45°$.
+>
+> $$
+> \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{2}}{2} + \frac{1}{2} \cdot \frac{\sqrt{2}}{2} = \frac{\sqrt{6} + \sqrt{2}}{4}
+> $$
+>
+> Cerca de $0,966$.
+
+**8.** Se $\operatorname{sen} x = \dfrac{1}{3}$, quanto vale $\cos 2x$?
+
+> [!resposta] Ver a resolução
+>
+> Use a forma que só tem seno: $\cos 2x = 1 - 2\operatorname{sen}^2 x$.
+>
+> $1 - \frac{2}{9} = \frac{7}{9}$
+
+**9.** Resolva $2\cos x + 1 = 0$ entre $0°$ e $360°$.
+
+> [!resposta] Ver a resolução
+>
+> $\cos x = -\frac{1}{2}$. O ângulo de referência é $60°$.
+>
+> O cosseno é negativo do lado esquerdo: 2º e 3º quadrantes.
+>
+> $180 - 60 = 120°$ e $180 + 60 = 240°$.
+
+**10.** Resolva $\cos x > \dfrac{1}{2}$ entre $0°$ e $360°$.
+
+> [!resposta] Ver a resolução
+>
+> O cosseno vale $\frac{1}{2}$ em $60°$ e $300°$.
+>
+> Ele é maior mais à **direita** do círculo, perto de $0°$ e de $360°$.
+>
+> $0° \le x < 60°$ ou $300° < x \le 360°$.
+
+## Desafio
+
+**11.** Resolva $2\operatorname{sen}^2 x - \operatorname{sen} x - 1 = 0$ entre $0°$ e $360°$.
+
+> [!resposta] Ver a resolução
+>
+> Chame $\operatorname{sen} x$ de $u$: $2u^2 - u - 1 = 0$, com $u = 1$ ou $u = -\frac{1}{2}$.
+>
+> $\operatorname{sen} x = 1$: $x = 90°$.
+>
+> $\operatorname{sen} x = -\frac{1}{2}$: $x = 210°$ ou $x = 330°$.
+>
+> Três soluções.
+
+**12.** Resolva $\operatorname{sen} 2x = \cos x$ entre $0°$ e $360°$.
+
+> [!resposta] Ver a resolução
+>
+> Abra: $2\operatorname{sen} x \cos x - \cos x = 0$. **Não** divida por $\cos x$. Ponha em evidência.
+>
+> $\cos x \,(2\operatorname{sen} x - 1) = 0$
+>
+> $\cos x = 0$: $90°$ e $270°$.
+>
+> $\operatorname{sen} x = \frac{1}{2}$: $30°$ e $150°$.
+>
+> Quem dividiu perdeu as duas primeiras.
+
+**13.** Prove que $\dfrac{1 - \cos 2x}{\operatorname{sen} 2x} = \tg x$.
+
+> [!resposta] Ver a resolução
+>
+> Em cima, use $\cos 2x = 1 - 2\operatorname{sen}^2 x$: sobra $2\operatorname{sen}^2 x$.
+>
+> Embaixo: $2\operatorname{sen} x \cos x$.
+>
+> $$
+> \frac{2\operatorname{sen}^2 x}{2\operatorname{sen} x \cos x} = \frac{\operatorname{sen} x}{\cos x} = \tg x
+> $$
+
+**14.** Calcule sem calculadora: $\cos 75° + \cos 15°$.
+
+> [!resposta] Ver a resolução
+>
+> Soma vira produto: $2\cos\frac{75 + 15}{2}\cos\frac{75 - 15}{2}$.
+>
+> $$
+> 2\cos 45° \cos 30° = 2 \cdot \frac{\sqrt{2}}{2} \cdot \frac{\sqrt{3}}{2} = \frac{\sqrt{6}}{2}
+> $$
+>
+> Cerca de $1,22$.
+
+**15.** $\operatorname{sen} x + \cos x = 1,2$. Quanto vale $\operatorname{sen} 2x$?
+
+> [!resposta] Ver a resolução
+>
+> Eleve os dois lados ao quadrado.
+>
+> $\operatorname{sen}^2 x + \cos^2 x + 2\operatorname{sen} x \cos x = 1,44$
+>
+> Os dois primeiros somam 1, e o resto é $\operatorname{sen} 2x$.
+>
+> $\operatorname{sen} 2x = 0,44$. Nem foi preciso achar o ângulo.
+
+## Errou algum? Volte aqui
+
+- **1:** [Relação fundamental](/conceitos/relacao-fundamental-da-trigonometria)
+- **2, 6 e 13:** [Identidades](/conceitos/identidades-trigonometricas)
+- **3 e 7:** [Soma e diferença de ângulos](/conceitos/soma-e-diferenca-de-angulos)
+- **5, 8 e 15:** [Ângulo duplo e metade](/conceitos/angulo-duplo-e-angulo-metade)
+- **14:** [Transformar soma em produto](/conceitos/transformar-soma-em-produto)
+- **4, 9, 11 e 12:** [Equações trigonométricas](/conceitos/equacoes-trigonometricas)
+- **10:** [Inequações trigonométricas](/conceitos/inequacoes-trigonometricas)
+- **Esqueceu a fórmula?** [Fórmulas de trigonometria](/conceitos/formulas-de-trigonometria)
