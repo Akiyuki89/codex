@@ -68,10 +68,10 @@ Algumas somas continuam na mesma família:
 
 | Some duas | Dá |
 | --- | --- |
-| normais | normal: $\mu_1 + \mu_2$, $\sigma_1^2 + \sigma_2^2$ |
-| Poisson | Poisson: $\lambda_1 + \lambda_2$ |
-| binomiais, mesmo $p$ | binomial: $n_1 + n_2$ |
-| exponenciais, mesma taxa | gama |
+| [normais](/conceitos/distribuicao-normal) | normal: $\mu_1 + \mu_2$, $\sigma_1^2 + \sigma_2^2$ |
+| [Poisson](/conceitos/distribuicao-de-poisson) | Poisson: $\lambda_1 + \lambda_2$ |
+| [binomiais](/conceitos/distribuicao-binomial), mesmo $p$ | binomial: $n_1 + n_2$ |
+| [exponenciais](/conceitos/distribuicao-exponencial), mesma taxa | [gama](/conceitos/distribuicao-gama) |
 
 **Exemplo:** duas pessoas, com pesos normais de média 70 e desvio 6 e de média 60 e desvio 8. O peso das duas juntas é normal, com média 130 e desvio $\sqrt{36 + 64} = 10$.
 

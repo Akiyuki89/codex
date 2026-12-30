@@ -73,7 +73,7 @@ A **mediana** é onde $F(x) = 0{,}5$: $x = \sqrt{2} \approx 1{,}41$.
 
 > [!sim] Onde você já viu
 >
-> “90% dos pedidos respondem em até 300 ms” é uma frase sobre $F$: $F(300) = 0{,}9$. Toda tabela da normal também é uma lista de valores de $F$.
+> “90% dos pedidos respondem em até 300 ms” é uma frase sobre $F$: $F(300) = 0{,}9$. Toda [tabela da normal](/conceitos/tabela-da-normal) também é uma lista de valores de $F$.
 
 ## Treine
 

@@ -66,7 +66,7 @@ export const probabilidade = {
     keywords: ["combinação", "sorteio", "loteria", "baralho", "pôquer", "urna", "sem reposição"],
     summary: "Contar os casos favoráveis e os possíveis com combinações, em vez de listar.",
     authored: true,
-    related: ["combinacao", "probabilidade", "arranjo-ou-combinacao"],
+    related: ["combinacao", "probabilidade", "distribuicao-hipergeometrica", "arranjo-ou-combinacao"],
   },
   "probabilidade-geometrica": {
     slug: "probabilidade-geometrica",
@@ -77,7 +77,7 @@ export const probabilidade = {
     keywords: ["geométrica", "área", "comprimento", "alvo", "encontro", "buffon", "contínua"],
     summary: "Quando não dá para contar casos, meça: comprimento sobre comprimento, área sobre área.",
     authored: true,
-    related: ["espaco-amostral-e-eventos", "funcao-densidade"],
+    related: ["espaco-amostral-e-eventos", "distribuicao-uniforme-continua", "funcao-densidade"],
   },
   "chance-e-odds": {
     slug: "chance-e-odds",

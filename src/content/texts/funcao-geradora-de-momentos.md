@@ -67,11 +67,11 @@ Nenhuma integral por partes.
 
 | Distribuição | $M(t)$ |
 | --- | --- |
-| Bernoulli | $1 - p + pe^t$ |
-| Binomial | $(1 - p + pe^t)^n$ |
-| Poisson | $e^{\lambda(e^t - 1)}$ |
-| Exponencial | $\frac{\lambda}{\lambda - t}$ |
-| Normal | $e^{\mu t + \sigma^2t^2/2}$ |
+| [Bernoulli](/conceitos/distribuicao-de-bernoulli) | $1 - p + pe^t$ |
+| [Binomial](/conceitos/distribuicao-binomial) | $(1 - p + pe^t)^n$ |
+| [Poisson](/conceitos/distribuicao-de-poisson) | $e^{\lambda(e^t - 1)}$ |
+| [Exponencial](/conceitos/distribuicao-exponencial) | $\frac{\lambda}{\lambda - t}$ |
+| [Normal](/conceitos/distribuicao-normal) | $e^{\mu t + \sigma^2t^2/2}$ |
 
 ## O superpoder: somas
 
@@ -91,7 +91,7 @@ O mesmo truque mostra que soma de normais é normal, e é o coração da prova d
 
 > [!nao] Nem sempre existe
 >
-> Em distribuições de cauda muito pesada, como a de Pareto, a média de $e^{tX}$ é infinita. Aí se usa a **função característica**, $E(e^{itX})$, com [números complexos](/conceitos/numeros-complexos), que existe sempre.
+> Em distribuições de cauda muito pesada, como a de [Pareto](/conceitos/distribuicao-de-pareto), a média de $e^{tX}$ é infinita. Aí se usa a **função característica**, $E(e^{itX})$, com [números complexos](/conceitos/numeros-complexos), que existe sempre.
 
 ## Treine
 

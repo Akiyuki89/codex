@@ -176,7 +176,7 @@ export const combinatoria = {
     keywords: ["multinomial", "grupos", "dividir", "equipes", "trinômio", "expansão"],
     summary: "Repartir pessoas em vários grupos de tamanhos marcados, e abrir potências com três ou mais letras.",
     authored: true,
-    related: ["permutacao-com-repeticao", "combinacao", "binomio-de-newton"],
+    related: ["permutacao-com-repeticao", "combinacao", "binomio-de-newton", "distribuicao-multinomial"],
   },
   "contar-caminhos-em-uma-grade": {
     slug: "contar-caminhos-em-uma-grade",

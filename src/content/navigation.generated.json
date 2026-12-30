@@ -10947,6 +10947,42 @@
       }
      },
      {
+      "label": "Submódulo V.4",
+      "href": "/modulos/matematica-5-4",
+      "parent": {
+       "label": "Módulo V",
+       "href": "/modulos/matematica-5"
+      },
+      "articles": {
+       "distribuicao-uniforme-discreta": "Distribuição uniforme discreta",
+       "distribuicao-de-bernoulli": "Distribuição de Bernoulli",
+       "distribuicao-binomial": "Distribuição binomial",
+       "distribuicao-geometrica": "Distribuição geométrica",
+       "distribuicao-binomial-negativa": "Distribuição binomial negativa",
+       "distribuicao-hipergeometrica": "Distribuição hipergeométrica",
+       "distribuicao-de-poisson": "Distribuição de Poisson",
+       "distribuicao-multinomial": "Distribuição multinomial",
+       "distribuicao-normal": "Distribuição normal",
+       "regra-68-95-99-7": "Regra 68-95-99,7",
+       "escore-z": "Escore z",
+       "tabela-da-normal": "Como usar a tabela da normal",
+       "aproximar-a-binomial-pela-normal": "Aproximar a binomial pela normal",
+       "normal-em-duas-dimensoes": "Normal em duas dimensões",
+       "distribuicao-uniforme-continua": "Distribuição uniforme contínua",
+       "distribuicao-exponencial": "Distribuição exponencial",
+       "distribuicao-gama": "Distribuição gama",
+       "distribuicao-beta": "Distribuição beta",
+       "distribuicao-log-normal": "Distribuição log-normal",
+       "distribuicao-de-weibull": "Distribuição de Weibull",
+       "distribuicao-de-pareto": "Distribuição de Pareto",
+       "distribuicao-qui-quadrado": "Distribuição qui-quadrado",
+       "distribuicao-t-de-student": "Distribuição t de Student",
+       "distribuicao-f": "Distribuição F",
+       "qual-distribuicao-usar": "Qual distribuição usar",
+       "cheat-sheet-de-distribuicoes": "Cheat sheet de distribuições"
+      }
+     },
+     {
       "label": "Módulo VI",
       "href": "/modulos/matematica-6",
       "articles": {

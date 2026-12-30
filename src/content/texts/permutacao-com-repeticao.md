@@ -68,7 +68,7 @@ $720 \div 12 = 60$
 
 **Uma moeda foi lançada 5 vezes e deu 3 caras e 2 coroas. Em quantas ordens isso pode ter acontecido?**
 
-É a palavra CCCKK: $\frac{5!}{3!\,2!} = 10$. Essa conta é o coração da distribuição binomial.
+É a palavra CCCKK: $\frac{5!}{3!\,2!} = 10$. Essa conta é o coração da [distribuição binomial](/conceitos/distribuicao-binomial).
 
 Quando há só **dois** tipos, a fórmula é a da [combinação](/conceitos/combinacao): escolher em quais 3 das 5 posições ficam as caras.
 

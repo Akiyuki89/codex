@@ -55,7 +55,7 @@ $$
 f_Y(y) = \frac{1}{|a|}\,f_X\left(\frac{y - b}{a}\right)
 $$
 
-Esticou 3 vezes na largura, a altura cai a um terço: a área continua 1. É assim que se passa de qualquer normal para a padrão, com o escore z.
+Esticou 3 vezes na largura, a altura cai a um terço: a área continua 1. É assim que se passa de qualquer normal para a padrão, com o [escore z](/conceitos/escore-z).
 
 ## Quando a função não é de mão única
 
@@ -65,7 +65,7 @@ $$
 F_Y(y) = P(-\sqrt{y} \le X \le \sqrt{y})
 $$
 
-O resultado tem nome: é a qui-quadrado com 1 grau de liberdade.
+O resultado tem nome: é a [qui-quadrado](/conceitos/distribuicao-qui-quadrado) com 1 grau de liberdade.
 
 > [!atencao] Esquecer o fator
 >

@@ -3757,6 +3757,160 @@
 - Variâncias somam só com independência, e a diferença também soma.
 - Covariância zero não garante independência.
 
+## distribuicao-uniforme-discreta
+- Cada um dos n valores tem chance 1 sobre n.
+- A média fica no meio entre o menor e o maior.
+- Só use quando não há motivo para um valor sair mais que o outro.
+
+## distribuicao-de-bernoulli
+- Vale 1 com chance p e 0 com chance 1 menos p.
+- A média é a própria chance p.
+- A variância é p vezes (1 menos p), máxima em 50%.
+- Repetida, ela gera a binomial, a geométrica e outras.
+
+## distribuicao-binomial
+- Número fixo de tentativas, independentes, com a mesma chance.
+- Combinação conta as ordens; as potências dão a chance de cada ordem.
+- Média n vezes p; variância n vezes p vezes (1 menos p).
+- Sem reposição em população pequena, use a hipergeométrica.
+
+## distribuicao-geometrica
+- Conta as tentativas até o primeiro sucesso.
+- A média é 1 dividido por p.
+- O valor mais provável é sempre 1.
+- Não tem memória: ter esperado muito não ajuda.
+
+## distribuicao-binomial-negativa
+- Conta as tentativas até juntar r sucessos.
+- A última tentativa é sempre um sucesso.
+- É a soma de r geométricas.
+- Serve também para contagens que variam mais que a Poisson.
+
+## distribuicao-hipergeometrica
+- Tira sem devolver, de uma população com tamanho conhecido.
+- É combinação dos bons vezes combinação dos ruins, dividida pelo total.
+- A média é a mesma da binomial, e a variância é menor.
+- Se a amostra é pequena perto da população, a binomial serve.
+
+## distribuicao-de-poisson
+- Conta ocorrências em um tempo ou espaço fixo.
+- Basta um número: a média lambda.
+- Média e variância são iguais.
+- É a binomial com muitas tentativas e chance pequena.
+
+## distribuicao-multinomial
+- Cada tentativa cai em uma entre várias categorias.
+- O coeficiente multinomial conta as ordens.
+- Olhando uma categoria só, volta a ser binomial.
+- As contagens são ligadas: se uma sobe, as outras descem.
+
+## distribuicao-normal
+- Dois números a definem: a média (centro) e o desvio (largura).
+- É simétrica: média, mediana e moda são iguais.
+- Aparece quando muitos efeitos pequenos se somam.
+- Renda, preços e tempos de espera não são normais.
+
+## regra-68-95-99-7
+- Até 1 desvio: 68%. Até 2: 95%. Até 3: 99,7%.
+- Só vale para dados com formato de sino.
+- Fora de 2 desvios, 5%: metade de cada lado.
+- Para 95% exatos, use 1,96 em vez de 2.
+
+## escore-z
+- Tire a média e divida pelo desvio.
+- Positivo: acima da média. Negativo: abaixo.
+- Permite comparar coisas de unidades diferentes.
+- Para voltar, multiplique pelo desvio e some a média.
+
+## tabela-da-normal
+- Sempre desenhe a curva e pinte a área pedida.
+- A tabela dá a área à esquerda de z.
+- Área à direita: 1 menos a tabela.
+- Entre dois valores: tabela do maior menos a do menor.
+
+## aproximar-a-binomial-pela-normal
+- Use a normal com a mesma média e o mesmo desvio da binomial.
+- Vale bem quando np e n(1 menos p) passam de 10.
+- Ajuste meio ponto: a barra 60 vai de 59,5 a 60,5.
+- Com p muito pequeno, use a Poisson.
+
+## normal-em-duas-dimensoes
+- Um vetor de médias diz onde fica o topo.
+- A matriz de covariância diz o formato e a inclinação.
+- As curvas de mesmo nível são elipses.
+- Fatias e sombras dela também são normais.
+
+## distribuicao-uniforme-continua
+- A densidade é constante: 1 sobre o tamanho do intervalo.
+- A chance de um pedaço é o tamanho dele dividido pelo total.
+- A média é o meio do intervalo.
+- É a base de todo sorteio feito por computador.
+
+## distribuicao-exponencial
+- É a espera até o próximo evento, quando eles vêm ao acaso com taxa constante.
+- A média é 1 dividido pela taxa.
+- A chance de passar de x é e elevado a menos taxa vezes x.
+- Não tem memória.
+
+## distribuicao-gama
+- É a soma de várias esperas exponenciais.
+- Tem dois botões: a forma (quantos eventos) e a taxa.
+- Com forma 1, é a exponencial; com forma grande, parece a normal.
+- A função gama é o fatorial que aceita números quebrados.
+
+## distribuicao-beta
+- Só dá valores entre 0 e 1: serve para proporções.
+- Pense em a acertos e b erros já vistos.
+- A média é a sobre a mais b.
+- Quanto maior a soma, mais fina a curva.
+
+## distribuicao-log-normal
+- X é log-normal quando o logaritmo de X é normal.
+- Aparece quando muitas causas multiplicam em vez de somar.
+- É positiva e tem uma cauda comprida para a direita.
+- A média fica acima da mediana.
+
+## distribuicao-de-weibull
+- O botão k diz como o risco muda com a idade.
+- k menor que 1: quebra cedo. k igual a 1: exponencial. k maior que 1: desgaste.
+- A escala é o tempo em que 63% já falharam.
+- Serve para vida útil de peças e velocidade do vento.
+
+## distribuicao-de-pareto
+- A cauda cai devagar: gigantes não são tão raros.
+- 80/20: poucos concentram a maior parte.
+- Se o expoente for até 1, a média é infinita; até 2, a variância é infinita.
+- No gráfico com logaritmo nos dois eixos, vira uma reta.
+
+## distribuicao-qui-quadrado
+- Some os quadrados de escores z independentes.
+- A quantidade de parcelas livres são os graus de liberdade.
+- A média é o número de graus de liberdade.
+- Nunca é negativa e é torta para a direita.
+
+## distribuicao-t-de-student
+- Use quando o desvio foi calculado da própria amostra.
+- Parece a normal, com caudas mais grossas.
+- Quanto menor a amostra, maior o desconto.
+- Com mais de 30 dados, quase vira a normal.
+
+## distribuicao-f
+- É a divisão de duas variâncias estimadas.
+- Perto de 1: espalhamentos parecidos.
+- Tem dois graus de liberdade: um para cima e um para baixo.
+- É a base da ANOVA.
+
+## qual-distribuicao-usar
+- Conta ou mede? Essa é a primeira pergunta.
+- O que está fixo: as tentativas, os sucessos ou o tempo?
+- Confira as condições: independência e chance constante.
+- Olhe os dados: nenhum modelo dispensa o gráfico.
+
+## cheat-sheet-de-distribuicoes
+- Discretas de contagem, contínuas de medida e as três de teste.
+- Poisson e exponencial são duas vistas do mesmo processo.
+- Quase todas viram normal quando o tamanho cresce.
+
 ## arremesso-previsto
 - Um motor gráfico pequeno, feito do zero, leva pontos do espaço para a tela.
 - Um previsor faz o caminho contrário: dos pontos na tela, descobre o arremesso.

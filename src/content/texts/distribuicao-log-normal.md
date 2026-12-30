@@ -1,0 +1,88 @@
+> [!definicao]
+>
+> $X > 0$ tem distribuição **log-normal** se $\ln X$ é [normal](/conceitos/distribuicao-normal) com média $\mu$ e desvio $\sigma$.
+
+$$
+\text{mediana} = e^{\mu} \qquad E(X) = e^{\mu + \sigma^2/2} \qquad \text{moda} = e^{\mu - \sigma^2}
+$$
+
+> [!analogia] O salário com aumentos
+>
+> Ninguém recebe aumento de “300 reais para todos”: recebe **10%**. Dez por cento de quem ganha muito é muito. Depois de anos multiplicando, a maioria fica embolada embaixo e uns poucos disparam. Somar empurrõezinhos dá o sino. **Multiplicar** empurrõezinhos dá a log-normal.
+
+```figura
+titulo: A cauda puxa a média
+plano: -0.5 12.5 -0.05 0.72
+altura: 260
+eixos: x
+marcas: 2 0
+controle: s 0.2 1.1 0.7 0.1
+leitura: mediana {exp(1)}, média {exp(1+s^2/2)}
+curva verde: 0.3989/(x*s)*exp(-((ln(x)-1)/s)^2/2) 0.02 12.5
+segmento lilas: exp(1) 0 exp(1) 0.3989/(exp(1)*s) | mediana @ 1.7 0.66
+segmento ambar: exp(1+s^2/2) 0 exp(1+s^2/2) 0.42 | média @ 4.8 0.47
+```
+
+## Passo a passo
+
+**A renda de uma cidade é log-normal, com $\mu = 7{,}6$ e $\sigma = 0{,}8$ (no logaritmo de reais).**
+
+### 1. Mediana
+
+$e^{7,6} \approx 2\,000$ reais
+
+### 2. Média
+
+$e^{7,6 + 0,32} \approx 2\,750$ reais
+
+### 3. Quem passa de 5 000?
+
+$z = \frac{\ln 5000 - 7{,}6}{0{,}8} = \frac{8{,}517 - 7{,}6}{0{,}8} \approx 1{,}15$
+
+### 4. Tabela
+
+$\approx 12{,}6\%$
+
+Mais de **65%** da cidade ganha menos que a média. Quando alguém disser “a renda média é 2 750”, pergunte pela mediana.
+
+## A regra dos desvios vira multiplicação
+
+Na normal: 68% entre $\mu - \sigma$ e $\mu + \sigma$. Na log-normal: 68% entre
+
+$$
+\frac{\text{mediana}}{e^{\sigma}} \quad\text{e}\quad \text{mediana} \cdot e^{\sigma}
+$$
+
+No exemplo, $e^{0,8} \approx 2{,}2$: de 900 a 4 450 reais. Em vez de “mais ou menos”, diga “**vezes ou dividido por**”.
+
+## Onde aparece
+
+Renda (menos a dos muito ricos), preço de imóveis, tamanho de arquivos, tempo de resposta de servidores, concentração de poluentes, duração de conversas.
+
+> [!sim] O teste do logaritmo
+>
+> Seus dados são positivos e tortos para a direita? Tire o logaritmo de tudo e faça o histograma de novo. Se virar um sino, é log-normal, e toda a teoria da normal volta a valer, no mundo dos logaritmos.
+
+> [!atencao] Voltar da média do log não dá a média
+>
+> $e^{\text{média dos logs}}$ é a **mediana** (e a média geométrica), e não a média. Falta o $\frac{\sigma^2}{2}$. É a [desigualdade de Jensen](/conceitos/esperanca-de-uma-funcao).
+
+## Treine
+
+**1.** $\ln X$ é normal com média 0 e desvio 1. Mediana e média de $X$?
+
+> [!resposta] Ver a resposta
+>
+> $1$ e $e^{0,5} \approx 1{,}65$.
+
+**2.** O tempo de resposta tem mediana 100 ms e $\sigma = 0{,}5$. Percentil 97,5?
+
+> [!resposta] Ver a resposta
+>
+> $100 \cdot e^{1,96 \cdot 0,5} \approx 266$ ms.
+
+**3.** O produto de duas log-normais independentes é o quê?
+
+> [!resposta] Ver a resposta
+>
+> Log-normal: os logaritmos somam, e soma de normais é normal.

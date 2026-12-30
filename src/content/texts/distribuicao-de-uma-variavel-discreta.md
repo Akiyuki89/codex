@@ -74,7 +74,7 @@ A soma é $\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \cdots = 1$, uma [série ge
 
 > [!sim] Você não precisa inventar sempre
 >
-> Algumas tabelas aparecem tanto que têm nome e fórmula pronta: binomial, Poisson, geométrica. O próximo módulo é um catálogo delas.
+> Algumas tabelas aparecem tanto que têm nome e fórmula pronta: [binomial](/conceitos/distribuicao-binomial), [Poisson](/conceitos/distribuicao-de-poisson), [geométrica](/conceitos/distribuicao-geometrica). O próximo módulo é um catálogo delas.
 
 ## Treine
 

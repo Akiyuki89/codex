@@ -22,7 +22,7 @@ export const variaveisAleatorias = {
     keywords: ["distribuição", "função de probabilidade", "massa", "tabela", "barras", "soma 1"],
     summary: "A tabela que diz cada valor possível e a chance de cada um.",
     authored: true,
-    related: ["variavel-aleatoria", "funcao-de-distribuicao-acumulada", "valor-esperado"],
+    related: ["variavel-aleatoria", "funcao-de-distribuicao-acumulada", "valor-esperado", "qual-distribuicao-usar"],
   },
   "funcao-densidade": {
     slug: "funcao-densidade",
@@ -33,7 +33,7 @@ export const variaveisAleatorias = {
     keywords: ["densidade", "contínua", "área", "curva", "integral", "pdf"],
     summary: "Nas medidas contínuas a chance é a área embaixo da curva, e não a altura.",
     authored: true,
-    related: ["integral-definida", "variavel-aleatoria", "funcao-de-distribuicao-acumulada"],
+    related: ["integral-definida", "variavel-aleatoria", "funcao-de-distribuicao-acumulada", "distribuicao-uniforme-continua"],
   },
   "funcao-de-distribuicao-acumulada": {
     slug: "funcao-de-distribuicao-acumulada",
@@ -187,6 +187,6 @@ export const variaveisAleatorias = {
     keywords: ["resumo", "fórmulas", "esperança", "variância", "densidade", "covariância", "cola"],
     summary: "Discreta e contínua lado a lado, com todas as regras de média, variância e covariância.",
     authored: true,
-    related: ["valor-esperado", "propriedades-da-variancia", "covariancia"],
+    related: ["valor-esperado", "propriedades-da-variancia", "covariancia", "cheat-sheet-de-distribuicoes"],
   },
 } satisfies ConceptMap;
