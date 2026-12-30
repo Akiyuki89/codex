@@ -1906,6 +1906,139 @@
 - A mudança boa precisa passar, e rápido.
 - Uma esteira verde não é prova de segurança.
 
+## politica-norma-e-procedimento
+- Política: o porquê e a direção, em uma página.
+- Norma: a regra, que dá para conferir.
+- Procedimento: o passo a passo de quem faz.
+- Todo documento tem dono e data de revisão.
+- Regra que ninguém consegue cumprir ensina a descumprir.
+
+## nist-csf-2-0-por-funcoes
+- Governar, identificar, proteger, detectar, responder, recuperar.
+- Ele diz o que alcançar, e não como.
+- Perfil atual menos perfil alvo é o seu plano.
+- Todo mundo investe em proteger e esquece o resto.
+- É gratuito, voluntário e não tem certificado.
+
+## iso-27001-o-caminho-da-certificacao
+- Ela certifica um jeito de cuidar, e não um produto.
+- O escopo decide o tamanho e a utilidade.
+- Cada um dos 93 controles: uso ou não, e por quê.
+- Auditoria interna vem antes da de fora.
+- O certificado dura três anos, com visitas anuais.
+
+## cis-controls-por-onde-comecar
+- Uma lista de ações, em ordem de importância.
+- Comece pelo grupo 1: 56 ações.
+- As duas primeiras são listas do que você tem.
+- Não se protege o que não se sabe que existe.
+- É grátis e não tem certificado.
+
+## pci-dss-para-quem-recebe-cartao
+- Vale para quem guarda, processa ou transmite cartão.
+- Não encostar no número é a melhor defesa.
+- O código de segurança nunca se guarda.
+- Mesmo com página de terceiro, há deveres.
+- Procure cartões em registros e planilhas.
+
+## soc-2-explicado
+- É um relatório de auditoria, feito por contadores.
+- Tipo 1 é uma foto; Tipo 2 é um filme.
+- Segurança é obrigatória; o resto, escolha.
+- Ao receber um, vá direto às exceções.
+- Há deveres que ele deixa para você.
+
+## calcular-e-tratar-riscos-na-pratica
+- Risco é um acontecimento, com chance e estrago.
+- Use faixas: menor, provável e maior.
+- Simular mostra o ano ruim, que a média esconde.
+- Quatro saídas: reduzir, passar, evitar, aceitar.
+- Aceitar é decisão de quem responde por ela.
+
+## risco-de-fornecedores
+- Separe por importância antes de perguntar.
+- Poucas perguntas, com prova, valem mais que cem.
+- O contrato decide o que acontece no dia ruim.
+- Lembre dos fornecedores do seu fornecedor.
+- Planeje a saída antes de entrar.
+
+## continuidade-de-negocios-bia-rto-e-rpo
+- RTO: em quanto tempo precisa voltar.
+- RPO: quanto trabalho se aceita perder.
+- Quem responde é o negócio, e não a TI.
+- A promessa só vale depois de medida.
+- Tenha um jeito de funcionar no papel.
+
+## seguro-cibernetico
+- Serve para o ano ruim, e não para o dia a dia.
+- Ele não substitui cópias nem segundo fator.
+- Leia as exclusões antes das coberturas.
+- Responda ao questionário com provas.
+- Avise a seguradora antes de contratar socorro.
+
+## metricas-que-a-diretoria-entende
+- Todo número precisa mudar alguma decisão.
+- Compare com a meta e com o mês passado.
+- Porcentagem sem a base engana.
+- Mostre o que piorou, na primeira linha.
+- Termine com um pedido claro.
+
+## lgpd-para-quem-desenvolve
+- Antes da coluna, a pergunta: para quê?
+- Cada uso tem um motivo previsto em lei.
+- Consentimento é só um deles, e pode ser retirado.
+- Dado tem data para sair do banco.
+- Quem programa decide mais do que imagina.
+
+## mapear-os-dados-pessoais
+- Siga o dado: entra, fica, circula, sai, some.
+- Pergunte às pessoas e confira nas máquinas.
+- O nome da coluna mente; olhe o conteúdo.
+- Planilha na área de trabalho também conta.
+- Mapa sem atualização vira ficção.
+
+## anonimizar-e-pseudonimizar
+- Pseudônimo tem volta; anônimo não deveria ter.
+- Hash simples de CPF se desfaz por tentativa.
+- Sem nome, a combinação ainda identifica.
+- Generalize até haver vários iguais.
+- Anônimo hoje pode deixar de ser amanhã.
+
+## privacidade-desde-o-projeto
+- A pergunta entra no desenho, e não na véspera.
+- Peça menos, guarde menos, mostre menos.
+- O padrão protege quem não mexe em nada.
+- Risco alto pede um relatório de impacto.
+- Quase sempre o resultado é mais simples.
+
+## direitos-do-titular-na-pratica
+- Confirme quem pede, sem exigir demais.
+- Declaração completa em até quinze dias.
+- Um programa junta; uma pessoa revisa.
+- Apagar tem exceções previstas em lei.
+- Todo pedido recebe resposta, até o negado.
+
+## auditoria-evidencias-e-achados
+- Auditar é comparar a regra com o que aconteceu.
+- Prova boa vem do sistema, com data.
+- A amostra se sorteia; ninguém escolhe.
+- Achado bem escrito tem cinco partes.
+- Conserte a causa, e não só o caso.
+
+## montar-um-programa-de-conscientizacao
+- Escolha comportamentos, e não assuntos.
+- Pouco, sempre e na hora certa.
+- Facilite o certo antes de cobrar.
+- Conte quem avisou, e não quem errou.
+- O exemplo da direção vale mais que o cartaz.
+
+## seguranca-para-empresa-pequena
+- Pequena também é alvo: o golpe é automático.
+- E-mail e banco primeiro.
+- Uma cópia que ninguém consegue apagar.
+- Combinem uma regra para pagamentos.
+- Uma folha na parede vale por um manual.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.

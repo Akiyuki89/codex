@@ -11883,6 +11883,31 @@
     }
    },
    {
+    "label": "Módulo XXIX",
+    "href": "/modulos/cybersec-devsecops-29",
+    "articles": {
+     "politica-norma-e-procedimento": "Política, norma e procedimento",
+     "nist-csf-2-0-por-funcoes": "NIST CSF 2.0 por funções",
+     "iso-27001-o-caminho-da-certificacao": "ISO 27001: o caminho da certificação",
+     "cis-controls-por-onde-comecar": "CIS Controls: por onde começar",
+     "pci-dss-para-quem-recebe-cartao": "PCI DSS para quem recebe cartão",
+     "soc-2-explicado": "SOC 2 explicado",
+     "calcular-e-tratar-riscos-na-pratica": "Calcular e tratar riscos na prática",
+     "risco-de-fornecedores": "Risco de fornecedores",
+     "continuidade-de-negocios-bia-rto-e-rpo": "Continuidade de negócios: BIA, RTO e RPO",
+     "seguro-cibernetico": "Seguro cibernético",
+     "metricas-que-a-diretoria-entende": "Métricas que a diretoria entende",
+     "lgpd-para-quem-desenvolve": "LGPD para quem desenvolve",
+     "mapear-os-dados-pessoais": "Mapear os dados pessoais",
+     "anonimizar-e-pseudonimizar": "Anonimizar e pseudonimizar",
+     "privacidade-desde-o-projeto": "Privacidade desde o projeto",
+     "direitos-do-titular-na-pratica": "Direitos do titular na prática",
+     "auditoria-evidencias-e-achados": "Auditoria: evidências e achados",
+     "montar-um-programa-de-conscientizacao": "Montar um programa de conscientização",
+     "seguranca-para-empresa-pequena": "Segurança para empresa pequena"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {
