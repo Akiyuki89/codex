@@ -18845,19 +18845,19 @@ export const curriculum = {
         {
           title: "Juntar os lados",
           topics: [
-            { planned: "Emular um adversário com o ATT&CK" },
-            { planned: "Planejar um exercício de Purple Team" },
-            { planned: "Medir o que foi detectado" },
+            "emular-um-adversario-com-o-attack",
+            "planejar-um-exercicio-de-purple-team",
+            "medir-o-que-foi-detectado",
           ],
         },
         {
           title: "Missões completas",
           topics: [
-            { planned: "Missão: o ataque de phishing, dos dois lados" },
-            { planned: "Missão: ransomware simulado e recuperação" },
-            { planned: "Missão: a web, o servidor e o domínio" },
-            { planned: "Missão: a chave de nuvem que vazou" },
-            { planned: "Missão: capture a bandeira do CODEX" },
+            "missao-o-ataque-de-phishing-dos-dois-lados",
+            "missao-ransomware-simulado-e-recuperacao",
+            "missao-a-web-o-servidor-e-o-dominio",
+            "missao-a-chave-de-nuvem-que-vazou",
+            "missao-capture-a-bandeira-do-codex",
           ],
         },
       ],

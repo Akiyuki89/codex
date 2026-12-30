@@ -198578,6 +198578,291 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "treino-do-adversario": {
+    title: "O treino contra o próximo time",
+    pieces: {
+      "vid": { label: "os vídeos", width: 77 },
+      "res": { label: "reservas", width: 72 },
+      "tit": { label: "titulares", width: 77 },
+      "sab": { label: "sábado", width: 66 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Primeiro, estudar quem vem.",
+        places: { "vid": [90, 125, "lilas"], "res": [260, 125] },
+        links: [{ from: "vid", to: "res", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Os reservas repetem as jogadas.",
+        places: { "res": [90, 125, "lilas"], "tit": [260, 125] },
+        links: [{ from: "res", to: "tit", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Os titulares aprendem a ver.",
+        places: { "tit": [180, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "No sábado, nada é novidade.",
+        places: { "tit": [90, 125, "verde"], "sab": [260, 125, "verde"] },
+        links: [{ from: "tit", to: "sab", tone: "verde" }],
+      },
+    ],
+  },
+  "ensaio-geral": {
+    title: "O ensaio geral do teatro",
+    pieces: {
+      "cen": { label: "a cena", width: 64 },
+      "por": { label: "a porta", width: 66 },
+      "ole": { label: "óleo", width: 50 },
+      "ama": { label: "amanhã", width: 68 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O ensaio corre até a porta.",
+        places: { "cen": [90, 125, "lilas"], "por": [260, 125] },
+        links: [{ from: "cen", to: "por", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "A porta emperra, e a cena para.",
+        places: { "cen": [90, 125], "por": [260, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Alguém conserta na hora.",
+        places: { "ole": [90, 125, "verde"], "por": [260, 125, "verde"] },
+        links: [{ from: "ole", to: "por", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "A cena recomeça e passa.",
+        places: { "cen": [70, 125, "verde"], "por": [180, 125, "verde"], "ama": [290, 125, "verde"] },
+        links: [{ from: "cen", to: "por", tone: "verde" }, { from: "por", to: "ama", tone: "verde" }],
+      },
+    ],
+  },
+  "sirene-no-porao": {
+    title: "O alarme de incêndio do colégio",
+    pieces: {
+      "fum": { label: "fumaça", width: 66 },
+      "sen": { label: "sensor", width: 62 },
+      "sir": { label: "sirene", width: 60 },
+      "gen": { label: "alguém", width: 66 },
+      "ext": { label: "extintor", width: 72 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O sensor piscou no corredor vazio.",
+        places: { "fum": [90, 125, "erro"], "sen": [260, 125, "lilas"] },
+        links: [{ from: "fum", to: "sen", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "A sirene tocou no porão trancado.",
+        places: { "sen": [90, 125], "sir": [260, 125, "erro"] },
+        links: [{ from: "sen", to: "sir", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Só vale quando chega a alguém.",
+        places: { "sir": [90, 125], "gen": [260, 125, "verde"] },
+        links: [{ from: "sir", to: "gen", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "E quando alguém age.",
+        places: { "gen": [90, 125, "verde"], "ext": [260, 125, "verde"] },
+        links: [{ from: "gen", to: "ext", tone: "verde" }],
+      },
+    ],
+  },
+  "bilhete-falso-na-classe": {
+    title: "O bilhete falso na classe",
+    pieces: {
+      "bil": { label: "bilhete falso", width: 107 },
+      "doz": { label: "12 receberam", width: 100 },
+      "doi": { label: "2 abriram", width: 78 },
+      "uma": { label: "1 respondeu", width: 92 },
+      "arm": { label: "o armário", width: 77 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O bilhete chegou a doze.",
+        places: { "bil": [90, 125, "erro"], "doz": [260, 125] },
+        links: [{ from: "bil", to: "doz", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Dois abriram, uma respondeu.",
+        places: { "doi": [90, 125, "lilas"], "uma": [260, 125, "erro"] },
+        links: [{ from: "doi", to: "uma", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Primeiro, proteger o armário.",
+        places: { "uma": [90, 125], "arm": [260, 125, "verde"] },
+        links: [{ from: "uma", to: "arm", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Depois, saber por onde entrou.",
+        places: { "arm": [90, 125, "verde"], "bil": [260, 125, "lilas"] },
+        links: [{ from: "arm", to: "bil", tone: "neutro" }],
+      },
+    ],
+  },
+  "bolo-no-chao": {
+    title: "O bolo de aniversário que caiu",
+    pieces: {
+      "bol": { label: "o bolo", width: 62 },
+      "chn": { label: "no chão", width: 66 },
+      "fre": { label: "o freezer", width: 77 },
+      "vaz": { label: "caixa vazia", width: 92 },
+      "seg": { label: "segundo bolo", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O bolo caiu, e faltam três horas.",
+        places: { "bol": [90, 125], "chn": [260, 125, "erro"] },
+        links: [{ from: "bol", to: "chn", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Há outro no freezer, garantem.",
+        places: { "fre": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Quem nunca abriu pode se assustar.",
+        places: { "fre": [90, 125], "vaz": [260, 125, "erro"] },
+        links: [{ from: "fre", to: "vaz", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Quem testou antes, serve na hora.",
+        places: { "fre": [90, 125], "seg": [260, 125, "verde"] },
+        links: [{ from: "fre", to: "seg", tone: "verde" }],
+      },
+    ],
+  },
+  "tres-cameras-da-galeria": {
+    title: "As três câmeras da galeria",
+    pieces: {
+      "ent": { label: "entrada", width: 68 },
+      "cor": { label: "corredor", width: 74 },
+      "joa": { label: "joalheria", width: 77 },
+      "hor": { label: "mesma hora", width: 88 },
+      "bon": { label: "boné vermelho", width: 107 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada câmera viu um pedaço.",
+        places: { "ent": [65, 125], "cor": [180, 125], "joa": [292, 125] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Primeiro, acertar os relógios.",
+        places: { "hor": [180, 50, "lilas"], "ent": [65, 170], "cor": [180, 170], "joa": [292, 170] },
+        links: [{ from: "hor", to: "cor", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Agora as fitas contam uma história.",
+        places: { "ent": [65, 125, "erro"], "cor": [180, 125, "erro"], "joa": [292, 125, "erro"] },
+        links: [{ from: "ent", to: "cor", tone: "erro" }, { from: "cor", to: "joa", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "E o boné tem nome e caminho.",
+        places: { "bon": [180, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "foto-do-cartao": {
+    title: "A foto do cartão",
+    pieces: {
+      "fot": { label: "a foto", width: 60 },
+      "apa": { label: "apagada", width: 72 },
+      "alg": { label: "já anotou", width: 78 },
+      "ban": { label: "o banco", width: 70 },
+      "adi": { label: "cartão extra", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A foto ficou um minuto no ar.",
+        places: { "fot": [90, 125, "erro"], "alg": [260, 125, "erro"] },
+        links: [{ from: "fot", to: "alg", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Apagar não faz ninguém esquecer.",
+        places: { "apa": [90, 125], "alg": [260, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Ligar para o banco resolve.",
+        places: { "ban": [90, 125, "verde"], "alg": [260, 125] },
+        links: [{ from: "ban", to: "alg", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "E é preciso achar o cartão extra.",
+        places: { "ban": [90, 125, "verde"], "adi": [260, 125, "erro"] },
+        links: [{ from: "ban", to: "adi", tone: "verde" }],
+      },
+    ],
+  },
+  "gincana-de-sabado": {
+    title: "A gincana de sábado",
+    pieces: {
+      "env": { label: "envelope", width: 74 },
+      "per": { label: "a pergunta", width: 85 },
+      "avi": { label: "mural de avisos", width: 123 },
+      "ban": { label: "a bandeira", width: 85 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cinco envelopes pela escola.",
+        places: { "env": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Cada um traz uma pergunta.",
+        places: { "env": [90, 125], "per": [260, 125, "lilas"] },
+        links: [{ from: "env", to: "per", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "A pista está onde ninguém lê.",
+        places: { "per": [90, 125], "avi": [255, 125, "lilas"] },
+        links: [{ from: "per", to: "avi", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "Quem lê com calma captura.",
+        places: { "avi": [95, 125, "verde"], "ban": [265, 125, "verde"] },
+        links: [{ from: "avi", to: "ban", tone: "verde" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

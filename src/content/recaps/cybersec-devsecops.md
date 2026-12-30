@@ -2109,6 +2109,62 @@
 - Atualização precisa de assinatura e versão.
 - Drone tem regra de voo e de privacidade.
 
+## emular-um-adversario-com-o-attack
+- Emular é repetir o comportamento conhecido.
+- O roteiro nasce de relatório, não da cabeça.
+- Cada passo vira uma ação inofensiva.
+- Antes de agir, escreva o rastro esperado.
+- Tudo o que se cria tem hora para sair.
+
+## planejar-um-exercicio-de-purple-team
+- O resultado é aprendizado, não placar.
+- Autorização escrita vem antes de tudo.
+- Alguém tem o poder de parar na hora.
+- Rode, olhe, conserte e rode de novo.
+- Sai da sala com dono e data por tarefa.
+
+## medir-o-que-foi-detectado
+- Ver no registro não é ser avisado.
+- Cinco degraus, do nada ao bloqueio.
+- Marque a hora do passo e a do aviso.
+- Compare o mesmo passo nos dois meses.
+- Um teste que passa vale para aquele teste.
+
+## missao-o-ataque-de-phishing-dos-dois-lados
+- Quem recebeu, clicou, digitou e foi usado.
+- O cabeçalho mostra se o remetente mentiu.
+- Trocar a senha não basta, há sessões.
+- Procure a regra que esconde respostas.
+- Uma barreira no meio corta o resto.
+
+## missao-ransomware-simulado-e-recuperacao
+- Cópia não testada é só esperança.
+- Um arquivo-isca avisa cedo e barato.
+- Escolha a cópia de antes do estrago.
+- Prove com resumo criptográfico, não no olho.
+- Cronometre: esse número vai para a diretoria.
+
+## missao-a-web-o-servidor-e-o-dominio
+- Cada sistema só viu um pedaço.
+- Acerte os relógios antes de comparar.
+- Siga a conta, não a máquina.
+- Conta de serviço não abre sessão de gente.
+- Cinco portas simples cortariam o caminho.
+
+## missao-a-chave-de-nuvem-que-vazou
+- Apagar o commit não traz a chave de volta.
+- Desative primeiro, investigue em seguida.
+- Procure o que a chave criou, não só leu.
+- Olhe todas as regiões, até as vazias.
+- O melhor conserto é não ter chave fixa.
+
+## missao-capture-a-bandeira-do-codex
+- Um arquivo Python monta tudo.
+- São cinco perguntas, do fácil ao médio.
+- Tudo é defesa: ler, comparar, decidir.
+- O conferidor não revela a resposta.
+- Travou por vinte minutos? Leia a dica.
+
 ## loja-com-devsecops
 - A loja é nossa, roda só na nossa máquina, e as falhas foram plantadas por nós.
 - Cada falha tem um teste, que falha antes da correção e passa depois.

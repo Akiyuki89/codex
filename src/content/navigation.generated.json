@@ -11924,6 +11924,20 @@
     }
    },
    {
+    "label": "Módulo XXXI",
+    "href": "/modulos/cybersec-devsecops-31",
+    "articles": {
+     "emular-um-adversario-com-o-attack": "Emular um adversário com o ATT&CK",
+     "planejar-um-exercicio-de-purple-team": "Planejar um exercício de Purple Team",
+     "medir-o-que-foi-detectado": "Medir o que foi detectado",
+     "missao-o-ataque-de-phishing-dos-dois-lados": "Missão: o ataque de phishing, dos dois lados",
+     "missao-ransomware-simulado-e-recuperacao": "Missão: ransomware simulado e recuperação",
+     "missao-a-web-o-servidor-e-o-dominio": "Missão: a web, o servidor e o domínio",
+     "missao-a-chave-de-nuvem-que-vazou": "Missão: a chave de nuvem que vazou",
+     "missao-capture-a-bandeira-do-codex": "Missão: capture a bandeira do CODEX"
+    }
+   },
+   {
     "label": "Módulo XXXIV",
     "href": "/modulos/cybersec-devsecops-34",
     "articles": {
