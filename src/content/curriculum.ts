@@ -13723,14 +13723,14 @@ export const curriculum = {
       sections: [
         {
           topics: [
-            { planned: "TLS e autenticação no Prometheus" },
-            { planned: "Não expor o /metrics na internet" },
-            { planned: "Login no Grafana: OAuth, LDAP e SAML" },
-            { planned: "Papéis e permissões" },
-            { planned: "Contas de serviço e tokens" },
-            { planned: "Segredos nos data sources" },
-            { planned: "Dados pessoais em métricas e logs" },
-            { planned: "Auditoria" },
+            "tls-e-autenticacao-no-prometheus",
+            "nao-expor-o-metrics-na-internet",
+            "login-unico-no-grafana",
+            "papeis-no-grafana",
+            "contas-de-servico-no-grafana",
+            "segredos-nos-data-sources",
+            "dados-pessoais-em-metricas-e-logs",
+            "auditoria-no-grafana",
           ],
         },
       ],

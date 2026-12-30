@@ -9765,6 +9765,20 @@
       }
      },
      {
+      "label": "Módulo XIII",
+      "href": "/modulos/prometheus-grafana-13",
+      "articles": {
+       "tls-e-autenticacao-no-prometheus": "TLS e autenticação no Prometheus",
+       "nao-expor-o-metrics-na-internet": "Não expor o /metrics na internet",
+       "login-unico-no-grafana": "Login no Grafana: OAuth, LDAP e SAML",
+       "papeis-no-grafana": "Papéis e permissões",
+       "contas-de-servico-no-grafana": "Contas de serviço e tokens",
+       "segredos-nos-data-sources": "Segredos nos data sources",
+       "dados-pessoais-em-metricas-e-logs": "Dados pessoais em métricas e logs",
+       "auditoria-no-grafana": "Auditoria"
+      }
+     },
+     {
       "label": "Módulo XV",
       "href": "/modulos/prometheus-grafana-15",
       "articles": {

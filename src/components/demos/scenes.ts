@@ -194011,6 +194011,291 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "sala-dos-disjuntores": {
+    title: "A sala dos disjuntores",
+    pieces: {
+      "qua": { label: "qualquer um", width: 105 },
+      "pro": { label: "Prometheus", width: 90 },
+      "sol": { label: "Sol, com senha", width: 120 },
+      "graf": { label: "Grafana", width: 75 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Sem senha, quem chega à porta vê e mexe.",
+        places: { "qua": [90, 125, "erro"], "pro": [260, 125, "erro"] },
+        links: [{ from: "qua", to: "pro", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Um arquivo liga o cadeado e a senha.",
+        places: { "qua": [90, 125], "pro": [260, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Quem tem a chave entra. Os outros recebem 401.",
+        places: { "sol": [80, 60, "verde"], "qua": [80, 190, "erro"], "pro": [270, 125] },
+        links: [{ from: "sol", to: "pro", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Não esqueça de dar a chave a quem consulta.",
+        places: { "graf": [90, 125, "verde"], "pro": [260, 125] },
+        links: [{ from: "graf", to: "pro", tone: "verde" }],
+      },
+    ],
+  },
+  "quadro-na-vitrine": {
+    title: "O quadro na vitrine",
+    pieces: {
+      "est": { label: "um estranho", width: 105 },
+      "pub": { label: "porta pública", width: 110 },
+      "met": { label: "/metrics", width: 80 },
+      "int": { label: "porta interna", width: 110 },
+      "pro": { label: "Prometheus", width: 90 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Na mesma porta da API, qualquer um lê as métricas.",
+        places: { "est": [90, 60, "erro"], "pub": [260, 60], "met": [260, 180, "erro"] },
+        links: [{ from: "est", to: "pub", tone: "erro" }, { from: "pub", to: "met", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Mude a página para uma porta só interna.",
+        places: { "met": [90, 125], "int": [260, 125, "lilas"] },
+        links: [{ from: "met", to: "int", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O Prometheus chega por dentro.",
+        places: { "pro": [90, 125, "verde"], "int": [260, 125, "verde"] },
+        links: [{ from: "pro", to: "int", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "De fora, a resposta é 404.",
+        places: { "est": [90, 125], "pub": [260, 125, "verde"] },
+        links: [{ from: "est", to: "pub", tone: "neutro" }],
+      },
+    ],
+  },
+  "chaves-na-portaria": {
+    title: "O molho de chaves",
+    pieces: {
+      "nav": { label: "navegador", width: 90 },
+      "graf": { label: "Grafana", width: 75 },
+      "ban": { label: "banco", width: 60 },
+      "sen": { label: "senha, cifrada", width: 115 },
+      "dad": { label: "só os dados", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O navegador pede o gráfico, sem senha do banco.",
+        places: { "nav": [90, 125], "graf": [260, 125, "lilas"] },
+        links: [{ from: "nav", to: "graf", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "O Grafana pega a senha, que está cifrada.",
+        places: { "graf": [180, 60, "lilas"], "sen": [180, 180] },
+        links: [{ from: "sen", to: "graf", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Ele consulta o banco em nome de quem pediu.",
+        places: { "graf": [90, 125, "lilas"], "ban": [260, 125] },
+        links: [{ from: "graf", to: "ban", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Voltam só os dados. A chave não sai dali.",
+        places: { "graf": [60, 125], "dad": [175, 125, "verde"], "nav": [290, 125] },
+        links: [],
+      },
+    ],
+  },
+  "tapete-da-entrada": {
+    title: "O tapete da entrada",
+    pieces: {
+      "pro": { label: "programa", width: 80 },
+      "cpf": { label: "CPF no log", width: 95 },
+      "all": { label: "Alloy: máscara", width: 125 },
+      "lok": { label: "Loki", width: 50 },
+      "cop": { label: "cópias, backup", width: 120 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Uma mensagem de erro leva o CPF para o log.",
+        places: { "pro": [90, 125], "cpf": [260, 125, "erro"] },
+        links: [{ from: "pro", to: "cpf", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "Sem filtro, ele se espalha por muitas cópias.",
+        places: { "cpf": [80, 125, "erro"], "lok": [270, 60, "erro"], "cop": [270, 190, "erro"] },
+        links: [{ from: "cpf", to: "lok", tone: "erro" }, { from: "cpf", to: "cop", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O coletor mascara no caminho.",
+        places: { "cpf": [90, 125, "erro"], "all": [260, 125, "lilas"] },
+        links: [{ from: "cpf", to: "all", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Melhor ainda: o programa nem escreve.",
+        places: { "pro": [90, 125, "verde"], "lok": [260, 125, "verde"] },
+        links: [{ from: "pro", to: "lok", tone: "verde" }],
+      },
+    ],
+  },
+  "cracha-do-predio": {
+    title: "O crachá do prédio",
+    pieces: {
+      "sol": { label: "Sol", width: 45 },
+      "graf": { label: "Grafana", width: 75 },
+      "por": { label: "provedor de login", width: 138 },
+      "edi": { label: "papel: Editor", width: 110 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A Sol pede para entrar no Grafana.",
+        places: { "sol": [90, 125], "graf": [260, 125, "lilas"] },
+        links: [{ from: "sol", to: "graf", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Ela se identifica no provedor da empresa.",
+        places: { "sol": [90, 125], "por": [255, 125, "lilas"] },
+        links: [{ from: "sol", to: "por", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O provedor diz ao Grafana quem ela é e o grupo.",
+        places: { "por": [90, 125, "verde"], "graf": [270, 125] },
+        links: [{ from: "por", to: "graf", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O grupo vira o papel, a cada login.",
+        places: { "graf": [90, 125], "edi": [260, 125, "verde"] },
+        links: [{ from: "graf", to: "edi", tone: "verde" }],
+      },
+    ],
+  },
+  "biblioteca-do-bairro": {
+    title: "A biblioteca do bairro",
+    pieces: {
+      "vie": { label: "Viewer", width: 70 },
+      "edi": { label: "Editor", width: 65 },
+      "adm": { label: "Admin", width: 65 },
+      "pai": { label: "painel", width: 60 },
+      "fon": { label: "data source", width: 105 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O Viewer lê o painel.",
+        places: { "vie": [90, 125, "verde"], "pai": [260, 125] },
+        links: [{ from: "vie", to: "pai", tone: "verde" }],
+      },
+      {
+        good: false,
+        caption: "O Editor também muda o painel.",
+        places: { "edi": [90, 125, "lilas"], "pai": [260, 125, "lilas"] },
+        links: [{ from: "edi", to: "pai", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O Admin cuida das fontes e das pessoas.",
+        places: { "adm": [90, 125, "lilas"], "fon": [260, 125] },
+        links: [{ from: "adm", to: "fon", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Atenção: o Viewer também consegue consultar a fonte.",
+        places: { "vie": [80, 60], "pai": [270, 60], "fon": [180, 190, "erro"] },
+        links: [{ from: "vie", to: "pai", tone: "neutro" }, { from: "vie", to: "fon", tone: "erro" }],
+      },
+    ],
+  },
+  "chave-do-entregador-de-agua": {
+    title: "A chave do entregador de água",
+    pieces: {
+      "voc": { label: "sua conta", width: 85 },
+      "rob": { label: "conta de serviço", width: 130 },
+      "tok": { label: "token, 90 dias", width: 120 },
+      "graf": { label: "Grafana", width: 75 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Não empreste a sua conta ao programa.",
+        places: { "voc": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Ele ganha uma própria, com um papel pequeno.",
+        places: { "rob": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "E um token com prazo, que aparece uma vez só.",
+        places: { "rob": [90, 125, "lilas"], "tok": [265, 125] },
+        links: [{ from: "rob", to: "tok", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Vazou? Apague o token, e só ele para.",
+        places: { "tok": [90, 125, "erro"], "graf": [265, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "caderno-da-portaria": {
+    title: "O caderno da portaria",
+    pieces: {
+      "bet": { label: "Beto salva", width: 90 },
+      "v2": { label: "versão 2", width: 80 },
+      "v3": { label: "versão 3", width: 80 },
+      "log": { label: "log do servidor", width: 125 },
+      "lon": { label: "Loki, em outra máquina", width: 180 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada salvamento vira uma versão com autor.",
+        places: { "bet": [90, 125], "v2": [260, 125, "lilas"] },
+        links: [{ from: "bet", to: "v2", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Voltar atrás cria outra. Nada se perde.",
+        places: { "v2": [90, 125], "v3": [260, 125, "verde"] },
+        links: [{ from: "v2", to: "v3", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O log anota quem chamou o quê.",
+        places: { "bet": [90, 125], "log": [260, 125, "lilas"] },
+        links: [{ from: "bet", to: "log", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Guarde o log longe de quem poderia apagá-lo.",
+        places: { "log": [180, 60], "lon": [180, 180, "verde"] },
+        links: [{ from: "log", to: "lon", tone: "verde" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

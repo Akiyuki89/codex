@@ -788,6 +788,62 @@
 - Poucas ações, cada uma com dono e prazo.
 - Escreva em até cinco dias, enquanto se lembra.
 
+## tls-e-autenticacao-no-prometheus
+- Por padrão, não há senha nem criptografia.
+- O arquivo web-config.yml liga as duas coisas.
+- A senha é guardada como hash, nunca em texto.
+- Quem coleta e quem consulta precisa receber a senha também.
+- A rede fechada continua sendo a primeira proteção.
+
+## nao-expor-o-metrics-na-internet
+- A página de métricas conta muito sobre o sistema.
+- O lugar mais limpo para ela é uma porta só interna.
+- Se ela divide a porta com a API, bloqueie no proxy.
+- Responder 404 diz menos do que 403.
+- Teste de fora, e deixe o teste rodando.
+
+## segredos-nos-data-sources
+- Senhas vão em secureJsonData, nunca em jsonData.
+- A API nunca devolve o valor de um segredo salvo.
+- No disco ele fica cifrado com a secret_key.
+- A secret_key de fábrica é pública; troque antes de usar.
+- Usuário só de leitura limita o dano de qualquer descuido.
+
+## dados-pessoais-em-metricas-e-logs
+- E-mail, CPF, telefone e IP são dados pessoais.
+- Em label de métrica, nunca.
+- Em log, só o necessário, de preferência um número interno.
+- O melhor lugar para tirar é no programa; o coletor é a rede de segurança.
+- Prazo curto de guarda é proteção também.
+
+## login-unico-no-grafana
+- Login único usa a conta que a pessoa já tem.
+- Quem sai da empresa perde o acesso em um lugar só.
+- OAuth e LDAP são gratuitos; SAML é da edição paga.
+- O papel pode vir do grupo da pessoa.
+- Guarde uma conta de emergência fora do login único.
+
+## papeis-no-grafana
+- Viewer lê, Editor muda painéis, Admin cuida da casa.
+- Dê permissão a times e pastas, não a pessoas e painéis.
+- Quase todo mundo deveria ser Viewer.
+- Esconder o painel não esconde o dado da fonte.
+- Permissão por data source é da edição paga.
+
+## contas-de-servico-no-grafana
+- Conta de serviço é a identidade de um programa.
+- Uma por uso, com o menor papel que resolve.
+- O token aparece uma vez só, na criação.
+- Dê prazo; um token eterno é uma porta esquecida.
+- Vazou? Apague o token primeiro e investigue depois.
+
+## auditoria-no-grafana
+- Cada salvamento de dashboard vira uma versão com autor.
+- Dá para comparar e voltar para uma versão antiga.
+- O log do servidor mostra pedidos e logins recusados.
+- Mande esse log para fora da máquina.
+- O registro completo de auditoria é da edição paga.
+
 ## metricas-do-prometheus
 - São números com nome e rótulos, que o Prometheus busca na aplicação, em geral em `/metrics`.
 - Cada combinação de rótulos é uma série. Nunca use o id do usuário como rótulo.
