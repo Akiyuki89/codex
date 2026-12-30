@@ -74,9 +74,21 @@ $-x + 2y = 0$
 
 O cruzamento é $(2, 1)$, e $-2 + 2 = 0$ ✓. Nem precisamos dele para a conta.
 
-> [!sim] Achar o ponto fixo escondido
->
-> “Mostre que $(k + 1)x + (k - 1)y = 2k$ passa sempre pelo mesmo ponto.” Separe o que tem $k$: $k(x + y - 2) + (x - y) = 0$. Para valer com **todo** $k$, os dois parênteses são zero: $x = y = 1$.
+## Achar o ponto fixo escondido
+
+“Mostre que esta reta passa sempre pelo mesmo ponto, seja qual for o $k$.”
+
+$$
+(k + 1)x + (k - 1)y = 2k
+$$
+
+Separe o que tem $k$ do que não tem:
+
+$$
+k(x + y - 2) + (x - y) = 0
+$$
+
+Para valer com **todo** $k$, os dois parênteses são zero: $x + y = 2$ e $x = y$. O ponto é $(1, 1)$.
 
 ## A mesma ideia, mais longe
 

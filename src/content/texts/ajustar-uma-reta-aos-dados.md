@@ -31,7 +31,11 @@ ponto ambar: 5 6
 Cada ponto pede $a + bx_i = y_i$. É um sistema com duas letras e muitas equações:
 
 $$
-A = \begin{pmatrix} 1 & x_1 \\ 1 & x_2 \\ \vdots & \vdots \end{pmatrix} \qquad A^TA = \begin{pmatrix} n & \sum x \\ \sum x & \sum x^2 \end{pmatrix}
+A = \begin{pmatrix} 1 & x_1 \\ 1 & x_2 \\ \vdots & \vdots \end{pmatrix}
+$$
+
+$$
+A^TA = \begin{pmatrix} n & \sum x \\ \sum x & \sum x^2 \end{pmatrix}
 $$
 
 $$

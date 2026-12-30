@@ -37,7 +37,9 @@ $(A - 2I)(A - 4I)$
 
 ### 2. Multiplique
 
-$\begin{pmatrix} 1 & 1 & 1 \\ 0 & 0 & 0 \\ 1 & 1 & 1 \end{pmatrix}\begin{pmatrix} -1 & 1 & 1 \\ 0 & -2 & 0 \\ 1 & 1 & -1 \end{pmatrix} = 0$ ✓
+$\begin{pmatrix} 1 & 1 & 1 \\ 0 & 0 & 0 \\ 1 & 1 & 1 \end{pmatrix}$ vezes
+
+$\begin{pmatrix} -1 & 1 & 1 \\ 0 & -2 & 0 \\ 1 & 1 & -1 \end{pmatrix} = 0$ ✓
 
 ### 3. Conclua
 
