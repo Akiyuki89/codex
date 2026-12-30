@@ -11920,6 +11920,29 @@
     }
    },
    {
+    "label": "Módulo XVIII",
+    "href": "/modulos/cybersec-devsecops-18",
+    "articles": {
+     "dominio-floresta-e-controlador": "Domínio, floresta e controlador",
+     "kerberos-o-parque-de-diversoes-e-os-ingressos": "Kerberos: o parque de diversões e os ingressos",
+     "ntlm-o-jeito-antigo": "NTLM: o jeito antigo",
+     "gpo-regras-para-todos-os-computadores": "GPO: regras para todos os computadores",
+     "enumerar-o-dominio": "Enumerar o domínio",
+     "ver-os-caminhos-com-bloodhound": "Ver os caminhos com BloodHound",
+     "password-spraying": "Password spraying",
+     "kerberoasting-e-as-rep-roasting": "Kerberoasting e AS-REP roasting",
+     "pass-the-hash-e-pass-the-ticket": "Pass-the-hash e pass-the-ticket",
+     "delegacao-perigosa": "Delegação perigosa",
+     "certificados-do-dominio-ad-cs": "Certificados do domínio (AD CS)",
+     "dcsync-e-golden-ticket-o-dominio-perdido": "DCSync e Golden Ticket: o domínio perdido",
+     "contas-em-camadas-tiering": "Contas em camadas (tiering)",
+     "laps-e-senhas-de-administrador-local": "LAPS e senhas de administrador local",
+     "detectar-ataques-ao-active-directory": "Detectar ataques ao Active Directory",
+     "entra-id-a-identidade-na-nuvem": "Entra ID: a identidade na nuvem",
+     "recuperar-um-dominio-invadido": "Recuperar um domínio invadido"
+    }
+   },
+   {
     "label": "Módulo XXI",
     "href": "/modulos/cybersec-devsecops-21",
     "articles": {

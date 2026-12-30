@@ -2165,6 +2165,125 @@
 - Prove cada corte.
 - Deixe um alarme em cada elo restante.
 
+## dominio-floresta-e-controlador
+- O domínio organiza. A floresta separa.
+- Todo controlador guarda todas as senhas.
+- Confiança tem direção.
+- O controlador inclui a cópia e a máquina virtual dele.
+- Grupo poderoso não se resume ao Domain Admins.
+
+## kerberos-o-parque-de-diversoes-e-os-ingressos
+- A senha prova quem você é uma vez.
+- O passe do dia troca por ingressos.
+- Cada brinquedo confere sozinho o ingresso dele.
+- Relógio errado derruba tudo.
+- Quem tem a chave da gráfica imprime qualquer passe.
+
+## ntlm-o-jeito-antigo
+- O NTLM prova a senha com desafio e resposta.
+- Para ele, o resumo da senha já é a senha.
+- Não confere o servidor.
+- Primeiro audite, depois restrinja.
+- Impressora velha é o caso clássico.
+
+## gpo-regras-para-todos-os-computadores
+- A última regra aplicada vence.
+- Local, site, domínio, OU.
+- Senha em GPO é senha pública.
+- Quem edita a GPO manda nas máquinas.
+- Mude com teste, cópia e data.
+
+## enumerar-o-dominio
+- Ler o diretório é normal, de fábrica.
+- O problema é o que está escrito nele.
+- Descrição não é lugar de senha.
+- Dez computadores por pessoa: zere.
+- Uma isca avisa cedo.
+
+## ver-os-caminhos-com-bloodhound
+- O defensor lista. O atacante segue setas.
+- Permissão sobre conta é poder sobre a conta.
+- Meça quantas pessoas chegam ao topo.
+- Corte a seta por onde todos passam.
+- Rode você, com autorização, todo mês.
+
+## password-spraying
+- Poucas senhas, muitas contas.
+- O bloqueio por conta não vê.
+- Proíba as senhas previsíveis.
+- Conte contas distintas por origem.
+- Serviço exposto sem MFA é o alvo.
+
+## kerberoasting-e-as-rep-roasting
+- Pedir ingresso é direito de todos.
+- A tentativa acontece fora da sua rede.
+- A defesa é o tamanho da senha.
+- gMSA resolve de vez.
+- Um ingresso para a isca é alarme.
+
+## pass-the-hash-e-pass-the-ticket
+- A prova roubada funciona sem a senha.
+- Resumo vale até a troca. Ingresso, até vencer.
+- Senha local única mata o efeito dominó.
+- Conta local não precisa entrar pela rede.
+- Procure entrada certa vinda do lugar errado.
+
+## delegacao-perigosa
+- Delegar é agir em nome de outro.
+- Sem limite: qualquer pessoa, qualquer serviço.
+- Prefira a delegação decidida pelo destino.
+- Conta poderosa não se delega.
+- Controlador não precisa imprimir.
+
+## certificados-do-dominio-ad-cs
+- Certificado é identidade com validade longa.
+- Trocar a senha não o cancela.
+- Quem pede não pode escolher o nome.
+- A autoridade é tão crítica quanto o controlador.
+- Modelo sem uso: apague.
+
+## dcsync-e-golden-ticket-o-dominio-perdido
+- DCSync: pedir as senhas como se fosse um controlador.
+- Golden Ticket: fabricar o passe do dia.
+- São consequência, e não começo.
+- Trocar a krbtgt duas vezes, com intervalo.
+- Replicação fora de um controlador: alerta máximo.
+
+## contas-em-camadas-tiering
+- Três camadas: domínio, servidores, estações.
+- Conta de cima nunca entra embaixo.
+- Uma pessoa, várias contas.
+- A regra precisa ser imposta, e não pedida.
+- Comece pela camada zero.
+
+## laps-e-senhas-de-administrador-local
+- Já vem no Windows.
+- Uma senha por máquina, trocada sozinha.
+- Quem lê a senha manda na máquina.
+- Trocar depois de usar.
+- Guarde cópia para o dia sem domínio.
+
+## detectar-ataques-ao-active-directory
+- Sem auditoria ligada, não há o que ler.
+- Todos os controladores, em um lugar só.
+- Comece pelos alertas quase sem ruído.
+- Junte os avisos por conta e por origem.
+- Teste cada um, com hora marcada.
+
+## entra-id-a-identidade-na-nuvem
+- O Entra ID não é um AD na nuvem.
+- O alvo mudou: de senha para token.
+- Padrões de segurança ligados é o mínimo.
+- Aplicativo autorizado também é um acesso.
+- A ponte com o domínio é camada zero.
+
+## recuperar-um-dominio-invadido
+- Primeiro decida: limpar ou refazer.
+- Um controlador de cada domínio, isolado.
+- A cópia pode ter o invasor dentro.
+- Todas as chaves mudam.
+- O plano não pode morar no domínio.
+
 ## o-que-faz-o-blue-team
 - O trabalho se divide em preparar, vigiar, responder e melhorar.
 - Conhecer o normal da casa vale mais do que conhecer todos os ataques.
