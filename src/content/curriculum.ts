@@ -15995,25 +15995,25 @@ export const curriculum = {
             {
               title: "Outros Produtos",
               topics: [
-                { planned: "Produto de Hadamard" },
-                { planned: "Produto de Kronecker" },
-                { planned: "Convolução como matriz" },
+                "produto-de-hadamard",
+                "produto-de-kronecker",
+                "convolucao-como-matriz",
               ],
             },
             {
               title: "Tensores",
               topics: [
-                { planned: "O que é um tensor" },
-                { planned: "Notação de Einstein" },
-                { planned: "Produto tensorial" },
+                "o-que-e-um-tensor",
+                "notacao-de-einstein",
+                "produto-tensorial",
               ],
             },
             {
               title: "Derivar com Matrizes",
               topics: [
-                { planned: "Derivadas com vetores e matrizes" },
-                { planned: "Regra da cadeia com matrizes" },
-                { planned: "Cheat sheet de tensores e derivadas matriciais" },
+                "derivadas-com-vetores-e-matrizes",
+                "regra-da-cadeia-com-matrizes",
+                "cheat-sheet-de-tensores",
               ],
             },
           ],

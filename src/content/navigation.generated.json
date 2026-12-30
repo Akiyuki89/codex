@@ -10697,6 +10697,25 @@
       }
      },
      {
+      "label": "Submódulo IV.9",
+      "href": "/modulos/matematica-4-9",
+      "parent": {
+       "label": "Módulo IV",
+       "href": "/modulos/matematica-4"
+      },
+      "articles": {
+       "produto-de-hadamard": "Produto de Hadamard",
+       "produto-de-kronecker": "Produto de Kronecker",
+       "convolucao-como-matriz": "Convolução como matriz",
+       "o-que-e-um-tensor": "O que é um tensor",
+       "notacao-de-einstein": "Notação de Einstein",
+       "produto-tensorial": "Produto tensorial",
+       "derivadas-com-vetores-e-matrizes": "Derivadas com vetores e matrizes",
+       "regra-da-cadeia-com-matrizes": "Regra da cadeia com matrizes",
+       "cheat-sheet-de-tensores": "Cheat sheet de tensores e derivadas matriciais"
+      }
+     },
+     {
       "label": "Módulo V",
       "href": "/modulos/matematica-5",
       "articles": {

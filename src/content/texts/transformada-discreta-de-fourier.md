@@ -94,7 +94,7 @@ Sem ela não haveria celular, streaming nem ressonância magnética em tempo út
 
 - **Limpar som:** zere a frequência do zumbido e volte.
 - **Comprimir:** guarde só os coeficientes grandes.
-- **Borrar e reconhecer imagens:** convolução vira multiplicação simples.
+- **Borrar e reconhecer imagens:** [convolução](/conceitos/convolucao-como-matriz) vira multiplicação simples.
 - **Achar ritmos:** batimentos, marés, vendas por dia da semana.
 
 ## Treine

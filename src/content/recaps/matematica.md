@@ -2711,6 +2711,60 @@
 - Grande e cheia: decomponha. Grande e vazia: itere.
 - Nunca calcule a inversa.
 
+## produto-de-hadamard
+- As duas matrizes precisam ter o mesmo formato.
+- Cada casa multiplica só a casa do mesmo lugar.
+- Comuta, ao contrário do produto comum.
+- Serve de máscara, de peso e de filtro.
+
+## produto-de-kronecker
+- Troque cada número de A por ele vezes a matriz B.
+- Tamanhos se multiplicam: 2x2 com 3x3 dá 6x6.
+- Os autovalores são todos os produtos de um de cada.
+- Transforma equações com matriz em sistemas comuns.
+
+## convolucao-como-matriz
+- Uma janela de pesos desliza sobre os dados.
+- Como matriz, cada linha é a anterior deslocada de uma casa.
+- Juntar pesos: borrar, alisar, realçar bordas.
+- No mundo das frequências, vira multiplicação simples.
+
+## o-que-e-um-tensor
+- A ordem é quantos índices são precisos para achar um número.
+- Ordem 0 é número, 1 é vetor, 2 é matriz.
+- Uma foto colorida é de ordem 3; um vídeo, de ordem 4.
+- Na física, há uma exigência extra: mudar de base de um jeito certo.
+
+## notacao-de-einstein
+- Índice que aparece duas vezes some da resposta: soma-se por ele.
+- Índice que aparece uma vez fica: é o formato da saída.
+- A ordem dos fatores deixa de importar.
+- É a base do comando einsum.
+
+## produto-tensorial
+- Uma lista de m com uma de n dá uma tabela m por n.
+- Cada casa é um produto de um de cada.
+- A tabela que sai tem posto 1.
+- Toda matriz é uma soma de produtos assim.
+
+## derivadas-com-vetores-e-matrizes
+- Derivar um número por um vetor dá um vetor: o gradiente.
+- A derivada de a·x é a.
+- A de x A x, com A simétrica, é 2Ax.
+- Confira sempre se os formatos encaixam.
+
+## regra-da-cadeia-com-matrizes
+- Cada etapa tem a sua jacobiana.
+- A derivada do todo é o produto delas.
+- Com um número só na saída, comece pelo fim: sai muito mais barato.
+- Isso é a retropropagação.
+
+## cheat-sheet-de-tensores
+- Hadamard é casa a casa; Kronecker é carimbo; tensorial é tabuada.
+- Índice repetido se soma; índice livre fica.
+- Derivada de x A x, simétrica, é 2Ax.
+- Cadeia: multiplique as jacobianas, começando pelo fim.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.
