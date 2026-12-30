@@ -11,7 +11,7 @@ export const processosAleatorios = {
     keywords: ["markov", "chebyshev", "cota", "limite", "garantia", "qualquer distribuição", "desvio"],
     summary: "Garantias que valem para qualquer distribuição, sabendo só a média, ou a média e o desvio.",
     authored: true,
-    related: ["variancia-de-uma-variavel-aleatoria", "lei-dos-grandes-numeros", "regra-68-95-99-7"],
+    related: ["variancia-de-uma-variavel-aleatoria", "lei-dos-grandes-numeros", "regra-68-95-99-7", "valores-atipicos"],
   },
   "lei-dos-grandes-numeros": {
     slug: "lei-dos-grandes-numeros",

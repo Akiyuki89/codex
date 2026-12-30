@@ -11004,6 +11004,39 @@
       }
      },
      {
+      "label": "Submódulo V.6",
+      "href": "/modulos/matematica-5-6",
+      "parent": {
+       "label": "Módulo V",
+       "href": "/modulos/matematica-5"
+      },
+      "articles": {
+       "o-que-e-estatistica": "O que é estatística",
+       "populacao-e-amostra": "População e amostra",
+       "tipos-de-variaveis-estatisticas": "Tipos de variáveis",
+       "tabela-de-frequencias": "Tabela de frequências",
+       "media-aritmetica": "Média",
+       "media-ponderada": "Média ponderada",
+       "medias-geometrica-e-harmonica": "Médias geométrica e harmônica",
+       "mediana": "Mediana",
+       "moda-estatistica": "Moda",
+       "media-mediana-ou-moda": "Média, mediana ou moda: qual usar",
+       "amplitude-e-desvio-medio": "Amplitude e desvio médio",
+       "variancia": "Variância",
+       "desvio-padrao": "Desvio padrão",
+       "propriedades-da-media-e-do-desvio": "Propriedades da média e do desvio",
+       "coeficiente-de-variacao": "Coeficiente de variação",
+       "quartis-e-percentis": "Quartis e percentis",
+       "valores-atipicos": "Valores atípicos",
+       "assimetria-e-curtose": "Assimetria e curtose",
+       "histograma": "Histograma",
+       "boxplot": "Boxplot",
+       "qual-grafico-usar": "Qual gráfico usar",
+       "graficos-que-enganam": "Gráficos que enganam",
+       "cheat-sheet-de-estatistica-descritiva": "Cheat sheet de estatística descritiva"
+      }
+     },
+     {
       "label": "Módulo VI",
       "href": "/modulos/matematica-6",
       "articles": {

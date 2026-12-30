@@ -3976,6 +3976,143 @@
 - O sino aparece em somas e médias.
 - Escolha o processo pela memória: nenhuma, só o agora, ou o valor atual como média.
 
+## o-que-e-estatistica
+- Descritiva: resumir os dados que você tem.
+- Inferencial: falar do que você não viu, com margem de erro.
+- Probabilidade vai do modelo para os dados; estatística vai dos dados para o modelo.
+- Todo resumo esconde alguma coisa.
+
+## populacao-e-amostra
+- População é tudo; amostra é a parte medida.
+- Parâmetro é da população, fixo e desconhecido; estatística é da amostra e varia.
+- Uma amostra boa é sorteada, e não só grande.
+- O tamanho da população quase não importa.
+
+## tipos-de-variaveis-estatisticas
+- Qualitativa: nominal (sem ordem) ou ordinal (com ordem).
+- Quantitativa: discreta (conta) ou contínua (mede).
+- Ser escrito com números não faz do dado uma quantidade.
+- O tipo decide a conta e o gráfico.
+
+## tabela-de-frequencias
+- Absoluta: quantas vezes apareceu.
+- Relativa: a porcentagem do total.
+- Acumulada: quantos até aquele valor.
+- Com dados contínuos, agrupe em classes.
+
+## media-aritmetica
+- Some tudo e divida pela quantidade.
+- É quanto cada um teria se tudo fosse repartido por igual.
+- Os desvios em relação a ela somam zero.
+- Um valor extremo a arrasta.
+
+## media-ponderada
+- Multiplique cada valor pelo peso, some e divida pela soma dos pesos.
+- O resultado fica entre o menor e o maior valor.
+- Média de médias precisa do tamanho de cada grupo.
+- O valor esperado é uma média ponderada pelas chances.
+
+## medias-geometrica-e-harmonica
+- Geométrica: multiplique e tire a raiz. Para taxas de crescimento.
+- Harmônica: o inverso da média dos inversos. Para velocidades.
+- A ordem é sempre harmônica, geométrica, aritmética.
+- Só são iguais quando todos os valores são iguais.
+
+## mediana
+- Ordene e pegue o valor do meio.
+- Com quantidade par, tire a média dos dois do meio.
+- Metade fica abaixo e metade acima.
+- Valores extremos quase não a afetam.
+
+## moda-estatistica
+- É o valor de maior frequência.
+- Serve até para categorias, como cor ou marca.
+- Pode haver duas, várias ou nenhuma.
+- Dois picos costumam indicar dois grupos misturados.
+
+## media-mediana-ou-moda
+- Total ou previsão de soma: média.
+- Pessoa típica, com dados tortos: mediana.
+- Categoria ou o mais comum: moda.
+- Quando as três diferem muito, mostre o gráfico.
+
+## amplitude-e-desvio-medio
+- Amplitude: o maior menos o menor.
+- Desvio médio: a distância média até a média.
+- A amplitude só olha dois dados e cresce com a amostra.
+- O MAD usa medianas e resiste a extremos.
+
+## variancia
+- Tire a média, eleve cada desvio ao quadrado e faça a média deles.
+- Na amostra, divida por n menos 1.
+- A unidade fica ao quadrado: reais ao quadrado, por exemplo.
+- Um desvio grande pesa muito mais do que vários pequenos.
+
+## desvio-padrao
+- É a raiz quadrada da variância.
+- Está na mesma unidade dos dados.
+- Leia como a distância típica até a média.
+- Em dados em sino, 68% ficam a até 1 desvio.
+
+## propriedades-da-media-e-do-desvio
+- Somar um número a tudo muda a média e não muda o desvio.
+- Multiplicar tudo por k multiplica a média por k e o desvio pelo módulo de k.
+- Padronizar deixa a média 0 e o desvio 1.
+- Ao juntar grupos, a distância entre as médias também vira variância.
+
+## coeficiente-de-variacao
+- É o desvio padrão dividido pela média, em porcentagem.
+- Não tem unidade: compara quilos com gramas e com reais.
+- Só faz sentido com zero verdadeiro e média longe de zero.
+
+## quartis-e-percentis
+- O percentil p é o valor que deixa p% dos dados abaixo.
+- Quartis são os percentis 25, 50 e 75.
+- A distância entre Q1 e Q3 cobre a metade central dos dados.
+- Há mais de uma regra de cálculo, com respostas parecidas.
+
+## valores-atipicos
+- Regra do boxplot: além de 1,5 vez o IQR a partir dos quartis.
+- A regra dos 3 desvios falha quando o próprio extremo infla o desvio.
+- Marcar não é apagar: primeiro descubra a causa.
+- Diga sempre o que foi retirado e por quê.
+
+## assimetria-e-curtose
+- Assimetria: para que lado vai a cauda. Zero é simétrico.
+- Positiva: cauda para a direita.
+- Curtose: peso das caudas, com a normal valendo 3.
+- Curtose alta quer dizer sustos mais frequentes.
+
+## histograma
+- Cada barra é uma faixa; a altura é a contagem.
+- As barras se encostam, porque o eixo é contínuo.
+- A largura das faixas muda o desenho: teste algumas.
+- Procure picos, caudas, buracos e pontos isolados.
+
+## boxplot
+- A caixa vai de Q1 a Q3, com a mediana marcada dentro.
+- Os bigodes vão até o último dado dentro das cercas.
+- Pontos além das cercas aparecem sozinhos.
+- Esconde dois picos: confira com um histograma.
+
+## qual-grafico-usar
+- Comparar categorias: barras.
+- Acompanhar no tempo: linha.
+- Ver a forma: histograma ou boxplot.
+- Relacionar duas medidas: dispersão.
+- O olho compara comprimentos muito melhor do que ângulos.
+
+## graficos-que-enganam
+- Eixo cortado: olhe onde começa a escala.
+- Período escolhido: peça os dados antes e depois.
+- Dobrar a altura de uma figura quadruplica a área.
+- Porcentagem sem o total esconde o tamanho.
+
+## cheat-sheet-de-estatistica-descritiva
+- Centro, espalhamento, formato e extremos: descreva os quatro.
+- Dados tortos pedem mediana e IQR; em sino, média e desvio.
+- Faça o gráfico antes das contas.
+
 ## arremesso-previsto
 - Um motor gráfico pequeno, feito do zero, leva pontos do espaço para a tela.
 - Um previsor faz o caminho contrário: dos pontos na tela, descobre o arremesso.

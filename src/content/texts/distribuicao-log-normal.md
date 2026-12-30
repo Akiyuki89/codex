@@ -43,7 +43,7 @@ $z = \frac{\ln 5000 - 7{,}6}{0{,}8} = \frac{8{,}517 - 7{,}6}{0{,}8} \approx 1{,}
 
 $\approx 12{,}6\%$
 
-Mais de **65%** da cidade ganha menos que a média. Quando alguém disser “a renda média é 2 750”, pergunte pela mediana.
+Mais de **65%** da cidade ganha menos que a média. Quando alguém disser “a renda média é 2 750”, pergunte pela [mediana](/conceitos/mediana).
 
 ## A regra dos desvios vira multiplicação
 
@@ -65,7 +65,7 @@ Renda (menos a dos muito ricos), preço de imóveis, tamanho de arquivos, tempo 
 
 > [!atencao] Voltar da média do log não dá a média
 >
-> $e^{\text{média dos logs}}$ é a **mediana** (e a média geométrica), e não a média. Falta o $\frac{\sigma^2}{2}$. É a [desigualdade de Jensen](/conceitos/esperanca-de-uma-funcao).
+> $e^{\text{média dos logs}}$ é a **mediana** (e a [média geométrica](/conceitos/medias-geometrica-e-harmonica)), e não a média. Falta o $\frac{\sigma^2}{2}$. É a [desigualdade de Jensen](/conceitos/esperanca-de-uma-funcao).
 
 ## Treine
 

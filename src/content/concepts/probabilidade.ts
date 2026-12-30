@@ -143,7 +143,7 @@ export const probabilidade = {
     keywords: ["probabilidade total", "média ponderada", "casos", "partição", "misturar grupos"],
     summary: "Separe em grupos, calcule a chance em cada um e faça a média, com o peso do tamanho do grupo.",
     authored: true,
-    related: ["arvore-de-probabilidades", "teorema-de-bayes"],
+    related: ["arvore-de-probabilidades", "teorema-de-bayes", "media-ponderada"],
   },
   "teorema-de-bayes": {
     slug: "teorema-de-bayes",

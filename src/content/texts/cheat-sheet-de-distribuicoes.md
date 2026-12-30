@@ -20,20 +20,17 @@ curva lilas: 0.3989/raiz(m)*exp(-(x-m)^2/(2*m)) 0 30.9
 
 ## Discretas
 
-| Nome | $P(X = k)$ | Média |
-| --- | --- | --- |
-| [Bernoulli](/conceitos/distribuicao-de-bernoulli) | $p$ ou $1-p$ | $p$ |
-| [Geométrica](/conceitos/distribuicao-geometrica) | $q^{k-1}p$ | $\frac{1}{p}$ |
-| [Poisson](/conceitos/distribuicao-de-poisson) | $\frac{e^{-\lambda}\lambda^k}{k!}$ | $\lambda$ |
-| [Uniforme](/conceitos/distribuicao-uniforme-discreta) | $\frac{1}{n}$ | $\frac{a+b}{2}$ |
+A fórmula é a de $P(X = k)$.
 
-Aqui $q = 1 - p$. A [binomial](/conceitos/distribuicao-binomial), com média $np$:
+| Nome | Fórmula e média |
+| --- | --- |
+| [Bernoulli](/conceitos/distribuicao-de-bernoulli) | $p$ e $q$; média $p$ |
+| [Binomial](/conceitos/distribuicao-binomial) | $\binom{n}{k}p^kq^{n-k}$; média $np$ |
+| [Geométrica](/conceitos/distribuicao-geometrica) | $q^{k-1}p$; média $\frac{1}{p}$ |
+| [Poisson](/conceitos/distribuicao-de-poisson) | $\frac{e^{-\lambda}\lambda^k}{k!}$; média $\lambda$ |
+| [Uniforme](/conceitos/distribuicao-uniforme-discreta) | $\frac{1}{n}$; média $\frac{a+b}{2}$ |
 
-$$
-P(X = k) = \binom{n}{k}p^kq^{n-k}
-$$
-
-A [binomial negativa](/conceitos/distribuicao-binomial-negativa), com média $\frac{r}{p}$:
+Aqui $q = 1 - p$. A [binomial negativa](/conceitos/distribuicao-binomial-negativa), com média $\frac{r}{p}$:
 
 $$
 P(X = k) = \binom{k-1}{r-1}p^rq^{k-r}

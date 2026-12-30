@@ -44,7 +44,7 @@ export const variaveisAleatorias = {
     keywords: ["acumulada", "F(x)", "cdf", "percentil", "até", "mediana", "quantil"],
     summary: "Quanta chance já se juntou até aqui. Ela sai do zero, só sobe e chega em 1.",
     authored: true,
-    related: ["funcao-densidade", "distribuicao-de-uma-variavel-discreta", "transformar-uma-variavel-aleatoria"],
+    related: ["funcao-densidade", "distribuicao-de-uma-variavel-discreta", "quartis-e-percentis", "transformar-uma-variavel-aleatoria"],
   },
   "valor-esperado": {
     slug: "valor-esperado",
@@ -55,7 +55,7 @@ export const variaveisAleatorias = {
     keywords: ["valor esperado", "esperança", "média", "ganho médio", "jogo justo", "loteria", "seguro"],
     summary: "A média que se obtém repetindo o sorteio muitas e muitas vezes.",
     authored: true,
-    related: ["propriedades-do-valor-esperado", "variancia-de-uma-variavel-aleatoria", "lei-dos-grandes-numeros"],
+    related: ["propriedades-do-valor-esperado", "variancia-de-uma-variavel-aleatoria", "media-ponderada", "lei-dos-grandes-numeros"],
   },
   "propriedades-do-valor-esperado": {
     slug: "propriedades-do-valor-esperado",
@@ -88,7 +88,7 @@ export const variaveisAleatorias = {
     keywords: ["variância", "desvio padrão", "dispersão", "risco", "quadrado", "média"],
     summary: "Mede o quanto os resultados fogem da média. Dois jogos com o mesmo ganho médio podem ter riscos opostos.",
     authored: true,
-    related: ["valor-esperado", "propriedades-da-variancia", "desigualdades-de-markov-e-chebyshev"],
+    related: ["valor-esperado", "propriedades-da-variancia", "desvio-padrao", "desigualdades-de-markov-e-chebyshev"],
   },
   "propriedades-da-variancia": {
     slug: "propriedades-da-variancia",

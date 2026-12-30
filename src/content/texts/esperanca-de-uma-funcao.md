@@ -73,7 +73,7 @@ Se abre para baixo (côncava), o sinal vira. Só dá igual quando $g$ é uma ret
 
 ## A viagem de ida e volta
 
-**Ida a 60 km/h, volta a 120 km/h. Qual a velocidade média?** Não é 90. O tempo é $\frac{1}{v}$, uma curva que abre para cima. Em 120 km: 2 h na ida e 1 h na volta, 240 km em 3 h: **80 km/h**. É a média harmônica.
+**Ida a 60 km/h, volta a 120 km/h. Qual a velocidade média?** Não é 90. O tempo é $\frac{1}{v}$, uma curva que abre para cima. Em 120 km: 2 h na ida e 1 h na volta, 240 km em 3 h: **80 km/h**. É a [média harmônica](/conceitos/medias-geometrica-e-harmonica).
 
 > [!atencao] O plano que atrasa “na média”
 >

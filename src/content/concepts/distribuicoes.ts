@@ -110,7 +110,7 @@ export const distribuicoes = {
     keywords: ["68 95 99,7", "três sigmas", "regra empírica", "desvios", "normal", "seis sigma"],
     summary: "Quanto da curva normal cabe a um, dois e três desvios da média. Dá para usar de cabeça.",
     authored: true,
-    related: ["distribuicao-normal", "escore-z", "tabela-da-normal"],
+    related: ["distribuicao-normal", "escore-z", "tabela-da-normal", "valores-atipicos"],
   },
   "escore-z": {
     slug: "escore-z",
@@ -121,7 +121,7 @@ export const distribuicoes = {
     keywords: ["escore z", "padronizar", "normal padrão", "desvios", "comparar", "z-score"],
     summary: "A quantos desvios da média um valor está. Põe provas, alturas e tempos na mesma régua.",
     authored: true,
-    related: ["distribuicao-normal", "tabela-da-normal", "regra-68-95-99-7"],
+    related: ["distribuicao-normal", "tabela-da-normal", "regra-68-95-99-7", "propriedades-da-media-e-do-desvio"],
   },
   "tabela-da-normal": {
     slug: "tabela-da-normal",
@@ -209,7 +209,7 @@ export const distribuicoes = {
     keywords: ["log-normal", "lognormal", "renda", "multiplicativo", "torta", "logaritmo", "preços"],
     summary: "Quando os efeitos se multiplicam em vez de somar, o logaritmo é que fica normal.",
     authored: true,
-    related: ["distribuicao-normal", "funcao-logaritmica", "transformar-uma-variavel-aleatoria"],
+    related: ["distribuicao-normal", "funcao-logaritmica", "medias-geometrica-e-harmonica", "transformar-uma-variavel-aleatoria"],
   },
   "distribuicao-de-weibull": {
     slug: "distribuicao-de-weibull",
@@ -231,7 +231,7 @@ export const distribuicoes = {
     keywords: ["pareto", "80/20", "lei de potência", "cauda pesada", "riqueza", "zipf", "extremos"],
     summary: "Poucos têm quase tudo. A distribuição das fortunas, das visualizações e do tamanho das cidades.",
     authored: true,
-    related: ["distribuicao-log-normal", "lei-dos-grandes-numeros"],
+    related: ["distribuicao-log-normal", "media-mediana-ou-moda", "lei-dos-grandes-numeros"],
   },
   "distribuicao-qui-quadrado": {
     slug: "distribuicao-qui-quadrado",
