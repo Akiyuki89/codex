@@ -93,7 +93,7 @@ Resposta: $3x + 4y - 26 = 0$.
 
 ## Indo mais fundo: o valor também informa
 
-Ponha um ponto que **não** está na reta. $(0, 0)$ em $3x + 4y - 26$ dá $-26$. Diferente de zero, negativo. O **sinal** diz de que lado da reta o ponto está. E o **tamanho**, dividido por $\sqrt{a^2 + b^2}$, é a [distância](/conceitos/distancia-de-ponto-a-reta): $\frac{26}{5} = 5,2$. A mesma forma, com uma letra a mais, descreve um plano no espaço.
+Ponha um ponto que **não** está na reta. $(0, 0)$ em $3x + 4y - 26$ dá $-26$. Diferente de zero, negativo. O **sinal** diz de que lado da reta o ponto está. E o **tamanho**, dividido por $\sqrt{a^2 + b^2}$, é a [distância](/conceitos/distancia-de-ponto-a-reta): $\frac{26}{5} = 5,2$. A mesma forma, com uma letra a mais, descreve um [plano no espaço](/conceitos/equacao-do-plano).
 
 ## Treine
 

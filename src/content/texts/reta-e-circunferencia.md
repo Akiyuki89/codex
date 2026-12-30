@@ -93,7 +93,7 @@ São duas: $k = 4$ e $k = -4$, uma por cima e outra por baixo. Entre elas, corta
 
 ## Onde aparece
 
-O sinal da torre cobre este trecho de estrada? Quantos quilômetros? É a corda. O tiro acerta o alvo redondo em um jogo? É a reta e a circunferência. Em 3D, a mesma equação do segundo grau decide se um raio de luz acerta uma bola.
+O sinal da torre cobre este trecho de estrada? Quantos quilômetros? É a corda. O tiro acerta o alvo redondo em um jogo? É a reta e a circunferência. Em 3D, a mesma equação do segundo grau decide se um [raio de luz acerta uma bola](/conceitos/intersecao-de-raio-com-objetos).
 
 ## Treine
 

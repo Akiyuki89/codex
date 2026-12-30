@@ -1763,6 +1763,186 @@
 - Do outro lado do igual tem de haver 1.
 - Com termo xy, use B² menos 4AC.
 
+## coordenadas-em-3d
+- Um ponto no espaço tem três coordenadas.
+- O z é a altura em relação ao chão, que é o plano xy.
+- Uma coordenada fixa descreve uma parede, e não uma reta.
+- Refletir em um plano troca só o sinal da coordenada que falta no nome dele.
+
+## distancia-no-espaco
+- Some os três quadrados das diferenças e tire a raiz.
+- É a diagonal da caixa que tem os dois pontos em cantos opostos.
+- Sai de aplicar Pitágoras duas vezes.
+- Continua valendo com quatro, dez ou mil coordenadas.
+
+## vetores-em-3d
+- As regras do plano valem, com uma parcela a mais.
+- Produto escalar soma três produtos e continua medindo ângulo.
+- Paralelos: as três componentes na mesma proporção.
+- A conta em xis do plano muda: em 3D existe o produto vetorial.
+
+## angulos-diretores
+- São os ângulos do vetor com os eixos x, y e z.
+- Os cossenos são as componentes do vetor unitário.
+- A soma dos quadrados dos três cossenos é sempre 1.
+- Sabendo dois ângulos, o terceiro só tem duas opções.
+
+## produto-vetorial
+- O resultado é um vetor perpendicular aos dois.
+- Para cada componente, tampe a coluna dela e faça o xis das outras.
+- O do meio troca de sinal.
+- Confira com o escalar: tem de dar zero com os dois.
+
+## propriedades-do-produto-vetorial
+- Trocar a ordem troca o sinal.
+- Um vetor vezes ele mesmo dá o vetor nulo.
+- Distribui na soma, e os números saem para fora.
+- Não é associativo: os parênteses mudam o resultado.
+
+## area-com-produto-vetorial
+- O módulo do produto vetorial é a área do paralelogramo.
+- O triângulo é a metade.
+- Área zero quer dizer pontos alinhados.
+- A área dividida pela base dá a altura, e serve para distâncias.
+
+## produto-misto-e-volume
+- Vetorial primeiro, escalar depois.
+- O valor sem sinal é o volume da caixa.
+- Zero: os três vetores estão no mesmo plano.
+- O tetraedro é um sexto da caixa.
+
+## retas-no-espaco
+- Reta é um ponto mais t vezes uma direção.
+- São três equações, uma para cada coordenada.
+- A direção entre dois pontos é chegada menos saída.
+- Uma equação só, em 3D, descreve um plano, e não uma reta.
+
+## equacao-do-plano
+- O vetor normal é perpendicular ao plano.
+- As componentes dele são os coeficientes de x, y e z.
+- Falta um ponto do plano para achar o último número.
+- Se uma letra não aparece, o plano é paralelo ao eixo dela.
+
+## plano-por-tres-pontos
+- Faça duas setas que saem do mesmo ponto.
+- O produto vetorial delas é a normal.
+- Substitua um dos pontos para achar o último número.
+- Teste os outros dois na resposta.
+
+## duas-retas-no-espaco
+- Direções paralelas: são paralelas ou a mesma reta.
+- Direções diferentes: ou se cruzam, ou são reversas.
+- Reversas não cabem em um mesmo plano.
+- Use letras diferentes para o parâmetro de cada uma.
+
+## reta-e-plano
+- Ponha as três equações da reta dentro da equação do plano.
+- Deu um valor de t: fura em um ponto.
+- Sobrou uma mentira: paralela. Sobrou uma verdade: contida.
+- Direção perpendicular à normal quer dizer que ela não fura.
+
+## dois-planos
+- Compare as normais antes de tudo.
+- Normais paralelas: planos paralelos ou iguais.
+- Caso contrário, eles se cortam em uma reta.
+- A direção dessa reta é o produto vetorial das normais.
+
+## angulos-no-espaco
+- Reta é representada pela direção; plano, pela normal.
+- Reta com reta e plano com plano usam cosseno.
+- Reta com plano usa seno, porque a normal está a 90 graus do plano.
+- Use o valor absoluto para obter o ângulo agudo.
+
+## distancia-de-ponto-a-plano
+- Passe tudo para um lado da equação antes.
+- Substitua o ponto, tire o sinal e divida pelo módulo da normal.
+- O sinal, se for guardado, diz de que lado do plano o ponto está.
+- O caminho mais curto segue a normal.
+
+## distancia-entre-retas-reversas
+- O menor caminho é perpendicular às duas retas.
+- A direção dele é o produto vetorial das direções.
+- Projete nessa direção qualquer ligação entre as retas.
+- Se der zero, elas se cruzam.
+
+## esfera
+- A equação é a distância no espaço, ao quadrado.
+- Os sinais nos parênteses são trocados em relação ao centro.
+- Um plano a corta em um círculo, encosta em um ponto ou passa longe.
+- Completar quadrados revela centro e raio.
+
+## cilindros-e-cones
+- Letra que falta é livre: a curva se repete ao longo daquele eixo.
+- Tubo não precisa ser redondo: pode ter perfil de parábola ou de onda.
+- No cone, o raio é proporcional à altura.
+- Cone: soma de dois quadrados igual a outro quadrado.
+
+## superficies-de-revolucao
+- Cada ponto da curva vira um círculo em volta do eixo.
+- Troque a distância até o eixo pela raiz da soma de dois quadrados.
+- A letra do eixo de giro não muda.
+- Vaso, garrafa, pneu e lâmpada são superfícies assim.
+
+## elipsoide
+- Três quadrados somados, igual a 1.
+- As raízes de baixo são os três meios-eixos.
+- Dois iguais: é de revolução. Três iguais: é esfera.
+- Qualquer corte plano dá uma elipse ou um círculo.
+
+## paraboloides
+- Duas letras ao quadrado e uma sem quadrado.
+- Sinais iguais: tigela. Sinais contrários: sela.
+- Na tigela o fundo é um mínimo; na sela, o centro não é nem mínimo nem máximo.
+- A sela é toda feita de retas.
+
+## hiperboloides
+- Um menos: uma folha, com cintura. Dois menos: duas folhas.
+- Entre os dois casos fica o cone, com zero no lugar do 1.
+- A letra diferente das outras é o eixo da figura.
+- O de uma folha é feito só de retas.
+
+## reconhecer-uma-quadrica
+- Conte quantas letras têm quadrado.
+- Três quadrados: olhe os sinais e o número da direita.
+- Dois quadrados e uma letra solta: paraboloide.
+- Falta uma letra por completo: cilindro.
+
+## curvas-de-bezier
+- Começa no primeiro ponto e termina no último.
+- Os pontos do meio só atraem a curva; em geral ela não passa por eles.
+- Tudo sai de dividir segmentos, várias vezes, na mesma fração.
+- A curva sai do começo apontando para o segundo ponto.
+
+## coordenadas-homogeneas
+- Acrescente um 1 no fim do ponto.
+- Com 0 no fim é uma direção; com 1, um lugar.
+- Para voltar, divida tudo pelo último número.
+- Assim a translação também cabe em uma matriz.
+
+## normal-de-uma-superficie
+- A normal de um triângulo é o produto vetorial de dois lados.
+- O produto escalar com a direção da luz dá a claridade.
+- Face que olha para longe de você nem precisa ser desenhada.
+- Interpolar normais faz um objeto de triângulos parecer liso.
+
+## intersecao-de-raio-com-objetos
+- O raio é um ponto mais t vezes a direção, com t positivo.
+- Com o plano, uma divisão resolve.
+- Com a esfera, uma equação do segundo grau.
+- Entre todos os acertos, vale o menor t positivo.
+
+## projecao-em-perspectiva
+- A posição na tela é o lado dividido pela profundidade.
+- O dobro da distância dá metade do tamanho.
+- Linhas paralelas parecem se juntar no ponto de fuga.
+- Sem a divisão, é a projeção ortográfica dos desenhos técnicos.
+
+## cheat-sheet-de-geometria-no-espaco
+- Reta: ponto e direção. Plano: ponto e normal.
+- Escalar mede ângulo; vetorial dá perpendicular e área; misto dá volume.
+- Distâncias quase sempre dividem pelo tamanho de uma normal.
+- Quádrica: conte as letras ao quadrado e os sinais.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.

@@ -10424,6 +10424,46 @@
       }
      },
      {
+      "label": "Submódulo III.4",
+      "href": "/modulos/matematica-3-4",
+      "parent": {
+       "label": "Módulo III",
+       "href": "/modulos/matematica-3"
+      },
+      "articles": {
+       "coordenadas-em-3d": "Coordenadas em 3D",
+       "distancia-no-espaco": "Distância no espaço",
+       "vetores-em-3d": "Vetores em 3D",
+       "angulos-diretores": "Ângulos diretores",
+       "produto-vetorial": "Produto vetorial",
+       "propriedades-do-produto-vetorial": "Propriedades do produto vetorial",
+       "area-com-produto-vetorial": "Área com produto vetorial",
+       "produto-misto-e-volume": "Produto misto e volume",
+       "retas-no-espaco": "Retas no espaço",
+       "equacao-do-plano": "Vetor normal e equação do plano",
+       "plano-por-tres-pontos": "Plano por três pontos",
+       "duas-retas-no-espaco": "Duas retas no espaço",
+       "reta-e-plano": "Reta e plano",
+       "dois-planos": "Dois planos",
+       "angulos-no-espaco": "Ângulos no espaço",
+       "distancia-de-ponto-a-plano": "Distância de um ponto a um plano",
+       "distancia-entre-retas-reversas": "Distância entre retas reversas",
+       "esfera": "Esfera",
+       "cilindros-e-cones": "Cilindros e cones",
+       "superficies-de-revolucao": "Superfícies de revolução",
+       "elipsoide": "Elipsoide",
+       "paraboloides": "Paraboloides",
+       "hiperboloides": "Hiperboloides",
+       "reconhecer-uma-quadrica": "Reconhecer uma quádrica",
+       "curvas-de-bezier": "Curvas de Bézier",
+       "coordenadas-homogeneas": "Coordenadas homogêneas",
+       "normal-de-uma-superficie": "Normal de uma superfície em 3D",
+       "intersecao-de-raio-com-objetos": "Interseção de raio com objetos",
+       "projecao-em-perspectiva": "Projeção em perspectiva",
+       "cheat-sheet-de-geometria-no-espaco": "Cheat sheet de geometria no espaço"
+      }
+     },
+     {
       "label": "Módulo V",
       "href": "/modulos/matematica-5",
       "articles": {

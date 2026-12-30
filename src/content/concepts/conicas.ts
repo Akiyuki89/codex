@@ -143,7 +143,7 @@ export const conicas = {
     keywords: ["reconhecer", "classificar", "discriminante", "b2 - 4ac", "elipse", "parábola", "hipérbole", "identificar"],
     summary: "Olhe só os três termos de grau dois. Uma conta curta diz se é elipse, parábola ou hipérbole.",
     authored: true,
-    related: ["de-onde-vem-as-conicas", "conicas-fora-da-origem", "rotacao-de-eixos"],
+    related: ["de-onde-vem-as-conicas", "conicas-fora-da-origem", "rotacao-de-eixos", "reconhecer-uma-quadrica"],
   },
   "conicas-em-coordenadas-polares": {
     slug: "conicas-em-coordenadas-polares",
@@ -176,6 +176,6 @@ export const conicas = {
     keywords: ["fórmulas", "resumo", "cônicas", "elipse", "hipérbole", "parábola", "consulta", "focos"],
     summary: "Elipse, hipérbole e parábola lado a lado: equação, focos, forma e como reconhecer cada uma.",
     authored: true,
-    related: ["de-onde-vem-as-conicas", "reconhecer-uma-conica-pela-equacao", "cheat-sheet-de-retas-e-circunferencias"],
+    related: ["de-onde-vem-as-conicas", "reconhecer-uma-conica-pela-equacao", "cheat-sheet-de-retas-e-circunferencias", "cheat-sheet-de-geometria-no-espaco"],
   },
 } satisfies ConceptMap;

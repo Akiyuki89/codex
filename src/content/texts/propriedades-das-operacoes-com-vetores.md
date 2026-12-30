@@ -89,7 +89,7 @@ O $\vec{v}$ sumiu antes de alguém abrir as componentes. Simplifique **primeiro*
 >
 > $\vec{v} + 5$ não existe: não se soma seta com número. $\frac{\vec{u}}{\vec{v}}$ não existe. E $\vec{u} > \vec{v}$ também não: setas não ficam em fila. Compare os **tamanhos**, se precisar.
 
-E a multiplicação de vetor por vetor? Existe, mas não é uma só, e tem regras próprias: o [produto escalar](/conceitos/produto-escalar), que dá um número, e o produto vetorial, que dá outro vetor.
+E a multiplicação de vetor por vetor? Existe, mas não é uma só, e tem regras próprias: o [produto escalar](/conceitos/produto-escalar), que dá um número, e o [produto vetorial](/conceitos/produto-vetorial), que dá outro vetor.
 
 ## Uma prova de geometria em três linhas
 

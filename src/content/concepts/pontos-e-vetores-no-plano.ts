@@ -55,7 +55,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["razão", "secção", "dividir", "terço", "interpolação", "lerp", "segmento", "porcentagem do caminho"],
     summary: "Saia de A e ande uma fração do caminho até B. Com a fração na mão, acha-se qualquer ponto.",
     authored: true,
-    related: ["ponto-medio", "baricentro-de-um-triangulo", "equacoes-parametricas-da-reta"],
+    related: ["ponto-medio", "baricentro-de-um-triangulo", "equacoes-parametricas-da-reta", "curvas-de-bezier"],
   },
   "baricentro-de-um-triangulo": {
     slug: "baricentro-de-um-triangulo",
@@ -77,7 +77,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["área", "triângulo", "determinante", "cadarço", "shoelace", "polígono", "coordenadas"],
     summary: "Sem base nem altura: só com os três endereços dá para calcular a área, inclusive a de um terreno torto.",
     authored: true,
-    related: ["tres-pontos-alinhados", "baricentro-de-um-triangulo"],
+    related: ["tres-pontos-alinhados", "baricentro-de-um-triangulo", "area-com-produto-vetorial"],
   },
   "tres-pontos-alinhados": {
     slug: "tres-pontos-alinhados",

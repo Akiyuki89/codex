@@ -33,7 +33,7 @@ export const retasECircunferencias = {
     keywords: ["geral", "ax + by + c", "reta", "normal", "perpendicular", "forma geral", "vertical"],
     summary: "Tudo de um lado, zero do outro. Serve para qualquer reta, e esconde uma seta perpendicular a ela.",
     authored: true,
-    related: ["equacao-reduzida-da-reta", "distancia-de-ponto-a-reta", "intersecao-de-duas-retas"],
+    related: ["equacao-reduzida-da-reta", "distancia-de-ponto-a-reta", "equacao-do-plano", "intersecao-de-duas-retas"],
   },
   "equacao-segmentaria-da-reta": {
     slug: "equacao-segmentaria-da-reta",
@@ -55,7 +55,7 @@ export const retasECircunferencias = {
     keywords: ["paramétrica", "vetorial", "diretor", "t", "reta", "ponto e direção", "movimento"],
     summary: "Um ponto de partida e uma direção. O t é o relógio: a cada instante, a reta diz onde você está.",
     authored: true,
-    related: ["dividir-um-segmento", "curvas-parametricas-e-funcoes-vetoriais", "equacao-geral-da-reta"],
+    related: ["dividir-um-segmento", "retas-no-espaco", "curvas-parametricas-e-funcoes-vetoriais", "equacao-geral-da-reta"],
   },
   "achar-a-equacao-de-uma-reta": {
     slug: "achar-a-equacao-de-uma-reta",
@@ -121,7 +121,7 @@ export const retasECircunferencias = {
     keywords: ["distância", "ponto", "reta", "perpendicular", "fórmula", "altura", "módulo"],
     summary: "Ponha o ponto na equação geral e divida pelo tamanho da seta normal. É o caminho mais curto até a reta.",
     authored: true,
-    related: ["equacao-geral-da-reta", "projecao-de-um-vetor-em-outro", "retas-perpendiculares"],
+    related: ["equacao-geral-da-reta", "projecao-de-um-vetor-em-outro", "retas-perpendiculares", "distancia-de-ponto-a-plano"],
   },
   "mediatriz-e-bissetriz": {
     slug: "mediatriz-e-bissetriz",
@@ -154,7 +154,7 @@ export const retasECircunferencias = {
     keywords: ["circunferência", "círculo", "centro", "raio", "reduzida", "equação", "distância"],
     summary: "Todos os pontos à mesma distância do centro. A equação é a fórmula da distância, ao quadrado.",
     authored: true,
-    related: ["distancia-entre-dois-pontos", "equacao-geral-da-circunferencia", "ponto-e-circunferencia"],
+    related: ["distancia-entre-dois-pontos", "equacao-geral-da-circunferencia", "ponto-e-circunferencia", "esfera"],
   },
   "equacao-geral-da-circunferencia": {
     slug: "equacao-geral-da-circunferencia",
