@@ -10424,8 +10424,8 @@
       }
      },
      {
-      "label": "Submódulo III.4",
-      "href": "/modulos/matematica-3-4",
+      "label": "Submódulo III.6",
+      "href": "/modulos/matematica-3-6",
       "parent": {
        "label": "Módulo III",
        "href": "/modulos/matematica-3"
@@ -10448,19 +10448,39 @@
        "angulos-no-espaco": "Ângulos no espaço",
        "distancia-de-ponto-a-plano": "Distância de um ponto a um plano",
        "distancia-entre-retas-reversas": "Distância entre retas reversas",
+       "cheat-sheet-de-geometria-no-espaco": "Cheat sheet de geometria no espaço"
+      }
+     },
+     {
+      "label": "Submódulo III.7",
+      "href": "/modulos/matematica-3-7",
+      "parent": {
+       "label": "Módulo III",
+       "href": "/modulos/matematica-3"
+      },
+      "articles": {
        "esfera": "Esfera",
        "cilindros-e-cones": "Cilindros e cones",
        "superficies-de-revolucao": "Superfícies de revolução",
        "elipsoide": "Elipsoide",
        "paraboloides": "Paraboloides",
        "hiperboloides": "Hiperboloides",
-       "reconhecer-uma-quadrica": "Reconhecer uma quádrica",
+       "reconhecer-uma-quadrica": "Reconhecer uma quádrica"
+      }
+     },
+     {
+      "label": "Submódulo III.8",
+      "href": "/modulos/matematica-3-8",
+      "parent": {
+       "label": "Módulo III",
+       "href": "/modulos/matematica-3"
+      },
+      "articles": {
        "curvas-de-bezier": "Curvas de Bézier",
        "coordenadas-homogeneas": "Coordenadas homogêneas",
        "normal-de-uma-superficie": "Normal de uma superfície em 3D",
        "intersecao-de-raio-com-objetos": "Interseção de raio com objetos",
-       "projecao-em-perspectiva": "Projeção em perspectiva",
-       "cheat-sheet-de-geometria-no-espaco": "Cheat sheet de geometria no espaço"
+       "projecao-em-perspectiva": "Projeção em perspectiva"
       }
      },
      {
@@ -10486,7 +10506,17 @@
        "escalonamento": "Escalonamento",
        "forma-escalonada-reduzida": "Forma escalonada reduzida",
        "quantas-solucoes-tem-um-sistema": "Sistemas com uma, nenhuma ou infinitas soluções",
-       "sistemas-homogeneos": "Sistemas homogêneos",
+       "sistemas-homogeneos": "Sistemas homogêneos"
+      }
+     },
+     {
+      "label": "Submódulo IV.2",
+      "href": "/modulos/matematica-4-2",
+      "parent": {
+       "label": "Módulo IV",
+       "href": "/modulos/matematica-4"
+      },
+      "articles": {
        "o-que-e-uma-matriz": "O que é uma matriz",
        "tipos-de-matrizes": "Tipos de matrizes",
        "soma-e-multiplo-de-matrizes": "Soma e múltiplo de matrizes",
@@ -10509,8 +10539,8 @@
       }
      },
      {
-      "label": "Submódulo IV.2",
-      "href": "/modulos/matematica-4-2",
+      "label": "Submódulo IV.3",
+      "href": "/modulos/matematica-4-3",
       "parent": {
        "label": "Módulo IV",
        "href": "/modulos/matematica-4"
@@ -10536,8 +10566,8 @@
       }
      },
      {
-      "label": "Submódulo IV.3",
-      "href": "/modulos/matematica-4-3",
+      "label": "Submódulo IV.4",
+      "href": "/modulos/matematica-4-4",
       "parent": {
        "label": "Módulo IV",
        "href": "/modulos/matematica-4"

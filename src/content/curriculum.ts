@@ -15370,9 +15370,13 @@ export const curriculum = {
                 "distancia-entre-dois-pontos",
                 "ponto-medio",
                 "dividir-um-segmento",
+                { planned: "Simétrico de um ponto" },
                 "baricentro-de-um-triangulo",
                 "area-de-triangulo-por-coordenadas",
+                { planned: "Área de um polígono por coordenadas" },
                 "tres-pontos-alinhados",
+                { planned: "Lugar geométrico" },
+                { planned: "Provar teoremas com coordenadas" },
               ],
             },
             {
@@ -15380,11 +15384,13 @@ export const curriculum = {
               topics: [
                 "o-que-e-um-vetor",
                 "componentes-de-um-vetor",
+                { planned: "Vetor entre dois pontos" },
                 "somar-e-subtrair-vetores",
                 "multiplicar-vetor-por-numero",
                 "propriedades-das-operacoes-com-vetores",
                 "modulo-de-um-vetor",
                 "vetor-unitario",
+                { planned: "Forças e velocidades como vetores" },
               ],
             },
             {
@@ -15413,6 +15419,7 @@ export const curriculum = {
                 "equacao-segmentaria-da-reta",
                 "equacoes-parametricas-da-reta",
                 "achar-a-equacao-de-uma-reta",
+                { planned: "Feixe de retas" },
               ],
             },
             {
@@ -15423,8 +15430,17 @@ export const curriculum = {
                 "intersecao-de-duas-retas",
                 "angulo-entre-duas-retas",
                 "distancia-de-ponto-a-reta",
+                { planned: "Distância entre retas paralelas" },
+                { planned: "Simétrico de um ponto em relação a uma reta" },
                 "mediatriz-e-bissetriz",
+                { planned: "Pontos notáveis do triângulo" },
+              ],
+            },
+            {
+              title: "Regiões",
+              topics: [
                 "semiplanos",
+                { planned: "Programação linear: a melhor escolha" },
               ],
             },
             {
@@ -15432,10 +15448,12 @@ export const curriculum = {
               topics: [
                 "equacao-reduzida-da-circunferencia",
                 "equacao-geral-da-circunferencia",
+                { planned: "Equações paramétricas da circunferência" },
                 "ponto-e-circunferencia",
                 "reta-e-circunferencia",
                 "reta-tangente-a-circunferencia",
                 "duas-circunferencias",
+                { planned: "Potência de um ponto e eixo radical" },
                 "circunferencia-por-tres-pontos",
                 "cheat-sheet-de-retas-e-circunferencias",
               ],
@@ -15453,10 +15471,20 @@ export const curriculum = {
                 "focos-e-eixos-da-elipse",
                 "hiperbole",
                 "assintotas-da-hiperbole",
+                { planned: "Hipérbole equilátera" },
                 "parabola-foco-e-diretriz",
                 "excentricidade",
+                { planned: "Desenhar cônicas com barbante e papel" },
+              ],
+            },
+            {
+              title: "Retas e Medidas",
+              topics: [
+                { planned: "Equações paramétricas das cônicas" },
+                { planned: "Reta e cônica" },
                 "reta-tangente-a-uma-conica",
                 "propriedades-de-reflexao-das-conicas",
+                { planned: "Área e perímetro da elipse" },
               ],
             },
             {
@@ -15466,9 +15494,80 @@ export const curriculum = {
                 "conicas-fora-da-origem",
                 "rotacao-de-eixos",
                 "reconhecer-uma-conica-pela-equacao",
+                { planned: "Cônicas degeneradas" },
+                { planned: "Cônica por cinco pontos" },
+                { planned: "Interseção de duas cônicas" },
                 "conicas-em-coordenadas-polares",
                 "orbitas-dos-planetas",
                 "cheat-sheet-de-conicas",
+              ],
+            },
+          ],
+        },
+        {
+          title: "Curvas Famosas",
+          sections: [
+            {
+              title: "Curvas que Rolam",
+              topics: [
+                { reference: "curvas-parametricas-e-funcoes-vetoriais", title: "Curvas paramétricas" },
+                { planned: "Cicloide: o caminho da roda" },
+                { planned: "Epicicloides e hipocicloides" },
+                { planned: "Astroide" },
+                { planned: "Evolvente: o barbante que se desenrola" },
+              ],
+            },
+            {
+              title: "Curvas em Polares",
+              topics: [
+                { planned: "Espirais" },
+                { planned: "Rosáceas" },
+                { planned: "Cardioide e limaçons" },
+                { planned: "Lemniscata" },
+              ],
+            },
+            {
+              title: "Curvas da Natureza",
+              topics: [
+                { planned: "Catenária: a corrente pendurada" },
+                { planned: "Curvas de Lissajous" },
+                { planned: "Hélice" },
+                { planned: "Fractais: curvas sem fim" },
+                { planned: "Cheat sheet de curvas famosas" },
+              ],
+            },
+          ],
+        },
+        {
+          title: "Transformações Geométricas",
+          sections: [
+            {
+              title: "Movimentos Rígidos",
+              topics: [
+                { planned: "O que é uma isometria" },
+                { planned: "Translação de figuras" },
+                { planned: "Rotação de figuras por coordenadas" },
+                { planned: "Reflexão de figuras por coordenadas" },
+                { planned: "Reflexão com deslizamento" },
+                { planned: "Os quatro movimentos do plano" },
+              ],
+            },
+            {
+              title: "Mudar de Tamanho",
+              topics: [
+                { planned: "Homotetia" },
+                { planned: "Semelhanças do plano" },
+                { planned: "Inversão em uma circunferência" },
+              ],
+            },
+            {
+              title: "Outras Lentes",
+              topics: [
+                { planned: "Simetrias de uma figura" },
+                { planned: "Mosaicos e papéis de parede" },
+                { planned: "Geometria com números complexos" },
+                { planned: "Coordenadas baricêntricas" },
+                { planned: "Cheat sheet de transformações geométricas" },
               ],
             },
           ],
@@ -15485,6 +15584,7 @@ export const curriculum = {
                 "angulos-diretores",
                 "produto-vetorial",
                 "propriedades-do-produto-vetorial",
+                { planned: "Duplo produto vetorial e identidades" },
                 "area-com-produto-vetorial",
                 "produto-misto-e-volume",
                 { reference: "coordenadas-cilindricas-e-esfericas", title: "Coordenadas cilíndricas e esféricas" },
@@ -15496,36 +15596,86 @@ export const curriculum = {
                 "retas-no-espaco",
                 "equacao-do-plano",
                 "plano-por-tres-pontos",
+                { planned: "Equações paramétricas e segmentária do plano" },
                 "duas-retas-no-espaco",
                 "reta-e-plano",
                 "dois-planos",
+                { planned: "Três planos" },
+                { planned: "Feixe de planos" },
+              ],
+            },
+            {
+              title: "Medir no Espaço",
+              topics: [
                 "angulos-no-espaco",
                 "distancia-de-ponto-a-plano",
                 "distancia-entre-retas-reversas",
+                { planned: "Projetar um ponto em uma reta ou plano" },
+                { planned: "Simétrico em relação a um plano" },
+                { planned: "Tetraedros e poliedros por coordenadas" },
+                "cheat-sheet-de-geometria-no-espaco",
+              ],
+            },
+          ],
+        },
+        {
+          title: "Superfícies",
+          sections: [
+            {
+              title: "Redondas",
+              topics: [
+                "esfera",
+                { planned: "Esfera por quatro pontos" },
+                "cilindros-e-cones",
+                "superficies-de-revolucao",
+                { planned: "Toro" },
               ],
             },
             {
-              title: "Superfícies",
+              title: "Quádricas",
               topics: [
-                "esfera",
-                "cilindros-e-cones",
-                "superficies-de-revolucao",
                 "elipsoide",
                 "paraboloides",
                 "hiperboloides",
+                { planned: "Superfícies regradas" },
                 "reconhecer-uma-quadrica",
+                { planned: "Quádricas fora do lugar e giradas" },
+                { planned: "Interseção de superfícies" },
+                { planned: "Superfícies de um lado só" },
+                { planned: "Cheat sheet de superfícies" },
               ],
             },
+          ],
+        },
+        {
+          title: "Geometria na Tela",
+          sections: [
             {
-              title: "Geometria na Tela",
+              title: "Desenhar",
               topics: [
-                { reference: "curvas-parametricas-e-funcoes-vetoriais", title: "Curvas paramétricas" },
                 "curvas-de-bezier",
+                { planned: "Splines: emendar curvas" },
                 "coordenadas-homogeneas",
                 "normal-de-uma-superficie",
                 "intersecao-de-raio-com-objetos",
                 "projecao-em-perspectiva",
-                "cheat-sheet-de-geometria-no-espaco",
+                { planned: "Quatérnios: girar em 3D" },
+              ],
+            },
+            {
+              title: "Geometria Computacional",
+              topics: [
+                { planned: "Orientação de três pontos" },
+                { planned: "Dois segmentos se cruzam?" },
+                { planned: "Distância de um ponto a um segmento" },
+                { planned: "Ponto dentro de um polígono" },
+                { planned: "Fecho convexo" },
+                { planned: "Colisão entre formas" },
+                { planned: "Cortar um polígono em triângulos" },
+                { planned: "Diagrama de Voronoi" },
+                { planned: "Triangulação de Delaunay" },
+                { planned: "Distância na superfície da Terra" },
+                { planned: "Cheat sheet de geometria na tela" },
               ],
             },
           ],
@@ -15536,7 +15686,7 @@ export const curriculum = {
       title: "Álgebra Linear",
       submodules: [
         {
-          title: "Sistemas, Matrizes e Determinantes",
+          title: "Sistemas Lineares",
           sections: [
             {
               title: "Primeiros Passos",
@@ -15548,7 +15698,7 @@ export const curriculum = {
               ],
             },
             {
-              title: "Sistemas Lineares",
+              title: "Resolver",
               topics: [
                 "o-que-e-um-sistema-linear",
                 "sistema-como-matriz",
@@ -15556,9 +15706,23 @@ export const curriculum = {
                 "escalonamento",
                 "forma-escalonada-reduzida",
                 "quantas-solucoes-tem-um-sistema",
+                { planned: "Sistemas com parâmetro" },
                 "sistemas-homogeneos",
               ],
             },
+            {
+              title: "Usar",
+              topics: [
+                { planned: "Montar um sistema a partir de um problema" },
+                { planned: "Curva que passa pelos pontos" },
+                { planned: "Circuitos e redes de fluxo" },
+              ],
+            },
+          ],
+        },
+        {
+          title: "Matrizes e Determinantes",
+          sections: [
             {
               title: "Matrizes",
               topics: [
@@ -15568,11 +15732,21 @@ export const curriculum = {
                 "multiplicacao-de-matrizes",
                 "propriedades-das-operacoes-com-matrizes",
                 "matriz-transposta",
+                { planned: "Traço de uma matriz" },
+                { planned: "Matrizes em blocos" },
+                { planned: "Matriz de adjacência: grafos em tabela" },
+              ],
+            },
+            {
+              title: "Inverter e Fatorar",
+              topics: [
                 "matriz-inversa",
                 "calcular-a-matriz-inversa",
                 "propriedades-da-transposta-e-da-inversa",
+                { planned: "Equações com matrizes" },
                 "matrizes-elementares",
                 "decomposicao-lu",
+                { planned: "Cifra de Hill: segredos com matrizes" },
               ],
             },
             {
@@ -15583,6 +15757,7 @@ export const curriculum = {
                 "cofatores-e-teorema-de-laplace",
                 "propriedades-dos-determinantes",
                 "determinante-por-escalonamento",
+                { planned: "Determinante de Vandermonde" },
                 "regra-de-cramer",
                 "teorema-da-matriz-inversivel",
                 "cheat-sheet-de-matrizes-e-sistemas",
@@ -15599,6 +15774,7 @@ export const curriculum = {
                 "o-que-e-um-espaco-vetorial",
                 "regras-de-um-espaco-vetorial",
                 "polinomios-e-funcoes-como-vetores",
+                { planned: "O espaço das matrizes" },
                 "subespacos-vetoriais",
                 "soma-e-intersecao-de-subespacos",
                 "conjunto-gerador",
@@ -15610,6 +15786,7 @@ export const curriculum = {
                 "dependencia-linear",
                 "como-testar-independencia-linear",
                 "base-de-um-espaco-vetorial",
+                { planned: "Completar uma base" },
                 "dimensao-de-um-espaco-vetorial",
                 "coordenadas-em-uma-base",
                 "mudanca-de-base",
@@ -15622,6 +15799,16 @@ export const curriculum = {
                 "nucleo-de-uma-matriz",
                 "posto-de-uma-matriz",
                 "teorema-do-posto-e-da-nulidade",
+                { planned: "Os quatro subespaços fundamentais" },
+              ],
+            },
+            {
+              title: "Indo Mais Fundo",
+              topics: [
+                { planned: "Funcionais lineares e espaço dual" },
+                { planned: "Espaço quociente" },
+                { planned: "Espaços vetoriais com zeros e uns" },
+                { planned: "Código de Hamming: corrigir erros" },
                 "cheat-sheet-de-espacos-vetoriais",
               ],
             },
@@ -15636,6 +15823,7 @@ export const curriculum = {
                 "o-que-e-uma-transformacao-linear",
                 "propriedades-das-transformacoes-lineares",
                 "matriz-de-uma-transformacao",
+                { planned: "Matriz de uma transformação em outras bases" },
                 "nucleo-e-imagem",
                 "teorema-do-nucleo-e-da-imagem",
                 "isomorfismos",
@@ -15646,10 +15834,12 @@ export const curriculum = {
               topics: [
                 "escala-e-reflexao",
                 "rotacao-com-matrizes",
+                { planned: "Girar em torno de qualquer eixo em 3D" },
                 "cisalhamento",
                 "projecao-como-matriz",
                 "compor-e-desfazer-transformacoes",
                 "transformacoes-afins",
+                { planned: "Matrizes idempotentes e nilpotentes" },
                 "matrizes-semelhantes",
                 "cheat-sheet-de-transformacoes-lineares",
               ],
@@ -15664,22 +15854,34 @@ export const curriculum = {
               topics: [
                 { planned: "Produto interno" },
                 { planned: "Propriedades do produto interno" },
+                { planned: "Produto interno de funções" },
                 { planned: "Normas" },
                 { planned: "Similaridade do cosseno" },
+                { planned: "Matriz de Gram" },
                 { planned: "Vetores ortogonais" },
                 { planned: "Complemento ortogonal" },
               ],
             },
             {
-              title: "Projetar e Ajustar",
+              title: "Projetar",
               topics: [
                 { planned: "Bases ortonormais" },
                 { planned: "Matrizes ortogonais" },
                 { planned: "Projeção ortogonal" },
+                { planned: "Distância de um ponto a um subespaço" },
                 { planned: "Processo de Gram-Schmidt" },
                 { planned: "Decomposição QR" },
+                { planned: "Reflexões de Householder e giros de Givens" },
+              ],
+            },
+            {
+              title: "Ajustar Dados",
+              topics: [
                 { planned: "Mínimos quadrados" },
                 { planned: "Ajustar uma reta aos dados" },
+                { planned: "Ajustar outras curvas aos dados" },
+                { planned: "Regularização: segurar os coeficientes" },
+                { planned: "Transformada discreta de Fourier" },
                 { planned: "Cheat sheet de ortogonalidade" },
               ],
             },
@@ -15696,7 +15898,9 @@ export const curriculum = {
                 { planned: "Autoespaços e multiplicidade" },
                 { planned: "Propriedades dos autovalores" },
                 { planned: "Autovalores complexos" },
+                { planned: "Subespaços invariantes" },
                 { planned: "Teorema de Cayley-Hamilton" },
+                { planned: "Polinômio mínimo" },
               ],
             },
             {
@@ -15706,29 +15910,43 @@ export const curriculum = {
                 { planned: "Diagonalizar uma matriz, passo a passo" },
                 { planned: "Potências de matrizes" },
                 { planned: "Matrizes simétricas e o teorema espectral" },
+                { planned: "Matrizes hermitianas e unitárias" },
                 { planned: "Forma de Jordan" },
                 { planned: "Exponencial de uma matriz" },
               ],
             },
             {
+              title: "Estimar e Calcular",
+              topics: [
+                { planned: "Círculos de Gershgorin" },
+                { planned: "Quociente de Rayleigh" },
+                { planned: "Método da potência" },
+                { planned: "Algoritmo QR" },
+              ],
+            },
+            {
               title: "Para que Servem",
               topics: [
+                { planned: "Fibonacci com matrizes" },
+                { planned: "Sistemas que evoluem passo a passo" },
                 { planned: "Cadeias de Markov" },
-                { planned: "Método da potência" },
+                { planned: "Matrizes positivas e Perron-Frobenius" },
                 { planned: "PageRank como autovetor" },
+                { planned: "Modos de vibração" },
                 { planned: "Cheat sheet de autovalores" },
               ],
             },
           ],
         },
         {
-          title: "Decomposições e Aplicações",
+          title: "Decomposições",
           sections: [
             {
               title: "Formas Quadráticas",
               topics: [
                 { planned: "Formas quadráticas" },
                 { planned: "Matrizes positivas definidas" },
+                { planned: "Cônicas e quádricas com autovalores" },
                 { planned: "Decomposição de Cholesky" },
               ],
             },
@@ -15736,18 +15954,89 @@ export const curriculum = {
               title: "Valores Singulares",
               topics: [
                 { planned: "Decomposição em valores singulares (SVD)" },
+                { planned: "Calcular uma SVD, passo a passo" },
+                { planned: "Aproximar por uma matriz mais simples" },
                 { planned: "Comprimir uma imagem com SVD" },
                 { planned: "Pseudoinversa" },
+                { planned: "Decomposição polar" },
                 { reference: "pca", title: "PCA" },
+                { planned: "Qual decomposição usar" },
+                { planned: "Cheat sheet de decomposições" },
+              ],
+            },
+          ],
+        },
+        {
+          title: "Contas Grandes no Computador",
+          sections: [
+            {
+              title: "Erros",
+              topics: [
+                { planned: "Erros de arredondamento" },
+                { planned: "Normas de matrizes" },
+                { planned: "Número de condição: quando o erro cresce" },
               ],
             },
             {
-              title: "Contas Grandes",
+              title: "Métodos",
               topics: [
-                { planned: "Número de condição: quando o erro cresce" },
                 { planned: "Métodos iterativos: Jacobi e Gauss-Seidel" },
+                { planned: "Gradiente conjugado" },
                 { planned: "Matrizes esparsas" },
-                { planned: "Qual decomposição usar" },
+                { planned: "Multiplicar matrizes mais rápido" },
+                { planned: "Cheat sheet de contas grandes" },
+              ],
+            },
+          ],
+        },
+        {
+          title: "Tensores e Cálculo com Matrizes",
+          sections: [
+            {
+              title: "Outros Produtos",
+              topics: [
+                { planned: "Produto de Hadamard" },
+                { planned: "Produto de Kronecker" },
+                { planned: "Convolução como matriz" },
+              ],
+            },
+            {
+              title: "Tensores",
+              topics: [
+                { planned: "O que é um tensor" },
+                { planned: "Notação de Einstein" },
+                { planned: "Produto tensorial" },
+              ],
+            },
+            {
+              title: "Derivar com Matrizes",
+              topics: [
+                { planned: "Derivadas com vetores e matrizes" },
+                { planned: "Regra da cadeia com matrizes" },
+                { planned: "Cheat sheet de tensores e derivadas matriciais" },
+              ],
+            },
+          ],
+        },
+        {
+          title: "Álgebra Linear no Mundo Real",
+          sections: [
+            {
+              title: "Inteligência Artificial",
+              topics: [
+                { planned: "Palavras como vetores" },
+                { planned: "Uma rede neural em matrizes" },
+                { planned: "Atenção em matrizes" },
+                { planned: "Sistemas de recomendação" },
+              ],
+            },
+            {
+              title: "Redes, Economia e Máquinas",
+              topics: [
+                { planned: "Laplaciana de um grafo" },
+                { planned: "Economia de Leontief: quem compra de quem" },
+                { planned: "Método simplex" },
+                { planned: "Braço de robô com matrizes" },
                 { planned: "Cheat sheet de álgebra linear" },
               ],
             },

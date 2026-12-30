@@ -33,7 +33,7 @@ segmento ambar: 0 0 1.5 1.5
 | espelho no eixo $x$ | $\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ |
 | espelho em $y = x$ | $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ |
 | [cisalhamento](/conceitos/cisalhamento) | $\begin{pmatrix} 1 & k \\ 0 & 1 \end{pmatrix}$ |
-| [projeção](/conceitos/projecao-como-matriz) em $\vec{u}$ | $\frac{\vec{u}\,\vec{u}^{\,T}}{\vec{u}^{\,T}\vec{u}}$ |
+| [projeção](/conceitos/projecao-como-matriz) | $\frac{\vec{u}\,\vec{u}^{\,T}}{\vec{u}^{\,T}\vec{u}}$ |
 
 [Giro](/conceitos/rotacao-com-matrizes) de $\theta$:
 
@@ -51,9 +51,9 @@ $$
 
 | Movimento | $\det$ | Volta |
 | --- | --- | --- |
-| escala | $s_xs_y$ | $\frac{1}{s_x}, \frac{1}{s_y}$ |
+| escala | $s_xs_y$ | inverter |
 | giro | $1$ | $-\theta$ |
-| espelho | $-1$ | ele mesmo |
+| espelho | $-1$ | repetir |
 | cisalhamento | $1$ | $-k$ |
 | projeção | $0$ | não há |
 
