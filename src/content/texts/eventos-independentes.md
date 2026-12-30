@@ -60,10 +60,9 @@ Se fossem 35 os que fazem os dois, daria $0{,}175 \ne 0{,}10$: quem faz música 
 
 ## Com e sem reposição
 
-| Duas cartas | Dois ases | Indep.? |
-| --- | --- | --- |
-| devolvendo | $\frac{4}{52} \cdot \frac{4}{52}$ | sim |
-| sem devolver | $\frac{4}{52} \cdot \frac{3}{51}$ | não |
+**Devolvendo a carta**, dois ases têm chance $\frac{4}{52} \cdot \frac{4}{52}$: a segunda vez é igual à primeira, e há independência.
+
+**Sem devolver**, é $\frac{4}{52} \cdot \frac{3}{51}$: o segundo sorteio depende do primeiro.
 
 Em uma população enorme, a diferença some. Tirar 1000 pessoas de 200 milhões “sem devolver” é quase o mesmo que devolver.
 

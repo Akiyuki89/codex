@@ -3655,6 +3655,108 @@
 - “Sabendo que” reduz o mundo.
 - Passou de 1, está errado.
 
+## variavel-aleatoria
+- É uma regra que dá um número para cada resultado do acaso.
+- Discreta: valores separados, que dá para contar.
+- Contínua: qualquer valor em um intervalo, que se mede.
+- X maiúsculo é a pergunta; x minúsculo é uma resposta possível.
+
+## distribuicao-de-uma-variavel-discreta
+- Liste os valores e ponha a chance ao lado de cada um.
+- Nenhuma chance é negativa e todas somam 1.
+- No gráfico, a altura da barra é a chance.
+- Falta um valor? Use que a soma é 1.
+
+## funcao-densidade
+- Chance é área embaixo da curva, entre dois valores.
+- A área toda vale 1.
+- A altura pode passar de 1: ela não é chance.
+- Um valor exato tem chance zero.
+
+## funcao-de-distribuicao-acumulada
+- F(x) é a chance de X ser no máximo x.
+- Entre a e b, a chance é F(b) menos F(a).
+- A acumulada nunca desce e termina em 1.
+- Lida ao contrário, ela dá os percentis.
+
+## valor-esperado
+- Multiplique cada valor pela chance dele e some.
+- É o ponto de equilíbrio da distribuição.
+- Pode ser um valor que nunca sai, como 3,5 no dado.
+- Jogo com valor esperado negativo perde dinheiro a longo prazo.
+
+## propriedades-do-valor-esperado
+- Somar uma constante desloca a média; multiplicar, multiplica.
+- A média da soma é a soma das médias, com ou sem independência.
+- A média do produto só se separa se forem independentes.
+- Contar com indicadoras (0 ou 1) resolve problemas difíceis em uma linha.
+
+## esperanca-de-uma-funcao
+- Transforme os valores e mantenha as chances.
+- A média da função quase nunca é a função da média.
+- Em curva que abre para cima, a média da função é maior ou igual.
+- Isso explica por que variação custa caro.
+
+## variancia-de-uma-variavel-aleatoria
+- É a média do quadrado da distância até a média.
+- Atalho: média dos quadrados menos o quadrado da média.
+- O desvio padrão é a raiz, na mesma unidade de X.
+- Variância zero quer dizer que não há acaso.
+
+## propriedades-da-variancia
+- Somar constante não muda a variância.
+- Multiplicar por a multiplica a variância por a ao quadrado.
+- Independentes: a variância da soma é a soma, e a da diferença também.
+- Desvios padrão não se somam; variâncias, sim.
+
+## funcao-geradora-de-momentos
+- É a média de e elevado a tX.
+- Derivar e pôr t igual a zero dá os momentos, um a um.
+- Somar variáveis independentes multiplica as geradoras.
+- Mesma geradora quer dizer mesma distribuição.
+
+## distribuicao-conjunta
+- Cada casa da tabela é a chance de um par de valores.
+- Tudo soma 1.
+- Somar uma linha ou coluna dá a marginal, a variável sozinha.
+- Das marginais não dá para reconstruir a conjunta.
+
+## variaveis-independentes
+- Cada casa é o produto das duas margens.
+- Uma única casa que falhe já derruba a independência.
+- Independentes: médias se multiplicam e variâncias se somam.
+- i.i.d. quer dizer independentes e com a mesma distribuição.
+
+## esperanca-condicional
+- Fixe o que se sabe e tire a média dentro daquele grupo.
+- A média geral é a média das médias, com o peso de cada grupo.
+- Entre todas as previsões, é a de menor erro quadrático.
+- A variância se divide em dentro e entre os grupos.
+
+## covariancia
+- Positiva: andam juntas. Negativa: em sentidos opostos.
+- É a média do produto menos o produto das médias.
+- Independentes têm covariância zero, e a volta não vale.
+- Dividida pelos desvios, vira a correlação, entre -1 e 1.
+
+## soma-de-variaveis-aleatorias
+- Some as chances de todos os pares que dão o mesmo total.
+- Isso se chama convolução.
+- Média da soma é soma das médias; variâncias somam se independentes.
+- Quanto mais parcelas, mais a soma parece um sino.
+
+## transformar-uma-variavel-aleatoria
+- Escreva a acumulada da nova variável e traduza para X.
+- Depois derive para achar a densidade.
+- Onde a transformação estica, a densidade fica mais baixa.
+- Com um sorteio uniforme e a acumulada invertida, gera-se qualquer distribuição.
+
+## cheat-sheet-de-variaveis-aleatorias
+- Na discreta, some; na contínua, integre.
+- Médias sempre somam.
+- Variâncias somam só com independência, e a diferença também soma.
+- Covariância zero não garante independência.
+
 ## arremesso-previsto
 - Um motor gráfico pequeno, feito do zero, leva pontos do espaço para a tela.
 - Um previsor faz o caminho contrário: dos pontos na tela, descobre o arremesso.

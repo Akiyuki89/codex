@@ -10920,6 +10920,33 @@
       }
      },
      {
+      "label": "Submódulo V.3",
+      "href": "/modulos/matematica-5-3",
+      "parent": {
+       "label": "Módulo V",
+       "href": "/modulos/matematica-5"
+      },
+      "articles": {
+       "variavel-aleatoria": "O que é uma variável aleatória",
+       "distribuicao-de-uma-variavel-discreta": "Distribuição de uma variável discreta",
+       "funcao-densidade": "Função densidade",
+       "funcao-de-distribuicao-acumulada": "Função de distribuição acumulada",
+       "valor-esperado": "Valor esperado",
+       "propriedades-do-valor-esperado": "Propriedades do valor esperado",
+       "esperanca-de-uma-funcao": "Esperança de uma função",
+       "variancia-de-uma-variavel-aleatoria": "Variância de uma variável aleatória",
+       "propriedades-da-variancia": "Propriedades da variância",
+       "funcao-geradora-de-momentos": "Função geradora de momentos",
+       "distribuicao-conjunta": "Distribuição conjunta e marginal",
+       "variaveis-independentes": "Variáveis independentes",
+       "esperanca-condicional": "Esperança condicional",
+       "covariancia": "Covariância",
+       "soma-de-variaveis-aleatorias": "Soma de variáveis aleatórias",
+       "transformar-uma-variavel-aleatoria": "Transformar uma variável aleatória",
+       "cheat-sheet-de-variaveis-aleatorias": "Cheat sheet de variáveis aleatórias"
+      }
+     },
+     {
       "label": "Módulo VI",
       "href": "/modulos/matematica-6",
       "articles": {

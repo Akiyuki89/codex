@@ -264,7 +264,7 @@ export const combinatoria = {
     keywords: ["função geradora", "polinômio", "coeficiente", "troco", "série de potências", "varal"],
     summary: "Guardar uma contagem nos coeficientes de um polinômio e deixar a multiplicação contar por você.",
     authored: true,
-    related: ["combinacao-com-repeticao", "series-de-potencias", "contar-com-recorrencia"],
+    related: ["combinacao-com-repeticao", "series-de-potencias", "contar-com-recorrencia", "funcao-geradora-de-momentos"],
   },
   "cheat-sheet-de-analise-combinatoria": {
     slug: "cheat-sheet-de-analise-combinatoria",

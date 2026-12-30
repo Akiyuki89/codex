@@ -77,7 +77,7 @@ export const probabilidade = {
     keywords: ["geométrica", "área", "comprimento", "alvo", "encontro", "buffon", "contínua"],
     summary: "Quando não dá para contar casos, meça: comprimento sobre comprimento, área sobre área.",
     authored: true,
-    related: ["espaco-amostral-e-eventos"],
+    related: ["espaco-amostral-e-eventos", "funcao-densidade"],
   },
   "chance-e-odds": {
     slug: "chance-e-odds",
@@ -220,6 +220,6 @@ export const probabilidade = {
     keywords: ["resumo", "fórmulas", "probabilidade", "cola", "bayes", "condicional"],
     summary: "As fórmulas de probabilidade em uma página, com a palavra do enunciado que chama cada uma.",
     authored: true,
-    related: ["probabilidade", "teorema-de-bayes", "cheat-sheet-de-analise-combinatoria"],
+    related: ["probabilidade", "teorema-de-bayes", "cheat-sheet-de-analise-combinatoria", "cheat-sheet-de-variaveis-aleatorias"],
   },
 } satisfies ConceptMap;

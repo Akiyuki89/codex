@@ -19,9 +19,13 @@ describe("contas das figuras", () => {
     ["sen(pi/2)", 1],
     ["fat(4)", 24],
     ["soma(1/2^k,0,x)", 1.875],
+    ["gama(5)", 24],
+    ["gama(1/2)^2", Math.PI],
+    ["normal(0)", 0.5],
+    ["normal(-1.96)", 0.025],
   ])("%s", (source, result) => expect(evaluate(parseExpression(source), { x: 3 })).toBeCloseTo(result));
 
-  it.each(["2+", "2**3", "(1", "raíz(4)", "gama(2)", ""])("recusa %j", (source) => expect(() => parseExpression(source)).toThrow());
+  it.each(["2+", "2**3", "(1", "raíz(4)", "beta(2)", ""])("recusa %j", (source) => expect(() => parseExpression(source)).toThrow());
 
   it("escreve os números com vírgula e junta os sinais", () => {
     expect(fillText("y = {a}x + {b}", { a: 1.5, b: -2 })).toBe("y = 1,5x − 2");

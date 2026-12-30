@@ -45,6 +45,7 @@ import { transformacoesGeometricas } from "./concepts/transformacoes-geometricas
 import { geometriaComputacional } from "./concepts/geometria-computacional";
 import { combinatoria } from "./concepts/combinatoria";
 import { probabilidade } from "./concepts/probabilidade";
+import { variaveisAleatorias } from "./concepts/variaveis-aleatorias";
 import { mensageria } from "./concepts/mensageria";
 import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
@@ -174,6 +175,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...githubActions,
   ...redis,
   ...preCalculo,
+  ...variaveisAleatorias,
   ...probabilidade,
   ...combinatoria,
   ...geometriaComputacional,

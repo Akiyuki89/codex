@@ -13,12 +13,32 @@
  * escolhe o valor de `a`, e `leitura: y = {a}x²` mostra a fórmula com ele.
  *
  * `soma(conta,inicio,fim)` soma a conta para k de início a fim: serve para séries e retângulos.
+ * `normal(z)` é a área da curva normal padrão até z, e `gama(x)` é o fatorial que aceita números quebrados.
  * Em 3D (`superficie`, `curva3`, `seta3`…), `vista: 35 25` diz o giro e a altura de quem olha, em
  * graus, e pode usar um controle. O plano passa a ser o da tela, com o zero no meio dos eixos.
  */
 
 export type Expression = number | string | { operation: string; parts: Expression[] };
 export type Scope = Record<string, number>;
+
+/** Função gama (aproximação de Lanczos): gama(n) = (n − 1)!, e vale também para números quebrados. */
+function gamma(value: number): number {
+  if (value < 0.5) return Math.PI / (Math.sin(Math.PI * value) * gamma(1 - value));
+  const coefficients = [676.5203681218851, -1259.1392167224028, 771.3234287776531, -176.6150291621406, 12.507343278686905, -0.13857109526572012, 9.984369578019572e-6, 1.5056327351493116e-7];
+  const total = coefficients.reduce((sum, coefficient, index) => sum + coefficient / (value + index), 0.9999999999998099);
+  const base = value + 6.5;
+  return Math.sqrt(2 * Math.PI) * base ** (value - 0.5) * Math.exp(-base) * total;
+}
+
+/** Área da curva normal padrão até o valor (regra de Simpson), com erro menor que um milionésimo. */
+function normalArea(value: number): number {
+  const limit = Math.max(-8, Math.min(8, value));
+  const steps = 60;
+  const width = limit / steps;
+  let total = 1 + Math.exp((-limit * limit) / 2);
+  for (let index = 1; index < steps; index++) total += (index % 2 ? 4 : 2) * Math.exp(-((index * width) ** 2) / 2);
+  return 0.5 + (total * width) / 3 / Math.sqrt(2 * Math.PI);
+}
 
 const functions: Record<string, (...values: number[]) => number> = {
   sen: Math.sin,
@@ -39,6 +59,8 @@ const functions: Record<string, (...values: number[]) => number> = {
   sinal: Math.sign,
   resto: (value, divisor) => value - divisor * Math.floor(value / divisor),
   fat: (value) => Array.from({ length: value }, (_, index) => index + 1).reduce((total, factor) => total * factor, 1),
+  gama: gamma,
+  normal: normalArea,
   // A soma repete a primeira conta, então não recebe os valores prontos: ver evaluate.
   soma: () => NaN,
 };
