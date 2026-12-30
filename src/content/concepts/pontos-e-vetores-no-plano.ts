@@ -11,7 +11,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["geometria analítica", "descartes", "coordenadas", "desenho", "equação", "cartesiano"],
     summary: "Um desenho vira uma conta, e uma conta vira um desenho. Essa tradução é a matéria inteira.",
     authored: true,
-    related: ["pontos-e-coordenadas", "ler-e-desenhar-graficos", "o-que-e-um-vetor"],
+    related: ["pontos-e-coordenadas", "ler-e-desenhar-graficos", "o-que-e-um-vetor", "equacao-reduzida-da-reta"],
   },
   "pontos-e-coordenadas": {
     slug: "pontos-e-coordenadas",
@@ -33,7 +33,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["distância", "pontos", "pitágoras", "segmento", "comprimento", "raiz", "fórmula"],
     summary: "Quanto andou de lado, quanto subiu, e Pitágoras junta os dois. A fórmula é só isso.",
     authored: true,
-    related: ["teorema-de-pitagoras", "ponto-medio", "modulo-de-um-vetor"],
+    related: ["teorema-de-pitagoras", "ponto-medio", "modulo-de-um-vetor", "equacao-reduzida-da-circunferencia"],
   },
   "ponto-medio": {
     slug: "ponto-medio",
@@ -44,7 +44,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["ponto médio", "meio", "média", "segmento", "centro", "simétrico"],
     summary: "O meio do caminho é a média: some as duas pontas e divida por dois, uma coordenada de cada vez.",
     authored: true,
-    related: ["distancia-entre-dois-pontos", "dividir-um-segmento", "baricentro-de-um-triangulo"],
+    related: ["distancia-entre-dois-pontos", "dividir-um-segmento", "baricentro-de-um-triangulo", "mediatriz-e-bissetriz"],
   },
   "dividir-um-segmento": {
     slug: "dividir-um-segmento",
@@ -55,7 +55,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["razão", "secção", "dividir", "terço", "interpolação", "lerp", "segmento", "porcentagem do caminho"],
     summary: "Saia de A e ande uma fração do caminho até B. Com a fração na mão, acha-se qualquer ponto.",
     authored: true,
-    related: ["ponto-medio", "baricentro-de-um-triangulo"],
+    related: ["ponto-medio", "baricentro-de-um-triangulo", "equacoes-parametricas-da-reta"],
   },
   "baricentro-de-um-triangulo": {
     slug: "baricentro-de-um-triangulo",
@@ -88,7 +88,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["alinhados", "colineares", "alinhamento", "reta", "determinante", "inclinação", "mesma reta"],
     summary: "Três pontos estão na mesma reta quando o triângulo deles não tem área nenhuma.",
     authored: true,
-    related: ["area-de-triangulo-por-coordenadas", "vetores-paralelos-e-perpendiculares"],
+    related: ["area-de-triangulo-por-coordenadas", "inclinacao-e-coeficiente-angular", "vetores-paralelos-e-perpendiculares", "achar-a-equacao-de-uma-reta"],
   },
   "o-que-e-um-vetor": {
     slug: "o-que-e-um-vetor",
@@ -209,7 +209,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["paralelos", "perpendiculares", "ortogonais", "colineares", "condição", "produto zero", "múltiplo"],
     summary: "Paralelos são múltiplos um do outro. Perpendiculares têm produto escalar zero. Duas contas curtas.",
     authored: true,
-    related: ["produto-escalar", "tres-pontos-alinhados"],
+    related: ["produto-escalar", "retas-paralelas", "retas-perpendiculares", "tres-pontos-alinhados"],
   },
   "projecao-de-um-vetor-em-outro": {
     slug: "projecao-de-um-vetor-em-outro",
@@ -220,7 +220,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["projeção", "sombra", "componente", "direção", "perpendicular", "decompor", "vetor"],
     summary: "A sombra que uma seta faz na outra, com o sol a pino. Mostra quanto de um vetor vai na direção do outro.",
     authored: true,
-    related: ["produto-escalar", "vetor-unitario"],
+    related: ["produto-escalar", "distancia-de-ponto-a-reta", "vetor-unitario"],
   },
   "desigualdade-de-cauchy-schwarz": {
     slug: "desigualdade-de-cauchy-schwarz",
@@ -242,6 +242,6 @@ export const pontosEVetoresNoPlano = {
     keywords: ["fórmulas", "resumo", "vetores", "pontos", "consulta", "produto escalar", "distância", "módulo"],
     summary: "Pontos, vetores e produto escalar em uma página, para consultar sem procurar.",
     authored: true,
-    related: ["o-que-e-um-vetor", "produto-escalar", "cheat-sheet-de-pre-calculo"],
+    related: ["o-que-e-um-vetor", "produto-escalar", "cheat-sheet-de-retas-e-circunferencias", "cheat-sheet-de-pre-calculo"],
   },
 } satisfies ConceptMap;

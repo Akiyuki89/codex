@@ -10367,6 +10367,37 @@
       }
      },
      {
+      "label": "Submódulo III.2",
+      "href": "/modulos/matematica-3-2",
+      "parent": {
+       "label": "Módulo III",
+       "href": "/modulos/matematica-3"
+      },
+      "articles": {
+       "inclinacao-e-coeficiente-angular": "Inclinação e coeficiente angular",
+       "equacao-reduzida-da-reta": "Equação reduzida da reta",
+       "equacao-geral-da-reta": "Equação geral da reta",
+       "equacao-segmentaria-da-reta": "Equação segmentária da reta",
+       "equacoes-parametricas-da-reta": "Equações paramétricas da reta",
+       "achar-a-equacao-de-uma-reta": "Achar a equação de uma reta",
+       "retas-paralelas": "Retas paralelas",
+       "retas-perpendiculares": "Retas perpendiculares",
+       "intersecao-de-duas-retas": "Interseção de duas retas",
+       "angulo-entre-duas-retas": "Ângulo entre duas retas",
+       "distancia-de-ponto-a-reta": "Distância de um ponto a uma reta",
+       "mediatriz-e-bissetriz": "Mediatriz e bissetriz",
+       "semiplanos": "Semiplanos: a reta como fronteira",
+       "equacao-reduzida-da-circunferencia": "Equação reduzida da circunferência",
+       "equacao-geral-da-circunferencia": "Equação geral da circunferência",
+       "ponto-e-circunferencia": "Ponto e circunferência",
+       "reta-e-circunferencia": "Reta e circunferência",
+       "reta-tangente-a-circunferencia": "Reta tangente à circunferência",
+       "duas-circunferencias": "Duas circunferências",
+       "circunferencia-por-tres-pontos": "Circunferência por três pontos",
+       "cheat-sheet-de-retas-e-circunferencias": "Cheat sheet de retas e circunferências"
+      }
+     },
+     {
       "label": "Módulo V",
       "href": "/modulos/matematica-5",
       "articles": {

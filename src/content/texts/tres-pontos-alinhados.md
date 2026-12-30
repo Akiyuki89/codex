@@ -49,7 +49,7 @@ Dava para ver de outro jeito: $(6, 9)$ é $3 \times (2, 3)$. As duas setas apont
 
 ## O outro jeito: comparar a subida
 
-De $A$ a $B$, sobe-se $3$ a cada $2$ de lado. De $B$ a $C$, sobe-se $6$ a cada $4$. É a mesma inclinação:
+De $A$ a $B$, sobe-se $3$ a cada $2$ de lado. De $B$ a $C$, sobe-se $6$ a cada $4$. É a mesma [inclinação](/conceitos/inclinacao-e-coeficiente-angular):
 
 $$
 \frac{5 - 2}{3 - 1} = \frac{11 - 5}{7 - 3} = \frac{3}{2}

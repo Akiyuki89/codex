@@ -1,0 +1,108 @@
+> [!definicao]
+>
+> Se a reta corta o eixo $x$ em $(p, 0)$ e o eixo $y$ em $(0, q)$, a **equação segmentária** é
+
+$$
+\frac{x}{p} + \frac{y}{q} = 1
+$$
+
+> [!analogia] O varal de canto
+>
+> Um varal vai de um prego na parede de baixo a outro prego na parede do lado. Para descrevê-lo, ninguém fala de inclinação. Fala-se dos **dois pregos**: um a 4 metros do canto, o outro a 3. A equação segmentária é a lista dos pregos.
+
+```figura
+titulo: Os dois pregos
+plano: -5 6.4 -4 5.4
+altura: igual
+controle: p -4 6 5 0.75
+controle: q -3.25 5 2.75 0.75
+leitura: x/({p}) + y/({q}) = 1
+curva verde: q*(1-x/p)
+ponto ambar: p 0 | p @ p+0.1 -0.6
+ponto lilas: 0 q | q @ -0.45 q+0.35
+```
+
+## Por que funciona
+
+Teste os dois pregos. Em $(p, 0)$: $\frac{p}{p} + 0 = 1$. Em $(0, q)$: $0 + \frac{q}{q} = 1$. Os dois cabem, e por dois pontos passa **uma** reta só.
+
+## Escrever
+
+**A reta corta em $(4, 0)$ e $(0, -3)$.**
+
+### 1. Ponha embaixo
+
+$\frac{x}{4} + \frac{y}{-3} = 1$
+
+### 2. Vezes 12
+
+$3x - 4y = 12$
+
+### 3. Forma geral
+
+$3x - 4y - 12 = 0$
+
+## Descobrir os cortes
+
+**$5x + 2y = 20$.** Divida tudo por 20, para aparecer o 1:
+
+$$
+\frac{x}{4} + \frac{y}{10} = 1
+$$
+
+Corta em $(4, 0)$ e $(0, 10)$. Pronto para desenhar.
+
+> [!nao] Do outro lado tem de ser 1
+>
+> Em $\frac{x}{3} + \frac{y}{5} = 2$, os cortes **não** são 3 e 5. Divida por 2: são 6 e 10.
+
+> [!sim] O dedo no olho
+>
+> Para achar o corte no eixo $x$, **tampe** o termo do $y$. Em $5x + 2y = 20$, tampando $2y$ sobra $5x = 20$. Tampando o outro, $2y = 20$. É a segmentária feita de cabeça.
+
+## O triângulo com os eixos
+
+A reta e os dois eixos formam um triângulo retângulo. A base é $|p|$, a altura é $|q|$:
+
+$$
+\text{Área} = \frac{|p\,q|}{2}
+$$
+
+Com cortes 4 e 10, a área é 20. Esta é a pergunta de prova preferida para esta equação.
+
+## Um problema de orçamento
+
+**Você tem 60 reais. O lanche custa 12 e o suco, 5.** O que dá para comprar gastando tudo é $12x + 5y = 60$, isto é,
+
+$$
+\frac{x}{5} + \frac{y}{12} = 1
+$$
+
+Os cortes contam a história: **5** lanches e nenhum suco, ou **12** sucos e nenhum lanche. Tudo o que está na reta entre os dois é uma troca possível.
+
+## As retas que ficam de fora
+
+- **Pela origem:** ela corta os dois eixos no mesmo lugar, o zero. E não se divide por zero.
+- **Deitadas ou em pé:** só cortam um eixo. Para elas, basta $y = q$ ou $x = p$.
+
+Por isso esta forma é uma ferramenta de ocasião: ótima quando os cortes aparecem, e a [geral](/conceitos/equacao-geral-da-reta) para o resto.
+
+## Treine
+
+**1.** Escreva a reta por $(6, 0)$ e $(0, 2)$, na forma geral.
+
+> [!resposta] Ver a resposta
+>
+> $\frac{x}{6} + \frac{y}{2} = 1$, vezes 6: $x + 3y - 6 = 0$.
+
+**2.** Onde $3x - 7y = 21$ corta os eixos?
+
+> [!resposta] Ver a resposta
+>
+> Em $(7, 0)$ e $(0, -3)$.
+
+**3.** Área do triângulo entre $\frac{x}{8} + \frac{y}{5} = 1$ e os eixos.
+
+> [!resposta] Ver a resposta
+>
+> $20$.

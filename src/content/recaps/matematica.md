@@ -1541,6 +1541,132 @@
 - Escalar zero: perpendicular. Xis zero: paralelo ou alinhado.
 - Projeção: quanto de um vetor vai na direção do outro.
 
+## inclinacao-e-coeficiente-angular
+- É a subida dividida pelo avanço.
+- Positivo sobe, negativo desce, zero é deitada.
+- A reta em pé não tem coeficiente angular.
+- Ele é a tangente do ângulo com o eixo x.
+
+## equacao-reduzida-da-reta
+- m é a inclinação; n é a altura em que ela corta o eixo y.
+- Para desenhar: marque n e suba m a cada passo.
+- Retas em pé não cabem nesta forma.
+- Um ponto está na reta se fizer a conta dar certo.
+
+## equacao-geral-da-reta
+- A forma é ax + by + c = 0, e vale até para reta em pé.
+- O par (a, b) é uma seta perpendicular à reta.
+- Multiplicar tudo por um número não muda a reta.
+- A inclinação é menos a dividido por b.
+
+## equacao-segmentaria-da-reta
+- O que está embaixo do x é onde ela corta o eixo x; o mesmo com y.
+- Do outro lado do igual tem de haver 1.
+- Não serve para retas pela origem, nem paralelas aos eixos.
+- Para transformar, divida tudo pelo termo sozinho.
+
+## equacoes-parametricas-da-reta
+- Reta é ponto de partida mais t vezes a direção.
+- Cada valor de t dá um ponto da reta.
+- A mesma reta tem muitas escritas: outro ponto, outro tamanho de passo.
+- É a única forma que funciona também no espaço.
+
+## achar-a-equacao-de-uma-reta
+- Toda pista vira duas coisas: um ponto e uma inclinação.
+- A fórmula é y menos y0 igual a m vezes x menos x0.
+- Com dois pontos, ache m primeiro.
+- No fim, teste os pontos na resposta.
+
+## retas-paralelas
+- Paralelas têm o mesmo m e n diferentes.
+- Se o n também for igual, são a mesma reta.
+- Para achar a paralela por um ponto, copie o m.
+- Na forma geral, copie a e b e recalcule só o c.
+
+## retas-perpendiculares
+- Os coeficientes multiplicados dão -1.
+- Inverta a fração e troque o sinal, as duas coisas.
+- Na forma geral, troque a com b e o sinal de um.
+- Deitada e em pé são perpendiculares, mesmo sem a regra.
+
+## intersecao-de-duas-retas
+- O ponto de encontro cabe nas duas equações.
+- Com as duas em forma reduzida, iguale os lados direitos.
+- Sumiu a letra e sobrou mentira: paralelas. Sobrou verdade: a mesma reta.
+- Teste o ponto na equação que você não usou por último.
+
+## angulo-entre-duas-retas
+- Usa-se o ângulo agudo, até 90 graus.
+- Com inclinações: diferença dividida por 1 mais o produto.
+- Com direções: produto escalar em valor absoluto.
+- Denominador zero quer dizer perpendiculares.
+
+## distancia-de-ponto-a-reta
+- A distância é medida em ângulo reto: o caminho mais curto.
+- Passe a reta para a forma geral antes.
+- Troque o ponto na equação, tire o sinal e divida pela raiz de a² + b².
+- Resultado zero: o ponto está na reta.
+
+## mediatriz-e-bissetriz
+- Mediatriz: corta o segmento no meio, em ângulo reto.
+- Todo ponto dela está à mesma distância das duas pontas.
+- Bissetriz: divide o ângulo entre duas retas ao meio.
+- Entre duas retas há sempre duas bissetrizes, perpendiculares entre si.
+
+## semiplanos
+- A reta corta o plano em dois lados.
+- Teste um ponto fácil, como a origem, para saber qual lado pintar.
+- Com sinal de igual a fronteira entra; sem ele, fica de fora.
+- Várias condições juntas: a região comum a todas.
+
+## equacao-reduzida-da-circunferencia
+- Centro (a, b) e raio r: tudo o que se precisa saber.
+- Os sinais dentro dos parênteses são trocados em relação ao centro.
+- Do outro lado fica o raio ao quadrado, e não o raio.
+- Circunferência é a linha; círculo é a linha com o recheio.
+
+## equacao-geral-da-circunferencia
+- É a mesma circunferência, com as contas já misturadas.
+- O centro sai da metade dos termos em x e em y, com o sinal trocado.
+- Precisa ter x² e y² com o mesmo coeficiente e nenhum termo xy.
+- Se o raio ao quadrado der negativo, não existe ponto nenhum.
+
+## ponto-e-circunferencia
+- Distância ao centro menor que o raio: dentro.
+- Igual: em cima. Maior: fora.
+- Compare os quadrados e evite a raiz.
+- O valor da equação naquele ponto se chama potência do ponto.
+
+## reta-e-circunferencia
+- Distância do centro à reta menor que o raio: corta em dois pontos.
+- Igual: encosta em um. Maior: não toca.
+- Para achar os pontos, troque o y e resolva a equação do segundo grau.
+- O delta conta a mesma história da distância.
+
+## reta-tangente-a-circunferencia
+- A tangente é perpendicular ao raio no ponto de contato.
+- Por um ponto da curva passa uma tangente só.
+- Por um ponto de fora passam duas; por um de dentro, nenhuma.
+- As duas tangentes de um ponto de fora têm o mesmo comprimento.
+
+## duas-circunferencias
+- Longe demais: distância maior que a soma dos raios.
+- Encostam por fora na soma; por dentro, na diferença.
+- Entre a diferença e a soma: cortam em dois pontos.
+- Subtraia as duas equações: sobra a reta que passa pelos cortes.
+
+## circunferencia-por-tres-pontos
+- Por três pontos não alinhados passa exatamente uma circunferência.
+- O centro é onde duas mediatrizes se cruzam.
+- Outro caminho: ponha os três pontos na equação geral e resolva o sistema.
+- No triângulo retângulo, o centro é o meio da hipotenusa.
+
+## cheat-sheet-de-retas-e-circunferencias
+- Reta: um ponto e uma direção bastam.
+- Paralela copia o m; perpendicular inverte e troca o sinal.
+- Circunferência é a fórmula da distância ao quadrado.
+- Para comparar com o raio, use a distância até o centro.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.

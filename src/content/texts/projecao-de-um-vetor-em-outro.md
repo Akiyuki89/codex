@@ -101,7 +101,7 @@ A fórmula inteira nasce de **uma exigência**: a luz bate de frente.
 
 ## O ponto mais perto
 
-A ponta da sombra é o ponto da linha **mais próximo** da ponta de $\vec{u}$. É assim que se calcula a distância de um ponto a uma reta. Ajustar uma reta a dados tortos usa a mesma ideia, com mais dimensões.
+A ponta da sombra é o ponto da linha **mais próximo** da ponta de $\vec{u}$. É assim que se calcula a [distância de um ponto a uma reta](/conceitos/distancia-de-ponto-a-reta). Ajustar uma reta a dados tortos usa a mesma ideia, com mais dimensões.
 
 ## Treine
 
