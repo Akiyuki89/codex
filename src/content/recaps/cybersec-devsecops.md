@@ -1486,6 +1486,167 @@
 - Anote versão, data e comando.
 - Ferramenta sem dono vira enfeite.
 
+## o-que-faz-o-red-team
+- Testa pessoas, processos e tecnologia.
+- Tem um objetivo, e não uma lista.
+- Poucos sabem que está acontecendo.
+- O produto é aprendizado, não a invasão.
+- Só vale para quem já tem defesa.
+
+## autorizacao-escopo-e-contrato
+- Três papéis: contrato, escopo, autorização.
+- O que é de terceiros pede outro sim.
+- Escopo em arquivo evita distração.
+- Dado encontrado tem regra e prazo.
+- Mudou no meio? Mudança por escrito.
+
+## pentest-red-team-e-bug-bounty
+- Pentest: ache o que puder, aqui, agora.
+- Red Team: chegue lá sem ser visto.
+- Bug bounty: qualquer um, o ano todo.
+- Varredura automática não é pentest.
+- Sem rotina de correção, nenhum serve.
+
+## as-fases-de-um-teste
+- Começa e termina em conversa.
+- Cada fase tem uma entrega.
+- As fases voltam; não é linha reta.
+- Conversar e escrever ocupam um terço do tempo.
+- O reteste faz parte.
+
+## caixa-preta-cinza-e-branca
+- Preta: só o que um estranho sabe.
+- Cinza: contas e um mapa.
+- Branca: código e configuração.
+- Quem ataca tem meses; o teste, dias.
+- Na dúvida, cinza.
+
+## regras-de-engajamento-e-contato-de-emergencia
+- Uma palavra que para tudo, na hora.
+- Telefone que atende, testado antes.
+- Diário com hora de cada ação.
+- Alerta sem par no diário é real.
+- Achou outro invasor? O teste acabou.
+
+## reconhecimento-e-osint
+- Só usa o que já está à vista.
+- Não deixa rastro nos seus registros.
+- Pedaços inocentes formam um mapa.
+- A defesa é publicar menos.
+- Pessoas merecem cuidado, e não vigilância.
+
+## varredura-e-enumeracao
+- Varrer: o que existe e responde.
+- Enumerar: o que ele conta sobre si.
+- Mensagem de erro também conta.
+- Aqui já há rastro para ver.
+- Calar a versão ajuda, e não conserta.
+
+## analise-de-vulnerabilidades
+- A ferramenta levanta suspeita.
+- Quem confirma é gente.
+- Versão antiga pode estar corrigida.
+- Falha de lógica não aparece em lista.
+- Descartar também é resultado.
+
+## exploracao-em-ambiente-autorizado
+- Prove com o menor passo possível.
+- Dado de verdade não se abre.
+- Avise antes do que pode derrubar.
+- Cada passo vai para o diário.
+- A prova serve ao conserto.
+
+## pos-exploracao-medir-o-impacto
+- A pergunta é “e daí?”.
+- O alcance se calcula, sem abrir dado.
+- Grupo dentro de grupo esconde poder.
+- Meça por conta, e não por servidor.
+- O resultado é uma decisão, e não um troféu.
+
+## movimentacao-lateral-o-conceito
+- A primeira máquina raramente é o alvo.
+- Usa portas e senhas legítimas.
+- Senha igual em tudo é uma estrada.
+- Estação não precisa falar com estação.
+- Corte caminhos, e não só portas.
+
+## escalada-de-privilegios-o-conceito
+- Vertical: ganhar mais poder.
+- Horizontal: virar outra pessoa.
+- Configuração frouxa vence falha rara.
+- Dono errado de um arquivo basta.
+- Audite o que roda como administrador.
+
+## limpar-a-casa-depois-do-teste
+- Fotografe antes de começar.
+- Anote tudo o que criar.
+- Remova, e depois confira.
+- Registros do teste não se apagam.
+- Dados coletados têm data de destruição.
+
+## testar-aplicacoes-web-com-o-guia-da-owasp
+- Doze áreas, cada item com um código.
+- Diz o que olhar e por quê.
+- “Não testado” é uma resposta válida.
+- Metade vira teste automático.
+- Cite a versão no relatório.
+
+## testar-apis
+- A tela some; a regra tem de ficar no servidor.
+- Teste a combinação, e não a função.
+- Duas contas do mesmo papel, sempre.
+- Resposta com campo a mais também é falha.
+- Versão antiga continua respondendo.
+
+## escrever-o-relatorio
+- Uma página para quem decide.
+- Um achado, uma causa, um conserto.
+- Quem conserta precisa repetir.
+- Diga também o que está bom.
+- O arquivo é um segredo.
+
+## apresentar-para-quem-decide
+- Comece pelo pedido, e não pela história.
+- Uma história curta vale dez gráficos.
+- Traga opções com preço.
+- Ninguém sai diminuído da sala.
+- Termine com nome e data.
+
+## testar-de-novo-depois-da-correcao
+- Repita os mesmos passos.
+- Depois tente os vizinhos.
+- Confira se nada mais quebrou.
+- Transforme em teste automático.
+- Quem conserta não é quem confere.
+
+## divulgacao-responsavel
+- Tropeçou? Pare aí.
+- Avise em particular primeiro.
+- Nunca peça dinheiro em troca.
+- Combine um prazo, com datas.
+- Quem recebe agradece e responde logo.
+
+## bug-bounty-o-primeiro-relatorio
+- As regras do programa são a autorização.
+- Um alvo por meses, e não dez por dia.
+- Impacto primeiro, técnica depois.
+- Confira tudo antes de enviar.
+- Trate como estudo, e não como salário.
+
+## purple-team-atacar-e-defender-juntos
+- Não há segredo entre os lados.
+- Um passo, uma pergunta: apareceu?
+- Se não apareceu, conserta-se ali.
+- Repete-se até o alarme tocar.
+- O placar é da casa, e não de um lado.
+
+## certificacoes-e-carreira
+- Poucas vagas de entrada; muitas portas laterais.
+- Base de redes, sistemas e código.
+- Relatório pesa mais que troféu.
+- Uma certificação prática basta para começar.
+- O dia a dia tem mais escrita que invasão.
+
 ## o-que-faz-o-blue-team
 - O trabalho se divide em preparar, vigiar, responder e melhorar.
 - Conhecer o normal da casa vale mais do que conhecer todos os ataques.

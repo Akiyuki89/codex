@@ -11793,6 +11793,35 @@
     }
    },
    {
+    "label": "Módulo XIII",
+    "href": "/modulos/cybersec-devsecops-13",
+    "articles": {
+     "o-que-faz-o-red-team": "O que faz o Red Team",
+     "autorizacao-escopo-e-contrato": "Autorização, escopo e contrato",
+     "pentest-red-team-e-bug-bounty": "Pentest, Red Team e bug bounty",
+     "as-fases-de-um-teste": "As fases de um teste",
+     "caixa-preta-cinza-e-branca": "Caixa preta, cinza e branca",
+     "regras-de-engajamento-e-contato-de-emergencia": "Regras de engajamento e contato de emergência",
+     "reconhecimento-e-osint": "Reconhecimento e OSINT",
+     "varredura-e-enumeracao": "Varredura e enumeração",
+     "analise-de-vulnerabilidades": "Análise de vulnerabilidades",
+     "exploracao-em-ambiente-autorizado": "Exploração em ambiente autorizado",
+     "pos-exploracao-medir-o-impacto": "Pós-exploração: medir o impacto",
+     "movimentacao-lateral-o-conceito": "Movimentação lateral: o conceito",
+     "escalada-de-privilegios-o-conceito": "Escalada de privilégios: o conceito",
+     "limpar-a-casa-depois-do-teste": "Limpar a casa depois do teste",
+     "testar-aplicacoes-web-com-o-guia-da-owasp": "Testar aplicações web com o guia da OWASP",
+     "testar-apis": "Testar APIs",
+     "escrever-o-relatorio": "Escrever o relatório",
+     "apresentar-para-quem-decide": "Apresentar para quem decide",
+     "testar-de-novo-depois-da-correcao": "Testar de novo depois da correção",
+     "divulgacao-responsavel": "Divulgação responsável",
+     "bug-bounty-o-primeiro-relatorio": "Bug bounty: o primeiro relatório",
+     "purple-team-atacar-e-defender-juntos": "Purple Team: atacar e defender juntos",
+     "certificacoes-e-carreira": "Certificações e carreira"
+    }
+   },
+   {
     "label": "Módulo XXI",
     "href": "/modulos/cybersec-devsecops-21",
     "articles": {
