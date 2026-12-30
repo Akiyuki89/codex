@@ -11761,6 +11761,38 @@
     }
    },
    {
+    "label": "Módulo XII",
+    "href": "/modulos/cybersec-devsecops-12",
+    "articles": {
+     "nmap": "Nmap",
+     "wireshark-ver-a-conversa": "Wireshark",
+     "burp-suite-e-owasp-zap": "Burp Suite e OWASP ZAP",
+     "metasploit-para-que-serve": "Metasploit: para que serve",
+     "nuclei": "Nuclei",
+     "openvas-e-nessus": "OpenVAS e Nessus",
+     "hashcat-e-john-auditar-senhas": "Hashcat e John: auditar senhas",
+     "ffuf-e-listas-de-palavras": "ffuf e listas de palavras",
+     "ghidra-abrir-um-programa-por-dentro": "Ghidra: abrir um programa por dentro",
+     "cyberchef-o-canivete-dos-dados": "CyberChef: o canivete dos dados",
+     "suricata-e-snort": "Suricata e Snort",
+     "zeek-o-diario-da-rede": "Zeek: o diário da rede",
+     "wazuh": "Wazuh",
+     "splunk-e-elastic-security": "Splunk e Elastic Security",
+     "osquery-perguntar-ao-computador-em-sql": "osquery: perguntar ao computador em SQL",
+     "velociraptor": "Velociraptor",
+     "autopsy-e-volatility": "Autopsy e Volatility",
+     "trivy-e-grype": "Trivy e Grype",
+     "semgrep-e-codeql": "Semgrep e CodeQL",
+     "gitleaks": "Gitleaks",
+     "vault": "Vault",
+     "checkov-e-opa": "Checkov e OPA",
+     "gerenciadores-de-senhas": "Gerenciadores de senhas",
+     "bibliotecas-de-consulta-cve-nvd-e-exploit-db": "Bibliotecas de consulta: CVE, NVD e Exploit-DB",
+     "montar-o-seu-kit-de-estudos": "Montar o seu kit de estudos",
+     "cheat-sheet-de-seguranca": "Cheat sheet de segurança"
+    }
+   },
+   {
     "label": "Módulo XXI",
     "href": "/modulos/cybersec-devsecops-21",
     "articles": {

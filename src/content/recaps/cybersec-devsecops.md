@@ -1304,6 +1304,188 @@
 - Um segundo aparelho e meio segundo denunciaram.
 - Curiosidade é um controle de segurança.
 
+## nmap
+- Só na rede em que há autorização.
+- Aberta, fechada e filtrada são três coisas.
+- Salve em XML para comparar.
+- A novidade vale mais do que a lista.
+- Quem defende precisa ver o que os outros veem.
+
+## wireshark-ver-a-conversa
+- Comece pelas conversas, não pelos pacotes.
+- Filtro de exibição usa ==; o de captura, não.
+- O tempo entre pergunta e resposta acusa.
+- O tshark faz o mesmo no terminal.
+- Captura tem dado pessoal; trate como tal.
+
+## burp-suite-e-owasp-zap
+- Fica no meio, com a sua permissão.
+- Tudo o que a tela limita pode ser mudado.
+- ZAP é livre; Burp tem versão paga.
+- Navegador separado só para testes.
+- Certificado dele sai quando o teste acaba.
+
+## metasploit-para-que-serve
+- Reúne provas de falhas já conhecidas.
+- Responde se a falha é real aqui.
+- Existir lá aumenta a sua urgência.
+- Só com contrato, em alvo combinado.
+- A defesa tem opções mais seguras.
+
+## nuclei
+- Cada modelo é uma pergunta em YAML.
+- Modelo próprio vigia a regra da casa.
+- Leia antes de rodar o dos outros.
+- Escolha por etiqueta, nunca tudo.
+- Limite a velocidade e o alvo.
+
+## openvas-e-nessus
+- Compara o que há com o que se sabe.
+- Com credencial, vê por dentro.
+- Mil linhas costumam ser dez causas.
+- O que não foi visto precisa aparecer.
+- Meça o tempo até corrigir.
+
+## hashcat-e-john-auditar-senhas
+- Trabalham fora do ar, sem limite.
+- O tipo de resumo decide o preço.
+- Tamanho multiplica; símbolo soma pouco.
+- Auditar exige autorização e sigilo.
+- Hoje, recusar na entrada é melhor.
+
+## ffuf-e-listas-de-palavras
+- Tenta nomes que outros já usaram.
+- Escondido não é protegido.
+- Você tem o disco: procure nele.
+- Muitos 404 de uma origem é o rastro.
+- Um 200 no meio deles é o que importa.
+
+## ghidra-abrir-um-programa-por-dentro
+- Vai do programa pronto a um código legível.
+- Nomes e comentários não voltam.
+- Comece pelos textos e pelas funções usadas.
+- Uma pergunta por vez.
+- Licença e lei importam.
+
+## cyberchef-o-canivete-dos-dados
+- Cada operação é um bloco da receita.
+- A saída de um é a entrada do próximo.
+- Codificado não é cifrado.
+- Roda no navegador, sem enviar nada.
+- A receita vira parte da anotação.
+
+## suricata-e-snort
+- Os dois leem regras parecidas.
+- Suricata também registra o que é normal.
+- Teste a regra em captura gravada.
+- Comece avisando, só depois bloqueie.
+- Tráfego cifrado limita o que se vê.
+
+## zeek-o-diario-da-rede
+- Descreve em vez de julgar.
+- Uma linha por conversa.
+- Um identificador liga os registros.
+- Ocupa uma fração da captura completa.
+- Serve à investigação e à caça.
+
+## wazuh
+- Um agente em cada máquina.
+- Junta registros, integridade e inventário.
+- A versão 5 mudou a base por inteiro.
+- Migrar da 4 é instalar de novo.
+- Comece com poucas máquinas e um objetivo.
+
+## splunk-e-elastic-security
+- Filtrar, agrupar, limitar, ordenar.
+- A pergunta é igual em todos.
+- Splunk cobra caro por volume.
+- Elastic tem edição gratuita ampla.
+- Os dois têm treino oficial grátis.
+
+## osquery-perguntar-ao-computador-em-sql
+- Tabelas no lugar de comandos.
+- A mesma pergunta em três sistemas.
+- Junte tabelas para ligar os fatos.
+- Só lê; não altera nada.
+- Agendado, conta o que mudou.
+
+## velociraptor
+- Uma caçada, todas as máquinas.
+- Traz a prova, e não o disco inteiro.
+- As perguntas prontas se chamam artefatos.
+- Quem controla o servidor controla tudo.
+- Instale antes do incidente.
+
+## autopsy-e-volatility
+- Disco guarda; memória passa.
+- Trabalhe sempre na cópia.
+- Apagado costuma continuar lá.
+- Confira o resumo antes e depois.
+- Uma achou? Confirme com a outra.
+
+## trivy-e-grype
+- Primeiro a lista, depois a comparação.
+- A lista guardada responde amanhã.
+- Bloqueie só o que tem correção.
+- O próprio escâner precisa ser conferido.
+- Base velha dá falsa tranquilidade.
+
+## semgrep-e-codeql
+- Semgrep: a regra parece com o código.
+- CodeQL: consulta sobre o caminho do dado.
+- Uma regra por erro que já aconteceu.
+- Avise no pedido de mudança.
+- Nenhum entende a regra do negócio.
+
+## gitleaks
+- O histórico guarda tudo.
+- Achou: troque a chave primeiro.
+- Limpar o histórico vem depois.
+- Barrar antes custa muito menos.
+- O relatório também é um segredo.
+
+## vault
+- Pede-se na hora, em vez de guardar.
+- A política diz quem lê o quê.
+- Prazo curto: esquecido, vence.
+- Toda leitura fica anotada.
+- O cofre fora do ar para tudo.
+
+## checkov-e-opa
+- Checkov: regras prontas, comece hoje.
+- OPA: as suas regras, em Rego.
+- Olhe o plano, e não só o texto.
+- Toda regra diz como consertar.
+- Exceção tem dono e validade.
+
+## gerenciadores-de-senhas
+- Uma senha diferente em cada lugar.
+- Ele preenche pelo endereço, não pela cara.
+- A senha mestra é uma frase longa.
+- Guarde os códigos de recuperação em papel.
+- Na escola, cofre compartilhado por equipe.
+
+## bibliotecas-de-consulta-cve-nvd-e-exploit-db
+- CVE dá o nome; o fabricante, o detalhe.
+- NVD deixou de analisar tudo em 2026.
+- EPSS é previsão; KEV é fato.
+- Nota alta não quer dizer “eu tenho”.
+- Prova pública se lê, não se roda.
+
+## montar-o-seu-kit-de-estudos
+- Poucas, bem conhecidas.
+- Cada uma com um projeto terminado.
+- Tudo dentro de máquina virtual.
+- Anote desde o primeiro dia.
+- Gastar dinheiro não é requisito.
+
+## cheat-sheet-de-seguranca
+- Comece pela pergunta.
+- Só no que é seu ou autorizado.
+- Todo resultado tem um ponto cego.
+- Anote versão, data e comando.
+- Ferramenta sem dono vira enfeite.
+
 ## o-que-faz-o-blue-team
 - O trabalho se divide em preparar, vigiar, responder e melhorar.
 - Conhecer o normal da casa vale mais do que conhecer todos os ataques.
