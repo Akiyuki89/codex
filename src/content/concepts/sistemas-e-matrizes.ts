@@ -363,7 +363,7 @@ export const sistemasEMatrizes = {
     keywords: ["interpolação", "lagrange", "polinômio", "pontos", "passar por", "vandermonde", "runge"],
     summary: "Por n pontos passa um só polinômio de grau menor que n. Dá para escrevê-lo sem resolver sistema nenhum.",
     authored: true,
-    related: ["determinante-de-vandermonde", "ajustar-outras-curvas", "montar-um-sistema"],
+    related: ["determinante-de-vandermonde", "ajustar-outras-curvas", "splines", "montar-um-sistema"],
   },
   "circuitos-e-redes-de-fluxo": {
     slug: "circuitos-e-redes-de-fluxo",

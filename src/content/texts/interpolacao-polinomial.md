@@ -68,7 +68,7 @@ O 2 acerta o primeiro ponto. O segundo termo acerta o segundo sem estragar o pri
 >
 > Com 11 pontos espaçados por igual em uma curva mansa, o polinômio de grau 10 pode acertar todos e, entre os últimos, dar pulos enormes. É o **fenômeno de Runge**. Mais pontos, pior.
 
-O remédio: juntar os pontos nas pontas (nós de Chebyshev), ou usar vários polinômios curtos emendados, as splines.
+O remédio: juntar os pontos nas pontas (nós de Chebyshev), ou usar vários polinômios curtos emendados, as [splines](/conceitos/splines).
 
 > [!nao] Prever fora dos pontos
 >

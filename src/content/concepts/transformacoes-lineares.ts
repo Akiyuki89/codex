@@ -176,7 +176,7 @@ export const transformacoesLineares = {
     keywords: ["rodrigues", "eixo", "ângulo", "rotação 3d", "girar", "euler", "matriz"],
     summary: "Parta o vetor em um pedaço no eixo, que não mexe, e outro fora dele, que gira como em um relógio.",
     authored: true,
-    related: ["rotacao-com-matrizes", "produto-vetorial", "matrizes-ortogonais"],
+    related: ["rotacao-com-matrizes", "quaternios", "produto-vetorial", "matrizes-ortogonais"],
   },
   "matrizes-idempotentes-e-nilpotentes": {
     slug: "matrizes-idempotentes-e-nilpotentes",

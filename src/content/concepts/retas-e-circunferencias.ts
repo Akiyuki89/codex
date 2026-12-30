@@ -242,7 +242,7 @@ export const retasECircunferencias = {
     keywords: ["feixe", "família", "retas", "concorrentes", "paralelas", "parâmetro", "ponto fixo"],
     summary: "Uma equação com uma letra a mais descreve uma família inteira de retas: todas por um ponto, ou todas paralelas.",
     authored: true,
-    related: ["equacao-reduzida-da-reta", "intersecao-de-duas-retas", "retas-paralelas"],
+    related: ["equacao-reduzida-da-reta", "intersecao-de-duas-retas", "retas-paralelas", "feixe-de-planos"],
   },
   "distancia-entre-retas-paralelas": {
     slug: "distancia-entre-retas-paralelas",

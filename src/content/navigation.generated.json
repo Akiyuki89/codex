@@ -10505,17 +10505,24 @@
        "angulos-diretores": "Ângulos diretores",
        "produto-vetorial": "Produto vetorial",
        "propriedades-do-produto-vetorial": "Propriedades do produto vetorial",
+       "duplo-produto-vetorial": "Duplo produto vetorial e identidades",
        "area-com-produto-vetorial": "Área com produto vetorial",
        "produto-misto-e-volume": "Produto misto e volume",
        "retas-no-espaco": "Retas no espaço",
        "equacao-do-plano": "Vetor normal e equação do plano",
        "plano-por-tres-pontos": "Plano por três pontos",
+       "equacoes-parametricas-do-plano": "Equações paramétricas e segmentária do plano",
        "duas-retas-no-espaco": "Duas retas no espaço",
        "reta-e-plano": "Reta e plano",
        "dois-planos": "Dois planos",
+       "tres-planos": "Três planos",
+       "feixe-de-planos": "Feixe de planos",
        "angulos-no-espaco": "Ângulos no espaço",
        "distancia-de-ponto-a-plano": "Distância de um ponto a um plano",
        "distancia-entre-retas-reversas": "Distância entre retas reversas",
+       "projetar-ponto-em-reta-ou-plano": "Projetar um ponto em uma reta ou plano",
+       "simetrico-em-relacao-a-um-plano": "Simétrico em relação a um plano",
+       "poliedros-por-coordenadas": "Tetraedros e poliedros por coordenadas",
        "cheat-sheet-de-geometria-no-espaco": "Cheat sheet de geometria no espaço"
       }
      },
@@ -10528,12 +10535,19 @@
       },
       "articles": {
        "esfera": "Esfera",
+       "esfera-por-quatro-pontos": "Esfera por quatro pontos",
        "cilindros-e-cones": "Cilindros e cones",
        "superficies-de-revolucao": "Superfícies de revolução",
+       "toro": "Toro",
        "elipsoide": "Elipsoide",
        "paraboloides": "Paraboloides",
        "hiperboloides": "Hiperboloides",
-       "reconhecer-uma-quadrica": "Reconhecer uma quádrica"
+       "superficies-regradas": "Superfícies regradas",
+       "reconhecer-uma-quadrica": "Reconhecer uma quádrica",
+       "quadricas-giradas": "Quádricas fora do lugar e giradas",
+       "intersecao-de-superficies": "Interseção de superfícies",
+       "superficies-de-um-lado-so": "Superfícies de um lado só",
+       "cheat-sheet-de-superficies": "Cheat sheet de superfícies"
       }
      },
      {
@@ -10545,10 +10559,23 @@
       },
       "articles": {
        "curvas-de-bezier": "Curvas de Bézier",
+       "splines": "Splines: emendar curvas",
        "coordenadas-homogeneas": "Coordenadas homogêneas",
        "normal-de-uma-superficie": "Normal de uma superfície em 3D",
        "intersecao-de-raio-com-objetos": "Interseção de raio com objetos",
-       "projecao-em-perspectiva": "Projeção em perspectiva"
+       "projecao-em-perspectiva": "Projeção em perspectiva",
+       "quaternios": "Quatérnios: girar em 3D",
+       "orientacao-de-tres-pontos": "Orientação de três pontos",
+       "dois-segmentos-se-cruzam": "Dois segmentos se cruzam?",
+       "distancia-de-ponto-a-segmento": "Distância de um ponto a um segmento",
+       "ponto-dentro-de-um-poligono": "Ponto dentro de um polígono",
+       "fecho-convexo": "Fecho convexo",
+       "colisao-entre-formas": "Colisão entre formas",
+       "triangular-um-poligono": "Cortar um polígono em triângulos",
+       "diagrama-de-voronoi": "Diagrama de Voronoi",
+       "triangulacao-de-delaunay": "Triangulação de Delaunay",
+       "distancia-na-superficie-da-terra": "Distância na superfície da Terra",
+       "cheat-sheet-de-geometria-na-tela": "Cheat sheet de geometria na tela"
       }
      },
      {

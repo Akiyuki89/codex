@@ -2069,6 +2069,90 @@
 - Distâncias quase sempre dividem pelo tamanho de uma normal.
 - Quádrica: conte as letras ao quadrado e os sinais.
 
+## duplo-produto-vetorial
+- Mudar os parênteses muda o resultado.
+- u × (v × w) = v(u·w) − w(u·v).
+- O resultado cai no plano de v e w.
+- Lagrange liga o vetorial ao escalar: seno e cosseno ao quadrado somam 1.
+
+## equacoes-parametricas-do-plano
+- Um ponto e duas direções não paralelas fazem um plano.
+- São dois parâmetros, um para cada direção.
+- O produto vetorial das direções dá o normal.
+- Segmentária: x/a + y/b + z/c = 1 mostra os cortes nos eixos.
+
+## tres-planos
+- Três planos costumam se encontrar em um ponto.
+- Podem ter uma reta em comum, como páginas de um livro.
+- Podem se cruzar dois a dois sem ponto comum, como um prisma.
+- O determinante dos normais separa o primeiro caso dos outros.
+
+## feixe-de-planos
+- Misturar as equações de dois planos dá um plano pela mesma reta.
+- Um número escolhe a página.
+- Resolve “plano que contém a reta e mais uma condição” sem achar a reta.
+- A mistura não alcança o segundo plano.
+
+## projetar-ponto-em-reta-ou-plano
+- É o ponto da reta ou do plano mais perto do original.
+- No plano: ande na direção do normal até encostar.
+- Na reta: projete o vetor na direção dela.
+- A distância é o tamanho do que foi retirado.
+
+## simetrico-em-relacao-a-um-plano
+- É duas vezes a projeção menos o ponto.
+- Nos planos de coordenadas, troca um sinal.
+- Uma direção que bate no espelho volta com v − 2(v·n)n.
+- Três espelhos em canto devolvem a luz por onde veio.
+
+## poliedros-por-coordenadas
+- Volume do tetraedro: um sexto do produto misto.
+- Qualquer poliedro é uma soma de tetraedros com sinal.
+- Vértices menos arestas mais faces dá 2.
+- Só existem cinco sólidos regulares.
+
+## esfera-por-quatro-pontos
+- Quatro pontos fora de um mesmo plano determinam uma esfera.
+- Subtrair as equações elimina os quadrados.
+- Sobra um sistema linear para o centro.
+- Saber as distâncias a quatro satélites é o mesmo problema.
+
+## toro
+- Raio grande R até o meio da massa, raio pequeno r da massa.
+- Volume 2π²Rr² e área 4π²Rr.
+- Pappus: área da figura vezes o caminho do centro.
+- Tem um furo, e por isso não vira esfera.
+
+## superficies-regradas
+- Por cada ponto passa uma reta contida na superfície.
+- Cilindro, cone, hiperboloide de uma folha e sela são regradas.
+- O hiperboloide e a sela têm duas famílias de retas.
+- Só as desenvolvíveis se abrem no plano sem esticar.
+
+## quadricas-giradas
+- Sem termos cruzados, basta completar quadrados.
+- Com termos cruzados, a matriz simétrica entra em cena.
+- Os autovetores são os eixos; os autovalores, os novos coeficientes.
+- Os sinais dos autovalores dizem o tipo.
+
+## intersecao-de-superficies
+- Duas equações juntas costumam dar uma curva.
+- Eliminar uma letra dá a sombra da curva, não a curva.
+- Parametrizar é a melhor forma de guardá-la.
+- A tangente é o produto vetorial dos gradientes.
+
+## superficies-de-um-lado-so
+- A fita de Möbius tem uma face e uma borda.
+- Cortada ao meio, continua inteira, e mais comprida.
+- Não dá para escolher um normal que funcione na fita toda.
+- A garrafa de Klein nem borda tem, e não cabe no espaço comum.
+
+## cheat-sheet-de-superficies
+- Olhe os sinais dos quadrados e se falta alguma letra.
+- Letra que falta: cilindro.
+- Letra sem quadrado: paraboloide.
+- Dois coeficientes iguais: é de revolução.
+
 ## por-que-estudar-algebra-linear
 - Estuda vetores, matrizes e as transformações entre eles.
 - Linear quer dizer: dobrar a entrada dobra a saída, e somar entradas soma saídas.
@@ -3070,6 +3154,84 @@
 - Na equação de uma curva, entra o movimento ao contrário.
 - Determinante negativo: virou do avesso.
 - Área muda com o quadrado da razão.
+
+## splines
+- São pedaços de grau 3, um entre cada par de pontos.
+- Para emendar bem, combine posição, inclinação e curvatura.
+- Catmull-Rom passa por todos os pontos e é fácil.
+- Mexer em um ponto só altera a vizinhança.
+
+## quaternios
+- São a + bi + cj + dk, com i² = j² = k² = ijk = −1.
+- O giro de θ usa metade do ângulo.
+- Gira-se multiplicando dos dois lados: q, o vetor e o conjugado de q.
+- q e −q são o mesmo giro.
+
+## orientacao-de-tres-pontos
+- O sinal de um determinante 2 por 2 diz o lado.
+- Positivo, esquerda; negativo, direita; zero, em linha reta.
+- O valor é o dobro da área do triângulo.
+- É o tijolo de quase toda geometria computacional.
+
+## dois-segmentos-se-cruzam
+- As pontas de um ficam em lados opostos do outro, e vice-versa.
+- São quatro testes de orientação.
+- Orientação zero é caso especial: confira se está dentro.
+- Para achar onde, use os parâmetros entre 0 e 1.
+
+## distancia-de-ponto-a-segmento
+- Projete o ponto na reta e veja a fração t.
+- Se t passou de 1, use 1; se é negativo, use 0.
+- A distância é até esse ponto.
+- Não precisa de raiz para comparar distâncias.
+
+## ponto-dentro-de-um-poligono
+- Conte os cruzamentos de um raio com os lados.
+- Ímpar é dentro, par é fora.
+- Uma regra de desempate evita contar o vértice duas vezes.
+- Em polígono convexo, basta o lado de cada aresta.
+
+## fecho-convexo
+- É a menor região sem reentrância que contém todos os pontos.
+- Ordene por x e apague quem faz virar para a direita.
+- Faça a parte de baixo e depois a de cima.
+- O tempo é o de ordenar.
+
+## colisao-entre-formas
+- Círculos: distância entre centros contra a soma dos raios.
+- Caixas retas: sobrepõem em x e em y.
+- Convexos: se existe um eixo em que as sombras não se tocam, não colidem.
+- Bastam os eixos perpendiculares aos lados.
+
+## triangular-um-poligono
+- Um polígono de n lados dá sempre n − 2 triângulos.
+- Orelha: três vértices seguidos cujo triângulo não contém nenhum outro.
+- Corte uma orelha por vez até sobrar um triângulo.
+- Um terço dos cantos basta para vigiar o polígono inteiro.
+
+## diagrama-de-voronoi
+- A região de um ponto é onde ele é o mais próximo.
+- As fronteiras são pedaços de mediatrizes.
+- Os encontros de três fronteiras são circuncentros.
+- As regiões são sempre convexas.
+
+## triangulacao-de-delaunay
+- O círculo de cada triângulo não contém nenhum outro ponto.
+- De todas as triangulações, é a de maior ângulo mínimo.
+- Se um quadrilátero viola a regra, troque a diagonal.
+- É o avesso do diagrama de Voronoi.
+
+## distancia-na-superficie-da-terra
+- O caminho mais curto é um arco de grande círculo.
+- Transforme latitude e longitude em vetores e ache o ângulo.
+- Distância é o ângulo em radianos vezes 6.371 km.
+- Haversine é a mesma conta, melhor para distâncias pequenas.
+
+## cheat-sheet-de-geometria-na-tela
+- Lado de uma reta: o sinal da orientação.
+- Mais perto em um segmento: projete e prenda entre 0 e 1.
+- Dentro de um polígono: conte cruzamentos, ímpar é dentro.
+- Faça o teste barato antes do caro.
 
 ## erros-de-arredondamento
 - Um número comum no computador tem cerca de 16 algarismos.

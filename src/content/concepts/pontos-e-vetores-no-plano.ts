@@ -264,7 +264,7 @@ export const pontosEVetoresNoPlano = {
     keywords: ["área", "polígono", "cadarço", "shoelace", "gauss", "pick", "terreno", "coordenadas"],
     summary: "Escreva os cantos em fila, cruze como o cadarço de um tênis, e a área de qualquer terreno aparece.",
     authored: true,
-    related: ["area-de-triangulo-por-coordenadas", "calcular-determinantes"],
+    related: ["area-de-triangulo-por-coordenadas", "orientacao-de-tres-pontos", "triangular-um-poligono", "calcular-determinantes"],
   },
   "lugar-geometrico": {
     slug: "lugar-geometrico",

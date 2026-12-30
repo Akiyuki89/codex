@@ -132,7 +132,7 @@ export const transformacoesGeometricas = {
     keywords: ["complexos", "rotação", "multiplicar", "plano", "napoleão", "i", "girar", "raízes da unidade"],
     summary: "Um ponto vira um número só. Somar arrasta, multiplicar gira e amplia.",
     authored: true,
-    related: ["numeros-complexos", "rotacao-de-figuras", "semelhancas-do-plano"],
+    related: ["numeros-complexos", "rotacao-de-figuras", "semelhancas-do-plano", "quaternios"],
   },
   "coordenadas-baricentricas": {
     slug: "coordenadas-baricentricas",
@@ -143,7 +143,7 @@ export const transformacoesGeometricas = {
     keywords: ["baricêntricas", "pesos", "triângulo", "interpolar", "cor", "jogo", "mistura", "dentro"],
     summary: "Descreva um ponto pela mistura de três cantos. É como a placa de vídeo pinta todos os triângulos da tela.",
     authored: true,
-    related: ["baricentro-de-um-triangulo", "area-de-triangulo-por-coordenadas", "combinacao-linear"],
+    related: ["baricentro-de-um-triangulo", "area-de-triangulo-por-coordenadas", "combinacao-linear", "triangular-um-poligono"],
   },
   "cheat-sheet-de-transformacoes-geometricas": {
     slug: "cheat-sheet-de-transformacoes-geometricas",

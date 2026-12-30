@@ -104,7 +104,7 @@ Que **toda** rotação do espaço tenha um eixo é o teorema de Euler. O motivo:
 | --- | --- | --- |
 | matriz | 9 | grande |
 | Euler | 3 | **trava** |
-| quatérnio | 4 | abstrato |
+| [quatérnio](/conceitos/quaternios) | 4 | abstrato |
 
 A trava (*gimbal lock*) acontece quando dois dos três eixos se alinham: perde-se uma direção de giro. O computador da Apollo 11 avisava quando chegava perto. Por isso jogos e naves preferem eixo e ângulo, na forma de quatérnio.
 

@@ -80,7 +80,7 @@ O cruzamento é $(2, 1)$, e $-2 + 2 = 0$ ✓. Nem precisamos dele para a conta.
 
 ## A mesma ideia, mais longe
 
-Misturar equações serve para planos, que giram em torno de uma reta como folhas de um livro, para [circunferências](/conceitos/potencia-de-um-ponto) e para [cônicas](/conceitos/conica-por-cinco-pontos). Em todas: a mistura passa por onde as duas originais se cruzam.
+Misturar equações serve para [planos](/conceitos/feixe-de-planos), que giram em torno de uma reta como folhas de um livro, para [circunferências](/conceitos/potencia-de-um-ponto) e para [cônicas](/conceitos/conica-por-cinco-pontos). Em todas: a mistura passa por onde as duas originais se cruzam.
 
 ## Treine
 

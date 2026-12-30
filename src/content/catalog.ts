@@ -43,6 +43,7 @@ import { tensores } from "./concepts/tensores";
 import { algebraLinearNoMundoReal } from "./concepts/algebra-linear-no-mundo-real";
 import { curvasFamosas } from "./concepts/curvas-famosas";
 import { transformacoesGeometricas } from "./concepts/transformacoes-geometricas";
+import { geometriaComputacional } from "./concepts/geometria-computacional";
 import { mensageria } from "./concepts/mensageria";
 import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
@@ -173,6 +174,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...redis,
   ...matematica,
   ...preCalculo,
+  ...geometriaComputacional,
   ...transformacoesGeometricas,
   ...curvasFamosas,
   ...algebraLinearNoMundoReal,

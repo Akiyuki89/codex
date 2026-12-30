@@ -82,7 +82,7 @@ Com complexos: $a, b, c$ formam um equilátero quando $a + \omega b + \omega^2 c
 
 > [!nao] Só no plano
 >
-> Não existe um número com **três** partes que faça o mesmo no espaço. Hamilton procurou por dez anos. A resposta tem **quatro**: os quatérnios.
+> Não existe um número com **três** partes que faça o mesmo no espaço. Hamilton procurou por dez anos. A resposta tem **quatro**: os [quatérnios](/conceitos/quaternios).
 
 > [!sim] Perguntas em uma linha
 >
