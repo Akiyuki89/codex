@@ -9690,7 +9690,17 @@
       "label": "Módulo VIII",
       "href": "/modulos/prometheus-grafana-8",
       "articles": {
-       "paineis-no-grafana": "Painéis no Grafana"
+       "paineis-no-grafana": "Painéis no Grafana",
+       "series-temporais-no-grafana": "Séries temporais",
+       "stat-e-gauge": "Stat e Gauge",
+       "tabelas-no-grafana": "Tabelas",
+       "heatmap-no-grafana": "Heatmap",
+       "barras-e-histograma-no-grafana": "Barras e histograma",
+       "unidades-limites-e-cores": "Unidades, limites e cores",
+       "legendas-no-grafana": "Legendas que ajudam",
+       "transformacoes-no-grafana": "Transformações",
+       "escolher-o-grafico-certo": "Escolher o gráfico certo",
+       "organizar-um-dashboard": "Organizar um dashboard para leitura rápida"
       }
      },
      {

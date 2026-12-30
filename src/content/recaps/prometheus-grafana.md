@@ -459,6 +459,76 @@
 - Split mostra duas consultas lado a lado, no mesmo horário.
 - O endereço da página guarda a investigação inteira.
 
+## series-temporais-no-grafana
+- Linha mostra como algo mudou ao longo do tempo.
+- Taxas, quantidades e porcentagens começam em zero.
+- Empilhe só o que faz sentido somar.
+- Buraco na linha é informação; não o esconda.
+- Mais de oito linhas viram espaguete.
+
+## stat-e-gauge
+- Stat mostra um número; Gauge mostra o quanto falta para o limite.
+- Calculation decide qual número: o último, o maior, a média.
+- Gauge sem mínimo e máximo não quer dizer nada.
+- O risquinho de fundo do Stat mostra a tendência.
+- Cor só quando ela significa alguma coisa.
+
+## tabelas-no-grafana
+- Tabela serve para comparar várias medidas de várias coisas.
+- Use Format Table e Type Instant na consulta.
+- Esconda as colunas que ninguém lê.
+- Override muda a unidade de uma coluna só.
+- Uma barra na célula vale mais do que o número sozinho.
+
+## heatmap-no-grafana
+- Cada coluna é um momento; cada linha, uma faixa de tempo.
+- Quanto mais viva a cor, mais pedidos caíram ali.
+- Na consulta, Format precisa ser Heatmap.
+- Dois grupos separados aparecem como duas faixas.
+- Ele é bom para investigar, e ruim para a primeira tela.
+
+## barras-e-histograma-no-grafana
+- Bar gauge compara valores de agora na mesma escala.
+- Bar chart compara categorias, com uma ou mais barras em cada.
+- Histogram mostra quantas vezes cada valor apareceu.
+- Barras sempre começam em zero.
+- Pizza, só na cozinha: barras são mais fáceis de comparar.
+
+## unidades-limites-e-cores
+- A unidade fica em Standard options, no campo Unit.
+- Percent (0.0-1.0) e Percent (0-100) são diferentes.
+- Threshold é o ponto em que a cor muda.
+- Vermelho quer dizer aja; não use para enfeitar.
+- Nunca dependa só da cor.
+
+## legendas-no-grafana
+- O campo Legend da consulta define o nome de cada série.
+- Chaves duplas buscam um rótulo, como {{instance}}.
+- A legenda pode ser uma tabela com máximo e último valor.
+- Se há uma série só, esconda a legenda.
+- Nome igual para a mesma coisa em todos os quadros.
+
+## transformacoes-no-grafana
+- Transformação muda os dados depois que chegam, antes do desenho.
+- As mais usadas são juntar, organizar e calcular.
+- Elas rodam em ordem, de cima para baixo.
+- O trabalho é feito no navegador, e não no Prometheus.
+- Se dá para fazer em PromQL, faça em PromQL.
+
+## escolher-o-grafico-certo
+- Primeiro a pergunta, depois o desenho.
+- Quando? Linha. Quanto agora? Número. Qual é o maior? Barras.
+- Valores exatos de várias coisas? Tabela.
+- Como se distribui? Mapa de calor ou histograma.
+- Ligado ou desligado ao longo do tempo? State timeline.
+
+## organizar-um-dashboard
+- Uma página responde a uma pergunta.
+- O mais importante fica no alto, à esquerda.
+- Do geral para o detalhe, de cima para baixo.
+- O detalhe fica em linhas fechadas ou em abas.
+- O que ninguém olhou em três meses sai.
+
 ## metricas-do-prometheus
 - São números com nome e rótulos, que o Prometheus busca na aplicação, em geral em `/metrics`.
 - Cada combinação de rótulos é uma série. Nunca use o id do usuário como rótulo.
