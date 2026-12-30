@@ -403,6 +403,62 @@
 - Apagar regra é trabalho útil.
 - Uma meta comum é no máximo dois chamados por plantão.
 
+## o-que-e-o-grafana
+- O Grafana desenha; quem guarda os dados é outro.
+- Ele conversa com dezenas de fontes ao mesmo tempo.
+- Um dashboard é uma página; um painel é cada quadro dela.
+- A versão OSS é gratuita e completa para aprender.
+- Se o Grafana cair, nenhum dado se perde.
+
+## instalar-o-grafana
+- A porta é a 3000, e a primeira entrada é admin com senha admin.
+- Troque a senha antes de qualquer outra coisa.
+- O volume em /var/lib/grafana guarda tudo que você criar.
+- Toda configuração pode ser uma variável que começa com GF_.
+- Não deixe a porta aberta para a internet.
+
+## interface-do-grafana
+- O menu da esquerda leva a tudo.
+- O relógio no alto muda o período da página inteira.
+- Ctrl+K busca qualquer coisa pelo nome.
+- Arrastar o mouse em um gráfico dá zoom no tempo.
+- O idioma e o fuso ficam nas suas preferências.
+
+## prometheus-como-data-source
+- A fonte se cadastra em Connections, no menu.
+- O endereço é visto pelo servidor do Grafana, e não pelo seu navegador.
+- No Docker, use o nome do serviço, como http://prometheus:9090.
+- Informe o intervalo de coleta do Prometheus.
+- Save & test diz na hora se funcionou.
+
+## primeiro-dashboard-no-grafana
+- Comece pela pergunta, e não pelo gráfico.
+- Três painéis bastam: movimento, erros e demora.
+- Escreva a unidade em todos eles.
+- Use $__rate_interval no lugar de um tempo fixo.
+- Salve com um nome que diga de quem é e do que trata.
+
+## importar-dashboards
+- O site grafana.com/dashboards tem milhares deles.
+- Basta o número da página para importar.
+- No data costuma ser nome de rótulo diferente.
+- Leia as consultas antes de adotar.
+- Use como ponto de partida, e não como resposta final.
+
+## pastas-times-e-permissoes-no-grafana
+- São três papéis: Viewer, Editor e Admin.
+- A permissão fica na pasta e vale para tudo dentro dela.
+- Dê acesso a times, e não a pessoas.
+- Todo mundo entra como Viewer.
+- Permissão de ver a fonte é diferente de permissão de ver a página.
+
+## explore-no-grafana
+- Dashboard é para acompanhar; Explore é para descobrir.
+- Mude a consulta à vontade: nada fica salvo.
+- Quebre por um rótulo de cada vez até achar o culpado.
+- Split mostra duas consultas lado a lado, no mesmo horário.
+- O endereço da página guarda a investigação inteira.
+
 ## metricas-do-prometheus
 - São números com nome e rótulos, que o Prometheus busca na aplicação, em geral em `/metrics`.
 - Cada combinação de rótulos é uma série. Nunca use o id do usuário como rótulo.

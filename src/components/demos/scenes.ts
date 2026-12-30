@@ -192034,6 +192034,297 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "televisao-e-canal": {
+    title: "A televisão e o canal",
+    pieces: {
+      "sol": { label: "Sol", width: 40 },
+      "gra": { label: "Grafana", width: 70 },
+      "pro": { label: "Prometheus", width: 100 },
+      "sql": { label: "PostgreSQL", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A Sol abre a página de pedidos.",
+        places: { "sol": [80, 125], "gra": [250, 125, "lilas"] },
+        links: [{ from: "sol", to: "gra", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "O Grafana não tem os números. Ele pergunta a quem tem.",
+        places: { "gra": [90, 125, "lilas"], "pro": [260, 125] },
+        links: [{ from: "gra", to: "pro", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Pode perguntar a vários na mesma tela.",
+        places: { "gra": [90, 125, "lilas"], "pro": [260, 70, "verde"], "sql": [260, 180, "verde"] },
+        links: [{ from: "pro", to: "gra", tone: "verde" }, { from: "sql", to: "gra", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Se a TV queimar, o canal segue transmitindo.",
+        places: { "gra": [90, 125, "erro"], "pro": [260, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "apartamento-alugado": {
+    title: "O apartamento alugado",
+    pieces: {
+      "por": { label: "porta 3000", width: 90 },
+      "adm": { label: "admin / admin", width: 110 },
+      "nov": { label: "senha nova", width: 90 },
+      "vol": { label: "volume", width: 70 },
+      "gra": { label: "Grafana", width: 70 },
+      "rua": { label: "internet", width: 70 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O programa liga e abre um site na porta 3000.",
+        places: { "gra": [90, 125, "lilas"], "por": [250, 125, "lilas"] },
+        links: [{ from: "gra", to: "por", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "A chave de fábrica é igual para todos. Troque.",
+        places: { "adm": [90, 125, "erro"], "nov": [260, 125, "verde"] },
+        links: [{ from: "adm", to: "nov", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Os móveis ficam no volume, com o seu nome.",
+        places: { "gra": [90, 125], "vol": [250, 125, "verde"] },
+        links: [{ from: "gra", to: "vol", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "E a porta não fica aberta para a rua.",
+        places: { "rua": [90, 125, "erro"], "por": [260, 125, "verde"] },
+        links: [],
+      },
+    ],
+  },
+  "painel-do-aviao": {
+    title: "O painel do avião",
+    pieces: {
+      "men": { label: "menu", width: 50 },
+      "bus": { label: "Ctrl+K", width: 65 },
+      "rel": { label: "período", width: 70 },
+      "pai": { label: "painéis", width: 65 },
+      "ins": { label: "Inspect", width: 65 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Muitos botões. Você precisa de meia dúzia.",
+        places: { "men": [80, 80], "bus": [260, 50], "rel": [280, 125], "pai": [180, 190] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "A busca leva a qualquer página pelo nome.",
+        places: { "bus": [90, 125, "lilas"], "pai": [250, 125, "verde"] },
+        links: [{ from: "bus", to: "pai", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "O relógio muda a página inteira de uma vez.",
+        places: { "rel": [90, 125, "lilas"], "pai": [250, 125, "verde"] },
+        links: [{ from: "rel", to: "pai", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "E o Inspect mostra os números por trás do desenho.",
+        places: { "pai": [90, 125], "ins": [250, 125, "verde"] },
+        links: [{ from: "pai", to: "ins", tone: "verde" }],
+      },
+    ],
+  },
+  "contato-na-agenda": {
+    title: "O contato na agenda",
+    pieces: {
+      "gra": { label: "Grafana", width: 70 },
+      "loc": { label: "localhost:9090", width: 125 },
+      "nom": { label: "prometheus:9090", width: 135 },
+      "pro": { label: "Prometheus", width: 100 },
+      "nin": { label: "ninguém atende", width: 125 },
+      "nav": { label: "navegador", width: 85 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Quem liga é o servidor do Grafana, e não o navegador.",
+        places: { "nav": [80, 125], "gra": [250, 125, "lilas"] },
+        links: [{ from: "nav", to: "gra", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "No contêiner, localhost é ele mesmo.",
+        places: { "gra": [70, 60, "lilas"], "loc": [230, 60, "erro"], "nin": [230, 170, "erro"] },
+        links: [{ from: "gra", to: "loc", tone: "erro" }, { from: "loc", to: "nin", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Pelo nome do serviço, a ligação completa.",
+        places: { "gra": [70, 60, "lilas"], "nom": [235, 60, "verde"], "pro": [235, 170, "verde"] },
+        links: [{ from: "gra", to: "nom", tone: "verde" }, { from: "nom", to: "pro", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Save and test confirma na hora.",
+        places: { "gra": [90, 125, "verde"], "pro": [260, 125, "verde"] },
+        links: [{ from: "pro", to: "gra", tone: "verde" }],
+      },
+    ],
+  },
+  "mural-da-cozinha": {
+    title: "O mural da cozinha",
+    pieces: {
+      "per": { label: "conseguem pedir?", width: 135 },
+      "a": { label: "movimento", width: 85 },
+      "b": { label: "erros", width: 50 },
+      "c": { label: "demora", width: 65 },
+      "ok": { label: "20h: algo quebrou", width: 138 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Antes do gráfico, a pergunta.",
+        places: { "per": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Três quadros respondem.",
+        places: { "per": [180, 50, "lilas"], "a": [75, 170, "verde"], "b": [180, 170, "verde"], "c": [285, 170, "verde"] },
+        links: [{ from: "per", to: "a", tone: "verde" }, { from: "per", to: "b", tone: "verde" }, { from: "per", to: "c", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Cada um com a sua consulta e a sua unidade.",
+        places: { "a": [75, 125, "lilas"], "b": [180, 125, "lilas"], "c": [285, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Lado a lado, contam a história.",
+        places: { "a": [75, 60], "b": [180, 60, "erro"], "c": [285, 60, "erro"], "ok": [180, 180, "erro"] },
+        links: [{ from: "b", to: "ok", tone: "erro" }, { from: "c", to: "ok", tone: "erro" }],
+      },
+    ],
+  },
+  "receita-da-internet": {
+    title: "A receita da internet",
+    pieces: {
+      "num": { label: "número 1860", width: 100 },
+      "das": { label: "dashboard", width: 85 },
+      "nod": { label: "job = node", width: 90 },
+      "maq": { label: "job = maquinas", width: 120 },
+      "vaz": { label: "No data", width: 70 },
+      "ok": { label: "funciona", width: 75 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Um número traz a página pronta.",
+        places: { "num": [90, 125, "lilas"], "das": [260, 125, "lilas"] },
+        links: [{ from: "num", to: "das", tone: "lilas" }],
+      },
+      {
+        good: false,
+        caption: "Mas ela foi escrita para outra cozinha.",
+        places: { "das": [90, 60], "nod": [255, 60, "erro"], "vaz": [180, 180, "erro"] },
+        links: [{ from: "das", to: "nod", tone: "erro" }, { from: "nod", to: "vaz", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Os seus dados estão lá, com outro nome.",
+        places: { "nod": [90, 125, "erro"], "maq": [260, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "Ajuste a consulta, e a receita dá certo.",
+        places: { "das": [80, 60], "maq": [255, 60, "verde"], "ok": [180, 180, "verde"] },
+        links: [{ from: "das", to: "maq", tone: "verde" }, { from: "maq", to: "ok", tone: "verde" }],
+      },
+    ],
+  },
+  "chaves-da-escola": {
+    title: "As chaves da escola",
+    pieces: {
+      "sol": { label: "Sol", width: 40 },
+      "tim": { label: "time Pedidos", width: 105 },
+      "ped": { label: "pasta Pedidos", width: 110 },
+      "ban": { label: "pasta Banco", width: 100 },
+      "ver": { label: "Viewer", width: 60 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Todo mundo entra como Viewer: só olha.",
+        places: { "sol": [80, 125], "ver": [250, 125] },
+        links: [{ from: "sol", to: "ver", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "A Sol entra no time de pedidos.",
+        places: { "sol": [80, 125], "tim": [250, 125, "lilas"] },
+        links: [{ from: "sol", to: "tim", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O time tem a chave de uma pasta.",
+        places: { "tim": [90, 125, "lilas"], "ped": [260, 125, "verde"] },
+        links: [{ from: "tim", to: "ped", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Na outra, ela vê, mas não mexe: 403.",
+        places: { "sol": [80, 125], "ped": [260, 70, "verde"], "ban": [260, 180, "erro"] },
+        links: [{ from: "sol", to: "ped", tone: "verde" }, { from: "sol", to: "ban", tone: "erro" }],
+      },
+    ],
+  },
+  "mapa-e-lanterna": {
+    title: "O mapa e a lanterna",
+    pieces: {
+      "err": { label: "5,6% falham", width: 100 },
+      "l1": { label: "loja-1", width: 60 },
+      "l2": { label: "loja-2", width: 60 },
+      "pe": { label: "/pedidos", width: 75 },
+      "ca": { label: "/cardapio", width: 85 },
+      "di": { label: "8% de disco", width: 95 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O aviso diz o quê, e não o porquê.",
+        places: { "err": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Quebre por loja: só a primeira.",
+        places: { "err": [180, 50, "erro"], "l1": [90, 170, "erro"], "l2": [270, 170, "verde"] },
+        links: [{ from: "err", to: "l1", tone: "erro" }, { from: "err", to: "l2", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Fixe a loja e quebre por rota.",
+        places: { "l1": [180, 50, "erro"], "pe": [90, 170, "erro"], "ca": [270, 170, "verde"] },
+        links: [{ from: "l1", to: "pe", tone: "erro" }, { from: "l1", to: "ca", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Às 20h05, o que mais mudou ali? Uma pista forte.",
+        places: { "pe": [90, 125, "erro"], "di": [260, 125, "lilas"] },
+        links: [{ from: "pe", to: "di", tone: "lilas" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

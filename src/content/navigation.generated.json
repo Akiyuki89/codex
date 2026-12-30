@@ -9673,6 +9673,20 @@
       }
      },
      {
+      "label": "Módulo VII",
+      "href": "/modulos/prometheus-grafana-7",
+      "articles": {
+       "o-que-e-o-grafana": "O que é o Grafana",
+       "instalar-o-grafana": "Instalar o Grafana",
+       "interface-do-grafana": "Conhecer a interface",
+       "prometheus-como-data-source": "Conectar o Prometheus como data source",
+       "primeiro-dashboard-no-grafana": "Criar o primeiro dashboard",
+       "importar-dashboards": "Importar dashboards prontos",
+       "pastas-times-e-permissoes-no-grafana": "Pastas, times e permissões",
+       "explore-no-grafana": "Explore: investigar sem dashboard"
+      }
+     },
+     {
       "label": "Módulo VIII",
       "href": "/modulos/prometheus-grafana-8",
       "articles": {

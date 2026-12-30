@@ -13613,14 +13613,14 @@ export const curriculum = {
       sections: [
         {
           topics: [
-            { planned: "O que é o Grafana" },
-            { planned: "Instalar o Grafana" },
-            { planned: "Conhecer a interface" },
-            { planned: "Conectar o Prometheus como data source" },
-            { planned: "Criar o primeiro dashboard" },
-            { planned: "Importar dashboards prontos" },
-            { planned: "Pastas, times e permissões" },
-            { planned: "Explore: investigar sem dashboard" },
+            "o-que-e-o-grafana",
+            "instalar-o-grafana",
+            "interface-do-grafana",
+            "prometheus-como-data-source",
+            "primeiro-dashboard-no-grafana",
+            "importar-dashboards",
+            "pastas-times-e-permissoes-no-grafana",
+            "explore-no-grafana",
           ],
         },
       ],
