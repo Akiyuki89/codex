@@ -101,7 +101,7 @@ $$
 
 Um gráfico de função não pode ter dois $y$ para o mesmo $x$. O círculo, a elipse e o fólio têm. Ainda assim, cada um deles **tem tangentes**. A implícita funciona porque, bem de perto, um pedacinho da curva **é** o gráfico de uma função, menos em alguns pontos especiais.
 
-Quais? Aqueles em que o denominador de $y'$ zera. No círculo, $y = 0$: os pontos da esquerda e da direita, onde a tangente fica em pé. No fólio, também a **origem**, onde a curva passa por cima de si mesma e há duas tangentes. O teorema da função implícita transforma essa observação em uma garantia.
+Quais? Aqueles em que o denominador de $y'$ zera. No círculo, $y = 0$: os pontos da esquerda e da direita, onde a tangente fica em pé. No fólio, também a **origem**, onde a curva passa por cima de si mesma e há duas tangentes. O [teorema da função implícita](/conceitos/teorema-da-funcao-implicita) transforma essa observação em uma garantia.
 
 ## Treine
 

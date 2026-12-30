@@ -462,7 +462,7 @@ export const calculo1 = {
     keywords: ["otimização", "maximizar", "minimizar", "cerca", "caixa", "lata", "lucro", "custo mínimo"],
     summary: "Do texto à resposta: a maior caixa, a cerca mais barata, a lata mais econômica.",
     authored: true,
-    related: ["maximos-e-minimos", "teorema-de-weierstrass", "taxas-relacionadas"],
+    related: ["maximos-e-minimos", "teorema-de-weierstrass", "taxas-relacionadas", "multiplicadores-de-lagrange"],
   },
   "taxas-relacionadas": {
     slug: "taxas-relacionadas",
@@ -495,7 +495,7 @@ export const calculo1 = {
     keywords: ["aproximação", "linearização", "diferencial", "dy", "estimar", "raiz sem calculadora", "erro"],
     summary: "Trocar a curva pela reta tangente para fazer contas difíceis de cabeça.",
     authored: true,
-    related: ["reta-tangente-e-reta-normal", "polinomio-de-taylor", "metodo-de-newton"],
+    related: ["reta-tangente-e-reta-normal", "polinomio-de-taylor", "metodo-de-newton", "diferencial-total"],
   },
   "metodo-de-newton": {
     slug: "metodo-de-newton",

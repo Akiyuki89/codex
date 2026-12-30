@@ -10217,6 +10217,39 @@
       }
      },
      {
+      "label": "Módulo V",
+      "href": "/modulos/matematica-5",
+      "articles": {
+       "funcoes-de-varias-variaveis": "Funções de várias variáveis",
+       "curvas-de-nivel": "Curvas de nível",
+       "superficies-mais-comuns": "Superfícies mais comuns",
+       "limites-em-varias-variaveis": "Limites e continuidade em várias variáveis",
+       "curvas-parametricas-e-funcoes-vetoriais": "Curvas paramétricas e funções vetoriais",
+       "derivadas-parciais": "Derivadas parciais",
+       "derivadas-parciais-de-segunda-ordem": "Derivadas de segunda ordem e o teorema de Schwarz",
+       "plano-tangente": "Plano tangente e aproximação linear",
+       "diferencial-total": "Diferencial total e propagação de erros",
+       "regra-da-cadeia-em-varias-variaveis": "Regra da cadeia em várias variáveis",
+       "derivada-direcional": "Derivada direcional",
+       "gradiente-de-uma-funcao": "Gradiente",
+       "teorema-da-funcao-implicita": "Teorema da função implícita",
+       "pontos-criticos-em-varias-variaveis": "Pontos críticos e ponto de sela",
+       "teste-da-hessiana": "Teste da segunda derivada: a Hessiana",
+       "maximos-e-minimos-em-uma-regiao": "Máximos e mínimos em uma região fechada",
+       "multiplicadores-de-lagrange": "Multiplicadores de Lagrange",
+       "gradiente-descendente-no-calculo": "Gradiente descendente: descer a montanha",
+       "integrais-duplas": "Integrais duplas",
+       "teorema-de-fubini": "Teorema de Fubini: a ordem não importa",
+       "integrais-duplas-em-regioes-gerais": "Integrais duplas em regiões gerais",
+       "integrais-duplas-em-coordenadas-polares": "Integrais duplas em coordenadas polares",
+       "integrais-triplas": "Integrais triplas",
+       "coordenadas-cilindricas-e-esfericas": "Integrais em coordenadas cilíndricas e esféricas",
+       "jacobiano": "Jacobiano e mudança de variáveis",
+       "aplicacoes-de-integrais-multiplas": "Para que servem as integrais múltiplas",
+       "cheat-sheet-de-varias-variaveis": "Cheat sheet de várias variáveis"
+      }
+     },
+     {
       "label": "Módulo IX",
       "href": "/modulos/matematica-9",
       "articles": {

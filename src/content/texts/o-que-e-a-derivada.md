@@ -93,7 +93,7 @@ $$
 f(x) \approx f(a) + f'(a)(x - a)
 $$
 
-A função complicada à esquerda é quase igual à função **mais simples que existe**, uma reta. É essa a visão que cresce para o resto da matemática. Com duas variáveis, a reta vira um plano. Com mil, como em uma rede neural, vira um objeto com mil inclinações. Em todas, derivar é trocar o complicado pelo **reto**, bem de perto.
+A função complicada à esquerda é quase igual à função **mais simples que existe**, uma reta. É essa a visão que cresce para o resto da matemática. Com duas variáveis, a reta vira um [plano](/conceitos/plano-tangente). Com mil, como em uma rede neural, vira um objeto com mil inclinações. Em todas, derivar é trocar o complicado pelo **reto**, bem de perto.
 
 ## Treine
 

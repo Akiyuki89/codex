@@ -1013,6 +1013,168 @@
 - Razão para fatorial e exponencial; comparação para polinômios.
 - Taylor: derivada de ordem n, dividida por n!, vezes (x − a)ⁿ.
 
+## funcoes-de-varias-variaveis
+- Entram dois números ou mais, sai um só.
+- Com duas variáveis, o gráfico é uma superfície: a altura sobre cada ponto do chão.
+- O domínio é uma região do plano, e não um intervalo.
+- Fixe uma variável e volte a ter uma curva comum.
+
+## curvas-de-nivel
+- Curva de nível: todos os pontos com a mesma altura.
+- Ache resolvendo f(x, y) = k, para vários valores de k.
+- Linhas juntas: subida íngreme. Separadas: terreno suave.
+- Curvas de alturas diferentes nunca se cruzam.
+
+## superficies-mais-comuns
+- Tudo de grau 1: plano.
+- z igual a soma de quadrados: tigela. Diferença: sela.
+- Falta uma letra na equação: cilindro na direção dela.
+- Para reconhecer, corte com z = constante e veja a forma.
+
+## limites-em-varias-variaveis
+- O limite só existe se for o mesmo por todos os caminhos.
+- Dois caminhos com valores diferentes: não existe. Está provado.
+- Dois caminhos iguais não provam nada.
+- Para provar que existe, use coordenadas polares ou o confronto.
+
+## curvas-parametricas-e-funcoes-vetoriais
+- Cada coordenada é uma função do tempo t.
+- A derivada, coordenada por coordenada, é o vetor velocidade, tangente à curva.
+- O tamanho da velocidade é a rapidez; sua integral é o comprimento.
+- A mesma curva tem muitas parametrizações.
+
+## derivadas-parciais
+- Para derivar em x, trate y como se fosse um número.
+- Geometricamente: corte o terreno em pé e meça a inclinação do corte.
+- Há uma derivada parcial para cada variável.
+- Todas as regras de derivação continuam valendo.
+
+## derivadas-parciais-de-segunda-ordem
+- Com duas variáveis há quatro segundas derivadas.
+- As mistas são iguais se forem contínuas: a ordem não importa.
+- Escolha a ordem mais fácil.
+- Juntas, formam a matriz hessiana.
+
+## plano-tangente
+- Precisa do ponto e das duas parciais nele.
+- z = f(a, b) + fx·(x − a) + fy·(y − b).
+- Perto do ponto, o plano substitui a função.
+- Vetor normal: (fx, fy, −1).
+
+## diferencial-total
+- dz = fx·dx + fy·dy: a soma dos efeitos de cada variável.
+- Erro máximo: some com todos os valores positivos.
+- Em produtos e quocientes, some os erros em porcentagem.
+- Um expoente multiplica o erro percentual.
+
+## regra-da-cadeia-em-varias-variaveis
+- Multiplique ao longo de cada ramo e some todos os ramos.
+- Uma variável pode influenciar por vários caminhos; conte todos.
+- Se só há uma variável no fim, o resultado é uma derivada comum.
+- É a conta que treina redes neurais.
+
+## derivada-direcional
+- Mede a inclinação ao andar em uma direção escolhida.
+- É o gradiente multiplicado, em produto escalar, pela direção.
+- O vetor da direção precisa ter tamanho 1.
+- As parciais são os casos leste e norte.
+
+## gradiente-de-uma-funcao
+- É o vetor das derivadas parciais.
+- Aponta para onde a função cresce mais rápido.
+- O tamanho dele é essa inclinação máxima.
+- É perpendicular às curvas de nível.
+
+## teorema-da-funcao-implicita
+- Se a parcial em y não é zero no ponto, y é função de x ali perto.
+- dy/dx = −Fx/Fy.
+- Não é preciso conseguir isolar o y.
+- Falha onde a curva fica em pé ou se cruza.
+
+## pontos-criticos-em-varias-variaveis
+- Crítico: gradiente zero, ou alguma parcial que não existe.
+- Todo topo e todo vale lisos são críticos.
+- Sela: sobe em uma direção e desce em outra.
+- Para achar, resolva um sistema com as duas parciais iguais a zero.
+
+## teste-da-hessiana
+- D = fxx·fyy − (fxy)², calculado no ponto crítico.
+- D negativo: sela, sempre.
+- D positivo: olhe fxx; positivo é vale, negativo é topo.
+- D zero: o teste não decide.
+
+## maximos-e-minimos-em-uma-regiao
+- Região fechada e limitada, função contínua: há máximo e mínimo.
+- Suspeitos: críticos de dentro, críticos da borda e cantos.
+- Na borda, troque por uma variável e use Cálculo 1.
+- Compare os valores; não precisa da hessiana.
+
+## multiplicadores-de-lagrange
+- Serve para otimizar f obedecendo a uma condição g = c.
+- No melhor ponto, os dois gradientes são paralelos.
+- Resolva fx = λgx, fy = λgy e g = c juntos.
+- O λ diz quanto o resultado melhora se a condição afrouxar um pouco.
+
+## gradiente-descendente-no-calculo
+- Ande contra o gradiente: é a descida mais rápida.
+- Novo ponto = ponto atual − passo × gradiente.
+- Passo pequeno demora; passo grande pula o vale e pode divergir.
+- Acha um mínimo local, e não necessariamente o global.
+
+## integrais-duplas
+- Divide o chão em quadradinhos e ergue uma coluna em cada um.
+- O valor é o volume entre o chão e a superfície, com sinal.
+- Com f = 1, dá a área da região.
+- Calcula-se com duas integrais simples, uma dentro da outra.
+
+## teorema-de-fubini
+- Em um retângulo, com função contínua, dx dy e dy dx dão o mesmo valor.
+- Escolha a ordem que deixa a conta mais fácil.
+- Algumas integrais só saem em uma das ordens.
+- Em regiões que não são retângulos, trocar a ordem muda os limites.
+
+## integrais-duplas-em-regioes-gerais
+- Desenhe a região antes de tudo.
+- Tipo I: x entre números, y entre curvas. Tipo II: o contrário.
+- A flecha entra em uma curva e sai em outra: esses são os limites de dentro.
+- Os limites de fora são sempre números.
+
+## integrais-duplas-em-coordenadas-polares
+- Troque x² + y² por r² e dA por r dr dθ.
+- O r extra é o comprimento da lajota curva, que cresce com a distância.
+- Use quando a região é redonda ou aparece x² + y².
+- Volta inteira: θ de 0 a 2π.
+
+## integrais-triplas
+- Com f = 1, dá o volume do sólido.
+- Com f = densidade, dá a massa.
+- Primeiro z, do chão ao teto; depois, a sombra no plano xy.
+- Há seis ordens possíveis; escolha a mais simples.
+
+## coordenadas-cilindricas-e-esfericas
+- Cilíndricas: polares no chão e z normal. dV = r dz dr dθ.
+- Esféricas: distância, ângulo com o eixo z e giro. dV = ρ² sen φ dρ dφ dθ.
+- φ vai de 0 a π; θ, de 0 a 2π.
+- Cilindro ou paraboloide: cilíndricas. Esfera ou cone: esféricas.
+
+## jacobiano
+- É o fator de esticamento das áreas, ou dos volumes.
+- Calcula-se com o determinante das derivadas parciais, em módulo.
+- Nas polares, dá r. Nas esféricas, ρ² sen φ.
+- Serve para transformar regiões tortas em retângulos.
+
+## aplicacoes-de-integrais-multiplas
+- Massa: integral da densidade.
+- Centro de massa: posição vezes densidade, dividida pela massa.
+- Momento de inércia: distância ao quadrado vezes densidade.
+- Probabilidade: integral da densidade de chance na região.
+
+## cheat-sheet-de-varias-variaveis
+- Parcial: uma variável por vez. Gradiente: todas juntas, em um vetor.
+- D = fxx·fyy − fxy²: negativo é sela.
+- Polares e cilíndricas levam r; esféricas, ρ² sen φ.
+- Para montar limites: desenhe, e só depois escreva.
+
 ## probabilidade
 - Vai de 0 (impossível) a 1 (certo).
 - Só multiplique as chances de eventos independentes. Servidores no mesmo lugar podem falhar juntos.

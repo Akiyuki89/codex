@@ -105,7 +105,7 @@ Por que $du = g'(x)\, dx$? Porque trocar de variável **estica** o eixo. Com $u 
 
 É o câmbio de moeda: ao passar de reais para dólares, muda o número da etiqueta **e** o tamanho da unidade. Se você troca só um dos dois, perde dinheiro.
 
-Em duas dimensões, o fator de esticamento é de **área**, e se chama jacobiano. O famoso $r$ que aparece em $r\, dr\, d\theta$ nas coordenadas polares é exatamente isto: o $du$ do plano.
+Em duas dimensões, o fator de esticamento é de **área**, e se chama [jacobiano](/conceitos/jacobiano). O famoso $r$ que aparece em $r\, dr\, d\theta$ nas coordenadas polares é exatamente isto: o $du$ do plano.
 
 ## Treine
 

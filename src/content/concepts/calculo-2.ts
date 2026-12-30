@@ -220,7 +220,7 @@ export const calculo2 = {
     keywords: ["comprimento", "arco", "curva", "pitágoras", "barbante", "medir curva"],
     summary: "Esticar uma curva e medir com régua: Pitágoras em cada pedacinho.",
     authored: true,
-    related: ["teorema-de-pitagoras", "area-de-superficie-de-revolucao", "integracao-numerica"],
+    related: ["teorema-de-pitagoras", "area-de-superficie-de-revolucao", "curvas-parametricas-e-funcoes-vetoriais", "integracao-numerica"],
   },
   "area-de-superficie-de-revolucao": {
     slug: "area-de-superficie-de-revolucao",
@@ -264,7 +264,7 @@ export const calculo2 = {
     keywords: ["centro de massa", "centroide", "equilíbrio", "momento", "gangorra", "pappus"],
     summary: "O ponto em que a peça se equilibra na ponta do dedo, achado com duas integrais.",
     authored: true,
-    related: ["teorema-do-valor-medio-para-integrais", "area-entre-curvas", "volume-por-discos"],
+    related: ["teorema-do-valor-medio-para-integrais", "area-entre-curvas", "aplicacoes-de-integrais-multiplas", "volume-por-discos"],
   },
   "cheat-sheet-de-integrais": {
     slug: "cheat-sheet-de-integrais",
