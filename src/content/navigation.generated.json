@@ -9720,6 +9720,22 @@
       }
      },
      {
+      "label": "Módulo X",
+      "href": "/modulos/prometheus-grafana-10",
+      "articles": {
+       "grafana-loki": "Loki: logs",
+       "logql": "LogQL",
+       "grafana-tempo": "Tempo: traces",
+       "grafana-alloy": "Grafana Alloy: coletar tudo",
+       "opentelemetry-com-prometheus": "OpenTelemetry com Prometheus",
+       "exemplars": "Ir da métrica ao trace com exemplars",
+       "grafana-com-postgresql-e-cloudwatch": "Grafana com PostgreSQL e CloudWatch",
+       "observar-o-front-end-com-faro": "Observar o front-end com Faro",
+       "kubernetes-de-ponta-a-ponta": "Kubernetes de ponta a ponta",
+       "grafana-cloud": "Grafana Cloud"
+      }
+     },
+     {
       "label": "Módulo XV",
       "href": "/modulos/prometheus-grafana-15",
       "articles": {

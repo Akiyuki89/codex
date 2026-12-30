@@ -193046,6 +193046,364 @@ export const scenes = defineScenes({
       },
     ],
   },
+  "caixas-de-papelao": {
+    title: "As caixas etiquetadas",
+    pieces: {
+      "l1": { label: "loja-1, info", width: 100 },
+      "l2": { label: "loja-1, erro", width: 100 },
+      "lin": { label: "linhas de log", width: 107 },
+      "per": { label: "qual pedido?", width: 100 },
+      "mil": { label: "uma caixa por pedido", width: 161 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada combinação de labels é uma caixa.",
+        places: { "l1": [90, 125], "l2": [260, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "As linhas entram na caixa sem ninguém listar as palavras.",
+        places: { "lin": [180, 60], "l1": [90, 180], "l2": [260, 180, "lilas"] },
+        links: [{ from: "lin", to: "l1", tone: "neutro" }, { from: "lin", to: "l2", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Na busca, escolhe-se a caixa e folheia-se só ela.",
+        places: { "per": [180, 60, "lilas"], "l1": [90, 180], "l2": [260, 180, "verde"] },
+        links: [{ from: "per", to: "l2", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Uma caixa para cada pedido: só papelão.",
+        places: { "mil": [180, 125, "erro"] },
+        links: [],
+      },
+    ],
+  },
+  "garimpo-no-rio": {
+    title: "O garimpo",
+    pieces: {
+      "lab": { label: "{servico=\"pizzaria\"}", width: 160 },
+      "tex": { label: "contém \"banco\"", width: 115 },
+      "jso": { label: "json", width: 45 },
+      "con": { label: "contar", width: 60 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Primeiro, o trecho do rio: os labels.",
+        places: { "lab": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Peneira grossa: a linha contém o texto?",
+        places: { "lab": [180, 60], "tex": [180, 170, "lilas"] },
+        links: [{ from: "lab", to: "tex", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Só então abrir os campos do que sobrou.",
+        places: { "tex": [90, 125], "jso": [260, 125, "lilas"] },
+        links: [{ from: "tex", to: "jso", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "No fim, contar, e o log vira gráfico.",
+        places: { "jso": [90, 125], "con": [260, 125, "verde"] },
+        links: [{ from: "jso", to: "con", tone: "verde" }],
+      },
+    ],
+  },
+  "carimbo-de-cada-balcao": {
+    title: "Os carimbos do balcão",
+    pieces: {
+      "ped": { label: "pedido: 800 ms", width: 115 },
+      "est": { label: "estoque: 8 ms", width: 107 },
+      "ban": { label: "banco: 780 ms", width: 107 },
+      "gra": { label: "gravar: 6 ms", width: 100 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "A métrica só diz que o pedido demorou.",
+        places: { "ped": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O trace separa as etapas.",
+        places: { "ped": [180, 50, "lilas"], "est": [65, 180], "ban": [185, 180], "gra": [300, 180] },
+        links: [{ from: "ped", to: "est", tone: "neutro" }, { from: "ped", to: "ban", tone: "neutro" }, { from: "ped", to: "gra", tone: "neutro" }],
+      },
+      {
+        good: true,
+        caption: "A barra comprida mostra onde o tempo foi.",
+        places: { "ped": [180, 50], "est": [65, 180, "verde"], "ban": [185, 180, "erro"], "gra": [300, 180, "verde"] },
+        links: [{ from: "ped", to: "ban", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Agora se sabe com quem conversar.",
+        places: { "ban": [180, 125, "erro"] },
+        links: [],
+      },
+    ],
+  },
+  "encanamento-da-casa": {
+    title: "O encanamento",
+    pieces: {
+      "arq": { label: "arquivo de log", width: 115 },
+      "fil": { label: "processa", width: 75 },
+      "env": { label: "envia", width: 55 },
+      "lok": { label: "Loki", width: 45 },
+      "lix": { label: "linhas inúteis", width: 115 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada peça faz uma coisa.",
+        places: { "arq": [75, 125, "lilas"], "fil": [185, 125, "lilas"], "env": [285, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O forward_to liga um cano no outro.",
+        places: { "arq": [75, 70], "fil": [180, 125, "lilas"], "env": [280, 180, "lilas"] },
+        links: [{ from: "arq", to: "fil", tone: "lilas" }, { from: "fil", to: "env", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O que não interessa sai no caminho.",
+        places: { "arq": [80, 60], "fil": [180, 125, "lilas"], "lix": [270, 200, "erro"] },
+        links: [{ from: "arq", to: "fil", tone: "neutro" }, { from: "fil", to: "lix", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "O resto chega limpo ao destino.",
+        places: { "fil": [75, 125], "env": [180, 125], "lok": [285, 125, "verde"] },
+        links: [{ from: "fil", to: "env", tone: "verde" }, { from: "env", to: "lok", tone: "verde" }],
+      },
+    ],
+  },
+  "tomada-padrao": {
+    title: "A tomada padrão",
+    pieces: {
+      "pro": { label: "programa", width: 75 },
+      "ote": { label: "OTLP", width: 50 },
+      "prm": { label: "Prometheus", width: 90 },
+      "out": { label: "outro sistema", width: 110 },
+      "nom": { label: "forno.pizzas", width: 100 },
+      "no2": { label: "forno_pizzas_total", width: 145 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O programa mede com a biblioteca aberta.",
+        places: { "pro": [180, 125, "lilas"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Ele envia por OTLP, a tomada padrão.",
+        places: { "pro": [70, 125], "ote": [180, 125, "lilas"], "prm": [290, 125, "verde"] },
+        links: [{ from: "pro", to: "ote", tone: "lilas" }, { from: "ote", to: "prm", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "Trocar de destino é trocar um endereço.",
+        places: { "pro": [70, 125], "ote": [170, 125, "lilas"], "prm": [285, 60], "out": [280, 190, "verde"] },
+        links: [{ from: "pro", to: "ote", tone: "neutro" }, { from: "ote", to: "out", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "No Prometheus, o nome muda. Procure pelo novo.",
+        places: { "nom": [80, 125], "no2": [255, 125, "lilas"] },
+        links: [{ from: "nom", to: "no2", tone: "lilas" }],
+      },
+    ],
+  },
+  "foto-na-estatistica": {
+    title: "A foto na estatística",
+    pieces: {
+      "his": { label: "300 acima de 500 ms", width: 155 },
+      "exe": { label: "este aqui: 780 ms", width: 138 },
+      "tra": { label: "trace no Tempo", width: 115 },
+      "cau": { label: "banco lento", width: 95 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O histograma diz quantos, e não quais.",
+        places: { "his": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O exemplar anexa um pedido de verdade.",
+        places: { "his": [180, 60], "exe": [180, 170, "lilas"] },
+        links: [{ from: "his", to: "exe", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Um clique abre o rastro daquele pedido.",
+        places: { "exe": [85, 125, "lilas"], "tra": [270, 125, "lilas"] },
+        links: [{ from: "exe", to: "tra", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "E a causa aparece.",
+        places: { "tra": [90, 125], "cau": [260, 125, "verde"] },
+        links: [{ from: "tra", to: "cau", tone: "verde" }],
+      },
+    ],
+  },
+  "garcom-de-tres-linguas": {
+    title: "O garçom de três línguas",
+    pieces: {
+      "gra": { label: "Grafana", width: 70 },
+      "prm": { label: "Prometheus", width: 90 },
+      "pos": { label: "PostgreSQL", width: 90 },
+      "clo": { label: "CloudWatch", width: 90 },
+      "pan": { label: "um quadro só", width: 105 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Cada fonte tem a sua língua.",
+        places: { "prm": [70, 180], "pos": [180, 180], "clo": [290, 180] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "O Grafana pergunta a cada uma do jeito dela.",
+        places: { "gra": [180, 60, "lilas"], "prm": [70, 180], "pos": [180, 180], "clo": [290, 180] },
+        links: [{ from: "gra", to: "prm", tone: "lilas" }, { from: "gra", to: "pos", tone: "lilas" }, { from: "gra", to: "clo", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "As respostas voltam para a mesma bandeja.",
+        places: { "prm": [70, 60], "pos": [180, 60], "clo": [290, 60], "pan": [180, 190, "verde"] },
+        links: [{ from: "prm", to: "pan", tone: "verde" }, { from: "pos", to: "pan", tone: "verde" }, { from: "clo", to: "pan", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "No banco, entre com um usuário que só lê.",
+        places: { "gra": [90, 125], "pos": [260, 125, "lilas"] },
+        links: [{ from: "gra", to: "pos", tone: "lilas" }],
+      },
+    ],
+  },
+  "pesquisa-na-mesa": {
+    title: "A pesquisa na mesa",
+    pieces: {
+      "nav": { label: "navegador", width: 85 },
+      "srv": { label: "servidor", width: 75 },
+      "err": { label: "botão quebrado", width: 115 },
+      "all": { label: "Alloy", width: 50 },
+      "lok": { label: "Loki", width: 45 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O botão quebra no navegador.",
+        places: { "nav": [90, 125], "err": [250, 125, "erro"] },
+        links: [{ from: "nav", to: "err", tone: "erro" }],
+      },
+      {
+        good: false,
+        caption: "O servidor não recebe nada, e acha que está tudo bem.",
+        places: { "err": [90, 125, "erro"], "srv": [270, 125, "verde"] },
+        links: [],
+      },
+      {
+        good: true,
+        caption: "O Faro, dentro da página, percebe e avisa.",
+        places: { "nav": [80, 125, "lilas"], "all": [260, 125, "lilas"] },
+        links: [{ from: "nav", to: "all", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O erro chega ao Loki, com página e versão.",
+        places: { "nav": [70, 125], "all": [180, 125], "lok": [285, 125, "verde"] },
+        links: [{ from: "nav", to: "all", tone: "neutro" }, { from: "all", to: "lok", tone: "verde" }],
+      },
+    ],
+  },
+  "portaria-andar-quarto": {
+    title: "A portaria, o andar e o quarto",
+    pieces: {
+      "app": { label: "pedidos dão certo?", width: 145 },
+      "dep": { label: "4 pedidas, 3 prontas", width: 161 },
+      "pod": { label: "CrashLoopBackOff", width: 135 },
+      "log": { label: "porta: \"oito mil\"", width: 138 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "Comece pelo cliente: ele está sentindo?",
+        places: { "app": [180, 125, "erro"] },
+        links: [],
+      },
+      {
+        good: false,
+        caption: "Depois, o que o cluster queria e o que ele tem.",
+        places: { "app": [180, 60], "dep": [180, 180, "erro"] },
+        links: [{ from: "app", to: "dep", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "Quais pods, e em que estado?",
+        places: { "dep": [180, 60], "pod": [180, 180, "erro"] },
+        links: [{ from: "dep", to: "pod", tone: "lilas" }],
+      },
+      {
+        good: true,
+        caption: "O log conta o motivo, mesmo com o pod morto.",
+        places: { "pod": [90, 125], "log": [260, 125, "verde"] },
+        links: [{ from: "pod", to: "log", tone: "verde" }],
+      },
+    ],
+  },
+  "lavanderia-por-quilo": {
+    title: "A lavanderia por quilo",
+    pieces: {
+      "pro": { label: "seus programas", width: 115 },
+      "all": { label: "Alloy", width: 50 },
+      "nuv": { label: "Grafana Cloud", width: 115 },
+      "ser": { label: "séries ativas", width: 107 },
+      "gig": { label: "GB de logs", width: 90 },
+      "con": { label: "conta do mês", width: 105 },
+    },
+    frames: [
+      {
+        good: false,
+        caption: "O coletor continua perto do programa.",
+        places: { "pro": [90, 125], "all": [260, 125, "lilas"] },
+        links: [{ from: "pro", to: "all", tone: "neutro" }],
+      },
+      {
+        good: false,
+        caption: "Muda só o destino.",
+        places: { "all": [90, 125, "lilas"], "nuv": [250, 125, "verde"] },
+        links: [{ from: "all", to: "nuv", tone: "verde" }],
+      },
+      {
+        good: true,
+        caption: "A conta vem do quanto você envia.",
+        places: { "ser": [90, 70, "lilas"], "gig": [90, 180, "lilas"], "con": [260, 125, "erro"] },
+        links: [{ from: "ser", to: "con", tone: "erro" }, { from: "gig", to: "con", tone: "erro" }],
+      },
+      {
+        good: true,
+        caption: "Descarte antes de enviar, e a conta cai.",
+        places: { "ser": [90, 70, "verde"], "gig": [90, 180, "verde"], "con": [260, 125, "verde"] },
+        links: [{ from: "ser", to: "con", tone: "verde" }, { from: "gig", to: "con", tone: "verde" }],
+      },
+    ],
+  },
   outbox: {
     title: "o evento é gravado junto com o pedido e publicado depois",
     pieces: {

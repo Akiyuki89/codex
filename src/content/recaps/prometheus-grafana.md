@@ -599,6 +599,76 @@
 - Unlink transforma em cópia independente.
 - As variáveis precisam existir em cada página que o usa.
 
+## grafana-loki
+- Loki guarda logs e os encontra por labels, como o Prometheus.
+- Ele não indexa o texto, só os labels.
+- Um coletor, como o Alloy, envia as linhas.
+- Poucos labels, com poucos valores.
+- Id de cliente ou de pedido fica dentro da linha.
+
+## logql
+- A consulta começa pelos labels, entre chaves.
+- |= procura um texto; != exclui.
+- | json abre a linha, e cada campo vira filtro.
+- count_over_time e rate transformam linhas em números.
+- Filtre o texto antes de abrir o JSON.
+
+## grafana-tempo
+- Trace é a história de um pedido; span é cada etapa.
+- O Tempo guarda traces enviados por OpenTelemetry.
+- A barra mais comprida mostra onde o tempo foi.
+- TraceQL procura por demora, erro ou atributo.
+- Em volume alto, guarde todos os erros e uma parte do resto.
+
+## grafana-alloy
+- Alloy é o coletor que fica perto do programa e envia tudo.
+- A configuração são componentes ligados uns aos outros.
+- A página na porta 12345 mostra o caminho desenhado.
+- Substitui o Promtail e o Grafana Agent, que acabaram.
+- Tire campos e linhas inúteis antes de enviar.
+
+## opentelemetry-com-prometheus
+- OpenTelemetry mede; o Prometheus guarda e consulta.
+- O Prometheus 3 recebe OTLP direto, com uma opção ao iniciar.
+- Os nomes mudam: pontos viram _ e a unidade entra no fim.
+- service.name vira o label job.
+- Já usa a biblioteca do Prometheus? Não precisa trocar.
+
+## exemplars
+- Exemplar é um exemplo real anexado a uma métrica.
+- Ele costuma guardar o número de um trace.
+- O programa grava, o Prometheus guarda e o Grafana mostra.
+- No Prometheus é preciso ligar exemplar-storage.
+- O formato precisa ser OpenMetrics.
+
+## grafana-com-postgresql-e-cloudwatch
+- O Grafana lê bancos SQL e nuvens, sem copiar os dados.
+- Crie um usuário que só lê, e só o necessário.
+- $__timeFilter aplica o período escolhido na tela.
+- Consulta pesada em produção derruba a loja.
+- No CloudWatch, cada consulta custa dinheiro.
+
+## observar-o-front-end-com-faro
+- Faro roda no navegador e conta o que o cliente viveu.
+- Captura erros de JavaScript, lentidão e eventos seus.
+- Os dados passam pelo Alloy e vão ao Loki e ao Tempo.
+- O receptor fica aberto na internet, então ponha limites.
+- Não envie nome, e-mail nem o que foi digitado.
+
+## kubernetes-de-ponta-a-ponta
+- São quatro camadas: aplicação, pod, nó e cluster.
+- kube-state-metrics conta o que o Kubernetes queria e o que tem.
+- Comece pelo cliente: ele está sendo afetado?
+- Os logs do pod que morreu precisam estar fora dele.
+- Use os mesmos labels em métricas e logs.
+
+## grafana-cloud
+- É o mesmo conjunto, operado pela Grafana Labs.
+- Você envia os dados; não mantém servidores.
+- A conta vem de séries ativas e de gigabytes.
+- O plano grátis basta para estudar e para projetos pequenos.
+- Meça as suas séries antes de decidir.
+
 ## metricas-do-prometheus
 - São números com nome e rótulos, que o Prometheus busca na aplicação, em geral em `/metrics`.
 - Cada combinação de rótulos é uma série. Nunca use o id do usuário como rótulo.
