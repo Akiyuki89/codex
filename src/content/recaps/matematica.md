@@ -4440,6 +4440,138 @@
 - Quase tudo encolhe com a raiz de n.
 - Antes da conta: de onde vieram os dados?
 
+## o-que-e-matematica-discreta
+- Discreto é o que se conta; contínuo é o que se mede.
+- Entre 3 e 4 pessoas não existe 3,5 pessoas.
+- Computadores são discretos: tudo neles é zero ou um.
+- Os temas são lógica, provas, conjuntos, recursão, grafos e árvores.
+
+## proposicoes
+- Proposição é uma frase que tem resposta: verdadeira ou falsa.
+- Pergunta, ordem e grito não são proposições.
+- Uma frase falsa também é proposição.
+- Se depende de um x, ainda não é: falta dizer quem é o x.
+
+## conectivos-e-ou-nao
+- O E só é verdadeiro quando os dois são.
+- O OU só é falso quando os dois são.
+- O OU da lógica aceita os dois ao mesmo tempo.
+- O OU exclusivo quer um só.
+
+## se-entao
+- “Se P, então Q” só é falsa quando P é verdadeira e Q é falsa.
+- Se P é falsa, a promessa não foi quebrada: vale V.
+- P é suficiente para Q; Q é necessária para P.
+- Não diz que P causa Q.
+
+## se-e-somente-se
+- Verdadeira quando os dois lados têm o mesmo valor.
+- São duas promessas em uma: a ida e a volta.
+- Toda definição é um “se, e somente se”.
+- Para provar, prove os dois sentidos.
+
+## tabela-verdade
+- Uma linha para cada combinação de V e F.
+- Com n letras, são 2 elevado a n linhas.
+- Monte coluna por coluna, de dentro para fora.
+- A última coluna é a resposta.
+
+## equivalencias-logicas
+- Equivalentes: a mesma coluna final na tabela-verdade.
+- Pode trocar uma pela outra em qualquer lugar.
+- Não não P é P.
+- O E se distribui no OU, e o OU se distribui no E.
+
+## leis-de-de-morgan
+- Negar o E: nega as partes e vira OU.
+- Negar o OU: nega as partes e vira E.
+- O não entra no parêntese e troca o conectivo.
+- Vale também para conjuntos e para quantos itens quiser.
+
+## reciproca-inversa-e-contrapositiva
+- Recíproca: troca a ordem.
+- Inversa: nega as duas partes.
+- Contrapositiva: troca a ordem e nega as duas.
+- Só a contrapositiva equivale à original.
+
+## tautologia-e-contradicao
+- Tautologia: verdadeira em todas as linhas.
+- Contradição: falsa em todas as linhas.
+- Contingência: depende.
+- Negar uma tautologia dá uma contradição.
+
+## argumentos-validos
+- Válido: com premissas verdadeiras, a conclusão não pode ser falsa.
+- Modus ponens: tem P e tem a regra, conclui Q.
+- Modus tollens: Q falhou, então P falhou.
+- Válido não quer dizer verdadeiro: a premissa pode ser falsa.
+
+## falacias-logicas
+- Afirmar o consequente: confundir a seta com a volta.
+- Negar o antecedente: achar que sem P não há Q.
+- Falso dilema: fingir que só há duas opções.
+- Uma falácia pode ter conclusão verdadeira, por sorte.
+
+## predicados
+- Predicado é uma frase com variável.
+- Com um valor no lugar do x, vira proposição.
+- O universo diz quem pode entrar no buraco.
+- Quem torna a frase verdadeira forma um conjunto.
+
+## quantificadores
+- Para todo: vale para cada um, sem exceção.
+- Existe: vale para pelo menos um.
+- Um só contraexemplo derruba um “para todo”.
+- Um só exemplo prova um “existe”.
+
+## negar-quantificadores
+- Negar todo: existe um que não.
+- Negar existe: todos não.
+- O não atravessa e troca o quantificador.
+- O contrário de todos não é nenhum.
+
+## quantificadores-aninhados
+- Leia da esquerda para a direita, como um jogo.
+- Para todo, existe: a escolha pode mudar com cada um.
+- Existe, para todo: um só serve para todos.
+- Dois iguais podem trocar de lugar; diferentes, não.
+
+## algebra-booleana
+- V é 1, F é 0.
+- O “e” é multiplicar; o “ou” é somar, com 1 + 1 = 1.
+- Simplificar a conta é economizar peças do circuito.
+- Toda lei tem uma gêmea: troque soma por produto e 0 por 1.
+
+## portas-logicas
+- Cada conectivo é uma peça de circuito.
+- Só com portas NAND dá para fazer todas as outras.
+- Um ou exclusivo e um e já somam dois bits.
+- Somadores em fila somam números de qualquer tamanho.
+
+## formas-normais
+- Disjuntiva: um “ou” de vários “e”. Leia as linhas V.
+- Conjuntiva: um “e” de vários “ou”. Leia as linhas F.
+- Toda tabela tem as duas formas.
+- A forma achada pode ser grande: depois se simplifica.
+
+## mapa-de-karnaugh
+- Casas vizinhas mudam um bit só.
+- Junte os 1 em grupos de 1, 2, 4 ou 8.
+- Grupos grandes dão pedaços pequenos.
+- As bordas se encostam: o mapa dá a volta.
+
+## problema-da-satisfacao
+- Satisfazível: existe ao menos uma escolha que dá V.
+- Conferir uma resposta é rápido; achar pode exigir testar tudo.
+- Com n letras são 2 elevado a n tentativas.
+- Resolver SAT depressa resolveria milhares de outros problemas.
+
+## cheat-sheet-de-logica
+- Se P, então Q só falha com P verdadeira e Q falsa.
+- Só a contrapositiva equivale à original.
+- Negar todo dá “existe um que não”.
+- Para negar um E ou um OU, negue as partes e troque o conectivo.
+
 ## exercicios-de-base-do-pre-calculo
 - Vinte questões, das fáceis às muito difíceis.
 - Desconto em cima de desconto: multiplique, não some.

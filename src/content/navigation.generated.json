@@ -11122,6 +11122,43 @@
       }
      },
      {
+      "label": "Módulo VI",
+      "href": "/modulos/matematica-6",
+      "articles": {}
+     },
+     {
+      "label": "Submódulo VI.1",
+      "href": "/modulos/matematica-6-1",
+      "parent": {
+       "label": "Módulo VI",
+       "href": "/modulos/matematica-6"
+      },
+      "articles": {
+       "o-que-e-matematica-discreta": "O que é matemática discreta",
+       "proposicoes": "Proposições",
+       "conectivos-e-ou-nao": "E, ou e não",
+       "se-entao": "Se… então",
+       "se-e-somente-se": "Se, e somente se",
+       "tabela-verdade": "Tabela-verdade",
+       "equivalencias-logicas": "Equivalências lógicas",
+       "leis-de-de-morgan": "Leis de De Morgan",
+       "reciproca-inversa-e-contrapositiva": "Recíproca, inversa e contrapositiva",
+       "tautologia-e-contradicao": "Tautologia e contradição",
+       "argumentos-validos": "Argumentos válidos",
+       "falacias-logicas": "Falácias lógicas",
+       "predicados": "Predicados",
+       "quantificadores": "Para todo e existe",
+       "negar-quantificadores": "Negar para todo e existe",
+       "quantificadores-aninhados": "Um quantificador dentro do outro",
+       "algebra-booleana": "Álgebra booleana",
+       "portas-logicas": "Portas lógicas",
+       "formas-normais": "Formas normais",
+       "mapa-de-karnaugh": "Mapa de Karnaugh",
+       "problema-da-satisfacao": "O problema da satisfação (SAT)",
+       "cheat-sheet-de-logica": "Cheat sheet de lógica"
+      }
+     },
+     {
       "label": "Módulo VII",
       "href": "/modulos/matematica-7",
       "articles": {}

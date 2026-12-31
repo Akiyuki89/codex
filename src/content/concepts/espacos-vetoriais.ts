@@ -260,7 +260,7 @@ export const espacosVetoriais = {
     title: "Código de Hamming: consertar mensagens",
     domain: "variantes-do-programador",
     track: "matematica",
-    aliases: ["Código de Hamming", "Códigos corretores de erros", "Hamming 7,4", "Distância de Hamming", "Síndrome"],
+    aliases: ["Código de Hamming", "Códigos corretores de erros", "Hamming 7,4", "Síndrome"],
     keywords: ["hamming", "código", "erro", "corrigir", "paridade", "síndrome", "bits", "distância"],
     summary: "Mande três bits a mais e, se um deles chegar trocado, o próprio recado diz qual foi. O truque é um núcleo de matriz.",
     authored: true,
