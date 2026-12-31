@@ -88,7 +88,7 @@ import { githubActions } from "./concepts/github-actions";
 import { grpc } from "./concepts/grpc";
 import { rabbitmq } from "./concepts/rabbitmq";
 import { websocket } from "./concepts/websocket";
-import { mongodb } from "./concepts/mongodb";
+import { mongodbBase } from "./concepts/mongodb-base";
 import { nestjs } from "./concepts/nestjs";
 import { nextjs } from "./concepts/nextjs";
 import { nodejs } from "./concepts/nodejs";
@@ -115,6 +115,7 @@ import { java } from "./concepts/java";
 import { php } from "./concepts/php";
 import { prometheusGrafana } from "./concepts/prometheus-grafana";
 import { terraform } from "./concepts/terraform";
+import { mongodb } from "./concepts/mongodb";
 import { projetosIntegradores } from "./concepts/projetos-integradores";
 import { condicionais, lacos } from "./concepts/logica";
 import { funcional, poo } from "./concepts/paradigmas";
@@ -158,7 +159,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...nestjs,
   ...sql,
   ...postgresql,
-  ...mongodb,
+  ...mongodbBase,
   ...docker,
   ...kubernetes,
   ...nuvem,
@@ -258,6 +259,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...php,
   ...prometheusGrafana,
   ...terraform,
+  ...mongodb,
   ...projetosIntegradores,
 };
 

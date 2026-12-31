@@ -38,6 +38,7 @@ const languages: Record<string, CodeLanguage> = {
   cpp: "C++",
   go: "Go",
   rust: "Rust",
+  csharp: "C#",
   kotlin: "Kotlin",
   php: "PHP",
   blade: "Blade",

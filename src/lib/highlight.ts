@@ -23,6 +23,7 @@ const grammars: Partial<Record<CodeLanguage, BundledLanguage | "promql">> = {
   HCL: "hcl",
   Go: "go",
   Rust: "rust",
+  "C#": "csharp",
   Kotlin: "kotlin",
   PHP: "php",
   Blade: "blade",

@@ -143,6 +143,7 @@ export type CodeLanguage =
   | "HCL"
   | "Go"
   | "Rust"
+  | "C#"
   | "Kotlin"
   | "PHP"
   | "Blade"
