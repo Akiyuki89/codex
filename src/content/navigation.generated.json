@@ -11211,6 +11211,28 @@
       }
      },
      {
+      "label": "Submódulo VI.4",
+      "href": "/modulos/matematica-6-4",
+      "parent": {
+       "label": "Módulo VI",
+       "href": "/modulos/matematica-6"
+      },
+      "articles": {
+       "o-que-e-recursao": "O que é recursão",
+       "torre-de-hanoi": "Torre de Hanói",
+       "fibonacci-e-a-razao-aurea": "Fibonacci e a razão áurea",
+       "problema-de-josephus": "Problema de Josephus",
+       "desenrolar-uma-recorrencia": "Desenrolar uma recorrência",
+       "recorrencias-lineares": "Recorrências lineares",
+       "recorrencias-nao-homogeneas": "Recorrências não homogêneas",
+       "notacao-o-omega-e-teta": "Notações O, Ômega e Teta",
+       "comparar-crescimentos": "Comparar crescimentos",
+       "recorrencias-de-dividir-para-conquistar": "Recorrências de dividir para conquistar",
+       "teorema-mestre": "Teorema mestre",
+       "cheat-sheet-de-recorrencias": "Cheat sheet de recorrências"
+      }
+     },
+     {
       "label": "Módulo VII",
       "href": "/modulos/matematica-7",
       "articles": {}

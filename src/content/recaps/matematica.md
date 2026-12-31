@@ -4764,6 +4764,78 @@
 - Bijetora: nem repete, nem sobra.
 - Reais não cabem em lista; frações cabem.
 
+## o-que-e-recursao
+- Toda recursão tem um caso base e um passo.
+- O passo precisa andar em direção à base.
+- Sem base, a descida nunca acaba.
+- Recursão define; indução prova.
+
+## torre-de-hanoi
+- Mova os de cima para o pino do meio.
+- Mova o maior de todos.
+- Traga os outros para cima dele.
+- São 2 elevado a n, menos 1, movimentos.
+
+## fibonacci-e-a-razao-aurea
+- Cada termo é a soma dos dois anteriores.
+- A razão entre vizinhos se aproxima de 1,618.
+- Conta escadas, ladrilhos e palavras.
+- Nem tudo que dizem dela na natureza é verdade.
+
+## problema-de-josephus
+- Em uma volta, metade sai e o problema se repete menor.
+- Com potência de dois, ganha o número 1.
+- Senão, ande duas casas por pessoa a mais.
+- A resposta é 2 vezes o excesso, mais 1.
+
+## desenrolar-uma-recorrencia
+- Substitua o termo anterior pela sua própria regra.
+- Não simplifique cedo: o padrão aparece na bagunça.
+- Pare quando chegar na base.
+- Confira os primeiros valores e prove por indução.
+
+## recorrencias-lineares
+- Chute que a solução é uma potência.
+- O chute vira uma equação de segundo grau.
+- A resposta mistura as potências das duas raízes.
+- Raiz repetida ganha um n a mais.
+
+## recorrencias-nao-homogeneas
+- Homogênea mais particular é a solução geral.
+- Para sobra constante, procure o ponto fixo.
+- O chute tem a cara da sobra.
+- Se o chute já é da homogênea, multiplique por n.
+
+## notacao-o-omega-e-teta
+- O é teto: cresce no máximo assim.
+- Ômega é piso: cresce no mínimo assim.
+- Teta é teto e piso ao mesmo tempo.
+- Constantes e termos menores não contam.
+
+## comparar-crescimentos
+- Divida as duas e faça n crescer.
+- Zero: a de cima perde. Infinito: a de cima ganha.
+- Log perde de potência, que perde de exponencial.
+- Exponencial perde de fatorial.
+
+## recorrencias-de-dividir-para-conquistar
+- T de n é a vezes T de n sobre b, mais o custo de juntar.
+- Desenhe a árvore e some por nível.
+- Dividindo por b, há log na base b níveis.
+- O total depende de onde o trabalho se concentra.
+
+## teorema-mestre
+- Calcule log de a na base b: é o peso das folhas.
+- Compare com o expoente do custo de juntar.
+- Quem for maior dá a resposta.
+- Empate ganha um log a mais.
+
+## cheat-sheet-de-recorrencias
+- Um termo antes: desenrole.
+- Dois termos antes: equação característica.
+- Sobra no fim: some uma particular.
+- Tamanho dividido: teorema mestre.
+
 ## exercicios-de-base-do-pre-calculo
 - Vinte questões, das fáceis às muito difíceis.
 - Desconto em cima de desconto: multiplique, não some.

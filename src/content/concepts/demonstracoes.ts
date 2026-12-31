@@ -88,7 +88,7 @@ export const demonstracoes = {
     keywords: ["indução forte", "indução completa", "todos os anteriores", "fatoração", "selos"],
     summary: "Na indução comum você se apoia no degrau anterior. Na forte, em todos os degraus de baixo.",
     authored: true,
-    related: ["inducao-matematica", "principio-da-boa-ordenacao", "numeros-primos-e-mdc"],
+    related: ["inducao-matematica", "principio-da-boa-ordenacao", "numeros-primos-e-mdc", "recorrencias-lineares"],
   },
   "inducao-estrutural": {
     slug: "inducao-estrutural",
@@ -99,7 +99,7 @@ export const demonstracoes = {
     keywords: ["indução estrutural", "recursivo", "árvore", "palavras", "expressões", "construção"],
     summary: "Indução para coisas que não são números: palavras, expressões e árvores feitas de peças menores.",
     authored: true,
-    related: ["inducao-forte"],
+    related: ["inducao-forte", "o-que-e-recursao"],
   },
   "principio-da-boa-ordenacao": {
     slug: "principio-da-boa-ordenacao",
