@@ -11159,6 +11159,58 @@
       }
      },
      {
+      "label": "Submódulo VI.2",
+      "href": "/modulos/matematica-6-2",
+      "parent": {
+       "label": "Módulo VI",
+       "href": "/modulos/matematica-6"
+      },
+      "articles": {
+       "o-que-e-uma-demonstracao": "O que é uma demonstração",
+       "prova-direta": "Prova direta",
+       "prova-pela-contrapositiva": "Prova pela contrapositiva",
+       "prova-por-absurdo": "Prova por absurdo",
+       "prova-por-casos": "Prova por casos",
+       "contraexemplo": "Contraexemplo",
+       "existencia-e-unicidade": "Existência e unicidade",
+       "inducao-forte": "Indução forte",
+       "inducao-estrutural": "Indução em estruturas",
+       "principio-da-boa-ordenacao": "Princípio da boa ordenação",
+       "invariantes-na-matematica": "Invariantes",
+       "principio-do-extremo": "Princípio do extremo",
+       "erros-comuns-em-demonstracoes": "Erros comuns em demonstrações",
+       "cheat-sheet-de-demonstracoes": "Cheat sheet de demonstrações"
+      }
+     },
+     {
+      "label": "Submódulo VI.3",
+      "href": "/modulos/matematica-6-3",
+      "parent": {
+       "label": "Módulo VI",
+       "href": "/modulos/matematica-6"
+      },
+      "articles": {
+       "conjunto-das-partes": "Conjunto das partes",
+       "produto-cartesiano": "Produto cartesiano",
+       "leis-dos-conjuntos": "Leis dos conjuntos",
+       "provar-igualdade-de-conjuntos": "Provar que dois conjuntos são iguais",
+       "paradoxo-de-russell": "Paradoxo de Russell",
+       "o-que-e-uma-relacao": "O que é uma relação",
+       "propriedades-das-relacoes": "Reflexiva, simétrica e transitiva",
+       "relacao-de-equivalencia": "Relação de equivalência",
+       "classes-de-equivalencia": "Classes de equivalência",
+       "relacao-de-ordem": "Relação de ordem",
+       "diagrama-de-hasse": "Diagrama de Hasse",
+       "composicao-de-relacoes": "Compor relações",
+       "fecho-de-uma-relacao": "Fecho de uma relação",
+       "injetora-sobrejetora-e-bijetora": "Injetora, sobrejetora e bijetora",
+       "contar-com-bijecoes": "Contar com pares perfeitos",
+       "conjuntos-enumeraveis": "Infinitos que dá para listar",
+       "diagonal-de-cantor": "A diagonal de Cantor",
+       "cheat-sheet-de-conjuntos-e-relacoes": "Cheat sheet de conjuntos e relações"
+      }
+     },
+     {
       "label": "Módulo VII",
       "href": "/modulos/matematica-7",
       "articles": {}

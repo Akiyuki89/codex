@@ -63,7 +63,7 @@ $$
 
 **Equivalências também:** $A \equiv B$ quer dizer que $A \leftrightarrow B$ é tautologia.
 
-**Contradições são alarmes.** Se, partindo de uma ideia, você chega a $P \land \neg P$, a ideia estava errada. É a prova por absurdo.
+**Contradições são alarmes.** Se, partindo de uma ideia, você chega a $P \land \neg P$, a ideia estava errada. É a [prova por absurdo](/conceitos/prova-por-absurdo).
 
 > [!atencao] De uma contradição sai qualquer coisa
 >

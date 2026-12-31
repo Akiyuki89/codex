@@ -47,7 +47,7 @@ $P \to Q$ só é falsa com $P$ verdadeira e $Q$ falsa. A contrapositiva $\neg Q 
 
 ## Para que serve
 
-Às vezes provar $P \to Q$ é difícil, e a contrapositiva é fácil. Como as duas são a mesma coisa, prove a fácil. Veja em prova pela contrapositiva.
+Às vezes provar $P \to Q$ é difícil, e a contrapositiva é fácil. Como as duas são a mesma coisa, prove a fácil. Veja em [prova pela contrapositiva](/conceitos/prova-pela-contrapositiva).
 
 > [!sim] Receita para não errar
 >

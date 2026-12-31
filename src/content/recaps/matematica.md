@@ -4572,6 +4572,198 @@
 - Negar todo dá “existe um que não”.
 - Para negar um E ou um OU, negue as partes e troque o conectivo.
 
+## o-que-e-uma-demonstracao
+- Testar muitos casos convence; demonstrar garante todos.
+- Teorema é o que foi provado; conjectura é o que se suspeita.
+- Axioma é o ponto de partida que se aceita.
+- Cada passo precisa de um motivo.
+
+## prova-direta
+- Suponha P e chegue em Q.
+- Troque as palavras pelas definições.
+- Use uma letra diferente para cada número.
+- Termine dizendo o que provou.
+
+## prova-pela-contrapositiva
+- Em vez de P leva a Q, prove que não Q leva a não P.
+- É a mesma afirmação, com outra porta de entrada.
+- Boa quando Q é uma frase com “não”.
+- Boa quando P é difícil de abrir em conta.
+
+## prova-por-absurdo
+- Suponha o contrário do que quer provar.
+- Caminhe até uma contradição.
+- A suposição era falsa, então o original é verdade.
+- Boa para provar que algo não existe ou é infinito.
+
+## prova-por-casos
+- Os casos juntos têm de cobrir tudo.
+- Cada caso ganha a sua prova.
+- Par ou ímpar, positivo ou negativo, restos: cortes comuns.
+- “Sem perda de generalidade” junta casos iguais.
+
+## contraexemplo
+- Um só basta para derrubar um “para todo”.
+- Tem de cumprir a hipótese e falhar na conclusão.
+- Teste zero, um, negativo, fração e iguais.
+- Não achar um não prova que não existe.
+
+## existencia-e-unicidade
+- Existência: mostre um, ou prove que tem de haver.
+- Unicidade: suponha dois e prove que são o mesmo.
+- “Existe um só” pede as duas provas.
+- Dá para provar que existe sem saber qual é.
+
+## inducao-forte
+- Suponha que vale para todos até n e prove para n + 1.
+- Use quando o caso anterior, sozinho, não ajuda.
+- Pode precisar de mais de um caso inicial.
+- É tão certa quanto a comum: uma prova a outra.
+
+## inducao-estrutural
+- Prove para as peças básicas.
+- Prove que cada jeito de montar mantém a propriedade.
+- Um caso para cada regra de montagem.
+- Serve para árvores, listas, expressões e programas.
+
+## principio-da-boa-ordenacao
+- Todo conjunto não vazio de naturais tem um menor elemento.
+- Falha nos inteiros e nas frações.
+- Truque: pegue o menor contraexemplo e ache um ainda menor.
+- Equivale à indução.
+
+## invariantes-na-matematica
+- Invariante é uma quantidade que nenhuma jogada altera.
+- Serve para provar que algo é impossível.
+- Paridade é o invariante mais comum.
+- Colorir o tabuleiro revela invariantes.
+
+## principio-do-extremo
+- Pegue o objeto maior, menor ou mais distante.
+- Mostre que, se algo falhasse, haveria um mais extremo.
+- Todo conjunto finito tem um maior e um menor.
+- O caminho mais longo é o extremo favorito dos grafos.
+
+## erros-comuns-em-demonstracoes
+- Não divida por algo que pode ser zero.
+- Não comece pelo que quer provar.
+- Um desenho e um exemplo não provam o geral.
+- Na indução, confira se o passo vale já do primeiro caso.
+
+## cheat-sheet-de-demonstracoes
+- Direta primeiro; se emperrar, contrapositiva; se ainda emperrar, absurdo.
+- Vale para todo natural: indução.
+- Impossível: invariante.
+- Falso: um contraexemplo basta.
+
+## conjunto-das-partes
+- Reúne todos os subconjuntos, do vazio ao conjunto inteiro.
+- Com n elementos, há 2 elevado a n partes.
+- Cada elemento decide: entro ou não entro.
+- Os elementos dele são conjuntos.
+
+## produto-cartesiano
+- Cada elemento de um com cada elemento do outro.
+- Em um par, a ordem importa.
+- O número de pares é o produto dos tamanhos.
+- O plano x, y é o produto da reta por ela mesma.
+
+## leis-dos-conjuntos
+- União é ou; interseção é e; complemento é não.
+- De Morgan vale: fora da união é fora dos dois.
+- União e interseção se distribuem uma na outra.
+- Toda lei da lógica vira uma lei dos conjuntos.
+
+## provar-igualdade-de-conjuntos
+- A é igual a B quando A está em B e B está em A.
+- Pegue um x qualquer de um lado e leve ao outro.
+- São duas provas: a ida e a volta.
+- Um desenho ajuda, mas não prova.
+
+## paradoxo-de-russell
+- Nem toda descrição forma um conjunto.
+- O conjunto dos que não contêm a si mesmos não pode existir.
+- O barbeiro é a mesma ideia, contada em uma vila.
+- A saída foi pôr regras no que é conjunto.
+
+## o-que-e-uma-relacao
+- Relação é um conjunto de pares ordenados.
+- Estar relacionado é o par estar na lista.
+- Dá para ver como setas ou como tabela de 0 e 1.
+- Toda função é uma relação; nem toda relação é função.
+
+## propriedades-das-relacoes
+- Reflexiva: todo mundo tem uma seta para si.
+- Simétrica: toda seta tem volta.
+- Transitiva: dois passos têm sempre um atalho.
+- Antissimétrica: ida e volta só se forem o mesmo.
+
+## relacao-de-equivalencia
+- É reflexiva, simétrica e transitiva ao mesmo tempo.
+- Quase sempre se diz com “o mesmo”.
+- Ela reparte o conjunto em grupos separados.
+- Ser parecido não basta: falta a transitiva.
+
+## classes-de-equivalencia
+- A classe de a reúne todos os equivalentes a ele.
+- Duas classes são iguais ou não têm nada em comum.
+- As classes formam uma partição do conjunto.
+- Qualquer membro serve de representante.
+
+## relacao-de-ordem
+- É reflexiva, antissimétrica e transitiva.
+- Total: quaisquer dois se comparam.
+- Parcial: pode haver dois que não se comparam.
+- Maximal não tem ninguém acima; máximo está acima de todos.
+
+## diagrama-de-hasse
+- Quem é maior fica mais alto.
+- Só se desenham os degraus diretos.
+- Sem setas, sem laços, sem atalhos.
+- a vem antes de b se dá para subir de a até b.
+
+## composicao-de-relacoes
+- Compor é dar um passo de cada relação.
+- Precisa existir alguém no meio.
+- Em tabelas, é multiplicar com e e ou.
+- R composta com R são os caminhos de dois passos.
+
+## fecho-de-uma-relacao
+- Fecho reflexivo: ponha os laços.
+- Fecho simétrico: ponha as voltas.
+- Fecho transitivo: ponha um atalho para todo caminho.
+- O transitivo diz quem alcança quem.
+
+## injetora-sobrejetora-e-bijetora
+- Injetora: entradas diferentes, saídas diferentes.
+- Sobrejetora: ninguém do destino fica sem seta.
+- Bijetora: as duas coisas, par perfeito.
+- Só a bijetora tem inversa.
+
+## contar-com-bijecoes
+- Se há um par perfeito, os tamanhos são iguais.
+- O truque é trocar o problema por outro mais fácil.
+- Partes de um conjunto viram sequências de 0 e 1.
+- Caminhos na grade viram palavras de D e C.
+
+## conjuntos-enumeraveis
+- Enumerável é o que cabe em uma lista com primeiro, segundo, terceiro.
+- Há tantos pares quanto naturais.
+- As frações também cabem em uma lista.
+- Em conjuntos infinitos, a parte pode ter o tamanho do todo.
+
+## diagonal-de-cantor
+- Os números reais não cabem em lista nenhuma.
+- Mude o dígito da diagonal e nasce um número de fora.
+- Há infinitos maiores que outros.
+- O conjunto das partes é sempre maior que o conjunto.
+
+## cheat-sheet-de-conjuntos-e-relacoes
+- Equivalência: reflexiva, simétrica e transitiva.
+- Ordem: reflexiva, antissimétrica e transitiva.
+- Bijetora: nem repete, nem sobra.
+- Reais não cabem em lista; frações cabem.
+
 ## exercicios-de-base-do-pre-calculo
 - Vinte questões, das fáceis às muito difíceis.
 - Desconto em cima de desconto: multiplique, não some.

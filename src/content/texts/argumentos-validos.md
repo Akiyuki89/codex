@@ -69,7 +69,7 @@ Para confiar na conclusão, você precisa das duas coisas: forma válida **e** p
 
 > [!sim] Encadear é demonstrar
 >
-> Uma demonstração é uma fila desses passos. Cada um, sozinho, é bobo. Juntos, chegam longe.
+> Uma [demonstração](/conceitos/o-que-e-uma-demonstracao) é uma fila desses passos. Cada um, sozinho, é bobo. Juntos, chegam longe.
 
 ## Treine
 

@@ -85,7 +85,7 @@ $$
 
 > [!sim] Exatamente um
 >
-> $\exists!$ quer dizer “existe **um só**”. Veja existência e unicidade.
+> $\exists!$ quer dizer “existe **um só**”. Veja [existência e unicidade](/conceitos/existencia-e-unicidade).
 
 ## Treine
 

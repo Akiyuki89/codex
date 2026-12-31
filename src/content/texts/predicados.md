@@ -57,7 +57,7 @@ $P(x)$: “$x > 3$”, com $x$ inteiro.
 
 $A(x, y)$: “$x$ é amigo de $y$”.
 
-$A(\text{Ana}, \text{Bia})$ e $A(\text{Bia}, \text{Ana})$ são frases **diferentes**: a amizade nem sempre é correspondida. Predicados de dois buracos são relações.
+$A(\text{Ana}, \text{Bia})$ e $A(\text{Bia}, \text{Ana})$ são frases **diferentes**: a amizade nem sempre é correspondida. Predicados de dois buracos são [relações](/conceitos/o-que-e-uma-relacao).
 
 ## Do predicado ao conjunto
 

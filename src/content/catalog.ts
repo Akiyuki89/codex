@@ -58,6 +58,8 @@ import { exerciciosGeometriaAnalitica } from "./concepts/exercicios-geometria-an
 import { exerciciosAlgebraLinear } from "./concepts/exercicios-algebra-linear";
 import { exerciciosProbabilidade } from "./concepts/exercicios-probabilidade";
 import { logicaMatematica } from "./concepts/logica-matematica";
+import { demonstracoes } from "./concepts/demonstracoes";
+import { conjuntosRelacoesEFuncoes } from "./concepts/conjuntos-relacoes-e-funcoes";
 import { mensageria } from "./concepts/mensageria";
 import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
@@ -187,6 +189,8 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...githubActions,
   ...redis,
   ...preCalculo,
+  ...conjuntosRelacoesEFuncoes,
+  ...demonstracoes,
   ...logicaMatematica,
   ...exerciciosProbabilidade,
   ...exerciciosAlgebraLinear,

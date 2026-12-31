@@ -44,7 +44,7 @@ export const logicaMatematica = {
     keywords: ["se então", "implicação", "condicional", "promessa", "suficiente", "necessária"],
     summary: "“Se P, então Q” é uma promessa. Ela só é quebrada de um jeito: P aconteceu e Q não.",
     authored: true,
-    related: ["reciproca-inversa-e-contrapositiva", "se-e-somente-se", "tabela-verdade"],
+    related: ["reciproca-inversa-e-contrapositiva", "se-e-somente-se", "tabela-verdade", "prova-direta"],
   },
   "se-e-somente-se": {
     slug: "se-e-somente-se",
@@ -88,7 +88,7 @@ export const logicaMatematica = {
     keywords: ["de morgan", "negar e", "negar ou", "negação", "filtro"],
     summary: "Para negar um “e” ou um “ou”, negue cada parte e troque a palavrinha do meio.",
     authored: true,
-    related: ["conectivos-e-ou-nao", "negar-quantificadores", "equivalencias-logicas"],
+    related: ["conectivos-e-ou-nao", "negar-quantificadores", "leis-dos-conjuntos", "equivalencias-logicas"],
   },
   "reciproca-inversa-e-contrapositiva": {
     slug: "reciproca-inversa-e-contrapositiva",
@@ -99,7 +99,7 @@ export const logicaMatematica = {
     keywords: ["recíproca", "inversa", "contrapositiva", "contrarrecíproca", "trocar", "se então"],
     summary: "Três jeitos de mexer em um “se… então”. Só um deles, a contrapositiva, diz a mesma coisa que o original.",
     authored: true,
-    related: ["se-entao", "falacias-logicas", "se-e-somente-se"],
+    related: ["se-entao", "prova-pela-contrapositiva", "falacias-logicas", "se-e-somente-se"],
   },
   "tautologia-e-contradicao": {
     slug: "tautologia-e-contradicao",
@@ -110,7 +110,7 @@ export const logicaMatematica = {
     keywords: ["tautologia", "contradição", "contingência", "sempre verdadeiro", "sempre falso"],
     summary: "Frases que são verdadeiras sempre, falsas sempre, ou que dependem do caso.",
     authored: true,
-    related: ["tabela-verdade", "equivalencias-logicas", "problema-da-satisfacao"],
+    related: ["tabela-verdade", "equivalencias-logicas", "prova-por-absurdo", "problema-da-satisfacao"],
   },
   "argumentos-validos": {
     slug: "argumentos-validos",
@@ -121,7 +121,7 @@ export const logicaMatematica = {
     keywords: ["argumento", "premissa", "conclusão", "modus ponens", "modus tollens", "silogismo", "dedução"],
     summary: "Um argumento é válido quando as premissas obrigam a conclusão. Se elas são verdade, a conclusão não tem escolha.",
     authored: true,
-    related: ["se-entao", "falacias-logicas", "reciproca-inversa-e-contrapositiva"],
+    related: ["se-entao", "falacias-logicas", "reciproca-inversa-e-contrapositiva", "o-que-e-uma-demonstracao"],
   },
   "falacias-logicas": {
     slug: "falacias-logicas",
@@ -132,7 +132,7 @@ export const logicaMatematica = {
     keywords: ["falácia", "erro de raciocínio", "afirmar o consequente", "falso dilema", "círculo vicioso", "ad hominem"],
     summary: "Raciocínios que parecem bons e não são. Conhecer os nomes ajuda a perceber na hora.",
     authored: true,
-    related: ["argumentos-validos", "reciproca-inversa-e-contrapositiva", "correlacao-nao-e-causa"],
+    related: ["argumentos-validos", "reciproca-inversa-e-contrapositiva", "correlacao-nao-e-causa", "erros-comuns-em-demonstracoes"],
   },
   "predicados": {
     slug: "predicados",
@@ -143,7 +143,7 @@ export const logicaMatematica = {
     keywords: ["predicado", "sentença aberta", "variável", "x", "propriedade", "universo"],
     summary: "Uma frase com um buraco para preencher. Só vira verdadeira ou falsa quando você diz quem entra no buraco.",
     authored: true,
-    related: ["proposicoes", "quantificadores", "conjuntos-e-operacoes"],
+    related: ["proposicoes", "quantificadores", "conjuntos-e-operacoes", "o-que-e-uma-relacao"],
   },
   "quantificadores": {
     slug: "quantificadores",
@@ -154,7 +154,7 @@ export const logicaMatematica = {
     keywords: ["quantificador", "para todo", "existe", "universal", "existencial", "algum", "nenhum"],
     summary: "Dois símbolos que dizem quantos: “todos, sem exceção” e “pelo menos um”.",
     authored: true,
-    related: ["predicados", "negar-quantificadores", "quantificadores-aninhados"],
+    related: ["predicados", "negar-quantificadores", "quantificadores-aninhados", "contraexemplo"],
   },
   "negar-quantificadores": {
     slug: "negar-quantificadores",
@@ -165,7 +165,7 @@ export const logicaMatematica = {
     keywords: ["negar", "todo", "nenhum", "algum", "quantificador", "negação"],
     summary: "O contrário de “todos” não é “nenhum”. É “pelo menos um não”.",
     authored: true,
-    related: ["quantificadores", "leis-de-de-morgan", "quantificadores-aninhados"],
+    related: ["quantificadores", "leis-de-de-morgan", "contraexemplo", "quantificadores-aninhados"],
   },
   "quantificadores-aninhados": {
     slug: "quantificadores-aninhados",
