@@ -15,6 +15,7 @@ describe("trilha de navegação", () => {
     ["/indice-a-z/b", ["Índice A–Z", "Letra B"]],
     ["/indice-a-z/0-9", ["Índice A–Z", "0–9 e símbolos"]],
     ["/nao-existe", ["Página não encontrada"]],
+    ["/modulos/matematica-2/resumo", ["Página não encontrada"]],
     ["/dominios/ci-cd", ["CI/CD"]],
     ["/tecnologias/javascript", ["Fundamentos da Programação", "JavaScript"]],
     ["/modulos/javascript-2", ["Fundamentos da Programação", "JavaScript", "Módulo II"]],

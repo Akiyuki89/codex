@@ -3,9 +3,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { CSSProperties } from "react";
 import { LetterNav } from "@/components/letter-nav";
+import { PagePlace } from "@/components/shell/page-place";
 import { letters } from "@/content/index-a-z";
 import { normalize } from "@/lib/search";
-import { letterLabel } from "@/lib/trail";
+import { INDEX_PAGE, letterLabel } from "@/lib/trail";
 
 export const dynamicParams = false;
 
@@ -31,6 +32,7 @@ export default async function LetterPage({ params }: PageProps<"/indice-a-z/[let
 
   return (
     <div className="coluna py-6 md:py-9">
+      <PagePlace path={`${INDEX_PAGE.href}/${letra}`} />
       <h1 className="text-[34px] leading-tight font-extrabold tracking-[-0.03em] md:text-[44px]">{letterLabel(letra)}</h1>
       <p className="mt-3 text-[17px] leading-7 text-texto-2">
         {entries.length.toLocaleString("pt-BR")} {entries.length === 1 ? "verbete" : "verbetes"} do Índice A–Z.

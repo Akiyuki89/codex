@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SectionTitle } from "@/components/section-title";
+import { PagePlace } from "@/components/shell/page-place";
 import { stepCount } from "@/content/career-steps";
-import { allCareers, careerFamilies, careerHref, familyHref, findCareer, tastes } from "@/content/careers";
+import { allCareers, careerFamilies, careerHref, CAREERS_HREF, familyHref, findCareer, tastes } from "@/content/careers";
 
 export const metadata: Metadata = {
   title: "Formações",
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
 export default function CareersPage() {
   return (
     <div className="coluna py-6 md:py-9">
+      <PagePlace path={CAREERS_HREF} />
       <header className="max-w-[760px]">
         <h1 className="text-[34px] leading-tight font-extrabold tracking-[-0.03em] md:text-[44px]">Formações</h1>
         <p className="mt-2 text-[19px] leading-7 text-verde">Escolha uma profissão e siga a trilha até ela.</p>

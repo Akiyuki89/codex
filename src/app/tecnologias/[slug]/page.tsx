@@ -3,7 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ModuleList } from "@/components/module-list";
 import { SectionTitle } from "@/components/section-title";
-import { allTracks, domainHref, findTrack, linkTo, modulesOf } from "@/content/catalog";
+import { PagePlace } from "@/components/shell/page-place";
+import { allTracks, domainHref, findTrack, linkTo, modulesOf, trackHref } from "@/content/catalog";
 import { domains } from "@/content/domains";
 
 export const dynamicParams = false;
@@ -24,6 +25,7 @@ export default async function TrackPage({ params }: PageProps<"/tecnologias/[slu
 
   return (
     <div className="coluna py-6 md:py-9">
+      <PagePlace path={trackHref(track.slug)} />
       <header className="max-w-[720px]">
         <Link
           href={domainHref(domain.slug)}

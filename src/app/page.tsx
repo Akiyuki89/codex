@@ -7,6 +7,7 @@ import { DomainCard } from "@/components/home/domain-card";
 import { FeatureCard } from "@/components/home/feature-card";
 import { Hero } from "@/components/home/hero";
 import { SectionTitle } from "@/components/section-title";
+import { PagePlace } from "@/components/shell/page-place";
 import { allDomains, conceptHref, domainHref, features, tracksOf } from "@/content/catalog";
 import type { ConceptSlug } from "@/content/types";
 
@@ -29,6 +30,7 @@ function cardSpan(index: number, total: number): string {
 export default function HomePage() {
   return (
     <>
+      <PagePlace path="/" />
       <Hero />
 
       <CareersBanner />

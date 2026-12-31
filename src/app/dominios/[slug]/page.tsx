@@ -4,8 +4,10 @@ import { visuals } from "@/components/diagrams/registry";
 import { LinkCard } from "@/components/link-card";
 import { ModuleList } from "@/components/module-list";
 import { SectionTitle } from "@/components/section-title";
+import { PagePlace } from "@/components/shell/page-place";
 import {
   allDomains,
+  domainHref,
   findDomain,
   generalComesLast,
   generalModulesOf,
@@ -55,6 +57,7 @@ export default async function DomainPage({ params }: PageProps<"/dominios/[slug]
 
   return (
     <div className="coluna py-6 md:py-9">
+      <PagePlace path={domainHref(domain.slug)} />
       <header className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
         <div className="max-w-[620px]">
           <h1 className="text-[34px] leading-tight font-extrabold tracking-[-0.03em] md:text-[44px]">

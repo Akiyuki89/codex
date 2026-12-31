@@ -81,7 +81,7 @@ Com 10, elimine 2 pessoas (o 2 e o 4). Restam 8, e a vez é do **5**. A partir d
 
 > [!atencao] Só vale para “um sim, um não”
 >
-> Eliminando de 3 em 3, não há fórmula tão simples. Usa-se a recorrência $J(n) = (J(n-1) + 3) \bmod n$, contando os lugares a partir de 0.
+> Eliminando de 3 em 3, não há fórmula tão simples. Conte os lugares a partir de 0 e use a recorrência: some 3 a $J(n-1)$ e fique com o resto da divisão por $n$.
 
 > [!nao] A história
 >

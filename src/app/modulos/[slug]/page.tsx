@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { StepLink } from "@/components/article/step-link";
 import { ModuleList } from "@/components/module-list";
 import { SectionTitle } from "@/components/section-title";
+import { PagePlace } from "@/components/shell/page-place";
 import { conceptHref, findModule, moduleSlugs, modulesOf, ownerOf, recapHref, twoDigits, withSubmodules, type Topic } from "@/content/catalog";
 
 export const dynamicParams = false;
@@ -60,6 +61,7 @@ export default async function ModulePage({ params }: PageProps<"/modulos/[slug]"
 
   return (
     <div className="coluna py-6 md:py-9">
+      <PagePlace path={currentModule.href} />
       <header className="max-w-[820px]">
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
           <Link href={owner.href} className="selo">{owner.title}</Link>

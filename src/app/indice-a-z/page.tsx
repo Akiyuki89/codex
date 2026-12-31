@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PagePlace } from "@/components/shell/page-place";
 import { letters } from "@/content/index-a-z";
 import { INDEX_PAGE, letterLabel, OTHER_LETTERS } from "@/lib/trail";
 
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
 export default function IndexPage() {
   return (
     <div className="coluna py-6 md:py-9">
+      <PagePlace path={INDEX_PAGE.href} />
       <h1 className="text-[34px] leading-tight font-extrabold tracking-[-0.03em] md:text-[44px]">Índice A–Z</h1>
       <p className="mt-3 max-w-[60ch] text-[17px] leading-7 text-texto-2">
         Todos os verbetes em ordem alfabética. Escolha uma letra. Siglas e nomes alternativos levam ao verbete principal.

@@ -2,8 +2,10 @@ import { Check, Lock } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SectionTitle } from "@/components/section-title";
+import { PagePlace } from "@/components/shell/page-place";
 import { allowed, author, career, copyright, education, motto, needsPermission, reasons } from "@/content/about";
 import { allConcepts, allTracks, conceptHref } from "@/content/catalog";
+import { ABOUT_PAGE } from "@/lib/trail";
 
 export const metadata: Metadata = {
   title: "Sobre o CODEX",
@@ -16,6 +18,7 @@ const link = "font-semibold text-verde underline underline-offset-4 hover:no-und
 export default function AboutPage() {
   return (
     <div className="coluna py-6 md:py-9">
+      <PagePlace path={ABOUT_PAGE.href} />
       <h1 className="text-[34px] leading-tight font-extrabold tracking-[-0.03em] md:text-[44px]">Sobre o CODEX</h1>
       <p className={paragraph}>
         O CODEX é uma enciclopédia de programação em português, criada por{" "}

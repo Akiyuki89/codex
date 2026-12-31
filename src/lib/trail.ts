@@ -1,4 +1,4 @@
-import type { NavArea, NavItem, NavModule } from "@/content/navigation";
+import type { AreaSlug, NavArea, NavItem, NavModule } from "@/content/navigation";
 
 export const INDEX_PAGE = { label: "Índice A–Z", href: "/indice-a-z" };
 export const ABOUT_PAGE = { label: "Sobre o CODEX", href: "/sobre" };
@@ -12,7 +12,7 @@ export const letterLabel = (slug: string) => (slug === OTHER_LETTERS ? "0–9 e 
 
 const articleHref = (slug: string) => `/conceitos/${slug}`;
 
-interface Place {
+interface FoundPlace {
   area: NavArea;
   /** Tecnologia, quando a página pertence a uma. */
   item?: NavItem;
@@ -22,7 +22,7 @@ interface Place {
 }
 
 /** Onde a página fica na biblioteca. */
-export function findPlace(areas: NavArea[], pathname: string): Place | undefined {
+export function findPlace(areas: NavArea[], pathname: string): FoundPlace | undefined {
   for (const area of areas) {
     if (area.href === pathname) return { area };
     const groups: { item?: NavItem; modules: NavModule[] }[] = [
@@ -33,8 +33,10 @@ export function findPlace(areas: NavArea[], pathname: string): Place | undefined
       if (item?.href === pathname) return { area, item };
       for (const navModule of modules) {
         if (navModule.href === pathname) return { area, item, module: navModule };
-        if (`${navModule.href}/resumo` === pathname) return { area, item, module: navModule, article: "Resumo" };
-        const slug = Object.keys(navModule.articles).find((key) => articleHref(key) === pathname);
+        const slugs = Object.keys(navModule.articles);
+        // Módulo dividido não tem resumo: cada submódulo tem o seu.
+        if (slugs.length > 0 && `${navModule.href}/resumo` === pathname) return { area, item, module: navModule, article: "Resumo" };
+        const slug = slugs.find((key) => articleHref(key) === pathname);
         if (slug) return { area, item, module: navModule, article: navModule.articles[slug] };
       }
     }
@@ -75,4 +77,17 @@ export function crumbsFor(areas: NavArea[], pathname: string): Crumb[] {
   if (navModule) crumbs.push({ label: navModule.label, href: navModule.href });
   if (article) crumbs.push({ label: article });
   return crumbs.map(({ label, href }) => (href === pathname ? { label } : { label, href }));
+}
+
+/** O que o menu e a trilha mostram sobre a página aberta. */
+export interface Place {
+  area?: AreaSlug;
+  /** Endereço da tecnologia marcada no menu. */
+  item?: string;
+  crumbs: Crumb[];
+}
+
+export function placeAt(areas: NavArea[], pathname: string): Place {
+  const found = findPlace(areas, pathname);
+  return { area: found?.area.slug, item: found?.item?.href, crumbs: crumbsFor(areas, pathname) };
 }

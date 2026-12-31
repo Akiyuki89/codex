@@ -2,6 +2,7 @@ import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SectionTitle } from "@/components/section-title";
+import { PagePlace } from "@/components/shell/page-place";
 import { allDomains, domainHref } from "@/content/catalog";
 import { INDEX_PAGE } from "@/lib/trail";
 
@@ -10,6 +11,7 @@ export const metadata: Metadata = { title: "Página não encontrada" };
 export default function NotFound() {
   return (
     <div className="coluna py-6 md:py-9">
+      <PagePlace path="/nao-encontrada" />
       <h1 className="text-[34px] leading-tight font-extrabold tracking-[-0.03em] md:text-[44px]">
         Página não encontrada
       </h1>

@@ -3,7 +3,7 @@
 import { Search } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from "react";
-import { normalize, searchEntries, type SearchEntry } from "@/lib/search";
+import { normalize, prepare, searchEntries, type SearchEntry } from "@/lib/search";
 
 const messages = {
   carregando: "Carregando a busca…",
@@ -32,7 +32,10 @@ function useSearchIndex() {
     if (index.status === "falhou") setIndex({ status: "carregando", entries: [] });
     request.current = fetch("/busca.json")
       .then((response) => (response.ok ? response.json() : Promise.reject(new Error(response.statusText))))
-      .then((entries: SearchEntry[]) => setIndex({ status: "pronto", entries }))
+      .then((entries: SearchEntry[]) => {
+        entries.forEach(prepare);
+        setIndex({ status: "pronto", entries });
+      })
       .catch(() => {
         request.current = undefined;
         setIndex({ status: "falhou", entries: [] });

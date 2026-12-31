@@ -1,0 +1,382 @@
+[
+ {
+  "slug": "formacoes",
+  "label": "Formações",
+  "itemsLabel": "Grupos",
+  "href": "/formacoes",
+  "items": [
+   {
+    "label": "Desenvolvimento",
+    "href": "/formacoes#desenvolvimento"
+   },
+   {
+    "label": "Aplicativos",
+    "href": "/formacoes#aplicativos"
+   },
+   {
+    "label": "Arquitetura",
+    "href": "/formacoes#arquitetura"
+   },
+   {
+    "label": "Dados",
+    "href": "/formacoes#dados"
+   },
+   {
+    "label": "Inteligência artificial",
+    "href": "/formacoes#inteligencia-artificial"
+   },
+   {
+    "label": "Infraestrutura e operação",
+    "href": "/formacoes#infraestrutura"
+   },
+   {
+    "label": "Segurança",
+    "href": "/formacoes#seguranca"
+   },
+   {
+    "label": "Qualidade",
+    "href": "/formacoes#qualidade"
+   },
+   {
+    "label": "Produto, design e negócio",
+    "href": "/formacoes#produto"
+   },
+   {
+    "label": "Liderança e ensino",
+    "href": "/formacoes#lideranca"
+   }
+  ]
+ },
+ {
+  "slug": "fundamentos-da-programacao",
+  "label": "Fundamentos",
+  "itemsLabel": "Tecnologias",
+  "href": "/dominios/fundamentos-da-programacao",
+  "items": [
+   {
+    "label": "Linux",
+    "href": "/tecnologias/linux"
+   },
+   {
+    "label": "Git & GitHub",
+    "href": "/tecnologias/git-github"
+   },
+   {
+    "label": "HTML",
+    "href": "/tecnologias/html"
+   },
+   {
+    "label": "CSS",
+    "href": "/tecnologias/css"
+   },
+   {
+    "label": "JavaScript",
+    "href": "/tecnologias/javascript"
+   },
+   {
+    "label": "TypeScript",
+    "href": "/tecnologias/typescript"
+   }
+  ]
+ },
+ {
+  "slug": "front-end",
+  "label": "Front-End",
+  "itemsLabel": "Tecnologias",
+  "href": "/dominios/front-end",
+  "items": [
+   {
+    "label": "React.js",
+    "href": "/tecnologias/react"
+   },
+   {
+    "label": "Next.js",
+    "href": "/tecnologias/nextjs"
+   },
+   {
+    "label": "Vue.js",
+    "href": "/tecnologias/vuejs"
+   },
+   {
+    "label": "Nuxt",
+    "href": "/tecnologias/nuxtjs"
+   },
+   {
+    "label": "Angular",
+    "href": "/tecnologias/angular"
+   }
+  ]
+ },
+ {
+  "slug": "desenvolvimento-mobile",
+  "label": "Desenvolvimento Mobile",
+  "itemsLabel": "Tecnologias",
+  "href": "/dominios/desenvolvimento-mobile",
+  "items": [
+   {
+    "label": "React Native",
+    "href": "/tecnologias/react-native"
+   },
+   {
+    "label": "Kotlin",
+    "href": "/tecnologias/kotlin"
+   },
+   {
+    "label": "Swift",
+    "href": "/tecnologias/swift"
+   },
+   {
+    "label": "Flutter & Dart",
+    "href": "/tecnologias/flutter-dart"
+   }
+  ]
+ },
+ {
+  "slug": "back-end",
+  "label": "Back-End",
+  "itemsLabel": "Tecnologias",
+  "href": "/dominios/back-end",
+  "items": [
+   {
+    "label": "Node.js",
+    "href": "/tecnologias/nodejs"
+   },
+   {
+    "label": "Express.js",
+    "href": "/tecnologias/express"
+   },
+   {
+    "label": "Fastify",
+    "href": "/tecnologias/fastify"
+   },
+   {
+    "label": "NestJS",
+    "href": "/tecnologias/nestjs"
+   },
+   {
+    "label": "AdonisJS",
+    "href": "/tecnologias/adonisjs"
+   },
+   {
+    "label": "Java",
+    "href": "/tecnologias/java"
+   },
+   {
+    "label": "PHP",
+    "href": "/tecnologias/php"
+   }
+  ]
+ },
+ {
+  "slug": "bibliotecas-e-complementos",
+  "label": "Bibliotecas e Complementos",
+  "itemsLabel": "Tecnologias",
+  "href": "/dominios/bibliotecas-e-complementos",
+  "items": [
+   {
+    "label": "Sass/SCSS",
+    "href": "/tecnologias/sass"
+   },
+   {
+    "label": "Styled Components",
+    "href": "/tecnologias/styled-components"
+   },
+   {
+    "label": "Tailwind CSS",
+    "href": "/tecnologias/tailwindcss"
+   },
+   {
+    "label": "Three.js",
+    "href": "/tecnologias/threejs"
+   },
+   {
+    "label": "Redis",
+    "href": "/tecnologias/redis"
+   },
+   {
+    "label": "Bull & BullMQ",
+    "href": "/tecnologias/bullmq"
+   },
+   {
+    "label": "RabbitMQ",
+    "href": "/tecnologias/rabbitmq"
+   },
+   {
+    "label": "WebSocket & Socket.IO",
+    "href": "/tecnologias/websocket"
+   },
+   {
+    "label": "gRPC",
+    "href": "/tecnologias/grpc"
+   },
+   {
+    "label": "GraphQL",
+    "href": "/tecnologias/graphql"
+   }
+  ]
+ },
+ {
+  "slug": "banco-de-dados",
+  "label": "Banco de Dados",
+  "itemsLabel": "Tecnologias",
+  "href": "/dominios/banco-de-dados",
+  "items": [
+   {
+    "label": "Linguagem SQL",
+    "href": "/tecnologias/sql"
+   },
+   {
+    "label": "PostgreSQL",
+    "href": "/tecnologias/postgresql"
+   },
+   {
+    "label": "MongoDB",
+    "href": "/tecnologias/mongodb"
+   }
+  ]
+ },
+ {
+  "slug": "ci-cd",
+  "label": "CI/CD",
+  "itemsLabel": "Tecnologias",
+  "href": "/dominios/ci-cd",
+  "items": [
+   {
+    "label": "GitHub Actions",
+    "href": "/tecnologias/github-actions"
+   },
+   {
+    "label": "Argo CD",
+    "href": "/tecnologias/argocd"
+   }
+  ]
+ },
+ {
+  "slug": "infraestrutura-devops",
+  "label": "Infraestrutura & DevOps",
+  "itemsLabel": "Tecnologias",
+  "href": "/dominios/infraestrutura-devops",
+  "items": [
+   {
+    "label": "Docker",
+    "href": "/tecnologias/docker"
+   },
+   {
+    "label": "Kubernetes",
+    "href": "/tecnologias/kubernetes"
+   },
+   {
+    "label": "Terraform",
+    "href": "/tecnologias/terraform"
+   },
+   {
+    "label": "Ansible",
+    "href": "/tecnologias/ansible"
+   },
+   {
+    "label": "AWS",
+    "href": "/tecnologias/aws"
+   },
+   {
+    "label": "GCP",
+    "href": "/tecnologias/gcp"
+   },
+   {
+    "label": "Azure",
+    "href": "/tecnologias/azure"
+   },
+   {
+    "label": "DigitalOcean",
+    "href": "/tecnologias/digitalocean"
+   }
+  ]
+ },
+ {
+  "slug": "observabilidade-e-qualidade",
+  "label": "Observabilidade e Qualidade",
+  "itemsLabel": "Tecnologias",
+  "href": "/dominios/observabilidade-e-qualidade",
+  "items": [
+   {
+    "label": "OpenTelemetry",
+    "href": "/tecnologias/opentelemetry"
+   },
+   {
+    "label": "Prometheus & Grafana",
+    "href": "/tecnologias/prometheus-grafana"
+   },
+   {
+    "label": "SonarQube",
+    "href": "/tecnologias/sonarqube"
+   }
+  ]
+ },
+ {
+  "slug": "arquitetura-de-software",
+  "label": "Arquitetura de Software",
+  "itemsLabel": "Tecnologias",
+  "href": "/dominios/arquitetura-de-software",
+  "items": []
+ },
+ {
+  "slug": "engenharia-de-performance",
+  "label": "Engenharia de Performance",
+  "itemsLabel": "Tecnologias",
+  "href": "/dominios/engenharia-de-performance",
+  "items": []
+ },
+ {
+  "slug": "variantes-do-programador",
+  "label": "Variantes do Programador",
+  "itemsLabel": "Temas",
+  "href": "/dominios/variantes-do-programador",
+  "items": [
+   {
+    "label": "Matemática",
+    "href": "/tecnologias/matematica"
+   },
+   {
+    "label": "Tráfego Pago",
+    "href": "/tecnologias/trafego-pago"
+   },
+   {
+    "label": "Linguagem Python",
+    "href": "/tecnologias/python"
+   },
+   {
+    "label": "Linguagem C++",
+    "href": "/tecnologias/cpp"
+   },
+   {
+    "label": "Linguagem Lua",
+    "href": "/tecnologias/lua"
+   },
+   {
+    "label": "Linguagem Go",
+    "href": "/tecnologias/go"
+   },
+   {
+    "label": "Linguagem Rust",
+    "href": "/tecnologias/rust"
+   },
+   {
+    "label": "Machine Learning",
+    "href": "/tecnologias/machine-learning"
+   }
+  ]
+ },
+ {
+  "slug": "cybersec-devsecops",
+  "label": "Cybersec & DevSecOps",
+  "itemsLabel": "Tecnologias",
+  "href": "/dominios/cybersec-devsecops",
+  "items": []
+ },
+ {
+  "slug": "manual-da-idempotencia-do-rei",
+  "label": "Manual da Idempotência do Rei",
+  "itemsLabel": "Tecnologias",
+  "href": "/dominios/manual-da-idempotencia-do-rei",
+  "items": []
+ }
+]

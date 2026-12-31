@@ -55,7 +55,8 @@ src/
     concepts/           artigos, agrupados por assunto
     catalog.ts          junta tudo e gera o índice da busca, servido em /busca.json
     navigation.ts       monta o menu e a trilha a partir do catálogo
-    navigation.generated.json  cópia pronta do menu, para o navegador; não edite à mão
+    navigation.generated.json  árvore completa do site, usada só no build; não edite à mão
+    menu.generated.json        cópia pronta do menu, para o navegador; não edite à mão
     index-a-z.ts        verbetes do índice, separados por letra
   components/diagrams/  SVGs e o registro que liga um id a um componente
   components/demos/     demonstrações interativas

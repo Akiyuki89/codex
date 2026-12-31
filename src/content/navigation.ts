@@ -86,6 +86,18 @@ const careersArea: NavArea = {
 
 /**
  * O menu e a trilha saem do catálogo: não há links para manter à mão.
- * No navegador, use `navigation-tree.ts`: importar este arquivo levaria o catálogo inteiro junto.
+ * Componentes do navegador não importam este arquivo, que levaria o catálogo inteiro junto:
+ * o menu usa `menu.generated.json`, e o lugar da página vem de `<PagePlace>`.
  */
 export const navigation: NavArea[] = [careersArea, ...domainAreas];
+
+/** O que o menu desenha: as áreas e as tecnologias, sem os módulos e os artigos. */
+export type MenuArea = Pick<NavArea, "slug" | "label" | "itemsLabel" | "href"> & { items: Pick<NavItem, "label" | "href">[] };
+
+export const menu: MenuArea[] = navigation.map(({ slug, label, itemsLabel, href, items }) => ({
+  slug,
+  label,
+  itemsLabel,
+  href,
+  items: items.map((item) => ({ label: item.label, href: item.href })),
+}));

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SectionTitle } from "@/components/section-title";
+import { PagePlace } from "@/components/shell/page-place";
 import { resolveStep, stepCount } from "@/content/career-steps";
 import { allCareers, careerHref, familyHref, familyOf, findCareer } from "@/content/careers";
 import type { Stage } from "@/content/careers/types";
@@ -59,6 +60,7 @@ export default async function CareerPage({ params }: PageProps<"/formacoes/[slug
 
   return (
     <div className="coluna py-6 md:py-9">
+      <PagePlace path={careerHref(career.slug)} />
       <header className="max-w-[760px]">
         <Link href={familyHref(family.slug)} className="selo">{family.title}</Link>
         <h1 className="mt-3 text-[34px] leading-tight font-extrabold tracking-[-0.03em] md:text-[44px]">{career.title}</h1>

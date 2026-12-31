@@ -22,13 +22,34 @@ export function normalize(text: string): string {
 const hasWordPrefix = (field: string, query: string) =>
   ` ${field}`.includes(` ${query}`);
 
-/** Quanto maior, melhor. Exatas vêm antes de prefixos, que vêm antes do resto. */
-function score(entry: SearchEntry, query: string): number {
+interface PreparedEntry {
+  title: string;
+  aliases: string[];
+  domain: string;
+  keywords: string[];
+  names: string[];
+  everything: string[];
+}
+
+const prepared = new WeakMap<SearchEntry, PreparedEntry>();
+
+/** Limpa os textos uma vez só: são milhares, e repetir isso a cada tecla travava a digitação. */
+export function prepare(entry: SearchEntry): PreparedEntry {
+  const known = prepared.get(entry);
+  if (known) return known;
   const title = normalize(entry.title);
   const aliases = entry.aliases.map(normalize);
   const domain = normalize(entry.domain);
   const keywords = entry.keywords.map(normalize);
   const names = [title, ...aliases];
+  const fresh = { title, aliases, domain, keywords, names, everything: [...names, ...keywords, domain] };
+  prepared.set(entry, fresh);
+  return fresh;
+}
+
+/** Quanto maior, melhor. Exatas vêm antes de prefixos, que vêm antes do resto. */
+function score(entry: SearchEntry, query: string): number {
+  const { title, aliases, domain, keywords, names, everything } = prepare(entry);
 
   if (title === query) return 100;
   if (aliases.includes(query)) return 95;
@@ -41,7 +62,6 @@ function score(entry: SearchEntry, query: string): number {
   if (keywords.some((keyword) => hasWordPrefix(keyword, query))) return 60;
   if (hasWordPrefix(domain, query)) return 50;
 
-  const everything = [...names, ...keywords, domain];
   if (everything.some((field) => field.includes(query))) return 40;
 
   const words = query.split(" ");

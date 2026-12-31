@@ -24,10 +24,13 @@ import {
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { navigationTree } from "@/content/navigation-tree";
-import type { AreaSlug } from "@/content/navigation";
-import { ABOUT_PAGE, findPlace, INDEX_PAGE } from "@/lib/trail";
+import { usePlace } from "#use-place";
+import menuJson from "@/content/menu.generated.json";
+import type { AreaSlug, MenuArea } from "@/content/navigation";
+import { ABOUT_PAGE, INDEX_PAGE, type Place } from "@/lib/trail";
 import { LogoMark } from "./logo";
+
+const menu = menuJson as MenuArea[];
 
 const icons: Record<AreaSlug, LucideIcon> = {
   formacoes: GraduationCap,
@@ -60,13 +63,13 @@ interface SidebarNavProps {
 
 export function SidebarNav({ collapsible = false, onNavigate }: SidebarNavProps) {
   const pathname = usePathname();
-  const place = findPlace(navigationTree, pathname);
-  const currentArea = place?.area.slug;
+  const place = usePlace();
+  const currentArea = place.area;
 
   // Só uma área fica aberta. A escolha manual vale até a próxima navegação,
   // quando volta a abrir a área da página atual.
-  const [choice, setChoice] = useState<{ pathname: string; area?: AreaSlug }>();
-  const openArea = choice?.pathname === pathname ? choice.area : currentArea;
+  const [choice, setChoice] = useState<{ place: Place; area?: AreaSlug }>();
+  const openArea = choice?.place === place ? choice.area : currentArea;
 
   // A barra de rolagem fica oculta, então o item da página atual precisa aparecer sozinho.
   const root = useRef<HTMLDivElement>(null);
@@ -78,7 +81,7 @@ export function SidebarNav({ collapsible = false, onNavigate }: SidebarNavProps)
     const [above, below] = [view.top + 104 - top, bottom - (view.bottom - 56)];
     if (below > 0) frame.scrollTop += below;
     else if (above > 0) frame.scrollTop -= above;
-  }, [pathname]);
+  }, [place]);
 
   const label = collapsible ? "sr-only xl:not-sr-only xl:whitespace-nowrap" : "whitespace-nowrap";
   const onlyExpanded = collapsible ? "hidden xl:block" : "";
@@ -102,7 +105,7 @@ export function SidebarNav({ collapsible = false, onNavigate }: SidebarNavProps)
 
       <nav aria-label="Biblioteca" className="pt-4 pb-8">
         <ul className="space-y-1">
-          {navigationTree.map((area) => {
+          {menu.map((area) => {
             const Icon = icons[area.slug];
             const isCurrent = area.slug === currentArea;
             const isOpen = area.slug === openArea;
@@ -136,7 +139,7 @@ export function SidebarNav({ collapsible = false, onNavigate }: SidebarNavProps)
                       aria-expanded={isOpen}
                       aria-controls={listId}
                       aria-label={`${area.itemsLabel} de ${area.label}`}
-                      onClick={() => setChoice({ pathname, area: isOpen ? undefined : area.slug })}
+                      onClick={() => setChoice({ place, area: isOpen ? undefined : area.slug })}
                       className={`h-11 w-8 shrink-0 rounded-lg text-texto-2 hover:text-verde ${onlyExpanded}`}
                     >
                       <ChevronDown
@@ -151,7 +154,7 @@ export function SidebarNav({ collapsible = false, onNavigate }: SidebarNavProps)
                   <div id={listId} hidden={!isOpen}>
                     <ul className={`mt-1 mb-2 ml-[19px] border-l border-linha pl-[13px] ${onlyExpanded}`}>
                       {area.items.map((item) => {
-                        const isActive = item === place?.item;
+                        const isActive = item.href === place.item;
                         return (
                           <li key={item.href}>
                             <Link

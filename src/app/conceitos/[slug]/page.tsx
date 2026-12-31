@@ -11,6 +11,7 @@ import { StepLink } from "@/components/article/step-link";
 import { DataDiagram } from "@/components/diagrams/data-diagram";
 import { visuals } from "@/components/diagrams/registry";
 import { SectionTitle } from "@/components/section-title";
+import { PagePlace } from "@/components/shell/page-place";
 import {
   allConcepts,
   conceptHref,
@@ -153,6 +154,7 @@ export default async function ConceptPage({ params }: PageProps<"/conceitos/[slu
 
   return (
     <div className="coluna flex justify-between gap-12 py-6 md:py-9">
+      <PagePlace path={conceptHref(concept.slug)} />
       <article className="min-w-0 max-w-[770px] flex-1 text-[17px] leading-7 text-texto-2">
         <header>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">

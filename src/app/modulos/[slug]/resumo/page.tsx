@@ -5,7 +5,8 @@ import { Contents } from "@/components/article/contents";
 import { RichText } from "@/components/article/rich-text";
 import { StepLink } from "@/components/article/step-link";
 import { SectionTitle } from "@/components/section-title";
-import { conceptHref, findModule, ownerOf, recapSlugs, stepOf, twoDigits } from "@/content/catalog";
+import { PagePlace } from "@/components/shell/page-place";
+import { conceptHref, findModule, ownerOf, recapHref, recapSlugs, stepOf, twoDigits } from "@/content/catalog";
 import { recapsOf } from "@/content/recaps";
 
 export const dynamicParams = false;
@@ -44,6 +45,7 @@ export default async function RecapPage({ params }: PageProps<"/modulos/[slug]/r
 
   return (
     <div className="coluna flex justify-between gap-12 py-6 md:py-9">
+      <PagePlace path={recapHref(currentModule)} />
       <article className="min-w-0 max-w-[770px] flex-1 text-[17px] leading-7 text-texto-2">
         <header>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
