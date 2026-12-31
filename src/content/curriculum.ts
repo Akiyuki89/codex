@@ -16428,7 +16428,7 @@ export const curriculum = {
                 "se-entao",
                 "se-e-somente-se",
                 "tabela-verdade",
-                { planned: "Lógica booleana" },
+                { reference: "logica-booleana", title: "Lógica booleana" },
               ],
             },
             {
@@ -16471,7 +16471,7 @@ export const curriculum = {
               title: "Como Provar",
               topics: [
                 "o-que-e-uma-demonstracao",
-                { planned: "Tipos de demonstração" },
+                { reference: "tipos-de-demonstracao", title: "Tipos de demonstração" },
                 "prova-direta",
                 "prova-pela-contrapositiva",
                 "prova-por-absurdo",
@@ -16483,7 +16483,7 @@ export const curriculum = {
             {
               title: "Indução e Invariantes",
               topics: [
-                { planned: "Indução matemática" },
+                { reference: "inducao-matematica", title: "Indução matemática" },
                 "inducao-forte",
                 "inducao-estrutural",
                 "principio-da-boa-ordenacao",
@@ -16501,7 +16501,7 @@ export const curriculum = {
             {
               title: "Conjuntos",
               topics: [
-                { planned: "Conjuntos e operações" },
+                { reference: "conjuntos-e-operacoes", title: "Conjuntos e operações" },
                 "conjunto-das-partes",
                 "produto-cartesiano",
                 "leis-dos-conjuntos",
@@ -16544,7 +16544,7 @@ export const curriculum = {
                 "torre-de-hanoi",
                 "fibonacci-e-a-razao-aurea",
                 "problema-de-josephus",
-                { planned: "Contar com recorrência" },
+                { reference: "contar-com-recorrencia", title: "Contar com recorrência" },
               ],
             },
             {
@@ -16553,7 +16553,7 @@ export const curriculum = {
                 "desenrolar-uma-recorrencia",
                 "recorrencias-lineares",
                 "recorrencias-nao-homogeneas",
-                { planned: "Funções geradoras" },
+                { reference: "funcoes-geradoras", title: "Funções geradoras" },
               ],
             },
             {
@@ -16580,7 +16580,7 @@ export const curriculum = {
                 "grafos-famosos",
                 "grafos-dirigidos",
                 "grafos-com-pesos",
-                { planned: "Grafo em forma de matriz" },
+                { reference: "matriz-de-adjacencia", title: "Grafo em forma de matriz" },
                 "grafos-isomorfos",
               ],
             },
@@ -16675,7 +16675,7 @@ export const curriculum = {
                 "digito-verificador",
                 "bit-de-paridade",
                 "distancia-de-hamming",
-                { planned: "Código de Hamming" },
+                { reference: "codigo-de-hamming", title: "Código de Hamming" },
                 "cheat-sheet-de-matematica-discreta",
               ],
             },
