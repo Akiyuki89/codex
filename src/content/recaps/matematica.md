@@ -4776,6 +4776,174 @@
 - Número ímpar de cruzamentos: o ponto está dentro.
 - Compare distâncias ao quadrado e economize a raiz.
 
+## exercicios-de-primeiros-sistemas
+- Vinte questões, das fáceis às muito difíceis.
+- Linear: cada letra aparece só multiplicada por um número.
+- Resolver um sistema é achar a mistura certa das colunas.
+- Na matriz aumentada, cada linha é uma equação.
+
+## exercicios-de-escalonamento
+- Vinte questões, das fáceis às muito difíceis.
+- Zere tudo embaixo de cada pivô, da esquerda para a direita.
+- Linha 0 = 5: sem solução. Coluna sem pivô: letra livre.
+- Um sistema tem zero, uma ou infinitas soluções. Nunca duas.
+
+## exercicios-de-usar-sistemas
+- Vinte questões, das fáceis às muito difíceis.
+- Primeiro dê nome às letras; depois traduza cada frase.
+- Em cada nó de uma rede, o que entra é igual ao que sai.
+- Potências da matriz de adjacência contam passeios.
+
+## exercicios-de-matrizes
+- Vinte questões, das fáceis às muito difíceis.
+- Multiplicar é linha vezes coluna, e os tamanhos do meio têm de bater.
+- A ordem importa: trocar os fatores costuma mudar o resultado.
+- O traço é a soma da diagonal.
+
+## exercicios-de-matriz-inversa-e-lu
+- Vinte questões, das fáceis às muito difíceis.
+- Na inversa 2 por 2: troque a diagonal, mude o sinal dos outros, divida pelo determinante.
+- A inversa de um produto inverte também a ordem.
+- LU guarda o escalonamento para usar de novo.
+
+## exercicios-de-determinantes
+- Vinte questões, das fáceis às muito difíceis.
+- O determinante diz por quanto a matriz multiplica as áreas.
+- Trocar duas linhas troca o sinal; somar múltiplo de outra linha não muda nada.
+- Em matriz triangular, basta multiplicar a diagonal.
+
+## exercicios-da-ideia-de-espaco-vetorial
+- Vinte questões, das fáceis às muito difíceis.
+- Subespaço: tem o zero e não escapa ao somar nem ao multiplicar.
+- Sem o vetor zero, já não é subespaço.
+- Polinômios, matrizes e funções também são vetores.
+
+## exercicios-de-base-e-dimensao
+- Vinte questões, das fáceis às muito difíceis.
+- Independentes: nenhum é mistura dos outros.
+- Base: gera tudo e não tem ninguém sobrando.
+- Dimensão é o número de vetores de qualquer base.
+
+## exercicios-de-espacos-de-uma-matriz
+- Vinte questões, das fáceis às muito difíceis.
+- Espaço coluna: tudo que a matriz consegue alcançar.
+- Núcleo: tudo que a matriz transforma em zero.
+- Posto mais nulidade é o número de colunas.
+
+## exercicios-de-espacos-mais-a-fundo
+- Vinte questões, das fáceis às muito difíceis.
+- Funcional linear: engole um vetor e devolve um número.
+- No quociente, vetores que diferem por algo ignorado viram um só.
+- Com bits, um mais um dá zero.
+
+## exercicios-de-transformacoes-lineares
+- Vinte questões, das fáceis às muito difíceis.
+- Linear: respeita a soma e a multiplicação por número.
+- As colunas da matriz são as imagens dos vetores da base.
+- Dimensão do núcleo mais dimensão da imagem é a dimensão da entrada.
+
+## exercicios-de-mover-figuras-com-matrizes
+- Vinte questões, das fáceis às muito difíceis.
+- Olhe para onde vão as setas (1, 0) e (0, 1): são as colunas.
+- Fazer uma depois da outra: a última fica à esquerda.
+- Desfazer é inverter, na ordem contrária.
+
+## exercicios-de-tamanhos-e-angulos
+- Vinte questões, das fáceis às muito difíceis.
+- O produto interno dá tamanho, distância e ângulo.
+- Produto interno zero quer dizer perpendicular, em qualquer dimensão.
+- Para funções, a soma vira integral.
+
+## exercicios-de-projecoes
+- Vinte questões, das fáceis às muito difíceis.
+- A projeção é o ponto mais perto; o erro é perpendicular.
+- Em base ortonormal, cada coordenada é um produto interno.
+- Matriz ortogonal: a inversa é a transposta.
+
+## exercicios-de-minimos-quadrados
+- Vinte questões, das fáceis às muito difíceis.
+- Mínimos quadrados: a resposta que erra menos, somando quadrados.
+- O erro que sobra é perpendicular às colunas.
+- Curva com logaritmo pode virar reta.
+
+## exercicios-da-ideia-de-autovalor
+- Vinte questões, das fáceis às muito difíceis.
+- Autovetor: a direção que a matriz não vira, só estica.
+- A soma dos autovalores é o traço; o produto, o determinante.
+- Autovalor complexo quer dizer que a matriz gira.
+
+## exercicios-de-diagonalizacao
+- Vinte questões, das fáceis às muito difíceis.
+- Autovalores todos diferentes: dá para diagonalizar.
+- Simétrica sempre diagonaliza, com autovetores perpendiculares.
+- Na base certa, elevar a matriz é elevar números.
+
+## exercicios-de-estimar-autovalores
+- Vinte questões, das fáceis às muito difíceis.
+- Cada linha da matriz dá um disco; os autovalores moram neles.
+- O quociente de Rayleigh é o melhor palpite para um vetor dado.
+- Multiplicar muitas vezes faz o maior autovalor aparecer.
+
+## exercicios-de-usos-dos-autovalores
+- Vinte questões, das fáceis às muito difíceis.
+- Autovalor maior que 1 cresce, menor que 1 some, igual a 1 fica.
+- O estado final de uma cadeia é o autovetor de autovalor 1.
+- Na vibração, cada modo tem a sua própria nota.
+
+## exercicios-de-formas-quadraticas
+- Vinte questões, das fáceis às muito difíceis.
+- O termo cruzado se divide ao meio entre as duas casas.
+- Positiva definida: a forma só dá números positivos.
+- Os autovetores são os eixos da elipse.
+
+## exercicios-de-valores-singulares
+- Vinte questões, das fáceis às muito difíceis.
+- Os valores singulares são as raízes dos autovalores de A transposta vezes A.
+- Guardar os maiores já guarda quase tudo.
+- O posto é o número de valores singulares diferentes de zero.
+
+## exercicios-de-erros-de-conta
+- Vinte questões, das fáceis às muito difíceis.
+- Subtrair números quase iguais joga fora os algarismos bons.
+- O número de condição diz por quanto o erro pode crescer.
+- Resíduo pequeno não garante resposta certa.
+
+## exercicios-de-metodos-para-contas-grandes
+- Vinte questões, das fáceis às muito difíceis.
+- Método iterativo: chute, corrija, repita.
+- Diagonal forte garante que Jacobi converge.
+- Nunca guarde nem multiplique os zeros.
+
+## exercicios-de-outros-produtos
+- Vinte questões, das fáceis às muito difíceis.
+- Hadamard: casa vezes casa, e os tamanhos têm de ser iguais.
+- Kronecker: cada casa da primeira vira uma cópia da segunda.
+- Convolução: deslize, multiplique e some.
+
+## exercicios-de-tensores
+- Vinte questões, das fáceis às muito difíceis.
+- A ordem de um tensor é o número de índices.
+- Índice repetido é somado; índice livre fica.
+- Produto tensorial de dois vetores: todos com todos.
+
+## exercicios-de-derivar-com-matrizes
+- Vinte questões, das fáceis às muito difíceis.
+- O gradiente tem o mesmo formato da variável.
+- Jacobiana: uma linha para cada saída, uma coluna para cada entrada.
+- Na regra da cadeia, as jacobianas se multiplicam.
+
+## exercicios-de-algebra-na-inteligencia-artificial
+- Vinte questões, das fáceis às muito difíceis.
+- Uma camada: matriz vezes vetor, mais um ajuste, e uma dobra.
+- Softmax transforma notas em porcentagens.
+- Recomendar é fazer produto escalar entre pessoa e item.
+
+## exercicios-de-redes-economia-e-maquinas
+- Vinte questões, das fáceis às muito difíceis.
+- Laplaciana: graus na diagonal e menos um em cada ligação.
+- Leontief: produzir o bastante para os outros e para o consumo.
+- O melhor plano está sempre em um canto da região.
+
 ## arremesso-previsto
 - Um motor gráfico pequeno, feito do zero, leva pontos do espaço para a tela.
 - Um previsor faz o caminho contrário: dos pontos na tela, descobre o arremesso.

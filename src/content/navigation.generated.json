@@ -11213,6 +11213,44 @@
       }
      },
      {
+      "label": "Submódulo VII.4",
+      "href": "/modulos/matematica-7-4",
+      "parent": {
+       "label": "Módulo VII",
+       "href": "/modulos/matematica-7"
+      },
+      "articles": {
+       "exercicios-de-primeiros-sistemas": "Exercícios de primeiros sistemas",
+       "exercicios-de-escalonamento": "Exercícios de escalonamento",
+       "exercicios-de-usar-sistemas": "Exercícios de usar sistemas",
+       "exercicios-de-matrizes": "Exercícios de matrizes",
+       "exercicios-de-matriz-inversa-e-lu": "Exercícios de matriz inversa e LU",
+       "exercicios-de-determinantes": "Exercícios de determinantes",
+       "exercicios-da-ideia-de-espaco-vetorial": "Exercícios da ideia de espaço vetorial",
+       "exercicios-de-base-e-dimensao": "Exercícios de base e dimensão",
+       "exercicios-de-espacos-de-uma-matriz": "Exercícios de espaços de uma matriz",
+       "exercicios-de-espacos-mais-a-fundo": "Exercícios de espaços mais a fundo",
+       "exercicios-de-transformacoes-lineares": "Exercícios de transformações lineares",
+       "exercicios-de-mover-figuras-com-matrizes": "Exercícios de mover figuras com matrizes",
+       "exercicios-de-tamanhos-e-angulos": "Exercícios de tamanhos e ângulos",
+       "exercicios-de-projecoes": "Exercícios de projeções",
+       "exercicios-de-minimos-quadrados": "Exercícios de mínimos quadrados",
+       "exercicios-da-ideia-de-autovalor": "Exercícios da ideia de autovalor",
+       "exercicios-de-diagonalizacao": "Exercícios de diagonalização",
+       "exercicios-de-estimar-autovalores": "Exercícios de estimar autovalores",
+       "exercicios-de-usos-dos-autovalores": "Exercícios de usos dos autovalores",
+       "exercicios-de-formas-quadraticas": "Exercícios de formas quadráticas",
+       "exercicios-de-valores-singulares": "Exercícios de valores singulares",
+       "exercicios-de-erros-de-conta": "Exercícios de erros de conta",
+       "exercicios-de-metodos-para-contas-grandes": "Exercícios de métodos para contas grandes",
+       "exercicios-de-outros-produtos": "Exercícios de outros produtos",
+       "exercicios-de-tensores": "Exercícios de tensores",
+       "exercicios-de-derivar-com-matrizes": "Exercícios de derivar com matrizes",
+       "exercicios-de-algebra-na-inteligencia-artificial": "Exercícios de álgebra na inteligência artificial",
+       "exercicios-de-redes-economia-e-maquinas": "Exercícios de redes, economia e máquinas"
+      }
+     },
+     {
       "label": "Módulo VIII",
       "href": "/modulos/matematica-8",
       "articles": {
