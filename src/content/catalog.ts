@@ -56,6 +56,7 @@ import { exerciciosPreCalculo } from "./concepts/exercicios-pre-calculo";
 import { exerciciosCalculo } from "./concepts/exercicios-calculo";
 import { exerciciosGeometriaAnalitica } from "./concepts/exercicios-geometria-analitica";
 import { exerciciosAlgebraLinear } from "./concepts/exercicios-algebra-linear";
+import { exerciciosProbabilidade } from "./concepts/exercicios-probabilidade";
 import { mensageria } from "./concepts/mensageria";
 import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
@@ -185,6 +186,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...githubActions,
   ...redis,
   ...preCalculo,
+  ...exerciciosProbabilidade,
   ...exerciciosAlgebraLinear,
   ...exerciciosGeometriaAnalitica,
   ...exerciciosCalculo,

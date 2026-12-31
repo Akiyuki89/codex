@@ -4944,6 +4944,174 @@
 - Leontief: produzir o bastante para os outros e para o consumo.
 - O melhor plano está sempre em um canto da região.
 
+## exercicios-de-contar-sem-listar
+- Vinte questões, das fáceis às muito difíceis.
+- “E” multiplica, “ou” soma.
+- Comece sempre pela casa mais exigente.
+- “Pelo menos um” é tudo menos nenhum.
+
+## exercicios-de-ordem-e-escolha
+- Vinte questões, das fáceis às muito difíceis.
+- Pergunta-chave: trocar a ordem muda o resultado?
+- Ordem importa: arranjo. Não importa: combinação.
+- Coisas iguais: divida pelos fatoriais das repetições.
+
+## exercicios-de-pascal-e-caminhos
+- Vinte questões, das fáceis às muito difíceis.
+- Cada número do triângulo é a soma dos dois de cima.
+- Os mesmos números abrem $(a + b)^n$.
+- Caminho em uma grade é escolher onde virar.
+
+## exercicios-de-contagem-avancada
+- Vinte questões, das fáceis às muito difíceis.
+- Mais pombos do que casas: alguma casa tem dois.
+- Some, tire os repetidos, devolva os tirados demais.
+- Recorrência: conte o caso grande usando os menores.
+
+## exercicios-de-bases-da-probabilidade
+- Vinte questões, das fáceis às muito difíceis.
+- Casos bons divididos por casos possíveis, se todos têm a mesma chance.
+- Uma chance fica sempre entre 0 e 1.
+- “Pelo menos um”: um menos a chance de nenhum.
+
+## exercicios-de-probabilidade-condicional
+- Vinte questões, das fáceis às muito difíceis.
+- A pista encolhe o mundo: divida só pelo que sobrou.
+- Na árvore, multiplique no caminho e some os caminhos.
+- Bayes: a parte deste caminho dividida pelo total.
+
+## exercicios-de-probabilidades-que-surpreendem
+- Vinte questões, das fáceis às muito difíceis.
+- Coincidência conta pares, e pares são muitos.
+- Quem abre a porta sabendo dá uma pista.
+- A moeda não tem memória.
+
+## exercicios-da-ideia-de-variavel-aleatoria
+- Vinte questões, das fáceis às muito difíceis.
+- Discreta se conta; contínua se mede.
+- As chances somam 1; a área da densidade é 1.
+- Acumulada: a chance de ficar até ali.
+
+## exercicios-de-valor-esperado-e-variancia
+- Vinte questões, das fáceis às muito difíceis.
+- Valor esperado: cada valor vezes a sua chance, somados.
+- A esperança da soma é sempre a soma das esperanças.
+- As variâncias só se somam quando não há covariância.
+
+## exercicios-de-duas-variaveis-juntas
+- Vinte questões, das fáceis às muito difíceis.
+- Marginal: some a linha ou a coluna.
+- Independentes: a tabela é o produto das margens.
+- Covariância zero não garante independência.
+
+## exercicios-de-distribuicoes-para-contar
+- Vinte questões, das fáceis às muito difíceis.
+- Binomial: quantos acertos em $n$ tentativas.
+- Geométrica: quantas tentativas até acertar.
+- Poisson: quantas chegadas em um intervalo.
+
+## exercicios-da-curva-normal
+- Vinte questões, das fáceis às muito difíceis.
+- Escore z: quantos desvios de distância da média.
+- Um desvio, 68%; dois, 95%; três, 99,7%.
+- Soma de normais independentes é normal.
+
+## exercicios-de-distribuicoes-para-medir
+- Vinte questões, das fáceis às muito difíceis.
+- Exponencial: espera sem memória.
+- Gama: soma de várias esperas.
+- Pareto: poucos têm quase tudo.
+
+## exercicios-de-distribuicoes-para-testar
+- Vinte questões, das fáceis às muito difíceis.
+- Qui-quadrado: soma de normais padrão ao quadrado.
+- t: a normal de quem não conhece o desvio.
+- F: uma variância dividida por outra.
+
+## exercicios-de-grandes-numeros
+- Vinte questões, das fáceis às muito difíceis.
+- O desvio da média cai com a raiz de $n$.
+- A soma de muitos vira um sino, seja qual for o começo.
+- Markov e Chebyshev valem sempre, e por isso são folgados.
+
+## exercicios-do-acaso-no-tempo
+- Vinte questões, das fáceis às muito difíceis.
+- O passeio se afasta com a raiz do número de passos.
+- Fila: gente dentro é taxa de chegada vezes tempo.
+- Entropia: quantas perguntas de sim ou não, em média.
+
+## exercicios-de-coletar-dados
+- Vinte questões, das fáceis às muito difíceis.
+- População é o todo; amostra é a parte que você viu.
+- Quantitativa se mede ou se conta; qualitativa se nomeia.
+- As frequências relativas somam 100%.
+
+## exercicios-de-medidas-de-centro
+- Vinte questões, das fáceis às muito difíceis.
+- Média: o ponto de equilíbrio.
+- Mediana: quem está no meio da fila.
+- Um valor gigante puxa a média, não a mediana.
+
+## exercicios-de-medidas-de-espalhamento
+- Vinte questões, das fáceis às muito difíceis.
+- Desvio padrão: a distância típica até a média.
+- Quartis cortam a fila em quatro partes.
+- Somar uma constante não muda o espalhamento.
+
+## exercicios-de-graficos-estatisticos
+- Vinte questões, das fáceis às muito difíceis.
+- Categorias: barras. Medidas: histograma. Tempo: linha.
+- No histograma, quem conta é a área.
+- Antes de se espantar, olhe onde o eixo começa.
+
+## exercicios-de-correlacao
+- Vinte questões, das fáceis às muito difíceis.
+- $r$ vai de $-1$ a $1$ e só enxerga reta.
+- Correlação não diz quem causa quem.
+- Um grupo escondido pode virar a conclusão.
+
+## exercicios-de-regressao
+- Vinte questões, das fáceis às muito difíceis.
+- A inclinação diz quanto $y$ muda por unidade de $x$.
+- Resíduo: o real menos o previsto.
+- Prever longe dos dados é chutar com fórmula.
+
+## exercicios-de-dados-no-tempo
+- Vinte questões, das fáceis às muito difíceis.
+- Série é tendência, mais estação, mais ruído.
+- Média móvel apaga o tremor e atrasa o sinal.
+- Compare com o mesmo mês do ano passado.
+
+## exercicios-de-amostra-e-populacao
+- Vinte questões, das fáceis às muito difíceis.
+- Erro padrão: o desvio dividido pela raiz de $n$.
+- Bom estimador: pouco viés e pouca variância.
+- Máxima verossimilhança: o valor que torna os dados mais prováveis.
+
+## exercicios-de-intervalos-de-confianca
+- Vinte questões, das fáceis às muito difíceis.
+- Estimativa, mais ou menos duas vezes o erro padrão.
+- Metade do erro pede quatro vezes mais dados.
+- 95% é a taxa de acerto do método, não de um intervalo.
+
+## exercicios-de-testes-de-hipoteses
+- Vinte questões, das fáceis às muito difíceis.
+- A hipótese nula é o “não há nada aqui”.
+- Valor-p: quão estranho é o resultado, se a nula for verdade.
+- Não rejeitar não é provar que não há efeito.
+
+## exercicios-de-estatistica-bayesiana
+- Vinte questões, das fáceis às muito difíceis.
+- Crença nova: crença velha vezes a força dos dados.
+- Em odds, atualizar é só multiplicar.
+- Beta: some os acertos em um lado e os erros no outro.
+
+## exercicios-de-experimentos
+- Vinte questões, das fáceis às muito difíceis.
+- Sortear os grupos equilibra até o que você não conhece.
+- Pergunte sempre quem ficou de fora dos dados.
+- Decida a regra antes de olhar o resultado.
+
 ## arremesso-previsto
 - Um motor gráfico pequeno, feito do zero, leva pontos do espaço para a tela.
 - Um previsor faz o caminho contrário: dos pontos na tela, descobre o arremesso.

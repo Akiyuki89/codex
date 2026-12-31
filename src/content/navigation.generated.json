@@ -11251,6 +11251,44 @@
       }
      },
      {
+      "label": "Submódulo VII.5",
+      "href": "/modulos/matematica-7-5",
+      "parent": {
+       "label": "Módulo VII",
+       "href": "/modulos/matematica-7"
+      },
+      "articles": {
+       "exercicios-de-contar-sem-listar": "Exercícios de contar sem listar",
+       "exercicios-de-ordem-e-escolha": "Exercícios de ordem e escolha",
+       "exercicios-de-pascal-e-caminhos": "Exercícios de Pascal e caminhos",
+       "exercicios-de-contagem-avancada": "Exercícios de contagem avançada",
+       "exercicios-de-bases-da-probabilidade": "Exercícios de bases da probabilidade",
+       "exercicios-de-probabilidade-condicional": "Exercícios de probabilidade condicional",
+       "exercicios-de-probabilidades-que-surpreendem": "Exercícios de probabilidades que surpreendem",
+       "exercicios-da-ideia-de-variavel-aleatoria": "Exercícios da ideia de variável aleatória",
+       "exercicios-de-valor-esperado-e-variancia": "Exercícios de valor esperado e variância",
+       "exercicios-de-duas-variaveis-juntas": "Exercícios de duas variáveis juntas",
+       "exercicios-de-distribuicoes-para-contar": "Exercícios de distribuições para contar",
+       "exercicios-da-curva-normal": "Exercícios da curva normal",
+       "exercicios-de-distribuicoes-para-medir": "Exercícios de distribuições para medir",
+       "exercicios-de-distribuicoes-para-testar": "Exercícios de distribuições para testar",
+       "exercicios-de-grandes-numeros": "Exercícios de grandes números",
+       "exercicios-do-acaso-no-tempo": "Exercícios do acaso no tempo",
+       "exercicios-de-coletar-dados": "Exercícios de coletar dados",
+       "exercicios-de-medidas-de-centro": "Exercícios de medidas de centro",
+       "exercicios-de-medidas-de-espalhamento": "Exercícios de medidas de espalhamento",
+       "exercicios-de-graficos-estatisticos": "Exercícios de gráficos estatísticos",
+       "exercicios-de-correlacao": "Exercícios de correlação",
+       "exercicios-de-regressao": "Exercícios de regressão",
+       "exercicios-de-dados-no-tempo": "Exercícios de dados no tempo",
+       "exercicios-de-amostra-e-populacao": "Exercícios de amostra e população",
+       "exercicios-de-intervalos-de-confianca": "Exercícios de intervalos de confiança",
+       "exercicios-de-testes-de-hipoteses": "Exercícios de testes de hipóteses",
+       "exercicios-de-estatistica-bayesiana": "Exercícios de estatística bayesiana",
+       "exercicios-de-experimentos": "Exercícios de experimentos"
+      }
+     },
+     {
       "label": "Módulo VIII",
       "href": "/modulos/matematica-8",
       "articles": {
