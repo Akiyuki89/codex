@@ -5142,6 +5142,132 @@
 - Se é “quem com quem”, desenhe um grafo.
 - Se depende do anterior, é recorrência.
 
+## exercicios-de-verdadeiro-ou-falso
+- Vinte questões, das fáceis às muito difíceis.
+- Proposição é a frase que é verdadeira ou falsa.
+- O “se” só é falso quando promete e não cumpre.
+- Com $n$ letras, a tabela tem $2^n$ linhas.
+
+## exercicios-de-raciocinar-sem-tropecar
+- Vinte questões, das fáceis às muito difíceis.
+- Negar o “e” dá “ou”; negar o “ou” dá “e”.
+- A contrapositiva vale sempre; a recíproca, não.
+- Argumento válido pode ter premissa falsa.
+
+## exercicios-de-para-todo-e-existe
+- Vinte questões, das fáceis às muito difíceis.
+- Um contraexemplo derruba o “para todo”.
+- Um exemplo prova o “existe”.
+- Trocar a ordem de $\forall$ e $\exists$ muda a frase.
+
+## exercicios-de-logica-nos-circuitos
+- Vinte questões, das fáceis às muito difíceis.
+- Soma é “ou”, produto é “e”, barra é “não”.
+- Cada linha de saída 1 vira um produto.
+- No mapa, junte blocos de 1, 2, 4 ou 8.
+
+## exercicios-de-como-provar
+- Vinte questões, das fáceis às muito difíceis.
+- Par é $2k$; ímpar é $2k + 1$: comece pela definição.
+- Travou na ida? Tente a contrapositiva.
+- Antes de provar, procure um contraexemplo.
+
+## exercicios-de-inducao-e-invariantes
+- Vinte questões, das fáceis às muito difíceis.
+- Base, hipótese e passo: os três, sempre.
+- A forte usa todos os casos anteriores.
+- Invariante: ache a conta que nunca muda.
+
+## exercicios-de-conjuntos
+- Vinte questões, das fáceis às muito difíceis.
+- São $2^n$ partes e $m \cdot n$ pares.
+- Fora da união é fora dos dois.
+- Para provar igualdade, faça a ida e a volta.
+
+## exercicios-de-relacoes
+- Vinte questões, das fáceis às muito difíceis.
+- Reflexiva: laço em todos.
+- Equivalência reparte; ordem empilha.
+- Uma falha já derruba a propriedade.
+
+## exercicios-de-funcoes-e-o-infinito
+- Vinte questões, das fáceis às muito difíceis.
+- Injetora não repete; sobrejetora não deixa sobra.
+- Mesmo tamanho é ter um par perfeito.
+- Cabe em uma lista? É enumerável.
+
+## exercicios-de-recursao
+- Vinte questões, das fáceis às muito difíceis.
+- Sem base, a descida não acaba.
+- Pergunte: e se o caso menor já estivesse pronto?
+- Olhe o último passo e separe os casos.
+
+## exercicios-de-resolver-recorrencias
+- Vinte questões, das fáceis às muito difíceis.
+- Um termo antes: desenrole ou use o empate.
+- Dois termos antes: equação característica.
+- Confira sempre com $n = 0$, 1 e 2.
+
+## exercicios-de-medir-o-crescimento
+- Vinte questões, das fáceis às muito difíceis.
+- Fique com o termo que mais cresce.
+- Log perde de potência; potência perde de exponencial.
+- Teorema mestre: compare $d$ com $\log_b a$.
+
+## exercicios-de-pontos-e-ligacoes
+- Vinte questões, das fáceis às muito difíceis.
+- A soma dos graus é o dobro das arestas.
+- Ímpares vêm sempre aos pares.
+- O desenho não importa; as ligações, sim.
+
+## exercicios-de-andar-pelo-grafo
+- Vinte questões, das fáceis às muito difíceis.
+- Euler: conte os vértices ímpares.
+- Hamilton: procure um motivo para não existir.
+- Dijkstra: feche sempre o de menor número.
+
+## exercicios-de-colorir-e-desenhar
+- Vinte questões, das fáceis às muito difíceis.
+- Bipartido é sem ciclo ímpar.
+- Para provar $\chi = k$: pinte com $k$ e exclua $k - 1$.
+- Planar simples tem no máximo $3n - 6$ arestas.
+
+## exercicios-de-combinar-e-transportar
+- Vinte questões, das fáceis às muito difíceis.
+- Todo grupo precisa de opções suficientes.
+- Tire quem não depende de ninguém, e repita.
+- Fluxo máximo é igual ao corte mínimo.
+
+## exercicios-da-ideia-de-arvore
+- Vinte questões, das fáceis às muito difíceis.
+- Árvore com $n$ vértices tem $n - 1$ arestas.
+- Nível $k$ da binária guarda até $2^k$.
+- Pré: pai antes. Pós: pai depois.
+
+## exercicios-de-escolher-as-ligacoes
+- Vinte questões, das fáceis às muito difíceis.
+- Kruskal olha o grafo todo; Prim, a borda.
+- A mais cara de um ciclo pode sair.
+- Com $n$ nomes há $n^{n-2}$ árvores.
+
+## exercicios-de-usar-arvores
+- Vinte questões, das fáceis às muito difíceis.
+- Huffman junta sempre os dois mais raros.
+- Com $k$ perguntas, separam-se até $2^k$ casos.
+- Jogo se analisa do fim para o começo.
+
+## exercicios-de-problemas-de-verdade
+- Vinte questões, das fáceis às muito difíceis.
+- Diga em voz alta o que é vértice e o que é aresta.
+- Conflito vira cor; dupla vira emparelhamento.
+- O modelo ignora detalhes: confira se podia.
+
+## exercicios-de-codigos-que-se-consertam
+- Vinte questões, das fáceis às muito difíceis.
+- Paridade vê toda quantidade ímpar de erros.
+- Distância $d$ detecta $d - 1$ erros.
+- E corrige a metade disso, para baixo.
+
 ## exercicios-de-base-do-pre-calculo
 - Vinte questões, das fáceis às muito difíceis.
 - Desconto em cima de desconto: multiplique, não some.

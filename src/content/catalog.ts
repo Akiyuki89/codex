@@ -64,6 +64,7 @@ import { recursaoERecorrencias } from "./concepts/recursao-e-recorrencias";
 import { grafos } from "./concepts/grafos";
 import { arvores } from "./concepts/arvores";
 import { discretaNoMundoReal } from "./concepts/discreta-no-mundo-real";
+import { exerciciosMatematicaDiscreta } from "./concepts/exercicios-matematica-discreta";
 import { mensageria } from "./concepts/mensageria";
 import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
@@ -193,6 +194,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...githubActions,
   ...redis,
   ...preCalculo,
+  ...exerciciosMatematicaDiscreta,
   ...discretaNoMundoReal,
   ...arvores,
   ...grafos,

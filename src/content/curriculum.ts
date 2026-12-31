@@ -16943,6 +16943,52 @@ export const curriculum = {
             },
           ],
         },
+        {
+          title: "Exercícios de Matemática Discreta",
+          sections: [
+            {
+              title: "Lógica e Provas",
+              topics: [
+                "exercicios-de-verdadeiro-ou-falso",
+                "exercicios-de-raciocinar-sem-tropecar",
+                "exercicios-de-para-todo-e-existe",
+                "exercicios-de-logica-nos-circuitos",
+                "exercicios-de-como-provar",
+                "exercicios-de-inducao-e-invariantes",
+              ],
+            },
+            {
+              title: "Conjuntos e Recorrências",
+              topics: [
+                "exercicios-de-conjuntos",
+                "exercicios-de-relacoes",
+                "exercicios-de-funcoes-e-o-infinito",
+                "exercicios-de-recursao",
+                "exercicios-de-resolver-recorrencias",
+                "exercicios-de-medir-o-crescimento",
+              ],
+            },
+            {
+              title: "Grafos e Árvores",
+              topics: [
+                "exercicios-de-pontos-e-ligacoes",
+                "exercicios-de-andar-pelo-grafo",
+                "exercicios-de-colorir-e-desenhar",
+                "exercicios-de-combinar-e-transportar",
+                "exercicios-da-ideia-de-arvore",
+                "exercicios-de-escolher-as-ligacoes",
+                "exercicios-de-usar-arvores",
+              ],
+            },
+            {
+              title: "Mundo Real",
+              topics: [
+                "exercicios-de-problemas-de-verdade",
+                "exercicios-de-codigos-que-se-consertam",
+              ],
+            },
+          ],
+        },
       ],
     },
     {

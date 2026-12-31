@@ -11481,6 +11481,37 @@
       }
      },
      {
+      "label": "Submódulo VII.6",
+      "href": "/modulos/matematica-7-6",
+      "parent": {
+       "label": "Módulo VII",
+       "href": "/modulos/matematica-7"
+      },
+      "articles": {
+       "exercicios-de-verdadeiro-ou-falso": "Exercícios de verdadeiro ou falso",
+       "exercicios-de-raciocinar-sem-tropecar": "Exercícios de raciocínio lógico",
+       "exercicios-de-para-todo-e-existe": "Exercícios de para todo e existe",
+       "exercicios-de-logica-nos-circuitos": "Exercícios de lógica nos circuitos",
+       "exercicios-de-como-provar": "Exercícios de demonstração",
+       "exercicios-de-inducao-e-invariantes": "Exercícios de indução e invariantes",
+       "exercicios-de-conjuntos": "Exercícios de conjuntos",
+       "exercicios-de-relacoes": "Exercícios de relações",
+       "exercicios-de-funcoes-e-o-infinito": "Exercícios de funções e do infinito",
+       "exercicios-de-recursao": "Exercícios de recursão",
+       "exercicios-de-resolver-recorrencias": "Exercícios de resolver recorrências",
+       "exercicios-de-medir-o-crescimento": "Exercícios de medir o crescimento",
+       "exercicios-de-pontos-e-ligacoes": "Exercícios de pontos e ligações",
+       "exercicios-de-andar-pelo-grafo": "Exercícios de andar pelo grafo",
+       "exercicios-de-colorir-e-desenhar": "Exercícios de colorir e desenhar grafos",
+       "exercicios-de-combinar-e-transportar": "Exercícios de combinar e transportar",
+       "exercicios-da-ideia-de-arvore": "Exercícios da ideia de árvore",
+       "exercicios-de-escolher-as-ligacoes": "Exercícios de escolher as ligações",
+       "exercicios-de-usar-arvores": "Exercícios de usar árvores",
+       "exercicios-de-problemas-de-verdade": "Exercícios de problemas de verdade com grafos",
+       "exercicios-de-codigos-que-se-consertam": "Exercícios de códigos que se consertam"
+      }
+     },
+     {
       "label": "Módulo VIII",
       "href": "/modulos/matematica-8",
       "articles": {
