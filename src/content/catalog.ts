@@ -116,6 +116,7 @@ import { php } from "./concepts/php";
 import { prometheusGrafana } from "./concepts/prometheus-grafana";
 import { terraform } from "./concepts/terraform";
 import { mongodb } from "./concepts/mongodb";
+import { cloudflare } from "./concepts/cloudflare";
 import { projetosIntegradores } from "./concepts/projetos-integradores";
 import { condicionais, lacos } from "./concepts/logica";
 import { funcional, poo } from "./concepts/paradigmas";
@@ -260,6 +261,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...prometheusGrafana,
   ...terraform,
   ...mongodb,
+  ...cloudflare,
   ...projetosIntegradores,
 };
 

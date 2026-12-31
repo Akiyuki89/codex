@@ -9190,7 +9190,424 @@
    {
     "label": "Cloudflare",
     "href": "/tecnologias/cloudflare",
-    "modules": []
+    "modules": [
+     {
+      "label": "Módulo I",
+      "href": "/modulos/cloudflare-1",
+      "articles": {
+       "o-que-e-a-cloudflare": "O que é a Cloudflare",
+       "cloudflare-entre-o-visitante-e-o-site": "Como a Cloudflare fica entre o visitante e o seu site",
+       "rede-da-cloudflare": "A rede da Cloudflare: cidades, anycast e borda",
+       "o-que-fazer-com-a-cloudflare": "O que dá para fazer com a Cloudflare",
+       "cloudflare-cloudfront-fastly-e-akamai": "Cloudflare, CloudFront, Fastly e Akamai",
+       "planos-da-cloudflare": "Planos da Cloudflare: Free, Pro, Business e Enterprise",
+       "custo-da-cloudflare": "Quanto custa a Cloudflare: o que é grátis e o que é por uso",
+       "criar-conta-na-cloudflare": "Criar a conta na Cloudflare com segurança",
+       "adicionar-dominio-na-cloudflare": "Adicionar um domínio à Cloudflare",
+       "trocar-os-nameservers": "Trocar os nameservers para a Cloudflare",
+       "nuvem-laranja-e-nuvem-cinza": "Nuvem laranja e nuvem cinza",
+       "conferir-a-cloudflare": "Conferir se a Cloudflare está funcionando",
+       "painel-da-cloudflare": "Um passeio pelo painel da Cloudflare",
+       "entrar-na-cloudflare-sem-derrubar": "Entrar na Cloudflare sem derrubar o site"
+      }
+     },
+     {
+      "label": "Módulo II",
+      "href": "/modulos/cloudflare-2",
+      "articles": {
+       "dns-com-a-cloudflare": "O que é DNS, com a Cloudflare no meio",
+       "registros-a-aaaa-e-cname": "Registros A, AAAA e CNAME",
+       "registros-mx-txt-srv-e-caa": "Registros MX, TXT, SRV e CAA",
+       "cname-na-raiz-do-dominio": "CNAME na raiz do domínio",
+       "ttl-e-propagacao": "TTL e propagação do DNS",
+       "dominio-curinga": "Domínio curinga na Cloudflare",
+       "importar-e-exportar-dns": "Importar e exportar registros de DNS",
+       "dnssec": "DNSSEC na Cloudflare",
+       "dns-parcial-e-secundario": "DNS parcial e DNS secundário",
+       "erros-comuns-de-dns": "Erros comuns de DNS na Cloudflare",
+       "registrar-dominio-na-cloudflare": "Registrar um domínio na Cloudflare",
+       "transferir-dominio-para-a-cloudflare": "Transferir um domínio para a Cloudflare",
+       "dns-1-1-1-1": "1.1.1.1: o DNS para navegar",
+       "dns-dinamico-pela-api": "Endereço que muda: DNS dinâmico pela API",
+       "spf-dkim-e-dmarc-na-cloudflare": "SPF, DKIM e DMARC na Cloudflare"
+      }
+     },
+     {
+      "label": "Módulo III",
+      "href": "/modulos/cloudflare-3",
+      "articles": {
+       "https-em-duas-viagens": "HTTPS em duas viagens",
+       "modos-de-ssl-da-cloudflare": "Os modos de SSL da Cloudflare: Flexible, Full e Full (strict)",
+       "evitar-o-modo-flexible": "Por que evitar o modo Flexible",
+       "certificados-da-borda": "Certificados da borda",
+       "certificado-de-origem": "Certificado de origem da Cloudflare",
+       "sempre-https-e-hsts": "Sempre HTTPS e HSTS",
+       "versao-minima-do-tls": "Versão mínima do TLS",
+       "loop-de-redirecionamento": "Loop de redirecionamento: a causa e o conserto",
+       "so-a-cloudflare-chega-na-origem": "Só a Cloudflare chega na origem",
+       "mtls-com-clientes-na-cloudflare": "mTLS com os seus clientes na Cloudflare",
+       "certificados-avancados-na-cloudflare": "Certificados avançados e próprios na Cloudflare",
+       "criptografia-pos-quantica-na-cloudflare": "Criptografia pós-quântica na Cloudflare",
+       "ssl-for-saas": "Domínio dos seus clientes com SSL for SaaS"
+      }
+     },
+     {
+      "label": "Módulo IV",
+      "href": "/modulos/cloudflare-4",
+      "articles": {
+       "o-que-e-cdn": "O que é CDN: cópias do site perto de quem visita",
+       "o-que-a-cloudflare-guarda": "O que a Cloudflare guarda sozinha",
+       "cf-cache-status": "cf-cache-status: HIT, MISS, BYPASS e outros",
+       "cache-control-na-pratica": "Cache-Control na prática",
+       "tempo-na-borda-e-no-navegador": "Tempo na borda e tempo no navegador",
+       "chave-do-cache": "A chave do cache",
+       "cache-rules": "Cache Rules: decidir o que guardar",
+       "guardar-html-no-cache": "Guardar páginas HTML no cache da borda",
+       "limpar-o-cache-da-cloudflare": "Limpar o cache da Cloudflare: tudo, por URL e por tag",
+       "tiered-cache": "Tiered Cache: poupar a origem",
+       "cache-reserve": "Cache Reserve",
+       "stale-while-revalidate-na-cloudflare": "Servir a versão antiga enquanto atualiza, na Cloudflare",
+       "nao-guardar-pagina-com-login": "Não guardar página de quem fez login",
+       "modo-de-desenvolvimento-da-cloudflare": "O modo de desenvolvimento da Cloudflare",
+       "por-que-o-cache-nao-pega": "Achar por que o cache não pega"
+      }
+     },
+     {
+      "label": "Módulo V",
+      "href": "/modulos/cloudflare-5",
+      "articles": {
+       "motor-de-regras-da-cloudflare": "O motor de regras da Cloudflare e a ordem delas",
+       "expressoes-de-regras-da-cloudflare": "A linguagem das expressões da Cloudflare",
+       "redirecionamentos-na-cloudflare": "Redirecionamentos na Cloudflare",
+       "redirecionar-em-massa": "Redirecionar em massa na Cloudflare",
+       "reescrever-enderecos-na-cloudflare": "Reescrever endereços na Cloudflare",
+       "mudar-cabecalhos-na-cloudflare": "Mudar cabeçalhos na Cloudflare",
+       "origin-rules": "Origin Rules: porta e destino",
+       "configuration-rules": "Configuration Rules",
+       "compressao-na-cloudflare": "Compressão na Cloudflare",
+       "paginas-de-erro-proprias": "Páginas de erro próprias na Cloudflare",
+       "snippets-da-cloudflare": "Snippets da Cloudflare: um pouco de código na regra",
+       "das-page-rules-para-as-regras-novas": "Das Page Rules para as regras novas"
+      }
+     },
+     {
+      "label": "Módulo VI",
+      "href": "/modulos/cloudflare-6",
+      "articles": {
+       "observatory-da-cloudflare": "Observatory da Cloudflare: medir antes de mexer",
+       "http2-http3-e-0-rtt": "HTTP/2, HTTP/3 e 0-RTT na Cloudflare",
+       "early-hints": "Early Hints: adiantar o que a página vai pedir",
+       "speed-brain": "Speed Brain: buscar a próxima página antes do clique",
+       "otimizar-fontes-na-cloudflare": "Otimizar fontes na Cloudflare",
+       "rocket-loader": "Rocket Loader",
+       "argo-smart-routing": "Argo Smart Routing",
+       "smart-shield": "Smart Shield: aliviar o servidor de origem",
+       "wordpress-com-apo": "WordPress com APO",
+       "zaraz": "Zaraz: scripts de terceiros fora do navegador",
+       "web-analytics-da-cloudflare": "Web Analytics da Cloudflare: visitas sem cookies"
+      }
+     },
+     {
+      "label": "Módulo VII",
+      "href": "/modulos/cloudflare-7",
+      "articles": {
+       "waf-da-cloudflare": "WAF da Cloudflare: o filtro que lê o pedido",
+       "regras-gerenciadas-do-waf": "Regras gerenciadas: o WAF que já vem escrito",
+       "regras-proprias-do-waf": "Regras próprias do WAF: a sua lista de quem entra",
+       "limite-de-pedidos-na-cloudflare": "Limite de pedidos: quantas vezes por minuto",
+       "listas-de-ip-na-cloudflare": "Listas de IP: um nome no lugar de cem números",
+       "desafios-da-cloudflare": "Desafios: a conferência que separa gente de robô",
+       "turnstile": "Turnstile: provar que é gente sem decifrar letrinhas",
+       "turnstile-no-front-e-no-back": "Turnstile no front e no back: o código completo",
+       "ver-o-que-foi-bloqueado": "Security Events: descobrir quem foi barrado e por quê",
+       "falso-positivo-do-waf": "Alarme falso no WAF: liberar sem abrir a porta toda",
+       "ddos-e-a-rede-da-cloudflare": "DDoS: por que a rede aguenta o que o seu servidor não aguenta",
+       "ajustar-protecao-ddos": "Ajustar a proteção contra DDoS sem se machucar",
+       "modo-sob-ataque": "Modo sob ataque: o botão da emergência",
+       "robos-bons-e-ruins": "Robôs bons e robôs ruins: como separar",
+       "robos-de-ia-na-cloudflare": "Robôs de IA: decidir quem lê o seu conteúdo",
+       "senhas-vazadas-no-login": "Senhas vazadas: avisar antes que alguém entre",
+       "api-shield": "API Shield: conhecer e proteger as suas APIs",
+       "validar-pedidos-pelo-esquema": "Validar pedidos pelo esquema: só entra o que foi combinado",
+       "proteger-scripts-da-pagina": "Proteger os scripts da página: o que roda no navegador do cliente",
+       "cabecalhos-de-seguranca-na-cloudflare": "Cabeçalhos de segurança: seis linhas que protegem o visitante",
+       "security-center-da-cloudflare": "Security Center: a lista do que está mal fechado",
+       "esconder-o-ip-da-origem": "Esconder o IP da origem: fechar o caminho dos fundos",
+       "checklist-de-seguranca-na-cloudflare": "Checklist de segurança na Cloudflare: do básico ao completo"
+      }
+     },
+     {
+      "label": "Módulo VIII",
+      "href": "/modulos/cloudflare-8",
+      "articles": {
+       "balanceamento-de-carga-na-cloudflare": "Balanceamento de carga: dividir as visitas entre servidores",
+       "verificacoes-de-saude-na-cloudflare": "Verificações de saúde: perguntar antes que o cliente reclame",
+       "failover-na-cloudflare": "Failover: o reserva que entra quando o titular cai",
+       "origem-mais-perto": "A origem mais perto: mandar cada um para o servidor certo",
+       "sala-de-espera": "Sala de espera: uma fila honesta no dia da promoção",
+       "always-online": "Always Online: a cópia que aparece quando o servidor some",
+       "erros-520-a-526": "Erros 520 a 526: a borda está bem, o servidor não",
+       "erro-1000-da-cloudflare": "Erros 1000: recados da própria Cloudflare",
+       "spectrum-da-cloudflare": "Spectrum: proteger o que não é site"
+      }
+     },
+     {
+      "label": "Módulo IX",
+      "href": "/modulos/cloudflare-9",
+      "articles": {
+       "cloudflare-tunnel": "Cloudflare Tunnel: o servidor liga para a Cloudflare",
+       "publicar-localhost-com-tunnel": "Quick Tunnel: mostrar o seu localhost em um minuto",
+       "tunnel-com-nome-e-dominio": "Tunnel com nome: um endereço seu, que não muda",
+       "cloudflared-como-servico": "cloudflared como serviço: voltar sozinho depois do reinício",
+       "tunnel-com-docker-compose": "Tunnel com Docker Compose: site e túnel no mesmo arquivo",
+       "tunnel-no-kubernetes": "Tunnel no Kubernetes: publicar sem balanceador na nuvem",
+       "ssh-e-banco-pelo-tunnel": "SSH e banco pelo túnel: acesso sem porta aberta",
+       "varias-copias-do-tunnel": "Várias cópias do túnel: quando uma máquina cai",
+       "diagnosticar-o-tunnel": "Diagnosticar o túnel: 1033, 502 e outros sustos",
+       "cloudflare-mesh": "Cloudflare Mesh: seus aparelhos numa rede particular",
+       "rede-privada-com-tunnel": "Rede privada com Tunnel: chegar aos IPs internos",
+       "workers-vpc": "Workers VPC: o Worker conversa com o seu servidor privado",
+       "cloudflare-wan-e-magic-transit": "Cloudflare WAN e Magic Transit: redes inteiras"
+      }
+     },
+     {
+      "label": "Módulo X",
+      "href": "/modulos/cloudflare-10",
+      "articles": {
+       "zero-trust-com-a-cloudflare": "Zero Trust com a Cloudflare: conferir em cada porta",
+       "cloudflare-access": "Cloudflare Access: login na frente do sistema",
+       "provedores-de-login-no-access": "Provedores de login no Access: Google, GitHub e código por e-mail",
+       "politicas-do-access": "Políticas do Access: quem entra e em que condição",
+       "service-tokens-do-access": "Service tokens: o crachá dos robôs",
+       "conferir-o-jwt-do-access": "Conferir o JWT do Access no seu servidor",
+       "ssh-sem-porta-aberta": "SSH sem porta aberta, com Tunnel e Access",
+       "trocar-a-vpn": "Trocar a VPN: por onde começar",
+       "cliente-da-cloudflare-nos-computadores": "O cliente da Cloudflare: do 1.1.1.1 ao notebook da empresa",
+       "gateway-filtro-de-dns": "Gateway: filtrar sites pelo DNS",
+       "gateway-filtro-de-rede-e-http": "Gateway: filtrar conexões e páginas",
+       "saude-do-aparelho": "Postura do aparelho: a pessoa certa no computador certo",
+       "isolamento-de-navegador": "Isolamento de navegador: a página roda longe do seu computador",
+       "dlp-da-cloudflare": "DLP: achar dado sensível antes de ele sair",
+       "casb-da-cloudflare": "CASB: vigiar os serviços que a empresa assina",
+       "seguranca-de-email-da-cloudflare": "Segurança de e-mail: barrar o golpe antes da caixa de entrada",
+       "controlar-ia-e-mcp-na-empresa": "Controlar IA e MCP na empresa"
+      }
+     },
+     {
+      "label": "Módulo XI",
+      "href": "/modulos/cloudflare-11",
+      "articles": {
+       "o-que-e-um-worker": "O que é um Worker: o seu código na borda",
+       "isolates-da-cloudflare": "Isolates: por que um Worker acorda tão rápido",
+       "primeiro-worker": "Seu primeiro Worker, do arquivo vazio à resposta",
+       "wrangler": "Wrangler: a ferramenta de linha de comando dos Workers",
+       "wrangler-jsonc": "wrangler.jsonc: a ficha do seu Worker",
+       "rodar-worker-no-computador": "Rodar o Worker no seu computador, com banco e tudo",
+       "publicar-worker": "Publicar um Worker e voltar atrás se precisar",
+       "limites-e-preco-dos-workers": "Limites e preço dos Workers, com a conta feita",
+       "request-e-response-em-workers": "Request e Response: o que chega e o que sai",
+       "rotas-em-workers": "Rotas em Workers: cada endereço, uma função",
+       "hono-em-workers": "Hono em Workers: uma API organizada",
+       "formularios-json-e-arquivos-em-workers": "Formulários, JSON e arquivos: receber dados num Worker",
+       "cache-dentro-do-worker": "Cache dentro do Worker: não repita o trabalho",
+       "bindings-dos-workers": "Bindings: o que o seu Worker pode tocar",
+       "variaveis-e-segredos-em-workers": "Variáveis e segredos: configurar sem expor",
+       "nodejs-em-workers": "Node.js em Workers: o que dos pacotes funciona",
+       "workers-em-python-e-rust": "Workers em Python e em Rust",
+       "htmlrewriter": "HTMLRewriter: mudar a página enquanto ela passa",
+       "cron-em-workers": "Cron em Workers: tarefas com hora marcada",
+       "service-bindings": "Service bindings: um Worker chama o outro",
+       "websocket-em-workers": "WebSocket em Workers: a conversa que fica aberta",
+       "waituntil": "waitUntil: responda agora e termine depois",
+       "smart-placement": "Smart Placement: perto do cliente ou perto do banco",
+       "testar-workers-com-vitest": "Testar Workers com o Vitest",
+       "dominios-e-rotas-de-workers": "Domínios e rotas: ligar um endereço ao Worker",
+       "streaming-em-workers": "Streaming: mandar a resposta aos poucos",
+       "erros-comuns-em-workers": "Erros comuns em Workers e como sair deles"
+      }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/cloudflare-12",
+      "articles": {
+       "workers-ou-pages": "Workers ou Pages: qual usar para publicar um site",
+       "site-estatico-em-workers": "Publicar um site de arquivos no Workers",
+       "react-vue-e-angular-em-workers": "React, Vue e Angular no Workers",
+       "nextjs-na-cloudflare": "Next.js na Cloudflare, com o vinext",
+       "astro-nuxt-e-sveltekit-na-cloudflare": "Astro, Nuxt e SvelteKit na Cloudflare",
+       "front-e-api-no-mesmo-worker": "O site e a API no mesmo Worker",
+       "deploy-pelo-git-na-cloudflare": "Publicar a cada git push, com o Workers Builds",
+       "preview-por-branch-na-cloudflare": "Um endereço de teste para cada branch",
+       "dominio-proprio-em-workers": "Colocar o seu domínio no Worker",
+       "redirects-e-headers-em-workers": "Os arquivos _redirects e _headers",
+       "migrar-do-pages-para-workers": "Mudar um site do Pages para o Workers",
+       "migrar-da-vercel-ou-netlify-para-cloudflare": "Mudar da Vercel ou da Netlify para a Cloudflare"
+      }
+     },
+     {
+      "label": "Módulo XIII",
+      "href": "/modulos/cloudflare-13",
+      "articles": {
+       "armazenamento-na-cloudflare": "Qual armazenamento usar na Cloudflare",
+       "workers-kv": "KV: chave e valor no mundo todo",
+       "expiracao-e-metadados-no-kv": "Expiração, metadados e listas no KV",
+       "consistencia-eventual-no-kv": "Consistência eventual: por que o KV mostra o valor antigo",
+       "d1-sql-na-borda": "D1: um banco SQL dentro da Cloudflare",
+       "migracoes-no-d1": "Migrações no D1: mudar as tabelas sem perder dados",
+       "indices-no-d1": "Índices e consultas no D1: ler menos linhas",
+       "replicas-de-leitura-no-d1": "Réplicas de leitura no D1",
+       "time-travel-no-d1": "Voltar o banco no tempo: Time Travel no D1",
+       "drizzle-e-prisma-com-d1": "Drizzle e Prisma com o D1",
+       "r2-da-cloudflare": "R2: guardar arquivos sem pagar para baixá-los",
+       "enviar-e-baixar-no-r2": "Enviar e baixar arquivos do R2 num Worker",
+       "url-assinada-no-r2": "Envio direto do navegador com URL assinada",
+       "envio-em-partes-no-r2": "Enviar arquivos grandes em partes",
+       "arquivos-publicos-no-r2": "Publicar arquivos do R2 com domínio próprio",
+       "ciclo-de-vida-no-r2": "Ciclo de vida e classes de armazenamento no R2",
+       "eventos-do-r2": "Fazer algo quando um arquivo chega no R2",
+       "migrar-do-s3-para-o-r2": "Mudar do S3 para o R2",
+       "hyperdrive": "Hyperdrive: o seu Postgres ou MySQL sem lentidão",
+       "postgres-com-workers": "Postgres com Workers, passo a passo",
+       "analytics-engine": "Analytics Engine: contar tudo o que acontece",
+       "basin-da-cloudflare": "Basin: muitos dados guardados no R2 e lidos em SQL"
+      }
+     },
+     {
+      "label": "Módulo XIV",
+      "href": "/modulos/cloudflare-14",
+      "articles": {
+       "durable-objects": "Durable Objects: um dono para cada coisa",
+       "sqlite-no-durable-object": "Guardar dados com SQLite num Durable Object",
+       "chat-com-durable-objects": "Sala de chat com WebSocket e Durable Objects",
+       "alarmes-em-durable-objects": "Alarmes: acordar um Durable Object na hora certa",
+       "contador-com-durable-objects": "Contador e limite de pedidos com Durable Objects",
+       "quando-nao-usar-durable-objects": "Quando não usar Durable Objects",
+       "cloudflare-queues": "Queues: deixar o trabalho para depois",
+       "lotes-e-fila-de-erros-no-queues": "Queues: lotes, novas tentativas e fila de erros",
+       "cloudflare-workflows": "Workflows: passos que sobrevivem a falhas",
+       "esperar-evento-no-workflows": "Esperar um evento ou uma pessoa no Workflows",
+       "fila-workflow-ou-durable-object": "Fila, Workflow ou Durable Object: qual escolher",
+       "containers-na-cloudflare": "Containers na Cloudflare",
+       "container-ou-worker": "Quando usar Container ou Worker",
+       "sandboxes-da-cloudflare": "Sandboxes: rodar código desconhecido",
+       "browser-run": "Browser Run: um navegador sob demanda",
+       "email-service-da-cloudflare": "Email Service: enviar e receber e-mails",
+       "flagship-da-cloudflare": "Flagship: ligar e desligar recursos"
+      }
+     },
+     {
+      "label": "Módulo XV",
+      "href": "/modulos/cloudflare-15",
+      "articles": {
+       "workers-ai": "Workers AI: modelos prontos para usar",
+       "texto-com-streaming-no-workers-ai": "Gerar texto com streaming no Workers AI",
+       "imagem-audio-e-traducao-no-workers-ai": "Imagem, áudio e tradução no Workers AI",
+       "escolher-modelo-no-workers-ai": "Escolher o modelo e estimar o custo no Workers AI",
+       "ai-gateway-da-cloudflare": "AI Gateway: cache, limites e registros para IA",
+       "trocar-de-provedor-no-ai-gateway": "Trocar de provedor de IA sem mudar o código",
+       "embeddings-e-vectorize": "Embeddings e Vectorize: procurar pelo sentido",
+       "rag-com-ai-search": "RAG com AI Search: respostas a partir dos seus documentos",
+       "agents-sdk-da-cloudflare": "Agents SDK: agentes com memória",
+       "aprovacao-humana-em-agentes-na-cloudflare": "Ferramentas e aprovação humana em agentes",
+       "servidor-mcp-na-cloudflare": "Servidor MCP na Cloudflare",
+       "proteger-aplicacao-de-ia-na-cloudflare": "Proteger uma aplicação de IA"
+      }
+     },
+     {
+      "label": "Módulo XVI",
+      "href": "/modulos/cloudflare-16",
+      "articles": {
+       "cloudflare-images": "Cloudflare Images: guardar e redimensionar fotos",
+       "transformar-imagens-pela-url": "Transformar imagens pela URL na Cloudflare",
+       "cloudflare-stream": "Cloudflare Stream: publicar vídeos no site",
+       "transmissao-ao-vivo-na-cloudflare": "Transmissão ao vivo na Cloudflare",
+       "video-privado-no-stream": "Vídeo só para quem pode ver, no Stream",
+       "cloudflare-realtime": "Cloudflare Realtime: chamadas de voz e vídeo"
+      }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/cloudflare-17",
+      "articles": {
+       "analytics-do-site-na-cloudflare": "Analytics do site na Cloudflare",
+       "logs-de-workers": "Logs de Workers: o que o código contou",
+       "wrangler-tail": "wrangler tail: ver os logs passando ao vivo",
+       "traces-em-workers": "Traces em Workers: para onde foi o tempo",
+       "opentelemetry-na-cloudflare": "OpenTelemetry na Cloudflare: mandar logs e traces para fora",
+       "logpush": "Logpush: mandar os registros da rede para um depósito",
+       "graphql-da-cloudflare": "Buscar os números da Cloudflare com GraphQL",
+       "avisos-da-cloudflare": "Avisos da Cloudflare: saber antes do cliente",
+       "cloudflare-radar": "Cloudflare Radar: a internet vista de cima",
+       "ray-id": "Ray ID: o código que acha um pedido"
+      }
+     },
+     {
+      "label": "Módulo XVIII",
+      "href": "/modulos/cloudflare-18",
+      "articles": {
+       "api-da-cloudflare": "API da Cloudflare: mandar por código o que se faz no painel",
+       "tokens-de-api-da-cloudflare": "Tokens de API da Cloudflare: a chave com pouca força",
+       "terraform-com-cloudflare": "Terraform com a Cloudflare",
+       "pulumi-com-cloudflare": "Pulumi com a Cloudflare: infraestrutura em JavaScript",
+       "cli-da-cloudflare": "cf: a linha de comando nova da Cloudflare",
+       "importar-cloudflare-para-codigo": "Trazer para o código o que já existe na Cloudflare",
+       "workers-com-github-actions": "Publicar Workers com GitHub Actions",
+       "ambientes-em-workers": "Ambientes em Workers: teste de um lado, produção do outro",
+       "versoes-e-publicacao-gradual-em-workers": "Versões e publicação gradual em Workers",
+       "voltar-atras-em-workers": "Voltar atrás em Workers: desfazer um deploy ruim",
+       "secrets-store": "Secrets Store: uma chave para vários Workers",
+       "membros-e-permissoes-na-cloudflare": "Membros e permissões na Cloudflare",
+       "auditoria-na-cloudflare": "Auditoria na Cloudflare: quem mudou o quê",
+       "varias-contas-e-dominios-na-cloudflare": "Várias contas e vários domínios na Cloudflare",
+       "controlar-gastos-na-cloudflare": "Controlar os gastos na Cloudflare",
+       "workers-for-platforms": "Workers for Platforms: rodar o código dos seus clientes",
+       "lgpd-na-cloudflare": "LGPD na Cloudflare: o que cabe a você"
+      }
+     },
+     {
+      "label": "Módulo XIX",
+      "href": "/modulos/cloudflare-19",
+      "articles": {
+       "vps-atras-da-cloudflare": "Receita: VPS atrás da Cloudflare",
+       "api-com-cache-na-cloudflare": "Receita: API com cache na borda",
+       "wordpress-com-cloudflare": "Receita: WordPress com a Cloudflare",
+       "loja-em-promocao-na-cloudflare": "Receita: loja em dia de promoção",
+       "encurtador-de-links-na-cloudflare": "Receita: encurtador de links",
+       "fotos-com-r2-e-images": "Receita: fotos com R2 e Images",
+       "painel-interno-com-access-e-tunnel": "Receita: painel interno com Access e Tunnel",
+       "site-caiu-na-cloudflare": "Receita: o site caiu, e agora?",
+       "sair-da-cloudflare": "Receita: sair da Cloudflare sem derrubar nada"
+      }
+     },
+     {
+      "label": "Módulo XX",
+      "href": "/modulos/cloudflare-20",
+      "articles": {
+       "glossario-da-cloudflare": "Glossário da Cloudflare: as palavras do painel",
+       "cheat-sheet-do-wrangler": "Cheat sheet do Wrangler",
+       "cheat-sheet-de-dns-e-ssl-na-cloudflare": "Cheat sheet de DNS e SSL na Cloudflare",
+       "cheat-sheet-de-cache-na-cloudflare": "Cheat sheet de cache na Cloudflare",
+       "cheat-sheet-de-regras-na-cloudflare": "Cheat sheet de regras na Cloudflare",
+       "cheat-sheet-de-armazenamento-na-cloudflare": "Cheat sheet de armazenamento na Cloudflare",
+       "tabela-de-erros-da-cloudflare": "Tabela de erros da Cloudflare: o número e o conserto",
+       "limites-e-precos-da-cloudflare": "Limites e preços da Cloudflare numa página"
+      }
+     },
+     {
+      "label": "Módulo XXI",
+      "href": "/modulos/cloudflare-21",
+      "articles": {
+       "ingressos-na-borda": "Projeto: venda de ingressos na borda",
+       "ingressos-arquitetura": "Ingressos: a arquitetura limpa do projeto",
+       "ingressos-api-com-d1": "Ingressos: a API e as tabelas no D1",
+       "ingressos-lugar-unico-com-durable-objects": "Ingressos: um lugar, um dono, com Durable Objects",
+       "ingressos-pagamento-com-queues-e-workflows": "Ingressos: o pagamento com Workflows e Queues",
+       "ingressos-robos-e-sala-de-espera": "Ingressos: robôs e sala de espera feita em casa",
+       "ingressos-desempenho": "Ingressos: o desempenho, medido",
+       "ingressos-testes-e-entrega": "Ingressos: testes, entrega e a lista final"
+      }
+     }
+    ]
    },
    {
     "label": "AWS",
