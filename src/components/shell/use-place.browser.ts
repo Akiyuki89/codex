@@ -22,6 +22,8 @@ function read(): Place {
 export const usePlace = (): Place => useSyncExternalStore(subscribe, read, read);
 
 export function publishPlace(place: Place) {
+  // Na primeira página, o lugar é o que já veio no HTML: avisar de novo desenharia o menu duas vezes.
+  if (JSON.stringify(place) === JSON.stringify(read())) return;
   current = place;
   for (const listener of listeners) listener();
 }
