@@ -11146,6 +11146,40 @@
       }
      },
      {
+      "label": "Submódulo VII.2",
+      "href": "/modulos/matematica-7-2",
+      "parent": {
+       "label": "Módulo VII",
+       "href": "/modulos/matematica-7"
+      },
+      "articles": {
+       "exercicios-de-limites": "Exercícios de limites",
+       "exercicios-de-continuidade": "Exercícios de continuidade",
+       "exercicios-da-ideia-de-derivada": "Exercícios da ideia de derivada",
+       "exercicios-de-regras-de-derivacao": "Exercícios de regras de derivação",
+       "exercicios-de-teoremas-das-derivadas": "Exercícios de teoremas das derivadas",
+       "exercicios-de-aplicacoes-da-derivada": "Exercícios de aplicações da derivada",
+       "exercicios-da-ideia-de-integral": "Exercícios da ideia de integral",
+       "exercicios-de-tecnicas-de-integracao": "Exercícios de técnicas de integração",
+       "exercicios-de-aplicacoes-da-integral": "Exercícios de aplicações da integral",
+       "exercicios-de-somas-infinitas": "Exercícios de somas infinitas",
+       "exercicios-de-testes-de-convergencia": "Exercícios de testes de convergência",
+       "exercicios-de-funcoes-como-series": "Exercícios de funções como séries",
+       "exercicios-de-funcoes-de-varias-variaveis": "Exercícios de funções de várias variáveis",
+       "exercicios-de-derivadas-parciais": "Exercícios de derivadas parciais",
+       "exercicios-de-otimizacao-em-varias-variaveis": "Exercícios de otimização em várias variáveis",
+       "exercicios-de-integrais-multiplas": "Exercícios de integrais múltiplas",
+       "exercicios-de-campos-e-curvas": "Exercícios de campos e curvas",
+       "exercicios-de-divergente-e-rotacional": "Exercícios de divergente e rotacional",
+       "exercicios-de-integrais-de-superficie": "Exercícios de integrais de superfície",
+       "exercicios-de-primeiros-passos-em-edo": "Exercícios de primeiros passos em EDO",
+       "exercicios-de-edo-de-primeira-ordem": "Exercícios de EDO de primeira ordem",
+       "exercicios-de-edo-de-segunda-ordem": "Exercícios de EDO de segunda ordem",
+       "exercicios-de-transformadas-e-series": "Exercícios de transformadas e séries",
+       "exercicios-de-metodos-numericos": "Exercícios de métodos numéricos"
+      }
+     },
+     {
       "label": "Módulo VIII",
       "href": "/modulos/matematica-8",
       "articles": {

@@ -4494,6 +4494,150 @@
 - Achou a solução do sistema? Confira nas duas equações.
 - Em polares, veja o quadrante antes de confiar no arco tangente.
 
+## exercicios-de-limites
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Comece sempre trocando o x pelo número.
+- Zero sobre zero não é resposta: é aviso para simplificar.
+- No infinito, só o termo de maior grau manda.
+
+## exercicios-de-continuidade
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Contínua no ponto: o valor existe, o limite existe e os dois são iguais.
+- Trocou de sinal sem quebrar? Passou pelo zero.
+- Máximo garantido só em intervalo fechado e função contínua.
+
+## exercicios-da-ideia-de-derivada
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Derivada é a inclinação da curva naquele ponto.
+- Taxa média usa dois pontos. Instantânea, um só.
+- Função subindo, derivada positiva, qualquer que seja a altura.
+
+## exercicios-de-regras-de-derivacao
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Antes de derivar, diga o nome da regra em voz alta.
+- Derivada do produto não é o produto das derivadas.
+- Na cadeia, não esqueça de multiplicar pela derivada de dentro.
+
+## exercicios-de-teoremas-das-derivadas
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Antes de usar um teorema, confira se as condições dele valem.
+- Derivada zero é suspeita de topo, não é prova.
+- L'Hôpital só com zero sobre zero ou infinito sobre infinito.
+
+## exercicios-de-aplicacoes-da-derivada
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Escreva a conta com uma variável só antes de derivar.
+- Em intervalo fechado, confira também as pontas.
+- Nas taxas ligadas, só troque os números depois de derivar.
+
+## exercicios-da-ideia-de-integral
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Integral conta área embaixo do eixo como negativa.
+- Sem limites, não esqueça o mais C.
+- Confira derivando a resposta: tem de voltar ao começo.
+
+## exercicios-de-tecnicas-de-integracao
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Viu uma função e a derivada dela juntas? Substituição.
+- Produto de tipos diferentes? Partes.
+- Fração de polinômios? Quebre em frações menores.
+
+## exercicios-de-aplicacoes-da-integral
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Desenhe a fatia antes de escrever a integral.
+- Área entre curvas: a de cima menos a de baixo.
+- Furo no meio? Tire o disco de dentro do disco de fora.
+
+## exercicios-de-somas-infinitas
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Sequência é a lista. Série é a soma da lista.
+- Se os termos não vão a zero, a soma explode.
+- Termos indo a zero não garantem soma finita: veja a harmônica.
+
+## exercicios-de-testes-de-convergencia
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Primeira pergunta: os termos vão a zero?
+- Fatorial ou potência de n: teste da razão.
+- Só polinômios e raízes: compare com uma série p.
+
+## exercicios-de-funcoes-como-series
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Saiba de cor três séries: exponencial, seno e um sobre um menos x.
+- Troque x por outra coisa em vez de derivar do zero.
+- Nas pontas do intervalo, teste cada uma à parte.
+
+## exercicios-de-funcoes-de-varias-variaveis
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Curva de nível: todos os pontos com a mesma altura.
+- Dois caminhos com respostas diferentes: o limite não existe.
+- Corte a superfície com um plano para descobrir a forma.
+
+## exercicios-de-derivadas-parciais
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Na parcial em x, trate o y como um número qualquer.
+- O gradiente aponta para a subida mais forte.
+- Na direção, use sempre um vetor de tamanho 1.
+
+## exercicios-de-otimizacao-em-varias-variaveis
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Crítico: todas as parciais iguais a zero ao mesmo tempo.
+- Determinante negativo é sela, sem discussão.
+- Com uma regra a cumprir, use Lagrange.
+
+## exercicios-de-integrais-multiplas
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Desenhe a região antes de escrever os limites.
+- Círculo na região? Vá para polares e não esqueça o r.
+- Integral difícil em uma ordem pode ser fácil na outra.
+
+## exercicios-de-campos-e-curvas
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Antes de parametrizar, veja se o campo é conservativo.
+- Conservativo: só importam o começo e o fim.
+- Em curva fechada no plano, pense em Green.
+
+## exercicios-de-divergente-e-rotacional
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Divergente dá um número: quanto brota ali.
+- Rotacional dá um vetor: quanto e em que eixo gira.
+- Divergente do rotacional é sempre zero.
+
+## exercicios-de-integrais-de-superficie
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Superfície fechada? Gauss costuma resolver em uma linha.
+- Trocar uma tampa complicada por uma plana é permitido em Stokes.
+- Vento paralelo à janela não passa por ela.
+
+## exercicios-de-primeiros-passos-em-edo
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- A resposta é uma função, não um número.
+- Para conferir, derive e coloque na equação.
+- Equilíbrio é onde a derivada zera.
+
+## exercicios-de-edo-de-primeira-ordem
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Dá para separar x de y? Separe, é o mais fácil.
+- Forma y linha mais p vezes y: use o fator integrante.
+- Dobra ou cai pela metade em tempo fixo: é exponencial.
+
+## exercicios-de-edo-de-segunda-ordem
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Troque derivada por potência de r e resolva a equação.
+- Raiz real dá exponencial. Raiz complexa dá balanço.
+- Chute igual à homogênea? Multiplique por x.
+
+## exercicios-de-transformadas-e-series
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Laplace troca derivada por multiplicação por s.
+- Função par usa cossenos, e função ímpar, senos.
+- No calor, as ondas mais apertadas somem primeiro.
+
+## exercicios-de-metodos-numericos
+- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Novo valor: o antigo mais o passo vezes a inclinação.
+- Em Euler, metade do passo dá metade do erro.
+- Em RK4, metade do passo divide o erro por dezesseis.
+
 ## arremesso-previsto
 - Um motor gráfico pequeno, feito do zero, leva pontos do espaço para a tela.
 - Um previsor faz o caminho contrário: dos pontos na tela, descobre o arremesso.
