@@ -98,7 +98,7 @@
 >
 > A: $\frac{90 + 40}{2} = 65\%$. B: $\frac{85 + 30}{2} = 57,5\%$. É a padronização.
 
-**14.** Nove pontos formam uma nuvem redonda em volta de $(0, 0)$, com correlação zero. Um décimo está em $(100, 100)$. O que acontece com $r$?
+**14.** Nove pontos formam uma nuvem redonda e pequena em volta de $(0, 0)$, com correlação zero. Um décimo está em $(100, 100)$. O que acontece com $r$?
 
 > [!resposta] Ver a resolução
 >

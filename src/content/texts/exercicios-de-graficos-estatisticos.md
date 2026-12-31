@@ -131,7 +131,7 @@ texto neutro: 20 -0.6 | máximo
 
 > [!resposta] Ver a resolução
 >
-> Sim. $0, 5, 5, 5, 10$ e um conjunto com metade em volta de 5 e outro com dois morros podem ter os mesmos cinco números.
+> **Podem**. Dentro da caixa, os pontos podem estar espalhados por igual ou juntos em dois montes, um em cada ponta: os cinco números são os mesmos.
 >
 > A caixa esconde a **forma**. Mostre os pontos junto, se forem poucos.
 
