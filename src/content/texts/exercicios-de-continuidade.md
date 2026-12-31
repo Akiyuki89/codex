@@ -2,7 +2,7 @@
 >
 > Contínua é a curva que você desenha **sem tirar o lápis do papel**. Tirou o lápis porque faltou um pontinho? Dá para consertar. Tirou porque pulou de andar? Não dá. Tirou porque a curva subiu sem fim? Também não.
 
-## Aquecimento
+## Fácil
 
 **1.** $f(x) = x^3 - 4x + 1$ é contínua em quais pontos?
 
@@ -38,7 +38,7 @@
 >
 > 100 fica entre 90 e 130. **Sim**, pelo teorema do valor intermediário.
 
-## Para firmar
+## Médio
 
 **6.** Ache $k$ para $f$ ser contínua: $f(x) = \begin{cases} kx + 2, & x \le 3 \\ x^2 - 1, & x > 3 \end{cases}$
 
@@ -86,7 +86,7 @@
 >
 > $f(0) = 3$
 
-## Desafio
+## Difícil
 
 **11.** Ache $a$ e $b$ para $f$ ser contínua em todo lugar: $f(x) = \begin{cases} 2, & x \le -1 \\ ax + b, & -1 < x < 3 \\ -2, & x \ge 3 \end{cases}$
 
@@ -134,9 +134,61 @@
 >
 > Se $D$ era positivo, ficou negativo. A temperatura não pula, então, no caminho, $D$ passou por **zero**. Ali as duas são iguais.
 
+## Muito difícil
+
+**16.** $f(x) = x$ se $x$ é racional, e $f(x) = 0$ se é irracional. Onde ela é contínua?
+
+> [!resposta] Ver a resolução
+>
+> Perto de qualquer $a \ne 0$, há racionais com valor perto de $a$ e irracionais com valor 0: ela pula sem parar.
+>
+> Em $0$, os dois tipos de valor vão para 0.
+>
+> Contínua **só em zero**. Um ponto só!
+
+**17.** Mostre que todo polinômio de grau ímpar tem pelo menos uma raiz real.
+
+> [!resposta] Ver a resolução
+>
+> Para $x$ enorme, só o maior grau manda. Com grau ímpar, um lado vai para $+\infty$ e o outro para $-\infty$.
+>
+> Então há um ponto com valor negativo e outro com positivo.
+>
+> Polinômio é contínuo: passa pelo zero.
+
+**18.** $f$ é contínua em $[0, 1]$, e todos os valores dela estão em $[0, 1]$. Mostre que existe $c$ com $f(c) = c$.
+
+> [!resposta] Ver a resolução
+>
+> Seja $g(x) = f(x) - x$.
+>
+> $g(0) = f(0) \ge 0$ e $g(1) = f(1) - 1 \le 0$.
+>
+> Trocou de sinal (ou já é zero em uma ponta): existe $c$ com $g(c) = 0$.
+>
+> Mexa o café: algum ponto da superfície volta ao lugar de antes.
+
+**19.** Quantos cortes de bissecção bastam para achar uma raiz em um intervalo de tamanho 4 com erro menor que $10^{-6}$?
+
+> [!resposta] Ver a resolução
+>
+> Depois de $n$ cortes, o tamanho é $\frac{4}{2^n}$.
+>
+> $2^n > 4 \cdot 10^6$: $n > 21,93$. São **22** cortes.
+
+**20.** Uma mesa quadrada de 4 pernas iguais balança em um chão torto. Mostre que basta girá-la para firmar.
+
+> [!resposta] Ver a resolução
+>
+> Três pernas sempre tocam. Seja $h(\theta)$ a folga de um par de pernas opostas menos a do outro par.
+>
+> Girando $90°$, os pares trocam de lugar: $h$ vira $-h$.
+>
+> O chão não tem degraus, então $h$ é contínua e passa por **zero**: nesse ângulo, as quatro tocam.
+
 ## Errou algum? Volte aqui
 
-- **1, 2, 6, 10 e 11:** [Continuidade de uma função](/conceitos/funcao-continua)
+- **1, 2, 6, 10, 11 e 16:** [Continuidade de uma função](/conceitos/funcao-continua)
 - **3, 4 e 7:** [Tipos de descontinuidade](/conceitos/tipos-de-descontinuidade)
-- **5, 8, 12, 13, 14 e 15:** [Teorema do valor intermediário](/conceitos/teorema-do-valor-intermediario)
+- **5, 8, 12, 13, 14, 15, 17, 18, 19 e 20:** [Teorema do valor intermediário](/conceitos/teorema-do-valor-intermediario)
 - **9:** [Teorema de Weierstrass: máximo e mínimo garantidos](/conceitos/teorema-de-weierstrass)

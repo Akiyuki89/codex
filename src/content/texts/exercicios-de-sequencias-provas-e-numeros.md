@@ -2,7 +2,7 @@
 >
 > Esta lista tem muito de dominó. Na **sequência**, cada peça diz qual é a próxima. Na **indução**, você mostra que a primeira cai e que cada uma derruba a seguinte. No **resto**, as peças formam um círculo, e tudo volta a se repetir. Procure sempre a regra de uma peça para a outra.
 
-## Aquecimento
+## Fácil
 
 **1.** Em uma PA, $a_1 = 7$ e a razão é 4. Qual é o 20º termo?
 
@@ -46,7 +46,7 @@
 >
 > MMC: o maior de cada, $2^3 \cdot 3^2 = 72$.
 
-## Para firmar
+## Médio
 
 **6.** Em uma PA, $a_3 = 11$ e $a_8 = 31$. Ache a razão e o primeiro termo.
 
@@ -96,7 +96,7 @@
 >
 > $x = \frac{4 \pm 6i}{2} = 2 \pm 3i$
 
-## Desafio
+## Difícil
 
 **11.** Prove por indução que $1 + 3 + 5 + \cdots + (2n - 1) = n^2$.
 
@@ -156,12 +156,60 @@
 >
 > Só o **23**. O próximo seria $23 + 105 = 128$, que passa de 100.
 
+## Muito difícil
+
+**16.** Calcule $\displaystyle\sum_{k=1}^{100} \frac{1}{k(k + 1)}$.
+
+> [!resposta] Ver a resolução
+>
+> $\frac{1}{k(k + 1)} = \frac{1}{k} - \frac{1}{k + 1}$: tudo cancela, menos as pontas.
+>
+> $1 - \frac{1}{101} = \frac{100}{101}$
+
+**17.** Prove que $\sqrt{3}$ é irracional.
+
+> [!resposta] Ver a resolução
+>
+> Suponha $\sqrt{3} = \frac{p}{q}$, já simplificada. Então $p^2 = 3q^2$: $p^2$ é múltiplo de 3, e $p$ também.
+>
+> Escreva $p = 3m$: $9m^2 = 3q^2$, então $q^2 = 3m^2$, e $q$ também é múltiplo de 3.
+>
+> Os dois divisíveis por 3: não estava simplificada. Contradição.
+
+**18.** Ache o resto de $3^{100}$ na divisão por 7.
+
+> [!resposta] Ver a resolução
+>
+> Potências de 3, resto por 7: $3, 2, 6, 4, 5, 1$, e repete de **6** em 6.
+>
+> $100 = 16 \cdot 6 + 4$: é o quarto, **4**.
+
+**19.** Resolva $z^4 = -16$ nos complexos.
+
+> [!resposta] Ver a resolução
+>
+> Tamanho: $\sqrt[4]{16} = 2$. O ângulo de $-16$ é $180°$.
+>
+> Dividido por 4: $45°$, e depois de $90°$ em $90°$.
+>
+> $z = \pm\sqrt{2} \pm i\sqrt{2}$, os quatro cantos de um quadrado.
+
+**20.** Uma loja só vende caixas de 6, 9 e 20 bombons. Qual é o maior número que **não** dá para comprar?
+
+> [!resposta] Ver a resolução
+>
+> Com 6 e 9, saem todos os múltiplos de 3 a partir de 6.
+>
+> Com uma de 20 (resto 2 por 3), saem os números com resto 2 a partir de 26. Com duas (40, resto 1), os de resto 1 a partir de 46.
+>
+> O maior que falha é o último de resto 1: $43$. De 44 em diante, sempre dá.
+
 ## Errou algum? Volte aqui
 
-- **1, 2, 6 e 7:** [PA e PG](/conceitos/progressao-aritmetica-e-geometrica)
-- **3:** [Somatórios](/conceitos/somatorios)
+- **1, 2, 6 e 7:** [Progressão aritmética e geométrica](/conceitos/progressao-aritmetica-e-geometrica)
+- **3 e 16:** [Somatórios](/conceitos/somatorios)
 - **11:** [Indução matemática](/conceitos/inducao-matematica)
-- **9 e 13:** [Tipos de demonstração](/conceitos/tipos-de-demonstracao)
-- **4, 10 e 14:** [Números complexos](/conceitos/numeros-complexos)
-- **8, 12 e 15:** [Aritmética modular](/conceitos/aritmetica-modular)
-- **5:** [Primos e MDC](/conceitos/numeros-primos-e-mdc)
+- **9, 13 e 17:** [Tipos de demonstração](/conceitos/tipos-de-demonstracao)
+- **4, 10, 14 e 19:** [Números complexos](/conceitos/numeros-complexos)
+- **8, 12, 15, 18 e 20:** [Aritmética modular](/conceitos/aritmetica-modular)
+- **5:** [Números primos e MDC](/conceitos/numeros-primos-e-mdc)

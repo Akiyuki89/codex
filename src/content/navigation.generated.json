@@ -11180,6 +11180,39 @@
       }
      },
      {
+      "label": "Submódulo VII.3",
+      "href": "/modulos/matematica-7-3",
+      "parent": {
+       "label": "Módulo VII",
+       "href": "/modulos/matematica-7"
+      },
+      "articles": {
+       "exercicios-de-pontos-e-distancias": "Exercícios de pontos e distâncias",
+       "exercicios-de-vetores-no-plano": "Exercícios de vetores no plano",
+       "exercicios-de-produto-escalar": "Exercícios de produto escalar",
+       "exercicios-de-equacoes-da-reta": "Exercícios de equações da reta",
+       "exercicios-de-posicoes-entre-retas": "Exercícios de posições entre retas",
+       "exercicios-de-regioes-do-plano": "Exercícios de regiões do plano",
+       "exercicios-de-circunferencia": "Exercícios de circunferência",
+       "exercicios-de-elipse-hiperbole-e-parabola": "Exercícios de elipse, hipérbole e parábola",
+       "exercicios-de-retas-e-medidas-nas-conicas": "Exercícios de retas e medidas nas cônicas",
+       "exercicios-de-reconhecer-conicas": "Exercícios de reconhecer cônicas",
+       "exercicios-de-curvas-que-rolam": "Exercícios de curvas que rolam",
+       "exercicios-de-curvas-em-polares": "Exercícios de curvas em polares",
+       "exercicios-de-curvas-da-natureza": "Exercícios de curvas da natureza",
+       "exercicios-de-movimentos-rigidos": "Exercícios de movimentos rígidos",
+       "exercicios-de-mudar-de-tamanho": "Exercícios de mudar de tamanho",
+       "exercicios-de-outras-lentes": "Exercícios de outras lentes",
+       "exercicios-de-vetores-em-3d": "Exercícios de vetores em 3D",
+       "exercicios-de-retas-e-planos": "Exercícios de retas e planos",
+       "exercicios-de-medidas-no-espaco": "Exercícios de medidas no espaço",
+       "exercicios-de-superficies-redondas": "Exercícios de superfícies redondas",
+       "exercicios-de-quadricas": "Exercícios de quádricas",
+       "exercicios-de-desenhar-na-tela": "Exercícios de desenhar na tela",
+       "exercicios-de-geometria-computacional": "Exercícios de geometria computacional"
+      }
+     },
+     {
       "label": "Módulo VIII",
       "href": "/modulos/matematica-8",
       "articles": {

@@ -12,7 +12,7 @@ leitura: amplitude {a}, período {6.2832/b}
 curva verde: a*sen(b*x)
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** Qual é a amplitude e a imagem de $y = 5\cos x$?
 
@@ -50,7 +50,7 @@ curva verde: a*sen(b*x)
 >
 > Linha do meio: a média, $\frac{9 + 1}{2} = 5$.
 
-## Para firmar
+## Médio
 
 **6.** Diga amplitude, período e imagem de $y = -2\cos\left(\dfrac{x}{3}\right) + 1$.
 
@@ -100,7 +100,7 @@ curva verde: a*sen(b*x)
 >
 > Parede: onde $2x = \frac{\pi}{2}$, ou seja, $x = \frac{\pi}{4}$.
 
-## Desafio
+## Difícil
 
 **11.** Quantas vezes $y = \operatorname{sen}(5x)$ corta o eixo horizontal no intervalo $[0, 2\pi]$, contando as pontas?
 
@@ -150,11 +150,63 @@ curva verde: a*sen(b*x)
 >
 > Maior valor: **5**.
 
+## Muito difícil
+
+**16.** Quantas vezes $\operatorname{sen} x = \frac{x}{10}$?
+
+> [!resposta] Ver a resolução
+>
+> Desenhe a onda e a reta. A reta passa de 1 em $x = 10$: só há cruzamentos entre $-10$ e $10$.
+>
+> Do lado positivo: a onda tem morros em $[0, \pi]$ e $[2\pi, 3\pi]$. O primeiro cruza 1 vez além do zero, e o segundo, 2 vezes.
+>
+> Com o lado negativo e o zero: $3 + 3 + 1 = 7$.
+
+**17.** O dia mais longo de uma cidade tem 14 h, em 21 de dezembro, e o mais curto, 10 h, em 21 de junho. Escreva a duração do dia. Quanto dura em 21 de fevereiro, 62 dias depois do pico?
+
+> [!resposta] Ver a resolução
+>
+> Média 12, amplitude 2, período 365, com pico em $d = 0$.
+>
+> $D = 12 + 2\cos\left(\frac{2\pi d}{365}\right)$
+>
+> $d = 62$: $\cos(61,2°) \approx 0,48$, então cerca de **12h58**.
+
+**18.** Escreva $y = \operatorname{sen} x + \sqrt{3}\cos x$ como uma onda só. Onde fica o primeiro topo positivo?
+
+> [!resposta] Ver a resolução
+>
+> Amplitude $\sqrt{1 + 3} = 2$.
+>
+> $2\left(\frac{1}{2}\operatorname{sen} x + \frac{\sqrt{3}}{2}\cos x\right) = 2\operatorname{sen}(x + 60°)$
+>
+> Topo em $x + 60° = 90°$: $x = 30°$, com altura 2.
+
+**19.** Qual é o período de $y = \operatorname{sen} 4x + \operatorname{sen} 6x$?
+
+> [!resposta] Ver a resolução
+>
+> Períodos: $\frac{\pi}{2}$ e $\frac{\pi}{3}$.
+>
+> O menor tempo que é múltiplo dos dois: $\pi$ (2 voltas de um e 3 do outro).
+>
+> Período **$\pi$**.
+
+**20.** Uma câmera grava 24 quadros por segundo. Uma hélice dá 23 voltas por segundo. O que se vê no vídeo?
+
+> [!resposta] Ver a resolução
+>
+> Entre dois quadros, a hélice gira $\frac{23}{24}$ de volta. O olho entende o caminho mais curto: $-\frac{1}{24}$.
+>
+> Em 1 segundo: $-1$ volta. A hélice parece girar **devagar, para trás**.
+>
+> É o motivo das rodas de carro girarem ao contrário nos filmes.
+
 ## Errou algum? Volte aqui
 
-- **1, 4 e 11:** [Gráficos de seno e cosseno](/conceitos/graficos-de-seno-e-cosseno)
-- **2, 3, 5, 6, 7, 8 e 9:** [Amplitude, período e fase](/conceitos/amplitude-periodo-e-fase)
+- **1, 4, 11 e 16:** [Gráficos de seno e cosseno](/conceitos/graficos-de-seno-e-cosseno)
+- **2, 3, 5, 6, 7, 8, 9, 17 e 19:** [Amplitude, período e fase](/conceitos/amplitude-periodo-e-fase)
 - **10:** [Gráfico da tangente](/conceitos/grafico-da-tangente)
-- **12:** [Seno e cosseno em animações](/conceitos/seno-e-cosseno-em-animacoes)
-- **13 e 15:** [Soma e diferença de ângulos](/conceitos/soma-e-diferenca-de-angulos)
-- **14:** [Primos e MDC](/conceitos/numeros-primos-e-mdc)
+- **12 e 20:** [Seno e cosseno em animações](/conceitos/seno-e-cosseno-em-animacoes)
+- **13, 15 e 18:** [Soma e diferença de ângulos](/conceitos/soma-e-diferenca-de-angulos)
+- **14:** [Números primos e MDC](/conceitos/numeros-primos-e-mdc)

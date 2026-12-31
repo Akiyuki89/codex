@@ -16,7 +16,7 @@ texto: 1.5 1.75 | hipotenusa
 texto: 0.75 0.22 | θ
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** Dois ângulos de um triângulo medem $47°$ e $68°$. E o terceiro?
 
@@ -62,7 +62,7 @@ texto: 0.75 0.22 | θ
 >
 > $6 \cdot 0,87 \approx 5,2$ m
 
-## Para firmar
+## Médio
 
 **6.** Os lados 10, 24 e 26 formam um triângulo retângulo? E 9, 10 e 14?
 
@@ -116,7 +116,7 @@ texto: 0.75 0.22 | θ
 >
 > $c = 7$
 
-## Desafio
+## Difícil
 
 **11.** De um ponto, você vê o topo de um prédio a $30°$. Andando 40 m na direção dele, vê a $60°$. Qual é a altura do prédio?
 
@@ -174,15 +174,67 @@ texto: 0.75 0.22 | θ
 > \operatorname{sen} \theta = \frac{2}{\sqrt{5}} = \frac{2\sqrt{5}}{5} \approx 0,894
 > $$
 
+## Muito difícil
+
+**16.** Um avião a 3 km de altura vê uma pista com ângulo de depressão de $10°$. Quanto falta na horizontal? Quanto ele precisa voar, descendo reto? Use $\tg 10° \approx 0,176$ e $\operatorname{sen} 10° \approx 0,174$.
+
+> [!resposta] Ver a resolução
+>
+> Horizontal: $\frac{3}{0,176} \approx 17$ km.
+>
+> No ar: $\frac{3}{0,174} \approx 17,3$ km.
+>
+> Quase igual: com ângulo pequeno, a hipotenusa cola no cateto.
+
+**17.** $A = 30°$, $a = 5$ e $b = 8$. Quantos triângulos existem com essas medidas?
+
+> [!resposta] Ver a resolução
+>
+> $\operatorname{sen} B = \frac{8 \cdot 0,5}{5} = 0,8$.
+>
+> $B \approx 53,1°$ ou $B \approx 126,9°$. Com $A = 30°$, os dois cabem em $180°$.
+>
+> **Dois** triângulos: é o caso ambíguo.
+
+**18.** Um retângulo está dentro de um triângulo de base 12 e altura 8, com um lado na base. Qual é o maior que cabe?
+
+> [!resposta] Ver a resolução
+>
+> Com altura $h$, o triângulo de cima é semelhante: a base do retângulo é $12 \cdot \frac{8 - h}{8}$.
+>
+> Área: $1,5h(8 - h)$, máxima em $h = 4$.
+>
+> $6 \times 4 = 24$: metade da área do triângulo.
+
+**19.** O raio do círculo que passa pelos três vértices de um triângulo é $R$. Mostre que $\frac{a}{\operatorname{sen} A} = 2R$.
+
+> [!resposta] Ver a resolução
+>
+> Troque o vértice $A$ de lugar no círculo, até que um lado seja o **diâmetro**. O ângulo $A$ não muda, porque olha para o mesmo arco.
+>
+> Agora o triângulo é retângulo, com hipotenusa $2R$ e cateto oposto $a$.
+>
+> $\operatorname{sen} A = \frac{a}{2R}$. É a lei dos senos, com a explicação.
+
+**20.** Do alto de uma montanha de altura $h$, até onde se vê o horizonte? Calcule para 1 km, com o raio da Terra de 6.371 km.
+
+> [!resposta] Ver a resolução
+>
+> A linha de visão é tangente: ângulo reto com o raio.
+>
+> $d^2 + R^2 = (R + h)^2$, então $d = \sqrt{2Rh + h^2}$.
+>
+> $\sqrt{12742 + 1} \approx 113$ km.
+
 ## Errou algum? Volte aqui
 
-- **1:** [Ângulos e graus](/conceitos/angulos-e-graus)
-- **4:** [Triângulos e semelhança](/conceitos/triangulos-e-semelhanca)
-- **2 e 6:** [Teorema de Pitágoras](/conceitos/teorema-de-pitagoras)
-- **3:** [Catetos e hipotenusa](/conceitos/catetos-e-hipotenusa)
-- **5, 7 e 15:** [Seno, cosseno ou tangente](/conceitos/qual-usar-seno-cosseno-ou-tangente)
-- **8:** [Ângulos notáveis](/conceitos/angulos-notaveis)
-- **11:** [Alturas e distâncias](/conceitos/alturas-e-distancias-com-trigonometria)
-- **9:** [Lei dos senos](/conceitos/lei-dos-senos)
+- **1:** [Ângulos: o que são e como medir](/conceitos/angulos-e-graus)
+- **4 e 18:** [Triângulos e semelhança](/conceitos/triangulos-e-semelhanca)
+- **2, 6 e 20:** [Teorema de Pitágoras](/conceitos/teorema-de-pitagoras)
+- **3:** [Triângulo retângulo: cateto oposto, adjacente e hipotenusa](/conceitos/catetos-e-hipotenusa)
+- **5, 7 e 15:** [Qual usar, seno, cosseno ou tangente?](/conceitos/qual-usar-seno-cosseno-ou-tangente)
+- **8:** [Ângulos notáveis: 30°, 45° e 60°](/conceitos/angulos-notaveis)
+- **11 e 16:** [Medir alturas e distâncias](/conceitos/alturas-e-distancias-com-trigonometria)
+- **9, 17 e 19:** [Lei dos senos](/conceitos/lei-dos-senos)
 - **10, 13 e 14:** [Lei dos cossenos](/conceitos/lei-dos-cossenos)
 - **12:** [Área de um triângulo](/conceitos/area-de-um-triangulo)

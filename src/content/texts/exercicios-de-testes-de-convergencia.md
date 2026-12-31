@@ -2,7 +2,7 @@
 >
 > O enfermeiro não faz todos os exames em todo mundo. Ele olha e decide qual fazer. Aqui também: **termos não vão a zero?** Diverge, acabou. **Tem fatorial?** Razão. **Tem sinal alternado?** Leibniz. **Parece $\frac{1}{n^p}$?** Compare. Decida antes de calcular.
 
-## Aquecimento
+## Fácil
 
 **1.** $\displaystyle\sum \frac{3n^2}{n^2 + 8}$
 
@@ -38,7 +38,7 @@
 >
 > $\frac{n}{2n + 1} \to \frac{1}{2} < 1$. **Converge.**
 
-## Para firmar
+## Médio
 
 **6.** $\displaystyle\sum_{n=2}^{\infty} \frac{1}{n\ln n}$
 
@@ -80,7 +80,7 @@
 >
 > Mas $\left\lvert \frac{\cos n}{n^3} \right\rvert \le \frac{1}{n^3}$, que converge. **Converge absolutamente.**
 
-## Desafio
+## Difícil
 
 **11.** $\displaystyle\sum \frac{n!}{n^n}$
 
@@ -126,11 +126,59 @@
 >
 > Por isso $\frac{1}{n\ln n}$ diverge e $\frac{1}{n(\ln n)^2}$ converge.
 
+## Muito difícil
+
+**16.** $\displaystyle\sum \left(\sqrt[n]{2} - 1\right)$
+
+> [!resposta] Ver a resolução
+>
+> $\sqrt[n]{2} = e^{\ln 2/n} \approx 1 + \frac{\ln 2}{n}$.
+>
+> O termo parece $\frac{\ln 2}{n}$: harmônica. **Diverge**, pela comparação no limite.
+
+**17.** $\displaystyle\sum_{n=2}^{\infty} \frac{1}{(\ln n)^{\ln n}}$
+
+> [!resposta] Ver a resolução
+>
+> $(\ln n)^{\ln n} = e^{\ln n \cdot \ln(\ln n)} = n^{\ln(\ln n)}$.
+>
+> Quando $\ln(\ln n) > 2$, o termo é menor que $\frac{1}{n^2}$. Isso acontece a partir de $n \approx 1618$.
+>
+> **Converge.** Os primeiros termos não importam.
+
+**18.** A série $1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \cdots$ vale $\ln 2$. Some na ordem $1 - \frac{1}{2} - \frac{1}{4} + \frac{1}{3} - \frac{1}{6} - \frac{1}{8} + \cdots$. Dá o mesmo?
+
+> [!resposta] Ver a resolução
+>
+> Junte cada positivo com o primeiro negativo: $\left(1 - \frac{1}{2}\right) - \frac{1}{4} + \left(\frac{1}{3} - \frac{1}{6}\right) - \frac{1}{8} + \cdots$
+>
+> $= \frac{1}{2} - \frac{1}{4} + \frac{1}{6} - \frac{1}{8} + \cdots = \frac{\ln 2}{2}$
+>
+> **Metade!** Em série condicional, mudar a ordem muda a soma. É o teorema de Riemann.
+
+**19.** Se $\sum a_n$ converge e $a_n > 0$, então $\sum a_n^2$ converge? E $\sum \sqrt{a_n}$?
+
+> [!resposta] Ver a resolução
+>
+> $a_n \to 0$, então, de certo ponto em diante, $a_n < 1$ e $a_n^2 < a_n$. A primeira **converge**.
+>
+> A segunda, nem sempre: com $a_n = \frac{1}{n^2}$, $\sqrt{a_n} = \frac{1}{n}$, que diverge.
+
+**20.** Para que valores de $x$ converge $\displaystyle\sum \frac{n^n x^n}{n!}$?
+
+> [!resposta] Ver a resolução
+>
+> Razão: $\left(\frac{n + 1}{n}\right)^n \lvert x \rvert \to e\lvert x \rvert$. Converge se $\lvert x \rvert < \frac{1}{e}$.
+>
+> Nas pontas, Stirling: $\frac{n^n}{n!\,e^n} \approx \frac{1}{\sqrt{2\pi n}}$.
+>
+> Em $\frac{1}{e}$, diverge ($p = \frac{1}{2}$). Em $-\frac{1}{e}$, alternada e decrescente: converge.
+
 ## Errou algum? Volte aqui
 
 - **1:** [O que é uma série infinita](/conceitos/o-que-e-uma-serie)
-- **2 e 7:** [Teste da comparação](/conceitos/teste-da-comparacao)
+- **2, 7, 16, 17 e 19:** [Teste da comparação](/conceitos/teste-da-comparacao)
 - **6 e 15:** [Teste da integral](/conceitos/teste-da-integral)
-- **3, 5, 8, 11 e 12:** [Teste da razão e teste da raiz](/conceitos/teste-da-razao-e-da-raiz)
+- **3, 5, 8, 11, 12 e 20:** [Teste da razão e teste da raiz](/conceitos/teste-da-razao-e-da-raiz)
 - **4 e 14:** [Séries alternadas e o teste de Leibniz](/conceitos/teste-de-leibniz)
-- **9, 10 e 13:** [Convergência absoluta e condicional](/conceitos/convergencia-absoluta)
+- **9, 10, 13 e 18:** [Convergência absoluta e condicional](/conceitos/convergencia-absoluta)

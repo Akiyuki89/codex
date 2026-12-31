@@ -15,7 +15,7 @@ segmento lilas: cos(g*pi/180) 0 cos(g*pi/180) sen(g*pi/180)
 ponto verde: cos(g*pi/180) sen(g*pi/180)
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** Converta $135°$ para radianos.
 
@@ -61,7 +61,7 @@ ponto verde: cos(g*pi/180) sen(g*pi/180)
 >
 > São **3 voltas**, e ele para em $20°$.
 
-## Para firmar
+## Médio
 
 **6.** Calcule $\operatorname{sen} 240°$.
 
@@ -109,7 +109,7 @@ ponto verde: cos(g*pi/180) sen(g*pi/180)
 >
 > 4º quadrante, referência $30°$: $-\frac{1}{2}$
 
-## Desafio
+## Difícil
 
 **11.** $\operatorname{sen} \theta = 0,6$ e $\theta$ está no 2º quadrante. Calcule $\cos \theta$ e $\tg \theta$.
 
@@ -159,12 +159,62 @@ ponto verde: cos(g*pi/180) sen(g*pi/180)
 >
 > Tudo se cancela: **0**.
 
+## Muito difícil
+
+**16.** A que horas, entre 3 h e 4 h, os ponteiros ficam exatamente um em cima do outro?
+
+> [!resposta] Ver a resolução
+>
+> O das horas anda $0,5°$ por minuto, e o dos minutos, $6°$.
+>
+> $6m = 90 + 0,5m$, então $m = \frac{90}{5,5} \approx 16,36$.
+>
+> Às **3h16min22s**.
+
+**17.** Calcule $\operatorname{sen} 10° + \operatorname{sen} 20° + \cdots + \operatorname{sen} 360°$, de 10 em 10.
+
+> [!resposta] Ver a resolução
+>
+> Cada ângulo tem um oposto na volta: $\operatorname{sen}(\theta + 180°) = -\operatorname{sen}\theta$.
+>
+> Os 36 valores formam 18 pares que se cancelam. Soma **0**.
+
+**18.** Uma bicicleta tem coroa de 40 dentes, catraca de 16 e roda de 35 cm de raio. A 60 pedaladas por minuto, qual é a velocidade?
+
+> [!resposta] Ver a resolução
+>
+> Cada pedalada gira a roda $\frac{40}{16} = 2,5$ vezes: 150 voltas por minuto.
+>
+> Cada volta: $2\pi \cdot 0,35 \approx 2,2$ m. São 330 m por minuto.
+>
+> Cerca de **19,8 km/h**.
+
+**19.** Quanto vale $\cos\left(\arcsen\frac{3}{5} + \pi\right)$?
+
+> [!resposta] Ver a resolução
+>
+> $\arcsen\frac{3}{5}$ é um ângulo agudo com seno $\frac{3}{5}$ e cosseno $\frac{4}{5}$.
+>
+> Somar $\pi$ é ir para o ponto oposto do círculo: troca o sinal.
+>
+> $-\frac{4}{5}$
+
+**20.** Dois satélites dão a volta na Terra em 90 e 120 minutos, no mesmo sentido, e estão alinhados agora. Quando se alinham de novo, no mesmo lado?
+
+> [!resposta] Ver a resolução
+>
+> Por minuto: $\frac{1}{90}$ e $\frac{1}{120}$ de volta. O rápido ganha $\frac{1}{360}$.
+>
+> Para ganhar uma volta inteira: **360 minutos**, ou 6 horas.
+>
+> Nesse tempo, um deu 4 voltas e o outro, 3.
+
 ## Errou algum? Volte aqui
 
-- **1, 2, 9 e 13:** [Radianos](/conceitos/radianos)
+- **1, 2, 9, 13, 16, 18 e 20:** [Radianos](/conceitos/radianos)
 - **4 e 14:** [Ciclo trigonométrico](/conceitos/ciclo-trigonometrico)
-- **5 e 10:** [Voltas completas](/conceitos/arcos-congruos)
+- **5 e 10:** [Voltas completas: arcos côngruos](/conceitos/arcos-congruos)
 - **3 e 11:** [Quadrantes e sinais](/conceitos/quadrantes-e-sinais)
-- **6, 7 e 15:** [Redução ao primeiro quadrante](/conceitos/reducao-ao-primeiro-quadrante)
+- **6, 7, 15 e 17:** [Redução ao primeiro quadrante](/conceitos/reducao-ao-primeiro-quadrante)
 - **8:** [Secante, cossecante e cotangente](/conceitos/secante-cossecante-e-cotangente)
-- **12:** [Funções inversas](/conceitos/funcoes-trigonometricas-inversas)
+- **12 e 19:** [Funções trigonométricas inversas](/conceitos/funcoes-trigonometricas-inversas)

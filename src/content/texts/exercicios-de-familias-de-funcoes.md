@@ -2,7 +2,7 @@
 >
 > Em uma festa de família, você descobre quem é quem pelo jeito. Aqui é igual. Sobe **sempre a mesma quantia**? É reta. **Sobe e depois desce**? É parábola. **Dobra a cada passo**? É exponencial. Reconheça a família antes de fazer conta.
 
-## Aquecimento
+## Fácil
 
 **1.** Ache a reta que passa por $(1, 5)$ e $(3, 11)$.
 
@@ -52,7 +52,7 @@
 >
 > As 8 primeiras levam 96. Sobram **4** ovos na última.
 
-## Para firmar
+## Médio
 
 **6.** Uma pizzaria vende 40 pizzas por noite a R\$ 50. A cada R\$ 1 de desconto, vende mais 2. Que preço dá o maior faturamento?
 
@@ -112,7 +112,7 @@
 >
 > R\$ 1.126,83: um pouco mais que os R\$ 1.120 da conta “12 vezes 1%”.
 
-## Desafio
+## Difícil
 
 **11.** Ache a parábola com vértice em $(2, -3)$ que passa por $(0, 5)$.
 
@@ -172,15 +172,65 @@
 >
 > As duas servem.
 
+## Muito difícil
+
+**16.** Resolva $\log_3 x = \log_9 (x + 6)$.
+
+> [!resposta] Ver a resolução
+>
+> Passe para a mesma base: $\log_9 A = \frac{\log_3 A}{2}$.
+>
+> $2\log_3 x = \log_3 (x + 6)$, então $x^2 = x + 6$.
+>
+> $x = 3$ ou $x = -2$. Só **3** serve: não há log de negativo.
+
+**17.** Para que valores de $k$ a parábola $y = x^2 + kx + 9$ não toca o eixo $x$?
+
+> [!resposta] Ver a resolução
+>
+> $\Delta < 0$: $k^2 - 36 < 0$.
+>
+> $-6 < k < 6$
+
+**18.** Um polinômio de grau 3 tem raízes $-1$, $2$ e $5$ e passa por $(0, 20)$. Ache-o e calcule $p(1)$.
+
+> [!resposta] Ver a resolução
+>
+> $p(x) = a(x + 1)(x - 2)(x - 5)$.
+>
+> $p(0) = 10a = 20$: $a = 2$.
+>
+> $p(1) = 2 \cdot 2 \cdot (-1) \cdot (-4) = 16$
+
+**19.** Em 2020, 40 pessoas usavam um aplicativo, e em 2023, 1.080. Se o crescimento é exponencial, quantas em 2024? E quando chega a 10 mil?
+
+> [!resposta] Ver a resolução
+>
+> Em 3 anos multiplicou por 27: por ano, $\sqrt[3]{27} = 3$.
+>
+> 2024: $1080 \cdot 3 = 3240$.
+>
+> $40 \cdot 3^t = 10000$: $t = \frac{\ln 250}{\ln 3} \approx 5,03$. No começo de **2025**.
+
+**20.** Quantos algarismos tem $2^{100}$? Use $\log 2 \approx 0,30103$.
+
+> [!resposta] Ver a resolução
+>
+> $\log 2^{100} = 100 \cdot 0,30103 = 30,103$.
+>
+> Então $2^{100} = 10^{30,103}$, entre $10^{30}$ e $10^{31}$.
+>
+> $10^{30}$ já tem 31 algarismos: são **31**.
+
 ## Errou algum? Volte aqui
 
 - **1:** [Função linear](/conceitos/funcao-linear)
-- **2, 6 e 11:** [Função quadrática](/conceitos/funcao-quadratica)
-- **7:** [Polinômios](/conceitos/polinomios)
+- **2, 6, 11 e 17:** [Função quadrática](/conceitos/funcao-quadratica)
+- **7 e 18:** [Polinômios](/conceitos/polinomios)
 - **8:** [Funções racionais](/conceitos/funcoes-racionais)
-- **4, 10, 13 e 15:** [Função exponencial](/conceitos/funcao-exponencial)
-- **3:** [Potências e logaritmos](/conceitos/potencias-e-logaritmos)
-- **9:** [Propriedades dos logaritmos](/conceitos/propriedades-dos-logaritmos)
+- **4, 10, 13, 15 e 19:** [Função exponencial](/conceitos/funcao-exponencial)
+- **3 e 20:** [Potências e logaritmos](/conceitos/potencias-e-logaritmos)
+- **9 e 16:** [Propriedades dos logaritmos](/conceitos/propriedades-dos-logaritmos)
 - **12:** [Função logarítmica](/conceitos/funcao-logaritmica)
 - **5:** [Piso, teto e resto](/conceitos/piso-teto-e-resto)
-- **14:** [Qual função vence](/conceitos/crescimento-qual-funcao-vence)
+- **14:** [Crescimento: qual função vence](/conceitos/crescimento-qual-funcao-vence)

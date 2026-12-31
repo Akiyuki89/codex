@@ -14,7 +14,7 @@ curva ambar: x^2
 segmento neutro: c c^2 c 2*c
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** Uma bomba enche a $4t$ litros por minuto. Quanto entra nos 5 primeiros minutos?
 
@@ -50,7 +50,7 @@ segmento neutro: c c^2 c 2*c
 >
 > $\frac{2 \cdot 0 + 6 \cdot 4}{8} = 3$. Mais perto do mais pesado.
 
-## Para firmar
+## Médio
 
 **6.** Área entre $y = 4 - x^2$ e $y = x + 2$.
 
@@ -94,7 +94,7 @@ segmento neutro: c c^2 c 2*c
 >
 > $\left[\frac{2}{3}(1 + x)^{\frac{3}{2}}\right]_0^3 = \frac{2}{3}(8 - 1) = \frac{14}{3}$
 
-## Desafio
+## Difícil
 
 **11.** Mostre que o volume de uma esfera de raio $R$ é $\frac{4}{3}\pi R^3$.
 
@@ -142,12 +142,62 @@ segmento neutro: c c^2 c 2*c
 >
 > $c = 4^{\frac{2}{3}} \approx 2,52$. Acima do meio, porque a tigela é mais larga em cima.
 
+## Muito difícil
+
+**16.** Um furo cilíndrico atravessa uma esfera bem pelo centro, e o anel que sobra tem 6 cm de altura. Qual é o volume do anel?
+
+> [!resposta] Ver a resolução
+>
+> Esfera de raio $R$, furo de raio $a$, com $R^2 - a^2 = 9$.
+>
+> Fatia na altura $z$: $\pi(R^2 - z^2) - \pi a^2 = \pi(9 - z^2)$.
+>
+> $\pi\int_{-3}^{3} (9 - z^2)\, dz = 36\pi$. O tamanho da esfera **não importa**!
+
+**17.** Dois canos de raio 1 se cruzam em ângulo reto. Qual é o volume da parte comum?
+
+> [!resposta] Ver a resolução
+>
+> Cortado na altura $z$, cada cano é uma faixa de largura $2\sqrt{1 - z^2}$. A parte comum é um **quadrado**.
+>
+> $\int_{-1}^{1} 4(1 - z^2)\, dz = \frac{16}{3}$. Curioso: não aparece $\pi$.
+
+**18.** Uma corrente de 8 m e 16 kg está pendurada para fora de um prédio. Quanto trabalho a puxa toda, com $g = 10$? E só a metade dela?
+
+> [!resposta] Ver a resolução
+>
+> 2 kg por metro, 20 N. O pedaço a $y$ do topo sobe $y$: $\int_0^8 20y\, dy = 640$ J.
+>
+> Puxar 4 m: os 4 de cima sobem até o topo ($\int_0^4 20y\, dy = 160$), e os 4 de baixo sobem 4 m cada ($80 \cdot 4 = 320$).
+>
+> **480 J**: a primeira metade custa três quartos do total.
+
+**19.** Ache a área total entre $y = \operatorname{sen} x$ e $y = \operatorname{sen} 2x$, de $0$ a $\pi$.
+
+> [!resposta] Ver a resolução
+>
+> Cruzam onde $\operatorname{sen} x(2\cos x - 1) = 0$: em $x = \frac{\pi}{3}$.
+>
+> De 0 a $\frac{\pi}{3}$, a do dobro fica em cima: $\frac{1}{4}$. Depois, embaixo: $\frac{9}{4}$.
+>
+> Total: $\frac{5}{2}$.
+
+**20.** Uma tigela é a parábola $y = x^2$ girada em torno do eixo $y$. Despejando água a uma taxa fixa $q$, como o nível $h$ cresce com o tempo?
+
+> [!resposta] Ver a resolução
+>
+> Volume até $h$: $\int_0^h \pi y\, dy = \frac{\pi h^2}{2}$.
+>
+> $\frac{\pi h^2}{2} = qt$, então $h = \sqrt{\frac{2qt}{\pi}}$.
+>
+> Cresce com a **raiz** do tempo: para dobrar o nível, 4 vezes mais água.
+
 ## Errou algum? Volte aqui
 
 - **1 e 9:** [Integral de uma taxa: deslocamento e acúmulo](/conceitos/integral-de-uma-taxa)
-- **2, 6 e 15:** [Área entre curvas](/conceitos/area-entre-curvas)
-- **3, 7, 11 e 13:** [Volume de sólidos: discos e arruelas](/conceitos/volume-por-discos)
+- **2, 6, 15 e 19:** [Área entre curvas](/conceitos/area-entre-curvas)
+- **3, 7, 11, 13, 16, 17 e 20:** [Volume de sólidos: discos e arruelas](/conceitos/volume-por-discos)
 - **8:** [Volume de sólidos: cascas cilíndricas](/conceitos/volume-por-cascas)
 - **10:** [Comprimento de arco](/conceitos/comprimento-de-arco)
-- **4 e 12:** [Trabalho de uma força variável](/conceitos/trabalho-de-uma-forca-variavel)
+- **4, 12 e 18:** [Trabalho de uma força variável](/conceitos/trabalho-de-uma-forca-variavel)
 - **5 e 14:** [Centro de massa](/conceitos/centro-de-massa)

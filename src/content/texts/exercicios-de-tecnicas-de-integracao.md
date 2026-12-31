@@ -2,7 +2,7 @@
 >
 > Não existe uma chave que abra todas as integrais. Existe um **molho**, e experiência para olhar a fechadura e saber qual testar primeiro. Nesta lista, antes de calcular, escreva ao lado o nome da chave. Errou a chave? Tente a próxima, sem medo.
 
-## Aquecimento
+## Fácil
 
 **1.** $\displaystyle\int (3x + 1)^4\, dx$
 
@@ -44,7 +44,7 @@
 >
 > Converge, e vale **1**.
 
-## Para firmar
+## Médio
 
 **6.** $\displaystyle\int \operatorname{sen}^4 x\cos x\, dx$
 
@@ -86,7 +86,7 @@
 >
 > Com $b \to \infty$: $\frac{1}{2}$.
 
-## Desafio
+## Difícil
 
 **11.** $\displaystyle\int e^x\cos x\, dx$
 
@@ -142,13 +142,66 @@
 >
 > O exato é $4\arctg 1 = \pi$.
 
+## Muito difícil
+
+**16.** $\displaystyle\int \frac{dx}{1 + e^x}$
+
+> [!resposta] Ver a resolução
+>
+> Multiplique em cima e embaixo por $e^{-x}$: $\int \frac{e^{-x}}{e^{-x} + 1}\, dx$.
+>
+> $u = e^{-x} + 1$: $-\ln(1 + e^{-x}) + C$.
+>
+> É o mesmo que $x - \ln(1 + e^x) + C$.
+
+**17.** $\displaystyle\int \sec x\, dx$
+
+> [!resposta] Ver a resolução
+>
+> O truque: multiplique por $\frac{\sec x + \tg x}{\sec x + \tg x}$.
+>
+> Em cima fica $\sec^2 x + \sec x\tg x$, a derivada exata do de baixo.
+>
+> $\ln\lvert \sec x + \tg x \rvert + C$
+
+**18.** Ache uma fórmula que desça o expoente em $I_n = \displaystyle\int_0^{\infty} x^n e^{-x}\, dx$ e calcule $I_5$.
+
+> [!resposta] Ver a resolução
+>
+> Partes, com $u = x^n$: $I_n = \big[-x^n e^{-x}\big]_0^{\infty} + n\int_0^{\infty} x^{n-1}e^{-x}\, dx = n \cdot I_{n-1}$.
+>
+> $I_0 = 1$, então $I_n = n!$.
+>
+> $I_5 = 120$
+
+**19.** $\displaystyle\int \sqrt{\tg x}\, dx$ parece simples. Que troca começa a resolver?
+
+> [!resposta] Ver a resolução
+>
+> $u = \sqrt{\tg x}$: $x = \arctg u^2$ e $dx = \frac{2u}{1 + u^4}\, du$.
+>
+> Vira $\int \frac{2u^2}{1 + u^4}\, du$, uma fração de polinômios.
+>
+> Fatore $u^4 + 1 = (u^2 + \sqrt{2}u + 1)(u^2 - \sqrt{2}u + 1)$ e use frações parciais. Dá logaritmo e arco tangente. O importante é achar o caminho.
+
+**20.** $\displaystyle\int_0^1 \frac{\ln x}{\sqrt{x}}\, dx$ converge? Quanto vale?
+
+> [!resposta] Ver a resolução
+>
+> Problema em 0. Partes, com $u = \ln x$ e $dv = x^{-1/2}dx$: $2\sqrt{x}\ln x - \int \frac{2}{\sqrt{x}}\, dx = 2\sqrt{x}\ln x - 4\sqrt{x}$.
+>
+> Em 1: $-4$. Em 0: $\sqrt{x}\ln x \to 0$.
+>
+> **Converge**, e vale $-4$.
+
 ## Errou algum? Volte aqui
 
-- **1 e 2:** [Integração por substituição](/conceitos/integracao-por-substituicao)
-- **3, 7, 11 e 14:** [Integração por partes](/conceitos/integracao-por-partes)
+- **1, 2, 16 e 17:** [Integração por substituição](/conceitos/integracao-por-substituicao)
+- **3, 7, 11, 14 e 18:** [Integração por partes](/conceitos/integracao-por-partes)
 - **4:** [Tabela de integrais](/conceitos/tabela-de-integrais)
-- **5 e 10:** [Integrais impróprias](/conceitos/integrais-improprias)
+- **5, 10 e 20:** [Integrais impróprias](/conceitos/integrais-improprias)
 - **6 e 9:** [Integrais de potências de seno e cosseno](/conceitos/integrais-trigonometricas)
 - **8 e 13:** [Frações parciais](/conceitos/fracoes-parciais)
 - **12:** [Substituição trigonométrica](/conceitos/substituicao-trigonometrica)
 - **15:** [Integração numérica: trapézios e Simpson](/conceitos/integracao-numerica)
+- **19:** [Qual técnica de integração usar](/conceitos/qual-tecnica-de-integracao-usar)

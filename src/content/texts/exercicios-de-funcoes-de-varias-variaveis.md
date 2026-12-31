@@ -12,7 +12,7 @@ nivel neutro: x^2+y^2 1 2 4 8
 circulo verde: 0 0 raiz(c)
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** $f(x, y) = x^2 y - 3y$. Quanto é $f(2, 5)$?
 
@@ -46,7 +46,7 @@ circulo verde: 0 0 raiz(c)
 >
 > Sem armadilha, troque: $3 + 4 = 7$.
 
-## Para firmar
+## Médio
 
 **6.** Qual é o domínio de $f(x, y) = \ln(9 - x^2 - y^2)$?
 
@@ -86,7 +86,7 @@ circulo verde: 0 0 raiz(c)
 >
 > Sobe para um lado e desce para o outro: é a **sela**.
 
-## Desafio
+## Difícil
 
 **11.** $\displaystyle\lim_{(x, y) \to (0, 0)} \frac{x^2 y}{x^2 + y^2}$
 
@@ -132,10 +132,66 @@ circulo verde: 0 0 raiz(c)
 >
 > Com $-1$: $x^2 + y^2 = z^2 - 1$ só existe se $\lvert z \rvert \ge 1$. São **duas tigelas** separadas.
 
+## Muito difícil
+
+**16.** $\displaystyle\lim_{(x, y) \to (0, 0)} \frac{\operatorname{sen}(x^2 + y^2)}{x^2 + y^2}$
+
+> [!resposta] Ver a resolução
+>
+> Em polares, $x^2 + y^2 = r^2$, e o ângulo some da conta.
+>
+> $\frac{\operatorname{sen}(r^2)}{r^2}$, com $r \to 0$: é o limite fundamental.
+>
+> Resposta: **1**, por qualquer caminho.
+
+**17.** Para que valores de $p > 0$ o limite de $\dfrac{\lvert x \rvert^p \lvert y \rvert}{x^2 + y^2}$ na origem existe?
+
+> [!resposta] Ver a resolução
+>
+> Em polares: $r^{p + 1 - 2} \cdot \lvert\cos\theta\rvert^p\lvert\operatorname{sen}\theta\rvert$.
+>
+> Se $p > 1$, sobra $r^{p-1} \to 0$, e o resto é no máximo 1: limite 0.
+>
+> Com $p = 1$, o resultado depende do ângulo. Com $p < 1$, explode em quase todo ângulo.
+>
+> Existe só para $p > 1$.
+
+**18.** Uma mosca voa por $\vec{r}(t) = (\cos t, \operatorname{sen} t, t)$. Em que momentos a velocidade é perpendicular à posição?
+
+> [!resposta] Ver a resolução
+>
+> $\vec{r}\,' = (-\operatorname{sen} t, \cos t, 1)$.
+>
+> $\vec{r} \cdot \vec{r}\,' = -\operatorname{sen} t\cos t + \operatorname{sen} t\cos t + t = t$.
+>
+> Só em $t = 0$. É quando ela está mais perto da origem: ali a distância para de cair e começa a subir.
+
+**19.** Ache a curva em que o paraboloide $z = x^2 + y^2$ encontra o plano $z = 2x + 3$. Que forma tem a sombra dela no chão?
+
+> [!resposta] Ver a resolução
+>
+> Iguale: $x^2 + y^2 = 2x + 3$.
+>
+> Complete o quadrado: $(x - 1)^2 + y^2 = 4$.
+>
+> A sombra é um **círculo** de centro $(1, 0)$ e raio 2.
+>
+> Curva: $x = 1 + 2\cos t$, $y = 2\operatorname{sen} t$, $z = 5 + 4\cos t$.
+
+**20.** Mostre que a curva $\vec{r}(t)$ com rapidez constante tem aceleração sempre perpendicular à velocidade.
+
+> [!resposta] Ver a resolução
+>
+> Rapidez constante: $\vec{v} \cdot \vec{v} = c^2$.
+>
+> Derive os dois lados pela regra do produto: $2\vec{v} \cdot \vec{a} = 0$.
+>
+> Produto escalar zero: **perpendiculares**. Em uma curva a 60 km/h fixos, você sente a força só para o lado.
+
 ## Errou algum? Volte aqui
 
 - **1, 2 e 6:** [Funções de várias variáveis](/conceitos/funcoes-de-varias-variaveis)
 - **3, 7 e 14:** [Curvas de nível](/conceitos/curvas-de-nivel)
-- **4, 10 e 15:** [Superfícies mais comuns](/conceitos/superficies-mais-comuns)
-- **5, 8, 11 e 12:** [Limites e continuidade em várias variáveis](/conceitos/limites-em-varias-variaveis)
-- **9 e 13:** [Curvas paramétricas e funções vetoriais](/conceitos/curvas-parametricas-e-funcoes-vetoriais)
+- **4, 10, 15 e 19:** [Superfícies mais comuns](/conceitos/superficies-mais-comuns)
+- **5, 8, 11, 12, 16 e 17:** [Limites e continuidade em várias variáveis](/conceitos/limites-em-varias-variaveis)
+- **9, 13, 18 e 20:** [Curvas paramétricas e funções vetoriais](/conceitos/curvas-parametricas-e-funcoes-vetoriais)

@@ -11,7 +11,7 @@ circulo verde: 0 0 1.5
 seta ambar: 1.06 1.06 0.4 1.72
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** $\vec{F}(x, y) = (2y, -x)$. Que seta fica no ponto $(3, 1)$?
 
@@ -45,7 +45,7 @@ seta ambar: 1.06 1.06 0.4 1.72
 >
 > Potencial: $x^2 y$.
 
-## Para firmar
+## Médio
 
 **6.** Calcule $\displaystyle\int_C \vec{F} \cdot d\vec{r}$ com $\vec{F} = (y, x^2)$ e $C$: $(t, t^2)$, de $t = 0$ a $1$.
 
@@ -89,7 +89,7 @@ seta ambar: 1.06 1.06 0.4 1.72
 >
 > $\int_0^{\pi/2} \cos t\, dt = 1$
 
-## Desafio
+## Difícil
 
 **11.** Ache a área da elipse $x = a\cos t$, $y = b\operatorname{sen} t$ com Green.
 
@@ -133,11 +133,63 @@ seta ambar: 1.06 1.06 0.4 1.72
 >
 > Em $x$ não há limite: quanto mais comprida a faixa, maior. **Não existe** uma melhor, só a melhor altura.
 
+## Muito difícil
+
+**16.** Ache $\displaystyle\oint_C (y^2 + e^{x^2})\, dx + (3xy - \operatorname{sen} y^2)\, dy$ na borda do triângulo $(0, 0)$, $(1, 0)$, $(1, 1)$, anti-horária.
+
+> [!resposta] Ver a resolução
+>
+> As partes $e^{x^2}$ e $\operatorname{sen} y^2$ são impossíveis de integrar direto, mas somem em Green.
+>
+> $Q_x - P_y = 3y - 2y = y$.
+>
+> $\int_0^1\int_0^x y\, dy\, dx = \int_0^1 \frac{x^2}{2}\, dx = \frac{1}{6}$
+
+**17.** Com Green, ache a área do polígono de cantos $(0, 0)$, $(4, 0)$, $(5, 3)$ e $(1, 4)$.
+
+> [!resposta] Ver a resolução
+>
+> Em cada lado reto, $\frac{1}{2}\int (x\, dy - y\, dx)$ vale $\frac{1}{2}(x_1y_2 - x_2y_1)$.
+>
+> Lados: $0$, $12$, $20 - 3 = 17$ e $0$.
+>
+> $\frac{29}{2} = 14,5$. É a fórmula do cadarço.
+
+**18.** Uma partícula vai de $(1, 0)$ a $(-1, 0)$ no campo $\left(\frac{-y}{x^2 + y^2}, \frac{x}{x^2 + y^2}\right)$. Compare o trabalho pelo semicírculo de cima e pelo de baixo.
+
+> [!resposta] Ver a resolução
+>
+> O campo mede quanto o **ângulo** gira.
+>
+> Por cima, gira $+\pi$. Por baixo, $-\pi$.
+>
+> A diferença é $2\pi$, uma volta inteira em torno do buraco da origem. Por isso não há um potencial único.
+
+**19.** Ache $a$ e $b$ para $\vec{F} = (axy + y^2,\ x^2 + bxy)$ ser conservativo. Depois calcule o trabalho de $(1, 1)$ a $(2, 3)$.
+
+> [!resposta] Ver a resolução
+>
+> Cruzadas: $ax + 2y = 2x + by$, então $a = 2$ e $b = 2$.
+>
+> Potencial: $f = x^2y + xy^2$.
+>
+> $f(2, 3) - f(1, 1) = (12 + 18) - 2 = 28$
+
+**20.** Mostre que, em uma curva fechada, $\displaystyle\oint f\, \nabla g \cdot d\vec{r} = -\oint g\, \nabla f \cdot d\vec{r}$.
+
+> [!resposta] Ver a resolução
+>
+> Regra do produto: $\nabla(fg) = f\,\nabla g + g\,\nabla f$.
+>
+> O trabalho de um gradiente em curva fechada é **zero**: sai e volta ao mesmo valor de $fg$.
+>
+> Então as duas parcelas somam zero. É a integração por partes, em uma curva.
+
 ## Errou algum? Volte aqui
 
 - **1:** [Campos vetoriais](/conceitos/campos-vetoriais)
 - **2 e 10:** [Integral de linha de uma função](/conceitos/integral-de-linha-de-um-campo-escalar)
 - **3, 6 e 7:** [Integral de linha de um campo: trabalho](/conceitos/integral-de-linha-de-um-campo-vetorial)
-- **5, 8 e 12:** [Campos conservativos e função potencial](/conceitos/campos-conservativos)
-- **4 e 13:** [Teorema fundamental das integrais de linha](/conceitos/teorema-fundamental-das-integrais-de-linha)
-- **9, 11, 14 e 15:** [Teorema de Green](/conceitos/teorema-de-green)
+- **5, 8, 12, 18 e 19:** [Campos conservativos e função potencial](/conceitos/campos-conservativos)
+- **4, 13 e 20:** [Teorema fundamental das integrais de linha](/conceitos/teorema-fundamental-das-integrais-de-linha)
+- **9, 11, 14, 15, 16 e 17:** [Teorema de Green](/conceitos/teorema-de-green)

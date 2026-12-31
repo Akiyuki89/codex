@@ -12,7 +12,7 @@ curva neutro: sen(x)
 curva verde: soma((-1)^k*x^(2*k+1)/gama(2*k+2),0,(g-1)/2)
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** Escreva os quatro primeiros termos de $e^x$ como série.
 
@@ -48,7 +48,7 @@ curva verde: soma((-1)^k*x^(2*k+1)/gama(2*k+2),0,(g-1)/2)
 >
 > Igual ao valor real nas 6 casas.
 
-## Para firmar
+## Médio
 
 **6.** Escreva $e^{-x^2}$ como série, com quatro termos.
 
@@ -92,7 +92,7 @@ curva verde: soma((-1)^k*x^(2*k+1)/gama(2*k+2),0,(g-1)/2)
 >
 > Confira em $x = 0,5$: $\frac{1}{0,25} = 4$, e a soma vai mesmo para 4.
 
-## Desafio
+## Difícil
 
 **11.** Ache o intervalo de convergência de $\displaystyle\sum_{n=1}^{\infty} \frac{(x - 3)^n}{n\,2^n}$.
 
@@ -138,11 +138,65 @@ curva verde: soma((-1)^k*x^(2*k+1)/gama(2*k+2),0,(g-1)/2)
 >
 > $\frac{3}{8!} = \frac{3}{40320} \approx 0,00007$. Basta ir até $\frac{1}{7!}$: **8 termos**.
 
+## Muito difícil
+
+**16.** Quanto vale $\displaystyle\sum_{n=1}^{\infty} \frac{n^2}{2^n}$?
+
+> [!resposta] Ver a resolução
+>
+> De $\sum x^n = \frac{1}{1 - x}$: derive e multiplique por $x$, duas vezes.
+>
+> $\sum nx^n = \frac{x}{(1 - x)^2}$ e $\sum n^2x^n = \frac{x(1 + x)}{(1 - x)^3}$.
+>
+> Em $\frac{1}{2}$: $\frac{0,5 \cdot 1,5}{0,125} = 6$.
+
+**17.** Resolva $y' = y$, $y(0) = 1$, supondo $y = \sum a_n x^n$.
+
+> [!resposta] Ver a resolução
+>
+> $y' = \sum (n + 1)a_{n+1}x^n$. Igualando: $a_{n+1} = \frac{a_n}{n + 1}$.
+>
+> $a_0 = 1$, então $a_n = \frac{1}{n!}$.
+>
+> $y = \sum \frac{x^n}{n!} = e^x$. A série descobriu a função sozinha.
+
+**18.** $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen}(\tg x) - \tg(\operatorname{sen} x)}{x^7}$ é famoso por ser terrível. Por que L'Hôpital é uma má ideia, e o que fazer?
+
+> [!resposta] Ver a resolução
+>
+> Seriam 7 derivadas de funções compostas: milhares de termos.
+>
+> Use séries até $x^7$: os termos de $x$, $x^3$ e $x^5$ das duas são **iguais** e se cancelam.
+>
+> Sobra $-\frac{1}{30}$. As séries mostram quanto da função importa.
+
+**19.** Mostre que $e$ é irracional.
+
+> [!resposta] Ver a resolução
+>
+> Suponha $e = \frac{p}{q}$ e multiplique a série por $q!$.
+>
+> $q! \cdot e$ e os termos até $\frac{1}{q!}$ viram inteiros.
+>
+> O resto é $\frac{1}{q + 1} + \frac{1}{(q + 1)(q + 2)} + \cdots$, que fica **entre 0 e 1**: menor que $\frac{1}{q} \le 1$.
+>
+> Inteiro igual a algo entre 0 e 1: impossível.
+
+**20.** Euler achou $\sum \frac{1}{n^2} = \frac{\pi^2}{6}$ comparando duas formas de $\frac{\operatorname{sen} x}{x}$. Refaça a ideia.
+
+> [!resposta] Ver a resolução
+>
+> Como série: $1 - \frac{x^2}{6} + \cdots$
+>
+> Pelas raízes $\pm\pi, \pm 2\pi, \ldots$: $\left(1 - \frac{x^2}{\pi^2}\right)\left(1 - \frac{x^2}{4\pi^2}\right)\cdots$
+>
+> Compare os coeficientes de $x^2$: $\frac{1}{6} = \frac{1}{\pi^2}\left(1 + \frac{1}{4} + \frac{1}{9} + \cdots\right)$. Pronto.
+
 ## Errou algum? Volte aqui
 
 - **4, 7 e 11:** [Séries de potências e raio de convergência](/conceitos/series-de-potencias)
-- **2 e 10:** [Derivar e integrar séries](/conceitos/derivar-e-integrar-series)
+- **2, 10 e 16:** [Derivar e integrar séries](/conceitos/derivar-e-integrar-series)
 - **3 e 8:** [Polinômio de Taylor](/conceitos/polinomio-de-taylor)
 - **1, 6 e 14:** [Séries de Taylor e Maclaurin](/conceitos/series-de-taylor-e-maclaurin)
-- **5 e 15:** [Erro da aproximação de Taylor](/conceitos/erro-da-aproximacao-de-taylor)
-- **9, 12 e 13:** [Para que servem as séries](/conceitos/usos-das-series)
+- **5, 15 e 19:** [Erro da aproximação de Taylor](/conceitos/erro-da-aproximacao-de-taylor)
+- **9, 12, 13, 17, 18 e 20:** [Para que servem as séries](/conceitos/usos-das-series)

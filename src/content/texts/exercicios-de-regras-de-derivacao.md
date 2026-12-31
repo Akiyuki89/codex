@@ -2,7 +2,7 @@
 >
 > Uma função composta é uma cebola. Derive a **casca de fora** primeiro, sem mexer no recheio. Depois multiplique pela derivada da próxima camada, e assim até o miolo. Quem erra a regra da cadeia quase sempre parou na primeira casca.
 
-## Aquecimento
+## Fácil
 
 **1.** $f(x) = 5x^3 - 2x^2 + 7x - 1$
 
@@ -44,7 +44,7 @@
 >
 > $f'(x) = 8(x + 3)^7$
 
-## Para firmar
+## Médio
 
 **6.** $f(x) = x^2 e^x$
 
@@ -90,7 +90,7 @@
 >
 > Em $(3, 4)$: $-\frac{3}{4}$.
 
-## Desafio
+## Difícil
 
 **11.** $f(x) = e^{3x}\cos 2x$
 
@@ -146,16 +146,70 @@
 >
 > Produto: $h'(5) = g(5) + 5g'(5) = 3 + \frac{5}{4} = 4,25$
 
+## Muito difícil
+
+**16.** Derive $f(x) = \ln\left(x + \sqrt{x^2 + 1}\right)$ e simplifique.
+
+> [!resposta] Ver a resolução
+>
+> De dentro: $1 + \frac{x}{\sqrt{x^2 + 1}} = \frac{\sqrt{x^2 + 1} + x}{\sqrt{x^2 + 1}}$.
+>
+> Dividindo pelo de dentro, quase tudo corta:
+>
+> $f'(x) = \frac{1}{\sqrt{x^2 + 1}}$
+
+**17.** Derive $f(x) = x^{x^x}$ em $x = 1$.
+
+> [!resposta] Ver a resolução
+>
+> $\ln y = x^x\ln x$. Derive: $\frac{y'}{y} = (x^x)'\ln x + \frac{x^x}{x}$.
+>
+> Em $x = 1$: $\ln 1 = 0$ apaga o primeiro. Sobra 1.
+>
+> $y = 1$, então $y' = 1$.
+
+**18.** Ache a inclinação de $x^3 + y^3 = 6xy$ em $(3, 3)$ e o ponto (fora da origem) com tangente horizontal.
+
+> [!resposta] Ver a resolução
+>
+> $3x^2 + 3y^2y' = 6y + 6xy'$, então $y' = \frac{2y - x^2}{y^2 - 2x}$.
+>
+> Em $(3, 3)$: $\frac{6 - 9}{9 - 6} = -1$.
+>
+> Horizontal: $y = \frac{x^2}{2}$. Na curva: $x^3 + \frac{x^6}{8} = 3x^3$, então $x^3 = 16$.
+>
+> $x \approx 2,52$ e $y \approx 3,17$.
+
+**19.** Ache a derivada de ordem $n$ de $f(x) = \dfrac{1}{1 - x}$.
+
+> [!resposta] Ver a resolução
+>
+> $f' = (1 - x)^{-2}$, $f'' = 2(1 - x)^{-3}$, $f''' = 6(1 - x)^{-4}$.
+>
+> O padrão é $n!$: $f^{(n)}(x) = \frac{n!}{(1 - x)^{n+1}}$
+>
+> Derivar mais uma vez multiplica por $n + 1$ e soma 1 no expoente: o padrão se mantém.
+
+**20.** $f(x) = (x - 1)(x - 2)(x - 3) \cdots (x - 10)$. Quanto vale $f'(1)$?
+
+> [!resposta] Ver a resolução
+>
+> Pela regra do produto, cada parcela deriva um fator e copia os outros.
+>
+> Em $x = 1$, toda parcela que ainda tem $(x - 1)$ dá zero. Sobra a que derivou justamente ele.
+>
+> $(1 - 2)(1 - 3) \cdots (1 - 10) = (-1)^9 \cdot 9! = -362.880$
+
 ## Errou algum? Volte aqui
 
 - **1:** [Propriedades das derivadas: soma, diferença e constante](/conceitos/propriedades-das-derivadas)
 - **2:** [Regra da potência](/conceitos/regra-da-potencia)
 - **3:** [Derivadas do seno, do cosseno e da tangente](/conceitos/derivadas-trigonometricas)
 - **4 e 9:** [Derivada da exponencial e do logaritmo](/conceitos/derivada-da-exponencial-e-do-logaritmo)
-- **6 e 11:** [Regra do produto](/conceitos/regra-do-produto)
+- **6, 11 e 20:** [Regra do produto](/conceitos/regra-do-produto)
 - **7:** [Regra do quociente](/conceitos/regra-do-quociente)
-- **5, 8 e 12:** [Regra da cadeia](/conceitos/regra-da-cadeia)
-- **10:** [Derivação implícita](/conceitos/derivacao-implicita)
-- **13:** [Derivação logarítmica](/conceitos/derivacao-logaritmica)
-- **14:** [Derivadas de ordem superior](/conceitos/derivadas-de-ordem-superior)
+- **5, 8, 12 e 16:** [Regra da cadeia](/conceitos/regra-da-cadeia)
+- **10 e 18:** [Derivação implícita](/conceitos/derivacao-implicita)
+- **13 e 17:** [Derivação logarítmica](/conceitos/derivacao-logaritmica)
+- **14 e 19:** [Derivadas de ordem superior](/conceitos/derivadas-de-ordem-superior)
 - **15:** [Derivada da função inversa](/conceitos/derivada-da-funcao-inversa)

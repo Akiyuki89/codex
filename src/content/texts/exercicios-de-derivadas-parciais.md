@@ -13,7 +13,7 @@ seta verde: 2*cos(a*pi/180) 2*sen(a*pi/180) 3.1*cos(a*pi/180) 3.1*sen(a*pi/180)
 ponto ambar: 2*cos(a*pi/180) 2*sen(a*pi/180)
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** Ache $f_x$ e $f_y$ de $f(x, y) = 3x^2 + 5xy - y^3$.
 
@@ -49,7 +49,7 @@ ponto ambar: 2*cos(a*pi/180) 2*sen(a*pi/180)
 >
 > $f_y = 2x^3 y$, então $f_{yx} = 6x^2 y$. A ordem não muda.
 
-## Para firmar
+## Médio
 
 **6.** Ache o plano tangente a $z = xy + x^2$ em $(1, 2)$.
 
@@ -93,7 +93,7 @@ ponto ambar: 2*cos(a*pi/180) 2*sen(a*pi/180)
 >
 > Pode simplificar: $(1, 1)$.
 
-## Desafio
+## Difícil
 
 **11.** A temperatura é $T(x, y) = 100 - x^2 - 2y^2$. Uma formiga em $(2, 1)$ quer esfriar o mais rápido possível. Para onde vai?
 
@@ -141,13 +141,65 @@ ponto ambar: 2*cos(a*pi/180) 2*sen(a*pi/180)
 >
 > $f_x + f_y = 6$, então $f_y = 4$. Gradiente: $(2, 4)$.
 
+## Muito difícil
+
+**16.** $f(tx, ty) = t^n f(x, y)$ para todo $t > 0$. Mostre que $x f_x + y f_y = n f$.
+
+> [!resposta] Ver a resolução
+>
+> Derive os dois lados em $t$. À esquerda, regra da cadeia: $x f_x(tx, ty) + y f_y(tx, ty)$. À direita: $nt^{n-1}f$.
+>
+> Ponha $t = 1$, e pronto. É o teorema de Euler.
+>
+> Teste com $x^2y$: $x \cdot 2xy + y \cdot x^2 = 3x^2y$, com $n = 3$.
+
+**17.** $f(x, y) = \dfrac{xy}{x^2 + y^2}$, com $f(0, 0) = 0$. As derivadas parciais existem na origem? A função é contínua ali?
+
+> [!resposta] Ver a resolução
+>
+> Em cima dos eixos, $f$ é sempre 0. Então $f_x(0, 0) = f_y(0, 0) = 0$: **existem**.
+>
+> Mas na reta $y = x$ ela vale $\frac{1}{2}$: **não é contínua**.
+>
+> As parciais só olham duas direções. Não enxergam o resto.
+
+**18.** Em que ponto da superfície $z = x^2 + y^2$ o plano tangente é paralelo a $z = 4x - 6y$?
+
+> [!resposta] Ver a resolução
+>
+> As inclinações do plano são 4 e $-6$.
+>
+> $2x = 4$ e $2y = -6$: $x = 2$ e $y = -3$.
+>
+> $z = 4 + 9 = 13$. Ponto $(2, -3, 13)$.
+
+**19.** $u = f(x - y,\ y - x)$. Mostre que $u_x + u_y = 0$.
+
+> [!resposta] Ver a resolução
+>
+> Chame $p = x - y$ e $q = y - x$.
+>
+> $u_x = f_p \cdot 1 + f_q \cdot (-1)$ e $u_y = f_p \cdot (-1) + f_q \cdot 1$.
+>
+> Somando, tudo cancela. No desenho: andando igual em $x$ e em $y$, as diferenças não mudam.
+
+**20.** Mostre que todo plano tangente a $\sqrt{x} + \sqrt{y} + \sqrt{z} = 3$ corta os três eixos em pontos cuja soma é sempre a mesma.
+
+> [!resposta] Ver a resolução
+>
+> O gradiente é $\left(\frac{1}{2\sqrt{x}}, \frac{1}{2\sqrt{y}}, \frac{1}{2\sqrt{z}}\right)$. No ponto $(a, b, c)$, o plano é $\frac{x}{\sqrt{a}} + \frac{y}{\sqrt{b}} + \frac{z}{\sqrt{c}} = \sqrt{a} + \sqrt{b} + \sqrt{c} = 3$.
+>
+> Ele corta os eixos em $3\sqrt{a}$, $3\sqrt{b}$ e $3\sqrt{c}$.
+>
+> Soma: $3 \cdot 3 = 9$, sempre.
+
 ## Errou algum? Volte aqui
 
-- **1 e 2:** [Derivadas parciais](/conceitos/derivadas-parciais)
+- **1, 2 e 17:** [Derivadas parciais](/conceitos/derivadas-parciais)
 - **5, 13 e 14:** [Derivadas de segunda ordem e o teorema de Schwarz](/conceitos/derivadas-parciais-de-segunda-ordem)
 - **3, 4, 10 e 11:** [Gradiente](/conceitos/gradiente-de-uma-funcao)
-- **6:** [Plano tangente e aproximação linear](/conceitos/plano-tangente)
+- **6, 18 e 20:** [Plano tangente e aproximação linear](/conceitos/plano-tangente)
 - **9:** [Diferencial total e propagação de erros](/conceitos/diferencial-total)
-- **8:** [Regra da cadeia em várias variáveis](/conceitos/regra-da-cadeia-em-varias-variaveis)
+- **8, 16 e 19:** [Regra da cadeia em várias variáveis](/conceitos/regra-da-cadeia-em-varias-variaveis)
 - **7 e 15:** [Derivada direcional](/conceitos/derivada-direcional)
 - **12:** [Teorema da função implícita](/conceitos/teorema-da-funcao-implicita)

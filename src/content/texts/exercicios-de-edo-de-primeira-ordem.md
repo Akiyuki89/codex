@@ -2,7 +2,7 @@
 >
 > Antes de lavar, você separa brancas e coloridas. Aqui: tudo o que tem $y$ de um lado, tudo o que tem $x$ do outro. Deu para separar? Integre os dois montes. Não deu? Aí sim, abra a caixa dos outros métodos.
 
-## Aquecimento
+## Fácil
 
 **1.** $y' = 5y$, $y(0) = 2$
 
@@ -38,7 +38,7 @@
 >
 > Logística: vai para a capacidade, **1000**, começando de qualquer valor positivo.
 
-## Para firmar
+## Médio
 
 **6.** $y' + 2y = 6$, $y(0) = 0$
 
@@ -88,7 +88,7 @@
 >
 > $S(50) = 300(1 - e^{-1}) \approx 190$ g
 
-## Desafio
+## Difícil
 
 **11.** $y' = y - xy^2$. Use $u = \dfrac{1}{y}$ (Bernoulli).
 
@@ -140,11 +140,63 @@
 >
 > E 25 já é perigoso: abaixo de 50 t, um ano ruim basta.
 
+## Muito difícil
+
+**16.** Resolva $y' = (x + y)^2$, $y(0) = 0$.
+
+> [!resposta] Ver a resolução
+>
+> Troque $u = x + y$: $u' = 1 + y' = 1 + u^2$.
+>
+> Separe: $\arctg u = x + c$, com $u(0) = 0$, então $c = 0$.
+>
+> $y = \tg x - x$, até $x = \frac{\pi}{2}$.
+
+**17.** Ache as curvas que cruzam todas as parábolas $y = Cx^2$ em ângulo reto.
+
+> [!resposta] Ver a resolução
+>
+> Nas parábolas, $C = \frac{y}{x^2}$, então $y' = 2Cx = \frac{2y}{x}$.
+>
+> As perpendiculares têm $y' = -\frac{x}{2y}$.
+>
+> Separe: $y^2 = -\frac{x^2}{2} + c$, ou $x^2 + 2y^2 = K$. São **elipses**.
+
+**18.** Um tanque cilíndrico tem um furo embaixo, e a água sai com velocidade proporcional a $\sqrt{h}$. Ele leva 10 minutos para cair de 100 cm a 25 cm. Quanto falta para esvaziar?
+
+> [!resposta] Ver a resolução
+>
+> $h' = -k\sqrt{h}$, então $\sqrt{h} = 10 - \frac{k}{2}t$.
+>
+> Em 10 min, $\sqrt{25} = 5$: a raiz perde 5 em 10 minutos, sempre no mesmo ritmo.
+>
+> Faltam 5: mais **10 minutos**. A última quarta parte demora tanto quanto as três primeiras.
+
+**19.** Um paraquedista de 80 kg cai com freio do ar $cv^2$ e chega a 50 m/s no máximo. Quanto tempo leva até 25 m/s? Use $g = 10$.
+
+> [!resposta] Ver a resolução
+>
+> No limite, $cv^2 = mg$. Então $v' = g\left(1 - \frac{v^2}{V^2}\right)$, com $V = 50$.
+>
+> Separe, com frações parciais: $t = \frac{V}{2g}\ln\frac{V + v}{V - v}$.
+>
+> $\frac{50}{20}\ln\frac{75}{25} = 2,5 \cdot 1,0986 \approx 2,75$ s
+
+**20.** Um corpo é achado às 22 h com 30 °C, em uma sala a 20 °C. Às 23 h, tem 28 °C. Vivo, tinha 37 °C. A que horas morreu?
+
+> [!resposta] Ver a resolução
+>
+> A diferença para a sala: de 10 para 8 em uma hora. Fator $0,8$ por hora.
+>
+> Na morte, a diferença era 17: $10 = 17 \cdot 0,8^t$.
+>
+> $t = \frac{\ln(1,7)}{\ln(1,25)} \approx 2,38$ h antes das 22 h: perto das **19h37**.
+
 ## Errou algum? Volte aqui
 
-- **1, 3, 8, 12 e 13:** [Crescimento e decaimento exponencial](/conceitos/crescimento-e-decaimento-exponencial)
-- **2 e 4:** [Equações separáveis](/conceitos/equacoes-separaveis)
+- **1, 3, 8, 12, 13 e 20:** [Crescimento e decaimento exponencial](/conceitos/crescimento-e-decaimento-exponencial)
+- **2, 4, 17, 18 e 19:** [Equações separáveis](/conceitos/equacoes-separaveis)
 - **5 e 15:** [Equação logística: crescimento com limite](/conceitos/equacao-logistica)
 - **6, 7 e 10:** [Equações lineares de primeira ordem e o fator integrante](/conceitos/equacoes-lineares-de-primeira-ordem)
 - **9:** [Equações exatas](/conceitos/equacoes-exatas)
-- **11 e 14:** [Substituições: homogêneas e Bernoulli](/conceitos/substituicoes-em-equacoes-diferenciais)
+- **11, 14 e 16:** [Substituições: homogêneas e Bernoulli](/conceitos/substituicoes-em-equacoes-diferenciais)

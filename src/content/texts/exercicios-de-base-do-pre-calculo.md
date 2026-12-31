@@ -2,7 +2,7 @@
 >
 > Ler a resolução parece aprender, mas só parece. Tente **no papel** primeiro, mesmo que trave. Travar mostra exatamente o que falta. Depois abra a resposta e compare o caminho, não só o número final.
 
-## Aquecimento
+## Fácil
 
 **1.** Negue a frase: “chove **e** faz frio”.
 
@@ -58,7 +58,7 @@
 >
 > Confira: $5 \cdot (-5) + 8 = -17$ e $2 \cdot (-5) - 7 = -17$.
 
-## Para firmar
+## Médio
 
 **6.** Um tênis de R\$ 400 subiu 20% e depois entrou em promoção com 20% de desconto. Voltou ao preço de antes?
 
@@ -124,7 +124,7 @@
 >
 > $x = 5$ ou $x = -2$.
 
-## Desafio
+## Difícil
 
 **11.** Em uma pesquisa com 100 pessoas, 60 usam o aplicativo A, 45 usam o B e 15 não usam nenhum. Quantas usam os dois?
 
@@ -194,17 +194,69 @@
 >
 > Divida por 2: $1 \le x \le 4$.
 
+## Muito difícil
+
+**16.** Um sorvete derreteu e perdeu 20% do peso. Que porcentagem do peso **atual** é preciso acrescentar para voltar ao original?
+
+> [!resposta] Ver a resolução
+>
+> De 100 para 80. Faltam 20, mas agora a base é **80**.
+>
+> $\frac{20}{80} = 25\%$.
+>
+> Cair 20% pede subir 25%, porque a base ficou menor.
+
+**17.** Três regras: “se chove, levo guarda-chuva”, “se levo guarda-chuva, não vou de bicicleta” e “hoje fui de bicicleta”. Choveu?
+
+> [!resposta] Ver a resolução
+>
+> Ande de trás para a frente. Fui de bicicleta, então **não** levei guarda-chuva.
+>
+> Não levei, então **não** chovia.
+>
+> Usamos a contrapositiva duas vezes. Resposta: não choveu (quando saí).
+
+**18.** Simplifique $\sqrt{7 + 4\sqrt{3}}$.
+
+> [!resposta] Ver a resolução
+>
+> Procure um quadrado escondido: $(a + b\sqrt{3})^2 = a^2 + 3b^2 + 2ab\sqrt{3}$.
+>
+> Preciso de $2ab = 4$ e $a^2 + 3b^2 = 7$: $a = 2$ e $b = 1$.
+>
+> $\sqrt{(2 + \sqrt{3})^2} = 2 + \sqrt{3}$
+
+**19.** Resolva $\lvert x - 3 \rvert + \lvert x + 1 \rvert = 6$.
+
+> [!resposta] Ver a resolução
+>
+> “A soma das distâncias até 3 e até $-1$ é 6.” Entre os dois, a soma é sempre 4: não serve.
+>
+> Fora, sobram 2, divididos em ida e volta: ande **1** para fora de cada ponta.
+>
+> $x = 4$ ou $x = -2$. Confira: $1 + 5 = 6$.
+
+**20.** Ana faz um muro em 6 horas, e Bia, em 4. Trabalham juntas por 1 hora, e Ana vai embora. Quanto tempo Bia ainda leva?
+
+> [!resposta] Ver a resolução
+>
+> Por hora: Ana faz $\frac{1}{6}$ e Bia, $\frac{1}{4}$. Juntas: $\frac{5}{12}$.
+>
+> Falta $\frac{7}{12}$.
+>
+> Bia: $\frac{7}{12} \div \frac{1}{4} = \frac{7}{3}$ h, ou **2h20**.
+
 ## Errou algum? Volte aqui
 
-- **1:** [Lógica booleana](/conceitos/logica-booleana)
+- **1 e 17:** [Lógica booleana](/conceitos/logica-booleana)
 - **2 e 11:** [Conjuntos e operações](/conceitos/conjuntos-e-operacoes)
-- **3 e 6:** [Frações, razões e porcentagem](/conceitos/fracoes-razoes-e-porcentagem)
+- **3, 6 e 16:** [Frações, razões e porcentagem](/conceitos/fracoes-razoes-e-porcentagem)
 - **7:** [Conjuntos numéricos](/conceitos/conjuntos-numericos)
-- **8:** [Regra de três](/conceitos/regra-de-tres)
+- **8 e 20:** [Regra de três](/conceitos/regra-de-tres)
 - **4 e 12:** [Propriedades das potências](/conceitos/propriedades-das-potencias)
-- **9:** [Potências e raízes](/conceitos/potencias-e-raizes)
+- **9 e 18:** [Potências e raízes](/conceitos/potencias-e-raizes)
 - **13:** [Expressões algébricas e fatoração](/conceitos/expressoes-algebricas-e-fatoracao)
-- **5:** [Equações do primeiro grau](/conceitos/equacoes-do-primeiro-grau)
-- **10:** [Equações do segundo grau](/conceitos/equacoes-do-segundo-grau)
+- **5:** [Equações do 1º grau](/conceitos/equacoes-do-primeiro-grau)
+- **10:** [Equações do 2º grau](/conceitos/equacoes-do-segundo-grau)
 - **14:** [Inequações](/conceitos/inequacoes)
-- **15:** [Módulo](/conceitos/modulo-valor-absoluto)
+- **15 e 19:** [Módulo (valor absoluto)](/conceitos/modulo-valor-absoluto)

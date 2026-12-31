@@ -14,7 +14,7 @@ ponto ambar: 0 0
 ponto ambar: 4 4
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** Ache os pontos críticos de $f(x) = x^2 - 10x + 3$.
 
@@ -52,7 +52,7 @@ ponto ambar: 4 4
 >
 > $\frac{e^x}{1} \to 1$
 
-## Para firmar
+## Médio
 
 **6.** Ache o $c$ do valor médio para $f(x) = x^3$ em $[0, 3]$.
 
@@ -98,7 +98,7 @@ ponto ambar: 4 4
 >
 > Em $x = 0$ há um bico. De fato, a derivada só vale $-1$ ou $1$, nunca zero.
 
-## Desafio
+## Difícil
 
 **11.** Mostre que $x^3 + 3x + 1 = 0$ tem **uma única** raiz real.
 
@@ -142,9 +142,59 @@ ponto ambar: 4 4
 >
 > Se $\ln y \to 0$, então $y \to e^0 = 1$.
 
+## Muito difícil
+
+**16.** Mostre que $e^x \ge 1 + x$ para todo $x$.
+
+> [!resposta] Ver a resolução
+>
+> Seja $g(x) = e^x - 1 - x$. $g'(x) = e^x - 1$ é negativa antes de 0 e positiva depois.
+>
+> Então $g$ desce até $x = 0$ e sobe depois: o menor valor é $g(0) = 0$.
+>
+> Logo, $g(x) \ge 0$ sempre.
+
+**17.** $\displaystyle\lim_{x \to 0} \left(\frac{1}{x} - \frac{1}{e^x - 1}\right)$
+
+> [!resposta] Ver a resolução
+>
+> $\infty - \infty$: junte em uma fração. $\frac{e^x - 1 - x}{x(e^x - 1)}$, que é $\frac{0}{0}$.
+>
+> L'Hôpital: $\frac{e^x - 1}{e^x - 1 + xe^x}$. De novo: $\frac{e^x}{2e^x + xe^x} \to \frac{1}{2}$.
+
+**18.** Quantas raízes reais tem $e^x = 3x$?
+
+> [!resposta] Ver a resolução
+>
+> $g(x) = e^x - 3x$, com $g'(x) = e^x - 3 = 0$ só em $x = \ln 3$.
+>
+> O mínimo é $g(\ln 3) = 3 - 3\ln 3 \approx -0,30 < 0$, e dos dois lados $g$ vai para $+\infty$.
+>
+> Cruza uma vez de cada lado: **duas**. Três, Rolle não deixaria.
+
+**19.** $f(0) = 0$ e $\lvert f'(x) \rvert \le \lvert f(x) \rvert$ em $[0, \frac{1}{2}]$. Mostre que $f$ é zero ali.
+
+> [!resposta] Ver a resolução
+>
+> Seja $M$ o maior valor de $\lvert f \rvert$ no intervalo, em algum $p$.
+>
+> Valor médio: $M = \lvert f(p) - f(0) \rvert = \lvert f'(c) \rvert \cdot p \le M \cdot \frac{1}{2}$.
+>
+> $M \le \frac{M}{2}$ só é possível com $M = 0$.
+
+**20.** Um carro anda 100 km em 1 hora, parado no começo e no fim. Mostre que, em algum momento, a aceleração (em módulo) foi de pelo menos 400 km/h².
+
+> [!resposta] Ver a resolução
+>
+> Suponha sempre menor que 400. Na primeira meia hora, $v < 400t$; na segunda, $v < 400(1 - t)$.
+>
+> A distância é menor que a área desse triângulo: $\frac{1 \cdot 200}{2} = 100$ km.
+>
+> Mas ele andou 100. Contradição.
+
 ## Errou algum? Volte aqui
 
 - **1, 2 e 7:** [Pontos críticos e o teorema de Fermat](/conceitos/teorema-de-fermat-e-pontos-criticos)
-- **3, 10 e 11:** [Teorema de Rolle](/conceitos/teorema-de-rolle)
-- **4, 6 e 13:** [Teorema do valor médio](/conceitos/teorema-do-valor-medio)
-- **5, 8, 9, 12, 14 e 15:** [Regra de L'Hôpital](/conceitos/regra-de-lhopital)
+- **3, 10, 11 e 18:** [Teorema de Rolle](/conceitos/teorema-de-rolle)
+- **4, 6, 13, 16, 19 e 20:** [Teorema do valor médio](/conceitos/teorema-do-valor-medio)
+- **5, 8, 9, 12, 14, 15 e 17:** [Regra de L'Hôpital](/conceitos/regra-de-lhopital)

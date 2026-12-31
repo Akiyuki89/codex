@@ -14,7 +14,7 @@ passo: Redemoinho: divergente zero, e rotacional positivo.
 campo lilas: 0-y x 1
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** Divergente de $(5x, 2y)$.
 
@@ -46,7 +46,7 @@ campo lilas: 0-y x 1
 >
 > Divergente: **número**. Rotacional, em 3D: **vetor**, que aponta no eixo do giro.
 
-## Para firmar
+## Médio
 
 **6.** Rotacional de $(yz, xz, xy)$.
 
@@ -86,7 +86,7 @@ campo lilas: 0-y x 1
 >
 > Terceira: rotacional de um número. **Não.**
 
-## Desafio
+## Difícil
 
 **11.** Existe campo $\vec{G}$ com $\nabla \times \vec{G} = (x, y, z)$?
 
@@ -128,8 +128,60 @@ campo lilas: 0-y x 1
 >
 > Aqui sai mais do que entra. **Impossível**: ou o cano estreita, ou entra água no meio.
 
+## Muito difícil
+
+**16.** Para que $n$ o campo $r^n(x, y, z)$ não tem fontes fora da origem?
+
+> [!resposta] Ver a resolução
+>
+> $\frac{\partial}{\partial x}(r^n x) = r^n + nr^{n-2}x^2$.
+>
+> Somando as três: $3r^n + nr^{n-2} \cdot r^2 = (3 + n)r^n$.
+>
+> Zero só em $n = -3$. É o campo da gravidade e o da carga elétrica.
+
+**17.** Mostre que $\nabla \cdot (f\vec{F}) = \nabla f \cdot \vec{F} + f\, \nabla \cdot \vec{F}$.
+
+> [!resposta] Ver a resolução
+>
+> Na primeira componente: $(fP)_x = f_xP + fP_x$.
+>
+> As outras duas são iguais, com $y$ e $z$.
+>
+> Junte: os termos com derivada de $f$ formam $\nabla f \cdot \vec{F}$, e os outros, $f$ vezes o divergente.
+
+**18.** Ache todas as funções $f(r)$ harmônicas no plano que dependem só da distância $r$ até a origem.
+
+> [!resposta] Ver a resolução
+>
+> No plano, o laplaciano de $f(r)$ é $f'' + \frac{f'}{r} = \frac{(rf')'}{r}$.
+>
+> Zero: $rf' = a$, então $f' = \frac{a}{r}$.
+>
+> $f = a\ln r + b$. É o potencial de um fio carregado visto de cima.
+
+**19.** Ache um campo $\vec{G}$ com $\nabla \times \vec{G} = (0, 0, 2x)$.
+
+> [!resposta] Ver a resolução
+>
+> Primeiro, a condição: o divergente de $(0, 0, 2x)$ é 0. Pode existir.
+>
+> Só a terceira componente importa: $Q_x - P_y = 2x$.
+>
+> $\vec{G} = (0, x^2, 0)$ serve. Somar um gradiente qualquer dá outra resposta certa.
+
+**20.** Um fluido gira com velocidade $\vec{v} = \omega(r) \cdot (-y, x)$. Que $\omega(r)$ dá rotacional zero fora do centro, mesmo com tudo girando?
+
+> [!resposta] Ver a resolução
+>
+> $Q_x - P_y = 2\omega + r\omega'$.
+>
+> Zero: $\frac{\omega'}{\omega} = -\frac{2}{r}$, então $\omega = \frac{c}{r^2}$.
+>
+> As voltas de fora são mais lentas, na medida certa: uma folha dá a volta no ralo **sem girar** em torno de si.
+
 ## Errou algum? Volte aqui
 
-- **1, 2, 5, 8 e 15:** [Divergente](/conceitos/divergente)
-- **3, 7 e 12:** [Rotacional](/conceitos/rotacional)
-- **4, 6, 9, 10, 11, 13 e 14:** [Propriedades do operador nabla e o laplaciano](/conceitos/propriedades-do-operador-nabla)
+- **1, 2, 5, 8, 15 e 16:** [Divergente](/conceitos/divergente)
+- **3, 7, 12, 19 e 20:** [Rotacional](/conceitos/rotacional)
+- **4, 6, 9, 10, 11, 13, 14, 17 e 18:** [Propriedades do operador nabla e o laplaciano](/conceitos/propriedades-do-operador-nabla)

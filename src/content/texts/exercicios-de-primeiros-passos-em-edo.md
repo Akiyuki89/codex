@@ -14,7 +14,7 @@ curva verde: 2+(p-2)*exp(-x) 0 5.3
 ponto verde: 0 p
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** Qual é a ordem de $y'' + 3(y')^4 = x^5$?
 
@@ -48,7 +48,7 @@ ponto verde: 0 p
 >
 > Onde $y' = 0$: $y = 0$ e $y = 3$.
 
-## Para firmar
+## Médio
 
 **6.** Quais equilíbrios do exercício 5 são estáveis?
 
@@ -90,7 +90,7 @@ ponto verde: 0 p
 >
 > Duas soluções não se cruzam, porque em cada ponto passa **uma só**. Quem começa positivo fica positivo.
 
-## Desafio
+## Difícil
 
 **11.** Um tanque tem 100 L de água pura. Entram 2 L por minuto com 3 g de sal por litro, e sai o mesmo tanto da mistura. Escreva a equação do sal.
 
@@ -136,8 +136,64 @@ ponto verde: 0 p
 >
 > As soluções são $y = Cx$: as **retas que saem do centro**. Faz sentido: são os raios.
 
+## Muito difícil
+
+**16.** Que curvas têm a tangente, em cada ponto, passando também por $(0, 1)$?
+
+> [!resposta] Ver a resolução
+>
+> A inclinação até $(0, 1)$ é $\frac{y - 1}{x}$. Então $y' = \frac{y - 1}{x}$.
+>
+> Separe: $\ln\lvert y - 1 \rvert = \ln\lvert x \rvert + c$.
+>
+> $y = 1 + Cx$: as próprias **retas** que passam pelo ponto. Faz sentido!
+
+**17.** $y' = y^2$, $y(0) = 1$. Até que $x$ a solução existe?
+
+> [!resposta] Ver a resolução
+>
+> Separe: $-\frac{1}{y} = x - 1$, então $y = \frac{1}{1 - x}$.
+>
+> Em $x = 1$, ela vai para o infinito.
+>
+> Existe só para $x < 1$. A equação é bem-comportada, mas a solução **explode** em tempo finito.
+
+**18.** Um aquecedor segue $y' = a - y^2$. Conforme $a$ passa de negativo a positivo, o que acontece com os equilíbrios?
+
+> [!resposta] Ver a resolução
+>
+> $y^2 = a$. Com $a < 0$, nenhum: $y$ cai sem parar.
+>
+> Com $a = 0$, um só, meio estável.
+>
+> Com $a > 0$, dois: $\sqrt{a}$ estável e $-\sqrt{a}$ instável.
+>
+> Os equilíbrios **nascem em par**. Isso se chama bifurcação.
+
+**19.** Sem resolver, mostre que a solução de $y' = \operatorname{sen}(y)$, com $y(0) = 1$, nunca passa de $\pi$.
+
+> [!resposta] Ver a resolução
+>
+> $y = \pi$ é solução constante, porque $\operatorname{sen}\pi = 0$.
+>
+> Pela unicidade, duas soluções não se tocam. Quem começa em 1 fica preso entre as constantes $0$ e $\pi$.
+>
+> Ali $\operatorname{sen} y > 0$: ela sobe sempre e se aproxima de $\pi$, sem chegar.
+
+**20.** Neva sem parar, no mesmo ritmo, desde antes do meio-dia. Um limpador sai às 12 h e anda 2 km na primeira hora e 1 km na segunda. A velocidade é inversamente proporcional à altura da neve. A que horas começou a nevar?
+
+> [!resposta] Ver a resolução
+>
+> Começou $T$ horas antes do meio-dia. A altura cresce com $t + T$, então $x' = \frac{k}{t + T}$.
+>
+> Primeira hora: $k\ln\frac{1 + T}{T} = 2$. Segunda: $k\ln\frac{2 + T}{1 + T} = 1$.
+>
+> $\frac{1 + T}{T} = \left(\frac{2 + T}{1 + T}\right)^2$ dá $T^2 + T - 1 = 0$: $T \approx 0,618$ h.
+>
+> Perto das **11h23**.
+
 ## Errou algum? Volte aqui
 
-- **1, 2, 3, 7, 8, 9, 11, 14 e 15:** [O que é uma equação diferencial](/conceitos/o-que-e-uma-equacao-diferencial)
-- **4, 5, 6 e 13:** [Campo de direções](/conceitos/campo-de-direcoes)
-- **10 e 12:** [Teorema de existência e unicidade](/conceitos/teorema-de-existencia-e-unicidade)
+- **1, 2, 3, 7, 8, 9, 11, 14, 15, 16 e 20:** [O que é uma equação diferencial](/conceitos/o-que-e-uma-equacao-diferencial)
+- **4, 5, 6, 13 e 18:** [Campo de direções](/conceitos/campo-de-direcoes)
+- **10, 12, 17 e 19:** [Teorema de existência e unicidade](/conceitos/teorema-de-existencia-e-unicidade)

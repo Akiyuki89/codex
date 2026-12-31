@@ -13,7 +13,7 @@ superficie verde: 0.7*(x^2-y^2) -1.1 1.1 -1.1 1.1
 ponto3 ambar: 0 0 0
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** Ache o ponto crítico de $f(x, y) = x^2 + y^2 - 2x - 8y$.
 
@@ -49,7 +49,7 @@ ponto3 ambar: 0 0 0
 >
 > $(4, 2) - 0,25 \cdot (8, 4) = (2, 1)$
 
-## Para firmar
+## Médio
 
 **6.** Ache e classifique os críticos de $f(x, y) = x^3 + y^2 - 12x$.
 
@@ -97,7 +97,7 @@ ponto3 ambar: 0 0 0
 >
 > $4 \times 4 \times 2$ cm. A altura é metade do lado.
 
-## Desafio
+## Difícil
 
 **11.** Ache e classifique os críticos de $f(x, y) = x^3 + y^3 - 3xy$.
 
@@ -147,10 +147,64 @@ ponto3 ambar: 0 0 0
 >
 > Acima de $0,04$, o $y$ salta cada vez mais longe. É o vale estreito que manda no passo.
 
+## Muito difícil
+
+**16.** Ache a reta $y = ax + b$ que melhor passa por $(0, 1)$, $(1, 3)$ e $(2, 4)$, somando os quadrados dos erros.
+
+> [!resposta] Ver a resolução
+>
+> $E = (b - 1)^2 + (a + b - 3)^2 + (2a + b - 4)^2$.
+>
+> $E_a = 0$: $5a + 3b = 11$. $E_b = 0$: $3a + 3b = 8$.
+>
+> $a = \frac{3}{2}$ e $b = \frac{7}{6}$. É assim que se acha a reta da regressão.
+
+**17.** Ache o máximo e o mínimo de $x + 2y + 2z$ na esfera $x^2 + y^2 + z^2 = 9$.
+
+> [!resposta] Ver a resolução
+>
+> Lagrange: $(1, 2, 2) = 2\lambda(x, y, z)$. O ponto aponta na direção de $(1, 2, 2)$, que tem tamanho 3.
+>
+> Raio 3: os pontos são $\pm(1, 2, 2)$.
+>
+> Máximo $1 + 4 + 4 = 9$ e mínimo $-9$.
+
+**18.** $f(x, y) = (y - x^2)(y - 3x^2)$. Em toda reta que passa pela origem, ela tem mínimo em $(0, 0)$. A origem é um mínimo?
+
+> [!resposta] Ver a resolução
+>
+> Ande pela parábola $y = 2x^2$: $f = (x^2)(-x^2) = -x^4 < 0$.
+>
+> Bem perto da origem há valores negativos, e $f(0, 0) = 0$.
+>
+> **Não é** mínimo. Testar todas as retas não basta.
+
+**19.** Mostre, com Lagrange, que a média geométrica de três números positivos nunca passa da média aritmética.
+
+> [!resposta] Ver a resolução
+>
+> Fixe a soma $x + y + z = S$ e maximize $xyz$.
+>
+> $yz = xz = xy = \lambda$, então $x = y = z = \frac{S}{3}$. Na borda, algum é zero e o produto também.
+>
+> $xyz \le \left(\frac{S}{3}\right)^3$, e a raiz cúbica dá $\sqrt[3]{xyz} \le \frac{x + y + z}{3}$.
+
+**20.** Ache os pontos de $x^2 + xy + y^2 = 3$ mais perto e mais longe da origem.
+
+> [!resposta] Ver a resolução
+>
+> Lagrange em $x^2 + y^2$: $2x = \lambda(2x + y)$ e $2y = \lambda(x + 2y)$.
+>
+> Some e subtraia: ou $x = y$, ou $x = -y$.
+>
+> $x = y$: $3x^2 = 3$, pontos $\pm(1, 1)$, distância $\sqrt{2}$.
+>
+> $x = -y$: $x^2 = 3$, pontos $\pm(\sqrt{3}, -\sqrt{3})$, distância $\sqrt{6}$.
+
 ## Errou algum? Volte aqui
 
-- **1 e 4:** [Pontos críticos e ponto de sela](/conceitos/pontos-criticos-em-varias-variaveis)
-- **2, 3, 6, 11 e 12:** [Teste da segunda derivada: a Hessiana](/conceitos/teste-da-hessiana)
+- **1, 4 e 16:** [Pontos críticos e ponto de sela](/conceitos/pontos-criticos-em-varias-variaveis)
+- **2, 3, 6, 11, 12 e 18:** [Teste da segunda derivada: a Hessiana](/conceitos/teste-da-hessiana)
 - **9 e 10:** [Máximos e mínimos em uma região fechada](/conceitos/maximos-e-minimos-em-uma-regiao)
-- **7, 8, 13 e 14:** [Multiplicadores de Lagrange](/conceitos/multiplicadores-de-lagrange)
+- **7, 8, 13, 14, 17, 19 e 20:** [Multiplicadores de Lagrange](/conceitos/multiplicadores-de-lagrange)
 - **5 e 15:** [Gradiente descendente: descer a montanha](/conceitos/gradiente-descendente-no-calculo)

@@ -13,7 +13,7 @@ curva ambar: (4-2*a)*(x-a)+4*a-a^2
 ponto lilas: a 4*a-a^2
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** Uma planta tinha 12 cm na semana 2 e 27 cm na semana 7. Qual foi a taxa média?
 
@@ -49,7 +49,7 @@ ponto lilas: a 4*a-a^2
 >
 > No bico, em $x = -2$. À esquerda a inclinação é $-1$, e à direita, $1$.
 
-## Para firmar
+## Médio
 
 **6.** Derive $f(x) = 3x^2$ pela definição.
 
@@ -99,7 +99,7 @@ ponto lilas: a 4*a-a^2
 >
 > $x^2 = 4$: $x = 2$ ou $x = -2$.
 
-## Desafio
+## Difícil
 
 **11.** Derive $f(x) = \dfrac{1}{x}$ pela definição.
 
@@ -151,11 +151,65 @@ ponto lilas: a 4*a-a^2
 >
 > **Não** é derivável: a tangente fica em pé. Contínua não basta.
 
+## Muito difícil
+
+**16.** $f(x) = x\lvert x \rvert$ é derivável em 0? Qual é a derivada?
+
+> [!resposta] Ver a resolução
+>
+> $\frac{h\lvert h \rvert}{h} = \lvert h \rvert \to 0$: **é** derivável, com $f'(0) = 0$.
+>
+> Para $x > 0$ é $x^2$, e para $x < 0$, $-x^2$.
+>
+> Nos dois lados, $f'(x) = 2\lvert x \rvert$.
+
+**17.** Sabendo que $f'(3) = 5$, calcule $\displaystyle\lim_{h \to 0} \frac{f(3 + 2h) - f(3 - h)}{h}$.
+
+> [!resposta] Ver a resolução
+>
+> Some e tire $f(3)$: $\frac{f(3 + 2h) - f(3)}{h} + \frac{f(3) - f(3 - h)}{h}$.
+>
+> O primeiro é $2 \cdot f'(3) = 10$. O segundo é $f'(3) = 5$.
+>
+> Total: **15**.
+
+**18.** Ache a reta tangente às duas parábolas $y = x^2$ e $y = (x - 2)^2 + 4$ ao mesmo tempo.
+
+> [!resposta] Ver a resolução
+>
+> Tangente à primeira em $a$: $y = 2ax - a^2$. À segunda, em $b$: $y = 2(b - 2)x - b^2 + 8$.
+>
+> Inclinações iguais: $a = b - 2$. Alturas iguais: $a^2 = b^2 - 8$.
+>
+> $(b - 2)^2 = b^2 - 8$: $b = 3$ e $a = 1$.
+>
+> $y = 2x - 1$
+
+**19.** Mostre que a derivada de uma função par é ímpar.
+
+> [!resposta] Ver a resolução
+>
+> $f'(-x) = \lim \frac{f(-x + h) - f(-x)}{h} = \lim \frac{f(x - h) - f(x)}{h}$, porque $f$ é par.
+>
+> Troque $k = -h$: $-\lim \frac{f(x + k) - f(x)}{k} = -f'(x)$.
+>
+> No desenho: se à direita sobe, à esquerda desce igual.
+
+**20.** $f(x) = x^2\operatorname{sen}\frac{1}{x}$, com $f(0) = 0$. É derivável em 0? A derivada é contínua ali?
+
+> [!resposta] Ver a resolução
+>
+> $\frac{h^2\operatorname{sen}(1/h)}{h} = h\operatorname{sen}\frac{1}{h} \to 0$: **sim**, $f'(0) = 0$.
+>
+> Fora do zero: $f'(x) = 2x\operatorname{sen}\frac{1}{x} - \cos\frac{1}{x}$. O cosseno não para de balançar.
+>
+> A derivada existe em todo lugar, mas **não é contínua** em 0.
+
 ## Errou algum? Volte aqui
 
 - **1 e 3:** [Taxa de variação média e instantânea](/conceitos/taxa-de-variacao)
 - **2 e 4:** [O que é a derivada](/conceitos/o-que-e-a-derivada)
-- **6, 11 e 13:** [Calcular a derivada pela definição](/conceitos/derivada-pela-definicao)
-- **7, 8, 10 e 14:** [Reta tangente e reta normal](/conceitos/reta-tangente-e-reta-normal)
-- **5, 12 e 15:** [Quando a derivada não existe](/conceitos/quando-a-derivada-nao-existe)
-- **9:** [Do gráfico da função ao gráfico da derivada](/conceitos/grafico-da-derivada)
+- **6, 11, 13 e 17:** [Calcular a derivada pela definição](/conceitos/derivada-pela-definicao)
+- **7, 8, 10, 14 e 18:** [Reta tangente e reta normal](/conceitos/reta-tangente-e-reta-normal)
+- **5, 12, 15, 16 e 20:** [Quando a derivada não existe](/conceitos/quando-a-derivada-nao-existe)
+- **9 e 19:** [Do gráfico da função ao gráfico da derivada](/conceitos/grafico-da-derivada)

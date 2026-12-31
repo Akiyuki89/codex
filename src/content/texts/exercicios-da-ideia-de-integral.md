@@ -12,7 +12,7 @@ retangulos verde: x^2/4 0 4 n 0.5
 curva ambar: x^2/4
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** $\displaystyle\int (6x^2 - 4x + 5)\, dx$
 
@@ -52,7 +52,7 @@ curva ambar: x^2/4
 >
 > O que há de um lado cancela o do outro: **0**.
 
-## Para firmar
+## Médio
 
 **6.** $f'(x) = 3x^2 - 4$ e $f(2) = 1$. Ache $f$.
 
@@ -98,7 +98,7 @@ curva ambar: x^2/4
 >
 > $\sqrt{1 + x^4}$. Não precisa achar a integral.
 
-## Desafio
+## Difícil
 
 **11.** Qual é a **área total** entre $y = x^2 - 1$ e o eixo, de 0 a 2?
 
@@ -148,12 +148,56 @@ curva ambar: x^2/4
 >
 > (O valor é $0,747$.)
 
+## Muito difícil
+
+**16.** Mostre que $\displaystyle\int_0^{\pi/2} \frac{\operatorname{sen} x}{\operatorname{sen} x + \cos x}\, dx = \frac{\pi}{4}$ sem achar antiderivada.
+
+> [!resposta] Ver a resolução
+>
+> Chame de $I$. Troque $x$ por $\frac{\pi}{2} - x$: seno e cosseno trocam de lugar, e a integral é a mesma.
+>
+> Some as duas: $2I = \int_0^{\pi/2} \frac{\operatorname{sen} x + \cos x}{\operatorname{sen} x + \cos x}\, dx = \frac{\pi}{2}$.
+
+**17.** $\displaystyle\lim_{x \to 0} \frac{1}{x^3}\int_0^x \operatorname{sen}(t^2)\, dt$
+
+> [!resposta] Ver a resolução
+>
+> $\frac{0}{0}$: L'Hôpital. A derivada da integral é $\operatorname{sen}(x^2)$.
+>
+> $\frac{\operatorname{sen}(x^2)}{3x^2} \to \frac{1}{3}$
+
+**18.** Ache $f$ contínua com $\displaystyle\int_0^x f(t)\, dt = x^2 + \int_0^1 f(t)\, dt \cdot x$.
+
+> [!resposta] Ver a resolução
+>
+> A integral de 0 a 1 é um número: chame de $k$. Derive: $f(x) = 2x + k$.
+>
+> Ponha $x = 1$ na original: $k = 1 + k$. **Impossível!**
+>
+> Não existe tal função. Derivar mostra a forma, mas é preciso conferir a equação.
+
+**19.** $\displaystyle\lim_{n \to \infty} \left(\frac{1}{n + 1} + \frac{1}{n + 2} + \cdots + \frac{1}{2n}\right)$
+
+> [!resposta] Ver a resolução
+>
+> Ponha $\frac{1}{n}$ em evidência: $\frac{1}{n}\sum_{k=1}^{n} \frac{1}{1 + k/n}$.
+>
+> É a soma de Riemann de $\int_0^1 \frac{dx}{1 + x} = \ln 2 \approx 0,693$.
+
+**20.** $\displaystyle\int_0^{10} \lfloor x \rfloor\, dx$ e $\displaystyle\int_0^{10} (x - \lfloor x \rfloor)\, dx$
+
+> [!resposta] Ver a resolução
+>
+> Piso: degraus de altura 0, 1, …, 9, todos de largura 1. Soma **45**.
+>
+> A segunda: $\int_0^{10} x\, dx - 45 = 50 - 45 = 5$. São 10 triângulos de área $\frac{1}{2}$.
+
 ## Errou algum? Volte aqui
 
 - **1 e 6:** [Antiderivadas: a derivada ao contrário](/conceitos/antiderivadas)
 - **3 e 14:** [O que é a integral](/conceitos/o-que-e-a-integral)
-- **11:** [Integral definida](/conceitos/integral-definida)
-- **7 e 12:** [Somas de Riemann](/conceitos/somas-de-riemann)
-- **4, 5 e 15:** [Propriedades das integrais](/conceitos/propriedades-das-integrais)
-- **2, 8, 10 e 13:** [Teorema fundamental do cálculo](/conceitos/teorema-fundamental-do-calculo)
+- **11 e 20:** [Integral definida](/conceitos/integral-definida)
+- **7, 12 e 19:** [Somas de Riemann](/conceitos/somas-de-riemann)
+- **4, 5, 15 e 16:** [Propriedades das integrais](/conceitos/propriedades-das-integrais)
+- **2, 8, 10, 13, 17 e 18:** [Teorema fundamental do cálculo](/conceitos/teorema-fundamental-do-calculo)
 - **9:** [Teorema do valor médio para integrais](/conceitos/teorema-do-valor-medio-para-integrais)

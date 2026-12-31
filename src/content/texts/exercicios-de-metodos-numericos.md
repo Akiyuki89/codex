@@ -14,7 +14,7 @@ ponto verde: 2 (1+2/n)^n
 ponto lilas: 2 7.389
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** $y' = x + y$, $y(0) = 1$, $h = 0,1$. Dê um passo de Euler.
 
@@ -50,7 +50,7 @@ ponto lilas: 2 7.389
 >
 > Metade do passo, metade do erro: cerca de $0,03$.
 
-## Para firmar
+## Médio
 
 **6.** $y' = -2y$, $y(0) = 1$. Use Euler com $h = 0,5$ até $x = 1$. Compare com o exato.
 
@@ -94,7 +94,7 @@ ponto lilas: 2 7.389
 >
 > Euler anda pela tangente, então fica **abaixo** do exato.
 
-## Desafio
+## Difícil
 
 **11.** Em $y' = -100y$, para que passos Euler explode?
 
@@ -142,7 +142,61 @@ ponto lilas: 2 7.389
 >
 > Olhar 4 vezes por passo sai muito barato.
 
+## Muito difícil
+
+**16.** Mostre que Euler em $y' = y$, $y(0) = 1$, com $n$ passos até $x = 1$, dá $\left(1 + \frac{1}{n}\right)^n$. O que isso diz?
+
+> [!resposta] Ver a resolução
+>
+> Cada passo multiplica por $1 + h$, com $h = \frac{1}{n}$. São $n$ passos: $\left(1 + \frac{1}{n}\right)^n$.
+>
+> O exato é $e$. Quando $n \to \infty$, Euler chega nele.
+>
+> É a definição de $e$ pelos juros, vista como método numérico.
+
+**17.** Conserte a simulação da mola do exercício 14 mudando só a ordem: primeiro a velocidade, depois a posição **com a velocidade nova**. Dê um passo com $h = 0,1$ e compare a energia.
+
+> [!resposta] Ver a resolução
+>
+> $v = 0 - 0,1 \cdot 1 = -0,1$.
+>
+> $x = 1 + 0,1 \cdot (-0,1) = 0,99$.
+>
+> Energia: $0,9801 + 0,01 = 0,9901$. Ela oscila perto de 1, mas não cresce sem parar.
+>
+> É o Euler **simplético**, usado em jogos e em órbitas de planetas.
+
+**18.** Com dois passos de tamanho $h$, a fórmula $\dfrac{f(x + h) - f(x - h)}{2h}$ erra a derivada quanto? Use Taylor.
+
+> [!resposta] Ver a resolução
+>
+> $f(x \pm h) = f \pm hf' + \frac{h^2}{2}f'' \pm \frac{h^3}{6}f''' + \cdots$
+>
+> Na diferença, os termos pares somem: $2hf' + \frac{h^3}{3}f'''$.
+>
+> Erro $\approx \frac{h^2}{6}f'''$. Metade do passo, um **quarto** do erro. Olhar para os dois lados vale a pena.
+
+**19.** Diminuir $h$ sempre ajuda? O computador arredonda com erro de uns $10^{-16}$. Ache o melhor $h$ para $\dfrac{f(x + h) - f(x)}{h}$, com $f$ e $f''$ perto de 1.
+
+> [!resposta] Ver a resolução
+>
+> Erro da fórmula: $\frac{h}{2}$. Erro do arredondamento: cerca de $\frac{2 \cdot 10^{-16}}{h}$.
+>
+> A soma é mínima quando os dois empatam: $h^2 = 4 \cdot 10^{-16}$.
+>
+> $h = 2 \cdot 10^{-8}$. Menor que isso, **piora**.
+
+**20.** Para que passos $h$ o Euler com passo $h$ em $x'' + x' + x = 0$ (como sistema) não explode?
+
+> [!resposta] Ver a resolução
+>
+> Os autovalores são $\lambda = \frac{-1 \pm i\sqrt{3}}{2}$, de tamanho 1.
+>
+> Cada passo multiplica por $1 + h\lambda$, com tamanho ao quadrado $\left(1 - \frac{h}{2}\right)^2 + \frac{3h^2}{4} = 1 - h + h^2$.
+>
+> Menor que 1: $h < 1$. Em sistemas que giram, o limite é mais apertado.
+
 ## Errou algum? Volte aqui
 
-- **1, 2, 3, 5, 6, 10, 11, 12, 13 e 14:** [Método de Euler](/conceitos/metodo-de-euler)
+- **1, 2, 3, 5, 6, 10, 11, 12, 13, 14, 16, 17, 18, 19 e 20:** [Método de Euler](/conceitos/metodo-de-euler)
 - **4, 7, 8, 9 e 15:** [Método de Runge-Kutta](/conceitos/runge-kutta)

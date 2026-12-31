@@ -2,7 +2,7 @@
 >
 > No escuro, andando em um morro, como saber que chegou ao topo? O chão fica **plano**. A derivada zero avisa isso. Mas o fundo do vale também é plano, então olhe se o chão subia antes e desce depois.
 
-## Aquecimento
+## Fácil
 
 **1.** Onde $f(x) = x^2 - 8x + 5$ cresce?
 
@@ -40,7 +40,7 @@
 >
 > A subida está perdendo força: $P'' < 0$.
 
-## Para firmar
+## Médio
 
 **6.** Ache o máximo e o mínimo de $f(x) = x^3 - 12x$ em $[-3, 5]$.
 
@@ -86,7 +86,7 @@
 >
 > O valor real é $2,154$. Um passo já chegou perto.
 
-## Desafio
+## Difícil
 
 **11.** De uma folha de 24 cm por 24 cm, corta-se um quadrado de lado $x$ em cada canto e dobra-se uma caixa sem tampa. Qual $x$ dá o maior volume?
 
@@ -144,6 +144,60 @@
 >
 > A **4 km** do ponto mais próximo. Tempo: $1,25 + 0,8 = 2,05$ h.
 
+## Muito difícil
+
+**16.** Um corredor de 3 m de largura vira em ângulo reto para outro de 1,5 m. Qual é o maior cano que passa deitado?
+
+> [!resposta] Ver a resolução
+>
+> Tocando a quina, com ângulo $\theta$: $L = \frac{3}{\operatorname{sen}\theta} + \frac{1,5}{\cos\theta}$. O cano precisa caber no **menor** valor de $L$.
+>
+> $L' = 0$ dá $\tg^3\theta = 2$: $\theta \approx 51,6°$.
+>
+> $L = (3^{2/3} + 1,5^{2/3})^{3/2} \approx 6,24$ m
+
+**17.** Um cone de papel é feito cortando uma fatia de um disco de raio $R$. Que altura dá o maior volume?
+
+> [!resposta] Ver a resolução
+>
+> A geratriz é $R$: $r^2 = R^2 - h^2$.
+>
+> $V = \frac{\pi}{3}(R^2 - h^2)h$, e $V' = 0$ dá $R^2 = 3h^2$.
+>
+> $h = \frac{R}{\sqrt{3}} \approx 0,577R$
+
+**18.** Água entra a 2 m³/min em um tanque em forma de cone com a ponta para baixo, de 4 m de altura e 2 m de raio em cima. Com que rapidez o nível sobe quando tem 1 m? E com 3 m?
+
+> [!resposta] Ver a resolução
+>
+> $r = \frac{h}{2}$, então $V = \frac{\pi h^3}{12}$ e $V' = \frac{\pi h^2}{4}h'$.
+>
+> $h' = \frac{8}{\pi h^2}$.
+>
+> Com 1 m: $2,55$ m/min. Com 3 m: $0,28$ m/min. Nove vezes mais devagar.
+
+**19.** A luz anda a $v_1$ no ar e $v_2$ na água. Mostre que o caminho mais rápido cumpre $\frac{\operatorname{sen}\theta_1}{v_1} = \frac{\operatorname{sen}\theta_2}{v_2}$.
+
+> [!resposta] Ver a resolução
+>
+> Alturas $a$ e $b$, distância horizontal $d$, entrando na água em $x$.
+>
+> $T = \frac{\sqrt{a^2 + x^2}}{v_1} + \frac{\sqrt{b^2 + (d - x)^2}}{v_2}$
+>
+> $T' = \frac{x}{v_1\sqrt{a^2 + x^2}} - \frac{d - x}{v_2\sqrt{b^2 + (d - x)^2}} = 0$
+>
+> As frações são os **senos** dos ângulos. É a lei de Snell.
+
+**20.** O método de Newton em $f(x) = \sqrt[3]{x}$, começando em $x = 1$, vai para onde?
+
+> [!resposta] Ver a resolução
+>
+> $x - \frac{x^{1/3}}{\frac{1}{3}x^{-2/3}} = x - 3x = -2x$.
+>
+> $1 \to -2 \to 4 \to -8 \to \cdots$: **foge**, dobrando.
+>
+> Na raiz, a tangente fica em pé, e o método aponta para longe.
+
 ## Errou algum? Volte aqui
 
 - **1:** [Crescimento, decrescimento e o sinal da derivada](/conceitos/crescimento-e-decrescimento)
@@ -151,7 +205,7 @@
 - **5 e 8:** [Concavidade e ponto de inflexão](/conceitos/concavidade-e-ponto-de-inflexao)
 - **3:** [Posição, velocidade e aceleração](/conceitos/velocidade-e-aceleracao)
 - **4:** [Aproximação linear e diferencial](/conceitos/aproximacao-linear)
-- **7, 11, 12 e 15:** [Problemas de otimização](/conceitos/problemas-de-otimizacao)
-- **9 e 13:** [Taxas relacionadas](/conceitos/taxas-relacionadas)
-- **10:** [Método de Newton para achar raízes](/conceitos/metodo-de-newton)
+- **7, 11, 12, 15, 16, 17 e 19:** [Problemas de otimização](/conceitos/problemas-de-otimizacao)
+- **9, 13 e 18:** [Taxas relacionadas](/conceitos/taxas-relacionadas)
+- **10 e 20:** [Método de Newton para achar raízes](/conceitos/metodo-de-newton)
 - **14:** [Esboçar gráficos com derivadas](/conceitos/esbocar-graficos-com-derivadas)

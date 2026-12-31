@@ -13,7 +13,7 @@ segmento neutro: 0 1 3.1416 1
 segmento neutro: 3.1416 -1 6.2832 -1
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** $\mathcal{L}\{5\}$ e $\mathcal{L}\{e^{3t}\}$
 
@@ -45,7 +45,7 @@ segmento neutro: 3.1416 -1 6.2832 -1
 >
 > $u_t = -u$ e $u_{xx} = -u$. **Sim.**
 
-## Para firmar
+## Médio
 
 **6.** Resolva $y' + 3y = 0$, $y(0) = 7$, por Laplace.
 
@@ -85,7 +85,7 @@ segmento neutro: 3.1416 -1 6.2832 -1
 >
 > $\frac{e^{-5s}}{s}$
 
-## Desafio
+## Difícil
 
 **11.** Resolva $y'' + 3y' + 2y = 2$, $y(0) = 0$, $y'(0) = 0$, por Laplace.
 
@@ -133,10 +133,58 @@ segmento neutro: 3.1416 -1 6.2832 -1
 >
 > Metade do comprimento: frequência **dobra**. A nota sobe uma **oitava**.
 
+## Muito difícil
+
+**16.** Ache $\mathcal{L}\{t\operatorname{sen} t\}$ sem fazer integral.
+
+> [!resposta] Ver a resolução
+>
+> Multiplicar por $t$ é derivar em $s$ e trocar o sinal.
+>
+> $-\frac{d}{ds}\left(\frac{1}{s^2 + 1}\right) = \frac{2s}{(s^2 + 1)^2}$
+
+**17.** Resolva $y'' + y = \delta(t - \pi)$, com $y(0) = 0$ e $y'(0) = 1$. O $\delta$ é uma martelada em $t = \pi$, com transformada $e^{-\pi s}$.
+
+> [!resposta] Ver a resolução
+>
+> $(s^2 + 1)Y - 1 = e^{-\pi s}$, então $Y = \frac{1}{s^2 + 1} + \frac{e^{-\pi s}}{s^2 + 1}$.
+>
+> Antes de $\pi$: $y = \operatorname{sen} t$. Depois, soma $\operatorname{sen}(t - \pi) = -\operatorname{sen} t$.
+>
+> Dá **zero** para sempre. A martelada na hora certa parou o balanço.
+
+**18.** A série de Fourier de $f(x) = x^2$ em $[-\pi, \pi]$ é $\dfrac{\pi^2}{3} + 4\displaystyle\sum_{n=1}^{\infty} \frac{(-1)^n}{n^2}\cos nx$. Que soma aparece em $x = 0$?
+
+> [!resposta] Ver a resolução
+>
+> $0 = \frac{\pi^2}{3} + 4\left(-1 + \frac{1}{4} - \frac{1}{9} + \cdots\right)$
+>
+> $1 - \frac{1}{4} + \frac{1}{9} - \frac{1}{16} + \cdots = \frac{\pi^2}{12}$
+
+**19.** Ache $\displaystyle\int_0^{\infty} \frac{\operatorname{sen} t}{t}\, dt$ usando a transformada.
+
+> [!resposta] Ver a resolução
+>
+> Dividir por $t$ é integrar em $s$: $\mathcal{L}\left\{\frac{\operatorname{sen} t}{t}\right\} = \int_s^{\infty} \frac{d\sigma}{\sigma^2 + 1} = \frac{\pi}{2} - \arctg s$.
+>
+> A integral pedida é a transformada com $s \to 0$.
+>
+> $\frac{\pi}{2}$
+
+**20.** A temperatura do chão varia no ano como $\cos(\omega t)$. A uma profundidade $x$, ela é $e^{-ax}\cos(\omega t - ax)$. Ache $a$ em $u_t = ku_{xx}$. O que acontece na profundidade $\frac{\pi}{a}$?
+
+> [!resposta] Ver a resolução
+>
+> $u_t = -\omega e^{-ax}\operatorname{sen}(\omega t - ax)$ e $u_{xx} = -2a^2e^{-ax}\operatorname{sen}(\omega t - ax)$.
+>
+> Então $\omega = 2ka^2$ e $a = \sqrt{\frac{\omega}{2k}}$.
+>
+> Em $x = \frac{\pi}{a}$, o cosseno está ao contrário: lá embaixo é “inverno” quando em cima é verão, com só 4% da variação. Boa adega.
+
 ## Errou algum? Volte aqui
 
 - **1, 2 e 3:** [Transformada de Laplace](/conceitos/transformada-de-laplace)
-- **7, 8 e 10:** [Propriedades da transformada de Laplace](/conceitos/propriedades-da-transformada-de-laplace)
-- **6, 11 e 14:** [Resolver equações com Laplace](/conceitos/resolver-equacoes-com-laplace)
-- **4, 9 e 13:** [Séries de Fourier](/conceitos/series-de-fourier)
-- **5, 12 e 15:** [Equações diferenciais parciais: calor e onda](/conceitos/equacoes-diferenciais-parciais)
+- **7, 8, 10, 16 e 19:** [Propriedades da transformada de Laplace](/conceitos/propriedades-da-transformada-de-laplace)
+- **6, 11, 14 e 17:** [Resolver equações com Laplace](/conceitos/resolver-equacoes-com-laplace)
+- **4, 9, 13 e 18:** [Séries de Fourier](/conceitos/series-de-fourier)
+- **5, 12, 15 e 20:** [Equações diferenciais parciais: calor e onda](/conceitos/equacoes-diferenciais-parciais)

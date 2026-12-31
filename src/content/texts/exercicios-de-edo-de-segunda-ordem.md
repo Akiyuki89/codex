@@ -12,7 +12,7 @@ curva verde: exp(0-c*x/2)*(cos(raiz(1-c^2/4)*x)+c/2/raiz(1-c^2/4)*sen(raiz(1-c^2
 curva neutro: exp(0-c*x/2) 0 12.3
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** $y'' - 5y' + 6y = 0$
 
@@ -52,7 +52,7 @@ curva neutro: exp(0-c*x/2) 0 12.3
 >
 > Polinômio de grau 2, **completo**: $Ax^2 + Bx + C$.
 
-## Para firmar
+## Médio
 
 **6.** $y'' + 2y' + 5y = 0$, $y(0) = 1$, $y'(0) = -1$
 
@@ -98,7 +98,7 @@ curva neutro: exp(0-c*x/2) 0 12.3
 >
 > $\lambda^2 + 4\lambda + 3 = 0$: $-1$ e $-3$. São as mesmas raízes. Tudo vai para o zero.
 
-## Desafio
+## Difícil
 
 **11.** $y'' + 4y = \cos 2x$. O que acontece com o tempo?
 
@@ -148,11 +148,67 @@ curva neutro: exp(0-c*x/2) 0 12.3
 >
 > Resposta: $c \ge 6$.
 
+## Muito difícil
+
+**16.** Resolva $y'' - 2y' + y = e^x$.
+
+> [!resposta] Ver a resolução
+>
+> $r^2 - 2r + 1 = 0$ tem raiz dupla 1: $y_h = (C_1 + C_2x)e^x$.
+>
+> $e^x$ e $xe^x$ já estão ocupados. O chute sobe para $Ax^2e^x$.
+>
+> Substituindo, sobra $2A = 1$.
+>
+> $y = \left(C_1 + C_2x + \frac{x^2}{2}\right)e^x$
+
+**17.** Resolva $x^2y'' - 2y = 0$, para $x > 0$. Tente $y = x^r$.
+
+> [!resposta] Ver a resolução
+>
+> $r(r - 1)x^r - 2x^r = 0$, então $r^2 - r - 2 = 0$.
+>
+> $r = 2$ ou $r = -1$.
+>
+> $y = C_1x^2 + \frac{C_2}{x}$. É uma equação de Euler: os coeficientes seguem a potência.
+
+**18.** Um túnel reto atravessa a Terra pelo centro. Dentro dela, a gravidade é proporcional à distância ao centro. Quanto tempo leva a queda até o outro lado? Raio 6.371 km, $g = 9,8$.
+
+> [!resposta] Ver a resolução
+>
+> $x'' = -\frac{g}{R}x$: é uma **mola**!
+>
+> Período: $2\pi\sqrt{\frac{R}{g}} \approx 5066$ s.
+>
+> Ir até o outro lado é meio período: uns **42 minutos**.
+
+**19.** Um sistema massa-mola perde metade da amplitude a cada 10 balanços. A equação é $x'' + cx' + 4x = 0$, com $c$ pequeno. Estime $c$.
+
+> [!resposta] Ver a resolução
+>
+> A amplitude cai como $e^{-ct/2}$.
+>
+> Com $c$ pequeno, o período é quase $\frac{2\pi}{2} = \pi$. Dez balanços: $t \approx 10\pi$.
+>
+> $\frac{c \cdot 10\pi}{2} = \ln 2$, então $c \approx \frac{0,693}{15,7} \approx 0,044$.
+
+**20.** Coelhos e raposas: $x' = x(3 - y)$ e $y' = y(x - 2)$. Ache os equilíbrios e descreva o que acontece perto do que tem os dois vivos.
+
+> [!resposta] Ver a resolução
+>
+> Equilíbrios: $(0, 0)$ e $(2, 3)$.
+>
+> Perto de $(2, 3)$, com $u = x - 2$ e $v = y - 3$: $u' \approx -2v$ e $v' \approx 3u$.
+>
+> Então $u'' = -6u$: **gira**, com período $\frac{2\pi}{\sqrt{6}} \approx 2,57$.
+>
+> Muitos coelhos, depois muitas raposas, depois poucos coelhos… em ciclo.
+
 ## Errou algum? Volte aqui
 
-- **1, 2, 3 e 6:** [Equações lineares homogêneas de segunda ordem](/conceitos/equacoes-lineares-homogeneas-de-segunda-ordem)
-- **4, 8, 13 e 15:** [Massa, mola e amortecimento](/conceitos/massa-mola-e-amortecimento)
-- **5, 7 e 9:** [Coeficientes a determinar](/conceitos/coeficientes-a-determinar)
+- **1, 2, 3, 6 e 17:** [Equações lineares homogêneas de segunda ordem](/conceitos/equacoes-lineares-homogeneas-de-segunda-ordem)
+- **4, 8, 13, 15, 18 e 19:** [Massa, mola e amortecimento](/conceitos/massa-mola-e-amortecimento)
+- **5, 7, 9 e 16:** [Coeficientes a determinar](/conceitos/coeficientes-a-determinar)
 - **12:** [Variação de parâmetros](/conceitos/variacao-de-parametros)
 - **11:** [Oscilação forçada e ressonância](/conceitos/ressonancia)
-- **10 e 14:** [Sistemas de equações diferenciais](/conceitos/sistemas-de-equacoes-diferenciais)
+- **10, 14 e 20:** [Sistemas de equações diferenciais](/conceitos/sistemas-de-equacoes-diferenciais)

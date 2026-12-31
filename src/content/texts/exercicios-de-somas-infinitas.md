@@ -13,7 +13,7 @@ segmento ambar: 0 1 10.6 1
 retangulos verde: 1-0.5^x 0.5 n+0.5 n 0.5
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** Para onde vai a sequência $a_n = \dfrac{6n + 1}{2n - 3}$?
 
@@ -51,7 +51,7 @@ retangulos verde: 1-0.5^x 0.5 n+0.5 n 0.5
 >
 > O valor da série é para onde as somas vão: **5**.
 
-## Para firmar
+## Médio
 
 **6.** Escreva $0,363636\ldots$ como fração, usando série.
 
@@ -91,7 +91,7 @@ retangulos verde: 1-0.5^x 0.5 n+0.5 n 0.5
 >
 > É o molde do número $e$: vai para $e^2 \approx 7,39$.
 
-## Desafio
+## Difícil
 
 **11.** Mostre que a harmônica $1 + \frac{1}{2} + \frac{1}{3} + \cdots$ diverge, agrupando termos.
 
@@ -137,11 +137,61 @@ retangulos verde: 1-0.5^x 0.5 n+0.5 n 0.5
 >
 > Raiz não é negativa: vai para **2**. (Ela sobe sempre e nunca passa de 2, então de fato se acomoda.)
 
+## Muito difícil
+
+**16.** $\displaystyle\sum_{n=1}^{\infty} \frac{2n + 1}{n^2(n + 1)^2}$
+
+> [!resposta] Ver a resolução
+>
+> $\frac{1}{n^2} - \frac{1}{(n + 1)^2} = \frac{(n + 1)^2 - n^2}{n^2(n + 1)^2} = \frac{2n + 1}{n^2(n + 1)^2}$. É ela mesma!
+>
+> Telescópica: sobra só o primeiro, **1**.
+
+**17.** Uma formiga anda 1 cm por minuto em um elástico de 1 m. A cada minuto, o elástico estica mais 1 m, por igual. Ela chega à outra ponta?
+
+> [!resposta] Ver a resolução
+>
+> No minuto $n$, ela anda $\frac{1}{100n}$ da **fração** do elástico. Esticar não muda a fração já andada.
+>
+> Total: $\frac{1}{100}\left(1 + \frac{1}{2} + \frac{1}{3} + \cdots\right)$. A harmônica não tem limite: passa de 1.
+>
+> **Chega**, depois de uns $e^{100}$ minutos. A paciência é infinita também.
+
+**18.** Tire da harmônica todos os termos com algarismo 9 no denominador. A soma ainda é infinita?
+
+> [!resposta] Ver a resolução
+>
+> De 1 a 9 sobram 8 termos, cada um no máximo 1. De 10 a 99, $8 \cdot 9 = 72$, cada um no máximo $\frac{1}{10}$. Depois, $8 \cdot 81$, no máximo $\frac{1}{100}$.
+>
+> Soma menor que $8\left(1 + \frac{9}{10} + \frac{81}{100} + \cdots\right) = 80$. **Converge!**
+>
+> Números grandes quase sempre têm um 9.
+
+**19.** Ache $\displaystyle\sum_{n=1}^{\infty} \frac{F_n}{10^n}$, com $F$ de Fibonacci: $1, 1, 2, 3, 5, 8, \ldots$
+
+> [!resposta] Ver a resolução
+>
+> Chame de $S$. Como $F_n = F_{n-1} + F_{n-2}$: $S = \frac{1}{10} + \frac{S}{10} + \frac{S}{100}$.
+>
+> $S \cdot \frac{89}{100} = \frac{1}{10}$: $S = \frac{10}{89} \approx 0,11236$.
+>
+> Olhe as casas: $0,1\ 1\ 2\ 3\ 5\ \ldots$ com o “vai um” no 8.
+
+**20.** $\displaystyle\lim_{n \to \infty} \sqrt[n]{n!} \cdot \frac{1}{n}$
+
+> [!resposta] Ver a resolução
+>
+> Tire logaritmo: $\frac{1}{n}\sum_{k=1}^{n} \ln\frac{k}{n}$, uma soma de Riemann.
+>
+> $\int_0^1 \ln x\, dx = -1$.
+>
+> O limite é $e^{-1} \approx 0,368$. É a semente da fórmula de Stirling.
+
 ## Errou algum? Volte aqui
 
-- **1, 10 e 15:** [Limite de uma sequência](/conceitos/limite-de-uma-sequencia)
+- **1, 10, 15 e 20:** [Limite de uma sequência](/conceitos/limite-de-uma-sequencia)
 - **3 e 5:** [O que é uma série infinita](/conceitos/o-que-e-uma-serie)
-- **2, 6, 9 e 14:** [Série geométrica](/conceitos/serie-geometrica)
-- **7 e 13:** [Séries telescópicas](/conceitos/series-telescopicas)
-- **4, 11 e 12:** [Série harmônica e séries p](/conceitos/serie-harmonica-e-series-p)
+- **2, 6, 9, 14 e 19:** [Série geométrica](/conceitos/serie-geometrica)
+- **7, 13 e 16:** [Séries telescópicas](/conceitos/series-telescopicas)
+- **4, 11, 12, 17 e 18:** [Série harmônica e séries p](/conceitos/serie-harmonica-e-series-p)
 - **8:** [Propriedades das séries e teste da divergência](/conceitos/propriedades-das-series)

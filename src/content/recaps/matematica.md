@@ -4441,202 +4441,340 @@
 - Antes da conta: de onde vieram os dados?
 
 ## exercicios-de-base-do-pre-calculo
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Desconto em cima de desconto: multiplique, não some.
 - Na inequação, multiplicar por negativo vira o sinal.
 - Módulo é distância: quase sempre dá duas respostas.
 
 ## exercicios-de-funcoes
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Domínio: não divida por zero nem tire raiz de negativo.
 - Na composta, comece sempre pela função de dentro.
 - Mexer dentro do parêntese anda para o lado contrário do sinal.
 
 ## exercicios-de-familias-de-funcoes
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Soma igual por passo é reta. Multiplicação igual por passo é exponencial.
 - Logaritmo responde qual é o expoente.
 - Depois de resolver um logaritmo, confira se não sobrou log de negativo.
 
 ## exercicios-de-angulos-e-triangulos
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Faça o desenho antes da conta, sempre.
 - Pitágoras só vale com ângulo de 90 graus.
 - Sem ângulo reto, use a lei dos senos ou a dos cossenos.
 
 ## exercicios-do-ciclo-trigonometrico
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Meia volta são 180 graus, ou pi radianos.
 - Ângulo grande: tire voltas inteiras primeiro.
 - Cosseno é o quanto anda para o lado, e seno, para cima.
 
 ## exercicios-de-ondas
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Linha do meio: média entre o topo e o fundo.
 - Amplitude: metade da distância entre o topo e o fundo.
 - Período: dois pi dividido pelo número que multiplica o x.
 
 ## exercicios-de-identidades-trigonometricas
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Travou em uma identidade? Troque tudo por seno e cosseno.
 - Seno da soma não é a soma dos senos.
 - Nunca divida os dois lados por seno ou cosseno: some solução.
 
 ## exercicios-de-sequencias-provas-e-numeros
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Do primeiro ao décimo termo são nove passos, não dez.
 - Para derrubar uma afirmação, basta um contraexemplo.
 - Potência enorme em resto: procure o ciclo.
 
 ## exercicios-de-polinomios-sistemas-e-polares
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Resto da divisão por x menos a: troque x por a.
 - Achou a solução do sistema? Confira nas duas equações.
 - Em polares, veja o quadrante antes de confiar no arco tangente.
 
 ## exercicios-de-limites
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Comece sempre trocando o x pelo número.
 - Zero sobre zero não é resposta: é aviso para simplificar.
 - No infinito, só o termo de maior grau manda.
 
 ## exercicios-de-continuidade
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Contínua no ponto: o valor existe, o limite existe e os dois são iguais.
 - Trocou de sinal sem quebrar? Passou pelo zero.
 - Máximo garantido só em intervalo fechado e função contínua.
 
 ## exercicios-da-ideia-de-derivada
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Derivada é a inclinação da curva naquele ponto.
 - Taxa média usa dois pontos. Instantânea, um só.
 - Função subindo, derivada positiva, qualquer que seja a altura.
 
 ## exercicios-de-regras-de-derivacao
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Antes de derivar, diga o nome da regra em voz alta.
 - Derivada do produto não é o produto das derivadas.
 - Na cadeia, não esqueça de multiplicar pela derivada de dentro.
 
 ## exercicios-de-teoremas-das-derivadas
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Antes de usar um teorema, confira se as condições dele valem.
 - Derivada zero é suspeita de topo, não é prova.
 - L'Hôpital só com zero sobre zero ou infinito sobre infinito.
 
 ## exercicios-de-aplicacoes-da-derivada
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Escreva a conta com uma variável só antes de derivar.
 - Em intervalo fechado, confira também as pontas.
 - Nas taxas ligadas, só troque os números depois de derivar.
 
 ## exercicios-da-ideia-de-integral
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Integral conta área embaixo do eixo como negativa.
 - Sem limites, não esqueça o mais C.
 - Confira derivando a resposta: tem de voltar ao começo.
 
 ## exercicios-de-tecnicas-de-integracao
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Viu uma função e a derivada dela juntas? Substituição.
 - Produto de tipos diferentes? Partes.
 - Fração de polinômios? Quebre em frações menores.
 
 ## exercicios-de-aplicacoes-da-integral
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Desenhe a fatia antes de escrever a integral.
 - Área entre curvas: a de cima menos a de baixo.
 - Furo no meio? Tire o disco de dentro do disco de fora.
 
 ## exercicios-de-somas-infinitas
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Sequência é a lista. Série é a soma da lista.
 - Se os termos não vão a zero, a soma explode.
 - Termos indo a zero não garantem soma finita: veja a harmônica.
 
 ## exercicios-de-testes-de-convergencia
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Primeira pergunta: os termos vão a zero?
 - Fatorial ou potência de n: teste da razão.
 - Só polinômios e raízes: compare com uma série p.
 
 ## exercicios-de-funcoes-como-series
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Saiba de cor três séries: exponencial, seno e um sobre um menos x.
 - Troque x por outra coisa em vez de derivar do zero.
 - Nas pontas do intervalo, teste cada uma à parte.
 
 ## exercicios-de-funcoes-de-varias-variaveis
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Curva de nível: todos os pontos com a mesma altura.
 - Dois caminhos com respostas diferentes: o limite não existe.
 - Corte a superfície com um plano para descobrir a forma.
 
 ## exercicios-de-derivadas-parciais
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Na parcial em x, trate o y como um número qualquer.
 - O gradiente aponta para a subida mais forte.
 - Na direção, use sempre um vetor de tamanho 1.
 
 ## exercicios-de-otimizacao-em-varias-variaveis
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Crítico: todas as parciais iguais a zero ao mesmo tempo.
 - Determinante negativo é sela, sem discussão.
 - Com uma regra a cumprir, use Lagrange.
 
 ## exercicios-de-integrais-multiplas
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Desenhe a região antes de escrever os limites.
 - Círculo na região? Vá para polares e não esqueça o r.
 - Integral difícil em uma ordem pode ser fácil na outra.
 
 ## exercicios-de-campos-e-curvas
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Antes de parametrizar, veja se o campo é conservativo.
 - Conservativo: só importam o começo e o fim.
 - Em curva fechada no plano, pense em Green.
 
 ## exercicios-de-divergente-e-rotacional
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Divergente dá um número: quanto brota ali.
 - Rotacional dá um vetor: quanto e em que eixo gira.
 - Divergente do rotacional é sempre zero.
 
 ## exercicios-de-integrais-de-superficie
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Superfície fechada? Gauss costuma resolver em uma linha.
 - Trocar uma tampa complicada por uma plana é permitido em Stokes.
 - Vento paralelo à janela não passa por ela.
 
 ## exercicios-de-primeiros-passos-em-edo
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - A resposta é uma função, não um número.
 - Para conferir, derive e coloque na equação.
 - Equilíbrio é onde a derivada zera.
 
 ## exercicios-de-edo-de-primeira-ordem
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Dá para separar x de y? Separe, é o mais fácil.
 - Forma y linha mais p vezes y: use o fator integrante.
 - Dobra ou cai pela metade em tempo fixo: é exponencial.
 
 ## exercicios-de-edo-de-segunda-ordem
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Troque derivada por potência de r e resolva a equação.
 - Raiz real dá exponencial. Raiz complexa dá balanço.
 - Chute igual à homogênea? Multiplique por x.
 
 ## exercicios-de-transformadas-e-series
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Laplace troca derivada por multiplicação por s.
 - Função par usa cossenos, e função ímpar, senos.
 - No calor, as ondas mais apertadas somem primeiro.
 
 ## exercicios-de-metodos-numericos
-- Cinco para aquecer, cinco para firmar e cinco desafios.
+- Vinte questões, das fáceis às muito difíceis.
 - Novo valor: o antigo mais o passo vezes a inclinação.
 - Em Euler, metade do passo dá metade do erro.
 - Em RK4, metade do passo divide o erro por dezesseis.
+
+## exercicios-de-pontos-e-distancias
+- Vinte questões, das fáceis às muito difíceis.
+- Distância é Pitágoras com as diferenças das coordenadas.
+- Ponto médio é média. Baricentro é média de três.
+- Área zero quer dizer pontos alinhados.
+
+## exercicios-de-vetores-no-plano
+- Vinte questões, das fáceis às muito difíceis.
+- Vetor entre dois pontos: chegada menos saída.
+- Some coordenada com coordenada, nunca os módulos.
+- Para dar o tamanho que quiser, normalize e multiplique.
+
+## exercicios-de-produto-escalar
+- Vinte questões, das fáceis às muito difíceis.
+- Zero quer dizer perpendicular.
+- Positivo, ângulo agudo. Negativo, obtuso.
+- Um vetor vezes ele mesmo dá o módulo ao quadrado.
+
+## exercicios-de-equacoes-da-reta
+- Vinte questões, das fáceis às muito difíceis.
+- Inclinação: quanto sobe dividido por quanto anda.
+- Reta em pé não tem inclinação: escreva x igual a um número.
+- Achou a reta? Teste com um ponto.
+
+## exercicios-de-posicoes-entre-retas
+- Vinte questões, das fáceis às muito difíceis.
+- Paralelas têm a mesma inclinação.
+- Perpendiculares: inverta a inclinação e troque o sinal.
+- A menor distância até uma reta é sempre em pé.
+
+## exercicios-de-regioes-do-plano
+- Vinte questões, das fáceis às muito difíceis.
+- Para saber o lado, teste a origem.
+- Fronteira entra só com maior ou igual, menor ou igual.
+- O melhor valor está sempre em um canto da região.
+
+## exercicios-de-circunferencia
+- Vinte questões, das fáceis às muito difíceis.
+- Forma geral? Complete quadrados para ver o centro.
+- Compare sempre a distância ao centro com o raio.
+- Raio e tangente se encontram em ângulo reto.
+
+## exercicios-de-elipse-hiperbole-e-parabola
+- Vinte questões, das fáceis às muito difíceis.
+- Elipse: a soma das distâncias aos focos não muda.
+- Hipérbole: a diferença não muda.
+- Parábola: distância ao foco igual à distância à diretriz.
+
+## exercicios-de-retas-e-medidas-nas-conicas
+- Vinte questões, das fáceis às muito difíceis.
+- Troque a reta na cônica e conte as soluções.
+- Uma solução só, dupla: tangente.
+- Área da elipse: pi vezes os dois semieixos.
+
+## exercicios-de-reconhecer-conicas
+- Vinte questões, das fáceis às muito difíceis.
+- Sem termo xy: olhe os sinais dos quadrados.
+- Com termo xy: calcule B ao quadrado menos 4AC.
+- Complete os quadrados para achar o centro.
+
+## exercicios-de-curvas-que-rolam
+- Vinte questões, das fáceis às muito difíceis.
+- Some o caminho do centro com o giro em torno dele.
+- Número de bicos: raio grande dividido pelo pequeno.
+- O pé da roda fica parado no instante em que toca o chão.
+
+## exercicios-de-curvas-em-polares
+- Vinte questões, das fáceis às muito difíceis.
+- Faça uma tabela com 0, 90, 180 e 270 graus.
+- Rosácea com número ímpar: esse tanto de pétalas. Par: o dobro.
+- Área em polares: metade da integral de r ao quadrado.
+
+## exercicios-de-curvas-da-natureza
+- Vinte questões, das fáceis às muito difíceis.
+- Corrente pendurada é catenária, não parábola.
+- Hélice: desenrole o cilindro e use Pitágoras.
+- Fractal: o tamanho cresce para sempre em um espaço limitado.
+
+## exercicios-de-movimentos-rigidos
+- Vinte questões, das fáceis às muito difíceis.
+- Giro de 90 graus: troque as coordenadas e o sinal da primeira.
+- Dois espelhos fazem um giro ou uma translação.
+- Número ímpar de espelhos deixa a figura espelhada.
+
+## exercicios-de-mudar-de-tamanho
+- Vinte questões, das fáceis às muito difíceis.
+- Comprimento vezes k, área vezes k ao quadrado.
+- Volume, vezes k ao cubo.
+- Na inversão, as distâncias ao centro multiplicadas dão o raio ao quadrado.
+
+## exercicios-de-outras-lentes
+- Vinte questões, das fáceis às muito difíceis.
+- Polígono regular de n lados tem 2n simetrias.
+- Em um vértice de mosaico, os ângulos somam 360 graus.
+- Pesos baricêntricos somam 1. Todos positivos: dentro.
+
+## exercicios-de-vetores-em-3d
+- Vinte questões, das fáceis às muito difíceis.
+- Produto escalar dá um número; produto vetorial dá um vetor.
+- O tamanho do produto vetorial é a área do paralelogramo.
+- O produto misto é o volume da caixa inclinada.
+
+## exercicios-de-retas-e-planos
+- Vinte questões, das fáceis às muito difíceis.
+- Reta: um ponto e uma direção. Plano: um ponto e uma normal.
+- Os números que multiplicam x, y e z no plano são a normal.
+- Para achar onde fura, coloque a reta dentro da equação do plano.
+
+## exercicios-de-medidas-no-espaco
+- Vinte questões, das fáceis às muito difíceis.
+- A menor distância é sempre na direção perpendicular.
+- Simétrico: ande até o plano e ande outra vez a mesma coisa.
+- Caminho mais curto sobre faces: abra a caixa em uma folha.
+
+## exercicios-de-superficies-redondas
+- Vinte questões, das fáceis às muito difíceis.
+- Esfera: complete o quadrado e leia o centro e o raio.
+- Letra que falta na equação: a figura se repete naquela direção.
+- Cilindro e cone se abrem em uma folha; a esfera, não.
+
+## exercicios-de-quadricas
+- Vinte questões, das fáceis às muito difíceis.
+- Conte os sinais dos quadrados antes de qualquer conta.
+- Na dúvida, corte com um plano e veja que curva aparece.
+- Um sinal negativo: uma folha. Dois sinais negativos: duas folhas.
+
+## exercicios-de-desenhar-na-tela
+- Vinte questões, das fáceis às muito difíceis.
+- Perspectiva é dividir pela distância.
+- A claridade é o cosseno do ângulo entre a normal e a luz.
+- No quatérnio entra a metade do ângulo do giro.
+
+## exercicios-de-geometria-computacional
+- Vinte questões, das fáceis às muito difíceis.
+- O sinal da orientação diz se a curva é à esquerda ou à direita.
+- Número ímpar de cruzamentos: o ponto está dentro.
+- Compare distâncias ao quadrado e economize a raiz.
 
 ## arremesso-previsto
 - Um motor gráfico pequeno, feito do zero, leva pontos do espaço para a tela.

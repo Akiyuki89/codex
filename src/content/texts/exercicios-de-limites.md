@@ -14,7 +14,7 @@ ponto ambar: 2+h 4+h
 aberto neutro: 2 4
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** $\displaystyle\lim_{x \to 3} (2x^2 - 5x + 1)$
 
@@ -54,7 +54,7 @@ aberto neutro: 2 4
 >
 > A fatia vai para **0**.
 
-## Para firmar
+## Médio
 
 **6.** $\displaystyle\lim_{x \to 5} \frac{x^2 - 7x + 10}{x - 5}$
 
@@ -110,7 +110,7 @@ aberto neutro: 2 4
 > 5 \cdot \frac{\operatorname{sen} 5x}{5x} \to 5 \cdot 1 = 5
 > $$
 
-## Desafio
+## Difícil
 
 **11.** $\displaystyle\lim_{x \to 0} x^2 \operatorname{sen}\frac{1}{x}$
 
@@ -164,13 +164,61 @@ aberto neutro: 2 4
 >
 > Escolha $\delta = \frac{\varepsilon}{3}$. Funciona para qualquer $\varepsilon$, então está provado.
 
+## Muito difícil
+
+**16.** $\displaystyle\lim_{x \to 0} \frac{\tg x - \operatorname{sen} x}{x^3}$
+
+> [!resposta] Ver a resolução
+>
+> $\tg x - \operatorname{sen} x = \tg x(1 - \cos x)$.
+>
+> Separe em limites conhecidos: $\frac{\tg x}{x} \cdot \frac{1 - \cos x}{x^2} \to 1 \cdot \frac{1}{2}$.
+>
+> Resposta: $\frac{1}{2}$.
+
+**17.** $\displaystyle\lim_{x \to 1} \frac{\sqrt[3]{x} - 1}{\sqrt{x} - 1}$
+
+> [!resposta] Ver a resolução
+>
+> Troque $x = u^6$, para sumir com as duas raízes: $\frac{u^2 - 1}{u^3 - 1}$.
+>
+> $\frac{(u - 1)(u + 1)}{(u - 1)(u^2 + u + 1)} \to \frac{2}{3}$
+
+**18.** $\displaystyle\lim_{x \to -\infty} \frac{\sqrt{4x^2 + 1}}{x - 3}$
+
+> [!resposta] Ver a resolução
+>
+> Para $x$ negativo, $\sqrt{x^2} = -x$. É aqui que quase todo mundo erra.
+>
+> $\frac{-x\sqrt{4 + \frac{1}{x^2}}}{x(1 - \frac{3}{x})} \to -2$
+
+**19.** Ache $a$ e $b$ para $\displaystyle\lim_{x \to 2} \frac{x^2 + ax + b}{x - 2} = 7$.
+
+> [!resposta] Ver a resolução
+>
+> O de cima precisa zerar em 2, senão explode: $4 + 2a + b = 0$.
+>
+> Então ele é $(x - 2)(x + c)$, e o limite é $2 + c = 7$: $c = 5$.
+>
+> $(x - 2)(x + 5) = x^2 + 3x - 10$: $a = 3$, $b = -10$.
+
+**20.** Um polígono regular de $n$ lados está dentro de um círculo de raio 1. Mostre, com limite, que o perímetro vai para $2\pi$.
+
+> [!resposta] Ver a resolução
+>
+> Cada lado mede $2\operatorname{sen}\frac{\pi}{n}$. Perímetro: $2n\operatorname{sen}\frac{\pi}{n}$.
+>
+> Escreva como $2\pi \cdot \frac{\operatorname{sen}(\pi/n)}{\pi/n}$.
+>
+> Com $n \to \infty$, $\frac{\pi}{n} \to 0$, e a fração vai para 1. Sobra $2\pi$. Arquimedes fez isso com 96 lados.
+
 ## Errou algum? Volte aqui
 
-- **1, 2, 6 e 7:** [Como calcular limites: substituir, fatorar e racionalizar](/conceitos/calcular-limites)
+- **1, 2, 6, 7, 17 e 19:** [Como calcular limites: substituir, fatorar e racionalizar](/conceitos/calcular-limites)
 - **3 e 13:** [Limites laterais](/conceitos/limites-laterais)
 - **4:** [Propriedades dos limites](/conceitos/propriedades-dos-limites)
-- **5 e 8:** [Limites no infinito e assíntotas horizontais](/conceitos/limites-no-infinito)
+- **5, 8 e 18:** [Limites no infinito e assíntotas horizontais](/conceitos/limites-no-infinito)
 - **9:** [Limites infinitos e assíntotas verticais](/conceitos/limites-infinitos)
-- **10, 12 e 14:** [Limites fundamentais: sen x / x e o número e](/conceitos/limites-fundamentais)
+- **10, 12, 14, 16 e 20:** [Limites fundamentais: sen x / x e o número e](/conceitos/limites-fundamentais)
 - **11:** [Teorema do confronto](/conceitos/teorema-do-confronto)
 - **15:** [Definição formal de limite: épsilon e delta](/conceitos/definicao-formal-de-limite)

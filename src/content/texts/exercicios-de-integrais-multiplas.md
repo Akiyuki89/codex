@@ -13,7 +13,7 @@ segmento ambar: a 0 a a
 texto: 0.75 1.25 | y = x
 ```
 
-## Aquecimento
+## Fácil
 
 **1.** $\displaystyle\iint 6\, dA$ no retângulo $[0, 3] \times [0, 4]$
 
@@ -49,7 +49,7 @@ texto: 0.75 1.25 | y = x
 >
 > $dA = r\, dr\, d\theta$. O $r$ existe porque os pedacinhos longe do centro são mais largos.
 
-## Para firmar
+## Médio
 
 **6.** Troque a ordem de $\displaystyle\int_0^4 \int_{\sqrt{y}}^{2} f\, dx\, dy$.
 
@@ -91,7 +91,7 @@ texto: 0.75 1.25 | y = x
 >
 > O tamanho é 2: cada área em $(u, v)$ **dobra** em $(x, y)$.
 
-## Desafio
+## Difícil
 
 **11.** $\displaystyle\int_0^1 \int_x^1 e^{y^2}\, dy\, dx$
 
@@ -143,13 +143,65 @@ texto: 0.75 1.25 | y = x
 >
 > $1 - \frac{2025}{3600} = 0,4375$. Cerca de **44%**.
 
+## Muito difícil
+
+**16.** $\displaystyle\iint_R (x + y)^2\, dA$ no quadrado de cantos $(1, 0)$, $(0, 1)$, $(-1, 0)$ e $(0, -1)$.
+
+> [!resposta] Ver a resolução
+>
+> Troque $u = x + y$ e $v = x - y$: a região vira $-1 \le u \le 1$, $-1 \le v \le 1$.
+>
+> $dA = \frac{1}{2}\, du\, dv$.
+>
+> $\frac{1}{2}\int_{-1}^{1}\int_{-1}^{1} u^2\, du\, dv = \frac{1}{2} \cdot \frac{2}{3} \cdot 2 = \frac{2}{3}$
+
+**17.** Ache o volume do que é comum à bola $x^2 + y^2 + z^2 \le 4$ e ao cone $z \ge \sqrt{x^2 + y^2}$.
+
+> [!resposta] Ver a resolução
+>
+> Em esféricas, o cone é o ângulo de $45°$ com o eixo $z$.
+>
+> $\int_0^{2\pi}\int_0^{\pi/4}\int_0^2 \rho^2\operatorname{sen}\varphi\, d\rho\, d\varphi\, d\theta = 2\pi \cdot \left(1 - \frac{\sqrt{2}}{2}\right) \cdot \frac{8}{3}$
+>
+> $\approx 4,91$
+
+**18.** Qual é a distância média de um ponto sorteado em um disco de raio $R$ até o centro? E até a **borda**?
+
+> [!resposta] Ver a resolução
+>
+> Média: integral dividida pela área. $\frac{1}{\pi R^2}\int_0^{2\pi}\int_0^R r \cdot r\, dr\, d\theta = \frac{2R}{3}$.
+>
+> Até a borda: $R - \frac{2R}{3} = \frac{R}{3}$.
+>
+> Há mais espaço perto da borda, por isso a média não é $\frac{R}{2}$.
+
+**19.** $\displaystyle\int_0^1\int_0^1 \frac{1}{1 - xy}\, dx\, dy$ vira uma série famosa. Qual?
+
+> [!resposta] Ver a resolução
+>
+> $\frac{1}{1 - xy} = \sum_{n=0}^{\infty} x^n y^n$.
+>
+> Cada termo: $\int_0^1 x^n\, dx \cdot \int_0^1 y^n\, dy = \frac{1}{(n + 1)^2}$.
+>
+> Soma: $1 + \frac{1}{4} + \frac{1}{9} + \cdots = \frac{\pi^2}{6}$.
+
+**20.** Qual é o volume da bola de raio 1 em **quatro** dimensões?
+
+> [!resposta] Ver a resolução
+>
+> Fatie pela quarta coordenada $w$: cada fatia é uma bola comum de raio $\sqrt{1 - w^2}$.
+>
+> $\int_{-1}^{1} \frac{4\pi}{3}(1 - w^2)^{3/2}\, dw$. Com $w = \operatorname{sen} t$: $\frac{4\pi}{3}\int_{-\pi/2}^{\pi/2} \cos^4 t\, dt = \frac{4\pi}{3} \cdot \frac{3\pi}{8}$.
+>
+> $\frac{\pi^2}{2} \approx 4,93$
+
 ## Errou algum? Volte aqui
 
-- **1 e 2:** [Integrais duplas](/conceitos/integrais-duplas)
+- **1, 2 e 19:** [Integrais duplas](/conceitos/integrais-duplas)
 - **6 e 11:** [Teorema de Fubini: a ordem não importa](/conceitos/teorema-de-fubini)
 - **3 e 9:** [Integrais duplas em regiões gerais](/conceitos/integrais-duplas-em-regioes-gerais)
-- **5, 7, 8 e 12:** [Integrais duplas em coordenadas polares](/conceitos/integrais-duplas-em-coordenadas-polares)
-- **4:** [Integrais triplas](/conceitos/integrais-triplas)
-- **13 e 14:** [Integrais em coordenadas cilíndricas e esféricas](/conceitos/coordenadas-cilindricas-e-esfericas)
-- **10:** [Jacobiano e mudança de variáveis](/conceitos/jacobiano)
+- **5, 7, 8, 12 e 18:** [Integrais duplas em coordenadas polares](/conceitos/integrais-duplas-em-coordenadas-polares)
+- **4 e 20:** [Integrais triplas](/conceitos/integrais-triplas)
+- **13, 14 e 17:** [Integrais em coordenadas cilíndricas e esféricas](/conceitos/coordenadas-cilindricas-e-esfericas)
+- **10 e 16:** [Jacobiano e mudança de variáveis](/conceitos/jacobiano)
 - **15:** [Para que servem as integrais múltiplas](/conceitos/aplicacoes-de-integrais-multiplas)

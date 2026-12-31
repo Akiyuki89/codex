@@ -2,7 +2,7 @@
 >
 > Função é uma máquina: entra uma fruta, sai um suco. Quase todo exercício daqui é uma destas perguntas: **o que pode entrar?** **o que sai?** **dá para voltar do suco à fruta?** Descubra qual delas está sendo feita, e metade do caminho está andado.
 
-## Aquecimento
+## Fácil
 
 **1.** Com $f(x) = 2x^2 - 1$, calcule $f(3)$, $f(-3)$ e $f(0)$.
 
@@ -48,7 +48,7 @@
 > y = x^2 - 5
 > $$
 
-## Para firmar
+## Médio
 
 **6.** Ache o domínio de $f(x) = \sqrt{x + 2} + \sqrt{5 - x}$.
 
@@ -112,7 +112,7 @@
 >
 > $P(5) = 34$. São R\$ 34.
 
-## Desafio
+## Difícil
 
 **11.** A imagem de $f(x) = x^2 - 6x + 11$ é qual?
 
@@ -172,13 +172,65 @@
 >
 > É **ímpar**. Exemplo: $x^2$ é par, $x$ é ímpar, e $x^3$ é ímpar.
 
+## Muito difícil
+
+**16.** $f(x + 1) = x^2 + 4x$. Ache $f(x)$.
+
+> [!resposta] Ver a resolução
+>
+> Chame a entrada de $u = x + 1$. Então $x = u - 1$.
+>
+> $f(u) = (u - 1)^2 + 4(u - 1) = u^2 + 2u - 3$
+>
+> $f(x) = x^2 + 2x - 3$. Confira: $f(1) = 0$, e com $x = 0$ na original também dá 0.
+
+**17.** Mostre que toda função é a soma de uma par com uma ímpar. Faça com $f(x) = x^3 + 2x^2 - 5$.
+
+> [!resposta] Ver a resolução
+>
+> $P(x) = \frac{f(x) + f(-x)}{2}$ é par, e $I(x) = \frac{f(x) - f(-x)}{2}$ é ímpar. A soma é $f$.
+>
+> Aqui: $P = 2x^2 - 5$ e $I = x^3$.
+
+**18.** Ache o domínio de $f(x) = \sqrt{\dfrac{x - 1}{4 - x}}$.
+
+> [!resposta] Ver a resolução
+>
+> A fração não pode ser negativa, e $x \ne 4$.
+>
+> Os dois do mesmo sinal: $x \ge 1$ e $x < 4$. Os dois negativos: $x \le 1$ e $x > 4$, impossível.
+>
+> Domínio: $[1, 4[$.
+
+**19.** $f(x) = x^2 - 4x$ não tem inversa na reta toda. Corte o domínio em $x \ge 2$ e ache-a.
+
+> [!resposta] Ver a resolução
+>
+> $y = (x - 2)^2 - 4$, então $(x - 2)^2 = y + 4$.
+>
+> Como $x \ge 2$, só a raiz positiva: $x = 2 + \sqrt{y + 4}$.
+>
+> $f^{-1}(x) = 2 + \sqrt{x + 4}$, para $x \ge -4$.
+
+**20.** $f$ cumpre $f(x + y) = f(x) + f(y)$ para todos os números, e $f(2) = 6$. Quanto valem $f(0)$, $f(10)$ e $f\left(\frac{1}{2}\right)$?
+
+> [!resposta] Ver a resolução
+>
+> $f(0) = f(0) + f(0)$, então $f(0) = 0$.
+>
+> $f(10) = 5 \cdot f(2) = 30$.
+>
+> $f(2)$ é $f\left(\frac{1}{2}\right)$ somado 4 vezes: $\frac{6}{4} = 1,5$.
+>
+> Ela se comporta como $3x$.
+
 ## Errou algum? Volte aqui
 
-- **1 e 2:** [O que é uma função](/conceitos/o-que-e-uma-funcao-matematica)
-- **3, 6 e 11:** [Domínio, contradomínio e imagem](/conceitos/dominio-contradominio-e-imagem)
+- **1, 2 e 20:** [O que é uma função](/conceitos/o-que-e-uma-funcao-matematica)
+- **3, 6, 11 e 18:** [Domínio, contradomínio e imagem](/conceitos/dominio-contradominio-e-imagem)
 - **4:** [Ler e desenhar gráficos](/conceitos/ler-e-desenhar-graficos)
-- **7:** [Função composta](/conceitos/funcao-composta)
-- **8 e 14:** [Função inversa](/conceitos/funcao-inversa)
-- **9 e 15:** [Funções pares e ímpares](/conceitos/funcoes-pares-e-impares)
-- **5 e 12:** [Deslocar, esticar e refletir](/conceitos/deslocar-esticar-e-refletir-graficos)
+- **7 e 16:** [Função composta](/conceitos/funcao-composta)
+- **8, 14 e 19:** [Função inversa](/conceitos/funcao-inversa)
+- **9, 15 e 17:** [Funções pares e ímpares](/conceitos/funcoes-pares-e-impares)
+- **5 e 12:** [Deslocar, esticar e refletir gráficos](/conceitos/deslocar-esticar-e-refletir-graficos)
 - **10 e 13:** [Funções por partes](/conceitos/funcoes-por-partes)
