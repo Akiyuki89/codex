@@ -77,7 +77,7 @@ disco ambar: 6 0 0.45 | D
 ## A pergunta depende do peso
 
 - **Soma mínima entre dois pontos:** [menor caminho](/conceitos/menor-caminho).
-- **Ligar todos gastando menos:** árvore geradora mínima.
+- **Ligar todos gastando menos:** [árvore geradora mínima](/conceitos/arvore-geradora-minima).
 - **Visitar todos e voltar:** [caixeiro-viajante](/conceitos/caixeiro-viajante).
 - **Passar o máximo possível:** [fluxo máximo](/conceitos/fluxo-maximo).
 

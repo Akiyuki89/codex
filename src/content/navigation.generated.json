@@ -11272,6 +11272,48 @@
       }
      },
      {
+      "label": "Submódulo VI.6",
+      "href": "/modulos/matematica-6-6",
+      "parent": {
+       "label": "Módulo VI",
+       "href": "/modulos/matematica-6"
+      },
+      "articles": {
+       "o-que-e-uma-arvore": "O que é uma árvore",
+       "propriedades-das-arvores": "Propriedades das árvores",
+       "arvore-com-raiz": "Árvore com raiz",
+       "arvores-binarias": "Árvores binárias",
+       "percorrer-uma-arvore": "Percorrer uma árvore",
+       "arvore-geradora": "Árvore geradora",
+       "arvore-geradora-minima": "Árvore geradora mínima",
+       "algoritmo-de-kruskal": "Algoritmo de Kruskal",
+       "algoritmo-de-prim": "Algoritmo de Prim",
+       "formula-de-cayley": "Fórmula de Cayley",
+       "codigo-de-huffman": "Código de Huffman",
+       "quantas-perguntas-bastam": "Quantas perguntas bastam?",
+       "arvores-de-jogo": "Árvores de jogo",
+       "cheat-sheet-de-arvores": "Cheat sheet de árvores"
+      }
+     },
+     {
+      "label": "Submódulo VI.7",
+      "href": "/modulos/matematica-6-7",
+      "parent": {
+       "label": "Módulo VI",
+       "href": "/modulos/matematica-6"
+      },
+      "articles": {
+       "montar-horarios-com-cores": "Montar horários com cores",
+       "redes-de-amigos-e-seis-graus": "Redes de amigos e seis graus",
+       "sudoku-e-um-grafo": "Sudoku é um grafo",
+       "dividir-tarefas-entre-pessoas": "Dividir tarefas entre pessoas",
+       "digito-verificador": "Dígito verificador",
+       "bit-de-paridade": "Bit de paridade",
+       "distancia-de-hamming": "Distância de Hamming",
+       "cheat-sheet-de-matematica-discreta": "Cheat sheet de matemática discreta"
+      }
+     },
+     {
       "label": "Módulo VII",
       "href": "/modulos/matematica-7",
       "articles": {}

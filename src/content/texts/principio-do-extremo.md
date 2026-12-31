@@ -30,7 +30,7 @@ texto ambar: 0.9 1.4 | ponta
 
 ## Toda árvore tem uma folha
 
-Em uma árvore, com pelo menos dois pontos, pegue o caminho **mais longo**. Olhe a ponta dele.
+Em uma [árvore](/conceitos/o-que-e-uma-arvore), com pelo menos dois pontos, pegue o caminho **mais longo**. Olhe a ponta dele.
 
 Se a ponta tivesse outro vizinho, ou o caminho daria para esticar (mas ele já era o mais longo), ou fecharia um círculo (mas árvore não tem círculo). Então a ponta tem **um só** vizinho: é uma folha. $\blacksquare$
 

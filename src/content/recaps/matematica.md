@@ -5010,6 +5010,138 @@
 - Euler é das arestas; Hamilton, dos vértices.
 - Emparelhar, colorir e fluir são os três grandes modelos.
 
+## o-que-e-uma-arvore
+- Conexa e sem ciclos.
+- Entre dois pontos há um único caminho.
+- Tirou uma aresta, partiu; pôs uma, fez ciclo.
+- Várias árvores soltas são uma floresta.
+
+## propriedades-das-arvores
+- São n vértices e n − 1 arestas.
+- Há pelo menos duas folhas.
+- Tirar uma folha deixa uma árvore menor.
+- O centro é um vértice, ou dois vizinhos.
+
+## arvore-com-raiz
+- A raiz é o topo; todo outro tem um único pai.
+- Nível é a distância até a raiz.
+- Altura é o maior nível.
+- Cada vértice comanda uma subárvore.
+
+## arvores-binarias
+- No máximo dois filhos, com lado definido.
+- No nível k cabem 2 elevado a k.
+- Com altura h, no máximo 2 elevado a h mais 1, menos 1.
+- Na cheia, folhas são os internos mais um.
+
+## percorrer-uma-arvore
+- Pré-ordem: pai antes dos filhos.
+- Em ordem: esquerda, pai, direita.
+- Pós-ordem: filhos antes do pai.
+- Por níveis: andar por andar.
+
+## arvore-geradora
+- Usa todos os vértices e n − 1 arestas do grafo.
+- Existe exatamente quando o grafo é conexo.
+- Quebre ciclos até não haver mais.
+- Um grafo pode ter muitas.
+
+## arvore-geradora-minima
+- É a árvore geradora de menor soma.
+- A aresta mais barata entre dois lados sempre serve.
+- A mais cara de um ciclo pode ser descartada.
+- Não é a dos menores caminhos.
+
+## algoritmo-de-kruskal
+- Ordene as arestas da mais barata à mais cara.
+- Aceite se liga dois pedaços diferentes.
+- Recuse se fecha ciclo.
+- Pare com n − 1 aceitas.
+
+## algoritmo-de-prim
+- Comece em qualquer vértice.
+- Pegue a aresta mais barata que sai do grupo.
+- O novo vértice entra no grupo.
+- Parece Dijkstra, mas olha só a aresta.
+
+## formula-de-cayley
+- Há n elevado a n − 2 árvores com n nomes.
+- Cada árvore vira uma lista de n − 2 números.
+- E cada lista volta a ser uma árvore.
+- Quem aparece mais na lista tem mais vizinhos.
+
+## codigo-de-huffman
+- Junte sempre os dois mais raros.
+- Esquerda é 0, direita é 1.
+- Nenhum código é começo de outro.
+- É o melhor código letra a letra.
+
+## quantas-perguntas-bastam
+- Cada resposta possível precisa de uma folha.
+- Com k perguntas de sim ou não, há até 2 elevado a k folhas.
+- Balança tem três resultados: 3 elevado a k.
+- Serve para provar que não dá com menos.
+
+## arvores-de-jogo
+- Os vértices são posições; as arestas, jogadas.
+- Perdedora é a de que só se vai para ganhadoras.
+- Ganhadora é a que tem saída para uma perdedora.
+- Analisa-se do fim para o começo.
+
+## cheat-sheet-de-arvores
+- Árvore: conexa, sem ciclo, n − 1 arestas.
+- Binária cheia: folhas são internos mais um.
+- Com nomes: n elevado a n − 2 árvores.
+- Decidir entre N coisas pede log de N perguntas.
+
+## montar-horarios-com-cores
+- Vértice é prova; aresta é aluno em comum.
+- Cada cor é um horário.
+- Um clique diz o mínimo de horários.
+- Com intervalos de tempo, o guloso acerta sempre.
+
+## redes-de-amigos-e-seis-graus
+- A distância típica entre pessoas é pequena.
+- O alcance multiplica a cada passo.
+- Poucos atalhos encolhem uma rede enorme.
+- Em média, seus amigos têm mais amigos que você.
+
+## sudoku-e-um-grafo
+- Cada casa é um vértice com 20 vizinhas.
+- Os números são cores, e não quantidades.
+- Resolver é estender uma coloração.
+- Menos de 17 pistas nunca dá solução única.
+
+## dividir-tarefas-entre-pessoas
+- É um emparelhamento perfeito de menor soma.
+- Testar tudo é n fatorial.
+- Tirar o mesmo de uma linha não muda a melhor escolha.
+- Procure zeros que não se atrapalhem.
+
+## digito-verificador
+- O último dígito é calculado a partir dos outros.
+- Digitou errado, a conta não fecha.
+- Pesos diferentes pegam trocas de lugar.
+- Pega erros; não prova que o documento existe.
+
+## bit-de-paridade
+- Acrescente um bit para o total de uns ser par.
+- Chegou ímpar: houve erro.
+- Dois erros se escondem um ao outro.
+- Linhas e colunas juntas acham o lugar.
+
+## distancia-de-hamming
+- Conte as posições em que as palavras diferem.
+- Palavras longe umas das outras aguentam erros.
+- Distância d detecta d − 1 erros.
+- E corrige metade disso, para baixo.
+
+## cheat-sheet-de-matematica-discreta
+- Traduza o problema antes de calcular.
+- Se é “para todo”, prove ou ache um contraexemplo.
+- Se é “quem com quem”, desenhe um grafo.
+- Se depende do anterior, é recorrência.
+
 ## exercicios-de-base-do-pre-calculo
 - Vinte questões, das fáceis às muito difíceis.
 - Desconto em cima de desconto: multiplique, não some.

@@ -198,7 +198,7 @@ export const logicaMatematica = {
     keywords: ["porta", "and", "or", "not", "nand", "xor", "circuito", "somador", "transistor"],
     summary: "Pecinhas que recebem zeros e uns e devolvem um. Com elas se constrói um computador inteiro.",
     authored: true,
-    related: ["algebra-booleana", "conectivos-e-ou-nao", "formas-normais"],
+    related: ["algebra-booleana", "conectivos-e-ou-nao", "formas-normais", "bit-de-paridade"],
   },
   "formas-normais": {
     slug: "formas-normais",

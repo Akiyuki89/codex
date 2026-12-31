@@ -99,7 +99,7 @@ export const demonstracoes = {
     keywords: ["indução estrutural", "recursivo", "árvore", "palavras", "expressões", "construção"],
     summary: "Indução para coisas que não são números: palavras, expressões e árvores feitas de peças menores.",
     authored: true,
-    related: ["inducao-forte", "o-que-e-recursao"],
+    related: ["inducao-forte", "o-que-e-recursao", "arvores-binarias", "propriedades-das-arvores"],
   },
   "principio-da-boa-ordenacao": {
     slug: "principio-da-boa-ordenacao",
@@ -121,7 +121,7 @@ export const demonstracoes = {
     keywords: ["invariante", "paridade", "dominó", "tabuleiro", "não muda", "impossível"],
     summary: "Procure o que nunca muda. Se o começo e o fim discordam nisso, não há jogada que resolva.",
     authored: true,
-    related: ["principio-do-extremo", "prova-por-absurdo", "aritmetica-modular"],
+    related: ["principio-do-extremo", "prova-por-absurdo", "aritmetica-modular", "bit-de-paridade"],
   },
   "principio-do-extremo": {
     slug: "principio-do-extremo",
@@ -132,7 +132,7 @@ export const demonstracoes = {
     keywords: ["extremo", "maior", "menor", "mais longo", "considere o menor"],
     summary: "Olhe para o maior, o menor, o mais longe. Quem está na ponta tem menos para onde ir, e entrega o segredo.",
     authored: true,
-    related: ["principio-da-boa-ordenacao", "invariantes-na-matematica", "prova-por-absurdo"],
+    related: ["principio-da-boa-ordenacao", "invariantes-na-matematica", "propriedades-das-arvores", "prova-por-absurdo"],
   },
   "erros-comuns-em-demonstracoes": {
     slug: "erros-comuns-em-demonstracoes",

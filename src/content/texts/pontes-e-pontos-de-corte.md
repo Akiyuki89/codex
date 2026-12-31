@@ -61,7 +61,7 @@ disco neutro: 6.4 0.6 0.4 | f
 
 Se $uv$ está em um ciclo, o resto do ciclo é um **desvio** de $u$ a $v$: tirar $uv$ não separa ninguém. Se não está, não há desvio, e tirar separa $u$ de $v$. $\blacksquare$
 
-Consequência: em uma árvore, **toda** aresta é ponte.
+Consequência: em uma [árvore](/conceitos/o-que-e-uma-arvore), **toda** aresta é ponte.
 
 ## Pontos de corte
 

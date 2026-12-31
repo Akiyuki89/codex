@@ -73,7 +73,7 @@ Ninguém conhece um método rápido que **sempre** ache a melhor rota, e quase t
 
 - **Vizinho mais próximo:** vá sempre à cidade mais perto que falta. Rápido, e costuma dar uns 25% a mais que o ideal.
 - **Desfazer cruzamentos:** se duas estradas da rota se cruzam, troque-as. Sempre melhora, no mapa plano.
-- **Usar a árvore:** ande em volta da árvore geradora mínima, pulando repetidos. Garante no máximo o **dobro** do ideal.
+- **Usar a árvore:** ande em volta da [árvore geradora mínima](/conceitos/arvore-geradora-minima), pulando repetidos. Garante no máximo o **dobro** do ideal.
 - **Algoritmo de Christofides:** garante no máximo 1,5 vez.
 
 Os dois últimos supõem que atalho nunca é mais longo (a desigualdade triangular).

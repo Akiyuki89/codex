@@ -53,7 +53,7 @@ disco erro: 6.6 0.6 0.38 | h
 
 Comece com $n$ pontos soltos: $n$ ilhas. Cada aresta junta **no máximo** duas ilhas em uma. Para sair de $n$ e chegar em 1, são ao menos $n - 1$. $\blacksquare$
 
-Conexo com **exatamente** $n - 1$: é uma árvore.
+Conexo com **exatamente** $n - 1$: é uma [árvore](/conceitos/o-que-e-uma-arvore).
 
 E quantas arestas **garantem** que é conexo? Mais do que $\binom{n-1}{2}$. Com $\binom{n-1}{2}$, dá para ter um grupo todo ligado e um excluído.
 

@@ -66,7 +66,7 @@ export const grafos = {
     keywords: ["peso", "ponderado", "custo", "distância", "valor", "aresta"],
     summary: "Cada ligação ganha um número: quilômetros, minutos, reais. Agora dá para perguntar qual é o melhor.",
     authored: true,
-    related: ["menor-caminho", "caixeiro-viajante", "fluxo-maximo"],
+    related: ["menor-caminho", "arvore-geradora-minima", "caixeiro-viajante", "fluxo-maximo"],
   },
   "grafos-isomorfos": {
     slug: "grafos-isomorfos",
@@ -110,7 +110,7 @@ export const grafos = {
     keywords: ["ponte", "articulação", "corte", "frágil", "desconectar", "robustez"],
     summary: "As peças que não podem falhar: tire uma e a rede se parte em duas.",
     authored: true,
-    related: ["grafos-conexos", "corte-minimo", "formula-de-euler-para-grafos"],
+    related: ["grafos-conexos", "corte-minimo", "o-que-e-uma-arvore", "formula-de-euler-para-grafos"],
   },
   "pontes-de-konigsberg": {
     slug: "pontes-de-konigsberg",
@@ -165,7 +165,7 @@ export const grafos = {
     keywords: ["dijkstra", "menor caminho", "gps", "fixar", "distância provisória"],
     summary: "Feche sempre o ponto aberto mais próximo e atualize os vizinhos. É o coração do GPS, feito à mão em uma tabela.",
     authored: true,
-    related: ["menor-caminho", "grafos-com-pesos", "principio-do-extremo"],
+    related: ["menor-caminho", "grafos-com-pesos", "algoritmo-de-prim", "principio-do-extremo"],
   },
   "caixeiro-viajante": {
     slug: "caixeiro-viajante",
@@ -176,7 +176,7 @@ export const grafos = {
     keywords: ["caixeiro", "viajante", "tsp", "rota", "entregas", "np difícil", "fatorial"],
     summary: "Visitar todas as cidades e voltar gastando o mínimo. Com 20 cidades, testar tudo levaria séculos.",
     authored: true,
-    related: ["ciclo-de-hamilton", "menor-caminho", "comparar-crescimentos"],
+    related: ["ciclo-de-hamilton", "menor-caminho", "comparar-crescimentos", "arvore-geradora-minima"],
   },
   "grafos-bipartidos": {
     slug: "grafos-bipartidos",
@@ -198,7 +198,7 @@ export const grafos = {
     keywords: ["coloração", "cores", "vizinhos diferentes", "conflito", "gulosa"],
     summary: "Pintar sem que vizinhos fiquem da mesma cor. Parece jogo de criança; resolve horários, rádios e provas.",
     authored: true,
-    related: ["numero-cromatico", "grafos-bipartidos", "teorema-das-quatro-cores"],
+    related: ["numero-cromatico", "grafos-bipartidos", "teorema-das-quatro-cores", "montar-horarios-com-cores"],
   },
   "numero-cromatico": {
     slug: "numero-cromatico",
@@ -209,7 +209,7 @@ export const grafos = {
     keywords: ["cromático", "menor número", "clique", "chi", "polinômio"],
     summary: "O menor número de cores que resolve. Fácil de encurralar, difícil de achar.",
     authored: true,
-    related: ["coloracao-de-grafos", "grafos-bipartidos", "teorema-das-quatro-cores"],
+    related: ["coloracao-de-grafos", "grafos-bipartidos", "teorema-das-quatro-cores", "sudoku-e-um-grafo"],
   },
   "grafos-planares": {
     slug: "grafos-planares",
@@ -253,7 +253,7 @@ export const grafos = {
     keywords: ["emparelhamento", "pares", "matching", "aumentante", "duplas", "alocação"],
     summary: "Formar duplas a partir de quem topa com quem, sem ninguém em duas duplas, e deixar o mínimo de gente sozinha.",
     authored: true,
-    related: ["teorema-de-hall", "grafos-bipartidos", "casamentos-estaveis"],
+    related: ["teorema-de-hall", "grafos-bipartidos", "casamentos-estaveis", "dividir-tarefas-entre-pessoas"],
   },
   "teorema-de-hall": {
     slug: "teorema-de-hall",
@@ -275,7 +275,7 @@ export const grafos = {
     keywords: ["estável", "gale", "shapley", "preferências", "residência", "nobel", "propostas"],
     summary: "Todos têm uma lista de preferências. Existe um jeito de formar pares em que ninguém queira trocar? Sempre.",
     authored: true,
-    related: ["emparelhamento-em-grafos", "teorema-de-hall", "o-que-e-uma-demonstracao"],
+    related: ["emparelhamento-em-grafos", "teorema-de-hall", "dividir-tarefas-entre-pessoas", "o-que-e-uma-demonstracao"],
   },
   "ordenacao-topologica": {
     slug: "ordenacao-topologica",
