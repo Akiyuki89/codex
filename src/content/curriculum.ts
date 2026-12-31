@@ -13319,6 +13319,90 @@ export const curriculum = {
       ],
     },
   ],
+  "deploys-rapidos": [
+    {
+      title: "Antes do primeiro deploy",
+      sections: [
+        { title: "Entender", topics: ["o-que-e-um-deploy", "tipos-de-hospedagem", "como-escolher-onde-publicar"] },
+        { title: "Preparar o projeto", topics: ["projeto-recados-para-os-deploys", "preparar-a-api-para-o-deploy", "preparar-o-front-para-o-deploy"] },
+        { title: "O que vale para todas", topics: ["variaveis-e-segredos-no-deploy", "dominio-e-https-no-deploy"] },
+      ],
+    },
+    {
+      title: "Netlify",
+      sections: [
+        { title: "Conhecer", topics: ["o-que-e-netlify", "planos-e-creditos-da-netlify"] },
+        { title: "Publicar o front", topics: ["primeiro-deploy-na-netlify", "deploy-do-front-na-netlify", "netlify-toml", "redirecionamentos-na-netlify", "nextjs-na-netlify"] },
+        { title: "Publicar o back", topics: ["netlify-functions", "api-express-na-netlify", "banco-e-arquivos-na-netlify", "formularios-na-netlify"] },
+        { title: "Dia a dia", topics: ["netlify-cli", "variaveis-de-ambiente-na-netlify", "previews-e-rollback-na-netlify", "dominio-na-netlify", "erros-comuns-na-netlify"] },
+        { title: "Cheat sheet", topics: ["cheat-sheet-da-netlify"] },
+      ],
+    },
+    {
+      title: "Vercel",
+      sections: [
+        { title: "Conhecer", topics: ["o-que-e-vercel", "planos-e-limites-da-vercel"] },
+        { title: "Publicar o front", topics: ["deploy-do-front-na-vercel", "nextjs-na-vercel", "vercel-json"] },
+        { title: "Publicar o back", topics: ["vercel-functions", "api-express-na-vercel", "api-nest-na-vercel", "front-e-back-juntos-na-vercel", "banco-e-arquivos-na-vercel", "tarefas-agendadas-na-vercel"] },
+        { title: "Dia a dia", topics: ["vercel-cli", "variaveis-de-ambiente-na-vercel", "previews-e-rollback-na-vercel", "dominio-na-vercel", "erros-comuns-na-vercel"] },
+        { title: "Cheat sheet", topics: ["cheat-sheet-da-vercel"] },
+      ],
+    },
+    {
+      title: "Heroku",
+      sections: [
+        { title: "Conhecer", topics: ["o-que-e-heroku", "dynos-e-precos-do-heroku", "procfile"] },
+        { title: "Publicar", topics: ["deploy-da-api-no-heroku", "deploy-do-front-no-heroku", "deploy-do-heroku-pelo-github", "docker-no-heroku"] },
+        { title: "Dados e tarefas", topics: ["config-vars-do-heroku", "heroku-postgres", "redis-e-tarefas-agendadas-no-heroku", "release-phase"] },
+        { title: "Dia a dia", topics: ["pipelines-e-review-apps", "logs-e-rollback-no-heroku", "dominio-no-heroku", "erros-comuns-no-heroku"] },
+        { title: "Cheat sheet", topics: ["cheat-sheet-do-heroku"] },
+      ],
+    },
+    {
+      title: "MAU",
+      sections: [
+        { title: "Conhecer", topics: ["o-que-e-o-mau", "planos-e-custo-do-mau"] },
+        { title: "Publicar o back", topics: ["preparar-a-api-nest-para-o-mau", "deploy-com-o-mau", "o-que-o-mau-deploy-faz", "github-actions-com-o-mau"] },
+        { title: "Publicar o front", topics: ["front-para-uma-api-no-mau"] },
+        { title: "Dados e dia a dia", topics: ["variaveis-de-ambiente-no-mau", "bancos-e-filas-no-mau", "logs-terminal-e-escala-no-mau", "erros-comuns-no-mau"] },
+        { title: "Cheat sheet", topics: ["cheat-sheet-do-mau"] },
+      ],
+    },
+    {
+      title: "SquareCloud",
+      sections: [
+        { title: "Conhecer", topics: ["o-que-e-a-square-cloud", "planos-da-square-cloud", "arquivo-squarecloud-app"] },
+        { title: "Publicar o back", topics: ["deploy-da-api-na-square-cloud", "api-nest-na-square-cloud"] },
+        { title: "Publicar o front", topics: ["deploy-do-front-na-square-cloud", "nextjs-na-square-cloud"] },
+        { title: "Dia a dia", topics: ["cli-da-square-cloud", "github-na-square-cloud", "variaveis-de-ambiente-na-square-cloud", "banco-na-square-cloud", "dominio-na-square-cloud", "atualizar-e-voltar-na-square-cloud", "erros-comuns-na-square-cloud"] },
+        { title: "Cheat sheet", topics: ["cheat-sheet-da-square-cloud"] },
+      ],
+    },
+    {
+      title: "Hostinger VPS",
+      sections: [
+        { title: "Conhecer e contratar", topics: ["o-que-e-um-vps-da-hostinger", "planos-do-vps-da-hostinger", "criar-o-vps-na-hostinger"] },
+        { title: "Preparar o servidor", topics: ["primeiro-acesso-ao-vps", "firewall-no-vps-da-hostinger", "dominio-no-vps-da-hostinger"] },
+        { title: "Publicar sem Docker", topics: ["node-e-pm2-no-vps", "nginx-no-vps", "https-com-certbot-no-vps"] },
+        { title: "Publicar com Docker", topics: ["docker-no-vps", "front-api-e-banco-com-compose-no-vps", "docker-manager-da-hostinger"] },
+        { title: "Dia a dia", topics: ["deploy-no-vps-com-github-actions", "backup-no-vps-da-hostinger", "erros-comuns-no-vps"] },
+        { title: "Cheat sheet", topics: ["cheat-sheet-do-vps-da-hostinger"] },
+      ],
+    },
+    {
+      title: "Comparar e consultar",
+      sections: [
+        { title: "Comparar", topics: ["comparacao-das-plataformas-de-deploy", "trocar-de-plataforma-de-deploy"] },
+        { title: "Cheat sheet", topics: ["checklist-do-deploy", "cheat-sheet-dos-deploys"] },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        { topics: ["mural-no-ar", "mural-no-ar-arquitetura", "mural-no-ar-api", "mural-no-ar-publicacao", "mural-no-ar-falhas", "mural-no-ar-desempenho", "mural-no-ar-testes-e-entrega"] },
+      ],
+    },
+  ],
 
   // Observabilidade e Qualidade
   "observabilidade-e-qualidade": [

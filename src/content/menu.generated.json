@@ -288,6 +288,10 @@
    {
     "label": "DigitalOcean",
     "href": "/tecnologias/digitalocean"
+   },
+   {
+    "label": "Deploys Rápidos",
+    "href": "/tecnologias/deploys-rapidos"
    }
   ]
  },

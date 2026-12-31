@@ -497,6 +497,17 @@ export const tracks: Record<TrackSlug, Track> = {
     aliases: ["Digital Ocean", "DO", "Droplets"],
     keywords: ["Droplets", "App Platform", "Spaces", "DOKS", "doctl"],
   },
+  "deploys-rapidos": {
+    slug: "deploys-rapidos",
+    title: "Deploys Rápidos",
+    domain: "infraestrutura-devops",
+    description: "Pôr front e back no ar com Netlify, Vercel, Heroku, Mau, Square Cloud e Hostinger VPS.",
+    intro:
+      "Seu projeto roda no seu computador, e agora o mundo precisa abrir. Aqui você entende como cada plataforma funciona, quanto custa e quais passos seguir para publicar o front e o back, do primeiro clique até o domínio com cadeado.",
+    prerequisites: ["o-que-e-git", "http"],
+    aliases: ["Deploy rápido", "Plataformas de deploy", "Publicar um site"],
+    keywords: ["deploy", "hospedagem", "Netlify", "Vercel", "Heroku", "Mau", "Square Cloud", "Hostinger", "VPS", "colocar no ar"],
+  },
   opentelemetry: {
     slug: "opentelemetry",
     title: "OpenTelemetry",

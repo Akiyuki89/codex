@@ -9411,6 +9411,178 @@
       }
      }
     ]
+   },
+   {
+    "label": "Deploys Rápidos",
+    "href": "/tecnologias/deploys-rapidos",
+    "modules": [
+     {
+      "label": "Módulo I",
+      "href": "/modulos/deploys-rapidos-1",
+      "articles": {
+       "o-que-e-um-deploy": "O que é um deploy",
+       "tipos-de-hospedagem": "Tipos de hospedagem: estático, função, servidor e VPS",
+       "como-escolher-onde-publicar": "Como escolher onde publicar",
+       "projeto-recados-para-os-deploys": "O projeto Recados, usado em todos os deploys",
+       "preparar-a-api-para-o-deploy": "Preparar a API para o deploy",
+       "preparar-o-front-para-o-deploy": "Preparar o front para o deploy",
+       "variaveis-e-segredos-no-deploy": "Variáveis e segredos no deploy",
+       "dominio-e-https-no-deploy": "Domínio e HTTPS no deploy"
+      }
+     },
+     {
+      "label": "Módulo II",
+      "href": "/modulos/deploys-rapidos-2",
+      "articles": {
+       "o-que-e-netlify": "O que é a Netlify",
+       "planos-e-creditos-da-netlify": "Planos e créditos da Netlify",
+       "primeiro-deploy-na-netlify": "Primeiro deploy na Netlify: arrastar a pasta",
+       "deploy-do-front-na-netlify": "Deploy do front na Netlify pelo Git",
+       "netlify-toml": "netlify.toml: a configuração no repositório",
+       "redirecionamentos-na-netlify": "Redirecionamentos e rotas na Netlify",
+       "nextjs-na-netlify": "Next.js na Netlify",
+       "netlify-functions": "Netlify Functions: back-end por pedido",
+       "api-express-na-netlify": "API em Express na Netlify",
+       "banco-e-arquivos-na-netlify": "Banco de dados e arquivos na Netlify",
+       "formularios-na-netlify": "Formulários na Netlify, sem back-end",
+       "netlify-cli": "Netlify CLI",
+       "variaveis-de-ambiente-na-netlify": "Variáveis de ambiente na Netlify",
+       "previews-e-rollback-na-netlify": "Previews e volta atrás na Netlify",
+       "dominio-na-netlify": "Domínio próprio na Netlify",
+       "erros-comuns-na-netlify": "Erros comuns na Netlify",
+       "cheat-sheet-da-netlify": "Cheat sheet: Netlify"
+      }
+     },
+     {
+      "label": "Módulo III",
+      "href": "/modulos/deploys-rapidos-3",
+      "articles": {
+       "o-que-e-vercel": "O que é a Vercel",
+       "planos-e-limites-da-vercel": "Planos e limites da Vercel",
+       "deploy-do-front-na-vercel": "Deploy do front na Vercel",
+       "nextjs-na-vercel": "Next.js na Vercel",
+       "vercel-json": "vercel.json: rotas, cabeçalhos e regiões",
+       "vercel-functions": "Vercel Functions: o back na Vercel",
+       "api-express-na-vercel": "API em Express na Vercel",
+       "api-nest-na-vercel": "API em NestJS na Vercel",
+       "front-e-back-juntos-na-vercel": "Front e back juntos na Vercel",
+       "banco-e-arquivos-na-vercel": "Banco de dados e arquivos na Vercel",
+       "tarefas-agendadas-na-vercel": "Tarefas agendadas na Vercel",
+       "vercel-cli": "Vercel CLI",
+       "variaveis-de-ambiente-na-vercel": "Variáveis de ambiente na Vercel",
+       "previews-e-rollback-na-vercel": "Previews e volta atrás na Vercel",
+       "dominio-na-vercel": "Domínio próprio na Vercel",
+       "erros-comuns-na-vercel": "Erros comuns na Vercel",
+       "cheat-sheet-da-vercel": "Cheat sheet: Vercel"
+      }
+     },
+     {
+      "label": "Módulo IV",
+      "href": "/modulos/deploys-rapidos-4",
+      "articles": {
+       "o-que-e-heroku": "O que é o Heroku",
+       "dynos-e-precos-do-heroku": "Dynos e preços do Heroku",
+       "procfile": "Procfile: como ligar o programa",
+       "deploy-da-api-no-heroku": "Deploy da API no Heroku",
+       "deploy-do-front-no-heroku": "Deploy do front no Heroku",
+       "deploy-do-heroku-pelo-github": "Deploy do Heroku pelo GitHub",
+       "docker-no-heroku": "Docker no Heroku",
+       "config-vars-do-heroku": "Config vars do Heroku",
+       "heroku-postgres": "Heroku Postgres",
+       "redis-e-tarefas-agendadas-no-heroku": "Redis e tarefas agendadas no Heroku",
+       "release-phase": "Release phase: preparar antes de ligar",
+       "pipelines-e-review-apps": "Pipelines e review apps no Heroku",
+       "logs-e-rollback-no-heroku": "Logs e volta atrás no Heroku",
+       "dominio-no-heroku": "Domínio próprio no Heroku",
+       "erros-comuns-no-heroku": "Erros comuns no Heroku",
+       "cheat-sheet-do-heroku": "Cheat sheet: Heroku"
+      }
+     },
+     {
+      "label": "Módulo V",
+      "href": "/modulos/deploys-rapidos-5",
+      "articles": {
+       "o-que-e-o-mau": "O que é o Mau",
+       "planos-e-custo-do-mau": "Planos e custo do Mau",
+       "preparar-a-api-nest-para-o-mau": "Preparar a API Nest para o Mau",
+       "deploy-com-o-mau": "Deploy com o Mau, passo a passo",
+       "o-que-o-mau-deploy-faz": "O que o mau deploy faz por baixo",
+       "github-actions-com-o-mau": "Deploy do Mau pelo GitHub Actions",
+       "front-para-uma-api-no-mau": "Front para uma API no Mau",
+       "variaveis-de-ambiente-no-mau": "Variáveis de ambiente no Mau",
+       "bancos-e-filas-no-mau": "Bancos, filas e workers no Mau",
+       "logs-terminal-e-escala-no-mau": "Logs, terminal e escala no Mau",
+       "erros-comuns-no-mau": "Erros comuns no Mau",
+       "cheat-sheet-do-mau": "Cheat sheet: Mau"
+      }
+     },
+     {
+      "label": "Módulo VI",
+      "href": "/modulos/deploys-rapidos-6",
+      "articles": {
+       "o-que-e-a-square-cloud": "O que é a Square Cloud",
+       "planos-da-square-cloud": "Planos da Square Cloud",
+       "arquivo-squarecloud-app": "O arquivo squarecloud.app",
+       "deploy-da-api-na-square-cloud": "Deploy da API na Square Cloud",
+       "api-nest-na-square-cloud": "API NestJS na Square Cloud",
+       "deploy-do-front-na-square-cloud": "Deploy do front na Square Cloud",
+       "nextjs-na-square-cloud": "Next.js na Square Cloud",
+       "cli-da-square-cloud": "CLI da Square Cloud",
+       "github-na-square-cloud": "GitHub na Square Cloud",
+       "variaveis-de-ambiente-na-square-cloud": "Variáveis de ambiente na Square Cloud",
+       "banco-na-square-cloud": "Banco de dados na Square Cloud",
+       "dominio-na-square-cloud": "Domínio próprio na Square Cloud",
+       "atualizar-e-voltar-na-square-cloud": "Atualizar e voltar atrás na Square Cloud",
+       "erros-comuns-na-square-cloud": "Erros comuns na Square Cloud",
+       "cheat-sheet-da-square-cloud": "Cheat sheet: Square Cloud"
+      }
+     },
+     {
+      "label": "Módulo VII",
+      "href": "/modulos/deploys-rapidos-7",
+      "articles": {
+       "o-que-e-um-vps-da-hostinger": "O que é um VPS da Hostinger",
+       "planos-do-vps-da-hostinger": "Planos do VPS da Hostinger",
+       "criar-o-vps-na-hostinger": "Criar o VPS na Hostinger",
+       "primeiro-acesso-ao-vps": "Primeiro acesso ao VPS",
+       "firewall-no-vps-da-hostinger": "Firewall no VPS da Hostinger",
+       "dominio-no-vps-da-hostinger": "Domínio no VPS da Hostinger",
+       "node-e-pm2-no-vps": "Node e PM2 no VPS",
+       "nginx-no-vps": "Nginx no VPS",
+       "https-com-certbot-no-vps": "HTTPS com Certbot no VPS",
+       "docker-no-vps": "Docker no VPS",
+       "front-api-e-banco-com-compose-no-vps": "Front, API e banco com Compose no VPS",
+       "docker-manager-da-hostinger": "Docker Manager da Hostinger",
+       "deploy-no-vps-com-github-actions": "Deploy no VPS com GitHub Actions",
+       "backup-no-vps-da-hostinger": "Backup no VPS da Hostinger",
+       "erros-comuns-no-vps": "Erros comuns no VPS",
+       "cheat-sheet-do-vps-da-hostinger": "Cheat sheet: VPS da Hostinger"
+      }
+     },
+     {
+      "label": "Módulo VIII",
+      "href": "/modulos/deploys-rapidos-8",
+      "articles": {
+       "comparacao-das-plataformas-de-deploy": "Comparação das plataformas de deploy",
+       "trocar-de-plataforma-de-deploy": "Trocar de plataforma de deploy",
+       "checklist-do-deploy": "Checklist do deploy",
+       "cheat-sheet-dos-deploys": "Cheat sheet: deploys rápidos"
+      }
+     },
+     {
+      "label": "Módulo IX",
+      "href": "/modulos/deploys-rapidos-9",
+      "articles": {
+       "mural-no-ar": "Projeto: Mural no ar",
+       "mural-no-ar-arquitetura": "Mural no ar: arquitetura",
+       "mural-no-ar-api": "Mural no ar: a API",
+       "mural-no-ar-publicacao": "Mural no ar: a publicação",
+       "mural-no-ar-falhas": "Mural no ar: as falhas",
+       "mural-no-ar-desempenho": "Mural no ar: o desempenho",
+       "mural-no-ar-testes-e-entrega": "Mural no ar: testes e entrega"
+      }
+     }
+    ]
    }
   ],
   "modules": []
