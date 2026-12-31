@@ -8433,14 +8433,209 @@
       "label": "Módulo I",
       "href": "/modulos/terraform-1",
       "articles": {
-       "infraestrutura-como-codigo": "Infraestrutura como código"
+       "infraestrutura-como-codigo": "Infraestrutura como código",
+       "declarativo-e-imperativo-na-infraestrutura": "Declarativo e imperativo",
+       "o-que-e-o-terraform": "O que é o Terraform e como ele funciona",
+       "terraform-e-opentofu": "Terraform e OpenTofu",
+       "terraform-cloudformation-pulumi-e-ansible": "Terraform, CloudFormation, Pulumi e Ansible: quando usar cada um",
+       "instalar-o-terraform": "Instalar o Terraform",
+       "primeiro-recurso-no-terraform": "O primeiro recurso, do código à nuvem",
+       "idempotencia-na-infraestrutura": "Idempotência na infraestrutura",
+       "desvio-de-configuracao": "Desvio de configuração (drift)"
+      }
+     },
+     {
+      "label": "Módulo II",
+      "href": "/modulos/terraform-2",
+      "articles": {
+       "sintaxe-do-hcl": "A sintaxe do HCL: blocos e argumentos",
+       "variaveis-de-entrada-no-terraform": "Variáveis de entrada",
+       "tipos-no-terraform": "Tipos: string, number, bool, list, map e object",
+       "arquivos-tfvars": "Arquivos .tfvars e ordem de precedência",
+       "locals-no-terraform": "Locals",
+       "outputs-no-terraform": "Outputs",
+       "expressoes-e-condicionais-no-terraform": "Expressões e condicionais",
+       "funcoes-do-terraform": "Funções embutidas",
+       "for-e-splat-no-terraform": "for e expressões splat",
+       "validacao-de-variaveis-no-terraform": "Validação de variáveis",
+       "valores-sensiveis-e-efemeros": "Valores sensíveis e efêmeros",
+       "organizar-arquivos-tf": "Organizar os arquivos .tf"
+      }
+     },
+     {
+      "label": "Módulo III",
+      "href": "/modulos/terraform-3",
+      "articles": {
+       "o-que-e-um-provider": "O que é um provider",
+       "versoes-e-lock-do-terraform": "Versões e o arquivo de lock",
+       "alias-de-provider": "Várias configurações do mesmo provider (alias)",
+       "resources-no-terraform": "Resources",
+       "data-sources-no-terraform": "Data sources",
+       "dependencias-no-terraform": "Dependências implícitas e depends_on",
+       "count-e-for-each": "count e for_each",
+       "blocos-dynamic": "Blocos dynamic",
+       "lifecycle-no-terraform": "lifecycle: create_before_destroy, prevent_destroy e ignore_changes",
+       "provisioners-no-terraform": "Provisioners, e por que evitar",
+       "recursos-efemeros-e-write-only": "Recursos efêmeros e argumentos write-only"
+      }
+     },
+     {
+      "label": "Módulo IV",
+      "href": "/modulos/terraform-4",
+      "articles": {
+       "terraform-init": "terraform init",
+       "terraform-fmt-e-validate": "terraform fmt e validate",
+       "terraform-plan": "terraform plan: ler o plano",
+       "terraform-apply": "terraform apply",
+       "terraform-destroy": "terraform destroy",
+       "terraform-show-e-output": "terraform show e output",
+       "terraform-console": "terraform console",
+       "target-e-replace-no-terraform": "-target e -replace: usar com cuidado",
+       "grafo-de-dependencias-do-terraform": "O grafo de dependências",
+       "autocompletar-e-atalhos-do-terraform": "Autocompletar e atalhos"
       }
      },
      {
       "label": "Módulo V",
       "href": "/modulos/terraform-5",
       "articles": {
-       "estado-do-terraform": "Estado do Terraform"
+       "estado-do-terraform": "Estado do Terraform",
+       "o-que-o-state-guarda": "O que o state guarda",
+       "backend-local-e-remoto": "Backend local e backend remoto",
+       "backend-s3-do-terraform": "Backend no S3 com trava nativa",
+       "backend-gcs-e-azure": "Backends no GCS e no Azure Storage",
+       "hcp-terraform": "HCP Terraform",
+       "trava-do-state": "Trava do state (locking)",
+       "comandos-de-state": "Comandos de state: list, show, mv e rm",
+       "importar-recursos-no-terraform": "Importar recursos existentes",
+       "blocos-moved-e-removed": "Blocos moved e removed",
+       "segredos-no-state": "Segredos dentro do state",
+       "recuperar-um-state": "Recuperar um state perdido"
+      }
+     },
+     {
+      "label": "Módulo VI",
+      "href": "/modulos/terraform-6",
+      "articles": {
+       "o-que-e-um-modulo-terraform": "O que é um módulo",
+       "primeiro-modulo-terraform": "Criar o primeiro módulo",
+       "entradas-e-saidas-de-modulo": "Entradas e saídas de um módulo",
+       "modulos-do-terraform-registry": "Módulos prontos do Registry",
+       "versionar-modulos-terraform": "Versionar um módulo no Git",
+       "composicao-de-modulos": "Composição de módulos",
+       "modulos-com-for-each": "Módulos com for_each",
+       "providers-para-modulos": "Providers dentro de módulos",
+       "terraform-docs": "Documentar com terraform-docs",
+       "quando-nao-criar-um-modulo": "Quando não criar um módulo"
+      }
+     },
+     {
+      "label": "Módulo VII",
+      "href": "/modulos/terraform-7",
+      "articles": {
+       "ambientes-no-terraform": "Ambientes: dev, homologação e produção",
+       "workspaces-do-terraform": "Workspaces da CLI",
+       "pastas-por-ambiente": "Pastas por ambiente",
+       "dividir-o-state-em-camadas": "Dividir o state em camadas",
+       "compartilhar-dados-entre-states": "Compartilhar dados entre states",
+       "terragrunt": "Terragrunt",
+       "terraform-stacks": "Terraform Stacks",
+       "monorepo-ou-varios-repositorios-de-iac": "Um repositório ou vários",
+       "nomes-e-etiquetas-na-infraestrutura": "Nomes e etiquetas (tags)"
+      }
+     },
+     {
+      "label": "Módulo VIII",
+      "href": "/modulos/terraform-8",
+      "articles": {
+       "oidc-para-o-terraform": "Login por OIDC, sem chaves fixas",
+       "menor-privilegio-para-o-terraform": "Menor privilégio para o robô",
+       "segredos-no-terraform": "Segredos no Terraform",
+       "proteger-o-state": "Proteger o arquivo de state",
+       "trivy-e-checkov-no-terraform": "Achar falhas com Trivy e Checkov",
+       "politica-como-codigo": "Política como código: OPA e Sentinel",
+       "revisao-de-mudancas-de-infraestrutura": "Revisão de mudanças de infraestrutura",
+       "auditoria-da-infraestrutura": "Auditoria de quem mudou o quê",
+       "etiquetas-obrigatorias": "Etiquetas obrigatórias"
+      }
+     },
+     {
+      "label": "Módulo IX",
+      "href": "/modulos/terraform-9",
+      "articles": {
+       "tflint": "TFLint",
+       "terraform-test": "terraform test",
+       "mocks-no-terraform-test": "Mocks no terraform test",
+       "terratest": "Terratest",
+       "preconditions-postconditions-e-check": "Preconditions, postconditions e check",
+       "mensagens-de-erro-do-terraform": "Ler mensagens de erro",
+       "logs-do-terraform": "Logs com TF_LOG",
+       "erros-comuns-no-terraform": "Erros comuns: ciclo, dependência e quota",
+       "detectar-e-corrigir-drift": "Detectar e corrigir drift",
+       "atualizar-versoes-do-terraform": "Atualizar Terraform e providers"
+      }
+     },
+     {
+      "label": "Módulo X",
+      "href": "/modulos/terraform-10",
+      "articles": {
+       "terraform-com-pull-request": "O fluxo com pull request",
+       "terraform-no-github-actions": "Terraform no GitHub Actions",
+       "aplicar-o-mesmo-plano": "Aplicar o mesmo plano revisado",
+       "plano-no-pull-request": "O plano como comentário no pull request",
+       "atlantis": "Atlantis",
+       "execucoes-remotas-no-hcp-terraform": "Execuções remotas no HCP Terraform",
+       "aprovacao-para-producao-no-terraform": "Aprovação antes da produção",
+       "drift-com-agendamento": "Detectar drift com agendamento",
+       "ambientes-temporarios-por-pull-request": "Ambientes temporários por pull request"
+      }
+     },
+     {
+      "label": "Módulo XI",
+      "href": "/modulos/terraform-11",
+      "articles": {
+       "provider-da-aws-no-terraform": "Provider da AWS e login",
+       "vpc-com-terraform": "VPC e sub-redes com Terraform",
+       "security-groups-com-terraform": "Security groups com Terraform",
+       "ec2-auto-scaling-com-terraform": "EC2 e Auto Scaling com Terraform",
+       "load-balancer-com-terraform": "Load balancer com Terraform",
+       "s3-com-terraform": "S3 com Terraform",
+       "rds-com-terraform": "RDS com Terraform",
+       "iam-com-terraform": "IAM com Terraform",
+       "ecs-fargate-com-terraform": "ECS com Fargate com Terraform",
+       "eks-com-terraform": "EKS com Terraform",
+       "lambda-e-api-gateway-com-terraform": "Lambda e API Gateway com Terraform",
+       "cloudfront-e-route-53-com-terraform": "CloudFront e Route 53 com Terraform"
+      }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/terraform-12",
+      "articles": {
+       "provider-do-google-cloud-no-terraform": "Provider do Google Cloud",
+       "rede-e-compute-engine-com-terraform": "Rede e Compute Engine com Terraform",
+       "cloud-run-com-terraform": "Cloud Run com Terraform",
+       "cloud-sql-com-terraform": "Cloud SQL com Terraform",
+       "gke-com-terraform": "GKE com Terraform",
+       "provider-do-azure-no-terraform": "Provider do Azure",
+       "rede-virtual-do-azure-com-terraform": "Rede virtual do Azure",
+       "app-service-e-container-apps-com-terraform": "App Service e Container Apps",
+       "aks-com-terraform": "AKS com Terraform",
+       "varias-nuvens-no-mesmo-projeto": "Várias nuvens no mesmo projeto"
+      }
+     },
+     {
+      "label": "Módulo XIII",
+      "href": "/modulos/terraform-13",
+      "articles": {
+       "projeto-site-estatico-com-terraform": "Projeto: site estático",
+       "projeto-tres-camadas-com-terraform": "Projeto: aplicação em três camadas",
+       "projeto-conteineres-com-terraform": "Projeto: contêineres com balanceador",
+       "projeto-kubernetes-com-terraform": "Projeto: cluster Kubernetes",
+       "projeto-biblioteca-de-modulos": "Projeto: biblioteca de módulos versionados",
+       "migrar-infraestrutura-feita-a-mao": "Projeto: migrar uma infraestrutura feita à mão",
+       "certificacao-terraform-associate": "Certificação Terraform Associate",
+       "cheat-sheet-do-terraform": "Cheat sheet do Terraform"
       }
      },
      {

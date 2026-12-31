@@ -102,7 +102,7 @@ import { react } from "./concepts/react";
 import { reactMais } from "./concepts/react-mais";
 import { redis } from "./concepts/redis";
 import { sql } from "./concepts/sql";
-import { terraform } from "./concepts/terraform";
+import { terraformBase } from "./concepts/terraform-base";
 import { threejs } from "./concepts/threejs";
 import { trafegoPago } from "./concepts/trafego-pago";
 import { typescript } from "./concepts/typescript";
@@ -114,6 +114,7 @@ import { cybersec } from "./concepts/cybersec";
 import { java } from "./concepts/java";
 import { php } from "./concepts/php";
 import { prometheusGrafana } from "./concepts/prometheus-grafana";
+import { terraform } from "./concepts/terraform";
 import { projetosIntegradores } from "./concepts/projetos-integradores";
 import { condicionais, lacos } from "./concepts/logica";
 import { funcional, poo } from "./concepts/paradigmas";
@@ -165,7 +166,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...performance,
   ...gitGithub,
   ...ciCd,
-  ...terraform,
+  ...terraformBase,
   ...observabilidade,
   ...html,
   ...css,
@@ -256,6 +257,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...java,
   ...php,
   ...prometheusGrafana,
+  ...terraform,
   ...projetosIntegradores,
 };
 
