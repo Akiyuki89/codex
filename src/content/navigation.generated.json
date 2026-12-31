@@ -6437,8 +6437,8 @@
       }
      },
      {
-      "label": "Módulo II",
-      "href": "/modulos/threejs-2",
+      "label": "Módulo XXIII",
+      "href": "/modulos/threejs-23",
       "articles": {
        "vitrine-3d-com-threejs": "Vitrine 3D: o desafio",
        "vitrine-3d-com-threejs-arquitetura": "Vitrine 3D: quem sabe o quê",
@@ -7579,21 +7579,33 @@
       "label": "Módulo I",
       "href": "/modulos/mongodb-1",
       "articles": {
-       "documentos-e-colecoes": "Documentos e coleções",
+       "documentos-e-colecoes": "Documentos e coleções"
+      }
+     },
+     {
+      "label": "Módulo V",
+      "href": "/modulos/mongodb-5",
+      "articles": {
        "modelagem-de-documentos": "Modelagem de documentos"
       }
      },
      {
-      "label": "Módulo II",
-      "href": "/modulos/mongodb-2",
+      "label": "Módulo VII",
+      "href": "/modulos/mongodb-7",
       "articles": {
-       "pipeline-de-agregacao": "Pipeline de agregação",
+       "pipeline-de-agregacao": "Pipeline de agregação"
+      }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/mongodb-12",
+      "articles": {
        "replica-set": "Replica set"
       }
      },
      {
-      "label": "Módulo III",
-      "href": "/modulos/mongodb-3",
+      "label": "Módulo XVIII",
+      "href": "/modulos/mongodb-18",
       "articles": {
        "loja-com-mongodb": "Loja de tudo: o desafio",
        "loja-com-mongodb-arquitetura": "Loja de tudo: a arquitetura",
@@ -8612,6 +8624,11 @@
       }
      }
     ]
+   },
+   {
+    "label": "Cloudflare",
+    "href": "/tecnologias/cloudflare",
+    "modules": []
    },
    {
     "label": "AWS",
@@ -9982,6 +9999,11 @@
       }
      }
     ]
+   },
+   {
+    "label": "Istio",
+    "href": "/tecnologias/istio",
+    "modules": []
    },
    {
     "label": "SonarQube",

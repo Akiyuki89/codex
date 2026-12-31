@@ -8512,10 +8512,652 @@ export const curriculum = {
   ],
   threejs: [
     {
-      title: "Fundamentos do Three.js",
+      title: "Primeiros passos",
       sections: [
-        { title: "Primeira cena", topics: ["cena-camera-e-renderizador"] },
-        { title: "Movimento", topics: ["animacao-no-threejs"] },
+        {
+          title: "Conhecer o Three.js",
+          topics: [
+            { planned: "O que é o Three.js e o que dá para criar" },
+            { planned: "Como o 3D vira pixels na tela" },
+            { planned: "CPU e GPU: quem faz o quê" },
+            { planned: "WebGL e WebGPU" },
+            { planned: "Three.js, Babylon.js, PlayCanvas e Spline" },
+            { planned: "Quando o 3D ajuda e quando atrapalha" },
+          ],
+        },
+        {
+          title: "Preparar o projeto",
+          topics: [
+            { planned: "Three.js com Vite" },
+            { planned: "Three.js direto no HTML com import map" },
+            { planned: "Three.js com TypeScript" },
+            { planned: "Os addons" },
+            { planned: "Versões: por que o número muda todo mês" },
+          ],
+        },
+        {
+          title: "A primeira cena",
+          topics: [
+            "cena-camera-e-renderizador",
+            { planned: "Colocar o canvas na página" },
+            { planned: "Adaptar ao tamanho da tela" },
+            { planned: "Pixel ratio: nitidez sem travar" },
+            "animacao-no-threejs",
+            { planned: "OrbitControls: girar em volta do objeto" },
+            { planned: "Eixos, grade e outros ajudantes" },
+            { planned: "Tela preta: o roteiro de investigação" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "A matemática que você precisa",
+      sections: [
+        {
+          title: "Posição",
+          topics: [
+            { planned: "O espaço 3D: X, Y e Z" },
+            { planned: "Unidades: quanto vale 1" },
+            { planned: "Vector3: pontos e direções" },
+            { planned: "Somar, medir e normalizar vetores" },
+            { planned: "Produto escalar e produto vetorial, na prática" },
+          ],
+        },
+        {
+          title: "Rotação e movimento",
+          topics: [
+            { planned: "Graus e radianos" },
+            { planned: "Ângulos de Euler" },
+            { planned: "Quaternions, sem medo" },
+            { planned: "lookAt: olhar para um ponto" },
+            { planned: "Interpolação: lerp e slerp" },
+            { planned: "Suavizar sem depender dos quadros por segundo" },
+          ],
+        },
+        {
+          title: "Transformações",
+          topics: [
+            { planned: "Matrizes: o que elas guardam" },
+            { planned: "Espaço local e espaço do mundo" },
+            { planned: "Do mundo para a tela: project e unproject" },
+            { planned: "MathUtils: limitar, mapear e sortear" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Objetos e hierarquia",
+      sections: [
+        {
+          title: "Object3D",
+          topics: [
+            { planned: "Posição, rotação e escala" },
+            { planned: "Mesh, Line, Points e Sprite" },
+            { planned: "Group: mover várias peças juntas" },
+            { planned: "Pais e filhos: o sistema solar" },
+            { planned: "O ponto de giro (pivô)" },
+            { planned: "Percorrer e procurar na cena" },
+            { planned: "Clonar objetos" },
+            { planned: "Visibilidade e camadas" },
+            { planned: "Ordem de desenho" },
+          ],
+        },
+        {
+          title: "Organizar a cena",
+          topics: [
+            { planned: "Nomear, guardar dados e remover" },
+            { planned: "Classes para os seus objetos" },
+            { planned: "Quando atualizar matrizes na mão" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Geometrias",
+      sections: [
+        {
+          title: "Formas prontas",
+          topics: [
+            { planned: "Caixa, esfera, cilindro e plano" },
+            { planned: "Todas as geometrias prontas" },
+            { planned: "Segmentos: quanto detalhe usar" },
+            { planned: "Texto 3D" },
+            { planned: "Contornos e arestas" },
+          ],
+        },
+        {
+          title: "Criar formas",
+          topics: [
+            { planned: "BufferGeometry: os pontos por dentro" },
+            { planned: "Faces, índices e triângulos" },
+            { planned: "Normais: para onde a face aponta" },
+            { planned: "UV: vestir a forma com uma imagem" },
+            { planned: "Shape e ExtrudeGeometry: do desenho ao volume" },
+            { planned: "Curvas e TubeGeometry" },
+            { planned: "LatheGeometry: girar um perfil" },
+            { planned: "Deformar vértices" },
+            { planned: "Terreno com ruído" },
+            { planned: "Somar e subtrair formas (CSG)" },
+            { planned: "Juntar geometrias" },
+            { planned: "Morph targets: uma forma vira outra" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Materiais",
+      sections: [
+        {
+          title: "Escolher",
+          topics: [
+            { planned: "Qual material usar" },
+            { planned: "MeshBasicMaterial" },
+            { planned: "Lambert e Phong" },
+            { planned: "MeshStandardMaterial: metal e aspereza" },
+            { planned: "MeshPhysicalMaterial: vidro, verniz e tecido" },
+            { planned: "Toon, Normal e Matcap" },
+            { planned: "Linhas, pontos e sprites" },
+          ],
+        },
+        {
+          title: "Propriedades",
+          topics: [
+            { planned: "Cor e espaço de cor" },
+            { planned: "Transparência e os seus problemas" },
+            { planned: "Lados da face: frente, verso e ambos" },
+            { planned: "Profundidade e z-fighting" },
+            { planned: "Mistura de cores (blending)" },
+            { planned: "Recorte com planos" },
+            { planned: "Stencil: máscaras e portais" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Texturas",
+      sections: [
+        {
+          title: "Imagem na superfície",
+          topics: [
+            { planned: "Carregar uma textura" },
+            { planned: "Repetir, girar e deslocar" },
+            { planned: "Filtros e mipmaps" },
+            { planned: "Mapa de cor, normal, aspereza e metal" },
+            { planned: "Oclusão, relevo e deslocamento" },
+            { planned: "Transparência por imagem" },
+            { planned: "Onde achar texturas livres" },
+          ],
+        },
+        {
+          title: "Texturas especiais",
+          topics: [
+            { planned: "Canvas como textura" },
+            { planned: "Vídeo como textura" },
+            { planned: "Texturas de dados" },
+            { planned: "Atlas de texturas" },
+            { planned: "KTX2: texturas que cabem na placa" },
+            { planned: "Tamanho, memória e potência de dois" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Luz e sombra",
+      sections: [
+        {
+          title: "Luzes",
+          topics: [
+            { planned: "Ambiente e hemisfério" },
+            { planned: "Direcional: o sol" },
+            { planned: "Pontual: a lâmpada" },
+            { planned: "Spot: a lanterna" },
+            { planned: "Área retangular: a janela" },
+            { planned: "Unidades reais de luz" },
+          ],
+        },
+        {
+          title: "Ambiente",
+          topics: [
+            { planned: "Mapa de ambiente e HDRI" },
+            { planned: "Fundo da cena e skybox" },
+            { planned: "Tone mapping e exposição" },
+            { planned: "Reflexos no chão e no espelho" },
+            { planned: "Neblina" },
+          ],
+        },
+        {
+          title: "Sombras",
+          topics: [
+            { planned: "Como a sombra é calculada" },
+            { planned: "Ligar sombras" },
+            { planned: "Ajustar a câmera da sombra" },
+            { planned: "Tipos de sombra e suavidade" },
+            { planned: "Listras e sombras soltas: acertar o bias" },
+            { planned: "Sombra falsa: barata e bonita" },
+            { planned: "Luz assada (lightmap)" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Câmeras e controles",
+      sections: [
+        {
+          title: "Câmeras",
+          topics: [
+            { planned: "Perspectiva e ortográfica" },
+            { planned: "Campo de visão, near e far" },
+            { planned: "Várias câmeras e vários pedaços de tela" },
+            { planned: "Câmera que segue o personagem" },
+            { planned: "Câmera em trilho" },
+            { planned: "Enquadrar um objeto sozinho" },
+          ],
+        },
+        {
+          title: "Controles",
+          topics: [
+            { planned: "OrbitControls a fundo" },
+            { planned: "Map, Trackball e Fly" },
+            { planned: "PointerLock: primeira pessoa" },
+            { planned: "TransformControls: mover com o mouse" },
+            { planned: "DragControls: arrastar objetos" },
+            { planned: "Câmera guiada pela rolagem" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Interação",
+      sections: [
+        {
+          title: "Tocar no 3D",
+          topics: [
+            { planned: "Raycaster: em que objeto cliquei?" },
+            { planned: "Passar o mouse e clicar" },
+            { planned: "Toque, caneta e mouse com Pointer Events" },
+            { planned: "Escolher objetos em cenas enormes" },
+            { planned: "Teclado e gamepad" },
+          ],
+        },
+        {
+          title: "3D e HTML juntos",
+          topics: [
+            { planned: "Etiquetas em HTML com CSS2DRenderer" },
+            { planned: "HTML dentro da cena com CSS3DRenderer" },
+            { planned: "Cena como fundo da página" },
+            { planned: "Vários canvas e várias cenas" },
+            { planned: "Painel de ajustes com lil-gui" },
+            { planned: "Som 3D" },
+          ],
+        },
+        {
+          title: "Para todas as pessoas",
+          topics: [
+            { planned: "Descrever a cena para leitor de tela" },
+            { planned: "Navegar pelo teclado" },
+            { planned: "Respeitar quem prefere menos movimento" },
+            { planned: "Plano B quando não há 3D" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Modelos 3D",
+      sections: [
+        {
+          title: "Carregar",
+          topics: [
+            { planned: "Formatos: glTF, GLB, OBJ, FBX e USDZ" },
+            { planned: "Carregar um modelo glTF" },
+            { planned: "Tela de carregamento e LoadingManager" },
+            { planned: "Centralizar e ajustar a escala" },
+            { planned: "Achar e trocar peças do modelo" },
+            { planned: "Onde achar modelos e o que diz a licença" },
+          ],
+        },
+        {
+          title: "Preparar",
+          topics: [
+            { planned: "Do Blender para o Three.js" },
+            { planned: "Exportar glTF sem surpresas" },
+            { planned: "Draco e Meshopt: modelos menores" },
+            { planned: "glTF Transform: a oficina de modelos" },
+            { planned: "Simplificar malhas" },
+            { planned: "Exportar a cena do Three.js" },
+            { planned: "Nuvens de pontos" },
+            { planned: "Gaussian splatting: fotos que viram cena" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Animação",
+      sections: [
+        {
+          title: "Movimento por código",
+          topics: [
+            { planned: "O tempo: Timer e delta" },
+            { planned: "Animar com GSAP" },
+            { planned: "Curvas de aceleração" },
+            { planned: "Seguir um caminho" },
+            { planned: "Animar com a rolagem da página" },
+          ],
+        },
+        {
+          title: "Animação de modelos",
+          topics: [
+            { planned: "AnimationMixer, clipes e ações" },
+            { planned: "Tocar, pausar e repetir" },
+            { planned: "Trocar de animação com suavidade" },
+            { planned: "Misturar animações" },
+            { planned: "Esqueleto e ossos" },
+            { planned: "Expressões do rosto com morph targets" },
+            { planned: "Cinemática inversa: a mão alcança a maçaneta" },
+            { planned: "Reaproveitar animações entre personagens" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Partículas e efeitos",
+      sections: [
+        {
+          title: "Partículas",
+          topics: [
+            { planned: "Points: mil pontos de uma vez" },
+            { planned: "Chuva, neve e poeira" },
+            { planned: "Fogo e fumaça" },
+            { planned: "Galáxia de partículas" },
+            { planned: "Partículas calculadas na GPU" },
+          ],
+        },
+        {
+          title: "Natureza",
+          topics: [
+            { planned: "Água e ondas" },
+            { planned: "Céu e sol" },
+            { planned: "Grama e árvores" },
+            { planned: "Nuvens" },
+            { planned: "Rastro, raio e brilho" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Física e jogos",
+      sections: [
+        {
+          title: "Física",
+          topics: [
+            { planned: "Por que usar um motor de física" },
+            { planned: "Rapier com Three.js" },
+            { planned: "cannon-es e outras opções" },
+            { planned: "Corpos, formas e massa" },
+            { planned: "Sincronizar física e desenho" },
+            { planned: "Colisões e sensores" },
+            { planned: "Juntas: portas, correntes e rodas" },
+            { planned: "Personagem que anda e pula" },
+            { planned: "Carro" },
+          ],
+        },
+        {
+          title: "Jogos",
+          topics: [
+            { planned: "O ciclo de um jogo" },
+            { planned: "Colisão sem motor: Octree e BVH" },
+            { planned: "Personagem em terceira pessoa" },
+            { planned: "Inimigos que perseguem" },
+            { planned: "Achar o caminho (navmesh)" },
+            { planned: "Mundo de blocos" },
+            { planned: "Placar, fases e estado" },
+            { planned: "Multijogador com WebSocket" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Shaders com GLSL",
+      sections: [
+        {
+          title: "Começar",
+          topics: [
+            { planned: "O que é um shader" },
+            { planned: "Vertex e fragment" },
+            { planned: "ShaderMaterial e RawShaderMaterial" },
+            { planned: "Uniforms, attributes e varyings" },
+            { planned: "GLSL: tipos e funções" },
+            { planned: "Depurar um shader" },
+          ],
+        },
+        {
+          title: "Criar",
+          topics: [
+            { planned: "Formas e padrões com matemática" },
+            { planned: "Ruído: nuvens, mármore e fogo" },
+            { planned: "Mexer nos vértices: bandeira e ondas" },
+            { planned: "Luz e Fresnel" },
+            { planned: "Mudar um material pronto com onBeforeCompile" },
+            { planned: "Raymarching e distâncias (SDF)" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "WebGPU e TSL",
+      sections: [
+        {
+          title: "WebGPURenderer",
+          topics: [
+            { planned: "O que muda com o WebGPU" },
+            { planned: "Trocar o renderizador" },
+            { planned: "Quando o navegador não tem WebGPU" },
+            { planned: "Do WebGLRenderer para o WebGPURenderer" },
+          ],
+        },
+        {
+          title: "TSL: shaders em JavaScript",
+          topics: [
+            { planned: "A ideia dos nós" },
+            { planned: "O primeiro material com nós" },
+            { planned: "Uniforms, attributes e varyings no TSL" },
+            { planned: "Condições, laços e funções" },
+            { planned: "Texturas e ruído no TSL" },
+            { planned: "Mexer nos vértices com TSL" },
+            { planned: "Depurar com o Inspector" },
+            { planned: "Converter GLSL para TSL" },
+          ],
+        },
+        {
+          title: "Computação na GPU",
+          topics: [
+            { planned: "Compute shaders" },
+            { planned: "Um milhão de partículas" },
+            { planned: "Storage buffers" },
+            { planned: "Simular tecido e multidões" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Pós-processamento",
+      sections: [
+        {
+          title: "Com WebGL",
+          topics: [
+            { planned: "EffectComposer e passes" },
+            { planned: "Bloom: o brilho" },
+            { planned: "Suavizar serrilhado: FXAA, SMAA e MSAA" },
+            { planned: "Oclusão ambiente" },
+            { planned: "Profundidade de campo" },
+            { planned: "Contorno em objetos" },
+            { planned: "Criar o seu próprio efeito" },
+          ],
+        },
+        {
+          title: "Com WebGPU",
+          topics: [
+            { planned: "RenderPipeline e nós de efeito" },
+            { planned: "Várias saídas de uma vez (MRT)" },
+            { planned: "Reflexos e iluminação global na tela" },
+            { planned: "Upscaling: desenhar menor e mostrar maior" },
+          ],
+        },
+        {
+          title: "Render targets",
+          topics: [
+            { planned: "Desenhar em uma textura" },
+            { planned: "Espelhos, portais e câmeras de segurança" },
+            { planned: "Tirar foto da cena" },
+            { planned: "Gravar vídeo da cena" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Desempenho",
+      sections: [
+        {
+          title: "Medir",
+          topics: [
+            { planned: "Quadros por segundo e tempo de quadro" },
+            { planned: "renderer.info e Stats" },
+            { planned: "Ferramentas: Spector.js e DevTools" },
+            { planned: "Gargalo de CPU ou de GPU?" },
+          ],
+        },
+        {
+          title: "Desenhar menos",
+          topics: [
+            { planned: "Draw calls: o custo de cada pedido" },
+            { planned: "InstancedMesh: mil cópias em um pedido" },
+            { planned: "BatchedMesh: formas diferentes em um pedido" },
+            { planned: "LOD: menos detalhe de longe" },
+            { planned: "Frustum culling e objetos escondidos" },
+            { planned: "Desenhar só quando algo muda" },
+          ],
+        },
+        {
+          title: "Pesar menos",
+          topics: [
+            { planned: "Liberar memória com dispose" },
+            { planned: "Orçamento de triângulos e texturas" },
+            { planned: "Desempenho no celular" },
+            { planned: "Cena em Web Worker com OffscreenCanvas" },
+            { planned: "Compilar shaders antes de mostrar" },
+            { planned: "Resolução que se adapta" },
+            { planned: "Contexto perdido: recuperar a tela" },
+            { planned: "Checklist de desempenho" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "React Three Fiber e outros frameworks",
+      sections: [
+        {
+          title: "React Three Fiber",
+          topics: [
+            { planned: "O que é o React Three Fiber" },
+            { planned: "Canvas e a primeira cena" },
+            { planned: "useFrame e useThree" },
+            { planned: "Eventos nos objetos" },
+            { planned: "Carregar modelos com useGLTF" },
+            { planned: "Drei: as peças prontas" },
+            { planned: "Física com react-three-rapier" },
+            { planned: "Efeitos com react-postprocessing" },
+            { planned: "Estado com Zustand" },
+            { planned: "Erros de desempenho no R3F" },
+            { planned: "Next.js com Three.js" },
+          ],
+        },
+        {
+          title: "Outros caminhos",
+          topics: [
+            { planned: "Vue com TresJS" },
+            { planned: "Svelte com Threlte" },
+            { planned: "Angular com Three.js" },
+            { planned: "React Native com Three.js" },
+            { planned: "model-viewer: 3D sem programar a cena" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Realidade virtual e aumentada",
+      sections: [
+        {
+          title: "WebXR",
+          topics: [
+            { planned: "VR, AR e WebXR" },
+            { planned: "Onde funciona e como testar sem óculos" },
+            { planned: "A primeira cena em VR" },
+            { planned: "Controles e mãos" },
+            { planned: "Andar sem enjoar" },
+            { planned: "A primeira cena em AR" },
+            { planned: "Colocar um móvel na sala" },
+            { planned: "Ver no iPhone com Quick Look" },
+            { planned: "Desempenho em óculos" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Mapas, dados e mundo real",
+      sections: [
+        {
+          title: "Usos profissionais",
+          topics: [
+            { planned: "Gráficos em 3D" },
+            { planned: "Globo com dados" },
+            { planned: "Three.js com mapas" },
+            { planned: "Cidades e terrenos com 3D Tiles" },
+            { planned: "Plantas e prédios (BIM e IFC)" },
+            { planned: "Configurador de produto" },
+            { planned: "Gêmeo digital" },
+            { planned: "Cenas criadas com ajuda de IA" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto profissional",
+      sections: [
+        {
+          title: "Arquitetura",
+          topics: [
+            { planned: "Organizar um projeto grande" },
+            { planned: "Separar regra e cena" },
+            { planned: "Gerenciar arquivos e carregamento" },
+            { planned: "Um editor de cena simples" },
+          ],
+        },
+        {
+          title: "Qualidade e entrega",
+          topics: [
+            { planned: "Testar código 3D" },
+            { planned: "Comparar imagens da cena" },
+            { planned: "Publicar modelos e texturas com CDN" },
+            { planned: "Cabeçalhos, CORS e CSP" },
+            { planned: "Atualizar de versão sem quebrar" },
+            { planned: "Erros comuns em produção" },
+            { planned: "Portfólio 3D: do plano ao ar" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Consulta rápida",
+      sections: [
+        {
+          topics: [
+            { planned: "Glossário do 3D" },
+            { planned: "Cheat sheet da cena" },
+            { planned: "Cheat sheet de materiais e luzes" },
+            { planned: "Cheat sheet de TSL e GLSL" },
+            { planned: "Cheat sheet de desempenho" },
+            { planned: "Erros mais comuns e como resolver" },
+          ],
+        },
       ],
     },
     {
@@ -10083,81 +10725,598 @@ export const curriculum = {
   ],
   mongodb: [
     {
-      title: "Fundamentos do MongoDB",
+      title: "Primeiros passos",
       sections: [
         {
-          title: "Leitura e gravação",
+          title: "Conhecer o MongoDB",
           topics: [
-            { planned: "O que é MongoDB e quando usar" },
-            { planned: "Instalar: Docker, Atlas e mongosh" },
+            { planned: "O que é o MongoDB e onde ele é usado" },
+            { planned: "Banco de documentos e banco de tabelas: a diferença" },
+            { planned: "Quando usar e quando não usar" },
             "documentos-e-colecoes",
-            { planned: "BSON e ObjectId" },
-            { planned: "Inserir documentos" },
-            { planned: "Buscar com find e filtros" },
-            { planned: "Operadores de comparação e lógicos" },
-            { planned: "Projeção, ordenação e limite" },
-            { planned: "Atualizar: $set, $inc, $push e $pull" },
-            { planned: "Upsert" },
-            { planned: "Apagar documentos" },
-            { planned: "Operações em lote (bulkWrite)" },
-            { planned: "Arrays e documentos aninhados na busca" },
-            { planned: "Índices: simples, composto e único" },
-            { planned: "Índices de texto, TTL e geoespacial" },
-            { planned: "Ler o plano com explain" },
-            { planned: "Paginação que não fica lenta" },
+            { planned: "Como o MongoDB funciona por dentro, sem susto" },
+            { planned: "Versões, edições e licença" },
           ],
         },
         {
-          title: "Modelagem",
+          title: "Preparar o computador",
           topics: [
-            "modelagem-de-documentos",
-            { planned: "Embutir ou referenciar" },
-            { planned: "Um para muitos, na prática" },
-            { planned: "Muitos para muitos" },
-            { planned: "Padrões: bucket, computed, subset e outlier" },
-            { planned: "Validação com JSON Schema" },
-            { planned: "Versões do esquema" },
-            { planned: "Erros comuns: arrays sem limite e documentos enormes" },
-            { planned: "Mongoose com Node.js" },
-            { planned: "Prisma e o driver oficial" },
+            { planned: "Subir o MongoDB com Docker" },
+            { planned: "Instalar no Windows, macOS e Linux" },
+            { planned: "Criar um banco grátis no Atlas" },
+            { planned: "mongosh: conversar com o banco pelo terminal" },
+            { planned: "Compass: ver os dados em janelas" },
+            { planned: "MongoDB no VS Code" },
+            { planned: "A string de conexão, parte por parte" },
+          ],
+        },
+        {
+          title: "O primeiro banco",
+          topics: [
+            { planned: "Criar banco e coleção" },
+            { planned: "Guardar e buscar o primeiro documento" },
+            { planned: "Importar e exportar: mongoimport e mongoexport" },
+            { planned: "Carregar dados de exemplo para treinar" },
+            { planned: "Como ler uma mensagem de erro" },
           ],
         },
       ],
     },
     {
-      title: "Análise e operação",
+      title: "Documentos e tipos",
       sections: [
         {
-          title: "Agregação",
+          title: "BSON",
           topics: [
-            "pipeline-de-agregacao",
-            { planned: "$match e $project" },
-            { planned: "$group e acumuladores" },
-            { planned: "$lookup: juntar coleções" },
-            { planned: "$unwind" },
-            { planned: "$facet e $bucket" },
-            { planned: "Funções de janela" },
-            { planned: "$merge e $out: gravar o resultado" },
-            { planned: "Views e views materializadas" },
-            { planned: "Desempenho de um pipeline" },
-            { planned: "Atlas Search e busca vetorial" },
+            { planned: "JSON e BSON: o que muda" },
+            { planned: "ObjectId: a etiqueta que nasce pronta" },
+            { planned: "Escolher o próprio _id" },
+            { planned: "Textos, números e booleanos" },
+            { planned: "Decimal128: dinheiro sem erro" },
+            { planned: "Datas e fuso horário" },
+            { planned: "null, campo vazio e campo que não existe" },
+            { planned: "Dados binários e UUID" },
           ],
         },
         {
-          title: "Alta disponibilidade",
+          title: "A forma do documento",
+          topics: [
+            { planned: "Documentos dentro de documentos" },
+            { planned: "Arrays" },
+            { planned: "O limite de 16 MB" },
+            { planned: "Nomes de campos e de coleções" },
+            { planned: "Coleções limitadas (capped)" },
+            { planned: "Coleções agrupadas pela chave (clustered)" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Gravar, alterar e apagar",
+      sections: [
+        {
+          title: "Inserir",
+          topics: [
+            { planned: "insertOne e insertMany" },
+            { planned: "Inserção em ordem e fora de ordem" },
+            { planned: "Chave duplicada: entender o erro 11000" },
+          ],
+        },
+        {
+          title: "Alterar",
+          topics: [
+            { planned: "updateOne, updateMany e replaceOne" },
+            { planned: "$set, $unset e $rename" },
+            { planned: "$inc, $mul, $min e $max" },
+            { planned: "$currentDate e datas automáticas" },
+            { planned: "Upsert: altera ou cria" },
+            { planned: "findOneAndUpdate: altera e devolve" },
+            { planned: "Atualizar com pipeline de agregação" },
+          ],
+        },
+        {
+          title: "Alterar arrays",
+          topics: [
+            { planned: "$push, $addToSet e $each" },
+            { planned: "$pull, $pop e $pullAll" },
+            { planned: "O operador posicional $" },
+            { planned: "$[] e arrayFilters: mudar só alguns itens" },
+            { planned: "Manter só os últimos com $slice" },
+          ],
+        },
+        {
+          title: "Apagar e agrupar",
+          topics: [
+            { planned: "deleteOne e deleteMany" },
+            { planned: "Apagar de verdade ou marcar como apagado" },
+            { planned: "bulkWrite: muitas operações em uma viagem" },
+            { planned: "Escrita atômica em um documento" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Buscar dados",
+      sections: [
+        {
+          title: "A busca básica",
+          topics: [
+            { planned: "find e findOne" },
+            { planned: "Comparar: $eq, $ne, $gt, $lt, $in e $nin" },
+            { planned: "Combinar: $and, $or, $not e $nor" },
+            { planned: "Campo existe? $exists e $type" },
+            { planned: "Projeção: trazer só o necessário" },
+            { planned: "Ordenar, limitar e pular" },
+            { planned: "Contar: countDocuments e estimatedDocumentCount" },
+            { planned: "distinct: valores sem repetição" },
+          ],
+        },
+        {
+          title: "Buscar dentro",
+          topics: [
+            { planned: "Campos de documentos aninhados" },
+            { planned: "Buscar em arrays" },
+            { planned: "$elemMatch: tudo no mesmo item" },
+            { planned: "$all e $size" },
+            { planned: "Texto com expressões regulares" },
+            { planned: "$expr: comparar dois campos" },
+            { planned: "Maiúsculas, acentos e collation" },
+          ],
+        },
+        {
+          title: "Percorrer resultados",
+          topics: [
+            { planned: "O cursor e os lotes" },
+            { planned: "Paginação com skip e por que ela fica lenta" },
+            { planned: "Paginação por cursor" },
+            { planned: "Prazo para a consulta: maxTimeMS" },
+            { planned: "Erros comuns nas buscas" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Modelagem de dados",
+      sections: [
+        {
+          title: "Pensar em documentos",
+          topics: [
+            "modelagem-de-documentos",
+            { planned: "Modelar a partir das telas e das consultas" },
+            { planned: "Embutir ou referenciar" },
+            { planned: "Um para um" },
+            { planned: "Um para poucos, muitos e milhões" },
+            { planned: "Muitos para muitos" },
+            { planned: "Repetir dados de propósito" },
+            { planned: "Sair do SQL: de tabelas para documentos" },
+          ],
+        },
+        {
+          title: "Padrões de modelagem",
+          topics: [
+            { planned: "Atributo (attribute)" },
+            { planned: "Balde (bucket)" },
+            { planned: "Valor calculado (computed)" },
+            { planned: "Referência estendida (extended reference)" },
+            { planned: "Subconjunto (subset)" },
+            { planned: "Exceção (outlier)" },
+            { planned: "Polimórfico e coleção única" },
+            { planned: "Árvores e hierarquias" },
+            { planned: "Versão do documento e versão do esquema" },
+            { planned: "Arquivo morto" },
+          ],
+        },
+        {
+          title: "Manter a ordem",
+          topics: [
+            { planned: "Validação com JSON Schema" },
+            { planned: "Regras em coleções que já têm dados" },
+            { planned: "Migrar o formato sem parar o sistema" },
+            { planned: "Arrays sem limite e documentos enormes" },
+            { planned: "Coleções demais e outros erros de modelagem" },
+            { planned: "Modelar uma loja, do zero ao fim" },
+            { planned: "Modelar uma rede social" },
+            { planned: "Modelar um sistema para muitos clientes (multi-tenant)" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Índices",
+      sections: [
+        {
+          title: "Entender",
+          topics: [
+            { planned: "O que é um índice e quanto ele custa" },
+            { planned: "Índice simples" },
+            { planned: "Índice composto" },
+            { planned: "A regra ESR: igualdade, ordenação e intervalo" },
+            { planned: "Índice em arrays (multikey)" },
+            { planned: "Índice único" },
+            { planned: "Consulta coberta" },
+          ],
+        },
+        {
+          title: "Índices especiais",
+          topics: [
+            { planned: "Índice parcial e índice esparso" },
+            { planned: "TTL: apagar sozinho depois de um tempo" },
+            { planned: "Índice de texto" },
+            { planned: "Índice com hash" },
+            { planned: "Índice curinga (wildcard)" },
+            { planned: "Índices geoespaciais" },
+            { planned: "Índice com collation" },
+          ],
+        },
+        {
+          title: "Cuidar dos índices",
+          topics: [
+            { planned: "Ler o plano com explain" },
+            { planned: "IXSCAN, COLLSCAN e outras etapas" },
+            { planned: "Como o banco escolhe o plano" },
+            { planned: "Criar índice com o sistema no ar" },
+            { planned: "Esconder antes de apagar" },
+            { planned: "Achar índices sem uso" },
+            { planned: "Quantos índices são demais" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Agregação",
+      sections: [
+        {
+          title: "O pipeline",
+          topics: [
+            "pipeline-de-agregacao",
+            { planned: "$match e $project" },
+            { planned: "$set, $unset e $replaceRoot" },
+            { planned: "$sort, $limit e $skip" },
+            { planned: "$group e os acumuladores" },
+            { planned: "$count e $sortByCount" },
+            { planned: "$unwind: abrir um array" },
+          ],
+        },
+        {
+          title: "Cruzar e separar",
+          topics: [
+            { planned: "$lookup: juntar coleções" },
+            { planned: "$lookup com pipeline" },
+            { planned: "$graphLookup: seguir relações" },
+            { planned: "$unionWith: empilhar coleções" },
+            { planned: "$facet: vários resultados de uma vez" },
+            { planned: "$bucket e $bucketAuto: faixas" },
+          ],
+        },
+        {
+          title: "Expressões",
+          topics: [
+            { planned: "Condições: $cond, $switch e $ifNull" },
+            { planned: "Textos: juntar, cortar e trocar" },
+            { planned: "Datas: extrair, truncar e somar" },
+            { planned: "Arrays: $map, $filter e $reduce" },
+            { planned: "Conversão de tipos" },
+            { planned: "Funções de janela: ranking e média móvel" },
+            { planned: "$densify e $fill: completar buracos" },
+          ],
+        },
+        {
+          title: "Guardar e acelerar",
+          topics: [
+            { planned: "$merge e $out: gravar o resultado" },
+            { planned: "Views" },
+            { planned: "Views materializadas sob demanda" },
+            { planned: "A ordem das etapas e o uso de índices" },
+            { planned: "Limite de memória e uso de disco" },
+            { planned: "$sample: sortear documentos" },
+            { planned: "Relatório de vendas, passo a passo" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Transações e consistência",
+      sections: [
+        {
+          title: "Garantias",
+          topics: [
+            { planned: "O que é atômico no MongoDB" },
+            { planned: "Write concern: quantos confirmaram" },
+            { planned: "Read concern: o que posso ler" },
+            { planned: "Read preference: de quem eu leio" },
+            { planned: "Sessões e leitura das próprias escritas" },
+            { planned: "Retryable writes e retryable reads" },
+          ],
+        },
+        {
+          title: "Transações",
+          topics: [
+            { planned: "Quando uma transação é mesmo necessária" },
+            { planned: "Transação com vários documentos" },
+            { planned: "Conflito de escrita e nova tentativa" },
+            { planned: "Limites e custo das transações" },
+            { planned: "Idempotência com chave única" },
+            { planned: "Controle de versão otimista" },
+            { planned: "Outbox com MongoDB" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "MongoDB no código",
+      sections: [
+        {
+          title: "Node.js",
+          topics: [
+            { planned: "O driver oficial do Node.js" },
+            { planned: "Conexão, pool e quando fechar" },
+            { planned: "Tipos com TypeScript" },
+            { planned: "Mongoose: esquema e modelo" },
+            { planned: "Mongoose: validação, middleware e virtuals" },
+            { planned: "populate e o custo escondido" },
+            { planned: "Prisma com MongoDB" },
+            { planned: "NestJS com MongoDB" },
+            { planned: "Next.js e funções serverless com MongoDB" },
+          ],
+        },
+        {
+          title: "Outras linguagens",
+          topics: [
+            { planned: "MongoDB com Python" },
+            { planned: "MongoDB com Java e Spring Data" },
+            { planned: "MongoDB com PHP e Laravel" },
+            { planned: "MongoDB com Go" },
+            { planned: "MongoDB com C# e .NET" },
+            { planned: "MongoDB com Rust" },
+          ],
+        },
+        {
+          title: "Código que dura",
+          topics: [
+            { planned: "Repositório: isolar o banco da regra" },
+            { planned: "Erros, prazos e novas tentativas" },
+            { planned: "Migrações de dados versionadas" },
+            { planned: "Testar com Testcontainers" },
+            { planned: "Dados falsos para desenvolvimento" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Recursos especiais",
+      sections: [
+        {
+          title: "Tempo real e tempo",
+          topics: [
+            { planned: "Change streams: ouvir mudanças" },
+            { planned: "Continuar de onde parou: resume token" },
+            { planned: "Antes e depois da mudança" },
+            { planned: "Coleções de séries temporais" },
+            { planned: "Consultar e expirar séries temporais" },
+          ],
+        },
+        {
+          title: "Arquivos e mapas",
+          topics: [
+            { planned: "GridFS: arquivos grandes" },
+            { planned: "Guardar arquivos no banco ou fora dele" },
+            { planned: "Pontos, linhas e áreas com GeoJSON" },
+            { planned: "Achar o mais perto: $near e $geoNear" },
+            { planned: "Dentro de uma área: $geoWithin" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Busca e inteligência artificial",
+      sections: [
+        {
+          title: "Busca por texto",
+          topics: [
+            { planned: "Índice de texto ou MongoDB Search?" },
+            { planned: "Criar um índice de busca" },
+            { planned: "$search: relevância e pontuação" },
+            { planned: "Analisadores e português" },
+            { planned: "Autocompletar e erro de digitação" },
+            { planned: "Destaques, filtros e facetas" },
+            { planned: "Busca no servidor próprio com mongot" },
+          ],
+        },
+        {
+          title: "Busca por significado",
+          topics: [
+            { planned: "Embeddings, sem mistério" },
+            { planned: "Índice vetorial" },
+            { planned: "$vectorSearch: achar parecidos" },
+            { planned: "Filtrar antes da busca vetorial" },
+            { planned: "Quantização: vetores menores" },
+            { planned: "Busca híbrida: $rankFusion e $scoreFusion" },
+            { planned: "RAG com MongoDB" },
+            { planned: "Memória para agentes de IA" },
+            { planned: "Servidor MCP do MongoDB" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Alta disponibilidade",
+      sections: [
+        {
+          title: "Réplicas",
           topics: [
             "replica-set",
-            { planned: "Eleição e failover" },
-            { planned: "Read preference, read concern e write concern" },
-            { planned: "Transações" },
-            { planned: "Change streams" },
+            { planned: "Montar um replica set no computador" },
+            { planned: "O oplog" },
+            { planned: "Eleição e troca de primário" },
+            { planned: "Prioridade, votos e árbitro" },
+            { planned: "Membros ocultos e com atraso" },
+            { planned: "Ler dos secundários com cuidado" },
+            { planned: "Atraso de replicação" },
+            { planned: "Quando a rede se divide" },
+            { planned: "Manutenção sem parar" },
+          ],
+        },
+        {
+          title: "Fragmentação",
+          topics: [
             { planned: "Sharding: dividir os dados" },
+            { planned: "As peças: mongos, config servers e shards" },
             { planned: "Escolher a shard key" },
-            { planned: "Backup e restauração" },
-            { planned: "Usuários, papéis e TLS" },
-            { planned: "Monitorar: mongostat, profiler e métricas" },
-            { planned: "MongoDB Atlas" },
-            { planned: "Cheat sheet do MongoDB" },
+            { planned: "Hash, intervalo e zonas" },
+            { planned: "Chunks e balanceador" },
+            { planned: "Consulta direcionada e consulta espalhada" },
+            { planned: "Trocar a shard key com reshardCollection" },
+            { planned: "Mover coleções e desfazer a fragmentação" },
+            { planned: "Preciso mesmo de sharding?" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        {
+          title: "Quem entra",
+          topics: [
+            { planned: "Ligar a autenticação" },
+            { planned: "Usuários e papéis" },
+            { planned: "Papéis sob medida" },
+            { planned: "SCRAM, X.509, LDAP e OIDC" },
+            { planned: "Rede: bindIp, firewall e acesso privado" },
+            { planned: "TLS nas conexões" },
+          ],
+        },
+        {
+          title: "Proteger os dados",
+          topics: [
+            { planned: "Injeção de NoSQL e como evitar" },
+            { planned: "Criptografia em repouso" },
+            { planned: "Criptografia de campo no cliente" },
+            { planned: "Queryable Encryption: buscar sem abrir" },
+            { planned: "Auditoria" },
+            { planned: "LGPD: guardar, mostrar e apagar dados pessoais" },
+            { planned: "Checklist de segurança" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Desempenho",
+      sections: [
+        {
+          title: "Como o motor trabalha",
+          topics: [
+            { planned: "WiredTiger: cache, páginas e disco" },
+            { planned: "Journal e checkpoints" },
+            { planned: "Compressão" },
+            { planned: "Working set: o que precisa caber na memória" },
+            { planned: "Tickets, filas e concorrência" },
+          ],
+        },
+        {
+          title: "Achar o lento",
+          topics: [
+            { planned: "Profiler" },
+            { planned: "$queryStats: as consultas mais pesadas" },
+            { planned: "mongostat e mongotop" },
+            { planned: "currentOp e killOp" },
+            { planned: "Log de consultas lentas" },
+            { planned: "Query settings: orientar o plano sem mudar o código" },
+          ],
+        },
+        {
+          title: "Melhorar",
+          topics: [
+            { planned: "Paginação que não fica lenta" },
+            { planned: "Contagens rápidas" },
+            { planned: "Escritas em grande volume" },
+            { planned: "Tamanho do pool de conexões" },
+            { planned: "Prazos e proteção contra sobrecarga" },
+            { planned: "Cache na frente do MongoDB" },
+            { planned: "Teste de carga com números de verdade" },
+            { planned: "Checklist de desempenho" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Operação",
+      sections: [
+        {
+          title: "Instalar em produção",
+          topics: [
+            { planned: "O arquivo mongod.conf" },
+            { planned: "Ajustes do Linux para o MongoDB" },
+            { planned: "Docker Compose com replica set" },
+            { planned: "MongoDB no Kubernetes com operador" },
+            { planned: "Quanto de memória, disco e CPU" },
+          ],
+        },
+        {
+          title: "Guardar e recuperar",
+          topics: [
+            { planned: "mongodump e mongorestore" },
+            { planned: "Snapshot de disco" },
+            { planned: "Voltar a um ponto no tempo" },
+            { planned: "Ensaiar a restauração" },
+          ],
+        },
+        {
+          title: "Acompanhar",
+          topics: [
+            { planned: "Métricas que importam" },
+            { planned: "MongoDB com Prometheus e Grafana" },
+            { planned: "Alertas úteis" },
+            { planned: "Logs em JSON" },
+            { planned: "Atualizar de versão: FCV e rolling upgrade" },
+            { planned: "Diagnóstico de um banco lento" },
+            { planned: "Erros comuns em produção" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "MongoDB Atlas",
+      sections: [
+        {
+          title: "Começar no Atlas",
+          topics: [
+            { planned: "Organização, projeto e cluster" },
+            { planned: "Free, Flex e dedicado: qual escolher" },
+            { planned: "Quanto custa o Atlas" },
+            { planned: "Acesso de rede e usuários" },
+            { planned: "Atlas CLI" },
+          ],
+        },
+        {
+          title: "Usar bem",
+          topics: [
+            { planned: "Backup no Atlas" },
+            { planned: "Escalar sozinho" },
+            { planned: "Performance Advisor" },
+            { planned: "Alertas no Atlas" },
+            { planned: "Cluster em várias regiões" },
+            { planned: "Arquivar dados velhos com Online Archive" },
+            { planned: "Stream Processing" },
+            { planned: "Atlas com Terraform" },
+            { planned: "Migrar para o Atlas" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Consulta rápida",
+      sections: [
+        {
+          topics: [
+            { planned: "Glossário do MongoDB" },
+            { planned: "SQL e MongoDB lado a lado" },
+            { planned: "Cheat sheet de consultas" },
+            { planned: "Cheat sheet de atualização" },
+            { planned: "Cheat sheet de agregação" },
+            { planned: "Cheat sheet de índices" },
+            { planned: "Cheat sheet de administração" },
+            { planned: "Erros mais comuns e como resolver" },
           ],
         },
       ],
@@ -11936,6 +13095,617 @@ export const curriculum = {
           topics: [
             "bibliotecas-com-ansible-desempenho",
             "bibliotecas-com-ansible-testes-e-entrega",
+          ],
+        },
+      ],
+    },
+  ],
+  cloudflare: [
+    {
+      title: "Primeiros passos",
+      sections: [
+        {
+          title: "Conhecer a Cloudflare",
+          topics: [
+            { planned: "O que é a Cloudflare" },
+            { planned: "Como ela fica entre o visitante e o seu site" },
+            { planned: "A rede: cidades, anycast e borda" },
+            { planned: "O que dá para fazer com ela" },
+            { planned: "Cloudflare, CloudFront, Fastly e Akamai" },
+            { planned: "Planos: Free, Pro, Business e Enterprise" },
+            { planned: "Quanto custa: o que é grátis e o que é por uso" },
+          ],
+        },
+        {
+          title: "Colocar o primeiro site",
+          topics: [
+            { planned: "Criar a conta com segurança" },
+            { planned: "Adicionar um domínio" },
+            { planned: "Trocar os nameservers" },
+            { planned: "Nuvem laranja e nuvem cinza" },
+            { planned: "Conferir se está funcionando" },
+            { planned: "Um passeio pelo painel" },
+            { planned: "Colocar no ar sem derrubar o site" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "DNS e domínios",
+      sections: [
+        {
+          title: "DNS",
+          topics: [
+            { planned: "O que é DNS, com a Cloudflare no meio" },
+            { planned: "A, AAAA e CNAME" },
+            { planned: "MX, TXT, SRV e CAA" },
+            { planned: "CNAME na raiz do domínio" },
+            { planned: "TTL e propagação" },
+            { planned: "Domínio curinga" },
+            { planned: "Importar e exportar registros" },
+            { planned: "DNSSEC" },
+            { planned: "DNS parcial e secundário" },
+            { planned: "Erros comuns de DNS" },
+          ],
+        },
+        {
+          title: "Domínios e resolução",
+          topics: [
+            { planned: "Registrar um domínio na Cloudflare" },
+            { planned: "Transferir um domínio" },
+            { planned: "1.1.1.1: o DNS para navegar" },
+            { planned: "Endereço que muda: DNS dinâmico pela API" },
+            { planned: "SPF, DKIM e DMARC" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "SSL/TLS",
+      sections: [
+        {
+          title: "O cadeado",
+          topics: [
+            { planned: "HTTPS em duas viagens" },
+            { planned: "Os modos: Flexible, Full e Full (strict)" },
+            { planned: "Por que evitar o Flexible" },
+            { planned: "Certificados da borda" },
+            { planned: "Certificado de origem" },
+            { planned: "Sempre HTTPS e HSTS" },
+            { planned: "Versão mínima do TLS" },
+            { planned: "Loop de redirecionamento: a causa e o conserto" },
+          ],
+        },
+        {
+          title: "Avançado",
+          topics: [
+            { planned: "Só a Cloudflare chega na origem" },
+            { planned: "mTLS com os seus clientes" },
+            { planned: "Certificados avançados e próprios" },
+            { planned: "Criptografia pós-quântica" },
+            { planned: "Domínio dos seus clientes com SSL for SaaS" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cache e CDN",
+      sections: [
+        {
+          title: "Entender o cache",
+          topics: [
+            { planned: "O que é CDN" },
+            { planned: "O que a Cloudflare guarda sozinha" },
+            { planned: "cf-cache-status: HIT, MISS, BYPASS e outros" },
+            { planned: "Cache-Control na prática" },
+            { planned: "Tempo na borda e tempo no navegador" },
+            { planned: "A chave do cache" },
+          ],
+        },
+        {
+          title: "Controlar",
+          topics: [
+            { planned: "Cache Rules" },
+            { planned: "Guardar páginas HTML" },
+            { planned: "Limpar o cache: tudo, por URL e por tag" },
+            { planned: "Tiered Cache: poupar a origem" },
+            { planned: "Cache Reserve" },
+            { planned: "Servir a versão antiga enquanto atualiza" },
+            { planned: "Não guardar página de quem fez login" },
+            { planned: "Modo de desenvolvimento" },
+            { planned: "Achar por que o cache não pega" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Regras",
+      sections: [
+        {
+          title: "Mudar o tráfego sem mexer no servidor",
+          topics: [
+            { planned: "O motor de regras e a ordem delas" },
+            { planned: "A linguagem das expressões" },
+            { planned: "Redirecionamentos" },
+            { planned: "Redirecionar em massa" },
+            { planned: "Reescrever endereços" },
+            { planned: "Mudar cabeçalhos" },
+            { planned: "Origin Rules: porta e destino" },
+            { planned: "Configuration Rules" },
+            { planned: "Compressão" },
+            { planned: "Páginas de erro próprias" },
+            { planned: "Snippets: um pouco de código na regra" },
+            { planned: "Das Page Rules para as regras novas" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Velocidade",
+      sections: [
+        {
+          title: "Site rápido",
+          topics: [
+            { planned: "Medir com o Observatory" },
+            { planned: "HTTP/2, HTTP/3 e 0-RTT" },
+            { planned: "Early Hints" },
+            { planned: "Speed Brain: carregar antes do clique" },
+            { planned: "Otimizar fontes" },
+            { planned: "Rocket Loader: quando ajuda e quando quebra" },
+            { planned: "Argo Smart Routing" },
+            { planned: "Smart Shield: aliviar a origem" },
+            { planned: "WordPress com APO" },
+            { planned: "Zaraz: scripts de terceiros sem peso" },
+            { planned: "Web Analytics: medir visitantes reais" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança do site",
+      sections: [
+        {
+          title: "Firewall",
+          topics: [
+            { planned: "O que é um WAF" },
+            { planned: "Regras gerenciadas" },
+            { planned: "Regras próprias" },
+            { planned: "Limite de pedidos" },
+            { planned: "Listas de IP" },
+            { planned: "Desafios: quando mostrar" },
+            { planned: "Turnstile: o captcha sem quebra-cabeça" },
+            { planned: "Turnstile no front e no back" },
+            { planned: "Ver o que foi bloqueado" },
+            { planned: "Falso positivo: liberar sem abrir demais" },
+          ],
+        },
+        {
+          title: "Ataques e robôs",
+          topics: [
+            { planned: "O que é DDoS e como a rede absorve" },
+            { planned: "Ajustar a proteção contra DDoS" },
+            { planned: "Modo sob ataque" },
+            { planned: "Robôs bons e robôs ruins" },
+            { planned: "Robôs de IA: permitir, cobrar ou bloquear" },
+            { planned: "Vazamento de senhas no login" },
+          ],
+        },
+        {
+          title: "APIs e navegador",
+          topics: [
+            { planned: "API Shield" },
+            { planned: "Validar pedidos pelo esquema" },
+            { planned: "Proteger os scripts da página" },
+            { planned: "Cabeçalhos de segurança" },
+            { planned: "Security Center" },
+            { planned: "Esconder o IP da origem" },
+            { planned: "Checklist de segurança do site" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Disponibilidade",
+      sections: [
+        {
+          title: "Ficar no ar",
+          topics: [
+            { planned: "Balanceamento de carga" },
+            { planned: "Verificações de saúde" },
+            { planned: "Mudar de servidor quando um cai" },
+            { planned: "Escolher a origem mais perto" },
+            { planned: "Sala de espera" },
+            { planned: "Always Online" },
+            { planned: "Erros 520 a 526: o que cada um diz" },
+            { planned: "Erro 1000 e os outros erros da família" },
+            { planned: "Spectrum: TCP e UDP" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Tunnel e rede privada",
+      sections: [
+        {
+          title: "Cloudflare Tunnel",
+          topics: [
+            { planned: "O que é o Tunnel" },
+            { planned: "Publicar o localhost em um minuto" },
+            { planned: "Tunnel com nome e domínio" },
+            { planned: "cloudflared como serviço" },
+            { planned: "Tunnel com Docker Compose" },
+            { planned: "Tunnel no Kubernetes" },
+            { planned: "SSH e banco de dados pelo Tunnel" },
+            { planned: "Várias cópias do Tunnel" },
+            { planned: "Diagnosticar o Tunnel" },
+          ],
+        },
+        {
+          title: "Conectar redes",
+          topics: [
+            { planned: "Cloudflare Mesh" },
+            { planned: "Rede privada com o Tunnel" },
+            { planned: "Workers VPC" },
+            { planned: "Cloudflare WAN e Magic Transit, em linhas gerais" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cloudflare One: Zero Trust",
+      sections: [
+        {
+          title: "Acesso",
+          topics: [
+            { planned: "O que é Zero Trust" },
+            { planned: "Access: login na frente de qualquer sistema" },
+            { planned: "Conectar Google, GitHub ou o login da empresa" },
+            { planned: "Políticas de acesso" },
+            { planned: "Acesso de máquinas: service tokens" },
+            { planned: "Conferir o JWT do Access na aplicação" },
+            { planned: "SSH sem porta aberta" },
+            { planned: "Trocar a VPN" },
+          ],
+        },
+        {
+          title: "Navegação e aparelhos",
+          topics: [
+            { planned: "O cliente nos computadores" },
+            { planned: "Gateway: filtro de DNS" },
+            { planned: "Gateway: filtro de rede e de HTTP" },
+            { planned: "Saúde do aparelho" },
+            { planned: "Isolamento de navegador" },
+            { planned: "Evitar vazamento de dados (DLP)" },
+            { planned: "CASB: vigiar os aplicativos da empresa" },
+            { planned: "Segurança de e-mail" },
+            { planned: "Controlar ferramentas de IA e servidores MCP" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Workers: código na borda",
+      sections: [
+        {
+          title: "Começar",
+          topics: [
+            { planned: "O que é um Worker" },
+            { planned: "Isolates: por que ele liga tão rápido" },
+            { planned: "O primeiro Worker" },
+            { planned: "Wrangler: a ferramenta de terminal" },
+            { planned: "O arquivo wrangler.jsonc" },
+            { planned: "Rodar no computador" },
+            { planned: "Publicar" },
+            { planned: "Limites e preço" },
+          ],
+        },
+        {
+          title: "Escrever",
+          topics: [
+            { planned: "Request e Response" },
+            { planned: "Rotas e caminhos" },
+            { planned: "Hono: uma API completa" },
+            { planned: "Ler formulários, JSON e arquivos" },
+            { planned: "Cache dentro do Worker" },
+            { planned: "Bindings: ligar o Worker aos serviços" },
+            { planned: "Variáveis e segredos" },
+            { planned: "Compatibilidade com Node.js" },
+            { planned: "Workers em Python e em Rust" },
+            { planned: "HTMLRewriter: mudar a página no caminho" },
+          ],
+        },
+        {
+          title: "Ir além",
+          topics: [
+            { planned: "Cron: tarefas com hora marcada" },
+            { planned: "Um Worker chama outro" },
+            { planned: "WebSocket em Workers" },
+            { planned: "waitUntil: responder antes de terminar" },
+            { planned: "Smart Placement: rodar perto do banco" },
+            { planned: "Testar com Vitest" },
+            { planned: "Domínios e rotas" },
+            { planned: "Streaming de respostas" },
+            { planned: "Erros comuns em Workers" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Sites e front-end",
+      sections: [
+        {
+          title: "Publicar sites",
+          topics: [
+            { planned: "Workers ou Pages: qual usar hoje" },
+            { planned: "Site estático em Workers" },
+            { planned: "React, Vue e Angular com Vite" },
+            { planned: "Next.js na Cloudflare" },
+            { planned: "Astro, Nuxt, SvelteKit e React Router" },
+            { planned: "Front e API no mesmo Worker" },
+            { planned: "Deploy pelo Git" },
+            { planned: "Preview para cada branch" },
+            { planned: "Domínio próprio" },
+            { planned: "Redirecionamentos e cabeçalhos por arquivo" },
+            { planned: "Migrar do Pages para Workers" },
+            { planned: "Migrar da Vercel ou da Netlify" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Dados e armazenamento",
+      sections: [
+        {
+          title: "Escolher",
+          topics: [
+            { planned: "Qual armazenamento usar" },
+          ],
+        },
+        {
+          title: "KV",
+          topics: [
+            { planned: "KV: chave e valor no mundo todo" },
+            { planned: "Expiração, metadados e listas" },
+            { planned: "Consistência eventual: o que isso muda" },
+          ],
+        },
+        {
+          title: "D1",
+          topics: [
+            { planned: "D1: SQL na borda" },
+            { planned: "Migrações no D1" },
+            { planned: "Índices e consultas no D1" },
+            { planned: "Réplicas de leitura" },
+            { planned: "Voltar no tempo com o Time Travel" },
+            { planned: "Drizzle e Prisma com D1" },
+          ],
+        },
+        {
+          title: "R2",
+          topics: [
+            { planned: "R2: arquivos sem taxa de saída" },
+            { planned: "Enviar e baixar arquivos" },
+            { planned: "Envio direto do navegador com URL assinada" },
+            { planned: "Envio em partes" },
+            { planned: "Arquivos públicos com domínio próprio" },
+            { planned: "Ciclo de vida e classes" },
+            { planned: "Eventos quando um arquivo chega" },
+            { planned: "Migrar do S3 para o R2" },
+          ],
+        },
+        {
+          title: "Bancos de fora",
+          topics: [
+            { planned: "Hyperdrive: Postgres e MySQL sem lentidão" },
+            { planned: "Postgres com Workers, passo a passo" },
+          ],
+        },
+        {
+          title: "Análise de dados",
+          topics: [
+            { planned: "Analytics Engine: contar tudo" },
+            { planned: "Basin: dados em grande volume sobre o R2" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Estado, filas e fluxos",
+      sections: [
+        {
+          title: "Durable Objects",
+          topics: [
+            { planned: "O que é um Durable Object" },
+            { planned: "Guardar dados com SQLite" },
+            { planned: "Sala de chat com WebSocket" },
+            { planned: "Alarmes: acordar na hora certa" },
+            { planned: "Contador e limite de pedidos" },
+            { planned: "Quando não usar" },
+          ],
+        },
+        {
+          title: "Trabalho em segundo plano",
+          topics: [
+            { planned: "Queues: filas" },
+            { planned: "Lotes, tentativas e fila de erros" },
+            { planned: "Workflows: passos que sobrevivem a falhas" },
+            { planned: "Esperar um evento ou uma pessoa" },
+            { planned: "Fila, Workflow ou Durable Object?" },
+          ],
+        },
+        {
+          title: "Mais que JavaScript",
+          topics: [
+            { planned: "Containers na Cloudflare" },
+            { planned: "Quando usar Container ou Worker" },
+            { planned: "Sandboxes: rodar código desconhecido" },
+            { planned: "Browser Run: navegador sob demanda" },
+            { planned: "Email Service: enviar e receber e-mails" },
+            { planned: "Flagship: ligar e desligar recursos" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Inteligência artificial",
+      sections: [
+        {
+          title: "Modelos",
+          topics: [
+            { planned: "Workers AI: modelos prontos" },
+            { planned: "Gerar texto com streaming" },
+            { planned: "Imagem, áudio e tradução" },
+            { planned: "Escolher o modelo e estimar o custo" },
+            { planned: "AI Gateway: cache, limites e registros" },
+            { planned: "Trocar de provedor sem mudar o código" },
+          ],
+        },
+        {
+          title: "Busca e agentes",
+          topics: [
+            { planned: "Embeddings e Vectorize" },
+            { planned: "RAG com AI Search" },
+            { planned: "Agents SDK: agentes com memória" },
+            { planned: "Ferramentas e aprovação humana" },
+            { planned: "Servidor MCP na Cloudflare" },
+            { planned: "Proteger uma aplicação de IA" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Mídia e tempo real",
+      sections: [
+        {
+          title: "Imagens, vídeo e voz",
+          topics: [
+            { planned: "Images: guardar e redimensionar" },
+            { planned: "Transformar imagens pela URL" },
+            { planned: "Stream: publicar vídeos" },
+            { planned: "Transmissão ao vivo" },
+            { planned: "Vídeo só para quem pode ver" },
+            { planned: "Realtime: chamadas de voz e vídeo" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Observabilidade",
+      sections: [
+        {
+          title: "Enxergar",
+          topics: [
+            { planned: "Analytics do site" },
+            { planned: "Logs de Workers" },
+            { planned: "wrangler tail: ver ao vivo" },
+            { planned: "Traces em Workers" },
+            { planned: "Cloudflare com OpenTelemetry e Grafana" },
+            { planned: "Logpush: enviar logs para fora" },
+            { planned: "Consultar com GraphQL" },
+            { planned: "Avisos e alertas" },
+            { planned: "Radar: a internet em números" },
+            { planned: "Ray ID: achar um pedido" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Automação e equipe",
+      sections: [
+        {
+          title: "Infraestrutura como código",
+          topics: [
+            { planned: "A API da Cloudflare" },
+            { planned: "Tokens de API com o mínimo de permissão" },
+            { planned: "Terraform com Cloudflare" },
+            { planned: "Pulumi com Cloudflare" },
+            { planned: "A CLI da Cloudflare" },
+            { planned: "Trazer o que já existe para o código" },
+          ],
+        },
+        {
+          title: "Entrega",
+          topics: [
+            { planned: "Deploy com GitHub Actions" },
+            { planned: "Ambientes: teste e produção" },
+            { planned: "Versões e publicação gradual" },
+            { planned: "Voltar atrás" },
+            { planned: "Segredos com o Secrets Store" },
+          ],
+        },
+        {
+          title: "Contas e custos",
+          topics: [
+            { planned: "Membros, papéis e permissões" },
+            { planned: "Registro de auditoria" },
+            { planned: "Várias contas e vários domínios" },
+            { planned: "Controlar gastos e alertas de cobrança" },
+            { planned: "Plataforma para os seus clientes" },
+            { planned: "LGPD e localização de dados" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Receitas prontas",
+      sections: [
+        {
+          title: "Situações do dia a dia",
+          topics: [
+            { planned: "VPS protegido atrás da Cloudflare" },
+            { planned: "API com cache e limite de pedidos" },
+            { planned: "WordPress rápido e seguro" },
+            { planned: "Loja em dia de promoção" },
+            { planned: "Encurtador de links com Workers e KV" },
+            { planned: "Envio de fotos com R2 e Images" },
+            { planned: "Painel interno com Access e Tunnel" },
+            { planned: "Site caiu: o roteiro de investigação" },
+            { planned: "Sair da Cloudflare, se precisar" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Consulta rápida",
+      sections: [
+        {
+          topics: [
+            { planned: "Glossário da Cloudflare" },
+            { planned: "Cheat sheet do Wrangler" },
+            { planned: "Cheat sheet de DNS e SSL" },
+            { planned: "Cheat sheet de cache" },
+            { planned: "Cheat sheet de regras e segurança" },
+            { planned: "Cheat sheet de armazenamento" },
+            { planned: "Tabela de erros" },
+            { planned: "Limites e preços em uma página" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            { planned: "Venda de ingressos na borda" },
+            { planned: "Arquitetura e escolha das peças" },
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            { planned: "API em Workers com D1" },
+            { planned: "Dois compradores e um lugar só: Durable Objects" },
+            { planned: "Pagamento e e-mail com Queues e Workflows" },
+            { planned: "Robôs, limites e sala de espera" },
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            { planned: "Desempenho medido em carga" },
+            { planned: "Testes e entrega" },
           ],
         },
       ],
@@ -13871,6 +15641,524 @@ export const curriculum = {
           topics: [
             "plantao-com-prometheus-desempenho",
             "plantao-com-prometheus-testes-e-entrega",
+          ],
+        },
+      ],
+    },
+  ],
+  istio: [
+    {
+      title: "Primeiros passos",
+      sections: [
+        {
+          title: "O problema",
+          topics: [
+            { planned: "Quando os serviços começam a conversar demais" },
+            { planned: "O que é um service mesh" },
+            { planned: "O que é o Istio" },
+            { planned: "O que o Istio faz e o que ele não faz" },
+            { planned: "Preciso mesmo de um service mesh?" },
+            { planned: "Istio, Linkerd, Cilium e Consul" },
+          ],
+        },
+        {
+          title: "O que saber antes",
+          topics: [
+            { planned: "Kubernetes: o mínimo para começar" },
+            { planned: "Proxy, camada 4 e camada 7" },
+            { planned: "TLS e mTLS em cinco minutos" },
+            { planned: "Gateway API: a nova porta do Kubernetes" },
+          ],
+        },
+        {
+          title: "O primeiro mesh",
+          topics: [
+            { planned: "Montar um cluster no computador" },
+            { planned: "Baixar o istioctl" },
+            { planned: "Instalar o Istio" },
+            { planned: "Publicar o app de exemplo Bookinfo" },
+            { planned: "Abrir o app para fora do cluster" },
+            { planned: "Ver o tráfego no Kiali" },
+            { planned: "Desinstalar sem deixar sobras" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Arquitetura",
+      sections: [
+        {
+          title: "As peças",
+          topics: [
+            { planned: "Plano de controle e plano de dados" },
+            { planned: "istiod: o cérebro" },
+            { planned: "Envoy: o porteiro de cada serviço" },
+            { planned: "Sidecar: um ajudante em cada pod" },
+            { planned: "Ambient: o mesh sem sidecar" },
+            { planned: "Sidecar ou ambient: como escolher" },
+          ],
+        },
+        {
+          title: "Por dentro",
+          topics: [
+            { planned: "xDS: como as regras chegam ao proxy" },
+            { planned: "Como o tráfego é desviado para o proxy" },
+            { planned: "Listeners, rotas, clusters e endpoints" },
+            { planned: "O caminho de um pedido, passo a passo" },
+            { planned: "Identidade: SPIFFE e certificados" },
+            { planned: "Descoberta de serviços" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Instalação e configuração",
+      sections: [
+        {
+          title: "Instalar",
+          topics: [
+            { planned: "istioctl, Helm ou Sail Operator" },
+            { planned: "Perfis de instalação" },
+            { planned: "Personalizar a instalação" },
+            { planned: "O agente CNI do Istio" },
+            { planned: "Plano de controle fora do cluster" },
+            { planned: "Requisitos da aplicação" },
+          ],
+        },
+        {
+          title: "Por plataforma",
+          topics: [
+            { planned: "kind, k3d e Minikube" },
+            { planned: "Istio no Amazon EKS" },
+            { planned: "Istio no Google GKE" },
+            { planned: "Istio no Azure AKS" },
+            { planned: "Istio na DigitalOcean" },
+            { planned: "Istio no OpenShift" },
+          ],
+        },
+        {
+          title: "Configurar o mesh",
+          topics: [
+            { planned: "MeshConfig: as regras gerais" },
+            { planned: "ProxyConfig: ajustar um proxy" },
+            { planned: "Injeção de sidecar por namespace e por pod" },
+            { planned: "Nome da porta e escolha do protocolo" },
+            { planned: "Limitar o que cada sidecar enxerga" },
+            { planned: "Conferir com istioctl analyze" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Modo ambient",
+      sections: [
+        {
+          title: "Entender",
+          topics: [
+            { planned: "ztunnel: a camada 4 em cada nó" },
+            { planned: "Waypoint: a camada 7 quando precisa" },
+            { planned: "HBONE: o túnel entre os serviços" },
+            { planned: "O que cada camada consegue fazer" },
+          ],
+        },
+        {
+          title: "Usar",
+          topics: [
+            { planned: "Instalar o modo ambient" },
+            { planned: "Colocar um namespace no mesh" },
+            { planned: "Criar um waypoint" },
+            { planned: "Regras de camada 4" },
+            { planned: "Regras de camada 7" },
+            { planned: "Trocar de waypoint aos poucos" },
+            { planned: "Saída controlada no ambient" },
+            { planned: "Ambient com NetworkPolicy" },
+          ],
+        },
+        {
+          title: "Cuidar",
+          topics: [
+            { planned: "Conferir se o mTLS está ligado" },
+            { planned: "Diagnosticar o ztunnel" },
+            { planned: "Diagnosticar o waypoint" },
+            { planned: "Atualizar o ambient" },
+            { planned: "Migrar de sidecar para ambient" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Gateways: entrada e saída",
+      sections: [
+        {
+          title: "Entrada",
+          topics: [
+            { planned: "Gateway API: Gateway e HTTPRoute" },
+            { planned: "As APIs clássicas: Gateway e VirtualService" },
+            { planned: "Gateway API ou APIs clássicas?" },
+            { planned: "Publicar um serviço com domínio" },
+            { planned: "HTTPS no gateway" },
+            { planned: "Certificados com cert-manager" },
+            { planned: "mTLS com o cliente de fora" },
+            { planned: "Rotas TCP, TLS e gRPC" },
+            { planned: "Vários domínios e vários gateways" },
+            { planned: "O IP verdadeiro do visitante" },
+            { planned: "Migrar do Ingress para o Gateway" },
+          ],
+        },
+        {
+          title: "Saída",
+          topics: [
+            { planned: "O que acontece quando um serviço chama a internet" },
+            { planned: "ServiceEntry: cadastrar serviços de fora" },
+            { planned: "Bloquear destinos desconhecidos" },
+            { planned: "Egress gateway: uma porta só de saída" },
+            { planned: "TLS na saída" },
+            { planned: "Acessar banco de dados fora do cluster" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Controle do tráfego",
+      sections: [
+        {
+          title: "Rotas",
+          topics: [
+            { planned: "VirtualService: as regras do caminho" },
+            { planned: "DestinationRule: as regras do destino" },
+            { planned: "Subsets: versões do mesmo serviço" },
+            { planned: "Rota por caminho, cabeçalho e método" },
+            { planned: "Redirecionar e reescrever" },
+            { planned: "Mexer nos cabeçalhos" },
+            { planned: "CORS no mesh" },
+          ],
+        },
+        {
+          title: "Entregas graduais",
+          topics: [
+            { planned: "Dividir o tráfego por peso" },
+            { planned: "Canário" },
+            { planned: "Azul e verde" },
+            { planned: "Teste A/B por cabeçalho" },
+            { planned: "Espelhar o tráfego" },
+            { planned: "Canário automático com Argo Rollouts" },
+            { planned: "Canário automático com Flagger" },
+          ],
+        },
+        {
+          title: "Balanceamento",
+          topics: [
+            { planned: "Os algoritmos de balanceamento" },
+            { planned: "Sessão presa ao mesmo destino" },
+            { planned: "Preferir a mesma região" },
+            { planned: "Balanceamento por zona" },
+            { planned: "Aquecer cópias novas" },
+            { planned: "Aplicações com estado (StatefulSet)" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Resiliência",
+      sections: [
+        {
+          title: "Proteger as chamadas",
+          topics: [
+            { planned: "Prazo (timeout)" },
+            { planned: "Novas tentativas" },
+            { planned: "A tempestade de tentativas" },
+            { planned: "Circuit breaker" },
+            { planned: "Tirar cópias doentes: outlier detection" },
+            { planned: "Limite de conexões e filas" },
+            { planned: "Regra padrão para o mesh inteiro" },
+          ],
+        },
+        {
+          title: "Limitar e testar",
+          topics: [
+            { planned: "Limite de pedidos local" },
+            { planned: "Limite de pedidos global" },
+            { planned: "Injetar atraso" },
+            { planned: "Injetar erro" },
+            { planned: "Um dia de falhas ensaiadas" },
+            { planned: "Quem cuida da resiliência: o app ou o mesh?" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança",
+      sections: [
+        {
+          title: "Entre serviços",
+          topics: [
+            { planned: "mTLS automático" },
+            { planned: "PeerAuthentication: permissivo e estrito" },
+            { planned: "Ligar o modo estrito sem derrubar nada" },
+            { planned: "A autoridade certificadora do Istio" },
+            { planned: "Usar a sua própria autoridade" },
+            { planned: "Rotação de certificados" },
+            { planned: "Trust domain" },
+            { planned: "SPIRE com Istio" },
+          ],
+        },
+        {
+          title: "Quem pode o quê",
+          topics: [
+            { planned: "AuthorizationPolicy: a lista de permissões" },
+            { planned: "Negar tudo e liberar o necessário" },
+            { planned: "Permitir, negar, auditar e delegar" },
+            { planned: "Regras por método, caminho e cabeçalho" },
+            { planned: "Regras para TCP" },
+            { planned: "Testar uma regra em modo de ensaio" },
+          ],
+        },
+        {
+          title: "Pessoas e tokens",
+          topics: [
+            { planned: "RequestAuthentication: conferir o JWT" },
+            { planned: "Regras a partir do JWT" },
+            { planned: "Login externo com OAuth2 Proxy" },
+            { planned: "Autorização externa com OPA" },
+          ],
+        },
+        {
+          title: "Endurecer",
+          topics: [
+            { planned: "Pod Security e o CNI" },
+            { planned: "Imagens distroless e assinadas" },
+            { planned: "Proteger o plano de controle" },
+            { planned: "Compatibilidade com FIPS" },
+            { planned: "Zero Trust com Istio" },
+            { planned: "Checklist de segurança" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Observabilidade",
+      sections: [
+        {
+          title: "Métricas",
+          topics: [
+            { planned: "As métricas que nascem prontas" },
+            { planned: "Os quatro sinais de ouro no mesh" },
+            { planned: "Prometheus com Istio" },
+            { planned: "Painéis do Grafana" },
+            { planned: "Criar e remover rótulos" },
+            { planned: "Métricas do Envoy" },
+            { planned: "Métricas do istiod e do ztunnel" },
+            { planned: "Cardinalidade: quando a métrica fica cara" },
+            { planned: "SLO por serviço" },
+          ],
+        },
+        {
+          title: "Rastros",
+          topics: [
+            { planned: "Tracing distribuído no mesh" },
+            { planned: "Repassar os cabeçalhos: a parte que é sua" },
+            { planned: "OpenTelemetry com Istio" },
+            { planned: "Jaeger, Zipkin e Tempo" },
+            { planned: "Amostragem" },
+          ],
+        },
+        {
+          title: "Logs",
+          topics: [
+            { planned: "Logs de acesso do Envoy" },
+            { planned: "Ligar só onde precisa" },
+            { planned: "Escolher os campos do log" },
+            { planned: "Enviar logs por OpenTelemetry" },
+            { planned: "Response flags: o motivo do erro em duas letras" },
+          ],
+        },
+        {
+          title: "Ver o mesh",
+          topics: [
+            { planned: "Kiali: o mapa do tráfego" },
+            { planned: "Kiali: conferir configurações" },
+            { planned: "Telemetry API: tudo em um lugar" },
+            { planned: "Alertas úteis para o mesh" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Vários clusters e fora do Kubernetes",
+      sections: [
+        {
+          title: "Multicluster",
+          topics: [
+            { planned: "Por que ter vários clusters" },
+            { planned: "Modelos: multi-primary e primary-remote" },
+            { planned: "Mesma rede e redes diferentes" },
+            { planned: "Confiança entre clusters" },
+            { planned: "Instalar em dois clusters" },
+            { planned: "Multicluster no modo ambient" },
+            { planned: "Falha de região: mudar de cluster" },
+            { planned: "Observar vários clusters" },
+            { planned: "Diagnosticar multicluster" },
+          ],
+        },
+        {
+          title: "Além dos pods",
+          topics: [
+            { planned: "Máquinas virtuais no mesh" },
+            { planned: "WorkloadEntry e WorkloadGroup" },
+            { planned: "Vários meshes que conversam" },
+            { planned: "IPv6 e dual stack" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Extensões e inteligência artificial",
+      sections: [
+        {
+          title: "Estender",
+          topics: [
+            { planned: "Três jeitos de estender o Istio" },
+            { planned: "Lua no proxy" },
+            { planned: "WebAssembly no proxy" },
+            { planned: "EnvoyFilter: o último recurso" },
+          ],
+        },
+        {
+          title: "Tráfego de IA",
+          topics: [
+            { planned: "Mesh para modelos de IA" },
+            { planned: "Agentgateway" },
+            { planned: "Inferência com a Gateway API" },
+            { planned: "Controlar o acesso aos modelos" },
+            { planned: "Observar agentes e ferramentas MCP" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Diagnóstico",
+      sections: [
+        {
+          title: "Ferramentas",
+          topics: [
+            { planned: "istioctl na prática" },
+            { planned: "proxy-status: quem está atrasado" },
+            { planned: "proxy-config: o que o proxy sabe" },
+            { planned: "istioctl describe e bug-report" },
+            { planned: "Logs do proxy no nível certo" },
+            { planned: "A interface de administração do Envoy" },
+          ],
+        },
+        {
+          title: "Problemas comuns",
+          topics: [
+            { planned: "Erro 503: as causas, uma a uma" },
+            { planned: "Erro 404 no gateway" },
+            { planned: "A regra foi criada e nada mudou" },
+            { planned: "O sidecar não apareceu" },
+            { planned: "Pod que não fica pronto" },
+            { planned: "Jobs que nunca terminam" },
+            { planned: "Falha de mTLS" },
+            { planned: "RBAC: access denied" },
+            { planned: "Falhas de DNS" },
+            { planned: "Lentidão depois do mesh" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Desempenho e custo",
+      sections: [
+        {
+          title: "Medir",
+          topics: [
+            { planned: "Quanto o mesh acrescenta de tempo" },
+            { planned: "CPU e memória do sidecar" },
+            { planned: "CPU e memória do ambient" },
+            { planned: "Teste de carga com Fortio" },
+          ],
+        },
+        {
+          title: "Reduzir",
+          topics: [
+            { planned: "Recursos e réplicas do istiod" },
+            { planned: "Recursos do proxy" },
+            { planned: "Diminuir a configuração enviada" },
+            { planned: "Conexões, HTTP/2 e keep-alive" },
+            { planned: "Economizar tráfego entre zonas" },
+            { planned: "Mesh em clusters grandes" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Operação em produção",
+      sections: [
+        {
+          title: "Dia a dia",
+          topics: [
+            { planned: "Alta disponibilidade do istiod" },
+            { planned: "Revisões e tags" },
+            { planned: "Atualizar com canário" },
+            { planned: "Atualizar no lugar" },
+            { planned: "Ciclo de versões e suporte" },
+            { planned: "Backup das configurações" },
+          ],
+        },
+        {
+          title: "Trabalhar em equipe",
+          topics: [
+            { planned: "GitOps com Argo CD" },
+            { planned: "Istio com Terraform e Helm" },
+            { planned: "Quem pode mexer em cada regra" },
+            { planned: "Testar configurações no CI" },
+            { planned: "Adotar aos poucos: um plano de seis passos" },
+            { planned: "Sair do Istio, se precisar" },
+            { planned: "Checklist de produção" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Consulta rápida",
+      sections: [
+        {
+          topics: [
+            { planned: "Glossário do Istio" },
+            { planned: "Cheat sheet do istioctl" },
+            { planned: "Cheat sheet de tráfego" },
+            { planned: "Cheat sheet de segurança" },
+            { planned: "Cheat sheet do modo ambient" },
+            { planned: "Tabela das response flags" },
+            { planned: "Erros mais comuns e como resolver" },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            { planned: "Loja com vários serviços no mesh" },
+            { planned: "Arquitetura e fronteiras" },
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            { planned: "Entrada, domínio e HTTPS" },
+            { planned: "Canário com volta automática" },
+            { planned: "Falhas: prazo, tentativa e circuit breaker" },
+            { planned: "Zero Trust entre os serviços" },
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            { planned: "Desempenho: sidecar e ambient medidos" },
+            { planned: "Testes e entrega" },
           ],
         },
       ],

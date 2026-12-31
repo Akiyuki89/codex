@@ -453,6 +453,17 @@ export const tracks: Record<TrackSlug, Track> = {
     aliases: ["Ansible Playbook"],
     keywords: ["automação", "playbook", "inventory", "YAML", "SSH", "gestão de configuração"],
   },
+  cloudflare: {
+    slug: "cloudflare",
+    title: "Cloudflare",
+    domain: "infraestrutura-devops",
+    description: "DNS, velocidade, proteção e código na borda da internet.",
+    intro:
+      "A Cloudflare fica entre o visitante e o seu servidor. Ela responde pelo endereço do site, guarda cópias perto de quem acessa, barra ataques e ainda roda o seu código em centenas de cidades.",
+    prerequisites: ["http"],
+    aliases: ["Cloud Flare", "Cloudflare Workers", "Cloudflare One"],
+    keywords: ["CDN", "DNS", "WAF", "DDoS", "Workers", "R2", "D1", "Tunnel", "Zero Trust", "Turnstile"],
+  },
   aws: {
     slug: "aws",
     title: "AWS",
@@ -529,6 +540,17 @@ export const tracks: Record<TrackSlug, Track> = {
     prerequisites: ["logs-metricas-e-traces"],
     aliases: ["Prometheus", "Grafana"],
     keywords: ["métricas", "dashboard", "alertas", "monitoramento"],
+  },
+  istio: {
+    slug: "istio",
+    title: "Istio",
+    domain: "observabilidade-e-qualidade",
+    description: "A malha que observa, protege e conduz a conversa entre os serviços.",
+    intro:
+      "Com muitos serviços no Kubernetes, fica difícil saber quem fala com quem, onde está a lentidão e se a conversa é segura. O Istio cuida disso por fora da aplicação: mede, criptografa e decide o caminho de cada pedido.",
+    prerequisites: ["kubernetes"],
+    aliases: ["Service mesh", "Malha de serviços", "Istio Ambient"],
+    keywords: ["Envoy", "sidecar", "ambient", "mTLS", "Kiali", "Gateway API", "canário", "tráfego"],
   },
   sonarqube: {
     slug: "sonarqube",

@@ -274,6 +274,10 @@
     "href": "/tecnologias/ansible"
    },
    {
+    "label": "Cloudflare",
+    "href": "/tecnologias/cloudflare"
+   },
+   {
     "label": "AWS",
     "href": "/tecnologias/aws"
    },
@@ -308,6 +312,10 @@
    {
     "label": "Prometheus & Grafana",
     "href": "/tecnologias/prometheus-grafana"
+   },
+   {
+    "label": "Istio",
+    "href": "/tecnologias/istio"
    },
    {
     "label": "SonarQube",

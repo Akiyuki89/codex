@@ -353,8 +353,8 @@ export const desenvolvimento: Career[] = [
       {
         title: "Cenas em 3D",
         goal: "Montar uma cena, iluminar e animar.",
-        steps: ["threejs", "cena-camera-e-renderizador", "animacao-no-threejs", "threejs-2"],
-        project: "threejs-2",
+        steps: ["threejs", "cena-camera-e-renderizador", "animacao-no-threejs", "threejs-23"],
+        project: "threejs-23",
       },
       {
         title: "Leve e respeitoso",
