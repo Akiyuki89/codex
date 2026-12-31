@@ -4836,6 +4836,180 @@
 - Sobra no fim: some uma particular.
 - Tamanho dividido: teorema mestre.
 
+## o-que-e-um-grafo
+- Vértices são os pontos; arestas são as ligações.
+- Só importa quem se liga com quem.
+- A posição dos pontos no papel não significa nada.
+- Serve para qualquer coisa que tenha conexões.
+
+## grau-de-um-vertice
+- Grau é o número de arestas que tocam o vértice.
+- Grau zero é isolado; grau um é folha.
+- Se todos têm o mesmo grau, o grafo é regular.
+- Sempre há dois vértices com o mesmo grau.
+
+## teorema-do-aperto-de-maos
+- A soma dos graus é o dobro das arestas.
+- Por isso, a soma é sempre par.
+- O número de vértices de grau ímpar é par.
+- Ótimo para mostrar que um grafo não existe.
+
+## grafos-famosos
+- Completo: todos ligados com todos.
+- Ciclo: uma roda; caminho: uma fila.
+- Estrela: um no meio, os outros só com ele.
+- Petersen: pequeno e cheio de contraexemplos.
+
+## grafos-dirigidos
+- Cada seta sai de um e chega em outro.
+- Há grau de entrada e grau de saída.
+- Ir e voltar são perguntas diferentes.
+- Sem ciclos, é um DAG: serve para tarefas e versões.
+
+## grafos-com-pesos
+- Cada aresta tem um número.
+- O peso de um caminho é a soma dos pesos.
+- Menos arestas nem sempre é mais barato.
+- O que o peso significa muda o problema.
+
+## grafos-isomorfos
+- São iguais a menos dos nomes e da posição.
+- Prova-se mostrando a troca de nomes.
+- Refuta-se achando uma diferença que o nome não muda.
+- Mesmos graus não garantem.
+
+## passeio-trilha-caminho-e-ciclo
+- Passeio: ande como quiser.
+- Trilha: não repete aresta.
+- Caminho: não repete vértice.
+- Ciclo: caminho que fecha a volta.
+
+## grafos-conexos
+- Conexo: há caminho entre quaisquer dois.
+- Se não, ele se parte em componentes.
+- Ligar n pontos pede pelo menos n − 1 arestas.
+- Para achar uma componente, pinte a partir de um ponto.
+
+## pontes-e-pontos-de-corte
+- Ponte é a aresta que, retirada, separa o grafo.
+- Ponto de corte é o vértice com o mesmo poder.
+- Aresta que está em um ciclo nunca é ponte.
+- Rede boa não tem nenhum dos dois.
+
+## pontes-de-konigsberg
+- Sete pontes ligavam quatro terras.
+- Euler trocou terras por pontos e pontes por linhas.
+- Toda passagem gasta duas pontes: uma para entrar, outra para sair.
+- Com quatro lugares de grau ímpar, é impossível.
+
+## caminho-de-euler
+- Usa todas as arestas, uma vez cada.
+- Zero ímpares: dá, e volta ao começo.
+- Dois ímpares: dá, de um ao outro.
+- Mais que dois: impossível.
+
+## ciclo-de-hamilton
+- Passa por todo vértice uma vez e volta.
+- Não precisa usar todas as arestas.
+- Não se conhece teste rápido.
+- Se cada um tem metade dos outros como vizinhos, existe.
+
+## menor-caminho
+- Pedaço de menor caminho é menor caminho.
+- A distância é a do vizinho mais a aresta, a menor.
+- Sem pesos, basta contar passos em ondas.
+- Peso negativo pede outro método.
+
+## algoritmo-de-dijkstra
+- Todos começam com infinito, menos a origem.
+- Feche o aberto de menor distância.
+- Veja se ele melhora os vizinhos.
+- Não vale com pesos negativos.
+
+## caixeiro-viajante
+- É o ciclo de Hamilton de menor soma.
+- O número de rotas cresce como fatorial.
+- Ninguém conhece método rápido que sempre acerte.
+- Na prática, usa-se quase o melhor.
+
+## grafos-bipartidos
+- Dois grupos, e nenhuma aresta dentro do grupo.
+- É o mesmo que pintar com duas cores.
+- Vale exatamente quando não há ciclo ímpar.
+- Aparece em tudo que liga dois tipos de coisa.
+
+## coloracao-de-grafos
+- Vizinhos nunca com a mesma cor.
+- Aresta quer dizer conflito; cor quer dizer horário.
+- O método guloso é rápido, mas depende da ordem.
+- Nunca passa do maior grau mais um.
+
+## numero-cromatico
+- É o mínimo de cores sem conflito.
+- Uma turma em que todos se ligam pede uma cor para cada.
+- Para provar k: mostre com k e prove que k − 1 não dá.
+- Mesmo sem triângulo, pode ser enorme.
+
+## grafos-planares
+- Planar é o que pode ser desenhado sem cruzar.
+- Um desenho com cruzamento não prova nada.
+- K₅ e K₃,₃ não são planares.
+- Todo não planar esconde um dos dois.
+
+## formula-de-euler-para-grafos
+- Vértices menos arestas mais faces dá 2.
+- A região de fora também é uma face.
+- Vale para todo desenho conexo sem cruzar.
+- Limita quantas arestas um planar pode ter.
+
+## teorema-das-quatro-cores
+- Todo mapa plano sai com quatro cores.
+- Com três, nem sempre dá.
+- Com seis, a prova cabe em cinco linhas.
+- Foi o primeiro grande teorema provado com computador.
+
+## emparelhamento-em-grafos
+- São arestas que não dividem vértice.
+- Máximo é o maior possível; perfeito não deixa ninguém.
+- Travou? Pode ser preciso desfazer um par.
+- Caminho aumentante troca e ganha uma dupla.
+
+## teorema-de-hall
+- Olhe cada grupo e as opções que ele tem.
+- Se falta opção para algum grupo, é impossível.
+- O teorema diz que esse é o único obstáculo.
+- Todos com o mesmo grau: sempre dá.
+
+## casamentos-estaveis
+- Instável é haver dois que se preferem aos seus pares.
+- Um lado propõe; o outro guarda o melhor até agora.
+- Sempre termina, e sempre é estável.
+- Quem propõe sai no lucro.
+
+## ordenacao-topologica
+- Toda seta aponta para a frente na fila.
+- Existe exatamente quando não há ciclo.
+- Tire quem não depende de ninguém, e repita.
+- A fila mais longa dita o prazo.
+
+## fluxo-maximo
+- Nenhum cano leva mais do que cabe nele.
+- O que entra em um ponto sai dele.
+- Ache um caminho com folga e encha.
+- Às vezes é preciso devolver um pouco.
+
+## corte-minimo
+- Corte divide a rede em dois lados.
+- O preço é a soma das setas que saem do lado da fonte.
+- Todo fluxo cabe em todo corte.
+- O máximo de um é o mínimo do outro.
+
+## cheat-sheet-de-grafos
+- Decida o que é vértice e o que é aresta.
+- Soma dos graus é o dobro das arestas.
+- Euler é das arestas; Hamilton, dos vértices.
+- Emparelhar, colorir e fluir são os três grandes modelos.
+
 ## exercicios-de-base-do-pre-calculo
 - Vinte questões, das fáceis às muito difíceis.
 - Desconto em cima de desconto: multiplique, não some.

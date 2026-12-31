@@ -58,7 +58,7 @@ O **máximo** está acima de todos. O **maximal** só não tem ninguém acima de
 
 > [!sim] De parcial para fila
 >
-> Toda ordem parcial finita pode ser **esticada** em uma fila que respeita todas as exigências. Achar essa fila é a ordenação topológica.
+> Toda ordem parcial finita pode ser **esticada** em uma fila que respeita todas as exigências. Achar essa fila é a [ordenação topológica](/conceitos/ordenacao-topologica).
 
 > [!nao] Estrita
 >

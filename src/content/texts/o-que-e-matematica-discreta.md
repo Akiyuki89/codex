@@ -55,7 +55,7 @@ Em uma festa com 5 pessoas, todas se cumprimentam uma vez. Quantos apertos de m�
 
 Cada uma cumprimenta 4. Isso daria $5 \cdot 4 = 20$, mas cada aperto foi contado pelas duas pessoas. São $\frac{20}{2} = 10$.
 
-Você acabou de contar as ligações de um grafo.
+Você acabou de contar as ligações de um [grafo](/conceitos/o-que-e-um-grafo).
 
 ## Treine
 

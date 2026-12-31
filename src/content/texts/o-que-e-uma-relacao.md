@@ -67,7 +67,7 @@ O sinal $<$ é uma relação: a lista infinita de todos os pares em que o primei
 
 ## Em um conjunto só
 
-Quando $A = B$, dizemos relação **em** $A$. “É amigo de”, “é mais alto que”: gente com gente. O desenho com setas vira um grafo dirigido.
+Quando $A = B$, dizemos relação **em** $A$. “É amigo de”, “é mais alto que”: gente com gente. O desenho com setas vira um [grafo dirigido](/conceitos/grafos-dirigidos).
 
 ## Quantas existem?
 

@@ -11,7 +11,7 @@ export const logicaMatematica = {
     keywords: ["discreto", "contínuo", "inteiros", "lógica", "grafos", "contagem", "computação"],
     summary: "A matemática das coisas que se contam uma a uma: passos, pessoas, ligações, sim e não. É a base da computação.",
     authored: true,
-    related: ["conjuntos-numericos", "proposicoes", "o-que-e-analise-combinatoria"],
+    related: ["conjuntos-numericos", "proposicoes", "o-que-e-um-grafo", "o-que-e-analise-combinatoria"],
   },
   "proposicoes": {
     slug: "proposicoes",
@@ -231,7 +231,7 @@ export const logicaMatematica = {
     keywords: ["sat", "satisfazer", "np-completo", "p versus np", "resolvedor", "fórmula", "força bruta"],
     summary: "Dá para escolher V e F de um jeito que a fórmula fique verdadeira? Fácil de conferir, e talvez dificílimo de achar.",
     authored: true,
-    related: ["formas-normais", "tautologia-e-contradicao", "comparar-crescimentos"],
+    related: ["formas-normais", "tautologia-e-contradicao", "comparar-crescimentos", "caixeiro-viajante"],
   },
   "cheat-sheet-de-logica": {
     slug: "cheat-sheet-de-logica",

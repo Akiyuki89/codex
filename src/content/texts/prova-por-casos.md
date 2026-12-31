@@ -66,7 +66,7 @@ Só aparecem 0 e 1. $\blacksquare$ Então $3k + 2$ nunca é quadrado: 5, 8, 11, 
 
 > [!sim] Até onde vai
 >
-> O teorema das quatro cores foi provado com mais de mil casos, conferidos por computador. É uma prova por casos, só que gigante.
+> O [teorema das quatro cores](/conceitos/teorema-das-quatro-cores) foi provado com mais de mil casos, conferidos por computador. É uma prova por casos, só que gigante.
 
 ## Treine
 

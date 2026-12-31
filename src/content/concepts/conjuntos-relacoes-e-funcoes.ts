@@ -66,7 +66,7 @@ export const conjuntosRelacoesEFuncoes = {
     keywords: ["relação", "binária", "pares", "ligação", "maior que", "irmão de"],
     summary: "Uma lista de quem combina com quem. Pode ser desenhada com setas, com tabela ou com pares.",
     authored: true,
-    related: ["produto-cartesiano", "propriedades-das-relacoes", "o-que-e-uma-funcao-matematica"],
+    related: ["produto-cartesiano", "propriedades-das-relacoes", "o-que-e-uma-funcao-matematica", "grafos-dirigidos"],
   },
   "propriedades-das-relacoes": {
     slug: "propriedades-das-relacoes",
@@ -88,7 +88,7 @@ export const conjuntosRelacoesEFuncoes = {
     keywords: ["equivalência", "reflexiva simétrica transitiva", "mesmo", "partição", "congruência"],
     summary: "Toda relação do tipo “ser igual em alguma coisa”: mesma cor, mesma idade, mesmo resto.",
     authored: true,
-    related: ["propriedades-das-relacoes", "classes-de-equivalencia", "aritmetica-modular"],
+    related: ["propriedades-das-relacoes", "classes-de-equivalencia", "aritmetica-modular", "grafos-isomorfos"],
   },
   "classes-de-equivalencia": {
     slug: "classes-de-equivalencia",
@@ -99,7 +99,7 @@ export const conjuntosRelacoesEFuncoes = {
     keywords: ["classe", "partição", "representante", "quociente", "grupos", "repartir"],
     summary: "Os montes que a equivalência forma. Ninguém fica de fora, e ninguém fica em dois.",
     authored: true,
-    related: ["relacao-de-equivalencia", "aritmetica-modular", "particoes-e-numeros-de-stirling"],
+    related: ["relacao-de-equivalencia", "aritmetica-modular", "particoes-e-numeros-de-stirling", "grafos-conexos"],
   },
   "relacao-de-ordem": {
     slug: "relacao-de-ordem",
@@ -110,7 +110,7 @@ export const conjuntosRelacoesEFuncoes = {
     keywords: ["ordem parcial", "ordem total", "comparável", "menor ou igual", "contido", "divide"],
     summary: "Uma relação que põe as coisas em fila, ou quase: às vezes há dois que não se comparam.",
     authored: true,
-    related: ["propriedades-das-relacoes", "diagrama-de-hasse", "principio-da-boa-ordenacao"],
+    related: ["propriedades-das-relacoes", "diagrama-de-hasse", "ordenacao-topologica", "principio-da-boa-ordenacao"],
   },
   "diagrama-de-hasse": {
     slug: "diagrama-de-hasse",
@@ -121,7 +121,7 @@ export const conjuntosRelacoesEFuncoes = {
     keywords: ["hasse", "diagrama", "ordem parcial", "cobrir", "reticulado", "divisores"],
     summary: "O desenho mais enxuto de uma ordem: só os degraus. O resto você deduz subindo.",
     authored: true,
-    related: ["relacao-de-ordem", "conjunto-das-partes", "numeros-primos-e-mdc"],
+    related: ["relacao-de-ordem", "conjunto-das-partes", "ordenacao-topologica", "numeros-primos-e-mdc"],
   },
   "composicao-de-relacoes": {
     slug: "composicao-de-relacoes",
@@ -143,7 +143,7 @@ export const conjuntosRelacoesEFuncoes = {
     keywords: ["fecho", "transitivo", "warshall", "alcançar", "completar", "atalhos"],
     summary: "O mínimo que falta acrescentar para uma relação ganhar a propriedade que você quer.",
     authored: true,
-    related: ["propriedades-das-relacoes", "composicao-de-relacoes"],
+    related: ["propriedades-das-relacoes", "composicao-de-relacoes", "grafos-conexos", "menor-caminho"],
   },
   "injetora-sobrejetora-e-bijetora": {
     slug: "injetora-sobrejetora-e-bijetora",

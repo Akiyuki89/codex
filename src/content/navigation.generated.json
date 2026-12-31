@@ -11233,6 +11233,45 @@
       }
      },
      {
+      "label": "Submódulo VI.5",
+      "href": "/modulos/matematica-6-5",
+      "parent": {
+       "label": "Módulo VI",
+       "href": "/modulos/matematica-6"
+      },
+      "articles": {
+       "o-que-e-um-grafo": "O que é um grafo",
+       "grau-de-um-vertice": "Grau de um vértice",
+       "teorema-do-aperto-de-maos": "Teorema do aperto de mãos",
+       "grafos-famosos": "Grafos famosos",
+       "grafos-dirigidos": "Grafos dirigidos",
+       "grafos-com-pesos": "Grafos com pesos",
+       "grafos-isomorfos": "Grafos isomorfos",
+       "passeio-trilha-caminho-e-ciclo": "Passeio, trilha, caminho e ciclo",
+       "grafos-conexos": "Grafos conexos",
+       "pontes-e-pontos-de-corte": "Pontes e pontos de corte",
+       "pontes-de-konigsberg": "As pontes de Königsberg",
+       "caminho-de-euler": "Caminho e circuito de Euler",
+       "ciclo-de-hamilton": "Ciclo de Hamilton",
+       "menor-caminho": "Menor caminho",
+       "algoritmo-de-dijkstra": "Algoritmo de Dijkstra",
+       "caixeiro-viajante": "Problema do caixeiro-viajante",
+       "grafos-bipartidos": "Grafos bipartidos",
+       "coloracao-de-grafos": "Coloração de grafos",
+       "numero-cromatico": "Número cromático",
+       "grafos-planares": "Grafos planares",
+       "formula-de-euler-para-grafos": "Fórmula de Euler: V − A + F = 2",
+       "teorema-das-quatro-cores": "Teorema das quatro cores",
+       "emparelhamento-em-grafos": "Emparelhamento",
+       "teorema-de-hall": "Teorema de Hall",
+       "casamentos-estaveis": "Casamentos estáveis",
+       "ordenacao-topologica": "Ordenação topológica",
+       "fluxo-maximo": "Fluxo máximo",
+       "corte-minimo": "Corte mínimo",
+       "cheat-sheet-de-grafos": "Cheat sheet de grafos"
+      }
+     },
+     {
       "label": "Módulo VII",
       "href": "/modulos/matematica-7",
       "articles": {}

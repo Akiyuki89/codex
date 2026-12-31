@@ -61,6 +61,7 @@ import { logicaMatematica } from "./concepts/logica-matematica";
 import { demonstracoes } from "./concepts/demonstracoes";
 import { conjuntosRelacoesEFuncoes } from "./concepts/conjuntos-relacoes-e-funcoes";
 import { recursaoERecorrencias } from "./concepts/recursao-e-recorrencias";
+import { grafos } from "./concepts/grafos";
 import { mensageria } from "./concepts/mensageria";
 import { bullmq } from "./concepts/bullmq";
 import { azure } from "./concepts/azure";
@@ -190,6 +191,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...githubActions,
   ...redis,
   ...preCalculo,
+  ...grafos,
   ...recursaoERecorrencias,
   ...conjuntosRelacoesEFuncoes,
   ...demonstracoes,

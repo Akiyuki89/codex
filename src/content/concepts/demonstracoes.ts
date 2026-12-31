@@ -55,7 +55,7 @@ export const demonstracoes = {
     keywords: ["casos", "exaustão", "par ou ímpar", "positivo ou negativo", "sem perda de generalidade"],
     summary: "Divida o mundo em pedaços e prove um pedaço de cada vez. Só não pode sobrar pedaço.",
     authored: true,
-    related: ["prova-direta", "tipos-de-demonstracao", "modulo-valor-absoluto"],
+    related: ["prova-direta", "teorema-das-quatro-cores", "tipos-de-demonstracao", "modulo-valor-absoluto"],
   },
   "contraexemplo": {
     slug: "contraexemplo",
