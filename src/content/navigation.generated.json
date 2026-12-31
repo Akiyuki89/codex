@@ -6432,8 +6432,432 @@
       "label": "Módulo I",
       "href": "/modulos/threejs-1",
       "articles": {
+       "o-que-e-o-threejs": "O que é o Three.js e o que dá para criar",
+       "como-o-3d-vira-pixels": "Como o 3D vira pixels na tela",
+       "cpu-e-gpu": "CPU e GPU: quem faz o quê",
+       "webgl-e-webgpu": "WebGL e WebGPU",
+       "threejs-babylon-playcanvas-e-spline": "Three.js, Babylon.js, PlayCanvas e Spline",
+       "quando-usar-3d": "Quando o 3D ajuda e quando atrapalha",
+       "threejs-com-vite": "Three.js com Vite",
+       "threejs-com-import-map": "Three.js direto no HTML com import map",
+       "threejs-com-typescript": "Three.js com TypeScript",
+       "addons-do-threejs": "Os addons do Three.js",
+       "versoes-do-threejs": "Versões do Three.js: por que o número muda tanto",
        "cena-camera-e-renderizador": "Cena, câmera e renderizador",
-       "animacao-no-threejs": "Animação no Three.js"
+       "canvas-na-pagina-no-threejs": "Colocar o canvas na página",
+       "tela-responsiva-no-threejs": "Adaptar ao tamanho da tela",
+       "pixel-ratio": "Pixel ratio: nitidez sem travar",
+       "animacao-no-threejs": "Animação no Three.js",
+       "orbitcontrols": "OrbitControls: girar em volta do objeto",
+       "eixos-grade-e-ajudantes": "Eixos, grade e outros ajudantes",
+       "tela-preta-no-threejs": "Tela preta no Three.js: o roteiro de investigação"
+      }
+     },
+     {
+      "label": "Módulo II",
+      "href": "/modulos/threejs-2",
+      "articles": {
+       "espaco-3d": "O espaço 3D: X, Y e Z",
+       "unidades-no-threejs": "Unidades: quanto vale 1",
+       "vector3": "Vector3: pontos e direções",
+       "somar-e-normalizar-vetores-no-threejs": "Somar, medir e normalizar vetores no Three.js",
+       "produtos-de-vetores-no-threejs": "Produto escalar e produto vetorial na prática",
+       "graus-e-radianos-no-threejs": "Graus e radianos no Three.js",
+       "angulos-de-euler": "Ângulos de Euler",
+       "quaternions": "Quaternions sem medo",
+       "lookat": "lookAt: olhar para um ponto",
+       "lerp-e-slerp": "Interpolação: lerp e slerp",
+       "suavizar-sem-depender-do-fps": "Suavizar sem depender dos quadros por segundo",
+       "matrizes-no-threejs": "Matrizes no Three.js: o que elas guardam",
+       "espaco-local-e-do-mundo": "Espaço local e espaço do mundo",
+       "project-e-unproject": "Do mundo para a tela: project e unproject",
+       "mathutils": "MathUtils: limitar, mapear e sortear"
+      }
+     },
+     {
+      "label": "Módulo III",
+      "href": "/modulos/threejs-3",
+      "articles": {
+       "posicao-rotacao-e-escala": "Posição, rotação e escala",
+       "mesh-line-points-e-sprite": "Mesh, Line, Points e Sprite",
+       "group-no-threejs": "Group: mover várias peças juntas",
+       "pais-e-filhos-no-threejs": "Pais e filhos: o sistema solar no Three.js",
+       "ponto-de-giro": "O ponto de giro (pivô)",
+       "percorrer-a-cena": "Percorrer e procurar na cena",
+       "clonar-objetos-no-threejs": "Clonar objetos no Three.js",
+       "visibilidade-e-camadas": "Visibilidade e camadas",
+       "ordem-de-desenho": "Ordem de desenho",
+       "nomear-e-remover-objetos": "Nomear, guardar dados e remover objetos",
+       "classes-para-objetos-3d": "Classes para os seus objetos 3D",
+       "matrizes-na-mao": "Quando atualizar matrizes na mão"
+      }
+     },
+     {
+      "label": "Módulo IV",
+      "href": "/modulos/threejs-4",
+      "articles": {
+       "caixa-esfera-cilindro-e-plano": "Caixa, esfera, cilindro e plano",
+       "geometrias-prontas": "Todas as geometrias prontas",
+       "segmentos-da-geometria": "Segmentos: quanto detalhe usar",
+       "texto-3d": "Texto 3D",
+       "contornos-e-arestas": "Contornos e arestas",
+       "buffergeometry": "BufferGeometry: os pontos por dentro",
+       "faces-e-indices": "Faces, índices e triângulos",
+       "normais-no-threejs": "Normais: para onde a face aponta",
+       "uv-no-threejs": "UV: vestir a forma com uma imagem",
+       "shape-e-extrudegeometry": "Shape e ExtrudeGeometry: do desenho ao volume",
+       "curvas-e-tubegeometry": "Curvas e TubeGeometry",
+       "lathegeometry": "LatheGeometry: girar um perfil",
+       "deformar-vertices": "Deformar vértices",
+       "terreno-com-ruido": "Terreno com ruído",
+       "csg-no-threejs": "Somar e subtrair formas (CSG)",
+       "juntar-geometrias": "Juntar geometrias",
+       "morph-targets": "Morph targets: uma forma vira outra"
+      }
+     },
+     {
+      "label": "Módulo V",
+      "href": "/modulos/threejs-5",
+      "articles": {
+       "qual-material-usar": "Qual material usar",
+       "meshbasicmaterial": "MeshBasicMaterial",
+       "lambert-e-phong": "Lambert e Phong",
+       "meshstandardmaterial": "MeshStandardMaterial: metal e aspereza",
+       "meshphysicalmaterial": "MeshPhysicalMaterial: vidro, verniz e tecido",
+       "toon-normal-e-matcap": "Toon, Normal e Matcap",
+       "materiais-de-linhas-pontos-e-sprites": "Linhas, pontos e sprites",
+       "cor-e-espaco-de-cor": "Cor e espaço de cor",
+       "transparencia-no-threejs": "Transparência e os seus problemas",
+       "lados-da-face": "Lados da face: frente, verso e ambos",
+       "z-fighting": "Profundidade e z-fighting",
+       "blending-no-threejs": "Mistura de cores (blending)",
+       "recorte-com-planos": "Recorte com planos",
+       "stencil-no-threejs": "Stencil: máscaras e portais"
+      }
+     },
+     {
+      "label": "Módulo VI",
+      "href": "/modulos/threejs-6",
+      "articles": {
+       "carregar-textura": "Carregar uma textura",
+       "repetir-e-girar-texturas": "Repetir, girar e deslocar texturas",
+       "filtros-e-mipmaps": "Filtros e mipmaps",
+       "mapas-de-cor-normal-e-metal": "Mapas de cor, normal, aspereza e metal",
+       "oclusao-relevo-e-deslocamento": "Oclusão, relevo e deslocamento",
+       "transparencia-por-imagem": "Transparência por imagem",
+       "texturas-livres": "Onde achar texturas livres",
+       "canvas-como-textura": "Canvas como textura",
+       "video-como-textura": "Vídeo como textura",
+       "texturas-de-dados": "Texturas de dados",
+       "atlas-de-texturas": "Atlas de texturas",
+       "ktx2": "KTX2: texturas que cabem na placa",
+       "tamanho-e-memoria-de-texturas": "Tamanho, memória e potência de dois"
+      }
+     },
+     {
+      "label": "Módulo VII",
+      "href": "/modulos/threejs-7",
+      "articles": {
+       "luz-ambiente-e-hemisferio": "Luz ambiente e luz de hemisfério",
+       "luz-direcional": "Luz direcional: o sol",
+       "luz-pontual": "Luz pontual: a lâmpada",
+       "luz-spot": "Luz spot: a lanterna",
+       "luz-de-area": "Luz de área: a janela",
+       "unidades-de-luz": "Unidades reais de luz",
+       "mapa-de-ambiente-e-hdri": "Mapa de ambiente e HDRI",
+       "fundo-da-cena": "Fundo da cena e skybox",
+       "tone-mapping": "Tone mapping e exposição",
+       "reflexos-no-threejs": "Reflexos no chão e no espelho",
+       "neblina-no-threejs": "Neblina",
+       "como-a-sombra-e-calculada": "Como a sombra é calculada",
+       "ligar-sombras-no-threejs": "Ligar sombras no Three.js",
+       "camera-da-sombra": "Ajustar a câmera da sombra",
+       "tipos-de-sombra": "Tipos de sombra e suavidade",
+       "bias-da-sombra": "Listras e sombras soltas: acertar o bias",
+       "sombra-falsa": "Sombra falsa: barata e bonita",
+       "lightmap": "Luz assada (lightmap)"
+      }
+     },
+     {
+      "label": "Módulo VIII",
+      "href": "/modulos/threejs-8",
+      "articles": {
+       "camera-perspectiva-e-ortografica": "Perspectiva e ortográfica",
+       "campo-de-visao-near-e-far": "Campo de visão, near e far",
+       "varias-cameras": "Várias câmeras e vários pedaços de tela",
+       "camera-que-segue": "Câmera que segue o personagem",
+       "camera-em-trilho": "Câmera em trilho",
+       "enquadrar-objeto": "Enquadrar um objeto sozinho",
+       "orbitcontrols-a-fundo": "OrbitControls a fundo",
+       "map-trackball-e-fly-controls": "Map, Trackball e Fly: outros controles",
+       "pointerlockcontrols": "PointerLock: primeira pessoa",
+       "transformcontrols": "TransformControls: mover com o mouse",
+       "dragcontrols": "DragControls: arrastar objetos",
+       "camera-guiada-pela-rolagem": "Câmera guiada pela rolagem"
+      }
+     },
+     {
+      "label": "Módulo IX",
+      "href": "/modulos/threejs-9",
+      "articles": {
+       "raycaster": "Raycaster: em que objeto cliquei?",
+       "passar-o-mouse-e-clicar-no-3d": "Passar o mouse e clicar",
+       "pointer-events-no-threejs": "Toque, caneta e mouse com Pointer Events",
+       "picking-na-gpu": "Escolher objetos em cenas enormes",
+       "teclado-e-gamepad": "Teclado e gamepad",
+       "css2drenderer": "Etiquetas em HTML com CSS2DRenderer",
+       "css3drenderer": "HTML dentro da cena com CSS3DRenderer",
+       "cena-como-fundo-da-pagina": "Cena como fundo da página",
+       "varios-canvas-e-cenas": "Vários canvas e várias cenas",
+       "lil-gui": "Painel de ajustes com lil-gui",
+       "som-3d": "Som 3D",
+       "acessibilidade-em-cenas-3d": "Descrever a cena para leitor de tela",
+       "teclado-em-cenas-3d": "Navegar pelo teclado em uma cena 3D",
+       "menos-movimento-no-3d": "Respeitar quem prefere menos movimento",
+       "plano-b-sem-3d": "Plano B: quando não há 3D"
+      }
+     },
+     {
+      "label": "Módulo X",
+      "href": "/modulos/threejs-10",
+      "articles": {
+       "formatos-de-modelos-3d": "Formatos: glTF, GLB, OBJ, FBX e USDZ",
+       "carregar-gltf": "Carregar um modelo glTF",
+       "loadingmanager": "Tela de carregamento e LoadingManager",
+       "centralizar-modelo-3d": "Centralizar e ajustar a escala",
+       "pecas-do-modelo-3d": "Achar e trocar peças do modelo",
+       "modelos-3d-livres": "Onde achar modelos e o que diz a licença",
+       "do-blender-para-o-threejs": "Do Blender para o Three.js",
+       "exportar-gltf": "Exportar glTF sem surpresas",
+       "draco-e-meshopt": "Draco e Meshopt: modelos menores",
+       "gltf-transform": "glTF Transform: a oficina de modelos",
+       "simplificar-malhas": "Simplificar malhas",
+       "exportar-cena-do-threejs": "Exportar a cena do Three.js",
+       "nuvens-de-pontos": "Nuvens de pontos",
+       "gaussian-splatting": "Gaussian splatting: fotos que viram cena"
+      }
+     },
+     {
+      "label": "Módulo XI",
+      "href": "/modulos/threejs-11",
+      "articles": {
+       "timer-e-delta": "O tempo: Timer e delta",
+       "gsap-com-threejs": "Animar com GSAP",
+       "curvas-de-aceleracao-no-3d": "Curvas de aceleração",
+       "seguir-caminho-no-threejs": "Seguir um caminho",
+       "animar-com-rolagem-no-threejs": "Animar com a rolagem da página",
+       "animationmixer": "AnimationMixer, clipes e ações",
+       "controlar-acoes-de-animacao": "Tocar, pausar e repetir",
+       "crossfade-de-animacoes": "Trocar de animação com suavidade",
+       "misturar-animacoes": "Misturar animações",
+       "esqueleto-e-ossos": "Esqueleto e ossos",
+       "expressoes-do-rosto": "Expressões do rosto com morph targets",
+       "cinematica-inversa": "Cinemática inversa: a mão alcança a maçaneta",
+       "reaproveitar-animacoes": "Reaproveitar animações entre personagens"
+      }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/threejs-12",
+      "articles": {
+       "points-no-threejs": "Points: mil pontos de uma vez",
+       "chuva-neve-e-poeira": "Chuva, neve e poeira",
+       "fogo-e-fumaca": "Fogo e fumaça",
+       "galaxia-de-particulas": "Galáxia de partículas",
+       "particulas-na-gpu": "Partículas calculadas na GPU",
+       "agua-e-ondas": "Água e ondas",
+       "ceu-e-sol": "Céu e sol",
+       "grama-e-arvores": "Grama e árvores",
+       "nuvens-no-threejs": "Nuvens",
+       "rastro-raio-e-brilho": "Rastro, raio e brilho"
+      }
+     },
+     {
+      "label": "Módulo XIII",
+      "href": "/modulos/threejs-13",
+      "articles": {
+       "motor-de-fisica": "Por que usar um motor de física",
+       "rapier-com-threejs": "Rapier com Three.js",
+       "cannon-es": "cannon-es e outros motores",
+       "corpos-e-formas-de-fisica": "Corpos, formas e massa",
+       "sincronizar-fisica-e-desenho": "Sincronizar física e desenho",
+       "colisoes-e-sensores": "Colisões e sensores",
+       "juntas-na-fisica": "Juntas: portas, correntes e rodas",
+       "personagem-que-anda-e-pula": "Personagem que anda e pula",
+       "carro-no-threejs": "Carro no Three.js",
+       "ciclo-de-um-jogo": "O ciclo de um jogo",
+       "octree-e-bvh": "Colisão sem motor: Octree e BVH",
+       "terceira-pessoa-no-threejs": "Personagem em terceira pessoa",
+       "inimigos-que-perseguem": "Inimigos que perseguem",
+       "navmesh": "Achar o caminho com navmesh",
+       "mundo-de-blocos": "Mundo de blocos",
+       "estado-de-um-jogo": "Placar, fases e estado do jogo",
+       "multijogador-com-websocket": "Multijogador com WebSocket"
+      }
+     },
+     {
+      "label": "Módulo XIV",
+      "href": "/modulos/threejs-14",
+      "articles": {
+       "o-que-e-um-shader": "O que é um shader",
+       "vertex-e-fragment-shader": "Vertex e fragment shader",
+       "shadermaterial": "ShaderMaterial e RawShaderMaterial",
+       "uniforms-attributes-e-varyings": "Uniforms, attributes e varyings",
+       "glsl": "GLSL: tipos e funções",
+       "depurar-shader": "Depurar um shader",
+       "padroes-com-shader": "Formas e padrões com matemática",
+       "ruido-em-shaders": "Ruído: nuvens, mármore e fogo",
+       "vertices-no-shader": "Mexer nos vértices: bandeira e ondas",
+       "luz-e-fresnel": "Luz e Fresnel no shader",
+       "onbeforecompile": "Mudar um material pronto com onBeforeCompile",
+       "raymarching-e-sdf": "Raymarching e distâncias (SDF)"
+      }
+     },
+     {
+      "label": "Módulo XV",
+      "href": "/modulos/threejs-15",
+      "articles": {
+       "o-que-muda-com-webgpu": "O que muda com o WebGPU",
+       "webgpurenderer": "Trocar o renderizador",
+       "navegador-sem-webgpu": "Quando o navegador não tem WebGPU",
+       "migrar-para-webgpurenderer": "Do WebGLRenderer para o WebGPURenderer",
+       "nos-do-tsl": "A ideia dos nós",
+       "primeiro-material-tsl": "O primeiro material com nós",
+       "uniforms-no-tsl": "Uniforms, attributes e varyings no TSL",
+       "condicoes-e-lacos-no-tsl": "Condições, laços e funções",
+       "texturas-e-ruido-no-tsl": "Texturas e ruído no TSL",
+       "vertices-no-tsl": "Mexer nos vértices com TSL",
+       "inspector-do-threejs": "Depurar com o Inspector",
+       "glsl-para-tsl": "Converter GLSL para TSL",
+       "compute-shaders": "Compute shaders",
+       "um-milhao-de-particulas": "Um milhão de partículas",
+       "storage-buffers": "Storage buffers",
+       "simular-tecido-e-multidoes": "Simular tecido e multidões"
+      }
+     },
+     {
+      "label": "Módulo XVI",
+      "href": "/modulos/threejs-16",
+      "articles": {
+       "effectcomposer": "EffectComposer e passes",
+       "bloom": "Bloom: o brilho",
+       "antialiasing-no-threejs": "Suavizar serrilhado: FXAA, SMAA e MSAA",
+       "oclusao-ambiente-no-threejs": "Oclusão ambiente",
+       "profundidade-de-campo": "Profundidade de campo",
+       "contorno-em-objetos": "Contorno em objetos",
+       "efeito-proprio-no-threejs": "Criar o seu próprio efeito",
+       "renderpipeline": "RenderPipeline e nós de efeito",
+       "mrt-no-threejs": "Várias saídas de uma vez (MRT)",
+       "reflexos-e-gi-na-tela": "Reflexos e iluminação global na tela",
+       "upscaling-no-threejs": "Upscaling: desenhar menor e mostrar maior",
+       "render-target": "Desenhar em uma textura",
+       "espelhos-e-portais": "Espelhos, portais e câmeras de segurança",
+       "foto-da-cena": "Tirar foto da cena",
+       "video-da-cena": "Gravar vídeo da cena"
+      }
+     },
+     {
+      "label": "Módulo XVII",
+      "href": "/modulos/threejs-17",
+      "articles": {
+       "fps-e-tempo-de-quadro": "Quadros por segundo e tempo de quadro",
+       "renderer-info-e-stats": "renderer.info e Stats",
+       "spectorjs-e-devtools": "Ferramentas: Spector.js e DevTools",
+       "gargalo-de-cpu-ou-gpu": "Gargalo de CPU ou de GPU?",
+       "draw-calls": "Draw calls: o custo de cada pedido",
+       "instancedmesh": "InstancedMesh: mil cópias em um pedido",
+       "batchedmesh": "BatchedMesh: formas diferentes em um pedido",
+       "lod-no-threejs": "LOD: menos detalhe de longe",
+       "frustum-culling": "Frustum culling e objetos escondidos",
+       "desenhar-sob-demanda": "Desenhar só quando algo muda",
+       "dispose-no-threejs": "Liberar memória com dispose",
+       "orcamento-de-triangulos": "Orçamento de triângulos e texturas",
+       "threejs-no-celular": "Desempenho no celular",
+       "offscreencanvas-no-threejs": "Cena em Web Worker com OffscreenCanvas",
+       "compilar-shaders-antes": "Compilar shaders antes de mostrar",
+       "resolucao-adaptavel": "Resolução que se adapta",
+       "contexto-perdido": "Contexto perdido: recuperar a tela",
+       "checklist-de-desempenho-do-threejs": "Checklist de desempenho"
+      }
+     },
+     {
+      "label": "Módulo XVIII",
+      "href": "/modulos/threejs-18",
+      "articles": {
+       "react-three-fiber": "O que é o React Three Fiber",
+       "canvas-do-r3f": "Canvas e a primeira cena",
+       "useframe-e-usethree": "useFrame e useThree",
+       "eventos-no-r3f": "Eventos nos objetos",
+       "usegltf": "Carregar modelos com useGLTF",
+       "drei": "Drei: as peças prontas",
+       "react-three-rapier": "Física com react-three-rapier",
+       "react-postprocessing": "Efeitos com react-postprocessing",
+       "zustand-no-r3f": "Estado com Zustand",
+       "desempenho-no-r3f": "Erros de desempenho no R3F",
+       "nextjs-com-threejs": "Next.js com Three.js",
+       "tresjs": "Vue com TresJS",
+       "threlte": "Svelte com Threlte",
+       "angular-com-threejs": "Angular com Three.js",
+       "react-native-com-threejs": "React Native com Three.js",
+       "model-viewer": "model-viewer: 3D sem programar a cena"
+      }
+     },
+     {
+      "label": "Módulo XIX",
+      "href": "/modulos/threejs-19",
+      "articles": {
+       "vr-ar-e-webxr": "VR, AR e WebXR",
+       "testar-webxr-sem-oculos": "Onde funciona e como testar sem óculos",
+       "primeira-cena-em-vr": "A primeira cena em VR",
+       "controles-e-maos-em-vr": "Controles e mãos",
+       "locomocao-em-vr": "Andar sem enjoar",
+       "primeira-cena-em-ar": "A primeira cena em AR",
+       "movel-na-sala-em-ar": "Colocar um móvel na sala",
+       "quick-look": "Ver no iPhone com Quick Look",
+       "desempenho-em-vr": "Desempenho em óculos"
+      }
+     },
+     {
+      "label": "Módulo XX",
+      "href": "/modulos/threejs-20",
+      "articles": {
+       "graficos-em-3d": "Gráficos em 3D",
+       "globo-com-dados": "Globo com dados",
+       "threejs-com-mapas": "Three.js com mapas",
+       "cidades-com-3d-tiles": "Cidades e terrenos com 3D Tiles",
+       "bim-e-ifc": "Plantas e prédios (BIM e IFC)",
+       "configurador-de-produto": "Configurador de produto",
+       "gemeo-digital": "Gêmeo digital",
+       "cenas-3d-com-ia": "Cenas criadas com ajuda de IA"
+      }
+     },
+     {
+      "label": "Módulo XXI",
+      "href": "/modulos/threejs-21",
+      "articles": {
+       "organizar-projeto-threejs": "Organizar um projeto grande",
+       "separar-regra-e-cena": "Separar regra e cena",
+       "carregamento-de-arquivos-3d": "Gerenciar arquivos e carregamento",
+       "editor-de-cena": "Um editor de cena simples",
+       "testar-codigo-3d": "Testar código 3D",
+       "comparar-imagens-da-cena": "Comparar imagens da cena",
+       "cdn-para-modelos-3d": "Publicar modelos e texturas com CDN",
+       "cors-e-csp-no-3d": "Cabeçalhos, CORS e CSP",
+       "atualizar-threejs": "Atualizar de versão sem quebrar",
+       "erros-do-threejs-em-producao": "Erros comuns em produção",
+       "portfolio-3d": "Portfólio 3D: do plano ao ar"
+      }
+     },
+     {
+      "label": "Módulo XXII",
+      "href": "/modulos/threejs-22",
+      "articles": {
+       "glossario-do-3d": "Glossário do 3D",
+       "cheat-sheet-da-cena-3d": "Cheat sheet da cena",
+       "cheat-sheet-de-materiais-e-luzes": "Cheat sheet de materiais e luzes",
+       "cheat-sheet-de-tsl-e-glsl": "Cheat sheet de TSL e GLSL",
+       "cheat-sheet-de-desempenho-3d": "Cheat sheet de desempenho",
+       "erros-comuns-do-threejs": "Erros mais comuns e como resolver"
       }
      },
      {

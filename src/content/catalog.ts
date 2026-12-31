@@ -103,7 +103,7 @@ import { reactMais } from "./concepts/react-mais";
 import { redis } from "./concepts/redis";
 import { sql } from "./concepts/sql";
 import { terraformBase } from "./concepts/terraform-base";
-import { threejs } from "./concepts/threejs";
+import { threejsBase } from "./concepts/threejs-base";
 import { trafegoPago } from "./concepts/trafego-pago";
 import { typescript } from "./concepts/typescript";
 import { reactNative } from "./concepts/react-native";
@@ -117,6 +117,7 @@ import { prometheusGrafana } from "./concepts/prometheus-grafana";
 import { terraform } from "./concepts/terraform";
 import { mongodb } from "./concepts/mongodb";
 import { cloudflare } from "./concepts/cloudflare";
+import { threejs } from "./concepts/threejs";
 import { projetosIntegradores } from "./concepts/projetos-integradores";
 import { condicionais, lacos } from "./concepts/logica";
 import { funcional, poo } from "./concepts/paradigmas";
@@ -173,7 +174,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...html,
   ...css,
   ...estilos,
-  ...threejs,
+  ...threejsBase,
   ...mensageria,
   ...bullmq,
   ...rabbitmq,
@@ -262,6 +263,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...terraform,
   ...mongodb,
   ...cloudflare,
+  ...threejs,
   ...projetosIntegradores,
 };
 
