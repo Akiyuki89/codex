@@ -16513,15 +16513,58 @@ export const curriculum = {
       title: "Resiliência e Tolerância a Falhas",
       sections: [
         {
+          title: "Entender a falha",
           topics: [
-            { planned: "Introdução", unnumbered: true },
+            { article: "introducao-a-resiliencia", unnumbered: true },
+            "os-jeitos-de-falhar",
+            "falha-em-cascata",
+            "ponto-unico-de-falha",
+          ],
+        },
+        {
+          title: "Proteger quem chama",
+          topics: [
+            "timeout-na-arquitetura",
+            "retry-com-backoff",
+            "orcamento-de-retentativas",
             "circuit-breaker",
-            { planned: "Retry com backoff" },
-            { planned: "Bulkhead Isolation" },
-            { planned: "Graceful degradation" },
-            { planned: "Feature Flags" },
-            { planned: "Dead Letter Queues" },
-            { planned: "Outbox Pattern" },
+            "bulkhead-isolation",
+            "hedging-de-requisicoes",
+          ],
+        },
+        {
+          title: "Proteger quem atende",
+          topics: [
+            "rate-limiting-na-arquitetura",
+            "load-shedding",
+            "fila-com-limite",
+            "nascer-e-morrer-direito",
+          ],
+        },
+        {
+          title: "Cair com elegância",
+          topics: [
+            "graceful-degradation",
+            "fallback-com-dado-guardado",
+            "feature-flags-na-arquitetura",
+          ],
+        },
+        {
+          title: "Não perder nada",
+          topics: [
+            "dead-letter-queues",
+            "outbox-pattern",
+            "inbox-pattern",
+            "reconciliacao-entre-sistemas",
+          ],
+        },
+        {
+          title: "Provar que aguenta",
+          topics: [
+            "testar-falhas-de-proposito",
+            "rpo-e-rto",
+            "juntar-as-protecoes",
+            "cheat-sheet-de-resiliencia",
           ],
         },
       ],
@@ -16530,13 +16573,52 @@ export const curriculum = {
       title: "Migração e modernização de sistemas",
       sections: [
         {
+          title: "Antes de mexer",
           topics: [
-            { planned: "Introdução", unnumbered: true },
-            { planned: "Strangler Fig Pattern" },
-            { planned: "Anti-Corruption Layer" },
-            { planned: "Shadow Traffic" },
-            { planned: "Blue/Green" },
-            { planned: "Canary Deployments" },
+            { article: "introducao-a-migracao-de-sistemas", unnumbered: true },
+            "reescrever-ou-migrar-aos-poucos",
+            "conhecer-o-sistema-legado",
+            "testes-de-caracterizacao",
+            "por-onde-comecar-a-migracao",
+          ],
+        },
+        {
+          title: "Trocar por partes",
+          topics: [
+            "strangler-fig-pattern",
+            "anti-corruption-layer-na-migracao",
+            "branch-by-abstraction",
+            "monolito-modular",
+            "extrair-um-servico-do-monolito",
+          ],
+        },
+        {
+          title: "Mover os dados",
+          topics: [
+            "expandir-e-contrair",
+            "escrita-dupla",
+            "backfill-em-lotes",
+            "change-data-capture",
+            "conferir-os-dados-migrados",
+          ],
+        },
+        {
+          title: "Lançar sem susto",
+          topics: [
+            "versoes-convivendo",
+            "shadow-traffic",
+            "blue-green-deployment",
+            "canary-deployments",
+            "rollback-ou-seguir-em-frente",
+          ],
+        },
+        {
+          title: "Fechar a conta",
+          topics: [
+            "dia-da-virada",
+            "desligar-o-sistema-antigo",
+            "medir-a-migracao",
+            "cheat-sheet-de-migracao",
           ],
         },
       ],

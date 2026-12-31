@@ -6,6 +6,8 @@ import { idempotencia } from "./concepts/engenharia";
 import { arvoresBinarias, listasEncadeadas } from "./concepts/estruturas";
 import { http } from "./concepts/infraestrutura";
 import { arquiteturaGeral } from "./concepts/arquitetura-geral";
+import { arquiteturaMigracao } from "./concepts/arquitetura-migracao";
+import { arquiteturaResiliencia } from "./concepts/arquitetura-resiliencia";
 import { ciCd } from "./concepts/ci-cd";
 import { cpp } from "./concepts/cpp";
 import { arquiteturas } from "./concepts/arquiteturas";
@@ -166,6 +168,8 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...kubernetes,
   ...nuvem,
   ...arquiteturaGeral,
+  ...arquiteturaMigracao,
+  ...arquiteturaResiliencia,
   ...performance,
   ...gitGithub,
   ...ciCd,

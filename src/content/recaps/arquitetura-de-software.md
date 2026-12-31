@@ -222,10 +222,299 @@
 - Descobrir o tenant não é autorizar: confira se o usuário pertence a ele.
 - Prove o isolamento com testes que tentam ler o dado do vizinho.
 
+## introducao-a-resiliencia
+- Falhar é certo; o que se escolhe é o tamanho do estrago.
+- Quanto mais peças em sequência, maior a chance de uma estar ruim.
+- Cada proteção responde a uma pergunta diferente.
+- O objetivo é perder um pedaço, e nunca a loja inteira.
+
+## os-jeitos-de-falhar
+- Falha rápida é boa: dá para agir na hora.
+- Lentidão é pior que queda, porque prende quem espera.
+- Falha transitória passa sozinha; permanente não adianta repetir.
+- Sem resposta, você não sabe se o pedido foi feito ou não.
+
+## falha-em-cascata
+- A lentidão sobe pela cadeia de chamadas, de baixo para cima.
+- O que acaba primeiro são as vagas: conexões, threads, memória.
+- Reiniciar uma cópia joga a carga dela nas outras.
+- Prazo curto e vagas separadas cortam o dominó.
+
+## ponto-unico-de-falha
+- Ponto único é a peça cuja queda para tudo.
+- Duas cópias só ajudam se não caem pelo mesmo motivo.
+- Ativo-ativo divide o trabalho; ativo-passivo deixa uma esperando.
+- Reserva nunca testada é esperança, e não reserva.
+
+## timeout-na-arquitetura
+- Sem prazo, uma peça travada prende quem a chama para sempre.
+- O prazo se escolhe pela medida, e não por um número redondo.
+- O prazo de dentro tem que ser menor que o de fora.
+- Passar adiante o tempo que resta evita trabalho jogado fora.
+
+## retry-com-backoff
+- Só vale para falha que passa sozinha.
+- A espera cresce a cada tentativa: 100, 200, 400 ms.
+- O sorteio (jitter) evita que todos voltem no mesmo instante.
+- Sem idempotência, repetir pode fazer duas vezes.
+
+## orcamento-de-retentativas
+- Repetir em vários andares multiplica as chamadas.
+- O pico de repetições chega quando o serviço está mais fraco.
+- Orçamento: repetir no máximo uma fração do tráfego.
+- Repita em um andar só, de preferência o mais perto da falha.
+
 ## circuit-breaker
-- Depois de muitas falhas, para de chamar o serviço por um tempo e responde na hora.
-- Precisa de timeout: sem ele, a chamada pendurada nunca conta como falha.
-- Erro do cliente, como um 400, não conta.
+- Fechado passa tudo, aberto recusa na hora, meio aberto testa.
+- Protege os dois lados: quem chama não trava, quem falha descansa.
+- Precisa de prazo: sem ele, a chamada pendurada nunca conta como falha.
+- Erro de quem pediu, como um 400, não conta.
+
+## bulkhead-isolation
+- Cada dependência recebe um número fixo de vagas.
+- Quando as dela acabam, só as chamadas dela são recusadas.
+- Vale também para clientes: um grande não engole os pequenos.
+- O preço é alguma vaga parada em dia comum.
+
+## hedging-de-requisicoes
+- Serve contra a lentidão rara, e não contra a queda.
+- O segundo pedido só sai se o primeiro passar do tempo comum.
+- Custa poucos por cento a mais de tráfego.
+- Só em leituras, ou em escritas que podem repetir.
+
+## rate-limiting-na-arquitetura
+- O limite é por quem pede: conta, chave ou endereço.
+- Balde de fichas aceita um pico curto e segura a média.
+- Janela fixa deixa passar o dobro na virada do minuto.
+- A resposta certa é 429, com o tempo de espera.
+
+## load-shedding
+- Aceitar tudo faz todos esperarem até desistir.
+- Recusar cedo custa quase nada; recusar tarde custa o trabalho todo.
+- Descarte primeiro o que importa menos.
+- O sinal é a espera na fila, e não só o uso de processador.
+
+## fila-com-limite
+- Fila resolve pico, e não falta de capacidade.
+- O tamanho da fila é a espera de quem está no fim.
+- Cheia, ela recusa, freia quem manda ou descarta o mais velho.
+- A medida que importa é a idade do item mais antigo.
+
+## nascer-e-morrer-direito
+- Vivo e pronto são perguntas diferentes.
+- Quem não está pronto sai da lista, sem ser morto.
+- Ao receber o aviso, pare de aceitar e termine o que tem.
+- A sonda de vida não deve olhar para o banco.
+
+## graceful-degradation
+- Perder um pedaço é melhor que perder a página.
+- Cada bloco da tela falha sozinho.
+- Os degraus são combinados antes, com quem cuida do negócio.
+- Avise a pessoa: menos opções, e o motivo.
+
+## fallback-com-dado-guardado
+- O último valor bom costuma servir por um tempo.
+- Todo dado guardado tem prazo para ser usado.
+- Valor padrão precisa ser seguro para os dois lados.
+- Em dinheiro e permissão, prefira dizer não.
+
+## feature-flags-na-arquitetura
+- Publicar o código e ligar a função viram dois momentos.
+- Desligar leva segundos; voltar uma versão leva minutos.
+- Se o painel de flags cair, vale o padrão escrito no código.
+- Flag de lançamento tem data para morrer.
+
+## dead-letter-queues
+- Uma mensagem estragada pode parar a fila inteira.
+- Depois de algumas tentativas, ela vai para um canto à parte.
+- Vai junto o motivo, a hora e quantas vezes tentou.
+- Alguém precisa ser avisado e cuidar da caixa.
+
+## outbox-pattern
+- Gravar no banco e avisar a fila são duas coisas que podem se separar.
+- O recado vai para uma tabela, na mesma transação do pedido.
+- Um carteiro lê a tabela e publica.
+- A entrega pode repetir; nunca se perde.
+
+## inbox-pattern
+- Toda fila séria pode entregar a mesma mensagem duas vezes.
+- O número do recado fica anotado em uma tabela.
+- Anotação e trabalho vão na mesma transação.
+- O número precisa ser igual nas repetições.
+
+## reconciliacao-entre-sistemas
+- Mesmo com tudo certo, dois sistemas um dia discordam.
+- Compare por chave: falta de um lado, falta do outro, valor diferente.
+- Dê um tempo de folga antes de chamar de erro.
+- Corrija sozinho só o que é seguro; o resto vai para uma pessoa.
+
+## testar-falhas-de-proposito
+- Proteção nunca testada é um palpite.
+- Escreva antes o que você acha que vai acontecer.
+- Comece no ambiente de teste, com uma peça só.
+- Tenha um botão de parar, e alguém com o dedo nele.
+
+## rpo-e-rto
+- RPO olha para trás: quanto trabalho pode se perder.
+- RTO olha para a frente: em quanto tempo volta.
+- Quanto mais perto de zero, mais caro.
+- Backup que nunca foi restaurado não conta.
+
+## juntar-as-protecoes
+- Cada proteção embrulha a de dentro.
+- O prazo fica colado na chamada, em cada tentativa.
+- O disjuntor aberto não deve ser repetido.
+- Some o tempo do pior caso antes de publicar.
+
+## cheat-sheet-de-resiliencia
+- Comece por prazo e plano B em toda chamada para fora.
+- Depois, some a proteção que o sintoma pedir.
+- Os números daqui são pontos de partida: meça e ajuste.
+- Proteção sem teste e sem medida é enfeite.
+
+## introducao-a-migracao-de-sistemas
+- O sistema antigo paga as contas enquanto o novo nasce.
+- Cada passo é pequeno, útil sozinho e tem volta.
+- Código e dados migram em ritmos diferentes.
+- A migração só acaba quando o antigo é desligado.
+
+## reescrever-ou-migrar-aos-poucos
+- Na reescrita total, o valor só chega no último dia.
+- Enquanto isso, o antigo continua mudando.
+- O código feio guarda regras que ninguém lembra.
+- Para sistema pequeno, reescrever pode ser o certo.
+
+## conhecer-o-sistema-legado
+- O uso real conta mais que a documentação.
+- As surpresas moram nas integrações que ninguém lembra.
+- Histórico do código mostra o que muda e o que quebra.
+- Quem atende o telefone conhece o sistema melhor que muito programador.
+
+## testes-de-caracterizacao
+- O teste comum diz o que deveria ser; este diz o que é.
+- Você não precisa entender a regra para fotografá-la.
+- Use entradas reais e as bordas.
+- Defeito fotografado é uma decisão, e não um acidente.
+
+## por-onde-comecar-a-migracao
+- O primeiro pedaço ensina o caminho aos outros.
+- Procure muita dor e poucas ligações.
+- O coração do sistema nunca vai primeiro.
+- O pedaço precisa entregar algo que alguém note.
+
+## strangler-fig-pattern
+- Quem usa continua no mesmo endereço.
+- A portaria decide, rota por rota, quem atende.
+- Voltar atrás é mudar uma linha.
+- O perigo é parar no meio e manter os dois para sempre.
+
+## anti-corruption-layer-na-migracao
+- O novo fala a própria língua; o tradutor cuida da outra.
+- Toda esquisitice do antigo mora em um arquivo só.
+- Traduz nomes, tipos, códigos e também os erros.
+- Quando o antigo morrer, some só o tradutor.
+
+## branch-by-abstraction
+- Serve para peças no meio do código, onde não há rota.
+- Todos passam a usar uma interface.
+- Velha e nova convivem atrás dela.
+- A equipe continua publicando todos os dias.
+
+## monolito-modular
+- Um deploy só, com paredes por dentro.
+- Cada módulo mostra uma porta e esconde o resto.
+- Uma tabela tem um dono, e só ele escreve nela.
+- A regra precisa de um teste que reclame.
+
+## extrair-um-servico-do-monolito
+- Primeiro o módulo tem parede; só depois tem rede.
+- Código e dados saem em passos separados.
+- Chamada de função vira chamada de rede: mais lenta e pode falhar.
+- O que era uma transação só deixa de ser.
+
+## expandir-e-contrair
+- Durante um deploy, a versão velha e a nova rodam juntas.
+- Trocar de uma vez quebra a que ainda não sabe.
+- Expandir só acrescenta; contrair só retira o que ninguém usa.
+- Entre os dois podem passar dias.
+
+## escrita-dupla
+- Gravar em um e depois no outro deixa uma fresta entre os dois.
+- Em cada fase, só um banco é o dono.
+- O segundo é atualizado por recado, e não na sorte.
+- Compare os dois antes de trocar o dono.
+
+## backfill-em-lotes
+- Um comando gigante trava tudo e, se falhar, recomeça do zero.
+- Lote pequeno, pausa, próximo lote.
+- Anote onde parou para poder continuar.
+- Não passe por cima do que já chegou mais novo.
+
+## change-data-capture
+- Não precisa mexer no código antigo.
+- Pega tudo, até a mudança feita à mão no banco.
+- Chega na ordem, com um pequeno atraso.
+- Vem o que mudou, e não o porquê.
+
+## conferir-os-dados-migrados
+- Contagem igual esconde valor errado.
+- Compare por faixas e abra só a que não bate.
+- Some o dinheiro: é o que o negócio vai conferir.
+- Combine antes que diferença é aceitável.
+
+## versoes-convivendo
+- Por alguns minutos, ou dias, há duas versões no ar.
+- A nova precisa ler o que a velha escreveu.
+- A velha precisa aguentar o que a nova escreve.
+- Ignore o que não conhece; não exija o que é novo.
+
+## shadow-traffic
+- As pessoas continuam recebendo a resposta do antigo.
+- O novo trabalha com pedidos reais, sem risco.
+- As diferenças viram uma lista de defeitos.
+- Cuidado com cobrar, enviar e gravar duas vezes.
+
+## blue-green-deployment
+- Azul atende; verde recebe a versão nova e é testado.
+- A troca é uma chave: todos mudam de uma vez.
+- A volta é a mesma chave, no sentido contrário.
+- O banco costuma ser um só, e é aí que mora a dificuldade.
+
+## canary-deployments
+- Um defeito em 1% machuca pouca gente.
+- A mesma pessoa deve ver sempre a mesma versão.
+- Compare a nova com a velha, no mesmo horário.
+- Defina antes o número que faz parar.
+
+## rollback-ou-seguir-em-frente
+- Na dúvida, volte primeiro e investigue depois.
+- Código volta; dado gravado não volta sozinho.
+- Descubra onde fica o ponto sem retorno.
+- Volta nunca testada é uma aposta.
+
+## dia-da-virada
+- O melhor dia da virada é sem graça.
+- Cada linha tem hora, dono e como conferir.
+- Ensaie com dados de verdade e marque o tempo.
+- Combine a hora limite para desistir.
+
+## desligar-o-sistema-antigo
+- Enquanto o antigo vive, você paga por dois.
+- Olhe os acessos: sempre sobra alguém.
+- Desligue por minutos antes de desligar para sempre.
+- Apague senhas, contas e código, e não só a máquina.
+
+## medir-a-migracao
+- Meça antes de começar, senão não há com o que comparar.
+- Conte o que saiu do antigo, e não o que foi escrito no novo.
+- O ganho é do negócio: tempo, erros e custo.
+- Migração parada custa mais que não migrar.
+
+## cheat-sheet-de-migracao
+- Passos pequenos, cada um com volta.
+- Primeiro convivem, depois um assume, e só então o outro sai.
+- O ponto sem retorno fica marcado no plano.
+- Só acaba quando o antigo é apagado.
 
 ## sebo-sem-parar
 - A loja antiga vende o mesmo livro para duas pessoas e fica fora do ar quando o e-mail cai.
