@@ -33,10 +33,11 @@ function markCallout(quote: Element) {
   quote.children = quote.children.filter((child) => child !== first);
 }
 
-/** Blocos seguidos com nome de arquivo, como ```ts app.module.ts, viram um só, com uma aba para cada. */
+/** Blocos seguidos com nome de arquivo, como ```ts app.module.ts, viram um só, com uma aba para cada. Nome repetido, como em duas saídas, abre outro bloco. */
 function joinFiles(nodes: Node[]): Node[] {
   const result: Node[] = [];
   let open: Element | undefined;
+  const isNamed = (file: string) => (child: Node) => isElement(child) && child.properties.dataFile === file;
   for (const node of nodes) {
     const code = isElement(node, "pre") ? node.children.find((child) => isElement(child, "code")) : undefined;
     const file = (code?.data as { meta?: string } | undefined)?.meta;
@@ -45,8 +46,9 @@ function joinFiles(nodes: Node[]): Node[] {
       result.push(node);
       continue;
     }
+    const isRepeated = Boolean(file && open?.children.some(isNamed(file)));
     if (code && file) code.properties.dataFile = file;
-    if (code && file && open) {
+    if (code && file && open && !isRepeated) {
       open.children.push(code);
       continue;
     }
