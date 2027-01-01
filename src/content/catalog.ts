@@ -122,6 +122,9 @@ import { cloudflare } from "./concepts/cloudflare";
 import { threejs } from "./concepts/threejs";
 import { istio } from "./concepts/istio";
 import { sonarqube } from "./concepts/sonarqube";
+import { javascriptCompleto } from "./concepts/javascript-completo";
+import { typescriptCompleto } from "./concepts/typescript-completo";
+import { redisCompleto } from "./concepts/redis-completo";
 import { projetosIntegradores } from "./concepts/projetos-integradores";
 import { condicionais, lacos } from "./concepts/logica";
 import { funcional, poo } from "./concepts/paradigmas";
@@ -272,6 +275,9 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...threejs,
   ...istio,
   ...sonarqube,
+  ...javascriptCompleto,
+  ...typescriptCompleto,
+  ...redisCompleto,
   ...projetosIntegradores,
 };
 

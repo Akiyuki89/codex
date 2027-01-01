@@ -162,11 +162,11 @@ describe("integridade do catálogo", () => {
       module: { label: "Módulo II", href: "/modulos/javascript-2" },
       section: { number: 5, title: "Funções em Profundidade" },
       topic: { number: 1 },
-      previous: concepts["lacos-de-repeticao"],
-      next: concepts["escopo-e-closures"],
+      previous: concepts["retorno-antecipado-em-javascript"],
+      next: concepts["arrow-functions-e-function"],
     });
-    expect(stepOf(concepts["quick-sort"]).next).toBe(concepts["planilha-em-javascript"]);
-    expect(stepOf(concepts["planilha-em-javascript-desempenho-e-entrega"]).next).toBe(concepts["tipos-basicos"]);
+    expect(stepOf(concepts["quick-sort"]).next).toBe(concepts["heap-sort"]);
+    expect(stepOf(concepts["planilha-em-javascript-desempenho-e-entrega"]).next).toBe(concepts["o-que-e-typescript"]);
     expect(stepOf(concepts.http).next).toBe(concepts["api-do-tempo"]);
     expect(stepOf(concepts["api-do-tempo-desempenho-e-entrega"]).next).toBe(concepts["introducao-ao-nodejs"]);
     allConcepts.forEach((concept) => {
