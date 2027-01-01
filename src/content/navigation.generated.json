@@ -11406,7 +11406,341 @@
    {
     "label": "Istio",
     "href": "/tecnologias/istio",
-    "modules": []
+    "modules": [
+     {
+      "label": "Módulo I",
+      "href": "/modulos/istio-1",
+      "articles": {
+       "servicos-que-conversam-demais": "Quando os serviços começam a conversar demais",
+       "o-que-e-um-service-mesh": "O que é um service mesh",
+       "o-que-e-o-istio": "O que é o Istio",
+       "o-que-o-istio-faz-e-nao-faz": "O que o Istio faz e o que ele não faz",
+       "preciso-de-um-service-mesh": "Preciso mesmo de um service mesh?",
+       "istio-linkerd-cilium-e-consul": "Istio, Linkerd, Cilium e Consul",
+       "kubernetes-minimo-para-o-istio": "Kubernetes: o mínimo para começar",
+       "proxy-camada-4-e-camada-7": "Proxy, camada 4 e camada 7",
+       "tls-e-mtls-em-cinco-minutos": "TLS e mTLS em cinco minutos",
+       "gateway-api-para-o-istio": "Gateway API: a nova porta do Kubernetes",
+       "cluster-local-para-o-istio": "Montar um cluster no computador",
+       "baixar-o-istioctl": "Baixar o istioctl",
+       "instalar-o-istio": "Instalar o Istio",
+       "bookinfo": "Publicar o app de exemplo Bookinfo",
+       "abrir-o-bookinfo-para-fora": "Abrir o app para fora do cluster",
+       "ver-o-trafego-no-kiali": "Ver o tráfego no Kiali",
+       "desinstalar-o-istio": "Desinstalar sem deixar sobras"
+      }
+     },
+     {
+      "label": "Módulo II",
+      "href": "/modulos/istio-2",
+      "articles": {
+       "plano-de-controle-e-plano-de-dados": "Plano de controle e plano de dados",
+       "istiod": "istiod: o cérebro",
+       "envoy": "Envoy: o porteiro de cada serviço",
+       "sidecar-do-istio": "Sidecar: um ajudante em cada pod",
+       "modo-ambient": "Ambient: o mesh sem sidecar",
+       "sidecar-ou-ambient": "Sidecar ou ambient: como escolher",
+       "xds": "xDS: como as regras chegam ao proxy",
+       "desvio-do-trafego-para-o-proxy": "Como o tráfego é desviado para o proxy",
+       "listeners-rotas-clusters-e-endpoints": "Listeners, rotas, clusters e endpoints",
+       "caminho-de-um-pedido-no-istio": "O caminho de um pedido, passo a passo",
+       "spiffe-e-certificados-no-istio": "Identidade: SPIFFE e certificados",
+       "descoberta-de-servicos-no-istio": "Descoberta de serviços"
+      }
+     },
+     {
+      "label": "Módulo III",
+      "href": "/modulos/istio-3",
+      "articles": {
+       "istioctl-helm-ou-sail-operator": "istioctl, Helm ou Sail Operator",
+       "perfis-de-instalacao-do-istio": "Perfis de instalação",
+       "personalizar-a-instalacao-do-istio": "Personalizar a instalação",
+       "agente-cni-do-istio": "O agente CNI do Istio",
+       "plano-de-controle-fora-do-cluster": "Plano de controle fora do cluster",
+       "requisitos-da-aplicacao-no-istio": "Requisitos da aplicação",
+       "istio-no-kind-k3d-e-minikube": "kind, k3d e Minikube",
+       "istio-no-eks": "Istio no Amazon EKS",
+       "istio-no-gke": "Istio no Google GKE",
+       "istio-no-aks": "Istio no Azure AKS",
+       "istio-na-digitalocean": "Istio na DigitalOcean",
+       "istio-no-openshift": "Istio no OpenShift",
+       "meshconfig": "MeshConfig: as regras gerais",
+       "proxyconfig": "ProxyConfig: ajustar um proxy",
+       "injecao-de-sidecar": "Injeção de sidecar por namespace e por pod",
+       "nome-da-porta-e-protocolo-no-istio": "Nome da porta e escolha do protocolo",
+       "limitar-o-que-o-sidecar-enxerga": "Limitar o que cada sidecar enxerga",
+       "istioctl-analyze": "Conferir com istioctl analyze"
+      }
+     },
+     {
+      "label": "Módulo IV",
+      "href": "/modulos/istio-4",
+      "articles": {
+       "ztunnel": "ztunnel: a camada 4 em cada nó",
+       "waypoint": "Waypoint: a camada 7 quando precisa",
+       "hbone": "HBONE: o túnel entre os serviços",
+       "camadas-do-modo-ambient": "O que cada camada consegue fazer",
+       "instalar-o-modo-ambient": "Instalar o modo ambient",
+       "namespace-no-modo-ambient": "Colocar um namespace no mesh",
+       "criar-um-waypoint": "Criar um waypoint",
+       "regras-de-camada-4-no-ambient": "Regras de camada 4",
+       "regras-de-camada-7-no-ambient": "Regras de camada 7",
+       "trocar-de-waypoint-aos-poucos": "Trocar de waypoint aos poucos",
+       "saida-controlada-no-ambient": "Saída controlada no ambient",
+       "ambient-com-networkpolicy": "Ambient com NetworkPolicy",
+       "conferir-o-mtls-no-ambient": "Conferir se o mTLS está ligado",
+       "diagnosticar-o-ztunnel": "Diagnosticar o ztunnel",
+       "diagnosticar-o-waypoint": "Diagnosticar o waypoint",
+       "atualizar-o-ambient": "Atualizar o ambient",
+       "migrar-de-sidecar-para-ambient": "Migrar de sidecar para ambient"
+      }
+     },
+     {
+      "label": "Módulo V",
+      "href": "/modulos/istio-5",
+      "articles": {
+       "gateway-e-httproute-no-istio": "Gateway API: Gateway e HTTPRoute",
+       "gateway-e-virtualservice": "As APIs clássicas: Gateway e VirtualService",
+       "gateway-api-ou-apis-classicas-do-istio": "Gateway API ou APIs clássicas?",
+       "publicar-servico-com-dominio-no-istio": "Publicar um serviço com domínio",
+       "https-no-gateway-do-istio": "HTTPS no gateway",
+       "cert-manager-com-istio": "Certificados com cert-manager",
+       "mtls-com-o-cliente-de-fora": "mTLS com o cliente de fora",
+       "rotas-tcp-tls-e-grpc-no-istio": "Rotas TCP, TLS e gRPC",
+       "varios-dominios-e-gateways-no-istio": "Vários domínios e vários gateways",
+       "ip-verdadeiro-do-visitante-no-istio": "O IP verdadeiro do visitante",
+       "migrar-do-ingress-para-o-gateway": "Migrar do Ingress para o Gateway",
+       "saida-para-a-internet-no-istio": "O que acontece quando um serviço chama a internet",
+       "serviceentry": "ServiceEntry: cadastrar serviços de fora",
+       "bloquear-destinos-desconhecidos-no-istio": "Bloquear destinos desconhecidos",
+       "egress-gateway": "Egress gateway: uma porta só de saída",
+       "tls-na-saida-do-istio": "TLS na saída",
+       "banco-de-dados-fora-do-cluster-com-istio": "Acessar banco de dados fora do cluster"
+      }
+     },
+     {
+      "label": "Módulo VI",
+      "href": "/modulos/istio-6",
+      "articles": {
+       "virtualservice": "VirtualService: as regras do caminho",
+       "destinationrule": "DestinationRule: as regras do destino",
+       "subsets-no-istio": "Subsets: versões do mesmo serviço",
+       "rota-por-caminho-cabecalho-e-metodo": "Rota por caminho, cabeçalho e método",
+       "redirecionar-e-reescrever-no-istio": "Redirecionar e reescrever",
+       "mexer-nos-cabecalhos-no-istio": "Mexer nos cabeçalhos",
+       "cors-no-istio": "CORS no mesh",
+       "dividir-o-trafego-por-peso": "Dividir o tráfego por peso",
+       "canario-no-istio": "Canário",
+       "azul-e-verde-no-istio": "Azul e verde",
+       "teste-a-b-no-istio": "Teste A/B por cabeçalho",
+       "espelhar-o-trafego": "Espelhar o tráfego",
+       "canario-com-argo-rollouts-e-istio": "Canário automático com Argo Rollouts",
+       "canario-com-flagger": "Canário automático com Flagger",
+       "algoritmos-de-balanceamento-no-istio": "Os algoritmos de balanceamento",
+       "sessao-presa-no-istio": "Sessão presa ao mesmo destino",
+       "preferir-a-mesma-regiao-no-istio": "Preferir a mesma região",
+       "balanceamento-por-zona-no-istio": "Balanceamento por zona",
+       "aquecer-copias-novas-no-istio": "Aquecer cópias novas",
+       "statefulset-no-istio": "Aplicações com estado (StatefulSet)"
+      }
+     },
+     {
+      "label": "Módulo VII",
+      "href": "/modulos/istio-7",
+      "articles": {
+       "prazo-no-istio": "Prazo (timeout)",
+       "novas-tentativas-no-istio": "Novas tentativas",
+       "tempestade-de-tentativas": "A tempestade de tentativas",
+       "circuit-breaker-no-istio": "Circuit breaker",
+       "outlier-detection": "Tirar cópias doentes: outlier detection",
+       "limite-de-conexoes-e-filas-no-istio": "Limite de conexões e filas",
+       "regra-padrao-para-o-mesh": "Regra padrão para o mesh inteiro",
+       "limite-de-pedidos-local-no-istio": "Limite de pedidos local",
+       "limite-de-pedidos-global-no-istio": "Limite de pedidos global",
+       "injetar-atraso-no-istio": "Injetar atraso",
+       "injetar-erro-no-istio": "Injetar erro",
+       "dia-de-falhas-ensaiadas-no-istio": "Um dia de falhas ensaiadas",
+       "resiliencia-no-app-ou-no-mesh": "Quem cuida da resiliência: o app ou o mesh?"
+      }
+     },
+     {
+      "label": "Módulo VIII",
+      "href": "/modulos/istio-8",
+      "articles": {
+       "mtls-automatico-no-istio": "mTLS automático",
+       "peerauthentication": "PeerAuthentication: permissivo e estrito",
+       "ligar-o-mtls-estrito-sem-derrubar": "Ligar o modo estrito sem derrubar nada",
+       "autoridade-certificadora-do-istio": "A autoridade certificadora do Istio",
+       "usar-a-sua-propria-autoridade-no-istio": "Usar a sua própria autoridade",
+       "rotacao-de-certificados-no-istio": "Rotação de certificados",
+       "trust-domain": "Trust domain",
+       "spire-com-istio": "SPIRE com Istio",
+       "authorizationpolicy": "AuthorizationPolicy: a lista de permissões",
+       "negar-tudo-e-liberar-o-necessario": "Negar tudo e liberar o necessário",
+       "permitir-negar-auditar-e-delegar": "Permitir, negar, auditar e delegar",
+       "regras-por-metodo-caminho-e-cabecalho": "Regras por método, caminho e cabeçalho",
+       "regras-para-tcp-no-istio": "Regras para TCP",
+       "testar-regra-em-modo-de-ensaio": "Testar uma regra em modo de ensaio",
+       "requestauthentication": "RequestAuthentication: conferir o JWT",
+       "regras-a-partir-do-jwt-no-istio": "Regras a partir do JWT",
+       "oauth2-proxy-com-istio": "Login externo com OAuth2 Proxy",
+       "opa-com-istio": "Autorização externa com OPA",
+       "pod-security-e-o-cni-do-istio": "Pod Security e o CNI",
+       "imagens-distroless-do-istio": "Imagens distroless e assinadas",
+       "proteger-o-plano-de-controle-do-istio": "Proteger o plano de controle",
+       "fips-no-istio": "Compatibilidade com FIPS",
+       "zero-trust-com-istio": "Zero Trust com Istio",
+       "checklist-de-seguranca-do-istio": "Checklist de segurança"
+      }
+     },
+     {
+      "label": "Módulo IX",
+      "href": "/modulos/istio-9",
+      "articles": {
+       "metricas-prontas-do-istio": "As métricas que nascem prontas",
+       "sinais-de-ouro-no-mesh": "Os quatro sinais de ouro no mesh",
+       "prometheus-com-istio": "Prometheus com Istio",
+       "paineis-do-grafana-para-o-istio": "Painéis do Grafana",
+       "rotulos-das-metricas-do-istio": "Criar e remover rótulos",
+       "metricas-do-envoy": "Métricas do Envoy",
+       "metricas-do-istiod-e-do-ztunnel": "Métricas do istiod e do ztunnel",
+       "cardinalidade-no-istio": "Cardinalidade: quando a métrica fica cara",
+       "slo-por-servico-no-istio": "SLO por serviço",
+       "tracing-no-mesh": "Tracing no mesh",
+       "repassar-os-cabecalhos-de-rastro": "Repassar os cabeçalhos de rastro",
+       "opentelemetry-com-istio": "OpenTelemetry com Istio",
+       "jaeger-zipkin-e-tempo-com-istio": "Jaeger, Zipkin e Tempo",
+       "amostragem-de-rastros-no-istio": "Amostragem: quantos rastros guardar",
+       "logs-de-acesso-do-envoy": "Logs de acesso do Envoy",
+       "logs-de-acesso-so-onde-precisa": "Logs só onde precisa",
+       "campos-do-log-de-acesso-do-istio": "Escolher os campos do log",
+       "logs-do-istio-por-opentelemetry": "Logs por OpenTelemetry",
+       "response-flags": "Response flags: por que o proxy disse não",
+       "kiali-mapa-do-trafego": "Kiali: o mapa do tráfego",
+       "kiali-conferir-configuracoes": "Kiali: conferir as configurações",
+       "telemetry-api": "Telemetry API: um lugar para tudo",
+       "alertas-para-o-istio": "Alertas que valem a pena"
+      }
+     },
+     {
+      "label": "Módulo X",
+      "href": "/modulos/istio-10",
+      "articles": {
+       "por-que-ter-varios-clusters": "Por que ter vários clusters",
+       "modelos-de-multicluster-no-istio": "Os modelos de multicluster",
+       "mesma-rede-e-redes-diferentes": "Mesma rede ou redes diferentes",
+       "confianca-entre-clusters": "Confiança entre clusters",
+       "instalar-o-istio-em-dois-clusters": "Instalar em dois clusters",
+       "multicluster-no-modo-ambient": "Multicluster no modo ambient",
+       "falha-de-regiao-no-istio": "Quando uma região cai",
+       "observar-varios-clusters-com-istio": "Observar vários clusters",
+       "diagnosticar-multicluster-no-istio": "Diagnosticar o multicluster",
+       "maquinas-virtuais-no-mesh": "Máquinas virtuais no mesh",
+       "workloadentry-e-workloadgroup": "WorkloadEntry e WorkloadGroup",
+       "varios-meshes-que-conversam": "Vários meshes que conversam",
+       "ipv6-e-dual-stack-no-istio": "IPv6 e dual-stack no Istio"
+      }
+     },
+     {
+      "label": "Módulo XI",
+      "href": "/modulos/istio-11",
+      "articles": {
+       "estender-o-istio": "Três jeitos de estender o Istio",
+       "lua-no-proxy-do-istio": "Lua no proxy",
+       "webassembly-no-proxy": "WebAssembly no proxy",
+       "envoyfilter": "EnvoyFilter: o último recurso",
+       "mesh-para-modelos-de-ia": "O mesh na frente dos modelos de IA",
+       "agentgateway": "agentgateway: um proxy para agentes",
+       "inferencia-com-a-gateway-api": "Inferência com a Gateway API",
+       "controlar-o-acesso-aos-modelos-no-mesh": "Quem pode usar qual modelo",
+       "observar-agentes-e-mcp-no-mesh": "Observar agentes e MCP"
+      }
+     },
+     {
+      "label": "Módulo XII",
+      "href": "/modulos/istio-12",
+      "articles": {
+       "istioctl-na-pratica": "O istioctl na prática",
+       "proxy-status": "proxy-status: quem está sincronizado",
+       "proxy-config": "proxy-config: o que o Envoy recebeu",
+       "istioctl-describe-e-bug-report": "Describe e bug-report",
+       "logs-do-proxy-do-istio": "Os logs do proxy",
+       "interface-de-administracao-do-envoy": "A interface de administração do Envoy",
+       "erro-503-no-istio": "Erro 503",
+       "erro-404-no-gateway-do-istio": "Erro 404 no gateway",
+       "regra-do-istio-que-nao-funciona": "A regra que não funciona",
+       "sidecar-que-nao-apareceu": "O sidecar que não apareceu",
+       "pod-que-nao-fica-pronto-no-istio": "O pod que não fica pronto",
+       "jobs-que-nunca-terminam-no-istio": "Jobs que nunca terminam",
+       "falha-de-mtls-no-istio": "Falha de mTLS",
+       "rbac-access-denied-no-istio": "RBAC: access denied",
+       "falhas-de-dns-no-istio": "Falhas de DNS",
+       "lentidao-depois-do-mesh": "Ficou lento depois do mesh"
+      }
+     },
+     {
+      "label": "Módulo XIII",
+      "href": "/modulos/istio-13",
+      "articles": {
+       "quanto-o-mesh-acrescenta-de-tempo": "Quanto o mesh acrescenta de tempo",
+       "cpu-e-memoria-do-sidecar": "CPU e memória do sidecar",
+       "cpu-e-memoria-do-ambient": "CPU e memória do ambient",
+       "teste-de-carga-com-fortio": "Teste de carga com Fortio",
+       "recursos-e-replicas-do-istiod": "Recursos e réplicas do istiod",
+       "recursos-do-proxy-do-istio": "Recursos do proxy",
+       "diminuir-a-configuracao-enviada": "Diminuir a configuração enviada",
+       "conexoes-http-2-e-keep-alive-no-istio": "Conexões, HTTP/2 e keep-alive",
+       "economizar-trafego-entre-zonas": "Economizar tráfego entre zonas",
+       "mesh-em-clusters-grandes": "Mesh em clusters grandes"
+      }
+     },
+     {
+      "label": "Módulo XIV",
+      "href": "/modulos/istio-14",
+      "articles": {
+       "alta-disponibilidade-do-istiod": "Alta disponibilidade do istiod",
+       "revisoes-e-tags-do-istio": "Revisões e tags",
+       "atualizar-o-istio-com-canario": "Atualizar com canário",
+       "atualizar-o-istio-no-lugar": "Atualizar no lugar",
+       "versoes-e-suporte-do-istio": "Ciclo de versões e suporte",
+       "backup-das-configuracoes-do-istio": "Backup das configurações",
+       "istio-com-argo-cd": "GitOps com Argo CD",
+       "istio-com-terraform-e-helm": "Istio com Terraform e Helm",
+       "quem-pode-mexer-nas-regras-do-istio": "Quem pode mexer em cada regra",
+       "testar-configuracoes-do-istio-no-ci": "Testar configurações no CI",
+       "adotar-o-istio-aos-poucos": "Adotar aos poucos: um plano de seis passos",
+       "sair-do-istio": "Sair do Istio, se precisar",
+       "checklist-de-producao-do-istio": "Checklist de produção"
+      }
+     },
+     {
+      "label": "Módulo XV",
+      "href": "/modulos/istio-15",
+      "articles": {
+       "glossario-do-istio": "Glossário do Istio",
+       "cheat-sheet-do-istioctl": "Cheat sheet do istioctl",
+       "cheat-sheet-de-trafego-do-istio": "Cheat sheet de tráfego",
+       "cheat-sheet-de-seguranca-do-istio": "Cheat sheet de segurança",
+       "cheat-sheet-do-modo-ambient": "Cheat sheet do modo ambient",
+       "tabela-das-response-flags": "Tabela das response flags",
+       "erros-mais-comuns-do-istio": "Erros mais comuns e como resolver"
+      }
+     },
+     {
+      "label": "Módulo XVI",
+      "href": "/modulos/istio-16",
+      "articles": {
+       "loja-no-mesh": "Loja com vários serviços no mesh",
+       "loja-no-mesh-arquitetura": "Arquitetura e fronteiras",
+       "loja-no-mesh-entrada": "Entrada, domínio e HTTPS",
+       "loja-no-mesh-canario": "Canário com volta automática",
+       "loja-no-mesh-falhas": "Falhas: prazo, tentativa e circuit breaker",
+       "loja-no-mesh-zero-trust": "Zero Trust entre os serviços",
+       "loja-no-mesh-desempenho": "Desempenho: sidecar e ambient medidos",
+       "loja-no-mesh-testes-e-entrega": "Testes e entrega"
+      }
+     }
+    ]
    },
    {
     "label": "SonarQube",

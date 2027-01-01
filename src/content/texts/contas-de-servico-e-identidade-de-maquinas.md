@@ -73,6 +73,8 @@ O campo `sub` do token diz de onde ele veio. Testamos duas regras contra três p
 
 A primeira regra parecia razoável. O curinga aceitou uma organização que só **começa** com o mesmo nome, e qualquer proposta de mudança. A segunda exige o repositório inteiro e o **ambiente** de produção, que no GitHub pode pedir aprovação de uma pessoa.
 
+Nos repositórios criados depois de 15 de julho de 2026, o GitHub acrescenta números a esses nomes (`repo:escola@5544123/portal@8210938:...`), para que ninguém herde a confiança ao reaproveitar um nome apagado. Copie o `sub` do seu próprio token.
+
 Confira também o destinatário, o `aud`. Os detalhes estão na [documentação do GitHub](https://docs.github.com/en/actions/concepts/security/openid-connect).
 
 ## Trocar uma chave que ninguém quer trocar
