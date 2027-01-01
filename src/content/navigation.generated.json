@@ -11747,17 +11747,169 @@
     "href": "/tecnologias/sonarqube",
     "modules": [
      {
+      "label": "Módulo I",
+      "href": "/modulos/sonarqube-1",
+      "articles": {
+       "o-que-e-analise-estatica": "O que é análise estática",
+       "o-que-e-o-sonarqube": "O que é o SonarQube",
+       "edicoes-do-sonarqube": "As edições do SonarQube: Community Build, Developer, Enterprise e Data Center",
+       "sonarqube-server-cloud-e-ide": "SonarQube Server, SonarQube Cloud e SonarQube for IDE",
+       "bugs-vulnerabilidades-e-code-smells": "Bugs, vulnerabilidades e code smells",
+       "security-hotspots": "Security hotspots",
+       "divida-tecnica-no-sonarqube": "Dívida técnica",
+       "codigo-novo-no-sonarqube": "Código novo: a ideia central",
+       "o-que-o-sonarqube-nao-faz": "O que o SonarQube não faz"
+      }
+     },
+     {
+      "label": "Módulo II",
+      "href": "/modulos/sonarqube-2",
+      "articles": {
+       "requisitos-do-sonarqube": "Requisitos de máquina",
+       "sonarqube-com-docker-compose": "Subir com Docker Compose",
+       "conectar-o-sonarqube-ao-postgresql": "Conectar ao PostgreSQL",
+       "ajustes-do-linux-para-o-sonarqube": "Ajustes do Linux para o Elasticsearch interno",
+       "primeiro-acesso-ao-sonarqube": "Primeiro acesso e troca de senha",
+       "criar-o-primeiro-projeto-no-sonarqube": "Criar o primeiro projeto",
+       "instalar-o-sonarscanner": "Instalar o SonarScanner",
+       "o-arquivo-sonar-project-properties": "O arquivo sonar-project.properties",
+       "https-com-proxy-reverso-no-sonarqube": "HTTPS com proxy reverso"
+      }
+     },
+     {
+      "label": "Módulo III",
+      "href": "/modulos/sonarqube-3",
+      "articles": {
+       "usuarios-e-grupos-no-sonarqube": "Usuários e grupos",
+       "permissoes-globais-e-por-projeto": "Permissões globais e por projeto",
+       "modelos-de-permissao-no-sonarqube": "Modelos de permissão",
+       "tokens-do-sonarqube": "Tokens de usuário, projeto e globais",
+       "login-com-github-e-gitlab-no-sonarqube": "Login com GitHub e GitLab",
+       "ldap-e-saml-no-sonarqube": "LDAP e SAML",
+       "projetos-privados-no-sonarqube": "Projetos privados",
+       "proteger-o-servidor-sonarqube": "Proteger o servidor"
+      }
+     },
+     {
       "label": "Módulo IV",
       "href": "/modulos/sonarqube-4",
       "articles": {
-       "analise-com-sonarqube": "Análise com SonarQube"
+       "analise-com-sonarqube": "Análise com SonarQube",
+       "analisar-javascript-e-typescript": "Analisar JavaScript e TypeScript",
+       "analisar-java-com-maven-e-gradle": "Analisar Java com Maven e Gradle",
+       "analisar-python-com-sonarqube": "Analisar Python",
+       "analisar-csharp-e-dotnet": "Analisar C# e .NET",
+       "incluir-cobertura-de-testes": "Incluir cobertura de testes",
+       "importar-relatorios-de-outras-ferramentas": "Importar relatórios de outras ferramentas",
+       "excluir-arquivos-da-analise": "Excluir arquivos da análise",
+       "ler-um-problema-e-corrigir": "Ler um problema e corrigir",
+       "marcar-falso-positivo-ou-aceitar": "Marcar falso positivo ou aceitar",
+       "sonarqube-for-ide": "SonarQube for IDE: corrigir antes do commit"
       }
      },
      {
       "label": "Módulo V",
       "href": "/modulos/sonarqube-5",
       "articles": {
-       "quality-gate": "Quality gate"
+       "quality-gate": "Quality gate",
+       "condicoes-do-quality-gate": "Condições do quality gate",
+       "definir-o-que-e-codigo-novo": "Definir o que é código novo",
+       "github-actions-com-sonarqube": "GitHub Actions",
+       "gitlab-ci-com-sonarqube": "GitLab CI",
+       "jenkins-com-sonarqube": "Jenkins",
+       "azure-pipelines-com-sonarqube": "Azure Pipelines",
+       "analisar-branches-e-pull-requests": "Analisar branches e pull requests",
+       "bloquear-o-merge-quando-reprovar": "Bloquear o merge quando reprovar",
+       "webhooks-do-sonarqube": "Webhooks"
+      }
+     },
+     {
+      "label": "Módulo VI",
+      "href": "/modulos/sonarqube-6",
+      "articles": {
+       "como-uma-regra-do-sonarqube-funciona": "Como uma regra funciona",
+       "quality-profiles": "Quality profiles",
+       "ativar-desativar-e-ajustar-regras": "Ativar, desativar e ajustar regras",
+       "heranca-entre-perfis": "Herança entre perfis",
+       "severidade-e-impacto": "Severidade e impacto",
+       "regras-proprias-no-sonarqube": "Regras próprias",
+       "plugins-da-comunidade-do-sonarqube": "Plugins da comunidade",
+       "analise-de-segredos-no-codigo": "Análise de segredos no código",
+       "analise-de-infraestrutura-como-codigo": "Análise de infraestrutura como código"
+      }
+     },
+     {
+      "label": "Módulo VII",
+      "href": "/modulos/sonarqube-7",
+      "articles": {
+       "notas-de-a-a-e": "Notas de A a E",
+       "confiabilidade-seguranca-e-manutenibilidade": "Confiabilidade, segurança e manutenibilidade",
+       "cobertura-de-linhas-e-de-condicoes": "Cobertura de linhas e de condições",
+       "duplicacao-de-codigo": "Duplicação de código",
+       "complexidade-ciclomatica": "Complexidade ciclomática",
+       "complexidade-cognitiva": "Complexidade cognitiva",
+       "indice-de-divida-tecnica": "Índice de dívida técnica",
+       "acompanhar-a-evolucao-no-sonarqube": "Acompanhar a evolução",
+       "metricas-que-viram-armadilha": "Métricas que viram armadilha"
+      }
+     },
+     {
+      "label": "Módulo VIII",
+      "href": "/modulos/sonarqube-8",
+      "articles": {
+       "onde-ficam-os-logs-do-sonarqube": "Onde ficam os logs",
+       "o-servidor-nao-sobe": "O servidor não sobe",
+       "falta-de-memoria-no-sonarqube": "Falta de memória",
+       "o-scanner-nao-conecta": "O scanner não conecta",
+       "cobertura-aparece-zerada": "Cobertura aparece zerada",
+       "analise-presa-na-fila": "Análise presa na fila",
+       "quality-gate-nao-atualiza-no-ci": "Quality gate não atualiza no CI",
+       "arquivos-que-nao-aparecem-na-analise": "Arquivos que não aparecem na análise",
+       "modo-debug-do-scanner": "Modo debug do scanner"
+      }
+     },
+     {
+      "label": "Módulo IX",
+      "href": "/modulos/sonarqube-9",
+      "articles": {
+       "organizar-varios-projetos-no-sonarqube": "Organizar vários projetos",
+       "monorepo-no-sonarqube": "Monorepo",
+       "padrao-de-nomes-e-chaves-no-sonarqube": "Padrão de nomes e chaves",
+       "portfolios-e-aplicacoes": "Portfólios e aplicações",
+       "quality-gate-por-tipo-de-projeto": "Quality gate por tipo de projeto",
+       "acelerar-analises-grandes": "Acelerar análises grandes",
+       "adocao-em-codigo-legado": "Adoção em código legado",
+       "quando-mudar-de-edicao-do-sonarqube": "Quando mudar de edição"
+      }
+     },
+     {
+      "label": "Módulo X",
+      "href": "/modulos/sonarqube-10",
+      "articles": {
+       "backup-do-banco-do-sonarqube": "Backup do banco",
+       "versoes-lta-e-o-ciclo-de-lancamentos": "Versões LTA e o ciclo de lançamentos",
+       "planejar-a-atualizacao-do-sonarqube": "Planejar a atualização",
+       "atualizar-o-sonarqube-passo-a-passo": "Atualizar passo a passo",
+       "voltar-atras-se-der-errado": "Voltar atrás se der errado",
+       "limpeza-de-dados-antigos": "Limpeza de dados antigos",
+       "monitorar-o-servidor-sonarqube": "Monitorar o servidor",
+       "atualizar-plugins-e-regras": "Atualizar plugins e regras"
+      }
+     },
+     {
+      "label": "Módulo XI",
+      "href": "/modulos/sonarqube-11",
+      "articles": {
+       "usar-a-web-api-do-sonarqube": "Usar a Web API",
+       "criar-projetos-por-script": "Criar projetos por script",
+       "badges-no-readme": "Badges no README",
+       "relatorio-para-a-lideranca": "Relatório para a liderança",
+       "convencer-o-time-sem-brigar": "Convencer o time sem brigar",
+       "sonarqube-com-eslint": "SonarQube com ESLint: quem cuida do quê",
+       "revisar-codigo-gerado-por-ia": "Revisar código gerado por IA",
+       "caso-api-em-nestjs-do-zero-ao-quality-gate": "Caso: API em NestJS, do zero ao quality gate",
+       "caso-reduzir-a-divida-de-um-projeto-antigo": "Caso: reduzir a dívida de um projeto antigo",
+       "cheat-sheet-do-sonarqube": "Cheat sheet do SonarQube"
       }
      },
      {

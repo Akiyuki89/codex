@@ -121,6 +121,7 @@ import { mongodb } from "./concepts/mongodb";
 import { cloudflare } from "./concepts/cloudflare";
 import { threejs } from "./concepts/threejs";
 import { istio } from "./concepts/istio";
+import { sonarqube } from "./concepts/sonarqube";
 import { projetosIntegradores } from "./concepts/projetos-integradores";
 import { condicionais, lacos } from "./concepts/logica";
 import { funcional, poo } from "./concepts/paradigmas";
@@ -270,6 +271,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...cloudflare,
   ...threejs,
   ...istio,
+  ...sonarqube,
   ...projetosIntegradores,
 };
 
