@@ -62,9 +62,13 @@ $$
 P(A \mid B) = \frac{P(B \mid A)P(A)}{P(B \mid A)P(A) + P(B \mid \bar{A})P(\bar{A})}
 $$
 
-$$
-= \frac{0{,}6 \cdot 0{,}2}{0{,}6 \cdot 0{,}2 + 0{,}05 \cdot 0{,}8} = \frac{0{,}12}{0{,}16} = 0{,}75
-$$
+```conta
+O e-mail com “prêmio”
+P(B \mid A)P(A) = 0,6 \cdot 0,2 = 0,12 | spam **e** com a palavra
+P(B \mid \bar{A})P(\bar{A}) = 0,05 \cdot 0,8 = 0,04 | normal **e** com a palavra
+P(B) = 0,12 + 0,04 = 0,16 | todos os e-mails com a palavra
+P(A \mid B) = \frac{0,12}{0,16} = 0,75 | a parte que é spam sobre o total: 75%
+```
 
 ## Os nomes das peças
 
@@ -77,7 +81,17 @@ $$
 
 ## De onde vem
 
-A interseção pode ser escrita de dois jeitos: $P(A)P(B \mid A) = P(B)P(A \mid B)$. Divida por $P(B)$. Acabou: Bayes é a regra do produto lida dos dois lados.
+Da definição de [probabilidade condicional](/conceitos/probabilidade-condicional), escrita duas vezes.
+
+```conta
+Bayes a partir da condicional
+P(A \mid B) = \frac{P(A \cap B)}{P(B)} | a condicional que queremos
+P(B \mid A) = \frac{P(A \cap B)}{P(A)} | a condicional que temos
+P(A \cap B) = P(B \mid A)\,P(A) | na segunda, passe $P(A)$ multiplicando
+P(A \mid B) = \frac{P(B \mid A)\,P(A)}{P(B)} | troque a interseção na primeira: é Bayes
+```
+
+A interseção “A e B” é a mesma dos dois lados. Bayes é a regra do produto lida de dois jeitos.
 
 ## O atalho das odds
 
@@ -97,11 +111,27 @@ $\frac{0{,}6}{0{,}05} = 12$
 
 $\frac{1}{4} \cdot 12 = 3$: 3 para 1, ou 75%
 
+```conta
+Por que nas odds o $P(B)$ some
+\frac{P(A \mid B)}{P(\bar{A} \mid B)} | a odds depois do sinal: é, contra não é
+= \frac{P(B \mid A)P(A) / \cancel{P(B)}}{P(B \mid \bar{A})P(\bar{A}) / \cancel{P(B)}} | Bayes em cima e embaixo: o mesmo $P(B)$ cancela
+= \frac{P(A)}{P(\bar{A})} \cdot \frac{P(B \mid A)}{P(B \mid \bar{A})} | separe: odds antes vezes força do sinal
+= \frac{0,2}{0,8} \cdot \frac{0,6}{0,05} = 0,25 \cdot 12 = 3 | com os números do e-mail
+p = \frac{3}{1 + 3} = 0,75 | de odds para probabilidade: os mesmos 75%
+```
+
 Chegou um segundo sinal, independente? Multiplique de novo. É assim que funciona um [filtro de spam](/conceitos/filtro-de-spam-com-bayes).
 
 > [!atencao] Esquecer a priori
 >
 > “O sinal aparece em 60% dos spams, então é spam com 60%.” Isso é $P(B \mid A)$, a pergunta ao contrário. Se só 1% dos e-mails fossem spam, a mesma palavra daria 10,8%.
+
+```conta
+Se o spam fosse raro: 1%
+0,6 \cdot 0,01 = 0,006 | spam com a palavra
+0,05 \cdot 0,99 = 0,0495 | normal com a palavra: muito mais gente
+\frac{0,006}{0,006 + 0,0495} = \frac{0,006}{0,0555} \approx 0,108 | 10,8%, com o mesmo sinal
+```
 
 ## Treine
 
@@ -109,16 +139,36 @@ Chegou um segundo sinal, independente? Multiplique de novo. É assim que funcion
 
 > [!resposta] Ver a resposta
 >
-> $\frac{0{,}012}{0{,}012 + 0{,}020} = 37{,}5\%$.
+> Defeito vindo da A: $0{,}6 \cdot 0{,}02 = 0{,}012$.
+>
+> Defeito vindo da B: $0{,}4 \cdot 0{,}05 = 0{,}020$.
+>
+> $$
+> \frac{0{,}012}{0{,}012 + 0{,}020} = \frac{12}{32} = 0,375
+> $$
+>
+> **37,5%**: a A faz mais peças, mas a B erra mais.
 
 **2.** Uma moeda é normal, a outra tem duas caras. Você pega uma ao acaso e sai cara. Chance de ser a de duas caras?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{0{,}5 \cdot 1}{0{,}5 \cdot 1 + 0{,}5 \cdot 0{,}5} = \frac{2}{3}$.
+> Duas caras: $0{,}5 \cdot 1 = 0{,}5$. Normal: $0{,}5 \cdot 0{,}5 = 0{,}25$.
+>
+> $$
+> \frac{0{,}5}{0{,}5 + 0{,}25} = \frac{0{,}5}{0{,}75} = \frac{2}{3}
+> $$
+>
+> Conte as faces: das 3 caras que existem nas duas moedas, 2 são da moeda viciada.
 
 **3.** E se sair cara duas vezes seguidas?
 
 > [!resposta] Ver a resposta
 >
-> Odds: $1 \cdot 2 \cdot 2 = 4$, ou 80%.
+> Odds antes: 1 para 1. Cada cara é duas vezes mais provável na moeda viciada: força $\frac{1}{0{,}5} = 2$.
+>
+> $$
+> 1 \cdot 2 \cdot 2 = 4
+> $$
+>
+> Em probabilidade: $\frac{4}{1 + 4} = \frac{4}{5}$ = **80%**.

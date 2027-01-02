@@ -59,19 +59,34 @@ $x = 2y + 1$. É aqui que a entrada vira saída.
 
 ### 3. Isole o y
 
-$y = \frac{x - 1}{2}$. Então $f^{-1}(x) = \frac{x - 1}{2}$.
+Tire 1: $x - 1 = 2y$. Divida por 2: $y = \frac{x - 1}{2}$. Então $f^{-1}(x) = \frac{x - 1}{2}$.
 
 ### 4. Confira
 
 $f^{-1}(f(5)) = f^{-1}(11) = \frac{10}{2} = 5$. Voltou.
 
+```conta
+E para qualquer $x$, nos dois sentidos
+f^{-1}(f(x)) = \frac{(2x + 1) - 1}{2} | ponha $2x + 1$ no lugar do $x$ da inversa
+= \frac{2x}{2} = x | ida e volta: nada mudou
+f(f^{-1}(x)) = 2 \cdot \frac{x - 1}{2} + 1 | agora a volta primeiro
+= (x - 1) + 1 = x | também
+```
+
 Repare na ordem: a $f$ **multiplica por 2** e depois **soma 1**. A inversa **tira 1** e depois **divide por 2**. Ela desfaz primeiro o que foi feito por último.
 
 Um exemplo mais trabalhoso, com $f(x) = \frac{x + 1}{x - 2}$:
 
-$$
-\begin{aligned} x &= \frac{y + 1}{y - 2} \\ x(y - 2) &= y + 1 \\ xy - y &= 2x + 1 \\ y(x - 1) &= 2x + 1 \\ y &= \frac{2x + 1}{x - 1} \end{aligned}
-$$
+```conta
+Inverter $\frac{x + 1}{x - 2}$
+x = \frac{y + 1}{y - 2} | troque as letras
+x(y - 2) = y + 1 | multiplique por $y - 2$
+xy - 2x = y + 1 | abra o parêntese
+xy - y = 2x + 1 | os dois termos com $y$ de um lado só
+y(x - 1) = 2x + 1 | $y$ em evidência
+y = \frac{2x + 1}{x - 1} | divida por $x - 1$
+f(5) = \frac{6}{3} = 2 \quad f^{-1}(2) = \frac{5}{1} = 5 | prova: foi ao 2 e voltou ao 5
+```
 
 O truque é juntar os dois $y$ de um lado e colocá-lo **em evidência**.
 
@@ -93,6 +108,14 @@ curva lilas: raiz(x) 0 5 | √x @ 4.3 1.6
 ponto verde: 2 4
 ponto lilas: 4 2
 segmento ambar: 2 4 4 2
+```
+
+```conta
+A conta do corte
+y = x^2, \; x \ge 0 | a parábola, só com a metade direita
+x = y^2, \; y \ge 0 | troque as letras: a condição vai junto
+y = \sqrt{x} \ \text{ ou }\ y = -\sqrt{x} | há dois números com esse quadrado
+y = \sqrt{x} | a condição $y \ge 0$ escolhe
 ```
 
 É por esse corte que a raiz quadrada devolve só o resultado positivo.
@@ -123,6 +146,14 @@ $$
 f(\underbrace{g(g^{-1}}_{\text{some}}(f^{-1}(x)))) = f(f^{-1}(x)) = x
 $$
 
+```conta
+Com números: dobrar, e depois somar 1
+g(x) = 2x \quad f(x) = x + 1 \quad f(g(x)) = 2x + 1 | a composta é a função do começo
+f^{-1}(x) = x - 1 \qquad g^{-1}(x) = \frac{x}{2} | as duas voltas
+g^{-1}(f^{-1}(x)) = \frac{x - 1}{2} | na ordem inversa: é a resposta que achamos antes
+f^{-1}(g^{-1}(x)) = \frac{x}{2} - 1 | na mesma ordem dá outra coisa: **errado**
+```
+
 Algumas funções são a inversa **delas mesmas**. Em $f(x) = \frac{1}{x}$, inverter duas vezes volta ao começo. O gráfico delas já é simétrico na diagonal.
 
 ## Treine
@@ -131,7 +162,11 @@ Algumas funções são a inversa **delas mesmas**. Em $f(x) = \frac{1}{x}$, inve
 
 > [!resposta] Ver a resposta
 >
-> $x = \frac{y}{4} - 3$, então $y = 4(x + 3) = 4x + 12$.
+> Troque as letras: $x = \frac{y}{4} - 3$.
+>
+> Some 3: $x + 3 = \frac{y}{4}$. Multiplique por 4: $y = 4(x + 3)$.
+>
+> **$f^{-1}(x) = 4x + 12$**. Prova: $f(8) = -1$ e $4 \cdot (-1) + 12 = 8$.
 
 **2.** A inversa de $f$ leva o 10 ao 4. Quanto é $f(4)$?
 
@@ -143,4 +178,8 @@ Algumas funções são a inversa **delas mesmas**. Em $f(x) = \frac{1}{x}$, inve
 
 > [!resposta] Ver a resposta
 >
-> $f^{-1}(x) = \sqrt[3]{x + 8}$. Não é preciso cortar: o cubo nunca repete saída.
+> Troque as letras: $x = y^3 - 8$.
+>
+> Some 8: $y^3 = x + 8$. Tire a raiz cúbica: **$f^{-1}(x) = \sqrt[3]{x + 8}$**.
+>
+> Não é preciso cortar: o cubo nunca repete saída. Prova: $f(3) = 19$ e $\sqrt[3]{27} = 3$.

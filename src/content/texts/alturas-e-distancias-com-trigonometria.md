@@ -75,6 +75,14 @@ $h = 20 \cdot \tg 60° = 20\sqrt{3} \approx 34,6$ m
 
 Some os olhos: $34,6 + 1,7 = 36,3$ m
 
+```conta
+As contas do passo 3
+\tg 60° = \frac{h}{20} | oposto sobre adjacente
+h = 20 \cdot \tg 60° = 20\sqrt{3} | multiplique por 20; $\tg 60° = \sqrt{3}$
+h \approx 20 \cdot 1,732 = 34,64 | a partir dos **olhos**
+34,64 + 1,70 = 36,34 | a partir do chão
+```
+
 > [!nao] Esquecer os olhos
 >
 > O triângulo começa na altura dos seus **olhos**, e não no chão. Esse 1,70 m é o erro número um desse tipo de problema.
@@ -85,9 +93,12 @@ Some os olhos: $34,6 + 1,7 = 36,3$ m
 
 O caminho andado e a largura do rio formam um ângulo **reto**. A largura é o oposto, e os 50 m, o adjacente:
 
-$$
-\text{largura} = 50 \cdot \tg 35° \approx 50 \cdot 0,700 = 35 \text{ m}
-$$
+```conta
+A largura
+\tg 35° = \frac{\ell}{50} | a largura é o oposto, e o caminho andado, o adjacente
+\ell = 50 \cdot \tg 35° \approx 50 \cdot 0,700 | multiplique por 50
+\ell \approx 35 | em metros
+```
 
 Você mediu o rio sem molhar os pés.
 
@@ -97,15 +108,16 @@ Você mediu o rio sem molhar os pés.
 
 Chame de $x$ a distância que ainda falta até embaixo do topo. Há **dois** triângulos com a mesma altura $h$:
 
-$$
-\tg 45° = \frac{h}{x} \;\Rightarrow\; x = h \qquad\qquad \tg 30° = \frac{h}{x + 100}
-$$
-
-Troque $x$ por $h$ na segunda:
-
-$$
-\frac{h}{h + 100} = \frac{\sqrt{3}}{3} \approx 0,577 \;\Rightarrow\; h = 0,577h + 57,7 \;\Rightarrow\; h \approx 137 \text{ m}
-$$
+```conta
+Duas equações, duas letras
+\tg 45° = \frac{h}{x} = 1 \Rightarrow x = h | do segundo ponto, mais perto
+\tg 30° = \frac{h}{x + 100} | do primeiro ponto, 100 m mais longe
+\frac{h}{h + 100} = \frac{\sqrt{3}}{3} \approx 0,577 | troque $x$ por $h$
+h = 0,577(h + 100) = 0,577h + 57,7 | multiplique por $h + 100$ e abra
+0,423h = 57,7 | tire $0,577h$ dos dois lados
+h = \frac{57,7}{0,423} \approx 137 | divida: 137 m
+\frac{137}{237} \approx 0,578 | prova: é mesmo a tangente de $30°$
+```
 
 ```figura
 titulo: Dois ângulos, uma altura
@@ -153,16 +165,28 @@ Com cerca de 800 km entre elas, dá uns **40.000 km**, muito perto do valor atua
 
 > [!resposta] Ver a resposta
 >
-> A tangente é 1: **45 m**.
+> A depressão de $45°$ é igual à elevação vista do carro.
+>
+> $\tg 45° = \frac{45}{d} = 1$, então $d = 45$.
+>
+> **45 m**.
 
 **2.** Uma torre faz sombra de 18 m quando o sol está a $30°$ do horizonte. Qual é a altura dela?
 
 > [!resposta] Ver a resposta
 >
-> $18 \cdot \tg 30° = 18 \cdot \frac{\sqrt{3}}{3} = 6\sqrt{3} \approx 10,4$ m.
+> A sombra é o adjacente, e a torre, o oposto: $\tg 30° = \frac{h}{18}$.
+>
+> $h = 18 \cdot \frac{\sqrt{3}}{3} = 6\sqrt{3}$.
+>
+> $6 \cdot 1,732 \approx$ **10,4 m**.
 
 **3.** Um avião sobe a $12°$. Quantos metros ele ganha de altura depois de voar 5 km? Use $\operatorname{sen} 12° \approx 0,208$.
 
 > [!resposta] Ver a resposta
 >
-> Os 5 km são a hipotenusa: $5000 \cdot 0,208 = 1040$ m.
+> Os 5 km são o caminho inclinado, a hipotenusa. A altura é o oposto: seno.
+>
+> $h = 5000 \cdot \operatorname{sen} 12° \approx 5000 \cdot 0,208$.
+>
+> **1.040 m**.

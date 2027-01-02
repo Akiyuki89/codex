@@ -35,23 +35,17 @@ ponto ambar: 0 0
 
 **$f(x) = x^4 - 4x^3 + 10$.**
 
-### 1. Derive duas vezes
+```conta
+Derivar duas vezes e ler os sinais
+f'(x) = 4x^3 - 12x^2 | primeira derivada
+f''(x) = 12x^2 - 24x = 12x(x - 2) | segunda, já fatorada
+12x(x - 2) = 0 \Rightarrow x = 0 \text{ ou } x = 2 | os lugares em que a troca é possível
+f''(-1) = -12 \cdot (-3) = 36 | antes de 0: **tigela**
+f''(1) = 12 \cdot (-1) = -12 | entre 0 e 2: **boné**
+f''(3) = 36 \cdot 1 = 36 | depois de 2: **tigela**. Trocou nas duas vezes: duas inflexões
+```
 
-$12x^2 - 24x = 12x(x - 2)$
-
-### 2. Zeros
-
-$x = 0$ e $x = 2$
-
-### 3. Sinais
-
-$f''(-1) = 36$, $f''(1) = -12$, $f''(3) = 36$
-
-### 4. Leia
-
-Tigela, boné, tigela: duas inflexões
-
-Os pontos: $f(0) = 10$ e $f(2) = -6$. Inflexões em $(0, 10)$ e $(2, -6)$.
+Os pontos: $f(0) = 0 - 0 + 10 = 10$ e $f(2) = 16 - 32 + 10 = -6$. Inflexões em $(0, 10)$ e $(2, -6)$.
 
 > [!nao] “f'' = 0, então é inflexão”
 >
@@ -106,7 +100,7 @@ $$
 
 “A função da média é menor que a média da função.” É a **desigualdade de Jensen**, e explica coisas que parecem paradoxo.
 
-Você faz um trajeto de 60 km. Em uma viagem, a 40 km/h. Em outra, a 60 km/h. A velocidade média é 50, e a 50 daria 1,2 hora. Mas as duas viagens somam $1,5 + 1 = 2,5$ horas, média de **1,25**. Mais que 1,2. O motivo: tempo é $\frac{60}{v}$, uma **tigela**. A variação da velocidade sempre custa tempo. Andar constante é mais rápido do que alternar em torno da mesma média.
+Você faz um trajeto de 60 km. Em uma viagem, a 40 km/h. Em outra, a 60 km/h. A velocidade média é 50, e a 50 daria 1,2 hora. Mas as duas viagens somam $1,5 + 1 = 2,5$ horas, média de **1,25**. Mais que 1,2. O motivo: tempo é $\frac{60}{v} = 60v^{-1}$, e a segunda derivada é $\frac{120}{v^3}$, positiva. É uma **tigela**. A variação da velocidade sempre custa tempo. Andar constante é mais rápido do que alternar em torno da mesma média.
 
 ## Treine
 
@@ -114,16 +108,22 @@ Você faz um trajeto de 60 km. Em uma viagem, a 40 km/h. Em outra, a 60 km/h. A 
 
 > [!resposta] Ver a resposta
 >
-> $f'' = 6x - 12$, zero em 2, com troca. $f(2) = -11$: ponto $(2, -11)$.
+> $f' = 3x^2 - 12x$ e $f'' = 6x - 12$, zero em $x = 2$.
+>
+> $f''(1) = -6$ e $f''(3) = 6$: trocou. $f(2) = 8 - 24 + 5 = -11$.
+>
+> Inflexão em **$(2, -11)$**.
 
 **2.** $f(x) = e^x$ tem inflexão?
 
 > [!resposta] Ver a resposta
 >
-> Não. $f'' = e^x$ é sempre positiva: tigela em toda parte.
+> Não. $f' = e^x$ e $f'' = e^x$, sempre positiva: nunca troca de sinal. É **tigela** em toda parte.
 
 **3.** “O desemprego ainda sobe, mas cada vez menos.” Quais os sinais de $f'$ e $f''$?
 
 > [!resposta] Ver a resposta
 >
-> $f' > 0$ e $f'' < 0$.
+> “Ainda sobe”: $f' > 0$. “Cada vez menos”: a subida está perdendo força, $f'' < 0$.
+>
+> É o arco **boné** subindo.

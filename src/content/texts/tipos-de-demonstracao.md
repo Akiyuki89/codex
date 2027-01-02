@@ -50,11 +50,15 @@ Use as definições e ande para a frente.
 
 Um ímpar tem a forma $2k + 1$. Tome dois, com letras **diferentes**:
 
-$$
-(2a + 1) + (2b + 1) = 2a + 2b + 2 = 2(a + b + 1)
-$$
+```conta
+Da definição à conclusão
+(2a + 1) + (2b + 1) | dois ímpares quaisquer
+= 2a + 2b + 2 | junte: $1 + 1 = 2$
+= 2(a + b + 1) | ponha o 2 em evidência: 2 vezes um inteiro, logo, **par**
+7 + 11 = 18 = 2(3 + 5 + 1) | com $a = 3$ e $b = 5$
+```
 
-É 2 vezes um inteiro, logo, par. $\blacksquare$
+$\blacksquare$
 
 > [!atencao] Letras diferentes para coisas diferentes
 >
@@ -70,11 +74,15 @@ $$
 
 **Se $n^2$ é par, então $n$ é par.** De frente é ruim: de $n^2$ para $n$, há uma raiz. Vire: **se $n$ é ímpar, então $n^2$ é ímpar**.
 
-$$
-(2k + 1)^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1
-$$
+```conta
+De “não Q” a “não P”
+n = 2k + 1 | $n$ é ímpar: é o “não Q”
+n^2 = (2k + 1)^2 = 4k^2 + 4k + 1 | eleve e abra
+n^2 = 2(2k^2 + 2k) + 1 | dobro de um inteiro, mais 1: $n^2$ é **ímpar**
+7^2 = 49 = 2 \cdot 24 + 1 | com $k = 3$: $2 \cdot 9 + 6 = 24$
+```
 
-É ímpar. $\blacksquare$
+$\blacksquare$
 
 > [!nao] Contrapositiva não é a recíproca
 >
@@ -92,11 +100,11 @@ $\sqrt{2} = \frac{a}{b}$, com a fração já simplificada.
 
 ### 2. Ande
 
-Ao quadrado: $a^2 = 2b^2$. Então $a^2$ é par, e $a$ também: $a = 2k$.
+Ao quadrado: $2 = \frac{a^2}{b^2}$, ou $a^2 = 2b^2$. Então $a^2$ é par, e $a$ também, pelo que se provou acima: $a = 2k$.
 
 ### 3. Continue
 
-$4k^2 = 2b^2$, então $b^2 = 2k^2$. Logo, $b$ também é par.
+Troque $a$ por $2k$: $(2k)^2 = 2b^2$, ou $4k^2 = 2b^2$. Divida por 2: $b^2 = 2k^2$. Logo, $b$ também é par.
 
 ### 4. Absurdo
 
@@ -108,8 +116,8 @@ Quando nenhum argumento serve para todos, divida em grupos que **cubram tudo**.
 
 **$n^2 + n$ é sempre par.**
 
-- Se $n$ é par, $n^2$ e $n$ são pares, e a soma é par.
-- Se $n$ é ímpar, $n^2$ e $n$ são ímpares, e a soma de dois ímpares é par.
+- Se $n$ é par, $n^2$ e $n$ são pares, e a soma é par. Com $n = 4$: $16 + 4 = 20$.
+- Se $n$ é ímpar, $n^2$ e $n$ são ímpares, e a soma de dois ímpares é par. Com $n = 5$: $25 + 5 = 30$.
 
 Não há outro caso. $\blacksquare$ De outro jeito: $n^2 + n = n(n + 1)$, e de dois números seguidos um é par.
 
@@ -154,6 +162,15 @@ $$
 
 Dividindo $N$ por **qualquer** primo da lista, o resto é 1. Então nenhum deles o divide. Mas todo inteiro maior que 1 tem algum divisor primo. Esse primo está **fora** da lista “completa”. Absurdo. $\blacksquare$
 
+```conta
+A máquina de achar primos novos
+\{2, 3\}: \; 2 \cdot 3 + 1 = 7 | a lista tem dois; aparece o 7, que não estava
+\{2, 3, 7\}: \; 42 + 1 = 43 | aumente a lista e repita: outro primo novo
+\{2, 3, 7, 43\}: \; 1806 + 1 = 1807 | este não é primo…
+1807 = 13 \cdot 139 | …mas os fatores dele são, e são novos
+1807 = 43 \cdot 42 + 1 | por nenhum da lista a divisão é exata: sobra 1
+```
+
 > [!atencao] O N não precisa ser primo
 >
 > $2 \cdot 3 \cdot 5 \cdot 7 \cdot 11 \cdot 13 + 1 = 30.031 = 59 \cdot 509$. Ele não é primo, mas os **fatores** dele são primos novos. É só isso que a prova diz.
@@ -166,16 +183,28 @@ Repare que a prova não mostra **quais** são os próximos primos. Ela garante q
 
 > [!resposta] Ver a resposta
 >
-> Falso. Um contraexemplo basta: **2**.
+> É um “para todo”: um contraexemplo derruba.
+>
+> O **2** só se divide por 1 e por 2, então é primo, e é par.
+>
+> **Falso.**
 
 **2.** Prove que o produto de dois racionais é racional.
 
 > [!resposta] Ver a resposta
 >
-> Direta: $\frac{a}{b} \cdot \frac{c}{d} = \frac{ac}{bd}$. Em cima e embaixo há inteiros, e $bd \neq 0$ porque $b$ e $d$ não são zero.
+> Direta. Tome $\frac{a}{b}$ e $\frac{c}{d}$, com inteiros e $b, d \neq 0$.
+>
+> $\frac{a}{b} \cdot \frac{c}{d} = \frac{ac}{bd}$.
+>
+> Em cima e embaixo há inteiros, e $bd \neq 0$ porque $b$ e $d$ não são zero. É racional. **Provado.**
 
 **3.** Prove que a soma de um racional com um irracional é irracional.
 
 > [!resposta] Ver a resposta
 >
-> Contradição: suponha $r + x = s$, com $r$ e $s$ racionais e $x$ irracional. Então $x = s - r$, que é uma diferença de racionais, logo, racional. Absurdo.
+> Contradição: suponha $r + x = s$, com $r$ e $s$ racionais e $x$ irracional.
+>
+> Então $x = s - r$. Com $r = \frac{a}{b}$ e $s = \frac{c}{d}$: $x = \frac{cb - ad}{bd}$, um racional.
+>
+> Mas $x$ era irracional. **Absurdo.**

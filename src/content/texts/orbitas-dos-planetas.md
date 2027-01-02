@@ -33,6 +33,14 @@ $$
 r_{\text{perto}} = a(1 - e) \qquad r_{\text{longe}} = a(1 + e)
 $$
 
+```conta
+De onde vêm as duas distâncias
+c = e\,a | da definição de excentricidade, $e = \frac{c}{a}$
+r_{\text{perto}} = a - c | o Sol está no foco: da ponta mais próxima até ele, falta o $c$
+r_{\text{perto}} = a - ea = a(1 - e) | ponha o $a$ em evidência
+r_{\text{longe}} = a + c = a(1 + e) | até a outra ponta, soma-se o $c$
+```
+
 **A Terra: $a \approx 149,6$ milhões de km e $e \approx 0,017$.**
 
 ### 1. Quanto foge do centro
@@ -61,6 +69,15 @@ $$
 r_{\text{perto}} \cdot v_{\text{perto}} = r_{\text{longe}} \cdot v_{\text{longe}}
 $$
 
+```conta
+De área igual para essa igualdade
+\text{base} \approx v \cdot t | em um tempo curto $t$, o planeta anda $v$ vezes $t$
+\text{área} \approx \frac{r \cdot v\,t}{2} | a fatia é quase um triângulo; nas duas pontas do eixo, o movimento é em ângulo reto com $r$
+\frac{r_p\,v_p\,t}{2} = \frac{r_l\,v_l\,t}{2} | no mesmo tempo, as áreas são iguais
+r_p\,v_p = r_l\,v_l | o $t$ e o 2 cancelam dos dois lados
+\frac{v_p}{v_l} = \frac{r_l}{r_p} | divida: a razão das velocidades é a razão das distâncias, invertida
+```
+
 O cometa Halley chega a 0,59 UA do Sol e se afasta até 35 UA. (Uma **UA**, unidade astronômica, é a distância média da Terra ao Sol.) A razão é $\frac{35}{0,59} \approx 59$: ele é **59 vezes** mais rápido perto do Sol.
 
 ## Terceira lei: o ano de cada um
@@ -77,6 +94,22 @@ $$
 | Marte | $1,524$ | $1,88$ |
 | Júpiter | $5,20$ | $11,9$ |
 | Netuno | $30,1$ | $165$ |
+
+```conta
+O ano de Marte
+T^2 = a^3 | em anos e UA
+T^2 = 1,524^3 \approx 3,54 | $1,524 \cdot 1,524 \cdot 1,524$
+T = \sqrt{3,54} \approx 1,88 | um ano de Marte dura quase dois dos nossos
+```
+
+E a conta ao contrário, do ano para a distância:
+
+```conta
+Um astro que dá a volta em 27 anos
+27^2 = a^3 | a mesma lei
+729 = a^3 | $27 \cdot 27$
+a = \sqrt[3]{729} = 9 | $9 \cdot 9 \cdot 9 = 729$: está a 9 vezes a distância da Terra
+```
 
 Conhecendo só o ano de um planeta, acha-se a distância dele. Foi assim que se montou o mapa do sistema solar.
 
@@ -107,16 +140,28 @@ Perto da superfície da Terra, a velocidade de fuga é cerca de 11,2 km/s. Acima
 
 > [!resposta] Ver a resposta
 >
-> $\sqrt{64} = 8$ anos.
+> $T^2 = a^3 = 4^3 = 64$.
+>
+> $T = \sqrt{64}$ = **8 anos**.
 
 **2.** Periélio 2 UA e afélio 6 UA. Ache $a$ e $e$.
 
 > [!resposta] Ver a resposta
 >
-> $a = 4$, $c = 2$, $e = 0,5$.
+> O eixo maior é $2 + 6 = 8$, então $a = 4$ UA.
+>
+> $c = a - r_{\text{perto}} = 4 - 2 = 2$.
+>
+> $e = \frac{2}{4}$ = **0,5**.
 
 **3.** Nela, quantas vezes ele é mais rápido no periélio?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{6}{2} = 3$ vezes.
+> $r_{\text{perto}} \cdot v_{\text{perto}} = r_{\text{longe}} \cdot v_{\text{longe}}$.
+>
+> $$
+> \frac{v_{\text{perto}}}{v_{\text{longe}}} = \frac{6}{2} = 3
+> $$
+>
+> **3 vezes**.

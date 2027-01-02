@@ -42,6 +42,15 @@ Em carro, exige-se a última: na lataria brilhante, o reflexo denuncia uma emend
 
 Dois pedaços de [Bézier](/conceitos/curvas-de-bezier) se encontram em $P$. Para sair liso, o último ponto de controle de um, $P$, e o primeiro do outro têm de estar **alinhados**, com $P$ no **meio**. É a alcinha dupla dos programas de desenho: puxa de um lado, o outro acompanha.
 
+```conta
+Por que alinhados e com $P$ no meio
+B'(1) = 3(P - C_1) | a velocidade com que o primeiro pedaço chega; $C_1$ é o último controle
+B'(0) = 3(C_2 - P) | a velocidade com que o segundo sai
+P - C_1 = C_2 - P | para não haver tranco, as duas têm de ser iguais
+C_2 = 2P - C_1 | isole o controle novo
+\frac{C_1 + C_2}{2} = P | $P$ é o **meio** dos dois
+```
+
 ## Catmull-Rom, passo a passo
 
 Passa por todos os pontos. A inclinação em cada um é tirada dos vizinhos: $\vec{m}_i = \frac{P_{i+1} - P_{i-1}}{2}$.
@@ -55,6 +64,17 @@ $$
 $$
 \vec{b} = 3(P_2 - P_1) - 2\vec{m}_1 - \vec{m}_2 \qquad \vec{a} = 2(P_1 - P_2) + \vec{m}_1 + \vec{m}_2
 $$
+
+```conta
+De onde vêm os dois coeficientes
+P(0) = P_1 \qquad P'(0) = \vec{m}_1 | já estão garantidos pelos dois primeiros termos
+P_1 + \vec{m}_1 + \vec{b} + \vec{a} = P_2 | em $t = 1$ tem de chegar a $P_2$
+\vec{m}_1 + 2\vec{b} + 3\vec{a} = \vec{m}_2 | e com a inclinação de $P_2$: derive e ponha $t = 1$
+\vec{b} + \vec{a} = P_2 - P_1 - \vec{m}_1 | arrume a primeira
+\vec{a} = \vec{m}_2 - \vec{m}_1 - 2(P_2 - P_1 - \vec{m}_1) | segunda menos o dobro dela: o $\vec{b}$ some
+\vec{a} = 2(P_1 - P_2) + \vec{m}_1 + \vec{m}_2 | junte
+\vec{b} = 3(P_2 - P_1) - 2\vec{m}_1 - \vec{m}_2 | volte na primeira
+```
 
 **Alturas $0, 1, 3, 2$: no meio do caminho entre 1 e 3?**
 
@@ -73,6 +93,16 @@ $1 + 0,75 + 0,625 - 0,25 = 2,125$
 ### 4. Confira a ponta
 
 $1 + 1,5 + 2,5 - 2 = 3$ ✓
+
+```conta
+As contas do exemplo
+b = 3(3 - 1) - 2 \cdot 1,5 - 0,5 = 2,5 | os pontos do meio são 1 e 3
+a = 2(1 - 3) + 1,5 + 0,5 = -2 | com as duas inclinações
+P(t) = 1 + 1,5t + 2,5t^2 - 2t^3 | o pedaço entre 1 e 3
+P(0,5) = 1 + 0,75 + 0,625 - 0,25 | ponha $t = 0,5$
+P(0,5) = 2,125 | um pouco acima do meio, que seria 2
+P'(1) = 1,5 + 5 - 6 = 0,5 | confira: chega com a inclinação $m_2$
+```
 
 É o que faz a câmera de um filme animado passar por uma lista de posições sem trancos.
 
@@ -94,16 +124,26 @@ Exige também a **segunda** derivada igual nas emendas. Aí as inclinações nã
 
 > [!resposta] Ver a resposta
 >
-> Uma **reta**.
+> $m_1 = \frac{6 - 2}{2} = 2$ e $m_2 = \frac{8 - 4}{2} = 2$.
+>
+> $b = 3 \cdot 2 - 4 - 2 = 0$ e $a = -4 + 2 + 2 = 0$.
+>
+> Sobra $P(t) = 4 + 2t$: uma **reta**.
 
 **2.** Bézier termina em $(5, 5)$ com último controle $(4, 3)$. Primeiro controle da seguinte?
 
 > [!resposta] Ver a resposta
 >
-> $(6, 7)$.
+> O ponto de emenda é o meio: $C_2 = 2P - C_1$.
+>
+> $2(5, 5) - (4, 3) = (6, 7)$.
 
 **3.** Uma emenda tem a mesma posição e inclinações 2 e −1. O que se vê?
 
 > [!resposta] Ver a resposta
+>
+> A posição combina: $C^0$.
+>
+> As inclinações não: subia 2 e passa a descer 1.
 >
 > Uma **quina**.

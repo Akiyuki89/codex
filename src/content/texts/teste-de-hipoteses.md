@@ -53,6 +53,15 @@ $$
 z = \frac{497 - 500}{10/\sqrt{64}} = \frac{-3}{1{,}25} = -2{,}4
 $$
 
+```conta
+A conta, passo a passo
+EP = \frac{10}{\sqrt{64}} = \frac{10}{8} = 1,25 | quanto a média de 64 pacotes balança
+497 - 500 = -3 | o que foi visto menos o que se esperava
+z = \frac{-3}{1,25} = -2,4 | a diferença, contada em erros padrão
+P(Z < -2,4) \approx 0,0082 | a área de uma ponta
+2 \cdot 0,0082 = 0,0164 | as duas pontas: 1,6%
+```
+
 Passou de $-1{,}96$. Se a máquina estivesse certa, um desvio desses, ou maior, aconteceria só em 1,6% das vezes. **Rejeita-se** $H_0$: a máquina está pondo menos.
 
 ## Um lado ou dois?
@@ -64,6 +73,20 @@ Passou de $-1{,}96$. Se a máquina estivesse certa, um desvio desses, ou maior, 
 >
 > Com 4 pacotes, a mesma média de 497 daria $z = -0{,}6$: não rejeita. Isso não prova que a máquina está certa. Só que **quatro pacotes não bastam** para ver uma diferença de 3 g.
 
+```conta
+As duas contas com 4 pacotes
+EP = \frac{10}{\sqrt{4}} = 5 | com poucos dados, a média balança muito
+z = \frac{497 - 500}{5} = -0,6 | a mesma diferença virou pouca coisa
+497 \pm 1,96 \cdot 5 \to 487,2 \text{ a } 506,8 | cabe o 500, e cabe também 490
+```
+
+```conta
+Por que teste e intervalo concordam
+\text{rejeita} \iff \left\lvert\frac{\bar{x} - \mu_0}{EP}\right\rvert > 1,96 | a regra do teste
+\iff \lvert\bar{x} - \mu_0\rvert > 1,96 \cdot EP | multiplique pelo erro padrão
+\iff \mu_0 \ \text{ fora de } \ \bar{x} \pm 1,96 \cdot EP | estar longe da média é estar fora do intervalo
+```
+
 > [!sim] O mesmo que o intervalo
 >
 > O intervalo de 95% é $497 \pm 2{,}45$: de 494,6 a 499,5. O 500 está **fora**. Teste e [intervalo](/conceitos/intervalo-de-confianca) sempre concordam, e o intervalo ainda diz o **tamanho** da diferença. Prefira mostrá-lo.
@@ -71,6 +94,13 @@ Passou de $-1{,}96$. Se a máquina estivesse certa, um desvio desses, ou maior, 
 > [!nao] Significativo não é importante
 >
 > Com um milhão de pacotes, uma diferença de 0,05 g é “estatisticamente significativa”. Ninguém se importa. Olhe o [tamanho do efeito](/conceitos/tamanho-do-efeito).
+
+```conta
+Um milhão de pacotes
+EP = \frac{10}{\sqrt{1\,000\,000}} = 0,01 | a média quase não balança
+z = \frac{0,05}{0,01} = 5 | uma diferença de 0,05 g já está a 5 erros padrão
+\frac{0,05}{500} = 0,01\% | e é um décimo de milésimo do pacote
+```
 
 ## Treine
 
@@ -84,10 +114,16 @@ Passou de $-1{,}96$. Se a máquina estivesse certa, um desvio desses, ou maior, 
 
 > [!resposta] Ver a resposta
 >
-> $z = 2{,}5$: sim.
+> $$
+> z = \frac{104 - 100}{1{,}6} = \frac{4}{1{,}6} = 2{,}5
+> $$
+>
+> $2{,}5 > 1{,}96$: **sim**, rejeita.
 
 **3.** $z = 1{,}2$. O que se escreve na conclusão?
 
 > [!resposta] Ver a resposta
 >
-> Que os dados não mostram diferença clara, e não que ela não existe.
+> $1{,}2 < 1{,}96$: não rejeita.
+>
+> Escreva que os dados **não mostram diferença clara**, e não que ela não existe. O intervalo inclui o zero e também valores de até $1{,}2 + 1{,}96 \approx 3{,}2$ erros padrão.

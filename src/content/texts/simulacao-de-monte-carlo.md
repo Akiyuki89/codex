@@ -134,15 +134,36 @@ Para estimar $\pi$ com dardos, cada ponto dá 4 ou 0, com desvio $1{,}64$:
 | 10 000 | 0,016 |
 | 1 000 000 | 0,0016 |
 
+```conta
+De onde vem o desvio $1,64$
+p = \frac{\pi}{4} \approx 0,785 | a chance de o ponto cair no círculo
+\sqrt{p(1-p)} = \sqrt{0,785 \cdot 0,215} \approx 0,411 | o desvio de um sim ou não
+4 \cdot 0,411 \approx 1,64 | cada acerto vale 4: o desvio também multiplica por 4
+\frac{1,64}{\sqrt{10\,000}} = \frac{1,64}{100} \approx 0,016 | o erro com 10 mil pontos
+```
+
+E o $\sqrt{N}$ de baixo? É o [desvio da média](/conceitos/propriedades-da-variancia): a estimativa é uma média de $N$ sorteios independentes.
+
 Cem vezes mais trabalho para **uma casa decimal** a mais. Para $\pi$, é um método péssimo: há [séries](/conceitos/usos-das-series) que dão 15 casas em poucas parcelas.
 
 ## Então por que usar?
 
 Porque o erro $\frac{1}{\sqrt{N}}$ **não depende da dimensão**. Uma integral em 1 variável, com 10 fatias por eixo, pede 10 contas. Em 20 variáveis, pediria $10^{20}$. O Monte Carlo com um milhão de sorteios nem percebe a diferença.
 
-$$
-\int_a^b f(x)\,dx \approx (b - a) \cdot \text{média de } f \text{ em pontos ao acaso}
-$$
+```conta
+Uma integral vira uma média
+E[f(X)] = \int_a^b f(x) \cdot \frac{1}{b-a}\,dx | com $X$ uniforme entre $a$ e $b$, a densidade é $\frac{1}{b-a}$
+(b - a) \cdot E[f(X)] = \int_a^b f(x)\,dx | multiplique por $b - a$
+\int_a^b f(x)\,dx \approx (b - a) \cdot \frac{f(x_1) + \cdots + f(x_N)}{N} | troque a média verdadeira pela média dos sorteios
+```
+
+```conta
+À mão: $\int_0^1 x^2\,dx$ com 5 sorteios
+0,12 \quad 0,35 \quad 0,48 \quad 0,71 \quad 0,90 | cinco pontos ao acaso entre 0 e 1
+0,0144 \quad 0,1225 \quad 0,2304 \quad 0,5041 \quad 0,8100 | cada um ao quadrado
+\frac{1,6814}{5} \approx 0,336 | a média dos quadrados, vezes a largura 1
+\frac{1}{3} \approx 0,333 | o valor exato: passou perto, com 5 pontos e um pouco de sorte
+```
 
 ## Exemplo sem fórmula
 
@@ -166,16 +187,32 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $4 \cdot 0{,}79 = 3{,}16$.
+> Fração dentro: $\frac{1580}{2000} = 0{,}79$. Ela imita $\frac{\pi}{4}$.
+>
+> $$
+> \pi \approx 4 \cdot 0{,}79 = 3{,}16
+> $$
 
 **2.** Com 10 mil sorteios o erro é 0,02. Quantos para 0,01?
 
 > [!resposta] Ver a resposta
 >
-> 40 mil.
+> O erro cai com a raiz. Para a metade do erro, a raiz precisa dobrar: $2^2 = 4$ vezes mais.
+>
+> $$
+> 4 \cdot 10\,000 = 40\,000
+> $$
 
 **3.** Como estimar a chance de haver aniversário repetido entre 23 pessoas?
 
 > [!resposta] Ver a resposta
 >
 > Sorteie 23 dias muitas vezes, e conte a fração de vezes com repetição.
+>
+> Com 10 mil turmas, a resposta verdadeira é $0{,}507$, e o erro típico,
+>
+> $$
+> \sqrt{\frac{0{,}507 \cdot 0{,}493}{10\,000}} \approx 0{,}005
+> $$
+>
+> Você veria algo entre 50% e 52% quase sempre.

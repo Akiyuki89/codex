@@ -26,21 +26,14 @@ texto verde: 8 4.6 | somas
 
 **$\sum \frac{n}{2n + 1}$.**
 
-### 1. Limite do termo
+```conta
+O termo vai para onde?
+\frac{n}{2n + 1} = \frac{1}{2 + \frac{1}{n}} | divida em cima e embaixo por $n$
+\to \frac{1}{2 + 0} = \frac{1}{2} | $\frac{1}{n}$ some
+\frac{1}{2} \neq 0 \Rightarrow \text{diverge} | os termos não vão a zero: acabou, não precisa de outro teste
+```
 
-$\frac{n}{2n + 1} \to \frac{1}{2}$
-
-### 2. É zero?
-
-Não
-
-### 3. Conclua
-
-**Diverge**
-
-### 4. Pare
-
-Não precisa de outro teste
+Com números: $0,333$; $0,4$; $0,429$; $0,444$… Cada termo soma quase meio. Depois de mil termos, o total já passou de 490.
 
 > [!nao] “O limite deu zero, então converge”
 >
@@ -60,11 +53,20 @@ Se $\sum a_n = A$ e $\sum b_n = B$, com $A$ e $B$ números:
 
 São as [propriedades dos limites](/conceitos/propriedades-dos-limites), aplicadas às somas parciais.
 
-**$\sum_{n=1}^{\infty} \frac{2^n + 3^n}{6^n}$.** Separe:
+```conta
+Por que a soma se separa
+(a_1 + b_1) + \ldots + (a_n + b_n) | $n$ termos: é uma soma comum, finita
+= (a_1 + \ldots + a_n) + (b_1 + \ldots + b_n) | em soma finita, pode trocar a ordem
+\to A + B | cada parêntese vai para o seu limite
+```
 
-$$
-\sum \left(\frac{1}{3}\right)^n + \sum \left(\frac{1}{2}\right)^n = \frac{1}{2} + 1 = \frac{3}{2}
-$$
+```conta
+Aplicar em $\sum_{n=1}^{\infty} \frac{2^n + 3^n}{6^n}$
+\frac{2^n}{6^n} + \frac{3^n}{6^n} = \left(\frac{1}{3}\right)^n + \left(\frac{1}{2}\right)^n | separe a fração; $\frac{2}{6} = \frac{1}{3}$ e $\frac{3}{6} = \frac{1}{2}$
+\sum_{n=1}^{\infty} \left(\frac{1}{3}\right)^n = \frac{\frac{1}{3}}{1 - \frac{1}{3}} = \frac{1}{2} | geométrica: $\frac{1}{3} \div \frac{2}{3}$
+\sum_{n=1}^{\infty} \left(\frac{1}{2}\right)^n = \frac{\frac{1}{2}}{1 - \frac{1}{2}} = 1 | geométrica: $\frac{1}{2} \div \frac{1}{2}$
+\frac{1}{2} + 1 = \frac{3}{2} | as duas convergem: pode somar
+```
 
 ## Misturar convergente e divergente
 
@@ -76,13 +78,28 @@ $$
 
 A última: $\sum \frac{1}{n}$ e $\sum \left(-\frac{1}{n}\right)$ divergem, e a soma delas é zero.
 
+```conta
+Por que convergente mais divergente diverge
+\sum (a_n + b_n) = C \quad \text{e} \quad \sum a_n = A | suponha que a soma convergisse, com $\sum a_n$ convergente
+\sum b_n = \sum \big[(a_n + b_n) - a_n\big] = C - A | $b_n$ é a diferença, e diferença de convergentes converge
+\text{contradição: } \sum b_n \text{ divergia} | a suposição estava errada: a soma **diverge**
+```
+
 E um múltiplo não nulo nunca muda a convergência: $\sum \frac{1000}{n^2}$ converge, e $\sum \frac{0,001}{n}$ diverge.
 
 ## O que NÃO é propriedade
 
 > [!nao] Produto não se separa
 >
-> $\sum a_n b_n \neq \sum a_n \cdot \sum b_n$. Com $a_n = b_n = \left(\frac{1}{2}\right)^n$, a partir de 1: um lado dá $\frac{1}{3}$, o outro, 1.
+> $\sum a_n b_n \neq \sum a_n \cdot \sum b_n$. Com $a_n = b_n = \left(\frac{1}{2}\right)^n$, a partir de 1:
+>
+> $$
+> \sum a_n b_n = \sum \left(\frac{1}{4}\right)^n = \frac{\frac{1}{4}}{\frac{3}{4}} = \frac{1}{3}
+> $$
+>
+> $$
+> \sum a_n \cdot \sum b_n = 1 \cdot 1 = 1
+> $$
 
 > [!nao] Tirar parênteses pode estragar
 >
@@ -96,6 +113,14 @@ E um múltiplo não nulo nunca muda a convergência: $\sum \frac{1000}{n^2}$ con
 
 O **resto** é o que falta somar: $R_n = S - S_n$. Se a série converge, $R_n \to 0$. É ele que diz quantos termos bastam para a precisão que você quer. Cada teste traz a sua estimativa do resto.
 
+```conta
+Quantos termos de $\sum \frac{1}{2^n}$ para errar menos de 0,001?
+S_n = 1 - \frac{1}{2^n} \qquad S = 1 | a soma parcial e a soma total, a partir de $n = 1$
+R_n = S - S_n = \frac{1}{2^n} | o que falta
+\frac{1}{2^n} < 0,001 \Rightarrow 2^n > 1.000 | inverta os dois lados
+n = 10 | $2^9 = 512$ não chega; $2^{10} = 1.024$ passa
+```
+
 ## Indo mais fundo: somar em outra ordem
 
 Por que a ordem poderia importar? Em uma soma **finita**, nunca importa: há um último termo, e todos são usados. Na infinita, você nunca termina. “Usar todos” é uma promessa para o futuro, e o valor é o lugar para onde as somas vão **no caminho**. Outro caminho pode ir para outro lugar.
@@ -108,16 +133,26 @@ Por que a ordem poderia importar? Em uma soma **finita**, nunca importa: há um 
 
 > [!resposta] Ver a resposta
 >
-> Não: os termos vão a $\cos 0 = 1$.
+> Quando $n$ cresce, $\frac{1}{n} \to 0$, e $\cos 0 = 1$.
+>
+> Os termos vão a **1**, e não a zero. Pelo teste da divergência, **não converge**.
 
 **2.** $\sum_{n=0}^{\infty} \left(\frac{3}{4^n} - \frac{1}{2^n}\right)$
 
 > [!resposta] Ver a resposta
 >
-> $3 \cdot \frac{4}{3} - 2 = 2$.
+> Separe: são duas geométricas que começam em $n = 0$.
+>
+> $$
+> 3 \cdot \frac{1}{1 - \frac{1}{4}} = 3 \cdot \frac{4}{3} = 4 \qquad \frac{1}{1 - \frac{1}{2}} = 2
+> $$
+>
+> $4 - 2$ = **2**.
 
 **3.** $\sum \left(\frac{1}{n^2} + \frac{1}{n}\right)$ converge?
 
 > [!resposta] Ver a resposta
 >
-> Não: convergente mais divergente.
+> $\sum \frac{1}{n^2}$ converge ($p = 2$), e $\sum \frac{1}{n}$ diverge ($p = 1$).
+>
+> Convergente mais divergente: **diverge**.

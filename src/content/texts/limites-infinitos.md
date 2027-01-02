@@ -40,21 +40,13 @@ Quando a substituição dá $\frac{\text{número}}{0}$, com o número diferente 
 
 **$\lim_{x \to 3} \frac{x + 1}{x - 3}$.**
 
-### 1. Substitua
-
-$\frac{4}{0}$: explode.
-
-### 2. Direita
-
-Com $x = 3,01$: $\frac{4,01}{0,01}$, positivo.
-
-### 3. Esquerda
-
-Com $x = 2,99$: $\frac{3,99}{-0,01}$, negativo.
-
-### 4. Conclua
-
-$+\infty$ pela direita, $-\infty$ pela esquerda.
+```conta
+Explode; falta o sinal
+\frac{3 + 1}{3 - 3} = \frac{4}{0} | número sobre zero: a explosão é certa
+x = 3,01: \; \frac{4,01}{0,01} = 401 | pela direita, embaixo é um positivo minúsculo
+x = 2,99: \; \frac{3,99}{-0,01} = -399 | pela esquerda, embaixo é um negativo minúsculo
+\lim_{x \to 3^+} = +\infty \qquad \lim_{x \to 3^-} = -\infty | cada lado foge para um canto
+```
 
 Como os lados não concordam, o limite sem lado não existe, nem como infinito.
 
@@ -77,6 +69,8 @@ $$
 \lim_{x \to 2} \frac{1}{(x - 2)^2} = +\infty
 $$
 
+Com números: em $x = 2,1$, $\frac{1}{0,1^2} = 100$. Em $x = 1,9$, $\frac{1}{(-0,1)^2} = 100$. Em $x = 2,01$ e $1,99$, $10.000$ dos dois lados.
+
 ```figura
 titulo: O expoente decide a forma
 plano: -2 6 -6 6
@@ -96,12 +90,14 @@ curva verde: 1/(x-2)^2 2.4 6
 2. **Corte** o que for comum. Cada corte é um **buraco**, e não uma parede.
 3. O que **ainda** zera embaixo é assíntota.
 
-$$
-f(x) = \frac{x^2 - 1}{x^2 - 4x + 3} = \frac{\cancel{(x - 1)}(x + 1)}{\cancel{(x - 1)}(x - 3)}
-$$
-
-- Em $x = 1$: buraco. O limite é $\frac{2}{-2} = -1$.
-- Em $x = 3$: sobrou $\frac{4}{0}$. **Assíntota vertical.**
+```conta
+Achar as paredes de $f(x) = \frac{x^2 - 1}{x^2 - 4x + 3}$
+x^2 - 1 = (x - 1)(x + 1) | em cima: diferença de quadrados
+x^2 - 4x + 3 = (x - 1)(x - 3) | embaixo: soma 4, produto 3
+\frac{\cancel{(x - 1)}(x + 1)}{\cancel{(x - 1)}(x - 3)} = \frac{x + 1}{x - 3} | corte o que se repete: em $x = 1$ há um **buraco**
+x = 1: \; \frac{2}{-2} = -1 | a altura do buraco
+x = 3: \; \frac{4}{0} | ainda zera embaixo, e em cima não: **assíntota vertical** em $x = 3$
+```
 
 > [!nao] “Zerou embaixo, tem assíntota”
 >
@@ -127,6 +123,12 @@ $$
 | --- | --- | --- | --- | --- |
 | Tempo | 6 min | 12 min | 1 h | 10 h |
 
+```conta
+Duas colunas da tabela
+c = 10: \; \frac{1}{20 - 10} = \frac{1}{10}\ \text{h} = 6\ \text{min} | um décimo de 60 minutos
+c = 19,9: \; \frac{1}{20 - 19,9} = \frac{1}{0,1} = 10\ \text{h} | a folga virou quase nada, e o tempo explode
+```
+
 Perto do limite, uma pessoa a mais **desmorona** o sistema: há uma assíntota vertical em $c = 20$. É por isso que mercados, estradas e servidores não funcionam bem a 100% da capacidade. A folga não é desperdício. É distância da parede.
 
 ## Treine
@@ -135,16 +137,32 @@ Perto do limite, uma pessoa a mais **desmorona** o sistema: há uma assíntota v
 
 > [!resposta] Ver a resposta
 >
-> Em cima positivo, embaixo negativo e minúsculo: $-\infty$.
+> Substituir dá $\frac{2}{0}$: explode. Pela esquerda, teste $x = 4,99$:
+>
+> $$
+> \frac{2}{4,99 - 5} = \frac{2}{-0,01} = -200
+> $$
+>
+> Positivo sobre negativo minúsculo: **$-\infty$**.
 
 **2.** $\lim_{x \to 0} \frac{x - 4}{x^2}$
 
 > [!resposta] Ver a resposta
 >
-> $\frac{-4}{0^+}$ dos dois lados: $-\infty$.
+> Em cima vai para $-4$. Embaixo, $x^2$ é positivo dos dois lados.
+>
+> Teste $x = 0,1$: $\frac{-3,9}{0,01} = -390$. Teste $x = -0,1$: $\frac{-4,1}{0,01} = -410$.
+>
+> Os dois lados despencam: **$-\infty$**.
 
 **3.** Ache as assíntotas verticais de $\frac{x}{x^2 - 5x}$.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{x}{x(x - 5)} = \frac{1}{x - 5}$. Em 0 há um buraco. A assíntota é $x = 5$.
+> Fatore embaixo: $x^2 - 5x = x(x - 5)$.
+>
+> $$
+> \frac{x}{x(x - 5)} = \frac{1}{x - 5}
+> $$
+>
+> O $x$ foi cortado: em 0 há um **buraco**, na altura $-\frac{1}{5}$. Ainda zera em 5: a assíntota é **$x = 5$**.

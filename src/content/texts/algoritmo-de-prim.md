@@ -113,6 +113,15 @@ disco verde: 5.2 4 0.44 | D
 disco verde: 5.2 0 0.44 | E
 ```
 
+```conta
+A borda a cada passo
+\{A\}: \; AB = 4, \; AC = 2 | menor: 2. Entra C
+\{A, C\}: \; 4, \; BC = 3, \; 7, \; 8 | menor: 3. Entra B
+\{A, B, C\}: \; BD = 6, \; 7, \; 8 | o 4 saiu da borda: as duas pontas já estão dentro. Menor: 6. Entra D
+\{A, B, C, D\}: \; DE = 5, \; CE = 7 | o 8 saiu da borda. Menor: 5. Entra E
+2 + 3 + 6 + 5 = 16 | a **mesma** soma do Kruskal
+```
+
 ## Repare no 5
 
 A aresta D–E, de peso 5, é mais barata que a de 6, mas só foi escolhida **depois**: no começo, ela estava longe do grupo. Prim só enxerga a borda.
@@ -131,7 +140,16 @@ A cada passo, o grupo é um lado e o resto é o outro. A mais barata entre os la
 
 > [!atencao] Prim não é Dijkstra
 >
-> Os dois crescem um grupo a partir de um ponto. Mas Prim compara **só a aresta**: 5. Dijkstra compara a **soma desde a origem**: $11 + 5 = 16$. Um minimiza o fio total; o outro, cada caminho. As árvores costumam ser diferentes.
+> Os dois crescem um grupo a partir de um ponto. Mas Prim compara **só a aresta**: 5. Dijkstra compara a **soma desde a origem**: $10 + 5 = 15$. Um minimiza o fio total; o outro, cada caminho. As árvores costumam ser diferentes.
+
+```conta
+De onde vem o 10
+d(A) = 0, \quad d(C) = 2 | Dijkstra a partir de A
+d(B) = \min(4, \; 2 + 3) = 4 | pelo fio direto: o de Prim ia por C
+d(D) = \min(4 + 6, \; 2 + 8) = 10 | por B ou por C: empate em 10
+d(E) = \min(2 + 7, \; 10 + 5) = 9 | por C, e não por D
+AB, \; AC, \; BD, \; CE: \; 4 + 2 + 6 + 7 = 19 | uma árvore de Dijkstra gasta 19 de fio, contra **16**
+```
 
 ## Qual usar?
 
@@ -153,16 +171,22 @@ A cada passo, o grupo é um lado e o resto é o outro. A mais barata entre os la
 
 > [!resposta] Ver a resposta
 >
-> D–E, de peso **5**.
+> Na borda de D: $BD = 6$, $DE = 5$, $CD = 8$.
+>
+> A menor é D–E, de peso **5**.
 
 **2.** E a segunda?
 
 > [!resposta] Ver a resposta
 >
-> Borda: 6, 7, 8. Entra B, por **6**.
+> Grupo $\{D, E\}$. Borda: $BD = 6$, $CE = 7$, $CD = 8$.
+>
+> Entra B, por **6**.
 
 **3.** Se todos os pesos fossem iguais a 1, o que Prim faria?
 
 > [!resposta] Ver a resposta
 >
-> Qualquer árvore geradora, com soma $n - 1$.
+> Tudo empata, e qualquer escolha serve.
+>
+> São $n - 1$ arestas de peso 1: soma $n - 1$.

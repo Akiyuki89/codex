@@ -75,16 +75,18 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> **4**
+> Floresta: arestas $= n - c$.
+>
+> $16 = 20 - c$, então $c =$ **4**
 
 **2.** Quantas perguntas de sim ou não separam 500 casos?
 
 > [!resposta] Ver a resposta
 >
-> $2^9 = 512$: **9**
+> $2^8 = 256 < 500 \le 512 = 2^9$: **9**
 
 **3.** Quantas árvores com 4 vértices nomeados?
 
 > [!resposta] Ver a resposta
 >
-> $4^2 = 16$
+> Cayley: $n^{n-2} = 4^{4-2} = 4^2 =$ **16**

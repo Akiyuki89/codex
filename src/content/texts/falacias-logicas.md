@@ -32,6 +32,21 @@ $$
 P \to Q, \quad \neg P \quad\not\therefore\quad \neg Q
 $$
 
+Veja as duas na tabela, procurando a linha em que as premissas são V e a conclusão é F.
+
+$$
+\begin{array}{cc|ccc|cc} P & Q & P \to Q & Q & P & \neg P & \neg Q \\ \hline \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} \\ \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} & \verde{\text{V}} \\ \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} \\ \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} \end{array}
+$$
+
+```conta
+A linha que derruba as duas: $P = F$, $Q = V$
+P \to Q = F \to V = V | a regra vale: Rex não desmente “gato tem rabo”
+\text{premissas } P \to Q,\; Q:\; V, V | afirmar o consequente: premissas certas
+\text{conclusão } P:\; \erro{F} | e a conclusão é falsa
+\text{premissas } P \to Q,\; \neg P:\; V, V | negar o antecedente: premissas certas
+\text{conclusão } \neg Q:\; \erro{F} | falsa de novo: os dois argumentos são **inválidos**
+```
+
 ## Outras que você ouve toda semana
 
 - **Falso dilema.** “Ou você está comigo, ou está contra mim.” E quem não liga?
@@ -59,7 +74,9 @@ Troque os assuntos e mantenha a forma. “Todo político promete. João promete.
 
 > [!resposta] Ver a resposta
 >
-> **Afirmar o consequente**: pode ser a sua internet.
+> $P$: o servidor caiu. $Q$: o site não abre. A pessoa usou $P \to Q$ e $Q$ para concluir $P$.
+>
+> É **afirmar o consequente**: pode ser a sua internet.
 
 **2.** “Ou aumentamos o preço, ou fechamos a empresa.” Que falácia?
 
@@ -70,5 +87,7 @@ Troque os assuntos e mantenha a forma. “Todo político promete. João promete.
 **3.** Ache a versão boba de “todo gênio é incompreendido; sou incompreendido; logo, sou gênio”.
 
 > [!resposta] Ver a resposta
+>
+> Mantenha a forma “todo A é B; sou B; logo, sou A”.
 >
 > Todo peixe bebe água; eu bebo água; logo, sou um **peixe**.

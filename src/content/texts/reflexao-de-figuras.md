@@ -35,6 +35,16 @@ $$
 x' = x\cos 2\alpha + y\operatorname{sen}2\alpha \qquad y' = x\operatorname{sen}2\alpha - y\cos 2\alpha
 $$
 
+```conta
+De onde vem
+x = r\cos\beta \qquad y = r\operatorname{sen}\beta | o ponto está no ângulo $\beta$
+\frac{\beta + \beta'}{2} = \alpha \;\Rightarrow\; \beta' = 2\alpha - \beta | o espelho é a **média** entre o ponto e a imagem
+x' = r\cos(2\alpha - \beta) | mesma distância, ângulo novo
+x' = r\cos 2\alpha\cos\beta + r\operatorname{sen}2\alpha\operatorname{sen}\beta | o cosseno da diferença
+x' = x\cos 2\alpha + y\operatorname{sen}2\alpha | troque pelos $x$ e $y$ antigos
+y' = r\operatorname{sen}(2\alpha - \beta) = x\operatorname{sen}2\alpha - y\cos 2\alpha | o seno da diferença
+```
+
 **Reflita $(5, 0)$ na reta $y = \frac{x}{2}$.**
 
 ### 1. O dobro do ângulo
@@ -49,6 +59,15 @@ $x' = 3$, $y' = 4$
 
 tamanho 5 ✓, e o meio $(4, 2)$ está na reta ✓
 
+```conta
+As contas do exemplo
+\text{cateto } 1,\; \text{cateto } 2,\; \allowbreak \text{hipotenusa } \sqrt{5} | o triângulo de $\tan\alpha = \frac{1}{2}$
+\cos 2\alpha = \cos^2\alpha - \operatorname{sen}^2\alpha = \tfrac{4}{5} - \tfrac{1}{5} = \tfrac{3}{5} | o cosseno do dobro
+\operatorname{sen}2\alpha = 2 \cdot \tfrac{1}{\sqrt{5}} \cdot \tfrac{2}{\sqrt{5}} = \tfrac{4}{5} | o seno do dobro
+x' = 5 \cdot \tfrac{3}{5} + 0 \cdot \tfrac{4}{5} = 3 | ponha $(5, 0)$
+y' = 5 \cdot \tfrac{4}{5} - 0 \cdot \tfrac{3}{5} = 4 | a imagem é $(3, 4)$
+```
+
 > [!nao] Por que o dobro?
 >
 > Um ponto no ângulo $\beta$ vai para o ângulo $2\alpha - \beta$: o espelho é a **média** entre os dois. Usar $\alpha$ em vez de $2\alpha$ dá uma matriz que nem reflexão é, a não ser por sorte.
@@ -59,6 +78,20 @@ Se a reta não passa pela origem, faça como na [rotação](/conceitos/rotacao-d
 
 - **Paralelos:** translação pelo dobro da distância.
 - **Que se cruzam em ângulo $\alpha$:** rotação de $2\alpha$ em torno do cruzamento.
+
+```conta
+Por que dois espelhos giram
+\beta \to 2\alpha_1 - \beta | o primeiro espelho, no ângulo $\alpha_1$
+\to 2\alpha_2 - (2\alpha_1 - \beta) | o segundo, no ângulo $\alpha_2$
+= \beta + 2(\alpha_2 - \alpha_1) | o $\beta$ voltou com sinal de mais: é giro, do **dobro** do ângulo
+```
+
+```conta
+Com o eixo $x$ e depois a reta $y = x$
+(5, 2) \to (5, -2) | espelho no eixo $x$
+(5, -2) \to (-2, 5) | espelho em $y = x$: troque as letras
+(5, 2) \to (-2, 5) | é a regra $(-y, x)$: giro de 90°, o dobro de 45°
+```
 
 O caleidoscópio tem espelhos a 60°: cada par gira 120°, e você vê 6 cópias. Um canto de espelhos a 90° gira **180°**: nele, você se vê como os outros o veem, sem troca de lados. E a luz que entra volta por onde veio. É o olho de gato da estrada, e o refletor que os astronautas deixaram na Lua.
 
@@ -90,16 +123,24 @@ Toda [isometria](/conceitos/isometrias) do plano é uma sequência de, no máxim
 
 > [!resposta] Ver a resposta
 >
-> $(-7, 4)$.
+> Em $y = x$, troque as duas letras: $(-7, 4)$.
+>
+> Confira o meio: $\left(-\frac{3}{2}, -\frac{3}{2}\right)$, que está em $y = x$.
 
 **2.** $(1, 3)$ na reta $x = 5$.
 
 > [!resposta] Ver a resposta
 >
+> $x' = 2h - x = 2 \cdot 5 - 1 = 9$; o $y$ não muda.
+>
 > $(9, 3)$.
+>
+> O meio é $(5, 3)$, no espelho.
 
 **3.** Espelhos a 45° um do outro. O par gira quanto?
 
 > [!resposta] Ver a resposta
 >
-> $90°$.
+> Dois espelhos giram o dobro do ângulo entre eles.
+>
+> $2 \cdot 45° = 90°$.

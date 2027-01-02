@@ -45,6 +45,23 @@ $2{,}54$
 
 $3 > 2{,}54$: sim, varia mais
 
+## Por que dividir variâncias dá uma F
+
+```conta
+Da razão de variâncias à definição
+\frac{(n-1)s^2}{\sigma^2} = A \sim \chi^2_{\nu}, \quad \nu = n - 1 | o resultado da qui-quadrado
+\frac{s^2}{\sigma^2} = \frac{A}{\nu} | divida por $n - 1$
+\frac{s_1^2/\sigma^2}{s_2^2/\sigma^2} = \frac{A/\nu_1}{B/\nu_2} | faça isso nas duas amostras e divida
+\frac{s_1^2}{s_2^2} = F | se as variâncias verdadeiras são iguais, $\sigma^2$ cancela
+```
+
+```conta
+Com as máquinas
+\nu_1 = 11 - 1 = 10 \qquad \nu_2 = 16 - 1 = 15 | um grau a menos que o número de peças
+F = \frac{24}{8} = 3 | a maior variância em cima
+3 > 2,54 | máquinas iguais passariam de 2,54 em 5% das vezes
+```
+
 ## Alguns limites de 5%
 
 | $\nu_1$ | $\nu_2 = 10$ | $20$ | $60$ |
@@ -61,6 +78,14 @@ Com mais dados embaixo, o limite cai: fica mais fácil perceber uma diferença.
 - Só tem valores positivos, porque variância não é negativa.
 - Trocar em cima e embaixo inverte: se $F \sim F(\nu_1, \nu_2)$, então $\frac{1}{F} \sim F(\nu_2, \nu_1)$.
 - $t^2$ com $\nu$ graus é uma $F(1, \nu)$. Confira: $2{,}09^2 \approx 4{,}35$ ✓
+
+```conta
+Por que $t^2$ é uma F
+t = \frac{Z}{\sqrt{\chi^2_\nu/\nu}} | a t, escrita como razão
+t^2 = \frac{Z^2}{\chi^2_\nu/\nu} | eleve ao quadrado: a raiz some
+= \frac{\chi^2_1/1}{\chi^2_\nu/\nu} | um $Z^2$ sozinho é qui-quadrado com 1 grau
+t^2 \sim F(1, \nu) | é a definição da F, com $\nu_1 = 1$
+```
 
 ## Para que serve de verdade
 
@@ -82,16 +107,30 @@ Na [regressão](/conceitos/regressao-com-varias-variaveis), o F compara o que o 
 
 > [!resposta] Ver a resposta
 >
-> $F = 2{,}5$, com $(20, 10)$.
+> $$
+> F = \frac{30}{12} = 2{,}5
+> $$
+>
+> Graus: $21 - 1 = 20$ em cima e $11 - 1 = 10$ embaixo.
+>
+> **$F = 2{,}5$, com $(20, 10)$**.
 
 **2.** Se as duas variâncias verdadeiras são iguais, F fica perto de quanto?
 
 > [!resposta] Ver a resposta
 >
-> De 1.
+> As duas estimativas ficam perto do mesmo $\sigma^2$:
+>
+> $$
+> \frac{s_1^2}{s_2^2} \approx \frac{\sigma^2}{\sigma^2} = 1
+> $$
 
 **3.** Com $t = 3$ e 20 graus, que F corresponde?
 
 > [!resposta] Ver a resposta
 >
-> $F(1, 20) = 9$.
+> $t^2$ com 20 graus é uma $F(1, 20)$:
+>
+> $$
+> F = 3^2 = 9
+> $$

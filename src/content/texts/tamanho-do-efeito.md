@@ -43,6 +43,15 @@ médio para grande
 
 um aluno do A supera um do B em 69% das vezes
 
+```conta
+De onde vêm os 69%
+A - B \ \text{ tem média } \ 73 - 68 = 5 | sorteie um aluno de cada método e subtraia
+\text{Var}(A - B) = 64 + 36 = 100 | variâncias somam: desvio 10
+P(A > B) = P(A - B > 0) = P\left(Z > \frac{0 - 5}{10}\right) | padronize
+= \Phi(0,5) \approx 0,69 | 69% das duplas
+\Phi\left(\frac{d}{\sqrt{2}}\right) = \Phi\left(\frac{0,707}{1,414}\right) = \Phi(0,5) | a forma geral, pois $s_1^2 + s_2^2 = 2s^2$
+```
+
 ## A régua de Cohen
 
 | $d$ | Chamam de | Vence o duelo |
@@ -74,6 +83,22 @@ $$
 
 É preciso tratar **100 pessoas** para evitar **um** caso. “Reduz o risco em 25%” e “ajuda 1 em cada 100” são a mesma coisa. A segunda frase ajuda a decidir.
 
+```conta
+Por que o inverso
+4\% - 3\% = 1\% | casos evitados por pessoa tratada
+N \cdot 0,01 = 1 | quantas pessoas, para evitar um caso
+N = \frac{1}{0,01} = 100 | isole
+\frac{4 - 3}{4} = 25\% | a mesma mudança, contada como redução relativa
+```
+
+```conta
+De onde vem o “tamanho vezes $\sqrt{n}$”
+t = \frac{\bar{x}_1 - \bar{x}_2}{s\sqrt{2/n}} | $n$ em cada grupo, mesmo desvio
+= d\sqrt{\frac{n}{2}} | $\frac{\bar{x}_1 - \bar{x}_2}{s}$ é o $d$
+0,02 \cdot \sqrt{\frac{50\,000}{2}} \approx 3,2 | efeito minúsculo, gente demais: significativo
+0,9 \cdot \sqrt{\frac{5}{2}} \approx 1,4 | efeito grande, gente de menos: não
+```
+
 > [!atencao] p e tamanho são perguntas diferentes
 >
 > Com $n$ gigante, qualquer $d$ dá $p$ minúsculo. Com $n$ pequeno, um $d$ enorme pode dar $p = 0{,}2$. Sempre: $\text{estatística} \approx \text{tamanho} \cdot \sqrt{n}$.
@@ -92,13 +117,19 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $0{,}5$.
+> $$
+> d = \frac{105 - 100}{10} = 0{,}5
+> $$
+>
+> Efeito médio.
 
 **2.** Risco de 10% para 8%. NNT?
 
 > [!resposta] Ver a resposta
 >
-> 50.
+> $$
+> NNT = \frac{1}{0{,}10 - 0{,}08} = \frac{1}{0{,}02} = 50
+> $$
 
 **3.** $p = 0{,}0001$ e $d = 0{,}03$. O que escrever?
 

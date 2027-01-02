@@ -97,13 +97,39 @@ texto lilas: 10.2 0.4 | K₃,₃
 | $K_{m,n}$ | $m + n$ | $mn$ |
 | $Q_n$ | $2^n$ | $n \cdot 2^{n-1}$ |
 
+```conta
+De onde vem cada linha
+K_n: \; \frac{n(n-1)}{2} | grau $n - 1$ em cada um dos $n$; divida por 2
+P_n: \; n - 1 | uma ligação entre cada ponto e o seguinte; o último não tem seguinte
+C_n: \; (n - 1) + 1 = n | o caminho mais a aresta que fecha a volta
+K_{m,n}: \; m \cdot n | cada um dos $m$ se liga aos $n$ do outro lado
+Q_n: \; \frac{2^n \cdot n}{2} | $2^n$ palavras, cada uma com $n$ letras para trocar
+= n \cdot 2^{n-1} | divida a potência por 2
+```
+
+Com números: $K_5$ tem $\frac{5 \cdot 4}{2} = 10$, $K_{3,3}$ tem $3 \cdot 3 = 9$ e $Q_3$ tem $3 \cdot 2^2 = 12$.
+
 ## O hipercubo
 
 Os vértices de $Q_n$ são as palavras de $n$ zeros e uns. Dois se ligam quando diferem em **uma** letra. $Q_1$ é um segmento, $Q_2$ é um quadrado, $Q_3$ é o cubo. $Q_4$ não cabe no nosso mundo, mas cabe em um grafo.
 
+```conta
+Os vizinhos de 000 no cubo $Q_3$
+000 \to 100 | troque a 1ª letra
+000 \to 010 | troque a 2ª
+000 \to 001 | troque a 3ª: são **três** vizinhos, um por letra
+8 \cdot 3 \div 2 = 12 | 8 palavras, grau 3: as 12 quinas do cubo
+```
+
 ## O grafo de Petersen
 
 Um pentágono por fora, uma estrela de cinco pontas por dentro, e cinco raios ligando os dois. 10 vértices, 15 arestas, todos de grau 3.
+
+```conta
+Conte de dois jeitos
+5 + 5 + 5 = 15 | o pentágono, a estrela e os raios
+\frac{10 \cdot 3}{2} = 15 | 10 vértices de grau 3, pelo aperto de mãos: **bateu**
+```
 
 ```figura
 titulo: Petersen
@@ -153,16 +179,18 @@ Donald Knuth escreveu que ele serve de contraexemplo a muitas previsões otimist
 
 > [!resposta] Ver a resposta
 >
-> **21**
+> $\frac{7 \cdot 6}{2} = \frac{42}{2} =$ **21**
 
 **2.** Quantos vértices e arestas tem $K_{3,4}$?
 
 > [!resposta] Ver a resposta
 >
-> 7 e **12**
+> Vértices: $3 + 4 =$ **7**. Arestas: $3 \cdot 4 =$ **12**.
 
 **3.** Que grafo famoso é o $K_3$? E o $K_{1,5}$?
 
 > [!resposta] Ver a resposta
 >
-> O **triângulo** (que também é $C_3$) e uma **estrela**.
+> $K_3$: 3 pontos e $\frac{3 \cdot 2}{2} = 3$ ligações, o **triângulo** (que também é $C_3$).
+>
+> $K_{1,5}$: um centro ligado a 5 pontas, uma **estrela**.

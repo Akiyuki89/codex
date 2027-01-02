@@ -31,37 +31,68 @@ disco neutro: 5.2 0 0.42 | E
 disco ambar: 7.6 2 0.42 | F
 ```
 
+## Um exercício feito do começo ao fim
+
+Um mapa que não está na lista: **K–M custa 3, K–L custa 1, L–M custa 1, M–N custa 4 e L–N custa 6. Ache a distância de K a N.**
+
+```conta
+Fixar sempre o mais perto
+K = 0 | o começo; os outros ainda não têm caminho
+L = 1,\quad M = 3 | vizinhos de K; o mais perto é L: **fixe L em 1**
+M = \min(3,\ 1 + 1) = 2 | passando por L, M ficou mais perto
+N = 1 + 6 = 7 | por L também se chega a N; o mais perto agora é M: **fixe M em 2**
+N = \min(7,\ 2 + 4) = 6 | por M é melhor
+K \to L \to M \to N | a rota, lida de trás para a frente: N veio de M, que veio de L
+1 + 1 + 4 = 6 | prova real: a soma da rota é a distância
+```
+
 ## Fácil
 
 **1.** Os graus de um grafo conexo são 2, 2, 4, 4. Tem circuito de Euler?
 
 > [!resposta] Ver a resolução
 >
-> **Sim**: todos pares.
+> Circuito de Euler pede que o grafo seja conexo e que todos os graus sejam **pares**: cada vez que se entra em um vértice, tem de haver por onde sair.
+>
+> 2, 2, 4, 4: todos pares. **Sim**.
 
 **2.** E com graus 3, 3, 2, 2?
 
 > [!resposta] Ver a resolução
 >
-> Tem trilha aberta, de um ímpar ao outro, e **não** tem circuito.
+> Há dois ímpares. Um vértice ímpar só pode ser começo ou fim: há uma entrada sem saída, ou o contrário.
+>
+> Dois ímpares: um é o começo e o outro é o fim. Tem **trilha aberta**, e **não** tem circuito.
 
 **3.** Um caminho que passa por 6 vértices tem quantas arestas?
 
 > [!resposta] Ver a resolução
 >
-> **5**
+> De um vértice ao seguinte há uma aresta. Entre 6 em fila há $6 - 1 = 5$ intervalos: **5**.
+>
+> Como dedos da mão: 5 dedos, 4 vãos.
 
 **4.** Um grafo com 12 vértices e 9 arestas pode ser conexo?
 
 > [!resposta] Ver a resolução
 >
-> **Não**: precisa de ao menos 11.
+> Comece com 12 pontos soltos: 12 pedaços. Cada aresta junta no máximo dois pedaços em um, e tira 1 da contagem.
+>
+> Para chegar a 1 pedaço, são precisas pelo menos $12 - 1 = 11$.
+>
+> Com 9, sobram no mínimo 3 pedaços: **não**.
 
 **5.** No mapa, quanto custa o caminho A, B, D, F?
 
 > [!resposta] Ver a resolução
 >
-> $4 + 5 + 6 = 15$
+> Some os custos das estradas da rota:
+>
+> $$
+> 4 + 5 + 6 = 15
+> $$
+>
+> Não é o melhor caminho até F, como se vê no exercício 9.
 
 ## Médio
 
@@ -69,37 +100,69 @@ disco ambar: 7.6 2 0.42 | F
 
 > [!resposta] Ver a resolução
 >
-> Só a **pendurada**.
+> Ponte é a aresta que, tirada, parte o grafo.
+>
+> **No triângulo**, tirando uma aresta, as outras duas ainda ligam tudo: não são pontes.
+>
+> **A pendurada** é a única ligação do vértice da ponta. Sem ela, ele fica isolado. Só ela é ponte.
 
 **7.** $K_{3,3}$ tem circuito de Euler? E ciclo de Hamilton?
 
 > [!resposta] Ver a resolução
 >
-> Euler **não**: seis vértices de grau 3. Hamilton **sim**: alterne os lados.
+> **Euler:** cada vértice se liga aos 3 do outro lado: grau 3, ímpar, nos seis. **Não**.
+>
+> **Hamilton:** passe uma vez por vértice e volte. Alterne os lados:
+>
+> $$
+> a_1 \to b_1 \to a_2 \to b_2 \to a_3 \to b_3 \to a_1
+> $$
+>
+> Todas essas arestas existem. **Sim**.
 
 **8.** No mapa, ache a distância de A até B.
 
 > [!resposta] Ver a resolução
 >
-> Direto, 4; por C, $2 + 1 = 3$. **3**
+> Compare os caminhos. Direto: 4. Por C: $2 + 1 = 3$.
+>
+> A distância é a do menor: **3**. O caminho com mais estradas saiu mais barato.
 
 **9.** No mapa, ache a distância de A até F e a rota.
 
 > [!resposta] Ver a resolução
 >
-> C 2, B 3, D 8, E: $\min(2 + 8, 8 + 2) = 10$.
+> Fixe sempre o mais perto que ainda não foi fixado.
 >
-> F: $\min(8 + 6, 10 + 3) = 13$.
+> **A** em 0. Vizinhos: C em 2, B em 4. Fixe **C em 2**.
 >
-> **13**, por A, C, E, F (ou por B e D até E: também 10).
+> Por C: B em $\min(4, 2 + 1) = 3$; E em $2 + 8 = 10$. Fixe **B em 3**.
+>
+> Por B: D em $3 + 5 = 8$. Fixe **D em 8**.
+>
+> Por D: E em $\min(10, 8 + 2) = 10$, empate; F em $8 + 6 = 14$. Fixe **E em 10**.
+>
+> Por E: F em $\min(14, 10 + 3) = 13$.
+>
+> $$
+> d(A, F) = 13
+> $$
+>
+> Rota: **A, C, E, F**, com $2 + 8 + 3 = 13$. Ou por A, C, B, D, E, F: $2 + 1 + 5 + 2 + 3 = 13$.
 
 **10.** Um grafo tem 3 componentes, com 4, 5 e 6 vértices. Qual o mínimo e o máximo de arestas?
 
 > [!resposta] Ver a resolução
 >
-> Mínimo: $3 + 4 + 5 = 12$.
+> Cada pedaço é tratado sozinho.
 >
-> Máximo: $6 + 10 + 15 = 31$.
+> **Mínimo:** para ligar $k$ vértices, $k - 1$ arestas. $3 + 4 + 5 = 12$.
+>
+> **Máximo:** cada pedaço completo, $\frac{k(k - 1)}{2}$:
+>
+> $$
+> 6 + 10 + 15 = 31
+> $$
 
 ## Difícil
 
@@ -107,39 +170,69 @@ disco ambar: 7.6 2 0.42 | F
 
 > [!resposta] Ver a resolução
 >
-> São 3 traços: levanta-se **2** vezes.
+> Um traço sem levantar o lápis é uma trilha: resolve no máximo 2 vértices ímpares, o começo e o fim.
+>
+> Com 6 ímpares, são $\frac{6}{2} = 3$ traços.
+>
+> Entre três traços, levanta-se o lápis **2** vezes.
 
 **12.** Prove que um grafo com uma ponte não tem ciclo de Hamilton.
 
 > [!resposta] Ver a resolução
 >
-> O ciclo passa pelos dois lados da ponte e volta.
+> A ponte liga dois lados, $X$ e $Y$, e é a **única** aresta entre eles.
 >
-> Teria de cruzar entre os lados ao menos **duas** vezes, e só há uma aresta. $\blacksquare$
+> Um ciclo de Hamilton passa por todos, e tem de visitar os dois lados. Ele começa em $X$, vai a $Y$ e **volta** a $X$.
+>
+> São pelo menos duas travessias, por arestas diferentes, porque um ciclo não repete vértices.
+>
+> $$
+> \text{precisa de } 2, \quad \text{há } 1
+> $$
+>
+> Impossível. $\blacksquare$
 
 **13.** No mapa, a estrada C–E baixa de 8 para 3. Qual a nova distância até F?
 
 > [!resposta] Ver a resolução
 >
-> E: $2 + 3 = 5$. F: $5 + 3 = 8$.
+> Refaça só o que muda. C continua em 2.
 >
-> E D também melhora: $5 + 2 = 7$.
+> **E:** por C, $2 + 3 = 5$. Antes era 10.
+>
+> **F:** por E, $5 + 3 = 8$. Antes era 13.
+>
+> **D também melhora:** por E, $5 + 2 = 7$, no lugar de 8.
+>
+> Nova distância até F: **8**. Uma estrada boa mexe em mais de um destino.
 
 **14.** Um grafo com 20 vértices, todos de grau 10 ou mais, tem ciclo de Hamilton?
 
 > [!resposta] Ver a resolução
 >
-> $10 \ge \frac{20}{2}$: **sim**, por Dirac.
+> O teorema de Dirac: se todo vértice tem grau pelo menos $\frac{n}{2}$, com $n \ge 3$, há ciclo de Hamilton.
+>
+> $$
+> \frac{20}{2} = 10 \le 10
+> $$
+>
+> **Sim**. O teorema garante que existe, sem mostrar qual é. Com grau menor, pode haver ou não.
 
 **15.** Um tabuleiro 3 por 3: o rei anda para os lados e para cima ou baixo (sem diagonal). Há como visitar as 9 casas e **voltar**?
 
 > [!resposta] Ver a resolução
 >
-> Pinte de xadrez: 5 claras e 4 escuras. Cada passo troca a cor.
+> Pinte as casas como no xadrez: os cantos e o centro são **5** claras, e as outras, **4** escuras.
 >
-> Um ciclo precisa de quantidades iguais: **não há**.
+> Sem diagonal, cada passo troca a cor.
 >
-> Sem voltar, há: comece em um canto.
+> **Voltando ao começo**, o passeio alterna clara, escura, clara, escura… e fecha. Tem de haver o mesmo número de cada cor. 5 e 4: **não há**.
+>
+> **Sem voltar**, pode sobrar uma clara: comece e termine em clara. Em zigue-zague, a partir de um canto:
+>
+> $$
+> 1, 2, 3, 6, 5, 4, 7, 8, 9
+> $$
 
 ## Muito difícil
 
@@ -147,49 +240,89 @@ disco ambar: 7.6 2 0.42 | F
 
 > [!resposta] Ver a resolução
 >
-> Suponha que não: $P$ e $Q$, ambos de comprimento $L$, sem nada em comum.
+> **Suponha** dois caminhos $P$ e $Q$, os dois com o maior comprimento, $L$, e **sem** vértice em comum.
 >
-> Há um caminho ligando $P$ a $Q$, com ao menos 1 aresta.
+> O grafo é conexo: há uma ligação entre eles. Pegue a mais curta, que sai de $p$ em $P$, chega a $q$ em $Q$ e não toca neles no meio. Ela tem pelo menos 1 aresta.
 >
-> Pegue a metade maior de $P$ (ao menos $\frac L2$), a ligação e a metade maior de $Q$: passa de $L$. Contradição. $\blacksquare$
+> **O ponto $p$** parte $P$ em dois pedaços. O maior tem pelo menos $\frac{L}{2}$. O mesmo com $q$ em $Q$.
+>
+> **Junte:** pedaço maior de $P$, ligação, pedaço maior de $Q$:
+>
+> $$
+> \frac{L}{2} + 1 + \frac{L}{2} = L + 1
+> $$
+>
+> É um caminho maior que o maior. Absurdo. $\blacksquare$
 
 **17.** Prove que, se um grafo não é conexo, o **complemento** é.
 
 > [!resposta] Ver a resolução
 >
-> Pegue $u$ e $v$. Se estão em pedaços diferentes, não são vizinhos em $G$: são vizinhos no complemento.
+> Pegue dois vértices quaisquer, $u$ e $v$, e ache um caminho entre eles no complemento.
 >
-> Se estão no mesmo pedaço, escolha $w$ de **outro**: $u$–$w$ e $w$–$v$ estão no complemento. $\blacksquare$
+> **Em pedaços diferentes de $G$:** não são vizinhos em $G$. Então são vizinhos no complemento. Ligados.
+>
+> **No mesmo pedaço:** como $G$ não é conexo, há um $w$ em **outro** pedaço. Ele não é vizinho nem de $u$ nem de $v$ em $G$. No complemento, é dos dois:
+>
+> $$
+> u - w - v
+> $$
+>
+> Ligados, com dois passos.
+>
+> Quaisquer dois estão ligados: o complemento é conexo. $\blacksquare$
 
 **18.** Prove que o grafo de Petersen não tem trilha de Euler. Quantas arestas é preciso **repetir** para um carteiro percorrer tudo e voltar?
 
 > [!resposta] Ver a resolução
 >
-> Os 10 vértices têm grau 3: dez ímpares.
+> **Sem trilha de Euler.** Trilha pede no máximo 2 vértices de grau ímpar. No Petersen os 10 têm grau 3: dez ímpares. Não há.
 >
-> Emparelhe os ímpares: 5 pares, cada um repetindo ao menos uma aresta.
+> **O carteiro** precisa que todos os graus virem pares. Repetir uma aresta soma 1 no grau das duas pontas. Cada ímpar precisa de pelo menos uma repetição tocando nele:
 >
-> Os 5 raios já formam esse emparelhamento: **5** repetições, 20 passos no total.
+> $$
+> \frac{10}{2} = 5
+> $$
+>
+> Pelo menos 5 repetições.
+>
+> **E 5 bastam?** O desenho tem um pentágono por fora, uma estrela por dentro e 5 raios que ligam um ao outro. Os raios tocam cada vértice exatamente uma vez. Repita os 5.
+>
+> São $15 + 5 = 20$ passos, e agora há circuito.
 
 **19.** Uma sequência circular de zeros e uns contém **todas** as palavras de 3 bits, uma vez cada. Ache uma e diga o que ela tem com Euler.
 
 > [!resposta] Ver a resolução
 >
-> $00010111$, lida em roda: 000, 001, 010, 101, 011, 111, 110, 100.
+> **Uma sequência:** $00010111$, em roda. Leia de 3 em 3, andando 1:
 >
-> Vértices: palavras de 2 bits; setas: palavras de 3. Todo vértice tem 2 entradas e 2 saídas: há circuito de Euler, e ele **é** a sequência (de De Bruijn).
+> 000, 001, 010, 101, 011, 111, 110, 100. As oito palavras, uma vez cada.
+>
+> **O grafo.** Ponha como vértices as palavras de **2** bits: 00, 01, 10, 11. Cada palavra de 3 é uma **seta**: dos dois primeiros bits para os dois últimos. 011 vai de 01 para 11.
+>
+> **Cada vértice** tem 2 saídas (acrescentar 0 ou 1 no fim) e 2 entradas (0 ou 1 no começo). Entradas iguais a saídas: há circuito de Euler.
+>
+> Um circuito passa por toda seta uma vez, isto é, por toda palavra de 3 bits uma vez. Lendo os bits no caminho, sai a sequência.
+>
+> É uma sequência de De Bruijn. O problema pedia todas as palavras, e isso virou “todas as ruas”.
 
 **20.** Prove que todo torneio (todos contra todos, sem empate) em que cada um é alcançado por todos os outros tem um ciclo com todos. Comece mostrando que há um ciclo de 3.
 
 > [!resposta] Ver a resolução
 >
-> Seja $v$; $A$ são os que $v$ venceu, e $B$ os que o venceram. Como todos se alcançam, há uma seta de alguém de $A$ para alguém de $B$: $v \to a \to b \to v$.
+> Escreva $x \to y$ para “$x$ venceu $y$”.
 >
-> Tome agora um ciclo com $k < n$ jogadores. Se alguém de fora vence um do ciclo e perde de outro, em algum ponto há vizinhos $x \to y$ do ciclo com $x \to w \to y$: encaixe $w$.
+> **Um ciclo de 3.** Tome $v$. $A$ são os que ele venceu, $B$ os que o venceram. Nenhum é vazio, porque de $v$ se sai e a $v$ se chega. Para ir de $A$ até $v$ é preciso passar por $B$: há $a \to b$. Logo $v \to a \to b \to v$.
 >
-> Se não, os de fora se dividem nos que vencem todo o ciclo ($V$) e nos que perdem de todo ele ($D$). Há uma seta de $D$ para $V$: troque um vértice do ciclo por esses dois.
+> **Faça o ciclo crescer.** Tome um com $k < n$ jogadores, e alguém de fora, $w$.
 >
-> Em todo caso, o ciclo **cresce** até ter todos. $\blacksquare$ (Teorema de Camion)
+> **Caso 1:** $w$ perde de alguém do ciclo e vence outro. Andando pela roda, em algum ponto há vizinhos $x \to y$ com $x \to w$ e $w \to y$. Encaixe: $x \to w \to y$. Cresceu 1.
+>
+> **Caso 2:** ninguém de fora é assim. Então cada um de fora vence o ciclo todo ($V$) ou perde de todo ele ($D$). Do ciclo só se sai para $D$, e a ele só se chega de $V$. Como todos se alcançam, há uma seta $d \to e$, com $d$ em $D$ e $e$ em $V$.
+>
+> Troque um vértice $z$ do ciclo por esses dois: o anterior a $z$ vence $d$, $d \to e$, e $e$ vence o seguinte. Cresceu 1.
+>
+> Repita até ter todos os $n$. $\blacksquare$ É o teorema de Camion.
 
 ## Errou algum? Volte aqui
 

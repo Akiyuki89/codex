@@ -74,7 +74,16 @@ disco verde: 0 2.6 0.42 | d
 disco verde: 1.5 4.2 0.42 | e
 ```
 
-O percurso: $a, b, c, e, d, a, c, d, b$. São 8 arestas.
+```conta
+Os graus decidem por onde começar
+\deg(a) = 3 | $b$, $d$ e $c$: **ímpar**
+\deg(b) = 3 | $a$, $c$ e $d$: **ímpar**
+\deg(c) = \deg(d) = 4 | pares
+\deg(e) = 2 | o bico do telhado: par
+\frac{3 + 3 + 4 + 4 + 2}{2} = 8 | o número de riscos, pelo aperto de mãos
+```
+
+O percurso: $a, b, c, e, d, a, c, d, b$. Os riscos são $ab$, $bc$, $ce$, $ed$, $da$, $ac$, $cd$ e $db$: os 8, sem repetir.
 
 ## O teste
 
@@ -90,6 +99,18 @@ E o grafo tem de ser **conexo** (sem contar vértices isolados).
 
 Saia andando sem repetir arestas. Como todo grau é par, em todo vértice a que você **chega** sobra uma aresta para sair, exceto onde começou. Então você só para no começo: fechou um circuito. Se ficaram arestas de fora, algum vértice do circuito tem delas; faça ali um **desvio**, outro circuito, e encaixe no primeiro. Repita até acabar. É o método de **Hierholzer**, de 1873. $\blacksquare$
 
+Veja o encaixe em uma gravata-borboleta: os triângulos $a, b, c$ e $c, d, e$, grudados em $c$.
+
+```conta
+Hierholzer em um grafo pequeno
+2, \; 2, \; 4, \; 2, \; 2 | os graus de $a, b, c, d, e$: todos pares
+a, b, c, a | saia andando: fechou, com 3 das 6 arestas
+c: \; 4 - 2 = 2 | o $c$ ainda tem 2 arestas sem uso
+c, d, e, c | o desvio a partir dele: as outras 3
+a, b, [c, d, e, c], a | troque o $c$ pelo desvio inteiro
+3 + 3 = 6 | todas as arestas, uma vez cada: **circuito**
+```
+
 ## Para que serve
 
 - **Caminhão de lixo e varredor:** passar por toda **rua**.
@@ -102,7 +123,7 @@ Saia andando sem repetir arestas. Como todo grau é par, em todo vértice a que 
 
 > [!sim] Quantas vezes levanto o lápis?
 >
-> Com $2k$ vértices ímpares, em um grafo conexo, bastam $k$ traços. A cruz “+” tem 4 pontas ímpares: 2 traços.
+> Com $2k$ vértices ímpares, em um grafo conexo, bastam $k$ traços. Cada traço tem duas pontas, e cada vértice ímpar precisa ser ponta de algum: $2k \div 2 = k$. A cruz “+” tem 4 pontas de grau 1 e um centro de grau 4: $4 \div 2 = 2$ traços.
 
 > [!nao] Euler é para arestas
 >
@@ -114,16 +135,22 @@ Saia andando sem repetir arestas. Como todo grau é par, em todo vértice a que 
 
 > [!resposta] Ver a resposta
 >
-> Todos têm grau 4: **sim**.
+> Cada um se liga aos outros 4: grau 4, par.
+>
+> Nenhum ímpar e conexo: **sim**. São $\frac{5 \cdot 4}{2} = 10$ riscos.
 
 **2.** E $K_4$?
 
 > [!resposta] Ver a resposta
 >
-> Quatro vértices de grau 3: **não**.
+> Cada um se liga aos outros 3: grau 3, e são quatro vértices.
+>
+> Quatro ímpares: **não**.
 
 **3.** Para quais $n$ o $K_n$ tem circuito de Euler?
 
 > [!resposta] Ver a resposta
 >
-> Para $n$ **ímpar**: o grau é $n - 1$, par.
+> O grau de todos é $n - 1$.
+>
+> Ele é par quando $n$ é **ímpar**: 3, 5, 7…

@@ -74,6 +74,15 @@ número, mesmas pessoas: **pareado** (nota de 0 a 10: Wilcoxon)
 
 número, cinco grupos: **ANOVA**, com o logaritmo do salário
 
+```conta
+O caso 1 levado até o fim
+n = 16 \quad \bar{x} = 33 \quad s = 6 | dezesseis entregas, contra a referência de 30 minutos
+EP = \frac{6}{\sqrt{16}} = 1,5 | o erro padrão
+t = \frac{33 - 30}{1,5} = 2,0 | a diferença em erros padrão
+2,0 > 1,75 | limite de **um** lado, com 15 graus: a pergunta era “passa de 30?”
+33 - 30 = 3 | a resposta útil: uns 3 minutos a mais
+```
+
 > [!atencao] Escolher depois de ver
 >
 > Fazer cinco testes e mostrar o que deu $p < 0{,}05$ não é escolher: é [p-hacking](/conceitos/p-hacking). Escreva o teste **antes** de coletar.
@@ -81,6 +90,15 @@ número, cinco grupos: **ANOVA**, com o logaritmo do salário
 > [!nao] Quase todos são o mesmo
 >
 > Teste t, ANOVA, correlação e regressão são casos de **um** modelo: a [regressão com várias variáveis](/conceitos/regressao-com-varias-variaveis). O teste t é uma reta com $x$ valendo 0 ou 1. Se aprender bem um, ganha os outros.
+
+```conta
+O teste t escondido em uma reta
+(0, 4) \ (0, 6) \ (1, 9) \ (1, 11) | $x = 0$ é o grupo velho, e $x = 1$, o novo
+\bar{x} = 0,5 \qquad \bar{y} = 7,5 | as médias de tudo
+1,75 + 0,75 + 0,75 + 1,75 = 5 | os produtos dos desvios
+b = \frac{5}{4 \cdot 0,25} = 5 | a inclinação da reta
+10 - 5 = 5 | a diferença das médias dos grupos: o mesmo número
+```
 
 > [!sim] Talvez nem precise de teste
 >
@@ -92,16 +110,22 @@ número, cinco grupos: **ANOVA**, com o logaritmo do salário
 
 > [!resposta] Ver a resposta
 >
-> Duas proporções (ou qui-quadrado 2 × 2).
+> A resposta é “tosse: sim ou não”, e são dois grupos de pessoas diferentes.
+>
+> **Duas proporções** (ou qui-quadrado 2 × 2, que dá $z^2$).
 
 **2.** Quatro rações, peso final dos frangos.
 
 > [!resposta] Ver a resposta
 >
-> ANOVA.
+> A resposta é um número (o peso), e são quatro grupos de frangos diferentes.
+>
+> **ANOVA**, com $4 - 1 = 3$ graus em cima.
 
 **3.** As vendas por dia da semana são iguais? Você tem contagens de pedidos.
 
 > [!resposta] Ver a resposta
 >
-> Qui-quadrado de aderência.
+> São contagens comparadas com um modelo (todos os dias iguais). Com 700 pedidos, o esperado é $\frac{700}{7} = 100$ por dia.
+>
+> **Qui-quadrado de aderência**, com $7 - 1 = 6$ graus.

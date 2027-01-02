@@ -22,6 +22,19 @@ ponto ambar: r 1/(1-r)
 tracejado neutro: 1 0 1 21
 ```
 
+## Por que é verdade
+
+Imagine que cada pessoa dentro do bar paga R\$ 1 por hora. Conte o dinheiro de $T$ horas de dois jeitos.
+
+```conta
+O mesmo dinheiro, contado duas vezes
+L \cdot T | por hora: há $L$ pessoas dentro, em média, durante $T$ horas
+\lambda T \cdot W | por pessoa: entraram $\lambda T$ pessoas, e cada uma pagou $W$
+L \cdot T = \lambda T \cdot W | é o mesmo dinheiro; as pontas do período pesam pouco se $T$ é grande
+L = \lambda W | divida por $T$
+L = 30 \cdot 2 = 60 | no bar: 30 por hora, 2 horas cada
+```
+
 ## Usar Little
 
 Sabendo dois, sai o terceiro.
@@ -48,6 +61,23 @@ $$
 L = \frac{\rho}{1 - \rho} \qquad W = \frac{1}{\mu - \lambda}
 $$
 
+```conta
+Primeiro, a chance de haver $n$ pessoas
+\lambda\,p_n = \mu\,p_{n+1} | em equilíbrio, sobe-se de $n$ para $n + 1$ tanto quanto se desce
+p_{n+1} = \rho\,p_n \Rightarrow p_n = \rho^n p_0 | cada degrau multiplica por $\rho = \frac{\lambda}{\mu}$
+p_0(1 + \rho + \rho^2 + \cdots) = \frac{p_0}{1 - \rho} = 1 | as chances somam 1: série geométrica
+p_n = (1 - \rho)\,\rho^n | então $p_0 = 1 - \rho$
+```
+
+```conta
+Depois, a média
+L = \sum_{n} n(1 - \rho)\rho^n = (1-\rho)\,\rho\,(1 + 2\rho + 3\rho^2 + \cdots) | valor vezes chance; tire um $\rho$
+1 + 2\rho + 3\rho^2 + \cdots = \frac{1}{(1-\rho)^2} | é a derivada da série geométrica
+L = \frac{\rho}{1 - \rho} | um $1 - \rho$ cancela
+W = \frac{L}{\lambda} = \frac{\lambda/\mu}{\lambda\,(1 - \lambda/\mu)} | agora use Little e troque $\rho$
+= \frac{1}{\mu - \lambda} | o $\lambda$ cancela, e $\mu(1 - \frac{\lambda}{\mu}) = \mu - \lambda$
+```
+
 ## Passo a passo
 
 **Chegam 9 clientes por hora, e o caixa atende 10 por hora.**
@@ -71,6 +101,14 @@ $9 = 9 \cdot 1$ ✓
 O atendimento leva **6 minutos**, e o cliente passa **uma hora** lá. Um caixa “com 10% de folga” parece ótimo e é um desastre.
 
 ## O joelho da curva
+
+```conta
+De onde sai o “quantas vezes”
+\frac{1}{\mu} | quanto dura um atendimento, sem fila
+\frac{W}{1/\mu} = \frac{\mu}{\mu - \lambda} | o tempo total, medido em atendimentos
+= \frac{1}{1 - \rho} | divida em cima e embaixo por $\mu$
+\frac{1}{1 - 0,8} = 5 \qquad \frac{1}{1 - 0,95} = 20 | duas linhas da tabela
+```
 
 | Uso | Tempo total |
 | --- | --- |
@@ -100,16 +138,34 @@ De 50% para 80%, quase nada muda. De 90% para 95%, a espera **dobra**. Por isso 
 
 > [!resposta] Ver a resposta
 >
-> $1{,}5$ hora.
+> De $L = \lambda W$, isole o $W$:
+>
+> $$
+> W = \frac{L}{\lambda} = \frac{120}{80} = 1{,}5 \text{ hora}
+> $$
 
 **2.** $\lambda = 4$, $\mu = 5$ por minuto. Quantos no sistema e quanto tempo?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{0{,}8}{0{,}2} = 4$ pessoas e 1 minuto.
+> $\rho = \frac{4}{5} = 0{,}8$.
+>
+> $$
+> L = \frac{0{,}8}{1 - 0{,}8} = \frac{0{,}8}{0{,}2} = 4 \text{ pessoas}
+> $$
+>
+> $$
+> W = \frac{1}{5 - 4} = 1 \text{ minuto}
+> $$
+>
+> Little confere: $4 = 4 \cdot 1$ ✓
 
 **3.** Se o atendimento dobra de velocidade no exemplo do caixa ($\mu = 20$), quanto vira o tempo?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{1}{11}$ de hora, cerca de 5,5 minutos, contra 60.
+> $$
+> W = \frac{1}{20 - 9} = \frac{1}{11} \text{ de hora}
+> $$
+>
+> $\frac{60}{11} \approx 5{,}5$ minutos, contra 60. Dobrar a velocidade cortou o tempo em 11 vezes.

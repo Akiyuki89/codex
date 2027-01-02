@@ -31,6 +31,21 @@ $$
 
 As duas colunas são iguais.
 
+E a segunda lei:
+
+$$
+\begin{array}{cc|c|c} P & Q & \neg(P \lor Q) & \neg P \land \neg Q \\ \hline \verde{\text{V}} & \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} \\ \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} \\ \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} \\ \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} \end{array}
+$$
+
+Só há V quando **nenhuma** das duas acontece, dos dois jeitos de escrever.
+
+```conta
+Uma linha da primeira tabela, aberta: $P = V$, $Q = F$
+\neg(P \land Q) = \neg(V \land F) = \neg F = V | faça o de dentro, depois o “não” de fora
+\neg P \lor \neg Q = \neg V \lor \neg F = F \lor V = V | agora cada “não” no seu lugar, e o “ou” no fim
+V = V | os dois caminhos chegam ao mesmo valor
+```
+
 ## Frases do dia a dia
 
 | Frase | Negação |
@@ -47,11 +62,29 @@ As duas colunas são iguais.
 
 Negue $2 < x \le 5$. Isso é “$x > 2$ **e** $x \le 5$”. A negação: $x \le 2$ **ou** $x > 5$.
 
+Confira com três números:
+
+```conta
+A frase e a negação nunca concordam
+x = 3:\; 2 < 3 \le 5 \text{ é V} | e “$3 \le 2$ ou $3 > 5$” é F
+x = 1:\; 2 < 1 \text{ é F} | e “$1 \le 2$” é V: a negação vale
+x = 7:\; 7 \le 5 \text{ é F} | e “$7 > 5$” é V: a negação vale
+\text{sempre o oposto} | é o que uma negação tem de fazer
+```
+
 ## E com três ou mais
 
 $$
 \neg(P \land Q \land R) \equiv \neg P \lor \neg Q \lor \neg R
 $$
+
+```conta
+Com três, use a lei duas vezes
+\neg\big((P \land Q) \land R\big) | trate $P \land Q$ como uma coisa só
+\equiv \neg(P \land Q) \lor \neg R | primeira vez
+\equiv (\neg P \lor \neg Q) \lor \neg R | segunda vez, no pedaço que sobrou
+\equiv \neg P \lor \neg Q \lor \neg R | no “ou”, os parênteses não fazem falta
+```
 
 “Não vieram todos” quer dizer que **alguém** faltou. É daí que sai a negação do [para todo](/conceitos/negar-quantificadores).
 
@@ -59,9 +92,12 @@ $$
 
 Como $P \to Q \equiv \neg P \lor Q$, negar dá:
 
-$$
-\neg(P \to Q) \equiv P \land \neg Q
-$$
+```conta
+Negar o “se… então”
+\neg(P \to Q) \equiv \neg(\neg P \lor Q) | troque a seta pelo “ou”
+\equiv \neg\neg P \land \neg Q | De Morgan: o “ou” vira “e”
+\equiv P \land \neg Q | dois “não” se cancelam
+```
 
 A negação de “se arrumar, ganha sorvete” é “arrumou **e não** ganhou”. Não tem “se” nela!
 
@@ -71,16 +107,22 @@ A negação de “se arrumar, ganha sorvete” é “arrumou **e não** ganhou�
 
 > [!resposta] Ver a resposta
 >
+> $\neg(P \land L) \equiv \neg P \lor \neg L$.
+>
 > Não comprei pão **ou** não comprei leite.
 
 **2.** Negue “$x < 0$ ou $x > 10$”.
 
 > [!resposta] Ver a resposta
 >
-> $x \ge 0$ **e** $x \le 10$
+> Negue cada parte: $x < 0$ vira $x \ge 0$, e $x > 10$ vira $x \le 10$.
+>
+> O “ou” vira “e”: $x \ge 0$ **e** $x \le 10$, ou seja, $0 \le x \le 10$.
 
 **3.** Negue “se é feriado, a loja fecha”.
 
 > [!resposta] Ver a resposta
+>
+> $\neg(P \to Q) \equiv P \land \neg Q$.
 >
 > É feriado **e** a loja não fecha.

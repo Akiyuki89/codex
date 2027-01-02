@@ -45,11 +45,23 @@ vazio: zero e zero.
 
 ### Regra 1
 
-$(s)$ acrescenta um de cada. O empate continua.
+```conta
+Pôr parênteses em volta
+\text{em } s:\; a \text{ abre},\; a \text{ fecha} | hipótese: $s$ tem empate
+\text{em } (s):\; a + 1 \text{ abre} | entrou um “(” na frente
+\text{em } (s):\; a + 1 \text{ fecha} | entrou um “)” no fim: continua empatado
+```
 
 ### Regra 2
 
-$st$ soma dois empates. Continua empate. $\blacksquare$
+```conta
+Pôr um ao lado do outro
+s:\; a \text{ e } a, \quad t:\; b \text{ e } b | hipótese: os dois têm empate
+st:\; a + b \text{ abre} | os de $s$ mais os de $t$
+st:\; a + b \text{ fecha} | a mesma soma: empate $\;\blacksquare$
+```
+
+Montando um: vazio, depois $(\,)$, depois $((\,))$, e ao lado de outro $(\,)$ fica $((\,))(\,)$. São 3 de cada ✓.
 
 ## Exemplo: árvores binárias cheias
 
@@ -69,7 +81,16 @@ $$
 f_1 + f_2 = (i_1 + 1) + (i_2 + 1) = (i_1 + i_2 + 1) + 1
 $$
 
-Um a mais, de novo. $\blacksquare$ No desenho: 4 folhas e 3 internos.
+Um a mais, de novo. $\blacksquare$
+
+```conta
+A conta, na árvore do desenho
+f_1 = 2, \quad i_1 = 1 | uma raiz com duas folhas: a primeira parte
+f_2 = 2, \quad i_2 = 1 | a segunda parte, igual
+f = 2 + 2 = 4 | as folhas das duas continuam folhas
+i = 1 + 1 + 1 = 3 | os internos das duas, mais a raiz nova
+4 = 3 + 1 | uma folha a mais ✓
+```
 
 ## A receita
 
@@ -91,16 +112,24 @@ Um a mais, de novo. $\blacksquare$ No desenho: 4 folhas e 3 internos.
 
 > [!resposta] Ver a resposta
 >
-> **Cinco**.
+> Um caso para cada peça e um para cada regra: $2 + 3 =$ **$5$**.
 
 **2.** Um torneio é: um jogador (campeão dele mesmo), ou dois torneios cujos campeões se enfrentam. Prove que $n$ jogadores fazem $n - 1$ jogos.
 
 > [!resposta] Ver a resposta
 >
-> Um jogador: 0 jogos. Juntando $a$ e $b$: $(a - 1) + (b - 1) + 1 = a + b - 1$.
+> Peça: um jogador, 0 jogos, e $1 - 1 = 0$ ✓.
+>
+> Regra: torneios com $a$ e $b$ jogadores têm $a - 1$ e $b - 1$ jogos, e a final é mais um.
+>
+> $$
+> (a - 1) + (b - 1) + 1 = (a + b) - 1
+> $$
+>
+> Um a menos que o total de jogadores. $\blacksquare$
 
 **3.** Uma árvore binária cheia tem 10 pontos internos. Quantas folhas?
 
 > [!resposta] Ver a resposta
 >
-> **11**
+> Folhas $=$ internos $+\, 1$: $10 + 1 =$ **$11$**.

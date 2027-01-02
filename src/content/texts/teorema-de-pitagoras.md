@@ -45,9 +45,13 @@ O lado maior, que fica **de frente para o ângulo reto**, se chama **hipotenusa*
 
 **Uma TV tem 80 cm de largura e 60 cm de altura. Quanto mede a diagonal?**
 
-$$
-c^2 = 80^2 + 60^2 = 6400 + 3600 = 10000 \;\Rightarrow\; c = \sqrt{10000} = 100
-$$
+```conta
+A hipotenusa
+c^2 = 80^2 + 60^2 | a diagonal está de frente para o canto reto da TV
+c^2 = 6400 + 3600 = 10000 | quadrados primeiro, soma depois
+c = \sqrt{10000} = 100 | a raiz traz da área para o lado
+60 < 80 < 100 < 140 | confira: maior que cada cateto, menor que a soma
+```
 
 A diagonal mede 100 cm, umas 39 polegadas.
 
@@ -57,9 +61,12 @@ A diagonal mede 100 cm, umas 39 polegadas.
 
 A escada é o lado maior. Então:
 
-$$
-5^2 = 3^2 + h^2 \;\Rightarrow\; h^2 = 25 - 9 = 16 \;\Rightarrow\; h = 4
-$$
+```conta
+Um cateto
+5^2 = 3^2 + h^2 | a hipotenusa fica **sozinha** de um lado
+h^2 = 25 - 9 = 16 | passe o 9: agora é subtração
+h = \sqrt{16} = 4 | a escada chega a 4 m
+```
 
 > [!atencao] Descubra primeiro quem é a hipotenusa
 >
@@ -114,6 +121,14 @@ $$
 d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
 $$
 
+```conta
+Da figura à fórmula
+\text{para o lado: } x_2 - x_1 = 5 - 1 = 4 | um cateto
+\text{para cima: } y_2 - y_1 = 4 - 1 = 3 | o outro
+d^2 = (x_2 - x_1)^2 + (y_2 - y_1)^2 | Pitágoras: $d$ é a hipotenusa
+d = \sqrt{4^2 + 3^2} = \sqrt{25} = 5 | tire a raiz
+```
+
 ## Indo mais fundo: por que é verdade
 
 Junte quatro triângulos iguais, de catetos $a$ e $b$, dentro de um quadrado de lado $a + b$. No meio sobra um quadrado inclinado, de lado $c$.
@@ -140,13 +155,23 @@ $$
 \underbrace{(a + b)^2}_{\text{lado ao quadrado}} = \underbrace{4 \cdot \frac{ab}{2}}_{\text{triângulos}} + \underbrace{c^2}_{\text{o do meio}}
 $$
 
-Abra o quadrado da esquerda:
+```conta
+Igualar as duas áreas
+(a + b)^2 = 4 \cdot \frac{ab}{2} + c^2 | quadrado grande = quatro triângulos + o do meio
+a^2 + 2ab + b^2 = 2ab + c^2 | abra o quadrado da soma
+a^2 + b^2 = c^2 | tire $2ab$ dos dois lados
+7^2 = 4 \cdot 6 + 25 = 49 | com $a = 3$ e $b = 4$, os números da figura
+```
 
-$$
-a^2 + 2ab + b^2 = 2ab + c^2 \quad\Rightarrow\quad a^2 + b^2 = c^2
-$$
+Em três dimensões, aplique duas vezes. A diagonal de uma caixa de lados $a$, $b$ e $c$ é $\sqrt{a^2 + b^2 + c^2}$.
 
-Em três dimensões, basta aplicar duas vezes. A diagonal de uma caixa de lados $a$, $b$ e $c$ é $\sqrt{a^2 + b^2 + c^2}$.
+```conta
+A diagonal de uma caixa de 3, 4 e 12
+p^2 = 3^2 + 4^2 = 25 | primeiro a diagonal do fundo
+d^2 = p^2 + 12^2 | ela e a altura formam outro ângulo reto
+d^2 = 25 + 144 = 169 | os três quadrados, somados
+d = 13 | a maior vareta que cabe na caixa
+```
 
 ## Treine
 
@@ -154,16 +179,28 @@ Em três dimensões, basta aplicar duas vezes. A diagonal de uma caixa de lados 
 
 > [!resposta] Ver a resposta
 >
-> $576 + 49 = 625$, e $\sqrt{625} = 25$ m.
+> A diagonal é a hipotenusa: $d^2 = 24^2 + 7^2$.
+>
+> $576 + 49 = 625$.
+>
+> $d = \sqrt{625}$ = **25 m**.
 
 **2.** Um triângulo tem lados 7, 8 e 11. Ele é retângulo?
 
 > [!resposta] Ver a resposta
 >
-> $49 + 64 = 113$ e $11^2 = 121$. Não bate. Como $113 < 121$, o ângulo maior passa de $90°$.
+> O maior é o 11, então teste os outros dois: $7^2 + 8^2 = 49 + 64 = 113$.
+>
+> $11^2 = 121$. **Não bate**: não é retângulo.
+>
+> Como $113 < 121$, o ângulo de frente para o 11 passa de $90°$.
 
 **3.** Qual é a distância entre $(-2, 3)$ e $(4, -5)$?
 
 > [!resposta] Ver a resposta
 >
-> $\sqrt{6^2 + (-8)^2} = \sqrt{100} = 10$.
+> Para o lado: $4 - (-2) = 6$. Para cima: $-5 - 3 = -8$.
+>
+> $d = \sqrt{6^2 + (-8)^2} = \sqrt{36 + 64}$.
+>
+> $\sqrt{100}$ = **10**.

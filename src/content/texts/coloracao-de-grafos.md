@@ -71,7 +71,22 @@ qualquer uma
 
 dê a cada um a **menor** cor que nenhum vizinho já usou
 
-Ele nunca trava. Um vértice com grau $d$ tem no máximo $d$ cores proibidas, então uma das $d + 1$ primeiras está livre. Logo, bastam
+Ele nunca trava. Veja no grafo das mesas, começando pelo $c$, o de maior grau:
+
+```conta
+Cores 1, 2, 3, na ordem $c, a, b, d, e, f$
+c = 1 | o primeiro pega a menor cor
+a = 2 | vizinho de $c$: o 1 está proibido
+b = 3 | vizinho de $a$ (2) e $c$ (1)
+d = 2 | vizinho de $b$ (3) e $c$ (1): o 2 está livre
+e = 3 | vizinho de $c$ (1) e $d$ (2)
+f = 3 | vizinho de $a$ (2) e $c$ (1)
+\{c\}, \; \{a, d\}, \; \{b, e, f\} | **três mesas**, sem barraco
+```
+
+E não dá com duas: $a$, $b$ e $c$ brigam entre si, e precisam de três mesas.
+
+Um vértice com grau $d$ tem no máximo $d$ cores proibidas, então uma das $d + 1$ primeiras está livre. Logo, bastam
 
 $$
 \Delta + 1
@@ -79,9 +94,19 @@ $$
 
 cores, em que $\Delta$ é o **maior grau**.
 
+Na figura, $\Delta = 5$, e a garantia era de 6 cores. Saiu com 3: o limite é um teto, não uma previsão.
+
 > [!atencao] A ordem importa muito
 >
 > O mesmo grafo pode sair com 2 cores em uma ordem e com 10 em outra. Um truque que ajuda: comece pelos vértices de **maior grau**.
+
+```conta
+Uma fila de 4: $a, b, c, d$
+a = 1, \; b = 2, \; c = 1, \; d = 2 | na ordem da fila: **2 cores**
+a = 1, \; d = 1 | agora comece pelas duas pontas: não são vizinhas
+b = 2 | vizinho de $a$ (1)
+c = 3 | vizinho de $b$ (2) e de $d$ (1): **3 cores**, no mesmo grafo
+```
 
 ## Quando se precisa mesmo de $\Delta + 1$?
 
@@ -113,16 +138,32 @@ Também dá para pintar as **arestas**, sem repetir cor no mesmo vértice. É co
 
 > [!resposta] Ver a resposta
 >
-> **2**: o centro e as pontas.
+> O centro fica com a cor 1.
+>
+> As 9 pontas não se ligam entre si: todas com a cor 2. Total: **2**
 
 **2.** O maior grau é 6. Quantas cores bastam com certeza?
 
 > [!resposta] Ver a resposta
 >
-> **7**
+> No pior caso, os 6 vizinhos têm 6 cores diferentes.
+>
+> Sobra a sétima: $6 + 1 =$ **7**
 
 **3.** Um torneio com 6 times, todos contra todos. Quantas rodadas?
 
 > [!resposta] Ver a resposta
 >
-> 15 jogos, 3 por rodada: **5**
+> São $\frac{6 \cdot 5}{2} = 15$ jogos, e cabem $\frac{6}{2} = 3$ por rodada: pelo menos $\frac{15}{3} = 5$.
+>
+> E 5 bastam: 12, 34, 56
+>
+> 13, 25, 46
+>
+> 14, 26, 35
+>
+> 15, 24, 36
+>
+> 16, 23, 45.
+>
+> **5**

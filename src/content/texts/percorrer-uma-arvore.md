@@ -57,6 +57,23 @@ disco verde: 2.8 0.8 0.48 | 3º
 
 **Pós-ordem de uma árvore:** pós-ordem da esquerda, pós-ordem da direita, e o pai. Três linhas que servem para qualquer tamanho.
 
+```conta
+Abrindo a pós-ordem da figura
+\text{pós}(\times) = \text{pós}(+), \; \text{pós}(5), \; \times | esquerda, direita, pai
+\text{pós}(+) = \text{pós}(3), \; \text{pós}(4), \; + | a mesma regra, no filho
+\text{pós}(3) = 3, \quad \text{pós}(4) = 4 | uma folha é só ela: a **base**
+\text{pós}(+) = 3, \; 4, \; + | volte trocando
+\text{pós}(\times) = 3, \; 4, \; +, \; 5, \; \times | e junte o resto
+```
+
+```conta
+As outras duas, na mesma árvore
+\text{pré}(+) = +, \; 3, \; 4 | pai, esquerda, direita
+\text{pré}(\times) = \times, \; +, \; 3, \; 4, \; 5 | pai primeiro
+\text{em}(+) = 3, \; +, \; 4 | esquerda, pai, direita
+\text{em}(\times) = 3, \; +, \; 4, \; \times, \; 5 | o pai fica no meio
+```
+
 ## Para que serve cada uma
 
 | Percurso | Bom para |
@@ -88,11 +105,30 @@ empilhe
 
 junte: 35
 
+```conta
+A pilha, a cada leitura
+[3] | leu 3
+[3, 4] | leu 4
+[7] | leu $+$: saem 3 e 4, entra $3 + 4$
+[7, 5] | leu 5
+[35] | leu $\times$: saem 7 e 5, entra $7 \cdot 5$. Sobrou **um** número: a resposta
+```
+
 É a **notação polonesa reversa**, das calculadoras antigas da HP.
 
 ## Reconstruir
 
 Com a **em ordem** e a **pré-ordem** (sem repetidos), dá para refazer a árvore inteira: a primeira da pré-ordem é a raiz; na em ordem, o que está à esquerda dela é um lado, e o que está à direita, o outro. Repita em cada lado.
+
+```conta
+Refazendo a árvore da figura
+\text{pré}: \; \times, +, 3, 4, 5 | o que se sabe
+\text{em}: \; 3, +, 4, \times, 5 | e a outra lista
+\text{raiz} = \times | a primeira da pré-ordem
+3, +, 4 \;\mid\; 5 | na em ordem, o $\times$ separa os dois lados
+\text{raiz da esquerda} = + | na pré-ordem, é o seguinte
+3 \;\mid\; 4 | o $+$ separa de novo: **pronta**
+```
 
 > [!atencao] Uma só não basta
 >
@@ -108,11 +144,15 @@ Com a **em ordem** e a **pré-ordem** (sem repetidos), dá para refazer a árvor
 
 > [!resposta] Ver a resposta
 >
+> A, depois a esquerda inteira (B, D, E), depois a direita (C).
+>
 > **A, B, D, E, C**
 
 **2.** E a pós-ordem?
 
 > [!resposta] Ver a resposta
+>
+> A esquerda inteira (D, E, B), a direita (C), e só então A.
 >
 > **D, E, B, C, A**
 
@@ -120,4 +160,4 @@ Com a **em ordem** e a **pré-ordem** (sem repetidos), dá para refazer a árvor
 
 > [!resposta] Ver a resposta
 >
-> $(6 - 2) \cdot 3 = 12$
+> Empilhe 6 e 2. O $-$ junta: $6 - 2 = 4$. Empilhe 3. O $\times$ junta: $4 \cdot 3 =$ **12**

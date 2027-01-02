@@ -50,6 +50,20 @@ $3x + 4y + 5z = 13$
 
 **Teste os outros:** $B$: $9 + 4 + 0 = 13$. $C$: $0 + 8 + 5 = 13$. Os três cabem.
 
+Os passos 1 e 2, abertos:
+
+```conta
+Das setas à normal
+\overrightarrow{AB} = (3 - 1,\; 1 - 0,\; 0 - 2) = (2, 1, -2) | $B - A$
+\overrightarrow{AC} = (0 - 1,\; 2 - 0,\; 1 - 2) = (-1, 2, -1) | $C - A$
+1 \cdot (-1) - (-2) \cdot 2 = 3 | tampe o $x$
+-(2 \cdot (-1) - (-2)(-1)) = 4 | tampe o $y$ e troque o sinal
+2 \cdot 2 - 1 \cdot (-1) = 5 | tampe o $z$
+\vec{n} = (3, 4, 5) | a normal
+```
+
+Por que funciona: as duas setas estão **deitadas** no plano. O produto vetorial é perpendicular às duas, e portanto à folha inteira.
+
 > [!nao] Teste os três, não só o que usou
 >
 > $A$ sempre vai dar certo, porque foi com ele que se calculou o 13. São $B$ e $C$ que denunciam um erro no produto vetorial.
@@ -75,7 +89,17 @@ Sempre se procura a normal. Muda de onde ela vem:
 | perpendicular a uma reta | a direção da reta |
 | perpendicular a dois planos | normal $\times$ normal |
 
-**Contém a reta $(t, 1, 2t)$ e o ponto $(3, 0, 0)$.** Um ponto da reta é $(0, 1, 0)$ e a direção é $(1, 0, 2)$. A seta até o ponto é $(3, -1, 0)$. O produto é $(1, 0, 2) \times (3, -1, 0) = (2, 6, -1)$. Equação: $2x + 6y - z = 6$.
+**Contém a reta $(t, 1, 2t)$ e o ponto $(3, 0, 0)$.**
+
+```conta
+Uma reta e um ponto fora dela
+t = 0: \quad (0, 1, 0) | um ponto da reta
+\vec{v} = (1, 0, 2) | a direção: os números que multiplicam $t$
+(3, 0, 0) - (0, 1, 0) = (3, -1, 0) | a seta da reta até o ponto
+(1, 0, 2) \times (3, -1, 0) = (2, 6, -1) | $0+2$; $-(0-6)$; $-1-0$
+2 \cdot 3 + 6 \cdot 0 - 0 = 6 | ponha $(3, 0, 0)$ para achar $d$
+2x + 6y - z = 6 | a equação
+```
 
 Confira a reta: $2t + 6 - 2t = 6$ para **todo** $t$. Certo. E o ponto: $6 = 6$.
 
@@ -93,16 +117,32 @@ Toda figura 3D é feita de triângulos, e não de quadrados. O motivo está aqui
 
 > [!resposta] Ver a resposta
 >
-> Normal $(1, 1, 1)$: $x + y + z = 1$.
+> Setas a partir de $(1, 0, 0)$: $(-1, 1, 0)$ e $(-1, 0, 1)$.
+>
+> O produto vetorial é $(1, 1, 1)$.
+>
+> Ponha $(1, 0, 0)$: $d = 1$.
+>
+> $x + y + z = 1$.
 
 **2.** Plano por $(0, 0, 0)$, $(1, 2, 0)$, $(0, 1, 3)$.
 
 > [!resposta] Ver a resposta
 >
-> $(1, 2, 0) \times (0, 1, 3) = (6, -3, 1)$: $6x - 3y + z = 0$.
+> As setas que saem da origem são os próprios pontos.
+>
+> $(1, 2, 0) \times (0, 1, 3) = (6 - 0,\; -(3 - 0),\; 1 - 0) = (6, -3, 1)$.
+>
+> Passa pela origem: $d = 0$.
+>
+> $6x - 3y + z = 0$.
 
 **3.** Plano perpendicular à reta $(2t, 3t, 1 - t)$ por $(1, 1, 1)$.
 
 > [!resposta] Ver a resposta
+>
+> A direção da reta é a normal: $(2, 3, -1)$.
+>
+> $2x + 3y - z = d$, e $d = 2 + 3 - 1 = 4$.
 >
 > $2x + 3y - z = 4$.

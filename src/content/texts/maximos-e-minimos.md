@@ -28,21 +28,15 @@ ponto erro: 2.273 2.794 | é este! @ 2.3 2.1
 
 **$f(x) = 2x^3 - 9x^2 + 12x$ em $[0, 3]$.**
 
-### 1. Pontos críticos
-
-$6x^2 - 18x + 12 = 0$: $x = 1$ e $x = 2$
-
-### 2. Junte as pontas
-
-$0$ e $3$
-
-### 3. Calcule f em todos
-
-$f(0) = 0$, $f(1) = 5$, $f(2) = 4$, $f(3) = 9$
-
-### 4. Compare
-
-Mínimo $0$ em $x = 0$; máximo $9$ em $x = 3$
+```conta
+Suspeitos e comparação
+f'(x) = 6x^2 - 18x + 12 | derive
+6(x^2 - 3x + 2) = 6(x - 1)(x - 2) = 0 | evidência; produto 2 e soma 3
+x = 1 \text{ e } x = 2 | os críticos; junte as pontas, **0** e **3**
+f(0) = 0 \qquad f(1) = 2 - 9 + 12 = 5 | calcule a função **original** nos quatro
+f(2) = 16 - 36 + 24 = 4 \qquad f(3) = 54 - 81 + 36 = 9 | o menor e o maior da lista decidem
+\text{mínimo } 0 \text{ em } x = 0; \text{ máximo } 9 \text{ em } x = 3 | os dois estão nas pontas
+```
 
 Nem foi preciso saber quais eram topo ou vale. Só **comparar**.
 
@@ -62,7 +56,16 @@ Nem foi preciso saber quais eram topo ou vale. Só **comparar**.
 | negativa | boné $\cap$ | máximo local |
 | zero | não se sabe | volte ao primeiro teste |
 
-No exemplo, $f''(x) = 12x - 18$. $f''(1) = -6$: máximo local. $f''(2) = 6$: mínimo local.
+No exemplo:
+
+```conta
+O teste nos dois críticos
+f''(x) = (6x^2 - 18x + 12)' = 12x - 18 | derive a derivada
+f''(1) = 12 - 18 = -6 | negativa, boné: **máximo local** em 1
+f''(2) = 24 - 18 = 6 | positiva, tigela: **mínimo local** em 2
+```
+
+Por que funciona? Se $f'(c) = 0$ e $f''(c) > 0$, a derivada está **crescendo** e passa por zero em $c$: era negativa antes e é positiva depois. Desceu e subiu: vale.
 
 > [!sim] Positivo é um sorriso
 >
@@ -76,7 +79,16 @@ No exemplo, $f''(x) = 12x - 18$. $f''(1) = -6$: máximo local. $f''(2) = 6$: mí
 
 Pode não haver máximo ou mínimo. Além dos pontos críticos, veja para onde a função vai nas bordas.
 
-**$f(x) = x^2 e^{-x}$ para $x \ge 0$.** Críticos: $x = 0$ e $x = 2$. Valores: $f(0) = 0$, $f(2) = \frac{4}{e^2} \approx 0,54$. E $\lim_{x \to \infty} f = 0$. Então o máximo global é $0,54$, e o mínimo, 0.
+**$f(x) = x^2 e^{-x}$ para $x \ge 0$.**
+
+```conta
+Críticos, ponta e infinito
+f'(x) = 2xe^{-x} - x^2e^{-x} | produto com cadeia
+= xe^{-x}(2 - x) = 0 \Rightarrow x = 0 \text{ ou } x = 2 | $e^{-x}$ nunca zera
+f(0) = 0 \qquad f(2) = 4e^{-2} \approx 0,54 | os valores
+\lim_{x \to \infty} \frac{x^2}{e^x} = 0 | a borda sem ponta: a exponencial vence
+\text{máximo } 0,54 \text{ e mínimo } 0 | nenhum valor passa disso, nem lá longe
+```
 
 > [!sim] Se há um só crítico
 >
@@ -101,16 +113,22 @@ Há um caso em que a preocupação some: quando a curva é **uma tigela só**, c
 
 > [!resposta] Ver a resposta
 >
-> Crítico $x = 1$. Valores: $0$, $-2$, $2$. Mínimo $-2$, máximo $2$.
+> $f' = 3x^2 - 3 = 0$ dá $x = 1$ e $x = -1$; só o 1 está em $[0, 2]$.
+>
+> $f(0) = 0$, $f(1) = 1 - 3 = -2$, $f(2) = 8 - 6 = 2$.
+>
+> **Mínimo $-2$** em $x = 1$; **máximo $2$** em $x = 2$.
 
 **2.** Classifique os críticos de $f(x) = x^4 - 2x^2$ pela segunda derivada.
 
 > [!resposta] Ver a resposta
 >
-> $f'' = 12x^2 - 4$. Em 0: $-4$, máximo local. Em $\pm 1$: $8$, mínimos locais.
+> $f' = 4x^3 - 4x = 4x(x^2 - 1)$: críticos $0$, $1$ e $-1$. E $f'' = 12x^2 - 4$.
+>
+> $f''(0) = -4$: **máximo local**. $f''(\pm 1) = 12 - 4 = 8$: **mínimos locais**.
 
 **3.** $f(x) = x^3$ tem máximo global na reta toda?
 
 > [!resposta] Ver a resposta
 >
-> Não. Cresce sem parar.
+> Não. Dê um candidato qualquer, como 1.000: em $x = 11$ ela já vale $1.331$. Cresce sem parar.

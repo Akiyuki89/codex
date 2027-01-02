@@ -72,9 +72,26 @@ $$
 
 arestas **fora** da árvore. Cada uma, devolvida, fecha exatamente **um** ciclo: são os **ciclos fundamentais**. No desenho, $7 - 4 = 3$. São também as faces de dentro.
 
+```conta
+Os três ciclos do desenho
+\{ab, \; ac, \; ad, \; ce\} | uma árvore geradora: $5 - 1 = 4$ arestas
++ \, bc: \; a, b, c | a 1ª que ficou de fora fecha este ciclo
++ \, cd: \; a, c, d | a 2ª
++ \, be: \; a, b, e, c | a 3ª
+7 - 5 + 1 = 3 | pela fórmula: **três** ciclos
+```
+
 ## Trocar uma por outra
 
 Ponha uma aresta nova: nasce um ciclo. Tire **outra** aresta desse ciclo: voltou a ser árvore geradora. De troca em troca, chega-se de qualquer uma a qualquer outra. Esse é o motor da [árvore geradora mínima](/conceitos/arvore-geradora-minima).
+
+```conta
+Uma troca, na mesma árvore
+\{ab, \; ac, \; ad, \; ce\} | o começo
++ \, bc | fecha o ciclo $a, b, c$
+- \, ac | tire outra do **mesmo** ciclo
+\{ab, \; bc, \; ad, \; ce\} | 4 arestas, tudo ligado: $d, a, b, c, e$ em fila
+```
 
 ## Quantas há
 
@@ -85,7 +102,23 @@ Ponha uma aresta nova: nasce um ciclo. Tire **outra** aresta desse ciclo: voltou
 | Completo $K_n$ | $n^{n-2}$ |
 | O do desenho | 21 |
 
+```conta
+De onde vem o 21
+\binom{7}{4} = 35 | os jeitos de escolher 4 das 7 arestas
+3 \cdot 4 = 12 | as que têm um triângulo: 3 triângulos, e a 4ª aresta é uma das outras 4
+2 | as que são um ciclo de 4: $a, b, c, d$ e $a, b, e, c$
+35 - 12 - 2 = 21 | sem ciclo e com $n - 1$ arestas: é **árvore**
+```
+
 Para um grafo qualquer, o **teorema de Kirchhoff** dá a resposta: monte a [laplaciana](/conceitos/laplaciana-de-um-grafo), apague uma linha e uma coluna, e calcule o determinante.
+
+```conta
+Kirchhoff no triângulo
+L = \begin{pmatrix} 2 & -1 & -1 \\ -1 & 2 & -1 \\ -1 & -1 & 2 \end{pmatrix} | graus na diagonal, $-1$ em cada aresta
+\begin{pmatrix} 2 & -1 \\ -1 & 2 \end{pmatrix} | apague a última linha e a última coluna
+2 \cdot 2 - (-1)(-1) = 3 | o determinante
+C_3 \text{ tem } 3, \quad 3^{3-2} = 3 | bate com as duas linhas da tabela
+```
 
 > [!atencao] Não preserva distâncias
 >
@@ -101,16 +134,20 @@ Para um grafo qualquer, o **teorema de Kirchhoff** dá a resposta: monte a [lapl
 
 > [!resposta] Ver a resposta
 >
-> **29**
+> $n - 1 = 30 - 1 =$ **29**. O 70 não entra: ele diz quantas sobram, $70 - 29 = 41$.
 
 **2.** Quantas árvores geradoras tem $C_8$?
 
 > [!resposta] Ver a resposta
 >
-> **8**: tire uma aresta qualquer.
+> São 8 arestas, e a árvore tem 7: tire uma qualquer.
+>
+> 8 escolhas: **8**
 
 **3.** Um grafo desconexo tem árvore geradora?
 
 > [!resposta] Ver a resposta
+>
+> A árvore teria de ligar todos usando só arestas do grafo, e entre os pedaços não há nenhuma.
 >
 > **Não**, só uma floresta geradora.

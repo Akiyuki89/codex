@@ -59,6 +59,13 @@ $$
 
 Foi por isso que se escolheu raio **1**: a divisão desaparece.
 
+```conta
+O ponto de $60°$
+\cos 60° = \frac{1}{2} \quad \operatorname{sen} 60° = \frac{\sqrt{3}}{2} | os valores do triângulo
+\left(\frac{1}{2},\ \frac{\sqrt{3}}{2}\right) \approx (0,5;\ 0,87) | é o endereço do ponto: meio para o lado, 0,87 para cima
+\left(\frac{1}{2}\right)^2 + \left(\frac{\sqrt{3}}{2}\right)^2 = \frac{1}{4} + \frac{3}{4} = 1 | prova: ele está mesmo no círculo de raio 1
+```
+
 ## As regras do jogo
 
 1. Comece sempre na **direita**, no ponto $(1, 0)$.
@@ -90,6 +97,13 @@ $$
 ## E a tangente
 
 Encoste uma reta em pé no lado direito do círculo, no ponto $(1, 0)$. Prolongue o raio até ela. A **altura em que ele bate** é a tangente.
+
+```conta
+Por que essa altura é a tangente
+\frac{t}{1} = \frac{\operatorname{sen}\theta}{\cos\theta} | o triângulo pequeno e o grande têm os mesmos ângulos
+t = \frac{\operatorname{sen}\theta}{\cos\theta} = \tg\theta | dividir por 1 não muda nada
+\theta = 45°: \; t = \frac{0,707}{0,707} = 1 | com $45°$, bate na altura 1
+```
 
 ```figura
 titulo: A tangente é lida na reta encostada
@@ -124,6 +138,8 @@ $$
 \operatorname{sen}(180° - \theta) = \operatorname{sen} \theta \qquad\qquad \cos(180° - \theta) = -\cos \theta
 $$
 
+Com números: $\operatorname{sen} 150° = \operatorname{sen} 30° = \frac{1}{2}$ e $\cos 150° = -\cos 30° = -\frac{\sqrt{3}}{2}$.
+
 - **Dobre na diagonal:** troca o para-o-lado pelo para-cima. É a igualdade $\cos \theta = \operatorname{sen}(90° - \theta)$.
 
 ## Treine
@@ -138,10 +154,16 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> Não. O cosseno é o desvio de um ponto do círculo de raio 1, e nunca passa de 1.
+> **Não.** O cosseno é o desvio de um ponto do círculo de raio 1, e nunca passa de 1.
+>
+> Se fosse $1,3$, o ponto estaria a pelo menos $1,3$ do centro, fora do círculo.
 
 **3.** Para que ângulos entre $0°$ e $360°$ o seno e o cosseno são iguais?
 
 > [!resposta] Ver a resposta
 >
-> Quando se sobe tanto quanto se vai para o lado: $45°$. E do lado oposto, com os dois negativos: $225°$.
+> Quando se sobe tanto quanto se vai para o lado: $\operatorname{sen} 45° = \cos 45° = \frac{\sqrt{2}}{2}$.
+>
+> Do lado oposto, $45° + 180° = 225°$, os dois valem $-\frac{\sqrt{2}}{2}$.
+>
+> **$45°$ e $225°$**.

@@ -57,7 +57,7 @@ $M = (2, 5)$. Confira pela distância: de $M$ até cada ponta há $\sqrt{25 + 9}
 
 **O meio é $M = (4, 1)$ e uma ponta é $A = (1, 3)$. Onde está $B$?**
 
-De $A$ até o meio andou-se $(+3, -2)$. É só andar **de novo a mesma coisa**:
+De $A$ até o meio andou-se $(4 - 1,\; 1 - 3) = (+3, -2)$. Ande **de novo a mesma coisa**:
 
 $$
 B = (4 + 3,\; 1 - 2) = (7, -1)
@@ -68,6 +68,15 @@ Em uma fórmula, é o **dobro do meio menos a ponta**:
 $$
 B = 2M - A
 $$
+
+```conta
+De onde vem $B = 2M - A$
+M = \frac{A + B}{2} | a fórmula do meio, que vale para o $x$ e para o $y$
+2M = A + B | multiplique os dois lados por 2
+B = 2M - A | passe o $A$ para o outro lado, subtraindo
+B = (2 \cdot 4 - 1,\; 2 \cdot 1 - 3) | com os números: $M = (4, 1)$ e $A = (1, 3)$
+B = (7, -1) | o mesmo ponto que o passeio deu
+```
 
 Esse $B$ também se chama **simétrico** de $A$ em relação a $M$: o reflexo de $A$ quando $M$ é o espelho.
 
@@ -89,13 +98,43 @@ texto neutro: 7.4 4.3 | C
 texto neutro: 1.7 3.4 | D
 ```
 
-O meio de $A = (0, 0)$ e $C = (7, 4)$ é $(3,5;\; 2)$. O meio de $B = (5, 1)$ e $D = (2, 3)$ é $(3,5;\; 2)$. São iguais, então $ABCD$ é um paralelogramo.
+```conta
+O meio de cada diagonal
+\left(\frac{0 + 7}{2},\; \frac{0 + 4}{2}\right) = (3,5;\; 2) | diagonal de $A = (0, 0)$ a $C = (7, 4)$
+\left(\frac{5 + 2}{2},\; \frac{1 + 3}{2}\right) = (3,5;\; 2) | diagonal de $B = (5, 1)$ a $D = (2, 3)$
+\text{meios iguais} | então $ABCD$ é um paralelogramo
+```
 
-Isso também acha o **quarto vértice** quando você só tem três: como os meios são iguais, $D = A + C - B$.
+Isso também acha o **quarto vértice** quando você só tem três:
+
+```conta
+O quarto vértice
+\frac{A + C}{2} = \frac{B + D}{2} | as duas diagonais têm o mesmo meio
+A + C = B + D | multiplique os dois lados por 2
+D = A + C - B | passe o $B$ para o outro lado
+D = (0 + 7 - 5,\; 0 + 4 - 1) = (2, 3) | com os números da figura: é o $D$ que já estava lá
+```
 
 ## Por que a média funciona
 
-O meio está **tão longe** de uma ponta quanto da outra. Na direção $x$, isso é $m - x_1 = x_2 - m$. Junte os $m$ e sobra $2m = x_1 + x_2$. O mesmo vale para o $y$, sem que um atrapalhe o outro.
+O meio está **tão longe** de uma ponta quanto da outra. Chame de $m$ o $x$ do meio:
+
+```conta
+De onde vem a média
+m - x_1 = x_2 - m | o passo da primeira ponta até o meio é igual ao passo do meio até a segunda
+m + m = x_1 + x_2 | passe o $-m$ para a esquerda e o $-x_1$ para a direita: os sinais trocam
+2m = x_1 + x_2 | dois $m$ juntos
+m = \frac{x_1 + x_2}{2} | divida por 2: é a média
+```
+
+O mesmo vale para o $y$, sem que um atrapalhe o outro. Com números, entre 10 e 30:
+
+```conta
+Conferir com 10 e 30
+m = \frac{10 + 30}{2} = 20 | a média das pontas
+20 - 10 = 10 | da primeira ponta até o meio
+30 - 20 = 10 | do meio até a segunda: o mesmo passo
+```
 
 > [!sim] Sempre confira de olho
 >
@@ -103,7 +142,17 @@ O meio está **tão longe** de uma ponta quanto da outra. Na direção $x$, isso
 
 ## Indo mais fundo: o segmento médio
 
-Ligue os pontos médios de dois lados de um triângulo. O segmento que surge é **paralelo** ao terceiro lado e tem **metade** do tamanho dele. Isso vale em qualquer triângulo, até no mais torto. Com coordenadas, a prova é uma linha: os meios de $AB$ e $AC$ são $\frac{A + B}{2}$ e $\frac{A + C}{2}$. A diferença entre eles é $\frac{C - B}{2}$: a metade do lado $BC$, na mesma direção.
+Ligue os pontos médios de dois lados de um triângulo. O segmento que surge é **paralelo** ao terceiro lado e tem **metade** do tamanho dele. Isso vale em qualquer triângulo, até no mais torto. Com coordenadas, a prova é curta:
+
+```conta
+O segmento que liga os dois meios
+P = \frac{A + B}{2} \qquad Q = \frac{A + C}{2} | os meios dos lados $AB$ e $AC$
+Q - P = \frac{A + C}{2} - \frac{A + B}{2} | a seta de um meio ao outro: chegada menos saída
+= \frac{A + C - A - B}{2} | mesmo denominador: junte em cima
+= \frac{C - B}{2} | o $A$ cancela com o $-A$: sobra **metade** da seta de $B$ a $C$
+```
+
+Com $A = (0, 0)$, $B = (6, 2)$ e $C = (4, 8)$: os meios são $(3, 1)$ e $(2, 4)$, e a seta entre eles é $(-1, 3)$. A seta de $B$ a $C$ é $(-2, 6)$: o dobro, na mesma direção.
 
 ## Treine
 
@@ -111,16 +160,32 @@ Ligue os pontos médios de dois lados de um triângulo. O segmento que surge é 
 
 > [!resposta] Ver a resposta
 >
-> $(4, 4)$.
+> $x$: $\frac{2 + 6}{2} = \frac{8}{2} = 4$.
+>
+> $y$: $\frac{9 + (-1)}{2} = \frac{8}{2} = 4$.
+>
+> O meio é **$(4, 4)$**.
 
 **2.** O meio é $(0, 0)$ e uma ponta é $(5, -3)$. Qual é a outra?
 
 > [!resposta] Ver a resposta
 >
-> $(-5, 3)$: o simétrico pela origem.
+> Dobro do meio menos a ponta: $(2 \cdot 0 - 5,\; 2 \cdot 0 - (-3))$.
+>
+> Menos com menos dá mais: **$(-5, 3)$**.
+>
+> É o simétrico pela origem.
 
 **3.** Três vértices de um paralelogramo, em ordem: $A = (1, 1)$, $B = (4, 2)$, $C = (5, 5)$. Ache $D$.
 
 > [!resposta] Ver a resposta
 >
-> $A + C - B = (1 + 5 - 4,\; 1 + 5 - 2) = (2, 4)$.
+> $D = A + C - B$.
+>
+> $$
+> x = 1 + 5 - 4 = 2 \qquad y = 1 + 5 - 2 = 4
+> $$
+>
+> **$D = (2, 4)$**.
+>
+> Confira: o meio de $A$ e $C$ é $(3, 3)$, e o de $B$ e $D$ também.

@@ -32,9 +32,12 @@ Quando o $h$ fica perto de zero, a taxa chega em **2**.
 
 **A planta tinha 12 cm no dia 5 e 27 cm no dia 15.**
 
-$$
-\frac{27 - 12}{15 - 5} = \frac{15}{10} = 1,5 \text{ cm por dia}
-$$
+```conta
+Quanto subiu, dividido por quanto andou
+27 - 12 = 15\ \text{cm} | a saída: final menos inicial
+15 - 5 = 10\ \text{dias} | a entrada, na mesma ordem
+\frac{15}{10} = 1,5\ \text{cm por dia} | divida, e leve as unidades junto
+```
 
 A **unidade** conta a história: a da saída por uma da entrada. Metros por segundo, reais por peça, graus por hora.
 
@@ -52,23 +55,18 @@ A **unidade** conta a história: a da saída por uma da entrada. Metros por segu
 
 **Uma bola sobe com altura $s(t) = 20t - 5t^2$ metros. A que velocidade está em $t = 1$?**
 
-### 1. A diferença
+```conta
+Do instante 1 ao instante $1 + h$
+s(1) = 20 \cdot 1 - 5 \cdot 1^2 = 15 | a altura em $t = 1$
+s(1 + h) = 20(1 + h) - 5(1 + h)^2 | a altura um tempinho depois: troque $t$ por $1 + h$
+= 20 + 20h - 5(1 + 2h + h^2) | abra o quadrado, com o dobro do produto
+= 20 + 20h - 5 - 10h - 5h^2 = 15 + 10h - 5h^2 | distribua o $-5$ e junte os parecidos
+s(1 + h) - s(1) = 10h - 5h^2 | quanto subiu: o 15 cancela
+\frac{10h - 5h^2}{h} = 10 - 5h | divida pelo tempo que passou, $h$
+h \to 0 \Rightarrow 10\ \text{m/s} | encolha: no instante 1, ela **sobe** a 10 metros por segundo
+```
 
-$s(1 + h) - s(1) = 10h - 5h^2$
-
-### 2. Divida por h
-
-$\frac{10h - 5h^2}{h} = 10 - 5h$
-
-### 3. Encolha
-
-Quando $h \to 0$, sobra $10$
-
-### 4. Leia
-
-Sobe a **10 m/s** no instante 1.
-
-A conta da primeira linha: $20(1 + h) - 5(1 + 2h + h^2) - 15 = 10h - 5h^2$.
+Repare na chegada: com $h = 0,1$, a média é $9,5$; com $h = 0,01$, $9,95$.
 
 > [!atencao] Só faça h virar zero no fim
 >
@@ -82,7 +80,7 @@ $$
 \lim_{h \to 0} \frac{f(a + h) - f(a)}{h} = \lim_{x \to a} \frac{f(x) - f(a)}{x - a}
 $$
 
-É só trocar $x = a + h$. E $\Delta$ (delta) quer dizer “variação de”: $\frac{\Delta y}{\Delta x}$ é a taxa média.
+Troque $x = a + h$: então $h = x - a$, e $h \to 0$ quer dizer $x \to a$. E $\Delta$ (delta) quer dizer “variação de”: $\frac{\Delta y}{\Delta x}$ é a taxa média.
 
 ## Em outras áreas
 
@@ -120,16 +118,24 @@ A frase “a taxa caiu” fala da taxa **da taxa**. Quem confunde os dois nívei
 
 > [!resposta] Ver a resposta
 >
-> $\frac{16 - 1}{3} = 5$.
+> $f(4) - f(1) = 16 - 1 = 15$. Andou $4 - 1 = 3$.
+>
+> $\frac{15}{3}$ = **5**.
 
 **2.** E a instantânea em $x = 3$?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{(3 + h)^2 - 9}{h} = 6 + h \to 6$.
+> $(3 + h)^2 = 9 + 6h + h^2$. Tire o 9 e divida por $h$:
+>
+> $$
+> \frac{6h + h^2}{h} = 6 + h \to 6
+> $$
 
 **3.** Um tanque tinha 500 litros às 8 h e 320 às 11 h. Qual é a taxa média, com unidade?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{-180}{3} = -60$ litros por hora. O sinal diz que esvaziou.
+> Mudou $320 - 500 = -180$ litros, em $11 - 8 = 3$ horas.
+>
+> $\frac{-180}{3}$ = **−60 litros por hora**. O sinal diz que esvaziou.

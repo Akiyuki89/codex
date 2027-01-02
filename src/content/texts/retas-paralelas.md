@@ -22,6 +22,19 @@ curva verde: 0.5*x+n
 
 Em $n = -1$ as duas ficam uma em cima da outra: aí são a **mesma** reta.
 
+## Por que mesmo m quer dizer nunca se tocar
+
+Tente achar o encontro de $y = mx + n_1$ com $y = mx + n_2$:
+
+```conta
+Procurar um encontro que não existe
+mx + n_1 = mx + n_2 | no encontro, os dois $y$ são iguais
+n_1 = n_2 | o $mx$ está dos dois lados: cancela
+7 = 4 | com os aplicativos, $y = 2x + 7$ e $y = 2x + 4$: **mentira**
+```
+
+Nenhum $x$ conserta uma mentira: não há encontro. E se os $m$ fossem diferentes, o $x$ não cancelaria, e sempre daria para achar o ponto.
+
 ## Achar a paralela por um ponto
 
 **Paralela a $y = 3x - 1$ passando por $(2, 10)$.**
@@ -44,11 +57,16 @@ $y = 3x + 4$
 
 ## Na forma geral
 
-Copie $a$ e $b$; mude só o $c$. Paralela a $2x - 5y + 7 = 0$ por $(1, 3)$:
+Copie $a$ e $b$; mude só o $c$.
 
-$$
-2 \cdot 1 - 5 \cdot 3 + c = 0 \quad\Rightarrow\quad 2x - 5y + 13 = 0
-$$
+```conta
+Paralela a $2x - 5y + 7 = 0$ por $(1, 3)$
+2x - 5y + c = 0 | mesmo $a$ e mesmo $b$; o $c$ ainda não se sabe
+2 \cdot 1 - 5 \cdot 3 + c = 0 | o ponto $(1, 3)$ tem de caber
+2 - 15 + c = 0 | faça as multiplicações
+c = 13 | $2 - 15 = -13$; passe para o outro lado
+2x - 5y + 13 = 0 | a paralela pedida
+```
 
 Faz sentido: $(a, b)$ é a seta [perpendicular](/conceitos/equacao-geral-da-reta) às duas. Se a seta é a mesma, a direção é a mesma.
 
@@ -76,11 +94,35 @@ $$
 d = \frac{|c_1 - c_2|}{\sqrt{a^2 + b^2}}
 $$
 
-Entre $3x + 4y - 10 = 0$ e $3x + 4y + 15 = 0$: $\frac{25}{5} = 5$.
+Ela vem da [distância de um ponto a uma reta](/conceitos/distancia-de-ponto-a-reta):
+
+```conta
+De onde vem a fórmula
+ax_0 + by_0 + c_1 = 0 | escolha um ponto $(x_0, y_0)$ da primeira reta
+ax_0 + by_0 = -c_1 | passe o $c_1$: guarde esse valor
+d = \frac{|ax_0 + by_0 + c_2|}{\sqrt{a^2 + b^2}} | distância desse ponto até a segunda reta
+d = \frac{|-c_1 + c_2|}{\sqrt{a^2 + b^2}} | troque $ax_0 + by_0$ por $-c_1$
+d = \frac{|c_1 - c_2|}{\sqrt{a^2 + b^2}} | trocar a ordem só muda o sinal, e o módulo apaga o sinal
+```
+
+```conta
+Entre $3x + 4y - 10 = 0$ e $3x + 4y + 15 = 0$
+|c_1 - c_2| = |-10 - 15| = 25 | a diferença dos termos sozinhos
+\sqrt{3^2 + 4^2} = \sqrt{25} = 5 | o tamanho do normal
+d = \frac{25}{5} = 5 | divida
+```
 
 > [!nao] A diferença dos n não é a distância
 >
 > Entre $y = 0,5x + 3$ e $y = 0,5x - 1$ a diferença **na vertical** é 4. A distância de verdade, medida em ângulo reto, é $\frac{4}{\sqrt{1,25}} \approx 3,58$. Menor, porque o caminho mais curto é **atravessado**.
+
+```conta
+De onde saiu o 3,58
+0,5x - y + 3 = 0 \qquad 0,5x - y - 1 = 0 | passe as duas para a forma geral
+|3 - (-1)| = 4 | a diferença dos $c$
+\sqrt{0,5^2 + (-1)^2} = \sqrt{1,25} | o tamanho do normal
+d = \frac{4}{\sqrt{1,25}} \approx \frac{4}{1,118} \approx 3,58 | divida
+```
 
 ## Indo mais fundo: o postulado famoso
 
@@ -92,16 +134,28 @@ Entre $3x + 4y - 10 = 0$ e $3x + 4y + 15 = 0$: $\frac{25}{5} = 5$.
 
 > [!resposta] Ver a resposta
 >
-> $y = -2x + 6$.
+> Copie o $m$: $y = -2x + n$.
+>
+> Ponha o ponto: $0 = -2 \cdot 3 + n$, então $n = 6$.
+>
+> **$y = -2x + 6$**.
 
 **2.** $4x - 2y = 5$ e $y = 2x + 8$ são paralelas?
 
 > [!resposta] Ver a resposta
 >
-> A primeira é $y = 2x - 2,5$. **Sim.**
+> Isole o $y$: $-2y = -4x + 5$, então $y = 2x - 2,5$.
+>
+> Mesmo $m = 2$, e $n$ diferentes: $-2,5$ e $8$.
+>
+> **Sim.**
 
 **3.** Distância entre $6x + 8y = 10$ e $6x + 8y = 40$.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{30}{10} = 3$.
+> $|c_1 - c_2| = |-10 + 40| = 30$.
+>
+> $\sqrt{6^2 + 8^2} = \sqrt{100} = 10$.
+>
+> $\frac{30}{10}$ = **3**.

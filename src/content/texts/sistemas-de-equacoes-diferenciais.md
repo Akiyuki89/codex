@@ -56,6 +56,35 @@ $r = 3$: $(1, 1)$. $r = -1$: $(1, -1)$
 
 $x = C_1 e^{3t} + C_2 e^{-t}$ e $y = C_1 e^{3t} - C_2 e^{-t}$
 
+```conta
+Do chute à equação característica
+x = pe^{rt} \qquad y = qe^{rt} | uma exponencial, na direção $(p, q)$
+rp\,e^{rt} = pe^{rt} + 2qe^{rt} | ponha em $x' = x + 2y$
+(1 - r)p + 2q = 0 | cancele $e^{rt}$ e junte
+2p + (1 - r)q = 0 | o mesmo com $y' = 2x + y$
+(1 - r)(1 - r) - 2 \cdot 2 = 0 | só há $(p, q)$ diferente de zero se o determinante for zero
+(1 - r)^2 = 4 \Rightarrow 1 - r = \pm 2 | raiz dos dois lados
+r = -1 \text{ ou } r = 3 | os autovalores
+```
+
+```conta
+A direção de cada um
+r = 3: \; -2p + 2q = 0 \Rightarrow q = p | ponha $r = 3$ em $(1 - r)p + 2q = 0$
+(p, q) = (1, 1) | qualquer múltiplo serve; fique com o mais curto
+r = -1: \; 2p + 2q = 0 \Rightarrow q = -p | agora $r = -1$
+(p, q) = (1, -1) | a outra direção
+```
+
+```conta
+A prova real
+x' = 3C_1e^{3t} - C_2e^{-t} | derive $x$
+x + 2y = 3C_1e^{3t} + (1 - 2)C_2e^{-t} | some $x$ com o dobro de $y$: iguais
+y' = 3C_1e^{3t} + C_2e^{-t} | derive $y$
+2x + y = 3C_1e^{3t} + (2 - 1)C_2e^{-t} | iguais também
+```
+
+Com uma partida, as constantes ficam presas. Se $x(0) = 3$ e $y(0) = 1$: $C_1 + C_2 = 3$ e $C_1 - C_2 = 1$. Some as duas: $2C_1 = 4$, $C_1 = 2$ e $C_2 = 1$.
+
 Os números $r$ se chamam **autovalores**, e as direções, **autovetores**. Eles são a estrela da Álgebra Linear.
 
 Para uma tabela $2 \times 2$ qualquer, a equação é
@@ -63,6 +92,8 @@ Para uma tabela $2 \times 2$ qualquer, a equação é
 $$
 r^2 - (a + d)\,r + (ad - bc) = 0
 $$
+
+Ela vem de $(a - r)(d - r) - bc = 0$, abrindo o produto: $ad - ar - dr + r^2 - bc$. No exemplo: $r^2 - 2r - 3 = 0$, e Bhaskara dá $r = \frac{2 \pm 4}{2}$, os mesmos 3 e $-1$.
 
 ## Os quatro retratos
 
@@ -110,7 +141,16 @@ $$
 x' = v \qquad\qquad v' = -kx - cv
 $$
 
-Posição e velocidade, no plano de fase: a mola sem freio é um **centro**, e com freio, uma **espiral**. Todo programa de simulação faz essa troca antes de começar.
+```conta
+A tabela da mola, com $k = 5$
+x' = 0x + 1v \qquad v' = -5x - cv | escreva as quatro entradas: $0, 1, -5, -c$
+r^2 - (0 - c)r + (0 \cdot (-c) - 1 \cdot (-5)) = 0 | a fórmula do quadro $2 \times 2$
+r^2 + cr + 5 = 0 | é a característica de sempre
+c = 0: \; r = \pm\sqrt{5}\,i | imaginários puros: **centro**
+c = 2: \; r = \frac{-2 \pm \sqrt{4 - 20}}{2} = -1 \pm 2i | parte real negativa: **espiral** que entra
+```
+
+Posição e velocidade, no plano de fase: a mola sem freio é um **centro**, e com pouco freio, uma **espiral**. Todo programa de simulação faz essa troca antes de começar.
 
 ## Presa e predador
 
@@ -118,7 +158,26 @@ $$
 x' = \alpha x - \beta xy \qquad\qquad y' = \delta xy - \gamma y
 $$
 
-É o modelo de **Lotka-Volterra**, não linear. O equilíbrio está em $\left(\frac{\gamma}{\delta}, \frac{\alpha}{\beta}\right)$, e em volta dele tudo gira. O pico das raposas vem **depois** do pico dos coelhos, um quarto de ciclo atrás.
+É o modelo de **Lotka-Volterra**, não linear. O equilíbrio está em $\left(\frac{\gamma}{\delta}, \frac{\alpha}{\beta}\right)$:
+
+```conta
+Onde nada muda
+x' = x(\alpha - \beta y) = 0 \Rightarrow y = \frac{\alpha}{\beta} | com coelhos vivos, $x \ne 0$: zera o parêntese
+y' = y(\delta x - \gamma) = 0 \Rightarrow x = \frac{\gamma}{\delta} | com raposas vivas, o mesmo
+x = \frac{1}{0,01} = 100 \qquad y = \frac{2}{0,1} = 20 | com $\alpha = 2$, $\beta = 0,1$, $\gamma = 1$ e $\delta = 0,01$
+```
+
+São 100 coelhos e 20 raposas, parados. Em volta desse ponto, tudo gira.
+
+```conta
+Por que os caminhos se fecham, com todas as letras valendo 1
+H = x - \ln x + y - \ln y | uma medida do estado: é a da figura
+H' = \left(1 - \frac{1}{x}\right)x' + \left(1 - \frac{1}{y}\right)y' | regra da cadeia
+= (x - 1)(1 - y) + (y - 1)(x - 1) | ponha $x' = x(1 - y)$ e $y' = y(x - 1)$
+= 0 | $H$ nunca muda: cada história fica presa à sua curva de nível
+```
+
+O pico das raposas vem **depois** do pico dos coelhos, um quarto de ciclo atrás.
 
 > [!nao] Resolver uma equação de cada vez
 >
@@ -140,16 +199,28 @@ Ele simplificou tudo até três equações com três incógnitas, e o efeito con
 
 > [!resposta] Ver a resposta
 >
-> 2 e $-3$: sela.
+> $a = 2$, $d = -3$ e $b = c = 0$: $(2 - r)(-3 - r) = 0$.
+>
+> $r = 2$ e $r = -3$.
+>
+> Um positivo e um negativo: **sela**, instável.
 
 **2.** Escreva $x'' + 5x' + 6x = 0$ como sistema.
 
 > [!resposta] Ver a resposta
 >
-> $x' = v$, $v' = -6x - 5v$.
+> Chame $x' = v$. Então $x'' = v'$.
+>
+> A equação vira $v' + 5v + 6x = 0$; isole $v'$.
+>
+> **$x' = v$ e $v' = -6x - 5v$**.
 
 **3.** Um sistema tem autovalores $-1 \pm 4i$. O que acontece com o tempo?
 
 > [!resposta] Ver a resposta
 >
-> Gira e se aproxima do centro: espiral estável.
+> As soluções têm a forma $e^{-t}(C_1\cos 4t + C_2\operatorname{sen} 4t)$.
+>
+> O 4 faz girar; o $e^{-t}$ encolhe até zero.
+>
+> Gira e se aproxima do centro: **espiral estável**.

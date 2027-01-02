@@ -52,9 +52,29 @@ $$
 
 Funciona porque $(a, b)$ é **perpendicular** à reta. É a [projeção](/conceitos/projecao-de-um-vetor-em-outro) disfarçada.
 
+```conta
+De onde vem a fórmula
+F = P - k\,(a, b) | para ir de $P$ à reta, ande na direção perpendicular; falta saber o quanto
+a(x_0 - ka) + b(y_0 - kb) + c = 0 | o pé $F$ tem de caber na equação da reta
+ax_0 + by_0 + c - k(a^2 + b^2) = 0 | abra e junte o que tem $k$
+k = \frac{ax_0 + by_0 + c}{a^2 + b^2} | isole o $k$: é o quanto andar
+P' = P - 2k\,(a, b) | o simétrico está ao dobro da distância
+```
+
 ## O jeito longo, para entender
 
-Reta perpendicular por $P$: $2x - y = -3$. Cruze com $x + 2y = 6$: $F(0, 3)$. Depois $P' = 2F - P = (-1, 1)$ ✓. Dá mais trabalho, e não exige memória.
+```conta
+Perpendicular, cruzamento, dobro
+2x - y = k | o normal $(1, 2)$ virado 90° é $(2, -1)$
+k = 2 \cdot 1 - 5 = -3 | a perpendicular passa por $P = (1, 5)$
+y = 2x + 3 | isole o $y$
+x + 2(2x + 3) = 6 | cruze com $x + 2y = 6$
+5x + 6 = 6 \;\Rightarrow\; x = 0 | junte e resolva
+y = 2 \cdot 0 + 3 = 3 | o pé é $F = (0, 3)$
+P' = 2F - P = (0 - 1,\; 6 - 5) = (-1, 1) | $F$ é o meio entre $P$ e $P'$
+```
+
+Dá mais trabalho, e não exige memória.
 
 > [!nao] Parar no pé
 >
@@ -99,22 +119,48 @@ $x = 2,25$
 
 No ponto ótimo, os dois ângulos com o rio são **iguais**. É a lei da reflexão da luz: ela anda pelo caminho mais rápido. E é assim que se mira na tabela da sinuca: na **imagem** da bola.
 
+```conta
+Onde a linha reta cruza o rio
+\sqrt{(6 - 0)^2 + (-5 - 3)^2} = \sqrt{36 + 64} = 10 | o tamanho do caminho, de $(0, 3)$ a $(6, -5)$
+m = \frac{-5 - 3}{6 - 0} = -\frac{8}{6} = -\frac{4}{3} | a inclinação dele
+y = -\frac{4}{3}x + 3 | sai de $(0, 3)$
+0 = -\frac{4}{3}x + 3 | no rio, $y = 0$
+x = 3 \cdot \frac{3}{4} = 2,25 | o ponto do toque
+\frac{3}{2,25} = \frac{5}{6 - 2,25} = \frac{4}{3} | subida por avanço, dos dois lados do toque: ângulos iguais
+```
+
+Compare com um toque no meio, em $x = 3$: $\sqrt{9 + 9} + \sqrt{9 + 25} \approx 4,24 + 5,83 = 10,07$. Mais longo.
+
 ## Treine
 
 **1.** Simétrico de $(4, 1)$ na reta $y = x$.
 
 > [!resposta] Ver a resposta
 >
-> $(1, 4)$.
+> Na reta $y = x$, as coordenadas trocam de lugar: **$(1, 4)$**.
+>
+> Confira pela fórmula, com $x - y = 0$: $k = \frac{4 - 1}{1 + 1} = 1,5$.
+>
+> $(4, 1) - 3 \cdot (1, -1) = (1, 4)$.
 
 **2.** Simétrico da origem em $3x + 4y = 25$.
 
 > [!resposta] Ver a resposta
 >
-> $k = -1$: pé $(3, 4)$, imagem $(6, 8)$.
+> $$
+> k = \frac{3 \cdot 0 + 4 \cdot 0 - 25}{9 + 16} = -1
+> $$
+>
+> O pé: $(0, 0) + 1 \cdot (3, 4) = (3, 4)$.
+>
+> O simétrico, ao dobro: **$(6, 8)$**.
 
 **3.** Simétrico de $(5, 2)$ na reta $x = 3$.
 
 > [!resposta] Ver a resposta
 >
-> $(1, 2)$.
+> A reta está em pé, então só o $x$ muda.
+>
+> De 5 até 3 são 2 passos; ande mais 2: $x = 1$.
+>
+> **$(1, 2)$**.

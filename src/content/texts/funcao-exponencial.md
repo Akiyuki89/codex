@@ -6,6 +6,13 @@
 >
 > Uma planta dobra de tamanho a cada dia e cobre o lago inteiro em 30 dias. Em que dia ela cobria **metade**? No 29. E no dia 25, cobria só 3%, e ninguém se preocupava. O crescimento exponencial parece inofensivo até quase o último minuto.
 
+```conta
+Volte no tempo, um dia por vez
+\text{dia } 30: \; 1 | o lago inteiro
+\text{dia } 29: \; \frac{1}{2} = 50\% | se dobrou para chegar ao 30, no 29 era a metade
+\text{dia } 25: \; \left(\frac{1}{2}\right)^5 = \frac{1}{32} \approx 3\% | cinco dias antes: cinco metades
+```
+
 ```figura
 titulo: Somar 2 ou multiplicar por 2
 plano: 0 6 0 34
@@ -76,9 +83,13 @@ $$
 
 **Juros compostos.** R\$ 1.000 a 1% ao mês, por 12 meses:
 
-$$
-1000 \cdot 1,01^{12} \approx 1126,83
-$$
+```conta
+Mês a mês, e depois de uma vez
+1000 \cdot 1,01 = 1010 | fim do mês 1
+1010 \cdot 1,01 = 1020,10 | fim do mês 2: os 10 centavos são juros dos juros
+1000 \cdot \underbrace{1,01 \cdot 1,01 \cdots 1,01}_{12} = 1000 \cdot 1,01^{12} | doze meses: doze fatores iguais
+\approx 1000 \cdot 1,12683 = 1126,83 | o saldo no fim do ano
+```
 
 São 12,68% no ano, e não 12%. A diferença são os **juros dos juros**.
 
@@ -96,7 +107,12 @@ $$
 q(t) = 80 \cdot \left(\frac{1}{2}\right)^{\frac{t}{6}}
 $$
 
-Depois de 18 horas, passaram 3 meias-vidas: $80 \to 40 \to 20 \to 10$ mg.
+```conta
+Com números
+t = 18: \; \frac{18}{6} = 3 | o expoente conta quantas meias-vidas passaram
+q(18) = 80 \cdot \left(\frac{1}{2}\right)^3 = 80 \cdot \frac{1}{8} = 10 | é o caminho $80 \to 40 \to 20 \to 10$ mg
+t = 3: \; q(3) = 80 \cdot \left(\frac{1}{2}\right)^{0,5} \approx 80 \cdot 0,707 \approx 56,6 | também vale no meio do caminho
+```
 
 ## O número e
 
@@ -124,19 +140,34 @@ $$
 b^x = e^{x \cdot \ln b}
 $$
 
+```conta
+De onde vem
+b = e^{\ln b} | $\ln b$ é, por definição, o expoente que leva $e$ até $b$
+b^x = \left(e^{\ln b}\right)^x = e^{x \cdot \ln b} | potência de potência: multiplique os expoentes
+2^3 = e^{3 \cdot 0,6931} = e^{2,0794} \approx 8 | teste com $b = 2$ e $x = 3$
+```
+
 ## Resolver equações
 
 **Dá para igualar as bases?** Então iguale os expoentes:
 
-$$
-4^x = 32 \;\Rightarrow\; 2^{2x} = 2^5 \;\Rightarrow\; x = \frac{5}{2}
-$$
+```conta
+Resolver $4^x = 32$
+(2^2)^x = 2^5 | os dois são potências de 2
+2^{2x} = 2^5 | potência de potência
+2x = 5 \Rightarrow x = \frac{5}{2} | bases iguais: iguale os expoentes
+4^{\frac{5}{2}} = (\sqrt{4})^5 = 2^5 = 32 | prova
+```
 
 **Não dá?** Use o logaritmo. Em $3^x = 20$:
 
-$$
-x = \frac{\log 20}{\log 3} \approx 2,727
-$$
+```conta
+Resolver $3^x = 20$
+\log 3^x = \log 20 | aplique o logaritmo nos dois lados
+x \cdot \log 3 = \log 20 | o expoente desce
+x = \frac{\log 20}{\log 3} \approx \frac{1,3010}{0,4771} \approx 2,727 | divida
+3^2 = 9 \quad 3^3 = 27 | faz sentido: o 20 está entre os dois
+```
 
 ## Indo mais fundo: a frase que define tudo
 
@@ -146,7 +177,15 @@ $$
 \frac{f(x + 1)}{f(x)} = \frac{a \cdot b^{x + 1}}{a \cdot b^x} = b
 $$
 
-Isso dá um teste prático. Uma tabela mostra $5, 15, 45, 135$. As diferenças são 10, 30, 90: não é linear. As razões são 3, 3, 3: é $5 \cdot 3^x$.
+Isso dá um teste prático. Uma tabela mostra $5, 15, 45, 135$, para $x = 0, 1, 2, 3$.
+
+```conta
+Linear ou exponencial?
+15 - 5 = 10 \quad 45 - 15 = 30 \quad 135 - 45 = 90 | as diferenças mudam: não é linear
+\frac{15}{5} = 3 \quad \frac{45}{15} = 3 \quad \frac{135}{45} = 3 | as razões são iguais: é exponencial, com $b = 3$
+f(0) = 5 \Rightarrow a = 5 | o valor inicial
+f(x) = 5 \cdot 3^x | confira: $5 \cdot 3^3 = 5 \cdot 27 = 135$
+```
 
 E um aviso sobre o mundo: nada cresce exponencialmente para sempre. O lago acaba, a comida acaba, as pessoas a contagiar acabam. Na prática, a curva se dobra e vira um “S”, a **logística**:
 
@@ -162,16 +201,28 @@ O $L$ é o teto. No começo, ela é quase igual a uma exponencial, e é por isso
 
 > [!resposta] Ver a resposta
 >
-> $50000 \cdot 1,02^{10} \approx 60950$ pessoas.
+> O fator é $1 + 0,02 = 1,02$, aplicado 10 vezes.
+>
+> $1,02^{10} \approx 1,219$.
+>
+> $50000 \cdot 1,219 \approx$ **60.950 pessoas**. Mais que os 60.000 de somar 2% dez vezes.
 
 **2.** Resolva $9^{x - 1} = 27$.
 
 > [!resposta] Ver a resposta
 >
-> $3^{2x - 2} = 3^3$, então $2x - 2 = 3$ e $x = \frac{5}{2}$.
+> Tudo em base 3: $(3^2)^{x - 1} = 3^3$.
+>
+> $3^{2x - 2} = 3^3$, então $2x - 2 = 3$.
+>
+> $2x = 5$: **$x = \frac{5}{2}$**. Prova: $9^{\frac{3}{2}} = 3^3 = 27$.
 
 **3.** Um carro perde 15% do valor por ano. Em quantos anos vale metade?
 
 > [!resposta] Ver a resposta
 >
-> $0,85^t = 0,5$, então $t = \frac{\log 0,5}{\log 0,85} \approx 4,27$ anos.
+> Sobram 85% a cada ano: $V \cdot 0,85^t = 0,5V$. O $V$ se cancela.
+>
+> $0,85^t = 0,5$, então $t \cdot \log 0,85 = \log 0,5$.
+>
+> $t = \frac{\log 0,5}{\log 0,85} \approx \frac{-0,3010}{-0,0706} \approx$ **4,3 anos**.

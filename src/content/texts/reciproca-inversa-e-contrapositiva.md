@@ -29,6 +29,14 @@ tracejado ambar: 5.6 3.7 4.4 2.1
 
 As duas verdes dizem a mesma coisa. As duas amarelas também, entre si: a inversa é a contrapositiva da recíproca.
 
+As quatro em uma tabela só:
+
+$$
+\begin{array}{cc|cccc} P & Q & \text{orig.} & \text{rec.} & \text{inv.} & \text{contr.} \\ \hline \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \\ \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \erro{\text{F}} \\ \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} \\ \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \end{array}
+$$
+
+A coluna da original é igual à da contrapositiva. A da recíproca é igual à da inversa.
+
 ## Um exemplo inteiro
 
 **Original:** se choveu, então a rua molhou. (V)
@@ -37,9 +45,27 @@ As duas verdes dizem a mesma coisa. As duas amarelas também, entre si: a invers
 - **Inversa:** se não choveu, então a rua não molhou. **Não garantido**, pelo mesmo caminhão.
 - **Contrapositiva:** se a rua não molhou, então não choveu. **Certeza.**
 
+**Com números:** se $n$ é múltiplo de 4, então $n$ é par. (V)
+
+```conta
+As três outras frases, testadas no 6
+6 = 2 \cdot 3 | o 6 é par, e não é múltiplo de 4
+\text{recíproca: par} \to \text{múltiplo de 4} | no 6: $V \to F$. **Falsa**
+\text{inversa: não múltiplo de 4} \to \text{ímpar} | no 6: $V \to F$. **Falsa** também
+\text{contrapositiva: ímpar} \to \text{não múltiplo de 4} | 7, 9, 11… nenhum é múltiplo de 4. **Verdadeira**
+```
+
 ## Por que a contrapositiva vale
 
 $P \to Q$ só é falsa com $P$ verdadeira e $Q$ falsa. A contrapositiva $\neg Q \to \neg P$ só é falsa com $\neg Q$ verdadeira e $\neg P$ falsa. É o **mesmo caso**, dito de trás para a frente.
+
+```conta
+O mesmo, trocando símbolos
+\neg Q \to \neg P \equiv \neg\neg Q \lor \neg P | troque a seta pelo “ou”
+\equiv Q \lor \neg P | dois “não” se cancelam
+\equiv \neg P \lor Q | a ordem no “ou” não importa
+\equiv P \to Q | é a original
+```
 
 > [!atencao] Todo mundo cai na recíproca
 >
@@ -59,16 +85,22 @@ $P \to Q$ só é falsa com $P$ verdadeira e $Q$ falsa. A contrapositiva $\neg Q 
 
 > [!resposta] Ver a resposta
 >
-> Se não é brasileiro, então não é paulista.
+> $P$: é paulista. $Q$: é brasileiro. Troque de lugar e negue os dois.
+>
+> Se **não** é brasileiro, então **não** é paulista.
 
 **2.** Dê a recíproca. É verdadeira?
 
 > [!resposta] Ver a resposta
 >
-> Se é brasileiro, então é paulista. **Falsa**.
+> Só troque de lugar: se é brasileiro, então é paulista.
+>
+> **Falsa**: um baiano é brasileiro e não é paulista.
 
 **3.** “Se tem senha errada, não entra.” Ele entrou. O que se conclui?
 
 > [!resposta] Ver a resposta
 >
-> Pela contrapositiva: a senha **não** estava errada.
+> $P$: a senha está errada. $Q$: não entra.
+>
+> Ele entrou: $\neg Q$. Pela contrapositiva, $\neg P$: a senha **não** estava errada.

@@ -49,11 +49,26 @@ A terceira diz: esticar 2 vezes e depois 3 é esticar **6** de uma vez.
 
 ## Por que valem
 
-Porque cada componente é um número comum, e número comum já obedece. A prova da primeira cabe em uma linha:
+Porque cada componente é um número comum, e número comum já obedece. Veja a prova da primeira:
 
-$$
-(a + c,\; b + d) = (c + a,\; d + b)
-$$
+```conta
+A ordem da soma é livre
+\vec{u} + \vec{v} = (a + c,\; b + d) | some componente com componente
+= (c + a,\; d + b) | com números comuns, $a + c = c + a$
+= \vec{v} + \vec{u} | e isso é a soma na outra ordem
+```
+
+E a da distributiva, que é a mais usada:
+
+```conta
+O número entra no parêntese
+k(\vec{u} + \vec{v}) = k\,(a + c,\; b + d) | primeiro a soma
+= (ka + kc,\; kb + kd) | multiplique cada componente: distributiva dos números
+= (ka, kb) + (kc, kd) | separe em duas setas
+= k\vec{u} + k\vec{v} | cada uma é $k$ vezes a seta original
+```
+
+Com números: $2\,[(1, 3) + (4, -1)] = 2\,(5, 2) = (10, 4)$. Pelo outro caminho, $(2, 6) + (8, -2) = (10, 4)$. Igual.
 
 Todas as oito saem desse jeito: abra em componentes e use a regra dos números.
 
@@ -77,9 +92,15 @@ Você fez isso sem pensar, como se fosse $2x + 1 = 7$. Só pôde porque as oito 
 
 ## Simplificar
 
-$$
-3(\vec{u} - 2\vec{v}) + 2(\vec{u} + 3\vec{v}) = 3\vec{u} - 6\vec{v} + 2\vec{u} + 6\vec{v} = 5\vec{u}
-$$
+```conta
+Juntar antes de abrir
+3(\vec{u} - 2\vec{v}) + 2(\vec{u} + 3\vec{v}) | a expressão inteira
+= 3\vec{u} - 6\vec{v} + 2\vec{u} + 6\vec{v} | cada número entra no seu parêntese
+= 3\vec{u} + 2\vec{u} | $-6\vec{v}$ cancela com $+6\vec{v}$
+= 5\vec{u} | junte: 3 setas mais 2 setas iguais
+```
+
+Com $\vec{u} = (1, 2)$ e $\vec{v} = (3, 0)$: $3\,(-5, 2) + 2\,(10, 2) = (-15, 6) + (20, 4) = (5, 10)$, que é $5\,(1, 2)$.
 
 O $\vec{v}$ sumiu antes de alguém abrir as componentes. Simplifique **primeiro**, substitua depois: a conta encolhe.
 
@@ -95,11 +116,15 @@ E a multiplicação de vetor por vetor? Existe, mas não é uma só, e tem regra
 
 Os pontos médios dos lados de **qualquer** quadrilátero formam um paralelogramo. Sejam $A, B, C, D$ os vértices. O lado que vai do meio de $AB$ ao meio de $BC$ é
 
-$$
-\frac{B + C}{2} - \frac{A + B}{2} = \frac{C - A}{2}
-$$
+```conta
+Dois lados opostos da figura dos meios
+\frac{B + C}{2} - \frac{A + B}{2} | chegada menos saída: do meio de $AB$ ao meio de $BC$
+= \frac{B + C - A - B}{2} = \frac{C - A}{2} | o $B$ cancela com o $-B$
+\frac{C + D}{2} - \frac{D + A}{2} | o lado oposto: do meio de $DA$ ao meio de $CD$
+= \frac{C + D - D - A}{2} = \frac{C - A}{2} | o $D$ cancela com o $-D$: deu igual
+```
 
-O lado oposto, do meio de $DA$ ao meio de $CD$, dá $\frac{C + D}{2} - \frac{D + A}{2} = \frac{C - A}{2}$. São **o mesmo vetor**: paralelos e do mesmo tamanho. Pronto, é um paralelogramo. Com régua e ângulos, essa prova ocupa uma página.
+São **o mesmo vetor**: paralelos e do mesmo tamanho. Pronto, é um paralelogramo. Com régua e ângulos, essa prova ocupa uma página.
 
 ## Indo mais fundo: as regras viram a definição
 
@@ -111,16 +136,28 @@ Matemáticos notaram que essas oito regras também valem para polinômios, para 
 
 > [!resposta] Ver a resposta
 >
-> $3\vec{u} + 2\vec{v}$. O menos troca os dois sinais.
+> O menos entra no parêntese e troca os dois sinais: $4\vec{u} - \vec{u} + 2\vec{v}$.
+>
+> $4\vec{u} - \vec{u} = 3\vec{u}$.
+>
+> **$3\vec{u} + 2\vec{v}$**.
 
 **2.** Ache $\vec{x}$: $3\vec{x} - (2, 1) = (4, 8)$.
 
 > [!resposta] Ver a resposta
 >
-> $3\vec{x} = (6, 9)$, então $\vec{x} = (2, 3)$.
+> Passe $(2, 1)$ somando: $3\vec{x} = (4 + 2,\; 8 + 1) = (6, 9)$.
+>
+> Divida por 3: **$\vec{x} = (2, 3)$**.
+>
+> Confira: $(6, 9) - (2, 1) = (4, 8)$.
 
 **3.** Se $\vec{u} + \vec{v} + \vec{w} = \vec{0}$, com $\vec{u} = (1, 5)$ e $\vec{v} = (3, -2)$, quem é $\vec{w}$?
 
 > [!resposta] Ver a resposta
 >
-> $-(\vec{u} + \vec{v}) = (-4, -3)$.
+> Isole: $\vec{w} = -(\vec{u} + \vec{v})$.
+>
+> $\vec{u} + \vec{v} = (1 + 3,\; 5 - 2) = (4, 3)$.
+>
+> Troque os sinais: **$\vec{w} = (-4, -3)$**.

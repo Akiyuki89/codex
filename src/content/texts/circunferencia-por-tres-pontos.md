@@ -60,6 +60,19 @@ $$
 (x - 3)^2 + (y - 1)^2 = 10
 $$
 
+O passo 2 merece a conta inteira:
+
+```conta
+A mediatriz de $A = (0, 0)$ e $C = (2, 4)$
+\left(\frac{0 + 2}{2},\; \frac{0 + 4}{2}\right) = (1, 2) | o meio de $AC$
+\overrightarrow{AC} = (2, 4) | a seta é perpendicular à mediatriz: dá os coeficientes
+2x + 4y + c = 0 | a forma geral da reta
+2 \cdot 1 + 4 \cdot 2 + c = 0 \;\Rightarrow\; c = -10 | o meio tem de caber
+x + 2y = 5 | divida tudo por 2
+3 + 2y = 5 \;\Rightarrow\; y = 1 | cruze com $x = 3$: o centro é $(3, 1)$
+r^2 = (3 - 0)^2 + (1 - 0)^2 = 10 | distância do centro até $A$, ao quadrado
+```
+
 Teste $C$: $1 + 9 = 10$. Certo.
 
 A [mediatriz](/conceitos/mediatriz-e-bissetriz) reúne quem está à mesma distância de dois pontos. No cruzamento de duas delas, está-se à mesma distância dos **três**. A terceira mediatriz passa ali também, de graça.
@@ -68,9 +81,15 @@ A [mediatriz](/conceitos/mediatriz-e-bissetriz) reúne quem está à mesma dist�
 
 Ponha cada ponto em $x^2 + y^2 + Dx + Ey + F = 0$:
 
-- $A$: $F = 0$;
-- $B$: $36 + 6D + F = 0$, então $D = -6$;
-- $C$: $20 + 2D + 4E + F = 0$, então $E = -2$.
+```conta
+Três pontos, três equações
+0 + 0 + 0 + 0 + F = 0 | o ponto $A = (0, 0)$: então $F = 0$
+36 + 0 + 6D + 0 = 0 | o ponto $B = (6, 0)$
+D = -6 | passe o 36 e divida por 6
+4 + 16 + 2D + 4E = 0 | o ponto $C = (2, 4)$
+20 - 12 + 4E = 0 | troque o $D$ por $-6$
+E = -2 | $4E = -8$, dividido por 4
+```
 
 Deu $x^2 + y^2 - 6x - 2y = 0$: a mesma. As contas são de **primeiro grau**, e por isso é o caminho preferido dos programas.
 
@@ -92,6 +111,15 @@ Se o triângulo tem ângulo reto, o centro é o **meio da hipotenusa**, e a hipo
 
 O contrário também vale: de qualquer ponto de uma meia circunferência, vê-se o diâmetro em ângulo **reto**. É o teorema de Tales sobre o semicírculo, conhecido há 2.500 anos.
 
+```conta
+Por que o ângulo é reto
+A = (-r, 0) \qquad B = (r, 0) | as pontas do diâmetro, com o centro na origem
+P = (x, y) \text{ com } x^2 + y^2 = r^2 | um ponto qualquer da curva
+\overrightarrow{PA} \cdot \overrightarrow{PB} = (-r - x)(r - x) + (-y)(-y) | as setas de $P$ até as pontas
+= x^2 - r^2 + y^2 | abra: $(-r - x)(r - x) = -(r + x)(r - x) = -(r^2 - x^2)$
+= r^2 - r^2 = 0 | $x^2 + y^2 = r^2$: produto zero, ângulo **reto**
+```
+
 ## Por fora e por dentro
 
 | | Circunscrita | Inscrita |
@@ -101,7 +129,35 @@ O contrário também vale: de qualquer ponto de uma meia circunferência, vê-se
 | Nome do centro | circuncentro | incentro |
 | Raio | $\frac{abc}{4 \cdot \text{Área}}$ | $\frac{2 \cdot \text{Área}}{a + b + c}$ |
 
-$a$, $b$ e $c$ são os lados. No triângulo 6, 8, 10, de área 24: por fora, $\frac{480}{96} = 5$; por dentro, $\frac{48}{24} = 2$.
+A fórmula do raio de dentro sai de somar três triângulos. Ligue o incentro aos três vértices:
+
+```conta
+De onde vem o raio inscrito
+\text{Área} = \frac{a\,r}{2} + \frac{b\,r}{2} + \frac{c\,r}{2} | cada pedaço tem um lado como base e a mesma altura $r$
+\text{Área} = \frac{(a + b + c)\,r}{2} | ponha $\frac{r}{2}$ em evidência
+2 \cdot \text{Área} = (a + b + c)\,r | multiplique por 2
+r = \frac{2 \cdot \text{Área}}{a + b + c} | divida pela soma dos lados
+```
+
+A do raio de fora usa o [seno](/conceitos/lei-dos-senos):
+
+```conta
+De onde vem o raio circunscrito
+\frac{c}{\operatorname{sen} C} = 2R | a lei dos senos: lado dividido pelo seno do ângulo em frente é o diâmetro
+\operatorname{sen} C = \frac{c}{2R} | isole o seno
+\text{Área} = \frac{a\,b\operatorname{sen} C}{2} | a área por dois lados e o ângulo entre eles
+\text{Área} = \frac{abc}{4R} | troque o seno
+R = \frac{abc}{4 \cdot \text{Área}} | troque $R$ e a área de lugar
+```
+
+$a$, $b$ e $c$ são os lados.
+
+```conta
+No triângulo de lados 6, 8 e 10
+\text{Área} = \frac{6 \cdot 8}{2} = 24 | $36 + 64 = 100$: é retângulo, e os catetos são base e altura
+R = \frac{6 \cdot 8 \cdot 10}{4 \cdot 24} = \frac{480}{96} = 5 | por fora: metade da hipotenusa
+r = \frac{2 \cdot 24}{6 + 8 + 10} = \frac{48}{24} = 2 | por dentro
+```
 
 ## Indo mais fundo
 
@@ -113,16 +169,30 @@ Unir uma nuvem de pontos em triângulos, de modo que o círculo de cada triângu
 
 > [!resposta] Ver a resposta
 >
-> Ângulo reto na origem: centro $(2, 1)$, $r^2 = 5$.
+> O ângulo em $(0, 0)$ é reto, então a hipotenusa vai de $(4, 0)$ a $(0, 2)$.
+>
+> O centro é o meio dela: $(2, 1)$.
+>
+> $r^2 = 2^2 + 1^2 = 5$.
+>
+> **$(x - 2)^2 + (y - 1)^2 = 5$**.
 
 **2.** Existe círculo por $(0, 0)$, $(1, 2)$, $(3, 6)$?
 
 > [!resposta] Ver a resposta
 >
-> $1 \cdot 6 - 2 \cdot 3 = 0$: alinhados. **Não.**
+> Teste o alinhamento com a conta em xis: $1 \cdot 6 - 2 \cdot 3 = 0$.
+>
+> Deu zero: estão na mesma reta.
+>
+> **Não** existe.
 
 **3.** Raio do círculo por fora do triângulo 3, 4, 5.
 
 > [!resposta] Ver a resposta
 >
-> Metade da hipotenusa: $2,5$.
+> $3^2 + 4^2 = 25 = 5^2$: é retângulo.
+>
+> O diâmetro é a hipotenusa, 5, e o raio é a metade: **2,5**.
+>
+> Pela fórmula: $\frac{3 \cdot 4 \cdot 5}{4 \cdot 6} = \frac{60}{24} = 2,5$.

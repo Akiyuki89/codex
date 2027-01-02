@@ -53,6 +53,18 @@ $$
 d(v) = \min_{u} \big( d(u) + w(u, v) \big), \quad d(s) = 0
 $$
 
+Na rede da praia, comece de P, que vale 0:
+
+```conta
+A fórmula, cidade por cidade
+d(B) = \min(0 + 5, \; d(C) + 2) | os vizinhos de B do lado da praia: P e C
+d(C) = \min(0 + 8, \; d(B) + 2) | os de C: P e B
+d(B) = 5 | $d(C)$ é ao menos 2, e por C seriam $8 + 2 = 10$: ganha o direto
+d(C) = \min(8, \; 5 + 2) = 7 | por B sai mais barato que o direto
+d(A) = \min(4 + 5, \; 3 + 7) | por B ou por C
+d(A) = \min(9, 10) = 9 | a rota é $A, B, P$
+```
+
 ## Sem pesos: ondas
 
 Se toda aresta vale 1, comece em $s$. Os vizinhos estão a 1. Os vizinhos deles ainda sem número, a 2. E assim por diante, como a onda de uma pedra na água. É a **busca em largura**.
@@ -68,6 +80,18 @@ Se toda aresta vale 1, comece em $s$. Os vizinhos estão a 1. Os vizinhos deles 
 | Sem ciclos (DAG) | uma passada, em ordem |
 
 **Bellman-Ford:** repita $n - 1$ vezes “para toda aresta, veja se ela melhora alguém”. Se na $n$-ésima ainda melhorar, há um **ciclo negativo**.
+
+Um exemplo com 4 vértices e um peso negativo. As setas, na ordem em que serão olhadas: $A \to C$ (1), $B \to A$ ($-3$), $S \to A$ (4), $S \to B$ (5).
+
+```conta
+Três rodadas
+S = 0, \quad A = B = C = \infty | o começo
+A = 4, \quad B = 5 | 1ª rodada: só as setas que saem de S ajudam
+C = 4 + 1 = 5 | 2ª rodada: $A \to C$
+A = 5 - 3 = 2 | ainda na 2ª: por B, o A melhorou
+C = 2 + 1 = 3 | 3ª rodada: o C aproveita o A novo
+A = 2, \; B = 5, \; C = 3 | uma 4ª rodada não muda nada: não há ciclo negativo
+```
 
 > [!atencao] Ciclo negativo
 >
@@ -87,16 +111,24 @@ Se toda aresta vale 1, comece em $s$. Os vizinhos estão a 1. Os vizinhos deles 
 
 > [!resposta] Ver a resposta
 >
-> $\min(9, 1 + 7) = 8$
+> C continua a 7 de P.
+>
+> Por B: $4 + 5 = 9$. Por C: $1 + 7 = 8$.
+>
+> $\min(9, 8) =$ **8**
 
 **2.** Em um tabuleiro, o cavalo vai de uma casa a outra no mínimo de lances. Que método?
 
 > [!resposta] Ver a resposta
 >
 > **Ondas**: cada lance vale 1.
+>
+> Casas a 1 lance, depois as novas a 2, depois a 3, até chegar à desejada.
 
 **3.** A melhor rota de X a Z passa por Y e custa 20. O trecho X–Y dela custa 12. Pode haver rota de X a Y por 11?
 
 > [!resposta] Ver a resposta
 >
-> **Não**: a de Z cairia para 19.
+> Se houvesse, trocando o trecho, a rota até Z cairia para $20 - 12 + 11 = 19$.
+>
+> Mas 20 era o mínimo. **Não**.

@@ -152,28 +152,31 @@ export function SidebarNav({ collapsible = false, onNavigate }: SidebarNavProps)
                 </div>
                 {area.items.length > 0 && (
                   <div id={listId} hidden={!isOpen}>
-                    <ul className={`mt-1 mb-2 ml-[19px] border-l border-linha pl-[13px] ${onlyExpanded}`}>
-                      {area.items.map((item) => {
-                        const isActive = item.href === place.item;
-                        return (
-                          <li key={item.href}>
-                            <Link
-                              href={item.href}
-                              onClick={onNavigate}
-                              aria-current={pathname === item.href ? "page" : undefined}
-                              data-atual={isActive || undefined}
-                              className={`relative flex h-10 items-center xl:h-9 rounded-lg px-[10px] text-[14.5px] hover:bg-superficie-2 ${
-                                isActive
-                                  ? "font-semibold text-verde before:absolute before:inset-y-2 before:-left-[14px] before:w-0.5 before:rounded-full before:bg-verde"
-                                  : "text-texto-2 hover:text-texto"
-                              }`}
-                            >
-                              {item.label}
-                            </Link>
-                          </li>
-                        );
-                      })}
-                    </ul>
+                    {/* Só a área aberta entra na página: as outras somavam 15 KB em cada uma. */}
+                    {isOpen && (
+                      <ul className={`mt-1 mb-2 ml-[19px] border-l border-linha pl-[13px] ${onlyExpanded}`}>
+                        {area.items.map((item) => {
+                          const isActive = item.href === place.item;
+                          return (
+                            <li key={item.href}>
+                              <Link
+                                href={item.href}
+                                onClick={onNavigate}
+                                aria-current={pathname === item.href ? "page" : undefined}
+                                data-atual={isActive || undefined}
+                                className={`relative flex h-10 items-center xl:h-9 rounded-lg px-[10px] text-[14.5px] hover:bg-superficie-2 ${
+                                  isActive
+                                    ? "font-semibold text-verde before:absolute before:inset-y-2 before:-left-[14px] before:w-0.5 before:rounded-full before:bg-verde"
+                                    : "text-texto-2 hover:text-texto"
+                                }`}
+                              >
+                                {item.label}
+                              </Link>
+                            </li>
+                          );
+                        })}
+                      </ul>
+                    )}
                   </div>
                 )}
               </li>

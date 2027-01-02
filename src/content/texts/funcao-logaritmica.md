@@ -44,6 +44,14 @@ $$
 \log_2 8 = 3 \qquad \log_2 1 = 0 \qquad \log_2 \frac{1}{8} = -3
 $$
 
+```conta
+As três, pela definição
+\log_2 8 = 3 | porque $2^3 = 8$
+\log_2 1 = 0 | porque $2^0 = 1$
+\log_2 \frac{1}{8} = -3 | porque $2^{-3} = \frac{1}{2^3} = \frac{1}{8}$
+\log_2 6 \approx 2,585 | entre 2 e 3, porque 6 está entre $2^2 = 4$ e $2^3 = 8$
+```
+
 ```figura
 titulo: Mexa na base
 plano: -1 9 -4 4
@@ -76,8 +84,10 @@ O primeiro degrau custou 1 passo. O quinto custou 16.
 O que está dentro do log precisa ser **positivo**. Em $f(x) = \log(6 - 2x)$:
 
 $$
-6 - 2x > 0 \quad\Rightarrow\quad x < 3
+6 - 2x > 0 \quad\Rightarrow\quad 6 > 2x \quad\Rightarrow\quad x < 3
 $$
+
+Com $x = 2$, $\log 2$ existe. Com $x = 3$, seria $\log 0$. Com $x = 4$, $\log(-2)$. Os dois últimos não existem.
 
 ## Equações com logaritmo
 
@@ -99,6 +109,15 @@ $x^2 - 2x - 8 = 0$ dá $x = 4$ ou $x = -2$.
 
 $x = -2$ exigiria $\log_2(-2)$, que não existe. Só vale $x = 4$. De fato, $\log_2 4 + \log_2 2 = 2 + 1 = 3$.
 
+```conta
+Os passos, abertos
+\log_2 x + \log_2(x - 2) = \log_2[x(x - 2)] | soma de logs é log do produto
+\log_2[x(x - 2)] = 3 \Leftrightarrow x(x - 2) = 2^3 | a definição de logaritmo
+x^2 - 2x - 8 = 0 | abra e passe o 8
+\Delta = 4 + 32 = 36 \Rightarrow x = \frac{2 \pm 6}{2} | Bhaskara
+x = 4 \text{ ou } \erro{x = -2} | só o 4 deixa $x$ e $x - 2$ positivos
+```
+
 > [!nao] Pular a conferência
 >
 > Juntar os logaritmos **alarga** o domínio: o produto $x(x - 2)$ é positivo também quando os dois fatores são negativos. Surgem respostas falsas. Conferir faz parte da solução.
@@ -113,11 +132,23 @@ Em um gráfico comum, uma formiga e uma baleia não cabem juntas. Na **escala lo
 - **pH:** $-\log [\text{H}^+]$. O sinal de menos faz o ácido, com mais íons, ter pH **menor**.
 - **Terremotos:** um ponto a mais na magnitude é uma onda dez vezes maior, com cerca de 32 vezes mais energia.
 
+```conta
+Os números da lista
+90 - 80 = 10 = 10\log\frac{I_2}{I_1} | dois sons com 10 dB de diferença
+\log\frac{I_2}{I_1} = 1 \Rightarrow \frac{I_2}{I_1} = 10^1 = 10 | dez vezes mais energia
+10\log 2 \approx 10 \cdot 0,301 = 3,01 | dobrar a energia soma cerca de 3 dB
+-\log 10^{-4} = 4 \qquad -\log 10^{-5} = 5 | pH: dez vezes mais íons dá um ponto **a menos**
+```
+
 Nessa escala, uma exponencial vira uma **reta**. Aplique o log em $y = a \cdot b^x$:
 
-$$
-\log y = \log a + x \cdot \log b
-$$
+```conta
+A curva que vira reta
+\log y = \log(a \cdot b^x) | log dos dois lados
+= \log a + \log b^x | produto vira soma
+\log y = \log a + x \cdot \log b | o expoente desce: é a forma $B + Ax$
+5, 50, 500: \; 0,7 \quad 1,7 \quad 2,7 | os logs de $5 \cdot 10^x$ sobem 1 por passo: uma reta
+```
 
 É a equação de uma reta com inclinação $\log b$. Assim se descobre se um crescimento é mesmo exponencial: em papel logarítmico, os pontos se alinham.
 
@@ -133,7 +164,7 @@ area lilas: 1/x 1 3 | ln 3 @ 1.8 0.25
 curva verde: 1/x 0.38 5 | 1/t @ 0.95 1.8
 ```
 
-Isso explica a regra do produto. A área de 1 a $ab$ é a de 1 a $a$ mais a de $a$ a $ab$. E a segunda é igual à de 1 a $b$: ela é $a$ vezes mais larga e $a$ vezes mais baixa. Portanto, $\ln(ab) = \ln a + \ln b$. No Cálculo, essa área é a primeira integral famosa.
+Isso explica a regra do produto. A área de 1 a $ab$ é a de 1 a $a$ mais a de $a$ a $ab$. E a segunda é igual à de 1 a $b$: ela é $a$ vezes mais larga e $a$ vezes mais baixa. Portanto, $\ln(ab) = \ln a + \ln b$. Com números: $\ln 6 \approx 1,792$, e $\ln 2 + \ln 3 \approx 0,693 + 1,099 = 1,792$. No Cálculo, essa área é a primeira integral famosa.
 
 ## Treine
 
@@ -141,16 +172,28 @@ Isso explica a regra do produto. A área de 1 a $ab$ é a de 1 a $a$ mais a de $
 
 > [!resposta] Ver a resposta
 >
-> $x^2 > 9$, então $x < -3$ ou $x > 3$.
+> O de dentro é positivo: $x^2 - 9 > 0$.
+>
+> Fatore: $(x + 3)(x - 3) > 0$, com raízes $-3$ e 3.
+>
+> A curva sorri, então é positiva **fora** delas: **$x < -3$ ou $x > 3$**.
 
 **2.** Resolva $\ln(2x - 1) = 0$.
 
 > [!resposta] Ver a resposta
 >
-> $2x - 1 = e^0 = 1$, então $x = 1$.
+> O $\ln$ tem base $e$: $2x - 1 = e^0$.
+>
+> $e^0 = 1$, então $2x = 2$.
+>
+> **$x = 1$**. Prova: $\ln(2 - 1) = \ln 1 = 0$.
 
 **3.** Um som tem 60 dB. Quantas vezes mais energia tem um de 90 dB?
 
 > [!resposta] Ver a resposta
 >
-> São 30 dB a mais, três vezes dez: $10^3 = 1000$ vezes.
+> São $90 - 60 = 30$ dB a mais.
+>
+> $10\log\frac{I_2}{I_1} = 30$, então $\log\frac{I_2}{I_1} = 3$.
+>
+> $\frac{I_2}{I_1} = 10^3$ = **1000 vezes**.

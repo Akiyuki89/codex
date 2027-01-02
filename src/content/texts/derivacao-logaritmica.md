@@ -20,35 +20,29 @@ ponto lilas: 2 4 | (2, 4) @ 1.6 4.2
 
 **Derive $y = x^x$.** Nenhuma regra direta serve. A da potência exige expoente fixo. A da exponencial, base fixa.
 
-### 1. Tire o ln
+```conta
+Quatro passos para $x^x$
+\ln y = \ln x^x = x\ln x | logaritmo dos dois lados: o expoente desce
+\frac{y'}{y} = (x\ln x)' | à esquerda, a derivada implícita de $\ln y$
+\frac{y'}{y} = 1 \cdot \ln x + x \cdot \frac{1}{x} = \ln x + 1 | à direita, regra do produto
+y' = y(\ln x + 1) | multiplique por $y$
+y' = x^x(\ln x + 1) | troque $y$ pelo que ele é
+x = 2: \; 4(0,693 + 1) \approx 6,77 | usando em $x = 2$
+```
 
-$\ln y = \ln x^x = x\ln x$
-
-### 2. Derive os dois lados
-
-$\frac{y'}{y} = \ln x + 1$
-
-### 3. Isole
-
-$y' = y(\ln x + 1)$
-
-### 4. Volte
-
-$y' = x^x(\ln x + 1)$
-
-O $\frac{y'}{y}$ é a derivada [implícita](/conceitos/derivacao-implicita) de $\ln y$.
+O $\frac{y'}{y}$ vem da [derivação implícita](/conceitos/derivacao-implicita): $\ln y$ tem $y$ dentro, e a cadeia traz o $y'$.
 
 ## O caso confortável: muita coisa multiplicada
 
 **Derive $y = \frac{x^3 \sqrt{x + 1}}{(2x + 5)^4}$.** Por produto, quociente e cadeia, seria uma página. Com logaritmo:
 
-$$
-\ln y = 3\ln x + \frac{1}{2}\ln(x + 1) - 4\ln(2x + 5)
-$$
-
-$$
-\frac{y'}{y} = \frac{3}{x} + \frac{1}{2(x + 1)} - \frac{8}{2x + 5}
-$$
+```conta
+Desmontar, derivar as peças, montar
+\ln y = \ln x^3 + \ln(x + 1)^{\frac{1}{2}} - \ln(2x + 5)^4 | produto vira soma; divisão vira diferença
+= 3\ln x + \frac{1}{2}\ln(x + 1) - 4\ln(2x + 5) | os expoentes descem
+\frac{y'}{y} = \frac{3}{x} + \frac{1}{2(x + 1)} - 4 \cdot \frac{2}{2x + 5} | derive cada peça; na última, o de dentro tem derivada 2
+y' = \frac{x^3\sqrt{x + 1}}{(2x + 5)^4}\left(\frac{3}{x} + \frac{1}{2(x + 1)} - \frac{8}{2x + 5}\right) | multiplique por $y$
+```
 
 Multiplique por $y$, e está pronto. Não precisa juntar tudo.
 
@@ -63,11 +57,12 @@ Multiplique por $y$, e está pronto. Não precisa juntar tudo.
 
 ## Outro exemplo
 
-**$y = x^{\operatorname{sen} x}$.** $\ln y = \operatorname{sen} x \cdot \ln x$. Pelo produto:
-
-$$
-y' = x^{\operatorname{sen} x}\left(\cos x \ln x + \frac{\operatorname{sen} x}{x}\right)
-$$
+```conta
+Derivar $y = x^{\operatorname{sen} x}$
+\ln y = \sen x \cdot \ln x | o expoente desce
+\frac{y'}{y} = \cos x \cdot \ln x + \sen x \cdot \frac{1}{x} | produto, à direita
+y' = x^{\sen x}\left(\cos x\ln x + \frac{\sen x}{x}\right) | multiplique por $y$
+```
 
 > [!nao] Esquecer de multiplicar por y no fim
 >
@@ -91,7 +86,7 @@ $$
 
 Uma cidade de 1 milhão que ganha 10 mil pessoas por ano e outra de 100 mil que ganha as mesmas 10 mil têm o mesmo $y'$. Mas uma cresce **1%**, e a outra, **10%**. A derivada logarítmica enxerga a diferença.
 
-Ela também mede a **sensibilidade** de uma fórmula. Com $V = \frac{4}{3}\pi r^3$, $\ln V = \text{constante} + 3\ln r$. Logo, um erro de 1% no raio vira cerca de **3%** no volume. O expoente é o amplificador do erro.
+Ela também mede a **sensibilidade** de uma fórmula. Com $V = \frac{4}{3}\pi r^3$, $\ln V = \text{constante} + 3\ln r$. Derivando em relação a $r$: $\frac{V'}{V} = \frac{3}{r}$. Logo, um erro de 1% no raio vira cerca de **3%** no volume. De fato, $1,01^3 = 1,0303$. O expoente é o amplificador do erro.
 
 ## Treine
 
@@ -99,16 +94,26 @@ Ela também mede a **sensibilidade** de uma fórmula. Com $V = \frac{4}{3}\pi r^
 
 > [!resposta] Ver a resposta
 >
-> $\ln y = 2x\ln x$, então $y' = x^{2x}(2\ln x + 2)$.
+> $\ln y = 2x\ln x$. Derive: $\frac{y'}{y} = 2 \cdot \ln x + 2x \cdot \frac{1}{x} = 2\ln x + 2$.
+>
+> Multiplique por $y$: **$y' = x^{2x}(2\ln x + 2)$**.
 
 **2.** Derive $y = (x + 1)(x + 2)(x + 3)$ com logaritmo.
 
 > [!resposta] Ver a resposta
 >
-> $y' = y\left(\frac{1}{x + 1} + \frac{1}{x + 2} + \frac{1}{x + 3}\right)$.
+> $\ln y = \ln(x + 1) + \ln(x + 2) + \ln(x + 3)$. Cada peça tem derivada 1 dividido por ela.
+>
+> $$
+> y' = y\left(\frac{1}{x + 1} + \frac{1}{x + 2} + \frac{1}{x + 3}\right)
+> $$
+>
+> Confira em $x = 0$: $6\left(1 + \frac{1}{2} + \frac{1}{3}\right) = 6 + 3 + 2 = 11$.
 
 **3.** O lado de um quadrado é medido com erro de 2%. Qual é o erro aproximado na área?
 
 > [!resposta] Ver a resposta
 >
-> O expoente é 2: cerca de **4%**.
+> $A = \ell^2$, então $\ln A = 2\ln \ell$: o erro é multiplicado pelo expoente, 2.
+>
+> $2 \cdot 2\%$ = cerca de **4%**. De fato, $1,02^2 = 1,0404$.

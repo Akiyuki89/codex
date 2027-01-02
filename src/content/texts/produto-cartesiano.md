@@ -59,6 +59,14 @@ $$
 
 É o [princípio da contagem](/conceitos/principio-da-contagem) com nome de batismo. Com 3 camisas e 4 calças, $3 \cdot 4 = 12$ visuais.
 
+```conta
+Contar os pares de $\{1, 2, 3\} \times \{x, y\}$
+(1, x),\; (1, y) | os pares que começam com 1: um para cada elemento do segundo
+(2, x),\; (2, y) | os que começam com 2
+(3, x),\; (3, y) | os que começam com 3
+2 + 2 + 2 = 3 \cdot 2 = 6 | três linhas de dois: $m$ vezes $n$
+```
+
 > [!atencao] Quase nunca dá para trocar
 >
 > $A \times B$ e $B \times A$ têm o mesmo **tamanho**, mas pares diferentes: $(1, x)$ não é $(x, 1)$.
@@ -83,16 +91,20 @@ $A \times \varnothing = \varnothing$. Sem calça, não há visual, por mais cami
 
 > [!resposta] Ver a resposta
 >
-> $3 \cdot 2 = 6$
+> Cada um dos 3 números faz par com 2 letras: $3 \cdot 2 =$ **$6$**.
 
 **2.** Liste $\{0, 1\} \times \{0, 1\}$.
 
 > [!resposta] Ver a resposta
 >
-> $(0, 0), (0, 1), (1, 0), (1, 1)$: as linhas de uma tabela-verdade.
+> Com 0 na frente: $(0, 0), (0, 1)$. Com 1 na frente: $(1, 0), (1, 1)$.
+>
+> São $2 \cdot 2 = 4$, as linhas de uma tabela-verdade.
 
 **3.** $|A \times A| = 49$. Quanto é $|A|$?
 
 > [!resposta] Ver a resposta
 >
-> **7**
+> $|A| \cdot |A| = 49$, e $7 \cdot 7 = 49$.
+>
+> **$7$** elementos.

@@ -41,6 +41,16 @@ $\log_2 8 = 3$
 
 $d = 2 < 3 = c$: ganham as folhas. $T(n) = \Theta(n^3)$
 
+```conta
+Confira somando os andares, com $n = 8$
+1 \cdot 8^2 = 64 | andar 0: um problema de tamanho 8
+8 \cdot 4^2 = 128 | andar 1: oito de tamanho 4
+64 \cdot 2^2 = 256 | andar 2: 64 de tamanho 2
+512 \cdot 1^2 = 512 | andar 3: $8^3 = 512$ **folhas**
+64 + 128 + 256 + 512 = 960 | as folhas são mais da metade do total
+960 < 2 \cdot 8^3 = 1.024 | o total fica entre $n^3$ e $2n^3$
+```
+
 ## Uma coleção
 
 | Recorrência | $c$ e $d$ | Resposta |
@@ -58,11 +68,42 @@ A última é o truque de Strassen para multiplicar matrizes com 7 produtos em ve
 
 O andar $k$ tem $a^k$ problemas de tamanho $\frac{n}{b^k}$, cada um custando $\left(\frac{n}{b^k}\right)^d$. O andar inteiro:
 
-$$
-n^d \left( \frac{a}{b^d} \right)^k
-$$
+```conta
+O custo do andar $k$
+a^k \cdot \left(\frac{n}{b^k}\right)^d | quantos problemas, vezes o custo de cada um
+= a^k \cdot \frac{n^d}{(b^k)^d} | o expoente vale para cima e para baixo
+= a^k \cdot \frac{n^d}{(b^d)^k} | trocar a ordem dos expoentes não muda: $b^{kd}$
+= n^d \left(\frac{a}{b^d}\right)^k | junte as duas potências de $k$
+```
 
 É uma progressão geométrica de razão $\frac{a}{b^d}$. Razão **maior** que 1: cresce, ganha o último andar, com $a^{\log_b n} = n^{\log_b a}$ folhas. Razão **1**: tudo igual, vezes o número de andares. Razão **menor** que 1: ganha o primeiro. São os três casos.
+
+```conta
+A razão decide, e ela compara $c$ com $d$
+\frac{a}{b^d} > 1 | os andares crescem
+a > b^d | multiplique por $b^d$
+\log_b a > d | tire o $\log_b$ dos dois lados
+c > d | é o caso das **folhas**; com $=$ e $<$, saem os outros dois
+```
+
+```conta
+Quantas são as folhas
+k = \log_b n | o número de cortes até o tamanho 1
+a^{\log_b n} | cada corte multiplica por $a$
+\log_b\!\left(a^{\log_b n}\right) = \log_b n \cdot \log_b a | tire o $\log_b$ de uma
+\log_b\!\left(n^{\log_b a}\right) = \log_b a \cdot \log_b n | e da outra: o mesmo valor
+a^{\log_b n} = n^{\log_b a} = n^c | logs iguais, números iguais
+```
+
+Os outros dois casos, com $n = 8$:
+
+```conta
+Empate e raiz
+2T(n/2) + n: \; 8 + 8 + 8 + 8 | razão $\frac{2}{2^1} = 1$: todos iguais
+= 8 \cdot 4 = 32 | um andar vezes o número de andares
+2T(n/2) + n^2: \; 64 + 32 + 16 + 8 | razão $\frac{2}{2^2} = \frac12$: encolhem
+= 120 < 2 \cdot 64 | menos que **o dobro do primeiro**: a raiz manda
+```
 
 ## Quando ele não serve
 
@@ -81,16 +122,28 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $c = 2 > 1$: $\Theta(n^2)$
+> $a = 9$, $b = 3$, $d = 1$.
+>
+> $c = \log_3 9 = 2$, porque $3^2 = 9$.
+>
+> $d = 1 < 2$: folhas. **$\Theta(n^2)$**
 
 **2.** $T(n) = T(n/2) + n$?
 
 > [!resposta] Ver a resposta
 >
-> $c = 0 < 1$: $\Theta(n)$
+> $a = 1$, $b = 2$, $d = 1$.
+>
+> $c = \log_2 1 = 0$, porque $2^0 = 1$.
+>
+> $d = 1 > 0$: raiz. **$\Theta(n)$**
 
 **3.** $T(n) = 4T(n/2) + n^2$?
 
 > [!resposta] Ver a resposta
 >
-> $c = 2 = d$: $\Theta(n^2 \log n)$
+> $a = 4$, $b = 2$, $d = 2$.
+>
+> $c = \log_2 4 = 2$, igual ao $d$: empate.
+>
+> **$\Theta(n^2 \log n)$**

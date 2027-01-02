@@ -31,11 +31,52 @@ $$
 \int_0^2 x^2\, dx = \int_0^2 t^2\, dt = \frac{8}{3}
 $$
 
+## A conta pela definição
+
+Por trás do símbolo há uma soma: corte em $n$ tiras, some as áreas e deixe $n$ crescer. Vamos fazer isso **inteiro** uma vez, com $\int_0^2 x^2\, dx$.
+
+```conta
+Montar a soma das tiras
+\Delta x = \frac{2 - 0}{n} = \frac{2}{n} | a largura de cada tira: o intervalo dividido em $n$
+x_i = i \cdot \frac{2}{n} | a beirada direita da tira número $i$
+f(x_i) = \left(\frac{2i}{n}\right)^2 = \frac{4i^2}{n^2} | a altura da tira: eleve ao quadrado
+f(x_i)\,\Delta x = \frac{4i^2}{n^2} \cdot \frac{2}{n} = \frac{8i^2}{n^3} | altura vezes largura
+S_n = \frac{8}{n^3}\left(1^2 + 2^2 + \cdots + n^2\right) | some todas; $\frac{8}{n^3}$ não depende de $i$ e sai
+```
+
+A soma dos quadrados tem fórmula: $1^2 + 2^2 + \cdots + n^2 = \frac{n(n+1)(2n+1)}{6}$.
+
+```conta
+Deixar as tiras infinitamente finas
+S_n = \frac{8}{n^3} \cdot \frac{n(n+1)(2n+1)}{6} | troque a soma dos quadrados pela fórmula
+= \frac{4}{3} \cdot \frac{n}{n} \cdot \frac{n+1}{n} \cdot \frac{2n+1}{n} | $\frac{8}{6} = \frac{4}{3}$; dê um $n$ de baixo para cada fator
+= \frac{4}{3}\left(1 + \frac{1}{n}\right)\left(2 + \frac{1}{n}\right) | divida cada fator por $n$
+\lim_{n \to \infty} S_n = \frac{4}{3} \cdot 1 \cdot 2 = \frac{8}{3} | com $n$ enorme, $\frac{1}{n}$ some
+```
+
+Veja a soma chegando lá:
+
+| Tiras | $S_n$ |
+| --- | --- |
+| 4 | 3,75 |
+| 10 | 3,08 |
+| 100 | 2,7068 |
+| 1.000 | 2,6707 |
+| limite | $\frac{8}{3} = 2{,}6667$ |
+
+Ninguém faz isso todo dia. O [teorema fundamental](/conceitos/teorema-fundamental-do-calculo) chega ao mesmo $\frac{8}{3}$ em duas linhas. Mas é esta soma que o símbolo $\int$ **quer dizer**.
+
 ## Com geometria, sem Cálculo
 
 Algumas saem do desenho:
 
-**$\int_{-3}^{3} \sqrt{9 - x^2}\, dx$.** $y = \sqrt{9 - x^2}$ é a metade de cima do círculo de raio 3. Área: $\frac{9\pi}{2}$.
+```conta
+Reconhecer o desenho em $\int_{-3}^{3} \sqrt{9 - x^2}\, dx$
+y = \sqrt{9 - x^2} | chame a altura de $y$
+y^2 = 9 - x^2 | eleve os dois lados ao quadrado
+x^2 + y^2 = 3^2 | é a circunferência de raio 3; como $y \ge 0$, só a metade de cima
+\frac{\pi r^2}{2} = \frac{\pi \cdot 3^2}{2} = \frac{9\pi}{2} | área de meio círculo, perto de 14,14
+```
 
 **$\int_0^4 (x - 1)\, dx$.** Uma reta que cruza o eixo em 1:
 
@@ -50,9 +91,12 @@ texto erro: 0.75 -1 | −0,5
 texto verde: 3.1 0.8 | 4,5
 ```
 
-$$
-4,5 - 0,5 = 4
-$$
+```conta
+A área de cada triângulo
+\verde{\frac{3 \cdot 3}{2}} = 4,5 | em cima do eixo: base de 1 a 4, altura $f(4) = 3$
+\erro{\frac{1 \cdot 1}{2}} = 0,5 | embaixo: base de 0 a 1, profundidade $\lvert f(0) \rvert = 1$
+\int_0^4 (x - 1)\, dx = \verde{4,5} - \erro{0,5} = 4 | o de baixo desconta
+```
 
 ## O valor e a área não são a mesma coisa
 
@@ -62,9 +106,13 @@ $$
 
 A função não é zero. Meia onda em cima cancela meia onda embaixo. Para a **área pintada**, use o módulo e separe nos zeros:
 
-$$
-\int_0^{2\pi} \lvert \operatorname{sen} x \rvert\, dx = \int_0^{\pi} \operatorname{sen} x\, dx - \int_{\pi}^{2\pi} \operatorname{sen} x\, dx = 2 + 2 = 4
-$$
+```conta
+A área pintada, sem cancelar
+\operatorname{sen} x = 0 \text{ em } 0,\ \pi,\ 2\pi | ache onde a curva cruza o eixo: ali se separa
+\int_0^{\pi} \operatorname{sen} x\, dx = (-\cos\pi) - (-\cos 0) = 1 + 1 = 2 | a onda de cima; a antiderivada do seno é $-\cos x$
+\int_{\pi}^{2\pi} \operatorname{sen} x\, dx = (-\cos 2\pi) - (-\cos\pi) = -1 - 1 = -2 | a onda de baixo sai negativa
+\int_0^{2\pi} \lvert \operatorname{sen} x \rvert\, dx = 2 + 2 = 4 | na área, as duas contam como positivas
+```
 
 > [!nao] Responder negativo para uma área
 >
@@ -97,7 +145,15 @@ $$
 m(b - a) \le \int_a^b f(x)\, dx \le M(b - a)
 $$
 
-Exemplo: em $\int_0^1 e^{-x^2}\, dx$, a função fica entre $\frac{1}{e} \approx 0,37$ e $1$. A integral está entre $0,37$ e $1$. O valor é $0,747$. Faça essa conta de cabeça **antes**: ela pega erros grosseiros.
+```conta
+Cercar $\int_0^1 e^{-x^2}\, dx$ sem resolver
+x = 0 \Rightarrow e^{0} = 1 | a maior altura: a função só desce de 0 a 1
+x = 1 \Rightarrow e^{-1} \approx 0,37 | a menor altura
+0,37 \cdot (1 - 0) \le \int_0^1 e^{-x^2}\, dx \le 1 \cdot (1 - 0) | cada altura vezes a largura do intervalo
+0,37 \le \int_0^1 e^{-x^2}\, dx \le 1 | o valor é 0,747: cabe no cerco
+```
+
+ Faça essa conta de cabeça **antes**: ela pega erros grosseiros.
 
 ## Indo mais fundo: a função que Riemann não consegue medir
 
@@ -111,16 +167,22 @@ Em 1902, **Henri Lebesgue** propôs outra maneira de somar. Em vez de fatiar o e
 
 > [!resposta] Ver a resposta
 >
-> Dois triângulos iguais, um de cada lado do eixo: **0**.
+> De 0 a 2, um triângulo em cima: $\frac{2 \cdot 2}{2} = 2$.
+>
+> De $-2$ a 0, um igual embaixo, que desconta: $-2$.
+>
+> $2 - 2$ = **0**.
 
 **2.** Calcule $\int_0^5 3\, dx$.
 
 > [!resposta] Ver a resposta
 >
-> Retângulo 5 por 3: **15**.
+> $f(x) = 3$ é uma reta deitada na altura 3. De 0 a 5, forma um retângulo: $5 \cdot 3$ = **15**.
 
 **3.** A área acima do eixo é 7, e a abaixo, 2. Qual é a integral? E a área total?
 
 > [!resposta] Ver a resposta
 >
-> Integral **5**, área total **9**.
+> A integral desconta: $7 - 2$ = **5**.
+>
+> A área total soma sem sinal: $7 + 2$ = **9**.

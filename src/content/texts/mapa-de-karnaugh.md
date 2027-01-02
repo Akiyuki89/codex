@@ -109,7 +109,26 @@ $$
 \text{saída} = C + A\overline{B}
 $$
 
+Veja que isso são contas de álgebra, feitas com o olho:
+
+```conta
+O grupo de 4
+\overline{A}\,\overline{B}C + \overline{A}BC + A\overline{B}C + ABC | os quatro uns em que $C = 1$
+= \overline{A}C(\overline{B} + B) + AC(\overline{B} + B) | junte de dois em dois
+= \overline{A}C + AC | os parênteses valem 1: o $B$ **sumiu**
+= (\overline{A} + A)C = C | junte de novo: o $A$ sumiu também
+```
+
+```conta
+O grupo de 2
+A\overline{B}\,\overline{C} + A\overline{B}C | os dois uns em que $A = 1$ e $B = 0$
+= A\overline{B}(\overline{C} + C) | ponha o comum em evidência
+= A\overline{B} | o $C$ sumiu
+```
+
 A receita da [forma normal](/conceitos/formas-normais) teria dado cinco pedaços de três letras. Ficaram dois.
+
+O pedaço $A\overline{B}C$ foi usado nos dois grupos. Pode, porque $X + X = X$.
 
 ## Por que funciona
 
@@ -129,13 +148,17 @@ Duas casas vizinhas diferem em uma letra: $AB\overline{C} + ABC = AB(\overline{C
 
 > [!resposta] Ver a resposta
 >
-> **Uma**. Cada vez que o grupo dobra, some uma letra: 4, 3, 2, 1.
+> Um 1 sozinho tem 4 letras. Grupo de 2: 3 letras. De 4: 2 letras. De 8: **uma**.
+>
+> Cada vez que o grupo dobra, some uma letra.
 
 **2.** No mapa de $B$, $C$ (colunas 00, 01, 11, 10), as colunas 00 e 10 são vizinhas?
 
 > [!resposta] Ver a resposta
 >
-> **Sim**, pela borda. O que não muda: $C = 0$. Dá $\overline{C}$.
+> $00$ e $10$ mudam só o primeiro bit: **sim**, são vizinhas, pela borda.
+>
+> $\overline{B}\,\overline{C} + B\overline{C} = (\overline{B} + B)\overline{C} =$ **$\overline{C}$**.
 
 **3.** Por que não vale um grupo de 3?
 

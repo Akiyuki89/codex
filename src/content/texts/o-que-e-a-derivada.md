@@ -45,9 +45,18 @@ A segunda é uma máquina que fabrica as primeiras. Por exemplo, para $f(x) = x^
 
 ## De onde vem o 2x
 
-$$
-\frac{(x + h)^2 - x^2}{h} = \frac{2xh + h^2}{h} = 2x + h \;\to\; 2x
-$$
+```conta
+A derivada de $x^2$, passo a passo
+f(x + h) = (x + h)^2 = x^2 + 2xh + h^2 | a altura um passinho adiante: quadrado aberto
+f(x + h) - f(x) = 2xh + h^2 | quanto subiu: o $x^2$ cancela
+\frac{2xh + h^2}{h} = 2x + h | divida pelo passinho
+h \to 0 \Rightarrow f'(x) = 2x | o passinho some
+f'(3) = 2 \cdot 3 = 6 | usando: em $x = 3$ a curva sobe 6 para cada 1
+```
+
+Com números: de 3 a $3,01$, a altura vai de 9 a $9,0601$. Subiu $0,0601$ em $0,01$: inclinação $6,01$.
+
+Há um desenho por trás. Um quadrado de lado $x$ cresce para $x + h$: ganha **duas** tiras de área $x \cdot h$ e um cantinho $h^2$. Por isso o 2.
 
 Você verá esse processo com calma em [calcular pela definição](/conceitos/derivada-pela-definicao). Depois, as [regras](/conceitos/propriedades-das-derivadas) dão a resposta em segundos.
 
@@ -93,6 +102,8 @@ $$
 f(x) \approx f(a) + f'(a)(x - a)
 $$
 
+Experimente com $x^2$ perto de 3: $f(3) = 9$ e $f'(3) = 6$. Então $3,02^2 \approx 9 + 6 \cdot 0,02 = 9,12$. O valor exato é $9,1204$.
+
 A função complicada à esquerda é quase igual à função **mais simples que existe**, uma reta. É essa a visão que cresce para o resto da matemática. Com duas variáveis, a reta vira um [plano](/conceitos/plano-tangente). Com mil, como em uma rede neural, vira um objeto com mil inclinações. Em todas, derivar é trocar o complicado pelo **reto**, bem de perto.
 
 ## Treine
@@ -107,10 +118,14 @@ A função complicada à esquerda é quase igual à função **mais simples que 
 
 > [!resposta] Ver a resposta
 >
-> A inclinação é sempre a mesma: **3**.
+> $f(x + h) - f(x) = 3(x + h) + 8 - 3x - 8 = 3h$.
+>
+> $\frac{3h}{h}$ = **3**. É a inclinação da reta, a mesma em todo ponto.
 
 **3.** E a da função constante $f(x) = 40$?
 
 > [!resposta] Ver a resposta
 >
-> Zero. Ela nunca muda.
+> $f(x + h) - f(x) = 40 - 40 = 0$, e $\frac{0}{h} = 0$.
+>
+> **Zero**: ela nunca muda.

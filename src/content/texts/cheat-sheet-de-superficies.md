@@ -86,16 +86,28 @@ Cone, esfera e cilindro de mesmo raio $r$ e altura $2r$ têm volumes $1 : 2 : 3$
 
 > [!resposta] Ver a resposta
 >
+> Três quadrados com zero à direita.
+>
+> $x^2 + y^2 = z^2$: na altura $z$, um círculo de raio $|z|$.
+>
 > **Cone**.
 
 **2.** $z = 4 - x^2 - y^2$?
 
 > [!resposta] Ver a resposta
 >
-> Paraboloide de boca para **baixo**, topo em 4.
+> O $z$ não tem quadrado, e os outros dois têm o mesmo sinal: paraboloide.
+>
+> O maior valor é com $x = y = 0$: $z = 4$.
+>
+> De boca para **baixo**, topo em 4.
 
 **3.** $x^2 + z^2 = 9$?
 
 > [!resposta] Ver a resposta
 >
-> Cilindro na direção do **eixo $y$**.
+> Falta o $y$: ele é livre.
+>
+> O perfil é um círculo de raio 3.
+>
+> Cilindro na direção do **eixo** $y$.

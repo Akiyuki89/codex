@@ -38,8 +38,7 @@ $$
 
 ### 2. Teste dois valores
 
-$f(0) = -1$ e $f(1) = 1$
-
+$f(0) = 0^3 + 0 - 1 = -1$ e $f(1) = 1^3 + 1 - 1 = 1$
 ### 3. Mudou de sinal
 
 O zero está entre $-1$ e $1$.
@@ -54,6 +53,16 @@ E sem resolver nada, porque a fórmula dessa equação é complicada.
 
 O teorema diz que existe. Para chegar perto, **corte ao meio** e fique com a metade em que o sinal troca:
 
+```conta
+Os dois primeiros cortes, com a conta
+\frac{0 + 1}{2} = 0,5 | o meio de $[0; 1]$
+f(0,5) = 0,125 + 0,5 - 1 = -0,375 | negativo, e em 1 é positivo: a troca está em $[0,5; 1]$
+\frac{0,5 + 1}{2} = 0,75 | o meio do novo intervalo
+f(0,75) = 0,421875 + 0,75 - 1 \approx 0,172 | positivo, e em $0,5$ é negativo: a troca está em $[0,5; 0,75]$
+```
+
+Repetindo:
+
 | Intervalo | Meio | Sinal de $f$ no meio |
 | --- | --- | --- |
 | $[0; 1]$ | $0,5$ | negativo |
@@ -61,11 +70,21 @@ O teorema diz que existe. Para chegar perto, **corte ao meio** e fique com a met
 | $[0,5; 0,75]$ | $0,625$ | negativo |
 | $[0,625; 0,75]$ | $0,6875$ | positivo |
 
-A cada passo, o erro cai pela **metade**. Em 10 passos, fica mais de mil vezes menor. A raiz é cerca de $0,6823$.
+A cada passo, o erro cai pela **metade**. Em 10 passos, fica $2^{10} = 1.024$ vezes menor. A raiz é cerca de $0,6823$.
 
 ## Equações que não são “igual a zero”
 
-**$\cos x = x$ tem solução?** Passe tudo para um lado: $f(x) = \cos x - x$. É contínua, $f(0) = 1$ e $f\left(\frac{\pi}{2}\right) = -\frac{\pi}{2}$. Trocou de sinal: tem.
+**$\cos x = x$ tem solução?**
+
+```conta
+Transformar em “igual a zero”
+f(x) = \cos x - x | passe tudo para um lado: $\cos x = x$ quer dizer $f(x) = 0$
+f(0) = 1 - 0 = 1 | positivo
+f\left(\frac{\pi}{2}\right) = 0 - \frac{\pi}{2} \approx -1,57 | negativo
+\text{existe } c \text{ com } \cos c = c | contínua e trocou de sinal: tem solução entre 0 e $\frac{\pi}{2}$
+```
+
+A solução fica em cerca de $0,739$: $\cos 0,739 \approx 0,739$.
 
 ## Os cuidados
 
@@ -84,7 +103,7 @@ A cada passo, o erro cai pela **metade**. Em 10 passos, fica mais de mil vezes m
 
 Neste instante, existem dois pontos do equador, em lados **opostos** da Terra, com **exatamente** a mesma temperatura. A prova cabe em três linhas.
 
-Para cada ângulo $\theta$ do equador, seja $d(\theta)$ a temperatura ali **menos** a do ponto oposto. Se $d(0)$ é zero, acabou. Se é, digamos, $+3$, dê meia-volta: no ponto oposto, a conta fica ao contrário, $d(180°) = -3$. A temperatura varia sem pular, então $d$ é contínua. De $+3$ para $-3$, passou pelo **zero**. Ali, as duas temperaturas são iguais.
+Para cada ângulo $\theta$ do equador, seja $d(\theta)$ a temperatura ali **menos** a do ponto oposto. Se $d(0)$ é zero, acabou. Se é, digamos, $+3$ (aqui 28 graus, do outro lado 25), dê meia-volta: no ponto oposto, a conta fica ao contrário, $d(180°) = 25 - 28 = -3$. A temperatura varia sem pular, então $d$ é contínua. De $+3$ para $-3$, passou pelo **zero**. Ali, as duas temperaturas são iguais.
 
 Ninguém mediu nada, e a conclusão é certa. Essa é a força de um teorema de **existência**.
 
@@ -94,16 +113,28 @@ Ninguém mediu nada, e a conclusão é certa. Essa é a força de um teorema de 
 
 > [!resposta] Ver a resposta
 >
-> $f(0) = 1$ e $f(1) = -1$. Contínua, trocou de sinal: tem.
+> É um polinômio: contínua.
+>
+> $f(0) = 0 - 0 + 1 = 1$, positivo. $f(1) = 1 - 3 + 1 = -1$, negativo.
+>
+> Trocou de sinal: **tem** solução entre 0 e 1.
 
 **2.** Você sobe uma trilha das 8 h às 12 h no sábado e desce pela mesma trilha, das 8 h às 12 h, no domingo. Há um lugar em que passou na mesma hora nos dois dias?
 
 > [!resposta] Ver a resposta
 >
-> Sim. Imagine duas pessoas fazendo os dois trajetos no mesmo dia: elas **se cruzam**.
+> **Sim.** Seja $d$ a altura do sábado menos a do domingo, na mesma hora. Às 8 h você está embaixo no sábado e em cima no domingo: $d$ é negativo. Às 12 h é o contrário: positivo. Passou pelo zero.
+>
+> Outro jeito: imagine duas pessoas fazendo os dois trajetos no mesmo dia. Elas **se cruzam**.
 
 **3.** Com intervalo inicial de tamanho 1, quantos cortes deixam a raiz presa em menos de $0,01$?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{1}{2^n} < 0,01$: **7 cortes**, porque $2^7 = 128$.
+> Cada corte divide o tamanho por 2. Depois de $n$ cortes, sobra $\frac{1}{2^n}$.
+>
+> $$
+> \frac{1}{2^n} < \frac{1}{100} \quad\Rightarrow\quad 2^n > 100
+> $$
+>
+> $2^6 = 64$ ainda não chega. $2^7 = 128$ chega: **7 cortes**.

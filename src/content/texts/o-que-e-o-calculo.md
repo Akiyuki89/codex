@@ -95,7 +95,40 @@ Meça a velocidade média em intervalos cada vez menores depois do 2:
 | $2,1$ | $2,05$ m | $20,5$ m/s |
 | $2,01$ | $0,2005$ m | $20,05$ m/s |
 
-Os números se aproximam de **20**. Essa é a velocidade no instante 2. Você acabou de calcular uma derivada.
+De onde vêm esses números? A linha do $2,1$, com todos os passos:
+
+```conta
+Velocidade média de 2 até 2,1
+5 \cdot 2^2 = 20\ \text{m} | onde a pedra está em $t = 2$
+5 \cdot 2,1^2 = 5 \cdot 4,41 = 22,05\ \text{m} | onde está em $t = 2,1$
+22,05 - 20 = 2,05\ \text{m} | quanto andou nesse tempinho
+\frac{2,05}{0,1} = 20,5\ \text{m/s} | distância dividida pelo tempo
+```
+
+Os números se aproximam de **20**. Para ter certeza, troque o tempinho por uma letra, $h$:
+
+```conta
+A mesma conta, com um tempinho $h$ qualquer
+5(2 + h)^2 = 5(4 + 4h + h^2) = 20 + 20h + 5h^2 | onde está depois de $h$ segundos: abra o quadrado
+20h + 5h^2 | tire os 20 m do começo: é o que andou
+\frac{20h + 5h^2}{h} = 20 + 5h | divida pelo tempo $h$
+h \to 0 \Rightarrow 20\ \text{m/s} | com o tempinho sumindo, $5h$ some: sobra 20
+```
+
+Essa é a velocidade no instante 2. Você acabou de calcular uma **derivada**.
+
+## E a volta: da velocidade para a distância
+
+Repetindo a conta em outros instantes, a velocidade dá sempre $10t$. Dá para recuperar a distância só com ela?
+
+```conta
+Somar os pedacinhos, de 0 a 2 segundos
+v(0) = 0 \qquad v(2) = 10 \cdot 2 = 20 | a velocidade cresce em linha reta, de 0 a 20
+\text{área} = \frac{2 \cdot 20}{2} = 20\ \text{m} | no gráfico, é um triângulo: base 2, altura 20
+5 \cdot 2^2 = 20\ \text{m} | confere com a fórmula da distância
+```
+
+Essa área é uma **integral**. Uma conta desfez a outra.
 
 ## Indo mais fundo: quem inventou
 
@@ -121,4 +154,8 @@ A parte rigorosa, que explica **por que** tudo funciona, só ficou pronta no sé
 
 > [!resposta] Ver a resposta
 >
-> $60 + 180 = 240$ km. Você cortou em pedaços em que a velocidade é constante, fez a conta fácil em cada um e somou.
+> Primeiro pedaço: $60 \cdot 1 = 60$ km. Segundo: $90 \cdot 2 = 180$ km.
+>
+> $60 + 180$ = **240 km**.
+>
+> Você cortou em pedaços em que a velocidade é constante, fez a conta fácil em cada um e somou.

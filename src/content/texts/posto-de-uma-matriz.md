@@ -46,7 +46,16 @@ $0\;0\;0$
 
 Dois pivôs: posto **2**
 
-A linha 3 era a 2 menos a 1. Três equações, duas informações.
+---
+
+```conta
+A matriz em cada passo
+\begin{pmatrix} 1 & 2 & 3 \\ 2 & 5 & 8 \\ 1 & 3 & 5 \end{pmatrix} | três linhas não nulas
+\begin{pmatrix} 1 & 2 & 3 \\ 0 & 1 & 2 \\ 0 & 1 & 2 \end{pmatrix} | $L_2 \to L_2 - 2L_1$ e $L_3 \to L_3 - L_1$
+\begin{pmatrix} 1 & 2 & 3 \\ 0 & 1 & 2 \\ 0 & 0 & 0 \end{pmatrix} | $L_3 \to L_3 - L_2$: uma linha sumiu
+\text{2 pivôs: posto 2} | o 1 da linha 1 e o 1 da linha 2
+(2, 5, 8) - (1, 2, 3) = (1, 3, 5) | a linha 3 era a 2 menos a 1: três linhas, duas informações
+```
 
 ## Limites
 
@@ -54,6 +63,16 @@ A linha 3 era a 2 menos a 1. Três equações, duas informações.
 - Quando chega ao máximo, a matriz tem **posto completo**.
 - $\text{posto}(A^T) = \text{posto}(A)$.
 - $\text{posto}(AB)$ não passa do posto de nenhuma das duas: uma máquina não recupera o que a anterior perdeu.
+
+```conta
+Por que o produto não aumenta o posto
+(AB)\vec{x} = A(B\vec{x}) | tudo o que sai de $AB$ sai de $A$
+\text{coluna}(AB) \subseteq \text{coluna}(A) | então o posto de $AB$ não passa do de $A$
+B\vec{x} = \vec{0} \;\Rightarrow\; AB\vec{x} = \vec{0} | o que $B$ esmaga, $AB$ também esmaga
+\text{posto}(AB) \leq \text{posto}(B) | mais coisas perdidas, menos coisas que passam
+```
+
+Com números: $\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$ e $\begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}$ têm posto 1, e o produto delas é a matriz nula, de posto 0.
 
 > [!nao] Linhas não nulas da original não servem
 >
@@ -72,6 +91,13 @@ $A$ é $m \times n$, com $n$ letras. Chame de $r$ o posto:
 
 E o teorema de [Rouché-Capelli](/conceitos/quantas-solucoes-tem-um-sistema): há solução quando juntar $\vec{b}$ à matriz **não aumenta** o posto.
 
+```conta
+Juntar $\vec{b}$ e comparar os postos
+\left(\begin{array}{rr|r} 1 & 2 & 3 \\ 2 & 4 & 6 \end{array}\right) \to \left(\begin{array}{rr|r} 1 & 2 & 3 \\ 0 & 0 & 0 \end{array}\right) | $L_2 - 2L_1$: posto 1 sem $\vec{b}$, posto 1 com $\vec{b}$. **Há** solução
+\left(\begin{array}{rr|r} 1 & 2 & 3 \\ 2 & 4 & 7 \end{array}\right) \to \left(\begin{array}{rr|r} 1 & 2 & 3 \\ 0 & 0 & 1 \end{array}\right) | agora com 7: posto 1 sem $\vec{b}$, posto **2** com $\vec{b}$
+0x + 0y = 1 | o pivô novo está na coluna de $\vec{b}$: não há solução
+```
+
 ## Posto 1: linha vezes coluna
 
 Toda matriz de posto 1 é uma coluna vezes uma linha:
@@ -79,6 +105,14 @@ Toda matriz de posto 1 é uma coluna vezes uma linha:
 $$
 \begin{pmatrix} 2 \\ 1 \\ 3 \end{pmatrix}\begin{pmatrix} 1 & 4 & 5 \end{pmatrix} = \begin{pmatrix} 2 & 8 & 10 \\ 1 & 4 & 5 \\ 3 & 12 & 15 \end{pmatrix}
 $$
+
+```conta
+Por que o posto é 1
+2 \cdot \begin{pmatrix} 1 & 4 & 5 \end{pmatrix} = \begin{pmatrix} 2 & 8 & 10 \end{pmatrix} | linha 1: duas vezes a linha $(1, 4, 5)$
+1 \cdot \begin{pmatrix} 1 & 4 & 5 \end{pmatrix} = \begin{pmatrix} 1 & 4 & 5 \end{pmatrix} | linha 2: uma vez
+3 \cdot \begin{pmatrix} 1 & 4 & 5 \end{pmatrix} = \begin{pmatrix} 3 & 12 & 15 \end{pmatrix} | linha 3: três vezes
+\text{todas são múltiplos de uma só} | escalonar apaga duas: sobra **um** pivô
+```
 
 Nove números feitos de seis. A tabuada é assim: posto 1.
 
@@ -96,16 +130,24 @@ Em uma matriz $1000 \times 1000$ de posto 1, um **milhão** de números cabe em 
 
 > [!resposta] Ver a resposta
 >
-> $1$: a segunda linha é o dobro.
+> $L_2 \to L_2 - 2L_1$:
+>
+> $$
+> \begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \end{pmatrix} \to \begin{pmatrix} 1 & 2 & 3 \\ 0 & 0 & 0 \end{pmatrix}
+> $$
+>
+> Um pivô: posto **1**.
 
 **2.** Maior posto possível de uma $4 \times 7$.
 
 > [!resposta] Ver a resposta
 >
-> $4$.
+> Cada pivô ocupa uma linha e uma coluna só dele. Com 4 linhas, cabem no máximo **4**.
 
 **3.** Posto da identidade de tamanho 5.
 
 > [!resposta] Ver a resposta
 >
-> $5$: completo.
+> Ela já é escada, com um 1 em cada linha: 5 pivôs.
+>
+> Posto **5**, completo.

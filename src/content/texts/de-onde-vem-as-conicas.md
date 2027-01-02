@@ -42,6 +42,29 @@ Compare a inclinação do corte com a do **lado do cone**:
 
 A parábola é o **limite** entre as duas: um tiquinho menos e a curva fecha lá longe, um tiquinho mais e aparece o segundo pedaço.
 
+## Ver as quatro saírem da conta
+
+Um cone simples, de lado inclinado a 45°, é $x^2 + y^2 = z^2$: na altura $z$, a fatia é um círculo de raio $z$. Corte com o plano $z = 1 + mx$, em que $m$ é a **inclinação do corte**. Olhando de cima, a curva é:
+
+```conta
+Cortar o cone com o plano
+x^2 + y^2 = z^2 | o cone
+z = 1 + mx | o plano: passa na altura 1 e sobe $m$ a cada passo
+x^2 + y^2 = (1 + mx)^2 | o corte está nos dois: troque o $z$
+x^2 + y^2 = 1 + 2mx + m^2x^2 | abra o quadrado
+(1 - m^2)x^2 + y^2 - 2mx = 1 | junte os $x^2$: o tipo da curva depende de $1 - m^2$
+```
+
+Agora escolha a inclinação. O lado do cone tem inclinação 1:
+
+```conta
+Quatro cortes, quatro curvas
+m = 0: \quad x^2 + y^2 = 1 | deitado: **circunferência**
+m = 0,5: \quad 0,75x^2 + y^2 - x = 1 | os dois quadrados são positivos e diferentes: **elipse**
+m = 1: \quad y^2 - 2x = 1 | o $x^2$ sumiu: **parábola**
+m = 2: \quad -3x^2 + y^2 - 4x = 1 | sinais contrários: **hipérbole**
+```
+
 ## Todas em uma equação
 
 As quatro cabem na mesma forma, de **segundo grau**:
@@ -94,16 +117,24 @@ Se o plano passa pela **ponta** do cone, a curva se desmancha: sobra um ponto, u
 
 > [!resposta] Ver a resposta
 >
+> O lado do cone é o caso do meio: a curva deixa de fechar, e ainda não tem dois pedaços.
+>
+> Na conta, é $m = 1$, em que o $x^2$ some.
+>
 > A **parábola**.
 
 **2.** Quais cônicas fecham?
 
 > [!resposta] Ver a resposta
 >
-> Circunferência e elipse.
+> Fecham as de corte menos inclinado que o lado do cone.
+>
+> São a **circunferência** (corte deitado) e a **elipse**.
 
 **3.** Uma lanterna encostada na parede, apontando **para cima**, faz que curva?
 
 > [!resposta] Ver a resposta
 >
-> **Hipérbole**: a parede corta o cone em pé. Vê-se um dos pedaços.
+> O cone de luz aponta para cima, e a parede também está em pé: o corte é mais inclinado que o lado do cone.
+>
+> **Hipérbole**. Vê-se um dos pedaços, porque a lanterna só tem metade do cone duplo.

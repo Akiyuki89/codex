@@ -39,13 +39,22 @@ $$
 \omega = \frac{2\pi}{T}
 $$
 
+O motivo: em $T$ segundos o ângulo $\omega t$ precisa completar uma volta, $\omega T = 2\pi$.
+
 **Exemplo.** Um ícone flutua 8 pixels para cima e para baixo, em torno da altura 100, com um ciclo de 3 segundos:
 
 $$
 y(t) = 100 + 8 \operatorname{sen}\left(\frac{2\pi}{3}t\right)
 $$
 
-Em $t = 0,75$ s, um quarto de ciclo, ele está no extremo: $100 + 8 = 108$.
+```conta
+O ícone, instante a instante
+y(0) = 100 + 8\operatorname{sen} 0 = 100 | no centro
+y(0,75) = 100 + 8\operatorname{sen}\frac{\pi}{2} = 108 | um quarto de ciclo: $\frac{2\pi}{3} \cdot 0,75 = \frac{\pi}{2}$
+y(1,5) = 100 + 8\operatorname{sen}\pi = 100 | meio ciclo: de volta ao centro
+y(2,25) = 100 + 8\operatorname{sen}\frac{3\pi}{2} = 92 | o outro extremo
+y(3) = 100 + 8\operatorname{sen} 2\pi = 100 | fechou o ciclo, sem tranco
+```
 
 > [!atencao] Em telas, o y cresce para baixo
 >
@@ -82,6 +91,14 @@ $$
 \theta_k = \frac{2\pi k}{n}, \quad k = 0, 1, \ldots, n - 1
 $$
 
+```conta
+O número 2 do relógio, com raio 100
+\theta_2 = \frac{2\pi \cdot 2}{12} = \frac{\pi}{3} = 60° | doze itens, e este é o de $k = 2$
+\text{do topo, } 60° \text{ para a direita} | o relógio começa no topo: seno na horizontal, cosseno na vertical
+x = 100\operatorname{sen} 60° \approx 86,6 | para a direita
+y = 100\cos 60° = 50 | para cima
+```
+
 Com raios diferentes em cada eixo, o círculo vira **elipse**, a órbita achatada de um planeta em um desenho.
 
 ## Pulsar
@@ -92,7 +109,7 @@ $$
 \text{escala}(t) = 1 + 0,1 \operatorname{sen}(\omega t)
 $$
 
-Vai de $0,9$ a $1,1$: dez por cento para cada lado.
+Vai de $1 - 0,1 = 0,9$ a $1 + 0,1 = 1,1$: dez por cento para cada lado.
 
 Quando se quer algo entre **0 e 1**, como a transparência, ajuste a onda inteira:
 
@@ -151,11 +168,19 @@ curva neutro: -2*exp(-k*x)
 curva verde: 2*exp(-k*x)*sen(3*x)
 ```
 
+```conta
+Os topos encolhendo, com $A = 2$ e $k = 0,25$
+t = 0: \; 2 \cdot e^{0} = 2 | o limite começa em 2
+t = 4: \; 2 \cdot e^{-1} \approx 0,74 | em 4 s, cerca de um terço
+t = 8: \; 2 \cdot e^{-2} \approx 0,27 | mais 4 s, um terço do que restava
+t = 12: \; 2 \cdot e^{-3} \approx 0,10 | quase parado
+```
+
 Esse é o efeito de **mola** dos aplicativos: o painel chega, passa um pouco do ponto e se ajeita.
 
 > [!nao] Ritmo que muda dá salto
 >
-> Para acelerar um giro, não basta aumentar $\omega$ na fórmula $\operatorname{sen}(\omega t)$. Com $t$ já grande, uma pequena mudança em $\omega$ joga o ângulo para longe, e a peça pula. O certo é ir **somando** ao ângulo um pedacinho por quadro: $\theta_{\text{novo}} = \theta + \omega \cdot \Delta t$.
+> Para acelerar um giro, não basta aumentar $\omega$ na fórmula $\operatorname{sen}(\omega t)$. Com $t$ já grande, uma pequena mudança em $\omega$ joga o ângulo para longe, e a peça pula. Com $t = 100$ s, passar $\omega$ de 2 para $2,1$ leva o ângulo de 200 para 210: um salto de 10 radianos, mais de uma volta e meia. O certo é ir **somando** ao ângulo um pedacinho por quadro: $\theta_{\text{novo}} = \theta + \omega \cdot \Delta t$.
 
 ## Indo mais fundo: dois vaivéns, um desenho
 
@@ -180,16 +205,28 @@ Se a razão entre os ritmos é uma fração, o desenho **fecha**. Se é irracion
 
 > [!resposta] Ver a resposta
 >
-> $\text{escala}(t) = 1 + 0,05\operatorname{sen}(\pi t)$, porque $\omega = \frac{2\pi}{2} = \pi$.
+> Centro: $\frac{0,95 + 1,05}{2} = 1$. Tamanho: $\frac{1,05 - 0,95}{2} = 0,05$.
+>
+> Ritmo: $\omega = \frac{2\pi}{2} = \pi$.
+>
+> **$\text{escala}(t) = 1 + 0,05\operatorname{sen}(\pi t)$**.
 
 **2.** Seis ícones em volta de um centro, com raio 80. Onde fica o ícone $k = 1$?
 
 > [!resposta] Ver a resposta
 >
-> $\theta = \frac{2\pi}{6} = 60°$. O ponto é $(80\cos 60°, 80\operatorname{sen} 60°) \approx (40; 69,3)$, a partir do centro.
+> $\theta_1 = \frac{2\pi \cdot 1}{6} = \frac{\pi}{3} = 60°$.
+>
+> $x = 80\cos 60° = 80 \cdot 0,5 = 40$. $y = 80\operatorname{sen} 60° \approx 80 \cdot 0,866 \approx 69,3$.
+>
+> **$(40;\ 69,3)$**, a partir do centro.
 
 **3.** Que fórmula leva de 0 a 1 e volta a 0, começando em 0 e **parada**?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{1 - \cos(\omega t)}{2}$. Em $t = 0$, o cosseno vale 1 e está no topo, onde a onda é achatada: começa parado.
+> **$\frac{1 - \cos(\omega t)}{2}$**.
+>
+> Em $t = 0$: $\frac{1 - 1}{2} = 0$. No meio do ciclo, $\cos\pi = -1$: $\frac{1 + 1}{2} = 1$. No fim, volta a 0.
+>
+> Em $t = 0$, o cosseno está no topo, onde a onda é achatada: começa parado.

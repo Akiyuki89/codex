@@ -26,21 +26,17 @@ retangulos verde: 1/(piso(x)^2+piso(x)) 1 10 9 0
 
 **$\sum \frac{1}{n^2 + 3n + 1}$.**
 
-### 1. Quem manda?
+```conta
+Prender embaixo de uma conhecida
+n^2 + 3n + 1 > n^2 | para $n \ge 1$, só somamos coisas positivas
+\frac{1}{n^2 + 3n + 1} < \frac{1}{n^2} | denominador maior, fração menor
+\sum \frac{1}{n^2} \text{ converge } (p = 2) | a maior é conhecida
+\sum \frac{1}{n^2 + 3n + 1} \text{ converge} | a menor está presa embaixo dela
+```
 
-$n^2$
+Por que isso prova? Como os termos são positivos, as somas parciais **só sobem**. E nunca passam da soma da maior, que é um teto. Quem só sobe e tem teto [converge](/conceitos/limite-de-uma-sequencia).
 
-### 2. Compare
-
-$\frac{1}{n^2 + 3n + 1} < \frac{1}{n^2}$
-
-### 3. A maior converge?
-
-$p = 2$: sim
-
-### 4. Conclua
-
-A menor converge
+Com números, os três primeiros termos: $\frac{1}{5}$, $\frac{1}{11}$, $\frac{1}{19}$ somam $0,344$. Os da maior, $1 + \frac{1}{4} + \frac{1}{9} = 1,361$.
 
 > [!nao] Comparar para o lado errado
 >
@@ -54,13 +50,24 @@ $$
 \lim_{n \to \infty} \frac{a_n}{b_n} = L, \quad 0 < L < \infty \quad\Rightarrow\quad \text{mesmo destino}
 $$
 
-**$\sum \frac{3n + 2}{n^3 - 4}$, a partir de $n = 2$.** Os mais fortes: $\frac{3n}{n^3} = \frac{3}{n^2}$. Compare com $b_n = \frac{1}{n^2}$:
+```conta
+Por que o limite basta, com $L = 3$
+\frac{a_n}{b_n} \to 3 \Rightarrow 2 < \frac{a_n}{b_n} < 4 | de um ponto em diante, a divisão fica perto de 3
+2b_n < a_n < 4b_n | multiplique por $b_n$, que é positivo
+\sum b_n \text{ converge} \Rightarrow \sum a_n \text{ converge} | está presa embaixo de $4\sum b_n$
+\sum b_n \text{ diverge} \Rightarrow \sum a_n \text{ diverge} | é empurrada por $2\sum b_n$
+```
 
-$$
-\frac{3n + 2}{n^3 - 4} \cdot n^2 = \frac{3n^3 + 2n^2}{n^3 - 4} \to 3
-$$
+**$\sum \frac{3n + 2}{n^3 - 4}$, a partir de $n = 2$.**
 
-3 é positivo e finito. $\sum \frac{1}{n^2}$ converge: esta também.
+```conta
+Achar o parceiro e dividir
+\frac{3n + 2}{n^3 - 4} \sim \frac{3n}{n^3} = \frac{3}{n^2} | fique com o mais forte de cima e o de baixo: compare com $b_n = \frac{1}{n^2}$
+\frac{3n + 2}{n^3 - 4} \div \frac{1}{n^2} = \frac{3n^3 + 2n^2}{n^3 - 4} | dividir por $\frac{1}{n^2}$ é multiplicar por $n^2$
+= \frac{3 + \frac{2}{n}}{1 - \frac{4}{n^3}} | divida tudo por $n^3$
+\to \frac{3 + 0}{1 - 0} = 3 | positivo e finito: mesmo destino
+\sum \frac{1}{n^2} \text{ converge} \Rightarrow \text{esta também} | $p = 2$
+```
 
 | $L$ | Conclusão |
 | --- | --- |
@@ -79,11 +86,28 @@ $$
 | $\frac{1}{2^n + n}$ | $\frac{1}{2^n}$ |
 | $\frac{5^n}{3^n + 4^n}$ | $\left(\frac{5}{4}\right)^n$ |
 
+```conta
+As quatro linhas, conferidas
+\frac{n + 1}{n^3 + 2} \cdot n^2 = \frac{n^3 + n^2}{n^3 + 2} \to 1 | mesmo destino de $\frac{1}{n^2}$: **converge**
+\frac{\sqrt{n}}{n + 5} \cdot \sqrt{n} = \frac{n}{n + 5} \to 1 | mesmo destino de $\frac{1}{\sqrt{n}}$: **diverge**
+\frac{1}{2^n + n} < \frac{1}{2^n} | comparação direta com geométrica de razão $\frac{1}{2}$: **converge**
+\frac{5^n}{3^n + 4^n} \div \left(\frac{5}{4}\right)^n = \frac{4^n}{3^n + 4^n} | multiplique por $\frac{4^n}{5^n}$: o $5^n$ cancela
+= \frac{1}{\left(\frac{3}{4}\right)^n + 1} \to 1 | divida por $4^n$: mesmo destino da geométrica de razão $\frac{5}{4}$, **diverge**
+```
+
 ## Truques úteis
 
 - $\lvert \operatorname{sen} n \rvert \le 1$: então $\frac{\operatorname{sen}^2 n}{n^2} \le \frac{1}{n^2}$.
 - $\ln n < n^p$ para qualquer $p > 0$, lá longe. Então $\frac{\ln n}{n^2} < \frac{n^{0,5}}{n^2} = \frac{1}{n^{1,5}}$: converge.
 - $n! \ge 2^{n-1}$: então $\frac{1}{n!} \le \frac{1}{2^{n-1}}$, e $\sum \frac{1}{n!}$ converge.
+
+```conta
+O último truque, com números
+4! = 4 \cdot 3 \cdot 2 \cdot 1 \ge 2 \cdot 2 \cdot 2 \cdot 1 = 2^3 | troque cada fator, menos o 1, por 2: só diminui
+\frac{1}{4!} = \frac{1}{24} \le \frac{1}{8} = \frac{1}{2^3} | inverta: a desigualdade vira
+\sum_{n=1}^{\infty} \frac{1}{2^{n-1}} = \frac{1}{1 - \frac{1}{2}} = 2 | geométrica que começa em 1
+\sum_{n=1}^{\infty} \frac{1}{n!} \le 2 | presa embaixo; o valor é $e - 1 \approx 1,718$
+```
 
 > [!atencao] Só para positivos
 >
@@ -107,16 +131,30 @@ Preso embaixo de uma geométrica que vale 80. É a **série de Kempner**, de 191
 
 > [!resposta] Ver a resposta
 >
-> Menor que $\frac{1}{3^n}$: converge.
+> $3^n + 7 > 3^n$, então $\frac{1}{3^n + 7} < \frac{1}{3^n}$.
+>
+> $\sum \left(\frac{1}{3}\right)^n$ é geométrica, com $r = \frac{1}{3} < 1$: converge. A menor também **converge**.
 
 **2.** $\sum \frac{n^2}{n^3 + 1}$
 
 > [!resposta] Ver a resposta
 >
-> Comporta-se como $\frac{1}{n}$, com limite 1: diverge.
+> Os mais fortes: $\frac{n^2}{n^3} = \frac{1}{n}$. Divida por ela:
+>
+> $$
+> \frac{n^2}{n^3 + 1} \cdot n = \frac{n^3}{n^3 + 1} \to 1
+> $$
+>
+> Positivo e finito: mesmo destino da harmônica. **Diverge.**
 
 **3.** $\sum \operatorname{sen}\frac{1}{n}$
 
 > [!resposta] Ver a resposta
 >
-> $\frac{\operatorname{sen}(1/n)}{1/n} \to 1$: mesmo destino da harmônica, diverge.
+> Com $x = \frac{1}{n} \to 0$, use o limite fundamental $\frac{\operatorname{sen} x}{x} \to 1$:
+>
+> $$
+> \frac{\operatorname{sen}\frac{1}{n}}{\frac{1}{n}} \to 1
+> $$
+>
+> Mesmo destino de $\sum \frac{1}{n}$: **diverge**.

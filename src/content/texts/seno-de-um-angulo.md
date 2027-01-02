@@ -36,6 +36,14 @@ Leia assim: “em **qualquer** triângulo retângulo com um ângulo de $30°$, o
 
 Não importa o tamanho, porque triângulos com os mesmos ângulos são [semelhantes](/conceitos/triangulos-e-semelhanca), e as divisões não mudam.
 
+```conta
+De onde sai o 0,5
+\text{três lados iguais a } 2 | comece com um triângulo equilátero: todos os ângulos têm $60°$
+\text{corte ao meio} | o ângulo de cima vira $30°$, e a base, de frente para ele, vira 1
+\operatorname{sen} 30° = \frac{\verde{1}}{\ambar{2}} = 0,5 | oposto sobre hipotenusa
+\frac{\verde{4}}{\ambar{8}} = \frac{\verde{50}}{\ambar{100}} = 0,5 | em qualquer tamanho, a mesma divisão
+```
+
 | Ângulo | Seno | Quanto virou altura |
 | --- | --- | --- |
 | $0°$ | $0$ | nada |
@@ -62,15 +70,22 @@ Não importa o tamanho, porque triângulos com os mesmos ângulos são [semelhan
 
 **Achar a altura.** Uma rampa de 12 m tem $30°$ de inclinação. Quanto ela sobe?
 
-$$
-\text{altura} = \ambar{\text{hipotenusa}} \cdot \operatorname{sen} \theta = 12 \cdot 0,5 = 6 \text{ m}
-$$
+```conta
+Da definição à altura
+\operatorname{sen} 30° = \frac{\verde{h}}{\ambar{12}} | oposto sobre hipotenusa
+0,5 = \frac{\verde{h}}{\ambar{12}} | troque o seno pelo valor
+\verde{h} = 12 \cdot 0,5 = 6 | multiplique os dois lados por 12: sobe 6 m
+```
 
 **Achar a hipotenusa.** Uma pipa está a 40 m de altura, e a linha esticada faz $60°$ com o chão. Quanta linha foi solta?
 
-$$
-\text{linha} = \frac{\text{altura}}{\operatorname{sen} 60°} \approx \frac{40}{0,866} \approx 46,2 \text{ m}
-$$
+```conta
+Da definição à linha
+\operatorname{sen} 60° = \frac{\verde{40}}{\ambar{c}} | agora a letra está embaixo
+\ambar{c} \cdot \operatorname{sen} 60° = 40 | multiplique os dois lados por $c$
+\ambar{c} = \frac{40}{\operatorname{sen} 60°} | divida pelo seno
+\ambar{c} \approx \frac{40}{0,866} \approx 46,2 | 46 metros de linha: maior que a altura, como devia
+```
 
 > [!sim] Multiplica ou divide?
 >
@@ -98,13 +113,21 @@ A corda de arco faz sentido: em um círculo, o seno é **metade da corda** que l
 
 > [!resposta] Ver a resposta
 >
-> $20 \cdot 0,5 = 10$.
+> O lado de frente é o oposto: $\operatorname{sen} 30° = \frac{x}{20}$.
+>
+> $x = 20 \cdot \operatorname{sen} 30° = 20 \cdot 0,5$.
+>
+> **10**, metade da hipotenusa.
 
 **2.** Em um triângulo de lados 5, 12 e 13, qual é o seno do menor ângulo?
 
 > [!resposta] Ver a resposta
 >
-> O menor ângulo olha para o 5: $\frac{5}{13} \approx 0,38$.
+> A hipotenusa é o maior lado, 13.
+>
+> O menor ângulo está de frente para o menor lado, o 5.
+>
+> $\frac{5}{13} \approx$ **0,38**.
 
 **3.** Alguém calculou um seno e achou $1,2$. O que aconteceu?
 

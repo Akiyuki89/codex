@@ -88,6 +88,24 @@ texto verde: 9.07 2.8 | 7
 
 Comece pelas posições finais e suba. É [recursão](/conceitos/o-que-e-recursao) pura.
 
+```conta
+Suba posição por posição
+0: \; \text{perdedora} | não há jogada, e o outro tirou o último
+1 \to 0, \quad 2 \to 0 | existe jogada para perdedora: **ganhadoras**
+3 \to 2 \text{ ou } 1 | todas levam a ganhadoras: **perdedora**
+4 \to 3, \quad 5 \to 3 | existe jogada para perdedora: **ganhadoras**
+6 \to 5 \text{ ou } 4 | todas ganhadoras: **perdedora**
+7 \to 6 | tire 1: **ganhadora**
+```
+
+```conta
+Por que o múltiplo de 3 sempre perde
+3k | ele recebe um múltiplo de 3
+3k - x | tira $x$, que é 1 ou 2
+3k - x - (3 - x) | você tira $3 - x$, que é 2 ou 1: sempre permitido
+= 3k - 3 = 3(k - 1) | ele recebe **de novo** um múltiplo de 3, até chegar ao 0
+```
+
 **Com 7 palitos:** tire **1**, deixe 6. Ele tira $x$; você tira $3 - x$. Ele sempre recebe múltiplo de 3.
 
 ## E se há empate? Minimax
@@ -148,6 +166,13 @@ disco verde: 5.4 0.4 0.5 | 5
 disco neutro: 7.4 0.4 0.5 | 6
 ```
 
+```conta
+As notas da figura, de baixo para cima
+\min(3, 9) = 3 | esquerda: a vez é dele, fica o menor
+\min(5, 6) = 5 | direita: também
+\max(3, 5) = 5 | a vez é minha: fica o **maior**
+```
+
 > [!atencao] Não conte com o erro dele
 >
 > O 9 é tentador. Mas quem escolhe ali é o adversário, e ele escolhe 3.
@@ -166,22 +191,35 @@ O xadrez também é ganhadora, perdedora ou empate **desde o começo**. Só não
 >
 > Várias pilhas; tire quantos quiser de **uma**. Escreva os tamanhos em binário e faça o [ou exclusivo](/conceitos/portas-logicas) de todos. Deu zero? Quem joga perde. Com 3, 5 e 6: zero. Não aceite começar.
 
+```conta
+Nim com pilhas 3, 4 e 5
+3 = 011, \quad 4 = 100, \quad 5 = 101 | os tamanhos em binário
+011 \oplus 100 = 111 | diferentes dão 1, iguais dão 0
+111 \oplus 101 = 010 | não é zero: quem joga **ganha**
+011 \oplus 010 = 001 | a pilha de 3 tem de virar 1
+1, \; 4, \; 5: \; 001 \oplus 100 \oplus 101 = 000 | tire **2** da pilha de 3: o outro recebe zero
+```
+
 ## Treine
 
 **1.** Palitos, tirando 1, 2 ou 3. Com 10, o que você faz?
 
 > [!resposta] Ver a resposta
 >
-> Tire **2** e deixe 8, múltiplo de 4.
+> Tirando até 3, perde quem recebe múltiplo de $3 + 1 = 4$.
+>
+> $10 = 4 \cdot 2 + 2$: tire **2** e deixe 8.
 
 **2.** E se são 12 na sua vez?
 
 > [!resposta] Ver a resposta
 >
-> Você **perde**, se o outro jogar certo.
+> $12 = 4 \cdot 3$: você recebeu múltiplo de 4.
+>
+> Você tira $x$, ele tira $4 - x$: 8, 4, 0. Você **perde**, se o outro jogar certo.
 
 **3.** Em um vértice do adversário, os filhos valem 4, −1 e 7. Quanto vale?
 
 > [!resposta] Ver a resposta
 >
-> **−1**
+> Na vez dele, fica o menor: $\min(4, -1, 7) =$ **−1**

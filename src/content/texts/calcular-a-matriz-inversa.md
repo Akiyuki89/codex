@@ -55,6 +55,17 @@ retangulo lilas: 4 0.3 1.3 1.2 | 3
 retangulo lilas: 5.3 0.3 1.3 1.2 | −1
 ```
 
+O exemplo da figura, com todas as contas:
+
+```conta
+Inverter uma 2 × 2 por linhas
+\left(\begin{array}{rr|rr} 1 & 2 & 1 & 0 \\ 3 & 5 & 0 & 1 \end{array}\right) | a matriz à esquerda, a identidade à direita
+\left(\begin{array}{rr|rr} 1 & 2 & 1 & 0 \\ 0 & -1 & -3 & 1 \end{array}\right) | $L_2 \to L_2 - 3L_1$: $3 - 3$, $5 - 6$, $0 - 3$ e $1 - 0$
+\left(\begin{array}{rr|rr} 1 & 2 & 1 & 0 \\ 0 & 1 & 3 & -1 \end{array}\right) | $L_2 \to -L_2$: o pivô precisa ser 1
+\left(\begin{array}{rr|rr} 1 & 0 & -5 & 2 \\ 0 & 1 & 3 & -1 \end{array}\right) | $L_1 \to L_1 - 2L_2$: $2 - 2$, $1 - 6$ e $0 + 2$
+A^{-1} = \begin{pmatrix} -5 & 2 \\ 3 & -1 \end{pmatrix} | a esquerda virou a identidade: leia a direita
+```
+
 ## Um 3 × 3 inteiro
 
 $$
@@ -77,6 +88,24 @@ $L_2 - 2L_3$: $\;0\;1\;0 \mid 2\;3\;-2$
 
 $L_1 - L_3$: $\;1\;0\;0 \mid 2\;1\;-1$
 
+---
+
+A matriz inteira em cada passo:
+
+```conta
+Limpar para baixo
+\left(\begin{array}{rrr|rrr} 1 & 0 & 1 & 1 & 0 & 0 \\ 0 & 1 & 2 & 0 & 1 & 0 \\ 1 & 1 & 4 & 0 & 0 & 1 \end{array}\right) | o ponto de partida
+\left(\begin{array}{rrr|rrr} 1 & 0 & 1 & 1 & 0 & 0 \\ 0 & 1 & 2 & 0 & 1 & 0 \\ 0 & 1 & 3 & -1 & 0 & 1 \end{array}\right) | $L_3 \to L_3 - L_1$: o 1 do canto de baixo some
+\left(\begin{array}{rrr|rrr} 1 & 0 & 1 & 1 & 0 & 0 \\ 0 & 1 & 2 & 0 & 1 & 0 \\ 0 & 0 & 1 & -1 & -1 & 1 \end{array}\right) | $L_3 \to L_3 - L_2$: a escada está pronta
+```
+
+```conta
+Limpar para cima
+\left(\begin{array}{rrr|rrr} 1 & 0 & 1 & 1 & 0 & 0 \\ 0 & 1 & 2 & 0 & 1 & 0 \\ 0 & 0 & 1 & -1 & -1 & 1 \end{array}\right) | todos os pivôs já valem 1
+\left(\begin{array}{rrr|rrr} 1 & 0 & 1 & 1 & 0 & 0 \\ 0 & 1 & 0 & 2 & 3 & -2 \\ 0 & 0 & 1 & -1 & -1 & 1 \end{array}\right) | $L_2 \to L_2 - 2L_3$: $0 + 2$, $1 + 2$ e $0 - 2$
+\left(\begin{array}{rrr|rrr} 1 & 0 & 0 & 2 & 1 & -1 \\ 0 & 1 & 0 & 2 & 3 & -2 \\ 0 & 0 & 1 & -1 & -1 & 1 \end{array}\right) | $L_1 \to L_1 - L_3$: $1 + 1$, $0 + 1$ e $0 - 1$
+```
+
 A inversa ficou à direita:
 
 $$
@@ -87,6 +116,13 @@ $$
 
 A coluna 1 da inversa é a solução de $A\vec{x} = (1, 0, 0)$. A coluna 2, de $A\vec{x} = (0, 1, 0)$. E assim por diante. São **três sistemas** com a mesma matriz. Em vez de escalonar três vezes, escalona-se uma, com os três lados direitos juntos. Os três, lado a lado, são a identidade.
 
+```conta
+Testar a primeira coluna, $(2, 2, -1)$
+1 \cdot 2 + 0 \cdot 2 + 1 \cdot (-1) = 1 | linha 1 de $A$: tinha de dar 1
+0 \cdot 2 + 1 \cdot 2 + 2 \cdot (-1) = 0 | linha 2: tinha de dar 0
+1 \cdot 2 + 1 \cdot 2 + 4 \cdot (-1) = 0 | linha 3: tinha de dar 0. A coluna está certa
+```
+
 > [!nao] Só linhas, e nos dois lados
 >
 > Mexer em uma coluna no meio do caminho estraga tudo, sem aviso. E esquecer de fazer a operação à direita também.
@@ -94,6 +130,13 @@ A coluna 1 da inversa é a solução de $A\vec{x} = (1, 0, 0)$. A coluna 2, de $
 ## Descobrir que não há
 
 **$\begin{pmatrix} 1 & 2 \\ 2 & 4 \end{pmatrix}$:** $L_2 - 2L_1$ dá $0\;0 \mid -2\;1$. À esquerda, uma **linha de zeros**: nunca virará identidade. Pare aí: a matriz é singular.
+
+```conta
+O método avisa
+\left(\begin{array}{rr|rr} 1 & 2 & 1 & 0 \\ 2 & 4 & 0 & 1 \end{array}\right) | a matriz ao lado da identidade
+\left(\begin{array}{rr|rr} 1 & 2 & 1 & 0 \\ 0 & 0 & -2 & 1 \end{array}\right) | $L_2 \to L_2 - 2L_1$: $2 - 2$, $4 - 4$, $0 - 2$ e $1 - 0$
+0x + 0y = -2 | a linha 2 do primeiro sistema: **impossível**, não há inversa
+```
 
 Não é preciso testar antes. O método avisa.
 
@@ -106,6 +149,17 @@ A^{-1} = \frac{1}{\det A}\,\text{adj}(A)
 $$
 
 Ela é boa para provar coisas e para matrizes com letras. Para números, em $3 \times 3$ já pede nove determinantes. O escalonamento ganha.
+
+No tamanho $2 \times 2$, ela é a fórmula que você já conhece. Cada cofator é um número só:
+
+```conta
+A adjunta de $\begin{pmatrix} 4 & 7 \\ 1 & 2 \end{pmatrix}$
+C_{11} = 2 \quad C_{12} = -1 | risque linha e coluna; o sinal segue o xadrez $+\,-$
+C_{21} = -7 \quad C_{22} = 4 | na linha 2 o xadrez começa com $-$
+\text{adj}(A) = \begin{pmatrix} 2 & -1 \\ -7 & 4 \end{pmatrix}^T = \begin{pmatrix} 2 & -7 \\ -1 & 4 \end{pmatrix} | transponha a tabela dos cofatores
+\det A = 8 - 7 = 1 | o número de baixo da fração
+A^{-1} = \frac{1}{1}\begin{pmatrix} 2 & -7 \\ -1 & 4 \end{pmatrix} | a mesma inversa que a fórmula do 2 × 2 deu
+```
 
 ## Na prática, evite
 
@@ -125,16 +179,30 @@ Multiplique $A \cdot A^{-1}$. Não precisa fazer tudo: uma linha e uma coluna j�
 
 > [!resposta] Ver a resposta
 >
-> $L_1 - 3L_2$: $\begin{pmatrix} 1 & -3 \\ 0 & 1 \end{pmatrix}$.
+> Uma jogada resolve, $L_1 \to L_1 - 3L_2$:
+>
+> $$
+> \left(\begin{array}{rr|rr} 1 & 3 & 1 & 0 \\ 0 & 1 & 0 & 1 \end{array}\right) \to \left(\begin{array}{rr|rr} 1 & 0 & 1 & -3 \\ 0 & 1 & 0 & 1 \end{array}\right)
+> $$
+>
+> A inversa é a parte da direita, $\begin{pmatrix} 1 & -3 \\ 0 & 1 \end{pmatrix}$.
 
 **2.** Inversa de $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$.
 
 > [!resposta] Ver a resposta
 >
-> Ela mesma: trocar duas vezes volta ao começo.
+> O pivô é zero: troque as linhas, $L_1 \leftrightarrow L_2$.
+>
+> $$
+> \left(\begin{array}{rr|rr} 0 & 1 & 1 & 0 \\ 1 & 0 & 0 & 1 \end{array}\right) \to \left(\begin{array}{rr|rr} 1 & 0 & 0 & 1 \\ 0 & 1 & 1 & 0 \end{array}\right)
+> $$
+>
+> A inversa é **ela mesma**: trocar duas vezes volta ao começo.
 
 **3.** À esquerda apareceu a linha $0\;0\;0$. O que concluir?
 
 > [!resposta] Ver a resposta
+>
+> A identidade não tem linha de zeros, e nenhuma jogada tira uma linha de zeros dali: multiplicada por qualquer número, continua zero.
 >
 > A matriz **não tem** inversa.

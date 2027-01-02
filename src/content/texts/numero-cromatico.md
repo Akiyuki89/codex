@@ -44,6 +44,19 @@ Para afirmar $\chi(G) = 3$, são precisas **duas** coisas:
 
 Muita gente faz só a primeira.
 
+No ciclo de 5 da figura:
+
+```conta
+Os dois lados para $C_5$
+a = 1, \; b = 2, \; c = 1, \; d = 2, \; e = 3 | uma coloração com 3
+\chi \le 3 | ela existe: o teto
+a = 1 \to b = 2 \to c = 1 | com só duas cores, cada escolha é **forçada**
+c = 1 \to d = 2 \to e = 1 | e continua forçada
+e = a = 1 | e os dois são vizinhos: não dá
+\chi \ge 3 | o piso
+\chi(C_5) = 3 | teto e piso se encontraram
+```
+
 ## Encurralar
 
 - **Por baixo:** se há um **clique** de tamanho $k$ (um grupo em que todos se ligam), são necessárias ao menos $k$ cores.
@@ -60,6 +73,13 @@ Muita gente faz só a primeira.
 | Petersen | 3 |
 | roda com aro ímpar | 4 |
 
+```conta
+Por que a roda com aro ímpar pede 4
+\chi(\text{aro}) = 3 | o aro é um ciclo ímpar
+\text{centro} \ne \text{todas do aro} | o centro é vizinho de cada uma
+3 + 1 = 4 | ele precisa de uma cor **nova**
+```
+
 > [!atencao] Sem clique grande não quer dizer poucas cores
 >
 > $C_5$ não tem triângulo e pede 3 cores. Existem grafos **sem nenhum triângulo** que pedem 100 cores, ou quantas você quiser (Mycielski, 1955). O conflito pode estar espalhado, sem se ver de perto.
@@ -72,7 +92,16 @@ $$
 P = k(k - 1)^2
 $$
 
-Em $K_3$: $k(k-1)(k-2)$. Com $k = 2$, dá **zero**: duas cores não bastam para o triângulo. O número cromático é o primeiro $k$ em que $P$ deixa de ser zero.
+```conta
+Conte com $k = 3$ cores
+3 \cdot 2 \cdot 2 = 12 | caminho: o 1º tem 3 opções; cada seguinte só evita o **anterior**
+3 \cdot 2 \cdot 1 = 6 | triângulo: o 3º evita os **dois** primeiros, que são diferentes
+k(k-1)(k-2) | o triângulo com $k$ cores
+2 \cdot 1 \cdot 0 = 0 | com 2 cores, o triângulo não sai
+2 \cdot 1 \cdot 1 = 2 | e o caminho sai, de 2 jeitos
+```
+
+O número cromático é o primeiro $k$ em que $P$ deixa de ser zero: 3 no triângulo, 2 no caminho.
 
 > [!nao] Difícil de verdade
 >
@@ -88,16 +117,24 @@ Em $K_3$: $k(k-1)(k-2)$. Com $k = 2$, dá **zero**: duas cores não bastam para 
 
 > [!resposta] Ver a resposta
 >
+> Árvore não tem ciclo nenhum, muito menos ímpar: é bipartida. Isso dá $\chi \le 2$.
+>
+> Ela tem aresta, e uma só cor não serve: $\chi \ge 2$.
+>
 > **2**
 
 **2.** Um grafo tem um clique de 5 e maior grau 7. O que se sabe de $\chi$?
 
 > [!resposta] Ver a resposta
 >
-> $5 \le \chi \le 8$ (por Brooks, no máximo **7**, se for conexo).
+> Pelo clique, $\chi \ge 5$. Pelo guloso, $\chi \le 7 + 1 = 8$.
+>
+> **$5 \le \chi \le 8$**.
+>
+> Por Brooks, se ele é conexo e não é o próprio $K_8$, no máximo **7**.
 
 **3.** Quantas colorações de $K_3$ com 5 cores?
 
 > [!resposta] Ver a resposta
 >
-> $5 \cdot 4 \cdot 3 = 60$
+> O 1º tem 5 opções, o 2º evita uma, o 3º evita duas: $5 \cdot 4 \cdot 3 =$ **60**

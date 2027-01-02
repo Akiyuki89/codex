@@ -57,23 +57,58 @@ $$
 d = \frac{|\overrightarrow{QP} \cdot \vec{n}|}{\lVert \vec{n} \rVert}
 $$
 
-Abra o numerador: $a x_0 + b y_0 - (a x_Q + b y_Q)$. Como $Q$ está na reta, o parêntese vale $-c$. Aparece $a x_0 + b y_0 + c$. O $Q$ some, e por isso podia ser qualquer um.
+```conta
+Abrir o numerador
+\overrightarrow{QP} = (x_0 - x_Q,\; y_0 - y_Q) | chegada menos saída
+\overrightarrow{QP} \cdot \vec{n} = a(x_0 - x_Q) + b(y_0 - y_Q) | $x$ com $x$ mais $y$ com $y$
+= ax_0 + by_0 - (ax_Q + by_Q) | abra e junte o que é de $Q$
+ax_Q + by_Q = -c | $Q$ está na reta: $ax_Q + by_Q + c = 0$
+\overrightarrow{QP} \cdot \vec{n} = ax_0 + by_0 + c | menos com menos dá mais: o $Q$ sumiu
+d = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}} | divida pelo tamanho do normal
+```
+
+O $Q$ some, e por isso podia ser qualquer um. Veja com os números do passo a passo, $P = (5, 2)$ e a reta $3x - 4y + 8 = 0$:
+
+```conta
+Com $Q = (0, 2)$, um ponto da reta
+3 \cdot 0 - 4 \cdot 2 + 8 = 0 | confira que $Q$ está na reta
+\overrightarrow{QP} = (5 - 0,\; 2 - 2) = (5, 0) | a seta de $Q$ até $P$
+(5, 0) \cdot (3, -4) = 15 | produto escalar com o normal
+d = \frac{15}{5} = 3 | dividido pelo tamanho do normal: a mesma resposta da fórmula
+```
 
 ## O jeito longo, para comparar
 
-Sem a fórmula, seriam três passos: achar a [perpendicular](/conceitos/retas-perpendiculares) por $P$, achar o cruzamento e medir a distância até ele. Dá o mesmo número, com o triplo de chances de errar. Use o jeito longo só quando pedirem **o ponto** mais próximo.
+Sem a fórmula, seriam três passos: achar a [perpendicular](/conceitos/retas-perpendiculares) por $P$, achar o cruzamento e medir a distância até ele. Com o mesmo exemplo, $P = (5, 2)$ e $3x - 4y + 8 = 0$:
+
+```conta
+Os três passos
+4x + 3y + c = 0 \;\Rightarrow\; c = -26 | perpendicular por $P$: vire o normal e faça $4 \cdot 5 + 3 \cdot 2 + c = 0$
+3x - 4y = -8 \quad\text{e}\quad 4x + 3y = 26 | o cruzamento está nas duas
+9x - 12y = -24 \quad\text{e}\quad 16x + 12y = 104 | a primeira vezes 3, a segunda vezes 4
+25x = 80 \;\Rightarrow\; x = 3,2 | some: o $y$ some
+y = \frac{3 \cdot 3,2 + 8}{4} = 4,4 | volte na primeira
+d = \sqrt{(5 - 3,2)^2 + (2 - 4,4)^2} | distância até o cruzamento
+d = \sqrt{3,24 + 5,76} = \sqrt{9} = 3 | $1,8^2 = 3,24$ e $2,4^2 = 5,76$
+```
+
+Dá o mesmo número, com o triplo de chances de errar. Use o jeito longo só quando pedirem **o ponto** mais próximo.
 
 ## A altura de um triângulo
 
 **$A = (0, 0)$, $B = (8, 6)$, $C = (1, 7)$. Qual é a altura que sai de $C$?**
 
-A base está na reta $AB$: $3x - 4y = 0$. A altura é a distância de $C$ até ela:
+```conta
+Altura e área
+m = \frac{6}{8} = \frac{3}{4} | a inclinação da reta $AB$, que passa na origem
+y = \frac{3}{4}x \;\Rightarrow\; 3x - 4y = 0 | multiplique por 4 e passe tudo para um lado
+h = \frac{|3 \cdot 1 - 4 \cdot 7|}{\sqrt{9 + 16}} | a distância de $C = (1, 7)$ até ela
+h = \frac{|3 - 28|}{5} = \frac{25}{5} = 5 | a altura
+AB = \sqrt{8^2 + 6^2} = 10 | a base
+\text{Área} = \frac{10 \cdot 5}{2} = 25 | base vezes altura, dividido por 2
+```
 
-$$
-h = \frac{|3 - 28|}{5} = 5
-$$
-
-A base mede 10, então a área é $\frac{10 \cdot 5}{2} = 25$. Confira com o xis: $\frac{|8 \cdot 7 - 6 \cdot 1|}{2} = 25$.
+Confira com o xis: $\frac{|8 \cdot 7 - 6 \cdot 1|}{2} = 25$.
 
 > [!sim] Sem as barras, o sinal informa o lado
 >
@@ -83,7 +118,15 @@ A base mede 10, então a área é $\frac{10 \cdot 5}{2} = 25$. Confira com o xis
 
 **Que pontos do eixo $x$ ficam a 2 da reta $3x + 4y - 6 = 0$?**
 
-Com $(k, 0)$: $\frac{|3k - 6|}{5} = 2$, então $3k - 6 = \pm 10$. São dois: $k = \frac{16}{3}$ e $k = -\frac{4}{3}$, um de cada lado.
+```conta
+Da distância para o ponto
+\frac{|3k + 4 \cdot 0 - 6|}{5} = 2 | o ponto é $(k, 0)$; a distância tem de ser 2
+|3k - 6| = 10 | multiplique por 5
+3k - 6 = 10 \;\Rightarrow\; k = \frac{16}{3} | primeiro caso: some 6 e divida por 3
+3k - 6 = -10 \;\Rightarrow\; k = -\frac{4}{3} | segundo caso: $-10 + 6 = -4$
+```
+
+São dois pontos, um de cada lado da reta.
 
 ## Onde aparece
 
@@ -95,16 +138,32 @@ O corredor saiu da faixa? O corte da chapa está na tolerância? O dado está lo
 
 > [!resposta] Ver a resposta
 >
-> $\frac{20}{5} = 4$.
+> $$
+> d = \frac{|3 \cdot 0 + 4 \cdot 0 - 20|}{\sqrt{9 + 16}} = \frac{20}{5}
+> $$
+>
+> **4**.
 
 **2.** De $(1, 5)$ a $y = 2x - 2$.
 
 > [!resposta] Ver a resposta
 >
-> $2x - y - 2 = 0$: $\frac{|2 - 5 - 2|}{\sqrt{5}} = \sqrt{5} \approx 2,24$.
+> Forma geral: $2x - y - 2 = 0$.
+>
+> $$
+> d = \frac{|2 \cdot 1 - 5 - 2|}{\sqrt{4 + 1}} = \frac{5}{\sqrt{5}}
+> $$
+>
+> $\frac{5}{\sqrt{5}} = \sqrt{5}$, perto de **2,24**.
 
 **3.** De $(7, 3)$ a $x = 2$.
 
 > [!resposta] Ver a resposta
 >
-> $5$. De olho: é só o quanto anda de lado.
+> A forma geral é $x - 2 = 0$: $a = 1$ e $b = 0$.
+>
+> $$
+> d = \frac{|7 - 2|}{\sqrt{1 + 0}} = 5
+> $$
+>
+> **5**. De olho: é o quanto anda de lado.

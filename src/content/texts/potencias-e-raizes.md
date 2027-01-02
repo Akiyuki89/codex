@@ -91,13 +91,25 @@ $$
 >
 > $2^{-3}$ é $\frac{1}{8}$, um número **positivo** e pequeno. O expoente negativo joga a potência para **baixo** da fração.
 
-E o expoente $\frac{1}{2}$? Pela regra da potência de potência, $\left(9^{\frac{1}{2}}\right)^2 = 9^1 = 9$. Um número que, ao quadrado, dá 9 é a **raiz**:
+```conta
+O mesmo, com as regras
+\frac{2^3}{2^3} = 2^{3 - 3} = 2^0 | subtraia os expoentes
+\frac{2^3}{2^3} = \frac{8}{8} = 1 | a mesma divisão, feita com números: logo $2^0 = 1$
+\frac{2^2}{2^5} = 2^{2 - 5} = 2^{-3} | agora com mais fatores embaixo
+\frac{2^2}{2^5} = \frac{4}{32} = \frac{1}{8} = \frac{1}{2^3} | de novo a mesma divisão: logo $2^{-3} = \frac{1}{2^3}$
+```
+
+E o expoente $\frac{1}{2}$? Pela regra da potência de potência, $\left(9^{\frac{1}{2}}\right)^2 = 9^{\frac{1}{2} \cdot 2} = 9^1 = 9$. Um número que, ao quadrado, dá 9 é a **raiz**:
 
 $$
 a^{\frac{1}{n}} = \sqrt[n]{a} \qquad\qquad a^{\frac{m}{n}} = \sqrt[n]{a^m}
 $$
 
-Por exemplo, $8^{\frac{2}{3}} = \sqrt[3]{8^2} = \sqrt[3]{64} = 4$.
+```conta
+Calcular $8^{\frac{2}{3}}$ por dois caminhos
+8^{\frac{2}{3}} = \sqrt[3]{8^2} = \sqrt[3]{64} = 4 | eleve primeiro, tire a raiz depois: $4^3 = 64$
+8^{\frac{2}{3}} = (\sqrt[3]{8})^2 = 2^2 = 4 | ou a raiz primeiro: $2^3 = 8$
+```
 
 ## Raízes
 
@@ -123,17 +135,33 @@ Teste com $x = -3$: $\sqrt{(-3)^2} = \sqrt{9} = 3$. Não voltou o $-3$, voltou o
 
 Procure um quadrado perfeito escondido dentro:
 
-$$
-\sqrt{72} = \sqrt{36 \cdot 2} = \sqrt{36} \cdot \sqrt{2} = 6\sqrt{2}
-$$
+```conta
+Simplificar $\sqrt{72}$
+72 = 36 \cdot 2 | $36 = 6^2$ é o maior quadrado que divide 72
+\sqrt{72} = \sqrt{36} \cdot \sqrt{2} | raiz de produto é produto de raízes
+= 6\sqrt{2} | $\sqrt{36} = 6$; o 2 não sai
+(6\sqrt{2})^2 = 36 \cdot 2 = 72 | prova: eleve ao quadrado
+```
 
 ### Tirar a raiz de baixo
 
 Multiplique em cima e embaixo pela mesma raiz:
 
-$$
-\frac{6}{\sqrt{3}} = \frac{6}{\sqrt{3}} \cdot \frac{\sqrt{3}}{\sqrt{3}} = \frac{6\sqrt{3}}{3} = 2\sqrt{3}
-$$
+```conta
+Tirar a raiz de $\frac{6}{\sqrt{3}}$
+\frac{6}{\sqrt{3}} \cdot \frac{\sqrt{3}}{\sqrt{3}} | multiplicar por 1 não muda nada
+= \frac{6\sqrt{3}}{3} | embaixo, $\sqrt{3} \cdot \sqrt{3} = 3$
+= 2\sqrt{3} | $6 \div 3 = 2$
+```
+
+E se embaixo houver uma soma, como $\frac{4}{\sqrt{5} - 1}$? Multiplique pelo **conjugado**, que é a mesma conta com o sinal do meio trocado.
+
+```conta
+Com o conjugado
+\frac{4}{\sqrt{5} - 1} \cdot \frac{\sqrt{5} + 1}{\sqrt{5} + 1} | troque o sinal do meio, em cima e embaixo
+= \frac{4(\sqrt{5} + 1)}{5 - 1} | $(a - b)(a + b) = a^2 - b^2$: as raízes somem
+= \sqrt{5} + 1 | o 4 cancela
+```
 
 > [!nao] Raiz e potência não atravessam a soma
 >
@@ -149,13 +177,24 @@ $$
 
 O expoente diz quantas casas a vírgula andou: para a esquerda, positivo; para a direita, negativo.
 
+```conta
+Multiplicar 300.000.000 por 0,00042
+(3 \cdot 10^8) \cdot (4,2 \cdot 10^{-4}) | escreva os dois na notação
+= (3 \cdot 4,2) \cdot (10^8 \cdot 10^{-4}) | troque a ordem: número com número, potência com potência
+= 12,6 \cdot 10^4 | $8 + (-4) = 4$
+= 1,26 \cdot 10^5 = 126.000 | o número da frente tem de ficar entre 1 e 10: ande uma casa
+```
+
 ## Indo mais fundo: comparar sem calculadora
 
 Quem é maior: $2^{40}$ ou $3^{25}$? Deixe os **expoentes iguais**. O maior divisor comum de 40 e 25 é 5:
 
-$$
-2^{40} = (2^8)^5 = 256^5 \qquad\qquad 3^{25} = (3^5)^5 = 243^5
-$$
+```conta
+Igualar os expoentes
+2^{40} = 2^{8 \cdot 5} = (2^8)^5 = 256^5 | separe um 5; $2^8 = 256$
+3^{25} = 3^{5 \cdot 5} = (3^5)^5 = 243^5 | o mesmo; $3^5 = 243$
+256 > 243 \Rightarrow 256^5 > 243^5 | cinco fatores maiores dão um produto maior
+```
 
 Com o mesmo expoente, vence a maior base. $2^{40}$ é maior.
 
@@ -165,16 +204,28 @@ Com o mesmo expoente, vence a maior base. $2^{40}$ é maior.
 
 > [!resposta] Ver a resposta
 >
-> $3^{5 + 2 - 4} = 3^3 = 27$.
+> Em cima, some: $3^5 \cdot 3^2 = 3^{5 + 2} = 3^7$.
+>
+> Divida, subtraindo: $\frac{3^7}{3^4} = 3^{7 - 4} = 3^3$.
+>
+> **27**.
 
 **2.** Calcule $16^{\frac{3}{4}}$ e $5^{-2}$.
 
 > [!resposta] Ver a resposta
 >
-> $16^{\frac{3}{4}} = (\sqrt[4]{16})^3 = 2^3 = 8$. E $5^{-2} = \frac{1}{25} = 0,04$.
+> O 4 de baixo é a raiz, e o 3 é a potência: $16^{\frac{3}{4}} = (\sqrt[4]{16})^3$.
+>
+> $2^4 = 16$, então a raiz é 2, e $2^3$ = **8**.
+>
+> O negativo leva para baixo: $5^{-2} = \frac{1}{5^2} = \frac{1}{25}$ = **0,04**.
 
 **3.** Simplifique $\sqrt{50} + \sqrt{8}$.
 
 > [!resposta] Ver a resposta
 >
-> $5\sqrt{2} + 2\sqrt{2} = 7\sqrt{2}$. Só dá para somar porque a raiz é a mesma, como somar 5 maçãs e 2 maçãs.
+> $\sqrt{50} = \sqrt{25 \cdot 2} = 5\sqrt{2}$.
+>
+> $\sqrt{8} = \sqrt{4 \cdot 2} = 2\sqrt{2}$.
+>
+> $5\sqrt{2} + 2\sqrt{2}$ = **$7\sqrt{2}$**. Só dá para somar porque a raiz é a mesma, como somar 5 maçãs e 2 maçãs.

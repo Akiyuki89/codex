@@ -29,6 +29,32 @@ retangulo lilas: 0 0 2.4 1.2 | 3x @ 1.2 0.6
 retangulo ambar: 2.4 0 1.2 1.2 | 9 @ 3 0.6
 ```
 
+## Embrulhar: da reduzida para a geral
+
+Veja primeiro o caminho fácil, de centro $(-3, 2)$ e raio 5:
+
+```conta
+Abrir os quadrados
+(x + 3)^2 + (y - 2)^2 = 25 | a forma reduzida
+x^2 + 6x + 9 + y^2 - 4y + 4 = 25 | abra: $(x+3)^2 = x^2 + 6x + 9$ e $(y-2)^2 = y^2 - 4y + 4$
+x^2 + y^2 + 6x - 4y + 13 - 25 = 0 | junte $9 + 4$ e passe o 25
+x^2 + y^2 + 6x - 4y - 12 = 0 | a forma geral: centro e raio sumiram de vista
+```
+
+Agora o caminho de volta.
+
+## Por que metade ao quadrado
+
+Repare que o $6x$ nasceu de $2 \cdot 3 \cdot x$: é o **dobro** do 3. Para voltar, tome a metade.
+
+```conta
+Completar o quadrado de $x^2 + 6x$
+(x + k)^2 = x^2 + 2kx + k^2 | um quadrado aberto tem sempre esta cara
+2k = 6 \;\Rightarrow\; k = 3 | o número do $x$ é o dobro do $k$: divida por 2
+k^2 = 9 | é o pedaço que falta para fechar
+x^2 + 6x + 9 = (x + 3)^2 | com o 9, fechou
+```
+
 ## Desembrulhar
 
 **$x^2 + y^2 + 6x - 4y - 12 = 0$.**
@@ -57,17 +83,43 @@ Centro $(-3, 2)$, raio **5**.
 
 ## O atalho
 
-Comparando as duas formas:
+Abra a reduzida com letras e compare com a geral:
 
 $$
 a = -\frac{D}{2} \qquad b = -\frac{E}{2} \qquad r^2 = a^2 + b^2 - F
 $$
 
-No exemplo: $a = -3$, $b = 2$, $r^2 = 9 + 4 + 12 = 25$. Vale decorar **metade, com o sinal trocado**.
+```conta
+De onde vêm as três fórmulas
+(x - a)^2 + (y - b)^2 - r^2 = 0 | a reduzida, com tudo de um lado
+x^2 - 2ax + a^2 + y^2 - 2by + b^2 - r^2 = 0 | abra os dois quadrados
+D = -2a \;\Rightarrow\; a = -\frac{D}{2} | o que multiplica $x$ tem de ser o mesmo
+E = -2b \;\Rightarrow\; b = -\frac{E}{2} | o que multiplica $y$ também
+F = a^2 + b^2 - r^2 | o que não tem letra
+r^2 = a^2 + b^2 - F | isole o $r^2$
+```
+
+```conta
+No exemplo, $D = 6$, $E = -4$ e $F = -12$
+a = -\frac{6}{2} = -3 | metade, com o sinal trocado
+b = -\frac{-4}{2} = 2 | menos com menos dá mais
+r^2 = (-3)^2 + 2^2 - (-12) | ponha os números
+r^2 = 9 + 4 + 12 = 25 \;\Rightarrow\; r = 5 | o mesmo resultado
+```
+
+Vale decorar **metade, com o sinal trocado**.
 
 ## Com coeficiente na frente
 
-$2x^2 + 2y^2 - 8x + 12y - 6 = 0$. **Divida tudo por 2 antes**: $x^2 + y^2 - 4x + 6y - 3 = 0$. Centro $(2, -3)$, $r^2 = 4 + 9 + 3 = 16$, raio 4.
+$2x^2 + 2y^2 - 8x + 12y - 6 = 0$. **Divida tudo por 2 antes**: $x^2 + y^2 - 4x + 6y - 3 = 0$.
+
+```conta
+Centro e raio
+a = -\frac{-4}{2} = 2 \qquad b = -\frac{6}{2} = -3 | metade com o sinal trocado, **depois** da divisão por 2
+r^2 = 2^2 + (-3)^2 - (-3) | $F = -3$
+r^2 = 4 + 9 + 3 = 16 | menos com menos dá mais
+r = 4 | centro $(2, -3)$, raio 4
+```
 
 ## É mesmo uma circunferência?
 
@@ -99,16 +151,30 @@ Ela é ruim para desenhar e boa para **calcular**. Subtrair duas equações gera
 
 > [!resposta] Ver a resposta
 >
-> $(5, -1)$ e $r^2 = 25 + 1 - 17 = 9$: raio $3$.
+> Metade com o sinal trocado: $a = 5$ e $b = -1$.
+>
+> $$
+> r^2 = 25 + 1 - 17 = 9
+> $$
+>
+> Centro **$(5, -1)$**, raio **3**.
 
 **2.** Abra $(x - 1)^2 + (y + 4)^2 = 4$.
 
 > [!resposta] Ver a resposta
 >
-> $x^2 + y^2 - 2x + 8y + 13 = 0$.
+> $(x - 1)^2 = x^2 - 2x + 1$ e $(y + 4)^2 = y^2 + 8y + 16$.
+>
+> Junte e passe o 4: $1 + 16 - 4 = 13$.
+>
+> **$x^2 + y^2 - 2x + 8y + 13 = 0$**.
 
 **3.** O que é $x^2 + y^2 - 6x + 9 = 0$?
 
 > [!resposta] Ver a resposta
 >
-> $(x - 3)^2 + y^2 = 0$: só o ponto $(3, 0)$.
+> $x^2 - 6x + 9 = (x - 3)^2$, e sobra $(x - 3)^2 + y^2 = 0$.
+>
+> Dois quadrados só somam zero se os dois forem zero: $x = 3$ e $y = 0$.
+>
+> **Só o ponto $(3, 0)$.**

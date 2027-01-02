@@ -2,47 +2,132 @@
 >
 > Esta lista mistura cinco ferramentas. O treino mais importante é **escolher**: potência de uma soma, binômio. Duas incógnitas, sistema. Distância e direção, polares. “Chegar cada vez mais perto”, limite. Diga o nome da ferramenta antes de usar.
 
+## Um exercício feito do começo ao fim
+
+Um sistema com duas incógnitas se resolve fazendo **uma delas sumir**. Nem sempre ela some de primeira: às vezes é preciso multiplicar uma equação antes.
+
+Resolva $\begin{cases} 2x + 3y = 16 \\ 5x - y = 6 \end{cases}$.
+
+```conta
+Fazer o $y$ sumir
+15x - 3y = 18 | multiplique a 2ª equação **inteira** por 3, para aparecer $-3y$
+(2x + 3y) + (15x - 3y) = 16 + 18 | some com a 1ª: lado esquerdo com esquerdo, direito com direito
+17x = 34 | $3y - 3y = 0$: o $y$ sumiu, e $2x + 15x = 17x$
+x = 2 | divida os dois lados por 17
+2 \cdot 2 + 3y = 16 | volte à 1ª equação com $x = 2$, para achar o $y$
+3y = 12 | tire 4 dos dois lados
+y = 4 | divida por 3: a solução é o par $(2, 4)$
+```
+
+Confira nas **duas** equações do começo: $2 \cdot 2 + 3 \cdot 4 = 4 + 12 = 16$ e $5 \cdot 2 - 4 = 10 - 4 = 6$. As duas fecham.
+
 ## Fácil
 
 **1.** Abra $(x + 2)^3$.
 
 > [!resposta] Ver a resolução
 >
-> Linha 3 do triângulo de Pascal: $1, 3, 3, 1$.
+> Uma soma ao cubo tem 4 termos. Os coeficientes saem da linha 3 do triângulo de Pascal: $1, 3, 3, 1$. O expoente do $x$ desce de 3 a 0, e o do 2 sobe de 0 a 3:
 >
 > $$
-> x^3 + 3x^2 \cdot 2 + 3x \cdot 4 + 8 = x^3 + 6x^2 + 12x + 8
+> 1 \cdot x^3 + 3 \cdot x^2 \cdot 2 + 3 \cdot x \cdot 2^2 + 1 \cdot 2^3
 > $$
+>
+> Faça as contas de cada termo: $3 \cdot 2 = 6$, $3 \cdot 4 = 12$ e $2^3 = 8$.
+>
+> $$
+> (x + 2)^3 = x^3 + 6x^2 + 12x + 8
+> $$
+>
+> Confira com $x = 1$: $(1 + 2)^3 = 27$ e $1 + 6 + 12 + 8 = 27$.
 
 **2.** Qual é o resto da divisão de $x^3 + 2x - 5$ por $x - 2$?
 
 > [!resposta] Ver a resolução
 >
-> Troque $x$ por 2: $8 + 4 - 5 = 7$.
+> Há um atalho para divisor do tipo $x - a$. Dividir quer dizer:
 >
-> O resto é 7.
+> $$
+> p(x) = (x - 2) \cdot q(x) + R
+> $$
+>
+> Se $x = 2$, o $(x - 2)$ vira zero e leva junto o $q(x)$. Sobra só o resto: $R = p(2)$.
+>
+> Então troque $x$ por 2:
+>
+> $$
+> 2^3 + 2 \cdot 2 - 5 = 8 + 4 - 5 = 7
+> $$
+>
+> O resto é **7**.
+>
+> Confira pela divisão inteira: o quociente é $x^2 + 2x + 6$. De volta, $(x - 2)(x^2 + 2x + 6) = x^3 + 2x - 12$, e $-12 + 7 = -5$.
 
 **3.** Resolva $\begin{cases} x + y = 10 \\ x - y = 4 \end{cases}$.
 
 > [!resposta] Ver a resolução
 >
-> Some as duas: o $y$ some, e $2x = 14$. $x = 7$.
+> O $y$ aparece com $+$ em uma e com $-$ na outra. Some as duas equações, e ele some:
 >
-> $y = 3$. Confira: $7 - 3 = 4$.
+> $$
+> (x + y) + (x - y) = 10 + 4
+> $$
+>
+> $$
+> 2x = 14
+> $$
+>
+> Divida por 2: $x = 7$.
+>
+> Agora volte à primeira equação com $x = 7$:
+>
+> $$
+> 7 + y = 10 \quad \Rightarrow \quad y = 3
+> $$
+>
+> A solução é **$x = 7$ e $y = 3$**.
+>
+> Confira na segunda: $7 - 3 = 4$.
 
 **4.** Passe $(4;\ 90°)$ para coordenadas cartesianas.
 
 > [!resposta] Ver a resolução
 >
-> $x = 4\cos 90° = 0$ e $y = 4\operatorname{sen} 90° = 4$.
+> Em polares, o primeiro número é a **distância** até o centro, $r = 4$. O segundo é a **direção**, $\theta = 90°$.
 >
-> É o ponto $(0, 4)$: 4 passos direto para cima.
+> Para o lado, use o cosseno. Para cima, o seno:
+>
+> $$
+> x = r\cos \theta = 4 \cdot \cos 90° = 4 \cdot 0 = 0
+> $$
+>
+> $$
+> y = r\sen \theta = 4 \cdot \sen 90° = 4 \cdot 1 = 4
+> $$
+>
+> É o ponto **$(0, 4)$**.
+>
+> Confira no desenho: $90°$ aponta direto para cima. Andar 4 nessa direção para em $(0, 4)$.
 
 **5.** De quantos jeitos se escolhem 2 pessoas entre 8?
 
 > [!resposta] Ver a resolução
 >
-> $\binom{8}{2} = \frac{8 \cdot 7}{2} = 28$
+> Escolha uma pessoa de cada vez. A primeira pode ser qualquer uma das 8. A segunda, qualquer uma das 7 que sobraram:
+>
+> $$
+> 8 \cdot 7 = 56
+> $$
+>
+> Assim, a dupla “Ana e Bia” foi contada duas vezes: Ana primeiro, e Bia primeiro. Como a ordem não importa, divida por 2:
+>
+> $$
+> \frac{56}{2} = 28
+> $$
+>
+> São **28** jeitos. É o número que se escreve $\binom{8}{2}$.
+>
+> Confira em um caso que dá para listar, com 3 pessoas: $\frac{3 \cdot 2}{2} = 3$ duplas, que são AB, AC e BC.
 
 ## Médio
 
@@ -50,55 +135,139 @@
 
 > [!resposta] Ver a resolução
 >
-> Escolha o $3x$ em 2 dos 4 fatores: $\binom{4}{2} = 6$.
+> Abrir $(3x - 1)^4$ é multiplicar 4 parênteses iguais. Cada termo escolhe, em cada parêntese, o $3x$ ou o $-1$.
 >
-> $6 \cdot (3x)^2 \cdot (-1)^2 = 54x^2$
+> Para dar $x^2$, escolha o $3x$ em 2 dos 4 parênteses. De quantos jeitos?
 >
-> Coeficiente **54**.
+> $$
+> \binom{4}{2} = \frac{4 \cdot 3}{2} = 6
+> $$
+>
+> Nos outros 2, fica o $-1$. Cada jeito vale:
+>
+> $$
+> (3x)^2 \cdot (-1)^2 = 9x^2 \cdot 1 = 9x^2
+> $$
+>
+> São 6 iguais:
+>
+> $$
+> 6 \cdot 9x^2 = 54x^2
+> $$
+>
+> O coeficiente é **54**. Cuidado: o quadrado pega o 3 também, e dá 9.
+>
+> Confira com a expansão toda: $81x^4 - 108x^3 + 54x^2 - 12x + 1$. Em $x = 1$ ela dá $16$, igual a $2^4$.
 
 **7.** Divida $2x^3 - 3x^2 - 11x + 6$ por $x - 3$.
 
 > [!resposta] Ver a resolução
 >
-> Briot-Ruffini com 3: desça o 2. $2 \cdot 3 - 3 = 3$. $3 \cdot 3 - 11 = -2$. $-2 \cdot 3 + 6 = 0$.
+> Use Briot-Ruffini, com o número que zera o divisor: $x - 3 = 0$ dá $3$. Os coeficientes são $2, -3, -11, 6$.
+>
+> Desça o primeiro, **2**. Depois repita: multiplique por 3 e some ao próximo.
+>
+> $2 \cdot 3 + (-3) = 3$
+>
+> $3 \cdot 3 + (-11) = -2$
+>
+> $-2 \cdot 3 + 6 = 0$
+>
+> O último é o resto: **0**. Os outros, $2, 3, -2$, são os coeficientes do quociente, que tem um grau a menos:
 >
 > $$
 > 2x^2 + 3x - 2
 > $$
 >
-> Resto 0: a divisão é exata.
+> A divisão é exata:
+>
+> $$
+> 2x^3 - 3x^2 - 11x + 6 = (x - 3)(2x^2 + 3x - 2)
+> $$
+>
+> Confira com $x = 1$. Esquerda: $2 - 3 - 11 + 6 = -6$. Direita: $(-2) \cdot 3 = -6$.
 
 **8.** Uma lanchonete vendeu 50 itens, entre sucos de R\$ 8 e salgados de R\$ 6, e recebeu R\$ 340. Quantos de cada?
 
 > [!resposta] Ver a resolução
 >
-> $s + g = 50$ e $8s + 6g = 340$.
+> Dê nomes: $s$ sucos e $g$ salgados. Uma equação conta os itens, e a outra, o dinheiro.
 >
-> Se tudo fosse salgado, daria $50 \cdot 6 = 300$. Faltam 40.
+> $$
+> s + g = 50
+> $$
 >
-> Cada suco acrescenta 2: são 20 sucos e 30 salgados.
+> $$
+> 8s + 6g = 340
+> $$
+>
+> Da primeira, $g = 50 - s$. Troque na segunda, para sobrar só o $s$:
+>
+> $$
+> 8s + 6(50 - s) = 340
+> $$
+>
+> Abra o parêntese: $6 \cdot 50 = 300$ e $6 \cdot (-s) = -6s$.
+>
+> $$
+> 2s + 300 = 340
+> $$
+>
+> Tire 300 e divida por 2: $s = 20$. Então $g = 50 - 20 = 30$.
+>
+> São **20 sucos e 30 salgados**.
+>
+> Confira: $20 \cdot 8 + 30 \cdot 6 = 160 + 180 = 340$.
 
 **9.** Passe $(-3, 3)$ para polares.
 
 > [!resposta] Ver a resolução
 >
-> Distância: $\sqrt{9 + 9} = 3\sqrt{2} \approx 4,24$.
+> **Distância** até o centro, por Pitágoras:
 >
-> Está no 2º quadrante. A calculadora, com $\arctg(-1)$, responde $-45°$, do lado errado.
+> $$
+> r = \sqrt{(-3)^2 + 3^2} = \sqrt{18} = 3\sqrt{2} \approx 4,24
+> $$
 >
-> O ângulo certo é $180° - 45° = 135°$.
+> porque $18 = 9 \cdot 2$.
 >
-> $(3\sqrt{2};\ 135°)$
+> **Direção.** O ponto está 3 para a esquerda e 3 para cima: 2º quadrante, entre $90°$ e $180°$. A tangente é $\frac{3}{-3} = -1$.
+>
+> Na calculadora, $\arctg(-1)$ dá $-45°$, que aponta para a direita e para baixo. É o lado **errado**. A outra direção com essa tangente está meia volta adiante:
+>
+> $$
+> -45° + 180° = 135°
+> $$
+>
+> Resposta: **$(3\sqrt{2};\ 135°)$**.
+>
+> Confira voltando: $3\sqrt{2} \cdot \cos 135° = 3\sqrt{2} \cdot \left(-\frac{\sqrt{2}}{2}\right) = -3$, e com o seno dá $3$.
 
 **10.** Calcule $\displaystyle\lim_{x \to 3} \frac{x^2 - 9}{x - 3}$.
 
 > [!resposta] Ver a resolução
 >
-> Em $x = 3$ dá $\frac{0}{0}$: é sinal de que dá para simplificar.
+> Tente trocar $x$ por 3: dá $\frac{9 - 9}{3 - 3} = \frac{0}{0}$. Isso não é resposta. É o sinal de que há algo para cortar.
 >
-> $\frac{(x - 3)(x + 3)}{x - 3} = x + 3$
+> Em cima há uma diferença de quadrados:
 >
-> Chegando perto de 3, o resultado chega perto de **6**.
+> $$
+> x^2 - 9 = (x - 3)(x + 3)
+> $$
+>
+> Troque na fração e corte o $(x - 3)$. Pode cortar porque $x$ **chega perto** de 3, mas não é 3:
+>
+> $$
+> \frac{(x - 3)(x + 3)}{x - 3} = x + 3
+> $$
+>
+> Agora não há mais zero embaixo. Chegando perto de 3:
+>
+> $$
+> \lim_{x \to 3}(x + 3) = 6
+> $$
+>
+> Confira com um número próximo, $x = 3,01$: $\frac{9,0601 - 9}{0,01} = 6,01$.
 
 ## Difícil
 
@@ -106,53 +275,143 @@
 
 > [!resposta] Ver a resolução
 >
-> Não abra nada. Troque $x$ e $y$ por 1: cada termo vira só o seu coeficiente.
+> Não é preciso abrir nada. Veja em um caso menor: $(2x + 3y)^2 = 4x^2 + 12xy + 9y^2$. Com $x = 1$ e $y = 1$, cada letra vira 1 e sobram só os números: $4 + 12 + 9 = 25$. É a soma dos coeficientes.
 >
-> $(2 + 3)^5 = 3125$
+> E o lado esquerdo com $x = y = 1$ dá $(2 + 3)^2 = 25$, direto.
+>
+> Faça o mesmo com o expoente 5:
+>
+> $$
+> (2 \cdot 1 + 3 \cdot 1)^5 = 5^5
+> $$
+>
+> $$
+> 5^5 = 25 \cdot 25 \cdot 5 = 3125
+> $$
+>
+> A soma é **3125**.
+>
+> Confira abrindo: $32 + 240 + 720 + 1080 + 810 + 243 = 3125$.
 
 **12.** Um polinômio deixa resto 5 na divisão por $x - 1$ e resto 11 na divisão por $x - 3$. Qual é o resto na divisão por $(x - 1)(x - 3)$?
 
 > [!resposta] Ver a resolução
 >
-> O divisor tem grau 2, então o resto é do tipo $ax + b$.
+> O divisor $(x - 1)(x - 3)$ tem grau 2, e o resto tem sempre grau menor. Então ele é do tipo $ax + b$:
 >
-> Em $x = 1$ e $x = 3$, o divisor zera e sobra só o resto: $a + b = 5$ e $3a + b = 11$.
+> $$
+> p(x) = (x - 1)(x - 3) \cdot q(x) + ax + b
+> $$
 >
-> $2a = 6$: $a = 3$ e $b = 2$.
+> Em $x = 1$ e em $x = 3$, o primeiro pedaço vira zero. Sobra só o resto.
 >
-> Resto: $3x + 2$.
+> Dividir por $x - 1$ deixa resto 5, e isso quer dizer $p(1) = 5$. Do mesmo jeito, $p(3) = 11$:
+>
+> $$
+> a + b = 5
+> $$
+>
+> $$
+> 3a + b = 11
+> $$
+>
+> Subtraia a primeira da segunda, e o $b$ some: $2a = 6$, então $a = 3$.
+>
+> Volte à primeira: $3 + b = 5$, então $b = 2$.
+>
+> O resto é **$3x + 2$**.
+>
+> Confira: em $x = 1$ ele dá $5$, e em $x = 3$ dá $11$.
 
 **13.** Para que valores de $k$ o sistema $\begin{cases} x + ky = 1 \\ kx + 4y = 2 \end{cases}$ tem uma solução só?
 
 > [!resposta] Ver a resolução
 >
-> As retas não podem ter a mesma inclinação: $1 \cdot 4 - k \cdot k \ne 0$.
+> Cada equação é uma reta. Duas retas se cruzam em um ponto só quando **não** têm a mesma inclinação.
 >
-> $k \ne 2$ e $k \ne -2$.
+> Tente fazer o $x$ sumir. Multiplique a primeira por $k$ e tire da segunda:
 >
-> Com $k = 2$, a segunda é o dobro da primeira: infinitas soluções. Com $k = -2$, são paralelas: nenhuma.
+> $$
+> (kx + 4y) - (kx + k^2y) = 2 - k
+> $$
+>
+> $$
+> (4 - k^2)\,y = 2 - k
+> $$
+>
+> Dá para dividir e achar um $y$ só se $4 - k^2$ não for zero:
+>
+> $$
+> k^2 \ne 4 \quad \Rightarrow \quad k \ne 2 \text{ e } k \ne -2
+> $$
+>
+> Essa é a resposta: qualquer $k$, menos $2$ e $-2$.
+>
+> E nesses dois? Com $k = 2$ fica $0 \cdot y = 0$, sempre verdade: as retas são a mesma, com **infinitas** soluções.
+>
+> Com $k = -2$ fica $0 \cdot y = 4$, impossível: são paralelas, com **nenhuma** solução.
+>
+> Confira um $k$ bom, $k = 0$: $x = 1$ e $4y = 2$, uma solução só.
 
 **14.** Que figura é $r = 6\cos\theta$, em polares?
 
 > [!resposta] Ver a resolução
 >
-> Multiplique por $r$: $r^2 = 6r\cos\theta$.
+> Passe para $x$ e $y$, que são mais familiares. As pontes são $x = r\cos \theta$ e $x^2 + y^2 = r^2$.
 >
-> Troque: $x^2 + y^2 = 6x$, ou $(x - 3)^2 + y^2 = 9$.
+> Falta um $r$ ao lado do cosseno. Multiplique os dois lados por $r$:
 >
-> É um **círculo** de centro $(3, 0)$ e raio 3, que passa pela origem.
+> $$
+> r^2 = 6r\cos \theta
+> $$
+>
+> Troque pelas pontes:
+>
+> $$
+> x^2 + y^2 = 6x
+> $$
+>
+> Passe o $6x$ e complete o quadrado. A metade de 6 é 3, e $3^2 = 9$. Some 9 dos dois lados:
+>
+> $$
+> x^2 - 6x + 9 + y^2 = 9
+> $$
+>
+> $$
+> (x - 3)^2 + y^2 = 9
+> $$
+>
+> É um **círculo** de centro $(3, 0)$ e raio $\sqrt{9} = 3$.
+>
+> Confira dois pontos da original. $\theta = 0°$ dá $r = 6$, o ponto $(6, 0)$. $\theta = 90°$ dá $r = 0$, a origem. Os dois estão a 3 do centro.
 
 **15.** Calcule $\displaystyle\lim_{x \to \infty} \left(\sqrt{x^2 + 6x} - x\right)$.
 
 > [!resposta] Ver a resolução
 >
-> Parece “infinito menos infinito”, que não diz nada. Multiplique e divida por $\sqrt{x^2 + 6x} + x$.
+> Quando $x$ cresce, a raiz e o $x$ crescem os dois. “Infinito menos infinito” não diz nada: é preciso mudar a cara da conta.
+>
+> Use $(a - b)(a + b) = a^2 - b^2$, que faz a raiz sumir. Multiplique e divida por $\sqrt{x^2 + 6x} + x$:
 >
 > $$
-> \frac{x^2 + 6x - x^2}{\sqrt{x^2 + 6x} + x} = \frac{6x}{\sqrt{x^2 + 6x} + x}
+> \frac{(x^2 + 6x) - x^2}{\sqrt{x^2 + 6x} + x} = \frac{6x}{\sqrt{x^2 + 6x} + x}
 > $$
 >
-> Para $x$ enorme, embaixo é quase $2x$. O limite é **3**.
+> Divida em cima e embaixo por $x$. Para entrar na raiz, o $x$ vira $x^2$:
+>
+> $$
+> = \frac{6}{\sqrt{1 + \frac{6}{x}} + 1}
+> $$
+>
+> Com $x$ enorme, $\frac{6}{x}$ vai a zero, e a raiz vai a $\sqrt{1} = 1$:
+>
+> $$
+> \frac{6}{1 + 1} = 3
+> $$
+>
+> O limite é **3**.
+>
+> Confira com $x = 1000$: $\sqrt{1.006.000} \approx 1002,996$. Menos 1000, dá $2,996$.
 
 ## Muito difícil
 
@@ -160,51 +419,159 @@
 
 > [!resposta] Ver a resolução
 >
-> $(x + y)^2 = 25 = 13 + 2xy$, então $xy = 6$.
+> A segunda equação tem quadrados. Eleve a primeira ao quadrado, para eles aparecerem:
 >
-> Soma 5 e produto 6: 2 e 3.
+> $$
+> (x + y)^2 = 25
+> $$
 >
-> $(2, 3)$ e $(3, 2)$.
+> $$
+> x^2 + y^2 + 2xy = 25
+> $$
+>
+> O pedaço $x^2 + y^2$ vale 13. Troque:
+>
+> $$
+> 13 + 2xy = 25
+> $$
+>
+> Tire 13 e divida por 2: $xy = 6$.
+>
+> Agora procure dois números com **soma 5 e produto 6**: são 2 e 3.
+>
+> Qualquer um pode ser o $x$. As soluções são **$(2, 3)$ e $(3, 2)$**.
+>
+> Confira: $2 + 3 = 5$ e $2^2 + 3^2 = 4 + 9 = 13$.
 
 **17.** Qual é o termo sem $x$ em $\left(x^2 + \dfrac{1}{x}\right)^9$?
 
 > [!resposta] Ver a resolução
 >
-> Termo geral: $\binom{9}{k}(x^2)^{9 - k} \cdot x^{-k}$, com expoente $18 - 3k$.
+> São 9 parênteses iguais. Cada termo escolhe $\frac{1}{x}$ em $k$ deles e $x^2$ nos outros $9 - k$:
 >
-> Zero em $k = 6$: $\binom{9}{6} = 84$.
+> $$
+> \binom{9}{k}(x^2)^{9 - k}\left(\frac{1}{x}\right)^k
+> $$
+>
+> Junte os expoentes do $x$. $(x^2)^{9 - k} = x^{18 - 2k}$ e $\frac{1}{x^k} = x^{-k}$:
+>
+> $$
+> x^{18 - 2k - k} = x^{18 - 3k}
+> $$
+>
+> “Sem $x$” quer dizer expoente zero:
+>
+> $$
+> 18 - 3k = 0 \quad \Rightarrow \quad k = 6
+> $$
+>
+> O termo é o número que fica na frente:
+>
+> $$
+> \binom{9}{6} = \binom{9}{3} = \frac{9 \cdot 8 \cdot 7}{3 \cdot 2 \cdot 1} = \frac{504}{6} = 84
+> $$
+>
+> Escolher 6 entre 9 é o mesmo que escolher os 3 que ficam de fora.
+>
+> Confira o expoente: $(x^2)^3 \cdot \frac{1}{x^6} = \frac{x^6}{x^6} = 1$. O $x$ some mesmo.
 
 **18.** Ache $a$ e $b$ para $x^4 + ax^2 + b$ ser divisível por $x^2 + x + 1$.
 
 > [!resposta] Ver a resolução
 >
-> O outro fator tem de ser $x^2 - x + b$, para sumir com o $x^3$.
+> Ser divisível é ser igual a $(x^2 + x + 1)$ vezes outro fator. Esse outro tem grau 2, para o total dar 4:
 >
-> Multiplique: $x^4 + bx^2 + (b - 1)x + b$.
+> $$
+> (x^2 + x + 1)(x^2 + cx + d)
+> $$
 >
-> Sem termo em $x$: $b = 1$. Então $a = 1$.
+> Multiplique cada termo por cada termo e junte por potência:
 >
-> $x^4 + x^2 + 1 = (x^2 + x + 1)(x^2 - x + 1)$
+> $x^4$: coeficiente $1$
+>
+> $x^3$: $c + 1$
+>
+> $x^2$: $d + c + 1$
+>
+> $x$: $d + c$
+>
+> Sem $x$: $d$
+>
+> O polinômio do enunciado não tem $x^3$ nem $x$. Esses coeficientes têm de ser zero:
+>
+> $$
+> c + 1 = 0 \quad \Rightarrow \quad c = -1
+> $$
+>
+> $$
+> d + c = 0 \quad \Rightarrow \quad d = 1
+> $$
+>
+> Agora leia os outros dois: $a = d + c + 1 = 1$ e $b = d = 1$.
+>
+> Resposta: **$a = 1$ e $b = 1$**.
+>
+> Confira com $x = 2$: $16 + 4 + 1 = 21$, e $(4 + 2 + 1)(4 - 2 + 1) = 7 \cdot 3 = 21$.
 
 **19.** Um navio está em $(10;\ 30°)$, em polares, e um farol em $(6;\ 90°)$. Que distância há entre eles?
 
 > [!resposta] Ver a resolução
 >
-> As distâncias ao centro são dois lados, e o ângulo entre eles é $60°$. Lei dos cossenos.
+> Desenhe o centro, o navio e o farol. Formam um triângulo. Dois lados são as distâncias até o centro, 10 e 6. O ângulo entre eles é a diferença das direções:
 >
-> $100 + 36 - 2 \cdot 60 \cdot 0,5 = 76$
+> $$
+> 90° - 30° = 60°
+> $$
 >
-> $\sqrt{76} \approx 8,72$
+> Dois lados e o ângulo entre eles: lei dos cossenos, com $\cos 60° = 0,5$.
+>
+> $$
+> d^2 = 10^2 + 6^2 - 2 \cdot 10 \cdot 6 \cdot 0,5
+> $$
+>
+> $$
+> d^2 = 100 + 36 - 60 = 76
+> $$
+>
+> $$
+> d = \sqrt{76} \approx 8,72
+> $$
+>
+> Confira em cartesianas. Navio: $(10\cos 30°, 10\sen 30°) \approx (8,66;\ 5)$. Farol: $(0, 6)$. Distância: $\sqrt{75 + 1} = \sqrt{76}$.
 
 **20.** As raízes de $x^3 - 6x^2 + 11x - 6 = 0$ são $a$, $b$ e $c$. Sem achá-las, calcule $a^2 + b^2 + c^2$.
 
 > [!resposta] Ver a resolução
 >
-> Pelas relações de Girard: $a + b + c = 6$ e $ab + ac + bc = 11$.
+> As relações de Girard ligam os coeficientes às raízes. Em $x^3 - 6x^2 + 11x - 6$, o número do $x^2$ com o sinal trocado é a soma, e o número do $x$ é a soma dos produtos dois a dois:
 >
-> $(a + b + c)^2 = a^2 + b^2 + c^2 + 2(ab + ac + bc)$
+> $$
+> a + b + c = 6
+> $$
 >
-> $36 - 22 = 14$. (As raízes são 1, 2 e 3: $1 + 4 + 9 = 14$.)
+> $$
+> ab + ac + bc = 11
+> $$
+>
+> Para aparecerem os quadrados, eleve a soma ao quadrado:
+>
+> $$
+> (a + b + c)^2 = a^2 + b^2 + c^2 + 2(ab + ac + bc)
+> $$
+>
+> Troque o que já se sabe:
+>
+> $$
+> 36 = (a^2 + b^2 + c^2) + 2 \cdot 11
+> $$
+>
+> Tire 22 dos dois lados:
+>
+> $$
+> a^2 + b^2 + c^2 = 36 - 22 = 14
+> $$
+>
+> Confira com as raízes, que são 1, 2 e 3: $1 + 4 + 9 = 14$.
 
 ## Errou algum? Volte aqui
 

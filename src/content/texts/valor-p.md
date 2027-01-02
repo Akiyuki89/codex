@@ -39,6 +39,15 @@ $\frac{10 + 1}{1024} \approx 1{,}07\%$
 
 errar 9 também seria estranho: $2{,}15\%$
 
+```conta
+De onde vêm o 10 e o 1
+\binom{10}{9} = 10 | maneiras de errar exatamente uma
+\binom{10}{10} = 1 | acertar todas
+2^{10} = 1\,024 | todas as sequências, igualmente prováveis no chute
+P(X \ge 9) = \frac{11}{1\,024} \approx 0,0107 | 1,07%
+2 \cdot 0,0107 \approx 0,0215 | com o lado oposto: 0 ou 1 acerto
+```
+
 ## De z para p
 
 | $z$ | Valor-p (dois lados) |
@@ -75,6 +84,13 @@ $5\%$ dão significativo, por acaso: $45$
 
 $\frac{45}{125} = 36\%$ são **falsas**
 
+```conta
+E se a ideia já era improvável: 1 boa em cada 100
+1\,000 \cdot 0,01 = 10 \to 10 \cdot 0,8 = 8 | boas que dão significativo
+990 \cdot 0,05 = 49,5 | ruins que dão significativo
+\frac{49,5}{49,5 + 8} = \frac{49,5}{57,5} \approx 0,86 | 86% das “descobertas” são falsas
+```
+
 Bem longe dos 5% que as pessoas imaginam. Quanto mais improvável a ideia era antes, mais desconfie de um $p = 0{,}04$. É [Bayes](/conceitos/teorema-de-bayes), outra vez.
 
 ## O 0,05 não é mágico
@@ -85,13 +101,25 @@ Ronald Fisher sugeriu 1 em 20 como **conveniente**, nos anos 1920. Não existe d
 >
 > Se não há efeito nenhum, todos os valores de p são igualmente prováveis. Faça 20 testes de nada, e 1 dará “significativo”, em média. É o problema das [comparações múltiplas](/conceitos/comparacoes-multiplas).
 
+```conta
+Por que p é uniforme quando não há efeito
+p = P(\text{algo tão extremo ou mais}) | a fração do acaso que é mais estranha que os dados
+P(p \le 0,05) = 0,05 | os 5% mais estranhos aparecem 5% das vezes
+P(p \le u) = u | vale para qualquer $u$: é a distribuição uniforme
+20 \cdot 0,05 = 1 | alarmes falsos esperados em 20 testes
+```
+
 ## Treine
 
 **1.** $z = 2{,}2$. O valor-p, dos dois lados?
 
 > [!resposta] Ver a resposta
 >
-> $2 \cdot 1{,}39\% \approx 2{,}8\%$.
+> $1 - \Phi(2{,}2) = 1 - 0{,}9861 = 0{,}0139$.
+>
+> $$
+> 2 \cdot 0{,}0139 \approx 0{,}028 = 2{,}8\%
+> $$
 
 **2.** $p = 0{,}4$. O remédio não funciona?
 
@@ -104,3 +132,9 @@ Ronald Fisher sugeriu 1 em 20 como **conveniente**, nos anos 1920. Não existe d
 > [!resposta] Ver a resposta
 >
 > Não necessariamente: A pode só ter mais dados.
+>
+> A: efeito 1, desvio 10, $n = 1\,100$: $z = \frac{1}{10/33{,}2} \approx 3{,}3$.
+>
+> B: efeito 5, desvio 10, $n = 17$: $z = \frac{5}{10/4{,}12} \approx 2{,}06$.
+>
+> O efeito de B é 5 vezes maior.

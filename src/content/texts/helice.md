@@ -41,7 +41,23 @@ o passo $h$
 
 $\sqrt{(2\pi r)^2 + h^2}$
 
-**Escada de raio 1 m que sobe 3 m por volta:** $\sqrt{39,5 + 9} \approx 6,96$ m de corrimão.
+```conta
+Pela velocidade, dá o mesmo
+x' = -r\operatorname{sen}t \quad y' = r\cos t \quad z' = c | derive as três
+\sqrt{r^2\operatorname{sen}^2 t + r^2\cos^2 t + c^2} = \sqrt{r^2 + c^2} | o $t$ some: a velocidade é constante
+L = 2\pi\sqrt{r^2 + c^2} | uma volta é $2\pi$ de tempo
+L = \sqrt{(2\pi r)^2 + (2\pi c)^2} | ponha o $2\pi$ para dentro da raiz
+L = \sqrt{(2\pi r)^2 + h^2} | o passo é $h = 2\pi c$
+```
+
+**Escada de raio 1 m que sobe 3 m por volta:**
+
+```conta
+O corrimão
+2\pi \cdot 1 \approx 6,28 \text{ m} | uma volta, vista de cima
+6,28^2 + 3^2 \approx 39,5 + 9 = 48,5 | Pitágoras
+\sqrt{48,5} \approx 6,96 \text{ m} | o corrimão de uma volta
+```
 
 ```figura
 titulo: O tubo aberto
@@ -55,11 +71,21 @@ texto lilas: 5.7 1.5 | 3
 texto verde: 2.7 2 | 6,96
 ```
 
-Um problema clássico: um tronco de 3 m, com 1 m de volta, tem um cipó que dá 4 voltas da base ao topo. Tamanho? Desenrolado: $\sqrt{4^2 + 3^2} = 5$ m.
+Um problema clássico: um tronco de 3 m, com 1 m de volta, tem um cipó que dá 4 voltas da base ao topo. Tamanho? Desenrolado, o tronco vira um retângulo: 4 voltas de 1 m são 4 m de lado, com 3 m de altura. A diagonal é $\sqrt{4^2 + 3^2} = \sqrt{25} = 5$ m.
 
 ## Sempre a mesma inclinação
 
 O ângulo de subida é constante: $\tan\alpha = \frac{h}{2\pi r}$. E a curvatura (o quanto ela se dobra) também, igual em todo ponto: $\frac{r}{r^2 + c^2}$. Reta, círculo e hélice são as **únicas** curvas em que se pode deslizar sobre si mesmas: por isso parafusos funcionam.
+
+```conta
+As duas constantes, com números
+\tan\alpha = \frac{h}{2\pi r} = \frac{3}{6,28} \approx 0,48 | a escada do exemplo: subida sobre chão
+\alpha \approx 25,5° | o mesmo em qualquer degrau
+\text{aceleração} = (-r\cos t, -r\operatorname{sen}t, 0) | derive a velocidade: tamanho $r$, aponta para o eixo
+\text{curvatura} = \frac{\text{aceleração}}{\text{velocidade}^2} = \frac{r}{r^2 + c^2} | vale quando a velocidade é constante
+c = 0: \quad \frac{r}{r^2} = \frac{1}{r} | sem subir, é a curvatura do círculo
+c = \frac{3}{2\pi} \approx 0,48: \quad \frac{1}{1 + 0,23} \approx 0,81 | subindo, dobra menos
+```
 
 > [!sim] Parafuso é plano inclinado
 >
@@ -83,22 +109,38 @@ Uma formiga no cilindro, indo de um ponto a outro: abra o tubo, ligue com reta, 
 >
 > Aberto, o tubo pode ser cortado em qualquer lugar. Há uma hélice pela direita, outra pela esquerda, e outras que dão mais voltas. Compare e fique com a menor.
 
+```conta
+Tubo de raio 1: andar um quarto de volta e subir 2
+\frac{1}{4} \cdot 2\pi \approx 1,57 | pela direita, de lado
+\sqrt{1,57^2 + 2^2} \approx 2,54 | o caminho da direita
+\frac{3}{4} \cdot 2\pi \approx 4,71 | pela esquerda são três quartos
+\sqrt{4,71^2 + 2^2} \approx 5,12 | bem mais longo: fique com **2,54**
+```
+
 ## Treine
 
 **1.** Passo de $(2\cos t, 2\operatorname{sen}t, 3t)$.
 
 > [!resposta] Ver a resposta
 >
-> $6\pi$.
+> $z = 3t$, então $c = 3$.
+>
+> Passo: $2\pi c = 2\pi \cdot 3 = 6\pi \approx 18,8$.
 
 **2.** Mola de raio 1 com 10 voltas quase encostadas. Fio?
 
 > [!resposta] Ver a resposta
 >
-> Cerca de $20\pi \approx 63$.
+> Quase encostadas: a subida é desprezível, e cada volta é quase um círculo.
+>
+> $10 \cdot 2\pi \cdot 1 = 20\pi \approx 63$.
 
 **3.** Rampa de garagem de raio 5 m que sobe 3 m por volta. Inclinação?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{3}{31,4} \approx 9,5\%$.
+> Uma volta no chão: $2\pi \cdot 5 \approx 31,4$ m.
+>
+> Inclinação: $\frac{3}{31,4} \approx 0,095$.
+>
+> Cerca de **9,5%**.

@@ -67,15 +67,23 @@ texto lilas: 7.8 1.4 | resto 2
 
 ### Reflexiva
 
-$a - a = 0$, que é múltiplo de 3.
+$a - a = 0 = 3 \cdot 0$, que é múltiplo de 3.
 
 ### Simétrica
 
-Se $a - b = 3k$, então $b - a = 3(-k)$.
+$a - b = 3k$. Troque o sinal dos dois lados: $b - a = -3k = 3(-k)$. Com números: $7 - 1 = 6$ e $1 - 7 = -6$, os dois múltiplos de 3.
 
 ### Transitiva
 
-Se $a - b = 3k$ e $b - c = 3m$, some: $a - c = 3(k + m)$. $\blacksquare$
+```conta
+Somar as duas diferenças
+a - b = 3k | a primeira informação
+b - c = 3m | a segunda
+(a - b) + (b - c) = 3k + 3m | some lado a lado
+a - c = 3(k + m) | o $b$ cancela: é múltiplo de 3 $\;\blacksquare$
+```
+
+Com números: $10 \sim 7$ e $7 \sim 1$. De fato, $10 - 1 = 9$.
 
 ## As que quase são
 
@@ -96,6 +104,14 @@ O seu primo por parte de mãe e o seu primo por parte de pai são seus parentes,
 >
 > Escolha qualquer função $f$ e diga: $a \sim b$ quando $f(a) = f(b)$. Sai uma equivalência, sempre. E toda equivalência nasce assim.
 
+```conta
+Por que $f(a) = f(b)$ sempre serve
+f(a) = f(a) | reflexiva: todo valor é igual a si mesmo
+f(a) = f(b) \Rightarrow f(b) = f(a) | simétrica: a igualdade não tem lado
+f(a) = f(b) = f(c) \Rightarrow f(a) = f(c) | transitiva: a igualdade passa adiante
+\text{as três vêm de graça} | a relação herda tudo do sinal de **igual**
+```
+
 ## Treine
 
 **1.** “Tem o mesmo número de letras que” é equivalência entre palavras?
@@ -108,10 +124,14 @@ O seu primo por parte de mãe e o seu primo por parte de pai são seus parentes,
 
 > [!resposta] Ver a resposta
 >
-> **Não**: $1 \sim 2$ e $2 \sim 3$, mas $1 \not\sim 3$.
+> Reflexiva: $|a - a| = 0 \le 1$ ✓. Simétrica: $|a - b| = |b - a|$ ✓.
+>
+> Transitiva: $|1 - 2| = 1$ e $|2 - 3| = 1$, mas $|1 - 3| = 2 > 1$.
+>
+> **Não** é.
 
 **3.** “São retas paralelas ou iguais.” É equivalência?
 
 > [!resposta] Ver a resposta
 >
-> **Sim**: todas com a mesma direção.
+> **Sim**. Use $f$ como a direção da reta: duas retas são equivalentes quando $f$ dá o mesmo valor.

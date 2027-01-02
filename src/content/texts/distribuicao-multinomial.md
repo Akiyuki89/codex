@@ -42,6 +42,16 @@ $0{,}5^5 \cdot 0{,}3^3 \cdot 0{,}2^2 = 0{,}00003375$
 
 $\approx 8{,}5\%$
 
+```conta
+As contas do meio
+\frac{10!}{5!\,3!\,2!} = \frac{3\,628\,800}{120 \cdot 6 \cdot 2} = \frac{3\,628\,800}{1\,440} | os fatoriais abertos
+= 2\,520 | ordens em que o placar é 5, 3 e 2
+0,03125 \cdot 0,027 \cdot 0,04 = 0,00003375 | $0,5^5$, $0,3^3$ e $0,2^2$: uma ordem
+2\,520 \cdot 0,00003375 = 0,08505 | todas as ordens: 8,5%
+```
+
+De onde vem a fórmula: **uma** ordem de votos é um produto de chances independentes, e o [coeficiente multinomial](/conceitos/coeficiente-multinomial) conta quantas ordens têm aquele placar.
+
 É o resultado **mais provável** de todos, e mesmo assim só sai em 8,5% das vezes. Com poucas pessoas, a pesquisa quase nunca acerta em cheio.
 
 ## Olhando uma categoria só
@@ -56,11 +66,16 @@ $$
 
 Os votos somam sempre 10. Se A ganhou mais, sobrou menos para os outros. A [covariância](/conceitos/covariancia) é negativa:
 
-$$
-\text{Cov}(X_i, X_j) = -np_ip_j
-$$
+```conta
+De onde vem o sinal negativo
+X_i + X_j | juntando duas categorias, temos uma binomial com chance $p_i + p_j$
+\text{Var}(X_i + X_j) = n(p_i + p_j)(1 - p_i - p_j) | variância dessa binomial
+= np_i(1-p_i) + np_j(1-p_j) - 2np_ip_j | abra o produto e agrupe
+= \text{Var}(X_i) + \text{Var}(X_j) + 2\,\text{Cov}(X_i, X_j) | a regra geral da variância da soma
+\text{Cov}(X_i, X_j) = -np_ip_j | compare as duas linhas: o que sobra é a covariância
+```
 
-No exemplo, entre A e B: $-10 \cdot 0{,}5 \cdot 0{,}3 = -1{,}5$.
+No exemplo, entre A e B: $-10 \cdot 0{,}5 \cdot 0{,}3 = -1{,}5$. Em correlação, com desvios $\sqrt{2{,}5}$ e $\sqrt{2{,}1}$, dá $\frac{-1{,}5}{\sqrt{5{,}25}} \approx -0{,}65$.
 
 > [!atencao] As chances somam 1
 >
@@ -76,16 +91,30 @@ No exemplo, entre A e B: $-10 \cdot 0{,}5 \cdot 0{,}3 = -1{,}5$.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{6!}{6^6} \approx 1{,}5\%$.
+> Ordens: $\frac{6!}{1!\,1!\,1!\,1!\,1!\,1!} = 720$. Cada ordem: $\left(\frac{1}{6}\right)^6 = \frac{1}{46\,656}$.
+>
+> $$
+> \frac{720}{46\,656} \approx 0,0154 = 1{,}5\%
+> $$
 
 **2.** Um time vence 50%, empata 30% e perde 20%. Em 3 jogos, chance de um de cada?
 
 > [!resposta] Ver a resposta
 >
-> $6 \cdot 0{,}5 \cdot 0{,}3 \cdot 0{,}2 = 18\%$.
+> Ordens: $\frac{3!}{1!\,1!\,1!} = 6$. Cada uma: $0{,}5 \cdot 0{,}3 \cdot 0{,}2 = 0{,}03$.
+>
+> $$
+> 6 \cdot 0{,}03 = 0{,}18 = 18\%
+> $$
 
 **3.** Em 100 eleitores da figura, média e desvio dos votos de C?
 
 > [!resposta] Ver a resposta
 >
-> $20$ e $\sqrt{16} = 4$.
+> C tem 20%, e os votos dele são uma binomial.
+>
+> Média: $100 \cdot 0{,}2 = 20$.
+>
+> $$
+> \sigma = \sqrt{100 \cdot 0{,}2 \cdot 0{,}8} = \sqrt{16} = 4
+> $$

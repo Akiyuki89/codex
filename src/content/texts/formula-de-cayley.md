@@ -61,6 +61,15 @@ disco erro: 4.8 0.8 0.42 | 5
 disco verde: 7 3 0.42 | 6
 ```
 
+```conta
+A ida, passo a passo
+\{1, 4, 5, 6\}: \; \text{sai } 1 | a menor folha; a vizinha é 2. Anote **2**
+\{4, 5, 6\}: \; \text{sai } 4 | a vizinha é 2. Anote **2**
+\{2, 5, 6\}: \; \text{sai } 2 | o 2 ficou só com o 3: virou folha. Anote **3**
+\{5, 6\}: \; \text{sai } 5 | a vizinha é 3. Anote **3**
+3 - 6 | sobraram dois: pare
+```
+
 O código é **2, 2, 3, 3**.
 
 ## O código de Prüfer
@@ -93,13 +102,28 @@ $$
 n \cdot n \cdots n = n^{n-2} \quad \blacksquare
 $$
 
+Confira no menor caso com escolha, $n = 3$: o código tem $3 - 2 = 1$ número.
+
+```conta
+As três árvores com 3 nomes
+\text{código } 1: \; 2 - 1 - 3 | o 1 no meio
+\text{código } 2: \; 1 - 2 - 3 | o 2 no meio
+\text{código } 3: \; 1 - 3 - 2 | o 3 no meio
+3^{3-2} = 3^1 = 3 | **três** códigos, três árvores
+```
+
 ## Os números
 
 | $n$ | 2 | 3 | 4 | 5 | 6 | 10 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Árvores | 1 | 3 | 16 | 125 | 1.296 | $10^8$ |
 
-Com 4 nomes: 12 filas e 4 estrelas. $12 + 4 = 16$.
+```conta
+As 16 com 4 nomes
+\frac{4!}{2} = 12 | filas: 24 ordens, e cada fila lida dos dois lados é a mesma
+4 | estrelas: uma para cada centro
+12 + 4 = 16 = 4^{4-2} | as duas contagens **batem**
+```
 
 ## O que o código revela
 
@@ -121,16 +145,22 @@ Então dá para contar árvores com graus escolhidos: é contar listas com repet
 
 > [!resposta] Ver a resposta
 >
-> $7^5 = 16.807$
+> $7^{7-2} = 7^5$
+>
+> $7^2 = 49$, $7^3 = 343$, $7^4 = 2.401$, $7^5 =$ **16.807**
 
 **2.** Qual árvore tem código 5, 5, 5?
 
 > [!resposta] Ver a resposta
 >
-> $n = 5$: a **estrela** com centro 5.
+> O código tem 3 números, então $n = 3 + 2 = 5$.
+>
+> O 5 aparece 3 vezes: grau $3 + 1 = 4$, ligado a todos. É a **estrela** com centro 5.
 
 **3.** Em um caminho, o que se nota no código?
 
 > [!resposta] Ver a resposta
 >
-> **Nenhum número se repete**: todo grau é no máximo 2.
+> Cada um aparece grau menos 1 vezes: $2 - 1 = 1$ no meio, $1 - 1 = 0$ nas pontas.
+>
+> **Nenhum número se repete**.

@@ -52,7 +52,24 @@ colunas 1 e 3
 
 $(1, 2, 1)$ e $(0, 1, 1)$
 
-E a forma escalonada ainda conta como os outros se escrevem: o 4º é $1$ vez o primeiro mais $1$ vez o terceiro ✓.
+---
+
+```conta
+O escalonamento do passo 2
+\begin{pmatrix} 1 & 2 & 0 & 1 \\ 2 & 4 & 1 & 3 \\ 1 & 2 & 1 & 2 \end{pmatrix} | os quatro vetores em colunas
+\begin{pmatrix} 1 & 2 & 0 & 1 \\ 0 & 0 & 1 & 1 \\ 0 & 0 & 1 & 1 \end{pmatrix} | $L_2 \to L_2 - 2L_1$ e $L_3 \to L_3 - L_1$
+\begin{pmatrix} 1 & 2 & 0 & 1 \\ 0 & 0 & 1 & 1 \\ 0 & 0 & 0 & 0 \end{pmatrix} | $L_3 \to L_3 - L_2$: pivôs nas colunas 1 e 3
+```
+
+E a forma escalonada ainda conta como os outros se escrevem:
+
+```conta
+Ler a receita de quem sobrou
+\text{coluna 2: } (2, 0) | 2 vezes o primeiro, 0 vezes o terceiro
+2\,(1, 2, 1) = (2, 4, 2) | é mesmo o segundo vetor
+\text{coluna 4: } (1, 1) | 1 vez o primeiro, 1 vez o terceiro
+(1, 2, 1) + (0, 1, 1) = (1, 3, 2) | é mesmo o quarto vetor
+```
 
 > [!nao] Os originais, não os escalonados
 >
@@ -68,17 +85,30 @@ $$
 \begin{pmatrix} 1 & 1 & 1 & 0 & 0 \\ 1 & 1 & 0 & 1 & 0 \\ 0 & 1 & 0 & 0 & 1 \end{pmatrix}
 $$
 
-Escalonando:
-
-$$
-\begin{pmatrix} 1 & 1 & 1 & 0 & 0 \\ 0 & 1 & 0 & 0 & 1 \\ 0 & 0 & -1 & 1 & 0 \end{pmatrix}
-$$
+```conta
+Escalonar
+\begin{pmatrix} 1 & 1 & 1 & 0 & 0 \\ 1 & 1 & 0 & 1 & 0 \\ 0 & 1 & 0 & 0 & 1 \end{pmatrix} | os seus dois na frente, depois os três eixos
+\begin{pmatrix} 1 & 1 & 1 & 0 & 0 \\ 0 & 0 & -1 & 1 & 0 \\ 0 & 1 & 0 & 0 & 1 \end{pmatrix} | $L_2 \to L_2 - L_1$: $1 - 1$, $1 - 1$, $0 - 1$ e $1 - 0$
+\begin{pmatrix} 1 & 1 & 1 & 0 & 0 \\ 0 & 1 & 0 & 0 & 1 \\ 0 & 0 & -1 & 1 & 0 \end{pmatrix} | $L_2 \leftrightarrow L_3$: a escada está pronta
+```
 
 Pivôs nas colunas 1, 2 e 3: a base é $(1, 1, 0)$, $(1, 1, 1)$, $(1, 0, 0)$.
 
+```conta
+Conferir pelo determinante
+\begin{vmatrix} 1 & 1 & 1 \\ 1 & 1 & 0 \\ 0 & 1 & 0 \end{vmatrix} = (0 + 0 + 1) - (0 + 0 + 0) | os três escolhidos em colunas, por Sarrus
+= 1 | não é zero: é uma base
+```
+
 ## No olho
 
-Para completar rápido, escalone os seus vetores em **linhas** e acrescente eixos nas colunas **sem** pivô. De $(1, 2, 3, 4)$ e $(0, 0, 1, 5)$: pivôs nas colunas 1 e 3. Faltam a 2 e a 4: acrescente $(0, 1, 0, 0)$ e $(0, 0, 0, 1)$. Pronto, sem conta.
+Para completar rápido, escalone os seus vetores em **linhas** e acrescente eixos nas colunas **sem** pivô. De $(1, 2, 3, 4)$ e $(0, 0, 1, 5)$: pivôs nas colunas 1 e 3. Faltam a 2 e a 4: acrescente $(0, 1, 0, 0)$ e $(0, 0, 0, 1)$.
+
+```conta
+Por que isso sempre dá uma base
+\begin{pmatrix} 1 & 2 & 3 & 4 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 5 \\ 0 & 0 & 0 & 1 \end{pmatrix} | os quatro em linhas, na ordem dos pivôs
+\det = 1 \cdot 1 \cdot 1 \cdot 1 = 1 | triangular: multiplique a diagonal. Não é zero
+```
 
 > [!sim] Completar com ângulo reto
 >
@@ -98,16 +128,24 @@ Para completar rápido, escalone os seus vetores em **linhas** e acrescente eixo
 
 > [!resposta] Ver a resposta
 >
-> Por exemplo, com $(1, 0)$.
+> Qualquer vetor que não seja múltiplo de $(0, 1)$ serve. Por exemplo, **$(1, 0)$**.
+>
+> Confira: $\begin{vmatrix} 0 & 1 \\ 1 & 0 \end{vmatrix} = 0 - 1 = -1$, diferente de zero.
 
 **2.** Extraia uma base do plano de $(1, 1)$, $(2, 2)$, $(3, 0)$.
 
 > [!resposta] Ver a resposta
 >
-> $(1, 1)$ e $(3, 0)$.
+> Em colunas, com $L_2 \to L_2 - L_1$:
+>
+> $$
+> \begin{pmatrix} 1 & 2 & 3 \\ 1 & 2 & 0 \end{pmatrix} \to \begin{pmatrix} 1 & 2 & 3 \\ 0 & 0 & -3 \end{pmatrix}
+> $$
+>
+> Pivôs nas colunas 1 e 3. Base: **$(1, 1)$ e $(3, 0)$**.
 
 **3.** 7 vetores geram $\mathbb{R}^4$. Quantos se jogam fora?
 
 > [!resposta] Ver a resposta
 >
-> $3$.
+> Uma base de $\mathbb{R}^4$ tem 4 vetores. Sobram $7 - 4 =$ **3**.

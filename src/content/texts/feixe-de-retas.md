@@ -32,7 +32,15 @@ ponto ambar: 1 2 | (1, 2) @ 1.2 2.9
 
 ## Achar a do feixe que serve
 
-**Entre as retas por $(1, 2)$, qual passa por $(4, 8)$?** $8 - 2 = m \cdot 3$: $m = 2$.
+**Entre as retas por $(1, 2)$, qual passa por $(4, 8)$?**
+
+```conta
+Achar o botão certo
+y - 2 = m(x - 1) | a família inteira: todas passam por $(1, 2)$
+8 - 2 = m(4 - 1) | a escolhida tem de passar também por $(4, 8)$
+6 = 3m | faça as subtrações
+m = 2 | divida por 3: a reta é $y - 2 = 2(x - 1)$, ou $y = 2x$
+```
 
 **Entre as paralelas a $3x + 4y = 0$, quais estão a 2 da origem?**
 
@@ -58,6 +66,15 @@ $$
 
 é uma reta que passa pelo **cruzamento** das duas. Motivo: no cruzamento, os dois parênteses valem zero.
 
+```conta
+Conferir com $k = 1$
+(x + y - 3) + 1 \cdot (2x - y - 3) = 0 | escolha um $k$ qualquer
+3x - 6 = 0 | junte: $x + 2x$, $y - y$ e $-3 - 3$
+x = 2 | uma reta em pé
+2 + 1 - 3 = 0 \quad\text{e}\quad 4 - 1 - 3 = 0 | o cruzamento das duas é $(2, 1)$: está nas duas originais
+x = 2 \text{ passa por } (2, 1) | e está na mistura também
+```
+
 **Qual delas passa pela origem?**
 
 ### 1. Ponha (0, 0)
@@ -72,6 +89,8 @@ $k = -1$
 
 $-x + 2y = 0$
 
+Com a conta aberta: $(x + y - 3) - (2x - y - 3) = x - 2x + y + y - 3 + 3 = -x + 2y$.
+
 O cruzamento é $(2, 1)$, e $-2 + 2 = 0$ ✓. Nem precisamos dele para a conta.
 
 ## Achar o ponto fixo escondido
@@ -84,11 +103,17 @@ $$
 
 Separe o que tem $k$ do que não tem:
 
-$$
-k(x + y - 2) + (x - y) = 0
-$$
+```conta
+O ponto que não depende do $k$
+kx + x + ky - y = 2k | abra os parênteses
+kx + ky - 2k + x - y = 0 | passe o $2k$ e junte os que têm $k$
+k(x + y - 2) + (x - y) = 0 | ponha o $k$ em evidência
+x + y - 2 = 0 \quad\text{e}\quad x - y = 0 | para dar zero com **todo** $k$, os dois parênteses são zero
+x = y \;\Rightarrow\; 2x = 2 \;\Rightarrow\; x = 1 | a segunda na primeira
+(1, 1) | o ponto fixo
+```
 
-Para valer com **todo** $k$, os dois parênteses são zero: $x + y = 2$ e $x = y$. O ponto é $(1, 1)$.
+Teste com $k = 3$: $4x + 2y = 6$, e $4 + 2 = 6$. Com $k = 0$: $x - y = 0$, e $1 - 1 = 0$.
 
 ## A mesma ideia, mais longe
 
@@ -100,16 +125,30 @@ Misturar equações serve para [planos](/conceitos/feixe-de-planos), que giram e
 
 > [!resposta] Ver a resposta
 >
-> $y = mx + 5$, e $x = 0$.
+> Com inclinação $m$: $y - 5 = m(x - 0)$.
+>
+> **$y = mx + 5$**, para todo $m$.
+>
+> Falta a que não tem $m$, a vertical: **$x = 0$**.
 
 **2.** Por que ponto passam todas as retas $y = kx - 3k + 1$?
 
 > [!resposta] Ver a resposta
 >
-> $y - 1 = k(x - 3)$: $(3, 1)$.
+> Junte o que tem $k$: $y = k(x - 3) + 1$.
+>
+> $y - 1 = k(x - 3)$: é o feixe por $(3, 1)$.
+>
+> Confira: $3k - 3k + 1 = 1$, para todo $k$.
+>
+> **$(3, 1)$**.
 
 **3.** A paralela a $2x - y = 0$ por $(1, 7)$.
 
 > [!resposta] Ver a resposta
 >
-> $k = 2 - 7$: $2x - y = -5$.
+> A família é $2x - y = k$.
+>
+> O ponto dá o $k$: $2 \cdot 1 - 7 = -5$.
+>
+> **$2x - y = -5$**.

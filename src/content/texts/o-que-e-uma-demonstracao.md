@@ -25,7 +25,13 @@ texto neutro: 5.1 3.7 | cada seta tem um motivo
 
 Calcule $n^2 + n + 41$ para $n = 0, 1, 2, 3\dots$: dá 41, 43, 47, 53, 61, 71… todos primos! Continua primo até $n = 39$. Quarenta testes, quarenta acertos.
 
-Em $n = 40$: $1681 = 41 \cdot 41$. Acabou.
+```conta
+O que acontece em $n = 40$
+40^2 + 40 + 41 | troque $n$ por 40
+= 40(40 + 1) + 41 | ponha o 40 em evidência nos dois primeiros
+= 40 \cdot 41 + 1 \cdot 41 | agora o 41 aparece nas duas parcelas
+= 41 \cdot 41 = 1681 | ponha o 41 em evidência: **não** é primo
+```
 
 Uma demonstração não se cansa no caso 40. Ela cobre todos de uma vez.
 
@@ -56,6 +62,16 @@ $a + b = 2m + 2n = 2(m + n)$. (Pôr em evidência.)
 
 $m + n$ é inteiro, então $a + b$ é o dobro de um inteiro: é par. (Definição, de novo.) $\blacksquare$
 
+```conta
+A mesma prova, com letras e com números
+a = 2m \quad (6 = 2 \cdot 3) | o primeiro par
+b = 2n \quad (10 = 2 \cdot 5) | o segundo, com a letra dele
+a + b = 2m + 2n \quad (16 = 2 \cdot 3 + 2 \cdot 5) | some
+= 2(m + n) \quad (16 = 2 \cdot 8) | evidência: é o dobro de um inteiro
+```
+
+O exemplo entre parênteses ajuda a acompanhar. Quem prova são as **letras**, porque valem para qualquer par.
+
 O quadradinho diz “acabou”. Antigamente se escrevia **c.q.d.**, “como queríamos demonstrar”.
 
 > [!sim] Como começar uma
@@ -82,10 +98,16 @@ O quadradinho diz “acabou”. Antigamente se escrevia **c.q.d.**, “como quer
 
 > [!resposta] Ver a resposta
 >
-> **Não**. Falta garantir de um milhão e um em diante.
+> **Não**. O caso $n^2 + n + 41$ acertou 40 vezes e falhou na seguinte.
+>
+> Falta garantir de um milhão e um em diante.
 
 **3.** Prove que o dobro de um número ímpar é par.
 
 > [!resposta] Ver a resposta
 >
-> O dobro de **qualquer** inteiro $n$ é $2n$, que é par por definição. Nem precisava ser ímpar.
+> Seja $n = 2k + 1$ um ímpar. O dobro é $2n = 2(2k + 1)$.
+>
+> $2k + 1$ é inteiro, então $2n$ é o dobro de um inteiro: **par**.
+>
+> Nem precisava ser ímpar: o dobro de qualquer inteiro é par.

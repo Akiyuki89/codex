@@ -30,6 +30,13 @@ segmento3 ambar: 0 0 -2 0 0 2
 
 Um ponto da reta comum zera $\pi_1$ **e** $\pi_2$. Então zera $\pi_1 + k\pi_2$. É a mesma ideia do [feixe de retas](/conceitos/feixe-de-retas).
 
+```conta
+A página contém a lombada
+\pi_1(P) = 0 \quad\text{e}\quad \pi_2(P) = 0 | $P$ está nos dois planos, isto é, na reta
+\pi_1(P) + k\,\pi_2(P) = 0 + k \cdot 0 | ponha $P$ na mistura
+= 0 | vale para todo $k$: $P$ está em **todas** as páginas
+```
+
 ## Passo a passo
 
 **O plano que contém a reta de $x + y - z - 1 = 0$ com $2x - y + z - 2 = 0$ e passa por $(0, 1, 2)$.**
@@ -50,6 +57,19 @@ $k = -2$
 
 $-3x + 3y - 3z + 3 = 0$, ou $x - y + z = 1$
 
+```conta
+As contas do exemplo
+0 + 1 - 2 - 1 = -2 | $(0, 1, 2)$ na primeira equação
+0 - 1 + 2 - 2 = -1 | e na segunda
+-2 + k(-1) = 0 \;\Rightarrow\; k = -2 | a mistura tem de zerar no ponto
+(x + y - z - 1) - 2(2x - y + z - 2) = 0 | ponha o $k$
+x - 4x + y + 2y - z - 2z - 1 + 4 = 0 | abra os parênteses
+-3x + 3y - 3z + 3 = 0 | junte
+x - y + z = 1 | divida por $-3$ e passe o número
+```
+
+Confira com a reta: $(1, 0, 0)$ e $(1, 1, 1)$ estão nos dois planos iniciais. No novo, $1 - 0 + 0 = 1$ e $1 - 1 + 1 = 1$. Certo.
+
 Sem o feixe: achar dois pontos da reta, montar dois vetores, o vetorial, a equação. O dobro do trabalho.
 
 ## Outras condições
@@ -60,6 +80,15 @@ Sem o feixe: achar dois pontos da reta, montar dois vetores, o vetorial, a equa�
 
 **Bissetor.** Os dois planos que partem ao meio o ângulo entre $\pi_1$ e $\pi_2$: divida cada equação pelo tamanho do seu normal e use $k = 1$ e $k = -1$.
 
+```conta
+Bissetores de $x + 2y + 2z = 3$ e $2x + 2y + z = 3$
+\frac{|x + 2y + 2z - 3|}{3} = \frac{|2x + 2y + z - 3|}{3} | um ponto do bissetor está à mesma distância dos dois
+x + 2y + 2z - 3 = \pm(2x + 2y + z - 3) | os dois tamanhos são 3; tire as barras com $\pm$
+-x + z = 0 | com o sinal mais, passe tudo
+3x + 4y + 3z = 6 | com o sinal menos, junte
+(-1, 0, 1) \cdot (3, 4, 3) = 0 | os dois bissetores são perpendiculares
+```
+
 > [!nao] Falta uma página
 >
 > Nenhum $k$ dá o próprio $\pi_2$. Se a conta em $k$ fica impossível, a resposta é ele. Para não perder nada, use $a\pi_1 + b\pi_2 = 0$, com $a$ e $b$ não ambos zero.
@@ -68,7 +97,15 @@ Sem o feixe: achar dois pontos da reta, montar dois vetores, o vetorial, a equa�
 
 $ax + by + cz = k$, com $k$ livre: os **andares** do prédio. Mesma direção, sem reta em comum.
 
-**Andares de $2x + y + 2z = 0$ à distância 3 da origem:** $\frac{|k|}{3} = 3$, $k = \pm 9$.
+**Andares de $2x + y + 2z = 0$ à distância 3 da origem:**
+
+```conta
+Achar os andares
+2x + y + 2z = k | mesma normal, $k$ livre
+\frac{|0 - k|}{\sqrt{4 + 1 + 4}} = \frac{|k|}{3} | distância da origem ao plano
+\frac{|k|}{3} = 3 \;\Rightarrow\; |k| = 9 | a distância pedida
+k = 9 \quad\text{ou}\quad k = -9 | um andar de cada lado
+```
 
 > [!sim] É uma reta disfarçada de família
 >
@@ -80,16 +117,28 @@ $ax + by + cz = k$, com $k$ livre: os **andares** do prédio. Mesma direção, s
 
 > [!resposta] Ver a resposta
 >
-> $x + ky = 0$, mais $y = 0$.
+> O eixo $z$ é a reta comum de $x = 0$ e $y = 0$.
+>
+> A mistura: $x + ky = 0$.
+>
+> Falta uma página, o próprio $y = 0$.
 
 **2.** O desse feixe por $(2, 1, 7)$.
 
 > [!resposta] Ver a resposta
 >
-> $k = -2$: $x - 2y = 0$.
+> Ponha o ponto em $x + ky = 0$: $2 + k = 0$.
+>
+> $k = -2$: o plano é $x - 2y = 0$.
+>
+> O 7 não entra, porque a altura é livre.
 
 **3.** Plano paralelo a $x + y + z = 0$ por $(1, 2, 3)$.
 
 > [!resposta] Ver a resposta
+>
+> Mesma normal: $x + y + z = k$.
+>
+> $k = 1 + 2 + 3 = 6$.
 >
 > $x + y + z = 6$.

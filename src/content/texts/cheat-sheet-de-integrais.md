@@ -111,16 +111,30 @@ A [tabela completa](/conceitos/tabela-de-integrais) tem as demais.
 
 > [!resposta] Ver a resposta
 >
-> $u = x^2$: $\frac{e - 1}{2}$.
+> $u = x^2$ e $x\, dx = \frac{du}{2}$; os limites continuam 0 e 1.
+>
+> $$
+> \frac{1}{2}\int_0^1 e^u\, du = \frac{1}{2}\big[e^u\big]_0^1 = \frac{e - 1}{2}
+> $$
 
 **2.** $\int x e^x\, dx$
 
 > [!resposta] Ver a resposta
 >
-> Partes: $e^x(x - 1) + C$.
+> Partes, com $u = x$ e $dv = e^x\, dx$: $du = dx$ e $v = e^x$.
+>
+> $$
+> x e^x - \int e^x\, dx = x e^x - e^x + C
+> $$
+>
+> Em evidência: **$e^x(x - 1) + C$**.
 
 **3.** Volume ao girar $y = e^x$, de 0 a 1, em torno do eixo $x$.
 
 > [!resposta] Ver a resposta
 >
-> $\pi\int_0^1 e^{2x}\, dx = \frac{\pi(e^2 - 1)}{2}$.
+> Discos: o raio é $e^x$, e $(e^x)^2 = e^{2x}$.
+>
+> $$
+> \pi\int_0^1 e^{2x}\, dx = \pi\left[\frac{e^{2x}}{2}\right]_0^1 = \frac{\pi(e^2 - 1)}{2}
+> $$

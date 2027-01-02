@@ -40,6 +40,17 @@ Pergunte: “dá para responder **verdade** ou **mentira**?”
 
 “Existe vida fora da Terra” é proposição. Ninguém sabe se é V ou F, mas **é** uma das duas. A lógica pede que a resposta exista, não que você a conheça.
 
+Às vezes dá para descobrir o valor com uma conta. **“91 é primo.”** Parece V. Vamos testar:
+
+```conta
+Achar o valor de “91 é primo”
+91 = 2 \cdot 45 + 1 | por 2 não dá: sobra 1
+91 = 3 \cdot 30 + 1 | por 3 também sobra 1
+91 = 5 \cdot 18 + 1 | por 5, sobra 1
+91 = 7 \cdot 13 | por 7 dá **exato**: 91 tem outros divisores
+\text{“91 é primo”} = \text{F} | é proposição, e é falsa
+```
+
 ## Letras no lugar das frases
 
 Para não repetir frases longas, damos nomes: $P$, $Q$, $R$.
@@ -51,6 +62,15 @@ Com poucas letras e alguns [conectivos](/conceitos/conectivos-e-ou-nao), montamo
 > [!atencao] Frases que se mordem
 >
 > “Esta frase é falsa.” Se for verdadeira, é falsa. Se for falsa, é verdadeira. Não cabe em V nem em F, então **não** é proposição. É o paradoxo do mentiroso.
+
+```conta
+Por que ela não cabe em V nem em F
+\text{suponha V} | então o que ela diz é verdade
+\Rightarrow \text{ela é F} | e ela diz “sou falsa”
+\text{suponha F} | então o que ela diz é mentira
+\Rightarrow \text{ela é V} | e a mentira é “sou falsa”: logo, é verdadeira
+\text{nem V, nem F} | as duas escolhas se desmentem: não é proposição
+```
 
 ## Treine
 
@@ -65,9 +85,13 @@ Com poucas letras e alguns [conectivos](/conceitos/conectivos-e-ou-nao), montamo
 > [!resposta] Ver a resposta
 >
 > **Não**: é um desejo.
+>
+> O teste: dá para responder “verdade” ou “mentira”? Não dá.
 
 **3.** “O número $10^{100} + 1$ é primo.” Você não sabe a resposta. É proposição?
 
 > [!resposta] Ver a resposta
 >
-> **Sim**. Ela tem um valor, mesmo que a gente não saiba qual.
+> **Sim**. Ela tem um valor, mesmo que a gente não saiba qual: ou o número é primo, ou não é.
+>
+> Não saber a resposta é diferente de não haver resposta.

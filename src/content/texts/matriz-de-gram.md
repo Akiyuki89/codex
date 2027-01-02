@@ -38,11 +38,26 @@ $3 + 0 + 8 = 11$
 
 $G = \begin{pmatrix} 9 & 11 \\ 11 & 25 \end{pmatrix}$
 
+---
+
+```conta
+A mesma tabela, por $A^TA$
+A^T = \begin{pmatrix} 1 & 2 & 2 \\ 3 & 0 & 4 \end{pmatrix} | os vetores viram **linhas**
+1 \cdot 1 + 2 \cdot 2 + 2 \cdot 2 = 9 | linha 1 com a coluna $\vec{u}$ de $A$
+1 \cdot 3 + 2 \cdot 0 + 2 \cdot 4 = 11 | linha 1 com a coluna $\vec{v}$
+3 \cdot 1 + 0 \cdot 2 + 4 \cdot 2 = 11 | linha 2 com $\vec{u}$: o mesmo encontro
+3 \cdot 3 + 0 \cdot 0 + 4 \cdot 4 = 25 | linha 2 com $\vec{v}$
+```
+
+A tabela é sempre **simétrica**, porque $\langle \vec{u}, \vec{v} \rangle = \langle \vec{v}, \vec{u} \rangle$.
+
 ## O que se lê nela
 
 - **Diagonal:** tamanhos ao quadrado. $\lVert \vec{u} \rVert = 3$, $\lVert \vec{v} \rVert = 5$.
 - **Fora:** ângulos. $\cos\theta = \frac{11}{15}$.
 - **Distância:** $\lVert \vec{u} - \vec{v} \rVert^2 = 9 + 25 - 22 = 12$.
+
+Conferindo a distância pelos vetores: $\vec{u} - \vec{v} = (-2, 2, -2)$, e $4 + 4 + 4 = 12$ ✓.
 
 Se $G$ é **diagonal**, os vetores são perpendiculares entre si. Se $G = I$, são [ortonormais](/conceitos/bases-ortonormais).
 
@@ -56,6 +71,17 @@ Com dois vetores, é a área do paralelogramo. Com três, o volume da caixa.
 
 No exemplo, $\det G = 225 - 121 = 104$: área $\sqrt{104}$. Confira com o [produto vetorial](/conceitos/area-com-produto-vetorial): $(1, 2, 2) \times (3, 0, 4) = (8, 2, -6)$, de tamanho $\sqrt{104}$ ✓.
 
+```conta
+Por que a raiz do determinante é a área
+\det G = \lVert \vec{u} \rVert^2\lVert \vec{v} \rVert^2 - \langle \vec{u}, \vec{v} \rangle^2 | diagonal menos a outra diagonal
+= \lVert \vec{u} \rVert^2\lVert \vec{v} \rVert^2 - \lVert \vec{u} \rVert^2\lVert \vec{v} \rVert^2\cos^2\theta | troque o produto interno pelo cosseno
+= \lVert \vec{u} \rVert^2\lVert \vec{v} \rVert^2(1 - \cos^2\theta) | em evidência
+= \lVert \vec{u} \rVert^2\lVert \vec{v} \rVert^2\operatorname{sen}^2\theta | a relação fundamental
+\sqrt{\det G} = \lVert \vec{u} \rVert\,\lVert \vec{v} \rVert\operatorname{sen}\theta | base vezes altura: a **área**
+```
+
+O tamanho do produto vetorial do exemplo: $64 + 4 + 36 = 104$, e a área é $\sqrt{104} \approx 10,2$.
+
 A vantagem: o produto vetorial só existe em 3D. Gram dá a área de dois vetores em **qualquer** dimensão, onde a matriz deles nem é quadrada.
 
 > [!sim] Teste de independência para tudo
@@ -65,6 +91,14 @@ A vantagem: o produto vetorial só existe em 3D. Gram dá a área de dois vetore
 ## Sempre positiva
 
 Para qualquer $\vec{x}$: $\vec{x}^T(A^TA)\vec{x} = \lVert A\vec{x} \rVert^2 \geq 0$. Um quadrado nunca é negativo. Por isso toda matriz de Gram é [positiva](/conceitos/matrizes-positivas-definidas), e positiva **definida** quando os vetores são independentes. Também vale a volta: toda matriz positiva é a Gram de alguém.
+
+```conta
+Com o exemplo e $\vec{x} = (2, -1)$
+G\vec{x} = (18 - 11, \; 22 - 25) = (7, -3) | as duas linhas de $G$ vezes $(2, -1)$
+\vec{x}^TG\vec{x} = 2 \cdot 7 + (-1)(-3) = 17 | agora $\vec{x}$ na frente
+A\vec{x} = 2\vec{u} - \vec{v} = (-1, 4, 0) | a mistura das colunas
+\lVert A\vec{x} \rVert^2 = 1 + 16 + 0 = 17 | o tamanho ao quadrado: **igual**, e positivo
+```
 
 > [!nao] $A^TA$ e $AA^T$ não são a mesma
 >
@@ -83,16 +117,30 @@ Para qualquer $\vec{x}$: $\vec{x}^T(A^TA)\vec{x} = \lVert A\vec{x} \rVert^2 \geq
 
 > [!resposta] Ver a resposta
 >
-> $\begin{pmatrix} 2 & 0 \\ 0 & 2 \end{pmatrix}$: perpendiculares.
+> Consigo mesmos: $1 + 1 = 2$ e $1 + 1 = 2$. Um com o outro: $1 - 1 = 0$.
+>
+> $$
+> G = \begin{pmatrix} 2 & 0 \\ 0 & 2 \end{pmatrix}
+> $$
+>
+> Diagonal: são perpendiculares.
 
 **2.** $G = \begin{pmatrix} 4 & 6 \\ 6 & 9 \end{pmatrix}$. O que se conclui?
 
 > [!resposta] Ver a resposta
 >
-> $\det = 0$: são **paralelos**.
+> $\det G = 4 \cdot 9 - 6 \cdot 6 = 36 - 36 = 0$: a área é zero.
+>
+> São **paralelos**. De fato, $\cos\theta = \frac{6}{2 \cdot 3} = 1$.
 
 **3.** Área do paralelogramo de $(1, 1, 1, 1)$ e $(1, 0, 0, 1)$.
 
 > [!resposta] Ver a resposta
 >
-> $G = \begin{pmatrix} 4 & 2 \\ 2 & 2 \end{pmatrix}$: $\sqrt{4} = 2$.
+> Encontros: $1 + 1 + 1 + 1 = 4$, $1 + 0 + 0 + 1 = 2$ e, um com o outro, $1 + 0 + 0 + 1 = 2$.
+>
+> $$
+> G = \begin{pmatrix} 4 & 2 \\ 2 & 2 \end{pmatrix}
+> $$
+>
+> $\det G = 8 - 4 = 4$, e a área é $\sqrt{4} = 2$.

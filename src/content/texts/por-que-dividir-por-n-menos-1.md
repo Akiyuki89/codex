@@ -47,11 +47,37 @@ $\frac{2(2{,}25 + 2{,}25 + 9)}{9} = 3$: metade do certo
 
 $\frac{2(4{,}5 + 4{,}5 + 18)}{9} = 6$ ✓
 
+```conta
+Uma linha da tabela: a amostra 0 e 3
+\bar{x} = \frac{0 + 3}{2} = 1,5 | a média da amostra, e não a verdadeira, que é 3
+(0 - 1,5)^2 + (3 - 1,5)^2 = 2,25 + 2,25 = 4,5 | a soma medida
+(0 - 3)^2 + (3 - 3)^2 = 9 | a soma certa, se eu soubesse a média verdadeira
+4,5 < 9 | a amostra sempre se acha mais juntinha do que é
+```
+
 ## A prova
 
 $$
 \sum(x_i - \bar{x})^2 = \sum(x_i - \mu)^2 - n(\bar{x} - \mu)^2
 $$
+
+```conta
+De onde vem essa igualdade
+x_i - \mu = (x_i - \bar{x}) + c | some e tire $\bar{x}$; chame $\bar{x} - \mu$ de $c$
+\sum(x_i - \mu)^2 = \sum(x_i - \bar{x})^2 + 2c\sum(x_i - \bar{x}) + nc^2 | abra o quadrado e some
+\sum(x_i - \bar{x}) = 0 | os desvios somam zero: o termo do meio some
+\sum(x_i - \bar{x})^2 = \sum(x_i - \mu)^2 - n(\bar{x} - \mu)^2 | isole, e escreva $c$ por extenso
+```
+
+```conta
+Agora, a média de cada pedaço
+E\left[\sum(x_i - \mu)^2\right] = n\sigma^2 | são $n$ distâncias ao centro verdadeiro: cada uma vale $\sigma^2$
+E\left[n(\bar{x} - \mu)^2\right] = n \cdot \frac{\sigma^2}{n} = \sigma^2 | a variância da média é $\frac{\sigma^2}{n}$
+E\left[\sum(x_i - \bar{x})^2\right] = n\sigma^2 - \sigma^2 = (n-1)\sigma^2 | subtraia
+E\left[\frac{\sum(x_i - \bar{x})^2}{n - 1}\right] = \sigma^2 | divida por $n - 1$: acerta em média
+```
+
+Em palavras:
 
 Tire a média dos dois lados. O primeiro termo dá $n\sigma^2$. O segundo, $n \cdot \frac{\sigma^2}{n} = \sigma^2$ (é a variância da média). Sobra $(n - 1)\sigma^2$.
 
@@ -60,6 +86,13 @@ O que falta é exatamente **uma** variância: o preço de não conhecer o $\mu$.
 ## Pelos graus de liberdade
 
 Os $n$ desvios somam zero. Sabendo $n - 1$ deles, o último está decidido. Há só $n - 1$ informações independentes sobre o espalhamento, e então a média se faz por $n - 1$. Em uma [reta de regressão](/conceitos/residuos-da-regressao), que estima duas coisas, divide-se por $n - 2$.
+
+```conta
+O último desvio não é livre
+-3, \ +1, \ +4, \ ? | quatro desvios, três conhecidos
+-3 + 1 + 4 + d = 0 | todos somam zero
+d = -2 | decidido pelos outros: só 3 eram livres
+```
 
 > [!nao] Com um dado só
 >
@@ -79,16 +112,32 @@ Os $n$ desvios somam zero. Sabendo $n - 1$ deles, o último está decidido. Há 
 
 > [!resposta] Ver a resposta
 >
-> $\frac{40}{8} = 5$.
+> $n - 1 = 9 - 1 = 8$.
+>
+> $$
+> \frac{40}{8} = 5
+> $$
 
 **2.** Se o verdadeiro $\mu$ for **conhecido** e usado no lugar de $\bar{x}$, divide-se por quanto?
 
 > [!resposta] Ver a resposta
 >
-> Por $n$: nada foi estimado.
+> **Por $n$**: nada foi estimado.
+>
+> $$
+> E\left[\sum(x_i - \mu)^2\right] = n\sigma^2
+> $$
+>
+> Dividir por $n$ já acerta em média.
 
 **3.** A variância com $n$ deu 9, com 10 dados. Com $n - 1$?
 
 > [!resposta] Ver a resposta
 >
-> $9 \cdot \frac{10}{9} = 10$.
+> A soma dos quadrados é $9 \cdot 10 = 90$.
+>
+> $$
+> \frac{90}{9} = 10
+> $$
+>
+> É o mesmo que multiplicar por $\frac{n}{n-1} = \frac{10}{9}$.

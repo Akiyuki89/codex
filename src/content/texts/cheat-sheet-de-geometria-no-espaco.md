@@ -114,11 +114,19 @@ Detalhes em [ângulos no espaço](/conceitos/angulos-no-espaco).
 
 > [!resposta] Ver a resposta
 >
+> Os coeficientes são a normal: $x + 2y + 3z = d$.
+>
+> Passa pela origem: $d = 0$.
+>
 > $x + 2y + 3z = 0$.
 
 **2.** Distância de $(1, 1, 1)$ a $2x + y + 2z = 14$.
 
 > [!resposta] Ver a resposta
+>
+> $2 + 1 + 2 - 14 = -9$; sem o sinal, 9.
+>
+> Tamanho da normal: $\sqrt{4 + 1 + 4} = 3$.
 >
 > $\frac{9}{3} = 3$.
 
@@ -126,4 +134,8 @@ Detalhes em [ângulos no espaço](/conceitos/angulos-no-espaco).
 
 > [!resposta] Ver a resposta
 >
-> Uma **tigela**, com o fundo em $(0, 0, -1)$.
+> Isole o $z$: $z = x^2 + y^2 - 1$.
+>
+> O $z$ não tem quadrado e os sinais são iguais: **tigela**.
+>
+> O fundo é $x = y = 0$: $(0, 0, -1)$.

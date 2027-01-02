@@ -57,6 +57,32 @@ $\frac{2}{s + 1} - \frac{1}{s + 2}$
 
 $y = 2e^{-t} - e^{-2t}$
 
+```conta
+Transformar e isolar, linha a linha
+\mathcal{L}\{y''\} = s^2Y - s \cdot 1 - 0 | $s^2Y - sy(0) - y'(0)$
+3\mathcal{L}\{y'\} = 3(sY - 1) = 3sY - 3 | $sY - y(0)$, vezes 3
+s^2Y - s + 3sY - 3 + 2Y = 0 | some tudo; à direita, zero vira zero
+(s^2 + 3s + 2)Y = s + 3 | $Y$ em evidência, o resto do outro lado
+Y = \frac{s + 3}{(s + 1)(s + 2)} | divida e fatore: soma 3, produto 2
+```
+
+```conta
+Quebrar em frações
+s + 3 = A(s + 2) + B(s + 1) | multiplique pelo denominador
+s = -1: \; 2 = A \cdot 1 \Rightarrow A = 2 | zera o parêntese do $B$
+s = -2: \; 1 = B \cdot (-1) \Rightarrow B = -1 | zera o do $A$
+Y = \frac{2}{s + 1} - \frac{1}{s + 2} | cada uma está na tabela, com $a = -1$ e $a = -2$
+y = 2e^{-t} - e^{-2t} | volte
+```
+
+```conta
+A prova real
+y' = -2e^{-t} + 2e^{-2t} \qquad y'' = 2e^{-t} - 4e^{-2t} | derive duas vezes
+e^{-t}: \; 2 + 3 \cdot (-2) + 2 \cdot 2 = 0 | em $y'' + 3y' + 2y$
+e^{-2t}: \; -4 + 3 \cdot 2 + 2 \cdot (-1) = 0 | a equação se cumpre
+y(0) = 2 - 1 = 1 \qquad y'(0) = -2 + 2 = 0 | as condições também
+```
+
 Nenhuma constante para achar no fim. As condições iniciais já estavam dentro.
 
 > [!sim] O denominador é velho conhecido
@@ -65,11 +91,14 @@ Nenhuma constante para achar no fim. As condições iniciais já estavam dentro.
 
 ## Com uma força
 
-**$y' + 2y = 6$, $y(0) = 0$.** $sY + 2Y = \frac{6}{s}$, logo:
-
-$$
-Y = \frac{6}{s(s + 2)} = \frac{3}{s} - \frac{3}{s + 2} \qquad\Rightarrow\qquad y = 3 - 3e^{-2t}
-$$
+```conta
+Resolver $y' + 2y = 6$, com $y(0) = 0$
+(sY - 0) + 2Y = \frac{6}{s} | transforme os dois lados; o 6 vira $\frac{6}{s}$
+Y = \frac{6}{s(s + 2)} | $Y$ em evidência e divida por $s + 2$
+6 = A(s + 2) + Bs | frações parciais: $\frac{A}{s} + \frac{B}{s + 2}$
+s = 0: \; A = 3 \qquad s = -2: \; B = -3 | $6 = 2A$ e $6 = -2B$
+y = 3 - 3e^{-2t} | $\frac{3}{s}$ volta como 3, e $-\frac{3}{s + 2}$ como $-3e^{-2t}$
+```
 
 Homogênea e particular, juntas, em uma conta só.
 
@@ -92,6 +121,18 @@ $1 - e^{-t}$
 ### 4. Ponha o atraso
 
 $y = u(t - 2)\left(1 - e^{-(t - 2)}\right)$
+
+```conta
+Os passos, abertos
+sY - 0 + Y = \frac{e^{-2s}}{s} | o degrau em 2 vira $\frac{e^{-2s}}{s}$
+Y = e^{-2s} \cdot \frac{1}{s(s + 1)} | isole e deixe o atraso separado
+\frac{1}{s(s + 1)} = \frac{1}{s} - \frac{1}{s + 1} | confira: $(s + 1) - s = 1$ em cima
+\frac{1}{s} - \frac{1}{s + 1} \to 1 - e^{-t} | volte como se não houvesse atraso
+t \to t - 2 | o $e^{-2s}$ manda atrasar 2 e pôr o degrau
+y = u(t - 2)\left(1 - e^{-(t - 2)}\right) | pronto
+```
+
+**Prova:** antes de 2, $y = 0$ e o lado direito também é 0. Depois de 2, $y' = e^{-(t-2)}$, e $y' + y = e^{-(t-2)} + 1 - e^{-(t-2)} = 1$. E em $t = 5$: $y = 1 - e^{-3} \approx 0,95$.
 
 ```figura
 titulo: Mude a hora de ligar
@@ -136,6 +177,14 @@ curva verde: exp(re*x)*cos(im*x) 0 8
 tracejado neutro: 0 0 8 0
 ```
 
+```conta
+Do polo ao pedaço: $Y = \frac{4}{s^2 + 2s + 17}$
+s^2 + 2s + 17 = 0 | os polos zeram o denominador
+s = \frac{-2 \pm \sqrt{4 - 68}}{2} = -1 \pm 4i | $\sqrt{-64} = 8i$
+s^2 + 2s + 17 = (s + 1)^2 + 4^2 | complete o quadrado: os mesmos $-1$ e 4
+y = e^{-t}\operatorname{sen} 4t | o $-1$ foi para a exponencial, o 4 para o balanço
+```
+
 **Regra dos engenheiros:** todos os polos à **esquerda** do zero, sistema estável. Um só à direita, e ele explode.
 
 > [!atencao] Vale sempre a pena?
@@ -154,16 +203,32 @@ A resposta dele ficou famosa: “Devo recusar o meu jantar porque não entendo p
 
 > [!resposta] Ver a resposta
 >
-> $sY - 4 - Y = 0$: $Y = \frac{4}{s - 1}$, $y = 4e^t$.
+> Transforme: $(sY - 4) - Y = 0$.
+>
+> Isole: $(s - 1)Y = 4$, então $Y = \frac{4}{s - 1}$.
+>
+> Volte, com $a = 1$: **$y = 4e^t$**.
+>
+> Prova: $y' = 4e^t = y$ e $y(0) = 4$.
 
 **2.** $y'' + 4y = 0$, $y(0) = 0$, $y'(0) = 6$.
 
 > [!resposta] Ver a resposta
 >
-> $Y = \frac{6}{s^2 + 4}$: $y = 3\operatorname{sen} 2t$.
+> $(s^2Y - 0 - 6) + 4Y = 0$, então $Y = \frac{6}{s^2 + 4}$.
+>
+> O seno com $b = 2$ pede 2 em cima: $\frac{6}{s^2 + 4} = 3 \cdot \frac{2}{s^2 + 4}$.
+>
+> **$y = 3\operatorname{sen} 2t$**.
+>
+> Prova: $y'' = -12\operatorname{sen} 2t = -4y$ e $y'(0) = 6$.
 
 **3.** Um sistema tem polos em $-5$ e $-1 \pm 2i$. É estável?
 
 > [!resposta] Ver a resposta
 >
-> Sim: todas as partes reais são negativas.
+> O polo $-5$ dá $e^{-5t}$, que some.
+>
+> O par $-1 \pm 2i$ dá $e^{-t}$ vezes um balanço, que também some.
+>
+> **Sim**: todas as partes reais são negativas.

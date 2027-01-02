@@ -75,11 +75,30 @@ $$
 \binom{n}{2} = \frac{n(n-1)}{2}
 $$
 
-Com 5 pessoas, até 10 amizades. E como cada uma existe ou não, há $2^{10} = 1.024$ grafos possíveis nesses 5 pontos.
+```conta
+De onde vem a fórmula
+n \cdot (n - 1) | cada vértice pode se ligar aos outros $n - 1$
+\frac{n(n-1)}{2} | cada aresta foi contada **duas vezes**, uma por ponta
+\frac{5 \cdot 4}{2} = 10 | com 5 pessoas
+4 + 3 + 2 + 1 = 10 | na mão: Ana com 4, Bia com mais 3, Caio com mais 2, Davi com mais 1
+2^{10} = 1.024 | cada uma das 10 existe ou não: são os **grafos possíveis**
+```
 
 ## Guardar em uma tabela
 
 A [matriz de adjacência](/conceitos/matriz-de-adjacencia) põe 1 onde há aresta e 0 onde não há. A outra opção é a **lista de vizinhos** de cada vértice, que gasta menos quando há poucas arestas.
+
+A tabela do nosso desenho, com as arestas $AB$, $BC$, $AD$, $BE$, $CE$ e $DE$:
+
+| | A | B | C | D | E | Soma |
+| --- | --- | --- | --- | --- | --- | --- |
+| **A** | 0 | 1 | 0 | 1 | 0 | 2 |
+| **B** | 1 | 0 | 1 | 0 | 1 | 3 |
+| **C** | 0 | 1 | 0 | 0 | 1 | 2 |
+| **D** | 1 | 0 | 0 | 0 | 1 | 2 |
+| **E** | 0 | 1 | 1 | 1 | 0 | 3 |
+
+Cada aresta aparece duas vezes: $AB$ está na linha A e na linha B. Por isso a soma de tudo é $2 + 3 + 2 + 2 + 3 = 12$, o dobro das 6 arestas.
 
 > [!sim] A pergunta certa
 >
@@ -91,16 +110,20 @@ A [matriz de adjacência](/conceitos/matriz-de-adjacencia) põe 1 onde há arest
 
 > [!resposta] Ver a resposta
 >
-> **Não** há aresta AE.
+> Procure $AE$ na lista $\{AB, BC, AD, BE, CE, DE\}$: **não** está.
+>
+> Elas têm uma vizinha em comum, Bia, mas isso não cria a aresta.
 
 **2.** Quantas arestas, no máximo, com 8 vértices?
 
 > [!resposta] Ver a resposta
 >
-> $\binom{8}{2} = 28$
+> $\binom{8}{2} = \frac{8 \cdot 7}{2} = \frac{56}{2} =$ **28**
 
 **3.** Modele um campeonato: quem são vértices e arestas?
 
 > [!resposta] Ver a resposta
 >
 > Vértices: **times**. Arestas: **jogos**.
+>
+> Com 4 times, todos contra todos uma vez, dá $\frac{4 \cdot 3}{2} = 6$ jogos.

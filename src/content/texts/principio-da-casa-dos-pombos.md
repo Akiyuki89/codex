@@ -47,6 +47,26 @@ disco verde: 6.4 1.6 0.3
 disco verde: 7.7 1.6 0.3
 ```
 
+## Por que é verdade
+
+Suponha o contrário e veja a conta quebrar.
+
+```conta
+Se nenhuma gaveta repetisse
+\text{cada gaveta tem no máximo 1} | é o contrário do que queremos provar
+\text{total} \le \underbrace{1 + 1 + \cdots + 1}_{n \text{ gavetas}} = n | some o máximo de cada gaveta
+n + 1 \le n | mas há $n + 1$ objetos: a frase fica impossível
+\text{alguma gaveta tem 2 ou mais} | o contrário não pode acontecer
+```
+
+```conta
+A versão forte, com 50 pombos em 12 casas
+50 \div 12 = 4,1\overline{6} | a média de pombos por casa
+12 \cdot 4 = 48 | se toda casa tivesse no máximo 4, caberiam 48 pombos
+48 < 50 | faltaria lugar para 2
+\left\lceil \frac{50}{12} \right\rceil = 5 | logo, alguma casa tem pelo menos 5
+```
+
 ## A receita: imagine o pior azar
 
 **Uma caixa tem 10 bolas vermelhas, 8 azuis e 5 verdes. Quantas tirar, sem olhar, para garantir 3 da mesma cor?**
@@ -71,7 +91,14 @@ $6 + 1 = 7$
 
 **Em São Paulo há duas pessoas com o mesmo número de fios de cabelo.** Ninguém tem mais de uns 200 mil fios, e são mais de 11 milhões de pessoas. Mais pombos que casas.
 
-**Entre 5 pontos dentro de um quadrado de lado 2, dois estão a no máximo $\sqrt{2}$ um do outro.** Corte o quadrado em 4 quadradinhos de lado 1: dois pontos caem no mesmo, e a diagonal dele é $\sqrt{2}$.
+**Entre 5 pontos dentro de um quadrado de lado 2, dois estão a no máximo $\sqrt{2}$ um do outro.** Corte o quadrado em 4 quadradinhos de lado 1: dois pontos caem no mesmo.
+
+```conta
+A maior distância dentro do quadradinho
+d^2 = 1^2 + 1^2 | a diagonal é a hipotenusa de catetos 1 e 1
+d^2 = 2 | some
+d = \sqrt{2} \approx 1,41 | dois pontos no mesmo quadradinho não passam disso
+```
 
 ## Um clássico com números
 
@@ -95,16 +122,32 @@ A parte difícil é sempre a mesma: **descobrir quais são as gavetas**.
 
 > [!resposta] Ver a resposta
 >
-> $7 + 1 = 8$.
+> As gavetas são os 7 dias. No pior azar, 7 pessoas ocupam um dia cada. A próxima repete.
+>
+> $$
+> 7 + 1 = 8
+> $$
 
 **2.** Em uma escola de 1000 alunos, pelo menos quantos nasceram em um mesmo mês?
 
 > [!resposta] Ver a resposta
 >
-> $\lceil 1000 \div 12 \rceil = 84$.
+> $1000 \div 12 = 83,33\ldots$
+>
+> Se todo mês tivesse no máximo 83, seriam $12 \cdot 83 = 996$ alunos. Faltam 4.
+>
+> $$
+> \left\lceil \frac{1000}{12} \right\rceil = 84
+> $$
 
 **3.** Um baralho de 52 cartas: quantas tirar para garantir 4 do mesmo naipe?
 
 > [!resposta] Ver a resposta
 >
-> Azar: 3 de cada naipe, 12. Com mais uma, 13.
+> Pior azar: 3 cartas de cada um dos 4 naipes, sem nenhum quarteto.
+>
+> $$
+> 4 \cdot 3 = 12
+> $$
+>
+> A carta seguinte completa 4 de algum naipe: $12 + 1$ = **13**.

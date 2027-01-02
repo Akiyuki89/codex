@@ -55,6 +55,25 @@ ponto ambar: 6 1.5 | 5 @ 6.6 1.5
 ponto ambar: 6 0.5 | 6 @ 6.6 0.5
 ```
 
+## Por que se multiplica
+
+Multiplicar é somar parcelas iguais. Cada opção da primeira etapa abre um galho, e todos os galhos têm o mesmo tamanho.
+
+```conta
+Da soma para o produto
+\underbrace{b + b + \cdots + b}_{a \text{ vezes}} | cada uma das $a$ primeiras opções permite $b$ segundas
+= a \cdot b | somar $b$ repetido $a$ vezes é multiplicar
+\underbrace{c + c + \cdots + c}_{a \cdot b \text{ vezes}} | cada um desses $a \cdot b$ começos permite $c$ finais
+= a \cdot b \cdot c | de novo, soma de parcelas iguais vira produto
+```
+
+```conta
+Com 3 camisas, 2 calças e 4 pares de sapato
+2 + 2 + 2 = 3 \cdot 2 = 6 | 2 calças para cada uma das 3 camisas
+4 + 4 + 4 + 4 + 4 + 4 = 6 \cdot 4 = 24 | 4 sapatos para cada um dos 6 looks
+3 \cdot 2 \cdot 4 = 24 | o produto direto chega ao mesmo lugar
+```
+
 ## O método dos risquinhos
 
 Desenhe um risco para cada etapa e escreva em cima quantas opções ela tem.
@@ -71,6 +90,14 @@ $$
 \underline{10} \cdot \underline{9} \cdot \underline{8} \cdot \underline{7} = 5\,040
 $$
 
+```conta
+A senha sem repetição, casa por casa
+10 | a primeira casa aceita qualquer número de 0 a 9
+10 \cdot 9 = 90 | um número já foi gasto: sobram 9 para a segunda
+90 \cdot 8 = 720 | dois gastos: sobram 8
+720 \cdot 7 = 5\,040 | três gastos: sobram 7
+```
+
 ## Exemplo: placas de carro
 
 A placa do Mercosul no Brasil tem o formato LLL N L NN: 4 letras e 3 números.
@@ -86,6 +113,13 @@ $10 \cdot 10 \cdot 10 = 1\,000$
 ### 3. Multiplique
 
 $456\,976\,000$ placas
+
+```conta
+As contas do meio
+26 \cdot 26 = 676 | duas letras: 26 opções para cada uma das 26
+676 \cdot 676 = 456\,976 | quatro letras são dois pares de letras
+456\,976 \cdot 1\,000 = 456\,976\,000 | para cada jeito das letras, mil jeitos dos números
+```
 
 ## Comece por quem manda
 
@@ -109,6 +143,15 @@ sobraram 3
 
 $4 \cdot 3 \cdot 2 = 24$
 
+Confira por outro caminho, separando pelo último algarismo:
+
+```conta
+Conferir em dois casos
+\text{termina em 2: } 4 \cdot 3 = 12 | sobram 1, 3, 4, 5 para a primeira casa e três deles para a do meio
+\text{termina em 4: } 4 \cdot 3 = 12 | sobram 1, 2, 3, 5: a mesma quantidade
+12 + 12 = 24 | os dois casos não se misturam, então some
+```
+
 > [!atencao] O zero na frente
 >
 > $035$ não é um número de 3 algarismos. Se o zero estiver entre as opções, a primeira casa tem uma a menos. Já em **senha**, o zero na frente vale.
@@ -123,16 +166,42 @@ $4 \cdot 3 \cdot 2 = 24$
 
 > [!resposta] Ver a resposta
 >
-> $3 \cdot 5 \cdot 2 = 30$.
+> Três etapas: entrada, prato e sobremesa.
+>
+> $$
+> 3 \cdot 5 = 15
+> $$
+>
+> Para cada um desses 15 começos, 2 sobremesas:
+>
+> $$
+> 15 \cdot 2 = 30
+> $$
+>
+> São **30** refeições.
 
 **2.** Uma prova tem 10 questões de verdadeiro ou falso. Quantos gabaritos?
 
 > [!resposta] Ver a resposta
 >
-> $2^{10} = 1\,024$.
+> Cada questão é uma etapa com 2 opções, e são 10 etapas.
+>
+> $$
+> \underbrace{2 \cdot 2 \cdots 2}_{10 \text{ vezes}} = 2^{10}
+> $$
+>
+> Como $2^5 = 32$, temos $2^{10} = 32 \cdot 32$ = **1 024** gabaritos.
 
 **3.** Números de 3 algarismos **diferentes**, usando de 0 a 9.
 
 > [!resposta] Ver a resposta
 >
-> Primeira casa sem o zero: $9 \cdot 9 \cdot 8 = 648$.
+> Primeira casa: de 1 a 9, pois zero na frente não vale. São 9 opções.
+>
+> Segunda casa: o zero volta, mas um número já foi gasto. São $10 - 1 = 9$.
+>
+> Terceira casa: dois números gastos. São $10 - 2 = 8$.
+>
+> $$
+> 9 \cdot 9 \cdot 8 = 81 \cdot 8 = 648
+> $$

@@ -58,6 +58,21 @@ $$
 \frac{(n - 1)!}{2}
 $$
 
+```conta
+Com 4 cidades
+3 \cdot 2 \cdot 1 = 6 | saindo de A: 3 opções para a 1ª parada, 2 para a 2ª, 1 para a 3ª
+ABCDA = ADCBA | ida e volta são a mesma rota, com a mesma soma
+\frac{6}{2} = 3 | as **três** rotas da figura
+```
+
+```conta
+Com 20 cidades
+\frac{19!}{2} \approx 6{,}08 \times 10^{16} | 60 quatrilhões de rotas
+\frac{6{,}08 \times 10^{16}}{10^6} = 6{,}08 \times 10^{10} | em segundos, com 1 milhão de rotas por segundo
+365{,}25 \cdot 86.400 \approx 3{,}156 \times 10^7 | os segundos de um ano
+\frac{6{,}08 \times 10^{10}}{3{,}156 \times 10^7} \approx 1.927 | **quase dois mil anos**
+```
+
 | Cidades | Rotas |
 | --- | --- |
 | 5 | 12 |
@@ -78,6 +93,25 @@ Ninguém conhece um método rápido que **sempre** ache a melhor rota, e quase t
 
 Os dois últimos supõem que atalho nunca é mais longo (a desigualdade triangular).
 
+```conta
+Desfazer o cruzamento no retângulo
+5 + 3 + 5 + 3 = 16 | a rota $A, C, B, D$ usa as duas diagonais, que se cruzam em $X$
+AX + XB > AB | em um triângulo, dois lados somam mais que o terceiro
+CX + XD > CD | no triângulo do outro lado também
+AC + BD > AB + CD | some: $AX + XC$ é a diagonal $AC$, e $BX + XD$ é a $BD$
+10 > 8 | em números: trocar as diagonais pelos lados de 4 economiza 2
+16 - 2 = 14 | a rota vira $A, B, C, D$, a melhor
+```
+
+```conta
+Por que a árvore garante o dobro
+3 + 3 + 4 = 10 | a árvore mínima do retângulo: dois lados de 3 e um de 4
+\text{melhor rota} \ge 10 | apague um trecho da rota: sobra uma árvore, que não pode ser mais barata
+2 \cdot 10 = 20 | dar a volta em torno da árvore passa duas vezes em cada ramo
+\text{rota com atalhos} \le 20 | pular repetidos não aumenta
+\le 2 \cdot (\text{melhor rota}) | nunca mais que o **dobro**; aqui, o ideal é 14
+```
+
 > [!atencao] Guloso pode dar errado
 >
 > O vizinho mais próximo economiza no começo e deixa uma cidade esquecida lá no fim. O último trecho, da mais distante até em casa, cobra a conta.
@@ -96,16 +130,22 @@ Os dois últimos supõem que atalho nunca é mais longo (a desigualdade triangul
 
 > [!resposta] Ver a resposta
 >
-> $\frac{5!}{2} = 60$
+> Fixe a saída: $5! = 120$ ordens.
+>
+> Cada rota aparece nos dois sentidos: $\frac{120}{2} =$ **60**
 
 **2.** Por que uma rota com cruzamento nunca é a melhor, no plano?
 
 > [!resposta] Ver a resposta
 >
-> Trocando as duas diagonais por dois lados, a soma **diminui**, pela desigualdade triangular.
+> As duas diagonais somam mais que dois lados opostos, pela desigualdade triangular.
+>
+> Trocando, a soma **diminui**. No retângulo da figura: de 16 para 14.
 
 **3.** Qual a diferença para o menor caminho?
 
 > [!resposta] Ver a resposta
 >
 > O menor caminho não precisa passar por **todos**.
+>
+> No retângulo, de A a C o menor caminho custa 5. A rota que visita as quatro cidades custa 14.

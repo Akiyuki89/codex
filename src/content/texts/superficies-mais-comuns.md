@@ -57,6 +57,16 @@ $z = 6$: $(0, 0, 6)$
 
 O triângulo é o pedaço visível
 
+```conta
+Por que zerar duas letras funciona
+2\verde{x} + 3\lilas{y} + \ambar{z} = 6 | no eixo $x$, todo ponto é do tipo $(x, 0, 0)$
+2\verde{x} + 3 \cdot \lilas{0} + \ambar{0} = 6 \Rightarrow x = 3 | dois pedaços somem; divida por 2
+2 \cdot \verde{0} + 3\lilas{y} + \ambar{0} = 6 \Rightarrow y = 2 | no eixo $y$ sobrevive o $y$; divida por 3
+2 \cdot \verde{0} + 3 \cdot \lilas{0} + \ambar{z} = 6 \Rightarrow z = 6 | no eixo $z$ sobra o $z$ sozinho
+```
+
+Um quarto ponto para conferir: em $(1, 1, 1)$, $2 + 3 + 1 = 6$. Ele também está no plano, no meio do triângulo.
+
 ```figura
 titulo: Três furos, um triângulo
 plano: -3 3 -2.2 6.2
@@ -91,7 +101,40 @@ Os dois têm cortes redondos quando fatiados deitados. A diferença está no **b
 - $z = x^2 + y^2$: de lado, é uma parábola. Fundo **liso**.
 - $z = \sqrt{x^2 + y^2}$: de lado, é $\lvert x \rvert$. Ponta **aguda**, sem derivada.
 
-E $z = \sqrt{r^2 - x^2 - y^2}$ é a metade de cima da **esfera**.
+Veja a diferença nos números, perto do fundo, andando no eixo $x$:
+
+| $x$ | tigela, $x^2$ | cone, $\lvert x \rvert$ |
+| --- | --- | --- |
+| $-0,1$ | 0,01 | 0,1 |
+| 0 | 0 | 0 |
+| 0,1 | 0,01 | 0,1 |
+
+E $z = \sqrt{r^2 - x^2 - y^2}$ é a metade de cima da **esfera**:
+
+```conta
+Da raiz até a esfera
+z = \sqrt{r^2 - x^2 - y^2} | a raiz nunca é negativa, então $z \ge 0$
+z^2 = r^2 - x^2 - y^2 | eleve os dois lados ao quadrado
+x^2 + y^2 + z^2 = r^2 | junte os quadrados: a distância até a origem é sempre $r$
+```
+
+## Reconhecer pelos cortes, com contas
+
+Troque $z$ por um número e olhe a curva que sobra.
+
+```conta
+Cortar o cone $z^2 = x^2 + y^2$
+z = 2: \; x^2 + y^2 = 4 | deitado, na altura 2: círculo de raio 2
+z = 5: \; x^2 + y^2 = 25 | na altura 5, raio 5: o raio cresce no mesmo ritmo da altura
+y = 0: \; z^2 = x^2 \Rightarrow z = \pm x | em pé, pelo meio: duas retas que se cruzam no bico
+```
+
+```conta
+Cortar a sela $z = x^2 - y^2$
+y = 0: \; z = x^2 | um corte em pé: parábola para cima
+x = 0: \; z = -y^2 | o outro corte em pé: parábola para baixo
+z = 1: \; x^2 - y^2 = 1 | deitado: uma hipérbole, nunca um círculo
+```
 
 ## Mover e virar
 
@@ -105,15 +148,33 @@ São as [transformações](/conceitos/deslocar-esticar-e-refletir-graficos) de s
 >
 > Pergunte: estamos no plano ou no espaço? Em integrais triplas, é quase sempre o **cilindro**.
 
-> [!sim] Na dúvida, complete quadrados
->
-> $x^2 + y^2 + z^2 - 4x + 2z = 4$ vira $(x - 2)^2 + y^2 + (z + 1)^2 = 9$: esfera de centro $(2, 0, -1)$ e raio 3.
+## Na dúvida, complete quadrados
+
+Que superfície é $x^2 + y^2 + z^2 - 4x + 2z = 4$? Junte as letras iguais e monte quadrados perfeitos:
+
+```conta
+Achar o centro e o raio da esfera
+(\verde{x^2 - 4x}) + y^2 + (\lilas{z^2 + 2z}) = 4 | agrupe cada letra com a sua
+x^2 - 4x + 4 = (x - 2)^2 | falta 4 para fechar: metade de $-4$, ao quadrado
+z^2 + 2z + 1 = (z + 1)^2 | falta 1: metade de 2, ao quadrado
+(x - 2)^2 + y^2 + (z + 1)^2 = 4 + 4 + 1 | o que entrou de um lado entra do outro
+(x - 2)^2 + y^2 + (z + 1)^2 = 3^2 | esfera de centro $(2, 0, -1)$ e raio 3
+```
+
+Prova: o ponto $(5, 0, -1)$ está a 3 do centro. Na equação do começo: $25 + 0 + 1 - 20 - 2 = 4$. Confere.
 
 ## Indo mais fundo: a batata frita e a torre
 
 A **sela** é a única da lista que se curva para lados opostos no mesmo ponto. Isso a torna muito rígida: para dobrá-la, é preciso esticar o material. A batata de pacote empilhável tem esse formato em parte por isso: resiste sem quebrar e encaixa na vizinha.
 
 E ela guarda uma surpresa. A sela é toda torta e, mesmo assim, por cada ponto dela passam **duas retas** inteiramente contidas na superfície. Dá para construí-la só com varetas **retas**. Arquitetos aproveitam: coberturas de concreto em forma de sela são moldadas com tábuas comuns. As torres de usina, com a cintura fina, usam uma prima dela, o hiperboloide, com a mesma propriedade. Formas curvas, feitas de peças retas.
+
+```conta
+As duas retas da sela pelo ponto $(0, 0, 0)$
+z = x^2 - y^2 = (x - y)(x + y) | a diferença de quadrados vira um produto
+y = x: \; z = 0 \cdot 2x = 0 | o primeiro fator zera: a altura é 0 na diagonal inteira
+y = -x: \; z = 2x \cdot 0 = 0 | o segundo zera: outra reta deitada, dentro da superfície torta
+```
 
 ## Treine
 
@@ -123,16 +184,26 @@ Diga a superfície.
 
 > [!resposta] Ver a resposta
 >
-> Paraboloide virado para baixo, com topo em 9.
+> Deitado, em $z = 0$: $x^2 + y^2 = 9$, um círculo de raio 3. Em pé, com $y = 0$: $z = 9 - x^2$, parábola para baixo.
+>
+> **Paraboloide virado para baixo**, com topo em 9, onde $x = y = 0$.
 
 **2.** $y^2 + z^2 = 1$, no espaço
 
 > [!resposta] Ver a resposta
 >
-> Cilindro na direção do eixo $x$.
+> Falta o $x$: ele pode ser qualquer número.
+>
+> Em $x = 0$, em $x = 5$ ou em $x = -3$, o corte é o mesmo círculo de raio 1.
+>
+> **Cilindro** na direção do eixo $x$.
 
 **3.** $x^2 + 4y^2 + z^2 = 4$
 
 > [!resposta] Ver a resposta
 >
-> Elipsoide, achatado na direção $y$.
+> Divida tudo por 4: $\frac{x^2}{4} + y^2 + \frac{z^2}{4} = 1$.
+>
+> Semieixos: $\sqrt{4} = 2$ no $x$, $\sqrt{1} = 1$ no $y$ e 2 no $z$.
+>
+> **Elipsoide**, achatado na direção $y$.

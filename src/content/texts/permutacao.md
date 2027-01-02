@@ -56,6 +56,26 @@ retangulo lilas: 6.5 1 0.9 0.8
 retangulo verde: 7.5 1 0.9 0.8
 ```
 
+## De onde vem o fatorial
+
+Encha os lugares da fila um por um. A cada lugar, uma pessoa a menos espera.
+
+```conta
+Os lugares da fila
+\text{primeiro lugar: } n | qualquer um dos $n$ objetos
+\text{segundo lugar: } n - 1 | um já foi usado
+\text{terceiro lugar: } n - 2 | dois já foram usados
+\text{último lugar: } 1 | sobrou um objeto, sem escolha
+P_n = n(n-1)(n-2) \cdots 1 = n! | etapas em sequência se multiplicam
+```
+
+```conta
+Com as 4 músicas da playlist
+4 \cdot 3 = 12 | a primeira e a segunda música
+12 \cdot 2 = 24 | para a terceira, sobraram 2
+24 \cdot 1 = 24 | a última é a que faltou: $4! = 24$ ordens
+```
+
 ## Anagramas
 
 **Anagrama** é embaralhar as letras de uma palavra. Não precisa fazer sentido.
@@ -80,7 +100,19 @@ $4! = 24$
 
 $2 \cdot 24 = 48$
 
-**Quantos começam com L e terminam com O?** As pontas estão presas, e só o meio se mexe: $3! = 6$.
+```conta
+Conferir pelas consoantes
+3 \cdot 4! = 3 \cdot 24 = 72 | começam com L, V ou R
+48 + 72 = 120 | vogais mais consoantes: o total de $5!$ se fecha
+```
+
+**Quantos começam com L e terminam com O?** As pontas estão presas, e só o meio se mexe:
+
+```conta
+L _ _ _ O
+1 \cdot 3 \cdot 2 \cdot 1 \cdot 1 | o L e o O têm 1 opção cada; I, V e R ocupam o meio
+= 3! = 6 | LIVRO, LIRVO, LVIRO, LVRIO, LRIVO, LRVIO
+```
 
 ## Permutação, arranjo ou combinação?
 
@@ -98,22 +130,42 @@ $2 \cdot 24 = 48$
 >
 > Visitar 20 cidades na melhor ordem parece simples: teste todas. São $20!$, mais de 2 quintilhões. Um computador que testa um bilhão por segundo levaria uns 77 anos.
 
+```conta
+De onde saem os 77 anos
+20! \approx 2,43 \cdot 10^{18} | o número de ordens das 20 cidades
+\frac{2,43 \cdot 10^{18}}{10^9} = 2,43 \cdot 10^9 | um bilhão por segundo: dividindo, temos os segundos
+\frac{2,43 \cdot 10^9}{86\,400} \approx 28\,200 | segundos divididos por 86 400: dias
+\frac{28\,200}{365} \approx 77 | dias divididos por 365: anos
+```
+
 ## Treine
 
 **1.** De quantos jeitos 6 livros diferentes ficam em uma prateleira?
 
 > [!resposta] Ver a resposta
 >
-> $6! = 720$.
+> Todos os 6 entram, e a ordem importa: é permutação.
+>
+> $$
+> 6! = 6 \cdot 5! = 6 \cdot 120 = 720
+> $$
 
 **2.** Quantos anagramas de AMIGO terminam em A?
 
 > [!resposta] Ver a resposta
 >
-> Sobram 4 letras: $4! = 24$.
+> O A fica preso no fim: 1 opção. Sobram M, I, G e O para as 4 primeiras casas.
+>
+> $$
+> 4! = 4 \cdot 3 \cdot 2 \cdot 1 = 24
+> $$
 
 **3.** Uma corrida de 5 pessoas, sem empate: quantas classificações?
 
 > [!resposta] Ver a resposta
 >
-> $5! = 120$.
+> O 1º lugar tem 5 candidatos, o 2º tem 4, e assim até o último.
+>
+> $$
+> 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 = 120
+> $$

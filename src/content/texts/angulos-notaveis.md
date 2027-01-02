@@ -41,13 +41,17 @@ $$
 c = \sqrt{1^2 + 1^2} = \sqrt{2}
 $$
 
-O corte divide o ângulo reto ao meio: $45°$. Agora é só ler as divisões:
+O corte divide o ângulo reto ao meio: $45°$. Agora leia as divisões:
 
-$$
-\operatorname{sen} 45° = \cos 45° = \frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2} \qquad\qquad \tg 45° = \frac{1}{1} = 1
-$$
+```conta
+Os três valores de $45°$
+\operatorname{sen} 45° = \frac{1}{\sqrt{2}} | oposto 1, hipotenusa $\sqrt{2}$
+= \frac{1}{\sqrt{2}} \cdot \frac{\sqrt{2}}{\sqrt{2}} = \frac{\sqrt{2}}{2} | multiplique em cima e embaixo por $\sqrt{2}$
+\cos 45° = \frac{\sqrt{2}}{2} | o adjacente também é 1: igual ao seno
+\tg 45° = \frac{1}{1} = 1 | oposto sobre adjacente
+```
 
-A última passagem multiplicou em cima e embaixo por $\sqrt{2}$, só para tirar a raiz de baixo. O número é o mesmo: cerca de $0,707$.
+A segunda linha multiplicou em cima e embaixo por $\sqrt{2}$, só para tirar a raiz de baixo. O número é o mesmo: cerca de $0,707$.
 
 ## De onde saem o 30 e o 60
 
@@ -57,6 +61,13 @@ Pegue um triângulo com os três lados iguais a 2. Os ângulos são todos de $60
 - a **base** ficou pela metade: 1;
 - a **altura**, por Pitágoras: $\sqrt{2^2 - 1^2} = \sqrt{3}$;
 - o ângulo de baixo é $60°$, e o de cima, cortado ao meio, é $30°$.
+
+```conta
+A altura, aberta
+2^2 = 1^2 + h^2 | o lado inteiro é a hipotenusa; a meia base, um cateto
+h^2 = 4 - 1 = 3 | passe o 1
+h = \sqrt{3} | tire a raiz
+```
 
 Do canto de $60°$, o oposto é $\sqrt{3}$ e o adjacente é 1:
 
@@ -101,15 +112,23 @@ Para o cosseno, a mesma lista **ao contrário**: 3, 2, 1. A tangente é a linha 
 
 **Um triângulo equilátero tem lado 10. Qual é a altura?** Ela é o oposto ao ângulo de $60°$:
 
-$$
-h = 10 \cdot \operatorname{sen} 60° = 10 \cdot \frac{\sqrt{3}}{2} = 5\sqrt{3} \approx 8,7
-$$
+```conta
+A altura do equilátero
+\operatorname{sen} 60° = \frac{h}{10} | a hipotenusa é o próprio lado
+h = 10 \cdot \frac{\sqrt{3}}{2} = 5\sqrt{3} | isole e simplifique
+h \approx 5 \cdot 1,732 \approx 8,7 | em decimal
+5^2 + (5\sqrt{3})^2 = 25 + 75 = 100 = 10^2 | prova por Pitágoras, com a meia base 5
+```
 
 **A diagonal de um quadrado mede 12. Quanto mede o lado?**
 
-$$
-\ell = 12 \cdot \operatorname{sen} 45° = 12 \cdot \frac{\sqrt{2}}{2} = 6\sqrt{2} \approx 8,5
-$$
+```conta
+O lado do quadrado
+\operatorname{sen} 45° = \frac{\ell}{12} | a diagonal é a hipotenusa
+\ell = 12 \cdot \frac{\sqrt{2}}{2} = 6\sqrt{2} | isole e simplifique
+\ell \approx 6 \cdot 1,414 \approx 8,5 | em decimal
+(6\sqrt{2})^2 + (6\sqrt{2})^2 = 72 + 72 = 144 = 12^2 | prova
+```
 
 ## Indo mais fundo: e os outros ângulos?
 
@@ -123,16 +142,26 @@ Já o seno de $1°$ não tem escrita simples só com raízes de números reais. 
 
 > [!resposta] Ver a resposta
 >
-> $\frac{1}{2} + \frac{1}{2} + 1 = 2$.
+> $\operatorname{sen} 30° = \frac{1}{2}$, $\cos 60° = \frac{1}{2}$ e $\tg 45° = 1$.
+>
+> $\frac{1}{2} + \frac{1}{2} + 1$ = **2**.
 
 **2.** Um triângulo retângulo tem um ângulo de $60°$ e a hipotenusa 14. Quanto medem os catetos?
 
 > [!resposta] Ver a resposta
 >
-> O oposto: $14 \cdot \frac{\sqrt{3}}{2} = 7\sqrt{3} \approx 12,1$. O adjacente: $14 \cdot \frac{1}{2} = 7$.
+> O oposto ao ângulo de $60°$: $14 \cdot \operatorname{sen} 60° = 14 \cdot \frac{\sqrt{3}}{2}$ = **$7\sqrt{3} \approx 12,1$**.
+>
+> O adjacente: $14 \cdot \cos 60° = 14 \cdot \frac{1}{2}$ = **7**.
+>
+> Prova: $(7\sqrt{3})^2 + 7^2 = 147 + 49 = 196 = 14^2$.
 
 **3.** Que ângulo agudo tem tangente $\sqrt{3}$?
 
 > [!resposta] Ver a resposta
 >
-> $60°$.
+> Procure na linha da tangente: $\sqrt{3}$ está na coluna do $60°$.
+>
+> Confira: $\tg 60° = \frac{\sqrt{3}}{2} \div \frac{1}{2} = \sqrt{3}$.
+>
+> **$60°$**.

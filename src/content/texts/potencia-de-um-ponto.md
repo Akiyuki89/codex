@@ -57,11 +57,35 @@ mede $\sqrt{16} = 4$
 
 São **o mesmo**: o produto vale $|\operatorname{pot}(P)|$. Na tangente, $A$ e $B$ se juntam.
 
-**Exemplo:** cordas se cruzam, uma em pedaços 3 e 8, a outra tem um pedaço 4. O outro é $\frac{24}{4} = 6$.
+```conta
+Duas cordas que se cruzam
+PA \cdot PB = PC \cdot PD | os dois produtos são a mesma potência, sem o sinal
+3 \cdot 8 = 4 \cdot x | uma corda em pedaços 3 e 8; a outra tem um pedaço 4
+24 = 4x | multiplique
+x = 6 | divida por 4
+```
+
+```conta
+Uma secante e uma tangente
+PA \cdot PB = PT^2 | a secante corta a 4 e a 9 de $P$
+4 \cdot 9 = PT^2 | as duas distâncias são medidas a partir de $P$
+PT = \sqrt{36} = 6 | o tamanho da tangente
+```
 
 ## Por que não depende da reta
 
-Ande de $P$ na direção unitária $\vec{u}$: o ponto é $P + t\vec{u}$. Na equação da roda, dá $t^2 + (\dots)t + \operatorname{pot}(P) = 0$. As raízes são as duas distâncias, e o **produto das raízes** é o termo sem $t$, onde $\vec{u}$ nem aparece.
+Ande de $P$ na direção unitária $\vec{u}$. Chame de $\vec{w}$ a seta do centro $C$ até $P$.
+
+```conta
+Cortar a roda com uma reta qualquer
+|\vec{w} + t\vec{u}|^2 = r^2 | depois de andar $t$, o ponto está na roda: a distância ao centro é $r$
+|\vec{w}|^2 + 2t\,\vec{w}\cdot\vec{u} + t^2|\vec{u}|^2 = r^2 | abra o quadrado da soma
+t^2 + (2\,\vec{w}\cdot\vec{u})\,t + |\vec{w}|^2 - r^2 = 0 | $|\vec{u}| = 1$; passe o $r^2$
+t_1 \cdot t_2 = |\vec{w}|^2 - r^2 | em $t^2 + Bt + C = 0$, o produto das raízes é o $C$
+t_1 \cdot t_2 = PC^2 - r^2 | é a potência, e a direção $\vec{u}$ nem aparece
+```
+
+As raízes $t_1$ e $t_2$ são as duas distâncias até os cortes. A direção só mexe na **soma** delas, nunca no produto.
 
 > [!nao] Da ponta, e do ponto
 >
@@ -83,6 +107,13 @@ $x = 2$
 
 Se as rodas se cruzam, é a reta pelos dois cruzamentos. Se não, ela existe do mesmo jeito, no meio, e de qualquer ponto dela as tangentes às duas são **iguais**.
 
+```conta
+Conferir o eixo $x = 2$ no ponto $(2, 5)$
+2^2 + 5^2 - 9 = 20 | potência na primeira roda
+(2 - 6)^2 + 5^2 - 21 = 16 + 25 - 21 = 20 | potência na segunda: a mesma
+\sqrt{20} \approx 4,47 | o tamanho das tangentes, igual para as duas
+```
+
 > [!sim] Três rodas, um ponto
 >
 > Os três eixos radicais de três circunferências (de centros não alinhados) se cruzam em um só: o **centro radical**. A prova é uma linha: se empata com a primeira e a segunda, e com a segunda e a terceira, empata com a primeira e a terceira. É o mesmo argumento do [circuncentro](/conceitos/pontos-notaveis-do-triangulo).
@@ -93,16 +124,22 @@ Se as rodas se cruzam, é a reta pelos dois cruzamentos. Se não, ela existe do 
 
 > [!resposta] Ver a resposta
 >
-> $25 - 4 = 21$.
+> Ponha o ponto: $(0 - 3)^2 + (0 - 4)^2 - 4$.
+>
+> $9 + 16 - 4$ = **21**. Positiva: está fora.
 
 **2.** De um ponto, a tangente mede 6 e uma secante corta primeiro a 4. Onde é o segundo corte?
 
 > [!resposta] Ver a resposta
 >
-> $4 \cdot PB = 36$: a $9$.
+> $PA \cdot PB = PT^2$: $4 \cdot PB = 6^2 = 36$.
+>
+> Divida por 4: o segundo corte está a **9**.
 
 **3.** Potência do centro.
 
 > [!resposta] Ver a resposta
 >
-> $-r^2$, a menor possível.
+> No centro, $PC = 0$: $0^2 - r^2 = -r^2$.
+>
+> Como $PC^2$ nunca é negativo, não há potência menor: **$-r^2$**.

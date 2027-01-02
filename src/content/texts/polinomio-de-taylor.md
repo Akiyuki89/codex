@@ -35,39 +35,56 @@ O de grau 1 é a [reta tangente](/conceitos/aproximacao-linear). Taylor é o mes
 
 ## Por que o fatorial?
 
-Derive $x^3$ três vezes: $3x^2$, $6x$, **6**. Sobrou $3! = 6$. Para que a terceira derivada do polinômio seja $f'''(a)$, e não seis vezes isso, divida por $6$. O fatorial **desfaz** os números que as derivadas fazem cair.
+Derive $x^3$ três vezes: $3x^2$, $6x$, **6**. Sobrou $3 \cdot 2 \cdot 1 = 3! = 6$. O fatorial **desfaz** os números que as derivadas fazem cair.
+
+```conta
+De onde vem cada coeficiente (centro em 0)
+P(x) = c_0 + c_1x + c_2x^2 + c_3x^3 | um polinômio com letras a descobrir
+P(0) = c_0 = f(0) | ponha $x = 0$: tudo some, menos o $c_0$. Copiou a **altura**
+P'(x) = c_1 + 2c_2x + 3c_3x^2 \Rightarrow c_1 = f'(0) | derive e ponha 0 de novo: copiou a **inclinação**
+P''(x) = 2c_2 + 6c_3x \Rightarrow c_2 = \frac{f''(0)}{2} | derive mais uma vez; divida pelo 2
+P^{(3)}(x) = 6c_3 \Rightarrow c_3 = \frac{f^{(3)}(0)}{6} | e mais uma; divida pelo 6, que é $3!$
+c_k = \frac{f^{(k)}(0)}{k!} | o padrão continua. Com centro em $a$, troque $x$ por $x - a$
+```
 
 ## Usar
 
 **$f(x) = e^x$, em torno de 0, grau 3.**
 
-### 1. Derive
+```conta
+Montar
+f = f' = f'' = f^{(3)} = e^x | a exponencial é a própria derivada
+e^0 = 1 | no centro, as quatro valem 1
+c_0 = 1,\; c_1 = 1,\; c_2 = \frac{1}{2},\; c_3 = \frac{1}{6} | divida por $0!$, $1!$, $2!$ e $3!$
+P_3(x) = 1 + x + \frac{x^2}{2} + \frac{x^3}{6} | ponha cada um com a sua potência
+```
 
-$e^x$, sempre $e^x$
-
-### 2. No centro
-
-$f = f' = f'' = f''' = 1$
-
-### 3. Divida pelos fatoriais
-
-$1,\; 1,\; \frac{1}{2},\; \frac{1}{6}$
-
-### 4. Monte
-
-$1 + x + \frac{x^2}{2} + \frac{x^3}{6}$
-
-Teste em $x = 0,5$: o polinômio dá $1,6458$, e o exato é $1,6487$.
+```conta
+Testar em $x = 0,5$
+1 + 0,5 = 1,5 | grau 1
+1,5 + \frac{0,25}{2} = 1,625 | grau 2
+1,625 + \frac{0,125}{6} = 1,6458 | grau 3
+e^{0,5} = 1,6487 | o exato: o erro já é de 0,003
+```
 
 ## Longe do zero
 
-**$\sqrt{x}$ em torno de 4, grau 2.** $f(4) = 2$, $f'(4) = \frac{1}{4}$, $f''(4) = -\frac{1}{32}$:
+**$\sqrt{x}$ em torno de 4, grau 2.**
 
-$$
-P_2(x) = 2 + \frac{x - 4}{4} - \frac{(x - 4)^2}{64}
-$$
+```conta
+As derivadas, no centro
+f(x) = x^{\frac{1}{2}} \Rightarrow f(4) = 2 | a altura
+f'(x) = \frac{1}{2}x^{-\frac{1}{2}} = \frac{1}{2\sqrt{x}} \Rightarrow f'(4) = \frac{1}{4} | $2 \cdot 2 = 4$
+f''(x) = -\frac{1}{4}x^{-\frac{3}{2}} \Rightarrow f''(4) = -\frac{1}{4} \cdot \frac{1}{8} = -\frac{1}{32} | $4^{\frac{3}{2}} = (\sqrt{4})^3 = 8$
+```
 
-$\sqrt{5} \approx 2 + 0,25 - 0,015625 = 2,2344$. O exato é $2,2361$. Só com a reta seria $2,25$.
+```conta
+Montar e usar em $x = 5$
+P_2(x) = 2 + \frac{1}{4}(x - 4) - \frac{1}{32} \cdot \frac{(x - 4)^2}{2} | a segunda derivada se divide por $2!$
+P_2(x) = 2 + \frac{x - 4}{4} - \frac{(x - 4)^2}{64} | $32 \cdot 2 = 64$
+P_2(5) = 2 + 0,25 - 0,015625 = 2,2344 | $x - 4 = 1$
+\sqrt{5} = 2,2361 | o exato. Só com a reta seria $2,25$
+```
 
 > [!sim] Escolha do centro
 >
@@ -83,6 +100,14 @@ $\sqrt{5} \approx 2 + 0,25 - 0,015625 = 2,2344$. O exato é $2,2361$. Só com a 
 | $\ln(1 + x)$ | $x - \frac{x^2}{2}$ |
 | $\sqrt{1 + x}$ | $1 + \frac{x}{2} - \frac{x^2}{8}$ |
 
+```conta
+Conferir a de $\sqrt{1 + x}$
+f(0) = 1 \qquad f'(0) = \frac{1}{2\sqrt{1}} = \frac{1}{2} | altura e inclinação em zero
+f''(0) = -\frac{1}{4} | a mesma segunda derivada de antes, agora com 1 no lugar de 4
+1 + \frac{x}{2} - \frac{1}{4} \cdot \frac{x^2}{2} = 1 + \frac{x}{2} - \frac{x^2}{8} | divida por $2!$
+\sqrt{1,1} \approx 1 + 0,05 - 0,00125 = 1,04875 | o exato é $1,04881$
+```
+
 Funções pares só têm potências pares; ímpares, só ímpares.
 
 > [!nao] Escrever x no lugar de (x − a)
@@ -95,7 +120,11 @@ Funções pares só têm potências pares; ímpares, só ímpares.
 
 > [!atencao] Polinômio de polinômio
 >
-> O Taylor de grau 3 de um polinômio de grau 3 é ele **mesmo**, reescrito em torno de $a$.
+> O Taylor de grau 3 de um polinômio de grau 3 é ele **mesmo**, reescrito em torno de $a$. Com $x^2$ em torno de 1: $f(1) = 1$, $f'(1) = 2$, $f''(1) = 2$.
+>
+> $$
+> 1 + 2(x - 1) + (x - 1)^2 = 1 + 2x - 2 + x^2 - 2x + 1 = x^2
+> $$
 
 ## Indo mais fundo: a hessiana, o pêndulo e a panela
 
@@ -113,16 +142,32 @@ Ou seja: **todo vale liso, visto de perto, é uma parábola**. A energia de uma 
 
 > [!resposta] Ver a resposta
 >
-> $(x - 1) - \frac{(x - 1)^2}{2}$.
+> $f(1) = \ln 1 = 0$. $f'(x) = \frac{1}{x}$, então $f'(1) = 1$. $f''(x) = -\frac{1}{x^2}$, então $f''(1) = -1$.
+>
+> $$
+> 0 + 1 \cdot (x - 1) + \frac{-1}{2!}(x - 1)^2 = (x - 1) - \frac{(x - 1)^2}{2}
+> $$
 
 **2.** Estime $\cos(0,2)$ com grau 2.
 
 > [!resposta] Ver a resposta
 >
-> $1 - 0,02 = 0,98$. O exato é $0,98007$.
+> $\cos x \approx 1 - \frac{x^2}{2}$, e $0,2^2 = 0,04$.
+>
+> $$
+> 1 - \frac{0,04}{2} = 1 - 0,02 = 0,98
+> $$
+>
+> O exato é $0,98007$.
 
 **3.** $f(0) = 1$, $f'(0) = -2$, $f''(0) = 6$. Escreva $P_2$.
 
 > [!resposta] Ver a resposta
 >
-> $1 - 2x + 3x^2$.
+> Cada derivada, dividida pelo seu fatorial: $\frac{1}{0!} = 1$, $\frac{-2}{1!} = -2$ e $\frac{6}{2!} = 3$.
+>
+> $$
+> P_2(x) = 1 - 2x + 3x^2
+> $$
+>
+> Confira: $P_2''(x) = 6$.

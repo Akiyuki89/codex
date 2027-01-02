@@ -40,7 +40,22 @@ $x + y = 1$ e $x + y = 1$: a mesma reta, **infinitas**
 
 $-x + y = 1$ e $x - y = -1$
 
+---
+
 Olhe o quinto caso com calma: a segunda é a primeira vezes $-1$. É a **mesma reta** outra vez: infinitas.
+
+```conta
+A solução única, para $k$ diferente de $1$ e $-1$
+kx + y = 1 \quad x + ky = k | o sistema
+y = 1 - kx | isole $y$ na primeira
+x + k(1 - kx) = k | ponha na segunda
+x + k - k^2x = k | o $k$ multiplica os dois de dentro
+(1 - k^2)x = 0 | o $k$ cancela dos dois lados; junte os $x$
+x = 0 | como $1 - k^2$ não é zero, dá para dividir
+y = 1 - k \cdot 0 = 1 | para todos esses $k$, a solução é $(0, 1)$
+```
+
+Isso explica a figura: o cruzamento fica parado em $(0, 1)$ enquanto as retas giram.
 
 > [!nao] O determinante zero não diz qual
 >
@@ -48,7 +63,17 @@ Olhe o quinto caso com calma: a segunda é a primeira vezes $-1$. É a **mesma r
 
 ## Um em que os dois casos aparecem
 
-**$\begin{cases} x + 2y = 3 \\ 2x + ay = b \end{cases}$**, com dois parâmetros. Subtraia o dobro da primeira:
+**$\begin{cases} x + 2y = 3 \\ 2x + ay = b \end{cases}$**, com dois parâmetros.
+
+```conta
+Chegar à linha que decide
+\left(\begin{array}{rr|r} 1 & 2 & 3 \\ 2 & a & b \end{array}\right) | o sistema em forma de matriz, com as letras dentro
+(2x + ay) - 2(x + 2y) = b - 2 \cdot 3 | subtraia o dobro da primeira linha
+ay - 4y = b - 6 | o $x$ some: $2x - 2x$
+(a - 4)y = b - 6 | ponha o $y$ em evidência
+```
+
+Ficou uma equação de uma letra só:
 
 $$
 (a - 4)y = b - 6
@@ -62,22 +87,31 @@ Toda a discussão está nesta linha:
 | $a = 4$, $b = 6$ | $0 = 0$ | infinitas |
 | $a = 4$, $b \neq 6$ | $0 = $ algo | **nenhuma** |
 
+```conta
+Um exemplo de cada caso
+a = 5, \; b = 8: \; 1y = 2 | $y = 2$ e $x = 3 - 2 \cdot 2 = -1$: uma solução
+a = 4, \; b = 6: \; 0y = 0 | qualquer $y$ serve, com $x = 3 - 2y$: infinitas
+a = 4, \; b = 7: \; 0y = 1 | nenhum número vezes zero dá 1: nenhuma
+```
+
 > [!nao] Dividir por a letra
 >
 > Escrever $y = \frac{b - 6}{a - 4}$ e seguir em frente esquece $a = 4$, que é justamente o caso interessante. Antes de dividir, pergunte: **e se for zero?**
 
 ## Com três letras
 
-**$\begin{cases} x + y + z = 1 \\ x + 2y + 3z = 2 \\ x + 3y + kz = 3 \end{cases}$** Escalone: subtraia a primeira das outras.
+**$\begin{cases} x + y + z = 1 \\ x + 2y + 3z = 2 \\ x + 3y + kz = 3 \end{cases}$**
 
-$$
-y + 2z = 1 \qquad 2y + (k - 1)z = 2
-$$
+```conta
+Escalonar com o $k$ dentro
+\left(\begin{array}{rrr|r} 1 & 1 & 1 & 1 \\ 1 & 2 & 3 & 2 \\ 1 & 3 & k & 3 \end{array}\right) | o sistema em forma de matriz
+\left(\begin{array}{rrr|r} 1 & 1 & 1 & 1 \\ 0 & 1 & 2 & 1 \\ 0 & 2 & k-1 & 2 \end{array}\right) | subtraia a linha 1 da 2 e da 3
+\left(\begin{array}{rrr|r} 1 & 1 & 1 & 1 \\ 0 & 1 & 2 & 1 \\ 0 & 0 & k-5 & 0 \end{array}\right) | subtraia duas vezes a linha 2: $k - 1 - 4 = k - 5$ e $2 - 2 = 0$
+(k - 5)z = 0 | a última linha decide tudo
+```
 
-Subtraia o dobro: $(k - 5)z = 0$.
-
-- $k \neq 5$: $z = 0$, $y = 1$, $x = 0$. Única.
-- $k = 5$: $0 = 0$. **Infinitas**, com $z$ livre.
+- $k \neq 5$: divida por $k - 5$, e $z = 0$. Subindo, $y + 0 = 1$ dá $y = 1$, e $x + 1 + 0 = 1$ dá $x = 0$. **Única**: $(0, 1, 0)$.
+- $k = 5$: $0 = 0$. **Infinitas**, com $z = t$ livre: $y = 1 - 2t$ e $x = 1 - (1 - 2t) - t = t$.
 
 Não existe $k$ que o torne impossível, porque o lado direito também zerou.
 
@@ -91,16 +125,28 @@ Não existe $k$ que o torne impossível, porque o lado direito também zerou.
 
 > [!resposta] Ver a resposta
 >
-> $m - 6 \neq 0$: $m \neq 6$.
+> $$
+> \begin{vmatrix} m & 2 \\ 3 & 1 \end{vmatrix} = m \cdot 1 - 2 \cdot 3 = m - 6
+> $$
+>
+> Solução única quando o determinante não é zero: $m - 6 \neq 0$, ou seja, **$m \neq 6$**.
 
 **2.** E em $m = 6$?
 
 > [!resposta] Ver a resposta
 >
-> $6x + 2y = 1$ e $6x + 2y = 8$: **impossível**.
+> O sistema fica $6x + 2y = 1$ e $3x + y = 4$.
+>
+> Dobre a segunda: $6x + 2y = 8$.
+>
+> A mesma conta teria de dar 1 e 8: **impossível**.
 
 **3.** Para que $k$ o sistema $x + ky = 0$, $kx + 4y = 0$ tem solução além do zero?
 
 > [!resposta] Ver a resposta
 >
-> $4 - k^2 = 0$: $k = \pm 2$.
+> O determinante tem de ser zero: $1 \cdot 4 - k \cdot k = 4 - k^2 = 0$.
+>
+> $k^2 = 4$, então **$k = 2$ ou $k = -2$**.
+>
+> Com $k = 2$, as duas dizem $x + 2y = 0$: $(2, -1)$ resolve.

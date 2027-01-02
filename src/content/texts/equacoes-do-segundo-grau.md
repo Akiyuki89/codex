@@ -52,6 +52,15 @@ $$
 \verde{x_1 + x_2} = -\frac{b}{a} \qquad\qquad \lilas{x_1 \cdot x_2} = \frac{c}{a}
 $$
 
+```conta
+De onde vem
+a(x - x_1)(x - x_2) = 0 | se $x_1$ e $x_2$ são as raízes, é este produto que zera nelas
+ax^2 - a\verde{(x_1 + x_2)}x + a\lilas{x_1x_2} = 0 | abra os parênteses
+-a\verde{(x_1 + x_2)} = b \Rightarrow \verde{x_1 + x_2} = -\frac{b}{a} | compare com $ax^2 + bx + c$: o termo do meio
+a\lilas{x_1x_2} = c \Rightarrow \lilas{x_1x_2} = \frac{c}{a} | e o último
+2 + 3 = 5 \quad 2 \cdot 3 = 6 | no exemplo, $-\frac{-5}{1} = 5$ e $\frac{6}{1} = 6$
+```
+
 ## A fórmula que resolve todas
 
 Primeiro, o **discriminante**, chamado de delta:
@@ -70,13 +79,20 @@ O $\pm$ guarda duas contas em uma: com $+$ e com $-$.
 
 **Exemplo:** $2x^2 - 7x + 3 = 0$. Aqui $a = 2$, $b = -7$ e $c = 3$.
 
-$$
-\Delta = (-7)^2 - 4 \cdot 2 \cdot 3 = 49 - 24 = 25
-$$
+```conta
+Bhaskara, linha a linha
+\Delta = (-7)^2 - 4 \cdot 2 \cdot 3 | $b^2 - 4ac$
+\Delta = 49 - 24 = 25 | positivo: duas raízes
+x = \frac{-(-7) \pm \sqrt{25}}{2 \cdot 2} = \frac{7 \pm 5}{4} | ponha na fórmula
+x_1 = \frac{7 + 5}{4} = \frac{12}{4} = 3 | com o sinal de mais
+x_2 = \frac{7 - 5}{4} = \frac{2}{4} = \frac{1}{2} | com o de menos
+```
 
-$$
-x = \frac{-(-7) \pm \sqrt{25}}{2 \cdot 2} = \frac{7 \pm 5}{4} \quad\Rightarrow\quad x_1 = 3, \quad x_2 = \frac{1}{2}
-$$
+```conta
+A prova real
+2 \cdot 3^2 - 7 \cdot 3 + 3 = 18 - 21 + 3 = 0 | ponha $x = 3$ na equação
+2 \cdot \frac{1}{4} - 7 \cdot \frac{1}{2} + 3 = 0,5 - 3,5 + 3 = 0 | ponha $x = \frac{1}{2}$
+```
 
 > [!atencao] Os sinais derrubam mais gente que a fórmula
 >
@@ -128,7 +144,29 @@ $\left(x + \frac{b}{2a}\right)^2 = \frac{b^2 - 4ac}{4a^2}$
 
 $x + \frac{b}{2a} = \pm\frac{\sqrt{b^2 - 4ac}}{2a}$. Passe o $\frac{b}{2a}$, e está pronta.
 
-E a soma e o produto? Some as duas raízes da fórmula: as partes com $\sqrt{\Delta}$ se cancelam e sobra $\frac{-2b}{2a} = -\frac{b}{a}$. O nome “Bhaskara”, aliás, é costume brasileiro. O matemático indiano viveu no século XII, e métodos para essas equações já existiam na Babilônia muito antes.
+Veja as duas contas lado a lado: primeiro com letras, depois com a equação do exemplo.
+
+```conta
+Com letras
+x^2 + \frac{b}{a}x = -\frac{c}{a} | divida por $a$ e passe o número solto
+x^2 + 2 \cdot \frac{b}{2a} \cdot x = -\frac{c}{a} | escreva o meio como o dobro de um produto
+x^2 + \frac{b}{a}x + \lilas{\frac{b^2}{4a^2}} = \lilas{\frac{b^2}{4a^2}} - \frac{c}{a} | some $\left(\frac{b}{2a}\right)^2$ dos dois lados
+\left(x + \frac{b}{2a}\right)^2 = \frac{b^2}{4a^2} - \frac{4ac}{4a^2} | feche o quadrado; $\frac{c}{a} = \frac{4ac}{4a^2}$
+\left(x + \frac{b}{2a}\right)^2 = \frac{b^2 - 4ac}{4a^2} | uma fração só: apareceu o **delta**
+x + \frac{b}{2a} = \pm\frac{\sqrt{b^2 - 4ac}}{2a} | tire a raiz, com os dois sinais; $\sqrt{4a^2}$ dá $2a$, a menos do sinal
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a} | tire $\frac{b}{2a}$ dos dois lados
+```
+
+```conta
+Com números: $2x^2 - 7x + 3 = 0$
+x^2 - \frac{7}{2}x = -\frac{3}{2} | divida por 2 e passe o 3
+x^2 - \frac{7}{2}x + \lilas{\frac{49}{16}} = \lilas{\frac{49}{16}} - \frac{24}{16} | a metade de $\frac{7}{2}$ é $\frac{7}{4}$, que ao quadrado dá $\frac{49}{16}$
+\left(x - \frac{7}{4}\right)^2 = \frac{25}{16} | feche o quadrado: o 25 é o delta
+x - \frac{7}{4} = \pm\frac{5}{4} | tire a raiz
+x = \frac{7 \pm 5}{4} \Rightarrow 3 \text{ ou } \frac{1}{2} | as mesmas respostas da fórmula
+```
+
+E a soma? Some as duas raízes da fórmula: as partes com $\sqrt{\Delta}$ se cancelam e sobra $\frac{-2b}{2a} = -\frac{b}{a}$, como antes. O nome “Bhaskara”, aliás, é costume brasileiro. O matemático indiano viveu no século XII, e métodos para essas equações já existiam na Babilônia muito antes.
 
 ## Um problema de verdade
 
@@ -136,13 +174,14 @@ E a soma e o produto? Some as duas raízes da fórmula: as partes com $\sqrt{\De
 
 Largura $x$, comprimento $x + 3$:
 
-$$
-x(x + 3) = 40 \;\Rightarrow\; x^2 + 3x - 40 = 0 \;\Rightarrow\; \Delta = 9 + 160 = 169
-$$
-
-$$
-x = \frac{-3 \pm 13}{2} \;\Rightarrow\; x = 5 \ \text{ ou }\ x = -8
-$$
+```conta
+Da história à resposta
+x(x + 3) = 40 | área é largura vezes comprimento
+x^2 + 3x - 40 = 0 | abra e deixe o zero de um lado
+\Delta = 3^2 - 4 \cdot 1 \cdot (-40) = 9 + 160 = 169 | menos com menos dá mais
+x = \frac{-3 \pm \sqrt{169}}{2} = \frac{-3 \pm 13}{2} | $13^2 = 169$
+x = \frac{10}{2} = 5 \text{ ou } x = \frac{-16}{2} = -8 | uma conta para cada sinal
+```
 
 Largura negativa não existe, então descarte o $-8$. O terreno tem **5 m por 8 m**.
 
@@ -152,20 +191,30 @@ Largura negativa não existe, então descarte o $-8$. O terreno tem **5 m por 8 
 
 > [!resposta] Ver a resposta
 >
-> Somam 9 e multiplicam 20: **4 e 5**.
+> Precisam somar $-\frac{-9}{1} = 9$ e multiplicar 20.
+>
+> Pares com produto 20: $1 \cdot 20$, $2 \cdot 10$, $4 \cdot 5$. Só $4 + 5 = 9$.
+>
+> **4 e 5**. Prova: $16 - 36 + 20 = 0$ e $25 - 45 + 20 = 0$.
 
 **2.** Resolva $3x^2 + 2x - 1 = 0$.
 
 > [!resposta] Ver a resposta
 >
-> $\Delta = 4 + 12 = 16$.
+> $a = 3$, $b = 2$ e $c = -1$: $\Delta = 2^2 - 4 \cdot 3 \cdot (-1) = 4 + 12 = 16$.
 >
 > $$
-> x = \frac{-2 \pm 4}{6} \;\Rightarrow\; x = \frac{1}{3} \ \text{ ou }\ x = -1
+> x = \frac{-2 \pm 4}{6} \;\Rightarrow\; x = \frac{2}{6} = \frac{1}{3} \ \text{ ou }\ x = \frac{-6}{6} = -1
 > $$
+>
+> Prova com $-1$: $3 - 2 - 1 = 0$.
 
 **3.** Para que valor de $k$ a equação $x^2 - 6x + k = 0$ tem uma raiz só?
 
 > [!resposta] Ver a resposta
 >
-> É preciso $\Delta = 0$: $36 - 4k = 0$, então $k = 9$. De fato, $x^2 - 6x + 9 = (x - 3)^2$.
+> Uma raiz só pede $\Delta = 0$.
+>
+> $(-6)^2 - 4 \cdot 1 \cdot k = 36 - 4k = 0$, então $4k = 36$ e **$k = 9$**.
+>
+> De fato, $x^2 - 6x + 9 = (x - 3)^2$, que só zera em 3.

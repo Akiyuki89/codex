@@ -82,6 +82,27 @@ Para um grafo com $n$ vértices, estas frases são **equivalentes**:
 
 A 5 diz que não há nada **sobrando**. A 6, que não falta nada.
 
+```conta
+As frases na árvore da figura
+7 - 1 = 6 | conexa, com 6 arestas: as frases 1, 2 e 3
+a, c, d, f | o único caminho de $a$ a $f$: não há outra rota (frase 4)
+\text{tire } cd: \; \{a, b, c, e\}, \; \{d, f, g\} | partiu em dois (frase 5)
+\text{ponha } ab: \; a, b, c, a | $a$ e $b$ já se falavam por $c$: nasceu um ciclo (frase 6)
+```
+
+De onde vem o $n - 1$ da frase 2? Monte a árvore aresta por aresta:
+
+```conta
+Cada aresta junta duas ilhas
+n | sem arestas, há $n$ pedaços soltos
+n - 1, \; n - 2, \; \dots | sem ciclos, cada aresta nova liga dois pedaços **diferentes**
+n - m | os pedaços depois de $m$ arestas: exatamente, e não “no mínimo”
+n - m = 1 | conexa: um pedaço só
+m = n - 1 | isole o $m$ $\blacksquare$
+```
+
+Com $c$ pedaços em vez de um, $n - m = c$: é a conta da **floresta**, $m = n - c$.
+
 ## Por que o caminho é único
 
 Se houvesse dois caminhos diferentes de $u$ a $v$, eles se separariam em algum ponto e se juntariam em outro. Os dois trechos, juntos, fariam um ciclo. E não há ciclos. $\blacksquare$
@@ -108,16 +129,22 @@ Se houvesse dois caminhos diferentes de $u$ a $v$, eles se separariam em algum p
 
 > [!resposta] Ver a resposta
 >
-> **Não**: é uma árvore.
+> Conexo e com $9 - 1 = 8$ arestas: é a frase 2.
+>
+> **Não** tem ciclo: é uma árvore.
 
 **2.** Uma floresta com 12 vértices e 3 pedaços tem quantas arestas?
 
 > [!resposta] Ver a resposta
 >
-> $12 - 3 = 9$
+> Cada pedaço com $n_i$ vértices tem $n_i - 1$ arestas: some e saem três “menos um”.
+>
+> $12 - 3 =$ **9**
 
 **3.** $C_6$ sem uma aresta é o quê?
 
 > [!resposta] Ver a resposta
 >
-> Um caminho com 6 vértices: **árvore**.
+> Sobram $6 - 1 = 5$ arestas, ligando os 6 em fila.
+>
+> Conexo com $n - 1$ arestas: **árvore**.

@@ -61,6 +61,37 @@ $a = 6 - 1{,}7 \cdot 3 = 0{,}9$
 
 $\hat{y} = 0{,}9 + 1{,}7x$
 
+## De onde vêm a e b
+
+Queremos os valores de $a$ e $b$ que deixam a soma dos quadrados dos erros a menor possível. No ponto mais baixo, as derivadas são zero.
+
+```conta
+Primeiro, o $a$
+S = \sum(y_i - a - bx_i)^2 | o erro de cada ponto, ao quadrado, somado
+\frac{\partial S}{\partial a} = -2\sum(y_i - a - bx_i) = 0 | derive em $a$ e iguale a zero
+\sum y_i - na - b\sum x_i = 0 | separe as somas; o $a$ aparece $n$ vezes
+\bar{y} - a - b\bar{x} = 0 | divida por $n$
+a = \bar{y} - b\bar{x} | isole: a reta passa por $(\bar{x}, \bar{y})$
+```
+
+```conta
+Depois, o $b$
+y_i - a - bx_i = (y_i - \bar{y}) - b(x_i - \bar{x}) | troque o $a$ pelo que achamos
+S = S_{yy} - 2b\,S_{xy} + b^2 S_{xx} | abra os quadrados: uma parábola em $b$
+\frac{dS}{db} = -2S_{xy} + 2b\,S_{xx} = 0 | derive e iguale a zero
+b = \frac{S_{xy}}{S_{xx}} | isole: produtos sobre quadrados de $x$
+```
+
+Aqui $S_{xy}$ é a soma dos produtos dos desvios, e $S_{xx}$ e $S_{yy}$, as somas dos quadrados.
+
+```conta
+Conferir nos cinco alunos
+S(b) = 34 - 34b + 10b^2 | com $S_{yy} = 34$, $S_{xy} = 17$, $S_{xx} = 10$
+S(1,7) = 34 - 57,8 + 28,9 = 5,1 | o valor da fórmula
+S(1,6) = 34 - 54,4 + 25,6 = 5,2 | um pouco menos inclinada: pior
+S(1,8) = 34 - 61,2 + 32,4 = 5,2 | um pouco mais: pior também
+```
+
 ## Ler a reta
 
 - **$b = 1{,}7$:** quem estuda uma hora a mais tem nota 1,7 maior, **em média**.
@@ -78,6 +109,14 @@ O chapéu em $\hat{y}$ lembra que é um valor **previsto**.
 $$
 b = r\,\frac{s_y}{s_x}
 $$
+
+```conta
+Por que $b = r\,\frac{s_y}{s_x}$
+b = \frac{S_{xy}}{S_{xx}} = \frac{S_{xy}}{\sqrt{S_{xx}}\sqrt{S_{xx}}} | escreva $S_{xx}$ como raiz vezes raiz
+= \frac{S_{xy}}{\sqrt{S_{xx}}\sqrt{S_{yy}}} \cdot \frac{\sqrt{S_{yy}}}{\sqrt{S_{xx}}} | multiplique e divida por $\sqrt{S_{yy}}$
+= r \cdot \frac{s_y}{s_x} | o primeiro pedaço é o $r$; no segundo, os $n - 1$ cancelam
+0,922 \cdot \frac{\sqrt{34}}{\sqrt{10}} \approx 0,922 \cdot 1,844 \approx 1,70 | nos cinco alunos
+```
 
 Em escores z: $\hat{z}_y = r\,z_x$. Quem está 2 desvios acima em $x$ é previsto só $2r$ desvios acima em $y$. Como $|r| < 1$, a previsão é sempre **menos extrema**. É a [regressão à média](/conceitos/regressao-a-media), e daí vem o nome.
 
@@ -99,16 +138,26 @@ Para prever as horas pela nota, **não** isole o $x$. Refaça a conta trocando o
 
 > [!resposta] Ver a resposta
 >
-> $b = 1{,}5$ e $a = 4$: $\hat{y} = 4 + 1{,}5x$.
+> $b = \frac{30}{20} = 1{,}5$.
+>
+> $a = 10 - 1{,}5 \cdot 4 = 4$.
+>
+> $$
+> \hat{y} = 4 + 1{,}5x
+> $$
 
 **2.** Que nota ela prevê para $x = 6$?
 
 > [!resposta] Ver a resposta
 >
-> 13.
+> $$
+> 4 + 1{,}5 \cdot 6 = 4 + 9 = 13
+> $$
 
 **3.** $r = 0{,}6$, $s_x = 2$, $s_y = 10$. Inclinação?
 
 > [!resposta] Ver a resposta
 >
-> $0{,}6 \cdot 5 = 3$.
+> $$
+> b = r\,\frac{s_y}{s_x} = 0{,}6 \cdot \frac{10}{2} = 3
+> $$

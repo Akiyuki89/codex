@@ -32,6 +32,14 @@ $$
 z = \frac{\hat{p} - p_0}{\sqrt{\frac{p_0(1-p_0)}{n}}} = \frac{0{,}6 - 0{,}5}{\sqrt{\frac{0{,}25}{100}}} = \frac{0{,}1}{0{,}05} = 2
 $$
 
+```conta
+De onde vem o denominador
+\text{Var}(\text{um lançamento}) = p_0(1 - p_0) = 0,25 | 1 para cara, 0 para coroa; $p_0 = 0,5$ é a hipótese
+\text{Var}(\hat{p}) = \frac{0,25}{100} = 0,0025 | a média de 100 lançamentos
+EP = \sqrt{0,0025} = 0,05 | 5 pontos de balanço
+z = \frac{0,10}{0,05} = 2 | 60% está a 2 erros padrão dos 50%
+```
+
 O valor-p é $4{,}6\%$: suspeita, mas sem alarde. (Contando pela [binomial](/conceitos/distribuicao-binomial) exata, dá 5,7%.)
 
 ## Passo a passo: duas proporções
@@ -57,6 +65,22 @@ $\frac{0{,}03}{0{,}0153} \approx 1{,}96$
 ### 5. Conclua
 
 no limite exato: $p \approx 5\%$. Colete mais
+
+```conta
+Por que juntar os grupos
+\text{Var}(\hat{p}_1 - \hat{p}_2) = \frac{p_1(1-p_1)}{n_1} + \frac{p_2(1-p_2)}{n_2} | variâncias somam
+p_1 = p_2 = p | é o que $H_0$ afirma
+= p(1-p)\left(\frac{1}{n_1} + \frac{1}{n_2}\right) | ponha em evidência
+\hat{p} = \frac{120 + 150}{1\,000 + 1\,000} = 0,135 | o melhor palpite para esse $p$ único usa todo mundo
+\sqrt{0,1168 \cdot 0,002} \approx 0,0153 | com $0,135 \cdot 0,865 = 0,1168$
+```
+
+```conta
+O Zé e a Bia, nos dois tamanhos
+\hat{p} = 0,35 \qquad 0,35 \cdot 0,65 = 0,2275 | 30% e 40%, juntos
+\frac{0,10}{\sqrt{0,2275 \cdot \frac{2}{10}}} \approx \frac{0,10}{0,213} \approx 0,47 | 10 clientes cada: nada
+\frac{0,10}{\sqrt{0,2275 \cdot \frac{2}{1\,000}}} \approx \frac{0,10}{0,0213} \approx 4,7 | mil clientes cada: não há dúvida
+```
 
 **Intervalo da diferença**, agora sem juntar: $3 \pm 3$ pontos. Vai de zero a 6.
 
@@ -84,13 +108,19 @@ no limite exato: $p \approx 5\%$. Colete mais
 
 > [!resposta] Ver a resposta
 >
-> $\hat{p} = 0{,}375$, erro $0{,}0685$: $z \approx 2{,}19$.
+> Juntos: $\hat{p} = \frac{45 + 30}{200} = 0{,}375$.
+>
+> Erro: $\sqrt{0{,}375 \cdot 0{,}625 \cdot \frac{2}{100}} \approx 0{,}0685$.
+>
+> $$
+> z = \frac{0{,}45 - 0{,}30}{0{,}0685} \approx 2{,}19
+> $$
 
 **2.** É significativo a 5%?
 
 > [!resposta] Ver a resposta
 >
-> Sim: passa de 1,96.
+> $2{,}19 > 1{,}96$: **sim**. O valor-p é $2 \cdot 0{,}0143 \approx 2{,}9\%$.
 
 **3.** 2 de 15 contra 5 de 15. Pode usar esta fórmula?
 

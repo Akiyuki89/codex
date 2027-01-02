@@ -31,6 +31,17 @@ ponto ambar: 0 0
 | $a < b < 2a$ | amassado, sem bico |
 | $b \ge 2a$ | ovo, sem reentrância |
 
+O laço aparece porque o raio fica negativo. Veja $r = 1 + 2\cos\theta$:
+
+```conta
+Seguir o laço
+\theta = 0°: \quad r = 1 + 2 = 3 | a ponta da frente
+\theta = 90°: \quad r = 1 + 0 = 1 | de lado
+1 + 2\cos\theta = 0 \;\Rightarrow\; \cos\theta = -\tfrac{1}{2} | quando passa pelo centro?
+\theta = 120° \quad\text{e}\quad 240° | nesses dois ângulos
+\theta = 180°: \quad r = 1 - 2 = -1 | entre eles o raio é negativo: o ponto é $(1, 0)$, **na frente**
+```
+
 ## Cardioide, passo a passo
 
 **$r = 1 + \cos\theta$.**
@@ -59,6 +70,22 @@ simétrica em cima e embaixo, porque $\cos(-\theta) = \cos\theta$
 
 Para $r = a(1 + \cos\theta)$: comprimento $8a$ e área $\frac{3}{2}\pi a^2$. De novo o comprimento sem $\pi$, como na [cicloide](/conceitos/cicloide).
 
+```conta
+O comprimento
+r^2 + (r')^2 = a^2(1 + 2\cos\theta + \cos^2\theta + \operatorname{sen}^2\theta) | o passo em polares, ao quadrado; $r' = -a\operatorname{sen}\theta$
+= 2a^2(1 + \cos\theta) = 4a^2\cos^2\frac{\theta}{2} | porque $1 + \cos\theta = 2\cos^2\frac{\theta}{2}$
+L = 2\int_0^{\pi}2a\cos\frac{\theta}{2}\,d\theta | a metade de cima, duas vezes
+L = 2\left[4a\operatorname{sen}\frac{\theta}{2}\right]_0^{\pi} | a antiderivada
+L = 8a | em $\pi$ o seno da metade é 1
+```
+
+```conta
+A área
+\frac{1}{2}\int_0^{2\pi}a^2(1 + 2\cos\theta + \cos^2\theta)\,d\theta | meio raio ao quadrado, somado
+\int 1 = 2\pi \quad \int 2\cos\theta = 0 \quad \int\cos^2\theta = \pi | os três pedaços, em uma volta
+\frac{a^2}{2}(2\pi + 0 + \pi) = \frac{3}{2}\pi a^2 | junte
+```
+
 Outra curiosidade: toda reta pelo bico corta a curva em dois pontos à distância fixa $2a$, porque $(1 + \cos\theta) + (1 - \cos\theta) = 2$.
 
 ## Três jeitos de fazer uma
@@ -66,6 +93,15 @@ Outra curiosidade: toda reta pelo bico corta a curva em dois pontos à distânci
 - **Moeda:** uma rola em volta de outra **igual**. É a [epicicloide](/conceitos/epicicloides-e-hipocicloides) de razão 1.
 - **Círculos:** marque um ponto em uma circunferência. Desenhe muitos círculos com centro nela que passem por ele. A borda de todos juntos é uma cardioide.
 - **Linhas:** divida um círculo em 72 pontos numerados e ligue cada $n$ a $2n$. As linhas cercam uma cardioide. Com $3n$, sai a nefroide.
+
+```conta
+Por que a moeda faz uma cardioide
+x = 2r\cos t - r\cos 2t \qquad y = 2r\operatorname{sen}t - r\operatorname{sen}2t | a epicicloide com $R = r$
+x - r = 2r\cos t - r(2\cos^2 t - 1) - r | meça a partir do bico, que está em $(r, 0)$
+x - r = 2r\cos t(1 - \cos t) | os $r$ cancelam; ponha em evidência
+y = 2r\operatorname{sen}t(1 - \cos t) | porque $\operatorname{sen}2t = 2\operatorname{sen}t\cos t$
+\text{distância ao bico} = 2r(1 - \cos t) | os dois têm o mesmo fator: é **cardioide**, com $a = 2r$
+```
 
 ```figura
 titulo: Ligue n a 2n
@@ -160,16 +196,24 @@ O corpo central do conjunto de [Mandelbrot](/conceitos/fractais) é uma cardioid
 
 > [!resposta] Ver a resposta
 >
-> $6$.
+> O maior raio é em $\theta = 0°$.
+>
+> $r = 3 + 3 \cdot 1 = 6$.
 
 **2.** $r = 1 + 2\cos\theta$ tem laço?
 
 > [!resposta] Ver a resposta
 >
-> $1 < 2$: **sim**.
+> Aqui $b = 1$ e $a = 2$: $b < a$, então **sim**.
+>
+> O raio zera em $\cos\theta = -\frac{1}{2}$, e fica negativo entre 120° e 240°.
 
 **3.** Quanto o microfone ouve de quem está a 60° da frente, comparado à frente?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{1 + 0,5}{2} = 75\%$.
+> Na frente: $1 + \cos 0° = 2$.
+>
+> A 60°: $1 + \cos 60° = 1,5$.
+>
+> $\frac{1,5}{2} = 75\%$.

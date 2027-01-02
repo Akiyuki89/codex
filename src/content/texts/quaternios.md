@@ -40,6 +40,25 @@ $$
 (a, \vec{u})(b, \vec{v}) = (ab - \vec{u} \cdot \vec{v},\; a\vec{v} + b\vec{u} + \vec{u} \times \vec{v})
 $$
 
+As casas da tabela saem da regra de Hamilton:
+
+```conta
+Por que $ij = k$
+ijk = -1 | a regra de Hamilton
+ijk \cdot k = -k | multiplique por $k$ pela direita
+ij \cdot (-1) = -k | porque $k^2 = -1$
+ij = k | troque os sinais
+```
+
+```conta
+E por que $ji = -k$
+(ij)(ij) = k^2 = -1 | acabamos de ver que $ij = k$
+i(ji)j = -1 | a mesma conta, com outros parênteses
+i \cdot i(ji)j \cdot j = -i \cdot j | multiplique por $i$ na esquerda e por $j$ na direita
+(-1)(ji)(-1) = -k | $i^2 = -1$, $j^2 = -1$ e $ij = k$
+ji = -k | menos com menos dá mais: **a ordem troca o sinal**
+```
+
 > [!nao] Não comuta, e ainda bem
 >
 > $ij = k$ e $ji = -k$. Giros no espaço também não comutam. Um número que comutasse não serviria para descrevê-los.
@@ -53,6 +72,20 @@ q = \cos\frac{\theta}{2} + \operatorname{sen}\frac{\theta}{2}\,\hat{n} \qquad \v
 $$
 
 $q^*$ troca o sinal de $x, y, z$.
+
+De onde vem o meio ângulo? Chame $c = \cos\frac{\theta}{2}$ e $s = \operatorname{sen}\frac{\theta}{2}$, e gire um $\vec{v}$ perpendicular ao eixo. Seja $\vec{w} = \hat{n} \times \vec{v}$, a seta $\vec{v}$ virada de 90°.
+
+```conta
+O giro sai da conta
+q\,\vec{v} = (c + s\hat{n})\vec{v} = c\vec{v} + s\vec{w} | o escalar $\hat{n} \cdot \vec{v}$ é zero: sobra o vetorial
+q\,\vec{v}\,q^* = (c\vec{v} + s\vec{w})(c - s\hat{n}) | agora pela direita
+\vec{v}\,\hat{n} = -\vec{w} \qquad \vec{w}\,\hat{n} = \vec{v} | vetoriais na outra ordem; $\vec{w}$ virado de volta
+= c^2\vec{v} + cs\vec{w} + cs\vec{w} - s^2\vec{v} | distribua com essas duas trocas
+= (c^2 - s^2)\vec{v} + 2cs\,\vec{w} | junte
+= \cos\theta\,\vec{v} + \operatorname{sen}\theta\,\vec{w} | cosseno e seno do **dobro**: o giro de $\theta$ inteiro
+```
+
+A parte de $\vec{v}$ ao longo do eixo não muda, porque ela comuta com $q$, e $q\,q^* = 1$.
 
 **Gire $\hat{\imath}$ de 90° em torno do eixo $z$.**
 
@@ -72,6 +105,15 @@ $\frac{1}{2}(i + j)(1 - k) = \frac{1}{2}(i + j + j - i) = j$
 
 $x$ foi para $y$ ✓
 
+```conta
+Os passos, termo a termo
+q = \cos 45° + \operatorname{sen}45°\,k = \tfrac{\sqrt{2}}{2}(1 + k) | metade de 90° é 45°
+(1 + k)\,i = i + ki = i + j | na roda, $ki = j$
+(i + j)(1 - k) = i - ik + j - jk | distribua, sem trocar a ordem
+= i + j + j - i = 2j | $ik = -j$ e $jk = i$
+\tfrac{\sqrt{2}}{2} \cdot \tfrac{\sqrt{2}}{2} \cdot 2j = j | os dois fatores dão $\frac{1}{2}$
+```
+
 > [!nao] Metade do ângulo
 >
 > O $q$ entra **duas** vezes, uma de cada lado, e cada vez faz meio giro. Usar $\theta$ inteiro dá o dobro da rotação.
@@ -79,6 +121,15 @@ $x$ foi para $y$ ✓
 ## Juntar giros
 
 Primeiro $p$, depois $q$: o produto $qp$. São 16 multiplicações, contra 27 das matrizes. E depois de um milhão de giros, o erro do computador deforma a matriz. No quatérnio, basta dividir pelo tamanho e ele volta a ser um giro perfeito.
+
+```conta
+Dois giros de 90° em torno de $z$
+q(p\,\vec{v}\,p^*)q^* = (qp)\,\vec{v}\,(qp)^* | o primeiro giro fica por dentro
+\tfrac{\sqrt{2}}{2}(1 + k) \cdot \tfrac{\sqrt{2}}{2}(1 + k) | os dois são iguais
+= \tfrac{1}{2}(1 + 2k + k^2) | abra o quadrado
+= \tfrac{1}{2}(1 + 2k - 1) = k | $k^2 = -1$
+\cos\tfrac{\theta}{2} = 0 \;\Rightarrow\; \theta = 180° | $90° + 90°$: certo
+```
 
 ## Ir de uma pose a outra
 
@@ -89,6 +140,15 @@ q(t) = \frac{\operatorname{sen}((1 - t)\Omega)}{\operatorname{sen}\Omega}\,q_0 +
 $$
 
 com $\cos\Omega = q_0 \cdot q_1$. Gira em torno de **um** eixo, com velocidade constante. Misturar matrizes pela média faria o personagem murchar no meio do caminho.
+
+```conta
+No meio do caminho entre “parado” e 90° em $z$
+q_0 = 1 \qquad q_1 \approx 0,707 + 0,707k | sem giro, e giro de 90°
+\cos\Omega = 0,707 \;\Rightarrow\; \Omega = 45° | o escalar das quatro casas
+\frac{\operatorname{sen}22,5°}{\operatorname{sen}45°} \approx 0,541 | em $t = 0,5$ os dois pesos são iguais
+0,541(1 + 0,707) + 0,541 \cdot 0,707k | misture
+\approx 0,924 + 0,383k | é $\cos 22,5° + \operatorname{sen}22,5°\,k$: o giro de **45°**
+```
 
 > [!nao] q e −q
 >
@@ -104,16 +164,26 @@ com $\cos\Omega = q_0 \cdot q_1$. Gira em torno de **um** eixo, com velocidade c
 
 > [!resposta] Ver a resposta
 >
-> $\cos\frac{\theta}{2} = 0$: **180°** em torno de $z$.
+> A parte sem letra é zero: $\cos\frac{\theta}{2} = 0$.
+>
+> $\frac{\theta}{2} = 90°$, então $\theta = 180°$.
+>
+> **180°** em torno de $z$.
 
 **2.** $q$ do giro de 60° em torno do eixo $x$.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{\sqrt{3}}{2} + \frac{1}{2}i$.
+> Metade de 60° é 30°.
+>
+> $q = \cos 30° + \operatorname{sen}30°\,i$.
+>
+> $q = \frac{\sqrt{3}}{2} + \frac{1}{2}i$.
 
 **3.** $j \cdot i$?
 
 > [!resposta] Ver a resposta
 >
-> $-k$.
+> Na roda, $i \to j$ dá $k$.
+>
+> De $j$ para $i$ é contra a roda: $-k$.

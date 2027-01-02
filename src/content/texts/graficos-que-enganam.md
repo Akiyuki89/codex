@@ -20,6 +20,13 @@ retangulo ambar: 5.8 0 2.2 6 | 52 @ 6.9 -0.5
 
 Com o eixo em 0, a diferença é a verdadeira: 4%. Em 46, a barra âmbar parece 50% maior. Em 48, o **dobro**.
 
+```conta
+O mesmo 50 e 52, com três eixos
+\frac{52 - 0}{50 - 0} = 1,04 | eixo em 0: 4% mais alta, como nos dados
+\frac{52 - 46}{50 - 46} = \frac{6}{4} = 1,5 | eixo em 46: o desenho só mostra o que passa de 46
+\frac{52 - 48}{50 - 48} = \frac{4}{2} = 2 | eixo em 48: o dobro
+```
+
 ## Os truques
 
 **1. Eixo cortado.** Em barras, o eixo **tem de começar no zero**, porque o olho compara comprimentos. Em linhas, cortar pode ser honesto: a febre de 36 a 40 °C some se o eixo começar em 0.
@@ -27,6 +34,14 @@ Com o eixo em 0, a diferença é a verdadeira: 4%. Em 46, a barra âmbar parece 
 **2. O período escolhido.** “A bolsa subiu 40% desde março!” E desde janeiro? Peça sempre a série inteira.
 
 **3. Área e volume.** Para mostrar o dobro, desenham uma moeda com o dobro da altura. Ela tem **4 vezes** a área e, em 3D, 8 vezes o volume.
+
+```conta
+Dobrar a altura dobra tudo
+A = \pi r^2 | a área da moeda
+\pi(2r)^2 = 4\pi r^2 | raio dobrado: o 2 também vai ao quadrado
+\frac{4}{3}\pi(2r)^3 = 8 \cdot \frac{4}{3}\pi r^3 | em 3D, vai ao cubo
+\pi(\sqrt{2}\,r)^2 = 2\pi r^2 | para mostrar o dobro, o raio cresce só 1,41 vez
+```
 
 **4. Dois eixos.** Uma linha usa a escala da esquerda, e a outra, a da direita. Esticando cada uma, qualquer coisa “acompanha” qualquer coisa.
 
@@ -41,6 +56,14 @@ Com o eixo em 0, a diferença é a verdadeira: 4%. Em 46, a barra âmbar parece 
 **Ponto percentual.** Passar de 10% para 12% é subir **2 pontos** ou **20%**. As duas frases são verdadeiras. Cada lado escolhe a sua.
 
 **Sobe e desce não se cancelam.** Cair 50% e subir 50% deixa você com 75%.
+
+```conta
+As duas contas
+12\% - 10\% = 2 \text{ pontos} | subtrair: pontos percentuais
+\frac{12}{10} - 1 = 0,2 = 20\% | dividir: aumento relativo
+100 \cdot 0,5 \cdot 1,5 = 75 | cair 50% e subir 50%: os 50% da volta são sobre um número menor
+50 \cdot 2 = 100 | para voltar de 50 a 100, é preciso subir 100%
+```
 
 ## Cinco perguntas de defesa
 
@@ -62,13 +85,22 @@ Com o eixo em 0, a diferença é a verdadeira: 4%. Em 46, a barra âmbar parece 
 >
 > Edward Tufte propôs medir: divida o tamanho do efeito **no desenho** pelo tamanho **nos dados**. O ideal é 1. Na figura, com o eixo em 46: o desenho mostra $+50\%$, e os dados, $+4\%$. Fator **12,5**.
 
+```conta
+O fator de mentira da figura
+\frac{6}{4} - 1 = 0,5 | o aumento que o desenho mostra
+\frac{52}{50} - 1 = 0,04 | o aumento que os dados têm
+\frac{0,5}{0,04} = 12,5 | o desenho exagera 12,5 vezes
+```
+
 ## Treine
 
 **1.** Uma figura mostra lucro de 10 e 30 com círculos de raio 1 e 3. O que está errado?
 
 > [!resposta] Ver a resposta
 >
-> A área cresce 9 vezes, para um lucro 3 vezes maior.
+> Áreas: $\pi \cdot 1^2 = \pi$ e $\pi \cdot 3^2 = 9\pi$.
+>
+> A área cresce **9 vezes**, para um lucro 3 vezes maior. O certo seria raio $\sqrt{3} \approx 1{,}73$.
 
 **2.** “90% dos dentistas recomendam.” Que pergunta fazer?
 
@@ -80,4 +112,6 @@ Com o eixo em 0, a diferença é a verdadeira: 4%. Em 46, a barra âmbar parece 
 
 > [!resposta] Ver a resposta
 >
-> 1 ponto percentual, ou 20%.
+> Subtraindo: $6 - 5 = 1$ ponto percentual.
+>
+> Dividindo: $\frac{6}{5} - 1 = 0{,}2$, ou **20%**.

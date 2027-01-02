@@ -41,7 +41,14 @@ $m = -\frac{3}{2}$
 
 $y - 3 = -\frac{3}{2}(x - 4)$
 
-Arrumando: $y = -1,5x + 9$. Teste um ponto dela, $(2, 6)$: até $A$ há $\sqrt{1 + 25}$, até $B$ há $\sqrt{25 + 1}$. Iguais.
+```conta
+Arrumar a equação
+y - 3 = -\frac{3}{2}(x - 4) | ponto $(4, 3)$, inclinação $-\frac{3}{2}$
+y - 3 = -1,5x + 6 | $-1,5 \cdot (-4) = 6$
+y = -1,5x + 9 | passe o $-3$ para a direita
+```
+
+Teste um ponto dela, $(2, 6)$: até $A$ há $\sqrt{1 + 25}$, até $B$ há $\sqrt{25 + 1}$. Iguais.
 
 ## O outro caminho: a definição
 
@@ -51,7 +58,17 @@ $$
 (x - 1)^2 + (y - 1)^2 = (x - 7)^2 + (y - 5)^2
 $$
 
-Os quadrados se cancelam dos dois lados, e sobra $12x + 8y = 72$, isto é, $3x + 2y = 18$. É a **mesma** reta. Este caminho não precisa de meio nem de inclinação, e funciona até com $AB$ em pé.
+```conta
+Abrir e cancelar
+x^2 - 2x + 1 + y^2 - 2y + 1 | o lado esquerdo, aberto
+x^2 - 14x + 49 + y^2 - 10y + 25 | o lado direito, aberto
+-2x - 2y + 2 = -14x - 10y + 74 | iguale: $x^2$ e $y^2$ estão nos dois lados e cancelam
+12x + 8y = 72 | passe as letras para a esquerda e o 2 para a direita
+3x + 2y = 18 | divida tudo por 4
+y = -1,5x + 9 | isole o $y$: é a **mesma** reta
+```
+
+Este caminho não precisa de meio nem de inclinação, e funciona até com $AB$ em pé.
 
 > [!atencao] Lugar geométrico
 >
@@ -67,8 +84,14 @@ $$
 
 Tirar o módulo dá **dois** casos, com $+$ e com $-$:
 
-- $3x + 4y - 10 = 4x - 3y - 5$, ou $x - 7y + 5 = 0$;
-- $3x + 4y - 10 = -(4x - 3y - 5)$, ou $7x + y - 15 = 0$.
+```conta
+Os dois casos do módulo
+3x + 4y - 10 = 4x - 3y - 5 | com $+$; o 5 de baixo cancelou, porque é igual nos dois lados
+-x + 7y - 5 = 0 | passe tudo para a esquerda
+x - 7y + 5 = 0 | troque os sinais: a primeira bissetriz
+3x + 4y - 10 = -4x + 3y + 5 | com $-$: todos os sinais da direita trocam
+7x + y - 15 = 0 | passe tudo para a esquerda: a segunda bissetriz
+```
 
 As duas passam em $(2, 1)$, que é onde as retas se cruzam. E são perpendiculares: $1 \cdot 7 + (-7) \cdot 1 = 0$.
 
@@ -94,6 +117,15 @@ Uma divide o ângulo apertado, a outra divide o aberto.
 
 Some os **unitários** das duas direções: o resultado aponta para o meio do ângulo. Os tamanhos precisam ser iguais antes, senão a soma puxa para o mais comprido.
 
+```conta
+A bissetriz de $(3, 4)$ e $(1, 0)$
+\frac{(3, 4)}{5} = (0,6;\; 0,8) | o unitário da primeira direção
+(1, 0) | a segunda já mede 1
+(0,6;\; 0,8) + (1, 0) = (1,6;\; 0,8) | a soma dos unitários
+m = \frac{0,8}{1,6} = 0,5 | a inclinação da bissetriz
+\arctan 0,5 \approx 26,6° | é a metade de $\arctan\frac{4}{3} \approx 53,1°$
+```
+
 ## Os centros do triângulo
 
 - As três **mediatrizes** se cruzam no centro do círculo que passa pelos **vértices**.
@@ -107,16 +139,28 @@ Onde instalar uma antena à mesma distância de três cidades? No cruzamento das
 
 > [!resposta] Ver a resposta
 >
-> $x = 3$, em pé.
+> O meio é $(3, 0)$, e $AB$ está deitado.
+>
+> A perpendicular a uma reta deitada fica em pé.
+>
+> **$x = 3$**.
 
 **2.** Mediatriz de $(1, 2)$ e $(5, 4)$.
 
 > [!resposta] Ver a resposta
 >
-> Meio $(3, 3)$, $m = -2$: $y = -2x + 9$.
+> Meio: $\left(\frac{1 + 5}{2},\; \frac{2 + 4}{2}\right) = (3, 3)$.
+>
+> Inclinação de $AB$: $\frac{2}{4} = \frac{1}{2}$; a perpendicular tem $m = -2$.
+>
+> $y - 3 = -2(x - 3)$, e então **$y = -2x + 9$**.
 
 **3.** Bissetrizes dos eixos $x$ e $y$.
 
 > [!resposta] Ver a resposta
 >
-> $y = x$ e $y = -x$.
+> A distância até o eixo $x$ é $|y|$, e até o eixo $y$ é $|x|$.
+>
+> Iguale: $|y| = |x|$.
+>
+> São dois casos: **$y = x$ e $y = -x$**.

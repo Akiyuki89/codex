@@ -43,6 +43,15 @@ retangulo lilas: 7.6 0.2 1.2 1.2 | 0
 retangulo lilas: 8.8 0.2 1.2 1.2 | 2
 ```
 
+```conta
+O carimbo em ação
+E = \begin{pmatrix} 1 & 0 \\ -3 & 1 \end{pmatrix} | a identidade depois de $L_2 - 3L_1$
+\begin{pmatrix} 1 & 0 \\ -3 & 1 \end{pmatrix} \begin{pmatrix} 2 & 1 \\ 6 & 5 \end{pmatrix} | o carimbo encosta na tabela, pela esquerda
+1\,(2, 1) + 0\,(6, 5) = (2, 1) | linha 1 do carimbo: a linha 1 fica como estava
+-3\,(2, 1) + 1\,(6, 5) = (0, 2) | linha 2 do carimbo: menos três vezes a linha 1, mais a linha 2
+EA = \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix} | a jogada foi feita por uma multiplicação
+```
+
 ## Os três carimbos
 
 | Jogada | Matriz |
@@ -69,6 +78,13 @@ $$
 
 Só troca o sinal do $k$. Nenhuma conta.
 
+```conta
+Por que trocar o sinal desfaz
+\begin{pmatrix} 1 & 0 \\ -k & 1 \end{pmatrix} \begin{pmatrix} 1 & 0 \\ k & 1 \end{pmatrix} | o carimbo da volta, depois do carimbo da ida
+= \begin{pmatrix} 1 & 0 \\ -k+k & 1 \end{pmatrix} | na casa de baixo: $-k \cdot 1 + 1 \cdot k$
+= \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} | $-k + k = 0$: voltou a folha em branco
+```
+
 > [!nao] Pela esquerda, linhas; pela direita, colunas
 >
 > $EA$ mexe nas **linhas** de $A$. $AE$ mexe nas **colunas**. Trocar o lado muda a operação toda.
@@ -87,7 +103,16 @@ $$
 A^{-1} = E_k \cdots E_2E_1
 $$
 
-É por isso que o [método com a identidade ao lado](/conceitos/calcular-a-matriz-inversa) funciona: a direita vai guardando $E_k \cdots E_1 I$.
+É por isso que o [método com a identidade ao lado](/conceitos/calcular-a-matriz-inversa) funciona: a direita vai guardando $E_k \cdots E_1 I$. Veja com $A = \begin{pmatrix} 1 & 2 \\ 3 & 7 \end{pmatrix}$:
+
+```conta
+Dois carimbos levam à identidade
+E_1 A = \begin{pmatrix} 1 & 0 \\ -3 & 1 \end{pmatrix} \begin{pmatrix} 1 & 2 \\ 3 & 7 \end{pmatrix} = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix} | $L_2 - 3L_1$: $3 - 3$ e $7 - 6$
+\begin{pmatrix} 1 & -2 \\ 0 & 1 \end{pmatrix} \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} | o segundo carimbo, $E_2$: $L_1 - 2L_2$: $2 - 2$. Chegou na identidade
+E_2E_1 = \begin{pmatrix} 1 & -2 \\ 0 & 1 \end{pmatrix} \begin{pmatrix} 1 & 0 \\ -3 & 1 \end{pmatrix} | junte os dois carimbos, o primeiro à direita
+= \begin{pmatrix} 1+6 & -2 \\ -3 & 1 \end{pmatrix} = \begin{pmatrix} 7 & -2 \\ -3 & 1 \end{pmatrix} | este produto é a inversa de $A$
+\begin{pmatrix} 7 & -2 \\ -3 & 1 \end{pmatrix} \begin{pmatrix} 1 & 2 \\ 3 & 7 \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} | confira: $7 - 6$, $14 - 14$, $-3 + 3$ e $-6 + 7$
+```
 
 E desfazendo: **toda matriz inversível é um produto de elementares**. Qualquer transformação reversível do espaço, por complicada que seja, é uma sequência de trocas, esticadas e [cisalhamentos](/conceitos/cisalhamento).
 
@@ -99,7 +124,14 @@ $$
 \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 1 & 0 & 0 \end{pmatrix}\begin{pmatrix} a \\ b \\ c \end{pmatrix} = \begin{pmatrix} b \\ c \\ a \end{pmatrix}
 $$
 
-A inversa dela é a **transposta**: é só ler a troca ao contrário.
+A inversa dela é a **transposta**: leia a troca ao contrário.
+
+```conta
+Embaralhar e desembaralhar
+\begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 1 & 0 & 0 \end{pmatrix} \begin{pmatrix} 7 \\ 8 \\ 9 \end{pmatrix} = \begin{pmatrix} 8 \\ 9 \\ 7 \end{pmatrix} | a linha 1 pega o segundo, a 2 o terceiro, a 3 o primeiro
+\begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix} \begin{pmatrix} 8 \\ 9 \\ 7 \end{pmatrix} | agora a transposta, no que saiu
+= \begin{pmatrix} 7 \\ 8 \\ 9 \end{pmatrix} | tudo voltou ao lugar
+```
 
 ## Treine
 
@@ -107,16 +139,24 @@ A inversa dela é a **transposta**: é só ler a troca ao contrário.
 
 > [!resposta] Ver a resposta
 >
-> $\begin{pmatrix} 1 & 4 \\ 0 & 1 \end{pmatrix}$.
+> Faça a jogada na identidade. A linha 1, $(1, 0)$, vira $(1, 0) + 4\,(0, 1) = (1, 4)$.
+>
+> $$
+> \begin{pmatrix} 1 & 4 \\ 0 & 1 \end{pmatrix}
+> $$
 
 **2.** O que faz $\begin{pmatrix} 1 & 0 & 0 \\ 0 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}$ pela esquerda?
 
 > [!resposta] Ver a resposta
 >
-> Troca as linhas 2 e 3.
+> Compare com a identidade: a linha 2 é $(0, 0, 1)$, que era a 3, e a linha 3 é $(0, 1, 0)$, que era a 2.
+>
+> Ela **troca as linhas 2 e 3**. Em $(a, b, c)$, devolve $(a, c, b)$.
 
 **3.** Quantas permutações $3 \times 3$ existem?
 
 > [!resposta] Ver a resposta
 >
-> $3! = 6$, uma para cada jeito de ordenar três linhas.
+> Para a primeira linha há 3 escolhas; para a segunda, sobram 2; para a última, 1.
+>
+> $3 \cdot 2 \cdot 1 = 3! = 6$.

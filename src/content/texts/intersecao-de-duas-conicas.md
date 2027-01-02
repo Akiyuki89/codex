@@ -44,9 +44,29 @@ $(3, 1)$, $(3, -1)$, $(-3, 1)$, $(-3, -1)$
 
 Se os termos de 2º grau são proporcionais, eles se cancelam. [Duas circunferências](/conceitos/duas-circunferencias) sempre caem aqui: a diferença é o [eixo radical](/conceitos/potencia-de-um-ponto), uma **reta**. Por isso elas se cruzam em **no máximo dois** pontos.
 
+```conta
+Subtrair $x^2 + y^2 = 25$ e $x^2 + y^2 - 8x = 1$
+(x^2 + y^2) - (x^2 + y^2 - 8x) = 25 - 1 | primeira menos segunda: os quadrados cancelam
+8x = 24 \;\Rightarrow\; x = 3 | sobrou uma reta em pé
+9 + y^2 = 25 \;\Rightarrow\; y = \pm 4 | volte na primeira
+(3, 4) \quad\text{e}\quad (3, -4) | dois pontos
+```
+
 ## Truque 3: substituir
 
-Uma das duas é parábola? $y = x^2 - 2$ em $x^2 + y^2 = 4$: com $x^2 = y + 2$, vira $y^2 + y - 2 = 0$, $y = 1$ ou $-2$. Pontos $(\pm\sqrt{3}, 1)$ e $(0, -2)$: **três**. No terceiro, as curvas se **encostam**, e ele conta duas vezes.
+Uma das duas é parábola? Troque o $x^2$ inteiro.
+
+```conta
+$y = x^2 - 2$ com $x^2 + y^2 = 4$
+x^2 = y + 2 | isole o $x^2$ na parábola
+(y + 2) + y^2 = 4 | ponha no círculo
+y^2 + y - 2 = 0 | passe o 4
+(y - 1)(y + 2) = 0 | dois números com soma $-1$ e produto $-2$: são $1$ e $-2$
+y = 1: \quad x^2 = 3 \;\Rightarrow\; x = \pm\sqrt{3} | volte na parábola: dois pontos
+y = -2: \quad x^2 = 0 \;\Rightarrow\; x = 0 | um ponto só
+```
+
+São os pontos $(\pm\sqrt{3}, 1)$ e $(0, -2)$: **três**. No terceiro, as curvas se **encostam**, e ele conta duas vezes.
 
 ## Truque 4: a mistura que quebra
 
@@ -54,11 +74,15 @@ Qualquer mistura $C_1 + kC_2 = 0$ passa pelos mesmos cruzamentos. Escolha $k$ pa
 
 **$xy = 2$ e $x^2 + y^2 = 5$.** Some o dobro da primeira:
 
-$$
-x^2 + 2xy + y^2 = 9 \;\Rightarrow\; x + y = \pm 3
-$$
-
-Com $x + y = 3$ e $xy = 2$: $(1, 2)$ e $(2, 1)$. Com $-3$: $(-1, -2)$ e $(-2, -1)$.
+```conta
+A mistura vira duas retas
+x^2 + y^2 + 2xy = 5 + 2 \cdot 2 | a segunda mais o dobro da primeira
+(x + y)^2 = 9 | à esquerda apareceu um quadrado perfeito
+x + y = 3 \quad\text{ou}\quad x + y = -3 | duas retas
+x(3 - x) = 2 | com a primeira, $y = 3 - x$; ponha em $xy = 2$
+x^2 - 3x + 2 = 0 \;\Rightarrow\; x = 1 \text{ ou } x = 2 | duas raízes: soma 3, produto 2
+(1, 2) \quad\text{e}\quad (2, 1) | com a outra reta, os sinais trocam: $(-1, -2)$ e $(-2, -1)$
+```
 
 ```figura
 titulo: Duas retas fazem o serviço
@@ -92,16 +116,30 @@ E os círculos, que só têm dois? Os outros dois são complexos **e** no infini
 
 > [!resposta] Ver a resposta
 >
-> $X = 16$, $Y = 9$: $(\pm 4, \pm 3)$, quatro pontos.
+> Chame $X = x^2$ e $Y = y^2$. Some: $2X = 32$, então $X = 16$.
+>
+> $Y = 25 - 16 = 9$.
+>
+> $x = \pm 4$ e $y = \pm 3$: os sinais são independentes.
+>
+> **Quatro** pontos: $(\pm 4, \pm 3)$.
 
 **2.** $y = x^2$ e $x = y^2$.
 
 > [!resposta] Ver a resposta
 >
-> $x = x^4$: $(0, 0)$ e $(1, 1)$.
+> Troque o $y$: $x = (x^2)^2 = x^4$.
+>
+> $x^4 - x = 0$, ou $x(x^3 - 1) = 0$: $x = 0$ ou $x = 1$.
+>
+> Com $y = x^2$: **$(0, 0)$ e $(1, 1)$**.
 
 **3.** Duas elipses de mesmo centro e eixos, uma dentro da outra. Quantos cruzamentos?
 
 > [!resposta] Ver a resposta
 >
-> **Nenhum**.
+> Por exemplo, $\frac{x^2}{4} + y^2 = 1$ e $\frac{x^2}{9} + \frac{y^2}{4} = 1$.
+>
+> Se $x^2 \leq 4$ e $y^2 \leq 1$, a segunda conta dá no máximo $\frac{4}{9} + \frac{1}{4} < 1$.
+>
+> **Nenhum** cruzamento.

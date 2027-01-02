@@ -44,6 +44,25 @@ $$
 
 Existe um esquadro na entrada ($\vec{v}$) que vai parar em um esquadro na saída ($\vec{u}$). A matriz só estica cada braço por $\sigma_i$.
 
+```conta
+De uma frase por direção para $A = U\Sigma V^T$
+A\vec{v}_1 = \sigma_1\vec{u}_1, \quad A\vec{v}_2 = \sigma_2\vec{u}_2 | uma frase por direção
+AV = U\Sigma | as mesmas frases, lado a lado: $\vec{v}_i$ são colunas de $V$, $\vec{u}_i$ de $U$
+AVV^T = U\Sigma V^T | multiplique pela direita por $V^T$
+A = U\Sigma V^T | $V$ é ortogonal: $VV^T = I$
+```
+
+E por que o esquadro da saída também tem ângulo **reto**? Tome como $\vec{v}_1$ e $\vec{v}_2$ autovetores de $A^TA$, que é simétrica:
+
+```conta
+Perpendicular entra, perpendicular sai
+(A\vec{v}_1) \cdot (A\vec{v}_2) = \vec{v}_1^{\,T}A^TA\,\vec{v}_2 | produto escalar escrito como linha vezes coluna
+= \vec{v}_1^{\,T}(\lambda_2\vec{v}_2) | $\vec{v}_2$ é autovetor de $A^TA$
+= \lambda_2\,(\vec{v}_1 \cdot \vec{v}_2) = 0 | os autovetores de uma simétrica são perpendiculares
+\lVert A\vec{v}_1\rVert^2 = \vec{v}_1^{\,T}A^TA\,\vec{v}_1 = \lambda_1 | a mesma conta, com $\vec{v}_1$ dos dois lados
+\sigma_1 = \sqrt{\lambda_1} | o tamanho da seta que sai é a raiz do autovalor
+```
+
 ## Parece autovalor, mas não é
 
 | | Autovalores | Valores singulares |
@@ -54,7 +73,17 @@ Existe um esquadro na entrada ($\vec{v}$) que vai parar em um esquadro na saída
 | Entrada e saída | mesma direção | duas direções |
 | Ângulo reto | só simétricas | **sempre** |
 
-**Exemplo:** $\begin{pmatrix} 0 & 5 \\ 0 & 0 \end{pmatrix}$ tem autovalores $0$ e $0$, que não contam nada. Os valores singulares são $5$ e $0$: ela estica 5 vezes uma direção e apaga a outra.
+**Exemplo:** $A = \begin{pmatrix} 0 & 5 \\ 0 & 0 \end{pmatrix}$.
+
+```conta
+Autovalores e valores singulares da mesma matriz
+\det\begin{pmatrix} -\lambda & 5 \\ 0 & -\lambda \end{pmatrix} = \lambda^2 = 0 | autovalores: 0 e 0, que não contam nada
+A^TA = \begin{pmatrix} 0 & 0 \\ 5 & 0 \end{pmatrix}\begin{pmatrix} 0 & 5 \\ 0 & 0 \end{pmatrix} = \begin{pmatrix} 0 & 0 \\ 0 & 25 \end{pmatrix} | para os singulares, monte $A^TA$
+\lambda(A^TA) = 25 \text{ e } 0 | em uma diagonal, os autovalores estão à vista
+\sigma_1 = \sqrt{25} = 5, \quad \sigma_2 = 0 | tire a raiz
+```
+
+Ela estica 5 vezes uma direção e apaga a outra: $A(0, 1) = (5, 0)$ e $A(1, 0) = (0, 0)$.
 
 > [!nao] Só coincidem em um caso
 >
@@ -68,6 +97,13 @@ Existe um esquadro na entrada ($\vec{v}$) que vai parar em um esquadro na saída
 - **[Número de condição](/conceitos/numero-de-condicao):** $\frac{\sigma_1}{\sigma_n}$.
 - **Os [quatro subespaços](/conceitos/quatro-subespacos-fundamentais):** as colunas de $U$ e de $V$ dão uma base ortonormal de cada.
 
+```conta
+Por que o volume é o produto dos $\sigma$
+\lvert\det A\rvert = \lvert\det U\rvert \cdot \det\Sigma \cdot \lvert\det V^T\rvert | o determinante de um produto é o produto
+= 1 \cdot \det\Sigma \cdot 1 | giro e espelho não mudam volume: determinante $1$ ou $-1$
+= \sigma_1\sigma_2\cdots\sigma_n | diagonal: multiplique os números dela
+```
+
 ## Os tamanhos
 
 $A$ de $5 \times 3$: $U$ é $5 \times 5$, $\Sigma$ é $5 \times 3$, $V$ é $3 \times 3$. Como sobram linhas de zeros em $\Sigma$, usa-se a versão **econômica**: $U$ de $5 \times 3$ e $\Sigma$ de $3 \times 3$.
@@ -77,6 +113,15 @@ $A$ de $5 \times 3$: $U$ é $5 \times 5$, $\Sigma$ é $5 \times 3$, $V$ é $3 \t
 $$
 A = \sigma_1\vec{u}_1\vec{v}_1^{\,T} + \sigma_2\vec{u}_2\vec{v}_2^{\,T} + \dots
 $$
+
+```conta
+As duas camadas de $\begin{pmatrix} 3 & 0 \\ 4 & 5 \end{pmatrix}$
+\text{camada 1} = \begin{pmatrix} 1,5 & 1,5 \\ 4,5 & 4,5 \end{pmatrix} | a mais forte, com $\sigma_1 = 3\sqrt{5} \approx 6,7$
+\text{camada 2} = \begin{pmatrix} 1,5 & -1,5 \\ -0,5 & 0,5 \end{pmatrix} | a mais fraca, com $\sigma_2 = \sqrt{5} \approx 2,2$
+\text{soma} = \begin{pmatrix} 3 & 0 \\ 4 & 5 \end{pmatrix} | $1,5 + 1,5 = 3$; $1,5 - 1,5 = 0$; $4,5 - 0,5 = 4$; $4,5 + 0,5 = 5$
+```
+
+Repare: em cada camada, uma linha é múltiplo da outra. Os números dela estão calculados em [calcular uma SVD](/conceitos/calcular-uma-svd).
 
 Uma soma de matrizes simples, da mais importante para a menos. É a visão que leva à [compressão](/conceitos/aproximacao-de-posto-baixo), à [PCA](/conceitos/pca) e às recomendações.
 
@@ -90,16 +135,22 @@ Uma soma de matrizes simples, da mais importante para a menos. É a visão que l
 
 > [!resposta] Ver a resposta
 >
-> $3$ e $2$.
+> $$
+> A^TA = \begin{pmatrix} 9 & 0 \\ 0 & 4 \end{pmatrix}
+> $$
+>
+> Autovalores 9 e 4. As raízes são **$3$ e $2$**: o sinal de menos some.
 
 **2.** $\sigma = 7, 4, 0, 0$. Posto?
 
 > [!resposta] Ver a resposta
 >
-> $2$.
+> O posto conta os valores que não são zero. São dois, $7$ e $4$: posto **$2$**.
 
 **3.** Valores singulares de uma matriz ortogonal.
 
 > [!resposta] Ver a resposta
 >
-> Todos $1$: ela não estica.
+> Em uma ortogonal, $A^TA = I$. Os autovalores de $I$ são todos 1, e $\sqrt{1} = 1$.
+>
+> Todos valem **$1$**: ela não estica.

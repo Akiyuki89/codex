@@ -61,15 +61,33 @@ $$
 \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 1 \end{pmatrix} \odot \begin{pmatrix} 1 & 0 \\ 1 & 0 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix}
 $$
 
+```conta
+Casa por casa
+(A, \text{seg}):\; (1 \land 1) \lor (0 \land 1) \lor (0 \land 0) = 1 | linha de $A$ com a coluna da segunda: o primeiro curso serve
+(A, \text{ter}):\; (1 \land 0) \lor (0 \land 0) \lor (0 \land 1) = 0 | com a coluna da terça: nenhum curso serve
+(B, \text{seg}):\; (0 \land 1) \lor (1 \land 1) \lor (1 \land 0) = 1 | o segundo curso serve
+(B, \text{ter}):\; (0 \land 0) \lor (1 \land 0) \lor (1 \land 1) = 1 | o terceiro curso serve
+```
+
 É a multiplicação de matrizes, com “e” no lugar de vezes e “ou” no lugar de mais. A resposta diz: $A$ só na segunda; $B$ nos dois dias.
 
 Se você fizer a multiplicação **comum**, o número conta **quantas** pessoas serviriam no meio. É o que faz a [matriz de adjacência](/conceitos/matriz-de-adjacencia).
+
+Aqui, $B$ com a segunda daria $0 \cdot 1 + 1 \cdot 1 + 1 \cdot 0 = 1$: um curso no meio. Se $B$ também fizesse o primeiro curso, a conta daria $1 + 1 + 0 = 2$: **dois** cursos de $B$ cairiam na segunda.
 
 ## Consigo mesma
 
 $R \circ R = R^2$: dois passos. “Segue alguém que segue.” $R^3$: três passos.
 
 **Uma relação é transitiva quando $R^2 \subseteq R$:** todo caminho de dois passos já tem o atalho.
+
+```conta
+Testar com $R = \{(1, 2), (2, 3), (1, 3)\}$
+1 \to 2 \to 3 | o único caminho de dois passos
+R^2 = \{(1, 3)\} | a composta consigo mesma
+(1, 3) \in R | o atalho já está lá
+R^2 \subseteq R | é **transitiva**
+```
 
 > [!sim] Junção de tabelas
 >
@@ -87,10 +105,16 @@ $R \circ R = R^2$: dois passos. “Segue alguém que segue.” $R^3$: três pass
 
 > [!resposta] Ver a resposta
 >
-> $(1, 3), (2, 1), (3, 2)$
+> Emende de dois em dois: $1 \to 2 \to 3$, $2 \to 3 \to 1$, $3 \to 1 \to 2$.
+>
+> **$(1, 3), (2, 1), (3, 2)$**
 
 **3.** Se $R$ é “$<$” nos inteiros, $R^2$ é o quê?
 
 > [!resposta] Ver a resposta
 >
-> $a < b < c$ com um inteiro no meio: “menor por pelo menos **2**”.
+> $a\,R^2\,c$ quer dizer que há um inteiro $b$ com $a < b < c$.
+>
+> Entre 3 e 4 não há; entre 3 e 5 há o 4.
+>
+> É “menor por pelo menos **2**”: $a + 2 \le c$.

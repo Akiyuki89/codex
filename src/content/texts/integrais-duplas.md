@@ -64,6 +64,32 @@ $\int_0^3 (2x + 4)\, dx$
 
 $9 + 12 = 21$
 
+```conta
+A de dentro: integrar em $y$, com $x$ parado
+\int_0^2 (\verde{x} + 2y)\, dy | aqui o $\verde{x}$ é um número, como 5
+= \big[\verde{x}y + y^2\big]_{y=0}^{y=2} | a integral de 5 seria $5y$; a de $2y$ é $y^2$
+= (\verde{x} \cdot 2 + 2^2) - (\verde{x} \cdot 0 + 0^2) | $y = 2$ menos $y = 0$; o $x$ não se troca
+= 2\verde{x} + 4 | sobrou uma função de $x$: a área da fatia
+```
+
+```conta
+A de fora: integrar em $x$
+\int_0^3 (2x + 4)\, dx | agora é uma integral comum
+= \big[x^2 + 4x\big]_0^3 | a antiderivada de $2x$ é $x^2$; a de 4 é $4x$
+= (9 + 12) - 0 = 21 | ponta de cima menos ponta de baixo
+```
+
+## A soma das colunas, com números
+
+Para ver que a conta soma mesmo colunas, corte o chão $3 \times 2$ em 6 lajotas de área 1 e meça a altura $x + 2y$ no **meio** de cada uma:
+
+| | $x = 0,5$ | $x = 1,5$ | $x = 2,5$ |
+| --- | --- | --- | --- |
+| $y = 0,5$ | 1,5 | 2,5 | 3,5 |
+| $y = 1,5$ | 3,5 | 4,5 | 5,5 |
+
+A soma é $1,5 + 2,5 + 3,5 + 3,5 + 4,5 + 5,5 = 21$. Como o teto é um plano, a altura do meio já é a média da lajota, e seis colunas bastaram. Em um teto curvo, seriam precisas colunas cada vez mais finas.
+
 O passo 1 é a ideia da [derivada parcial](/conceitos/derivadas-parciais), ao contrário: congele uma variável. A integral de dentro dá a **área de uma fatia** em pé. A de fora soma as fatias.
 
 ```figura
@@ -92,7 +118,17 @@ São as [de uma variável](/conceitos/propriedades-das-integrais), uma dimensão
 
 > [!sim] Quando a função se separa
 >
-> Em um retângulo, se $f(x, y) = g(x)h(y)$, a dupla vira um **produto** de duas simples: $\int_a^b g\, dx \cdot \int_c^d h\, dy$. $\iint x y^2\, dA$ em $[0, 2] \times [0, 3]$: $2 \cdot 9 = 18$.
+> Em um retângulo, se $f(x, y) = g(x)h(y)$, a dupla vira um **produto** de duas simples: $\int_a^b g\, dx \cdot \int_c^d h\, dy$.
+
+```conta
+Por que vira produto, com $\iint x y^2\, dA$ em $[0, 2] \times [0, 3]$
+\int_0^2\left(\int_0^3 \verde{x}\, y^2\, dy\right) dx | na de dentro, o $x$ é um número
+= \int_0^2 \verde{x}\left(\int_0^3 y^2\, dy\right) dx | número que multiplica sai da integral
+\int_0^3 y^2\, dy = \left[\frac{y^3}{3}\right]_0^3 = \frac{27}{3} = 9 | a de dentro não tem $x$: é só um número
+= 9 \cdot \int_0^2 x\, dx | e número sai da integral de fora também
+\int_0^2 x\, dx = \left[\frac{x^2}{2}\right]_0^2 = \frac{4}{2} = 2 | a outra integral simples
+= 9 \cdot 2 = 18 | o produto das duas
+```
 
 > [!nao] Trocar os limites de lugar
 >
@@ -118,16 +154,24 @@ E esse volume, com [coordenadas polares](/conceitos/integrais-duplas-em-coordena
 
 > [!resposta] Ver a resposta
 >
-> Uma caixa: $4 \cdot 10 = 40$.
+> De dentro: $\int_0^2 4\, dy = 4 \cdot 2 = 8$. De fora: $\int_0^5 8\, dx = 8 \cdot 5$ = **40**.
+>
+> Confere com a caixa: chão de área $5 \cdot 2 = 10$ e altura 4.
 
 **2.** $\int_0^1 \int_0^2 6x^2 y\, dy\, dx$
 
 > [!resposta] Ver a resposta
 >
-> $\int_0^1 12x^2\, dx = 4$.
+> De dentro, com $x$ parado: $\big[3x^2y^2\big]_{y=0}^{y=2} = 3x^2 \cdot 4 = 12x^2$.
+>
+> De fora: $\int_0^1 12x^2\, dx = \big[4x^3\big]_0^1$ = **4**.
 
 **3.** Valor médio de $x + 2y$ no exemplo do texto.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{21}{6} = 3,5$.
+> O volume é 21, e a área do chão é $3 \cdot 2 = 6$.
+>
+> $\frac{21}{6}$ = **3,5**.
+>
+> É a altura de um teto **plano** que daria o mesmo volume.

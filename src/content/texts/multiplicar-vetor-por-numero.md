@@ -60,7 +60,24 @@ $$
 \lVert k\vec{v} \rVert = |k| \cdot \lVert \vec{v} \rVert
 $$
 
-Com $\vec{v} = (3, 4)$, de tamanho 5, o vetor $-2\vec{v} = (-6, -8)$ tem tamanho $10$. Tamanho nunca é negativo.
+```conta
+Por que o tamanho é multiplicado por $|k|$
+\lVert k\vec{v} \rVert = \sqrt{(ka)^2 + (kb)^2} | o tamanho de $(ka, kb)$, por Pitágoras
+= \sqrt{k^2a^2 + k^2b^2} | o quadrado de um produto é o produto dos quadrados
+= \sqrt{k^2(a^2 + b^2)} | $k^2$ está nas duas parcelas: ponha em evidência
+= \sqrt{k^2}\,\sqrt{a^2 + b^2} | a raiz de um produto é o produto das raízes
+= |k| \cdot \lVert \vec{v} \rVert | $\sqrt{k^2}$ é $k$ **sem o sinal**: $\sqrt{(-2)^2} = \sqrt{4} = 2$
+```
+
+```conta
+Com números: $\vec{v} = (3, 4)$ e $k = -2$
+\lVert \vec{v} \rVert = \sqrt{9 + 16} = 5 | o tamanho de antes
+-2\vec{v} = (-6, -8) | multiplique as duas componentes
+\sqrt{36 + 64} = \sqrt{100} = 10 | o tamanho de depois, pela conta longa
+|-2| \cdot 5 = 10 | pela regra: o mesmo
+```
+
+Tamanho nunca é negativo.
 
 > [!nao] Multiplique as duas
 >
@@ -69,6 +86,16 @@ Com $\vec{v} = (3, 4)$, de tamanho 5, o vetor $-2\vec{v} = (-6, -8)$ tem tamanho
 ## Múltiplos são paralelos
 
 Se $\vec{w} = k\vec{v}$, os dois estão na mesma direção. E o contrário vale: vetores paralelos são **sempre** múltiplos um do outro. $(6, -9)$ e $(-2, 3)$ são paralelos, porque $(6, -9) = -3\,(-2, 3)$.
+
+```conta
+Achar o número que liga os dois
+(6, -9) = k\,(-2, 3) | se forem paralelos, existe um $k$
+6 = -2k \;\Rightarrow\; k = -3 | iguale os $x$ e divida por $-2$
+-9 = 3k \;\Rightarrow\; k = -3 | iguale os $y$ e divida por 3
+k = -3 \text{ nas duas} | o mesmo $k$ serve para as duas: são paralelos, em sentidos opostos
+```
+
+Se os dois $k$ saíssem diferentes, as setas não seriam paralelas.
 
 Isso transforma uma pergunta de desenho em uma pergunta de tabuada.
 
@@ -83,10 +110,21 @@ Já dividir um vetor **por outro vetor** não existe. A pergunta “quantas veze
 Com soma e escalar, dá para construir muito. Se $\vec{u} = (1, 0)$ e $\vec{v} = (1, 1)$, então
 
 $$
-2\vec{u} + 3\vec{v} = (5, 3)
+2\vec{u} + 3\vec{v} = (2, 0) + (3, 3) = (5, 3)
 $$
 
-Mudando o 2 e o 3, chega-se a **qualquer** ponto do plano. Isso se chama [combinação linear](/conceitos/combinacao-linear) e é a semente da Álgebra Linear inteira.
+Mudando o 2 e o 3, chega-se a **qualquer** ponto do plano. Para chegar a $(7, 4)$, por exemplo:
+
+```conta
+Que medidas levam a $(7, 4)$?
+x\,(1, 0) + y\,(1, 1) = (7, 4) | $x$ partes de $\vec{u}$ e $y$ partes de $\vec{v}$
+(x + y,\; y) = (7, 4) | multiplique e some
+y = 4 | iguale os segundos números
+x + 4 = 7 \;\Rightarrow\; x = 3 | iguale os primeiros e passe o 4
+3\,(1, 0) + 4\,(1, 1) = (7, 4) | confira: $(3, 0) + (4, 4)$
+```
+
+Isso se chama [combinação linear](/conceitos/combinacao-linear) e é a semente da Álgebra Linear inteira.
 
 > [!sim] Pense em receita
 >
@@ -104,16 +142,28 @@ Mudando o 2 e o 3, chega-se a **qualquer** ponto do plano. Isso se chama [combin
 
 > [!resposta] Ver a resposta
 >
-> $(-6, 15)$.
+> Multiplique as duas: $-3 \cdot 2 = -6$ e $-3 \cdot (-5) = 15$.
+>
+> **$(-6, 15)$**.
 
 **2.** $\vec{v}$ tem tamanho 8. Qual é o tamanho de $-\frac{1}{2}\vec{v}$?
 
 > [!resposta] Ver a resposta
 >
-> $4$.
+> O tamanho é multiplicado pelo número **sem o sinal**:
+>
+> $$
+> \left|-\frac{1}{2}\right| \cdot 8 = \frac{1}{2} \cdot 8 = 4
+> $$
+>
+> **4**.
 
 **3.** Ache $k$ para que $(12, -20) = k\,(-3, 5)$.
 
 > [!resposta] Ver a resposta
 >
-> $k = -4$. Confira as duas: $-4 \cdot (-3) = 12$ e $-4 \cdot 5 = -20$.
+> Nos $x$: $12 = -3k$, então $k = -4$.
+>
+> Nos $y$: $-20 = 5k$, então $k = -4$.
+>
+> O mesmo número nas duas: **$k = -4$**.

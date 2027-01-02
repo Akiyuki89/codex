@@ -52,9 +52,13 @@ E $\lvert x + 3 \rvert$? É $\lvert x - (-3) \rvert$: a distância até o $-3$.
 
 **$\lvert x - 2 \rvert = 5$:** quem está a 5 passos do 2? Ande para os dois lados:
 
-$$
-x - 2 = 5 \ \text{ ou }\ x - 2 = -5 \quad\Rightarrow\quad x = 7 \ \text{ ou }\ x = -3
-$$
+```conta
+Uma equação vira duas
+x - 2 = 5 \ \text{ ou }\ x - 2 = -5 | só 5 e $-5$ têm módulo 5
+x = 5 + 2 = 7 | a primeira: some 2
+x = -5 + 2 = -3 | a segunda: some 2
+\lvert 7 - 2 \rvert = 5 \quad \lvert -3 - 2 \rvert = \lvert -5 \rvert = 5 | prova das duas
+```
 
 | Equação | Soluções |
 | --- | --- |
@@ -65,6 +69,14 @@ $$
 > [!atencao] Quando há x do outro lado, confira
 >
 > Em $\lvert x - 1 \rvert = 2x$, as contas dão $x = -1$ e $x = \frac{1}{3}$. Mas com $x = -1$ o lado direito é $-2$, e módulo não pode ser negativo. Só $\frac{1}{3}$ serve.
+
+```conta
+As contas de $\lvert x - 1 \rvert = 2x$
+x - 1 = 2x \Rightarrow x = -1 | o de dentro é igual ao lado direito
+x - 1 = -2x \Rightarrow 3x = 1 \Rightarrow x = \frac{1}{3} | ou é o oposto dele
+x = -1: \; \lvert -2 \rvert = 2 \ne -2 | confira: **não** serve
+x = \frac{1}{3}: \; \left\lvert -\frac{2}{3} \right\rvert = \frac{2}{3} = 2 \cdot \frac{1}{3} | serve
+```
 
 ## Inequações com módulo
 
@@ -93,9 +105,21 @@ $$
 
 **Exemplo:** $\lvert 2x - 1 \rvert \le 7$.
 
-$$
--7 \le 2x - 1 \le 7 \;\Rightarrow\; -6 \le 2x \le 8 \;\Rightarrow\; -3 \le x \le 4
-$$
+```conta
+Perto: um trecho só
+-7 \le 2x - 1 \le 7 | o de dentro está a até 7 passos do zero
+-6 \le 2x \le 8 | some 1 nas três partes
+-3 \le x \le 4 | divida as três por 2
+```
+
+E o contrário, $\lvert 2x - 1 \rvert > 7$:
+
+```conta
+Longe: dois trechos
+2x - 1 < -7 \ \text{ ou }\ 2x - 1 > 7 | passou de 7 passos, para um lado ou para o outro
+2x < -6 \ \text{ ou }\ 2x > 8 | some 1 em cada uma
+x < -3 \ \text{ ou }\ x > 4 | é tudo o que ficou fora do trecho anterior
+```
 
 ## Onde ele aparece
 
@@ -121,22 +145,36 @@ $$
 
 É a forma $-k \le x \le k$, que quer dizer $\lvert x \rvert \le k$.
 
+Com $a = 5$ e $b = -3$: $-5 \le 5 \le 5$ e $-3 \le -3 \le 3$. Somando, $-8 \le 2 \le 8$. De fato, $\lvert 2 \rvert \le 8$.
+
 ## Treine
 
 **1.** Resolva $\lvert 3x + 6 \rvert = 9$.
 
 > [!resposta] Ver a resposta
 >
-> $3x + 6 = 9$ dá $x = 1$. $3x + 6 = -9$ dá $x = -5$.
+> $3x + 6 = 9$, então $3x = 3$ e $x = 1$.
+>
+> $3x + 6 = -9$, então $3x = -15$ e $x = -5$.
+>
+> **$x = 1$ ou $x = -5$**. Prova: $\lvert 9 \rvert = 9$ e $\lvert -9 \rvert = 9$.
 
 **2.** Escreva com módulo: “a temperatura ficou a menos de 4 graus dos 22”.
 
 > [!resposta] Ver a resposta
 >
-> $\lvert t - 22 \rvert < 4$, ou seja, entre 18 e 26 graus.
+> “A distância de $t$ até 22 é menor que 4”: **$\lvert t - 22 \rvert < 4$**.
+>
+> Abrindo: $-4 < t - 22 < 4$, e somando 22, $18 < t < 26$.
+>
+> Entre 18 e 26 graus.
 
 **3.** Resolva $\lvert x - 1 \rvert = \lvert x - 7 \rvert$ sem fazer conta.
 
 > [!resposta] Ver a resposta
 >
-> Leia: “a mesma distância até o 1 e até o 7”. É o ponto do meio, $x = 4$.
+> Leia: “a mesma distância até o 1 e até o 7”.
+>
+> É o ponto do meio: $\frac{1 + 7}{2}$ = **4**.
+>
+> Prova: $\lvert 4 - 1 \rvert = 3$ e $\lvert 4 - 7 \rvert = 3$.

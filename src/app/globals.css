@@ -679,11 +679,63 @@
     line-height: 1.9;
   }
 
+  /* Entre uma matriz e outra, a linha pode quebrar depois do sinal de igual. */
+  .formula-bloco .katex-display > .katex {
+    white-space: normal;
+    text-align: inherit;
+  }
+
   .formula-bloco .katex-display {
     margin: 0;
 
     @media (width < 40rem) {
       font-size: 0.9em;
+    }
+  }
+
+  /* Conta passo a passo: a fórmula e, ao lado (embaixo, no celular), o motivo do passo. */
+  .conta li {
+    display: grid;
+    grid-template-columns: 26px minmax(0, 1fr);
+    align-items: center;
+    gap: 2px 12px;
+    padding: 12px 20px;
+  }
+
+  .conta li + li {
+    border-top: 1px solid var(--linha);
+  }
+
+  .conta li:last-child {
+    background: var(--verde-fundo);
+    border-radius: 0 0 var(--raio) var(--raio);
+  }
+
+  .conta-numero {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--verde);
+  }
+
+  .conta .formula-bloco {
+    justify-content: safe start;
+    border: 0;
+    background: none;
+    padding: 2px 0;
+    text-align: left;
+  }
+
+  .conta li > p {
+    grid-column: 2;
+  }
+
+  @media (width >= 48rem) {
+    .conta li {
+      grid-template-columns: 26px minmax(0, 1.5fr) minmax(0, 1fr);
+    }
+
+    .conta li > p {
+      grid-column: 3;
     }
   }
 

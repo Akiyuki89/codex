@@ -85,6 +85,26 @@ comece pelas matérias com mais conflitos, sempre com a menor cor livre
 
 se usou $k$ cores, é o **mínimo**, e está provado
 
+Na figura, do começo ao fim:
+
+```conta
+Conte os conflitos e pinte do maior ao menor
+\text{Química}: 5 | choca com todas as outras: horário **1**
+\text{Matemática}: 3 | choca com Química (1): horário **2**
+\text{Física}: 3 | choca com Química (1) e Matemática (2): horário **3**
+\text{História}: 3 | choca com Química (1) e Física (3): cabe no **2**
+\text{Geografia}: 2 | choca com Química (1) e História (2): cabe no **3**
+\text{Português}: 2 | choca com Química (1) e Matemática (2): cabe no **3**
+5 + 3 + 3 + 3 + 2 + 2 = 18 = 2 \cdot 9 | confere: 9 conflitos, cada um visto dos dois lados
+```
+
+```conta
+Por que não dá com menos
+\chi \ge 3 | Matemática, Física e Química se chocam entre si
+\chi \le 3 | a pintura acima usou três
+\chi = 3 | **três horários**, com a mesma divisão da tabela
+```
+
 ## Quando o conflito é de tempo
 
 **Aulas com hora marcada, quantas salas?** Agora o vértice é uma aula com começo e fim, e a aresta é “se sobrepõem”. São os **grafos de intervalos**, e neles há um presente: o número de cores é **igual** ao maior número de aulas **ao mesmo tempo**. E o guloso, por ordem de começo, acerta sempre.
@@ -96,7 +116,14 @@ se usou $k$ cores, é o **mínimo**, e está provado
 | C | 10 | 12 |
 | D | 9 | 12 |
 
-Às 9h30, estão em aula A, B, D: **3** salas. C entra às 10, na sala de A.
+```conta
+O guloso, por ordem de começo
+A \; (8): \; \text{sala } 1 | a primeira a chegar
+B \; (9): \; \text{sala } 2 | a 1 está ocupada até as 10
+D \; (9): \; \text{sala } 3 | a 1 e a 2 estão ocupadas
+C \; (10): \; \text{sala } 1 | A acabou de sair
+\text{às 9h30}: \; A, B, D | três aulas ao mesmo tempo: menos de **3** salas não dá
+```
 
 > [!atencao] O grafo não sabe de tudo
 >
@@ -112,16 +139,18 @@ se usou $k$ cores, é o **mínimo**, e está provado
 
 > [!resposta] Ver a resposta
 >
-> **4**
+> É um clique de 4: nenhuma pode dividir horário com outra. **4**
 
 **2.** Nenhuma matéria com aluno em comum. Quantos?
 
 > [!resposta] Ver a resposta
 >
-> **1**
+> Sem arestas, todas cabem juntas: **1**
 
 **3.** Se Português e História ganham um aluno em comum, três horários ainda bastam?
 
 > [!resposta] Ver a resposta
 >
-> **Sim**: Português está no 2, e História, no 1.
+> A aresta nova liga Português (horário 2) a História (horário 1).
+>
+> Cores diferentes: a grade continua valendo. **Sim**.

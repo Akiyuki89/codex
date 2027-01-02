@@ -82,11 +82,15 @@ texto neutro: 7.3 0.82 | fluxo
 
 > [!resposta] Ver a resposta
 >
+> Antenas são vértices, interferência é aresta, frequência é cor.
+>
 > **Coloração**.
 
 **2.** Varrer todas as ruas uma vez é qual?
 
 > [!resposta] Ver a resposta
+>
+> Ruas são arestas, e a pergunta é passar por **todas as arestas** uma vez.
 >
 > **Euler**.
 
@@ -94,4 +98,6 @@ texto neutro: 7.3 0.82 | fluxo
 
 > [!resposta] Ver a resposta
 >
-> $2 - 8 + 13 = 7$
+> $n - m + F = 2$: $8 - 13 + F = 2$
+>
+> $F = 2 - 8 + 13 =$ **7**

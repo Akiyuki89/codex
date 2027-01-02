@@ -65,6 +65,25 @@ Não decore a segunda. Ache o $x_v$ e **coloque na função**.
 
 **De onde sai o $-\frac{b}{2a}$?** Da fórmula de Bhaskara. As raízes são $\frac{-b}{2a}$ mais ou menos um mesmo pedaço, $\frac{\sqrt{\Delta}}{2a}$. O meio do caminho entre elas é justamente $\frac{-b}{2a}$.
 
+Isso supõe que há raízes. **Completando o quadrado**, sai para qualquer parábola, e as duas fórmulas de uma vez:
+
+```conta
+O vértice, deduzido
+a\left(x^2 + \frac{b}{a}x\right) + c | ponha o $a$ em evidência nos dois primeiros
+a\left(x^2 + \frac{b}{a}x + \lilas{\frac{b^2}{4a^2}} - \lilas{\frac{b^2}{4a^2}}\right) + c | some e tire a metade do coeficiente, ao quadrado
+a\left(x + \frac{b}{2a}\right)^2 - \frac{b^2}{4a} + c | feche o quadrado; o que saiu foi multiplicado por $a$
+a\left(x + \frac{b}{2a}\right)^2 - \frac{b^2 - 4ac}{4a} | junte os dois últimos: apareceu o delta
+x_v = -\frac{b}{2a} \qquad y_v = -\frac{\Delta}{4a} | o quadrado nunca fica abaixo de zero: o extremo é onde ele zera
+```
+
+```conta
+Com números: $f(x) = x^2 - 6x + 5$
+x_v = -\frac{-6}{2 \cdot 1} = 3 | o sinal do $b$ vai junto
+y_v = f(3) = 9 - 18 + 5 = -4 | coloque na função
+-\frac{\Delta}{4a} = -\frac{36 - 20}{4} = -4 | pela outra fórmula: igual
+(3, -4) | como $a > 0$, é o ponto mais baixo
+```
+
 ## Três roupas para a mesma parábola
 
 | Forma | Fórmula | Mostra logo |
@@ -78,6 +97,14 @@ A mesma curva, vestida das três formas:
 $$
 x^2 - 6x + 5 \;=\; (x - 1)(x - 5) \;=\; (x - 3)^2 - 4
 $$
+
+```conta
+Trocar de roupa
+1 + 5 = 6 \qquad 1 \cdot 5 = 5 | fatorada: dois números com soma 6 e produto 5
+x^2 - 6x + 5 = (x - 1)(x - 5) | são as raízes, 1 e 5
+x^2 - 6x + \lilas{9} - \lilas{9} + 5 | canônica: a metade de 6, ao quadrado, é 9
+= (x - 3)^2 - 4 | feche o quadrado: vértice em $(3, -4)$
+```
 
 ## Desenhar em um minuto
 
@@ -94,16 +121,23 @@ $$
 Chame de $x$ os reais de aumento:
 
 $$
-\text{receita} = \underbrace{(6 + x)}_{\text{preço}} \cdot \underbrace{(100 - 10x)}_{\text{pastéis}} = -10x^2 + 40x + 600
+\text{receita} = \underbrace{(6 + x)}_{\text{preço}} \cdot \underbrace{(100 - 10x)}_{\text{pastéis}}
 $$
+
+```conta
+Abrir o produto
+6 \cdot 100 - 6 \cdot 10x + 100x - 10x^2 | cada um visita cada um
+600 - 60x + 100x - 10x^2 | faça as contas
+-10x^2 + 40x + 600 | junte e ponha em ordem
+```
 
 O $a$ é negativo: é um morro, e tem topo.
 
 $$
-x_v = -\frac{40}{2 \cdot (-10)} = 2
+x_v = -\frac{40}{2 \cdot (-10)} = \frac{40}{20} = 2
 $$
 
-O melhor preço é $6 + 2 = 8$ reais. A receita vai de R\$ 600 para $8 \cdot 80 = 640$.
+O melhor preço é $6 + 2 = 8$ reais. São $100 - 20 = 80$ pastéis, e a receita vai de R\$ 600 para $8 \cdot 80 = 640$. Confira os vizinhos: a 7 reais, $7 \cdot 90 = 630$; a 9 reais, $9 \cdot 70 = 630$. Os dois perdem.
 
 > [!nao] Vértice e raiz respondem a perguntas diferentes
 >
@@ -125,11 +159,18 @@ segmento lilas: 3 2.25 3 -1 | 3,25 @ 3.5 0.5
 ponto lilas: 3 2.25
 ```
 
-Com foco em $(0, p)$ e diretriz $y = -p$, a definição vira $\sqrt{x^2 + (y - p)^2} = y + p$. Eleve ao quadrado e quase tudo se cancela:
+Com foco em $(0, p)$ e diretriz $y = -p$:
 
-$$
-x^2 + y^2 - 2py + p^2 = y^2 + 2py + p^2 \quad\Rightarrow\quad x^2 = 4py \quad\Rightarrow\quad y = \frac{x^2}{4p}
-$$
+```conta
+Da definição à fórmula
+\sqrt{x^2 + (y - p)^2} = y + p | distância até o foco = distância até a reta
+x^2 + (y - p)^2 = (y + p)^2 | eleve os dois lados ao quadrado
+x^2 + y^2 - 2py + p^2 = y^2 + 2py + p^2 | abra os dois quadrados
+x^2 = 4py | $y^2$ e $p^2$ se cancelam; passe o $-2py$
+y = \frac{x^2}{4p} | com $p = 1$, é a curva da figura
+```
+
+Confira no ponto $(3;\ 2,25)$ da figura: até o foco, $\sqrt{9 + 1,25^2} = \sqrt{10,5625} = 3,25$. Até a reta, $2,25 + 1 = 3,25$.
 
 Dessa propriedade sai a antena parabólica: tudo o que chega reto é refletido para o foco. No farol do carro é o contrário: a luz sai do foco e vai reta.
 
@@ -139,16 +180,28 @@ Dessa propriedade sai a antena parabólica: tudo o que chega reto é refletido p
 
 > [!resposta] Ver a resposta
 >
-> $x_v = \frac{8}{4} = 2$ e $f(2) = 8 - 16 + 3 = -5$. Como $a > 0$, é **mínimo**.
+> $x_v = -\frac{-8}{2 \cdot 2} = \frac{8}{4} = 2$.
+>
+> $y_v = f(2) = 2 \cdot 4 - 8 \cdot 2 + 3 = 8 - 16 + 3 = -5$.
+>
+> Vértice em **$(2, -5)$**. Como $a > 0$, é **mínimo**.
 
 **2.** Uma bola segue $h(t) = -5t^2 + 20t$ metros. Qual é a altura máxima, e quando ela cai?
 
 > [!resposta] Ver a resposta
 >
-> $t_v = 2$ s e $h(2) = 20$ m. Cai quando $h = 0$: em $t = 4$ s.
+> $t_v = -\frac{20}{2 \cdot (-5)} = 2$ s.
+>
+> $h(2) = -5 \cdot 4 + 20 \cdot 2 = -20 + 40$ = **20 m**.
+>
+> Cai quando $h = 0$: $-5t(t - 4) = 0$, então $t = 0$ (a saída) ou **$t = 4$ s**.
 
 **3.** Escreva a parábola com raízes 1 e 4 que passa por $(0, 8)$.
 
 > [!resposta] Ver a resposta
 >
-> $f(x) = a(x - 1)(x - 4)$ e $f(0) = 4a = 8$. Então $a = 2$ e $f(x) = 2(x - 1)(x - 4)$.
+> Forma fatorada: $f(x) = a(x - 1)(x - 4)$.
+>
+> $f(0) = a \cdot (-1) \cdot (-4) = 4a = 8$, então $a = 2$.
+>
+> **$f(x) = 2(x - 1)(x - 4)$**, ou $2x^2 - 10x + 8$.

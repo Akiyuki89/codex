@@ -140,7 +140,22 @@ até fechar o destino, ou todos
 | A | | | 8 | **7** |
 | T | | | **8** | |
 
+Cada número da tabela vem de um destes cálculos:
+
+```conta
+As atualizações, rodada por rodada
+\text{fecha } S (0): \; A = 4, \; B = 1 | $0 + 4$ e $0 + 1$
+\text{fecha } B (1): \; A = \min(4, 1 + 2) = 3 | por B sai mais barato: **melhorou**
+T = \min(\infty, 1 + 8) = 9 | primeira vez que T ganha um número
+\text{fecha } A (3): \; C = 3 + 5 = 8 | primeira vez que C ganha um número
+T = \min(9, 3 + 4) = 7 | melhorou de novo
+\text{fecha } T (7): \; C = \min(8, 7 + 3) = 8 | por T seriam 10: **fica** como está
+\text{fecha } C (8) | acabou: $A = 3$, $B = 1$, $C = 8$, $T = 7$
+```
+
 Para saber a **rota**, anote de quem veio cada melhora. T veio de A, A veio de B, B veio de S: $S, B, A, T$.
+
+Confira somando os trechos: $1 + 2 + 4 = 7$, o número de T.
 
 ## Por que dá certo
 
@@ -149,6 +164,15 @@ Quando $v$ é fechado com $d(v)$, suponha que existisse um caminho mais curto. E
 > [!atencao] Peso negativo quebra tudo
 >
 > A prova usou “o resto só soma”. Com um trecho de $-5$ mais adiante, um caminho que parecia pior ficaria melhor depois de já termos fechado. Use Bellman-Ford.
+
+```conta
+Um caso pequeno em que ele erra
+S \to A = 4, \quad S \to B = 5, \quad B \to A = -3 | três setas, uma negativa
+\text{fecha } S: \; A = 4, \; B = 5 | até aqui, tudo certo
+\text{fecha } A (4) | é o menor aberto, e agora **não muda mais**
+\text{fecha } B (5): \; 5 - 3 = 2 | por B, o A custaria 2, e já era tarde
+4 \ne 2 | Dijkstra responde 4, e o certo é **2**
+```
 
 > [!atencao] O erro da prova
 >
@@ -168,16 +192,20 @@ Quando $v$ é fechado com $d(v)$, suponha que existisse um caminho mais curto. E
 
 > [!resposta] Ver a resposta
 >
-> $S, B, A, C$, custo **8**.
+> C veio de A, A veio de B, B veio de S: $S, B, A, C$.
+>
+> $1 + 2 + 5 =$ **8**
 
 **2.** Se A–T custasse 7, quanto valeria T?
 
 > [!resposta] Ver a resposta
 >
-> $\min(9, 3 + 7) = 9$
+> Por B: $1 + 8 = 9$. Por A: $3 + 7 = 10$. Por C: $8 + 3 = 11$.
+>
+> O menor é **9**
 
 **3.** Em que ordem os vértices foram fechados?
 
 > [!resposta] Ver a resposta
 >
-> S, B, A, T, C: em ordem de **distância**.
+> S (0), B (1), A (3), T (7), C (8): em ordem de **distância**.

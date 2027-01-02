@@ -33,6 +33,13 @@ disco erro: 5 2.6 0.45 | d
 
 Cada país vira um vértice; cada fronteira, uma aresta. Esse grafo é sempre [planar](/conceitos/grafos-planares). Colorir o mapa é [colorir o grafo](/conceitos/coloracao-de-grafos).
 
+```conta
+O mapa da figura
+a = 1, \; b = 2, \; c = 3 | os três de fora se tocam dois a dois: três cores
+d \ne 1, \; d \ne 2, \; d \ne 3 | o do centro toca os três
+d = 4 | precisa da **quarta**: com três não dá, e com quatro deu
+```
+
 > [!atencao] Encostar em um ponto não conta
 >
 > Países que só se tocam em um **ponto**, como fatias de pizza no centro, podem ter a mesma cor. E cada país tem de ser **um pedaço só**: com o Alasca separado, a regra muda.
@@ -52,6 +59,15 @@ ele tem no máximo 5 vizinhos, que usam no máximo 5 cores
 ### 3. Sobra uma
 
 pinte-o com ela $\blacksquare$
+
+```conta
+Contando as cores no passo 2
+\deg(v) \le 5 | o vértice que foi tirado
+\text{proibidas} \le 5 | no pior caso, cada vizinho tem uma cor diferente
+6 - 5 = 1 | com 6 cores na caixa, sobra ao menos **uma**
+7 \text{ vértices}: \; 7 \to 6 | exemplo: tire um, e 6 vértices saem com 6 cores, uma para cada
+6 \to 7 | devolva: ele tem até 5 vizinhos, e a sexta cor serve. E assim para 8, 9…
+```
 
 Com um pouco mais de esperteza, prova-se com **cinco** (Heawood, 1890). De cinco para quatro, foi quase um século.
 
@@ -80,16 +96,22 @@ Com um pouco mais de esperteza, prova-se com **cinco** (Heawood, 1890). De cinco
 
 > [!resposta] Ver a resposta
 >
-> **2**
+> Casas vizinhas pelo lado são sempre claro e escuro.
+>
+> Uma só não serve, porque há vizinhas: **2**
 
 **2.** Um país rodeado por 5 vizinhos em anel precisa de quantas?
 
 > [!resposta] Ver a resposta
 >
-> O anel ímpar pede 3, e o centro mais uma: **4**
+> O anel de 5 é um ciclo ímpar: pede 3 cores.
+>
+> O centro toca os 5, e portanto as 3 cores: precisa de outra. $3 + 1 =$ **4**
 
 **3.** O teorema diz que todo grafo sai com 4 cores?
 
 > [!resposta] Ver a resposta
 >
-> **Não**, só os planares. $K_5$ precisa de 5.
+> **Não**, só os planares.
+>
+> No $K_5$, cada um é vizinho dos outros 4, e ninguém repete cor: precisa de 5. Ele não é planar: $10 > 3 \cdot 5 - 6 = 9$.

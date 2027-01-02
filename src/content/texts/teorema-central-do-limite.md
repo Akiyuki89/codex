@@ -45,6 +45,15 @@ $\frac{1200 - 1120}{56} \approx 1{,}43$
 
 $\approx 7{,}7\%$
 
+```conta
+As contas do elevador
+\mu_{\text{total}} = 16 \cdot 70 = 1\,120 | médias se somam
+\text{Var} = 16 \cdot 14^2 = 16 \cdot 196 = 3\,136 | variâncias se somam, com pesos independentes
+\sigma_{\text{total}} = \sqrt{3\,136} = 56 | a raiz: o mesmo que $14 \cdot \sqrt{16}$
+z = \frac{1\,200 - 1\,120}{56} = \frac{80}{56} \approx 1,43 | quantos desvios até o limite
+1 - \Phi(1,43) \approx 1 - 0,924 = 0,076 | a área à direita; sem arredondar o z, 7,7%
+```
+
 Não foi preciso saber o formato da distribuição dos pesos.
 
 ## Os dois desvios
@@ -79,11 +88,24 @@ O famoso “30” é uma regra de bolso, e não uma lei.
 
 A [geradora de momentos](/conceitos/funcao-geradora-de-momentos) de uma soma padronizada é um produto de $n$ fatores iguais:
 
-$$
-\left(1 + \frac{t^2}{2n} + \cdots\right)^n \;\longrightarrow\; e^{t^2/2}
-$$
+```conta
+O esboço da prova
+Z_n = \frac{Y_1 + Y_2 + \cdots + Y_n}{\sqrt{n}} | $Y_i$ são os dados padronizados: média 0 e variância 1
+M_{Z_n}(t) = \left[M_Y\left(\tfrac{t}{\sqrt{n}}\right)\right]^n | geradora de soma independente é produto; são $n$ fatores iguais
+M_Y(s) = 1 + s \cdot 0 + \frac{s^2}{2} \cdot 1 + \cdots | a série: os coeficientes são a média e a média dos quadrados
+M_Y\left(\tfrac{t}{\sqrt{n}}\right) = 1 + \frac{t^2}{2n} + \cdots | com $s = \frac{t}{\sqrt{n}}$; o resto é menor ainda
+\left(1 + \frac{t^2/2}{n} + \cdots\right)^n \to e^{t^2/2} | o limite $\left(1 + \frac{a}{n}\right)^n \to e^a$, com $a = \frac{t^2}{2}$
+```
 
 O limite é o mesmo que define o número $e$. E $e^{t^2/2}$ é a geradora da normal padrão. Tudo o que era particular da distribuição ficou nos “$\cdots$” e sumiu.
+
+```conta
+Ver acontecer, com a média de 2 e de 3 dados
+1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1 | os 36 casos de dois dados, por soma: um triângulo
+1, 3, 6, 10, 15, 21, \allowbreak 25, 27, 27, 25, 21, \ldots | os 216 casos de três dados: já curva nas pontas
+\frac{27}{216} = 0,125 | chance de três dados somarem 10
+\frac{1}{\sqrt{8,75} \cdot \sqrt{2\pi}}e^{-\frac{0,5^2}{2 \cdot 8,75}} \approx 0,133 | a altura da normal com média 10,5 e variância $3 \cdot \frac{35}{12} = 8,75$
+```
 
 > [!sim] Duas leis, dois papéis
 >
@@ -95,16 +117,32 @@ O limite é o mesmo que define o número $e$. E $e^{t^2/2}$ é a geradora da nor
 
 > [!resposta] Ver a resposta
 >
-> Quase normal, com média 50 e desvio 2.
+> O centro continua em 50. O desvio da média:
+>
+> $$
+> \frac{12}{\sqrt{36}} = \frac{12}{6} = 2
+> $$
+>
+> **Quase normal**, com média 50 e desvio 2.
 
 **2.** Nesse caso, chance de a média passar de 54?
 
 > [!resposta] Ver a resposta
 >
-> $z = 2$: 2,3%.
+> $$
+> z = \frac{54 - 50}{2} = 2
+> $$
+>
+> $1 - \Phi(2) = 1 - 0{,}977$ = **2,3%**.
 
 **3.** Cem dados comuns: chance de a soma passar de 380?
 
 > [!resposta] Ver a resposta
 >
-> Média 350, desvio 17,1, $z \approx 1{,}76$: uns 4%.
+> Média da soma: $100 \cdot 3{,}5 = 350$. Variância: $100 \cdot \frac{35}{12} \approx 291{,}7$, desvio $17{,}1$.
+>
+> $$
+> z = \frac{380 - 350}{17{,}1} \approx 1{,}76
+> $$
+>
+> $1 - \Phi(1{,}76) \approx 1 - 0{,}961$: **uns 4%**.

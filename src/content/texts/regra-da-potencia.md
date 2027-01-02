@@ -28,6 +28,18 @@ retangulo verde: 2.8 1 1.2 2 | 5
 retangulo lilas: 5.9 2.8 0.9 1.2 | 4
 ```
 
+## De onde vem a regra
+
+```conta
+Para qualquer expoente inteiro positivo
+(x + h)^n = x^n + nx^{n-1}h + h^2(\ldots) | de $n$ parênteses, há $n$ jeitos de pegar $h$ de um só; o resto tem $h^2$
+(x + h)^n - x^n = nx^{n-1}h + h^2(\ldots) | tire $f(x)$: o $x^n$ cancela
+\frac{nx^{n-1}h + h^2(\ldots)}{h} = nx^{n-1} + h(\ldots) | divida por $h$
+h \to 0 \Rightarrow nx^{n-1} | tudo o que ainda tem $h$ some
+```
+
+Com números: $x^5$ em $x = 2$. A regra dá $5 \cdot 2^4 = 80$. De 2 a $2,001$, a potência vai de 32 a $32,08008$. Subiu $0,08008$ em $0,001$: inclinação $80,08$.
+
 ## Expoentes inteiros
 
 | Função | Derivada |
@@ -39,17 +51,26 @@ retangulo lilas: 5.9 2.8 0.9 1.2 | 4
 
 Um **polinômio** inteiro sai termo a termo:
 
-$$
-\frac{d}{dx}(2x^4 - 3x^2 + 8x - 1) = 8x^3 - 6x + 8
-$$
+```conta
+Derivar $2x^4 - 3x^2 + 8x - 1$
+2 \cdot 4x^3 - 3 \cdot 2x^1 + 8 \cdot 1x^0 - 0 | em cada termo, o expoente desce e perde 1
+= 8x^3 - 6x + 8 | multiplique; $x^0 = 1$
+x = 1: \; 8 - 6 + 8 = 10 | usando: a inclinação em $x = 1$
+```
 
 ## Negativos: frações
 
 Escreva a fração como [potência negativa](/conceitos/propriedades-das-potencias) **antes** de derivar:
 
-$$
-\frac{1}{x^3} = x^{-3} \;\to\; -3x^{-4} = -\frac{3}{x^4}
-$$
+```conta
+Derivar $\frac{1}{x^3}$
+\frac{1}{x^3} = x^{-3} | passou para cima: o sinal do expoente troca
+-3 \cdot x^{-3 - 1} = -3x^{-4} | desce o $-3$; um a menos é $-4$
+= -\frac{3}{x^4} | volte para fração
+x = 2: \; -\frac{3}{16} | usando: em 2 ela desce cerca de $0,19$ para cada 1
+```
+
+A regra vale para negativos porque bate com a do quociente: $\left(\frac{1}{x^3}\right)' = \frac{0 \cdot x^3 - 1 \cdot 3x^2}{x^6} = -\frac{3}{x^4}$.
 
 > [!atencao] Um a menos de um negativo
 >
@@ -57,13 +78,20 @@ $$
 
 ## Fracionários: raízes
 
-$$
-\sqrt{x} = x^{\frac{1}{2}} \;\to\; \frac{1}{2}x^{-\frac{1}{2}} = \frac{1}{2\sqrt{x}}
-$$
+```conta
+Derivar $\sqrt{x}$
+\sqrt{x} = x^{\frac{1}{2}} | raiz quadrada é expoente $\frac{1}{2}$
+\frac{1}{2}x^{\frac{1}{2} - 1} = \frac{1}{2}x^{-\frac{1}{2}} | desce o $\frac{1}{2}$; $\frac{1}{2} - 1 = -\frac{1}{2}$
+= \frac{1}{2} \cdot \frac{1}{x^{\frac{1}{2}}} = \frac{1}{2\sqrt{x}} | expoente negativo vai para baixo e volta a ser raiz
+```
 
-$$
-\sqrt[3]{x^2} = x^{\frac{2}{3}} \;\to\; \frac{2}{3}x^{-\frac{1}{3}} = \frac{2}{3\sqrt[3]{x}}
-$$
+```conta
+Derivar $\sqrt[3]{x^2}$
+\sqrt[3]{x^2} = x^{\frac{2}{3}} | o índice da raiz vai para baixo no expoente
+\frac{2}{3}x^{\frac{2}{3} - 1} = \frac{2}{3}x^{-\frac{1}{3}} | $\frac{2}{3} - \frac{3}{3} = -\frac{1}{3}$
+= \frac{2}{3\sqrt[3]{x}} | volte para raiz
+x = 8: \; \frac{2}{3 \cdot 2} = \frac{1}{3} | usando: $\sqrt[3]{8} = 2$
+```
 
 ## Arrumar antes de derivar
 
@@ -74,6 +102,15 @@ Quase sempre vale a pena reescrever:
 | $x^2(x + 3)$ | $x^3 + 3x^2$ | $3x^2 + 6x$ |
 | $\frac{x^3 + 5}{x}$ | $x^2 + 5x^{-1}$ | $2x - \frac{5}{x^2}$ |
 | $\frac{4}{\sqrt{x}}$ | $4x^{-\frac{1}{2}}$ | $-\frac{2}{x\sqrt{x}}$ |
+
+A última linha, aberta:
+
+```conta
+Derivar $\frac{4}{\sqrt{x}}$
+\frac{4}{x^{\frac{1}{2}}} = 4x^{-\frac{1}{2}} | raiz vira expoente, e sobe com o sinal trocado
+4 \cdot \left(-\frac{1}{2}\right)x^{-\frac{3}{2}} = -2x^{-\frac{3}{2}} | $-\frac{1}{2} - 1 = -\frac{3}{2}$
+= -\frac{2}{x^{\frac{3}{2}}} = -\frac{2}{x\sqrt{x}} | $x^{\frac{3}{2}} = x^1 \cdot x^{\frac{1}{2}}$
+```
 
 > [!nao] O x no expoente
 >
@@ -127,16 +164,24 @@ A área aumentou $2xh + h^2$. Dividindo por $h$: $2x + h$, que vai para $2x$. As
 
 > [!resposta] Ver a resposta
 >
-> $12x^3 + \frac{2}{x^2}$.
+> Reescreva: $3x^4 - 2x^{-1}$. Derive cada termo:
+>
+> $$
+> 3 \cdot 4x^3 - 2 \cdot (-1)x^{-2} = 12x^3 + \frac{2}{x^2}
+> $$
 
 **2.** Derive $x\sqrt{x}$.
 
 > [!resposta] Ver a resposta
 >
-> $x^{\frac{3}{2}} \to \frac{3}{2}\sqrt{x}$.
+> $x \cdot x^{\frac{1}{2}} = x^{1 + \frac{1}{2}} = x^{\frac{3}{2}}$. Desce o $\frac{3}{2}$, e $\frac{3}{2} - 1 = \frac{1}{2}$:
+>
+> $$
+> \frac{3}{2}x^{\frac{1}{2}} = \frac{3}{2}\sqrt{x}
+> $$
 
 **3.** Qual é a inclinação de $y = x^3 - 2x$ em $x = 2$?
 
 > [!resposta] Ver a resposta
 >
-> $3 \cdot 4 - 2 = 10$.
+> $y' = 3x^2 - 2$. Em $x = 2$: $3 \cdot 4 - 2$ = **10**.

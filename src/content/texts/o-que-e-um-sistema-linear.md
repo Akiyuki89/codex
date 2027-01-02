@@ -66,13 +66,41 @@ $1 + 4 - 3 = 2$ ✓
 
 Com duas letras, você já sabe: isole e troque, ou some para uma letra sumir. São os [sistemas do Pré-Cálculo](/conceitos/sistemas-de-equacoes). Com três, a ideia é a mesma: elimine uma letra em **duas** duplas de equações, resolva o sistema menor e volte.
 
-Some a segunda com a terceira: o $z$ some, e $3x + y = 5$. Some a primeira com a terceira: $2x + 3y = 8$. Do primeiro, $y = 5 - 3x$. Trocando: $2x + 15 - 9x = 8$, então $x = 1$, $y = 2$ e $z = 3$.
+No sistema da definição, comece eliminando o $z$: ele aparece com $+$ em duas equações e com $-$ na terceira, e some com uma soma.
+
+```conta
+Eliminar o $z$ em duas duplas
+(2x - y + z) + (x + 2y - z) = 3 + 2 | some a segunda equação com a terceira
+3x + y = 5 | $z$ e $-z$ se cancelam; $-y + 2y = y$
+(x + y + z) + (x + 2y - z) = 6 + 2 | agora some a primeira com a terceira
+2x + 3y = 8 | o $z$ sumiu de novo: sobrou um sistema de duas letras
+```
+
+```conta
+Resolver o sistema menor e voltar
+y = 5 - 3x | isole o $y$ em $3x + y = 5$
+2x + 3(5 - 3x) = 8 | ponha no lugar do $y$ em $2x + 3y = 8$
+2x + 15 - 9x = 8 | o 3 multiplica os dois de dentro
+-7x = -7 | junte os $x$ e passe o 15: $8 - 15 = -7$
+x = 1 | divida por $-7$
+y = 5 - 3 \cdot 1 = 2 | volte à primeira linha
+1 + 2 + z = 6 | volte à primeira equação do sistema
+z = 3 | $6 - 3$: a solução é $(1, 2, 3)$, a mesma que conferimos acima
+```
 
 Com dez letras, esse jeito vira confusão. É preciso um **método**, e não esperteza. É o [escalonamento](/conceitos/escalonamento).
 
 ## Uma, nenhuma ou infinitas
 
-Três finais, e não há um quarto. **Nunca** existem exatamente duas soluções. Por quê? Se dois pontos resolvem, todo ponto da **reta** entre eles também resolve: passou de duas, são infinitas.
+Três finais, e não há um quarto. **Nunca** existem exatamente duas soluções. Por quê? Se dois pontos resolvem, todo ponto da **reta** entre eles também resolve: passou de duas, são infinitas. Veja com uma equação:
+
+```conta
+Duas soluções trazem uma terceira
+4 + 2 = 6 | $(4, 2)$ resolve $x + y = 6$
+0 + 6 = 6 | $(0, 6)$ também resolve
+\left(\frac{4 + 0}{2}, \frac{2 + 6}{2}\right) = (2, 4) | o ponto do meio: a média de cada coordenada
+2 + 4 = 6 | o ponto do meio resolve também
+```
 
 O assunto tem [tópico próprio](/conceitos/quantas-solucoes-tem-um-sistema).
 
@@ -82,7 +110,19 @@ O assunto tem [tópico próprio](/conceitos/quantas-solucoes-tem-um-sistema).
 
 1. Dê letras: $m$ e $p$ são os preços.
 2. Cada frase vira uma equação: $2m + 3p = 13$ e $4m + p = 11$.
-3. Resolva: $p = 11 - 4m$, então $2m + 33 - 12m = 13$, $m = 2$ e $p = 3$.
+3. Resolva:
+
+```conta
+O preço de cada fruta
+p = 11 - 4m | isole o $p$ na segunda equação: ele está sozinho, sem número
+2m + 3(11 - 4m) = 13 | troque o $p$ na primeira
+2m + 33 - 12m = 13 | o 3 multiplica os dois de dentro
+-10m = -20 | junte os $m$ e passe o 33: $13 - 33 = -20$
+m = 2 | divida por $-10$
+p = 11 - 4 \cdot 2 = 3 | maçã a 2 reais, pera a 3 reais
+```
+
+Confira na história: 2 maçãs e 3 peras dão $4 + 9 = 13$. 4 maçãs e 1 pera dão $8 + 3 = 11$.
 
 > [!sim] Quantas equações?
 >
@@ -94,16 +134,28 @@ O assunto tem [tópico próprio](/conceitos/quantas-solucoes-tem-um-sistema).
 
 > [!resposta] Ver a resposta
 >
-> $6 - 2 = 4$ e $2 + 1 = 3$. **Sim.**
+> Troque $x$ por 2 e $y$ por $-1$.
+>
+> Na primeira: $3 \cdot 2 + 2 \cdot (-1) = 6 - 2 = 4$. Certo.
+>
+> Na segunda: $2 - (-1) = 2 + 1 = 3$. Certo.
+>
+> **Sim**: passou nas duas.
 
 **2.** $2x + 3xy = 1$ é linear?
 
 > [!resposta] Ver a resposta
 >
-> **Não**: há $x$ vezes $y$.
+> O termo $3xy$ tem $x$ vezes $y$: uma letra multiplicada por outra letra, e não por um número.
+>
+> **Não** é linear.
 
 **3.** Três ingressos: 2 inteiras e 1 meia, 50 reais. A meia custa metade da inteira. Quanto é cada uma?
 
 > [!resposta] Ver a resposta
 >
-> $2i + m = 50$ e $i = 2m$: $5m = 50$. Meia 10, inteira 20.
+> Duas inteiras e uma meia: $2i + m = 50$. A inteira é o dobro da meia: $i = 2m$.
+>
+> Troque o $i$: $2 \cdot 2m + m = 50$, ou seja, $5m = 50$ e $m = 10$.
+>
+> Então $i = 2 \cdot 10 = 20$. **Meia 10 reais, inteira 20.** Confira: $20 + 20 + 10 = 50$.

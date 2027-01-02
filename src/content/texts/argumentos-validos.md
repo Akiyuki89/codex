@@ -61,6 +61,25 @@ A chave está na bolsa ou na mesa. Na bolsa, não está. Logo, na mesa.
 
 Procure uma linha da tabela em que **todas** as premissas são V e a conclusão é F. Achou? Inválido. Não existe? Válido.
 
+**Modus tollens, testado.** Premissas: $P \to Q$ e $\neg Q$. Conclusão: $\neg P$.
+
+$$
+\begin{array}{cc|cc|c} P & Q & P \to Q & \neg Q & \neg P \\ \hline \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} \\ \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} \\ \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \erro{\text{F}} & \verde{\text{V}} \\ \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \end{array}
+$$
+
+Só a última linha tem as duas premissas V, e nela a conclusão também é V. **Válido.**
+
+```conta
+O silogismo hipotético, sem montar oito linhas
+\text{suponha } P \to R \text{ falsa} | procure uma linha ruim: conclusão F
+P = V, \quad R = F | é o único jeito de uma seta ser falsa
+P \to Q = V \Rightarrow Q = V | a primeira premissa tem de ser V, e $P$ é V
+(Q \to R) = V \to F = F | a segunda premissa ficou **falsa**
+\text{não existe linha ruim} | nunca as duas premissas são V com a conclusão F: válido
+```
+
+**Um inválido, testado.** “Se estudo, passo. Passei. Logo, estudei.” Na linha $P = F$, $Q = V$: $P \to Q = V$, $Q = V$, e a conclusão $P = F$. Achamos uma linha ruim.
+
 ## Válido e verdadeiro são coisas diferentes
 
 “Todo peixe voa. A sardinha é um peixe. Logo, a sardinha voa.” O trilho está perfeito: argumento **válido**. A premissa é maluca, e a conclusão saiu maluca.
@@ -77,13 +96,17 @@ Para confiar na conclusão, você precisa das duas coisas: forma válida **e** p
 
 > [!resposta] Ver a resposta
 >
-> **Não** é feriado. Modus tollens.
+> $P$: é feriado. $Q$: o banco fecha. Temos $P \to Q$ e $\neg Q$.
+>
+> Pelo modus tollens, $\neg P$: **não** é feriado.
 
 **2.** “Vou de carro ou de metrô. O carro quebrou.” E agora?
 
 > [!resposta] Ver a resposta
 >
-> Vou de **metrô**. Silogismo disjuntivo.
+> $C \lor M$ e $\neg C$.
+>
+> Sobra $M$: vou de **metrô**. É o silogismo disjuntivo.
 
 **3.** “Se estudo, passo. Passei. Logo, estudei.” É válido?
 

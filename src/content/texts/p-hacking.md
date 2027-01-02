@@ -65,6 +65,14 @@ seta erro: 12 0.3 12 0.071
 
 Se nada causa nada, a chance de pelo menos uma cor “dar certo” é $1 - 0{,}95^{20} \approx 64\%$.
 
+```conta
+As vinte cores
+0,95 | uma cor, sem efeito, não dar alarme falso
+0,95^{20} \approx 0,36 | nenhuma das vinte dar
+1 - 0,36 = 0,64 | pelo menos uma “ligada a espinhas”
+20 \cdot 0,05 = 1 | e é isso que se espera: uma cor, por acaso
+```
+
 ## Os jeitos de torturar
 
 - parar de coletar quando $p$ passa do limite;
@@ -110,6 +118,13 @@ Em 2015, um grupo refez 100 estudos de psicologia publicados em boas revistas. 9
 
 **4. Repita.** Um resultado que aparece de novo, com outras pessoas, vale mais do que qualquer $p$.
 
+```conta
+Quanto vale repetir
+1 - 0,95^{20} \approx 0,64 | na primeira metade dos dados, algo aparece
+0,05 | a chance de **esse** achado passar de novo, na outra metade, por acaso
+0,64 \cdot 0,05 \approx 0,032 | o alarme falso do caminho inteiro: 3,2%
+```
+
 > [!atencao] Explorar não é pecado
 >
 > Quase toda boa ideia nasce de olhar os dados sem plano. O pecado é apresentar a exploração como **confirmação**. Diga: “vimos isto ao explorar, e falta confirmar”.
@@ -128,13 +143,25 @@ Em 2015, um grupo refez 100 estudos de psicologia publicados em boas revistas. 9
 
 > [!resposta] Ver a resposta
 >
-> $1 - 0{,}95^{14} \approx 51\%$.
+> $0{,}95^{14} \approx 0{,}488$ é a chance de nenhum.
+>
+> $$
+> 1 - 0{,}488 = 0{,}512 \approx 51\%
+> $$
 
 **2.** Uma regra de investimento ganhou do mercado em 10 anos de dados passados, a melhor entre 500. Você investiria?
 
 > [!resposta] Ver a resposta
 >
-> Não: a melhor de 500 regras ao acaso também ganharia.
+> **Não**: a melhor de 500 regras ao acaso também ganharia.
+>
+> Se cada ano é cara ou coroa, ganhar 9 ou 10 anos de 10 tem chance $\frac{11}{1\,024} \approx 1{,}07\%$.
+>
+> $$
+> 500 \cdot 0{,}0107 \approx 5
+> $$
+>
+> Umas 5 regras inúteis teriam esse currículo.
 
 **3.** Como testar honestamente uma ideia achada por acaso?
 

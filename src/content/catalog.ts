@@ -127,6 +127,7 @@ import { typescriptCompleto } from "./concepts/typescript-completo";
 import { redisCompleto } from "./concepts/redis-completo";
 import { csharp } from "./concepts/csharp";
 import { cppCompleto } from "./concepts/cpp-completo";
+import { awsCompleto } from "./concepts/aws-completo";
 import { projetosIntegradores } from "./concepts/projetos-integradores";
 import { condicionais, lacos } from "./concepts/logica";
 import { funcional, poo } from "./concepts/paradigmas";
@@ -282,6 +283,7 @@ export const concepts: Record<ConceptSlug, Concept> = {
   ...redisCompleto,
   ...csharp,
   ...cppCompleto,
+  ...awsCompleto,
   ...projetosIntegradores,
 };
 

@@ -61,6 +61,13 @@ $$
 \verde{\alpha} + \lilas{\beta} = 90°
 $$
 
+```conta
+De onde vem
+\verde{\alpha} + \lilas{\beta} + 90° = 180° | os três ângulos de qualquer triângulo
+\verde{\alpha} + \lilas{\beta} = 90° | tire $90°$ dos dois lados
+\verde{\alpha} = 35° \Rightarrow \lilas{\beta} = 55° | conhecendo um, o outro sai de graça
+```
+
 São **complementares**. Um aluno no canto $\alpha$ chama de “oposto” o mesmo lado que o do canto $\beta$ chama de “adjacente”. Guarde essa troca. É ela que liga o seno ao **cos**seno.
 
 ## Triângulos retângulos disfarçados
@@ -89,9 +96,9 @@ segmento ambar: 3 0 3 4 | altura @ 4.2 1.4
 
 Em qualquer triângulo, o maior lado fica de frente para o maior ângulo. Em um triângulo retângulo, o de $90°$ é o maior possível, porque os outros dois precisam caber nos $90°$ que sobram. Logo, a hipotenusa ganha de cada cateto.
 
-Pitágoras diz o mesmo com números: $c^2 = a^2 + b^2$ é maior que $a^2$ sozinho.
+Pitágoras diz o mesmo com números: $c^2 = a^2 + b^2$ é maior que $a^2$ sozinho. No 3, 4, 5: $25 > 16$ e $25 > 9$.
 
-Isso tem uma consequência que vai aparecer já: dividir um **cateto** pela **hipotenusa** dá sempre um número **menor que 1**.
+Isso tem uma consequência que vai aparecer já: dividir um **cateto** pela **hipotenusa** dá sempre um número **menor que 1**. No mesmo triângulo, $\frac{3}{5} = 0,6$ e $\frac{4}{5} = 0,8$.
 
 ## Treine
 

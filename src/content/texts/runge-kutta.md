@@ -69,13 +69,45 @@ $k_4 = 1 + 1,75 = 2,75$
 
 $1 + \frac{1 + 3 + 3,5 + 2,75}{6} \approx 2,7083$
 
+```conta
+A média, aberta
+k_1 + 2k_2 + 2k_3 + k_4 = 1 + 2 \cdot 1,5 + 2 \cdot 1,75 + 2,75 | as do meio contam em dobro
+= 1 + 3 + 3,5 + 2,75 = 10,25 | some
+\frac{h}{6} \cdot 10,25 = \frac{10,25}{6} \approx 1,7083 | são seis pesos: $1 + 2 + 2 + 1$
+y_1 = 1 + 1,7083 = 2,7083 | o antigo mais a subida
+```
+
 Com um passo só, erro de 0,01. Euler, com um passo, dá 2. Para empatar, Euler precisaria de mais de **cem** passos.
+
+Nesse exemplo, $f$ não tinha $x$. Veja um em que tem, o mesmo que fizemos com Euler.
+
+```conta
+$y' = x + y$, $y(0) = 1$, um passo de $h = 0,1$
+k_1 = 0 + 1 = 1 | na partida, $(0, 1)$
+k_2 = 0,05 + (1 + 0,05 \cdot 1) = 1,1 | no meio: $x$ anda meio passo e $y$ também
+k_3 = 0,05 + (1 + 0,05 \cdot 1,1) = 1,105 | no meio de novo, chegando por $k_2$
+k_4 = 0,1 + (1 + 0,1 \cdot 1,105) = 1,2105 | na chegada, passo inteiro
+\frac{0,1}{6}(1 + 2,2 + 2,21 + 1,2105) = \frac{0,1 \cdot 6,6205}{6} \approx 0,110342 | a média com pesos, vezes o passo
+y(0,1) \approx 1,110342 | o exato é $2e^{0,1} - 1,1 \approx 1,110342$; Euler deu 1,1
+```
 
 ## De onde vêm os pesos 1, 2, 2, 1
 
-São os da [regra de Simpson](/conceitos/integracao-numerica): $\frac{1}{6}(\text{começo} + 4 \cdot \text{meio} + \text{fim})$. O 4 do meio foi dividido entre $k_2$ e $k_3$. Se $f$ só depende de $x$, o RK4 **é** Simpson.
+São os da [regra de Simpson](/conceitos/integracao-numerica): $\frac{1}{6}(\text{começo} + 4 \cdot \text{meio} + \text{fim})$. O 4 do meio foi dividido entre $k_2$ e $k_3$. Se $f$ só depende de $x$, então $k_2 = k_3$, os dois valem $f$ no meio, e $2k_2 + 2k_3 = 4 \cdot \text{meio}$: o RK4 **é** Simpson.
 
-E, para $y' = y$, um passo dá $1 + h + \frac{h^2}{2} + \frac{h^3}{6} + \frac{h^4}{24}$: exatamente o [polinômio de Taylor](/conceitos/polinomio-de-taylor) de grau 4, **sem** calcular nenhuma derivada.
+Agora $y' = y$, com um passo $h$ qualquer:
+
+```conta
+Um passo de RK4 em $y' = y$, a partir de 1
+k_1 = 1 | a inclinação é o próprio $y$
+k_2 = 1 + \frac{h}{2} | $y + \frac{h}{2}k_1$
+k_3 = 1 + \frac{h}{2}\left(1 + \frac{h}{2}\right) = 1 + \frac{h}{2} + \frac{h^2}{4} | $y + \frac{h}{2}k_2$
+k_4 = 1 + h + \frac{h^2}{2} + \frac{h^3}{4} | $y + hk_3$
+k_1 + 2k_2 + 2k_3 + k_4 = 6 + 3h + h^2 + \frac{h^3}{4} | junte por potência de $h$
+y_1 = 1 + h + \frac{h^2}{2} + \frac{h^3}{6} + \frac{h^4}{24} | vezes $\frac{h}{6}$, mais 1
+```
+
+É exatamente o [polinômio de Taylor](/conceitos/polinomio-de-taylor) de grau 4 de $e^h$, **sem** calcular nenhuma derivada.
 
 ## A família
 
@@ -95,6 +127,8 @@ E, para $y' = y$, um passo dá $1 + h + \frac{h^2}{2} + \frac{h^3}{6} + \frac{h^
 | 1 | 2 vezes |
 | 2 | 4 vezes |
 | 4 | **16** vezes |
+
+O erro de um método de ordem $p$ é perto de $K h^p$. Com meio passo, $K\left(\frac{h}{2}\right)^p = \frac{K h^p}{2^p}$: ele se divide por $2^p$. Com $p = 4$, $2^4 = 16$.
 
 ```figura
 titulo: O erro de cada método, conforme os passos
@@ -143,16 +177,24 @@ O caminho de volta de uma cápsula não tem fórmula fechada: a gravidade muda, 
 
 > [!resposta] Ver a resposta
 >
-> $k_1 = 1$, $k_2 = 2$: $1 + \frac{3}{2} = 2,5$.
+> Na partida: $k_1 = 1$. Na chegada, por $k_1$: $k_2 = 1 + 1 \cdot 1 = 2$.
+>
+> $y_1 = 1 + \frac{h}{2}(k_1 + k_2) = 1 + \frac{1}{2}(1 + 2)$.
+>
+> **2,5**. Melhor que os 2 de Euler; o certo é 2,718.
 
 **2.** Com RK4, o erro era 0,0016. Cortando o passo pela metade, quanto fica?
 
 > [!resposta] Ver a resposta
 >
-> Cerca de 0,0001.
+> Ordem 4: meio passo divide o erro por $2^4 = 16$.
+>
+> $\frac{0,0016}{16}$ = **cerca de 0,0001**.
 
 **3.** Quantas vezes o RK4 calcula $f$ em 50 passos?
 
 > [!resposta] Ver a resposta
 >
-> 200.
+> São quatro inclinações por passo: $k_1$, $k_2$, $k_3$ e $k_4$.
+>
+> $50 \cdot 4$ = **200**.

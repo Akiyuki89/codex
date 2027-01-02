@@ -43,6 +43,14 @@ retangulo erro: 7.8 1.2 1 1 | 1
 retangulo erro: 7.8 0.2 1 1 | 0
 ```
 
+```conta
+Por que o pivô decide
+a\vec{v}_1 + b\vec{v}_2 + c\vec{v}_3 = \vec{0} | a pergunta da independência
+A\begin{pmatrix} a \\ b \\ c \end{pmatrix} = \vec{0} | a mistura das colunas é a matriz vezes a coluna das medidas
+\text{pivô em toda coluna} | nenhuma letra livre: só $a = b = c = 0$, e são **LI**
+\text{coluna sem pivô} | uma letra livre: há medidas que não são zero, e são **LD**
+```
+
 ## O teste, com contas
 
 **$(1, 2, 1)$, $(1, 3, 0)$ e $(3, 7, 2)$.**
@@ -63,9 +71,28 @@ $0\;0\;0$
 
 Pivôs em 1 e 2. **LD**
 
+---
+
+```conta
+A matriz em cada passo
+\begin{pmatrix} 1 & 1 & 3 \\ 2 & 3 & 7 \\ 1 & 0 & 2 \end{pmatrix} | um vetor em cada coluna
+\begin{pmatrix} 1 & 1 & 3 \\ 0 & 1 & 1 \\ 0 & -1 & -1 \end{pmatrix} | $L_2 \to L_2 - 2L_1$ e $L_3 \to L_3 - L_1$
+\begin{pmatrix} 1 & 1 & 3 \\ 0 & 1 & 1 \\ 0 & 0 & 0 \end{pmatrix} | $L_3 \to L_3 + L_2$: $-1 + 1$ duas vezes
+\text{2 pivôs, 3 colunas} | a coluna 3 ficou sem pivô: o terceiro vetor sobra
+```
+
 ## Quem sobra, e quem o faz
 
-Resolva $A\vec{x} = \vec{0}$ na escada: $x_3$ é livre. $x_2 = -x_3$ e $x_1 = -x_2 - 3x_3 = -2x_3$. Com $x_3 = -1$: $(2, 1, -1)$.
+Resolva $A\vec{x} = \vec{0}$ na escada:
+
+```conta
+Da escada até a receita
+x_2 + x_3 = 0 \;\Rightarrow\; x_2 = -x_3 | linha 2; a letra $x_3$ é livre
+x_1 + x_2 + 3x_3 = 0 | linha 1
+x_1 = -x_2 - 3x_3 | isole o $x_1$
+= x_3 - 3x_3 = -2x_3 | troque $x_2$ por $-x_3$: menos com menos dá mais
+x_3 = -1: \; x_2 = 1, \; x_1 = 2 | escolha $-1$, para o terceiro vetor aparecer com sinal de menos
+```
 
 $$
 2\vec{v}_1 + 1\vec{v}_2 - \vec{v}_3 = \vec{0} \;\;\Rightarrow\;\; \vec{v}_3 = 2\vec{v}_1 + \vec{v}_2
@@ -89,7 +116,14 @@ $$
 \det \neq 0 \iff \text{LI}
 $$
 
-$(1, 0, 1)$, $(0, 1, 1)$, $(1, 1, 0)$: $\det = -2$. **LI.** Rápido, e só diz sim ou não. Não mostra a receita.
+```conta
+O teste com $(1, 0, 1)$, $(0, 1, 1)$, $(1, 1, 0)$
+\begin{vmatrix} 1 & 0 & 1 \\ 0 & 1 & 1 \\ 1 & 1 & 0 \end{vmatrix} | os três vetores em colunas
+= (0 + 0 + 0) - (1 + 1 + 0) | Sarrus: o que desce menos o que sobe
+= -2 | não é zero: **LI**
+```
+
+Rápido, e só diz sim ou não. Não mostra a receita.
 
 Se há mais vetores que coordenadas, nem calcule: LD. Se há menos, não dá determinante, use a escada.
 
@@ -99,13 +133,38 @@ Dá para pôr os vetores como **linhas** também: são LI se nenhuma linha zerar
 
 ## Com polinômios e funções
 
-**$1 + x$, $x + x^2$ e $1 - x^2$.** Passe para [fichas](/conceitos/polinomios-e-funcoes-como-vetores): $(1, 1, 0)$, $(0, 1, 1)$, $(1, 0, -1)$. O determinante é zero: **LD**. De fato, o terceiro é o primeiro menos o segundo.
+**$1 + x$, $x + x^2$ e $1 - x^2$.** Passe para [fichas](/conceitos/polinomios-e-funcoes-como-vetores): $(1, 1, 0)$, $(0, 1, 1)$, $(1, 0, -1)$.
 
-**$\operatorname{sen} x$ e $\cos x$** não têm ficha curta. Suponha $a\operatorname{sen} x + b\cos x = 0$ para **todo** $x$. Em $x = 0$: $b = 0$. Em $x = \frac{\pi}{2}$: $a = 0$. **LI.** Escolher bons valores de $x$ resolve.
+```conta
+O determinante das fichas
+\begin{vmatrix} 1 & 0 & 1 \\ 1 & 1 & 0 \\ 0 & 1 & -1 \end{vmatrix} | uma ficha em cada coluna
+= (-1 + 0 + 1) - (0 + 0 + 0) | Sarrus
+= 0 | zero: **LD**
+(1 + x) - (x + x^2) = 1 - x^2 | de fato, o terceiro é o primeiro menos o segundo
+```
+
+**$\operatorname{sen} x$ e $\cos x$** não têm ficha curta. Escolher bons valores de $x$ resolve:
+
+```conta
+Testar em dois valores de $x$
+a\operatorname{sen} x + b\cos x = 0 | suponha que vale para **todo** $x$
+a \cdot 0 + b \cdot 1 = 0 \;\Rightarrow\; b = 0 | ponha $x = 0$: o seno é 0 e o cosseno é 1
+a \cdot 1 + b \cdot 0 = 0 \;\Rightarrow\; a = 0 | ponha $x = \frac{\pi}{2}$: o seno é 1 e o cosseno é 0
+a = b = 0 | só a mistura nula dá a função zero: **LI**
+```
 
 ## Com letra
 
-**Para que $k$ os vetores $(1, k)$ e $(k, 4)$ são LD?** $4 - k^2 = 0$: $k = 2$ ou $k = -2$.
+**Para que $k$ os vetores $(1, k)$ e $(k, 4)$ são LD?**
+
+```conta
+O determinante com o $k$ dentro
+\begin{vmatrix} 1 & k \\ k & 4 \end{vmatrix} = 1 \cdot 4 - k \cdot k | os vetores em colunas
+= 4 - k^2 | LD quando isto é zero
+k^2 = 4 \;\Rightarrow\; k = 2 \text{ ou } k = -2 | dois números têm quadrado 4
+k = 2: \; (1, 2) \text{ e } (2, 4) | confira: o segundo é o dobro do primeiro
+k = -2: \; (1, -2) \text{ e } (-2, 4) | e aqui é $-2$ vezes
+```
 
 ## Treine
 
@@ -113,16 +172,26 @@ Dá para pôr os vetores como **linhas** também: são LI se nenhuma linha zerar
 
 > [!resposta] Ver a resposta
 >
-> **Sim**: dois vetores, e nenhum é múltiplo do outro.
+> $a\,(1, 1, 0) + b\,(0, 1, 1) = (a,\; a + b,\; b)$.
+>
+> Para dar $(0, 0, 0)$, a primeira casa pede $a = 0$ e a última, $b = 0$.
+>
+> **Sim**, são LI.
 
 **2.** A escada de 4 colunas tem 3 pivôs. O que concluir?
 
 > [!resposta] Ver a resposta
 >
-> **LD**, e três deles bastam.
+> $4 - 3 = 1$ coluna ficou sem pivô: **LD**.
+>
+> As três colunas de pivô, na matriz original, geram o mesmo que as quatro. A outra sobra.
 
 **3.** $(1, 2, 3)$, $(4, 5, 6)$, $(7, 8, 9)$.
 
 > [!resposta] Ver a resposta
 >
-> $\det = 0$: **LD**. O do meio é a média dos outros dois.
+> O do meio é a média dos outros: $\frac{(1, 2, 3) + (7, 8, 9)}{2} = \frac{(8, 10, 12)}{2} = (4, 5, 6)$.
+>
+> Logo, $(1, 2, 3) - 2\,(4, 5, 6) + (7, 8, 9) = (0, 0, 0)$.
+>
+> **LD**, e o determinante confirma: dá 0.

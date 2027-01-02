@@ -33,6 +33,17 @@ disco ambar: 3 0.6 0.45 | 3
 disco ambar: 0 0.6 0.45 | 2
 ```
 
+```conta
+As pontas, aresta por aresta
+ab: \; a, b | uma ponta em $a$, outra em $b$
+bc: \; b, c | e assim em cada uma
+cd: \; c, d | terceira
+da: \; d, a | quarta
+ac: \; a, c | quinta: no total, $5 \cdot 2 = 10$ pontas
+a: 3, \; b: 2, \; c: 3, \; d: 2 | agora conte quantas vezes cada letra apareceu
+3 + 2 + 3 + 2 = 10 | as mesmas 10 pontas, juntadas de outro jeito
+```
+
 ## Por que é verdade
 
 Conte **as pontas** das arestas de dois jeitos. Por aresta: cada uma tem 2 pontas, total $2|E|$. Por vértice: em $v$ chegam $\deg(v)$ pontas. As duas contagens são da mesma coisa. $\blacksquare$
@@ -41,15 +52,29 @@ Conte **as pontas** das arestas de dois jeitos. Por aresta: cada uma tem 2 ponta
 
 **O número de vértices de grau ímpar é par.**
 
-A soma total é par. Os de grau par somam par. Então os de grau ímpar também precisam somar par, e isso só acontece com uma **quantidade par** deles. $\blacksquare$
+```conta
+Separe os graus em dois montes
+P + I = 2|E| | $P$: soma dos graus pares; $I$: soma dos graus ímpares
+I = 2|E| - P | passe o $P$ para o outro lado
+I = \text{par} - \text{par} = \text{par} | uma soma de pares é par
+1 + 3 = 4, \quad 1 + 3 + 5 = 9 | dois ímpares somam par; três, ímpar
+\text{são } 2, 4, 6, \dots \text{ ímpares} | para $I$ ser par, a **quantidade** deles é par $\blacksquare$
+```
 
 Em qualquer reunião, o número de pessoas que apertaram uma quantidade ímpar de mãos é par. **Sempre.**
 
 ## Usar
 
-**Contar arestas.** Um torneio com 20 times, cada um joga 6 vezes. Quantos jogos? $\frac{20 \cdot 6}{2} = 60$.
+**Contar arestas.** Um torneio com 20 times, cada um joga 6 vezes. Quantos jogos?
 
-**Mostrar que é impossível.** Dá para ligar 9 computadores de modo que cada um se ligue a exatamente 3 outros? A soma seria 27, ímpar. **Impossível**, sem testar nada.
+```conta
+Times são vértices, jogos são arestas
+20 \cdot 6 = 120 | a soma dos graus
+2|E| = 120 | o teorema
+|E| = 60 | divida por 2: **60 jogos**
+```
+
+**Mostrar que é impossível.** Dá para ligar 9 computadores de modo que cada um se ligue a exatamente 3 outros? A soma seria $9 \cdot 3 = 27$. Mas $2|E| = 27$ pede $|E| = 13{,}5$ cabos. **Impossível**, sem testar nada.
 
 **Poliedros.** Uma bola de futebol tem 60 pontas, com 3 costuras em cada. Costuras: $\frac{60 \cdot 3}{2} = 90$.
 
@@ -67,16 +92,22 @@ Em qualquer reunião, o número de pessoas que apertaram uma quantidade ímpar d
 
 > [!resposta] Ver a resposta
 >
-> $\frac{14}{2} = 7$
+> $4 + 3 + 3 + 2 + 2 = 14$
+>
+> $2|E| = 14$, então $|E| =$ **7**
 
 **2.** Dá para 7 pessoas terem exatamente 3 amigos cada, no grupo?
 
 > [!resposta] Ver a resposta
 >
-> $21$ é ímpar: **não**.
+> $7 \cdot 3 = 21$, que é ímpar.
+>
+> $2|E| = 21$ não tem solução inteira: **não**.
 
 **3.** Um grafo 4-regular tem 24 arestas. Quantos vértices?
 
 > [!resposta] Ver a resposta
 >
-> $4n = 48$: **12**
+> A soma dos graus é $4n$, e o dobro das arestas é $2 \cdot 24 = 48$.
+>
+> $4n = 48$, então $n =$ **12**

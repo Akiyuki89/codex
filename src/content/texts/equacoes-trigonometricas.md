@@ -69,15 +69,22 @@ Seno negativo: embaixo, no 3º e no 4º.
 
 $180° + 30° = 210°$ e $360° - 30° = 330°$
 
+Confira: $2 \cdot \left(-\frac{1}{2}\right) + 1 = -1 + 1 = 0$, nos dois.
+
 ## Exemplo 2: ângulo multiplicado
 
 **$\cos 2x = \frac{1}{2}$, entre $0°$ e $360°$.**
 
 Chame $2x$ de $u$. $\cos u = \frac{1}{2}$ dá $u = 60°$ ou $u = 300°$, **mais voltas**. Se $x$ dá uma volta, $u$ dá **duas**. Então liste:
 
-$$
-u = 60°,\; 300°,\; 420°,\; 660° \quad\Rightarrow\quad x = 30°,\; 150°,\; 210°,\; 330°
-$$
+```conta
+Com a volta extra
+0° \le x < 360° \Rightarrow 0° \le u < 720° | dobre o intervalo junto
+u = 60°,\ 300° | as da primeira volta do $u$
+u = 60° + 360° = 420°,\ 300° + 360° = 660° | as da segunda
+x = 30°,\ 150°,\ 210°,\ 330° | divida **as quatro** por 2
+\cos(2 \cdot 210°) = \cos 420° = \cos 60° = \frac{1}{2} | prova com uma das novas
+```
 
 > [!nao] Dividir cedo demais
 >
@@ -87,22 +94,34 @@ $$
 
 **$2\cos^2 x + \operatorname{sen} x = 1$.** Há seno e cosseno misturados. Use $\cos^2 x = 1 - \operatorname{sen}^2 x$ para ficar com um só:
 
-$$
-2 - 2\operatorname{sen}^2 x + \operatorname{sen} x = 1 \;\Rightarrow\; 2s^2 - s - 1 = 0 \quad (s = \operatorname{sen} x)
-$$
+```conta
+Até o valor do seno
+2(1 - \operatorname{sen}^2 x) + \operatorname{sen} x = 1 | troque o cosseno ao quadrado
+2 - 2s^2 + s - 1 = 0 | distribua e chame $\operatorname{sen} x$ de $s$
+2s^2 - s - 1 = 0 | junte e troque todos os sinais
+\Delta = (-1)^2 - 4 \cdot 2 \cdot (-1) = 9 | com $a = 2$, $b = -1$ e $c = -1$
+s = \frac{1 \pm 3}{4} | $\frac{-b \pm \sqrt{\Delta}}{2a}$
+s = 1 \ \text{ ou }\ s = -\frac{1}{2} | os dois cabem entre $-1$ e 1
+```
 
-[Bhaskara](/conceitos/equacoes-do-segundo-grau) dá $s = 1$ ou $s = -\frac{1}{2}$:
+Foi [Bhaskara](/conceitos/equacoes-do-segundo-grau). Agora volte para o ângulo:
 
 - $\operatorname{sen} x = 1$: $x = 90°$.
 - $\operatorname{sen} x = -\frac{1}{2}$: $x = 210°$ ou $330°$.
+
+Confira $210°$: $2 \cdot \left(-\frac{\sqrt{3}}{2}\right)^2 - \frac{1}{2} = \frac{3}{2} - \frac{1}{2} = 1$.
 
 ## Exemplo 4: pôr em evidência
 
 **$\operatorname{sen} 2x = \cos x$.** Abra o [ângulo duplo](/conceitos/angulo-duplo-e-angulo-metade) e passe tudo para um lado:
 
-$$
-2\operatorname{sen} x\cos x - \cos x = 0 \;\Rightarrow\; \cos x(2\operatorname{sen} x - 1) = 0
-$$
+```conta
+Fatorar em vez de cortar
+2\operatorname{sen} x\cos x = \cos x | $\operatorname{sen} 2x$ aberto
+2\operatorname{sen} x\cos x - \cos x = 0 | tudo para um lado
+\cos x(2\operatorname{sen} x - 1) = 0 | o cosseno está nos dois termos
+\cos x = 0 \ \text{ ou }\ \operatorname{sen} x = \frac{1}{2} | iguale cada fator a zero
+```
 
 - $\cos x = 0$: $90°$ e $270°$.
 - $\operatorname{sen} x = \frac{1}{2}$: $30°$ e $150°$.
@@ -123,17 +142,23 @@ $$
 
 **$\operatorname{sen} x + \cos x = 1$.** Não há quadrado nem fator. O truque: a soma de um seno e um cosseno do **mesmo** ângulo é uma onda só, mais alta e deslocada:
 
-$$
-\operatorname{sen} x + \cos x = \sqrt{2} \cdot \operatorname{sen}(x + 45°)
-$$
+```conta
+Juntar as duas ondas
+\sqrt{2}\operatorname{sen}(x + 45°) | parta do resultado e abra o seno da soma
+= \sqrt{2}\left(\operatorname{sen} x \cdot \frac{\sqrt{2}}{2} + \cos x \cdot \frac{\sqrt{2}}{2}\right) | seno e cosseno de $45°$ são iguais
+= \operatorname{sen} x + \cos x | $\sqrt{2} \cdot \frac{\sqrt{2}}{2} = 1$ nas duas parcelas
+```
 
-Confira abrindo o seno da soma: $\sqrt{2}\left(\operatorname{sen} x \cdot \frac{\sqrt{2}}{2} + \cos x \cdot \frac{\sqrt{2}}{2}\right)$. Então:
+```conta
+Resolver
+\sqrt{2}\operatorname{sen}(x + 45°) = 1 | troque a soma pela onda única
+\operatorname{sen}(x + 45°) = \frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2} | isole
+x + 45° = 45° \ \text{ ou }\ 135° | mesma altura: o ângulo e o suplementar
+x = 0° \ \text{ ou }\ x = 90° | tire $45°$
+0 + 1 = 1 \qquad 1 + 0 = 1 | prova nas duas
+```
 
-$$
-\operatorname{sen}(x + 45°) = \frac{\sqrt{2}}{2} \;\Rightarrow\; x + 45° = 45° \text{ ou } 135° \;\Rightarrow\; x = 0° \text{ ou } 90°
-$$
-
-Em geral, $a\operatorname{sen} x + b\cos x$ é uma onda de amplitude $\sqrt{a^2 + b^2}$. É Pitágoras, de novo.
+Em geral, $a\operatorname{sen} x + b\cos x$ é uma onda de amplitude $\sqrt{a^2 + b^2}$. É Pitágoras, de novo. Por exemplo, $3\operatorname{sen} x + 4\cos x$ sobe no máximo até $\sqrt{9 + 16} = 5$.
 
 ## Treine
 
@@ -141,16 +166,28 @@ Em geral, $a\operatorname{sen} x + b\cos x$ é uma onda de amplitude $\sqrt{a^2 
 
 > [!resposta] Ver a resposta
 >
-> $x = 45° + 180°k$, com $k$ inteiro.
+> A referência é $45°$, porque $\tg 45° = 1$.
+>
+> A tangente repete a cada meia volta: some $180°k$.
+>
+> **$x = 45° + 180°k$**, com $k$ inteiro: $45°$, $225°$, $405°$…
 
 **2.** Resolva $\cos x = -\frac{\sqrt{2}}{2}$ entre $0°$ e $360°$.
 
 > [!resposta] Ver a resposta
 >
-> Referência $45°$, do lado esquerdo: $135°$ e $225°$.
+> Referência: $\cos 45° = \frac{\sqrt{2}}{2}$.
+>
+> Cosseno negativo: à esquerda, 2º e 3º quadrantes.
+>
+> $180° - 45°$ = **$135°$** e $180° + 45°$ = **$225°$**.
 
 **3.** Quantas soluções tem $\operatorname{sen} 3x = 0,5$ entre $0°$ e $360°$?
 
 > [!resposta] Ver a resposta
 >
-> Duas por volta, e o $3x$ dá três voltas: **6**.
+> Enquanto $x$ dá uma volta, $3x$ dá três: $0° \le 3x < 1080°$.
+>
+> Duas por volta: $3x = 30°, 150°, 390°, 510°, 750°, 870°$.
+>
+> Dividindo por 3: $10°, 50°, 130°, 170°, 250°, 290°$. São **6**.

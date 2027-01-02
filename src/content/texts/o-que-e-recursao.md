@@ -43,9 +43,22 @@ $$
 
 A primeira parte é a base. A segunda, o passo. Então:
 
-$$
-4! = 4 \cdot 3! = 4 \cdot 3 \cdot 2! = 4 \cdot 3 \cdot 2 \cdot 1! = 24
-$$
+```conta
+Desça até a base
+4! = 4 \cdot 3! | o passo, com $n = 4$: falta saber o $3!$
+3! = 3 \cdot 2! | o passo, com $n = 3$
+2! = 2 \cdot 1! | o passo, com $n = 2$
+1! = 1 \cdot 0! | o passo, com $n = 1$
+0! = 1 | a **base**: daqui não se desce mais
+```
+
+```conta
+Volte trocando cada resposta
+1! = 1 \cdot 1 = 1 | o $0!$ acabou de virar 1
+2! = 2 \cdot 1 = 2 | troque o $1!$ por 1
+3! = 3 \cdot 2 = 6 | troque o $2!$ por 2
+4! = 4 \cdot 6 = 24 | troque o $3!$ por 6: **pronto**
+```
 
 ## Quase tudo tem uma versão assim
 
@@ -54,6 +67,25 @@ $$
 | Potência | $a^0 = 1$ | $a^n = a \cdot a^{n-1}$ |
 | Soma $1 + \cdots + n$ | $S_0 = 0$ | $S_n = S_{n-1} + n$ |
 | MDC | $(a, 0) = a$ | $(a, b) = (b, a \bmod b)$ |
+
+As três linhas da tabela, cada uma com números:
+
+```conta
+A potência $2^4$ pela regra
+2^4 = 2 \cdot 2^3 | o passo: uma potência menor
+2^3 = 2 \cdot 2^2 | de novo
+2^2 = 2 \cdot 2^1 | de novo
+2^1 = 2 \cdot 2^0 = 2 \cdot 1 = 2 | chegou na base, $2^0 = 1$
+2^2 = 4, \quad 2^3 = 8, \quad 2^4 = 16 | na volta, cada um dobra o anterior
+```
+
+```conta
+O MDC de 48 e 18 pela regra
+(48, 18) = (18, 12) | $48 = 2 \cdot 18 + 12$: o resto é 12
+(18, 12) = (12, 6) | $18 = 1 \cdot 12 + 6$: o resto é 6
+(12, 6) = (6, 0) | $12 = 2 \cdot 6 + 0$: o resto é 0
+(6, 0) = 6 | a **base**: o MDC é 6
+```
 
 E não são só números: uma **pasta** é um lugar com arquivos e outras **pastas**. Um **ancestral** é um pai, uma mãe, ou o ancestral de um deles.
 
@@ -71,7 +103,19 @@ E não são só números: uma **pasta** é um lugar com arquivos e outras **past
 
 São irmãs. A recursão **constrói** degrau por degrau. A [indução](/conceitos/inducao-matematica) **prova** degrau por degrau. Por isso, quase tudo que se define por recursão se prova por indução.
 
-**Prove que $S_n = \frac{n(n+1)}{2}$.** Base: $S_0 = 0$. Passo: $S_n = S_{n-1} + n = \frac{(n-1)n}{2} + n = \frac{n(n+1)}{2}$. $\blacksquare$
+**Prove que $S_n = \frac{n(n+1)}{2}$.**
+
+```conta
+Base e passo
+S_0 = 0 = \frac{0 \cdot 1}{2} | **base:** a fórmula acerta o primeiro
+S_{n-1} = \frac{(n-1)n}{2} | **hipótese:** suponha a fórmula certa no anterior
+S_n = S_{n-1} + n | a definição recursiva
+S_n = \frac{(n-1)n}{2} + n | use a hipótese
+S_n = \frac{n^2 - n + 2n}{2} | mesmo denominador: $n = \frac{2n}{2}$
+S_n = \frac{n^2 + n}{2} = \frac{n(n+1)}{2} | é a fórmula no degrau $n$ $\blacksquare$
+```
+
+Confira com $n = 4$: $1 + 2 + 3 + 4 = 10$, e $\frac{4 \cdot 5}{2} = 10$.
 
 ## Pensar recursivo
 
@@ -87,16 +131,26 @@ A pergunta mágica: **“se alguém me desse pronta a resposta do caso menor, eu
 
 > [!resposta] Ver a resposta
 >
-> 3, 6, 12, 24, **48**
+> $a_1 = 2 \cdot 3 = 6$
+>
+> $a_2 = 2 \cdot 6 = 12$
+>
+> $a_3 = 2 \cdot 12 = 24$
+>
+> $a_4 = 2 \cdot 24 =$ **48**
 
 **2.** $a_1 = 1$ e $a_n = a_{n-1} + 2n - 1$. Quem são esses números?
 
 > [!resposta] Ver a resposta
 >
-> 1, 4, 9, 16…: os **quadrados**.
+> $a_2 = 1 + 3 = 4$, $a_3 = 4 + 5 = 9$, $a_4 = 9 + 7 = 16$: os **quadrados**.
+>
+> O motivo: $(n-1)^2 + 2n - 1 = n^2 - 2n + 1 + 2n - 1 = n^2$.
 
 **3.** Defina “número de dígitos de $n$” por recursão.
 
 > [!resposta] Ver a resposta
 >
 > Base: se $n < 10$, é 1. Passo: 1 mais os dígitos de $n$ sem o último.
+>
+> Com 507: $1 + (\text{dígitos de } 50) = 1 + 1 + (\text{dígitos de } 5) = 1 + 1 + 1 =$ **3**.

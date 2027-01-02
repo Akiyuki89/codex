@@ -42,6 +42,17 @@ $1 + t = 2s$ e $2 - t = 1 + s$
 
 $s = \frac{2}{3}$, $t = \frac{1}{3}$
 
+```conta
+Resolver e testar
+1 + t = 2s | do $x$
+2 - t = 1 + s | do $y$
+3 = 1 + 3s | some as duas: o $t$ some
+s = \frac{2}{3} | $3s = 2$
+t = 2 \cdot \frac{2}{3} - 1 = \frac{1}{3} | volte na primeira
+z_1 = 3 \cdot \frac{1}{3} = 1 | a altura na reta 1
+z_2 = 4 + \frac{2}{3} \approx 4,67 | a altura na reta 2: **diferente**
+```
+
 Falta o $z$: na primeira, $3t = 1$. Na segunda, $4 + s \approx 4,67$. **Não bate.** São **reversas**: no mapa se cruzam; na altura, passam longe.
 
 > [!nao] Duas equações não provam o encontro
@@ -68,7 +79,16 @@ Três dos quatro casos cabem em um **plano**. Só as reversas não. Então há u
 - **Zero:** coplanares (e, se não são paralelas, se cruzam).
 - **Diferente de zero:** reversas.
 
-No exemplo: a ligação é $(0, 1, 4) - (1, 2, 0) = (-1, -1, 4)$. As direções dão $(1, -1, 3) \times (2, 1, 1) = (-4, 5, 3)$. O escalar é $4 - 5 + 12 = 11$. Não é zero: reversas.
+No exemplo:
+
+```conta
+O volume que elas formam
+(0, 1, 4) - (1, 2, 0) = (-1, -1, 4) | a ligação entre os pontos de $s = 0$ e $t = 0$
+(1, -1, 3) \times (2, 1, 1) | as duas direções
+= (-1 - 3,\; -(1 - 6),\; 1 + 2) | tampe cada coluna
+= (-4, 5, 3) | o produto vetorial
+(-1)(-4) + (-1) \cdot 5 + 4 \cdot 3 = 11 | o escalar: não é zero, são **reversas**
+```
 
 > [!sim] Esse 11 já é meia resposta
 >
@@ -78,9 +98,28 @@ No exemplo: a ligação é $(0, 1, 4) - (1, 2, 0) = (-1, -1, 4)$. As direções 
 
 Mesmo sem se encontrarem, reversas têm ângulo: é o ângulo entre as **direções**. Imagine descer o viaduto até a avenida, sem girar. Se der 90°, chamam-se **ortogonais**.
 
+```conta
+O ângulo no exemplo
+(1, -1, 3) \cdot (2, 1, 1) = 2 - 1 + 3 = 4 | o escalar das direções
+\sqrt{1 + 1 + 9} = \sqrt{11} | o tamanho da primeira
+\sqrt{4 + 1 + 1} = \sqrt{6} | o tamanho da segunda
+\cos\theta = \frac{4}{\sqrt{66}} \approx 0,49 | escalar dividido pelos tamanhos
+\theta \approx 61° | medido entre as direções
+```
+
 ## Um par que se cruza
 
-$(1 + t, 2 + t, 3 + t)$ e $(3 - s, s, 5 - s)$. Do $x$: $t = 2 - s$. Do $y$: $2 + 2 - s = s$, então $s = 2$ e $t = 0$. No $z$: $3$ e $5 - 2 = 3$. **Bate**: cruzam em $(1, 2, 3)$.
+$(1 + t, 2 + t, 3 + t)$ e $(3 - s, s, 5 - s)$.
+
+```conta
+Agora a terceira equação concorda
+1 + t = 3 - s \;\Rightarrow\; t = 2 - s | do $x$
+2 + t = s | do $y$
+2 + 2 - s = s \;\Rightarrow\; s = 2 | troque o $t$: $4 = 2s$
+t = 2 - 2 = 0 | volte
+3 + 0 = 3 \quad\text{e}\quad 5 - 2 = 3 | o $z$ nas duas: **bate**
+(1, 2, 3) | ponha $t = 0$ na primeira reta
+```
 
 ## Treine
 
@@ -88,16 +127,28 @@ $(1 + t, 2 + t, 3 + t)$ e $(3 - s, s, 5 - s)$. Do $x$: $t = 2 - s$. Do $y$: $2 +
 
 > [!resposta] Ver a resposta
 >
-> Direções diferentes, e o $z$ é 0 em uma e 1 na outra: **reversas**.
+> Direções $(1, 0, 0)$ e $(0, 1, 0)$: não são paralelas.
+>
+> O $z$ é sempre 0 na primeira e sempre 1 na segunda: nunca se encontram.
+>
+> **Reversas.**
 
 **2.** $(1 + 2t, t, 3)$ e $(5 - 4s, 1 - 2s, 3)$.
 
 > [!resposta] Ver a resposta
 >
-> Direções paralelas. $(5, 1, 3)$ na primeira pediria $t = 2$ e $t = 1$: não está. **Paralelas.**
+> Direções $(2, 1, 0)$ e $(-4, -2, 0)$: a segunda é $-2$ vezes a primeira.
+>
+> O ponto $(5, 1, 3)$ está na primeira? $1 + 2t = 5$ pede $t = 2$; $t = 1$ no $y$. Não está.
+>
+> **Paralelas.**
 
 **3.** Duas arestas de um cubo podem ser reversas?
 
 > [!resposta] Ver a resposta
 >
-> **Sim**: uma aresta do chão e uma do teto, em direções diferentes. Também uma em pé e uma do teto que não se toquem.
+> No cubo de lado 1, pegue a aresta do chão $(t, 0, 0)$ e a do teto $(0, s, 1)$.
+>
+> Direções diferentes, e alturas 0 e 1: nunca se tocam.
+>
+> **Sim.** Também uma em pé e uma do teto que não se toquem.

@@ -34,6 +34,14 @@ $$
 \text{mesmo ângulo} \;\Rightarrow\; \text{mesmo formato} \;\Rightarrow\; \text{mesmas divisões}
 $$
 
+```conta
+Foto e ampliação, com um triângulo de lados 3, 4 e 5
+\frac{3}{5} = 0,6 \qquad \frac{4}{5} = 0,8 | as divisões no triângulo original
+3 \cdot 2 = 6 \quad 4 \cdot 2 = 8 \quad 5 \cdot 2 = 10 | amplie ao dobro: os lados mudaram
+\frac{6}{10} = 0,6 \qquad \frac{8}{10} = 0,8 | as divisões, não
+\frac{3k}{5k} = \frac{3}{5} | com qualquer zoom $k$: ele corta em cima e embaixo
+```
+
 Então, para cada ângulo, existe um número fixo que diz “este lado é tantas vezes aquele”. Alguém calculou esses números uma vez, e o mundo inteiro usa.
 
 - **Seno**, **cosseno** e **tangente** são os **nomes** desses números.
@@ -45,7 +53,7 @@ Então, para cada ângulo, existe um número fixo que diz “este lado é tantas
 
 ## Um exemplo sem fórmula nenhuma
 
-Na sombra do meio da tarde, com o sol a $45°$, a altura de qualquer coisa é **igual** ao tamanho da sombra. Uma pessoa de 1,70 m faz sombra de 1,70 m. A sombra da árvore mede 9 m. Logo, a árvore mede **9 m**, e você nem encostou nela.
+Na sombra do meio da tarde, com o sol a $45°$, a altura de qualquer coisa é **igual** ao tamanho da sombra. Uma pessoa de 1,70 m faz sombra de 1,70 m. A sombra da árvore mede 9 m. Logo, a árvore mede **9 m**, e você nem encostou nela. O motivo: com $45°$ em baixo e $90°$ no pé da árvore, sobram $180° - 90° - 45° = 45°$ em cima. Dois ângulos iguais fazem dois lados iguais, a altura e a sombra.
 
 Em outro horário, a sombra não é igual à altura, mas é sempre a **mesma proporção** para todo mundo. Essa proporção tem nome: é a **tangente** do ângulo do sol.
 
@@ -95,7 +103,11 @@ Depois deles vêm as **identidades**, que são regras para trocar uma expressão
 
 > [!resposta] Ver a resposta
 >
-> Sim. O ângulo é o mesmo, então uma é a ampliação da outra. A segunda sobe exatamente **10 vezes** mais.
+> **Sim.** O ângulo é o mesmo, então uma é a ampliação da outra.
+>
+> O zoom é $\frac{20}{2} = 10$.
+>
+> A segunda sobe exatamente **10 vezes** mais.
 
 **2.** Com o sol a $45°$, um prédio faz uma sombra de 32 m. Qual é a altura dele?
 

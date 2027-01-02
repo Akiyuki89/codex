@@ -55,6 +55,15 @@ $s^2 = \frac{24}{4} = 6$
 
 Se esses cinco valores fossem a **população toda**, a divisão seria por 5: $4{,}8$.
 
+```conta
+A conta em uma olhada
+\bar{x} = \frac{2 + 4 + 4 + 8 + 7}{5} = 5 | o centro
+(2-5)^2 = 9 \qquad (4-5)^2 = 1 | o 4 aparece duas vezes
+(8-5)^2 = 9 \qquad (7-5)^2 = 4 | quadrado apaga o sinal
+9 + 1 + 1 + 9 + 4 = 24 | a soma dos quadrados
+\frac{24}{4} = 6 \qquad \frac{24}{5} = 4,8 | amostra, e população
+```
+
 > [!nao] Por que n − 1?
 >
 > A média da amostra está sempre no meio dos dados dela, mais perto deles do que a média verdadeira. Os quadrados saem um pouco pequenos, e dividir por $n - 1$ corrige. A prova está em [por que dividir por n − 1](/conceitos/por-que-dividir-por-n-menos-1).
@@ -64,6 +73,15 @@ Se esses cinco valores fossem a **população toda**, a divisão seria por 5: $4
 $$
 \sigma^2 = \overline{x^2} - \bar{x}^{\,2}
 $$
+
+```conta
+Por que o atalho funciona
+\sum(x_i - \bar{x})^2 = \sum\left(x_i^2 - 2\bar{x}x_i + \bar{x}^2\right) | abra cada quadrado
+= \sum x_i^2 - 2\bar{x}\sum x_i + n\bar{x}^2 | separe as somas; $\bar{x}$ é um número fixo
+= \sum x_i^2 - 2\bar{x} \cdot n\bar{x} + n\bar{x}^2 | a soma dos dados é $n\bar{x}$
+= \sum x_i^2 - n\bar{x}^2 | $-2 + 1 = -1$
+\sigma^2 = \frac{\sum x_i^2}{n} - \bar{x}^2 | divida por $n$
+```
 
 “Média dos quadrados menos quadrado da média.” No exemplo: $\frac{4 + 16 + 16 + 64 + 49}{5} - 25 = 29{,}8 - 25 = 4{,}8$ ✓
 
@@ -77,6 +95,13 @@ $$
 
 **4. É Pitágoras:** a soma dos quadrados é uma [distância ao quadrado](/conceitos/teorema-de-pitagoras), em $n$ dimensões.
 
+```conta
+Um desvio grande contra vários pequenos
+1^2 + 1^2 + 1^2 + 1^2 = 4 | quatro dados a 1 de distância
+4^2 = 16 | um dado a 4 de distância
+1 + 1 + 1 + 1 = 4 | sem o quadrado, os dois casos empatariam
+```
+
 > [!atencao] A unidade é estranha
 >
 > Dados em reais, variância em **reais ao quadrado**. Ninguém consegue imaginar isso. Para interpretar, tire a raiz: é o [desvio padrão](/conceitos/desvio-padrao).
@@ -87,16 +112,28 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $\frac{4 + 0 + 4}{2} = 4$.
+> Média $\frac{9}{3} = 3$. Desvios: $-2$, 0 e 2.
+>
+> $$
+> \frac{4 + 0 + 4}{3 - 1} = \frac{8}{2} = 4
+> $$
 
 **2.** Some 100 a todos os dados. O que acontece com a variância?
 
 > [!resposta] Ver a resposta
 >
-> Nada: os desvios são os mesmos.
+> Nada. A média também sobe 100:
+>
+> $$
+> (x + 100) - (\bar{x} + 100) = x - \bar{x}
+> $$
+>
+> Os desvios são os mesmos.
 
 **3.** Se a variância é zero, o que se sabe dos dados?
 
 > [!resposta] Ver a resposta
 >
 > São todos iguais.
+>
+> Uma soma de quadrados só dá zero se **cada** quadrado for zero: $x_i - \bar{x} = 0$ para todos.

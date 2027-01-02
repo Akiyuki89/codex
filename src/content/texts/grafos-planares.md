@@ -72,8 +72,27 @@ $$
 
 E se não há triângulos: $m \le 2n - 4$. Passou do limite, não é planar. A prova sai da [fórmula de Euler](/conceitos/formula-de-euler-para-grafos).
 
-- $K_5$: $n = 5$, $m = 10$, limite $9$. **Não é.**
-- $K_{3,3}$: não tem triângulos, $n = 6$, $m = 9$, limite $8$. **Não é.**
+```conta
+Os dois vilões no teste
+K_5: \; m = \frac{5 \cdot 4}{2} = 10 | todos com todos
+3 \cdot 5 - 6 = 9 | o limite para 5 vértices
+10 > 9 | $K_5$ **não é planar**
+K_{3,3}: \; m = 3 \cdot 3 = 9 | três casas, três serviços; não há triângulo
+2 \cdot 6 - 4 = 8 | o limite sem triângulos, com 6 vértices
+9 > 8 | $K_{3,3}$ **não é planar**: a nona linha não cabe
+```
+
+De onde vem o limite sem triângulos:
+
+```conta
+O teste $m \le 2n - 4$
+4F \le 2m | sem triângulos, cada face tem ao menos 4 lados, e cada aresta tem 2 faces
+F \le \frac{m}{2} | divida por 4
+n - m + F = 2 | a fórmula de Euler
+2 \le n - m + \frac{m}{2} | troque o $F$ pelo máximo dele
+\frac{m}{2} \le n - 2 | junte os $m$ de um lado
+m \le 2n - 4 | dobre $\blacksquare$
+```
 
 > [!atencao] O teste só reprova
 >
@@ -99,16 +118,22 @@ Em uma **rosquinha**, com o furo no meio, o problema das três casas **tem solu�
 
 > [!resposta] Ver a resposta
 >
-> **Sim**: até o $K_4$ é.
+> Até o $K_4$, que tem todas as 6 arestas, é planar: está desenhado acima.
+>
+> Qualquer outro é o $K_4$ com arestas a menos, e tirar não cria cruzamento: **sim**.
 
 **2.** Um grafo simples com 8 vértices e 19 arestas é planar?
 
 > [!resposta] Ver a resposta
 >
-> Limite $3 \cdot 8 - 6 = 18$: **não**.
+> Limite: $3 \cdot 8 - 6 = 24 - 6 = 18$.
+>
+> $19 > 18$: **não**.
 
 **3.** Toda árvore é planar?
 
 > [!resposta] Ver a resposta
 >
-> **Sim**: não tem ciclos, e não precisa cruzar.
+> Desenhe a raiz e abra os ramos para fora, sem nunca fechar uma volta.
+>
+> **Sim**. E passa no teste com folga: $m = n - 1 \le 3n - 6$ para $n \ge 3$.

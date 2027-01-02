@@ -42,11 +42,17 @@ até a afirmação aparecer
 
 O ângulo reto na origem, catetos nos eixos: $A(2a, 0)$, $B(0, 2b)$. O meio é $M(a, b)$.
 
-$$
-OM = \sqrt{a^2 + b^2} \qquad AB = \sqrt{4a^2 + 4b^2} = 2\sqrt{a^2 + b^2}
-$$
+```conta
+Medir a mediana e a hipotenusa
+M = \left(\frac{2a + 0}{2},\; \frac{0 + 2b}{2}\right) = (a, b) | o meio de $A$ e $B$
+OM = \sqrt{a^2 + b^2} | distância da origem até $M$
+AB = \sqrt{(0 - 2a)^2 + (2b - 0)^2} | distância entre as pontas da hipotenusa
+AB = \sqrt{4a^2 + 4b^2} | os quadrados de $2a$ e $2b$
+AB = \sqrt{4(a^2 + b^2)} = 2\sqrt{a^2 + b^2} | ponha 4 em evidência; $\sqrt{4} = 2$
+AB = 2 \cdot OM | a mediana é metade da hipotenusa
+```
 
-Metade, sempre. Acabou.
+Com catetos 6 e 8: a hipotenusa vai de $(6, 0)$ a $(0, 8)$ e mede 10. O meio é $(3, 4)$, a $\sqrt{9 + 16} = 5$ da origem. Metade.
 
 > [!sim] Escreva $2a$, não $a$
 >
@@ -58,7 +64,15 @@ Metade, sempre. Acabou.
 
 Cantos $2A, 2B, 2C, 2D$, como vetores. Meios: $A + B$, $B + C$, $C + D$, $D + A$.
 
-Dois lados opostos: $(B + C) - (A + B) = C - A$, e $(C + D) - (D + A) = C - A$. **Iguais**: mesma direção e mesmo tamanho. É paralelogramo.
+```conta
+Dois lados opostos da figura de dentro
+\frac{2A + 2B}{2} = A + B | o meio do primeiro lado; os outros saem do mesmo jeito
+(B + C) - (A + B) = C - A | a seta do primeiro meio ao segundo: o $B$ cancela
+(C + D) - (D + A) = C - A | a seta do quarto meio ao terceiro: o $D$ cancela
+C - A = C - A | o **mesmo** vetor: mesma direção e mesmo tamanho. É paralelogramo
+```
+
+Com números, no quadrilátero $(0, 0)$, $(6, 0)$, $(8, 6)$, $(2, 4)$: os meios são $(3, 0)$, $(7, 3)$, $(5, 5)$ e $(1, 2)$. Do primeiro ao segundo há $(4, 3)$. Do quarto ao terceiro, $(4, 3)$.
 
 Nem usamos que os pontos estão em um plano. Vale para um quadrilátero **torto no espaço**.
 
@@ -66,11 +80,14 @@ Nem usamos que os pontos estão em um plano. Vale para um quadrilátero **torto 
 
 **A soma dos quadrados das diagonais é a soma dos quadrados dos quatro lados.** Um canto na origem, vizinhos em $\vec{u}$ e $\vec{v}$. As diagonais são $\vec{u} + \vec{v}$ e $\vec{u} - \vec{v}$:
 
-$$
-|\vec{u} + \vec{v}|^2 + |\vec{u} - \vec{v}|^2 = 2|\vec{u}|^2 + 2|\vec{v}|^2
-$$
+```conta
+Somar os quadrados das diagonais
+|\vec{u} + \vec{v}|^2 = |\vec{u}|^2 + 2\,\vec{u}\cdot\vec{v} + |\vec{v}|^2 | o quadrado da soma
+|\vec{u} - \vec{v}|^2 = |\vec{u}|^2 - 2\,\vec{u}\cdot\vec{v} + |\vec{v}|^2 | o quadrado da diferença
+\text{soma} = 2|\vec{u}|^2 + 2|\vec{v}|^2 | some as duas linhas: os termos $2\,\vec{u}\cdot\vec{v}$ se cancelam
+```
 
-Os termos $2\vec{u} \cdot \vec{v}$ se cancelam.
+O lado direito é a soma dos quatro lados ao quadrado, porque cada lado aparece duas vezes. Com $\vec{u} = (3, 1)$ e $\vec{v} = (1, 2)$: as diagonais são $(4, 3)$ e $(2, -1)$, e $25 + 5 = 30$. Os lados dão $2 \cdot 10 + 2 \cdot 5 = 30$.
 
 > [!nao] Exemplo não é prova
 >
@@ -96,16 +113,32 @@ Descartes inventou o método em 1637 justamente para trocar inspiração por rot
 
 > [!resposta] Ver a resposta
 >
-> $(0,0)$, $(a, 0)$, $(a, b)$, $(0, b)$: as duas medem $\sqrt{a^2 + b^2}$.
+> Cantos $(0, 0)$, $(a, 0)$, $(a, b)$ e $(0, b)$.
+>
+> De $(0, 0)$ a $(a, b)$: $\sqrt{a^2 + b^2}$.
+>
+> De $(a, 0)$ a $(0, b)$: $\sqrt{(-a)^2 + b^2} = \sqrt{a^2 + b^2}$.
+>
+> As duas são **iguais**, para qualquer $a$ e $b$.
 
 **2.** Prove que o segmento entre os meios de dois lados é metade do terceiro.
 
 > [!resposta] Ver a resposta
 >
-> $(0,0)$, $(2a, 0)$, $(2b, 2c)$: meios $(b, c)$ e $(a + b, c)$. Distância $a$, horizontal ✓.
+> Cantos $(0, 0)$, $(2a, 0)$ e $(2b, 2c)$.
+>
+> O meio do lado que sai da origem até $(2b, 2c)$ é $(b, c)$. O do outro lado é $\left(\frac{2a + 2b}{2},\; \frac{0 + 2c}{2}\right) = (a + b,\; c)$.
+>
+> A mesma altura $c$: o segmento é **horizontal**, paralelo ao chão.
+>
+> Comprimento: $(a + b) - b = a$, **metade** de $2a$.
 
 **3.** Que eixos usar para um losango?
 
 > [!resposta] Ver a resposta
 >
-> As **diagonais**: cantos $(\pm a, 0)$ e $(0, \pm b)$.
+> As diagonais de um losango se cortam no meio e em ângulo reto, como os eixos.
+>
+> Ponha os eixos nas **diagonais**: cantos $(\pm a, 0)$ e $(0, \pm b)$.
+>
+> Confira: de $(a, 0)$ a $(0, b)$ há $\sqrt{a^2 + b^2}$, e os outros três lados dão o mesmo.

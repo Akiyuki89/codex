@@ -122,7 +122,25 @@ uns 28 trilhões
 
 infinito
 
+```conta
+Passo a passo, começando em 9
+9 \to 4 \cdot 3 = 12 | cada lado vira 4 pedaços de um terço: $9 : 3 = 3$
+12 \to 16 \cdot 1 = 16 | cada um dos 4 vira 4, de tamanho 1
+16 \to 64 \cdot \tfrac{1}{3} \approx 21,3 | 64 pedaços de um terço
+L_n = 9 \cdot \left(\tfrac{4}{3}\right)^n | a cada passo, mais um fator $\frac{4}{3}$
+\tfrac{4}{3} > 1 \;\Rightarrow\; L_n \to \infty | multiplicar sempre por mais que 1 passa de qualquer número
+```
+
 E tudo isso cabe na mesma figura de 9 por 2,6. Juntando três delas em volta de um triângulo, sai o **floco de neve**, com contorno infinito e área finita: $\frac{8}{5}$ da do triângulo. A área é uma [série geométrica](/conceitos/serie-geometrica) que converge.
+
+```conta
+A área do floco, com o triângulo valendo 1
+3 \cdot \frac{1}{9} = \frac{1}{3} | passo 1: três triângulos com um terço do lado, um nono da área
+\frac{1}{3} \cdot \frac{4}{9} | passo 2: 4 vezes mais triângulos, cada um 9 vezes menor
+1 + \frac{1}{3}\left(1 + \frac{4}{9} + \frac{16}{81} + \cdots\right) | cada passo multiplica por $\frac{4}{9}$
+1 + \frac{4}{9} + \cdots = \frac{1}{1 - \frac{4}{9}} = \frac{9}{5} | a soma da série geométrica
+1 + \frac{1}{3} \cdot \frac{9}{5} = 1 + \frac{3}{5} = \frac{8}{5} | a área final: 60% a mais, e para
+```
 
 ## Uma dimensão quebrada
 
@@ -141,9 +159,26 @@ $$
 d = \frac{\ln(\text{cópias})}{\ln(\text{redução})}
 $$
 
+```conta
+Isolar o expoente
+\text{cópias} = \text{redução}^{\,d} | é o padrão da tabela: $3^1$, $3^2$, $3^3$
+\ln(\text{cópias}) = d\ln(\text{redução}) | tire o logaritmo: o expoente desce
+d = \frac{\ln(\text{cópias})}{\ln(\text{redução})} | divida
+\text{quadrado: } \frac{\ln 9}{\ln 3} = \frac{2\ln 3}{\ln 3} = 2 | confere com o que se espera
+\text{Koch: } \frac{1,386}{1,099} \approx 1,26 | 4 cópias com redução 3
+```
+
 Koch: $\frac{\ln 4}{\ln 3} \approx 1,26$. Mais que uma linha, menos que uma superfície.
 
 O **triângulo de Sierpinski**, em que se tira o do meio para sempre, tem 3 cópias com redução 2: dimensão $1,58$ e área **zero**.
+
+```conta
+Por que a área é zero
+1 \to \frac{3}{4} | tirar o do meio deixa 3 dos 4 triângulos
+\left(\frac{3}{4}\right)^{10} \approx 0,056 | depois de 10 passos, menos de 6%
+\left(\frac{3}{4}\right)^n \to 0 | multiplicar sempre por menos que 1 vai a zero
+d = \frac{\ln 3}{\ln 2} = \frac{1,099}{0,693} \approx 1,58 | 3 cópias com redução 2
+```
 
 ```figura
 titulo: Sierpinski
@@ -215,6 +250,15 @@ Se $z$ nunca foge para longe, pinte $c$ de preto.
 - $c = -1$: $0, -1, 0, -1, \dots$ Fica. **Dentro**.
 - $c = 1$: $0, 1, 2, 5, 26, \dots$ Foge. **Fora**.
 
+```conta
+As contas, uma por uma
+c = -1: \quad 0^2 - 1 = -1 | comece em zero
+(-1)^2 - 1 = 0 | voltou ao começo: vai repetir para sempre
+c = 1: \quad 0^2 + 1 = 1 | agora com outro $c$
+1^2 + 1 = 2, \quad 2^2 + 1 = 5, \quad 5^2 + 1 = 26 | cada vez maior: foge
+c = i: \quad i \to -1 + i \to -i \to -1 + i | com número complexo: entra em um vaivém, **dentro**
+```
+
 Essa regra de meia linha desenha uma [cardioide](/conceitos/cardioide-e-limacons) cercada de bolas, filamentos e cópias de si mesma, sem fim. A **borda** é tão enrugada que tem dimensão 2, a máxima possível no plano.
 
 > [!sim] Para que serve
@@ -227,16 +271,24 @@ Essa regra de meia linha desenha uma [cardioide](/conceitos/cardioide-e-limacons
 
 > [!resposta] Ver a resposta
 >
-> $16$.
+> Passo 1: $9 \cdot \frac{4}{3} = 12$.
+>
+> Passo 2: $12 \cdot \frac{4}{3} = 16$.
 
 **2.** 8 cópias com redução 3 (o tapete de Sierpinski). Dimensão?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{\ln 8}{\ln 3} \approx 1,89$.
+> $d = \frac{\ln 8}{\ln 3} = \frac{2,079}{1,099}$.
+>
+> $\approx 1,89$: quase uma superfície.
 
 **3.** $c = -2$ está no conjunto de Mandelbrot?
 
 > [!resposta] Ver a resposta
 >
-> $0, -2, 2, 2, 2, \dots$: **sim**, na pontinha.
+> $0^2 - 2 = -2$; $(-2)^2 - 2 = 2$; $2^2 - 2 = 2$.
+>
+> Ficou em 2 para sempre: não foge.
+>
+> **Sim**, na pontinha.

@@ -36,9 +36,33 @@ tracejado neutro: 3.6 2 6.4 2
 
 **3. C causa os dois.** Sorvete e afogamentos sobem juntos, por causa do **calor**. É a [variável de confusão](/conceitos/variavel-de-confusao).
 
+```conta
+Sorvete e afogamentos, em 8 dias inventados
+(90, 9) \ (90, 11) \ (110, 9) \ (110, 11) | dias quentes: sorvetes vendidos e resgates no mar
+(10, 1) \ (10, 3) \ (30, 1) \ (30, 3) | dias frios
+\bar{x} = 60 \qquad \bar{y} = 6 | as médias de todos
+r = \frac{1\,280}{\sqrt{13\,600 \cdot 136}} = \frac{1\,280}{1\,360} \approx 0,94 | juntando tudo: correlação forte
+10 - 10 - 10 + 10 = 0 | só os dias quentes, com médias 100 e 10: produtos somam zero
+r = 0 | com o calor fixo, um não diz nada sobre o outro
+```
+
 **4. Seleção.** Entre os atores famosos, talento e beleza parecem opostos. Não são: quem não tinha **nenhum** dos dois não ficou famoso e sumiu dos dados.
 
+```conta
+A seleção, com 400 pessoas
+100 + 100 + 100 + 100 | os dois dons, só talento, só beleza, nenhum: independentes
+\frac{100}{200} = 50\% \quad \text{e} \quad \frac{100}{200} = 50\% | talentosos entre os belos, e entre os não belos: igual
+400 - 100 = 300 | ficam famosos os que têm pelo menos um
+\frac{100}{200} = 50\% \quad \text{e} \quad \frac{100}{100} = 100\% | as mesmas contas entre os famosos: agora parecem opostos
+```
+
 **5. Acaso.** Compare 1000 séries entre si: são quase 500 mil pares. Muitos vão bater por sorte. O consumo de queijo acompanha as mortes por lençol enrolado, com $r = 0{,}95$.
+
+```conta
+Quantas coincidências esperar
+\frac{1\,000 \cdot 999}{2} = 499\,500 | pares de séries
+499\,500 \cdot \frac{1}{1\,000} \approx 500 | se um par em mil combina por sorte, são 500 “descobertas”
+```
 
 ## Um teste rápido
 
@@ -84,13 +108,17 @@ Qual o motivo mais provável?
 
 > [!resposta] Ver a resposta
 >
-> Causa comum: a idade.
+> **Causa comum: a idade.** Quem tem 10 anos tem o pé maior **e** lê melhor do que quem tem 6.
+>
+> Teste: compare só crianças de 8 anos. A correlação some.
 
 **2.** Cidades com mais polícia têm mais crimes.
 
 > [!resposta] Ver a resposta
 >
-> Causa invertida (e o tamanho da cidade).
+> **Causa invertida** (e o tamanho da cidade).
+>
+> Para tirar o tamanho, divida pela população: 500 crimes em 1 milhão de pessoas é metade da taxa de 100 crimes em 100 mil ($0{,}5$ contra 1 por mil).
 
 **3.** Quem toma café da manhã tem notas melhores.
 

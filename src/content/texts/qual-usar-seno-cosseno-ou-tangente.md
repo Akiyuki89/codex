@@ -60,39 +60,48 @@ A função que usa esses dois. Escreva a igualdade e isole a letra.
 
 Conheço a hipotenusa, quero o oposto: **seno**.
 
-$$
-\operatorname{sen} 50° = \frac{h}{15} \quad\Rightarrow\quad h = 15 \cdot 0,766 \approx 11,5 \text{ m}
-$$
+```conta
+Exemplo A, com o seno
+\operatorname{sen} 50° = \frac{h}{15} | oposto sobre hipotenusa
+h = 15 \cdot \operatorname{sen} 50° | multiplique os dois lados por 15
+h \approx 15 \cdot 0,766 \approx 11,5 | 11,5 m: menor que o cabo, faz sentido
+```
 
 **B. No mesmo cabo, a que distância da base ele está preso?**
 
 Conheço a hipotenusa, quero o adjacente: **cosseno**.
 
-$$
-\cos 50° = \frac{d}{15} \quad\Rightarrow\quad d = 15 \cdot 0,643 \approx 9,6 \text{ m}
-$$
+```conta
+Exemplo B, com o cosseno
+\cos 50° = \frac{d}{15} | adjacente sobre hipotenusa
+d = 15 \cdot \cos 50° \approx 15 \cdot 0,643 \approx 9,6 | multiplique por 15: 9,6 m
+11,5^2 + 9,6^2 \approx 224 \qquad 15^2 = 225 | os exemplos A e B juntos respeitam Pitágoras
+```
 
 **C. Um telhado avança 4 m e tem $35°$ de caimento. Quanto ele sobe?**
 
 Conheço o adjacente, quero o oposto: **tangente**.
 
-$$
-\tg 35° = \frac{h}{4} \quad\Rightarrow\quad h = 4 \cdot 0,700 \approx 2,8 \text{ m}
-$$
+```conta
+Exemplo C, com a tangente
+\tg 35° = \frac{h}{4} | oposto sobre adjacente
+h = 4 \cdot \tg 35° \approx 4 \cdot 0,700 | multiplique por 4
+h \approx 2,8 | o telhado sobe 2,8 m
+```
 
 ## Quando a letra fica embaixo
 
 **Uma rampa sobe 1,2 m com $6°$ de inclinação. Quanto ela mede?**
 
-$$
-\operatorname{sen} 6° = \frac{1,2}{c}
-$$
-
 O $c$ está embaixo. Ele e o seno **trocam de lugar**:
 
-$$
-c = \frac{1,2}{\operatorname{sen} 6°} \approx \frac{1,2}{0,1045} \approx 11,5 \text{ m}
-$$
+```conta
+Tirar a letra de baixo
+\operatorname{sen} 6° = \frac{1,2}{c} | oposto sobre hipotenusa
+c \cdot \operatorname{sen} 6° = 1,2 | multiplique os dois lados por $c$
+c = \frac{1,2}{\operatorname{sen} 6°} | divida pelo seno: a troca de lugar
+c \approx \frac{1,2}{0,1045} \approx 11,5 | 11,5 m de rampa
+```
 
 ## Quando falta o ângulo
 
@@ -136,16 +145,28 @@ Só com ângulos não dá: existem infinitos triângulos com os mesmos ângulos,
 
 > [!resposta] Ver a resposta
 >
-> Adjacente e hipotenusa: **cosseno**. $c = \frac{9}{\cos 30°} \approx 10,4$.
+> Conheço o adjacente, 9, e quero a hipotenusa: **cosseno**.
+>
+> $\cos 30° = \frac{9}{c}$, então $c = \frac{9}{\cos 30°}$.
+>
+> $c \approx \frac{9}{0,866} \approx$ **10,4**.
 
 **2.** Os catetos medem 5 e 5. Quanto medem os ângulos agudos?
 
 > [!resposta] Ver a resposta
 >
-> $\tg \theta = 1$, então $45°$ cada um.
+> Oposto e adjacente: $\tg\theta = \frac{5}{5} = 1$.
+>
+> O ângulo com tangente 1 é $45°$.
+>
+> O outro é $90° - 45° = 45°$: **$45°$ cada um**.
 
 **3.** Hipotenusa 26 e um cateto 10. Preciso de seno ou cosseno para achar o outro cateto?
 
 > [!resposta] Ver a resposta
 >
-> De nenhum. Com dois lados, use Pitágoras: $\sqrt{676 - 100} = 24$.
+> De **nenhum**. Com dois lados, use Pitágoras: $26^2 = 10^2 + x^2$.
+>
+> $x^2 = 676 - 100 = 576$.
+>
+> $x = \sqrt{576}$ = **24**.

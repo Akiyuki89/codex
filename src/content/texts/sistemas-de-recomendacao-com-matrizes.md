@@ -33,11 +33,11 @@ Na horizontal, “ação”; na vertical, “comédia”. A seta é a pessoa.
 
 ### 1. Ana com X
 
-$4 + 0,5 = 4,5$
+$2 \cdot 2 + 0,5 \cdot 1 = 4 + 0,5 = 4,5$
 
 ### 2. Ana com Y
 
-$0,8 + 1 = 1,8$
+$2 \cdot 0,4 + 0,5 \cdot 2 = 0,8 + 1 = 1,8$
 
 ### 3. Recomende
 
@@ -60,6 +60,20 @@ A multa $\lambda$ é a [regularização](/conceitos/regularizacao-de-minimos-qua
 ## Como resolver: um de cada vez
 
 Com $F$ parado, achar cada $\vec{p}_i$ é um [mínimos quadrados](/conceitos/minimos-quadrados) pequeno. Com $P$ parado, o mesmo para cada $\vec{f}_j$. Alterne:
+
+**O passo 2, com números.** Três filmes com jeitos $(1, 0)$, $(1, 1)$ e $(0, 2)$. Uma pessoa deu notas 4, 5 e 2. Qual é o gosto $(p, q)$ dela?
+
+```conta
+Achar o gosto de uma pessoa
+F = \begin{pmatrix} 1 & 0 \\ 1 & 1 \\ 0 & 2 \end{pmatrix}, \quad \vec{r} = \begin{pmatrix} 4 \\ 5 \\ 2 \end{pmatrix} | só os filmes que ela viu entram na conta
+F^TF = \begin{pmatrix} 2 & 1 \\ 1 & 5 \end{pmatrix}, \quad F^T\vec{r} = \begin{pmatrix} 9 \\ 9 \end{pmatrix} | $4 + 5 = 9$ e $5 + 2 \cdot 2 = 9$
+2p + q = 9, \quad p + 5q = 9 | as equações normais dos mínimos quadrados
+9q = 9 \Rightarrow q = 1 | duas vezes a segunda, menos a primeira
+p = 9 - 5 = 4 | de volta na segunda
+(1;\; 0,5):\; 4 \cdot 1 + 1 \cdot 0,5 = 4,5 | a nota prevista para um filme que ela **não** viu
+```
+
+Conferindo nos vistos: $4 \cdot 1 = 4$, $4 + 1 = 5$ e $1 \cdot 2 = 2$ ✓. Com mais filmes que incógnitas e gente de verdade, as notas não batem exatas, e a conta acha o gosto que erra menos.
 
 ### 1. Chute F
 
@@ -87,6 +101,15 @@ $$
 
 média geral, generosidade da pessoa, fama do filme, e **só então** a combinação. Essas três primeiras parcelas, sozinhas, já explicam boa parte.
 
+```conta
+Uma previsão completa
+\mu = 3,5 | a média de todas as notas do site
+b_i = +0,5 | esta pessoa costuma dar meio ponto a mais que a média
+c_j = -0,3 | este filme costuma receber um pouco menos
+\vec{p}_i \cdot \vec{f}_j = 0,6 | o gosto dela combina com o filme
+3,5 + 0,5 - 0,3 + 0,6 = 4,3 | a nota prevista
+```
+
 ## Os gêneros aparecem sozinhos
 
 Ninguém disse à conta o que é comédia. Mas, olhando os filmes nas pontas de cada direção de $F$, reconhecem-se temas. É o mesmo milagre das [palavras](/conceitos/palavras-como-vetores): o significado sai de quem anda com quem.
@@ -109,13 +132,15 @@ Ninguém disse à conta o que é comédia. Mas, olhando os filmes nas pontas de 
 
 > [!resposta] Ver a resposta
 >
-> $4,5$.
+> $1 \cdot 1,5 + 3 \cdot 1 = 1,5 + 3 =$ **$4,5$**.
 
 **2.** Um milhão de pessoas, 20 mil filmes, vetores de 50. Quantos números guardar?
 
 > [!resposta] Ver a resposta
 >
-> $1.020.000 \cdot 50 = 51$ milhões, em vez de 20 bilhões.
+> Linhas: $1.000.000 + 20.000 = 1.020.000$. Com 50 números cada, são **51 milhões**.
+>
+> A tabela cheia teria $1.000.000 \cdot 20.000 = 20$ bilhões.
 
 **3.** Dois filmes com vetores de cosseno $0,98$. O que fazer com isso?
 

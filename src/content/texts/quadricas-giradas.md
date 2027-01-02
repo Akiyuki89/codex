@@ -42,6 +42,16 @@ $(x - 1)^2 + 4(y + 2)^2 + (z - 2)^2 = -17 + 1 + 16 + 4$
 
 $= 4$: elipsoide de centro $(1, -2, 2)$ e semieixos $2, 1, 2$
 
+```conta
+Os passos 1 e 2, com o cuidado do 4
+x^2 - 2x = (x - 1)^2 - 1 | metade de 2 é 1
+4(y^2 + 4y) = 4\left[(y + 2)^2 - 4\right] | tire o 4 antes; metade de 4 é 2
+= 4(y + 2)^2 - 16 | o 4 de fora multiplica o que sai
+z^2 - 4z = (z - 2)^2 - 4 | metade de 4 é 2
+(x - 1)^2 + 4(y + 2)^2 + (z - 2)^2 = 4 | $-17 + 1 + 16 + 4 = 4$
+\frac{(x - 1)^2}{4} + \frac{(y + 2)^2}{1} + \frac{(z - 2)^2}{4} = 1 | divida por 4: semieixos 2, 1 e 2
+```
+
 ## Girada: autovalores
 
 **$2xy + 2xz + 2yz = 1$.** Só termos cruzados. Que bicho é esse?
@@ -65,6 +75,28 @@ um positivo e dois negativos: [hiperboloide](/conceitos/hiperboloides) de **duas
 ### 5. O eixo
 
 autovetor de 2: a diagonal $(1, 1, 1)$
+
+De onde vem cada autovalor? Um autovetor é uma seta que a matriz só estica. Teste três setas:
+
+```conta
+Achar e conferir os autovalores
+A(1, 1, 1) = (2, 2, 2) | cada linha soma duas casas: esticou 2 vezes
+A(1, -1, 0) = (-1, 1, 0) | virou ao contrário: autovalor $-1$
+A(1, 1, -2) = (-1, -1, 2) | também: autovalor $-1$
+2 - 1 - 1 = 0 | a soma bate com a diagonal de $A$, que é $0 + 0 + 0$
+```
+
+E por que os coeficientes novos são os autovalores?
+
+```conta
+A equação nos eixos novos
+\vec{x} = X\hat{e}_1 + Y\hat{e}_2 + Z\hat{e}_3 | os $\hat{e}$ são os autovetores, de tamanho 1, em ângulo reto
+A\vec{x} = 2X\hat{e}_1 - Y\hat{e}_2 - Z\hat{e}_3 | a matriz só estica cada um
+\vec{x} \cdot A\vec{x} = 2X^2 - Y^2 - Z^2 | os produtos cruzados são zero
+2X^2 - Y^2 - Z^2 = 1 | a equação sem termos misturados
+```
+
+Confira com um ponto: $(a, a, a)$ na equação original dá $6a^2 = 1$. Na nova, $X = a\sqrt{3}$, e $2 \cdot 3a^2 = 6a^2$. Igual.
 
 Como os dois últimos são iguais, ele é de **revolução** em torno dessa diagonal.
 
@@ -91,6 +123,16 @@ E os sinais não mudam, seja qual for a base escolhida: é a lei da inércia de 
 
 O centro é onde o [gradiente](/conceitos/gradiente-de-uma-funcao) é zero: $2A\vec{x} = -\vec{b}$. Um sistema linear. Se $\det A \neq 0$, há um centro. Se é zero, pode não haver, como no paraboloide, ou haver uma reta deles, como no cilindro.
 
+No exemplo que só precisava completar quadrados:
+
+```conta
+O centro pelo gradiente
+2x - 2 = 0 \;\Rightarrow\; x = 1 | derive $x^2 - 2x$
+8y + 16 = 0 \;\Rightarrow\; y = -2 | derive $4y^2 + 16y$
+2z - 4 = 0 \;\Rightarrow\; z = 2 | derive $z^2 - 4z$
+(1, -2, 2) | o mesmo centro, sem completar nada
+```
+
 > [!sim] Onde isso é diário
 >
 > A incerteza da posição de um satélite é um elipsoide torto. A [análise de componentes](/conceitos/pca) de dados acha os eixos da nuvem do mesmo jeito. E a tensão dentro de uma viga é uma quádrica: os autovetores são as direções em que ela racha.
@@ -101,11 +143,19 @@ O centro é onde o [gradiente](/conceitos/gradiente-de-uma-funcao) é zero: $2A\
 
 > [!resposta] Ver a resposta
 >
-> Esfera de centro $(0, 0, 3)$ e raio 3.
+> $z^2 - 6z = (z - 3)^2 - 9$.
+>
+> $x^2 + y^2 + (z - 3)^2 = 9$.
+>
+> **Esfera** de centro $(0, 0, 3)$ e raio 3.
 
 **2.** $xy = 1$, no espaço?
 
 > [!resposta] Ver a resposta
+>
+> A matriz tem $\frac{1}{2}$ nas duas casas do $xy$, e zero no resto.
+>
+> $(1, 1, 0) \to \frac{1}{2}(1, 1, 0)$; $(1, -1, 0) \to -\frac{1}{2}(1, -1, 0)$; $(0, 0, 1) \to \vec{0}$.
 >
 > Autovalores $\pm\frac{1}{2}$ e $0$: cilindro **hiperbólico**.
 
@@ -113,4 +163,8 @@ O centro é onde o [gradiente](/conceitos/gradiente-de-uma-funcao) é zero: $2A\
 
 > [!resposta] Ver a resposta
 >
-> $\sqrt{5}, \sqrt{5}, \sqrt{3}$.
+> $3X^2 + 3Y^2 + 5Z^2 = 15$.
+>
+> Divida por 15: $\frac{X^2}{5} + \frac{Y^2}{5} + \frac{Z^2}{3} = 1$.
+>
+> Semieixos $\sqrt{5}, \sqrt{5}, \sqrt{3}$.

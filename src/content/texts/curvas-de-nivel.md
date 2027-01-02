@@ -52,6 +52,24 @@ $k = 1, 4, 9$
 
 $k = 0$ é só um ponto: o fundo
 
+Como saber o tamanho de cada elipse? Veja onde ela corta cada eixo:
+
+```conta
+A curva de nível $k = 4$
+x^2 + 4y^2 = 4 | iguale a função à altura 4
+y = 0: \; x^2 = 4 \Rightarrow x = \pm 2 | no eixo $x$ não há $y$: sobra um quadrado, tire a raiz
+x = 0: \; 4y^2 = 4 \Rightarrow y = \pm 1 | no eixo $y$: divida por 4 e tire a raiz
+\frac{x^2}{4} + \frac{y^2}{1} = 1 | divida tudo por 4: a equação da elipse, de semieixos 2 e 1
+```
+
+```conta
+O mesmo para qualquer altura $k > 0$
+y = 0 \Rightarrow x = \pm\sqrt{k} | 1, 2 e 3 para $k = 1, 4, 9$
+4y^2 = k \Rightarrow y = \pm\frac{\sqrt{k}}{2} | 0,5, 1 e 1,5: sempre a metade
+```
+
+Confira com um ponto que não está em eixo nenhum. Em $(1, 1)$, $f = 1 + 4 = 5$: fica entre a linha 4 e a linha 9, como no desenho.
+
 ```figura
 titulo: Elipses: a subida é mais forte na vertical
 plano: -4 4 -2.4 2.4
@@ -116,22 +134,43 @@ Duas perguntas sobre um mapa de trilha. **Que caminho a água da chuva faz?** O 
 
 Essa perpendicularidade não é acaso. Ela tem nome, [gradiente](/conceitos/gradiente-de-uma-funcao), e é o fato mais importante do Cálculo 3. Com ela, um mapa plano, sem nenhuma altura escrita em 3D, já diz para que lado a chuva corre em cada ponto.
 
+Com números, no mapa de $x^2 + 4y^2$: de $(1, 1)$, ande um passo de $0,01$ em três direções e veja a altura, que era 5.
+
+```conta
+Para onde a altura muda mais
+(1,01;\ 1): \; 1,0201 + 4 = 5,0201 | passo para a direita: subiu 0,02
+(1;\ 1,01): \; 1 + 4,0804 = 5,0804 | passo para cima: subiu 0,08, quatro vezes mais
+(1,0097;\ 0,9976): \; 1,0195 + 3,9808 = 5,0003 | passo ao longo da linha: quase não mudou
+```
+
+O passo que anda na linha foi $(0,0097;\ -0,0024)$. Ele é perpendicular à seta $(2, 8)$, que aponta a subida mais forte: $2 \cdot 0,0097 + 8 \cdot (-0,0024) = 0,0194 - 0,0192$, praticamente zero.
+
 ## Treine
 
 **1.** Que forma têm as curvas de nível de $f(x, y) = x + y$?
 
 > [!resposta] Ver a resposta
 >
-> Retas paralelas, $x + y = k$. O gráfico é um plano inclinado.
+> Iguale à altura: $x + y = k$, ou $y = k - x$.
+>
+> Para $k = 0$, 1 e 2: $y = -x$, $y = 1 - x$, $y = 2 - x$. Todas têm inclinação $-1$.
+>
+> São **retas paralelas**. O gráfico é um plano inclinado.
 
 **2.** E as de $f(x, y) = xy$?
 
 > [!resposta] Ver a resposta
 >
-> Hipérboles. Para $k = 0$, os dois eixos, que se cruzam na origem.
+> $xy = k$ vira $y = \frac{k}{x}$: **hipérboles**. Para $k = 2$, passam por $(1, 2)$ e $(2, 1)$.
+>
+> Para $k = 0$, o produto só zera se $x = 0$ ou $y = 0$: são **os dois eixos**, que se cruzam na origem.
 
 **3.** Em que curva de nível de $x^2 - y$ está o ponto $(3, 5)$?
 
 > [!resposta] Ver a resposta
 >
-> $k = 9 - 5 = 4$: a parábola $y = x^2 - 4$.
+> A altura no ponto: $k = 3^2 - 5 = 9 - 5 = 4$.
+>
+> A curva é $x^2 - y = 4$. Isole o $y$: **$y = x^2 - 4$**, uma parábola.
+>
+> Confira: $3^2 - 4 = 5$, o ponto está nela.

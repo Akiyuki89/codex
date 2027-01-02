@@ -46,6 +46,15 @@ nenhum outro vértice no triângulo $ABC$
 
 Está provado que todo polígono com mais de 3 lados tem **pelo menos duas** orelhas. O método nunca trava.
 
+```conta
+Por que são $n - 2$ triângulos
+n \to n - 1 | cada orelha cortada tira **um** vértice e dá **um** triângulo
+n \to n - 1 \to \cdots \to 3 | pare quando sobrar um triângulo
+n - 3 \text{ cortes} | para descer de $n$ a 3
+(n - 3) + 1 = n - 2 | os cortados, mais o que sobrou
+n = 7: \quad 4 + 1 = 5 | um heptágono dá cinco triângulos
+```
+
 > [!nao] Só a primeira condição não basta
 >
 > Em uma forma de ferradura, a ponta pode “cortar” por cima de outro pedaço do polígono. O segundo teste é o que evita.
@@ -64,11 +73,28 @@ $$
 
 mesmo torto. A fórmula da escola só vale porque todo polígono se triangula.
 
+```conta
+Com um L de seis lados
+(6 - 2) \cdot 180° = 720° | a soma prevista
+5 \cdot 90° = 450° | os cinco cantos comuns do L
+1 \cdot 270° = 270° | o canto que entra, medido por dentro
+450° + 270° = 720° | **igual**
+```
+
 ## Vigiar o museu
 
 **Quantas câmeras fixas, que enxergam em todas as direções, bastam para ver um salão de $n$ paredes?** A resposta: $\left\lfloor \frac{n}{3} \right\rfloor$.
 
 A prova é uma joia. Triangule. Pinte os cantos com **três cores**, de modo que cada triângulo tenha as três (sempre dá). Escolha a cor que apareceu **menos**: no máximo um terço dos cantos. Câmeras neles veem todos os triângulos. Fim.
+
+```conta
+A conta da cor mais rara
+a + b + c = n | quantos cantos de cada cor
+\text{se as três fossem maiores que } \tfrac{n}{3} | suponha o contrário
+a + b + c > \tfrac{n}{3} + \tfrac{n}{3} + \tfrac{n}{3} = n | passaria do total: impossível
+\text{a menor} \leq \tfrac{n}{3} | e, como é número inteiro, $\left\lfloor \frac{n}{3} \right\rfloor$
+n = 12: \quad \tfrac{12}{3} = 4 | quatro câmeras
+```
 
 **Salão de 12 paredes:** 4 câmeras bastam. Alguns salões em forma de pente precisam mesmo das 4.
 
@@ -90,11 +116,15 @@ Três pontos estão **sempre** em um plano. Quatro, nem sempre. Um triângulo n�
 
 > [!resposta] Ver a resposta
 >
-> $13$.
+> $n - 2 = 15 - 2 = 13$.
+>
+> São 12 orelhas cortadas e o triângulo que sobra.
 
 **2.** Soma dos ângulos internos de um heptágono qualquer.
 
 > [!resposta] Ver a resposta
+>
+> Heptágono: $n = 7$, que dá $7 - 2 = 5$ triângulos.
 >
 > $5 \cdot 180° = 900°$.
 
@@ -102,4 +132,6 @@ Três pontos estão **sempre** em um plano. Quatro, nem sempre. Um triângulo n�
 
 > [!resposta] Ver a resposta
 >
-> $6$.
+> $\frac{20}{3} \approx 6,67$.
+>
+> Arredonde para **baixo**: $6$.

@@ -45,6 +45,13 @@ Volte aos sinais: Leibniz
 | $\sum \frac{\operatorname{sen} n}{n^2}$ | converge | absoluta |
 | $\sum (-1)^n$ | diverge | diverge |
 
+```conta
+Três linhas da tabela, com a conta
+\left\lvert \frac{(-1)^n}{n^2} \right\rvert = \frac{1}{n^2} | o módulo apaga o sinal: série p com $p = 2$, converge. **Absoluta**
+\left\lvert \frac{(-1)^n}{n} \right\rvert = \frac{1}{n} | harmônica: diverge. Mas, com os sinais, $\frac{1}{n}$ desce até 0: Leibniz. **Condicional**
+\left\lvert \frac{\sen n}{n^2} \right\rvert \le \frac{1}{n^2} | o seno nunca passa de 1: presa embaixo de uma que converge. **Absoluta**
+```
+
 ## Absoluta implica convergente
 
 $$
@@ -52,6 +59,16 @@ $$
 $$
 
 A razão: os sinais só podem **ajudar**. Se a soma é finita com todos remando para o mesmo lado, é finita com alguns remando contra.
+
+```conta
+A prova
+0 \le a_n + \lvert a_n \rvert \le 2\lvert a_n \rvert | se $a_n$ é positivo, dá o dobro; se é negativo, dá zero
+\sum \big(a_n + \lvert a_n \rvert\big) \text{ converge} | comparação: termos positivos, presos embaixo de $2\sum \lvert a_n \rvert$
+a_n = \big(a_n + \lvert a_n \rvert\big) - \lvert a_n \rvert | some e tire o módulo
+\sum a_n \text{ converge} | diferença de duas séries que convergem
+```
+
+Com números: $\sum \frac{1}{n^2} = 1,645$. Com sinais trocados, $1 - \frac{1}{4} + \frac{1}{9} - \ldots = 0,822$. Menor, e finita.
 
 > [!sim] Para que serve
 >
@@ -71,7 +88,14 @@ $$
 
 **Metade.** Nenhum termo a mais, nenhum a menos.
 
-Para ver por quê, junte cada positivo com o primeiro negativo do grupo: $1 - \frac{1}{2} = \frac{1}{2}$, $\frac{1}{3} - \frac{1}{6} = \frac{1}{6}$. Sobra $\frac{1}{2} - \frac{1}{4} + \frac{1}{6} - \frac{1}{8} + \ldots$, que é a série original com **metade** de cada termo.
+```conta
+Por que dá metade
+\left(1 - \frac{1}{2}\right) - \frac{1}{4} + \left(\frac{1}{3} - \frac{1}{6}\right) - \frac{1}{8} + \ldots | junte cada positivo com o primeiro negativo do grupo
+1 - \frac{1}{2} = \frac{1}{2} \qquad \frac{1}{3} - \frac{1}{6} = \frac{1}{6} | cada parêntese vira um termo só
+= \frac{1}{2} - \frac{1}{4} + \frac{1}{6} - \frac{1}{8} + \ldots | reescreva
+= \frac{1}{2}\left(1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \ldots\right) | ponha $\frac{1}{2}$ em evidência: é a série original
+= \frac{1}{2}\ln 2 \approx 0,347 | **metade** do valor
+```
 
 Nas absolutamente convergentes, isso nunca acontece: qualquer ordem dá o mesmo.
 
@@ -79,7 +103,17 @@ Nas absolutamente convergentes, isso nunca acontece: qualquer ordem dá o mesmo.
 
 **Bernhard Riemann** provou algo mais chocante. Se a série converge **condicionalmente**, você pode reordenar os termos para que ela dê **qualquer número**: 7, $-\pi$, um milhão, ou até divergir.
 
-O método é infantil. Quer 7? Some positivos até passar de 7. Então some negativos até voltar para baixo. Positivos de novo. Nunca faltam: separados, os positivos somam infinito, e os negativos também. E, como os termos encolhem até zero, os exageros também encolhem. Você oscila em torno de 7 e pousa nele.
+O método é infantil. Quer 7? Some positivos até passar de 7. Então some negativos até voltar para baixo. Positivos de novo.
+
+```conta
+Fabricar 1,5 com a harmônica alternada
+1 + \frac{1}{3} + \frac{1}{5} = 1,533 | some positivos até passar de 1,5
+1,533 - \frac{1}{2} = 1,033 | um negativo: ficou abaixo
+1,033 + \frac{1}{7} + \frac{1}{9} + \frac{1}{11} + \frac{1}{13} + \frac{1}{15} = 1,522 | positivos de novo, até passar
+1,522 - \frac{1}{4} = 1,272 | outro negativo. Continue para sempre: os exageros encolhem
+```
+
+Nunca faltam termos: separados, os positivos somam infinito, e os negativos também. E, como os termos encolhem até zero, os exageros também encolhem. Você oscila em torno de 7 e pousa nele.
 
 A mesma lista de números “soma” o que se desejar. É por isso que físicos e engenheiros conferem a convergência absoluta antes de reorganizar uma soma infinita. E ela dá a dimensão exata da palavra **condicional**: o valor existe sob a *condição* de ninguém mexer na fila.
 
@@ -91,16 +125,24 @@ Classifique.
 
 > [!resposta] Ver a resposta
 >
-> Absoluta: menor que $\frac{1}{n^3}$.
+> Com módulo: $\frac{1}{n^3 + 1} < \frac{1}{n^3}$, e $p = 3$ converge.
+>
+> Presa embaixo de uma convergente: **absoluta**.
 
 **2.** $\sum \frac{(-1)^n}{2n + 1}$
 
 > [!resposta] Ver a resposta
 >
-> Condicional: módulo como a harmônica, e Leibniz se aplica.
+> Com módulo: $\frac{1}{2n + 1} \div \frac{1}{n} = \frac{n}{2n + 1} \to \frac{1}{2}$. Mesmo destino da harmônica: diverge.
+>
+> Com sinais: $\frac{1}{2n + 1}$ diminui e vai a zero, e Leibniz garante que converge.
+>
+> É **condicional**.
 
 **3.** $\sum \frac{(-3)^n}{4^n}$
 
 > [!resposta] Ver a resposta
 >
-> Absoluta: geométrica de razão $\frac{3}{4}$, no módulo.
+> Com módulo: $\frac{3^n}{4^n} = \left(\frac{3}{4}\right)^n$, geométrica com razão menor que 1.
+>
+> Converge até sem os sinais: **absoluta**.

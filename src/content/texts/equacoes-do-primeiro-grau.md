@@ -35,9 +35,13 @@ texto neutro: 6 6 | x = 4
 
 A única regra: **a mesma conta dos dois lados**.
 
-$$
-\begin{aligned} 2x + 3 &= 11 \\ 2x + 3 \erro{{}-3} &= 11 \erro{{}-3} \\ 2x &= 8 \\ \frac{2x}{\lilas{2}} &= \frac{8}{\lilas{2}} \\ x &= 4 \end{aligned}
-$$
+```conta
+Resolver $2x + 3 = 11$
+2x + 3 \erro{{}- 3} = 11 \erro{{}- 3} | tire 3 **dos dois** lados, para apagar o $+3$
+2x = 8 | faça as contas
+\frac{2x}{\lilas{2}} = \frac{8}{\lilas{2}} | divida os dois lados por 2, para apagar o “vezes 2”
+x = 4 | o $x$ ficou sozinho
+```
 
 Confira colocando o 4 no lugar do $x$: $2 \cdot 4 + 3 = 11$. Certo.
 
@@ -55,23 +59,38 @@ Em $2x + 3$, o $x$ foi multiplicado por 2 e depois somou 3. Então tire o 3 prim
 
 Junte os $x$ em um lado e os números no outro:
 
-$$
-\begin{aligned} 5x - 4 &= 2x + 11 \\ 5x - 2x &= 11 + 4 \\ 3x &= 15 \\ x &= 5 \end{aligned}
-$$
+```conta
+Resolver $5x - 4 = 2x + 11$
+5x - 4 - 2x = 11 | tire $2x$ dos dois lados
+3x - 4 = 11 | $5x - 2x = 3x$
+3x = 11 + 4 = 15 | some 4 dos dois lados
+x = 5 | divida por 3
+5 \cdot 5 - 4 = 21 \quad 2 \cdot 5 + 11 = 21 | prova: os dois lados dão 21
+```
 
 ## Com parênteses e frações
 
 Parênteses: abra primeiro.
 
-$$
-3(x - 2) = x + 8 \;\Rightarrow\; 3x - 6 = x + 8 \;\Rightarrow\; 2x = 14 \;\Rightarrow\; x = 7
-$$
+```conta
+Resolver $3(x - 2) = x + 8$
+3x - 6 = x + 8 | o 3 multiplica os dois de dentro
+2x - 6 = 8 | tire $x$ dos dois lados
+2x = 14 | some 6
+x = 7 | divida por 2
+3(7 - 2) = 15 \quad 7 + 8 = 15 | prova
+```
 
 Frações: multiplique **tudo** por um número que elimine os denominadores. Em $\frac{x}{2} + \frac{x}{3} = 10$, sirva-se do 6:
 
-$$
-\lilas{6} \cdot \frac{x}{2} + \lilas{6} \cdot \frac{x}{3} = \lilas{6} \cdot 10 \;\Rightarrow\; 3x + 2x = 60 \;\Rightarrow\; x = 12
-$$
+```conta
+Resolver $\frac{x}{2} + \frac{x}{3} = 10$
+\lilas{6} \cdot \frac{x}{2} + \lilas{6} \cdot \frac{x}{3} = \lilas{6} \cdot 10 | o 6 é múltiplo de 2 e de 3
+3x + 2x = 60 | $\frac{6}{2} = 3$ e $\frac{6}{3} = 2$: sumiram os denominadores
+5x = 60 | junte
+x = 12 | divida por 5
+\frac{12}{2} + \frac{12}{3} = 6 + 4 = 10 | prova
+```
 
 ## Da história para a equação
 
@@ -110,17 +129,28 @@ E se o $x$ sumir no meio da conta?
 | $0 = 5$ | **nenhuma** solução | $2x + 5 = 2x$ |
 | $0 = 0$ | **qualquer** número serve | $2(x + 1) = 2x + 2$ |
 
+```conta
+As duas contas da tabela
+2x + 5 = 2x \Rightarrow 5 = 0 | tire $2x$ dos dois lados: uma mentira, seja qual for o $x$
+2(x + 1) = 2x + 2 \Rightarrow 2x + 2 = 2x + 2 | abra o parêntese: os lados são idênticos
+0 = 0 | tire tudo: uma verdade, seja qual for o $x$
+```
+
 No primeiro caso, a balança nunca equilibra. No segundo, os dois pratos têm a mesma coisa escrita de dois jeitos.
 
 ## Indo mais fundo: isolar uma letra em uma fórmula
 
 A temperatura em Fahrenheit é $F = \frac{9}{5}C + 32$. Para achar o Celsius, trate o $C$ como o $x$ da história:
 
-$$
-F - 32 = \frac{9}{5}C \quad\Rightarrow\quad C = \frac{5}{9}(F - 32)
-$$
+```conta
+Isolar o $C$
+F - 32 = \frac{9}{5}C | tire 32 dos dois lados
+5(F - 32) = 9C | multiplique por 5
+C = \frac{5}{9}(F - 32) | divida por 9
+C = \frac{5}{9}(98,6 - 32) = \frac{5 \cdot 66,6}{9} = \frac{333}{9} = 37 | com $F = 98,6$: a temperatura do corpo
+```
 
-Com $F = 98,6$, sai $C = 37$. Quem isola uma letra qualquer não precisa decorar cada fórmula em três versões.
+Quem isola uma letra qualquer não precisa decorar cada fórmula em três versões.
 
 ## Treine
 
@@ -128,16 +158,30 @@ Com $F = 98,6$, sai $C = 37$. Quem isola uma letra qualquer não precisa decorar
 
 > [!resposta] Ver a resposta
 >
-> $3x = 15$, então $x = 5$. Confira: $26 = 26$.
+> Tire $4x$ dos dois lados: $3x - 9 = 6$.
+>
+> Some 9: $3x = 15$. Divida por 3: **$x = 5$**.
+>
+> Prova: $7 \cdot 5 - 9 = 26$ e $4 \cdot 5 + 6 = 26$.
 
 **2.** Ana tem o triplo da idade de Bia. Juntas, têm 48 anos. Qual é a idade de cada uma?
 
 > [!resposta] Ver a resposta
 >
-> Bia tem $x$ e Ana, $3x$. $4x = 48$, então $x = 12$. Bia tem **12** e Ana, **36**.
+> Bia tem $x$ e Ana, $3x$.
+>
+> $x + 3x = 48$, então $4x = 48$ e $x = 12$.
+>
+> Bia tem **12** e Ana, $3 \cdot 12 =$ **36**. Prova: $12 + 36 = 48$.
 
 **3.** Resolva $\dfrac{x + 1}{3} = \dfrac{x - 2}{2}$.
 
 > [!resposta] Ver a resposta
 >
-> Multiplique cruzado: $2(x + 1) = 3(x - 2)$. Então $2x + 2 = 3x - 6$ e $x = 8$. Confira: os dois lados dão 3.
+> Multiplique cruzado: $2(x + 1) = 3(x - 2)$.
+>
+> Abra: $2x + 2 = 3x - 6$.
+>
+> Tire $2x$ e some 6: $8 = x$, ou seja, **$x = 8$**.
+>
+> Prova: $\frac{9}{3} = 3$ e $\frac{6}{2} = 3$.

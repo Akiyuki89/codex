@@ -106,16 +106,32 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $(5, 3)$.
+> $f_x = 2x + 3y = 2 + 3 = 5$.
+>
+> $f_y = 3x = 3$.
+>
+> **$(5, 3)$**.
 
 **2.** Classifique $(0, 0)$ em $x^2 - y^2$.
 
 > [!resposta] Ver a resposta
 >
-> $D = -4$: sela.
+> $f_{xx} = 2$, $f_{yy} = -2$ e $f_{xy} = 0$.
+>
+> $D = 2 \cdot (-2) - 0^2 = -4$.
+>
+> Negativo: **sela**.
 
 **3.** $\iint e^{x^2 + y^2}\, dA$ no disco de raio 1.
 
 > [!resposta] Ver a resposta
 >
-> $2\pi\int_0^1 e^{r^2} r\, dr = \pi(e - 1)$.
+> Em polares, $e^{r^2}$, com o $r$ da área: $\int_0^1 e^{r^2} r\, dr$.
+>
+> Com $u = r^2$ e $r\, dr = \frac{du}{2}$:
+>
+> $$
+> \frac{1}{2}\int_0^1 e^u\, du = \frac{e - 1}{2}
+> $$
+>
+> Vezes $2\pi$: **$\pi(e - 1)$**, perto de 5,4.

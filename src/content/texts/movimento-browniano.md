@@ -168,7 +168,17 @@ segmento verde: 0.98438 0.625 1 0.5
 
 ## Como nasce do passeio
 
-Faça $n$ passos em um tempo $t$, cada um de tamanho $\sqrt{\frac{t}{n}}$. A variância é $n \cdot \frac{t}{n} = t$, seja qual for $n$. Aumente $n$ sem parar: pelo [teorema central do limite](/conceitos/teorema-central-do-limite), a posição vira normal com variância $t$.
+Faça $n$ passos em um tempo $t$, cada um de tamanho $\sqrt{\frac{t}{n}}$.
+
+```conta
+O tamanho certo do passo
+\text{passo} = \pm\sqrt{\tfrac{t}{n}} | para um lado ou para o outro, com chance $\frac{1}{2}$
+\text{Var}(\text{um passo}) = \left(\sqrt{\tfrac{t}{n}}\right)^2 = \frac{t}{n} | a média é zero: sobra o quadrado do passo
+\text{Var}(\text{posição}) = n \cdot \frac{t}{n} = t | $n$ passos independentes; o $n$ cancela
+\text{passo} = \pm\tfrac{t}{n}: \quad n \cdot \tfrac{t^2}{n^2} = \tfrac{t^2}{n} \to 0 | se o passo encolhesse mais depressa, tudo pararia
+```
+
+Aumente $n$ sem parar: pelo [teorema central do limite](/conceitos/teorema-central-do-limite), a posição vira normal com variância $t$.
 
 O tamanho do passo tem de encolher com a **raiz**. Se encolhesse mais depressa, tudo pararia. Mais devagar, explodiria.
 
@@ -187,6 +197,14 @@ $3\sqrt{100} = 30$ µm
 ### 3. Chance de estar a mais de 60 µm
 
 2 desvios: cerca de 5%
+
+```conta
+As contas da partícula
+\text{Var} = \sigma^2 \cdot t = 9 \cdot 100 = 900 | a variância cresce com o tempo
+\sqrt{900} = 30 | o desvio depois de 100 s
+z = \frac{60}{30} = 2 | 60 µm são 2 desvios
+2 \cdot (1 - 0,977) \approx 0,046 | os dois lados da curva: perto de 5%
+```
 
 Em 100 vezes mais tempo, foi só 10 vezes mais longe. É por isso que o cheiro do café demora a atravessar a sala, e que as células precisam ser **pequenas**: dentro delas, a comida chega por difusão.
 
@@ -207,6 +225,15 @@ A densidade da posição obedece à **equação do calor**, uma [equação difer
 $$
 \frac{\partial p}{\partial t} = \frac{1}{2}\frac{\partial^2 p}{\partial x^2}
 $$
+
+```conta
+Conferir com a normal de variância $t$
+p = \frac{1}{\sqrt{2\pi t}}\,e^{-x^2/(2t)} | a densidade da posição no instante $t$
+\frac{\partial p}{\partial t} = p\left(-\frac{1}{2t} + \frac{x^2}{2t^2}\right) | derive em $t$: a raiz e o expoente dependem dele
+\frac{\partial p}{\partial x} = -\frac{x}{t}\,p | derive em $x$: a derivada do expoente é $-\frac{x}{t}$
+\frac{\partial^2 p}{\partial x^2} = p\left(-\frac{1}{t} + \frac{x^2}{t^2}\right) | derive de novo, com a regra do produto
+\frac{1}{2}\frac{\partial^2 p}{\partial x^2} = \frac{\partial p}{\partial t} | metade da quarta linha é a segunda
+```
 
 Uma multidão de partículas ao acaso se comporta, junta, com a regularidade do calor em uma barra de ferro.
 
@@ -230,16 +257,32 @@ Assim o preço nunca fica negativo e tem distribuição [log-normal](/conceitos/
 
 > [!resposta] Ver a resposta
 >
-> 5.
+> A variância é a duração do intervalo:
+>
+> $$
+> 9 - 4 = 5
+> $$
 
 **2.** Chance de $B(4) > 2$?
 
 > [!resposta] Ver a resposta
 >
-> O desvio é 2, $z = 1$: 15,9%.
+> Variância 4, desvio $\sqrt{4} = 2$.
+>
+> $$
+> z = \frac{2 - 0}{2} = 1
+> $$
+>
+> $1 - \Phi(1) = 1 - 0{,}841$ = **15,9%**.
 
 **3.** Em quanto tempo o desvio triplica?
 
 > [!resposta] Ver a resposta
 >
-> Em 9 vezes o tempo.
+> Queremos $\sqrt{kt} = 3\sqrt{t}$.
+>
+> $$
+> \sqrt{k} = 3 \quad\Rightarrow\quad k = 9
+> $$
+>
+> **Em 9 vezes o tempo.**

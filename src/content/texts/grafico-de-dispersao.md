@@ -139,6 +139,15 @@ Cinco alunos, horas de estudo e nota:
 | --- | --- | --- | --- | --- | --- |
 | Nota $y$ | 3 | 5 | 4 | 8 | 10 |
 
+```conta
+Medir a subida sem desenhar
+\bar{x} = \frac{1 + 2 + 3 + 4 + 5}{5} = 3 | a média das horas
+\bar{y} = \frac{3 + 5 + 4 + 8 + 10}{5} = \frac{30}{5} = 6 | a média das notas
+(1, 3) \ \text{ e } \ (2, 5) | abaixo nas duas: canto de baixo, à esquerda
+(4, 8) \ \text{ e } \ (5, 10) | acima nas duas: canto de cima, à direita
+4 \text{ de } 5 | pontos nos cantos que sobem, e nenhum nos que descem: direção positiva
+```
+
 A nuvem sobe, em forma parecida com reta, e é forte, com o aluno de 3 horas um pouco abaixo. Nos próximos tópicos, esses cinco pontos ganham uma [correlação](/conceitos/correlacao-de-pearson), uma [reta](/conceitos/reta-de-regressao) e uma [medida de qualidade](/conceitos/coeficiente-de-determinacao).
 
 ## Quem vai em qual eixo
@@ -157,6 +166,14 @@ No $x$, o que vem antes, o que você controla ou a causa suspeita (horas de estu
 >
 > Se tudo se amontoa em um canto (população e renda de cidades), use escala logarítmica nos dois eixos. Uma bagunça às vezes vira uma [reta](/conceitos/ajustar-outras-curvas).
 
+```conta
+O logaritmo endireita a nuvem
+(1, 1) \quad (10, 100) \quad (100, 10\,000) | três cidades inventadas: os dois primeiros pontos ficam colados
+\log_{10} 1 = 0 \quad \log_{10} 10 = 1 \quad \log_{10} 100 = 2 | logaritmo dos $x$
+\log_{10} 100 = 2 \qquad \log_{10} 10\,000 = 4 | logaritmo dos $y$ (o primeiro é 0)
+(0, 0) \quad (1, 2) \quad (2, 4) | os novos pontos: uma reta, subindo 2 a cada passo
+```
+
 ## Treine
 
 Que direção você espera?
@@ -165,7 +182,13 @@ Que direção você espera?
 
 > [!resposta] Ver a resposta
 >
-> Negativa.
+> **Negativa.** Um carro de 2 anos por R\$ 80 mil e um de 10 anos por R\$ 30 mil:
+>
+> $$
+> \frac{30 - 80}{10 - 2} = -6{,}25
+> $$
+>
+> O preço cai, uns R\$ 6 mil por ano.
 
 **2.** Tamanho do sapato e nota em história, entre adultos.
 

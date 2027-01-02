@@ -128,6 +128,15 @@ por exemplo: se for 4, ponha 5; se não for, ponha 4
 
 ele difere do 1º no 1º dígito, do 2º no 2º, do $n$-ésimo no $n$-ésimo
 
+```conta
+Com a lista da figura, e a regra do passo 3
+0{,}\verde{5}108… | o 1º dígito do 1º é 5: não é 4, então ponha **4**
+0{,}3\verde{3}33… | o 2º dígito do 2º é 3: ponha **4**
+0{,}14\verde{1}5… | o 3º dígito do 3º é 1: ponha **4**
+0{,}718\verde{2}… | o 4º dígito do 4º é 2: ponha **4**
+0,4444… | difere do 1º na 1ª casa, do 2º na 2ª, do 3º na 3ª, do 4º na 4ª
+```
+
 Ele não é **nenhum** da lista. Mas a lista tinha todos. Contradição. $\blacksquare$
 
 > [!nao] Por que 4 e 5?
@@ -152,6 +161,15 @@ $$
 
 Se $D = f(d)$, pergunte: $d \in D$? Se sim, não. Se não, sim. É a mesma pegadinha do [barbeiro](/conceitos/paradoxo-de-russell), agora do lado do bem.
 
+```conta
+Em um conjunto pequeno: $A = \{1, 2, 3\}$
+f(1) = \{2\}, \quad f(2) = \{1, 2\}, \quad f(3) = \varnothing | uma tentativa qualquer de casar
+1 \notin f(1) | então 1 entra em $D$
+2 \in f(2) | então 2 fica fora de $D$
+3 \notin f(3) | então 3 entra
+D = \{1, 3\} | não é $f(1)$, nem $f(2)$, nem $f(3)$: **ficou de fora**
+```
+
 Então $\mathcal{P}(\mathbb{N})$ é maior que $\mathbb{N}$, $\mathcal{P}(\mathcal{P}(\mathbb{N}))$ é maior ainda… **Não há um infinito que seja o maior.**
 
 > [!sim] O que isso diz dos computadores
@@ -164,13 +182,19 @@ Então $\mathcal{P}(\mathbb{N})$ é maior que $\mathbb{N}$, $\mathcal{P}(\mathca
 
 > [!resposta] Ver a resposta
 >
-> Diagonal 1 e 4: **0,45…**
+> 1º dígito do 1º número: 1, vira 4.
+>
+> 2º dígito do 2º número: 4, vira 5.
+>
+> O novo começa com **0,45…**
 
 **2.** Os irracionais são enumeráveis?
 
 > [!resposta] Ver a resposta
 >
-> **Não**: se fossem, juntos com $\mathbb{Q}$ dariam um $\mathbb{R}$ enumerável.
+> Suponha que sim. $\mathbb{Q}$ também é. Alternando um de cada lista, teríamos uma lista de todos os reais.
+>
+> Mas ela não existe. Logo, **não** são enumeráveis.
 
 **3.** Por que o argumento não prova que $\mathbb{Q}$ é não enumerável?
 

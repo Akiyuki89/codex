@@ -53,7 +53,22 @@ O teste: **existe algo no meio?** Entre 1,70 m e 1,71 m cabe 1,705 m, então alt
 
 Em uma festa com 5 pessoas, todas se cumprimentam uma vez. Quantos apertos de mão?
 
-Cada uma cumprimenta 4. Isso daria $5 \cdot 4 = 20$, mas cada aperto foi contado pelas duas pessoas. São $\frac{20}{2} = 10$.
+```conta
+Contar os apertos de mão
+4 | quantas pessoas cada uma cumprimenta: todas menos ela mesma
+5 \cdot 4 = 20 | cinco pessoas, quatro apertos cada
+\frac{20}{2} = 10 | cada aperto foi contado **duas** vezes, uma por pessoa
+```
+
+```conta
+Conferindo por outro caminho
+4 | a primeira pessoa cumprimenta as outras quatro
+3 | a segunda já cumprimentou a primeira: faltam três
+2, \quad 1, \quad 0 | a terceira, a quarta e a quinta
+4 + 3 + 2 + 1 + 0 = 10 | deu o mesmo número
+```
+
+Com $n$ pessoas, a primeira conta vira $\frac{n(n - 1)}{2}$. Repare que não existe “7,5 apertos de mão”: a resposta é sempre um número inteiro.
 
 Você acabou de contar as ligações de um [grafo](/conceitos/o-que-e-um-grafo).
 
@@ -75,4 +90,6 @@ Você acabou de contar as ligações de um [grafo](/conceitos/o-que-e-um-grafo).
 
 > [!resposta] Ver a resposta
 >
-> $\frac{8 \cdot 7}{2} = 28$
+> Cada uma cumprimenta 7, e são 8 pessoas: $8 \cdot 7 = 56$.
+>
+> Cada aperto foi contado duas vezes: $\frac{56}{2} =$ **$28$**.

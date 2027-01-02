@@ -55,6 +55,26 @@ São o mesmo número. Nas contas, use fração ou decimal. Para contar a alguém
 
 $\frac{2}{6} = \frac{1}{3} \approx 33{,}3\%$
 
+## De onde vem a divisão
+
+A fórmula nasce de duas ideias: todos os casos têm a **mesma** chance, e as chances juntas somam 1.
+
+```conta
+Repartir 1 entre casos iguais
+\underbrace{x + x + \cdots + x}_{n \text{ casos}} = 1 | cada caso tem a mesma chance $x$, e juntos são certeza
+n \cdot x = 1 | somar $x$ repetido $n$ vezes é multiplicar
+x = \frac{1}{n} | passe o $n$ dividindo: a chance de um caso
+P(A) = \underbrace{\frac{1}{n} + \cdots + \frac{1}{n}}_{k \text{ favoráveis}} | some a chance de cada caso que serve
+P(A) = \frac{k}{n} | favoráveis em cima, possíveis embaixo
+```
+
+```conta
+Com o dado: número maior que 4
+6x = 1 \Rightarrow x = \frac{1}{6} | os 6 lados têm a mesma chance
+P(5 \text{ ou } 6) = \frac{1}{6} + \frac{1}{6} = \frac{2}{6} | dois lados servem
+\frac{2}{6} = \frac{1}{3} \approx 0,333 | divida em cima e embaixo por 2; em porcentagem, 33,3%
+```
+
 ## De onde sai a probabilidade
 
 Há três fontes, e as três obedecem às mesmas regras:
@@ -73,6 +93,13 @@ A ligação entre as duas primeiras é a [lei dos grandes números](/conceitos/l
 >
 > Chance de $\frac{1}{6}$ não garante um 6 a cada seis jogadas. Em seis lançamentos, não sai nenhum 6 em 33,5% das vezes.
 
+```conta
+Seis lançamentos sem nenhum 6
+1 - \frac{1}{6} = \frac{5}{6} | a chance de um lançamento não dar 6
+\left(\frac{5}{6}\right)^6 = \frac{15\,625}{46\,656} | seis vezes seguidas: multiplique
+\approx 0,335 | 33,5%: acontece em uma de cada três tentativas
+```
+
 ## Raro vezes muito vira comum
 
 Um pedido a um servidor é lento em 1% das vezes. Uma página faz 100 pedidos. A chance de **pelo menos um** ser lento é
@@ -80,6 +107,13 @@ Um pedido a um servidor é lento em 1% das vezes. Uma página faz 100 pedidos. A
 $$
 1 - 0{,}99^{100} \approx 63\%
 $$
+
+```conta
+Os 63%, passo a passo
+1 - 0,01 = 0,99 | a chance de um pedido ser rápido
+0,99^{100} \approx 0,366 | os 100 rápidos, todos eles
+1 - 0,366 = 0,634 | o contrário de “todos rápidos” é “pelo menos um lento”
+```
 
 O raro, repetido, quase sempre aparece. Veja [a conta do pelo menos um](/conceitos/probabilidade-de-pelo-menos-um).
 
@@ -89,13 +123,25 @@ O raro, repetido, quase sempre aparece. Veja [a conta do pelo menos um](/conceit
 
 > [!resposta] Ver a resposta
 >
-> $\frac{5}{200} = 2{,}5\%$.
+> Possíveis: 200 números. Favoráveis: os seus 5.
+>
+> $$
+> \frac{5}{200} = \frac{2,5}{100} = 2{,}5\%
+> $$
+>
+> Dividimos em cima e embaixo por 2 para o denominador virar 100.
 
 **2.** Tirar uma vogal ao sortear uma letra da palavra BANANA.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{3}{6} = 50\%$: conte as três letras A.
+> BANANA tem 6 letras: B, A, N, A, N, A.
+>
+> As vogais são as três letras A, cada uma com sua chance de sair.
+>
+> $$
+> \frac{3}{6} = \frac{1}{2} = 50\%
+> $$
 
 **3.** Pode existir probabilidade de $1{,}2$?
 

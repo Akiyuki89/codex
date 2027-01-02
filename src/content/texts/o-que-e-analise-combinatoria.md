@@ -58,6 +58,13 @@ texto ambar: 2.5 0.4 | 5 × 3 = 15
 
 Listar um jogo da Mega-Sena por segundo, sem dormir, levaria mais de um ano e meio. A fórmula leva uma linha.
 
+```conta
+De onde sai “mais de um ano e meio”
+60 \cdot 60 \cdot 24 = 86\,400 | segundos em um dia: 60 por minuto, 60 minutos por hora, 24 horas
+50\,063\,860 \div 86\,400 \approx 579 | jogos divididos por jogos por dia: dá o número de dias
+579 \div 365 \approx 1,59 | dias divididos pelos dias do ano: um ano e sete meses
+```
+
 ## As duas perguntas
 
 Quase todo problema se resolve com duas perguntas, nesta ordem:
@@ -78,7 +85,23 @@ Não sabe por onde começar? Troque os números por outros minúsculos e **liste
 
 ABC, ACB, BAC, BCA, CAB, CBA: são 6.
 
-Agora procure de onde o 6 veio: $3 \times 2 \times 1$. Achou a regra no caso pequeno, use no grande.
+Agora procure de onde o 6 veio. Olhe a lista: duas filas começam com A, duas com B e duas com C.
+
+```conta
+A regra escondida na lista de 6
+\verde{3} | quem pode ser o primeiro: A, B ou C
+\verde{3} \cdot \lilas{2} = 6 | para cada primeiro, sobram 2 pessoas para o segundo lugar
+\verde{3} \cdot \lilas{2} \cdot \ambar{1} = 6 | o terceiro lugar fica com quem sobrou: 1 opção
+```
+
+Achou a regra no caso pequeno, use no grande. Com 10 pessoas, o primeiro lugar tem 10 opções, o segundo tem 9, e assim até 1:
+
+```conta
+A mesma regra com 10 pessoas
+10 \cdot 9 \cdot 8 = 720 | os três primeiros lugares
+720 \cdot 7 \cdot 6 \cdot 5 = 151\,200 | mais três lugares: cada um com uma opção a menos
+151\,200 \cdot 4 \cdot 3 \cdot 2 \cdot 1 = 3\,628\,800 | os quatro últimos; é o número da tabela lá de cima
+```
 
 > [!sim] Onde isso aparece
 >
@@ -88,13 +111,27 @@ Agora procure de onde o 6 veio: $3 \times 2 \times 1$. Achou a regra no caso peq
 >
 > Contar a **mesma coisa duas vezes**. A dupla “Ana e Bia” e a dupla “Bia e Ana” são uma só. Sempre que achar um número, pergunte: será que contei alguém repetido?
 
+```conta
+Consertar uma contagem dobrada: duplas entre 4 pessoas
+4 \cdot 3 = 12 | 4 opções para a primeira pessoa e 3 para a segunda
+AB = BA,\quad AC = CA,\ \ldots | cada dupla apareceu duas vezes na conta
+12 \div 2 = 6 | divida por 2 para contar cada dupla uma vez
+AB,\ AC,\ AD,\ BC,\ BD,\ CD | a lista confirma: são 6
+```
+
 ## Treine
 
 **1.** Uma lanchonete tem 4 pães e 6 recheios. Quantos sanduíches de um recheio?
 
 > [!resposta] Ver a resposta
 >
-> $4 \times 6 = 24$.
+> Para **cada** pão há 6 recheios possíveis.
+>
+> $$
+> 6 + 6 + 6 + 6 = 4 \times 6 = 24
+> $$
+>
+> São **24** sanduíches.
 
 **2.** Em “escolher 3 sabores para um copo de sorvete”, a ordem importa?
 
@@ -106,4 +143,10 @@ Agora procure de onde o 6 veio: $3 \times 2 \times 1$. Achou a regra no caso peq
 
 > [!resposta] Ver a resposta
 >
-> AB, AC, BA, BC, CA, CB: são 6.
+> Com Ana em 1º: AB, AC. Com Bia em 1º: BA, BC. Com Caio em 1º: CA, CB.
+>
+> $$
+> 3 \cdot 2 = 6
+> $$
+>
+> São 3 opções para o 1º lugar e, para cada uma, 2 para o 2º: **6** jeitos.

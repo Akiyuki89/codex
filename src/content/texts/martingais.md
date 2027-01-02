@@ -22,6 +22,18 @@ retangulo verde: -14 0 30 1-0.5^d
 retangulo erro: 1-2^d-15 0 30 0.5^d+0.01
 ```
 
+## Conferir se é um martingal
+
+```conta
+O saldo de uma aposta justa
+M_{n+1} = M_n + X, \qquad X = \pm 1 | ganhou ou perdeu R\$ 1, com chance $\frac{1}{2}$
+E(M_{n+1} \mid \text{passado}) = M_n + E(X) | o saldo atual já é conhecido: sai da média
+E(X) = 1 \cdot \frac{1}{2} - 1 \cdot \frac{1}{2} = 0 | aposta justa
+E(M_{n+1} \mid \text{passado}) = M_n | é a definição de martingal
+```
+
+E no fim de $n$ rodadas? Pela [lei da torre](/conceitos/esperanca-condicional), $E(M_{n+1}) = E(M_n)$. Descendo degrau por degrau, $E(M_n) = E(M_{n-1}) = \cdots = M_0$.
+
 ## O teorema da parada
 
 **Se você pode parar quando quiser, consegue ganhar de um jogo justo?** Não. Se $T$ é a regra de parada e o tempo ou o dinheiro são **limitados**:
@@ -54,7 +66,23 @@ $P = 20\%$
 
 É a [ruína do apostador](/conceitos/ruina-do-apostador), sem recorrência nenhuma.
 
-**E quanto dura o jogo, em média?** $S_n^2 - n$ também é martingal. O mesmo raciocínio dá $k(N - k) = 20 \cdot 80 = 1600$ rodadas.
+**E quanto dura o jogo, em média?** $S_n^2 - n$ também é martingal, com $S_n$ o lucro até a rodada $n$:
+
+```conta
+Por que $S_n^2 - n$ é um martingal
+E\big((S_n + X)^2 \mid S_n\big) = S_n^2 + 2S_n E(X) + E(X^2) | abra o quadrado; $S_n$ já é conhecido
+= S_n^2 + 0 + 1 | $E(X) = 0$, e $X^2$ vale sempre 1
+E\big(S_{n+1}^2 - (n+1) \mid S_n\big) = S_n^2 - n | tire $n + 1$ dos dois lados
+```
+
+```conta
+A duração do jogo
+E(S_T^2 - T) = 0 | o teorema da parada: começa em zero, termina em zero, na média
+E(T) = E(S_T^2) | passe o $T$ para o outro lado
+S_T = +80 \text{ com } 0,2; \qquad -20 \text{ com } 0,8 | chegou a 100, ou quebrou
+E(T) = 6\,400 \cdot 0,2 + 400 \cdot 0,8 = 1\,280 + 320 | quadrados vezes as chances
+= 1\,600 = 20 \cdot 80 | em geral, $k(N - k)$ rodadas
+```
 
 ## A estratégia que deu o nome
 
@@ -94,16 +122,34 @@ Uma regra de parada também não transforma uma na outra.
 
 > [!resposta] Ver a resposta
 >
-> 50.
+> Cada rodada mantém a média: $E(M_{100}) = E(M_{99}) = \cdots = M_0$.
+>
+> **50.**
 
 **2.** Um passeio aleatório para em $+5$ ou $-15$. Chance de parar em $+5$?
 
 > [!resposta] Ver a resposta
 >
-> $5P - 15(1 - P) = 0$: $P = 75\%$.
+> Começa em 0, então a média no fim é 0:
+>
+> $$
+> 5P - 15(1 - P) = 0
+> $$
+>
+> $5P - 15 + 15P = 0$, logo $20P = 15$.
+>
+> $$
+> P = \frac{15}{20} = 75\%
+> $$
 
 **3.** Quantos passos ele dura, em média?
 
 > [!resposta] Ver a resposta
 >
-> $5 \cdot 15 = 75$.
+> $E(T) = E(S_T^2)$, com $+5$ em 75% e $-15$ em 25%:
+>
+> $$
+> 25 \cdot 0{,}75 + 225 \cdot 0{,}25 = 18,75 + 56,25 = 75
+> $$
+>
+> É o produto das distâncias: $5 \cdot 15 = 75$.

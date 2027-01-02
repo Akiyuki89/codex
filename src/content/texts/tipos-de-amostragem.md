@@ -249,6 +249,21 @@ circulo neutro: 7.5 5.5 0.36
 
 **Sistemática.** Um a cada 10 da fila, começando de um sorteado. Simples, e perigosa se houver um ritmo escondido: um a cada 7 dias pega só domingos.
 
+```conta
+Quanto a estratificada ganha
+\sigma^2 = 1 + 4 = 5 | variância total: dentro dos grupos, mais entre as médias deles
+\sqrt{\frac{5}{50}} \approx 0,32 | o erro da aleatória simples, com 50 pessoas
+\sqrt{\frac{1}{50}} \approx 0,14 | na estratificada, cada grupo já tem a sua parte certa: sobra só a de dentro
+\frac{0,316}{0,141} \approx 2,2 | mais que duas vezes mais precisa, com o mesmo custo
+```
+
+```conta
+Quanto o conglomerado perde
+20 \cdot 50 = 1\,000 | 20 escolas, 50 alunos em cada
+1 + (50 - 1) \cdot 0,1 = 5,9 | quantas vezes a variância cresce, se a semelhança na escola é 0,1
+\frac{1\,000}{5,9} \approx 169 | os mil alunos valem por 169 sorteados um a um
+```
+
 ## Os arriscados
 
 - **Conveniência:** entrevistar quem passa na praça às 15h.
@@ -271,7 +286,21 @@ circulo neutro: 7.5 5.5 0.36
 
 com uma lista por grupo
 
+```conta
+As cotas
+\frac{600}{1\,000} = 0,6 \quad \frac{300}{1\,000} = 0,3 \quad \frac{100}{1\,000} = 0,1 | a fatia de cada grupo na empresa
+0,6 \cdot 50 = 30 \quad 0,3 \cdot 50 = 15 \quad 0,1 \cdot 50 = 5 | a mesma fatia, na amostra
+30 + 15 + 5 = 50 | conferência
+```
+
 Se for importante falar **só** dos gerentes, 5 é pouco. Sorteie 25 deles e depois devolva o [peso](/conceitos/media-ponderada) certo no resultado geral.
+
+```conta
+Devolver o peso certo
+\text{médias: } 3, \ 5 \ \text{ e } \ 12 | salários em milhares: operários, técnicos, gerentes
+0,6 \cdot 3 + 0,3 \cdot 5 + 0,1 \cdot 12 | cada média com o peso do grupo na empresa, e não na amostra
+= 1,8 + 1,5 + 1,2 = 4,5 | a média geral, mesmo com 25 gerentes ouvidos
+```
 
 > [!atencao] “Ao acaso” não é “de qualquer jeito”
 >
@@ -289,13 +318,17 @@ Que tipo é?
 
 > [!resposta] Ver a resposta
 >
-> Conglomerados.
+> Sorteiam-se blocos (as ruas), e mede-se tudo dentro deles.
+>
+> **Conglomerados.**
 
 **2.** Sortear 40 mulheres e 40 homens das listas da escola.
 
 > [!resposta] Ver a resposta
 >
-> Estratificada.
+> Há um sorteio dentro de cada grupo.
+>
+> **Estratificada.** Se a escola tem 60% de mulheres, a média geral usa os pesos $0{,}6$ e $0{,}4$, e não metade e metade.
 
 **3.** Perguntar aos amigos.
 

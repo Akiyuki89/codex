@@ -64,6 +64,8 @@ $\frac{d}{\operatorname{sen} 75°} = \frac{100}{\operatorname{sen} 60°}$
 
 $d = \frac{100 \cdot 0,966}{0,866} \approx 111,5$ m
 
+Para isolar o $d$, multiplique os dois lados por $\operatorname{sen} 75°$: $d = \frac{100}{\operatorname{sen} 60°} \cdot \operatorname{sen} 75° \approx 115,5 \cdot 0,966$. Confira a ordem: $75°$ é maior que $60°$, e $111,5$ é maior que 100.
+
 > [!sim] Use só dois pedaços por vez
 >
 > A lei tem três frações. Escolha o par completo e o par que tem a sua pergunta. Ignore o terceiro.
@@ -72,9 +74,12 @@ $d = \frac{100 \cdot 0,966}{0,866} \approx 111,5$ m
 
 **$a = 10$, $b = 7$ e $A = 80°$. Quanto mede $B$?**
 
-$$
-\frac{7}{\operatorname{sen} B} = \frac{10}{\operatorname{sen} 80°} \;\Rightarrow\; \operatorname{sen} B = \frac{7 \cdot 0,985}{10} \approx 0,689
-$$
+```conta
+Isolar o seno
+\frac{7}{\operatorname{sen} B} = \frac{10}{\operatorname{sen} 80°} | o par completo é o $a$ com o $A$
+10 \cdot \operatorname{sen} B = 7 \cdot \operatorname{sen} 80° | produto cruzado
+\operatorname{sen} B = \frac{7 \cdot 0,985}{10} \approx 0,689 | divida por 10
+```
 
 A tecla inversa dá $B \approx 43,6°$.
 
@@ -108,6 +113,14 @@ segmento ambar: 6*cos(pi/6) 3 6*cos(pi/6)-raiz(7) 0 | 4 @ 4.4 1.2
 arco lilas: 0 0 1 0 30 | 30° @ 1.6 0.38
 ```
 
+```conta
+Os números da figura: lado 6, lado 4 e $30°$ de frente para o 4
+\frac{6}{\operatorname{sen} B} = \frac{4}{\operatorname{sen} 30°} | $B$ é o ângulo de frente para o 6
+\operatorname{sen} B = \frac{6 \cdot 0,5}{4} = 0,75 | produto cruzado
+B \approx 48,6° \ \text{ ou }\ 180° - 48,6° = 131,4° | os dois ângulos com esse seno
+30° + 48,6° = 78,6° \quad 30° + 131,4° = 161,4° | nenhum passa de $180°$: **os dois valem**
+```
+
 > [!atencao] Só acontece ao procurar ângulo
 >
 > Achando um **lado**, a resposta é única. Achando um **ângulo** pelo seno, teste sempre o suplementar.
@@ -116,15 +129,16 @@ arco lilas: 0 0 1 0 30 | 30° @ 1.6 0.38
 
 Desça a altura $h$ do canto $C$ até o lado $c$. Ela pertence a **dois** triângulos retângulos ao mesmo tempo, um de cada lado:
 
-$$
-h = b \operatorname{sen} A \qquad\text{e}\qquad h = a \operatorname{sen} B
-$$
+```conta
+A mesma altura, medida dos dois lados
+\operatorname{sen} A = \frac{h}{b} \Rightarrow h = b\operatorname{sen} A | no triângulo da esquerda, a hipotenusa é $b$
+\operatorname{sen} B = \frac{h}{a} \Rightarrow h = a\operatorname{sen} B | no da direita, é $a$
+b\operatorname{sen} A = a\operatorname{sen} B | é a mesma altura
+\frac{b\operatorname{sen} A}{\operatorname{sen} A\operatorname{sen} B} = \frac{a\operatorname{sen} B}{\operatorname{sen} A\operatorname{sen} B} | divida os dois lados pelo produto dos senos
+\frac{b}{\operatorname{sen} B} = \frac{a}{\operatorname{sen} A} | corte o que se repete
+```
 
-É a mesma altura, então $b \operatorname{sen} A = a \operatorname{sen} B$. Divida os dois lados por $\operatorname{sen} A \operatorname{sen} B$:
-
-$$
-\frac{a}{\operatorname{sen} A} = \frac{b}{\operatorname{sen} B}
-$$
+Com a altura de outro canto, o par do $c$ entra na igualdade.
 
 A lei é só o seno comum usado **duas vezes**.
 
@@ -136,6 +150,15 @@ $$
 \frac{a}{\operatorname{sen} A} = 2R
 $$
 
+```conta
+Por que o diâmetro
+\text{ande com o canto } A \text{ pelo círculo} | o ângulo que olha para o lado $a$ não muda no mesmo arco
+\text{pare quando um lado}\allowbreak \text{ for o diâmetro} | aí o ângulo de frente para ele é reto
+\operatorname{sen} A = \frac{a}{2R} | oposto sobre hipotenusa, que agora é $2R$
+\frac{a}{\operatorname{sen} A} = 2R | troque de lugar
+\frac{5}{\operatorname{sen} 90°} = 5 | no 3, 4, 5: o círculo tem diâmetro 5, a hipotenusa
+```
+
 E a lei fez os mapas do mundo. Mede-se **um** lado com muito cuidado, no chão. Daí em diante, só ângulos, que são fáceis de medir de longe: cada triângulo entrega lados para o triângulo vizinho. É a **triangulação**.
 
 ## Treine
@@ -144,13 +167,21 @@ E a lei fez os mapas do mundo. Mede-se **um** lado com muito cuidado, no chão. 
 
 > [!resposta] Ver a resposta
 >
-> $b = \frac{10 \cdot \operatorname{sen} 45°}{\operatorname{sen} 30°} = 10\sqrt{2} \approx 14,1$.
+> Par completo: $a$ e $A$. $\frac{b}{\operatorname{sen} 45°} = \frac{10}{\operatorname{sen} 30°} = \frac{10}{0,5} = 20$.
+>
+> $b = 20 \cdot \frac{\sqrt{2}}{2} = 10\sqrt{2}$.
+>
+> $10 \cdot 1,414 \approx$ **14,1**.
 
 **2.** Um triângulo tem ângulos de $50°$ e $60°$, e o lado entre eles mede 20. Qual é o ângulo de frente para o 20?
 
 > [!resposta] Ver a resposta
 >
-> $180° - 110° = 70°$. Com ele, você tem o par completo.
+> O de frente para o 20 é o terceiro ângulo.
+>
+> $180° - 50° - 60°$ = **70°**.
+>
+> Com ele, você tem o par completo: o lado de frente para os $50°$ mede $\frac{20 \cdot 0,766}{0,940} \approx 16,3$.
 
 **3.** Em um triângulo, $\operatorname{sen} B$ deu $1,3$. O que isso significa?
 

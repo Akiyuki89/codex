@@ -44,6 +44,14 @@ $0{,}48$ e $0{,}85$ (pelo programa)
 
 “há 95% de chance de a taxa estar entre 48% e 85%”
 
+```conta
+Conferir à mão, com a normal
+\frac{15}{15 + 7} = \frac{15}{22} \approx 0,682 | a média da posteriori
+\sqrt{\frac{0,682 \cdot 0,318}{22 + 1}} \approx 0,097 | o desvio da beta: $\sqrt{\frac{m(1-m)}{a+b+1}}$
+0,682 \pm 1,96 \cdot 0,097 = 0,682 \pm 0,19 | como se fosse um sino
+0,49 \text{ a } 0,87 | perto do exato, de 0,48 a 0,85: a curva é um pouco torta
+```
+
 O intervalo de confiança comum dá $70\% \pm 20$: de 50% a 90%. Parecido, mas a **frase** é outra.
 
 ## Outras perguntas, a mesma curva
@@ -62,6 +70,20 @@ Nada disso existe no mundo dos valores-p.
 - **Maior densidade (HDI):** o intervalo mais **curto** com 95%. Todo valor de dentro é mais provável do que qualquer um de fora.
 
 Em curvas simétricas, são iguais. Em curvas tortas, como a taxa de um evento raro, prefira o HDI.
+
+## Um caso que dá para fazer inteiro à mão
+
+**Zero defeitos em 50 peças, começando de Beta(1, 1).** A posteriori é Beta(1, 51), com densidade $51(1-\theta)^{50}$.
+
+```conta
+O limite de 95%
+P(\theta \le u) = \int_0^u 51(1-\theta)^{50}\,d\theta | a área de 0 até $u$
+= \Big[-(1-\theta)^{51}\Big]_0^u = 1 - (1-u)^{51} | a derivada de $-(1-\theta)^{51}$ é $51(1-\theta)^{50}$
+1 - (1-u)^{51} = 0,95 | queremos 95% da área
+(1-u)^{51} = 0,05 | isole a potência
+u = 1 - 0,05^{1/51} \approx 0,057 | tire a raiz de ordem 51
+0 \ \text{ a } \ 5,7\% | é também o HDI: a curva só desce, e o mais provável está colado no zero
+```
 
 > [!atencao] A probabilidade é condicional
 >
@@ -86,16 +108,28 @@ Em curvas simétricas, são iguais. Em curvas tortas, como a taxa de um evento r
 
 > [!resposta] Ver a resposta
 >
-> De 34,1 a 45,9.
+> $1{,}96 \cdot 3 = 5{,}88$.
+>
+> $40 - 5{,}88 = 34{,}12$ e $40 + 5{,}88 = 45{,}88$.
+>
+> **De 34,1 a 45,9.**
 
 **2.** Nessa posteriori, chance de passar de 43?
 
 > [!resposta] Ver a resposta
 >
-> $z = 1$: 15,9%.
+> $$
+> z = \frac{43 - 40}{3} = 1
+> $$
+>
+> $1 - \Phi(1) = 1 - 0{,}841$ = **15,9%**.
 
 **3.** Zero defeitos em 50 peças, partindo de (1, 1). A posteriori e a sua média?
 
 > [!resposta] Ver a resposta
 >
-> Beta(1, 51): $\frac{1}{52} \approx 1{,}9\%$.
+> $1 + 0 = 1$ e $1 + 50 = 51$: **Beta(1, 51)**.
+>
+> $$
+> \frac{1}{1 + 51} = \frac{1}{52} \approx 1{,}9\%
+> $$

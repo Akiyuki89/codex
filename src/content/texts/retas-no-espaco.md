@@ -27,6 +27,18 @@ ponto3 ambar: 2-t 1+1.5*t 1+t
 
 O tracejado é a altura até o chão: ajuda a ver onde o ponto está.
 
+## De onde vem
+
+Um ponto $P = (x, y, z)$ está na reta quando a seta de $P_0$ até ele é a direção $\vec{v}$, esticada por algum número $t$.
+
+```conta
+Da seta para as três equações
+\overrightarrow{P_0P} = t\,\vec{v} | mesma direção: uma é múltipla da outra
+(x - x_0,\; y - y_0,\; z - z_0) = (at,\; bt,\; ct) | chegada menos saída de um lado, $t$ vezes $\vec{v}$ do outro
+x - x_0 = at | vetores iguais têm cada componente igual
+x = x_0 + at | passe o $x_0$; com $y$ e $z$ é o mesmo
+```
+
 ## Por dois pontos
 
 **$A = (1, 2, 3)$ e $B = (4, 0, 5)$.**
@@ -49,15 +61,29 @@ $t = 1$: $(4, 0, 5)$
 
 ## O ponto está na reta?
 
-**$(7, -2, 7)$ está nela?** Cada coordenada pede um $t$: $1 + 3t = 7$ dá $2$; $2 - 2t = -2$ dá $2$; $3 + 2t = 7$ dá $2$. **Os três iguais: está.** Se um só fosse diferente, não estaria.
+**$(7, -2, 7)$ está nela?** Cada coordenada pede um $t$.
+
+```conta
+Um $t$ para cada coordenada
+1 + 3t = 7 \;\Rightarrow\; t = 2 | do $x$: $3t = 6$
+2 - 2t = -2 \;\Rightarrow\; t = 2 | do $y$: $-2t = -4$
+3 + 2t = 7 \;\Rightarrow\; t = 2 | do $z$: $2t = 4$
+t = 2 \text{ nas três} | os três iguais: **está**
+```
+
+Se um só fosse diferente, não estaria. O ponto $(7, -2, 8)$, por exemplo, pediria $t = 2$, $t = 2$ e $t = 2,5$: fora da reta.
 
 ## As equações simétricas
 
 Isole o $t$ nas três e iguale:
 
-$$
-\frac{x - 1}{3} = \frac{y - 2}{-2} = \frac{z - 3}{2}
-$$
+```conta
+Tirar o $t$
+x = 1 + 3t \;\Rightarrow\; t = \frac{x - 1}{3} | passe o 1, divida por 3
+y = 2 - 2t \;\Rightarrow\; t = \frac{y - 2}{-2} | passe o 2, divida por $-2$
+z = 3 + 2t \;\Rightarrow\; t = \frac{z - 3}{2} | passe o 3, divida por 2
+\frac{x - 1}{3} = \frac{y - 2}{-2} = \frac{z - 3}{2} | são o mesmo $t$: iguale
+```
 
 É a **forma simétrica**. O ponto aparece em cima, com sinal trocado; a direção, embaixo. São **duas** igualdades, ou seja, dois planos cruzados. A reta é a quina entre eles.
 
@@ -91,22 +117,57 @@ $$
 d = \frac{\lVert \overrightarrow{AP} \times \vec{v} \rVert}{\lVert \vec{v} \rVert}
 $$
 
+**De $P = (3, 1, 2)$ à reta que passa por $A = (1, 0, 0)$ na direção $\vec{v} = (1, 2, 2)$:**
+
+```conta
+Área dividida pela base
+\overrightarrow{AP} = (2, 1, 2) | $P - A$
+(2, 1, 2) \times (1, 2, 2) = (-2, -2, 3) | $2-4$; $-(4-2)$; $4-1$
+\lVert (-2, -2, 3) \rVert = \sqrt{17} | a área do paralelogramo
+\lVert \vec{v} \rVert = \sqrt{1 + 4 + 4} = 3 | a base
+d = \frac{\sqrt{17}}{3} \approx 1,37 | a altura é a distância
+```
+
+Dá para conferir sem produto vetorial, procurando o ponto da reta em que a ligação faz 90°:
+
+```conta
+O mesmo, pelo pé da perpendicular
+(1 + t,\; 2t,\; 2t) | um ponto qualquer da reta
+(2 - t,\; 1 - 2t,\; 2 - 2t) | a seta dele até $P$
+(2 - t) + 2(1 - 2t) + 2(2 - 2t) = 0 | escalar com $\vec{v}$ igual a zero
+8 - 9t = 0 \;\Rightarrow\; t = \frac{8}{9} | junte e isole
+\left(\tfrac{10}{9}, -\tfrac{7}{9}, \tfrac{2}{9}\right) | a seta mais curta
+d = \frac{\sqrt{100 + 49 + 4}}{9} = \frac{\sqrt{153}}{9} \approx 1,37 | o mesmo valor
+```
+
 ## Treine
 
 **1.** Reta por $(0, 0, 0)$ e $(2, -1, 5)$.
 
 > [!resposta] Ver a resposta
 >
-> $(2t, -t, 5t)$.
+> Direção: $(2, -1, 5) - (0, 0, 0) = (2, -1, 5)$.
+>
+> Ponto: a origem.
+>
+> $(0 + 2t,\; 0 - t,\; 0 + 5t) = (2t, -t, 5t)$.
 
 **2.** Onde a reta $(1 + t, 2t, 6 - 3t)$ fura o chão?
 
 > [!resposta] Ver a resposta
 >
-> $z = 0$ em $t = 2$: $(3, 4, 0)$.
+> No chão, $z = 0$: $6 - 3t = 0$, então $t = 2$.
+>
+> $x = 1 + 2 = 3$ e $y = 2 \cdot 2 = 4$.
+>
+> Fura em $(3, 4, 0)$.
 
 **3.** Qual é a direção de $\frac{x + 1}{4} = \frac{y}{3} = \frac{z - 2}{-1}$, e um ponto dela?
 
 > [!resposta] Ver a resposta
 >
-> Direção $(4, 3, -1)$, ponto $(-1, 0, 2)$.
+> Os números de baixo são a direção: $(4, 3, -1)$.
+>
+> O ponto zera os de cima: $x + 1 = 0$, $y = 0$, $z - 2 = 0$.
+>
+> Ponto $(-1, 0, 2)$.

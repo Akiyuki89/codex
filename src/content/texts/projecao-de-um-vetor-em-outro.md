@@ -45,9 +45,17 @@ $\frac{20}{20} = 1$
 
 $1 \cdot (4, 2) = (4, 2)$
 
-A sombra é exatamente $\vec{v}$. Agora com $\vec{u} = (5, 0)$: $\frac{20}{20} = 1$ outra vez! Vetores diferentes, mesma sombra.
+A sombra é exatamente $\vec{v}$. Agora com $\vec{u} = (5, 0)$: $5 \cdot 4 + 0 \cdot 2 = 20$, e $\frac{20}{20} = 1$ outra vez! Vetores diferentes, mesma sombra.
 
-E com $\vec{u} = (1, 3)$: $\frac{10}{20} = 0,5$, e a sombra é $(2, 1)$.
+E com um terceiro vetor:
+
+```conta
+Projetar $\vec{u} = (1, 3)$ sobre $\vec{v} = (4, 2)$
+\vec{u} \cdot \vec{v} = 1 \cdot 4 + 3 \cdot 2 = 10 | o produto escalar dos dois
+\vec{v} \cdot \vec{v} = 16 + 4 = 20 | o vetor que recebe a sombra, com ele mesmo
+\frac{10}{20} = 0,5 | o quanto esticar $\vec{v}$: aqui, encolhe pela metade
+0,5 \cdot (4, 2) = (2, 1) | a sombra
+```
 
 > [!nao] Embaixo é o vetor que recebe
 >
@@ -75,6 +83,16 @@ $$
 \text{sombra} = \frac{\vec{u} \cdot \vec{v}}{\lVert \vec{v} \rVert} = \lVert \vec{u} \rVert \cos\theta
 $$
 
+```conta
+Da seta para o tamanho dela
+\frac{\vec{u}\cdot\vec{v}}{\lVert\vec{v}\rVert^2} \cdot \lVert\vec{v}\rVert | o tamanho de $k\vec{v}$ é $k$ vezes o de $\vec{v}$; aqui o sinal de $k$ fica, para dizer o lado
+= \frac{\vec{u}\cdot\vec{v}}{\lVert\vec{v}\rVert} | um dos dois fatores de baixo cancela com o de cima
+= \frac{\lVert\vec{u}\rVert\lVert\vec{v}\rVert\cos\theta}{\lVert\vec{v}\rVert} | troque o produto escalar pela forma geométrica
+= \lVert\vec{u}\rVert\cos\theta | o $\lVert\vec{v}\rVert$ cancela: é o cateto encostado no ângulo
+```
+
+Com $\vec{u} = (1, 3)$ e $\vec{v} = (4, 2)$: $\frac{10}{\sqrt{20}} \approx 2,24$. E a seta $(2, 1)$ mede $\sqrt{5} \approx 2,24$. Confere.
+
 Embaixo há um módulo só, sem quadrado. Se $\vec{v}$ já for [unitário](/conceitos/vetor-unitario), a divisão some: a sombra é o próprio **produto escalar**. É a melhor razão para normalizar antes.
 
 ## A rampa
@@ -87,15 +105,27 @@ $$
 0 \cdot 0,87 + (-100)(-0,5) = 50 \text{ N}
 $$
 
-Metade do peso puxa. A outra parte, perpendicular, só aperta a caixa contra a rampa: cerca de 87 N.
+Metade do peso puxa. A outra parte, perpendicular, aperta a caixa contra a rampa. Ela sai de Pitágoras:
+
+```conta
+A parte que aperta
+100^2 = 50^2 + F^2 | o peso é a hipotenusa; as duas partes são os catetos
+F^2 = 10000 - 2500 = 7500 | isole o $F^2$
+F = \sqrt{7500} \approx 87 | em newtons
+```
 
 ## Por que a fórmula é essa
 
 A sombra é $k\vec{v}$, para algum $k$. A sobra $\vec{u} - k\vec{v}$ tem de ser perpendicular a $\vec{v}$:
 
-$$
-(\vec{u} - k\vec{v}) \cdot \vec{v} = 0 \quad\Rightarrow\quad k = \frac{\vec{u} \cdot \vec{v}}{\vec{v} \cdot \vec{v}}
-$$
+```conta
+Achar o quanto esticar
+(\vec{u} - k\vec{v}) \cdot \vec{v} = 0 | sobra perpendicular a $\vec{v}$: produto escalar zero
+\vec{u} \cdot \vec{v} - k\,(\vec{v} \cdot \vec{v}) = 0 | distributiva; o número $k$ sai do produto
+\vec{u} \cdot \vec{v} = k\,(\vec{v} \cdot \vec{v}) | passe o segundo termo para o outro lado
+k = \frac{\vec{u} \cdot \vec{v}}{\vec{v} \cdot \vec{v}} | divida por $\vec{v}\cdot\vec{v}$, que não é zero
+\text{sombra} = k\vec{v} = \frac{\vec{u} \cdot \vec{v}}{\vec{v} \cdot \vec{v}}\,\vec{v} | estique $\vec{v}$ esse tanto
+```
 
 A fórmula inteira nasce de **uma exigência**: a luz bate de frente.
 
@@ -109,16 +139,26 @@ A ponta da sombra é o ponto da linha **mais próximo** da ponta de $\vec{u}$. �
 
 > [!resposta] Ver a resposta
 >
-> $(3, 0)$: a sombra no eixo $x$ é a própria componente.
+> $(3, 5) \cdot (1, 0) = 3$ e $(1, 0) \cdot (1, 0) = 1$.
+>
+> $\frac{3}{1} \cdot (1, 0) = (3, 0)$.
+>
+> **$(3, 0)$**: a sombra no eixo $x$ é a própria componente.
 
 **2.** Projete $(4, 1)$ sobre $(2, 2)$.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{10}{8} = 1,25$. Sombra $(2,5;\; 2,5)$. Sobra $(1,5;\; -1,5)$.
+> $4 \cdot 2 + 1 \cdot 2 = 10$ e $2 \cdot 2 + 2 \cdot 2 = 8$.
+>
+> $\frac{10}{8} = 1,25$, e $1,25 \cdot (2, 2)$ = **$(2,5;\; 2,5)$**.
+>
+> Confira a sobra: $(4 - 2,5;\; 1 - 2,5) = (1,5;\; -1,5)$, e $1,5 \cdot 2 - 1,5 \cdot 2 = 0$.
 
 **3.** Quando a projeção é o vetor nulo?
 
 > [!resposta] Ver a resposta
 >
-> Quando são **perpendiculares**: vara em pé, sombra nenhuma.
+> O número que estica é $\frac{\vec{u} \cdot \vec{v}}{\vec{v} \cdot \vec{v}}$. Ele só é zero se $\vec{u} \cdot \vec{v} = 0$.
+>
+> Ou seja, quando são **perpendiculares**: vara em pé, sombra nenhuma. Por exemplo, $(0, 5)$ sobre $(1, 0)$.

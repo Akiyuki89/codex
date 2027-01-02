@@ -58,7 +58,7 @@ A diagonal **não se mexe**. Só os números fora dela trocam de lado.
 
 > [!nao] Transpor não é girar
 >
-> Girar a tabela 90° daria a coluna $(4, 1)$, de baixo para cima. A transposta mantém o 1 no canto de cima. É um **espelho**, e não um giro.
+> Gire a tabela da definição 90° no sentido do relógio: a linha de cima passa a ser $4, 1$, a primeira coluna lida de baixo para cima. Na transposta, a linha de cima é $1, 4$: o 1 continua no canto. É um **espelho**, e não um giro.
 
 ## O produto escalar disfarçado
 
@@ -78,6 +78,13 @@ $$
 >
 > $\vec{u}^{\,T}\vec{v}$ é $(1 \times 2)(2 \times 1)$: um número. $\vec{u}\,\vec{v}^{\,T}$ é $(2 \times 1)(1 \times 2)$: uma tabela.
 
+```conta
+Os dois produtos, conta por conta
+\vec{u}^T\vec{v} = 2 \cdot 4 + 3 \cdot 1 = 11 | uma linha com uma coluna: um número só
+\vec{u}\,\vec{v}^T = \begin{pmatrix} 2\cdot4 & 2\cdot1 \\ 3\cdot4 & 3\cdot1 \end{pmatrix} | cada linha tem um número, e cada coluna também
+= \begin{pmatrix} 8 & 2 \\ 12 & 3 \end{pmatrix} | quatro casas, uma multiplicação em cada
+```
+
 ## Simétricas
 
 Se $A^T = A$, a matriz é [simétrica](/conceitos/tipos-de-matrizes). E há uma fábrica delas: para **qualquer** $A$, mesmo retangular, $A^TA$ é quadrada e simétrica.
@@ -87,6 +94,16 @@ Com $A = \begin{pmatrix} 1 & 2 \\ 0 & 1 \\ 3 & 0 \end{pmatrix}$:
 $$
 A^TA = \begin{pmatrix} 10 & 2 \\ 2 & 5 \end{pmatrix}
 $$
+
+```conta
+A conta de $A^TA$
+A^TA = \begin{pmatrix} 1 & 0 & 3 \\ 2 & 1 & 0 \end{pmatrix} \begin{pmatrix} 1 & 2 \\ 0 & 1 \\ 3 & 0 \end{pmatrix} | tamanhos $(2 \times 3)(3 \times 2)$: o resultado é $2 \times 2$
+1 \cdot 1 + 0 \cdot 0 + 3 \cdot 3 = 10 | coluna 1 de $A$ com ela mesma
+1 \cdot 2 + 0 \cdot 1 + 3 \cdot 0 = 2 | coluna 1 com coluna 2
+2 \cdot 1 + 1 \cdot 0 + 0 \cdot 3 = 2 | coluna 2 com coluna 1: o mesmo número, por isso é simétrica
+2 \cdot 2 + 1 \cdot 1 + 0 \cdot 0 = 5 | coluna 2 com ela mesma
+A^TA = \begin{pmatrix} 10 & 2 \\ 2 & 5 \end{pmatrix} | as quatro casas no lugar
+```
 
 Leia o resultado: 10 é a primeira coluna vezes ela mesma, 5 é a segunda com ela mesma, e 2 é uma com a outra. $A^TA$ é a **tabela de todos os produtos escalares** entre as colunas. Tamanhos na diagonal, ângulos fora dela. Esta matriz volta nos [mínimos quadrados](/conceitos/minimos-quadrados) e na [SVD](/conceitos/decomposicao-em-valores-singulares).
 
@@ -100,7 +117,21 @@ $$
 
 Se $A$ leva ingredientes a pratos, $A^T$ leva **preços de pratos** a preços de ingredientes: o caminho de volta das influências. É exatamente o que uma rede neural faz ao aprender: a informação vai por $A$, e a correção volta por $A^T$.
 
-**Confira:** $A = \begin{pmatrix} 1 & 2 \\ 0 & 3 \end{pmatrix}$, $\vec{x} = (1, 1)$, $\vec{y} = (2, 1)$. De um lado, $(3, 3) \cdot (2, 1) = 9$. Do outro, $(1, 1) \cdot (2, 7) = 9$.
+```conta
+Por que a matriz pode trocar de lado
+(A\vec{x}) \cdot \vec{y} = (A\vec{x})^T\vec{y} | produto escalar é linha vezes coluna: deite o primeiro
+= (\vec{x}^T A^T)\,\vec{y} | a transposta de um produto inverte a ordem
+= \vec{x}^T (A^T\vec{y}) | reagrupe: o produto de matrizes deixa
+= \vec{x} \cdot (A^T\vec{y}) | leia de volta como produto escalar
+```
+
+```conta
+Com números: $A = \begin{pmatrix} 1 & 2 \\ 0 & 3 \end{pmatrix}$, $\vec{x} = (1, 1)$, $\vec{y} = (2, 1)$
+A\vec{x} = \begin{pmatrix} 1+2 \\ 0+3 \end{pmatrix} = \begin{pmatrix} 3 \\ 3 \end{pmatrix} | a matriz age em $\vec{x}$
+(3, 3) \cdot (2, 1) = 6 + 3 = 9 | um lado da igualdade
+A^T\vec{y} = \begin{pmatrix} 1 & 0 \\ 2 & 3 \end{pmatrix} \begin{pmatrix} 2 \\ 1 \end{pmatrix} = \begin{pmatrix} 2 \\ 7 \end{pmatrix} | agora a transposta age em $\vec{y}$
+(1, 1) \cdot (2, 7) = 2 + 7 = 9 | o outro lado: o mesmo 9
+```
 
 ## Treine
 
@@ -108,16 +139,28 @@ Se $A$ leva ingredientes a pratos, $A^T$ leva **preços de pratos** a preços de
 
 > [!resposta] Ver a resposta
 >
-> Uma coluna: $\begin{pmatrix} 3 \\ -1 \\ 4 \end{pmatrix}$.
+> A única linha vira a única coluna, na mesma ordem:
+>
+> $$
+> \begin{pmatrix} 3 \\ -1 \\ 4 \end{pmatrix}
+> $$
+>
+> O tamanho passou de $1 \times 3$ para $3 \times 1$.
 
 **2.** A transposta de uma triangular superior é de que tipo?
 
 > [!resposta] Ver a resposta
 >
-> Triangular **inferior**.
+> $$
+> \begin{pmatrix} 1 & 2 \\ 0 & 3 \end{pmatrix}^T = \begin{pmatrix} 1 & 0 \\ 2 & 3 \end{pmatrix}
+> $$
+>
+> O zero que estava embaixo foi para cima: triangular **inferior**.
 
 **3.** $(A^T)^T$ é o quê?
 
 > [!resposta] Ver a resposta
 >
-> $A$: dois espelhos se desfazem.
+> A casa $(i, j)$ vai para $(j, i)$, e na segunda vez volta para $(i, j)$.
+>
+> É **$A$**: dois espelhos se desfazem.

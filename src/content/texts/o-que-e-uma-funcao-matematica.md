@@ -41,15 +41,29 @@ $$
 f(\lilas{3}) = 2 \cdot \lilas{3} + 1 = 7 \qquad f(\lilas{-4}) = 2 \cdot (\lilas{-4}) + 1 = -7
 $$
 
+Quando o $x$ aparece duas vezes, troque **as duas**. Com $g(x) = x^2 - 4x$:
+
+```conta
+Calcular $g(-3)$
+g(x) = \lilas{x}^2 - 4\lilas{x} | a regra: há dois lugares vazios
+g(\lilas{-3}) = (\lilas{-3})^2 - 4 \cdot (\lilas{-3}) | ponha o $-3$, com parênteses, nos dois
+= 9 + 12 | $(-3)^2 = 9$, e $-4$ vezes $-3$ é $+12$
+= 21 | entrou $-3$, saiu 21
+```
+
 > [!nao] f(3) não é f vezes 3
 >
 > Os parênteses aqui não são multiplicação. $f(3)$ se lê “**f de 3**” e quer dizer “o que sai quando entra o 3”.
 
 O que entra não precisa ser um número. Pode ser outra expressão, e ela vai **entre parênteses** para o lugar do $x$:
 
-$$
-f(\lilas{a + 5}) = 2(\lilas{a + 5}) + 1 = 2a + 11
-$$
+```conta
+Entrar com uma expressão em $f(x) = 2x + 1$
+f(\lilas{a + 5}) = 2(\lilas{a + 5}) + 1 | o $a + 5$ inteiro no lugar do $x$
+= 2a + 10 + 1 | o 2 multiplica os dois
+= 2a + 11 | junte os números
+a = 1: \; f(6) = 13 \quad 2 \cdot 1 + 11 = 13 | prova com um número
+```
 
 ## Cada um com o seu, e só um
 
@@ -126,7 +140,11 @@ A função é a **regra junto com os dois conjuntos**. Por isso, $f(x) = x^2$ co
 
 > [!resposta] Ver a resposta
 >
-> $f(5) = 25 - 15 = 10$. $f(-2) = 4 + 6 = 10$. Entradas diferentes, mesma saída: permitido.
+> $f(5) = 5^2 - 3 \cdot 5 = 25 - 15$ = **10**.
+>
+> $f(-2) = (-2)^2 - 3 \cdot (-2) = 4 + 6$ = **10**.
+>
+> Entradas diferentes, mesma saída: permitido.
 
 **2.** “A cada CPF, o nome da pessoa.” É função? E “a cada nome, o CPF”?
 
@@ -138,4 +156,8 @@ A função é a **regra junto com os dois conjuntos**. Por isso, $f(x) = x^2$ co
 
 > [!resposta] Ver a resposta
 >
-> $3x - 2 = 13$, então $x = 5$. Repare na diferença: aqui a **saída** é conhecida, e procura-se a entrada.
+> Aqui a **saída** é conhecida, e procura-se a entrada: $3x - 2 = 13$.
+>
+> Some 2: $3x = 15$. Divida por 3: **$x = 5$**.
+>
+> Prova: $f(5) = 15 - 2 = 13$.

@@ -29,6 +29,17 @@ curva ambar: 0.2+0.22*(4-x)^2
 
 **$f(x) = x^4 - 3x^2 + 5x$.** Derive o resultado, sempre:
 
+```conta
+Uma derivada de cada vez
+f' = 4x^3 - 6x + 5 | derive $f$ termo a termo
+f'' = 4 \cdot 3x^2 - 6 \cdot 1 + 0 = 12x^2 - 6 | derive $f'$: o 5 some
+f^{(3)} = 12 \cdot 2x - 0 = 24x | derive $f''$: o 6 some
+f^{(4)} = 24 \qquad f^{(5)} = 0 | uma reta tem inclinação fixa, e constante dá zero
+f'(1) = 3 \qquad f''(1) = 6 | usando em $x = 1$: sobe 3 por 1, e a subida está ganhando força
+```
+
+Em resumo:
+
 | Ordem | Derivada |
 | --- | --- |
 | 1ª | $4x^3 - 6x + 5$ |
@@ -74,13 +85,21 @@ Esse é o assunto da [concavidade](/conceitos/concavidade-e-ponto-de-inflexao).
 | 3ª | $-6 \cdot x^{-4}$ |
 | 4ª | $24 \cdot x^{-5}$ |
 
+```conta
+De uma linha para a outra
+\frac{1}{x} = x^{-1} \;\to\; -1 \cdot x^{-2} | o expoente $-1$ desce
+-1 \cdot (-2)x^{-3} = 2x^{-3} | desce o $-2$: o sinal troca
+2 \cdot (-3)x^{-4} = -6x^{-4} | desce o $-3$: $1 \cdot 2 \cdot 3 = 6$
+-6 \cdot (-4)x^{-5} = 24x^{-5} | desce o $-4$: $1 \cdot 2 \cdot 3 \cdot 4 = 24$
+```
+
 O sinal alterna. Os números são **fatoriais**: 1, 2, 6, 24. O expoente é um a mais que a ordem:
 
 $$
 f^{(n)}(x) = \frac{(-1)^n \, n!}{x^{n + 1}}
 $$
 
-E, em $x^n$, a derivada de ordem $n$ é $n!$, um número. Guarde esse fato: ele constrói o [polinômio de Taylor](/conceitos/polinomio-de-taylor).
+E, em $x^n$, a derivada de ordem $n$ é $n!$, um número. Com $n = 4$: $x^4 \to 4x^3 \to 12x^2 \to 24x \to 24$, e $4! = 24$. Guarde esse fato: ele constrói o [polinômio de Taylor](/conceitos/polinomio-de-taylor).
 
 ## Indo mais fundo: a terceira derivada na política
 
@@ -101,16 +120,24 @@ Quando alguém falar de “redução no ritmo da alta”, conte as derivadas ant
 
 > [!resposta] Ver a resposta
 >
-> $f' = 3x^2 - 12x$ e $f'' = 6x - 12$.
+> $f' = 3x^2 - 6 \cdot 2x = 3x^2 - 12x$.
+>
+> $f'' = 3 \cdot 2x - 12$ = **$6x - 12$**.
 
 **2.** Ache $f''$ de $e^{2x}$.
 
 > [!resposta] Ver a resposta
 >
-> $4e^{2x}$. Cada derivada multiplica por 2.
+> Cadeia: $(e^{2x})' = 2e^{2x}$. De novo: $2 \cdot 2e^{2x}$ = **$4e^{2x}$**.
+>
+> Cada derivada multiplica por 2. A décima seria $2^{10}e^{2x} = 1.024e^{2x}$.
 
 **3.** Mostre que $y = \operatorname{sen} 3x$ cumpre $y'' = -9y$.
 
 > [!resposta] Ver a resposta
 >
-> $y' = 3\cos 3x$ e $y'' = -9\operatorname{sen} 3x$, que é $-9y$.
+> $y' = \cos 3x \cdot 3 = 3\cos 3x$.
+>
+> $y'' = 3 \cdot (-\operatorname{sen} 3x) \cdot 3 = -9\operatorname{sen} 3x$.
+>
+> Como $y = \operatorname{sen} 3x$, isso é **$-9y$**.

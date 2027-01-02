@@ -32,6 +32,24 @@ texto lilas: 5.7 1.5 | C A B
 texto lilas: 7.7 1.5 | C B A
 ```
 
+## De onde vem a igualdade
+
+Montar um pódio pode ser feito em duas etapas: escolher quem sobe e, depois, decidir a ordem.
+
+```conta
+Um arranjo em duas etapas
+C_{n,p} | primeiro, escolha o grupo, sem ordem
+C_{n,p} \cdot p! | depois, ponha os $p$ escolhidos em ordem: $p!$ jeitos para cada grupo
+A_{n,p} = p! \cdot C_{n,p} | as duas etapas juntas montam um arranjo
+```
+
+```conta
+Com 5 pessoas e 3 lugares
+A_{5,3} = 5 \cdot 4 \cdot 3 = 60 | pódios: a ordem importa
+C_{5,3} = \frac{5 \cdot 4 \cdot 3}{6} = 10 | grupos: a ordem não importa
+3! \cdot C_{5,3} = 6 \cdot 10 = 60 | cada grupo rende 6 pódios: os números combinam
+```
+
 ## O mapa inteiro
 
 | Ordem? | Repete? | Conta |
@@ -75,7 +93,20 @@ $\binom{9}{3} = 84$
 
 $840$
 
-**Confira por outro caminho:** escolha os 4 primeiro, $\binom{10}{4} = 210$, e depois quem deles é o presidente, $\times\, 4$. Também dá 840. Resolver de dois jeitos é o melhor detector de erro que existe.
+```conta
+As contas abertas
+\binom{9}{3} = \frac{9 \cdot 8 \cdot 7}{3 \cdot 2 \cdot 1} = \frac{504}{6} = 84 | com o presidente fora, sobram 9 para 3 vagas iguais
+10 \cdot 84 = 840 | para cada presidente, 84 trios de ajudantes
+```
+
+**Confira por outro caminho:** escolha os 4 primeiro e, depois, quem deles é o presidente.
+
+```conta
+O outro caminho
+\binom{10}{4} = \frac{10 \cdot 9 \cdot 8 \cdot 7}{24} = \frac{5\,040}{24} = 210 | os quatro escolhidos, sem cargo
+210 \cdot 4 = 840 | qualquer um dos 4 pode ser o presidente: o mesmo total
+```
+ Resolver de dois jeitos é o melhor detector de erro que existe.
 
 > [!sim] Quando travar
 >
@@ -87,16 +118,32 @@ $840$
 
 > [!resposta] Ver a resposta
 >
-> Arranjo: $9 \cdot 8 \cdot 7 = 504$.
+> Trocar duas fotos de página muda o álbum: é **arranjo**.
+>
+> $$
+> A_{9,3} = 9 \cdot 8 \cdot 7 = 504
+> $$
 
 **2.** Escolher 3 de 9 fotos para apagar.
 
 > [!resposta] Ver a resposta
 >
-> Combinação: $\frac{504}{6} = 84$.
+> Apagar A, B e C é o mesmo que apagar C, B e A: é **combinação**.
+>
+> Cada trio aparece $3! = 6$ vezes entre os 504 arranjos.
+>
+> $$
+> \frac{504}{6} = 84
+> $$
 
 **3.** Se $C_{n,4} = 70$, quanto é $A_{n,4}$?
 
 > [!resposta] Ver a resposta
 >
-> $4! \cdot 70 = 1680$. E $n = 8$.
+> O arranjo é $p!$ vezes a combinação, com $p = 4$:
+>
+> $$
+> A_{n,4} = 4! \cdot 70 = 24 \cdot 70 = 1\,680
+> $$
+>
+> Quem é $n$? Teste: $8 \cdot 7 \cdot 6 \cdot 5 = 1\,680$. Logo, $n = 8$.

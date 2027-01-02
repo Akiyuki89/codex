@@ -57,11 +57,37 @@ $$
 \frac{|\overrightarrow{QP} \cdot \vec{n}|}{\lVert \vec{n} \rVert}
 $$
 
-Abrindo, aparece $ax_0 + by_0 + cz_0$ menos $ax_Q + by_Q + cz_Q$, que vale $d$. O $Q$ some. É palavra por palavra a história da [reta no plano](/conceitos/distancia-de-ponto-a-reta).
+```conta
+Abrir a conta
+\overrightarrow{QP} = (x_0 - x_Q,\; y_0 - y_Q,\; z_0 - z_Q) | de $Q$, no plano, até $P$
+\overrightarrow{QP} \cdot \vec{n} = ax_0 + by_0 + cz_0 - (ax_Q + by_Q + cz_Q) | multiplique em pares e separe
+ax_Q + by_Q + cz_Q = d | porque $Q$ está no plano
+\overrightarrow{QP} \cdot \vec{n} = ax_0 + by_0 + cz_0 - d | o $Q$ some
+\text{dist} = \frac{|ax_0 + by_0 + cz_0 - d|}{\lVert \vec{n} \rVert} | tire o sinal e divida pelo tamanho
+```
+
+Confira o passo a passo por outro caminho, **andando** de $(3, 1, -2)$ na direção da normal até furar $2x - y + 2z = 7$:
+
+```conta
+Ir até o plano
+(3 + 2t,\; 1 - t,\; -2 + 2t) | saia de $P$ na direção $(2, -1, 2)$
+2(3 + 2t) - (1 - t) + 2(-2 + 2t) = 7 | substitua no plano
+1 + 9t = 7 \;\Rightarrow\; t = \frac{2}{3} | junte e isole
+\frac{2}{3} \cdot 3 = 2 | $t$ vezes o tamanho da normal: **a mesma distância**
+```
+
+É palavra por palavra a história da [reta no plano](/conceitos/distancia-de-ponto-a-reta).
 
 ## O sinal é útil
 
 Sem as barras, o resultado tem sinal. Positivo: o ponto está no lado para onde a normal **aponta**. Negativo: do outro lado.
+
+```conta
+O segmento fura $2x - y + 2z = 7$?
+A = (3, 1, -2): \quad 6 - 1 - 4 - 7 = -6 | negativo: de um lado
+B = (5, 0, 1): \quad 10 - 0 + 2 - 7 = 5 | positivo: do outro
+-6 \cdot 5 < 0 | sinais contrários: **fura**
+```
 
 Dois pontos com sinais contrários estão separados pelo plano: o segmento entre eles o fura. Um jogo descobre assim se a bola atravessou a parede entre um quadro e o seguinte.
 
@@ -79,9 +105,27 @@ $$
 
 Com a área da base, sai o volume: um terço de base vezes altura.
 
+Se a base tiver área 12, por exemplo:
+
+```conta
+O volume da pirâmide
+V = \frac{1}{3} \cdot \text{base} \cdot h | a fórmula da pirâmide
+V = \frac{1}{3} \cdot 12 \cdot \frac{17}{3} | ponha os valores
+V = \frac{204}{9} \approx 22,7 | multiplique
+```
+
 ## Entre dois planos paralelos
 
 Pegue um ponto de um e meça até o outro. Ou use o atalho: com a **mesma** normal nas duas equações, $\frac{|d_1 - d_2|}{\lVert \vec{n} \rVert}$.
+
+**De $2x - y + 2z = 7$ a $2x - y + 2z = 1$:**
+
+```conta
+Com um ponto do primeiro plano
+(0, -7, 0): \quad 0 + 7 + 0 = 7 | um ponto do primeiro
+\frac{|7 - 1|}{3} = 2 | a distância dele ao segundo
+\frac{|d_1 - d_2|}{\lVert \vec{n} \rVert} = \frac{|7 - 1|}{3} = 2 | o atalho: **igual**
+```
 
 ## Ao contrário
 
@@ -99,11 +143,19 @@ Pegue um ponto de um e meça até o outro. Ou use o atalho: com a **mesma** norm
 
 > [!resposta] Ver a resposta
 >
+> Substitua: $2 \cdot 1 + 2 \cdot 2 + 3 - 0 = 9$.
+>
+> Tamanho da normal: $\sqrt{4 + 4 + 1} = 3$.
+>
 > $\frac{9}{3} = 3$.
 
 **2.** Da origem a $3x + 4z = 10$.
 
 > [!resposta] Ver a resposta
+>
+> Substitua: $0 + 0 - 10 = -10$; sem o sinal, 10.
+>
+> Tamanho da normal $(3, 0, 4)$: $\sqrt{9 + 0 + 16} = 5$.
 >
 > $\frac{10}{5} = 2$.
 
@@ -111,4 +163,8 @@ Pegue um ponto de um e meça até o outro. Ou use o atalho: com a **mesma** norm
 
 > [!resposta] Ver a resposta
 >
-> $4$: é só a diferença de altura.
+> A normal é $(0, 0, 1)$, de tamanho 1.
+>
+> $|9 - 5| = 4$.
+>
+> **4**: a diferença de altura.

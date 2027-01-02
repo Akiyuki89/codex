@@ -63,6 +63,14 @@ seta ambar: 0.3 0.6 2.7 0.6
 >
 > Em $f(x + 5)$, o parêntese zera em $x = -5$. Então o ponto que estava no zero foi para o $-5$, à **esquerda**. Não é preciso decorar.
 
+```conta
+Com números: $f(x) = x^2$ e $y = (x - 3)^2$
+f(0) = 0 \quad f(1) = 1 \quad f(2) = 4 | as alturas da original em 0, 1 e 2
+x = 3: \; (3 - 3)^2 = 0 | a altura 0 agora acontece no 3
+x = 4: \; (4 - 3)^2 = 1 | a altura 1, no 4
+x = 5: \; (5 - 3)^2 = 4 | a altura 4, no 5: cada uma chegou 3 passos **depois**
+```
+
 Outro jeito de sentir: $f(x + 1)$ é um relógio **adiantado** uma hora. Ele mostra agora o que o normal só mostraria depois. No gráfico, tudo acontece mais cedo, mais para a esquerda.
 
 ## Vários ao mesmo tempo
@@ -82,6 +90,15 @@ $$
 2. Estique ao dobro.
 3. Vire de cabeça para baixo.
 4. Suba 4.
+
+```conta
+Siga o ponto $(2, 4)$ de $x^2$
+(2, 4) \to (3, 4) | ande 1 para a direita
+(3, 4) \to (3, 8) | dobre a altura
+(3, 8) \to (3, -8) | vire
+(3, -8) \to (3, -4) | suba 4
+-2(3 - 1)^2 + 4 = -8 + 4 = -4 | prova: ponha $x = 3$ na fórmula
+```
 
 O ponto mais baixo, $(0, 0)$, virou o mais **alto**, em $(1, 4)$.
 
@@ -115,9 +132,13 @@ curva lilas: x^2-2*abs(x)-1
 
 Tome um ponto $(p, q)$ do gráfico de $f$, então $f(p) = q$. Em $y = f(b(x - h))$, para qual $x$ a saída é o mesmo $q$? Quando o que entra na $f$ é $p$:
 
-$$
-b(x - h) = p \quad\Rightarrow\quad x = \frac{p}{b} + h
-$$
+```conta
+Achar o novo $x$
+b(x - h) = p | o que entra na $f$ tem de ser $p$
+x - h = \frac{p}{b} | divida por $b$
+x = \frac{p}{b} + h | some $h$
+y = a \cdot f(p) + k = aq + k | a altura sai direto: multiplique e some
+```
 
 Para achar o novo $x$, foi preciso **desfazer** o que está dentro: dividir por $b$ e somar $h$. Por isso o efeito é o inverso do escrito. Já a altura não precisa ser desfeita, $y = aq + k$. O ponto vai de
 
@@ -125,7 +146,7 @@ $$
 (p, q) \quad\to\quad \left(\frac{p}{b} + h,\; aq + k\right)
 $$
 
-Essa linha resume o artigo inteiro.
+Essa linha resume o artigo inteiro. Em $y = 3f(2(x - 1)) + 5$, o ponto $(4, 2)$ vai para $\left(\frac{4}{2} + 1,\; 3 \cdot 2 + 5\right) = (3, 11)$.
 
 ## Treine
 
@@ -133,16 +154,28 @@ Essa linha resume o artigo inteiro.
 
 > [!resposta] Ver a resposta
 >
-> Ande 4 para a **esquerda** e desça 1. A curva passa a começar em $(-4, -1)$.
+> Dentro, $x + 4$ zera em $-4$: ande 4 para a **esquerda**.
+>
+> Fora, $-1$: desça 1.
+>
+> A curva começava em $(0, 0)$ e passa a começar em **$(-4, -1)$**. Prova: $\sqrt{-4 + 4} - 1 = -1$.
 
 **2.** O ponto $(2, 5)$ está no gráfico de $f$. Que ponto está no de $y = 3f(x - 1) + 2$?
 
 > [!resposta] Ver a resposta
 >
-> $x = 2 + 1 = 3$ e $y = 3 \cdot 5 + 2 = 17$: o ponto $(3, 17)$.
+> O de dentro tem de ser 2: $x - 1 = 2$, então $x = 3$.
+>
+> $y = 3 \cdot f(2) + 2 = 3 \cdot 5 + 2 = 17$.
+>
+> O ponto **$(3, 17)$**.
 
 **3.** Escreva a função que é $x^2$ virada de cabeça para baixo, com o topo em $(-2, 3)$.
 
 > [!resposta] Ver a resposta
 >
-> $y = -(x + 2)^2 + 3$.
+> Virada: $a = -1$. Topo em $(h, k) = (-2, 3)$.
+>
+> $y = a(x - h)^2 + k = -1 \cdot (x - (-2))^2 + 3$.
+>
+> **$y = -(x + 2)^2 + 3$**. Prova: em $x = -2$, $y = 3$; em $x = -1$, $y = 2$, mais baixo.

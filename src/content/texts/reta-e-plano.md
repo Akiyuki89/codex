@@ -44,6 +44,17 @@ $(5, 1, 8)$
 
 Teste no plano: $5 + 2 + 8 = 15$. Certo.
 
+O passo 2, aberto:
+
+```conta
+Juntar os termos
+(1 + 2t) + 2(3 - t) + 4t = 15 | $x$, $y$ e $z$ trocados pelos da reta
+1 + 2t + 6 - 2t + 4t = 15 | abra o parêntese do meio
+7 + 4t = 15 | os números: $1 + 6$; os $t$: $2 - 2 + 4$
+4t = 8 \;\Rightarrow\; t = 2 | passe o 7, divida por 4
+(1 + 4,\; 3 - 2,\; 8) = (5, 1, 8) | volte na reta com $t = 2$
+```
+
 > [!nao] O t não é a resposta
 >
 > $t = 2$ é o **instante** do furo. O lugar é $(5, 1, 8)$. Não pare no passo 3.
@@ -52,9 +63,12 @@ Teste no plano: $5 + 2 + 8 = 15$. Certo.
 
 **Reta $(1 + t,\; t,\; 2 - t)$ e plano $x + y + 2z = 9$.**
 
-$$
-1 + t + t + 4 - 2t = 9 \quad\Rightarrow\quad 5 = 9
-$$
+```conta
+Substituir
+(1 + t) + t + 2(2 - t) = 9 | a reta dentro do plano
+1 + t + t + 4 - 2t = 9 | abra o parêntese
+5 = 9 | $t + t - 2t = 0$: o $t$ sumiu, e sobrou uma **mentira**
+```
 
 O $t$ sumiu e sobrou uma **mentira**: nunca encosta. É **paralela**. Se o plano fosse $x + y + 2z = 5$, sobraria $5 = 5$, uma **verdade** para todo $t$: a reta está **contida**.
 
@@ -66,7 +80,17 @@ $$
 \vec{v} \cdot \vec{n} = 0
 $$
 
-No exemplo: $(1, 1, -1) \cdot (1, 1, 2) = 0$. Certo. Esse produto é justamente o número que multiplica o $t$. Se é zero, o $t$ some.
+No exemplo: $(1, 1, -1) \cdot (1, 1, 2) = 0$. Certo. Esse produto é justamente o número que multiplica o $t$. Se é zero, o $t$ some. Veja com letras:
+
+```conta
+De onde vem o teste
+a(x_0 + v_1t) + b(y_0 + v_2t) + c(z_0 + v_3t) = d | uma reta qualquer em um plano qualquer
+(ax_0 + by_0 + cz_0) + (av_1 + bv_2 + cv_3)t = d | separe o que tem $t$
+\vec{n} \cdot P_0 + (\vec{n} \cdot \vec{v})\,t = d | cada parêntese é um produto escalar
+t = \frac{d - \vec{n} \cdot P_0}{\vec{n} \cdot \vec{v}} | só dá para dividir se $\vec{n} \cdot \vec{v} \neq 0$
+```
+
+No primeiro exemplo: $\vec{n} \cdot P_0 = 1 + 6 + 0 = 7$ e $\vec{n} \cdot \vec{v} = 2 - 2 + 4 = 4$, então $t = \frac{15 - 7}{4} = 2$.
 
 | $\vec{v} \cdot \vec{n}$ | Um ponto da reta está no plano? | A reta |
 | --- | --- | --- |
@@ -82,7 +106,16 @@ No exemplo: $(1, 1, -1) \cdot (1, 1, 2) = 0$. Certo. Esse produto é justamente 
 
 **Qual ponto do plano $2x + y - 2z = 9$ é o mais próximo da origem?**
 
-Saia da origem na direção da **normal**: $(2t, t, -2t)$. Substitua: $4t + t + 4t = 9$, então $t = 1$. O ponto é $(2, 1, -2)$, a $\sqrt{9} = 3$ de distância.
+Saia da origem na direção da **normal**.
+
+```conta
+Seguir a normal até furar
+(2t,\; t,\; -2t) | reta pela origem com direção $(2, 1, -2)$
+2(2t) + t - 2(-2t) = 9 | substitua no plano
+4t + t + 4t = 9 \;\Rightarrow\; t = 1 | junte: $9t = 9$
+(2, 1, -2) | o ponto mais próximo
+\sqrt{4 + 1 + 4} = 3 | a distância dele até a origem
+```
 
 A sombra de qualquer ponto em um plano se acha assim: siga a normal até furar. E andando **mais uma vez o mesmo tanto**, chega-se ao reflexo no espelho.
 
@@ -96,16 +129,28 @@ A sombra de qualquer ponto em um plano se acha assim: siga a normal até furar. 
 
 > [!resposta] Ver a resposta
 >
-> $6t = 12$, $t = 2$: $(2, 4, 6)$.
+> Substitua: $t + 2t + 3t = 12$.
+>
+> $6t = 12$, então $t = 2$.
+>
+> Fura em $(2, 4, 6)$. Confira: $2 + 4 + 6 = 12$.
 
 **2.** $(1 + 3t, 2, 4 - t)$ e $x + 5y + 3z = 1$.
 
 > [!resposta] Ver a resposta
 >
-> $1 + 3t + 10 + 12 - 3t = 23 \neq 1$: **paralela**.
+> $(1 + 3t) + 5 \cdot 2 + 3(4 - t) = 1 + 3t + 10 + 12 - 3t = 23$.
+>
+> O $t$ sumiu e sobrou $23 = 1$, uma mentira.
+>
+> **Paralela.**
 
 **3.** Reflexo da origem no plano $2x + y - 2z = 9$.
 
 > [!resposta] Ver a resposta
 >
-> O dobro do pé: $(4, 2, -4)$.
+> O pé da perpendicular é $(2, 1, -2)$, com $t = 1$.
+>
+> O reflexo anda o dobro: $t = 2$.
+>
+> $(4, 2, -4)$.

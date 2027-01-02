@@ -6,6 +6,15 @@ $$
 \verde{y - f(a) = f'(a)(x - a)} \qquad\qquad \lilas{y - f(a) = -\frac{1}{f'(a)}(x - a)}
 $$
 
+De onde vem a equação? Da própria ideia de inclinação:
+
+```conta
+Uma reta por um ponto
+\frac{y - f(a)}{x - a} = m | de $(a, f(a))$ até qualquer $(x, y)$ da reta, subida sobre andada dá a inclinação
+y - f(a) = m(x - a) | multiplique por $x - a$
+y - f(a) = f'(a)(x - a) | na tangente, a inclinação $m$ é a derivada
+```
+
 > [!analogia] O carro na curva à noite
 >
 > Um carro faz uma curva. Os **faróis** apontam reto para a frente: essa é a direção **tangente**. Se o pneu perde o contato no gelo, é por essa reta que ele escapa. Já o **poste** na beira da pista sai em ângulo reto dela: é a **normal**.
@@ -30,27 +39,21 @@ curva lilas: 0.5-(x-1) | normal @ -1.3 2.2
 
 **Tangente a $f(x) = x^2 - 3x$ em $x = 4$.**
 
-### 1. O ponto
-
-$f(4) = 16 - 12 = 4$
-
-### 2. A inclinação
-
-$f'(x) = 2x - 3$, então $f'(4) = 5$
-
-### 3. A reta
-
-$y - 4 = 5(x - 4)$
-
-### 4. Arrume
-
-$y = 5x - 16$
+```conta
+Do ponto à equação
+f(4) = 4^2 - 3 \cdot 4 = 16 - 12 = 4 | a altura: o ponto é $(4, 4)$
+f'(x) = 2x - 3 | a derivada, em qualquer $x$
+f'(4) = 2 \cdot 4 - 3 = 5 | a inclinação **neste** ponto
+y - 4 = 5(x - 4) | ponto e inclinação na equação
+y = 5x - 20 + 4 | distribua o 5 e passe o 4
+y = 5x - 16 | a reta tangente
+```
 
 > [!sim] Confira
 >
 > Em $x = 4$, a reta tem de dar o mesmo que a curva: $5 \cdot 4 - 16 = 4$. Certo.
 
-**A normal** no mesmo ponto: inclinação $-\frac{1}{5}$, então $y - 4 = -\frac{1}{5}(x - 4)$.
+**A normal** no mesmo ponto: inclinação $-\frac{1}{5}$, então $y - 4 = -\frac{1}{5}(x - 4)$. Arrumando: $y = -\frac{x}{5} + \frac{4}{5} + 4 = -\frac{x}{5} + \frac{24}{5}$.
 
 ## Por que menos um dividido
 
@@ -60,29 +63,39 @@ $$
 5 \cdot \left(-\frac{1}{5}\right) = -1
 $$
 
+Confira com Pitágoras. As setas $(1, 5)$ e $(5, -1)$ têm quadrados $1 + 25 = 26$ cada uma, e a distância entre as pontas é $(5 - 1)^2 + (-1 - 5)^2 = 16 + 36 = 52$. Como $26 + 26 = 52$, o ângulo entre elas é reto.
+
 > [!atencao] Tangente deitada
 >
 > Se $f'(a) = 0$, a tangente é horizontal, $y = f(a)$, e a normal é **em pé**, $x = a$. Não tente dividir por zero.
 
 ## Onde a tangente tem uma inclinação pedida
 
-**Em que pontos de $f(x) = x^3 - 12x$ a tangente é horizontal?** Iguale a derivada a zero:
+**Em que pontos de $f(x) = x^3 - 12x$ a tangente é horizontal?**
 
-$$
-3x^2 - 12 = 0 \;\Rightarrow\; x = \pm 2
-$$
+```conta
+Tangente deitada
+f'(x) = 3x^2 - 12 | a derivada
+3x^2 - 12 = 0 \Rightarrow x^2 = 4 | deitada quer dizer inclinação zero
+x = 2 \text{ ou } x = -2 | as duas raízes
+f(2) = 8 - 24 = -16 \qquad f(-2) = -8 + 24 = 16 | as alturas: pontos $(2, -16)$ e $(-2, 16)$
+```
 
-**E onde ela é paralela a $y = 15x$?** Paralela quer dizer mesma inclinação: $3x^2 - 12 = 15$, então $x = \pm 3$.
+**E onde ela é paralela a $y = 15x$?** Paralela quer dizer mesma inclinação, 15: $3x^2 - 12 = 15$, então $3x^2 = 27$, $x^2 = 9$ e $x = \pm 3$.
 
 ## Tangente por um ponto de fora
 
-**Que tangentes a $y = x^2$ passam por $(1, -3)$?** O ponto não está na curva. Chame de $a$ o lugar do contato. A tangente ali é $y = 2ax - a^2$. Ela precisa passar por $(1, -3)$:
+**Que tangentes a $y = x^2$ passam por $(1, -3)$?** O ponto não está na curva. Chame de $a$ o lugar do contato.
 
-$$
--3 = 2a - a^2 \;\Rightarrow\; a^2 - 2a - 3 = 0 \;\Rightarrow\; a = 3 \text{ ou } a = -1
-$$
-
-São **duas**: $y = 6x - 9$ e $y = -2x - 1$.
+```conta
+Achar o lugar do contato
+y - a^2 = 2a(x - a) | tangente a $x^2$ em $x = a$: altura $a^2$, inclinação $2a$
+y = 2ax - 2a^2 + a^2 = 2ax - a^2 | arrume
+-3 = 2a \cdot 1 - a^2 | ela passa por $(1, -3)$: troque $x$ e $y$
+a^2 - 2a - 3 = 0 | passe tudo para um lado
+(a - 3)(a + 1) = 0 \Rightarrow a = 3 \text{ ou } a = -1 | produto $-3$, soma 2
+y = 6x - 9 \quad \text{e} \quad y = -2x - 1 | ponha cada $a$ em $2ax - a^2$: são **duas**
+```
 
 ```figura
 titulo: Duas tangentes saindo do mesmo ponto
@@ -131,16 +144,24 @@ A prova usa só a inclinação da tangente em cada ponto. É por causa dela que 
 
 > [!resposta] Ver a resposta
 >
-> Ponto $(1, 1)$, inclinação $3$: $y = 3x - 2$.
+> Ponto: $f(1) = 1$. Inclinação: $f'(x) = 3x^2$, $f'(1) = 3$.
+>
+> $y - 1 = 3(x - 1)$, ou seja, $y = 3x - 3 + 1$ = **$3x - 2$**.
 
 **2.** Normal à mesma curva no mesmo ponto.
 
 > [!resposta] Ver a resposta
 >
-> Inclinação $-\frac{1}{3}$: $y - 1 = -\frac{1}{3}(x - 1)$.
+> Inclinação: $-\frac{1}{3}$. Mesmo ponto, $(1, 1)$:
+>
+> $$
+> y - 1 = -\frac{1}{3}(x - 1) \quad\Rightarrow\quad y = -\frac{x}{3} + \frac{4}{3}
+> $$
 
 **3.** Em que ponto de $y = x^2 - 6x$ a tangente é horizontal?
 
 > [!resposta] Ver a resposta
 >
-> $2x - 6 = 0$, em $x = 3$. O ponto é $(3, -9)$, o vértice.
+> $y' = 2x - 6$. Zero quando $x = 3$.
+>
+> Altura: $3^2 - 6 \cdot 3 = 9 - 18 = -9$. O ponto é **$(3, -9)$**, o vértice.

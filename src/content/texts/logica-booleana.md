@@ -80,6 +80,26 @@ Dá para provar a primeira pela tabela. Se as duas colunas são iguais em todas 
 | F | V | V | V |
 | F | F | V | V |
 
+A segunda linha, aberta, com a cama arrumada e a louça por lavar:
+
+```conta
+Uma linha da tabela, passo a passo
+A = V \qquad B = F | a cama está feita, a louça não
+A \land B = F | o **e** exige as duas: falhou
+\lnot(A \land B) = V | negue: “não fez as duas coisas” é verdade
+\lnot A = F \qquad \lnot B = V | agora pelo outro lado, negue cada parte
+\lnot A \lor \lnot B = V | o **ou** aceita uma só: deu igual
+```
+
+A segunda lei sai da primeira, sem outra tabela:
+
+```conta
+A segunda lei, a partir da primeira
+\lnot(\lnot A \land \lnot B) = \lnot\lnot A \lor \lnot\lnot B | use a primeira lei com $\lnot A$ e $\lnot B$
+\lnot(\lnot A \land \lnot B) = A \lor B | negar duas vezes volta ao começo
+\lnot A \land \lnot B = \lnot(A \lor B) | negue os dois lados
+```
+
 > [!nao] Negar pela metade
 >
 > O contrário de “ter **mais** de 18 anos” não é “ter **menos** de 18”. Quem tem exatamente 18 ficou de fora. A negação de $x > 18$ é $x \le 18$.
@@ -101,6 +121,15 @@ A terceira linha costuma incomodar. Se não choveu e a rua está molhada, algué
 >
 > De “se chove, molha” **não** dá para concluir “se molhou, choveu”. Dá para concluir “se **não** molhou, então **não** choveu”. Essa última forma se chama **contrapositiva** e vale sempre: $A \Rightarrow B$ é o mesmo que $\lnot B \Rightarrow \lnot A$.
 
+Confira pela tabela. A única linha falsa de $\lnot B \Rightarrow \lnot A$ também é aquela em que $A$ é V e $B$ é F:
+
+| $A$ | $B$ | $\lnot B$ | $\lnot A$ | $\lnot B \Rightarrow \lnot A$ |
+| --- | --- | --- | --- | --- |
+| V | V | F | F | V |
+| V | F | V | F | **F** |
+| F | V | F | V | V |
+| F | F | V | V | V |
+
 Quando a ida e a volta valem, escreve-se $A \Leftrightarrow B$ e se lê “A **se, e somente se**, B”.
 
 ## Para todo e existe
@@ -115,6 +144,8 @@ Negar um troca pelo outro: o contrário de “**todos** passaram” é “**exis
 $$
 \lnot(\forall x,\ P(x)) = \exists x,\ \lnot P(x)
 $$
+
+É De Morgan com muitas frases. Com três alunos, “todos passaram” é $P_1 \land P_2 \land P_3$. A negação é $\lnot P_1 \lor \lnot P_2 \lor \lnot P_3$: o primeiro não passou, **ou** o segundo, **ou** o terceiro. É o “existe alguém”.
 
 ## Treine
 

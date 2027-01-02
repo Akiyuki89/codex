@@ -28,6 +28,16 @@ passo: Três dados: já parece um sino, com centro em 10,5.
 retangulos ambar: (fat(x-1)/(2*fat(x-3))-3*(sinal(x-8.5)+1)/2*fat(abs(x-7))/(2*fat(abs(x-9)))+3*(sinal(x-14.5)+1)/2*fat(abs(x-13))/(2*fat(abs(x-15))))/216 2.5 18.5 16 0.5
 ```
 
+## De onde vem a fórmula
+
+```conta
+Listar os pares que completam o total
+P(S = s) = \sum_x P(X = x \text{ e } Y = s - x) | se $X$ deu $x$, o outro é obrigado a dar $s - x$
+= \sum_x P(X = x) \cdot P(Y = s - x) | independentes: a chance do par é o produto
+P(S = 7) = \sum_{x=1}^{6} \frac{1}{6} \cdot \frac{1}{6} | com dois dados e soma 7: $x$ vai de 1 a 6, e $7 - x$ também
+= 6 \cdot \frac{1}{36} = \frac{1}{6} | os seis pares conhecidos
+```
+
 ## Passo a passo
 
 **Um dado de 4 lados mais uma moeda (cara vale 1, coroa vale 0). Distribuição da soma?**
@@ -52,6 +62,13 @@ dois pares cada: $\frac{2}{8}$
 
 $\frac{1 + 2 + 2 + 2 + 1}{8} = 1$ ✓
 
+```conta
+A soma 3, pela fórmula
+\text{moeda } 0:\ \frac{1}{2} \cdot P(\text{dado} = 3) = \frac{1}{2} \cdot \frac{1}{4} = \frac{1}{8} | a moeda não somou nada: o dado precisa dar 3
+\text{moeda } 1:\ \frac{1}{2} \cdot P(\text{dado} = 2) = \frac{1}{2} \cdot \frac{1}{4} = \frac{1}{8} | a moeda somou 1: o dado precisa dar 2
+P(S = 3) = \frac{1}{8} + \frac{1}{8} = \frac{2}{8} | os dois caminhos, somados
+```
+
 ## Contínuas: duas uniformes
 
 **Dois números ao acaso entre 0 e 1. A soma vai de 0 a 2.** A densidade é um **triângulo**:
@@ -61,6 +78,22 @@ f(s) = \begin{cases} s & 0 \le s \le 1 \\ 2 - s & 1 \le s \le 2 \end{cases}
 $$
 
 Há muito mais jeitos de chegar perto de 1 do que perto de 0, em que os **dois** precisam ser pequenos.
+
+```conta
+De onde vem o triângulo
+f_S(s) = \int f_X(x)\,f_Y(s - x)\,dx | a convolução; cada densidade vale 1 entre 0 e 1 e zero fora
+0 \le x \le 1 \quad\text{e}\quad 0 \le s - x \le 1 | as duas precisam valer 1 ao mesmo tempo
+s \le 1:\ x \text{ vai de } 0 \text{ a } s | o segundo número, $s - x$, não pode ser negativo
+f_S(s) = \int_0^s 1\,dx = s | comprimento do intervalo permitido
+s \ge 1:\ x \text{ vai de } s - 1 \text{ a } 1 | agora é o $s - x$ que não pode passar de 1
+f_S(s) = 1 - (s - 1) = 2 - s | de novo, o comprimento do intervalo
+```
+
+```conta
+A área fecha em 1
+\text{base } 2, \quad \text{altura } f_S(1) = 1 | o triângulo vai de 0 a 2, com a ponta em 1
+\frac{2 \cdot 1}{2} = 1 | base vezes altura sobre 2: é densidade mesmo
+```
 
 ## Famílias que se fecham
 
@@ -89,16 +122,32 @@ Algumas somas continuam na mesma família:
 
 > [!resposta] Ver a resposta
 >
-> $\frac{1}{216}$.
+> Só há um jeito: 1, 1 e 1.
+>
+> $$
+> \frac{1}{6} \cdot \frac{1}{6} \cdot \frac{1}{6} = \frac{1}{216}
+> $$
 
 **2.** Dois números uniformes entre 0 e 1. $P(S < 0{,}5)$?
 
 > [!resposta] Ver a resposta
 >
-> Triângulo: $\frac{0{,}5 \cdot 0{,}5}{2} = 0{,}125$.
+> Até $0{,}5$ a densidade é $f(s) = s$: um triângulo de base $0{,}5$ e altura $0{,}5$.
+>
+> $$
+> \frac{0{,}5 \cdot 0{,}5}{2} = 0{,}125
+> $$
+>
+> Por integral: $\left[\frac{s^2}{2}\right]_0^{0,5} = 0{,}125$ ✓
 
 **3.** Chegam em média 3 e-mails por hora de um tipo e 2 de outro (Poisson). E o total?
 
 > [!resposta] Ver a resposta
 >
-> Poisson com média 5.
+> Soma de Poisson independentes é Poisson, e as médias se somam:
+>
+> $$
+> 3 + 2 = 5
+> $$
+>
+> **Poisson com média 5** por hora.

@@ -63,7 +63,30 @@ $$
 \overline{A}\,\overline{B} + AB
 $$
 
+```conta
+Conferindo nos quatro casos
+00:\; 1 \cdot 1 + 0 \cdot 0 = 1 | só o primeiro pedaço acende
+01:\; 1 \cdot 0 + 0 \cdot 1 = 0 | nenhum acende
+10:\; 0 \cdot 1 + 1 \cdot 0 = 0 | nenhum acende
+11:\; 0 \cdot 0 + 1 \cdot 1 = 1 | só o segundo acende: é a tabela pedida
+```
+
 Pronto. Vale para **qualquer** tabela. Cada pedaço completo desses se chama **mintermo**, e é 1 em uma única linha.
+
+**Com três letras: a votação.** A saída é 1 quando pelo menos dois votam 1.
+
+$$
+\begin{array}{ccc|c} A & B & C & \text{saída} \\ \hline 0 & 0 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 1 & 1 & 1 \\ 1 & 0 & 0 & 0 \\ 1 & 0 & 1 & 1 \\ 1 & 1 & 0 & 1 \\ 1 & 1 & 1 & 1 \end{array}
+$$
+
+```conta
+Da tabela da votação à fórmula
+011 \to \overline{A}BC | bit 0 leva barra
+101 \to A\overline{B}C | o mesmo, na segunda linha com 1
+110 \to AB\overline{C} | na terceira
+111 \to ABC | na quarta, ninguém leva barra
+\overline{A}BC + A\overline{B}C + AB\overline{C} + ABC | junte com “ou”
+```
 
 ## A outra forma
 
@@ -75,6 +98,14 @@ Agora olhe as linhas com **0**: $01$ e $10$. Para cada uma, escreva um “ou” 
 $$
 (A + \overline{B})(\overline{A} + B)
 $$
+
+```conta
+As duas formas são a mesma função
+(A + \overline{B})(\overline{A} + B) | a conjuntiva
+= A\overline{A} + AB + \overline{B}\,\overline{A} + \overline{B}B | distribua, como em $(a + b)(c + d)$
+= 0 + AB + \overline{A}\,\overline{B} + 0 | uma letra vezes a sua barra é 0
+= \overline{A}\,\overline{B} + AB | é a disjuntiva do começo
+```
 
 > [!sim] Qual usar
 >
@@ -90,13 +121,25 @@ $$
 >
 > A receita não procura a fórmula **menor**. Para a tabela do “ou” ela dá $\overline{A}B + A\overline{B} + AB$, que é só $A + B$. Para emagrecer, use o [mapa de Karnaugh](/conceitos/mapa-de-karnaugh).
 
+```conta
+Emagrecer a fórmula do “ou”
+\overline{A}B + A\overline{B} + AB | o que a receita dá
+= \overline{A}B + AB + A\overline{B} + AB | repita o $AB$: $X + X = X$
+= (\overline{A} + A)B + A(\overline{B} + B) | junte de dois em dois
+= B + A | cada parêntese vale 1
+```
+
 ## Treine
 
 **1.** Uma tabela de $A$, $B$ e $C$ só tem 1 na linha $101$. Dê a forma disjuntiva.
 
 > [!resposta] Ver a resposta
 >
-> $A\overline{B}C$
+> Uma linha só com 1, então um pedaço só.
+>
+> $A = 1$: sem barra. $B = 0$: com barra. $C = 1$: sem barra.
+>
+> **$A\overline{B}C$**
 
 **2.** $AB + C$ está em que forma?
 
@@ -108,4 +151,6 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $(A + B)$: é o “ou”.
+> Olhe a linha com 0: $00$. Na conjuntiva, é o bit 1 que leva barra, e aqui não há nenhum.
+>
+> **$(A + B)$**: é o “ou”.

@@ -58,6 +58,30 @@ $$
 P(d) = \log_{10}(d+1) - \log_{10}(d) = \log_{10}\left(1 + \frac{1}{d}\right)
 $$
 
+```conta
+Da régua à fórmula
+\text{começa com } d \iff d \le x < d + 1 | olhando $x$ de 1 a 10: nas outras décadas, tudo se repete
+\log_{10}d \le \log_{10}x < \log_{10}(d+1) | o mesmo trecho, na régua logarítmica
+\log_{10}(d+1) - \log_{10}d | o comprimento dele; a régua de 1 a 10 mede 1
+= \log_{10}\frac{d + 1}{d} = \log_{10}\left(1 + \frac{1}{d}\right) | diferença de logs é o log da divisão
+d = 1:\ \log_{10}2 \approx 0,301 \qquad d = 9:\ \log_{10}\tfrac{10}{9} \approx 0,046 | o maior e o menor pedaço
+```
+
+```conta
+E a soma dá 1
+\log_{10}\tfrac{2}{1} + \log_{10}\tfrac{3}{2} + \cdots + \log_{10}\tfrac{10}{9} | os nove dígitos
+= \log_{10}\left(\tfrac{2}{1} \cdot \tfrac{3}{2} \cdots \tfrac{10}{9}\right) | soma de logs é o log do produto
+= \log_{10}10 = 1 | cada número de cima cancela com o de baixo do seguinte
+```
+
+```conta
+A poupança, a 10% ao ano
+100 \cdot 1,1^t = 200 \Rightarrow t = \frac{\log_{10}2}{\log_{10}1,1} = \frac{0,301}{0,0414} \approx 7,3 | anos começando com 1
+\frac{\log_{10}(9/8)}{\log_{10}1,1} = \frac{0,0512}{0,0414} \approx 1,2 | anos começando com 8
+\frac{1}{0,0414} \approx 24,2 | anos para ir de 100 a 1000
+\frac{7,3}{24,2} \approx 0,30 | a fatia do tempo com o dígito 1: a lei de Benford
+```
+
 E ela sobrevive à troca de unidade: em reais, dólares ou ienes, a mesma tabela.
 
 ## Onde vale e onde não
@@ -92,6 +116,13 @@ $\frac{150 - 97}{9{,}4} \approx 5{,}7$
 
 o limite sem nota fiscal era de R\$ 500: havia dezenas de pedidos de 480 e 490
 
+```conta
+A conta do dígito 4
+1\,000 \cdot \log_{10}\tfrac{5}{4} \approx 1\,000 \cdot 0,0969 = 96,9 | o esperado
+\sqrt{1\,000 \cdot 0,0969 \cdot 0,9031} \approx 9,35 | o desvio da binomial
+\frac{150 - 96,9}{9,35} \approx 5,7 | quase seis desvios acima: não é acaso
+```
+
 Para os nove dígitos de uma vez, use o [teste qui-quadrado](/conceitos/teste-qui-quadrado) com 8 graus.
 
 > [!atencao] Indício não é prova
@@ -112,13 +143,23 @@ Para os nove dígitos de uma vez, use o [teste qui-quadrado](/conceitos/teste-qu
 
 > [!resposta] Ver a resposta
 >
-> $\log_{10}4 \approx 60{,}2\%$.
+> Some: $\log_{10}\frac{2}{1} + \log_{10}\frac{3}{2} + \log_{10}\frac{4}{3}$.
+>
+> O produto dentro dos logs dá 4:
+>
+> $$
+> \log_{10}4 \approx 0,602 = 60{,}2\%
+> $$
 
 **2.** De 500 contas, quantas devem começar com 9?
 
 > [!resposta] Ver a resposta
 >
-> Umas 23.
+> $$
+> 500 \cdot \log_{10}\frac{10}{9} \approx 500 \cdot 0,0458 \approx 22{,}9
+> $$
+>
+> **Umas 23.**
 
 **3.** As potências 1, 2, 4, 8, 16, 32, 64, 128, 256, 512: quantas começam com 1?
 

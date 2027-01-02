@@ -24,6 +24,15 @@ ponto ambar: 2 1 | A @ 1.6 0.7
 ponto ambar: p q | B
 ```
 
+## De onde vem a conta
+
+```conta
+O que falta para chegar
+A + \overrightarrow{AB} = B | sair de $A$ e andar o vetor leva a $B$: é isso que ele significa
+\overrightarrow{AB} = B - A | passe o $A$ para o outro lado
+\overrightarrow{AB} = (x_B - x_A,\; y_B - y_A) | faça a conta em cada coordenada
+```
+
 ## Passo a passo
 
 **De $A(2, 1)$ a $B(6, 4)$.**
@@ -73,19 +82,46 @@ $$
 \overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}
 $$
 
+```conta
+Por que a letra do meio some
+\overrightarrow{AB} + \overrightarrow{BC} = (B - A) + (C - B) | chegada menos saída, duas vezes
+= C - A | o $B$ cancela com o $-B$
+= \overrightarrow{AC} | é a seta que vai direto
+```
+
+Com $A = (0, 1)$, $B = (3, 2)$ e $C = (4, 6)$: $(3, 1) + (1, 4) = (4, 5)$, e o caminho direto é $(4 - 0,\; 6 - 1) = (4, 5)$.
+
 A letra do meio some. Conta de volta: $\overrightarrow{AC} - \overrightarrow{AB} = \overrightarrow{BC}$. E dando a volta em qualquer polígono, a soma é $\vec{0}$: você voltou para casa.
 
 ## O que dá para resolver só com isso
 
-**É paralelogramo?** $ABCD$ é, se $\overrightarrow{AB} = \overrightarrow{DC}$ (note a ordem $D \to C$).
+**É paralelogramo?** $ABCD$ é, se $\overrightarrow{AB} = \overrightarrow{DC}$ (note a ordem $D \to C$). Com $A(0, 0)$, $B(4, 1)$, $C(6, 4)$ e $D(2, 3)$: $\overrightarrow{AB} = (4, 1)$ e $\overrightarrow{DC} = (6 - 2,\; 4 - 3) = (4, 1)$. É.
 
-**[Alinhados](/conceitos/tres-pontos-alinhados)?** Se $\overrightarrow{AC}$ é múltiplo de $\overrightarrow{AB}$.
+**[Alinhados](/conceitos/tres-pontos-alinhados)?** Se $\overrightarrow{AC}$ é múltiplo de $\overrightarrow{AB}$. Com $A(1, 1)$, $B(3, 2)$ e $C(7, 4)$: $\overrightarrow{AB} = (2, 1)$ e $\overrightarrow{AC} = (6, 3) = 3\,(2, 1)$. Estão.
 
-**Um ponto no caminho.** A 25% da ida, $P = A + 0,25\,\overrightarrow{AB}$. De $(2, 1)$ a $(6, 4)$: $(3,\; 1,75)$. É assim que um jogo anima um objeto indo de um lugar a outro.
+**Um ponto no caminho.** A 25% da ida, $P = A + 0,25\,\overrightarrow{AB}$.
+
+```conta
+A 25% do caminho de $(2, 1)$ a $(6, 4)$
+\overrightarrow{AB} = (6 - 2,\; 4 - 1) = (4, 3) | o caminho todo
+0,25 \cdot (4, 3) = (1;\; 0,75) | um quarto dele
+P = (2 + 1;\; 1 + 0,75) | some à saída
+P = (3;\; 1,75) | o ponto do caminho
+```
+
+É assim que um jogo anima um objeto indo de um lugar a outro.
 
 > [!sim] Mirar
 >
 > Para o inimigo do jogo olhar para você: o vetor é **você menos ele**. Divida pelo tamanho e tem a [direção](/conceitos/vetor-unitario). Multiplique pela velocidade e ele te segue.
+
+```conta
+Perseguir a 2 unidades por segundo
+\text{você} - \text{ele} = (7, 5) - (1, -3) = (6, 8) | a seta do inimigo em $(1, -3)$ até você em $(7, 5)$
+\sqrt{6^2 + 8^2} = 10 | o tamanho dela
+\frac{(6, 8)}{10} = (0,6;\; 0,8) | só o rumo, com tamanho 1
+2 \cdot (0,6;\; 0,8) = (1,2;\; 1,6) | quanto ele anda em um segundo
+```
 
 ## Treine
 
@@ -93,16 +129,34 @@ A letra do meio some. Conta de volta: $\overrightarrow{AC} - \overrightarrow{AB}
 
 > [!resposta] Ver a resposta
 >
-> $(-4, 3)$.
+> Chegada menos saída:
+>
+> $$
+> (1 - 5,\; 1 - (-2)) = (-4, 3)
+> $$
+>
+> Confira: $(5, -2) + (-4, 3) = (1, 1)$.
+>
+> **$(-4, 3)$**.
 
 **2.** $\overrightarrow{AB} = (3, 7)$ e $B = (4, 4)$. Quem é $A$?
 
 > [!resposta] Ver a resposta
 >
-> $(1, -3)$.
+> De $\overrightarrow{AB} = B - A$ sai $A = B - \overrightarrow{AB}$.
+>
+> $$
+> A = (4 - 3,\; 4 - 7)
+> $$
+>
+> **$A = (1, -3)$**.
 
 **3.** Simplifique $\overrightarrow{PQ} + \overrightarrow{QR} + \overrightarrow{RP}$.
 
 > [!resposta] Ver a resposta
 >
-> $\vec{0}$.
+> $\overrightarrow{PQ} + \overrightarrow{QR} = \overrightarrow{PR}$: a letra do meio some.
+>
+> $\overrightarrow{PR} + \overrightarrow{RP} = \overrightarrow{PP}$, ida e volta.
+>
+> **$\vec{0}$**.

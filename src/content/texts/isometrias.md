@@ -49,6 +49,17 @@ com $a^2 + b^2 = 1$.
 
 Uma [matriz ortogonal](/conceitos/matrizes-ortogonais) e um deslocamento.
 
+Por que $a^2 + b^2 = 1$ garante as distâncias? Tome dois pontos e chame de $u$ e $v$ as diferenças entre eles, em $x$ e em $y$. O $h$ e o $k$ somem na subtração.
+
+```conta
+A distância depois do movimento
+u' = au - bv \qquad v' = bu + av | as diferenças depois, com os sinais de cima
+u'^2 + v'^2 = (au - bv)^2 + (bu + av)^2 | Pitágoras, ao quadrado
+= a^2u^2 - 2abuv + b^2v^2 + b^2u^2 + 2abuv + a^2v^2 | abra os quadrados: os do meio cancelam
+= (a^2 + b^2)(u^2 + v^2) | junte
+= u^2 + v^2 | porque $a^2 + b^2 = 1$: a **mesma** distância
+```
+
 ## É isometria? Passo a passo
 
 **$x' = 0,6x - 0,8y + 5$ e $y' = 0,8x + 0,6y$.**
@@ -69,9 +80,27 @@ $0,36 + 0,64 = 1$: não vira do avesso
 
 sim: um **giro** com deslocamento
 
+E uma distância, medida antes e depois. Pegue $P = (0, 0)$ e $Q = (3, 4)$:
+
+```conta
+Conferir com dois pontos
+PQ = \sqrt{3^2 + 4^2} = 5 | antes
+P' = (5, 0) | só o deslocamento
+Q' = (1,8 - 3,2 + 5;\; 2,4 + 2,4) = (3,6;\; 4,8) | $0,6 \cdot 3$, $0,8 \cdot 4$ e assim por diante
+P'Q' = \sqrt{(-1,4)^2 + 4,8^2} | as diferenças
+= \sqrt{1,96 + 23,04} = \sqrt{25} = 5 | **igual**
+```
+
 > [!nao] Área igual não basta
 >
 > $x' = 2x$, $y' = \frac{y}{2}$ conserva a área e **deforma** tudo. Conservar distância é mais forte.
+
+```conta
+Conserva a área e deforma
+(x, y) \to \left(2x, \tfrac{y}{2}\right) | dobra de lado, corta a altura pela metade
+1 \times 1 \;\to\; 2 \times \tfrac{1}{2} | um quadrado vira um retângulo: área 1 nos dois
+(0, 0) \text{ a } (1, 0): \quad 1 \to 2 | e a distância dobrou: **não** é isometria
+```
 
 ## Diretas e inversas
 
@@ -96,16 +125,26 @@ Se você sabe para onde vão três pontos não alinhados, sabe para onde vai **t
 
 > [!resposta] Ver a resposta
 >
-> **Sim**, e inversa: é um espelho.
+> Diferenças $u, v$ viram $v, u$, e $v^2 + u^2 = u^2 + v^2$: **sim**, conserva.
+>
+> Matriz $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$: $\det = 0 - 1 = -1$.
+>
+> É inversa: um espelho.
 
 **2.** $(x, y) \to (3x, 3y)$?
 
 > [!resposta] Ver a resposta
+>
+> Diferenças $u, v$ viram $3u, 3v$.
+>
+> $\sqrt{9u^2 + 9v^2} = 3\sqrt{u^2 + v^2}$.
 >
 > **Não**: triplica distâncias. É uma [homotetia](/conceitos/homotetia).
 
 **3.** Uma isometria leva um círculo de raio 4 em quê?
 
 > [!resposta] Ver a resposta
+>
+> Os pontos estão a 4 do centro, e continuam a 4 da imagem do centro.
 >
 > Em um círculo de raio 4.

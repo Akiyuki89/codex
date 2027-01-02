@@ -52,6 +52,15 @@ $$
 \sum(x_i - \bar{x}) = \sum x_i - n\bar{x} = 0
 $$
 
+```conta
+Por que dá zero, sempre
+(x_1 - \bar{x}) + (x_2 - \bar{x}) + \cdots + (x_n - \bar{x}) | a soma de todos os desvios
+= (x_1 + x_2 + \cdots + x_n) - n\bar{x} | junte os dados; o $\bar{x}$ foi tirado $n$ vezes
+n\bar{x} = x_1 + x_2 + \cdots + x_n | da definição: média vezes quantidade é a soma
+= n\bar{x} - n\bar{x} = 0 | troque a soma por $n\bar{x}$
+-1 + 1 + 0 + 2 - 2 = 0 | nas notas do exemplo
+```
+
 É o equilíbrio da gangorra, escrito em conta. Por causa disso, a média dos desvios não mede espalhamento. É preciso [elevar ao quadrado](/conceitos/variancia).
 
 ## O melhor palpite único
@@ -62,15 +71,46 @@ $$
 \frac{d}{dc}\sum(x_i - c)^2 = -2\sum(x_i - c) = 0 \;\Rightarrow\; c = \bar{x}
 $$
 
+```conta
+Derivar e igualar a zero
+M(c) = (x_1 - c)^2 + \cdots + (x_n - c)^2 | a multa total, em função do palpite $c$
+M'(c) = -2(x_1 - c) - \cdots - 2(x_n - c) | regra da cadeia: o $-1$ vem de dentro
+-2\big[(x_1 + \cdots + x_n) - nc\big] = 0 | no ponto mais baixo, a inclinação é zero
+nc = x_1 + \cdots + x_n | o colchete tem de ser zero
+c = \frac{x_1 + \cdots + x_n}{n} = \bar{x} | a média. E $M'' = 2n > 0$: é mínimo mesmo
+```
+
+```conta
+Conferir com 6, 8, 7, 9 e 5
+c = 7:\quad 1 + 1 + 0 + 4 + 4 = 10 | a média
+c = 6:\quad 0 + 4 + 1 + 9 + 1 = 15 | um palpite menor sai mais caro
+c = 8:\quad 4 + 0 + 1 + 1 + 9 = 15 | um palpite maior, também
+```
+
 Se a multa fosse o erro **sem** quadrado, a melhor seria a [mediana](/conceitos/mediana).
 
 ## Contas ao contrário
 
 **Quanto preciso tirar na 4ª prova para ter média 7, com 5, 8 e 6?** O total precisa ser $4 \cdot 7 = 28$. Já tenho 19. Falta **9**.
 
+```conta
+A nota que falta
+\frac{5 + 8 + 6 + x}{4} = 7 | a média das quatro tem de dar 7
+19 + x = 28 | multiplique os dois lados por 4
+x = 28 - 19 = 9 | tire 19 dos dois lados
+\frac{5 + 8 + 6 + 9}{4} = \frac{28}{4} = 7 | conferência
+```
+
 > [!atencao] Uma pessoa muda tudo
 >
 > Dez pessoas em um bar ganham R\$ 3 mil cada. Entra um bilionário com renda de R\$ 10 milhões por mês. A renda média no bar pula para 912 mil. Ninguém ficou mais rico.
+
+```conta
+A conta do bar
+10 \cdot 3\,000 = 30\,000 | a renda dos dez
+30\,000 + 10\,000\,000 = 10\,030\,000 | com o bilionário
+\frac{10\,030\,000}{11} \approx 911\,818 | dividida por 11 pessoas
+```
 
 > [!nao] Não junte médias sem cuidado
 >
@@ -82,16 +122,28 @@ Se a multa fosse o erro **sem** quadrado, a melhor seria a [mediana](/conceitos/
 
 > [!resposta] Ver a resposta
 >
-> $\frac{56}{4} = 14$.
+> $12 + 15 + 9 + 20 = 56$.
+>
+> $$
+> \frac{56}{4} = 14
+> $$
 
 **2.** A média de 5 números é 10. Um deles, o 18, sai. Qual a nova média?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{50 - 18}{4} = 8$.
+> A soma era $5 \cdot 10 = 50$. Sem o 18, fica $32$, em 4 números.
+>
+> $$
+> \frac{50 - 18}{4} = \frac{32}{4} = 8
+> $$
 
 **3.** Cinco valores têm média 6. Quatro desvios são $+2, -1, -3, +4$. Qual o quinto valor?
 
 > [!resposta] Ver a resposta
 >
-> O desvio é $-2$: o valor é 4.
+> Os quatro somam $2 - 1 - 3 + 4 = 2$. Todos juntos dão zero, então o quinto desvio é $-2$.
+>
+> $$
+> 6 + (-2) = 4
+> $$

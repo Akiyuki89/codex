@@ -28,23 +28,30 @@ Em **onde**, 0 mede a altura na **esquerda** de cada pedaço, 0,5 no **meio** e 
 
 **$f(x) = x^2$ de 0 a 2.**
 
-### 1. Largura
+```conta
+Medindo a altura na direita de cada pedaço
+\Delta x = \frac{2 - 0}{4} = 0,5 | o intervalo tem tamanho 2; são 4 pedaços
+x = 0,5;\ 1;\ 1,5;\ 2 | a beirada direita de cada pedaço: ande de 0,5 em 0,5
+f(x) = 0,25;\ 1;\ 2,25;\ 4 | as alturas: eleve cada um ao quadrado
+0,25 + 1 + 2,25 + 4 = 7,5 | some as alturas
+7,5 \cdot 0,5 = 3,75 | a largura é a mesma em todos: multiplique uma vez só
+```
 
-$\Delta x = \frac{2 - 0}{4} = 0,5$
+```conta
+Medindo na esquerda
+x = 0;\ 0,5;\ 1;\ 1,5 | a beirada esquerda de cada pedaço
+f(x) = 0;\ 0,25;\ 1;\ 2,25 | os quadrados
+(0 + 0,25 + 1 + 2,25) \cdot 0,5 = 3,5 \cdot 0,5 = 1,75 | some e multiplique pela largura
+```
 
-### 2. Pontos da direita
+```conta
+Medindo no meio
+x = 0,25;\ 0,75;\ 1,25;\ 1,75 | o ponto do meio de cada pedaço
+f(x) = 0,0625;\ 0,5625;\ 1,5625;\ 3,0625 | os quadrados
+5,25 \cdot 0,5 = 2,625 | as alturas somam 5,25
+```
 
-$0,5$; $1$; $1,5$; $2$
-
-### 3. Alturas
-
-$0,25$; $1$; $2,25$; $4$
-
-### 4. Some e multiplique
-
-$7,5 \cdot 0,5 = 3,75$
-
-Pela esquerda, as alturas são $0$, $0,25$, $1$ e $2,25$, e a soma dá $1,75$. A área exata, $\frac{8}{3} \approx 2,67$, está **entre** as duas.
+A área exata é $\frac{8}{3} \approx 2,667$. Ela está **entre** a esquerda, $1,75$, e a direita, $3,75$. O meio quase acertou.
 
 | Escolha | Em função crescente |
 | --- | --- |
@@ -54,19 +61,41 @@ Pela esquerda, as alturas são $0$, $0,25$, $1$ e $2,25$, e a soma dá $1,75$. A
 
 ## Levar até o infinito
 
-Agora com $n$ retângulos, para chegar ao valor **exato**. $\Delta x = \frac{2}{n}$, e o ponto da direita do $k$-ésimo pedaço é $x_k = \frac{2k}{n}$:
+Agora com $n$ retângulos, para chegar ao valor **exato**.
 
-$$
-\sum_{k=1}^{n} \left(\frac{2k}{n}\right)^2 \cdot \frac{2}{n} = \frac{8}{n^3}\sum_{k=1}^{n} k^2
-$$
+```conta
+Escrever a soma com $n$ retângulos
+\Delta x = \frac{2 - 0}{n} = \frac{2}{n} | a largura de cada um
+x_k = k \cdot \frac{2}{n} = \frac{2k}{n} | a beirada direita do pedaço número $k$
+f(x_k) = \left(\frac{2k}{n}\right)^2 = \frac{4k^2}{n^2} | a altura: eleve ao quadrado em cima e embaixo
+f(x_k) \cdot \Delta x = \frac{4k^2}{n^2} \cdot \frac{2}{n} = \frac{8k^2}{n^3} | altura vezes largura
+S_n = \frac{8}{n^3}\sum_{k=1}^{n} k^2 | some todos; $\frac{8}{n^3}$ é igual em todas as parcelas e sai
+```
 
-A [soma dos quadrados](/conceitos/somatorios) tem fórmula, $\frac{n(n+1)(2n+1)}{6}$. Então:
+Falta somar os quadrados, $1^2 + 2^2 + \ldots + n^2$. A [soma dos quadrados](/conceitos/somatorios) tem fórmula, e ela vem de um truque com cubos.
 
-$$
-\frac{8}{n^3} \cdot \frac{n(n + 1)(2n + 1)}{6} \;\to\; \frac{8 \cdot 2}{6} = \frac{8}{3}
-$$
+```conta
+De onde vem a soma dos quadrados, $Q$
+(k + 1)^3 - k^3 = 3k^2 + 3k + 1 | abra o cubo: o $k^3$ cancela
+(n + 1)^3 - 1 = 3Q + 3 \cdot \frac{n(n + 1)}{2} + n | some de $k = 1$ até $n$: na esquerda, só sobram as pontas
+3Q = (n + 1)^3 - (n + 1) - \frac{3n(n + 1)}{2} | isole; note que $1 + n$ é $(n + 1)$
+3Q = (n + 1)\left[(n + 1)^2 - 1 - \frac{3n}{2}\right] | ponha $(n + 1)$ em evidência
+3Q = (n + 1)\left[n^2 + \frac{n}{2}\right] | abra: $n^2 + 2n + 1 - 1 - \frac{3n}{2}$
+3Q = \frac{n(n + 1)(2n + 1)}{2} | $n^2 + \frac{n}{2} = \frac{n(2n + 1)}{2}$
+Q = \frac{n(n + 1)(2n + 1)}{6} | divida por 3
+```
 
-No limite, só importam os termos de maior grau: $2n^3$ em cima, $n^3$ embaixo.
+Teste com $n = 4$: $1 + 4 + 9 + 16 = 30$, e a fórmula dá $\frac{4 \cdot 5 \cdot 9}{6} = \frac{180}{6} = 30$.
+
+```conta
+Deixar $n$ crescer sem parar
+S_n = \frac{8}{n^3} \cdot \frac{n(n + 1)(2n + 1)}{6} | troque a soma dos quadrados pela fórmula
+S_n = \frac{8}{6} \cdot \frac{n + 1}{n} \cdot \frac{2n + 1}{n} | um $n$ de cima cancela um $n$ de baixo
+S_n = \frac{4}{3}\left(1 + \frac{1}{n}\right)\left(2 + \frac{1}{n}\right) | divida cada parcela por $n$
+\lim_{n \to \infty} S_n = \frac{4}{3} \cdot 1 \cdot 2 = \frac{8}{3} | $\frac{1}{n}$ vai a zero
+```
+
+Com $n = 4$, a fórmula dá $\frac{4}{3} \cdot 1,25 \cdot 2,25 = 3,75$: o mesmo número que somamos à mão.
 
 ## Reconhecer uma integral disfarçada
 
@@ -76,7 +105,14 @@ No limite, só importam os termos de maior grau: $2n^3$ em cima, $n^3$ embaixo.
 - $\frac{k}{n}$ é o $x$, que vai de 0 a 1.
 - A altura é $\sqrt{x}$.
 
-É $\int_0^1 \sqrt{x}\, dx = \frac{2}{3}$. A soma assustadora virou uma linha.
+```conta
+Resolver a integral que apareceu
+\int_0^1 \sqrt{x}\, dx = \int_0^1 x^{\frac{1}{2}}\, dx | escreva a raiz como expoente
+= \left[\frac{2}{3}x^{\frac{3}{2}}\right]_0^1 | some 1 ao expoente e divida por $\frac{3}{2}$
+= \frac{2}{3} \cdot 1 - \frac{2}{3} \cdot 0 = \frac{2}{3} | ponta de cima menos ponta de baixo
+```
+
+A soma assustadora virou uma integral de três linhas. Com $n = 4$, a soma dá $\frac{0,5 + 0,707 + 0,866 + 1}{4} = 0,768$; com $n = 1.000$, $0,667$.
 
 > [!nao] Esquecer a largura
 >
@@ -118,6 +154,14 @@ $$
 \text{erro} \le \big(f(b) - f(a)\big) \cdot \Delta x \;\to\; 0
 $$
 
+```conta
+A torre com números: $f(x) = x^2$ de 0 a 2
+f(2) - f(0) = 4 - 0 = 4 | a altura da torre, que nunca muda
+4 \cdot 0,5 = 2 | com 4 retângulos, $\Delta x = 0,5$
+3,75 - 1,75 = 2 | confira: direita menos esquerda, lá de cima
+4 \cdot 0,005 = 0,02 | com 400 retângulos, a torre quase sumiu
+```
+
 As duas somas são espremidas para o mesmo número, e é o [teorema do confronto](/conceitos/teorema-do-confronto) que termina a prova. Foi **Bernhard Riemann**, em 1854, quem deu a essa ideia a forma cuidadosa que leva seu nome.
 
 ## Treine
@@ -126,16 +170,32 @@ As duas somas são espremidas para o mesmo número, e é o [teorema do confronto
 
 > [!resposta] Ver a resposta
 >
-> $1 + 2 + 3 = 6$. O exato é $4,5$.
+> Largura: $\Delta x = \frac{3 - 0}{3} = 1$. Pontos da direita: 1, 2 e 3, e as alturas são esses mesmos números.
+>
+> $$
+> (1 + 2 + 3) \cdot 1 = 6
+> $$
+>
+> O exato é um triângulo de base 3 e altura 3: $\frac{3 \cdot 3}{2} = 4,5$. A direita passou **1,5**.
 
 **2.** E pelo meio?
 
 > [!resposta] Ver a resposta
 >
-> $0,5 + 1,5 + 2,5 = 4,5$. Em retas, o ponto do meio acerta em cheio.
+> Os pontos do meio são $0,5$, $1,5$ e $2,5$.
+>
+> $$
+> (0,5 + 1,5 + 2,5) \cdot 1 = 4,5
+> $$
+>
+> É o valor exato. Em retas, o triângulo que sobra de um lado tampa o que falta do outro.
 
 **3.** Que integral é $\lim \sum_{k=1}^{n} \left(1 + \frac{2k}{n}\right)^3 \cdot \frac{2}{n}$?
 
 > [!resposta] Ver a resposta
 >
-> $x = 1 + \frac{2k}{n}$ vai de 1 a 3: $\int_1^3 x^3\, dx$.
+> A largura é $\Delta x = \frac{2}{n}$: o intervalo tem tamanho 2.
+>
+> O ponto é $x_k = 1 + \frac{2k}{n}$. Com $k = 0$, vale 1; com $k = n$, vale $1 + 2 = 3$.
+>
+> A altura é $x_k^3$. Então a integral é $\int_1^3 x^3\, dx = \frac{81}{4} - \frac{1}{4}$ = **20**.

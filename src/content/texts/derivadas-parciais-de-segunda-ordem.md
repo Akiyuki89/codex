@@ -56,15 +56,63 @@ $f_{xy} = 6x^2 y + e^{xy} + xy e^{xy}$
 
 $f_{yx} = 6x^2 y + e^{xy} + xy e^{xy}$
 
-Iguais. Se não dessem, haveria erro: serve de **conferência**.
+As duas mistas são o passo delicado, porque $y e^{xy}$ é um **produto**. Abra a conta:
+
+```conta
+A mista por um lado: derive $f_x$ em $y$
+f_x = 3x^2 \lilas{y^2} + \lilas{y}\, e^{x\lilas{y}} | o que já temos; agora o $x$ fica parado
+3x^2 \lilas{y^2} \to 3x^2 \cdot 2y = 6x^2 y | regra da potência em $y$
+\lilas{y}\, e^{x\lilas{y}} \to 1 \cdot e^{xy} + y \cdot x e^{xy} | regra do produto; a derivada de $e^{xy}$ em $y$ é $x e^{xy}$
+f_{xy} = 6x^2 y + e^{xy} + xy e^{xy} | some os pedaços
+```
+
+```conta
+A mista pelo outro lado: derive $f_y$ em $x$
+f_y = 2\verde{x^3} y + \verde{x}\, e^{\verde{x}y} | agora o $y$ fica parado
+2\verde{x^3} y \to 2 \cdot 3x^2 \cdot y = 6x^2 y | regra da potência em $x$
+\verde{x}\, e^{\verde{x}y} \to 1 \cdot e^{xy} + x \cdot y e^{xy} | regra do produto outra vez
+f_{yx} = 6x^2 y + e^{xy} + xy e^{xy} | chegou ao mesmo lugar
+```
+
+Iguais. Se não dessem, haveria erro: serve de **conferência**. Em $(1, 0)$, por exemplo, as duas valem $0 + 1 + 0 = 1$.
+
+## Por que a ordem não importa
+
+Olhe quatro pontos: os cantos de um retângulo pequeno, de lados $h$ e $k$. Some as alturas de dois cantos opostos e desconte as dos outros dois.
+
+```conta
+Um número só, lido de dois jeitos
+D = f(x{+}h, y{+}k) - f(x{+}h, y) - f(x, y{+}k) + f(x, y) | os quatro cantos, com sinais alternados
+= [f(x{+}h, y{+}k) - f(x, y{+}k)] - [f(x{+}h, y) - f(x, y)] | agrupe: subida em $x$ na borda de cima menos a da borda de baixo
+\frac{D}{hk} \to \frac{\partial}{\partial y}\left(\frac{\partial f}{\partial x}\right) | dividido por $h$ e depois por $k$: primeiro $x$, depois $y$
+= [f(x{+}h, y{+}k) - f(x{+}h, y)] - [f(x, y{+}k) - f(x, y)] | os mesmos quatro, agrupados pelo outro lado
+\frac{D}{hk} \to \frac{\partial}{\partial x}\left(\frac{\partial f}{\partial y}\right) | agora primeiro $y$, depois $x$
+f_{xy} = f_{yx} | o número $D$ é o mesmo; a continuidade garante que os dois limites se encontram
+```
+
+Com $f = x^2 y^2$, no ponto $(1, 1)$ e passos de $0,1$: $D = 1,4641 - 1,21 - 1,21 + 1 = 0,0441$. Dividido por $0,01$, dá $4,41$. As mistas valem $4xy = 4$, e com passos menores a conta chega lá.
 
 ## Escolha a ordem mais fácil
 
-**$f_{xy}$ de $f(x, y) = xy + \frac{e^{x^2}}{\ln x + \operatorname{arctg} x}$.** Derivar o segundo pedaço em $x$ é um pesadelo. Mas ele não tem $y$. Comece por $y$: $f_y = x$. Depois em $x$: **1**.
+**$f_{xy}$ de $f(x, y) = xy + \frac{e^{x^2}}{\ln x + \operatorname{arctg} x}$.** Derivar o segundo pedaço em $x$ é um pesadelo. Mas ele não tem $y$.
+
+```conta
+Começar pelo lado curto
+f_y = x + 0 | em $y$: $xy$ vira $x$, e o pedaço feio, sem $y$, vira **zero**
+f_{yx} = 1 | agora derive $x$ em $x$
+f_{xy} = f_{yx} = 1 | por Schwarz, a outra ordem daria o mesmo, com uma página de conta
+```
 
 ## Terceira ordem e além
 
 Também não importa a ordem: $f_{xxy} = f_{xyx} = f_{yxx}$. Só conta **quantas vezes** cada letra aparece.
+
+```conta
+Conferir com $f = x^3 y^2$
+f_x = 3x^2 y^2 \to f_{xx} = 6x y^2 \to f_{xxy} = 12xy | $x$, $x$, $y$
+f_x = 3x^2 y^2 \to f_{xy} = 6x^2 y \to f_{xyx} = 12xy | $x$, $y$, $x$
+f_y = 2x^3 y \to f_{yx} = 6x^2 y \to f_{yxx} = 12xy | $y$, $x$, $x$: três caminhos, uma resposta
+```
 
 ## A hessiana
 
@@ -94,16 +142,32 @@ Na termodinâmica, a mesma igualdade troca medidas dificílimas por medidas fác
 
 > [!resposta] Ver a resposta
 >
-> $f_{xx} = 2y^3$, $f_{yy} = 6x^2 y$, $f_{xy} = f_{yx} = 6xy^2$.
+> Primeiras: $f_x = 2xy^3$ e $f_y = 3x^2y^2$.
+>
+> De $f_x$: em $x$, **$f_{xx} = 2y^3$**; em $y$, **$f_{xy} = 2x \cdot 3y^2 = 6xy^2$**.
+>
+> De $f_y$: em $y$, **$f_{yy} = 3x^2 \cdot 2y = 6x^2y$**; em $x$, **$f_{yx} = 6xy^2$**.
+>
+> As mistas bateram.
 
 **2.** Existe $f$ com $f_x = 3x^2 y$ e $f_y = x^3 + 2y$?
 
 > [!resposta] Ver a resposta
 >
-> As mistas são $3x^2$ e $3x^2$: sim. É $x^3 y + y^2$.
+> Derive a primeira em $y$: $3x^2$. Derive a segunda em $x$: $3x^2$. Iguais: **existe**.
+>
+> Integre $3x^2y$ em $x$: $f = x^3y + g(y)$.
+>
+> A derivada disso em $y$ é $x^3 + g'(y)$, que tem de ser $x^3 + 2y$. Então $g'(y) = 2y$ e $g(y) = y^2$.
+>
+> **$f = x^3y + y^2 + C$**.
 
 **3.** $f_{xyy}$ de $x\operatorname{sen} y$.
 
 > [!resposta] Ver a resposta
 >
-> $-\operatorname{sen} y$.
+> Em $x$: $f_x = \operatorname{sen} y$.
+>
+> Em $y$: $f_{xy} = \cos y$.
+>
+> Em $y$ de novo: $f_{xyy}$ = **$-\operatorname{sen} y$**.

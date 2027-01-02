@@ -53,9 +53,13 @@ $$
 f(x) = \begin{cases} \frac{x^2 - 9}{x - 3} & \text{se } x \neq 3 \\ 5 & \text{se } x = 3 \end{cases}
 $$
 
-1. $f(3) = 5$. Existe.
-2. $\lim_{x \to 3} \frac{(x - 3)(x + 3)}{x - 3} = 6$. Existe.
-3. $5 \neq 6$. **Não** é contínua em 3.
+```conta
+O checklist em $x = 3$
+f(3) = 5 | condição 1: a segunda linha da regra dá o valor. Existe
+\frac{x^2 - 9}{x - 3} = \frac{\cancel{(x - 3)}(x + 3)}{\cancel{x - 3}} = x + 3 | para o limite: diferença de quadrados e corte
+\lim_{x \to 3} f(x) = 3 + 3 = 6 | condição 2: existe
+5 \neq 6 | condição 3 falhou: **não** é contínua em 3
+```
 
 Se a regra dissesse “6 se $x = 3$”, seria. Trocar esse número conserta a função.
 
@@ -83,7 +87,15 @@ $$
 f(x) = \begin{cases} x^2 + k & \text{se } x \le 2 \\ 3x + 1 & \text{se } x > 2 \end{cases}
 $$
 
-Cada pedaço é um polinômio. O único lugar suspeito é a emenda. Iguale os dois lados: $4 + k = 7$, então $k = 3$.
+Cada pedaço é um polinômio. O único lugar suspeito é a emenda, $x = 2$.
+
+```conta
+Fazer os dois lados se encontrarem
+\lim_{x \to 2^-} f(x) = 2^2 + k = 4 + k | à esquerda; é também o valor $f(2)$
+\lim_{x \to 2^+} f(x) = 3 \cdot 2 + 1 = 7 | à direita
+4 + k = 7 | exija o acordo
+k = 3 | confira: $2^2 + 3 = 7$, e $3 \cdot 2 + 1 = 7$
+```
 
 ## Em um intervalo
 
@@ -95,7 +107,15 @@ Uma função é contínua em um intervalo quando é contínua em **cada** ponto 
 
 ## Indo mais fundo: contínua e muito estranha
 
-A ideia do lápis é boa, mas engana. Considere $f(x) = x \operatorname{sen}\frac{1}{x}$, com $f(0) = 0$. Perto do zero, ela oscila **infinitas** vezes. Ninguém consegue desenhar isso. Mesmo assim, pelo [confronto](/conceitos/teorema-do-confronto), o limite em 0 é 0, igual ao valor. É contínua.
+A ideia do lápis é boa, mas engana. Considere $f(x) = x \operatorname{sen}\frac{1}{x}$, com $f(0) = 0$. Perto do zero, ela oscila **infinitas** vezes. Ninguém consegue desenhar isso. Mesmo assim, o limite em 0 existe, pelo [confronto](/conceitos/teorema-do-confronto):
+
+```conta
+Contínua em 0
+\left\lvert \sen\frac{1}{x} \right\rvert \le 1 | o seno nunca passa de 1
+0 \le \left\lvert x\sen\frac{1}{x} \right\rvert \le \lvert x \rvert | multiplique por $\lvert x \rvert$
+\lim_{x \to 0} x\sen\frac{1}{x} = 0 | as duas de fora vão a zero
+= f(0) | limite igual ao valor: é contínua
+```
 
 A definição pelo limite é mais confiável que o desenho. Ela funciona até onde a mão não chega.
 
@@ -105,16 +125,22 @@ A definição pelo limite é mais confiável que o desenho. Ela funciona até on
 
 > [!resposta] Ver a resposta
 >
-> Em todos, menos $x = 2$ e $x = -2$, onde o de baixo zera.
+> O de baixo zera quando $x^2 = 4$: em $x = 2$ e $x = -2$.
+>
+> É contínua em todos os outros pontos. O fator $x + 2$ se corta, mas em $x = -2$ a função continua sem existir.
 
 **2.** $g(x) = x + 1$ se $x < 0$, e $g(x) = \cos x$ se $x \ge 0$. É contínua em 0?
 
 > [!resposta] Ver a resposta
 >
-> Esquerda: 1. Direita: $\cos 0 = 1$. Valor: 1. **É.**
+> Esquerda: $0 + 1 = 1$. Direita: $\cos 0 = 1$. Valor: $g(0) = \cos 0 = 1$.
+>
+> Os três iguais: **é contínua**.
 
 **3.** Que valor dar a $\frac{\operatorname{sen} x}{x}$ em $x = 0$ para ficar contínua?
 
 > [!resposta] Ver a resposta
 >
-> O limite: **1**.
+> O valor tem de ser igual ao limite, e $\lim_{x \to 0} \frac{\operatorname{sen} x}{x} = 1$.
+>
+> Defina **1** em $x = 0$.

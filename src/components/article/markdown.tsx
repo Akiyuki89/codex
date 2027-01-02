@@ -19,6 +19,7 @@ import { FileTree } from "./file-tree";
 import { Formula } from "./formula";
 import { RichText } from "./rich-text";
 import { structure, type Tone } from "./structure";
+import { WorkedSteps } from "./worked-steps";
 
 /** Linguagem informada depois das crases, como em ```ts. */
 const languages: Record<string, CodeLanguage> = {
@@ -275,6 +276,7 @@ const components: Components = {
     const [{ name, code, file }] = blocks;
     if (name.includes("math-display")) return <Formula block>{code}</Formula>;
     if (name === "figura") return <FigurePlayer figure={parseFigure(code)} />;
+    if (name === "conta") return <WorkedSteps source={code} />;
     if (name === "arvore") return <FileTree source={code} article={file} />;
     if (name === "fluxo") return <Flow steps={code.split("\n")} />;
     if (name === "ramos") {

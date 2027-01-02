@@ -55,6 +55,24 @@ $$
 
 **Diferença:** $A \setminus B = A \cap \overline{B}$
 
+Confira duas delas com números. **$U = \{1, 2, 3, 4, 5, 6\}$, $A = \{1, 2, 3\}$, $B = \{3, 4\}$, $C = \{2, 5\}$.**
+
+```conta
+De Morgan: $\overline{A \cup B} = \overline{A} \cap \overline{B}$
+A \cup B = \{1, 2, 3, 4\} | quem está em pelo menos um
+\overline{A \cup B} = \{5, 6\} | o que sobra do universo
+\overline{A} = \{4, 5, 6\}, \quad \overline{B} = \{1, 2, 5, 6\} | agora o outro lado: cada complemento
+\overline{A} \cap \overline{B} = \{5, 6\} | os que estão nos dois: **igual**
+```
+
+```conta
+Distributiva: $A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$
+B \cup C = \{2, 3, 4, 5\} | dentro do parêntese
+A \cap (B \cup C) = \{2, 3\} | quem também está em $A$
+A \cap B = \{3\}, \quad A \cap C = \{2\} | o outro lado, por partes
+\{3\} \cup \{2\} = \{2, 3\} | junte: **igual**
+```
+
 ## Usar
 
 **Simplifique $(A \cap B) \cup (A \cap \overline{B})$.**
@@ -69,7 +87,17 @@ $A \cap U = A$
 
 “Alunos que vieram de ônibus e alunos que não vieram de ônibus” são, juntos, os alunos.
 
-**$A \setminus (B \cup C)$** é igual a $(A \setminus B) \cap (A \setminus C)$. “Fora de $B$ ou $C$” é “fora de $B$ **e** fora de $C$”.
+**$A \setminus (B \cup C)$** também se abre:
+
+```conta
+Tirar dois de uma vez
+A \setminus (B \cup C) = A \cap \overline{B \cup C} | diferença é interseção com o de fora
+= A \cap \overline{B} \cap \overline{C} | De Morgan
+= (A \cap \overline{B}) \cap (A \cap \overline{C}) | repita o $A$: $A \cap A = A$
+= (A \setminus B) \cap (A \setminus C) | de volta à diferença
+```
+
+“Fora de $B$ ou $C$” é “fora de $B$ **e** fora de $C$”. Com os números de cima: $A \setminus \{2, 3, 4, 5\} = \{1\}$, e $\{1, 2\} \cap \{1, 3\} = \{1\}$ ✓.
 
 > [!atencao] Não é a aritmética
 >
@@ -85,16 +113,24 @@ $A \cap U = A$
 
 > [!resposta] Ver a resposta
 >
-> $\{4, 5, 6\}$
+> $A \cup B = \{1, 2, 3\}$.
+>
+> Fora dele, no universo: **$\{4, 5, 6\}$**.
 
 **2.** Simplifique $\overline{\overline{A} \cup B}$.
 
 > [!resposta] Ver a resposta
 >
-> $A \cap \overline{B}$, que é $A \setminus B$.
+> De Morgan: $\overline{\overline{A}} \cap \overline{B}$.
+>
+> Dois complementos se cancelam: **$A \cap \overline{B}$**, que é $A \setminus B$.
 
 **3.** Se $A \subseteq B$, quanto são $A \cup B$ e $A \cap B$?
 
 > [!resposta] Ver a resposta
 >
-> $B$ e $A$.
+> Juntar $A$ a um conjunto que já o contém não acrescenta nada: $A \cup B = B$.
+>
+> O que há em comum é o $A$ inteiro: $A \cap B = A$.
+>
+> Exemplo: $\{1\}$ e $\{1, 2\}$ dão $\{1, 2\}$ e $\{1\}$.

@@ -76,7 +76,22 @@ $\frac{36}{8} = 4{,}5$: arredonde para um número simples, 4
 
 sem espaço entre as barras
 
+```conta
+Da amplitude à largura
+188 - 152 = 36 | a amplitude, em centímetros
+\sqrt{60} \approx 7,7 \to 8 | quantas faixas
+\frac{36}{8} = 4,5 \to 4 | a largura, arredondada
+\frac{36}{4} = 9 | com largura 4, são 9 faixas
+```
+
 Com dados muito tortos, a regra de Freedman e Diaconis funciona melhor: largura $= \frac{2 \cdot \text{IQR}}{\sqrt[3]{n}}$.
+
+```conta
+Freedman e Diaconis nas 60 alturas
+\text{IQR} = 12 | suponha $Q_1 = 164$ e $Q_3 = 176$
+\sqrt[3]{60} \approx 3,91 | porque $4^3 = 64$, um pouco acima
+\frac{2 \cdot 12}{3,91} \approx 6,1 | faixas de 6 cm
+```
 
 ## O que procurar
 
@@ -92,6 +107,15 @@ Com dados muito tortos, a regra de Freedman e Diaconis funciona melhor: largura 
 ## De contagem a densidade
 
 Divida cada altura por $n \cdot \text{largura}$. Agora a **área total é 1**, e dá para desenhar uma [curva de densidade](/conceitos/funcao-densidade) por cima. É também o único jeito honesto de usar faixas de larguras **diferentes**: o olho lê a área, e não a altura.
+
+```conta
+A área total vira 1
+\text{altura} = \frac{f}{n \cdot L} | contagem $f$, total $n$, largura $L$
+\text{área} = L \cdot \frac{f}{n \cdot L} = \frac{f}{n} | a largura cancela: a área é a fração dos dados
+\frac{f_1}{n} + \frac{f_2}{n} + \cdots = \frac{n}{n} = 1 | somando todas as barras
+\frac{15}{60 \cdot 4} = 0,0625 | uma barra com 15 das 60 alturas, largura 4
+4 \cdot 0,0625 = 0,25 = \frac{15}{60} | a área dela é 25%
+```
 
 > [!atencao] Não é gráfico de barras
 >
@@ -111,7 +135,13 @@ Divida cada altura por $n \cdot \text{largura}$. Agora a **área total é 1**, e
 
 > [!resposta] Ver a resposta
 >
-> $\sqrt{400} = 20$ faixas de 4, ou umas 10 de 8.
+> Amplitude: $100 - 20 = 80$. Faixas: $\sqrt{400} = 20$.
+>
+> $$
+> \frac{80}{20} = 4
+> $$
+>
+> **Faixas de 4**, ou, pela regra de Sturges ($1 + \log_2 400 \approx 9{,}6$), umas 10 de 8.
 
 **2.** O histograma do tempo de prova termina de repente em 120 minutos, com a maior barra lá. O que houve?
 
@@ -123,4 +153,8 @@ Divida cada altura por $n \cdot \text{largura}$. Agora a **área total é 1**, e
 
 > [!resposta] Ver a resposta
 >
-> A segunda: 3 por unidade, contra 2.
+> Divida pela largura de cada uma:
+>
+> $\frac{40}{30 - 10} = 2$ por unidade e $\frac{30}{40 - 30} = 3$ por unidade.
+>
+> **A segunda**, mesmo com menos dados.

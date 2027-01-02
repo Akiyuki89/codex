@@ -61,6 +61,19 @@ São dois desenhos do $K_4$.
 
 Mostre a **bijeção** e confira aresta por aresta. Uma boa caça começa pelos vértices esquisitos: o único de grau 5 daqui só pode ir para o único de grau 5 de lá.
 
+Um exemplo inteiro: o ciclo $C_4$, com pontos 1, 2, 3, 4, e o $K_{2,2}$, com lados $\{A, B\}$ e $\{X, Y\}$.
+
+```conta
+Confira aresta por aresta
+1 \to A, \; 2 \to X, \; 3 \to B, \; 4 \to Y | a troca de nomes proposta
+12 \to AX | é aresta do $K_{2,2}$: lados diferentes
+23 \to XB | também
+34 \to BY | também
+41 \to YA | também
+13 \to AB, \quad 24 \to XY | os **não** vizinhos vão para o mesmo lado: não vizinhos
+4 \text{ arestas} = 4 \text{ arestas} | nada sobrou: **são isomorfos**
+```
+
 ## Provar que não são
 
 Ache algo que a troca de nomes **não muda** (um **invariante**) e que seja diferente:
@@ -104,13 +117,32 @@ disco neutro: 10.6 3.6 0.22
 
 Seis vértices, seis arestas, todos de grau 2. Mas um é inteiro e o outro tem dois pedaços. **Não** são isomorfos.
 
+```conta
+Os invariantes, um por um
+6 = 6, \quad 6 = 6 | vértices e arestas: empate
+(2,2,2,2,2,2) = (2,2,2,2,2,2) | graus: empate
+0 \ne 2 | triângulos: o hexágono não tem nenhum, o outro tem dois
+1 \ne 2 | pedaços: **diferente**. Um só já prova o “não”
+```
+
 > [!atencao] Passar em todos os testes não prova
 >
 > Se todos os invariantes batem, você ainda não provou nada: só não achou diferença. A prova do “sim” é a bijeção.
 
 ## Quantos grafos existem
 
-Com 4 vértices **com nome**: $2^6 = 64$. Sem ligar para os nomes: só **11**. Contar “a menos de isomorfismo” é contar formas, e não etiquetas. É uma [relação de equivalência](/conceitos/relacao-de-equivalencia).
+```conta
+Os 11, separados pelo número de arestas
+2^6 = 64 | com nome: $\binom{4}{2} = 6$ arestas possíveis, cada uma sim ou não
+0 \text{ arestas}: 1, \quad 1 \text{ aresta}: 1 | uma forma só em cada
+2 \text{ arestas}: 2 | encostadas em um ponto, ou separadas
+3 \text{ arestas}: 3 | triângulo, estrela ou fila
+4 \text{ arestas}: 2 | as que **faltam** são 2: as mesmas duas formas de antes
+5: 1, \quad 6: 1 | falta uma, ou não falta nenhuma
+1 + 1 + 2 + 3 + 2 + 1 + 1 = 11 | sem ligar para os nomes: **11 formas**
+```
+
+Contar “a menos de isomorfismo” é contar formas, e não etiquetas. É uma [relação de equivalência](/conceitos/relacao-de-equivalencia).
 
 > [!nao] É difícil?
 >
@@ -126,16 +158,20 @@ Com 4 vértices **com nome**: $2^6 = 64$. Sem ligar para os nomes: só **11**. C
 
 > [!resposta] Ver a resposta
 >
-> **Não**.
+> O número de arestas é um invariante, e $5 \ne 6$: **não**.
 
 **2.** $C_4$ e $K_{2,2}$ são isomorfos?
 
 > [!resposta] Ver a resposta
 >
-> **Sim**: os dois são o quadrado.
+> **Sim**: os dois são o quadrado. A troca $1 \to A$, $2 \to X$, $3 \to B$, $4 \to Y$ leva as 4 arestas de um nas 4 do outro.
 
 **3.** Quantas árvores de 4 vértices há, sem ligar para os nomes?
 
 > [!resposta] Ver a resposta
 >
-> **2**: a fila e a estrela.
+> Uma árvore de 4 vértices tem 3 arestas, e os graus somam 6.
+>
+> Ou alguém tem grau 3: $3 + 1 + 1 + 1$, a estrela. Ou o maior é 2: $2 + 2 + 1 + 1$, a fila.
+>
+> **2**

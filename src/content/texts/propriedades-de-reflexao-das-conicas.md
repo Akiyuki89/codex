@@ -65,6 +65,27 @@ ponto ambar: 0 1.5
 - **Recebendo:** antena, telescópio e forno solar juntam um sinal fraco em um ponto forte.
 - **Emitindo:** farol de carro e holofote põem a lâmpada no foco, e a luz sai reta.
 
+A conta que garante isso usa um triângulo com dois lados iguais. Tome a parábola $x^2 = 4py$, um ponto $P = (x_0, y_0)$ dela e a tangente em $P$:
+
+```conta
+Por que o raio vertical vai para o foco
+x_0x = 2p(y + y_0) | a tangente em $P$, desdobrando $x^2 = 4py$
+x = 0 \;\Rightarrow\; y = -y_0 | ela corta o eixo no ponto $T = (0, -y_0)$
+FT = p + y_0 | do foco $(0, p)$ até $T$, na vertical
+FP = y_0 + p | do foco até $P$: é igual à distância de $P$ à diretriz $y = -p$
+FT = FP | o triângulo $TFP$ tem dois lados iguais, e então dois ângulos iguais
+```
+
+Um desses ângulos é o da tangente com o eixo, e o raio vertical é paralelo ao eixo: faz o **mesmo** ângulo com a tangente. O outro é o de $FP$ com a tangente. Entrada e saída iguais: é a lei do espelho.
+
+```conta
+Com $x^2 = 4y$ e $P = (4, 4)$
+p = 1 \qquad F = (0, 1) | $4p = 4$
+4x = 2(y + 4) \;\Rightarrow\; y = 2x - 4 | a tangente; corta o eixo em $T = (0, -4)$
+FT = 1 - (-4) = 5 | na vertical
+FP = \sqrt{4^2 + 3^2} = 5 | de $(0, 1)$ a $(4, 4)$: igual
+```
+
 ## A hipérbole
 
 Um raio que **mira** um foco, vindo de fora, bate na curva e é desviado para o **outro** foco. Telescópios grandes combinam as duas: o espelho principal é uma parábola, que manda a luz para o foco; antes de chegar lá, um espelhinho hiperbólico a desvia para trás, onde cabe a câmera. É o desenho **Cassegrain**.
@@ -81,6 +102,16 @@ Um raio que **mira** um foco, vindo de fora, bate na curva e é desviado para o 
 Fora da elipse, a soma das distâncias aos focos é **maior** que $2a$. A tangente está toda para fora, exceto o ponto de contato. Então o ponto de contato é o lugar da tangente com o **menor caminho** de um foco ao outro, passando por ela.
 
 E o caminho mais curto que encosta em uma reta é o do espelho: ângulos iguais. Dobre a figura na reta, e o caminho vira um segmento. Juntando as duas frases, o ângulo é igual no contato. Não precisou de conta nenhuma.
+
+Confira com a elipse $\frac{x^2}{25} + \frac{y^2}{9} = 1$, no ponto $(4;\; 1,8)$, com focos $(\pm 4, 0)$. A tangente é $4x + 5y = 25$, e o normal dela é $(4, 5)$.
+
+```conta
+Ângulo de cada raio com o normal
+\vec{u} = (-8;\; -1,8) \qquad |\vec{u}| = 8,2 | do ponto ao foco da esquerda; $64 + 3,24 = 67,24$
+\vec{v} = (0;\; -1,8) \qquad |\vec{v}| = 1,8 | do ponto ao foco da direita
+\frac{\vec{u} \cdot (4, 5)}{8,2} = \frac{-32 - 9}{8,2} = -5 | o produto escalar com o normal, dividido pelo tamanho
+\frac{\vec{v} \cdot (4, 5)}{1,8} = \frac{0 - 9}{1,8} = -5 | deu o mesmo: os ângulos com o normal são **iguais**
+```
 
 ## Um exemplo com números
 
@@ -100,11 +131,15 @@ A **litotripsia** quebra pedras nos rins sem corte. Um aparelho em forma de meia
 
 > [!resposta] Ver a resposta
 >
-> $4p = 24$: no foco, $(6, 0)$.
+> $4p = 24$, então $p = 6$.
+>
+> Abre para a direita: a lâmpada vai no foco, **$(6, 0)$**.
 
 **2.** Mesa de sinuca elíptica, bola em um foco. Para onde ela vai após bater?
 
 > [!resposta] Ver a resposta
+>
+> Elipse: o que sai de um foco volta pelo outro.
 >
 > Passa pelo **outro foco**, seja qual for a direção do tiro.
 
@@ -112,4 +147,8 @@ A **litotripsia** quebra pedras nos rins sem corte. Um aparelho em forma de meia
 
 > [!resposta] Ver a resposta
 >
-> $a = 10$, $b = 8$, $c = 6$: a **6 metros**.
+> $a = 20 \div 2 = 10$ e $b = 16 \div 2 = 8$.
+>
+> $c^2 = 100 - 64 = 36$, então $c = 6$.
+>
+> A **6 metros** do centro, uma de cada lado.

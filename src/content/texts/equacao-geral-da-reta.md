@@ -41,11 +41,25 @@ $2x - 3y - 12 = 0$
 
 $a = 2$, $b = -3$, $c = -12$
 
-E a volta: isole o $y$. De $2x - 3y - 12 = 0$ sai $y = \frac{2}{3}x - 4$. No caso geral:
+E a volta: isole o $y$.
 
-$$
-m = -\frac{a}{b}
-$$
+```conta
+Da geral para a reduzida
+2x - 3y - 12 = 0 | a forma geral
+-3y = -2x + 12 | deixe o $y$ sozinho de um lado; os outros trocam de sinal
+y = \frac{-2x + 12}{-3} | divida tudo por $-3$
+y = \frac{2}{3}x - 4 | menos com menos dá mais; $12 \div (-3) = -4$
+```
+
+Com letras, a mesma conta dá a inclinação de qualquer reta:
+
+```conta
+De onde vem $m = -\frac{a}{b}$
+ax + by + c = 0 | a forma geral, com $b$ diferente de zero
+by = -ax - c | passe $ax$ e $c$ para a direita
+y = -\frac{a}{b}x - \frac{c}{b} | divida tudo por $b$
+m = -\frac{a}{b} | é o número que multiplica $x$
+```
 
 > [!nao] O sinal de menos
 >
@@ -53,11 +67,18 @@ $$
 
 ## Por que (a, b) é perpendicular
 
-Pegue dois pontos da reta, $P$ e $Q$. Os dois obedecem à equação. Subtraia uma da outra, e o $c$ some:
+Pegue dois pontos da reta, $P$ e $Q$. Os dois obedecem à equação.
 
-$$
-a(x_Q - x_P) + b(y_Q - y_P) = 0
-$$
+```conta
+Subtrair as duas igualdades
+ax_Q + by_Q + c = 0 | $Q$ está na reta
+ax_P + by_P + c = 0 | $P$ também está
+a(x_Q - x_P) + b(y_Q - y_P) = 0 | primeira menos segunda: o $c$ cancela
+(a, b) \cdot (x_Q - x_P,\; y_Q - y_P) = 0 | $x$ com $x$ mais $y$ com $y$: é um produto escalar
+(a, b) \cdot \overrightarrow{PQ} = 0 | o segundo par é a seta de $P$ a $Q$
+```
+
+Com números, em $2x - 3y - 12 = 0$: $(6, 0)$ e $(0, -4)$ estão na reta. A seta entre eles é $(-6, -4)$, e $2 \cdot (-6) + (-3) \cdot (-4) = -12 + 12 = 0$.
 
 Isso é um [produto escalar](/conceitos/produto-escalar): $(a, b) \cdot \overrightarrow{PQ} = 0$. Zero é ângulo reto. A seta $(a, b)$ é perpendicular a tudo o que anda **dentro** da reta. Ela se chama **vetor normal**.
 
@@ -83,11 +104,15 @@ $2x - 3y - 12 = 0$ e $4x - 6y - 24 = 0$ são a **mesma** reta: a segunda é a pr
 
 ## Montar com o normal
 
-**Reta que passa em $(2, 5)$ e tem normal $(3, 4)$.** Já se sabe $3x + 4y + c = 0$. O ponto tem de caber:
+**Reta que passa em $(2, 5)$ e tem normal $(3, 4)$.**
 
-$$
-3 \cdot 2 + 4 \cdot 5 + c = 0 \quad\Rightarrow\quad c = -26
-$$
+```conta
+Achar o $c$ que falta
+3x + 4y + c = 0 | o normal $(3, 4)$ já dá o $a$ e o $b$
+3 \cdot 2 + 4 \cdot 5 + c = 0 | o ponto $(2, 5)$ tem de caber na equação
+6 + 20 + c = 0 | faça as multiplicações
+c = -26 | passe o 26 para o outro lado
+```
 
 Resposta: $3x + 4y - 26 = 0$.
 
@@ -101,16 +126,28 @@ Ponha um ponto que **não** está na reta. $(0, 0)$ em $3x + 4y - 26$ dá $-26$.
 
 > [!resposta] Ver a resposta
 >
-> $2x + y - 5 = 0$.
+> Passe tudo para a esquerda: $y + 2x - 5 = 0$.
+>
+> Arrume a ordem: **$2x + y - 5 = 0$**.
 
 **2.** Qual é a inclinação de $5x + 2y - 8 = 0$?
 
 > [!resposta] Ver a resposta
 >
-> $-\frac{5}{2}$.
+> Isole o $y$: $2y = -5x + 8$.
+>
+> Divida por 2: $y = -\frac{5}{2}x + 4$.
+>
+> A inclinação é **$-\frac{5}{2}$**, igual a $-\frac{a}{b}$.
 
 **3.** Dê um vetor na direção da reta $x - 4y + 3 = 0$.
 
 > [!resposta] Ver a resposta
 >
-> O normal é $(1, -4)$. Virado: $(4, 1)$.
+> O normal é $(1, -4)$.
+>
+> Vire 90°, trocando os números e o sinal de um: $(4, 1)$.
+>
+> Confira: $1 \cdot 4 + (-4) \cdot 1 = 0$.
+>
+> **$(4, 1)$**, ou um múltiplo.

@@ -41,6 +41,24 @@ e a outra está certa
 
 **$A(0, 0)$, $B(6, 0)$, e dos lados $C(3, 1)$ e $D(3, -1)$.** Com a diagonal $AB$, os ângulos em $C$ e $D$ são de 143° cada: 286°. **Troque** por $CD$.
 
+```conta
+O ângulo em $C$
+\overrightarrow{CA} = (-3, -1) \qquad \overrightarrow{CB} = (3, -1) | as setas de $C(3, 1)$ até $A$ e $B$
+\overrightarrow{CA} \cdot \overrightarrow{CB} = -9 + 1 = -8 | o escalar
+\cos C = \frac{-8}{\sqrt{10} \cdot \sqrt{10}} = -0,8 | os dois tamanhos são $\sqrt{10}$
+C \approx 143,1° | e em $D$ é igual, por simetria
+143,1° + 143,1° \approx 286° > 180° | diagonal **errada**
+```
+
+```conta
+Com a outra diagonal, $CD$
+\overrightarrow{AC} \cdot \overrightarrow{AD} = 9 - 1 = 8 | as setas $(3, 1)$ e $(3, -1)$
+\cos A = \frac{8}{10} \;\Rightarrow\; A \approx 36,9° | e em $B$ é igual
+36,9° + 36,9° \approx 74° < 180° | diagonal **certa**
+```
+
+Por que 180°? Quando os quatro pontos estão no **mesmo** círculo, os dois ângulos em frente à diagonal somam exatamente 180°. Se um ponto entra no círculo, o ângulo dele cresce, e a soma passa disso.
+
 ## O algoritmo da troca
 
 Comece com **qualquer** triangulação. Enquanto houver uma diagonal errada, troque. Sempre termina, e o resultado é Delaunay, não importa por onde se começou.
@@ -56,6 +74,24 @@ $$
 $$
 
 com $\vec{a} = A - D$, e assim por diante. **$A(1, 0)$, $B(0, 1)$, $C(-1, 0)$, $D(0, 0)$:** $\begin{vmatrix} 1 & 0 & 1 \\ 0 & 1 & 1 \\ -1 & 0 & 1 \end{vmatrix} = 2 > 0$: dentro ✓.
+
+```conta
+As contas do determinante
+1(1 \cdot 1 - 1 \cdot 0) = 1 | o 1 do canto, e o que sobra sem a linha e a coluna dele
+-0(\dots) = 0 | o do meio é zero
+1(0 \cdot 0 - 1 \cdot (-1)) = 1 | o terceiro da primeira linha
+1 + 0 + 1 = 2 | positivo: **dentro**
+```
+
+Teste com um ponto de fora, $D(0, -2)$:
+
+```conta
+Agora fora do círculo
+(1, 2), (0, 3), (-1, 2) | $A - D$, $B - D$ e $C - D$
+\begin{vmatrix} 1 & 2 & 5 \\ 0 & 3 & 9 \\ -1 & 2 & 5 \end{vmatrix} | a terceira coluna é a soma dos quadrados
+1(15 - 18) - 2(0 + 9) + 5(0 + 3) | abra pela primeira linha
+= -3 - 18 + 15 = -6 | negativo: **fora**
+```
 
 > [!sim] Levante os pontos
 >
@@ -85,16 +121,26 @@ Ligue dois sítios se as [células](/conceitos/diagrama-de-voronoi) deles são v
 
 > [!resposta] Ver a resposta
 >
+> Some os dois: $100° + 70° = 170°$.
+>
 > $170° < 180°$: **certa**.
 
 **2.** Quantos triângulos, com 10 pontos, 4 deles no fecho?
 
 > [!resposta] Ver a resposta
 >
-> $2 \cdot 10 - 2 - 4 = 14$.
+> Some os ângulos de todos os triângulos. Os 6 pontos de dentro dão $360°$ cada; os 4 do fecho somam $(4 - 2) \cdot 180°$.
+>
+> $6 \cdot 360° + 360° = 2520°$.
+>
+> $\frac{2520°}{180°} = 14$. Pela fórmula: $2 \cdot 10 - 2 - 4 = 14$.
 
 **3.** $(0, 0)$, $(4, 0)$, $(4, 4)$, $(0, 4)$. Que diagonal?
 
 > [!resposta] Ver a resposta
+>
+> É um quadrado: os ângulos em frente a qualquer diagonal são de 90°.
+>
+> $90° + 90° = 180°$: os quatro estão no mesmo círculo.
 >
 > **Qualquer uma**: empate.

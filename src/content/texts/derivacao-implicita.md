@@ -22,21 +22,14 @@ ponto ambar: 5*cos(g*pi/180) 5*sen(g*pi/180)
 
 **Ache $y'$ em $x^2 + y^2 = 25$.**
 
-### 1. Derive os dois lados
-
-$2x + 2y \cdot y' = 0$
-
-### 2. Junte os y'
-
-$2y \cdot y' = -2x$
-
-### 3. Isole
-
-$y' = -\frac{x}{y}$
-
-### 4. Use no ponto
-
-Em $(3, 4)$: $y' = -\frac{3}{4}$
+```conta
+Do círculo à inclinação
+(x^2)' + (y^2)' = (25)' | derive a equação inteira, termo a termo
+2x + 2y \cdot y' = 0 | $y^2$ é “algo ao quadrado”: $2y$, vezes a derivada do algo, $y'$
+2y \cdot y' = -2x | passe para o outro lado o que não tem $y'$
+y' = -\frac{2x}{2y} = -\frac{x}{y} | divida por $2y$ e corte o 2
+(3, 4): \; y' = -\frac{3}{4} | use os **dois** números do ponto
+```
 
 O passo 1 tem uma [cadeia](/conceitos/regra-da-cadeia) escondida. $y^2$ é “algo ao quadrado”: $2y$, vezes a derivada do algo, $y'$.
 
@@ -54,6 +47,14 @@ O passo 1 tem uma [cadeia](/conceitos/regra-da-cadeia) escondida. $y^2$ é “al
 | $xy$ | $y + x y'$ |
 | $x^2 y^3$ | $2xy^3 + 3x^2y^2 y'$ |
 
+```conta
+A última linha: derivar $x^2y^3$
+f = x^2 \qquad g = y^3 | são duas funções de $x$ multiplicadas
+f' = 2x \qquad g' = 3y^2 \cdot y' | na segunda, a cadeia traz o $y'$
+2x \cdot y^3 + x^2 \cdot 3y^2y' | regra do produto
+= 2xy^3 + 3x^2y^2y' | arrume
+```
+
 > [!nao] Esquecer o produto em xy
 >
 > $xy$ é a multiplicação de **duas funções** de $x$. A derivada é $1 \cdot y + x \cdot y'$, e não só $y'$.
@@ -62,15 +63,16 @@ O passo 1 tem uma [cadeia](/conceitos/regra-da-cadeia) escondida. $y^2$ é “al
 
 **Tangente a $x^3 + y^3 = 6xy$ no ponto $(3, 3)$.** Essa curva, o **fólio de Descartes**, tem um laço, e isolar $y$ seria um pesadelo.
 
-$$
-3x^2 + 3y^2 y' = 6y + 6x y'
-$$
-
-$$
-y'(3y^2 - 6x) = 6y - 3x^2 \quad\Rightarrow\quad y' = \frac{2y - x^2}{y^2 - 2x}
-$$
-
-Em $(3, 3)$: $\frac{6 - 9}{9 - 6} = -1$. A tangente é $y - 3 = -(x - 3)$, ou $x + y = 6$.
+```conta
+Tangente ao fólio em $(3, 3)$
+3x^2 + 3y^2y' = 6(1 \cdot y + x \cdot y') | derive; em $xy$, regra do produto
+3x^2 + 3y^2y' = 6y + 6xy' | distribua o 6
+3y^2y' - 6xy' = 6y - 3x^2 | tudo com $y'$ de um lado, o resto do outro
+y'(3y^2 - 6x) = 6y - 3x^2 | $y'$ em evidência
+y' = \frac{6y - 3x^2}{3y^2 - 6x} = \frac{2y - x^2}{y^2 - 2x} | isole e divida tudo por 3
+(3, 3): \; y' = \frac{6 - 9}{9 - 6} = -1 | troque $x$ e $y$ por 3
+y - 3 = -1(x - 3) \Rightarrow x + y = 6 | a reta tangente
+```
 
 ```figura
 titulo: O fólio de Descartes e a tangente em (3, 3)
@@ -83,7 +85,13 @@ ponto ambar: 3 3 | (3, 3) @ 4.1 3.4
 
 ## Por que não isolar?
 
-No círculo, dá: $y = \pm\sqrt{25 - x^2}$. Mas são **duas** funções, a de cima e a de baixo, e a derivada tem raiz. Pela implícita, uma conta só serve para as duas metades. O sinal de $y$ no resultado escolhe a certa.
+No círculo, dá: $y = \pm\sqrt{25 - x^2}$. Mas são **duas** funções, a de cima e a de baixo, e a derivada tem raiz. Na metade de cima, pela cadeia:
+
+$$
+y' = \frac{-2x}{2\sqrt{25 - x^2}} = -\frac{x}{\sqrt{25 - x^2}}
+$$
+
+Em $x = 3$: $-\frac{3}{\sqrt{16}} = -\frac{3}{4}$, igual ao de antes. Pela implícita, uma conta só serve para as duas metades. O sinal de $y$ no resultado escolhe a certa.
 
 > [!atencao] Precisa do ponto inteiro
 >
@@ -93,9 +101,16 @@ No círculo, dá: $y = \pm\sqrt{25 - x^2}$. Mas são **duas** funções, a de ci
 
 Derive $y' = -\frac{x}{y}$ de novo, pelo quociente, e troque o $y'$ que aparecer:
 
-$$
-y'' = -\frac{y - x y'}{y^2} = -\frac{y + \frac{x^2}{y}}{y^2} = -\frac{x^2 + y^2}{y^3} = -\frac{25}{y^3}
-$$
+```conta
+Derivar outra vez
+y'' = -\frac{1 \cdot y - x \cdot y'}{y^2} | regra do quociente em $\frac{x}{y}$
+= -\frac{y - x\left(-\frac{x}{y}\right)}{y^2} | troque $y'$ por $-\frac{x}{y}$
+= -\frac{y + \frac{x^2}{y}}{y^2} | menos com menos dá mais
+= -\frac{y^2 + x^2}{y^3} | multiplique em cima e embaixo por $y$
+= -\frac{25}{y^3} | a equação do círculo diz que $x^2 + y^2 = 25$
+```
+
+Em $(3, 4)$: $-\frac{25}{64}$. Negativa: a metade de cima tem forma de boné.
 
 ## Indo mais fundo: curvas que não são funções
 
@@ -109,16 +124,28 @@ Quais? Aqueles em que o denominador de $y'$ zera. No círculo, $y = 0$: os ponto
 
 > [!resposta] Ver a resposta
 >
-> $y + xy' = 0$, então $y' = -\frac{y}{x}$.
+> Produto à esquerda, constante à direita: $1 \cdot y + x \cdot y' = 0$.
+>
+> $xy' = -y$, então **$y' = -\frac{y}{x}$**.
+>
+> Confira em $(3, 4)$: dá $-\frac{4}{3}$. E $y = \frac{12}{x}$ tem $y' = -\frac{12}{9} = -\frac{4}{3}$.
 
 **2.** Ache $y'$ em $x^2 + 3y^2 = 7$, no ponto $(2, 1)$.
 
 > [!resposta] Ver a resposta
 >
-> $2x + 6yy' = 0$, $y' = -\frac{x}{3y} = -\frac{2}{3}$.
+> Derive: $2x + 6y \cdot y' = 0$. Isole: $y' = -\frac{2x}{6y} = -\frac{x}{3y}$.
+>
+> Em $(2, 1)$: $-\frac{2}{3 \cdot 1}$ = **$-\frac{2}{3}$**.
 
 **3.** Ache $y'$ em $e^y = x + y$.
 
 > [!resposta] Ver a resposta
 >
-> $e^y y' = 1 + y'$, então $y' = \frac{1}{e^y - 1}$.
+> Derive: $e^y \cdot y' = 1 + y'$.
+>
+> Junte: $e^yy' - y' = 1$. Evidência: $y'(e^y - 1) = 1$.
+>
+> $$
+> y' = \frac{1}{e^y - 1}
+> $$

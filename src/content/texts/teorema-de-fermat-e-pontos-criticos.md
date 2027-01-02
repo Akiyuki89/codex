@@ -27,31 +27,37 @@ ponto erro: 3.14 2.77 | inocente @ 4.2 3.3
 
 Suponha que, em um ponto, a derivada seja **positiva**. Então a curva está subindo ali. Um passinho para a direita, e ela fica **mais alta**: não era topo. Um passinho para a esquerda, e fica **mais baixa**: não era vale. Com derivada negativa, é igual, ao contrário.
 
-Se a derivada existe e não é positiva nem negativa, só pode ser **zero**.
+Se a derivada existe e não é positiva nem negativa, só pode ser **zero**. O mesmo argumento, com o limite:
+
+```conta
+Em um topo $c$, olhe os dois lados
+f(c + h) - f(c) \le 0 | no topo, nenhum vizinho é mais alto
+h > 0: \; \frac{f(c + h) - f(c)}{h} \le 0 | à direita: negativo (ou zero) sobre positivo
+h < 0: \; \frac{f(c + h) - f(c)}{h} \ge 0 | à esquerda: negativo (ou zero) sobre negativo
+f'(c) \le 0 \quad \text{e} \quad f'(c) \ge 0 | a derivada existe: os dois lados vão para o mesmo número
+f'(c) = 0 | o único número que cumpre as duas
+```
+
+Veja em $f(x) = 4x - x^2$, com topo em 2. À direita, $\frac{f(2,1) - f(2)}{0,1} = \frac{3,99 - 4}{0,1} = -0,1$. À esquerda, $\frac{f(1,9) - f(2)}{-0,1} = \frac{-0,01}{-0,1} = 0,1$. Os dois se espremem no zero.
 
 ## Achar os pontos críticos
 
 **$f(x) = x^3 - 3x^2 - 9x + 5$.**
 
-### 1. Derive
+```conta
+A lista de suspeitos
+f'(x) = 3x^2 - 6x - 9 | derive termo a termo
+3x^2 - 6x - 9 = 0 \Rightarrow x^2 - 2x - 3 = 0 | iguale a zero e divida tudo por 3
+(x - 3)(x + 1) = 0 | dois números com produto $-3$ e soma $-2$: $-3$ e 1
+x = 3 \quad \text{ou} \quad x = -1 | produto zero: um dos dois é zero
+\text{onde } f' \text{ não existe? }\allowbreak \text{Em nenhum lugar} | é um polinômio: a lista está completa
+```
 
-$f'(x) = 3x^2 - 6x - 9$
-
-### 2. Iguale a zero
-
-$3(x - 3)(x + 1) = 0$
-
-### 3. Onde não existe?
-
-É um polinômio: existe sempre.
-
-### 4. Liste
-
-$x = -1$ e $x = 3$
+As alturas: $f(-1) = -1 - 3 + 9 + 5 = 10$ e $f(3) = 27 - 27 - 27 + 5 = -22$.
 
 ## Quando a derivada não existe
 
-**$f(x) = \sqrt[3]{x^2}$.** $f'(x) = \frac{2}{3\sqrt[3]{x}}$ nunca é zero. Mas **não existe** em $x = 0$, que está no domínio. É ponto crítico, e é um vale, com um bico:
+**$f(x) = \sqrt[3]{x^2}$.** É $x^{\frac{2}{3}}$, e a regra da potência dá $f'(x) = \frac{2}{3}x^{-\frac{1}{3}} = \frac{2}{3\sqrt[3]{x}}$. Ela nunca é zero, porque o de cima é sempre 2. Mas **não existe** em $x = 0$, que está no domínio. É ponto crítico, e é um vale, com um bico:
 
 ```figura
 titulo: Um vale sem derivada
@@ -104,16 +110,22 @@ Ele aplicou a ideia à luz. Supôs que ela segue sempre o caminho de **menor tem
 
 > [!resposta] Ver a resposta
 >
-> $4x(x^2 - 4) = 0$: $x = 0$, $2$ e $-2$.
+> $f' = 4x^3 - 16x = 4x(x^2 - 4) = 4x(x - 2)(x + 2)$.
+>
+> Produto zero: **$x = 0$, $x = 2$ e $x = -2$**. É polinômio: $f'$ existe sempre.
 
 **2.** E os de $f(x) = \lvert x - 5 \rvert$?
 
 > [!resposta] Ver a resposta
 >
-> Só $x = 5$, onde a derivada não existe.
+> Para $x > 5$, $f' = 1$. Para $x < 5$, $f' = -1$. Nunca é zero.
+>
+> Em **$x = 5$** os dois lados discordam: a derivada não existe, e o 5 está no domínio. É o único ponto crítico.
 
 **3.** Uma função derivável tem $f'(4) = 7$. Pode ter um topo em 4?
 
 > [!resposta] Ver a resposta
 >
-> Não no interior do domínio, pelo teorema de Fermat. Só se 4 for uma ponta.
+> Não no interior: ali um topo exigiria $f'(4) = 0$, e $7 \neq 0$. A curva está subindo.
+>
+> Só pode se 4 for a **ponta direita** do intervalo.

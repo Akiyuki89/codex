@@ -79,9 +79,29 @@ $x$: $10$; $y$: $9 + 1 + 4 + 4 + 16 = 34$
 
 $r = \frac{17}{\sqrt{10 \cdot 34}} \approx 0{,}92$
 
+```conta
+Os produtos, um por um
+(-2)(-3) = 6 \qquad (-1)(-1) = 1 | dois alunos abaixo da média nas duas medidas
+0 \cdot (-2) = 0 | o de 3 horas está na média de $x$: não vota
+1 \cdot 2 = 2 \qquad 2 \cdot 4 = 8 | dois alunos acima nas duas
+6 + 1 + 0 + 2 + 8 = 17 | a soma: votação positiva
+\sqrt{10} \cdot \sqrt{34} = \sqrt{340} \approx 18,4 | o maior valor que essa soma poderia ter
+r = \frac{17}{18,4} \approx 0,92 | quanto do máximo foi alcançado
+```
+
 ## Por que o produto funciona
 
 O produto dos desvios é **positivo** quando os dois estão do mesmo lado da média (ambos acima ou ambos abaixo) e **negativo** quando estão em lados trocados. A soma é uma votação. O denominador só ajusta a escala, para o resultado caber entre $-1$ e $1$.
+
+```conta
+Por que nunca passa de 1
+u_i = \frac{x_i - \bar{x}}{\sqrt{S_{xx}}} \qquad v_i = \frac{y_i - \bar{y}}{\sqrt{S_{yy}}} | $S_{xx}$ e $S_{yy}$ são as somas dos quadrados dos desvios
+\sum u_i^2 = 1 \qquad \sum v_i^2 = 1 | cada lista foi dividida pelo próprio tamanho
+\sum u_i v_i = r | é a fórmula do $r$
+\sum(u_i - v_i)^2 = 1 - 2r + 1 \ge 0 | um quadrado nunca é negativo: abra e use as linhas de cima
+r \le 1 | isole o $r$
+\sum(u_i + v_i)^2 = 2 + 2r \ge 0 \Rightarrow r \ge -1 | o mesmo com a soma dá o outro lado
+```
 
 É o [cosseno do ângulo](/conceitos/angulo-entre-vetores) entre as duas listas de desvios. Por isso nunca passa de 1.
 
@@ -102,9 +122,31 @@ Depende da área: na física, $0{,}9$ é ruim. Em psicologia, $0{,}4$ é notáve
 - $r = \pm 1$ só se todos os pontos estão em uma reta inclinada.
 - O $r$ **não é** a inclinação da reta: uma reta quase deitada pode ter $r = 1$.
 
+```conta
+A unidade cancela
+x \to 100x | de metros para centímetros
+S_{xy} \to 100\,S_{xy} \qquad \sqrt{S_{xx}} \to 100\sqrt{S_{xx}} | os desvios também ficam 100 vezes maiores
+r \to \frac{100\,S_{xy}}{100\sqrt{S_{xx}}\sqrt{S_{yy}}} = r | o 100 some
+```
+
+```conta
+Reta quase deitada, $r = 1$
+y = 0,01x | sobe um centésimo a cada passo
+S_{xy} = 0,01\,S_{xx} \qquad S_{yy} = 0,0001\,S_{xx} | cada desvio de $y$ é 0,01 do de $x$
+r = \frac{0,01\,S_{xx}}{\sqrt{0,0001}\,S_{xx}} = \frac{0,01}{0,01} = 1 | a inclinação sumiu da conta
+```
+
 > [!atencao] Zero não é “sem relação”
 >
 > $x = -2, -1, 0, 1, 2$ e $y = x^2$: $r = 0$, e $y$ é **totalmente** determinado por $x$. O $r$ só procura retas. Olhe a [nuvem](/conceitos/grafico-de-dispersao).
+
+```conta
+Abrir o zero da parábola
+\bar{x} = 0 \qquad \bar{y} = \frac{4 + 1 + 0 + 1 + 4}{5} = 2 | as médias
+-2, -1, 0, 1, 2 | os desvios de $x$
+2, -1, -2, -1, 2 | os desvios de $y$
+-4 + 1 + 0 - 1 + 4 = 0 | os produtos: o que um lado soma, o outro tira
+```
 
 > [!atencao] Um ponto faz a festa
 >
@@ -120,13 +162,17 @@ Depende da área: na física, $0{,}9$ é ruim. Em psicologia, $0{,}4$ é notáve
 
 > [!resposta] Ver a resposta
 >
-> $\frac{-24}{32} = -0{,}75$.
+> $\sqrt{16} = 4$ e $\sqrt{64} = 8$.
+>
+> $$
+> r = \frac{-24}{4 \cdot 8} = \frac{-24}{32} = -0{,}75
+> $$
 
 **2.** Se todas as notas forem multiplicadas por 10, o que acontece com $r$?
 
 > [!resposta] Ver a resposta
 >
-> Nada.
+> **Nada.** Em cima, cada produto fica 10 vezes maior. Embaixo, $\sqrt{100\,S_{yy}} = 10\sqrt{S_{yy}}$. O 10 cancela.
 
 **3.** $r = -0{,}9$ é mais fraca do que $r = 0{,}5$?
 

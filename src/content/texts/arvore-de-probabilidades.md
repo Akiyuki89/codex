@@ -54,6 +54,20 @@ texto ambar: 8.2 2.2 | 6/20
 texto ambar: 8.2 0.4 | 2/20
 ```
 
+## Por que multiplicar e por que somar
+
+O galho do segundo nível é uma chance **condicional**. A fórmula da [condicional](/conceitos/probabilidade-condicional), virada, explica o produto.
+
+```conta
+O produto dos galhos
+P(B \mid A) = \frac{P(A \cap B)}{P(A)} | o que está escrito no segundo galho
+P(A) \cdot P(B \mid A) = P(A \cap B) | multiplique os dois lados por $P(A)$
+P(A \cap B) \cdot P(C \mid A \cap B) = P(A \cap B \cap C) | o terceiro galho, pelo mesmo caminho
+P(A) \cdot P(B \mid A) \cdot P(C \mid A \cap B) | troque $P(A \cap B)$ pelo produto: o caminho inteiro
+```
+
+Já dois caminhos diferentes nunca acontecem juntos: a bola não sai verde e lilás na mesma tirada. Por isso as pontas se **somam**.
+
 ## Usar a árvore
 
 Com a urna da figura:
@@ -63,6 +77,15 @@ Com a urna da figura:
 **Uma de cada cor?** Dois caminhos: $\frac{6}{20} + \frac{6}{20} = 60\%$.
 
 **Duas iguais?** $\frac{6}{20} + \frac{2}{20} = 40\%$.
+
+```conta
+As quatro pontas da árvore
+\frac{3}{5} \cdot \frac{2}{4} = \frac{6}{20} | verde e verde: gastou uma verde, sobram 2 em 4
+\frac{3}{5} \cdot \frac{2}{4} = \frac{6}{20} | verde e depois lilás: 2 em 4
+\frac{2}{5} \cdot \frac{3}{4} = \frac{6}{20} | lilás e depois verde: 3 em 4
+\frac{2}{5} \cdot \frac{1}{4} = \frac{2}{20} | duas lilases: sobrou 1 em 4
+\frac{6 + 6 + 6 + 2}{20} = \frac{20}{20} = 1 | as pontas somam 1: nenhum caminho faltou
+```
 
 ## Com e sem devolver
 
@@ -85,6 +108,15 @@ $$
 0{,}2 + 0{,}16 + 0{,}128 + 0{,}512 = 1
 $$
 
+```conta
+De onde vem cada ponta
+0,2 | errou a primeira: 0 gol
+0,8 \cdot 0,2 = 0,16 | acertou uma e errou: 1 gol
+0,8 \cdot 0,8 \cdot 0,2 = 0,128 | acertou duas e errou: 2 gols
+0,8 \cdot 0,8 \cdot 0,8 = 0,512 | acertou as três: 3 gols
+0,2 + 0,16 + 0,128 + 0,512 = 1 | tudo somado
+```
+
 > [!sim] Confira em dois lugares
 >
 > Em cada ponto, os galhos que saem somam 1. No fim, as pontas somam 1. Se as duas coisas valem, a árvore está bem montada.
@@ -99,16 +131,32 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $0{,}3 \cdot 0{,}5 = 15\%$.
+> Um caminho só: chove (30%) e, **dado** isso, atrasa (50%).
+>
+> $$
+> 0{,}3 \cdot 0{,}5 = 0{,}15 = 15\%
+> $$
 
 **2.** Na mesma história, chance de atraso em um dia qualquer?
 
 > [!resposta] Ver a resposta
 >
-> $0{,}15 + 0{,}7 \cdot 0{,}1 = 22\%$.
+> Dois caminhos levam ao atraso.
+>
+> Com chuva: $0{,}3 \cdot 0{,}5 = 0{,}15$.
+>
+> Sem chuva: $0{,}7 \cdot 0{,}1 = 0{,}07$.
+>
+> $$
+> 0{,}15 + 0{,}07 = 0{,}22 = 22\%
+> $$
 
 **3.** Três moedas: qual a chance de CCK, nessa ordem?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{1}{8}$.
+> Um caminho de três galhos, cada um valendo $\frac{1}{2}$:
+>
+> $$
+> \frac{1}{2} \cdot \frac{1}{2} \cdot \frac{1}{2} = \frac{1}{8} = 12,5\%
+> $$

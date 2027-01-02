@@ -103,16 +103,28 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $(3, 4)$, módulo $5$ e meio $(2,5;\; 4)$.
+> Vetor: $(4 - 1,\; 6 - 2) = (3, 4)$.
+>
+> Módulo: $\sqrt{9 + 16} = 5$.
+>
+> Meio: $\left(\frac{1 + 4}{2},\; \frac{2 + 6}{2}\right) = (2,5;\; 4)$.
 
 **2.** $(4, -3)$ e $(6, 8)$: que ângulo formam?
 
 > [!resposta] Ver a resposta
 >
-> $24 - 24 = 0$: $90°$.
+> $4 \cdot 6 + (-3) \cdot 8 = 24 - 24 = 0$.
+>
+> Produto escalar zero: **90°**.
 
 **3.** Área do triângulo $(0, 0)$, $(4, 1)$, $(2, 5)$.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{20 - 2}{2} = 9$.
+> $\vec{u} = (4, 1)$ e $\vec{v} = (2, 5)$.
+>
+> $$
+> \frac{|4 \cdot 5 - 1 \cdot 2|}{2} = \frac{20 - 2}{2} = \frac{18}{2}
+> $$
+>
+> **9**.

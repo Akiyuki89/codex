@@ -62,7 +62,22 @@ $$
 2a - b = 4 \qquad a + 2b = 7
 $$
 
-Resolvendo, $a = 3$ e $b = 2$. Confira: $(6, 3) + (-2, 4) = (4, 7)$.
+```conta
+Achar as medidas $a$ e $b$
+b = 2a - 4 | isole $b$ na primeira: passe $b$ para a direita e 4 para a esquerda
+a + 2(2a - 4) = 7 | ponha essa conta no lugar de $b$, na segunda
+a + 4a - 8 = 7 | o 2 multiplica os dois de dentro
+5a = 15 | junte os $a$ e passe o 8 somando
+a = 3 | divida por 5
+b = 2 \cdot 3 - 4 = 2 | volte à primeira linha com $a = 3$
+```
+
+```conta
+Conferir a receita
+3\,(2, 1) + 2\,(-1, 2) | use as medidas encontradas
+= (6, 3) + (-2, 4) | estique cada vetor
+= (4, 7) | some: $6 - 2 = 4$ e $3 + 4 = 7$
+```
 
 > [!sim] Esta é a ideia mais importante do módulo
 >
@@ -79,13 +94,41 @@ Resolvendo, $a = 3$ e $b = 2$. Confira: $(6, 3) + (-2, 4) = (4, 7)$.
 
 A segunda linha é a que pega: a segunda seta **não acrescentou nada**. É como ter duas latas da mesma tinta. O conjunto de tudo o que se alcança tem nome, [conjunto gerador](/conceitos/conjunto-gerador), e a lata repetida também: [dependência linear](/conceitos/dependencia-linear).
 
+Há receitas impossíveis. Tente fazer $(1, 0)$ com $(1, 2)$ e $(2, 4)$:
+
+```conta
+Uma receita que não existe
+a\,(1, 2) + b\,(2, 4) = (1, 0) | a pergunta, com medidas desconhecidas
+a + 2b = 1 | primeira coordenada
+2a + 4b = 0 | segunda coordenada
+a + 2b = 0 | divida a segunda equação por 2
+\erro{1 = 0} | a mesma soma $a + 2b$ teria de valer 1 e 0 ao mesmo tempo
+```
+
 > [!nao] Receita impossível
 >
-> Tente fazer $(1, 0)$ com $(1, 2)$ e $(2, 4)$. Seria $a + 2b = 1$ e $2a + 4b = 0$. A segunda diz $a + 2b = 0$. Contradição: **não dá**. As duas setas são paralelas, e $(1, 0)$ está fora da linha delas.
+> A contradição avisa: **não dá**. As duas setas são paralelas, e $(1, 0)$ está fora da linha delas.
 
 ## Com pesos que somam 1
 
-Se $a + b = 1$ e nenhum é negativo, a mistura cai **no segmento** entre os dois vetores. É a média com pesos de [dividir um segmento](/conceitos/dividir-um-segmento). Com três vetores, cai dentro do triângulo.
+Se $a + b = 1$ e nenhum é negativo, a mistura cai **no segmento** entre os dois vetores. Veja por quê:
+
+```conta
+Por que cai no segmento
+\vec{w} = a\,\vec{u} + b\,\vec{v} | a mistura
+= (1 - b)\,\vec{u} + b\,\vec{v} | como $a + b = 1$, troque $a$ por $1 - b$
+= \vec{u} - b\,\vec{u} + b\,\vec{v} | o $\vec{u}$ multiplica os dois de dentro
+= \vec{u} + b\,(\vec{v} - \vec{u}) | saia de $\vec{u}$ e ande a fração $b$ do caminho até $\vec{v}$
+```
+
+```conta
+Com números: 30% de um, 70% do outro
+\vec{u} = (0, 0) \qquad \vec{v} = (10, 20) | as duas pontas
+0,3\,(0, 0) + 0,7\,(10, 20) = (7, 14) | os pesos somam 1
+\frac{7}{10} = \frac{14}{20} = 0,7 | andou 70% do caminho nas duas direções: está no segmento
+```
+
+É a média com pesos de [dividir um segmento](/conceitos/dividir-um-segmento). Com três vetores, cai dentro do triângulo.
 
 ## Onde você já fez isto
 
@@ -100,16 +143,28 @@ Se $a + b = 1$ e nenhum é negativo, a mistura cai **no segmento** entre os dois
 
 > [!resposta] Ver a resposta
 >
-> $(3, -2)$.
+> Estique: $3\,(1, 0) = (3, 0)$ e $-2\,(0, 1) = (0, -2)$.
+>
+> Some: $(3 + 0,\; 0 - 2) = (3, -2)$.
+>
+> Resultado: **$(3, -2)$**.
 
 **2.** Escreva $(5, 1)$ como mistura de $(1, 1)$ e $(1, -1)$.
 
 > [!resposta] Ver a resposta
 >
-> $a + b = 5$ e $a - b = 1$: $a = 3$, $b = 2$.
+> Pelas coordenadas: $a + b = 5$ e $a - b = 1$.
+>
+> Some as duas: $2a = 6$, então $a = 3$. Na primeira, $3 + b = 5$ dá $b = 2$.
+>
+> Confira: $3\,(1, 1) + 2\,(1, -1) = (3, 3) + (2, -2) = (5, 1)$.
 
 **3.** $(3, 7)$ é mistura de $(1, 2)$ e $(2, 4)$?
 
 > [!resposta] Ver a resposta
 >
-> **Não**: as misturas são múltiplos de $(1, 2)$, e $\frac{7}{3} \neq 2$.
+> Como $(2, 4) = 2\,(1, 2)$, toda mistura é $a\,(1, 2) + 2b\,(1, 2) = (a + 2b)\,(1, 2)$: um múltiplo de $(1, 2)$.
+>
+> Em um múltiplo de $(1, 2)$, a segunda coordenada é o dobro da primeira. Em $(3, 7)$, o dobro de 3 é 6, e não 7.
+>
+> **Não** é mistura.

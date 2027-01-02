@@ -63,9 +63,15 @@ volte da conta para a palavra: é $Q$
 
 **Suponha** que $n$ é ímpar. Então $n = 2k + 1$, para algum inteiro $k$.
 
-$$
-n^2 = (2k + 1)^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1
-$$
+```conta
+O quadrado de um ímpar
+n^2 = (2k + 1)^2 | troque $n$ por $2k + 1$
+= (2k)^2 + 2 \cdot 2k \cdot 1 + 1^2 | quadrado da soma: $a^2 + 2ab + b^2$
+= 4k^2 + 4k + 1 | $(2k)^2 = 4k^2$
+= 2(2k^2 + 2k) + 1 | ponha 2 em evidência nos dois primeiros: é “dobro mais 1”
+```
+
+Com $n = 7$, temos $k = 3$: $2(2 \cdot 9 + 2 \cdot 3) + 1 = 2 \cdot 24 + 1 = 49$ ✓.
 
 $2k^2 + 2k$ é inteiro. Logo $n^2$ é “dobro de um inteiro, mais 1”: **ímpar**. $\blacksquare$
 
@@ -75,9 +81,13 @@ $2k^2 + 2k$ é inteiro. Logo $n^2$ é “dobro de um inteiro, mais 1”: **ímpa
 
 “Divide” quer dizer: $b = a \cdot m$ e $c = b \cdot n$, com $m$ e $n$ inteiros.
 
-$$
-c = b \cdot n = (a \cdot m) \cdot n = a \cdot (mn)
-$$
+```conta
+Um divisor que passa adiante
+b = a \cdot m \quad (12 = 3 \cdot 4) | $a$ divide $b$
+c = b \cdot n \quad (60 = 12 \cdot 5) | $b$ divide $c$
+c = (a \cdot m) \cdot n \quad (60 = (3 \cdot 4) \cdot 5) | troque $b$ pelo que ele vale
+= a \cdot (mn) \quad (60 = 3 \cdot 20) | mude os parênteses: $c$ é $a$ vezes um inteiro
+```
 
 $mn$ é inteiro, então $a$ divide $c$. $\blacksquare$
 
@@ -89,9 +99,26 @@ $mn$ é inteiro, então $a$ divide $c$. $\blacksquare$
 
 **Para $a, b > 0$: $\frac{a + b}{2} \ge \sqrt{ab}$.**
 
-De onde partir? No rascunho, comece pelo **fim** e simplifique: $a + b \ge 2\sqrt{ab}$, ou seja, $(\sqrt{a} - \sqrt{b})^2 \ge 0$. Isso é sempre verdade!
+```conta
+O rascunho, de trás para a frente
+\frac{a + b}{2} \ge \sqrt{ab} | o que queremos
+a + b \ge 2\sqrt{ab} | multiplique por 2
+a - 2\sqrt{ab} + b \ge 0 | passe tudo para um lado
+(\sqrt{a} - \sqrt{b})^2 \ge 0 | é um quadrado perfeito: **sempre** verdade
+```
 
-Agora escreva a prova **para a frente**: como $(\sqrt{a} - \sqrt{b})^2 \ge 0$, temos $a - 2\sqrt{ab} + b \ge 0$, e daí $\frac{a + b}{2} \ge \sqrt{ab}$. $\blacksquare$
+Agora escreva a prova **para a frente**, na ordem que vale:
+
+```conta
+A prova
+(\sqrt{a} - \sqrt{b})^2 \ge 0 | nenhum quadrado é negativo
+(\sqrt{a})^2 - 2\sqrt{a}\sqrt{b} + (\sqrt{b})^2 \ge 0 | abra o quadrado da diferença
+a - 2\sqrt{ab} + b \ge 0 | $(\sqrt{a})^2 = a$, e as raízes se juntam
+a + b \ge 2\sqrt{ab} | some $2\sqrt{ab}$ dos dois lados
+\frac{a + b}{2} \ge \sqrt{ab} | divida por 2, que é positivo $\;\blacksquare$
+```
+
+Com $a = 4$ e $b = 16$: a média é $10$, e $\sqrt{64} = 8$. De fato, $10 \ge 8$.
 
 > [!sim] Rascunho e prova são coisas diferentes
 >
@@ -103,16 +130,40 @@ Agora escreva a prova **para a frente**: como $(\sqrt{a} - \sqrt{b})^2 \ge 0$, t
 
 > [!resposta] Ver a resposta
 >
-> $a = 2k + 1$ e $b = 2m + 1$. Soma: $2k + 2m + 2 = 2(k + m + 1)$, par.
+> $a = 2k + 1$ e $b = 2m + 1$, cada um com a sua letra.
+>
+> $$
+> a + b = 2k + 2m + 2
+> $$
+>
+> $$
+> = 2(k + m + 1)
+> $$
+>
+> É o dobro de um inteiro: **par**. Exemplo: $7 + 5 = 12$.
 
 **2.** Prove que a soma de três inteiros seguidos é múltipla de 3.
 
 > [!resposta] Ver a resposta
 >
-> $n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1)$
+> Chame o primeiro de $n$.
+>
+> $$
+> n + (n + 1) + (n + 2) = 3n + 3
+> $$
+>
+> $$
+> = 3(n + 1)
+> $$
+>
+> É **3 vezes o do meio**. Exemplo: $4 + 5 + 6 = 15 = 3 \cdot 5$.
 
 **3.** Prove que, se $a$ divide $b$ e $a$ divide $c$, então $a$ divide $b + c$.
 
 > [!resposta] Ver a resposta
 >
-> $b = am$ e $c = an$. Então $b + c = a(m + n)$.
+> $b = am$ e $c = an$.
+>
+> $b + c = am + an = a(m + n)$.
+>
+> É $a$ vezes um inteiro: $a$ divide a soma. Exemplo: 3 divide 6 e 15, e $21 = 3 \cdot 7$.

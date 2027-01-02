@@ -55,6 +55,13 @@ retangulo ambar: 7.6 0.2 1.2 1.2 | 5
 retangulo ambar: 8.8 0.2 1.2 1.2 | 8
 ```
 
+```conta
+Somar casa a casa
+\begin{pmatrix} 5 & 2 \\ 1 & 8 \end{pmatrix} + \begin{pmatrix} 3 & 6 \\ 4 & 0 \end{pmatrix} | as duas são $2 \times 2$: a soma existe
+= \begin{pmatrix} 5+3 & 2+6 \\ 1+4 & 8+0 \end{pmatrix} | cada casa com a casa do mesmo endereço
+= \begin{pmatrix} 8 & 8 \\ 5 & 8 \end{pmatrix} | faça as quatro contas
+```
+
 ## Subtrair e multiplicar por número
 
 **Com $A = \begin{pmatrix} 5 & 2 \\ 1 & 8 \end{pmatrix}$ e $B = \begin{pmatrix} 3 & 6 \\ 4 & 0 \end{pmatrix}$, calcule $2A - B$.**
@@ -90,17 +97,45 @@ $\begin{pmatrix} 7 & -2 \\ -2 & 16 \end{pmatrix}$
 
 São as mesmas regras dos números, porque em cada casa **há** só números. A surpresa vem na [multiplicação](/conceitos/multiplicacao-de-matrizes).
 
+Veja a prova de duas delas, olhando uma casa qualquer, a da linha $i$ e coluna $j$:
+
+```conta
+A ordem não importa, e o número distribui
+(A + B)_{ij} = a_{ij} + b_{ij} | a definição da soma
+= b_{ij} + a_{ij} = (B + A)_{ij} | números trocam de ordem na soma: $2 + 5 = 5 + 2$
+k(a_{ij} + b_{ij}) | a casa $(i, j)$ de $k(A + B)$
+= k\,a_{ij} + k\,b_{ij} | o $k$ distribui entre números: é a casa de $kA + kB$
+```
+
+```conta
+A mesma regra com números: $2(A + B)$
+2\begin{pmatrix} 8 & 8 \\ 5 & 8 \end{pmatrix} = \begin{pmatrix} 16 & 16 \\ 10 & 16 \end{pmatrix} | some primeiro, com as matrizes de cima, e dobre depois
+\begin{pmatrix} 10 & 4 \\ 2 & 16 \end{pmatrix} + \begin{pmatrix} 6 & 12 \\ 8 & 0 \end{pmatrix} | agora dobre primeiro, $2A$ e $2B$
+= \begin{pmatrix} 16 & 16 \\ 10 & 16 \end{pmatrix} | e some depois: o mesmo resultado
+```
+
 ## Equação com matriz
 
 **Ache $X$ em $3X + A = B$, com as matrizes de cima.**
 
 Passe o $A$ e divida por 3, como faria com letras:
 
+```conta
+Isolar o $X$
+3X + A = B | a equação
+3X = B - A | tire $A$ dos dois lados
+X = \frac{1}{3}(B - A) | multiplique os dois lados por $\frac{1}{3}$
+B - A = \begin{pmatrix} 3-5 & 6-2 \\ 4-1 & 0-8 \end{pmatrix} | casa a casa, com as matrizes de cima
+= \begin{pmatrix} -2 & 4 \\ 3 & -8 \end{pmatrix} | as quatro contas feitas
+```
+
 $$
 X = \tfrac{1}{3}(B - A) = \tfrac{1}{3}\begin{pmatrix} -2 & 4 \\ 3 & -8 \end{pmatrix}
 $$
 
 Deixar o $\frac{1}{3}$ do lado de fora evita um punhado de frações.
+
+Confira em uma casa, a de cima à esquerda. O $X$ tem $-\frac{2}{3}$ ali: $3 \cdot \left(-\frac{2}{3}\right) + 5 = -2 + 5 = 3$, que é o número de $B$ nessa casa.
 
 > [!sim] Ponha em evidência
 >
@@ -115,6 +150,14 @@ $$
 $$
 
 Em $t = 0$, só $A$; em $t = 1$, só $B$; no meio, as duas sobrepostas. É a conta de [dividir um segmento](/conceitos/dividir-um-segmento), casa por casa.
+
+```conta
+Um quarto do caminho: $t = 0,25$
+0,75 \cdot 200 + 0,25 \cdot 40 | um ponto que tem brilho 200 na foto $A$ e 40 na foto $B$
+= 150 + 10 = 160 | ainda perto de 200, porque a foto $A$ pesa mais
+0,75 \cdot 20 + 0,25 \cdot 100 | outro ponto: 20 em $A$ e 100 em $B$
+= 15 + 25 = 40 | escuro que começa a clarear
+```
 
 ```figura
 titulo: De um quadro a outro
@@ -134,16 +177,26 @@ retangulo lilas: 4.6 0 1 (6*(1-t)+4*t)*0.33
 
 > [!resposta] Ver a resposta
 >
-> $\begin{pmatrix} 1 & 0 \\ 8 & 5 \end{pmatrix}$.
+> Casa a casa: $1 + 0 = 1$, $2 + (-2) = 0$, $3 + 5 = 8$ e $4 + 1 = 5$.
+>
+> $$
+> \begin{pmatrix} 1 & 0 \\ 8 & 5 \end{pmatrix}
+> $$
 
 **2.** $-3 \begin{pmatrix} 2 & -1 \end{pmatrix}$.
 
 > [!resposta] Ver a resposta
 >
-> $\begin{pmatrix} -6 & 3 \end{pmatrix}$.
+> O $-3$ entra nas duas casas: $-3 \cdot 2 = -6$ e $-3 \cdot (-1) = 3$.
+>
+> $$
+> \begin{pmatrix} -6 & 3 \end{pmatrix}
+> $$
 
 **3.** Se $A + X = 0$, quem é $X$?
 
 > [!resposta] Ver a resposta
 >
-> $-A$, a matriz **oposta**: todos os sinais trocados.
+> Tire $A$ dos dois lados: $X = 0 - A = -A$.
+>
+> É a matriz **oposta**: todos os sinais trocados. Se $A = \begin{pmatrix} 2 & -7 \end{pmatrix}$, então $X = \begin{pmatrix} -2 & 7 \end{pmatrix}$, e a soma dá $\begin{pmatrix} 0 & 0 \end{pmatrix}$.

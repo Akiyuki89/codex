@@ -22,6 +22,15 @@ seta verde: 0 0 4 0
 seta lilas: 0 0 m*cos(g*pi/180) m*sen(g*pi/180)
 ```
 
+## De onde vem a fórmula
+
+```conta
+Isolar o cosseno
+\vec{u} \cdot \vec{v} = \lVert \vec{u} \rVert \lVert \vec{v} \rVert \cos\theta | a forma geométrica do produto escalar
+\frac{\vec{u} \cdot \vec{v}}{\lVert \vec{u} \rVert \lVert \vec{v} \rVert} = \cos\theta | divida os dois lados pelos tamanhos; eles não são zero
+\theta = \arccos\left(\frac{\vec{u} \cdot \vec{v}}{\lVert \vec{u} \rVert \lVert \vec{v} \rVert}\right) | pergunte à calculadora que ângulo tem esse cosseno
+```
+
 ## Passo a passo
 
 **$\vec{u} = (3, 4)$ e $\vec{v} = (5, 0)$.**
@@ -57,11 +66,15 @@ O último passo usa o [arco cosseno](/conceitos/funcoes-trigonometricas-inversas
 
 ## Um exemplo com ângulo grande
 
-**$\vec{u} = (1, 2)$ e $\vec{v} = (-3, 1)$.** O produto é $-3 + 2 = -1$. Os módulos são $\sqrt{5}$ e $\sqrt{10}$.
-
-$$
-\cos\theta = \frac{-1}{\sqrt{50}} \approx -0,14 \quad\Rightarrow\quad \theta \approx 98°
-$$
+```conta
+$\vec{u} = (1, 2)$ e $\vec{v} = (-3, 1)$
+\vec{u} \cdot \vec{v} = 1 \cdot (-3) + 2 \cdot 1 = -1 | $x$ com $x$, $y$ com $y$, e some
+\lVert \vec{u} \rVert = \sqrt{1 + 4} = \sqrt{5} | o primeiro tamanho
+\lVert \vec{v} \rVert = \sqrt{9 + 1} = \sqrt{10} | o segundo tamanho
+\cos\theta = \frac{-1}{\sqrt{5} \cdot \sqrt{10}} = \frac{-1}{\sqrt{50}} | multiplique as raízes: $5 \cdot 10 = 50$
+\cos\theta \approx \frac{-1}{7,07} \approx -0,14 | faça a divisão
+\theta \approx 98° | o arco cosseno de $-0,14$
+```
 
 O cosseno negativo já avisava: mais de 90°.
 
@@ -75,9 +88,15 @@ O cosseno negativo já avisava: mais de 90°.
 
 As duas setas precisam **sair de $B$**: $\overrightarrow{BA} = (-4, 0)$ e $\overrightarrow{BC} = (-3, 3)$.
 
-$$
-\cos\theta = \frac{12}{4 \cdot \sqrt{18}} \approx 0,71 \quad\Rightarrow\quad \theta = 45°
-$$
+```conta
+O ângulo em $B$
+\overrightarrow{BA} = (0 - 4,\; 0 - 0) = (-4, 0) | chegada menos saída
+\overrightarrow{BC} = (1 - 4,\; 3 - 0) = (-3, 3) | a outra seta que sai de $B$
+(-4)(-3) + 0 \cdot 3 = 12 | o produto escalar
+\lVert \overrightarrow{BA} \rVert = 4 \qquad \lVert \overrightarrow{BC} \rVert = \sqrt{18} = 3\sqrt{2} | os tamanhos; $18 = 9 \cdot 2$
+\cos\theta = \frac{12}{4 \cdot 3\sqrt{2}} = \frac{1}{\sqrt{2}} | o 12 cancela com $4 \cdot 3$
+\theta = 45° | $\frac{1}{\sqrt{2}} \approx 0,71$ é o cosseno de 45°
+```
 
 > [!nao] Setas em fila dão o ângulo errado
 >
@@ -97,16 +116,32 @@ Muitas vezes, não. O cosseno sozinho já serve de nota: perto de 1, muito parec
 
 > [!resposta] Ver a resposta
 >
-> $\cos\theta = \frac{1}{\sqrt{2}}$, então $45°$.
+> O produto é $1 \cdot 1 + 0 \cdot 1 = 1$.
+>
+> Os tamanhos são $1$ e $\sqrt{1 + 1} = \sqrt{2}$.
+>
+> $$
+> \cos\theta = \frac{1}{1 \cdot \sqrt{2}} \approx 0,71
+> $$
+>
+> O ângulo é **45°**.
 
 **2.** Ângulo entre $(2, 3)$ e $(-6, 4)$.
 
 > [!resposta] Ver a resposta
 >
-> $-12 + 12 = 0$: $90°$. Nem precisou dos módulos.
+> $2 \cdot (-6) + 3 \cdot 4 = -12 + 12 = 0$.
+>
+> Zero dividido pelos tamanhos continua zero, e $\cos 90° = 0$.
+>
+> **90°**. Nem precisou dos módulos.
 
 **3.** $\vec{u} \cdot \vec{v} = -10$, com módulos 4 e 5. Qual é o ângulo?
 
 > [!resposta] Ver a resposta
 >
-> $\cos\theta = -0,5$, então $120°$.
+> $$
+> \cos\theta = \frac{-10}{4 \cdot 5} = \frac{-10}{20} = -0,5
+> $$
+>
+> O ângulo que tem cosseno $-0,5$ é **120°**.

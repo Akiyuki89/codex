@@ -74,6 +74,14 @@ No 3º quadrante, está à esquerda: negativo. $\cos 240° = -\frac{1}{2}$
 
 ## Mais exemplos
 
+```conta
+Um de cada, com a conta
+\operatorname{sen} 135° = +\operatorname{sen}(180° - 135°) = \operatorname{sen} 45° | 2.º quadrante: falta até 180; em cima, positivo
+\cos 150° = -\cos(180° - 150°) = -\cos 30° | 2.º quadrante: à esquerda, negativo
+\tg 225° = +\tg(225° - 180°) = \tg 45° | 3.º: passou de 180; dois negativos, positiva
+\operatorname{sen} 300° = -\operatorname{sen}(360° - 300°) = -\operatorname{sen} 60° | 4.º: falta até 360; embaixo, negativo
+```
+
 | Ângulo | Referência | Resultado |
 | --- | --- | --- |
 | $\operatorname{sen} 135°$ | $45°$, 2º | $+\frac{\sqrt{2}}{2}$ |
@@ -83,7 +91,7 @@ No 3º quadrante, está à esquerda: negativo. $\cos 240° = -\frac{1}{2}$
 
 **Com ângulos grandes ou negativos**, tire antes as [voltas](/conceitos/arcos-congruos). $\operatorname{sen} 870°$: $870° - 720° = 150°$. Segundo quadrante, referência $30°$, positivo: $\frac{1}{2}$.
 
-**Em radianos**, o método é o mesmo, com $\pi$ e $2\pi$. $\operatorname{sen} \frac{4\pi}{3}$: passou $\frac{\pi}{3}$ de $\pi$, está no 3º, e o resultado é $-\frac{\sqrt{3}}{2}$.
+**Em radianos**, o método é o mesmo, com $\pi$ e $2\pi$. $\operatorname{sen} \frac{4\pi}{3}$: como $\frac{4\pi}{3} - \pi = \frac{4\pi - 3\pi}{3} = \frac{\pi}{3}$, passou $\frac{\pi}{3}$ de $\pi$. Está no 3º, e o resultado é $-\operatorname{sen}\frac{\pi}{3} = -\frac{\sqrt{3}}{2}$.
 
 ## O círculo todo, com uma fatia só
 
@@ -107,6 +115,14 @@ O que o desenho mostra, em símbolos:
 | $180° + \theta$ | $-\operatorname{sen} \theta$ | $-\cos \theta$ |
 | $360° - \theta$ | $-\operatorname{sen} \theta$ | $\cos \theta$ |
 
+```conta
+A segunda linha, com $\theta = 30°$
+(\cos 30°,\ \operatorname{sen} 30°) = \left(\frac{\sqrt{3}}{2},\ \frac{1}{2}\right) | o ponto de partida
+180° + 30° = 210° | meia volta a mais: o ponto vai para o lado oposto
+\left(-\frac{\sqrt{3}}{2},\ -\frac{1}{2}\right) | passar pelo centro troca os dois sinais
+\operatorname{sen} 210° = -\frac{1}{2} \quad \cos 210° = -\frac{\sqrt{3}}{2} | leia o ponto: é a linha do $180° + \theta$
+```
+
 São a tabela de referência lida ao contrário. Em cada linha, procure se o ponto foi espelhado para o lado, para baixo ou para os dois.
 
 A primeira explica por que dois ângulos **suplementares** têm o mesmo seno. É ela que cria a segunda resposta na [lei dos senos](/conceitos/lei-dos-senos).
@@ -117,16 +133,26 @@ A primeira explica por que dois ângulos **suplementares** têm o mesmo seno. É
 
 > [!resposta] Ver a resposta
 >
-> $315°$: referência $45°$, à direita: $\frac{\sqrt{2}}{2}$. $150°$: referência $30°$, sinais diferentes: $-\frac{\sqrt{3}}{3}$.
+> $315°$ está no 4º quadrante, à direita. Referência: $360° - 315° = 45°$. Então $\cos 315° = +\cos 45°$ = **$\frac{\sqrt{2}}{2}$**.
+>
+> $150°$ está no 2º, com sinais diferentes. Referência: $180° - 150° = 30°$. Então $\tg 150° = -\tg 30°$ = **$-\frac{\sqrt{3}}{3}$**.
 
 **2.** Se $\operatorname{sen} 20° \approx 0,34$, quanto valem $\operatorname{sen} 160°$ e $\operatorname{sen} 200°$?
 
 > [!resposta] Ver a resposta
 >
-> A referência dos dois é $20°$. $160°$ está em cima: $0,34$. $200°$ está embaixo: $-0,34$.
+> $180° - 160° = 20°$ e $200° - 180° = 20°$: a referência dos dois é $20°$.
+>
+> $160°$ está em cima: **$0,34$**.
+>
+> $200°$ está embaixo: **$-0,34$**.
 
 **3.** Calcule $\operatorname{sen}(-420°)$.
 
 > [!resposta] Ver a resposta
 >
-> $-420° + 720° = 300°$. Quarto quadrante, referência $60°$: $-\frac{\sqrt{3}}{2}$.
+> Some duas voltas: $-420° + 720° = 300°$.
+>
+> Quarto quadrante, embaixo. Referência: $360° - 300° = 60°$.
+>
+> $-\operatorname{sen} 60°$ = **$-\frac{\sqrt{3}}{2}$**.

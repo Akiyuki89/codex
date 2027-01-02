@@ -13,6 +13,7 @@ describe("trilha de navegação", () => {
     ["/formacoes", ["Formações"]],
     ["/formacoes/engenheiro-de-dados", ["Formações", "Dados", "Engenheiro de Dados"]],
     ["/indice-a-z/b", ["Índice A–Z", "Letra B"]],
+    ["/indice-a-z/co", ["Índice A–Z", "Letra C, desde Co"]],
     ["/indice-a-z/0-9", ["Índice A–Z", "0–9 e símbolos"]],
     ["/nao-existe", ["Página não encontrada"]],
     ["/modulos/matematica-2/resumo", ["Página não encontrada"]],

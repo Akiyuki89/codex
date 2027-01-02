@@ -59,7 +59,15 @@ $$
 \Omega = \{CC, CK, KC, KK\}
 $$
 
-“Uma de cada” acontece de **dois** jeitos. A chance é $\frac{2}{4} = 50\%$.
+“Uma de cada” acontece de **dois** jeitos.
+
+```conta
+A conta das duas moedas
+2 \cdot 2 = 4 | 2 lados na azul, e 2 na vermelha para cada um deles
+\{CK, KC\} | os resultados com uma cara e uma coroa: são 2
+P = \frac{2}{4} = \frac{1}{2} = 50\% | favoráveis sobre possíveis
+\frac{1}{4} + \frac{2}{4} + \frac{1}{4} = 1 | prova: duas caras, uma de cada, duas coroas somam tudo
+```
 
 > [!sim] O truque da cor
 >
@@ -72,6 +80,17 @@ $$
 $$
 P(\text{soma } 7) = \frac{6}{36} = \frac{1}{6} \qquad P(\text{soma } 2) = \frac{1}{36}
 $$
+
+E as outras somas? Conte os pares de cada uma:
+
+```conta
+As 36 duplas, por soma
+6 \cdot 6 = 36 | 6 lados no primeiro dado, 6 no segundo
+1, 2, 3, 4, 5, 6 | quantas duplas dão soma 2, 3, 4, 5, 6 e 7: uma a mais por vez
+5, 4, 3, 2, 1 | quantas dão 8, 9, 10, 11 e 12: uma a menos por vez
+21 + 15 = 36 | as duas filas somadas: nenhuma dupla faltou
+P(7) = \frac{6}{36} = \frac{1}{6} | o 7 tem o maior número de duplas
+```
 
 > [!atencao] A lista precisa ser justa
 >
@@ -87,16 +106,32 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $2 \cdot 6 = 12$.
+> 2 lados na moeda e, para cada um, 6 no dado.
+>
+> $$
+> 2 \cdot 6 = 12
+> $$
+>
+> São C1 até C6 e K1 até K6.
 
 **2.** Três filhos: chance de exatamente duas meninas (meio a meio)?
 
 > [!resposta] Ver a resposta
 >
-> MMH, MHM, HMM em 8: $37{,}5\%$.
+> Cada filho tem 2 possibilidades: $2 \cdot 2 \cdot 2 = 8$ sequências.
+>
+> Com exatamente duas meninas: MMH, MHM, HMM. São 3.
+>
+> $$
+> \frac{3}{8} = 0,375 = 37{,}5\%
+> $$
 
 **3.** Dois dados: chance de soma 10 ou mais?
 
 > [!resposta] Ver a resposta
 >
-> $3 + 2 + 1 = 6$ casos: $\frac{1}{6}$.
+> Soma 10: (4,6), (5,5), (6,4), 3 casos. Soma 11: (5,6), (6,5), 2 casos. Soma 12: (6,6), 1 caso.
+>
+> $$
+> \frac{3 + 2 + 1}{36} = \frac{6}{36} = \frac{1}{6}
+> $$

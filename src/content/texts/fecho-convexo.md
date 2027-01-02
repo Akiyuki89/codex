@@ -89,7 +89,27 @@ Cada ponto entra uma vez e sai no máximo uma. O trabalho pesado é **ordenar**.
 
 ## Na mão
 
-**$(0, 0)$, $(1, 2)$, $(2, 1)$, $(3, 3)$, $(4, 0)$.** Embaixo: de $(0,0)$ ao $(4,0)$, todos os outros acabam fora. Em cima, voltando: $(4, 0)$, $(3, 3)$, $(2, 1)$: vira à esquerda, fica por enquanto. Chega $(1, 2)$: em $(3,3), (2,1), (1,2)$ vira à direita, sai o $(2, 1)$. Termina em $(0, 0)$. Fecho: $(0,0)$, $(4,0)$, $(3,3)$, $(1,2)$.
+**$(0, 0)$, $(1, 2)$, $(2, 1)$, $(3, 3)$, $(4, 0)$.** Embaixo: de $(0, 0)$ ao $(4, 0)$, todos os outros acabam fora. Em cima, voltando: $(4, 0)$, $(3, 3)$, $(2, 1)$: vira à esquerda, fica por enquanto. Chega $(1, 2)$: em $(3, 3), (2, 1), (1, 2)$ vira à direita, sai o $(2, 1)$. Termina em $(0, 0)$. Fecho: $(0, 0)$, $(4, 0)$, $(3, 3)$, $(1, 2)$.
+
+Agora com todas as contas. Cada linha é uma [orientação](/conceitos/orientacao-de-tres-pontos) dos três últimos pontos pegos:
+
+```conta
+A parte de baixo, da esquerda para a direita
+1 \cdot 1 - 2 \cdot 2 = -3 | $(0, 0)$, $(1, 2)$, $(2, 1)$: direita, sai o $(1, 2)$
+2 \cdot 3 - 1 \cdot 3 = 3 | $(0, 0)$, $(2, 1)$, $(3, 3)$: esquerda, fica
+1 \cdot (-1) - 2 \cdot 2 = -5 | $(2, 1)$, $(3, 3)$, $(4, 0)$: direita, sai o $(3, 3)$
+2 \cdot 0 - 1 \cdot 4 = -4 | $(0, 0)$, $(2, 1)$, $(4, 0)$: olhe de novo, sai o $(2, 1)$
+(0, 0) \to (4, 0) | a parte de baixo
+```
+
+```conta
+A parte de cima, voltando
+(-1) \cdot 1 - 3 \cdot (-2) = 5 | $(4, 0)$, $(3, 3)$, $(2, 1)$: esquerda, fica por enquanto
+(-1)(-1) - (-2)(-2) = -3 | $(3, 3)$, $(2, 1)$, $(1, 2)$: direita, sai o $(2, 1)$
+(-1) \cdot 2 - 3 \cdot (-3) = 7 | $(4, 0)$, $(3, 3)$, $(1, 2)$: esquerda, fica
+(-2)(-3) - (-1)(-3) = 3 | $(3, 3)$, $(1, 2)$, $(0, 0)$: esquerda, fica
+(4, 0) \to (3, 3) \to (1, 2) \to (0, 0) | a parte de cima
+```
 
 > [!nao] Pontos alinhados
 >
@@ -106,6 +126,14 @@ Cada ponto entra uma vez e sai no máximo uma. O trabalho pesado é **ordenar**.
 >
 > O fecho também é o conjunto de **todas as médias com pesos** dos pontos ([pesos](/conceitos/coordenadas-baricentricas) positivos que somam 1), e a interseção de todos os [semiplanos](/conceitos/semiplanos) que os contêm. De dentro para fora, ou de fora para dentro: a mesma figura. Por isso uma curva de [Bézier](/conceitos/curvas-de-bezier) nunca sai do fecho dos seus pontos de controle.
 
+```conta
+O $(2, 1)$ do exemplo é uma média dos outros
+(2, 1) = \alpha(0, 0) + \beta(4, 0) + \gamma(3, 3) | procure pesos com três pontos do fecho
+3\gamma = 1 \;\Rightarrow\; \gamma = \tfrac{1}{3} | do $y$
+4\beta + 1 = 2 \;\Rightarrow\; \beta = \tfrac{1}{4} | do $x$
+\alpha = 1 - \tfrac{1}{3} - \tfrac{1}{4} = \tfrac{5}{12} | todos positivos: está **dentro**, e por isso saiu
+```
+
 > [!atencao] Em 3D
 >
 > O mesmo problema com papel de embrulho no lugar do elástico. Continua rápido. Em muitas dimensões, o fecho pode ter um número absurdo de faces, e a conta deixa de ser viável.
@@ -116,16 +144,22 @@ Cada ponto entra uma vez e sai no máximo uma. O trabalho pesado é **ordenar**.
 
 > [!resposta] Ver a resposta
 >
-> O quadrado: o centro sai.
+> O centro é a média dos quatro cantos: está dentro.
+>
+> O fecho é o **quadrado**, e o centro sai.
 
 **2.** Quantos pontos do fecho tem uma nuvem em que todos estão em uma circunferência?
 
 > [!resposta] Ver a resposta
 >
-> **Todos**.
+> Um ponto da circunferência nunca é média de outros pontos dela: o segmento entre dois passa por dentro.
+>
+> **Todos** ficam.
 
 **3.** $(0, 0)$, $(2, 0)$, $(4, 0)$, $(2, 5)$. Fecho, tirando os alinhados?
 
 > [!resposta] Ver a resposta
 >
-> $(0, 0)$, $(4, 0)$, $(2, 5)$.
+> $(0, 0)$, $(2, 0)$, $(4, 0)$: $2 \cdot 0 - 0 \cdot 4 = 0$. Alinhados: sai o do meio.
+>
+> Fecho: $(0, 0)$, $(4, 0)$, $(2, 5)$.

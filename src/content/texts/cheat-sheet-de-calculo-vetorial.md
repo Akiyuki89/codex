@@ -93,16 +93,22 @@ Esfera: $dS = R^2\operatorname{sen}\varphi\, d\varphi\, d\theta$, com normal $\f
 
 > [!resposta] Ver a resposta
 >
-> Zero e $(0, 0, 0)$.
+> Divergente: $1 - 1 + 0$ = **0**.
+>
+> Rotacional: $R_y - Q_z = 0$, $P_z - R_x = 0$ e $Q_x - P_y = 0 - 0 = 0$: **$(0, 0, 0)$**.
 
 **2.** $\oint x\, dy$ em uma curva que cerca área 7.
 
 > [!resposta] Ver a resposta
 >
-> 7.
+> $P = 0$ e $Q = x$: $Q_x - P_y = 1$.
+>
+> Por Green, $\iint 1\, dA$ é a área: **7**, no sentido anti-horário.
 
 **3.** Fluxo de $(5x, 0, 0)$ para fora de um cubo de lado 2.
 
 > [!resposta] Ver a resposta
 >
-> $5 \cdot 8 = 40$.
+> Divergente: $5 + 0 + 0 = 5$. Volume: $2^3 = 8$.
+>
+> Por Gauss, $5 \cdot 8$ = **40**.

@@ -88,16 +88,20 @@ $> 0$ esquerda, $< 0$ direita, $= 0$ alinhados. [Detalhes](/conceitos/orientacao
 
 > [!resposta] Ver a resposta
 >
-> $15 > 0$: **esquerda**.
+> Setas $(3, 0)$ e $(1, 5)$.
+>
+> $3 \cdot 5 - 0 \cdot 1 = 15 > 0$: **esquerda**.
 
 **2.** Quantos triângulos para pintar um hexágono?
 
 > [!resposta] Ver a resposta
 >
-> $4$.
+> $n - 2 = 6 - 2 = 4$.
 
 **3.** $t$ deu $-0,3$ no segmento. O mais perto é?
 
 > [!resposta] Ver a resposta
 >
-> O ponto $A$.
+> $t$ negativo: antes do começo. Prenda em 0.
+>
+> $F = A + 0 \cdot \overrightarrow{AB}$: o ponto $A$.

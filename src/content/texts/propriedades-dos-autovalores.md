@@ -27,6 +27,26 @@ texto neutro: 2.4 -2.6 | sinais trocados
 
 Na figura, cada ponto é uma matriz $2 \times 2$: o traço na horizontal, o determinante na vertical. Acima da parábola $\det = \frac{(\text{traço})^2}{4}$, os autovalores são [complexos](/conceitos/autovalores-complexos).
 
+```conta
+Por que a soma é o traço e o produto é o determinante
+p(\lambda) = \lambda^2 - (\text{traço})\lambda + \det | o atalho das $2 \times 2$
+p(\lambda) = (\lambda - \lambda_1)(\lambda - \lambda_2) | o mesmo polinômio, pelas raízes
+= \lambda^2 - (\lambda_1 + \lambda_2)\lambda + \lambda_1\lambda_2 | abra os parênteses
+\lambda_1 + \lambda_2 = \text{traço} | compare o que multiplica o $\lambda$
+\lambda_1\lambda_2 = \det | compare o termo solto
+```
+
+Em qualquer tamanho, o determinante sai trocando $\lambda$ por 0 em $\det(A - \lambda I) = (\lambda_1 - \lambda) \cdots (\lambda_n - \lambda)$: sobra $\det A = \lambda_1 \cdots \lambda_n$.
+
+```conta
+Conferir em $\begin{pmatrix} 4 & 1 \\ 2 & 3 \end{pmatrix}$
+\lambda = 5 \quad \lambda = 2 | os autovalores, já achados pelo polinômio
+5 + 2 = 7 = 4 + 3 | a soma é o traço
+5 \cdot 2 = 10 = 4 \cdot 3 - 1 \cdot 2 | o produto é o determinante
+```
+
+E a parábola da figura é onde o discriminante zera: $(\text{traço})^2 - 4\det = 0$.
+
 ## A tabela que poupa contas
 
 Se $A\vec{v} = \lambda\vec{v}$, então, com o **mesmo** autovetor:
@@ -41,7 +61,22 @@ Se $A\vec{v} = \lambda\vec{v}$, então, com o **mesmo** autovetor:
 
 A prova da segunda: $\vec{v} = A^{-1}(\lambda\vec{v})$, logo $A^{-1}\vec{v} = \frac{1}{\lambda}\vec{v}$.
 
-E $A^T$ tem os **mesmos** autovalores de $A$, mas com **outros** autovetores.
+```conta
+As outras linhas da tabela
+A^2\vec{v} = A(\lambda\vec{v}) = \lambda A\vec{v} = \lambda^2\vec{v} | cada aplicação multiplica por mais um $\lambda$
+(kA)\vec{v} = k(A\vec{v}) = (k\lambda)\vec{v} | o $k$ só acompanha
+(A + kI)\vec{v} = \lambda\vec{v} + k\vec{v} = (\lambda + k)\vec{v} | $I\vec{v} = \vec{v}$
+(A^2 - 3A + I)\vec{v} = (\lambda^2 - 3\lambda + 1)\vec{v} | junte as três: qualquer polinômio passa
+```
+
+```conta
+Ver $A^{-1}$ em $\begin{pmatrix} 4 & 1 \\ 2 & 3 \end{pmatrix}$
+A^{-1} = \frac{1}{10}\begin{pmatrix} 3 & -1 \\ -2 & 4 \end{pmatrix} | $\det = 10$: troque a diagonal e os sinais
+\frac{1}{10}(3 - 1, \; -2 + 4) = \frac{1}{10}(2, 2) | a inversa em $(1, 1)$, o autovetor de 5
+= \frac{1}{5}(1, 1) | o autovalor virou $\frac{1}{5}$
+```
+
+E $A^T$ tem os **mesmos** autovalores de $A$, mas com **outros** autovetores. O motivo: $\det(A^T - \lambda I) = \det\left((A - \lambda I)^T\right) = \det(A - \lambda I)$, porque transpor não muda o determinante.
 
 ## Usar
 
@@ -63,6 +98,10 @@ $2 \cdot 3 \cdot 6 = 36$
 
 Sim: nenhum é zero
 
+---
+
+As contas: $1 \cdot 2 \cdot 5 = 10$ e $1 + 2 + 5 = 8$. Depois, $1^2, 2^2, 5^2$. Em $A + I$, os autovalores são $2$, $3$ e $6$, e o determinante é o produto deles.
+
 E nem sabemos quem é $A$.
 
 > [!nao] Não some autovalores de matrizes diferentes
@@ -74,6 +113,16 @@ E nem sabemos quem é $A$.
 Matriz com linhas que somam sempre 6? Então $(1, 1, 1)$ é autovetor, com $\lambda = 6$: cada linha vezes ele dá a soma da linha. Se é $3 \times 3$ e você descobriu mais um, o traço entrega o terceiro.
 
 **$\begin{pmatrix} 1 & 2 & 3 \\ 2 & 3 & 1 \\ 3 & 1 & 2 \end{pmatrix}$:** as linhas somam 6. O traço é 6, então os outros dois somam 0. O determinante é $-18$, então multiplicam $-3$. São $\sqrt{3}$ e $-\sqrt{3}$.
+
+```conta
+Os três autovalores, sem polinômio
+A(1, 1, 1) = (6, 6, 6) | cada casa é a soma de uma linha: $\lambda_1 = 6$
+1(6 - 1) - 2(4 - 3) + 3(2 - 9) | o determinante, pela linha 1
+= 5 - 2 - 21 = -18 | some
+6 + \lambda_2 + \lambda_3 = 1 + 3 + 2 = 6 | o traço: $\lambda_2 + \lambda_3 = 0$
+6\lambda_2\lambda_3 = -18 \;\Rightarrow\; \lambda_2\lambda_3 = -3 | o determinante
+-\lambda_2^2 = -3 \;\Rightarrow\; \lambda_2 = \sqrt{3} | com $\lambda_3 = -\lambda_2$: o outro é $-\sqrt{3}$
+```
 
 ## Uma lista de “é o mesmo que”
 
@@ -94,11 +143,15 @@ Para uma matriz quadrada, estas frases dizem a mesma coisa:
 
 > [!resposta] Ver a resposta
 >
+> $\lambda^2 - 5\lambda + 6 = 0$: dois números que somam 5 e multiplicam 6.
+>
 > $2$ e $3$.
 
 **2.** Autovalores de $A$: $-1$ e $4$. E de $A^{-1}$?
 
 > [!resposta] Ver a resposta
+>
+> Cada um vira o inverso: $\frac{1}{-1} = -1$ e $\frac{1}{4}$.
 >
 > $-1$ e $\frac{1}{4}$.
 
@@ -106,4 +159,6 @@ Para uma matriz quadrada, estas frases dizem a mesma coisa:
 
 > [!resposta] Ver a resposta
 >
-> $\lambda^2 = \lambda$: só $0$ e $1$. É uma [projeção](/conceitos/matrizes-idempotentes-e-nilpotentes).
+> $A^2\vec{v} = \lambda^2\vec{v}$ e $A\vec{v} = \lambda\vec{v}$ são iguais: $\lambda^2 = \lambda$.
+>
+> $\lambda(\lambda - 1) = 0$: só $0$ e $1$. É uma [projeção](/conceitos/matrizes-idempotentes-e-nilpotentes).

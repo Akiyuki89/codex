@@ -53,6 +53,14 @@ Os ângulos exatos $0°$, $90°$, $180°$ e $270°$ estão **em cima dos eixos**
 | cosseno | $+$ | $-$ | $-$ | $+$ |
 | tangente | $+$ | $-$ | $+$ | $-$ |
 
+```conta
+A tabela em números, com o parente de $30°$ em cada quadrante
+30°: \; \frac{0,5}{0,87} \approx 0,58 | 1.º: seno e cosseno positivos, tangente positiva
+150°: \; \frac{0,5}{-0,87} \approx -0,58 | 2.º: mais com menos dá menos
+210°: \; \frac{-0,5}{-0,87} \approx 0,58 | 3.º: menos com menos dá mais
+330°: \; \frac{-0,5}{0,87} \approx -0,58 | 4.º: menos com mais dá menos
+```
+
 Você não precisa desta tabela, porque sabe **reconstruí-la**:
 
 - **Seno:** estou em cima ou embaixo?
@@ -67,9 +75,9 @@ Você não precisa desta tabela, porque sabe **reconstruí-la**:
 
 **Qual é o sinal de $\operatorname{sen} 200°$?** $200°$ está entre $180°$ e $270°$: 3º quadrante, embaixo. **Negativo.**
 
-**E de $\cos 1000°$?** Primeiro [reduza](/conceitos/arcos-congruos): $1000° \to 280°$. Quarto quadrante, à direita. **Positivo.**
+**E de $\cos 1000°$?** Primeiro [reduza](/conceitos/arcos-congruos): $1000° - 2 \cdot 360° = 280°$. Quarto quadrante, à direita. **Positivo.**
 
-**E de $\tg(-100°)$?** Some uma volta: $260°$. Terceiro quadrante: os dois negativos. **Positiva.**
+**E de $\tg(-100°)$?** Some uma volta: $-100° + 360° = 260°$. Terceiro quadrante: os dois negativos. **Positiva.**
 
 > [!atencao] Radianos sem π
 >
@@ -86,7 +94,7 @@ O único que cumpre as duas é o **4º**.
 
 ## Indo mais fundo: para que servem os sinais
 
-Os sinais guardam a **direção**. Sabendo só que $\operatorname{sen} \theta = 0,5$, há **dois** pontos possíveis no círculo, um à direita e um à esquerda, na mesma altura. O sinal do cosseno desempata.
+Os sinais guardam a **direção**. Sabendo só que $\operatorname{sen} \theta = 0,5$, há **dois** pontos possíveis no círculo, na mesma altura: $30°$, à direita, e $180° - 30° = 150°$, à esquerda. O sinal do cosseno desempata.
 
 Um único número não basta para dizer onde você está em um círculo. São precisos dois. É por isso que mapas, jogos e robôs guardam o **par** $(\cos \theta, \operatorname{sen} \theta)$ quando precisam lembrar uma direção sem dúvida nenhuma.
 
@@ -96,7 +104,11 @@ Um único número não basta para dizer onde você está em um círculo. São pr
 
 > [!resposta] Ver a resposta
 >
-> $95°$ está no 2º quadrante: seno positivo, cosseno negativo, tangente negativa.
+> $90° < 95° < 180°$: 2º quadrante, em cima e à esquerda.
+>
+> Seno **positivo** e cosseno **negativo**.
+>
+> Tangente é a divisão, com sinais diferentes: **negativa**.
 
 **2.** Em que quadrantes o seno e a tangente têm o **mesmo** sinal?
 
@@ -108,4 +120,8 @@ Um único número não basta para dizer onde você está em um círculo. São pr
 
 > [!resposta] Ver a resposta
 >
-> $\operatorname{sen} 130°$ é positivo, e $\cos 220°$, negativo. Produto **negativo**.
+> $130°$ está no 2º quadrante, em cima: seno positivo.
+>
+> $220°$ está no 3º, à esquerda: cosseno negativo.
+>
+> Mais vezes menos: produto **negativo**. Em números, $0,77 \cdot (-0,77) \approx -0,59$.

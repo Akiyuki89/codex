@@ -31,13 +31,14 @@ $$
 
 O $y$ já está sozinho. Troque na segunda:
 
-$$
-3x + (2x - 1) = 14 \quad\Rightarrow\quad 5x = 15 \quad\Rightarrow\quad x = 3
-$$
-
-Volte à primeira: $y = 2 \cdot 3 - 1 = 5$. Solução: $(3, 5)$.
-
-Confira na **outra**: $3 \cdot 3 + 5 = 14$. Certo.
+```conta
+Uma equação com uma letra só
+3x + (2x - 1) = 14 | no lugar do $y$, o que ele vale
+5x - 1 = 14 | junte os $x$
+5x = 15 \Rightarrow x = 3 | some 1 e divida por 5
+y = 2 \cdot 3 - 1 = 5 | volte à primeira
+3 \cdot 3 + 5 = 14 | confira na **outra**: a solução é $(3, 5)$
+```
 
 > [!sim] Quando usar
 >
@@ -55,7 +56,7 @@ $$
 
 ### 1. Prepare
 
-Para sumir com o $p$: a primeira vezes 2, a segunda vezes $-3$.
+Para sumir com o $p$, os coeficientes 3 e 2 precisam virar $6$ e $-6$: a primeira vezes 2, a segunda vezes $-3$.
 
 ### 2. Escreva
 
@@ -63,11 +64,11 @@ $4c + 6p = 38$ e $-15c - 6p = -93$
 
 ### 3. Some
 
-$-11c = -55$, então $c = 5$
+$(4 - 15)c + (6 - 6)p = 38 - 93$, ou $-11c = -55$, então $c = 5$
 
 ### 4. Volte
 
-$10 + 3p = 19$, então $p = 3$
+$2 \cdot 5 + 3p = 19$, então $3p = 9$ e $p = 3$. Confira na outra: $5 \cdot 5 + 2 \cdot 3 = 31$.
 
 Café a R\$ 5 e pão a R\$ 3.
 
@@ -104,7 +105,7 @@ $$
 a_1b_2 - a_2b_1 \neq 0 \quad\Leftrightarrow\quad \text{uma única solução}
 $$
 
-Esse número é o **determinante**. Ele zera quando as retas têm a mesma inclinação.
+Esse número é o **determinante**. Ele zera quando as retas têm a mesma inclinação. No sistema dos cafés: $2 \cdot 2 - 5 \cdot 3 = -11$, uma solução. Em $x + y = 2$ e $2x + 2y = 4$: $1 \cdot 2 - 2 \cdot 1 = 0$.
 
 ## Três incógnitas: escalone
 
@@ -116,11 +117,26 @@ $$
 
 **Elimine o $x$** de baixo: segunda menos 2 vezes a primeira, e terceira menos a primeira.
 
+```conta
+As duas subtrações
+(2x + y - z) - 2(x + y + z) = 1 - 2 \cdot 6 | segunda menos o dobro da primeira
+-y - 3z = -11 | $y - 2y$ e $-z - 2z$: o $x$ sumiu
+(x - y + z) - (x + y + z) = 2 - 6 | terceira menos a primeira
+-2y = -4 | sumiram o $x$ e o $z$
+```
+
 $$
 \begin{cases} x + y + z = 6 \\ \phantom{x} -y - 3z = -11 \\ \phantom{x} -2y = -4 \end{cases}
 $$
 
-A terceira já diz $y = 2$. **Suba** a escada: $-2 - 3z = -11$ dá $z = 3$. E $x + 2 + 3 = 6$ dá $x = 1$.
+```conta
+Subir a escada
+-2y = -4 \Rightarrow y = 2 | a equação com uma letra só
+-2 - 3z = -11 | troque o $y$ na segunda
+-3z = -9 \Rightarrow z = 3 | some 2 e divida por $-3$
+x + 2 + 3 = 6 \Rightarrow x = 1 | troque os dois na primeira
+2 + 2 - 3 = 1 \qquad 1 - 2 + 3 = 2 | prova nas outras duas originais
+```
 
 Solução: $(1, 2, 3)$. É o **escalonamento**, ou eliminação de Gauss. Computadores resolvem sistemas com milhares de incógnitas com variações dele.
 
@@ -132,7 +148,17 @@ $$
 \begin{cases} y = x^2 - 2 \\ y = x \end{cases}
 $$
 
-Iguale: $x^2 - 2 = x$, então $x^2 - x - 2 = 0$ e $x = 2$ ou $x = -1$. **Duas** soluções: $(2, 2)$ e $(-1, -1)$.
+```conta
+Igualar e resolver
+x^2 - 2 = x | as duas valem $y$
+x^2 - x - 2 = 0 | tudo para um lado
+(x - 2)(x + 1) = 0 | dois números com produto $-2$ e soma $-1$
+x = 2 \Rightarrow y = 2 | pela reta, $y = x$
+x = -1 \Rightarrow y = -1 | a segunda solução
+2^2 - 2 = 2 \qquad (-1)^2 - 2 = -1 | prova na parábola
+```
+
+**Duas** soluções: $(2, 2)$ e $(-1, -1)$.
 
 ```figura
 titulo: A reta corta a parábola em dois pontos
@@ -158,7 +184,17 @@ $$
 \begin{cases} x + y = 10 \\ 40x + 60y = 460 \end{cases}
 $$
 
-De $x = 10 - y$: $400 - 40y + 60y = 460$, então $y = 3$ e $x = 7$. São 7 kg do barato e 3 kg do caro.
+```conta
+Por substituição
+x = 10 - y | isole na primeira
+40(10 - y) + 60y = 460 | troque na segunda, com parênteses
+400 - 40y + 60y = 460 | distribua
+20y = 60 \Rightarrow y = 3 | junte, tire 400 e divida
+x = 10 - 3 = 7 | volte
+40 \cdot 7 + 60 \cdot 3 = 280 + 180 = 460 | prova
+```
+
+São 7 kg do barato e 3 kg do caro.
 
 > [!sim] Quantas equações preciso?
 >
@@ -166,7 +202,17 @@ De $x = 10 - y$: $400 - 40y + 60y = 460$, então $y = 3$ e $x = 7$. São 7 kg do
 
 ## Indo mais fundo: a fórmula pronta
 
-Faça a eliminação com letras e sai a **regra de Cramer**, para $ax + by = e$ e $cx + dy = f$:
+Faça a eliminação com letras e sai a **regra de Cramer**, para $ax + by = e$ e $cx + dy = f$.
+
+```conta
+Sumir com o $y$
+adx + bdy = ed | a primeira vezes $d$
+bcx + bdy = bf | a segunda vezes $b$: os $y$ ficaram iguais
+(ad - bc)x = ed - bf | subtraia: o $y$ some
+x = \frac{ed - bf}{ad - bc} | divida, se o de baixo não for zero
+```
+
+Para o $y$, multiplique a primeira por $c$ e a segunda por $a$:
 
 $$
 x = \frac{ed - bf}{ad - bc} \qquad\qquad y = \frac{af - ec}{ad - bc}
@@ -182,16 +228,28 @@ Ela é elegante, mas pouco usada em sistemas grandes: o trabalho cresce muito ma
 
 > [!resposta] Ver a resposta
 >
-> Some: $4x = 12$, então $x = 3$ e $y = 2$.
+> O $2y$ e o $-2y$ já são opostos: some as duas. $4x = 12$, então $x = 3$.
+>
+> Na primeira: $3 + 2y = 7$, então $y = 2$.
+>
+> **$(3, 2)$**. Prova na outra: $9 - 4 = 5$.
 
 **2.** Para que valor de $k$ o sistema $\begin{cases} 2x + 3y = 5 \\ 4x + ky = 1 \end{cases}$ não tem solução?
 
 > [!resposta] Ver a resposta
 >
-> Determinante zero: $2k - 12 = 0$, então $k = 6$. As retas ficam paralelas, porque $4x + 6y$ seria 10, e não 1.
+> Determinante zero: $2 \cdot k - 4 \cdot 3 = 0$, então $2k = 12$ e $k = 6$.
+>
+> Confira se é nenhuma ou infinitas: a primeira vezes 2 dá $4x + 6y = 10$, e a segunda diz $4x + 6y = 1$.
+>
+> Impossível: retas paralelas. **$k = 6$**.
 
 **3.** Em um estacionamento há 20 veículos, entre carros e motos, e 64 rodas. Quantos carros?
 
 > [!resposta] Ver a resposta
 >
-> $c + m = 20$ e $4c + 2m = 64$. Dividindo a segunda por 2: $2c + m = 32$. Subtraindo: $c = 12$ carros e 8 motos.
+> Veículos: $c + m = 20$. Rodas: $4c + 2m = 64$.
+>
+> Divida a segunda por 2: $2c + m = 32$. Menos a primeira: $c = 12$.
+>
+> **12 carros** e 8 motos. Prova: $48 + 16 = 64$ rodas.

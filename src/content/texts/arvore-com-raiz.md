@@ -82,6 +82,24 @@ $$
 h(v) = 1 + \max_{\text{filhos}} h
 $$
 
+```conta
+Na figura, das folhas para a raiz
+h(c) = h(d) = h(f) = 0 | as folhas: a base
+h(a) = 1 + \max(0, 0) = 1 | filhos $c$ e $d$
+h(e) = 1 + 0 = 1 | filho $f$
+h(b) = 1 + h(e) = 2 | filho $e$
+h(r) = 1 + \max(1, 2) = 3 | filhos $a$ e $b$: vale o **maior**
+```
+
+```conta
+O tamanho, do mesmo jeito
+t(c) = t(d) = t(f) = 1 | cada folha é ela mesma
+t(a) = 1 + 1 + 1 = 3 | ele, $c$ e $d$
+t(e) = 1 + 1 = 2 | ele e $f$
+t(b) = 1 + 2 = 3 | ele e a subárvore de $e$
+t(r) = 1 + 3 + 3 = 7 | os 7 vértices do desenho
+```
+
 E se prova por [indução estrutural](/conceitos/inducao-estrutural).
 
 ## $m$ filhos
@@ -92,9 +110,16 @@ $$
 n = m \cdot i + 1
 $$
 
-Todo mundo, menos a raiz, é filho de alguém, e cada interno tem $m$ filhos.
+```conta
+De onde vem a fórmula
+m \cdot i | os filhos: cada um dos $i$ internos tem $m$
+n - 1 | os filhos, contados de outro jeito: todos menos a raiz
+n - 1 = m \cdot i | é a mesma quantidade
+n = m \cdot i + 1 | passe o 1
+n - i = (m - 1)i + 1 | tirando os internos, sobram as **folhas**
+```
 
-**Exemplo.** Uma corrente em que cada pessoa repassa a mensagem para 5, ou não repassa. Se 100 repassaram, receberam $5 \cdot 100 = 500$ (fora quem começou).
+**Exemplo.** Uma corrente em que cada pessoa repassa a mensagem para 5, ou não repassa. Se 100 repassaram, receberam $5 \cdot 100 = 500$. Com quem começou, são $n = 5 \cdot 100 + 1 = 501$ pessoas. E as que não repassaram: $501 - 100 = 401$, ou $4 \cdot 100 + 1$.
 
 > [!sim] O ancestral comum
 >
@@ -106,16 +131,18 @@ Todo mundo, menos a raiz, é filho de alguém, e cada interno tem $m$ filhos.
 
 > [!resposta] Ver a resposta
 >
-> **2** ($b$, $e$, $f$).
+> $h(f) = 0$, $h(e) = 1 + 0 = 1$, $h(b) = 1 + 1 =$ **2**
 
 **2.** Em uma árvore ternária cheia com 7 internos, quantos vértices?
 
 > [!resposta] Ver a resposta
 >
-> $3 \cdot 7 + 1 = 22$
+> $n = 3 \cdot 7 + 1 =$ **22**. Desses, $22 - 7 = 15$ são folhas.
 
 **3.** Quem é o ancestral comum mais baixo de $c$ e $d$? E de $c$ e $f$?
 
 > [!resposta] Ver a resposta
 >
-> $a$; e $r$.
+> Caminhos até a raiz: $c, a, r$ e $d, a, r$. O primeiro em comum é **$a$**.
+>
+> $c, a, r$ e $f, e, b, r$: o primeiro em comum é **$r$**.

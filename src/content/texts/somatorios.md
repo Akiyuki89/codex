@@ -79,6 +79,15 @@ $$
 >
 > $\sum a_kb_k$ **não é** $\sum a_k \cdot \sum b_k$. Com $1, 2$ e $1, 2$: a primeira dá $1 + 4 = 5$, e a segunda, $3 \cdot 3 = 9$.
 
+```conta
+As três regras em uma soma pequena
+\sum_{k=1}^{3} 5k = 5 + 10 + 15 = 30 | por extenso
+5\sum_{k=1}^{3} k = 5 \cdot (1 + 2 + 3) = 30 | com o 5 para fora: igual
+\sum_{k=1}^{3} (k + k^2) = 2 + 6 + 12 = 20 | tudo junto
+\sum_{k=1}^{3} k + \sum_{k=1}^{3} k^2 = 6 + 14 = 20 | separado: igual
+\sum_{k=1}^{3} 7 = 7 + 7 + 7 = 21 | constante: $7 \cdot 3$
+```
+
 ## As três somas famosas
 
 $$
@@ -92,6 +101,13 @@ $$
 $$
 \sum_{k=1}^{n} k^3 = \left(\frac{n(n + 1)}{2}\right)^2
 $$
+
+```conta
+As três com $n = 4$
+1 + 2 + 3 + 4 = 10 \qquad \frac{4 \cdot 5}{2} = 10 | números
+1 + 4 + 9 + 16 = 30 \qquad \frac{4 \cdot 5 \cdot 9}{6} = 30 | quadrados
+1 + 8 + 27 + 64 = 100 \qquad 10^2 = 100 | cubos
+```
 
 A última é surpreendente: a soma dos cubos é o **quadrado** da soma. Confira: $1 + 8 + 27 = 36 = (1 + 2 + 3)^2$.
 
@@ -111,7 +127,7 @@ $3\sum k^2 - 2\sum k + \sum 5$
 
 ### 2. Troque cada uma
 
-$\sum k^2 = \frac{20 \cdot 21 \cdot 41}{6} = 2870$ e $\sum k = 210$
+$\sum k^2 = \frac{20 \cdot 21 \cdot 41}{6} = \frac{17220}{6} = 2870$, $\sum k = \frac{20 \cdot 21}{2} = 210$ e $\sum 5 = 5 \cdot 20 = 100$
 
 ### 3. Faça a conta
 
@@ -126,8 +142,10 @@ $8610 - 420 + 100 = 8290$
 Às vezes convém começar do zero. Faça $j = k - 1$ e corrija **tudo**: as duas pontas e o que está dentro.
 
 $$
-\sum_{k=1}^{5} 2^{k - 1} = \sum_{j=0}^{4} 2^j
+\sum_{k=1}^{5} 2^{k - 1} = \sum_{j=0}^{4} 2^j = 1 + 2 + 4 + 8 + 16 = 31
 $$
+
+As pontas: $k = 1$ vira $j = 0$, e $k = 5$ vira $j = 4$.
 
 E para começar no meio, desconte o que não quer:
 
@@ -153,19 +171,42 @@ $$
 \sum_{k=1}^{n} \frac{1}{k(k + 1)}
 $$
 
-Cada parcela pode ser quebrada em duas: $\frac{1}{k(k+1)} = \frac{1}{k} - \frac{1}{k+1}$. Escreva por extenso:
+Cada parcela pode ser quebrada em duas:
+
+```conta
+Conferir a quebra
+\frac{1}{k} - \frac{1}{k + 1} = \frac{(k + 1) - k}{k(k + 1)} | denominador comum
+= \frac{1}{k(k + 1)} | em cima sobra 1
+\frac{1}{3} - \frac{1}{4} = \frac{4 - 3}{12} = \frac{1}{12} | com $k = 3$: é $\frac{1}{3 \cdot 4}$
+```
+
+Escreva por extenso:
 
 $$
 \left(1 - \cancel{\frac{1}{2}}\right) + \left(\cancel{\frac{1}{2}} - \cancel{\frac{1}{3}}\right) + \cdots + \left(\cancel{\frac{1}{n}} - \frac{1}{n + 1}\right) = 1 - \frac{1}{n + 1}
 $$
 
-Tudo no meio se cancela. Com $n$ enorme, a soma vai para **1**.
+Tudo no meio se cancela. Com $n = 99$, dá $1 - \frac{1}{100} = 0,99$. Com $n$ enorme, a soma vai para **1**.
 
-O mesmo truque prova a soma dos números. Como $(k + 1)^2 - k^2 = 2k + 1$, some os dois lados de 1 a $n$. À esquerda, telescópio: $(n + 1)^2 - 1$. À direita, $2\sum k + n$. Isole:
+O mesmo truque prova as somas famosas.
 
-$$
-\sum_{k=1}^{n} k = \frac{(n + 1)^2 - 1 - n}{2} = \frac{n(n + 1)}{2}
-$$
+```conta
+A soma dos números
+(k + 1)^2 - k^2 = 2k + 1 | abra o quadrado: o $k^2$ se cancela
+(n + 1)^2 - 1 = 2\sum k + n | some de 1 a $n$: à esquerda, telescópio
+2\sum k = n^2 + 2n + 1 - 1 - n = n^2 + n | isole e abra
+\sum k = \frac{n(n + 1)}{2} | divida por 2 e fatore
+```
+
+```conta
+A soma dos quadrados, com o cubo
+(k + 1)^3 - k^3 = 3k^2 + 3k + 1 | o $k^3$ se cancela
+(n + 1)^3 - 1 = 3\sum k^2 + 3 \cdot \frac{n(n + 1)}{2} + n | some de 1 a $n$ e use a soma dos números
+6\sum k^2 = 2(n + 1)^3 - 2 - 3n(n + 1) - 2n | multiplique por 2 e isole
+= (n + 1)\big[2(n + 1)^2 - 3n - 2\big] | $-2 - 2n = -2(n + 1)$: ponha $n + 1$ em evidência
+= (n + 1)(2n^2 + n) = n(n + 1)(2n + 1) | abra o colchete e fatore o $n$
+\sum k^2 = \frac{n(n + 1)(2n + 1)}{6} | divida por 6
+```
 
 ## Treine
 
@@ -173,16 +214,28 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $\sum_{k=1}^{50} 2k = 2 \cdot \frac{50 \cdot 51}{2} = 2550$.
+> Cada parcela é $2k$. A última, $2k = 100$, dá $k = 50$: $\sum_{k=1}^{50} 2k$.
+>
+> Tire o 2 para fora: $2\sum_{k=1}^{50} k = 2 \cdot \frac{50 \cdot 51}{2} = 50 \cdot 51$.
+>
+> **2.550**.
 
 **2.** Calcule $\displaystyle\sum_{k=0}^{3} (-1)^k \cdot k^2$.
 
 > [!resposta] Ver a resposta
 >
-> $0 - 1 + 4 - 9 = -6$.
+> $k = 0$: $1 \cdot 0 = 0$. $k = 1$: $-1 \cdot 1 = -1$.
+>
+> $k = 2$: $1 \cdot 4 = 4$. $k = 3$: $-1 \cdot 9 = -9$.
+>
+> $0 - 1 + 4 - 9$ = **$-6$**.
 
 **3.** Quantos apertos de mão há em uma sala com $n$ pessoas, se todas se cumprimentam?
 
 > [!resposta] Ver a resposta
 >
-> A primeira aperta $n - 1$ mãos, a segunda, mais $n - 2$, e assim até 1: $\sum_{k=1}^{n-1} k = \frac{(n - 1)n}{2}$.
+> A primeira aperta $n - 1$ mãos, a segunda, mais $n - 2$, e assim até 1.
+>
+> $\sum_{k=1}^{n-1} k$: use a fórmula com $n - 1$ no lugar de $n$.
+>
+> **$\frac{(n - 1)n}{2}$**. Com 5 pessoas: $4 + 3 + 2 + 1 = 10 = \frac{4 \cdot 5}{2}$.

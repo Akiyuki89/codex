@@ -57,16 +57,30 @@ Dois pontos bastam para uma reta. Um terceiro serve de conferência.
 
 Pegue um ponto qualquer $(x, y)$ da reta e o ponto $(0, n)$. A inclinação entre eles é $m$:
 
-$$
-\frac{y - n}{x - 0} = m \quad\Rightarrow\quad y = mx + n
-$$
+```conta
+Da inclinação para a equação
+\frac{y - n}{x - 0} = m | subiu $y - n$, andou $x - 0$: a divisão é a inclinação
+\frac{y - n}{x} = m | tirar zero não muda o $x$
+y - n = mx | multiplique os dois lados por $x$
+y = mx + n | passe o $n$ para a direita
+```
+
+Com números: a reta corta o eixo em $(0, 5)$ e sobe 3 por passo. Vira $\frac{y - 5}{x} = 3$, depois $y - 5 = 3x$, e por fim $y = 3x + 5$. É a tarifa do táxi. Em 4 km: $3 \cdot 4 + 5 = 17$ reais.
 
 A equação é a definição de inclinação, **arrumada**.
 
 ## Onde ela corta os eixos
 
 - **Eixo $y$:** ponha $x = 0$. Dá $n$, sem conta.
-- **Eixo $x$:** ponha $y = 0$ e resolva. Em $y = 2x - 3$: $x = 1,5$.
+- **Eixo $x$:** ponha $y = 0$ e resolva.
+
+```conta
+Onde $y = 2x - 3$ corta os eixos
+y = 2 \cdot 0 - 3 = -3 | no eixo $y$, o $x$ é zero: corta em $(0, -3)$
+0 = 2x - 3 | no eixo $x$, o $y$ é zero
+3 = 2x | passe o $-3$ para o outro lado
+x = \frac{3}{2} = 1,5 | divida por 2: corta em $(1,5;\; 0)$
+```
 
 ## Ler uma equação
 
@@ -80,6 +94,16 @@ A equação é a definição de inclinação, **arrumada**.
 > [!nao] Isole o y antes de ler
 >
 > Em $2y = 6x + 8$, a inclinação **não é 6**. Divida tudo por 2: $y = 3x + 4$, e então $m = 3$. Só vale ler com o $y$ sozinho.
+
+```conta
+Isolar o $y$ em $3x - 2y = 8$
+-2y = -3x + 8 | passe o $3x$ para a direita: o sinal troca
+y = \frac{-3x + 8}{-2} | divida tudo por $-2$
+y = \frac{3}{2}x - 4 | divida **cada** termo: $\frac{-3}{-2} = \frac{3}{2}$ e $\frac{8}{-2} = -4$
+m = \frac{3}{2} \qquad n = -4 | agora pode ler
+```
+
+Confira com $x = 4$: na de baixo, $y = 6 - 4 = 2$. Na original, $3 \cdot 4 - 2 \cdot 2 = 8$. Certo.
 
 ## Está na reta?
 
@@ -99,16 +123,28 @@ A reta em pé, $x = 7$, não tem $m$, e por isso não existe em forma reduzida. 
 
 > [!resposta] Ver a resposta
 >
-> $m = -3$ e $n = 4$. A ordem dos termos não importa.
+> Troque a ordem dos termos: $y = -3x + 4$.
+>
+> Quem multiplica $x$ é o $-3$, e quem está sozinho é o $4$.
+>
+> **$m = -3$ e $n = 4$**.
 
 **2.** Escreva a reta que corta o eixo $y$ em $-2$ e sobe 5 por passo.
 
 > [!resposta] Ver a resposta
 >
-> $y = 5x - 2$.
+> O corte no eixo $y$ é $n = -2$.
+>
+> Sobe 5 por passo: $m = 5$.
+>
+> Em $y = mx + n$: **$y = 5x - 2$**.
 
 **3.** Onde $y = -2x + 10$ corta o eixo $x$?
 
 > [!resposta] Ver a resposta
 >
-> $-2x + 10 = 0$, então em $(5, 0)$.
+> No eixo $x$, $y = 0$: $-2x + 10 = 0$.
+>
+> $2x = 10$, então $x = 5$.
+>
+> Corta em **$(5, 0)$**.

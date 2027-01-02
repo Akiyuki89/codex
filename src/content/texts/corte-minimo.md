@@ -73,6 +73,15 @@ disco verde: 2.8 0.2 0.42 | b
 disco ambar: 5.6 2.2 0.42 | t
 ```
 
+```conta
+Os quatro cortes, seta por seta
+\{s\}: \; 4 + 3 = 7 | saem $s \to a$ e $s \to b$
+\{s, a\}: \; 3 + 2 + 3 = 8 | saem $s \to b$, $a \to b$ e $a \to t$
+\{s, b\}: \; 4 + 5 = 9 | saem $s \to a$ e $b \to t$; a seta $a \to b$ **entra**
+\{s, a, b\}: \; 3 + 5 = 8 | saem $a \to t$ e $b \to t$
+\min(7, 8, 9, 8) = 7 | são $2^2 = 4$ cortes: $a$ e $b$ escolhem o lado
+```
+
 O menor é **7**, o mesmo do [fluxo máximo](/conceitos/fluxo-maximo) desta rede.
 
 > [!atencao] Só as setas que vão
@@ -81,11 +90,29 @@ O menor é **7**, o mesmo do [fluxo máximo](/conceitos/fluxo-maximo) desta rede
 
 ## Metade fácil
 
-Todo o fluxo tem de atravessar **qualquer** corte. Então fluxo $\le$ corte, sempre. Se você acha um fluxo de 7 e um corte de 7, os dois são os melhores possíveis. Um **prova** o outro.
+Todo o fluxo tem de atravessar **qualquer** corte. Então fluxo $\le$ corte, sempre.
+
+```conta
+O fluxo de 7 atravessando o corte $\{s, b\}$
+4 + 4 = 8 | o que sai do lado de $s$: por $s \to a$ e por $b \to t$
+1 | o que volta: por $a \to b$
+8 - 1 = 7 | sai menos volta: o **fluxo inteiro**
+7 \le 4 + 5 = 9 | e cada seta leva no máximo a capacidade dela
+```
+
+Se você acha um fluxo de 7 e um corte de 7, os dois são os melhores possíveis. Um **prova** o outro.
 
 ## Metade bonita
 
 Quando o método trava, pinte de verde quem ainda é alcançado a partir de $s$ por canos **com folga**. O $t$ não é (senão haveria mais um caminho). As setas que saem do verde estão **cheias**, e as que voltam estão **vazias**. Então o fluxo é igual à capacidade desse corte. $\blacksquare$
+
+```conta
+Pintando a nossa rede
+s \to a: \; 4 \text{ de } 4 | cheio: a tinta não passa
+s \to b: \; 3 \text{ de } 3 | cheio: a tinta não passa
+\text{verde} = \{s\} | só a fonte ficou pintada
+4 + 3 = 7 | as setas que saem do verde são o **corte mínimo**
+```
 
 E de graça você ganhou o gargalo: são essas setas.
 
@@ -113,16 +140,22 @@ E de graça você ganhou o gargalo: são essas setas.
 
 > [!resposta] Ver a resposta
 >
-> **Não**: no máximo 12.
+> Fluxo $\le$ corte, sempre: no máximo 12.
+>
+> $15 > 12$: **não**.
 
 **2.** Achei um fluxo 9 e um corte 11. O que se conclui?
 
 > [!resposta] Ver a resposta
 >
-> O máximo está **entre 9 e 11**.
+> O fluxo de 9 existe: máximo $\ge 9$. Tudo passa pelo corte de 11: máximo $\le 11$.
+>
+> **Entre 9 e 11**.
 
 **3.** Dois canos em série, 5 e 8. Fluxo máximo e corte mínimo?
 
 > [!resposta] Ver a resposta
 >
-> **5** e o cano de 5.
+> Há um caminho só, e passa a menor folga: $\min(5, 8) =$ **5**.
+>
+> Cortar o primeiro custa 5, e o segundo, 8: o mínimo é **o cano de 5**.

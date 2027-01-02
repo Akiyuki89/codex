@@ -43,6 +43,33 @@ texto ambar: 3.5*a+b 0.36 | média
 
 **6. Produto:** $E(XY) = E(X)E(Y)$ **se** forem [independentes](/conceitos/variaveis-independentes).
 
+## De onde elas vêm
+
+Todas saem da definição: valor vezes chance, somado.
+
+```conta
+Escala e deslocamento
+E(aX + b) = \sum_x (ax + b)\,p(x) | troque cada valor $x$ por $ax + b$; a chance é a mesma
+= \sum_x ax\,p(x) + \sum_x b\,p(x) | distribua a chance nas duas parcelas
+= a\sum_x x\,p(x) + b\sum_x p(x) | $a$ e $b$ não dependem de $x$: saem da soma
+= a\,E(X) + b \cdot 1 | a primeira soma é a média; a segunda são todas as chances
+```
+
+```conta
+A média da soma
+E(X + Y) = \sum_{x, y} (x + y)\,p(x, y) | some sobre todos os **pares** possíveis
+= \sum_{x, y} x\,p(x, y) + \sum_{x, y} y\,p(x, y) | separe em duas somas
+= \sum_x x\,p_X(x) + \sum_y y\,p_Y(y) | somar os pares com o mesmo $x$ dá a chance de $x$ sozinho
+= E(X) + E(Y) | em nenhum passo foi preciso independência
+```
+
+```conta
+A média do produto, com independência
+E(XY) = \sum_{x, y} xy \cdot p_X(x)\,p_Y(y) | aqui a independência entra: o par vira produto
+= \left(\sum_x x\,p_X(x)\right)\left(\sum_y y\,p_Y(y)\right) | junte o que é de $x$ e o que é de $y$
+= E(X)\,E(Y) | dois dados: $3,5 \cdot 3,5 = 12,25$
+```
+
 ## Passo a passo
 
 **O táxi cobra R\$ 5 mais R\$ 3 por km. As corridas têm média de 8 km.**
@@ -85,15 +112,26 @@ $100 \cdot \frac{1}{100} = 1$
 
 **Um álbum tem 50 figurinhas igualmente prováveis. Quantas comprar para completar, em média?** Quando faltam $k$, a espera média pela próxima nova é $\frac{50}{k}$. Some:
 
-$$
-50\left(1 + \frac{1}{2} + \frac{1}{3} + \cdots + \frac{1}{50}\right) \approx 225
-$$
+```conta
+Somar as esperas
+\text{faltam } k:\quad p = \frac{k}{50} | a chance de um pacote trazer uma figurinha nova
+\text{espera} = \frac{1}{p} = \frac{50}{k} | quem tem chance $p$ espera em média $\frac{1}{p}$ tentativas
+\frac{50}{50} + \frac{50}{49} + \cdots + \frac{50}{2} + \frac{50}{1} | a média da soma é a soma das médias
+= 50\left(1 + \frac{1}{2} + \cdots + \frac{1}{50}\right) | ponha o 50 em evidência e inverta a ordem
+\approx 50 \cdot 4,499 \approx 225 | a soma entre parênteses dá 4,499
+```
 
 A última figurinha sozinha custa 50 compras. Troque com os amigos.
 
 > [!atencao] O que não vale
 >
 > $E(X^2) \ne E(X)^2$. No dado, $E(X^2) = \frac{91}{6} \approx 15{,}2$ e $3{,}5^2 = 12{,}25$. Também $E\left(\frac{1}{X}\right) \ne \frac{1}{E(X)}$. A linearidade serve para **somas** e **constantes**, e só.
+
+```conta
+Conferir no dado
+\frac{1 + 4 + 9 + 16 + 25 + 36}{6} = \frac{91}{6} \approx 15,2 | a média dos quadrados
+\left(\frac{21}{6}\right)^2 = 3,5^2 = 12,25 | o quadrado da média: outro número
+```
 
 > [!sim] A diferença tem nome
 >
@@ -105,16 +143,32 @@ A última figurinha sozinha custa 50 compras. Troque com os amigos.
 
 > [!resposta] Ver a resposta
 >
-> $10 - 8 = 2$.
+> Use $E(aX + b) = aE(X) + b$, com $a = -2$ e $b = 10$:
+>
+> $$
+> -2 \cdot 4 + 10 = -8 + 10 = 2
+> $$
 
 **2.** Em uma prova de 40 questões de 5 alternativas, quem chuta tudo acerta quantas, em média?
 
 > [!resposta] Ver a resposta
 >
-> $40 \cdot \frac{1}{5} = 8$.
+> Uma indicadora por questão, cada uma com média $\frac{1}{5}$.
+>
+> A média da soma é a soma das 40 médias:
+>
+> $$
+> 40 \cdot \frac{1}{5} = 8
+> $$
 
 **3.** Em uma turma de 30, quantas duplas com o mesmo aniversário se espera?
 
 > [!resposta] Ver a resposta
 >
-> $\binom{30}{2} \cdot \frac{1}{365} \approx 1{,}19$.
+> Duplas: $\binom{30}{2} = \frac{30 \cdot 29}{2} = 435$.
+>
+> Cada dupla coincide com chance $\frac{1}{365}$. Uma indicadora por dupla, e some:
+>
+> $$
+> 435 \cdot \frac{1}{365} \approx 1{,}19
+> $$

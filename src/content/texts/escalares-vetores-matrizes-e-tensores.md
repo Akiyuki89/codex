@@ -60,9 +60,39 @@ Em $a_{ij}$, o primeiro índice é sempre a **linha** e o segundo, a **coluna**.
 
 ## O formato
 
-O **formato** é o tamanho em cada direção. Uma tabela de 3 linhas e 4 colunas tem formato $3 \times 4$, e guarda $12$ números. Um vetor de 5 números tem formato 5.
+O **formato** é o tamanho em cada direção. Um vetor de 5 números tem formato 5. Para saber quantos números cabem em um formato, **multiplique** os tamanhos. Veja de onde isso vem:
 
-Uma foto colorida de $1000$ por $800$ pontos tem três números por ponto: vermelho, verde e azul. O formato é $800 \times 1000 \times 3$: um **tensor** com $2,4$ milhões de números. Um vídeo põe o tempo na frente e fica com quatro endereços.
+```conta
+Quantos números cabem
+4 + 4 + 4 = 3 \cdot 4 = 12 | tabela de 3 linhas: cada linha tem 4 números
+12 + 12 = 2 \cdot 12 = 24 | duas tabelas iguais empilhadas, uma atrás da outra
+2 \times 3 \times 4 = 24 | o formato da pilha inteira: um tensor
+```
+
+Agora ache um número pelo endereço, nesta matriz de formato $2 \times 3$:
+
+$$
+A = \begin{pmatrix} 5 & 8 & 1 \\ 7 & 0 & 4 \end{pmatrix}
+$$
+
+```conta
+Achar $a_{13}$ e $a_{21}$
+a_{13}: \text{ linha 1, coluna 3} | o primeiro índice é a linha; o segundo, a coluna
+a_{13} = 1 | na linha de cima, o terceiro número
+a_{21}: \text{ linha 2, coluna 1} | agora a linha de baixo
+a_{21} = 7 | o primeiro número dela
+a_{12} = 8 | com os índices trocados, é **outro** número
+```
+
+Uma foto colorida de $1000$ por $800$ pontos tem três números por ponto: vermelho, verde e azul. O formato é $800 \times 1000 \times 3$: um **tensor**.
+
+```conta
+Quantos números tem a foto
+800 \times 1000 = 800.000 | os pontos da foto: linhas vezes colunas
+800.000 \times 3 = 2.400.000 | três números em cada ponto, um por cor
+```
+
+São $2,4$ milhões de números em uma foto só. Um vídeo põe o tempo na frente e fica com quatro endereços.
 
 ## A mesma lista, dois significados
 
@@ -74,7 +104,7 @@ $(3, 5)$ pode ser uma **seta** no plano ou uma lista de compras: 3 pães, 5 ovos
 
 ## Um vetor é uma matriz magrinha
 
-Todo vetor pode ser visto como uma tabela de uma coluna, $n \times 1$, ou de uma linha, $1 \times n$. A escolha usual é a **coluna**:
+Todo vetor pode ser visto como uma tabela de uma coluna, $n \times 1$, ou de uma linha, $1 \times n$. A lista de 2 números vira uma tabela de formato $2 \times 1$, com $2 \cdot 1 = 2$ números. A escolha usual é a **coluna**:
 
 $$
 \vec{v} = \begin{pmatrix} 3 \\ 5 \end{pmatrix}
@@ -92,16 +122,22 @@ Em inteligência artificial, tensor é só “bloco de números com vários índ
 
 > [!resposta] Ver a resposta
 >
-> Um **vetor** de 20 números.
+> Para achar um preço, diga só **qual produto**: um endereço.
+>
+> Um endereço é um **vetor**, aqui com 20 números.
 
 **2.** E os preços desses produtos em 6 lojas?
 
 > [!resposta] Ver a resposta
 >
-> Uma **matriz** $20 \times 6$, com 120 números.
+> Agora são dois endereços: produto e loja.
+>
+> É uma **matriz** $20 \times 6$, com $20 \cdot 6 = 120$ números.
 
 **3.** E em 6 lojas durante 30 dias?
 
 > [!resposta] Ver a resposta
 >
-> Um **tensor** $20 \times 6 \times 30$, com 3.600 números.
+> Três endereços: produto, loja e dia.
+>
+> É um **tensor** $20 \times 6 \times 30$. São 120 números por dia, e $120 \cdot 30 = 3.600$ no total.

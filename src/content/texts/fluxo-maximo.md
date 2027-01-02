@@ -73,7 +73,22 @@ disco neutro: 2.8 0.2 0.42 | b
 disco ambar: 5.6 2.2 0.42 | t
 ```
 
-De $s$ saem $4 + 3 = 7$. Em $t$ chegam $3 + 4 = 7$. Em $a$: entram 4, saem $3 + 1$.
+```conta
+Caminho por caminho
+s, a, t: \; \min(4, 3) = 3 | passa a menor folga: $a \to t$ enche
+s, b, t: \; \min(3, 5) = 3 | $s \to b$ enche; em $b \to t$ sobram 2
+s, a, b, t: \; \min(1, 2, 2) = 1 | as folgas de agora: $4 - 3$, $2 - 0$, $5 - 3$
+3 + 3 + 1 = 7 | o total
+```
+
+```conta
+Confira as duas regras
+s: \; 4 + 3 = 7 | o que sai da fonte
+a: \; 4 = 3 + 1 | entra 4; saem 3 para $t$ e 1 para $b$
+b: \; 3 + 1 = 4 | entra de $s$ e de $a$; saem 4 para $t$
+t: \; 3 + 4 = 7 | o que chega: **o mesmo** que saiu
+4 \le 4, \; 3 \le 3, \; 1 \le 2, \; 3 \le 3, \; 4 \le 5 | nenhum cano passou do limite
+```
 
 ## O método de Ford e Fulkerson
 
@@ -92,6 +107,16 @@ até não haver caminho com folga
 ## O truque de devolver
 
 E se uma escolha antiga atrapalha? Permite-se andar na seta **ao contrário**, desfazendo parte do que passava. Se por $a \to b$ passam 2, há folga 2 para “voltar” de $b$ a $a$. Na prática: “mande por outro lado o que você mandava por aqui”.
+
+```conta
+Cinco canos de capacidade 1
+s \to a, \; s \to b, \; a \to b, \; a \to t, \; b \to t | a rede
+s, a, b, t: \; +1 | a escolha ruim: gastou o cano do meio
+s \to a \text{ cheio}, \quad b \to t \text{ cheio} | nenhum caminho direto sobrou
+s, b, a, t: \; +1 | entre em $b$ e ande em $a \to b$ **ao contrário**, devolvendo 1
+a \to b: \; 1 - 1 = 0 | o cano do meio ficou vazio
+s, a, t \;\text{ e }\; s, b, t | o que passa no fim: **2**, o máximo
+```
 
 > [!atencao] Sem devolver, pode travar
 >
@@ -122,16 +147,20 @@ Quando não há mais caminho com folga, existe um **corte** todo cheio: um conju
 
 > [!resposta] Ver a resposta
 >
-> **2**
+> Passa a menor folga: $\min(5, 2, 7) =$ **2**. Depois disso, as folgas são 3, 0 e 5.
 
 **2.** Em um vértice do meio entram 3 e 6, e sai um cano com 4. Quanto sai pelos outros?
 
 > [!resposta] Ver a resposta
 >
-> $9 - 4 = 5$
+> Entra $3 + 6 = 9$, e tem de sair 9.
+>
+> $9 - 4 =$ **5**
 
 **3.** No exemplo, aumentar $b \to t$ para 10 ajuda?
 
 > [!resposta] Ver a resposta
 >
-> **Não**: tudo que sai de $s$ já está cheio.
+> De $s$ saem no máximo $4 + 3 = 7$, e já saem 7.
+>
+> **Não**: o cano alargado nem estava cheio (4 de 5).

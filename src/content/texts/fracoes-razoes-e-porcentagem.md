@@ -57,31 +57,41 @@ $$
 
 Só dá para somar pedaços do **mesmo tamanho**. Meia pizza mais um terço não são “dois quintos”. Corte tudo em sextos:
 
-$$
-\frac{1}{2} + \frac{1}{3} = \frac{3}{6} + \frac{2}{6} = \frac{5}{6}
-$$
+```conta
+Somar $\frac{1}{2} + \frac{1}{3}$
+\frac{1}{2} = \frac{1 \cdot 3}{2 \cdot 3} = \frac{3}{6} | vezes 3 em cima e embaixo: a mesma metade, em sextos
+\frac{1}{3} = \frac{1 \cdot 2}{3 \cdot 2} = \frac{2}{6} | vezes 2: também em sextos
+\frac{3}{6} + \frac{2}{6} = \frac{5}{6} | pedaços iguais: some só o de cima
+\frac{a}{b} + \frac{c}{d} = \frac{ad + cb}{bd} | com letras: a mesma ideia para quaisquer frações
+```
 
 ### Multiplicar
 
 Direto: em cima com em cima, embaixo com embaixo. Metade de três quartos é:
 
 $$
-\frac{1}{2} \cdot \frac{3}{4} = \frac{3}{8}
+\frac{1}{2} \cdot \frac{3}{4} = \frac{1 \cdot 3}{2 \cdot 4} = \frac{3}{8}
 $$
+
+Por quê? Corte cada quarto ao meio: a barra agora tem $2 \cdot 4 = 8$ pedaços. De cada um dos 3 quartos, você fica com um pedacinho: 3 de 8.
 
 ### Dividir
 
 Repita a primeira e multiplique pela segunda **de cabeça para baixo**:
 
-$$
-\frac{3}{4} \div \frac{1}{8} = \frac{3}{4} \cdot \frac{8}{1} = 6
-$$
+```conta
+Por que inverter
+\frac{\frac{3}{4}}{\frac{1}{8}} | escreva a divisão como uma fração de frações
+\frac{\frac{3}{4} \cdot \frac{8}{1}}{\frac{1}{8} \cdot \frac{8}{1}} | multiplique em cima e embaixo pelo **mesmo** número
+\frac{\frac{3}{4} \cdot \frac{8}{1}}{1} | o de baixo virou $\frac{8}{8} = 1$: foi para isso
+\frac{3}{4} \cdot \frac{8}{1} = \frac{24}{4} = 6 | sobrou a primeira vezes a segunda invertida
+```
 
 Faz sentido: em três quartos de barra cabem **seis** pedacinhos de um oitavo.
 
 ### Comparar
 
-Multiplique cruzado. Entre $\frac{3}{7}$ e $\frac{2}{5}$, compare $3 \cdot 5 = 15$ com $2 \cdot 7 = 14$. A primeira é maior.
+Multiplique cruzado. Entre $\frac{3}{7}$ e $\frac{2}{5}$, compare $3 \cdot 5 = 15$ com $2 \cdot 7 = 14$. A primeira é maior. O motivo: em pedaços iguais, $\frac{3}{7} = \frac{15}{35}$ e $\frac{2}{5} = \frac{14}{35}$. O cruzado é o de cima dessas duas.
 
 ## Razão: comparar duas coisas
 
@@ -92,6 +102,14 @@ Quando duas razões são iguais, temos uma **proporção**, e o produto cruzado 
 $$
 \frac{a}{b} = \frac{c}{d} \quad\Leftrightarrow\quad a \cdot d = b \cdot c
 $$
+
+```conta
+De onde vem o produto cruzado
+\frac{a}{b} = \frac{c}{d} | as duas razões são iguais
+\frac{a}{b} \cdot bd = \frac{c}{d} \cdot bd | multiplique os dois lados por $b \cdot d$
+ad = cb | à esquerda o $b$ cancela, à direita o $d$
+\frac{2}{5} = \frac{6}{15}: \; 2 \cdot 15 = 5 \cdot 6 = 30 | teste com números
+```
 
 Essa igualdade é o motor da [regra de três](/conceitos/regra-de-tres).
 
@@ -123,6 +141,14 @@ $$
 \text{novo} = \text{antigo} \cdot (1 - \erro{0,20}) = \text{antigo} \cdot 0,80
 $$
 
+```conta
+Aumentar 1.500 em 20%, dos dois jeitos
+0,20 \cdot 1500 = 300 | em duas contas: primeiro ache os 20%
+1500 + 300 = 1800 | depois some
+1500 \cdot 1 + 1500 \cdot 0,20 = 1500 \cdot (1 + 0,20) | é a mesma conta, com o 1500 em evidência
+1500 \cdot 1,20 = 1800 | em uma conta só
+```
+
 Esse número que multiplica se chama **fator**. Mudanças seguidas **multiplicam** os fatores.
 
 > [!nao] Subir 10% e descer 10% não empata
@@ -150,9 +176,13 @@ retangulo lilas: 7 20 2 100*(1+subiu/100)*(1-caiu/100) | {100*(1+subiu/100)*(1-c
 
 Depois de um desconto de 20%, a blusa custa R\$ 60. Quanto custava? Não some 20%. **Divida** pelo fator:
 
-$$
-\text{antigo} = \frac{60}{0,80} = 75
-$$
+```conta
+Voltar do desconto
+\text{antigo} \cdot 0,80 = 60 | foi assim que o preço chegou a 60
+\text{antigo} = \frac{60}{0,80} = \frac{600}{8} = 75 | divida os dois lados pelo fator
+75 \cdot 0,80 = 60 | confira: a prova bate
+60 \cdot 1,20 = \erro{72} | somar 20% erra: são 20% de 60, e não de 75
+```
 
 ## Indo mais fundo: ponto percentual
 
@@ -170,16 +200,28 @@ As duas frases estão certas, e uma parece dez vezes maior que a outra. Notícia
 
 > [!resposta] Ver a resposta
 >
-> Em doze avos: $\frac{8}{12} - \frac{3}{12} = \frac{5}{12}$.
+> Corte tudo em doze avos, porque $3 \cdot 4 = 12$.
+>
+> $\frac{2}{3} = \frac{2 \cdot 4}{12} = \frac{8}{12}$ e $\frac{1}{4} = \frac{1 \cdot 3}{12} = \frac{3}{12}$.
+>
+> $\frac{8}{12} - \frac{3}{12}$ = **$\frac{5}{12}$**.
 
 **2.** Uma TV de R\$ 2.000 tem desconto de 15% e, no caixa, mais 10%. Qual é o preço final? O desconto total é de 25%?
 
 > [!resposta] Ver a resposta
 >
-> $2000 \cdot 0,85 \cdot 0,90 = 1530$. O fator total é $0,765$, então o desconto foi de **23,5%**, e não 25%.
+> Primeiro desconto: $2000 \cdot 0,85 = 1700$.
+>
+> Segundo, sobre o que sobrou: $1700 \cdot 0,90 =$ **1530 reais**.
+>
+> O fator total é $0,85 \cdot 0,90 = 0,765$, e $1 - 0,765 = 0,235$: o desconto foi de **23,5%**, e não 25%.
 
 **3.** Um salário subiu 25% e foi para R\$ 3.000. Quanto era?
 
 > [!resposta] Ver a resposta
 >
-> $3000 \div 1,25 = 2400$.
+> $\text{antigo} \cdot 1,25 = 3000$.
+>
+> $\text{antigo} = \frac{3000}{1,25}$ = **2400 reais**.
+>
+> Prova: 25% de 2400 são 600, e $2400 + 600 = 3000$.

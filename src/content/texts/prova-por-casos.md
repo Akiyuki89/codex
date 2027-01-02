@@ -30,9 +30,19 @@ texto verde: 8.8 3.9 | provado
 
 ## Exemplo 1: $n^2 + n$ é sempre par
 
-**Caso $n$ par.** $n = 2k$: $n^2 + n = 4k^2 + 2k = 2(2k^2 + k)$. Par.
+```conta
+Caso $n$ par: $n = 2k$
+n^2 + n = (2k)^2 + 2k | troque $n$ por $2k$
+= 4k^2 + 2k | $(2k)^2 = 4k^2$
+= 2(2k^2 + k) | ponha 2 em evidência: **par**
+```
 
-**Caso $n$ ímpar.** $n = 2k + 1$: $n(n + 1) = (2k + 1)(2k + 2) = 2(2k + 1)(k + 1)$. Par.
+```conta
+Caso $n$ ímpar: $n = 2k + 1$
+n^2 + n = n(n + 1) | ponha $n$ em evidência
+= (2k + 1)(2k + 2) | troque $n$ por $2k + 1$
+= 2(2k + 1)(k + 1) | $2k + 2 = 2(k + 1)$: **par**
+```
 
 Todo inteiro é par ou ímpar: não sobrou ninguém. $\blacksquare$
 
@@ -46,11 +56,32 @@ Todo inteiro é par ou ímpar: não sobrou ninguém. $\blacksquare$
 | 1 | 1 |
 | 2 | $4 \to 1$ |
 
+```conta
+De onde vem a tabela
+(3k)^2 = 9k^2 = 3(3k^2) | resto 0: o quadrado também é múltiplo de 3
+(3k + 1)^2 = 9k^2 + 6k + 1 | resto 1: abra o quadrado
+= 3(3k^2 + 2k) + 1 | sobra 1
+(3k + 2)^2 = 9k^2 + 12k + 4 | resto 2
+= 3(3k^2 + 4k + 1) + 1 | $4 = 3 + 1$: um 3 entra no parêntese, e sobra **1**
+```
+
 Só aparecem 0 e 1. $\blacksquare$ Então $3k + 2$ nunca é quadrado: 5, 8, 11, 302… pode riscar todos.
 
 ## Exemplo 3: o valor absoluto
 
-**$|xy| = |x| \cdot |y|$.** Casos pelos sinais: os dois positivos, um de cada, os dois negativos. Em cada um, tire as barras e confira.
+**$|xy| = |x| \cdot |y|$.** Casos pelos sinais. Lembre que $|x|$ é $x$ se $x \ge 0$, e $-x$ se $x < 0$.
+
+```conta
+Os quatro casos
+x, y \ge 0:\; |xy| = xy = |x| \cdot |y| | ninguém muda de sinal
+x < 0,\; y > 0:\; |xy| = -(xy) | o produto é negativo: a barra troca o sinal
+= (-x) \cdot y = |x| \cdot |y| | o sinal de menos fica com o $x$
+x < 0,\; y < 0:\; |xy| = xy | menos com menos dá mais
+= (-x)(-y) = |x| \cdot |y| | os dois sinais se cancelam
+x > 0,\; y < 0 | igual ao segundo caso, trocando os nomes
+```
+
+Com números: $|(-3) \cdot 5| = |-15| = 15 = 3 \cdot 5$ ✓.
 
 ## “Sem perda de generalidade”
 
@@ -80,10 +111,16 @@ Só aparecem 0 e 1. $\blacksquare$ Então $3k + 2$ nunca é quadrado: 5, 8, 11, 
 
 > [!resposta] Ver a resposta
 >
-> Par: $(2k)^2 = 4k^2$, resto 0. Ímpar: $(2k + 1)^2 = 4(k^2 + k) + 1$, resto 1.
+> Par: $(2k)^2 = 4k^2$, resto **0**.
+>
+> Ímpar: $(2k + 1)^2 = 4k^2 + 4k + 1 = 4(k^2 + k) + 1$, resto **1**.
+>
+> Não há outro caso. $\blacksquare$
 
 **3.** O que há de errado? “Caso $x > 0$: vale. Caso $x < 0$: vale. Logo, vale para todo $x$.”
 
 > [!resposta] Ver a resposta
 >
 > Faltou $x = 0$.
+>
+> Exemplo de estrago: “$x^2 > 0$” vale para $x > 0$ e para $x < 0$, e falha em $0$.

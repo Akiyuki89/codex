@@ -32,7 +32,26 @@ seta verde: x y x+0.15*(4*x+2*y) y+0.15*(2*x+4*y)
 
 Leia com $n = 1$: $ax \to a$, $ax^2 \to 2ax$, $(ax - b)^2 \to 2a(ax - b)$. São as [derivadas de sempre](/conceitos/propriedades-das-derivadas), com a transposta no lugar certo.
 
+```conta
+A primeira linha da tabela
+\vec{a} \cdot \vec{x} = a_1x_1 + a_2x_2 | abra o produto escalar
+\frac{\partial}{\partial x_1} = a_1, \quad \frac{\partial}{\partial x_2} = a_2 | em cada derivada, a outra parcela é constante e some
+\nabla = (a_1, a_2) = \vec{a} | empilhe as duas
+```
+
 ## De onde vem a segunda
+
+```conta
+A forma quadrática, com letras
+A = \begin{pmatrix} a & b \\ c & d \end{pmatrix} | sem exigir simetria
+\vec{x}^{\,T}A\vec{x} = ax^2 + (b + c)xy + dy^2 | as duas casas de fora se juntam no $xy$
+\frac{\partial}{\partial x} = 2ax + (b + c)y | $y$ é constante
+\frac{\partial}{\partial y} = (b + c)x + 2dy | $x$ é constante
+\nabla = \begin{pmatrix} 2a & b + c \\ b + c & 2d \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix} | arrume como matriz vezes vetor
+= (A + A^T)\vec{x} | some $A$ com a transposta: é essa matriz; se $A$ é simétrica, dá $2A\vec{x}$
+```
+
+Agora com números.
 
 **$f = 3x^2 + 4xy + 5y^2$.**
 
@@ -52,9 +71,27 @@ $\begin{pmatrix} 6 & 4 \\ 4 & 10 \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatri
 
 Minimizar $\lVert A\vec{x} - \vec{b} \rVert^2$: derivada zero.
 
+```conta
+A derivada do erro ao quadrado
+\lVert A\vec{x} - \vec{b}\rVert^2 = \vec{x}^{\,T}A^TA\vec{x} - 2(A^T\vec{b}) \cdot \vec{x} + \vec{b} \cdot \vec{b} | abra o quadrado, como $(p - q)^2$
+\nabla(\vec{x}^{\,T}A^TA\vec{x}) = 2A^TA\vec{x} | segunda fórmula: $A^TA$ é sempre simétrica
+\nabla(2(A^T\vec{b}) \cdot \vec{x}) = 2A^T\vec{b} | primeira fórmula, com $\vec{a} = 2A^T\vec{b}$
+\nabla = 2A^TA\vec{x} - 2A^T\vec{b} | o $\vec{b} \cdot \vec{b}$ é constante: derivada zero
+= 2A^T(A\vec{x} - \vec{b}) | ponha $2A^T$ em evidência
+```
+
 $$
 2A^T(A\vec{x} - \vec{b}) = \vec{0} \;\Rightarrow\; A^TA\vec{x} = A^T\vec{b}
 $$
+
+```conta
+Confira com uma letra só: $x = 1$ e $2x = 3$
+f = (x - 1)^2 + (2x - 3)^2 | a soma dos erros ao quadrado
+f' = 2(x - 1) + 4(2x - 3) | regra da cadeia em cada um
+= 10x - 14 = 0 \Rightarrow x = 1,4 | derivada zero
+A^TA = 1 + 4 = 5, \quad A^T\vec{b} = 1 + 6 = 7 | pela fórmula, com $A = (1, 2)$ em pé e $\vec{b} = (1, 3)$
+5x = 7 \Rightarrow x = 1,4 | o mesmo resultado
+```
 
 As [equações normais](/conceitos/minimos-quadrados), agora sem desenho. Com a multa $\lambda\lVert \vec{x} \rVert^2$, soma-se $2\lambda\vec{x}$, e sai a [ridge](/conceitos/regularizacao-de-minimos-quadrados).
 
@@ -71,9 +108,27 @@ As [equações normais](/conceitos/minimos-quadrados), agora sem desenho. Com a 
 | $\operatorname{tr}(X^TX)$ | $2X$ |
 | $\ln\det X$ | $(X^{-1})^T$ |
 
+```conta
+A primeira e a terceira
+\operatorname{tr}(AX) = \sum a_{ij}x_{ji} | o traço, aberto
+\frac{\partial}{\partial x_{ji}} = a_{ij} | só uma parcela tem essa letra
+\text{casa } (j, i) \text{ vale } a_{ij} | índices trocados: a resposta é $A^T$
+\operatorname{tr}(X^TX) = \sum x_{ij}^2 | o traço soma os quadrados de todas as casas
+\frac{\partial}{\partial x_{ij}} = 2x_{ij} | derivada de um quadrado: a resposta é $2X$
+```
+
 A segunda é a mais usada em inteligência artificial. **Confira em uma casa:** $\vec{a}^{\,T}X\vec{b} = \sum a_ix_{ij}b_j$. A derivada por $x_{23}$ é $a_2b_3$, que é a casa $(2, 3)$ de $\vec{a}\,\vec{b}^{\,T}$ ✓.
 
 A última: perto da identidade, $\det(I + tE) \approx 1 + t\operatorname{tr}(E)$. A derivada do determinante é o [traço](/conceitos/traco-de-uma-matriz).
+
+```conta
+A última, em 2×2
+X = \begin{pmatrix} x & y \\ z & w \end{pmatrix}, \quad \det X = xw - yz | uma letra para cada casa
+\frac{\partial \ln\det X}{\partial x} = \frac{w}{\det X} | derivada do logaritmo: a de dentro sobre ela mesma
+\frac{\partial \ln\det X}{\partial y} = \frac{-z}{\det X} | agora em $y$: o $xw$ é constante
+\frac{1}{\det X}\begin{pmatrix} w & -z \\ -y & x \end{pmatrix} | as quatro derivadas, cada uma no lugar da sua letra
+= (X^{-1})^T | a inversa é $\frac{1}{\det X}\begin{pmatrix} w & -y \\ -z & x \end{pmatrix}$: falta transpor
+```
 
 > [!nao] Dois costumes de arrumação
 >
@@ -93,16 +148,26 @@ Mexa uma letra em $h = 0,00001$, calcule $\frac{f(\vec{x} + h\vec{e}_i) - f(\vec
 
 > [!resposta] Ver a resposta
 >
-> $(5, -2, 7)$.
+> A derivada em cada letra é o coeficiente dela: $5$, $-2$ e $7$.
+>
+> Gradiente: **$(5, -2, 7)$**.
 
 **2.** Gradiente de $\vec{x}^{\,T}\begin{pmatrix} 1 & 0 \\ 0 & 4 \end{pmatrix}\vec{x}$ em $(3, 1)$.
 
 > [!resposta] Ver a resposta
 >
-> $2(3, 4) = (6, 8)$.
+> A matriz é simétrica: use $2A\vec{x}$.
+>
+> $A(3, 1) = (3, 4)$.
+>
+> $2(3, 4) =$ **$(6, 8)$**.
+>
+> Confira: $f = x^2 + 4y^2$, com derivadas $2x = 6$ e $8y = 8$.
 
 **3.** Mínimo de $\frac{1}{2}\vec{x}^{\,T}A\vec{x} - \vec{b} \cdot \vec{x}$, com $A$ positiva definida.
 
 > [!resposta] Ver a resposta
 >
-> $A\vec{x} = \vec{b}$.
+> A derivada de $\frac{1}{2}\vec{x}^{\,T}A\vec{x}$ é $A\vec{x}$, e a de $\vec{b} \cdot \vec{x}$ é $\vec{b}$.
+>
+> $A\vec{x} - \vec{b} = \vec{0}$: o mínimo está na solução de **$A\vec{x} = \vec{b}$**.

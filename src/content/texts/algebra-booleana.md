@@ -41,6 +41,30 @@ texto ambar: 8.9 1.6 | A + B
 | Absorção | $A + AB = A$ |
 | De Morgan | $\overline{A + B} = \overline{A} \cdot \overline{B}$ |
 
+Três delas, demonstradas a partir das outras:
+
+```conta
+Absorção: $A + AB = A$
+A + AB = A \cdot 1 + AB | $A \cdot 1$ é o próprio $A$
+= A(1 + B) | ponha $A$ em evidência
+= A \cdot 1 | dominar: 1 com qualquer coisa dá 1
+= A | neutro
+```
+
+```conta
+Repetir: $A + A = A$
+A + A = (A + A) \cdot 1 | multiplicar por 1 não muda
+= (A + A)(A + \overline{A}) | complemento: $A + \overline{A}$ é 1
+= A + A\overline{A} | distributiva do “ou”: o $A$ comum sai para fora
+= A + 0 = A | $A\overline{A}$ é 0
+```
+
+E De Morgan, testando os quatro casos:
+
+$$
+\begin{array}{cc|c|c} A & B & \overline{A + B} & \overline{A} \cdot \overline{B} \\ \hline 0 & 0 & 1 & 1 \\ 0 & 1 & 0 & 0 \\ 1 & 0 & 0 & 0 \\ 1 & 1 & 0 & 0 \end{array}
+$$
+
 > [!atencao] Aqui não se cancela
 >
 > De $A + B = A + C$ **não** sai $B = C$. Com $A = 1$, os dois lados dão 1, seja lá o que for $B$ e $C$.
@@ -69,6 +93,17 @@ $(A + \overline{A})(A + B)$
 
 $A + B$
 
+**Um maior: $AB + A(B + C) + B(B + C)$**
+
+```conta
+De sete letras para três
+AB + AB + AC + BB + BC | distribua os dois parênteses
+= AB + AC + B + BC | $AB + AB = AB$ e $BB = B$: repetir não muda
+= AC + B(A + 1 + C) | junte os três que têm $B$
+= AC + B \cdot 1 | dominar: o 1 dentro do parêntese faz tudo virar 1
+= AC + B | pronto
+```
+
 ## As leis gêmeas
 
 Olhe a tabela: cada linha tem duas contas. Troque $+$ por $\cdot$ e 0 por 1, e uma vira a outra. Provou uma, ganhou a outra de graça. Isso se chama **dualidade**.
@@ -83,16 +118,24 @@ Olhe a tabela: cada linha tem duas contas. Troque $+$ por $\cdot$ e 0 por 1, e u
 
 > [!resposta] Ver a resposta
 >
-> **1**
+> $1 + 1 = 1$, e $1 + 0 = 1$.
+>
+> Resposta: **1**. Há pelo menos um 1 na soma.
 
 **2.** Simplifique $A(A + B)$.
 
 > [!resposta] Ver a resposta
 >
-> $AA + AB = A + AB = A$
+> $AA + AB$, distribuindo.
+>
+> $AA = A$, então fica $A + AB$.
+>
+> Absorção: **$A$**.
 
 **3.** Simplifique $\overline{\overline{A} + \overline{B}}$.
 
 > [!resposta] Ver a resposta
 >
-> De Morgan: $A \cdot B$.
+> De Morgan troca o $+$ por $\cdot$ e nega cada parte: $\overline{\overline{A}} \cdot \overline{\overline{B}}$.
+>
+> Duas barras se cancelam: **$A \cdot B$**.

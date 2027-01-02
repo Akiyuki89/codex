@@ -54,15 +54,50 @@ gerado por $(1, 2)$: uma reta
 
 $x + 2y = 0$: gerado por $(-2, 1)$
 
+---
+
+```conta
+As contas dos dois núcleos
+\begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \end{pmatrix} \to \begin{pmatrix} 1 & 2 & 3 \\ 0 & 0 & 0 \end{pmatrix} | $L_2 - 2L_1$: um pivô, então $r = 1$
+x = -2y - 3z | a única equação, com $y$ e $z$ livres
+y\,(-2, 1, 0) + z\,(-3, 0, 1) | a base do núcleo: dois vetores
+A^T = \begin{pmatrix} 1 & 2 \\ 2 & 4 \\ 3 & 6 \end{pmatrix} \to \begin{pmatrix} 1 & 2 \\ 0 & 0 \\ 0 & 0 \end{pmatrix} | agora a transposta: $L_2 - 2L_1$ e $L_3 - 3L_1$
+x = -2y: \; y\,(-2, 1) | a base do núcleo de $A^T$: um vetor
+```
+
+```conta
+Conferir os ângulos retos
+(1, 2, 3) \cdot (-2, 1, 0) = -2 + 2 + 0 = 0 | espaço linha com o primeiro do núcleo
+(1, 2, 3) \cdot (-3, 0, 1) = -3 + 0 + 3 = 0 | espaço linha com o segundo
+(1, 2) \cdot (-2, 1) = -2 + 2 = 0 | espaço coluna com o núcleo de $A^T$
+```
+
 Dimensões: $1 + 2 = 3$ na entrada, $1 + 1 = 2$ na saída ✓. E os pares são perpendiculares ✓.
 
 ## Por que são perpendiculares
 
 $A\vec{x} = \vec{0}$ diz, linha por linha: produto escalar de $\vec{x}$ com cada **linha** é zero. Quem está no núcleo é perpendicular a todas as linhas. Troque $A$ por $A^T$ e a mesma frase vale para as **colunas**.
 
+```conta
+E as misturas das linhas?
+\vec{l}_1 \cdot \vec{x} = 0 \quad \vec{l}_2 \cdot \vec{x} = 0 | $\vec{x}$ está no núcleo: zero com cada linha
+(a\vec{l}_1 + b\vec{l}_2) \cdot \vec{x} | um vetor qualquer do espaço linha, com $\vec{x}$
+= a(\vec{l}_1 \cdot \vec{x}) + b(\vec{l}_2 \cdot \vec{x}) | o produto escalar distribui
+= a \cdot 0 + b \cdot 0 = 0 | perpendicular a **todo** o espaço linha
+```
+
 ## O que acontece com um vetor
 
 Todo $\vec{x}$ se parte: $\vec{x} = \vec{x}_{\text{linha}} + \vec{x}_{\text{núcleo}}$. A matriz apaga a segunda parte e leva a primeira ao espaço coluna, **sem confundir** dois pontos. Do espaço linha para o espaço coluna, ela tem inversa. Essa volta é a [pseudoinversa](/conceitos/pseudoinversa).
+
+```conta
+Partir $\vec{x} = (14, 0, 0)$, com a mesma matriz
+\vec{x}_{\text{linha}} = t\,(1, 2, 3) | a parte do espaço linha é um múltiplo de $(1, 2, 3)$
+t = \frac{(14, 0, 0) \cdot (1, 2, 3)}{(1, 2, 3) \cdot (1, 2, 3)} = \frac{14}{14} = 1 | a projeção sobre a reta
+(14, 0, 0) - (1, 2, 3) = (13, -2, -3) | o que sobra é a parte do núcleo
+13 + 2 \cdot (-2) + 3 \cdot (-3) = 0 | confira: está mesmo no núcleo
+A\,(14, 0, 0) = A\,(1, 2, 3) = (14, 28) | as duas entradas dão a mesma saída: a outra parte se apagou
+```
 
 ## Todo sistema, no mapa
 
@@ -95,11 +130,17 @@ A [SVD](/conceitos/decomposicao-em-valores-singulares) entrega bases ortonormais
 
 > [!resposta] Ver a resposta
 >
-> $3$, $5$, $3$, $2$.
+> Linha: $r = 3$. Núcleo: $n - r = 8 - 3 = 5$.
+>
+> Coluna: $r = 3$. Núcleo de $A^T$: $m - r = 5 - 3 = 2$.
+>
+> **3, 5, 3, 2**. Confira: $3 + 5 = 8$ e $3 + 2 = 5$.
 
 **2.** Quadrada com inversa. Quais são os núcleos?
 
 > [!resposta] Ver a resposta
+>
+> O posto é $n$. Os núcleos têm dimensão $n - n = 0$.
 >
 > Só o **zero**, os dois.
 
@@ -107,4 +148,8 @@ A [SVD](/conceitos/decomposicao-em-valores-singulares) entrega bases ortonormais
 
 > [!resposta] Ver a resposta
 >
-> $1 + 2 + 1 = 4 \neq 0$: **não**.
+> Teriam de ser perpendiculares.
+>
+> $(1, 1, 1) \cdot (1, 2, 1) = 1 + 2 + 1 = 4$, que não é zero.
+>
+> **Não** pode.

@@ -38,6 +38,12 @@ texto lilas: pi 0.9 | duas fórmulas, uma curva só
 | $\operatorname{sen}^2 x + \cos^2 x = 1$ | identidade | todo $x$ |
 | $\operatorname{sen} x = \cos x$ | equação | $45°$, $225°$… |
 
+```conta
+O teste em duas igualdades, com $x = 60°$
+\left(\frac{\sqrt{3}}{2}\right)^2 + \left(\frac{1}{2}\right)^2 = 1 | $\operatorname{sen}^2 x + \cos^2 x$: bateu, **talvez** seja identidade
+\operatorname{sen} 60° \approx 0,87 \quad \cos 60° = 0,5 | $\operatorname{sen} x = \cos x$: não bateu, é só equação
+```
+
 **Um teste rápido:** escolha um ângulo qualquer e calcule os dois lados. Se forem diferentes, **não é** identidade, e acabou. Se forem iguais, *talvez* seja: teste não é [prova](/conceitos/tipos-de-demonstracao).
 
 ## A caixa de ferramentas
@@ -66,9 +72,13 @@ E a álgebra de sempre: juntar frações, pôr em evidência, [fatorar](/conceit
 
 **Mostre que $\dfrac{1 - \cos^2 x}{\operatorname{sen} x \cos x} = \tg x$.**
 
-$$
-\frac{\overbrace{1 - \cos^2 x}^{\operatorname{sen}^2 x}}{\operatorname{sen} x \cos x} = \frac{\operatorname{sen}^2 x}{\operatorname{sen} x \cos x} = \frac{\operatorname{sen} x}{\cos x} = \tg x
-$$
+```conta
+Do lado esquerdo ao direito
+\frac{1 - \cos^2 x}{\operatorname{sen} x \cos x} | comece pelo lado mais complicado
+= \frac{\operatorname{sen}^2 x}{\operatorname{sen} x \cos x} | relação fundamental: $1 - \cos^2 x = \operatorname{sen}^2 x$
+= \frac{\operatorname{sen} x}{\cos x} | corte um seno em cima e embaixo
+= \tg x | definição da tangente: chegou ao destino
+```
 
 O lado esquerdo virou o direito. Está provado.
 
@@ -78,11 +88,16 @@ O lado esquerdo virou o direito. Está provado.
 
 Passe para seno e cosseno e junte:
 
-$$
-\frac{\operatorname{sen} x}{\cos x} + \frac{\cos x}{\operatorname{sen} x} = \frac{\operatorname{sen}^2 x + \cos^2 x}{\operatorname{sen} x \cos x} = \frac{1}{\operatorname{sen} x \cos x}
-$$
+```conta
+Juntar e reconhecer
+\frac{\operatorname{sen} x}{\cos x} + \frac{\cos x}{\operatorname{sen} x} | troque tudo por seno e cosseno
+= \frac{\operatorname{sen} x \cdot \operatorname{sen} x + \cos x \cdot \cos x}{\operatorname{sen} x \cos x} | o denominador comum é o produto dos dois
+= \frac{1}{\operatorname{sen} x \cos x} | em cima está a relação fundamental
+= \frac{1}{\cos x} \cdot \frac{1}{\operatorname{sen} x} | separe em duas frações
+= \sec x \cdot \operatorname{cossec} x | dê os nomes: provado
+```
 
-E $\frac{1}{\operatorname{sen} x \cos x}$ é $\frac{1}{\cos x} \cdot \frac{1}{\operatorname{sen} x}$, que é $\sec x \cdot \operatorname{cossec} x$. Provado.
+Confira com $45°$: à esquerda, $1 + 1 = 2$; à direita, $\sqrt{2} \cdot \sqrt{2} = 2$.
 
 ## Prova 3: multiplicar pelo parceiro
 
@@ -90,11 +105,15 @@ E $\frac{1}{\operatorname{sen} x \cos x}$ é $\frac{1}{\cos x} \cdot \frac{1}{\o
 
 O $1 - \cos x$ embaixo incomoda. Multiplique em cima e embaixo por $1 + \cos x$. Aparece uma diferença de quadrados:
 
-$$
-\frac{\operatorname{sen} x (1 + \cos x)}{(1 - \cos x)(1 + \cos x)} = \frac{\operatorname{sen} x(1 + \cos x)}{1 - \cos^2 x} = \frac{\operatorname{sen} x(1 + \cos x)}{\operatorname{sen}^2 x}
-$$
+```conta
+O parceiro em ação
+\frac{\operatorname{sen} x}{1 - \cos x} \cdot \frac{1 + \cos x}{1 + \cos x} | multiplicar por 1 não muda o valor
+= \frac{\operatorname{sen} x(1 + \cos x)}{1 - \cos^2 x} | $(1 - c)(1 + c) = 1 - c^2$
+= \frac{\operatorname{sen} x(1 + \cos x)}{\operatorname{sen}^2 x} | relação fundamental embaixo
+= \frac{1 + \cos x}{\operatorname{sen} x} | corte um seno: provado
+```
 
-Corte um seno: $\frac{1 + \cos x}{\operatorname{sen} x}$. Provado.
+Confira com $60°$: $\frac{0,866}{1 - 0,5} \approx 1,73$ e $\frac{1 + 0,5}{0,866} \approx 1,73$.
 
 > [!nao] Passar termos de um lado para o outro
 >
@@ -118,10 +137,18 @@ Isso não derruba a identidade, mas obriga a dizer: “para todo $x$ em que os d
 
 > [!resposta] Ver a resposta
 >
-> $\cos x \cdot \frac{\operatorname{sen} x}{\cos x} = \operatorname{sen} x$.
+> Troque a tangente: $\cos x \cdot \tg x = \cos x \cdot \frac{\operatorname{sen} x}{\cos x}$.
+>
+> O cosseno corta com o cosseno.
+>
+> Sobra **$\operatorname{sen} x$**, onde $\cos x \neq 0$.
 
 **3.** Prove que $(\operatorname{sen} x + \cos x)^2 = 1 + 2\operatorname{sen} x \cos x$.
 
 > [!resposta] Ver a resposta
 >
-> Abra o quadrado: $\operatorname{sen}^2 x + 2\operatorname{sen} x \cos x + \cos^2 x$. O primeiro e o último somam 1.
+> Abra o quadrado: $\operatorname{sen}^2 x + 2\operatorname{sen} x \cos x + \cos^2 x$.
+>
+> O primeiro e o último somam 1.
+>
+> Fica $1 + 2\operatorname{sen} x \cos x$. **Provado.**

@@ -33,6 +33,14 @@ ponto verde: m 1-(1-0.05/m)^m
 | 20 | 64% |
 | 100 | 99,4% |
 
+```conta
+De onde vem a fórmula
+1 - \alpha = 0,95 | a chance de **um** teste não dar alarme falso
+0,95^{20} \approx 0,358 | nenhum alarme em 20 testes independentes: multiplique
+1 - 0,358 = 0,642 | pelo menos um: 64%
+20 \cdot 0,05 = 1 | e, em média, um alarme falso a cada 20 testes
+```
+
 ## Bonferroni: simples e severo
 
 Divida o nível: use $\frac{\alpha}{m}$ em cada teste.
@@ -40,6 +48,14 @@ Divida o nível: use $\frac{\alpha}{m}$ em cada teste.
 **Valores-p de 5 testes: 0,004; 0,011; 0,03; 0,20; 0,60.** O limite vira $\frac{0{,}05}{5} = 0{,}01$. Só o primeiro passa.
 
 **Por que funciona:** a chance de uma [união](/conceitos/probabilidade-da-uniao) é no máximo a soma das chances: $5 \cdot 0{,}01 = 0{,}05$. Vale até com testes dependentes.
+
+```conta
+A garantia de Bonferroni
+P(A_1 \text{ ou } \cdots \text{ ou } A_m) \le P(A_1) + \cdots + P(A_m) | $A_i$ é o alarme falso do teste $i$
+= m \cdot \frac{\alpha}{m} | cada um foi feito no nível $\frac{\alpha}{m}$
+= \alpha | o risco total continua em 5%
+1 - 0,99^5 \approx 0,049 | com 5 testes independentes a 1%: confere
+```
 
 **O defeito:** com 10 mil testes, exige $p < 0{,}000005$, e quase tudo o que é real se perde.
 
@@ -64,6 +80,14 @@ $0{,}03 \le 0{,}03$: $k = 3$
 ### 4. Aceite todos até ele
 
 **três** descobertas
+
+```conta
+Os três métodos nos mesmos cinco valores
+\text{Bonferroni: } \ 0,004 \le 0,01; \quad 0,011 > 0,01 | limite fixo: 1 passa
+\text{Holm: } \ 0,011 \le 0,0125; \quad 0,03 > 0,0167 | limites $\frac{0,05}{5}, \frac{0,05}{4}, \frac{0,05}{3}$: 2 passam
+\text{BH: } \ 0,03 \le \frac{3}{5} \cdot 0,05 = 0,03 | limites que sobem com a posição: 3 passam
+3 \cdot 0,05 = 0,15 | alarmes falsos esperados, no máximo, entre as 3 descobertas
+```
 
 ## Qual escolher
 
@@ -91,16 +115,24 @@ $0{,}03 \le 0{,}03$: $k = 3$
 
 > [!resposta] Ver a resposta
 >
-> $\approx 0{,}0042$.
+> $$
+> \frac{0{,}05}{12} \approx 0{,}0042
+> $$
 
 **2.** Todos os pares entre 6 grupos: quantos testes?
 
 > [!resposta] Ver a resposta
 >
-> $\binom{6}{2} = 15$.
+> $$
+> \binom{6}{2} = \frac{6 \cdot 5}{2} = 15
+> $$
 
 **3.** Com $m = 15$, chance de algum alarme falso sem correção?
 
 > [!resposta] Ver a resposta
 >
-> $1 - 0{,}95^{15} \approx 54\%$.
+> $0{,}95^{15} \approx 0{,}463$ é a chance de nenhum.
+>
+> $$
+> 1 - 0{,}463 = 0{,}537 \approx 54\%
+> $$

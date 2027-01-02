@@ -71,17 +71,22 @@ $$
 \log_b(\verde{m} \cdot \lilas{n}) = \log_b \verde{m} + \log_b \lilas{n}
 $$
 
-**Por quê:** chame $\log_b m = x$ e $\log_b n = y$. Então $m = b^x$ e $n = b^y$. Multiplicando, os expoentes se somam:
+```conta
+Por quê
+x = \log_b \verde{m} \qquad y = \log_b \lilas{n} | dê nome aos dois logaritmos
+\verde{m} = b^x \qquad \lilas{n} = b^y | pela definição: o log é o expoente
+\verde{m} \cdot \lilas{n} = b^x \cdot b^y = b^{x + y} | mesma base: os expoentes se somam
+\log_b(\verde{m} \cdot \lilas{n}) = x + y | a que expoente elevo $b$? A $x + y$
+= \log_b \verde{m} + \log_b \lilas{n} | troque os nomes de volta
+```
 
-$$
-m \cdot n = b^x \cdot b^y = b^{x + y} \quad\Rightarrow\quad \log_b(m \cdot n) = x + y
-$$
-
-**Exemplo:**
-
-$$
-\log_6 4 + \log_6 9 = \log_6 (4 \cdot 9) = \log_6 36 = 2
-$$
+```conta
+Exemplo
+\log_6 4 + \log_6 9 | mesma base, somando: junte
+= \log_6(4 \cdot 9) = \log_6 36 | vira o log do produto
+= 2 | porque $6^2 = 36$
+\log_6 4 \approx 0,774 \quad \log_6 9 \approx 1,226 | confira: a soma é mesmo 2
+```
 
 Sozinhos, $\log_6 4$ e $\log_6 9$ são números feios. Juntos, dão 2.
 
@@ -95,11 +100,13 @@ $$
 \log_b \frac{\verde{m}}{\lilas{n}} = \log_b \verde{m} - \log_b \lilas{n}
 $$
 
-**Por quê:** $\frac{b^x}{b^y} = b^{x - y}$.
-
-$$
-\log_2 40 - \log_2 5 = \log_2 \frac{40}{5} = \log_2 8 = 3
-$$
+```conta
+Por quê, e um exemplo
+\frac{\verde{m}}{\lilas{n}} = \frac{b^x}{b^y} = b^{x - y} | os mesmos nomes de antes: dividir subtrai os expoentes
+\log_b\frac{\verde{m}}{\lilas{n}} = x - y = \log_b \verde{m} - \log_b \lilas{n} | o expoente é a diferença
+\log_2 40 - \log_2 5 = \log_2\frac{40}{5} | com números: junte em uma divisão
+= \log_2 8 = 3 | $2^3 = 8$
+```
 
 Um caso particular útil: $\log_b \frac{1}{n} = -\log_b n$, porque $\log_b 1 = 0$. Em livros antigos, ele se chama **cologaritmo**.
 
@@ -113,11 +120,16 @@ $$
 \log_b(m^{\ambar{k}}) = \ambar{k} \cdot \log_b m
 $$
 
-**Por quê:** $m^3$ é $m \cdot m \cdot m$, e o produto vira soma: $\log m + \log m + \log m = 3\log m$. Para qualquer $k$: se $m = b^x$, então $m^k = b^{kx}$.
+**Por quê:** $m^3$ é $m \cdot m \cdot m$, e o produto vira soma: $\log m + \log m + \log m = 3\log m$. Para qualquer $k$, inteiro ou não:
 
-$$
-\log_2 8^{\ambar{5}} = \ambar{5} \cdot \log_2 8 = 5 \cdot 3 = 15
-$$
+```conta
+Por quê, e um exemplo
+m = b^x | com $x = \log_b m$
+m^{\ambar{k}} = (b^x)^{\ambar{k}} = b^{\ambar{k}x} | potência de potência: multiplique
+\log_b(m^{\ambar{k}}) = \ambar{k}x = \ambar{k}\log_b m | leia o expoente
+\log_2 8^{\ambar{5}} = \ambar{5} \cdot \log_2 8 = 5 \cdot 3 = 15 | com números
+8^5 = (2^3)^5 = 2^{15} | prova
+```
 
 É a propriedade mais importante: ela **solta um $x$ preso no expoente**.
 
@@ -137,6 +149,8 @@ $$
 \log_{10} \sqrt[3]{100} = \frac{\log_{10} 100}{3} = \frac{2}{3}
 $$
 
+Confira pela potência: $\sqrt[3]{100} = \sqrt[3]{10^2} = 10^{\frac{2}{3}}$, e o expoente é mesmo $\frac{2}{3}$.
+
 ## 8. Mudança de base
 
 $$
@@ -145,11 +159,20 @@ $$
 
 A base nova, $c$, é **você** quem escolhe. O número fica em cima, e a base antiga vai para baixo.
 
-**Por quê:** se $b^x = m$, aplique $\log_c$ dos dois lados. O $x$ desce: $x \cdot \log_c b = \log_c m$. Isole o $x$.
+```conta
+Por quê
+\lilas{b}^x = \verde{m} | é o que quer dizer $x = \log_b m$
+\log_c(\lilas{b}^x) = \log_c \verde{m} | o mesmo log, de base $c$, nos dois lados
+x \cdot \log_c \lilas{b} = \log_c \verde{m} | regra 6: o $x$ desce
+x = \frac{\log_c \verde{m}}{\log_c \lilas{b}} | divida por $\log_c b$
+```
 
-$$
-\log_8 32 = \frac{\log_2 32}{\log_2 8} = \frac{5}{3}
-$$
+```conta
+Exemplo
+\log_8 32 = \frac{\log_2 32}{\log_2 8} | escolha a base 2
+= \frac{5}{3} | $2^5 = 32$ e $2^3 = 8$
+8^{\frac{5}{3}} = (\sqrt[3]{8})^5 = 2^5 = 32 | prova
+```
 
 Escolher a base 2 foi o truque: tanto 32 quanto 8 são potências de 2.
 
@@ -167,6 +190,14 @@ $$
 \log_a b \cdot \log_b c = \log_a c
 $$
 
+```conta
+Os três saem da mudança de base
+\log_b m = \frac{\log_m m}{\log_m b} = \frac{1}{\log_m b} | trocar de lugar: escolha $c = m$
+\log_{b^k} m = \frac{\log_b m}{\log_b b^k} = \frac{\log_b m}{k} | expoente na base: escolha $c = b$
+\log_a b \cdot \log_b c = \log_a b \cdot \frac{\log_a c}{\log_a b} = \log_a c | encadear: ponha o segundo na base $a$ e cancele
+\log_2 8 \cdot \log_8 64 = 3 \cdot 2 = 6 = \log_2 64 | teste com números
+```
+
 ## O que NÃO é propriedade
 
 | Parece certo | Teste com números |
@@ -180,15 +211,22 @@ $$
 
 **Abrir** um logaritmo, para ver as peças:
 
-$$
-\log \frac{x^2 \sqrt{y}}{z} = 2\log x + \frac{1}{2}\log y - \log z
-$$
+```conta
+Abrir
+\log\frac{x^2\sqrt{y}}{z} = \log(x^2\sqrt{y}) - \log z | a divisão primeiro: vira subtração
+= \log x^2 + \log y^{\frac{1}{2}} - \log z | o produto vira soma; a raiz é expoente $\frac{1}{2}$
+= 2\log x + \frac{1}{2}\log y - \log z | os expoentes descem
+```
 
 **Juntar** vários em um, para resolver equações:
 
-$$
-2\log_3 x + \log_3 5 - \log_3 4 = \log_3 \frac{5x^2}{4}
-$$
+```conta
+Juntar
+2\log_3 x + \log_3 5 - \log_3 4 | três logs, todos na base 3
+= \log_3 x^2 + \log_3 5 - \log_3 4 | suba o 2
+= \log_3(5x^2) - \log_3 4 | soma vira produto
+= \log_3\frac{5x^2}{4} | subtração vira divisão
+```
 
 > [!sim] A ordem para juntar
 >
@@ -208,7 +246,7 @@ $\frac{x + 6}{x} = 3^2 = 9$
 
 ### 3. Resolva
 
-$x + 6 = 9x$, então $x = \frac{3}{4}$
+$x + 6 = 9x$, então $6 = 8x$ e $x = \frac{6}{8} = \frac{3}{4}$
 
 ### 4. Confira
 
@@ -227,7 +265,7 @@ $$
 \log(x^2) = 2\log \lvert x \rvert
 $$
 
-Veja o estrago em $\log(x^2) = 4$. Descendo o 2 sem cuidado, $\log x = 2$, e só aparece $x = 100$. Mas $x^2 = 10^4$ tem **duas** soluções: $100$ e $-100$.
+Veja o estrago em $\log(x^2) = 4$. Descendo o 2 sem cuidado, $\log x = 2$, e só aparece $x = 100$. Mas $x^2 = 10^4$ tem **duas** soluções: $100$ e $-100$. Com o módulo: $2\log\lvert x \rvert = 4$, então $\log\lvert x \rvert = 2$ e $\lvert x \rvert = 100$, que traz as duas.
 
 ## Treine
 
@@ -235,28 +273,46 @@ Veja o estrago em $\log(x^2) = 4$. Descendo o 2 sem cuidado, $\log x = 2$, e só
 
 > [!resposta] Ver a resposta
 >
-> $\log_2 \frac{24}{3} = \log_2 8 = 3$.
+> Subtração de logs de mesma base é log da divisão: $\log_2 \frac{24}{3}$.
+>
+> $\frac{24}{3} = 8$, e $2^3 = 8$.
+>
+> **3**.
 
 **2.** Se $\log 2 \approx 0,301$, quanto é $\log 5$?
 
 > [!resposta] Ver a resposta
 >
-> $5 = \frac{10}{2}$, então $\log 5 = 1 - 0,301 = 0,699$.
+> Escreva o 5 com 10 e 2: $5 = \frac{10}{2}$.
+>
+> $\log 5 = \log 10 - \log 2 = 1 - 0,301$.
+>
+> **0,699**.
 
 **3.** Calcule $\log_{27} 9$.
 
 > [!resposta] Ver a resposta
 >
-> Na base 3: $\frac{\log_3 9}{\log_3 27} = \frac{2}{3}$.
+> 9 e 27 são potências de 3: mude para a base 3.
+>
+> $\log_{27} 9 = \frac{\log_3 9}{\log_3 27}$ = **$\frac{2}{3}$**.
+>
+> Prova: $27^{\frac{2}{3}} = (\sqrt[3]{27})^2 = 3^2 = 9$.
 
 **4.** Escreva como um logaritmo só: $3\log a - \frac{1}{2}\log b$.
 
 > [!resposta] Ver a resposta
 >
-> $\log a^3 - \log \sqrt{b} = \log \frac{a^3}{\sqrt{b}}$.
+> Suba os números: $3\log a = \log a^3$ e $\frac{1}{2}\log b = \log b^{\frac{1}{2}} = \log\sqrt{b}$.
+>
+> Subtração vira divisão: $\log a^3 - \log \sqrt{b}$ = **$\log \frac{a^3}{\sqrt{b}}$**.
 
 **5.** Resolva $5^x = 200$, com uma casa decimal.
 
 > [!resposta] Ver a resposta
 >
-> O $x$ desce: $x = \frac{\log 200}{\log 5} \approx \frac{2,301}{0,699} \approx 3,3$.
+> Aplique o log: $\log 5^x = \log 200$, e o $x$ desce: $x \cdot \log 5 = \log 200$.
+>
+> $\log 200 = \log 2 + \log 100 \approx 0,301 + 2 = 2,301$.
+>
+> $x \approx \frac{2,301}{0,699} \approx$ **3,3**. Faz sentido: $5^3 = 125$ e $5^4 = 625$.

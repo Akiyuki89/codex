@@ -28,6 +28,20 @@ retangulo ambar: 6.2 2 3.4 2.2 | amostra @ 7.9 3.1
 
 A primeira tem resposta exata (4,4%). A segunda só pode ser respondida **com uma margem de dúvida**.
 
+```conta
+A conta da probabilidade
+\binom{10}{8} = \frac{10 \cdot 9}{2} = 45 | maneiras de escolher quais 8 lançamentos dão cara
+2^{10} = 1\,024 | resultados possíveis, todos com a mesma chance
+\frac{45}{1\,024} \approx 0,044 | casos bons sobre o total: 4,4%
+```
+
+```conta
+A conta da estatística
+P(X \ge 8) = \frac{45 + 10 + 1}{1\,024} | moeda honesta: 8, 9 ou 10 caras
+= \frac{56}{1\,024} \approx 0,055 | quanto o acaso explica um resultado assim, ou mais extremo
+5,5\% | raro, mas não impossível: a dúvida continua, agora com tamanho
+```
+
 ## O caminho de um estudo
 
 ### 1. Pergunta
@@ -49,6 +63,14 @@ a diferença é real ou acaso?
 ### 5. Decisão
 
 vale trocar de linha?
+
+```conta
+Os passos 3 e 4 com números
+34 - 31 = 3 | a diferença entre as médias, em minutos
+\frac{6}{\sqrt{60}} \approx 0,77 | quanto uma média de 60 viagens balança, se o desvio é de 6 min
+\sqrt{0,77^2 + 0,77^2} \approx 1,1 | o balanço da diferença: variâncias se somam
+\frac{3}{1,1} \approx 2,7 | a diferença é quase 3 vezes o balanço: difícil ser acaso
+```
 
 Se o passo 2 for malfeito, nenhuma conta dos passos seguintes conserta.
 
@@ -85,9 +107,11 @@ Descritiva ou inferencial?
 > [!resposta] Ver a resposta
 >
 > Inferencial: a pesquisa ouviu só alguns.
+>
+> O centro é $\frac{38 + 42}{2} = 40\%$, e a margem, $42 - 40 = 2$ pontos. Ter margem já mostra que se fala de quem não foi ouvido.
 
 **3.** “O maior salário da empresa é de R\$ 30 mil.”
 
 > [!resposta] Ver a resposta
 >
-> Descritiva.
+> Descritiva: olhou-se a folha inteira e leu-se o maior valor.

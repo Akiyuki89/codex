@@ -57,6 +57,14 @@ Toda vez que um logaritmo travar você, reescreva como potência:
 | $\log_2 \frac{1}{4}$ | 2 elevado a quanto dá $\frac{1}{4}$? | $-2$ |
 | $\log_9 3$ | 9 elevado a quanto dá 3? | $\frac{1}{2}$ |
 
+```conta
+As duas últimas, com calma
+\log_2 \frac{1}{4} = x \Leftrightarrow 2^x = \frac{1}{4} | reescreva como potência
+2^x = \frac{1}{2^2} = 2^{-2} \Rightarrow x = -2 | expoente negativo joga para baixo
+\log_9 3 = x \Leftrightarrow 9^x = 3 | a outra
+3^{2x} = 3^1 \Rightarrow x = \frac{1}{2} | tudo em base 3: é a raiz quadrada de 9
+```
+
 Quando a base não aparece, $\log a$ quer dizer base 10. E $\ln a$ quer dizer base $e \approx 2,718$, um número especial que aparece na [função exponencial](/conceitos/funcao-exponencial).
 
 > [!atencao] Nem todo número tem logaritmo
@@ -73,11 +81,25 @@ Todas vêm das regras de [potência](/conceitos/potencias-e-raizes). Se multipli
 | divisão vira subtração | $\log_b \frac{m}{n} = \log_b m - \log_b n$ |
 | expoente desce multiplicando | $\log_b (m^k) = k \cdot \log_b m$ |
 
+```conta
+De onde vem cada uma
+m = b^x \qquad n = b^y | dê nome: $x = \log_b m$ e $y = \log_b n$
+m \cdot n = b^{x + y} \Rightarrow \log_b(mn) = x + y | os expoentes se somam: o log do produto é a **soma**
+\frac{m}{n} = b^{x - y} \Rightarrow \log_b\frac{m}{n} = x - y | dividir subtrai
+m^k = (b^x)^k = b^{kx} \Rightarrow \log_b(m^k) = kx | potência de potência multiplica
+\log_2(4 \cdot 8) = 2 + 3 = 5 | teste: $4 \cdot 8 = 32 = 2^5$
+```
+
 **Exemplo.** Sabendo que $\log 2 \approx 0,301$ e $\log 3 \approx 0,477$, quanto é $\log 72$?
 
-$$
-\log 72 = \log (2^3 \cdot 3^2) = 3 \cdot 0,301 + 2 \cdot 0,477 = 1,857
-$$
+```conta
+Montar o 72 com 2 e 3
+72 = 8 \cdot 9 = 2^3 \cdot 3^2 | fatore
+\log 72 = \log 2^3 + \log 3^2 | produto vira soma
+= 3\log 2 + 2\log 3 | os expoentes descem
+\approx 3 \cdot 0,301 + 2 \cdot 0,477 | troque pelos valores
+= 0,903 + 0,954 = 1,857 | confira: 72 está entre $10^1$ e $10^2$
+```
 
 A lista completa, com as provas e os erros comuns, está em [Propriedades dos logaritmos](/conceitos/propriedades-dos-logaritmos).
 
@@ -107,11 +129,14 @@ Faz sentido: $2^5 = 32$ e $2^6 = 64$, e o 50 está entre os dois.
 
 A cada ano, multiplica por 1,08. Queremos $1,08^x = 2$. O $x$ está preso no expoente, e o logaritmo é a chave que o solta:
 
-$$
-\begin{aligned} \log 1,08^x &= \log 2 \\ x \cdot \log 1,08 &= \log 2 \\ x &= \frac{\log 2}{\log 1,08} \approx \frac{0,3010}{0,0334} \end{aligned}
-$$
-
-Dá cerca de **9 anos**.
+```conta
+Soltar o $x$
+1,08^x = 2 | o dobro do que se tinha
+\log 1,08^x = \log 2 | logaritmo nos dois lados
+x \cdot \log 1,08 = \log 2 | o expoente desce
+x = \frac{\log 2}{\log 1,08} \approx \frac{0,3010}{0,0334} \approx 9 | divida: cerca de **9 anos**
+1,08^9 \approx 1,999 | prova: quase exatamente o dobro
+```
 
 > [!sim] A regra dos 72
 >
@@ -129,9 +154,13 @@ Dá cerca de **9 anos**.
 
 Chame $\log_b a$ de $x$. Pela definição, $b^x = a$. Aplique o logaritmo de base $c$ dos dois lados e deixe o expoente descer:
 
-$$
-\log_c (b^x) = \log_c a \;\Rightarrow\; x \cdot \log_c b = \log_c a \;\Rightarrow\; x = \frac{\log_c a}{\log_c b}
-$$
+```conta
+A troca de base
+b^x = a | a definição de $x = \log_b a$
+\log_c(b^x) = \log_c a | aplique $\log_c$ nos dois lados
+x \cdot \log_c b = \log_c a | o expoente desce
+x = \frac{\log_c a}{\log_c b} | divida: é a fórmula
+```
 
 Um caso bonito: com $c = a$, sai $\log_b a = \frac{1}{\log_a b}$. Trocar a base com o número **inverte** o logaritmo. Confira com $\log_2 8 = 3$ e $\log_8 2 = \frac{1}{3}$.
 
@@ -141,16 +170,28 @@ Um caso bonito: com $c = a$, sai $\log_b a = \frac{1}{\log_a b}$. Trocar a base 
 
 > [!resposta] Ver a resposta
 >
-> $3^4 = 81$, então $4$. E $\sqrt{2} = 2^{\frac{1}{2}}$, então $\frac{1}{2}$.
+> “3 elevado a quanto dá 81?” $3 \cdot 3 \cdot 3 \cdot 3 = 81$, então $\log_3 81$ = **4**.
+>
+> “2 elevado a quanto dá $\sqrt{2}$?” A raiz é expoente $\frac{1}{2}$: $\sqrt{2} = 2^{\frac{1}{2}}$.
+>
+> $\log_2\sqrt{2}$ = **$\frac{1}{2}$**.
 
 **2.** Resolva $\log_2 (x - 1) = 5$.
 
 > [!resposta] Ver a resposta
 >
-> Reescreva como potência: $x - 1 = 2^5 = 32$, então $x = 33$. Confira que $x - 1$ é positivo.
+> Reescreva como potência: $x - 1 = 2^5$.
+>
+> $x - 1 = 32$, então **$x = 33$**.
+>
+> Prova: $x - 1 = 32$ é positivo, e $\log_2 32 = 5$.
 
 **3.** Uma população de bactérias dobra a cada 20 minutos. Em quanto tempo 1 vira 1 milhão?
 
 > [!resposta] Ver a resposta
 >
-> São $\log_2 1.000.000 \approx 19,93$ duplicações. Vezes 20 minutos: cerca de **399 minutos**, ou 6 horas e 39 minutos.
+> Cada 20 minutos multiplica por 2: $2^n = 1.000.000$.
+>
+> $n = \log_2 1.000.000 = \frac{\log 10^6}{\log 2} \approx \frac{6}{0,30103} \approx 19,93$ duplicações.
+>
+> $19,93 \cdot 20 \approx$ **399 minutos**, ou 6 horas e 39 minutos.

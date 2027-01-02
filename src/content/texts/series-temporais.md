@@ -186,13 +186,37 @@ com 5%: $\frac{1{,}09}{1{,}05} \approx 1{,}04$
 
 crescimento real de uns 4%
 
+```conta
+As três contas
+\frac{180}{140} \approx 1,286 | contra novembro: $+29\%$, mas o Natal explica
+\frac{180}{165} \approx 1,091 | contra o dezembro passado: $+9\%$
+\frac{1,091}{1,05} \approx 1,039 | os preços subiram 5%: divida, e não subtraia
+1,039 \cdot 1,05 \approx 1,091 | conferência: volume vezes preço dá o total
+```
+
 ## Tirar a sazonalidade
 
 Calcule o **índice** de cada mês: a média dos dezembros dividida pela média geral. Se dá $1{,}4$, dezembro costuma ser 40% maior. Divida cada dezembro por $1{,}4$, e as vendas ficam **dessazonalizadas**, prontas para comparar.
 
+```conta
+O índice de dezembro
+\frac{154 + 126}{2} = 140 | a média dos dezembros de dois anos
+\frac{140}{100} = 1,4 | sobre a média de todos os meses, 100
+\frac{180}{1,4} \approx 128,6 | o dezembro atual, sem o Natal
+\frac{140}{1,1} \approx 127,3 | novembro, se o índice dele é 1,1: quase igual
+```
+
 ## Somar ou multiplicar?
 
 Se o pico do Natal é sempre “+50 unidades”, as partes **somam**. Se é sempre “+40%”, e portanto cresce com a empresa, elas **multiplicam**. Nesse caso, tire o logaritmo, que transforma [produto em soma](/conceitos/propriedades-dos-logaritmos).
+
+```conta
+O logaritmo troca produto por soma
+y = T \cdot S \cdot R | tendência, estação e ruído multiplicados
+\ln y = \ln T + \ln S + \ln R | agora somam
+\ln 140 - \ln 100 = \ln 1,4 \approx 0,336 | empresa pequena: pico de 40%
+\ln 1\,400 - \ln 1\,000 = \ln 1,4 \approx 0,336 | empresa grande: o mesmo degrau
+```
 
 ## Estacionária
 
@@ -201,6 +225,21 @@ Uma série é **estacionária** quando a média, o espalhamento e a dependência
 > [!atencao] Duas séries que sobem sempre parecem ligadas
 >
 > O preço do pão e o número de celulares cresceram por 20 anos: $r = 0{,}98$. As duas têm tendência, e só isso. Compare as **variações**, e não os valores. Muita [correlação falsa](/conceitos/correlacao-nao-e-causa) nasce aqui.
+
+```conta
+A diferença tira a tendência
+y_t = 5 + 3t | sobe 3 por mês: a média nunca para de mudar
+y_t - y_{t-1} = (5 + 3t) - (5 + 3t - 3) | um mês menos o anterior
+= 3 | constante: a tendência virou um número parado
+```
+
+```conta
+Duas séries que sobem, variações opostas
+5, 6, 8, 9, 11 \qquad 10, 14, 16, 20, 22 | preço do pão e celulares, inventados
+r = \frac{44,4}{\sqrt{22,8 \cdot 91,2}} = \frac{44,4}{45,6} \approx 0,97 | os valores parecem gêmeos
++1, +2, +1, +2 \qquad +4, +2, +4, +2 | as variações de cada uma
+r = \frac{-2}{\sqrt{1 \cdot 4}} = -1 | quando uma acelera, a outra freia
+```
 
 > [!atencao] Não embaralhe para testar
 >
@@ -221,6 +260,14 @@ Uma série é **estacionária** quando a média, o espalhamento e a dependência
 > [!resposta] Ver a resposta
 >
 > Não dá para saber: compare com julho do ano passado.
+>
+> Se junho foi 100 e julho 80, mas o julho passado foi 70:
+>
+> $$
+> \frac{80}{70} \approx 1{,}14
+> $$
+>
+> Cresceu 14%.
 
 **2.** Índice de janeiro 0,8, vendas de 400. Qual o valor dessazonalizado?
 
@@ -232,4 +279,10 @@ Uma série é **estacionária** quando a média, o espalhamento e a dependência
 
 > [!resposta] Ver a resposta
 >
-> $102 \cdot 1{,}1 = 112{,}2$.
+> Tendência: $90 + 4 \cdot 3 = 102$.
+>
+> Ponha a estação de volta:
+>
+> $$
+> 102 \cdot 1{,}1 = 112{,}2
+> $$

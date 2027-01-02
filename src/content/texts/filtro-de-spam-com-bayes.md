@@ -76,6 +76,16 @@ $\frac{2}{3} \approx 67\%$ de ser spam
 
 só vai para o lixo acima de 95%: fica na caixa de entrada
 
+```conta
+De onde vem o produto
+P(S \mid w) = \frac{P(w \mid S)\,P(S)}{P(w)} | Bayes: $S$ é spam, e $w$, todas as palavras
+\frac{P(S \mid w)}{P(B \mid w)} = \frac{P(w \mid S)}{P(w \mid B)} \cdot \frac{P(S)}{P(B)} | divida pelo mesmo cálculo de $B$, bom: o $P(w)$ cancela
+P(w \mid S) = P(w_1 \mid S) \cdot P(w_2 \mid S) \cdots | a suposição ingênua: palavras independentes
+\frac{0,5}{0,5} \cdot \frac{0,40}{0,05} \cdot \frac{0,02}{0,08} | o e-mail “grátis reunião”
+= 1 \cdot 8 \cdot 0,25 = 2 | odds de 2 para 1
+\frac{2}{1 + 2} \approx 0,67 | de odds para chance
+```
+
 ## A parte ingênua
 
 Supõe-se que “grátis” e “clique” aparecem **independentes** dentro do spam. Mentira: costumam vir juntas. A mesma pista é contada duas vezes, e a chance sai exagerada: 99,99% onde o certo seria 95%.
@@ -90,6 +100,15 @@ $$
 P(w \mid \text{spam}) = \frac{\text{vezes que apareceu} + 1}{\text{total} + \text{tamanho do vocabulário}}
 $$
 
+```conta
+Com e sem o mais um
+\frac{0}{1\,000} = 0 | “abacaxi”, 0 vez em mil palavras de spam
+8 \cdot 8 \cdot 8 \cdot 0 = 0 | três palavras suspeitas anuladas por uma fruta
+\frac{0 + 1}{1\,000 + 1\,000} = 0,0005 | com a correção, e um vocabulário de mil palavras
+\frac{0,0005}{0,001} = 0,5 | se em bons ela tem 1 em mil: agora só empurra um pouco
+8 \cdot 8 \cdot 8 \cdot 0,5 = 256 | as outras palavras voltam a valer
+```
+
 ## Por que somar logaritmos
 
 Multiplicar 300 números pequenos dá um valor que o computador arredonda para zero. Com [logaritmos](/conceitos/propriedades-dos-logaritmos), são 300 somas:
@@ -99,6 +118,15 @@ $$
 $$
 
 Positivo, spam. Negativo, bom.
+
+```conta
+“Grátis reunião” em logaritmos
+\ln 1 = 0 | o ponto de partida, com metade de cada
+\ln 8 \approx 2,08 | “grátis” empurra para spam
+\ln 0,25 \approx -1,39 | “reunião” empurra de volta
+0 + 2,08 - 1,39 = 0,69 | os pontos: positivo
+e^{0,69} \approx 2 | voltando: as mesmas odds de antes
+```
 
 > [!atencao] Os dois erros não custam igual
 >
@@ -118,7 +146,11 @@ Positivo, spam. Negativo, bom.
 
 > [!resposta] Ver a resposta
 >
-> Odds 10: $\frac{10}{11} \approx 91\%$.
+> Odds: $0{,}25 \cdot 10 \cdot 4 = 10$.
+>
+> $$
+> \frac{10}{1 + 10} = \frac{10}{11} \approx 91\%
+> $$
 
 **2.** Uma palavra é igualmente comum nos dois. Quanto empurra?
 
@@ -130,4 +162,6 @@ Positivo, spam. Negativo, bom.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{1}{2000}$.
+> $$
+> \frac{0 + 1}{1\,000 + 1\,000} = \frac{1}{2\,000}
+> $$

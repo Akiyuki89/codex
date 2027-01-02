@@ -47,6 +47,14 @@ Uma onda inteira precisa só de **cinco** marcas, uma a cada quarto de volta:
 | $\operatorname{sen} x$ | $0$ | $1$ | $0$ | $-1$ | $0$ |
 | em palavras | meio | topo | meio | fundo | meio |
 
+```conta
+Quer mais pontos entre o meio e o topo? Use os ângulos notáveis
+x = \frac{\pi}{6}: \; \operatorname{sen} x = 0,5 | $30°$: já na metade da altura
+x = \frac{\pi}{4}: \; \operatorname{sen} x \approx 0,71 | $45°$
+x = \frac{\pi}{3}: \; \operatorname{sen} x \approx 0,87 | $60°$: quase no topo
+x = \frac{\pi}{2}: \; \operatorname{sen} x = 1 | $90°$: o topo
+```
+
 Marque os cinco e ligue com uma curva **suave**, arredondada nas pontas. Depois copie para os dois lados.
 
 > [!nao] Não ligue com linhas retas
@@ -75,6 +83,15 @@ São a **mesma onda**. O cosseno só está um quarto de volta adiantado:
 $$
 \cos x = \operatorname{sen}\left(x + \frac{\pi}{2}\right)
 $$
+
+```conta
+Por que vale, e três testes
+(\cos x,\ \operatorname{sen} x) \to (-\operatorname{sen} x,\ \cos x) | um quarto de volta: o que era desvio vira altura
+\operatorname{sen}\left(x + \frac{\pi}{2}\right) = \cos x | leia a altura do ponto novo
+x = 0: \; \operatorname{sen}\frac{\pi}{2} = 1 = \cos 0 | topo com topo
+x = \frac{\pi}{2}: \; \operatorname{sen}\pi = 0 = \cos\frac{\pi}{2} | meio com meio
+x = \pi: \; \operatorname{sen}\frac{3\pi}{2} = -1 = \cos\pi | fundo com fundo
+```
 
 ## O retrato das duas
 
@@ -116,6 +133,8 @@ Compare quanto a altura muda em passos iguais de $15°$:
 | $45°$ | $60°$ | $0,16$ |
 | $75°$ | $90°$ | $0,03$ |
 
+As contas da tabela: $\operatorname{sen} 15° - \operatorname{sen} 0° \approx 0,26 - 0$; $\operatorname{sen} 60° - \operatorname{sen} 45° \approx 0,87 - 0,71$; e $\operatorname{sen} 90° - \operatorname{sen} 75° \approx 1 - 0,97$.
+
 O giro é sempre o mesmo. Mas, no começo, a cadeira da roda anda quase **na vertical**, e perto do topo, quase **na horizontal**. O mesmo passo rende muita altura em um lugar e quase nenhuma no outro.
 
 É também por isso que os dias mudam de duração devagar no auge do verão e do inverno, e depressa no outono e na primavera: a duração do dia segue uma onda parecida com o seno.
@@ -126,13 +145,21 @@ O giro é sempre o mesmo. Mas, no começo, a cadeira da roda anda quase **na ver
 
 > [!resposta] Ver a resposta
 >
-> $\frac{5\pi}{2} = 2\pi + \frac{\pi}{2}$: uma volta e mais um quarto. Está no topo: **1**.
+> $\frac{5\pi}{2} = \frac{4\pi}{2} + \frac{\pi}{2} = 2\pi + \frac{\pi}{2}$: uma volta e mais um quarto.
+>
+> $\operatorname{sen}\frac{5\pi}{2} = \operatorname{sen}\frac{\pi}{2}$.
+>
+> Está no topo: **1**.
 
 **2.** Entre $0$ e $4\pi$, quantas vezes o cosseno vale $-1$?
 
 > [!resposta] Ver a resposta
 >
-> Uma vez por onda, no meio dela. São duas ondas: **2 vezes**, em $\pi$ e $3\pi$.
+> De $0$ a $4\pi$ cabem $\frac{4\pi}{2\pi} = 2$ ondas.
+>
+> Cada uma chega a $-1$ uma vez, no meio: em $\pi$ e em $\pi + 2\pi = 3\pi$.
+>
+> **2 vezes**.
 
 **3.** Para que valores de $x$, entre $0$ e $2\pi$, o seno está subindo?
 

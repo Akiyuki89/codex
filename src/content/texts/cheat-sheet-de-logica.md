@@ -72,6 +72,8 @@ $$
 
 > [!resposta] Ver a resposta
 >
+> $\neg\,\forall d\,(C(d) \to G(d)) \equiv \exists d\,(C(d) \land \neg G(d))$.
+>
 > Existe um dia de chuva em que **não** levo.
 
 **2.** $P$ é F. Quanto vale $P \to Q$?

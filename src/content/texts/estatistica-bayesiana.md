@@ -55,6 +55,30 @@ falsa: $0{,}1$. Honesta: $0{,}9 \cdot 0{,}125 = 0{,}1125$
 
 $\frac{0{,}1}{0{,}2125} \approx 47\%$
 
+## De onde vem a fórmula
+
+```conta
+Da condicional a Bayes
+P(\theta \mid x) = \frac{P(\theta \text{ e } x)}{P(x)} | definição de condicional, com $x$ no lugar de “dados”
+P(\theta \text{ e } x) = P(x \mid \theta)\,P(\theta) | a regra do produto, pelo outro lado
+P(\theta \mid x) = \frac{P(x \mid \theta)\,P(\theta)}{P(x)} | ponha uma na outra
+P(x) = \sum_{\theta} P(x \mid \theta)\,P(\theta) | embaixo, a soma de todos os casos possíveis
+```
+
+```conta
+As moedas, com os números
+0,1 \cdot 1 = 0,1 | falsa: sempre dá cara
+0,9 \cdot \left(\tfrac{1}{2}\right)^3 = 0,9 \cdot 0,125 = 0,1125 | honesta: três caras seguidas
+0,1 + 0,1125 = 0,2125 | a chance total de ver três caras
+\frac{0,1}{0,2125} \approx 0,47 | a fatia da falsa
+```
+
+```conta
+Mais uma cara: dois caminhos, a mesma resposta
+\frac{0,1 \cdot 1}{0,1 + 0,9 \cdot \frac{1}{16}} = \frac{0,1}{0,15625} = 0,64 | as quatro caras de uma vez
+\frac{0,4706 \cdot 1}{0,4706 + 0,5294 \cdot \frac{1}{2}} = \frac{0,4706}{0,7353} \approx 0,64 | partindo dos 47%, só com a cara nova
+```
+
 Mais uma cara: sobe para 64%. E uma única **coroa** derruba para zero.
 
 ## O que ela permite dizer
@@ -86,13 +110,25 @@ São as frases que todo mundo **quer** dizer. Com valor-p e [intervalo de confia
 
 > [!resposta] Ver a resposta
 >
-> $\frac{0{,}4}{0{,}4 + 0{,}1} = 80\%$.
+> Cada urna tem $0{,}5$ antes.
+>
+> A: $0{,}5 \cdot 0{,}8 = 0{,}4$. B: $0{,}5 \cdot 0{,}2 = 0{,}1$.
+>
+> $$
+> \frac{0{,}4}{0{,}4 + 0{,}1} = 80\%
+> $$
 
 **2.** Devolvo e tiro outra verde. E agora?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{0{,}8 \cdot 0{,}8}{0{,}64 + 0{,}04} \approx 94\%$.
+> Agora o ponto de partida é 80% e 20%.
+>
+> A: $0{,}8 \cdot 0{,}8 = 0{,}64$. B: $0{,}2 \cdot 0{,}2 = 0{,}04$.
+>
+> $$
+> \frac{0{,}64}{0{,}64 + 0{,}04} \approx 94\%
+> $$
 
 **3.** Duas pessoas com opiniões iniciais opostas veem um milhão de dados iguais. O que acontece?
 

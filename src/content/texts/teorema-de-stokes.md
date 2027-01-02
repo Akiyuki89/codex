@@ -23,7 +23,24 @@ curva3 ambar: 1.7*cos(t) 1.7*sen(t) 0 0 2*pi
 
 ## De onde vem
 
-É a ideia do [teorema de Green](/conceitos/teorema-de-green), com a folha entortada. Divida a superfície em azulejos. Cada um tem o seu giro. Nas emendas, os giros vizinhos se **cancelam**. Só sobra a borda. Quando a superfície é plana, no chão, Stokes **é** Green.
+É a ideia do [teorema de Green](/conceitos/teorema-de-green), com a folha entortada. Divida a superfície em azulejos. Cada um tem o seu giro. Nas emendas, os giros vizinhos se **cancelam**. Só sobra a borda.
+
+```conta
+Do azulejo à superfície inteira
+\text{volta em 1 azulejo} \approx (\nabla \times \vec{F}) \cdot \vec{n}\; \Delta S | o giro visto no plano do azulejo, vezes a área: é Green em miniatura
+\text{soma das voltas} \approx \sum (\nabla \times \vec{F}) \cdot \vec{n}\; \Delta S | some todos os azulejos
+\text{soma das voltas} = \oint_C \vec{F} \cdot d\vec{r} | cada emenda é percorrida nos dois sentidos e cancela: sobra a borda
+\oint_C \vec{F} \cdot d\vec{r} = \iint_S (\nabla \times \vec{F}) \cdot \vec{n}\, dS | com azulejos cada vez menores, o “quase” vira igual
+```
+
+Quando a superfície é plana, no chão, Stokes **é** Green:
+
+```conta
+Stokes no plano
+\vec{n} = (0, 0, 1) | a normal do chão aponta para cima
+(\nabla \times \vec{F}) \cdot \vec{n} = Q_x - P_y | só a terceira casa do rotacional sobrevive
+\oint_C P\, dx + Q\, dy = \iint_D (Q_x - P_y)\, dA | é a fórmula de Green
+```
 
 ## Usar: conferir dos dois lados
 
@@ -45,7 +62,32 @@ $2 \cdot 4\pi = 8\pi$
 
 $\int_0^{2\pi} (4\operatorname{sen}^2 t + 4\cos^2 t)\, dt = 8\pi$
 
-Se o enunciado desse uma cúpula complicada com essa borda, a resposta seria a mesma.
+```conta
+Lado 1: a volta na borda
+\vec{r}(t) = (2\cos t,\; 2\operatorname{sen} t,\; 0) | o círculo de raio 2 no chão, com $t$ de 0 a $2\pi$
+\vec{r}\,' = (-2\operatorname{sen} t,\; 2\cos t,\; 0) | a velocidade
+\vec{F} = (-2\operatorname{sen} t,\; 2\cos t,\; 0) | $(-y, x, z)$ nos pontos da curva
+\vec{F} \cdot \vec{r}\,' = 4\operatorname{sen}^2 t + 4\cos^2 t = 4 | multiplique casa por casa e some
+\int_0^{2\pi} 4\, dt = 8\pi | a circulação
+```
+
+```conta
+Lado 2: o rotacional pelo disco
+R_y - Q_z = 0 - 0 = 0 | $z$ não tem $y$; $x$ não tem $z$
+P_z - R_x = 0 - 0 = 0 | o mesmo na segunda casa
+Q_x - P_y = 1 - (-1) = 2 | $x$ em $x$ e $-y$ em $y$
+(0, 0, 2) \cdot (0, 0, 1) = 2 | rotacional vezes a normal do disco
+\iint_S 2\, dS = 2 \cdot \pi \cdot 2^2 = 8\pi | o **mesmo** número
+```
+
+E se o enunciado der uma cúpula com essa mesma borda? Faça com $z = 4 - x^2 - y^2$, que encosta no chão no círculo de raio 2:
+
+```conta
+Lado 2, pela cúpula
+\vec{n}\, dS = (-g_x,\; -g_y,\; 1)\, dA = (2x,\; 2y,\; 1)\, dA | a normal de um gráfico, para cima
+(0, 0, 2) \cdot (2x, 2y, 1) = 2 | só a terceira casa conta
+\iint_D 2\, dA = 2 \cdot 4\pi = 8\pi | a sombra é o mesmo disco: o resultado não mudou
+```
 
 ## Dois jeitos de fugir da conta
 
@@ -55,7 +97,16 @@ Se o enunciado desse uma cúpula complicada com essa borda, a resposta seria a m
 | fluxo de rotacional difícil | faça a borda |
 | superfície feia | troque por outra, de mesma borda |
 
-**$\oint (y + \operatorname{sen} x)\, dx + (z^2 + \cos y)\, dy + x^3\, dz$** em uma curva: $\operatorname{sen} x$ e $\cos y$ somem no rotacional, que é $(-2z,\, -3x^2,\, -1)$.
+**$\oint (y + \operatorname{sen} x)\, dx + (z^2 + \cos y)\, dy + x^3\, dz$** em uma curva: $\operatorname{sen} x$ e $\cos y$ somem no rotacional.
+
+```conta
+Por que os pedaços feios somem
+P = y + \operatorname{sen} x, \quad Q = z^2 + \cos y, \quad R = x^3 | as três casas do campo
+R_y - Q_z = 0 - 2z = -2z | $x^3$ não tem $y$; em $z$, o $\cos y$ é constante
+P_z - R_x = 0 - 3x^2 = -3x^2 | $P$ não tem $z$
+Q_x - P_y = 0 - 1 = -1 | $Q$ não tem $x$; em $y$, o $\operatorname{sen} x$ é constante
+\nabla \times \vec{F} = (-2z,\; -3x^2,\; -1) | sobrou só potência
+```
 
 ## A orientação
 
@@ -90,7 +141,16 @@ seta3 ambar: 0 0 0 0 0 -1.2 | n
 
 ## Superfície fechada
 
-Uma esfera não tem borda. Então o fluxo de **qualquer** rotacional por ela é **zero**. Combina com a identidade $\nabla \cdot (\nabla \times \vec{F}) = 0$ das [propriedades do nabla](/conceitos/propriedades-do-operador-nabla).
+Uma esfera não tem borda. Então o fluxo de **qualquer** rotacional por ela é **zero**.
+
+```conta
+Cortar a esfera no equador
+\iint_{\text{cima}} (\nabla \times \vec{F}) \cdot \vec{n}\, dS = \oint_C \vec{F} \cdot d\vec{r} | a metade de cima tem o equador como borda, anti-horário
+\iint_{\text{baixo}} (\nabla \times \vec{F}) \cdot \vec{n}\, dS = -\oint_C \vec{F} \cdot d\vec{r} | na de baixo, a normal para fora aponta para baixo: o sentido inverte
+\text{total} = 0 | some as duas metades
+```
+
+Combina com a identidade $\nabla \cdot (\nabla \times \vec{F}) = 0$ das [propriedades do nabla](/conceitos/propriedades-do-operador-nabla).
 
 ## Indo mais fundo: de onde vem a luz da tomada
 
@@ -108,16 +168,28 @@ Do lado esquerdo, uma circulação: o empurrão elétrico em uma volta do fio. M
 
 > [!resposta] Ver a resposta
 >
-> Rotacional $(0, 0, 6)$: $6\pi$.
+> Terceira casa do rotacional: $Q_x - P_y = 3 - (-3) = 6$. As outras são zero.
+>
+> Pelo disco de raio 1: $6 \cdot \pi \cdot 1^2$ = **$6\pi$**.
+>
+> Pela borda: $(-3\operatorname{sen} t, 3\cos t) \cdot (-\operatorname{sen} t, \cos t) = 3$, e $3 \cdot 2\pi = 6\pi$. Confere.
 
 **2.** Fluxo do rotacional de um campo pela esfera inteira.
 
 > [!resposta] Ver a resposta
 >
-> Zero: não há borda.
+> A esfera é fechada: não tem borda, e a integral de linha é sobre uma curva vazia.
+>
+> **Zero**.
 
 **3.** $\oint \nabla f \cdot d\vec{r}$, por Stokes.
 
 > [!resposta] Ver a resposta
 >
-> O rotacional do gradiente é zero: zero.
+> $$
+> \oint \nabla f \cdot d\vec{r} = \iint_S (\nabla \times \nabla f) \cdot \vec{n}\, dS
+> $$
+>
+> O rotacional de um gradiente é o vetor zero.
+>
+> A integral de zero é **zero**. Bate com o teorema fundamental: volta fechada, saldo nenhum.

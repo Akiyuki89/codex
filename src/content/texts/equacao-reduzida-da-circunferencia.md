@@ -25,7 +25,24 @@ segmento lilas: a b a+r*0.8 b+r*0.6
 
 ## De onde vem
 
-A [distância](/conceitos/distancia-entre-dois-pontos) do centro até $(x, y)$ é $\sqrt{(x - a)^2 + (y - b)^2}$. Exija que ela seja $r$. Eleve ao quadrado para sumir com a raiz. Acabou: a equação da circunferência é **a fórmula da distância**.
+Parta da regra do cachorro: a [distância](/conceitos/distancia-entre-dois-pontos) do centro $(a, b)$ até o ponto $(x, y)$ é sempre $r$.
+
+```conta
+Da corda esticada para a equação
+\text{distância de } (a, b) \text{ a } (x, y) = r | a regra, em palavras
+\sqrt{(x - a)^2 + (y - b)^2} = r | escreva a fórmula da distância
+(x - a)^2 + (y - b)^2 = r^2 | eleve os dois lados ao quadrado: a raiz some
+```
+
+A equação da circunferência é **a fórmula da distância**. Teste com centro $(3, -2)$, raio 5 e o ponto $(6, 2)$:
+
+```conta
+O ponto $(6, 2)$ está a 5 do centro $(3, -2)$?
+6 - 3 = 3 | quanto andou de lado
+2 - (-2) = 4 | quanto subiu: menos com menos dá mais
+3^2 + 4^2 = 9 + 16 = 25 | os quadrados, somados
+25 = 5^2 | é o raio ao quadrado: o ponto **está** na curva
+```
 
 ## Escrever
 
@@ -75,17 +92,30 @@ $$
 - **As pontas de um diâmetro:** o centro é o [ponto médio](/conceitos/ponto-medio), e o raio é metade da distância.
 - **Encosta no eixo $x$:** o raio é a altura do centro, $|b|$.
 
-**Diâmetro de $(1, 2)$ a $(7, 10)$:** centro $(4, 6)$. A distância toda é $\sqrt{36 + 64} = 10$, então $r = 5$:
-
-$$
-(x - 4)^2 + (y - 6)^2 = 25
-$$
+```conta
+Diâmetro de $(1, 2)$ a $(7, 10)$
+\left(\frac{1 + 7}{2},\; \frac{2 + 10}{2}\right) = (4, 6) | o centro é o meio do diâmetro
+\sqrt{(7 - 1)^2 + (10 - 2)^2} | o tamanho do diâmetro
+= \sqrt{36 + 64} = 10 | uma ponta até a outra
+r = \frac{10}{2} = 5 | o raio é metade
+(x - 4)^2 + (y - 6)^2 = 25 | centro $(4, 6)$ e $5^2 = 25$
+```
 
 Teste com $(1, 2)$: $9 + 16 = 25$. Certo.
 
 ## Não é uma função
 
-Isolando o $y$ em $x^2 + y^2 = 25$, aparecem **duas** respostas: $y = \pm\sqrt{25 - x^2}$. Para $x = 3$ há $y = 4$ e $y = -4$. Uma [função](/conceitos/o-que-e-uma-funcao-matematica) só pode dar uma saída. A de cima é uma função, a de baixo é outra, e a circunferência inteira é uma **equação**.
+Isole o $y$ em $x^2 + y^2 = 25$, e aparecem **duas** respostas:
+
+```conta
+Dois $y$ para cada $x$
+y^2 = 25 - x^2 | passe o $x^2$ para a direita
+y = \pm\sqrt{25 - x^2} | dois números têm o mesmo quadrado: um positivo e um negativo
+x = 3: \quad y = \pm\sqrt{25 - 9} = \pm\sqrt{16} | troque o $x$ por 3
+y = 4 \quad\text{ou}\quad y = -4 | um ponto em cima e outro embaixo
+```
+
+Uma [função](/conceitos/o-que-e-uma-funcao-matematica) só pode dar uma saída. A de cima é uma função, a de baixo é outra, e a circunferência inteira é uma **equação**.
 
 Quem quer percorrê-la usa o ângulo:
 
@@ -94,6 +124,14 @@ x = a + r\cos t \qquad y = b + r\operatorname{sen} t
 $$
 
 É assim que um programa desenha um ponteiro ou uma roda.
+
+```conta
+Conferir que o ângulo anda na curva
+x - a = r\cos t \qquad y - b = r\operatorname{sen} t | passe o centro para a esquerda
+(x - a)^2 + (y - b)^2 = r^2\cos^2 t + r^2\operatorname{sen}^2 t | eleve ao quadrado e some
+= r^2(\cos^2 t + \operatorname{sen}^2 t) | ponha $r^2$ em evidência
+= r^2 | seno ao quadrado mais cosseno ao quadrado é sempre 1
+```
 
 > [!atencao] Circunferência ou círculo?
 >
@@ -105,16 +143,30 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $(5, 0)$ e raio $6$.
+> $x - 5$ zera em $5$, e $y^2$ é $(y - 0)^2$: centro $(5, 0)$.
+>
+> $r^2 = 36$, então $r = \sqrt{36} = 6$.
+>
+> Centro **$(5, 0)$**, raio **6**.
 
 **2.** Centro $(-2, 3)$, passando por $(1, 7)$.
 
 > [!resposta] Ver a resposta
 >
-> $r^2 = 9 + 16 = 25$: $(x + 2)^2 + (y - 3)^2 = 25$.
+> O raio é a distância do centro ao ponto:
+>
+> $$
+> r^2 = (1 + 2)^2 + (7 - 3)^2 = 9 + 16 = 25
+> $$
+>
+> **$(x + 2)^2 + (y - 3)^2 = 25$**.
 
 **3.** Centro $(4, -3)$, encostando no eixo $x$.
 
 > [!resposta] Ver a resposta
 >
-> $r = 3$: $(x - 4)^2 + (y + 3)^2 = 9$.
+> Encostar no eixo $x$ quer dizer que o raio é a altura do centro: $r = |-3| = 3$.
+>
+> $r^2 = 9$.
+>
+> **$(x - 4)^2 + (y + 3)^2 = 9$**.

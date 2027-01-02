@@ -41,6 +41,15 @@ Olhe a escada. Cada coluna **tem** pivô ou **não tem**.
 
 Toda coluna está em uma das duas listas. Fim da prova.
 
+```conta
+Contar em uma matriz
+\begin{pmatrix} 1 & 2 & 1 & 4 \\ 2 & 4 & 3 & 9 \\ 3 & 6 & 4 & 13 \end{pmatrix} | 4 colunas: $n = 4$
+\begin{pmatrix} 1 & 2 & 0 & 3 \\ 0 & 0 & 1 & 1 \\ 0 & 0 & 0 & 0 \end{pmatrix} | a forma reduzida dela
+\text{com pivô: colunas 1 e 3} | posto 2
+\text{sem pivô: colunas 2 e 4} | nulidade 2
+2 + 2 = 4 | todas as colunas foram contadas, e nenhuma duas vezes
+```
+
 ## Usar
 
 **$A$ é $5 \times 8$ e o núcleo tem dimensão 3. Ela alcança todo $\mathbb{R}^5$?**
@@ -69,6 +78,14 @@ Nenhum número da matriz foi visto.
 
 **Mais linhas que colunas:** de 3 para 10, o posto é no máximo 3. A saída nunca enche $\mathbb{R}^{10}$. Não se cria informação.
 
+```conta
+As duas contas
+\text{posto} \leq 5 | uma $5 \times 8$: cabem no máximo 5 pivôs, um por linha
+\text{nulidade} = 8 - \text{posto} \geq 8 - 5 = 3 | tirar o maior posto possível deixa a menor nulidade
+\text{posto} = 3 - \text{nulidade} \leq 3 | uma $10 \times 3$: só há 3 colunas
+3 < 10 | a saída ocupa no máximo 3 das 10 dimensões
+```
+
 > [!sim] Um limite para compactadores
 >
 > Nenhuma matriz comprime **todo** arquivo sem perda. Os programas de compressão funcionam porque os arquivos reais têm repetição, e não porque venceram o teorema.
@@ -96,11 +113,15 @@ $\begin{pmatrix} 1 & 2 & 0 & 3 \\ 0 & 0 & 1 & 1 \\ 0 & 0 & 0 & 0 \end{pmatrix}$:
 
 > [!resposta] Ver a resposta
 >
-> $2$.
+> São 6 colunas: nulidade $= 6 - 4 =$ **2**. O 4 das linhas não entra na conta.
 
 **2.** Uma $7 \times 3$ pode ter núcleo só com o zero?
 
 > [!resposta] Ver a resposta
+>
+> Núcleo só com o zero é nulidade 0.
+>
+> Com 3 colunas, o posto teria de ser $3 - 0 = 3$, e em 7 linhas cabem 3 pivôs.
 >
 > **Sim**, se o posto for 3.
 
@@ -108,4 +129,8 @@ $\begin{pmatrix} 1 & 2 & 0 & 3 \\ 0 & 0 & 1 & 1 \\ 0 & 0 & 0 & 0 \end{pmatrix}$:
 
 > [!resposta] Ver a resposta
 >
-> **Não**: a nulidade é pelo menos $7 - 3 = 4$.
+> Em 3 linhas cabem no máximo 3 pivôs: posto até 3.
+>
+> A nulidade é pelo menos $7 - 3 = 4$.
+>
+> **Não** pode.

@@ -767,7 +767,7 @@ export const seguranca: Career[] = [
           "microsoft-entra-id",
           "azure-rbac",
           "privileged-identity-management",
-          "iam-na-aws",
+          "aws-3",
           "gcp-2",
           "conditional-access-e-mfa",
         ],
@@ -819,12 +819,12 @@ export const seguranca: Career[] = [
       {
         title: "Uma nuvem",
         goal: "Conhecer as peças antes de protegê-las.",
-        steps: ["responsabilidade-compartilhada-no-azure", "gcp-3", "azure-3", "iam-na-aws", "amazon-s3"],
+        steps: ["responsabilidade-compartilhada-no-azure", "gcp-3", "azure-3", "aws-3", "aws-5"],
       },
       {
         title: "Limites",
         goal: "Fazer o erro ser impossível.",
-        steps: ["seguranca-na-nuvem", "azure-policy", "gcp-2", "workload-identity-federation", "managed-identities"],
+        steps: ["seguranca-na-nuvem", "aws-4", "politicas-declarativas-na-aws", "azure-policy", "gcp-2", "workload-identity-federation", "managed-identities"],
       },
       {
         title: "Dados e chaves",
@@ -846,6 +846,7 @@ export const seguranca: Career[] = [
         title: "Vigiar",
         goal: "Perceber e responder.",
         steps: [
+          "investigar-uma-mudanca-no-cloudtrail",
           "gcp-10",
           "azure-10",
           "defender-for-cloud",

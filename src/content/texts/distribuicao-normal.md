@@ -30,6 +30,36 @@ segmento ambar: m 0 m 0.3989/s
 - $e^{-\cdots}$: quanto mais longe, mais baixo, e **muito** depressa.
 - $\frac{1}{\sigma\sqrt{2\pi}}$: só ajusta a altura para a área ser 1.
 
+## De onde vêm a média e o desvio
+
+Comece com a **normal padrão**, $\varphi(z) = \frac{1}{\sqrt{2\pi}}e^{-z^2/2}$. Primeiro, por que o $\sqrt{2\pi}$:
+
+```conta
+A área embaixo de $e^{-z^2/2}$
+A = \int_{-\infty}^{\infty} e^{-z^2/2}\,dz | chame a área de $A$: ela não sai direto
+A^2 = \iint e^{-(x^2 + y^2)/2}\,dx\,dy | multiplique por ela mesma: vira o volume de um morro redondo
+= \int_0^{2\pi}\int_0^{\infty} e^{-r^2/2}\,r\,dr\,d\theta | em coordenadas polares, $x^2 + y^2 = r^2$
+= 2\pi\left[-e^{-r^2/2}\right]_0^{\infty} = 2\pi(0 + 1) | agora a antiderivada existe, graças ao $r$
+A = \sqrt{2\pi} \approx 2,507 | tire a raiz: dividir por isso faz a área ser 1
+```
+
+```conta
+A média e a variância da normal padrão
+E(Z) = \int_{-\infty}^{\infty} z\,\varphi(z)\,dz = 0 | o lado negativo cancela o positivo, por simetria
+E(Z^2) = \int_{-\infty}^{\infty} z \cdot z\varphi(z)\,dz | separe um $z$: a antiderivada de $z\varphi(z)$ é $-\varphi(z)$
+= \big[-z\varphi(z)\big]_{-\infty}^{\infty} + \int_{-\infty}^{\infty}\varphi(z)\,dz | integração por partes
+= 0 + 1 = 1 | nas pontas, $\varphi$ cai a zero; a integral é a área toda
+\text{Var}(Z) = 1 - 0^2 = 1 | logo, o desvio também é 1
+```
+
+```conta
+Da padrão para qualquer normal
+X = \mu + \sigma Z | estique por $\sigma$ e desloque por $\mu$
+E(X) = \mu + \sigma \cdot 0 = \mu | a média da reta é a reta da média
+\text{Var}(X) = \sigma^2 \cdot 1 = \sigma^2 | a constante sai ao quadrado
+f(x) = \frac{1}{\sigma}\,\varphi\left(\frac{x - \mu}{\sigma}\right) | esticar por $\sigma$ abaixa a altura por $\sigma$: é a fórmula do começo
+```
+
 Ninguém calcula chance com essa fórmula na mão: a integral dela **não tem** fórmula fechada. Usa-se o [escore z](/conceitos/escore-z) e uma [tabela](/conceitos/tabela-da-normal).
 
 ## Propriedades
@@ -73,22 +103,38 @@ uns 23 pacotes em cada mil
 >
 > Se a média é 20 minutos e o desvio é 25, a normal daria uma boa fatia de tempos **negativos**. Impossível: não é normal. Quando o desvio é grande perto da média e o valor não pode ser negativo, desconfie.
 
+```conta
+Quantos tempos negativos a normal daria
+z = \frac{0 - 20}{25} = -0,8 | a quantos desvios da média está o zero
+\Phi(-0,8) \approx 0,21 | a área à esquerda: 21% das pessoas com tempo negativo
+```
+
 ## Treine
 
 **1.** Notas normais de média 6 e desvio 1,5. Que fração tira mais de 6?
 
 > [!resposta] Ver a resposta
 >
-> Metade, por simetria.
+> $z = \frac{6 - 6}{1{,}5} = 0$: é o centro da curva.
+>
+> À direita do centro fica **metade**, por simetria: 50%.
 
 **2.** $X \sim N(10, 9)$. Qual é o desvio?
 
 > [!resposta] Ver a resposta
 >
-> 3: o segundo número é a **variância**.
+> O segundo número é a **variância**: $\sigma^2 = 9$.
+>
+> $$
+> \sigma = \sqrt{9} = 3
+> $$
 
 **3.** $X \sim N(10, 9)$ e $Y = 2X + 1$. Distribuição de $Y$?
 
 > [!resposta] Ver a resposta
 >
-> Normal com média 21 e desvio 6.
+> Uma reta de uma normal é normal.
+>
+> Média: $2 \cdot 10 + 1 = 21$. Desvio: $2 \cdot 3 = 6$; o 1 só desloca.
+>
+> **Normal** com média 21 e desvio 6, ou $N(21, 36)$.

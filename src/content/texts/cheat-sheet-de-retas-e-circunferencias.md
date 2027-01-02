@@ -106,16 +106,30 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $y = -\frac{1}{4}x + 2$.
+> Inverso e oposto de 4: $m = -\frac{1}{4}$.
+>
+> O ponto $(0, 2)$ já é o corte no eixo $y$: $n = 2$.
+>
+> **$y = -\frac{1}{4}x + 2$**.
 
 **2.** Centro e raio de $x^2 + y^2 - 8x + 7 = 0$.
 
 > [!resposta] Ver a resposta
 >
-> $(4, 0)$ e raio $3$.
+> $a = -\frac{-8}{2} = 4$ e $b = 0$.
+>
+> $r^2 = 16 + 0 - 7 = 9$.
+>
+> Centro **$(4, 0)$**, raio **3**.
 
 **3.** $y = x + 6$ toca $x^2 + y^2 = 9$?
 
 > [!resposta] Ver a resposta
 >
-> $d = \frac{6}{\sqrt{2}} \approx 4,24 > 3$. **Não.**
+> Forma geral: $x - y + 6 = 0$.
+>
+> $$
+> d = \frac{|6|}{\sqrt{1 + 1}} = \frac{6}{\sqrt{2}} \approx 4,24
+> $$
+>
+> O raio é 3, e $4,24 > 3$. **Não** toca.

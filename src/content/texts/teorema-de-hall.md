@@ -68,6 +68,23 @@ disco verde: 4.4 1.4 0.42 | z
 disco verde: 4.4 0 0.42 | w
 ```
 
+Hall manda olhar **grupos**. No desenho:
+
+```conta
+Procure o grupo apertado
+N(\{A\}) = \{x, y\}: \; 2 \ge 1 | sozinho, A tem folga
+N(\{A, B\}) = \{x, y\}: \; 2 \ge 2 | em dupla, justo
+N(\{A, B, C\}) = \{x, y\}: \; 2 < 3 | em trio, **falta um**: não dá
+```
+
+```conta
+E se C também topar $z$?
+N(\{A, B\}) = \{x, y\}: \; 2 \ge 2 | justo
+N(\{A, B, C\}) = \{x, y, z\}: \; 3 \ge 3 | agora cabe
+N(\{A, B, C, D\}) = \{x, y, z, w\}: \; 4 \ge 4 | todos também
+Ax, \; By, \; Cz, \; Dw | e as quatro duplas existem
+```
+
 ## Um lado é óbvio
 
 Se um grupo de 3 só tem 2 opções, falta para alguém. É a [casa dos pombos](/conceitos/principio-da-casa-dos-pombos).
@@ -80,11 +97,25 @@ Se um grupo de 3 só tem 2 opções, falta para alguém. É a [casa dos pombos](
 
 **Se todo mundo, dos dois lados, tem exatamente $k \ge 1$ opções, há emparelhamento perfeito.**
 
-De um grupo $S$ saem $k|S|$ arestas. Elas chegam em $N(S)$, que aguenta no máximo $k|N(S)|$. Então $|N(S)| \ge |S|$.
+```conta
+Conte as arestas pelos dois lados
+k \cdot |S| | as que saem do grupo: $k$ de cada pessoa
+k \cdot |N(S)| | o máximo que as opções aguentam: $k$ em cada
+k|S| \le k|N(S)| | tudo que sai de $S$ chega em $N(S)$
+|S| \le |N(S)| | divida por $k$: é a condição de **Hall** $\blacksquare$
+```
 
 ## Um truque de baralho
 
 Distribua as 52 cartas em **13 montes de 4**. Sempre é possível tirar **uma carta de cada monte** e ter todos os valores: ás, 2, 3… rei. Montes de um lado, valores do outro: cada $k$ montes têm $4k$ cartas, e portanto ao menos $k$ valores diferentes. Hall garante o resto.
+
+```conta
+Por que $k$ montes têm $k$ valores
+4k | as cartas em $k$ montes de 4
+4 | as cartas de cada valor no baralho inteiro, uma por naipe
+\frac{4k}{4} = k | com menos de $k$ valores, não haveria $4k$ cartas
+k = 3: \; 12 \div 4 = 3 | três montes, 12 cartas, ao menos 3 valores
+```
 
 > [!atencao] Verificar todos os grupos?
 >
@@ -100,16 +131,22 @@ Distribua as 52 cartas em **13 montes de 4**. Sempre é possível tirar **uma ca
 
 > [!resposta] Ver a resposta
 >
+> De um grupo de $s$ candidatos saem $2s$ ligações, e cada vaga recebe no máximo 2: são ao menos $\frac{2s}{2} = s$ vagas.
+>
 > **Sim**: é o caso com $k = 2$.
 
 **2.** A aceita {1, 2}, B aceita {2}, C aceita {1}. Todos conseguem?
 
 > [!resposta] Ver a resposta
 >
-> Os três só têm {1, 2}: **não**.
+> $N(\{A, B, C\}) = \{1, 2\}$: duas opções para três.
+>
+> $2 < 3$: **não**.
 
 **3.** E se A aceitar também 3?
 
 > [!resposta] Ver a resposta
+>
+> B só tem a 2 e C só tem a 1. Sobra a 3 para A.
 >
 > **Sim**: B com 2, C com 1, A com 3.

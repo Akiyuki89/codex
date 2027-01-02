@@ -58,7 +58,15 @@ $$
 0,\; 1,\; -1,\; 2,\; -2,\; 3,\; -3,\; \dots
 $$
 
-Todo inteiro aparece. O $-50$? É o de número 101. **Enumerável.**
+```conta
+A posição de cada inteiro
+0 \to 1 | o zero é o primeiro
+k \to 2k | os positivos ficam nas posições pares: $1 \to 2$, $2 \to 4$, $3 \to 6$
+-k \to 2k + 1 | cada negativo vem logo depois do seu oposto
+-50 \to 2 \cdot 50 + 1 = 101 | o $-50$ é o número 101 da lista
+```
+
+Todo inteiro tem uma posição **finita**, e cada posição tem um inteiro só: **enumerável.**
 
 ## As frações
 
@@ -72,6 +80,14 @@ Entre quaisquer duas frações há infinitas outras. Mesmo assim, cabem em uma l
 | 5 | $\frac14, \frac23, \frac32, \frac41$ |
 
 Cada diagonal é finita, então toda fração tem a sua vez. Pule as repetidas, como $\frac22$. **$\mathbb{Q}$ é enumerável.**
+
+```conta
+Em que posição está $\frac{2}{3}$?
+2 + 3 = 5 | ela mora na diagonal do 5
+1 + 2 + 3 = 6 | as diagonais 2, 3 e 4 têm uma, duas e três frações
+\frac{1}{4}, \; \frac{2}{3} | na diagonal do 5, ela é a segunda
+6 + 2 = 8 | oitava posição, contando as repetidas: um número **finito**
+```
 
 > [!atencao] Andar pela linha não serve
 >
@@ -93,16 +109,20 @@ Cada diagonal é finita, então toda fração tem a sua vez. Pule as repetidas, 
 
 > [!resposta] Ver a resposta
 >
-> **Sim**: $n \mapsto 5n$.
+> $1 \to 5$, $2 \to 10$, $3 \to 15$… pela regra $n \mapsto 5n$.
+>
+> Ninguém repete e ninguém sobra: **sim**.
 
 **2.** Chegam 3 hóspedes ao hotel cheio. E agora?
 
 > [!resposta] Ver a resposta
 >
-> Cada um vai para o quarto $n + 3$.
+> Cada um vai do quarto $n$ para o $n + 3$.
+>
+> O 1 vai para o 4, o 2 para o 5… Ficam livres os quartos **1, 2 e 3**.
 
 **3.** Na lista dos inteiros, qual a posição do 7?
 
 > [!resposta] Ver a resposta
 >
-> $2 \cdot 7 = $ **14ª**
+> Os positivos estão nas posições pares: $2 \cdot 7 =$ **14ª**.

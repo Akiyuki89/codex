@@ -42,6 +42,16 @@ $\frac{1}{8}, \frac{3}{8}, \frac{3}{8}, \frac{1}{8}$
 
 soma $= 1$ ✓
 
+```conta
+De onde vêm 1, 3, 3 e 1
+2 \cdot 2 \cdot 2 = 8 | os casos possíveis com três moedas
+\text{0 cara: } KKK | 1 caso
+\text{1 cara: } CKK,\ KCK,\ KKC | 3 casos
+\text{2 caras: } CCK,\ CKC,\ KCC | 3 casos
+\text{3 caras: } CCC | 1 caso
+\frac{1 + 3 + 3 + 1}{8} = \frac{8}{8} = 1 | as chances somam 1: nada ficou de fora
+```
+
 | $x$ | 0 | 1 | 2 | 3 |
 | --- | --- | --- | --- | --- |
 | $p(x)$ | $\frac{1}{8}$ | $\frac{3}{8}$ | $\frac{3}{8}$ | $\frac{1}{8}$ |
@@ -54,9 +64,24 @@ soma $= 1$ ✓
 
 ## Achar o que falta
 
-**$X$ vale 1, 2, 3 ou 4, com chances $0{,}1$; $0{,}3$; $0{,}4$ e $k$.** A soma é 1: $k = 0{,}2$.
+**$X$ vale 1, 2, 3 ou 4, com chances $0{,}1$; $0{,}3$; $0{,}4$ e $k$.** A soma é 1:
 
-**$p(x) = cx$ para $x = 1, 2, 3, 4$.** Então $c(1 + 2 + 3 + 4) = 1$, e $c = 0{,}1$.
+```conta
+Achar o $k$
+0,1 + 0,3 + 0,4 + k = 1 | todas as chances juntas dão certeza
+0,8 + k = 1 | some as conhecidas
+k = 0,2 | o que falta para 1
+```
+
+**$p(x) = cx$ para $x = 1, 2, 3, 4$.** A chance cresce junto com o valor:
+
+```conta
+Achar o $c$
+c \cdot 1 + c \cdot 2 + c \cdot 3 + c \cdot 4 = 1 | ponha 1, 2, 3 e 4 no lugar de $x$ e some
+c(1 + 2 + 3 + 4) = 1 | o $c$ está em todas: ponha em evidência
+10c = 1 \Rightarrow c = 0,1 | divida por 10
+0,1 + 0,2 + 0,3 + 0,4 = 1 | prova: as quatro chances somam 1
+```
 
 ## Infinitos valores também pode
 
@@ -66,7 +91,17 @@ $$
 p(x) = \left(\frac{1}{2}\right)^x
 $$
 
-A soma é $\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \cdots = 1$, uma [série geométrica](/conceitos/serie-geometrica). Continua sendo um quilo de massinha, em gavetas que não acabam.
+Para sair a primeira cara no lançamento $x$, é preciso dar coroa nos $x - 1$ primeiros e cara no último: são $x$ fatores iguais a $\frac{1}{2}$. A soma é uma [série geométrica](/conceitos/serie-geometrica):
+
+```conta
+Somar infinitas chances
+S = \frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \cdots | chame a soma de $S$
+2S = 1 + \frac{1}{2} + \frac{1}{4} + \cdots | dobre cada parcela
+2S = 1 + S | depois do 1, a fila é a mesma $S$
+S = 1 | tire $S$ dos dois lados
+```
+
+Continua sendo um quilo de massinha, em gavetas que não acabam.
 
 > [!atencao] Valores não são chances
 >
@@ -82,16 +117,34 @@ A soma é $\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \cdots = 1$, uma [série ge
 
 > [!resposta] Ver a resposta
 >
-> Não: soma 1, mas há uma chance negativa.
+> A soma está certa: $0{,}5 + 0{,}7 - 0{,}2 = 1$.
+>
+> Mas $-0{,}2$ é negativo, e a primeira exigência pede $p(x) \ge 0$.
+>
+> **Não pode.**
 
 **2.** Se $p(x) = \frac{c}{x}$ para $x = 1, 2, 4$, quanto vale $c$?
 
 > [!resposta] Ver a resposta
 >
-> $c\left(1 + \frac{1}{2} + \frac{1}{4}\right) = 1$: $c = \frac{4}{7}$.
+> As chances são $c$, $\frac{c}{2}$ e $\frac{c}{4}$, e somam 1:
+>
+> $$
+> c\left(1 + \frac{1}{2} + \frac{1}{4}\right) = 1
+> $$
+>
+> $$
+> c \cdot \frac{4 + 2 + 1}{4} = \frac{7c}{4} = 1
+> $$
+>
+> Multiplique por 4 e divida por 7: **$c = \frac{4}{7}$**.
 
 **3.** Com os dois dados, $P(X \ge 11)$.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{2 + 1}{36} = \frac{1}{12}$.
+> Soma 11: (5,6) e (6,5), 2 casos. Soma 12: (6,6), 1 caso.
+>
+> $$
+> \frac{2 + 1}{36} = \frac{3}{36} = \frac{1}{12} \approx 8,3\%
+> $$

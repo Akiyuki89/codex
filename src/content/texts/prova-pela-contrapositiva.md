@@ -27,15 +27,29 @@ Pela frente: $n^2 = 2k$, então $n = \sqrt{2k}$… e agora? Raiz de quê? Emperr
 
 Pelos fundos: **se $n$ não é par, então $n^2$ não é par.** Ou seja, ímpar leva a ímpar.
 
-$n = 2k + 1$, então $n^2 = 2(2k^2 + 2k) + 1$: ímpar. $\blacksquare$
+```conta
+Pelos fundos
+n = 2k + 1 | suponha $n$ ímpar: é a negação de “$n$ é par”
+n^2 = 4k^2 + 4k + 1 | quadrado da soma
+= 2(2k^2 + 2k) + 1 | dobro de um inteiro, mais 1
+n^2 \text{ é ímpar} | é a negação de “$n^2$ é par” $\;\blacksquare$
+```
 
-Ficou uma linha.
+Os dois lados da frase foram negados e trocados de lugar. E, como a contrapositiva equivale à original, **se $n^2$ é par, $n$ é par** está provado.
 
 ## Outro: a soma grande
 
 **Se $a + b > 100$, então $a > 50$ ou $b > 50$.**
 
-A contrapositiva: se $a \le 50$ **e** $b \le 50$ (repare: o “ou” virou “e”, por [De Morgan](/conceitos/leis-de-de-morgan)), então $a + b \le 100$. Some as duas desigualdades. Pronto. $\blacksquare$
+A contrapositiva: se $a \le 50$ **e** $b \le 50$ (repare: o “ou” virou “e”, por [De Morgan](/conceitos/leis-de-de-morgan)), então $a + b \le 100$.
+
+```conta
+Somar as duas desigualdades
+a \le 50 | a primeira informação
+b \le 50 | a segunda: o “e” deu as duas
+a + b \le 50 + 50 | some lado a lado: o sinal se mantém
+a + b \le 100 | é a negação de $a + b > 100$ $\;\blacksquare$
+```
 
 ## Quando usar
 
@@ -57,16 +71,32 @@ A contrapositiva: se $a \le 50$ **e** $b \le 50$ (repare: o “ou” virou “e�
 
 > [!resposta] Ver a resposta
 >
-> Se $n$ é par, então $3n + 2$ é par.
+> $P$: “$3n + 2$ é ímpar”. $Q$: “$n$ é ímpar”. Negue os dois e troque de lugar.
+>
+> Se $n$ é **par**, então $3n + 2$ é **par**.
 
 **2.** Prove-a.
 
 > [!resposta] Ver a resposta
 >
-> $n = 2k$: $3n + 2 = 6k + 2 = 2(3k + 1)$, par.
+> $n = 2k$.
+>
+> $$
+> 3n + 2 = 3 \cdot 2k + 2 = 6k + 2
+> $$
+>
+> $$
+> = 2(3k + 1)
+> $$
+>
+> É o dobro de um inteiro: par. $\blacksquare$
 
 **3.** Prove: se $xy$ é ímpar, então $x$ e $y$ são ímpares.
 
 > [!resposta] Ver a resposta
 >
-> Contrapositiva: se algum é par, digamos $x = 2k$, então $xy = 2(ky)$ é par.
+> Negar “$x$ **e** $y$ são ímpares” dá “algum é par”. Digamos $x = 2k$.
+>
+> $xy = 2k \cdot y = 2(ky)$, que é par.
+>
+> Isso é a negação de “$xy$ é ímpar”. $\blacksquare$

@@ -78,11 +78,15 @@ texto neutro: 7.3 0.82 | código
 
 > [!resposta] Ver a resposta
 >
+> Cidades são vértices, estradas são arestas com peso, e a ordem é ligar todas gastando o mínimo.
+>
 > **Árvore geradora mínima**.
 
 **2.** “Em todo grupo de 13 pessoas, duas fazem aniversário no mesmo mês.” Qual ferramenta?
 
 > [!resposta] Ver a resposta
+>
+> 13 pessoas, 12 meses: $13 > 12$, e algum mês recebe duas.
 >
 > **Casa dos pombos**.
 
@@ -90,4 +94,6 @@ texto neutro: 7.3 0.82 | código
 
 > [!resposta] Ver a resposta
 >
-> $r^2 - r - 6 = 0$: **3 e −2**
+> $r^2 = r + 6$, ou $r^2 - r - 6 = 0$.
+>
+> $\Delta = 1 + 24 = 25$, e $r = \frac{1 \pm 5}{2}$: **3 e −2**

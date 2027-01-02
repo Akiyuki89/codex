@@ -83,16 +83,24 @@ Rosácea: $k$ ímpar, $k$ pétalas; $k$ par, $2k$.
 
 > [!resposta] Ver a resposta
 >
+> A forma $a\cos k\theta$ é uma rosácea, com $a = 5$ e $k = 2$.
+>
+> $k$ é par: $2k = 4$.
+>
 > Rosácea de **4** pétalas.
 
 **2.** E $x = 3\cos^3 t$, $y = 3\operatorname{sen}^3 t$? Perímetro?
 
 > [!resposta] Ver a resposta
 >
-> Astroide: $18$.
+> É a forma $a\cos^3 t$, $a\operatorname{sen}^3 t$: astroide, com $a = 3$.
+>
+> Perímetro $6a = 6 \cdot 3 = 18$.
 
 **3.** Um ponto na borda de uma roda de 1 m de raio, uma volta. Quanto anda?
 
 > [!resposta] Ver a resposta
 >
-> $8$ m.
+> Um ponto da borda traça uma cicloide.
+>
+> Um arco mede $8r = 8 \cdot 1 = 8$ m.

@@ -113,7 +113,16 @@ disco verde: 5.2 4 0.44 | D
 disco verde: 5.2 0 0.44 | E
 ```
 
-Total: $2 + 3 + 5 + 6 = 16$.
+```conta
+Uma por uma, com os grupos
+AC = 2: \; \{A, C\}, \{B\}, \{D\}, \{E\} | grupos diferentes: **aceita**
+BC = 3: \; \{A, B, C\}, \{D\}, \{E\} | B era de outro grupo: **aceita**
+AB = 4 | A e B já estão juntos: recusa
+DE = 5: \; \{A, B, C\}, \{D, E\} | **aceita**, longe do primeiro grupo
+BD = 6: \; \{A, B, C, D, E\} | junta os dois grupos: **aceita**
+4 = 5 - 1 | quatro aceitas: pare, sem olhar o 7 e o 8
+2 + 3 + 5 + 6 = 16 | o total
+```
 
 ## Como saber se fecha ciclo
 
@@ -147,16 +156,20 @@ Dois pesos iguais? Escolha qualquer um primeiro. A árvore pode mudar, mas a **s
 
 > [!resposta] Ver a resposta
 >
-> $1 + 2 + 4 = 7$
+> PQ (1): aceita. QR (2): aceita. PR (2): P e R já se falam por Q, recusa. RS (4): aceita.
+>
+> São $4 - 1 = 3$ aceitas: $1 + 2 + 4 =$ **7**
 
 **2.** Em um grafo com 50 vértices, quantas arestas são aceitas?
 
 > [!resposta] Ver a resposta
 >
-> **49**
+> $n - 1 = 50 - 1 =$ **49**
 
 **3.** O que acontece se o grafo for desconexo?
 
 > [!resposta] Ver a resposta
 >
-> As arestas acabam antes de $n - 1$: sai uma **floresta** mínima.
+> Entre dois pedaços não há aresta nenhuma para aceitar.
+>
+> Com $c$ pedaços, param em $n - c$: sai uma **floresta** mínima.

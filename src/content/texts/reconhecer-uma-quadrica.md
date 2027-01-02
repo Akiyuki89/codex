@@ -49,6 +49,18 @@ superficie ambar: 0.4*x^2-0.4*y^2 -2 2 -2 2
 - $y^2 - z = 0$: falta o $x$. **Cilindro** parabólico.
 - $4z^2 - x^2 - y^2 = 4$: dois menos. **Duas folhas.**
 
+As que pedem arrumação, abertas:
+
+```conta
+Arrumar e contar
+x^2 + 4y^2 + z^2 = 8 | três positivos
+\frac{x^2}{8} + \frac{y^2}{2} + \frac{z^2}{8} = 1 | divida por 8: **elipsoide**, com dois eixos iguais
+x^2 = y^2 + 3z^2 | outra: as letras estão dos dois lados
+x^2 - y^2 - 3z^2 = 0 | passe tudo: zero à direita, **cone**
+4z^2 - x^2 - y^2 = 4 | mais uma
+z^2 - \frac{x^2}{4} - \frac{y^2}{4} = 1 | divida por 4: dois menos, **duas folhas**
+```
+
 > [!nao] Arrume antes de contar
 >
 > O lado direito precisa ser **1** ou **0**. Se for negativo, troque todos os sinais. E junte as letras do mesmo lado: em $z^2 = 1 - x^2 - y^2$ os menos são de mentira, e a figura é uma esfera.
@@ -73,6 +85,17 @@ $(x - 1)^2 + y^2 - (z - 2)^2 = 1$
 
 Uma folha, centro $(1, 0, 2)$
 
+O passo 2 tem uma armadilha de sinal:
+
+```conta
+Completar com um menos na frente
+x^2 - 2x = (x - 1)^2 - 1 | metade de 2 é 1
+z^2 - 4z = (z - 2)^2 - 4 | metade de 4 é 2
+-(z^2 - 4z) = -(z - 2)^2 + 4 | o menos da frente troca os dois sinais
+(x - 1)^2 - 1 + y^2 - (z - 2)^2 + 4 = 4 | ponha tudo de volta
+(x - 1)^2 + y^2 - (z - 2)^2 = 1 | $4 + 1 - 4 = 1$: um menos, **uma folha**
+```
+
 ## Quem é o eixo?
 
 É a letra **diferente das outras duas**: a do sinal único, ou a sem quadrado. Nos cilindros, a que falta.
@@ -81,9 +104,28 @@ Uma folha, centro $(1, 0, 2)$
 >
 > Ponha $z = 0$, depois $x = 0$, depois $y = 0$. São três cônicas, fáceis de desenhar. Encaixe as três e a superfície aparece. Funciona até quando você esqueceu os nomes.
 
+```conta
+Três cortes de $x^2 + y^2 - z^2 = 1$
+z = 0: \quad x^2 + y^2 = 1 | círculo: a cintura
+x = 0: \quad y^2 - z^2 = 1 | hipérbole, abrindo no $y$
+y = 0: \quad x^2 - z^2 = 1 | hipérbole, abrindo no $x$
+```
+
+Um círculo no meio e hipérboles dos lados: é a torre, o hiperboloide de uma folha.
+
 ## Com termos misturados
 
 Se aparecer $xy$, $xz$ ou $yz$, a quádrica está **girada**. No plano, um ângulo resolvia. No espaço, monta-se uma matriz 3 por 3 e procuram-se os [autovalores](/conceitos/autovalores-e-autovetores): são os três coeficientes depois de endireitar, e os sinais deles entram na mesma tabela. É a ligação com as [formas quadráticas](/conceitos/formas-quadraticas).
+
+```conta
+Um caso girado: $2xy + z^2 = 1$
+\begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix} | a matriz: metade do 2 em cada casa do $xy$
+\lambda = 1,\; -1,\; 1 | os autovalores
+u^2 - v^2 + w^2 = 1 | nos eixos endireitados
+\text{um menos} | hiperboloide de **uma folha**
+```
+
+Dá para conferir sem autovalores: com $x = \frac{u+v}{\sqrt{2}}$ e $y = \frac{u-v}{\sqrt{2}}$, o termo $2xy$ vira $u^2 - v^2$.
 
 ## Por que só essas?
 
@@ -95,11 +137,19 @@ São poucos os jeitos de combinar três sinais com um número à direita. No pla
 
 > [!resposta] Ver a resposta
 >
-> **Cone** elíptico, no eixo $z$.
+> Três quadrados e zero à direita: **cone**.
+>
+> Cortes em $z = 3$: $9x^2 + y^2 = 9$, uma elipse.
+>
+> **Cone elíptico**, no eixo $z$.
 
 **2.** $z = y^2 - 2x^2$.
 
 > [!resposta] Ver a resposta
+>
+> O $z$ não tem quadrado: paraboloide.
+>
+> $y^2$ com mais e $2x^2$ com menos: sinais contrários.
 >
 > **Sela.**
 
@@ -107,4 +157,8 @@ São poucos os jeitos de combinar três sinais com um número à direita. No pla
 
 > [!resposta] Ver a resposta
 >
-> $(x - 3)^2 + y^2 + z^2 = 9$: esfera de centro $(3, 0, 0)$ e raio 3.
+> Passe o $6x$: $x^2 - 6x + y^2 + z^2 = 0$.
+>
+> Complete: some 9 dos dois lados.
+>
+> $(x - 3)^2 + y^2 + z^2 = 9$: **esfera** de centro $(3, 0, 0)$ e raio 3.

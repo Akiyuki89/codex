@@ -37,6 +37,14 @@ disco neutro: 5 5.1 0.5 | 6
 
 Outra parcial famosa: $\subseteq$. $\{a\}$ e $\{b\}$ não se comparam.
 
+```conta
+Por que $\subseteq$ é uma ordem
+A \subseteq A | reflexiva: todo conjunto cabe em si mesmo
+A \subseteq B \text{ e } B \subseteq A \Rightarrow A = B | antissimétrica: é a dupla inclusão
+A \subseteq B \text{ e } B \subseteq C \Rightarrow A \subseteq C | transitiva: o elemento de $A$ está em $B$, logo em $C$
+\{a\} \not\subseteq \{b\} \text{ e } \{b\} \not\subseteq \{a\} | nenhum cabe no outro: é **parcial**
+```
+
 ## Máximo e maximal
 
 Em $\{2, 3, 4, 6\}$ com “divide”:
@@ -44,6 +52,14 @@ Em $\{2, 3, 4, 6\}$ com “divide”:
 - 4 é **maximal**: não divide mais ninguém daqui.
 - 6 também é maximal.
 - **Não há máximo**: ninguém é múltiplo de todos.
+
+```conta
+Testar cada um, com $\{2, 3, 4, 6\}$
+2 \mid 4, \quad 2 \mid 6 | o 2 tem gente acima: não é maximal
+3 \mid 6 | o 3 também tem
+4 \nmid 6, \quad 6 \nmid 4 | acima do 4 não há ninguém; acima do 6, também não
+4 \text{ e } 6 \text{ são maximais} | e nenhum dos dois é o máximo, porque um não alcança o outro
+```
 
 O **máximo** está acima de todos. O **maximal** só não tem ninguém acima dele. Em ordens totais, dá no mesmo. Nas parciais, pode haver vários maximais e nenhum máximo.
 
@@ -55,6 +71,8 @@ O **máximo** está acima de todos. O **maximal** só não tem ninguém acima de
 
 - **Do dicionário:** compare a primeira letra; se empatar, a segunda; e assim por diante. É total. Datas no formato ano, mês e dia ficam em ordem certa quando ordenadas como texto, por esse motivo.
 - **Em pares:** $(a, b) \le (c, d)$ quando $a \le c$ **e** $b \le d$. É parcial.
+
+Compare os pares $(2, 9)$ e $(3, 1)$ dos dois jeitos. No dicionário, decide o primeiro número: $2 < 3$, então $(2, 9)$ vem antes. Na ordem dos pares, $2 \le 3$ mas $9 > 1$: **não se comparam**.
 
 > [!sim] De parcial para fila
 >
@@ -75,6 +93,8 @@ O **máximo** está acima de todos. O **maximal** só não tem ninguém acima de
 **2.** Em $\{1, 2, 4, 8\}$, “divide” é total?
 
 > [!resposta] Ver a resposta
+>
+> $2 = 1 \cdot 2$, $4 = 2 \cdot 2$, $8 = 4 \cdot 2$: cada um divide o próximo e, pela transitiva, todos os seguintes.
 >
 > **Sim**: $1 \mid 2 \mid 4 \mid 8$.
 

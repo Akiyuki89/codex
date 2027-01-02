@@ -50,6 +50,15 @@ $$
 |\mathcal{P}(A)| = 2^{|A|}
 $$
 
+```conta
+Por que a cada elemento o número dobra
+\mathcal{P}(\varnothing) = \{\varnothing\} | sem elementos: **uma** parte, e $2^0 = 1$
+\mathcal{P}(\{a\}) = \{\varnothing, \{a\}\} | as partes velhas, e as mesmas com o $a$: 2
+\varnothing,\; \{a\},\; \verde{\{b\}},\; \verde{\{a, b\}} | entra o $b$: as 2 velhas, e as mesmas 2 **com** o $b$
+\text{velhas} + \text{velhas com o novo} = 2 \times \text{velhas} | cada elemento novo copia a lista e dobra o total
+2 \cdot 2 \cdots 2 = 2^n | uma dobra para cada elemento
+```
+
 ## Os dois que todo mundo esquece
 
 - O **vazio** $\varnothing$ é parte de qualquer conjunto.
@@ -67,6 +76,12 @@ $$
 \{a, c\} \;\leftrightarrow\; 101
 $$
 
+As oito partes de $\{a, b, c\}$, na ordem dos números de 0 a 7:
+
+$$
+\begin{array}{cc|cc} 000 & \varnothing & 100 & \{a\} \\ 001 & \{c\} & 101 & \{a, c\} \\ 010 & \{b\} & 110 & \{a, b\} \\ 011 & \{b, c\} & 111 & \{a, b, c\} \end{array}
+$$
+
 Cada parte é um número binário de $n$ casas, e cada número é uma parte. É por isso que são $2^n$, e é assim que o computador guarda permissões e opções marcadas.
 
 ## Partes das partes
@@ -79,16 +94,20 @@ $\mathcal{P}(\varnothing) = \{\varnothing\}$, com **1** elemento. $\mathcal{P}(\
 
 > [!resposta] Ver a resposta
 >
-> $\varnothing, \{x\}, \{y\}, \{x, y\}$
+> São $2^2 = 4$ partes. De tamanho 0: $\varnothing$. De tamanho 1: $\{x\}$ e $\{y\}$. De tamanho 2: $\{x, y\}$.
+>
+> $1 + 2 + 1 = 4$ ✓
 
 **2.** Um aplicativo tem 10 opções de liga e desliga. Quantas configurações?
 
 > [!resposta] Ver a resposta
 >
-> $2^{10} = 1.024$
+> Cada opção tem 2 estados, e são 10: $2 \cdot 2 \cdots 2 = 2^{10} =$ **$1.024$**.
 
 **3.** $|\mathcal{P}(A)| = 64$. Quantos elementos tem $A$?
 
 > [!resposta] Ver a resposta
 >
-> **6**
+> $2^n = 64$. Dobre a partir do 1: $2, 4, 8, 16, 32, 64$.
+>
+> Foram 6 dobras: **$6$** elementos.

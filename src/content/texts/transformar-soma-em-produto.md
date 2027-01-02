@@ -58,9 +58,24 @@ $$
 \operatorname{sen}(a + b) + \operatorname{sen}(a - b) = 2\operatorname{sen} a\cos b
 $$
 
-Agora dê nomes: $p = a + b$ e $q = a - b$. Somando os dois, $a = \frac{p + q}{2}$. Subtraindo, $b = \frac{p - q}{2}$. Troque, e está pronta a primeira fórmula.
+Agora dê nomes:
 
-Se **subtrair** em vez de somar, sai a segunda. Com as do cosseno, saem as outras duas.
+```conta
+De $a$ e $b$ para $p$ e $q$
+p = a + b \qquad q = a - b | os ângulos que aparecem à esquerda
+p + q = 2a \Rightarrow a = \frac{p + q}{2} | some: o $b$ se cancela
+p - q = 2b \Rightarrow b = \frac{p - q}{2} | subtraia: o $a$ se cancela
+\operatorname{sen} p + \operatorname{sen} q = 2\operatorname{sen}\frac{p + q}{2}\cos\frac{p - q}{2} | troque $a$ e $b$: a primeira fórmula
+```
+
+Se **subtrair** em vez de somar, sai a segunda. Com as do cosseno, saem as outras duas:
+
+```conta
+As outras três
+\operatorname{sen}(a + b) - \operatorname{sen}(a - b) = 2\cos a\operatorname{sen} b | subtraindo, quem some é o primeiro termo
+\cos(a + b) + \cos(a - b) = 2\cos a\cos b | os produtos de senos se cancelam
+\cos(a + b) - \cos(a - b) = -2\operatorname{sen} a\operatorname{sen} b | os de cossenos se cancelam, e sobra o menos
+```
 
 ## Usar: calcular sem calculadora
 
@@ -68,15 +83,24 @@ Se **subtrair** em vez de somar, sai a segunda. Com as do cosseno, saem as outra
 
 A média é $45°$, e a meia diferença, $30°$:
 
-$$
-2 \cdot \operatorname{sen} 45° \cdot \cos 30° = 2 \cdot \frac{\sqrt{2}}{2} \cdot \frac{\sqrt{3}}{2} = \frac{\sqrt{6}}{2} \approx 1,22
-$$
+```conta
+A conta inteira
+\frac{75° + 15°}{2} = 45° \qquad \frac{75° - 15°}{2} = 30° | média e meia diferença
+2 \cdot \operatorname{sen} 45° \cdot \cos 30° | a primeira fórmula
+= 2 \cdot \frac{\sqrt{2}}{2} \cdot \frac{\sqrt{3}}{2} = \frac{\sqrt{6}}{2} | ângulos notáveis; corte um 2
+\approx \frac{2,449}{2} \approx 1,22 | em decimal
+0,966 + 0,259 \approx 1,22 | prova: a soma direta, na calculadora
+```
 
 ## Usar: simplificar uma fração
 
-$$
-\frac{\operatorname{sen} 5x + \operatorname{sen} 3x}{\cos 5x + \cos 3x} = \frac{2\operatorname{sen} 4x\cos x}{2\cos 4x\cos x} = \frac{\operatorname{sen} 4x}{\cos 4x} = \tg 4x
-$$
+```conta
+Simplificar $\frac{\operatorname{sen} 5x + \operatorname{sen} 3x}{\cos 5x + \cos 3x}$
+\frac{5x + 3x}{2} = 4x \qquad \frac{5x - 3x}{2} = x | a média e a meia diferença, iguais em cima e embaixo
+\frac{2\operatorname{sen} 4x\cos x}{2\cos 4x\cos x} | transforme as duas somas
+= \frac{\operatorname{sen} 4x}{\cos 4x} | corte $2\cos x$
+= \tg 4x | definição da tangente
+```
 
 Com somas, não dava para cortar nada. Com produtos, quase tudo sumiu.
 
@@ -84,11 +108,16 @@ Com somas, não dava para cortar nada. Com produtos, quase tudo sumiu.
 
 **$\operatorname{sen} 3x + \operatorname{sen} x = 0$.**
 
-$$
-2\operatorname{sen} 2x\cos x = 0
-$$
+```conta
+Até as respostas
+2\operatorname{sen}\frac{3x + x}{2}\cos\frac{3x - x}{2} = 2\operatorname{sen} 2x\cos x = 0 | média $2x$, meia diferença $x$
+\operatorname{sen} 2x = 0 \Rightarrow 2x = 180°k \Rightarrow x = 90°k | um produto é zero quando **um dos fatores** é zero
+\cos x = 0 \Rightarrow x = 90° + 180°k | essas já estão na lista de cima
+x = 0°,\ 90°,\ 180°,\ 270° | na primeira volta
+\operatorname{sen} 270° + \operatorname{sen} 90° = -1 + 1 = 0 | prova com $x = 90°$
+```
 
-Um produto é zero quando **um dos fatores** é zero: $\operatorname{sen} 2x = 0$ ou $\cos x = 0$. A equação difícil virou duas fáceis. Veja como terminar em [equações trigonométricas](/conceitos/equacoes-trigonometricas).
+A equação difícil virou duas fáceis. Veja como terminar em [equações trigonométricas](/conceitos/equacoes-trigonometricas).
 
 > [!nao] Só junta função igual
 >
@@ -110,6 +139,8 @@ $$
 \operatorname{sen} a\operatorname{sen} b = \frac{\cos(a - b) - \cos(a + b)}{2}
 $$
 
+Um teste da primeira: $\operatorname{sen} 60°\cos 30° = \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{3}}{2} = \frac{3}{4}$. Pela fórmula, $\frac{\operatorname{sen} 90° + \operatorname{sen} 30°}{2} = \frac{1 + 0,5}{2} = \frac{3}{4}$.
+
 ## Indo mais fundo: multiplicar somando
 
 Antes dos logaritmos, no século XVI, astrônomos usavam essas fórmulas para **multiplicar** números enormes. A ideia: escreva os dois números como cossenos, consulte uma tabela, **some** os ângulos, consulte de novo e tire a média.
@@ -128,16 +159,28 @@ Uma multiplicação feita com **uma soma, uma subtração e uma média**. Pouco 
 
 > [!resposta] Ver a resposta
 >
-> Média $30°$, meia diferença $20°$: $2\operatorname{sen} 30°\cos 20° = \cos 20°$.
+> Média: $\frac{50° + 10°}{2} = 30°$. Meia diferença: $\frac{50° - 10°}{2} = 20°$.
+>
+> $2\operatorname{sen} 30°\cos 20° = 2 \cdot \frac{1}{2} \cdot \cos 20°$.
+>
+> **$\cos 20°$**.
 
 **2.** Calcule $\cos 75° - \cos 15°$.
 
 > [!resposta] Ver a resposta
 >
-> $-2\operatorname{sen} 45°\operatorname{sen} 30° = -\frac{\sqrt{2}}{2}$.
+> Média $45°$ e meia diferença $30°$.
+>
+> $-2\operatorname{sen} 45°\operatorname{sen} 30° = -2 \cdot \frac{\sqrt{2}}{2} \cdot \frac{1}{2}$.
+>
+> **$-\frac{\sqrt{2}}{2}$** $\approx -0,71$.
 
 **3.** Transforme em soma: $2\cos 40°\cos 20°$.
 
 > [!resposta] Ver a resposta
 >
-> $\cos 60° + \cos 20° = \frac{1}{2} + \cos 20°$.
+> $2\cos a\cos b = \cos(a + b) + \cos(a - b)$, com $a = 40°$ e $b = 20°$.
+>
+> $= \cos 60° + \cos 20°$.
+>
+> **$\frac{1}{2} + \cos 20°$**.

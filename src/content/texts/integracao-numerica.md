@@ -26,25 +26,25 @@ $$
 
 As pontas contam uma vez. As do meio, **duas**, porque cada uma pertence a dois trapézios.
 
+```conta
+De onde vêm os pesos, com 3 fatias
+\frac{f_0 + f_1}{2} \cdot h | um trapézio: a média das duas alturas vezes a largura
+\frac{h}{2}\big((f_0 + \ambar{f_1}) + (\ambar{f_1} + \lilas{f_2}) + (\lilas{f_2} + f_3)\big) | some os três; $\frac{h}{2}$ está em todos
+\frac{h}{2}\big(f_0 + \ambar{2f_1} + \lilas{2f_2} + f_3\big) | cada altura do meio é parede de dois trapézios
+```
+
 **$\int_0^2 x^2\, dx$, com $n = 4$.**
 
-### 1. Largura
+```conta
+A conta inteira
+h = \frac{2 - 0}{4} = 0,5 | a largura de cada fatia
+f:\; 0;\ 0,25;\ 1;\ 2,25;\ 4 | os quadrados de 0; 0,5; 1; 1,5 e 2
+0 + 2 \cdot 0,25 + 2 \cdot 1 + 2 \cdot 2,25 + 4 | pontas com peso 1, meio com peso 2
+= 0 + 0,5 + 2 + 4,5 + 4 = 11 | some
+\frac{0,5}{2} \cdot 11 = 0,25 \cdot 11 = 2,75 | multiplique por $\frac{h}{2}$
+```
 
-$h = 0,5$
-
-### 2. Alturas
-
-$0$; $0,25$; $1$; $2,25$; $4$
-
-### 3. Pesos
-
-$0 + 0,5 + 2 + 4,5 + 4 = 11$
-
-### 4. Multiplique
-
-$11 \cdot \frac{0,5}{2} = 2,75$
-
-O exato é $2,667$.
+O exato é $\frac{8}{3} \approx 2,667$. Passou $0,083$.
 
 ## Regra de Simpson
 
@@ -54,7 +54,26 @@ $$
 \int_a^b f \approx \frac{h}{3}\big(f_0 + 4f_1 + 2f_2 + 4f_3 + \ldots + 4f_{n-1} + f_n\big)
 $$
 
-Na mesma conta: $0 + 1 + 2 + 9 + 4 = 16$, e $16 \cdot \frac{0,5}{3} = 2,667$. **Exato**, como se esperava de parábolas medindo uma parábola.
+```conta
+De onde vêm os pesos 1, 4, 1
+y = Ax^2 + Bx + C | a parábola que passa por três pontos, em $-h$, $0$ e $h$
+\int_{-h}^{h} y\, dx = \frac{2Ah^3}{3} + 2Ch | o termo $Bx$ é ímpar e some
+= \frac{h}{3}\left(2Ah^2 + 6C\right) | ponha $\frac{h}{3}$ em evidência
+f_0 + f_2 = 2Ah^2 + 2C \qquad f_1 = C | as alturas em $-h$ e $h$ somadas, e a do meio
+f_0 + 4f_1 + f_2 = 2Ah^2 + 6C | é exatamente o parêntese
+\text{área} = \frac{h}{3}\left(f_0 + 4f_1 + f_2\right) | e emendar vários pares faz as pontas internas virarem 2
+```
+
+Na mesma conta de antes, $\int_0^2 x^2\, dx$ com $n = 4$:
+
+```conta
+Simpson com números
+0 + 4 \cdot 0,25 + 2 \cdot 1 + 4 \cdot 2,25 + 4 | pesos 1, 4, 2, 4, 1
+= 0 + 1 + 2 + 9 + 4 = 16 | some
+\frac{0,5}{3} \cdot 16 = \frac{8}{3} \approx 2,667 | multiplique por $\frac{h}{3}$: deu o valor **exato**
+```
+
+Era de esperar: uma parábola medindo uma parábola.
 
 > [!sim] Os pesos cantados
 >
@@ -72,6 +91,13 @@ Na mesma conta: $0 + 1 + 2 + 9 + 4 = 16$, e $16 \cdot \frac{0,5}{3} = 2,667$. **
 
 Simpson com **2** fatias já ganha dos trapézios com 8.
 
+```conta
+A primeira linha da tabela, $n = 2$
+f_0 = e^0 = 1 \quad f_1 = e^{-0,25} = 0,7788 \quad f_2 = e^{-1} = 0,3679 | $h = 0,5$: meça em 0, em 0,5 e em 1
+\frac{0,5}{2}(1 + 1,5576 + 0,3679) = 0,7314 | trapézios: pesos 1, 2, 1
+\frac{0,5}{3}(1 + 3,1152 + 0,3679) = 0,7472 | Simpson: pesos 1, 4, 1
+```
+
 ## Quanto erra
 
 | Regra | Erro no máximo | Dobrar $n$ |
@@ -83,6 +109,14 @@ $M_2$ é o maior valor de $\lvert f'' \rvert$ no intervalo, e $M_4$, o da quarta
 
 O erro do trapézio depende da **segunda** derivada: se a curva não entorta, não há erro. Em uma tigela, os trapézios passam por cima e dão **mais**. Em um boné, dão menos.
 
+```conta
+Prever o erro em $\int_0^2 x^2\, dx$, com $n = 4$
+f''(x) = 2 \Rightarrow M_2 = 2 | a segunda derivada de $x^2$ é sempre 2
+\frac{2 \cdot (2 - 0)^3}{12 \cdot 4^2} = \frac{16}{192} = 0,083 | ponha na fórmula da tabela
+2,75 - 2,667 = 0,083 | o erro que cometemos de verdade: o limite foi atingido
+\frac{16}{12 \cdot 8^2} = 0,021 | com $n = 8$: quatro vezes menor
+```
+
 ## Com medidas, sem fórmula
 
 Um carro acelera, e alguém anota a velocidade a cada 2 segundos:
@@ -91,7 +125,15 @@ Um carro acelera, e alguém anota a velocidade a cada 2 segundos:
 | --- | --- | --- | --- | --- | --- |
 | $v$ (m/s) | $0$ | $7$ | $12$ | $15$ | $16$ |
 
-Distância por Simpson: $\frac{2}{3}(0 + 28 + 24 + 60 + 16) \approx 85,3$ m. Ninguém precisou de fórmula para a velocidade.
+```conta
+A distância, por Simpson
+h = 2 \qquad n = 4 | de 2 em 2 segundos, quatro fatias: par, pode
+0 + 4 \cdot 7 + 2 \cdot 12 + 4 \cdot 15 + 16 | pesos 1, 4, 2, 4, 1
+= 0 + 28 + 24 + 60 + 16 = 128 | some
+\frac{2}{3} \cdot 128 \approx 85,3\ \text{m} | multiplique por $\frac{h}{3}$
+```
+
+Por trapézios, daria $\frac{2}{2}(0 + 14 + 24 + 30 + 16) = 84$ m. Ninguém precisou de fórmula para a velocidade.
 
 > [!nao] Simpson com n ímpar
 >
@@ -111,6 +153,13 @@ $$
 S = \frac{2M + T}{3}
 $$
 
+```conta
+Conferir com $\int_0^2 x^2\, dx$ e duas fatias
+T = \frac{1}{2}(0 + 2 \cdot 1 + 4) = 3 | trapézios: passa $0,333$ do exato
+M = 1 \cdot (0,5^2 + 1,5^2) = 2,5 | ponto médio: faltam $0,167$, a metade do erro
+\frac{2 \cdot 2,5 + 3}{3} = \frac{8}{3} | dois erros pequenos cancelam um grande: exato
+```
+
 Em uma tigela, $T$ erra para cima, e $M$, para baixo, com **metade** do erro. A mistura com pesos 2 e 1 faz os dois erros se matarem. Combinar duas respostas ruins, sabendo **como** cada uma erra, dá uma resposta boa. É uma das ideias mais úteis da computação científica.
 
 ## Treine
@@ -119,16 +168,34 @@ Em uma tigela, $T$ erra para cima, e $M$, para baixo, com **metade** do erro. A 
 
 > [!resposta] Ver a resposta
 >
-> $h = 2$: $\frac{2}{2}(0 + 4 + 4) = 8$. Exato, porque é uma reta.
+> $h = \frac{4 - 0}{2} = 2$. Alturas em 0, 2 e 4: $0$, $2$ e $4$.
+>
+> $$
+> \frac{2}{2}(0 + 2 \cdot 2 + 4) = 8
+> $$
+>
+> É exato: o topo é uma reta, e o trapézio também. Confere com o triângulo $\frac{4 \cdot 4}{2} = 8$.
 
 **2.** Simpson com $n = 2$ para $\int_0^2 x^3\, dx$.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{1}{3}(0 + 4 + 8) = 4$. Exato.
+> $h = \frac{2 - 0}{2} = 1$. Alturas em 0, 1 e 2: $0$, $1$ e $8$.
+>
+> $$
+> \frac{1}{3}(0 + 4 \cdot 1 + 8) = \frac{12}{3} = 4
+> $$
+>
+> O exato é $\left[\frac{x^4}{4}\right]_0^2 = \frac{16}{4} = 4$: acertou em cheio, mesmo sendo uma cúbica.
 
 **3.** O erro dos trapézios foi 0,08 com 10 fatias. Quanto será com 40, mais ou menos?
 
 > [!resposta] Ver a resposta
 >
-> Quatro vezes mais fatias: dividido por 16, cerca de **0,005**.
+> De 10 para 40, o número de fatias foi multiplicado por 4, ou seja, dobrou duas vezes.
+>
+> Cada dobra divide o erro por 4: $4 \cdot 4 = 16$.
+>
+> $$
+> \frac{0,08}{16} = 0,005
+> $$

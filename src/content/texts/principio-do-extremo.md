@@ -40,7 +40,20 @@ De quebra, a outra ponta também é: há pelo menos **duas** folhas.
 
 Há 5 fazendas e 5 poços em um terreno, sem três em linha reta. Dá para ligar cada fazenda a um poço com estradas retas **sem cruzamentos**?
 
-De todas as formas de ligar (são $5! = 120$), pegue a de **menor comprimento total**. Suponha que nela duas estradas se cruzem. Descruze: troque os poços das duas. Pela desigualdade triangular, o total **diminui**. Mas ele já era o menor! Então nada se cruza. $\blacksquare$
+De todas as formas de ligar (são $5! = 120$), pegue a de **menor comprimento total**. Suponha que nela duas estradas se cruzem: $F_1P_1$ e $F_2P_2$, no ponto $X$. Descruze, trocando os poços das duas:
+
+```conta
+Descruzar encurta
+F_1P_1 + F_2P_2 | o comprimento das duas que se cruzam
+= F_1X + XP_1 + F_2X + XP_2 | parta cada uma no cruzamento
+= (F_1X + XP_2) + (F_2X + XP_1) | junte os pedaços de outro jeito
+> F_1P_2 + F_2P_1 | em um triângulo, dois lados somam mais que o terceiro
+\text{total novo} < \text{total velho} | as duas estradas trocadas são **mais curtas**
+```
+
+Mas ela já era a menor! Então nada se cruza. $\blacksquare$
+
+**Com números:** fazendas em $(0, 0)$ e $(4, 0)$, poços em $(4, 3)$ e $(0, 3)$. Cruzadas, cada estrada mede 5: total 10. Trocadas, cada uma mede 3: total 6.
 
 Você não achou a ligação. Provou que a menor de todas serve.
 
@@ -48,7 +61,16 @@ Você não achou a ligação. Provou que a menor de todas serve.
 
 Em um torneio em que todos jogam contra todos, sem empates, sempre existe um time que venceu cada outro **direto ou por tabela** (venceu alguém que o venceu).
 
-Pegue o time com **mais vitórias**, $T$. Se um time $X$ venceu $T$ e também venceu todos os que $T$ venceu, então $X$ tem mais vitórias do que $T$. Absurdo. $\blacksquare$
+Pegue o time com **mais vitórias**, $T$.
+
+```conta
+Por que ninguém escapa de $T$
+T \text{ venceu } k \text{ times} | e ninguém tem mais que $k$ vitórias
+\text{suponha que } X \text{ escape} | $X$ venceu $T$, e nenhum vencido por $T$ venceu $X$
+X \text{ venceu esses } k \text{ times} | sem empates: se não perdeu, ganhou
+X \text{ também venceu } T | mais uma vitória
+X \text{ tem } k + 1 \text{ vitórias} | absurdo: o máximo era $k$ $\;\blacksquare$
+```
 
 ## Que extremo escolher
 
@@ -75,10 +97,20 @@ Pegue o time com **mais vitórias**, $T$. Se um time $X$ venceu $T$ e também ve
 
 > [!resposta] Ver a resposta
 >
-> Pegue o **maior**. Ele é a média dos vizinhos, que não passam dele: os dois são iguais a ele. Siga pela roda.
+> Pegue o **maior**, $M$, com vizinhos $a$ e $b$.
+>
+> $$
+> M = \frac{a + b}{2}, \quad a \le M, \quad b \le M
+> $$
+>
+> Se um deles fosse menor que $M$, a média ficaria abaixo de $M$. Então $a = b = M$.
+>
+> Repita com o vizinho: a roda inteira vale $M$.
 
 **3.** Por que o argumento falha em uma fila infinita $\dots, 1, 2, 3, \dots$?
 
 > [!resposta] Ver a resposta
 >
-> Porque não existe o **maior**.
+> Cada número é a média dos vizinhos: $2 = \frac{1 + 3}{2}$. Mas a fila sobe para sempre.
+>
+> Não existe o **maior**, e a prova começava por ele.

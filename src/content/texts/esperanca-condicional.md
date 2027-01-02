@@ -42,6 +42,14 @@ $E(X \mid N) = \frac{N}{2}$
 
 $E(X) = E\left(\frac{N}{2}\right) = \frac{3{,}5}{2} = 1{,}75$
 
+```conta
+Os seis grupos, um por um
+E(X \mid N = 1) = \frac{1}{2},\quad E(X \mid N = 2) = \frac{2}{2},\ \ldots,\ E(X \mid N = 6) = \frac{6}{2} | metade das moedas dá cara, em média
+E(X) = \frac{1}{6}\left(\frac{1}{2} + \frac{2}{2} + \frac{3}{2} + \frac{4}{2} + \frac{5}{2} + \frac{6}{2}\right) | cada grupo pesa $\frac{1}{6}$, a chance do dado
+= \frac{1}{6} \cdot \frac{21}{2} = \frac{21}{12} | a soma de cima é $\frac{1 + 2 + \cdots + 6}{2}$
+= 1,75 | o mesmo que $3,5 \div 2$
+```
+
 Sem isso, seria preciso montar a tabela inteira do número de caras.
 
 ## A lei da esperança total
@@ -49,6 +57,15 @@ Sem isso, seria preciso montar a tabela inteira do número de caras.
 $$
 E(X) = E\big(E(X \mid Y)\big)
 $$
+
+```conta
+Por que a média das médias dá a média
+E\big(E(X \mid Y)\big) = \sum_y E(X \mid Y = y)\,P(Y = y) | a média de cada grupo, com o peso do grupo
+= \sum_y \sum_x x\,P(X = x \mid Y = y)\,P(Y = y) | abra a média de dentro
+= \sum_x x \sum_y P(X = x \text{ e } Y = y) | condicional vezes chance do grupo é a conjunta; troque a ordem
+= \sum_x x\,P(X = x) | somar em $y$ dá a marginal de $X$
+= E(X) | é a definição da média
+```
 
 É a [probabilidade total](/conceitos/probabilidade-total) das médias: a média geral é a média dos grupos, com o **peso** de cada um. Também se chama **lei da torre**.
 
@@ -59,11 +76,26 @@ $$
 - deu cara (metade): acabou, 1 lançamento;
 - deu coroa (metade): gastou 1 e voltou ao começo, $1 + m$.
 
-$$
-m = \frac{1}{2} \cdot 1 + \frac{1}{2}(1 + m) \quad\Rightarrow\quad m = 2
-$$
+```conta
+Até a primeira cara
+m = \frac{1}{2} \cdot 1 + \frac{1}{2}(1 + m) | metade das vezes acabou; na outra metade, gastou 1 e recomeçou
+m = \frac{1}{2} + \frac{1}{2} + \frac{m}{2} | distribua o $\frac{1}{2}$
+m - \frac{m}{2} = 1 | passe $\frac{m}{2}$ para a esquerda
+\frac{m}{2} = 1 \Rightarrow m = 2 | multiplique por 2
+```
 
-**E até sair duas caras seguidas?** O mesmo truque dá 6.
+**E até sair duas caras seguidas?** O mesmo truque, com três começos possíveis:
+
+```conta
+Até duas caras seguidas
+\text{K: } \tfrac{1}{2} \to 1 + m | coroa de saída: gastou 1 e recomeça
+\text{CK: } \tfrac{1}{4} \to 2 + m | uma cara e uma coroa: gastou 2 e recomeça
+\text{CC: } \tfrac{1}{4} \to 2 | acabou em 2
+m = \frac{1 + m}{2} + \frac{2 + m}{4} + \frac{2}{4} | some cada caminho com o seu peso
+4m = 2 + 2m + 2 + m + 2 | multiplique tudo por 4
+4m = 3m + 6 | junte os iguais
+m = 6 | tire $3m$ dos dois lados
+```
 
 ## A melhor previsão
 
@@ -75,7 +107,18 @@ $$
 \text{Var}(X) = E\big(\text{Var}(X \mid Y)\big) + \text{Var}\big(E(X \mid Y)\big)
 $$
 
-**Total = dentro dos grupos + entre os grupos.** Se os grupos têm médias muito diferentes, saber o grupo explica quase tudo. É a conta por trás da [ANOVA](/conceitos/anova) e do [R²](/conceitos/coeficiente-de-determinacao).
+**Total = dentro dos grupos + entre os grupos.**
+
+```conta
+Ver a divisão com dois grupos de mesmo tamanho
+\text{A: } 2, 4 \qquad \text{B: } 8, 10 | as quatro medidas; médias 3 e 9, média geral 6
+\text{dentro: } \frac{1 + 1}{2} = 1 | em cada grupo, as distâncias até a média são 1 e 1: variância 1
+\text{entre: } \frac{(3 - 6)^2 + (9 - 6)^2}{2} = 9 | a variância das duas médias
+\text{total: } \frac{16 + 4 + 4 + 16}{4} = 10 | direto: distâncias até 6 são 4, 2, 2, 4, ao quadrado
+10 = 1 + 9 | saber o grupo explica 90% da variação
+```
+
+ Se os grupos têm médias muito diferentes, saber o grupo explica quase tudo. É a conta por trás da [ANOVA](/conceitos/anova) e do [R²](/conceitos/coeficiente-de-determinacao).
 
 > [!atencao] E(X
 >
@@ -91,16 +134,34 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $35 + 60 = 95$ reais.
+> Cada média vezes o peso do grupo:
+>
+> $$
+> 0{,}7 \cdot 50 + 0{,}3 \cdot 200 = 35 + 60 = 95
+> $$
+>
+> **R\$ 95**.
 
 **2.** Dado comum: $E(X \mid X \text{ é par})$.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{2 + 4 + 6}{3} = 4$.
+> Sabendo que é par, sobram 2, 4 e 6, cada um com chance $\frac{1}{3}$.
+>
+> $$
+> \frac{2 + 4 + 6}{3} = \frac{12}{3} = 4
+> $$
 
 **3.** Quantos lançamentos de dado, em média, até o primeiro 6?
 
 > [!resposta] Ver a resposta
 >
-> $m = 1 + \frac{5}{6}m$: $m = 6$.
+> Um lançamento sempre se gasta. Com chance $\frac{5}{6}$ não deu 6, e recomeça:
+>
+> $$
+> m = 1 + \frac{5}{6}m
+> $$
+>
+> $$
+> \frac{1}{6}m = 1 \quad\Rightarrow\quad m = 6
+> $$

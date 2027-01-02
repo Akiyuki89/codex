@@ -51,6 +51,14 @@ retangulo verde: 6.8 0.7 1.6 1.2
 texto verde: 7.6 1.3 | 1
 ```
 
+```conta
+Montar a relação, linha por linha
+2:\; 4 \div 2 = 2,\; 8 \div 2 = 4,\; 6 \div 2 = 3 | as três são exatas: três pares
+4:\; 4 \div 4 = 1,\; 8 \div 4 = 2 | duas exatas; $6 \div 4$ deixa resto
+3:\; 6 \div 3 = 2 | só esta; 4 e 8 deixam resto
+3 + 2 + 1 = 6 \text{ pares} | de $3 \cdot 3 = 9$ possíveis
+```
+
 A lista de pares: $(2, 4), (2, 8), (2, 6), (4, 4), (4, 8), (3, 6)$.
 
 ## Relações que você já conhece
@@ -73,6 +81,14 @@ Quando $A = B$, dizemos relação **em** $A$. “É amigo de”, “é mais alto
 
 Com $m$ e $n$ elementos, há $mn$ pares possíveis. Cada um entra ou não: $2^{mn}$ relações. Em um conjunto de 3 pessoas, $2^9 = 512$ jeitos de “seguir”.
 
+```conta
+De onde vem $2^{mn}$
+A = \{1, 2\}, \quad B = \{x\} | um caso pequeno: $2 \cdot 1 = 2$ pares possíveis
+(1, x):\; \text{entra ou não} | 2 escolhas
+(2, x):\; \text{entra ou não} | mais 2 escolhas
+2 \cdot 2 = 2^2 = 4 | as relações: nenhum par, só o primeiro, só o segundo, os dois
+```
+
 ## Relação e função
 
 Uma [função](/conceitos/o-que-e-uma-funcao-matematica) é uma relação **exigente**: cada $a$ tem exatamente **uma** seta saindo. “É mãe biológica de alguém” sai com várias setas; “tem como mãe biológica” sai com uma só: essa é função.
@@ -87,13 +103,15 @@ Uma [função](/conceitos/o-que-e-uma-funcao-matematica) é uma relação **exig
 
 > [!resposta] Ver a resposta
 >
-> $(1, 3), (2, 2), (3, 1)$
+> $a = 1$ pede $b = 3$. $a = 2$ pede $b = 2$. $a = 3$ pede $b = 1$.
+>
+> **$(1, 3), (2, 2), (3, 1)$**
 
 **2.** Quantas relações há de um conjunto de 2 em um de 3?
 
 > [!resposta] Ver a resposta
 >
-> $2^6 = 64$
+> Pares possíveis: $2 \cdot 3 = 6$. Cada um entra ou não: $2^6 =$ **$64$**.
 
 **3.** “$x^2 = y$” é função de $x$? E “$x = y^2$”?
 

@@ -31,7 +31,15 @@ Em uma região sem furos:
 - em toda curva fechada, $\oint \vec{F} \cdot d\vec{r} = 0$;
 - $Q_x = P_y$.
 
-Provou uma, ganhou as outras três.
+Provou uma, ganhou as outras três. Veja por que a segunda e a terceira são a mesma:
+
+```conta
+Não depender do caminho é ter volta com saldo zero
+W_1 = W_2 | dois caminhos de $A$ a $B$, com o mesmo trabalho
+W_1 - W_2 = 0 | passe para um lado
+W_1 + (-W_2) = 0 | $-W_2$ é o trabalho de **voltar** pelo caminho 2
+\oint \vec{F} \cdot d\vec{r} = 0 | ir por um e voltar pelo outro é uma volta fechada
+```
 
 ## O teste rápido
 
@@ -39,7 +47,22 @@ $$
 \frac{\partial Q}{\partial x} = \frac{\partial P}{\partial y}
 $$
 
-Por quê? Se $P = f_x$ e $Q = f_y$, então $P_y = f_{xy}$ e $Q_x = f_{yx}$. Pelo [teorema de Schwarz](/conceitos/derivadas-parciais-de-segunda-ordem), são iguais.
+```conta
+De onde vem o teste
+P = f_x \qquad Q = f_y | é o que quer dizer ter um potencial $f$
+P_y = f_{xy} | derive a primeira em $y$
+Q_x = f_{yx} | derive a segunda em $x$
+f_{xy} = f_{yx} \Rightarrow Q_x = P_y | a ordem das derivadas não importa: teorema de Schwarz
+```
+
+A última linha é o [teorema de Schwarz](/conceitos/derivadas-parciais-de-segunda-ordem).
+
+```conta
+Aplicar em $(2xy,\; x^2 + 1)$
+P = 2xy \Rightarrow P_y = 2x | derive em $y$, com $x$ parado
+Q = x^2 + 1 \Rightarrow Q_x = 2x | derive em $x$; o 1 some
+2x = 2x | iguais em todo ponto, e o plano não tem furo: **é conservativo**
+```
 
 | Campo | $P_y$ | $Q_x$ | Conservativo? |
 | --- | --- | --- | --- |
@@ -69,7 +92,21 @@ $x^2 + g'(y) = x^2 + 1$, logo $g' = 1$
 
 $g = y$: $f = x^2 y + y + C$
 
-**Confira:** $f_x = 2xy$ e $f_y = x^2 + 1$. Certo.
+```conta
+A busca do potencial, aberta
+f = \int 2xy\, dx = x^2 y + \ambar{g(y)} | em $x$, o $y$ é número; a “constante” pode ter $y$
+f_y = x^2 + \ambar{g'(y)} | derive o que achou em $y$
+x^2 + \ambar{g'(y)} = x^2 + 1 | tem de ser igual ao $Q$ do campo
+\ambar{g'(y)} = 1 | o $x^2$ cancela dos dois lados
+\ambar{g(y)} = \int 1\, dy = y + C | integre em $y$
+f = x^2 y + y + C | ponha o $g$ no lugar
+```
+
+```conta
+A prova real
+f_x = 2xy + 0 = P | derive em $x$: $y$ e $C$ somem
+f_y = x^2 + 1 = Q | derive em $y$: as duas casas do campo voltaram
+```
 
 > [!nao] Pôr + C no lugar de g(y)
 >
@@ -101,7 +138,25 @@ $$
 \vec{F} = \left(\frac{-y}{x^2 + y^2},\; \frac{x}{x^2 + y^2}\right)
 $$
 
-Faça o teste: $Q_x = P_y$, em **todo** ponto onde o campo existe. Passou. Mas dê uma volta no círculo de raio 1: o trabalho é $2\pi$, e não zero. **Não é** conservativo.
+Faça o teste: $Q_x = P_y$, em **todo** ponto onde o campo existe. Passou:
+
+```conta
+O teste no redemoinho
+Q_x = \frac{1 \cdot (x^2 + y^2) - x \cdot 2x}{(x^2 + y^2)^2} | regra do quociente em $\frac{x}{x^2 + y^2}$
+= \frac{y^2 - x^2}{(x^2 + y^2)^2} | $x^2 - 2x^2 = -x^2$
+P_y = \frac{-1 \cdot (x^2 + y^2) + y \cdot 2y}{(x^2 + y^2)^2} | o mesmo em $\frac{-y}{x^2 + y^2}$; menos com menos dá mais
+= \frac{y^2 - x^2}{(x^2 + y^2)^2} | iguais, fora da origem
+```
+
+Mas dê uma volta no círculo de raio 1:
+
+```conta
+A volta que não dá zero
+x = \cos t \qquad y = \operatorname{sen} t | no círculo de raio 1, $x^2 + y^2 = 1$
+\vec{F} = (-\operatorname{sen} t,\; \cos t) | o campo na curva: o denominador vale 1
+\vec{r}\,' = (-\operatorname{sen} t,\; \cos t) | a mesma seta: sempre a favor
+\oint \vec{F} \cdot d\vec{r} = \int_0^{2\pi} 1\, dt = 2\pi | seno² mais cosseno². **Não é** conservativo
+```
 
 O culpado é a origem, em que o campo não existe. Há um **furo** na região. Localmente, a função potencial existe: é o **ângulo** $\theta$. Só que, ao dar a volta, o ângulo volta $2\pi$ maior. É a escada de Escher, de verdade. Curvas que **não** abraçam o furo dão zero. As que abraçam dão $2\pi$ por volta.
 
@@ -113,16 +168,28 @@ Ou seja: calculando uma integral, sem olhar para o centro, você descobre se há
 
 > [!resposta] Ver a resposta
 >
-> Sim: $0 = 0$. $f = x^3 + y^2 + C$.
+> $P_y = 0$ e $Q_x = 0$: iguais. **Sim**.
+>
+> Integre $P$ em $x$: $f = x^3 + g(y)$.
+>
+> Derive em $y$: $g'(y) = 2y$, então $g(y) = y^2$.
+>
+> **$f = x^3 + y^2 + C$**.
 
 **2.** E $(x^2 y,\, x)$?
 
 > [!resposta] Ver a resposta
 >
-> $P_y = x^2$ e $Q_x = 1$. Não.
+> $P = x^2y$, então $P_y = x^2$. $Q = x$, então $Q_x = 1$.
+>
+> $x^2$ só é 1 em $x = \pm 1$, e não em todo ponto. **Não é conservativo**.
 
 **3.** Ache $a$ para que $(axy,\, x^2)$ seja conservativo.
 
 > [!resposta] Ver a resposta
 >
-> $ax = 2x$: $a = 2$.
+> $P_y = ax$ e $Q_x = 2x$.
+>
+> Para serem iguais em todo ponto, $ax = 2x$: **$a = 2$**.
+>
+> O potencial é $f = x^2y + C$.

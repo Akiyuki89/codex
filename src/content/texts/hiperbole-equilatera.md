@@ -32,7 +32,19 @@ ponto ambar: p 8/p
 
 A ligação entre as duas é $a^2 = 2k$.
 
-Faça $x = \frac{u - v}{\sqrt{2}}$, $y = \frac{u + v}{\sqrt{2}}$, a [rotação](/conceitos/rotacao-de-eixos) de 45°. Então $xy = \frac{u^2 - v^2}{2}$, e $xy = k$ vira $u^2 - v^2 = 2k$ ✓.
+Ela sai da [rotação](/conceitos/rotacao-de-eixos) de 45°:
+
+```conta
+De $xy = k$ para $u^2 - v^2 = a^2$
+x = \frac{u - v}{\sqrt{2}} \qquad y = \frac{u + v}{\sqrt{2}} | os eixos novos, $u$ e $v$, estão inclinados 45°
+xy = \frac{(u - v)(u + v)}{2} | multiplique; $\sqrt{2} \cdot \sqrt{2} = 2$
+xy = \frac{u^2 - v^2}{2} | produto da diferença pela soma
+\frac{u^2 - v^2}{2} = k | a curva é $xy = k$
+u^2 - v^2 = 2k | multiplique por 2: compare com $x^2 - y^2 = a^2$
+a^2 = 2k | os números da direita têm de ser iguais
+```
+
+E por que $a = b$ deixa as assíntotas perpendiculares? As inclinações são $\frac{b}{a}$ e $-\frac{b}{a}$, e o produto delas é $-\frac{b^2}{a^2}$. Ele vale $-1$ quando $a^2 = b^2$.
 
 ## Passo a passo
 
@@ -60,6 +72,17 @@ A diferença das distâncias aos focos dá $2a = 8$ em qualquer ponto ✓. A [ex
 
 A reta tangente a $xy = k$ em $(p, \frac{k}{p})$ corta os eixos em $2p$ e em $\frac{2k}{p}$.
 
+```conta
+Achar os dois cortes
+y = \frac{k}{x} \;\Rightarrow\; y' = -\frac{k}{x^2} | a derivada dá a inclinação
+y - \frac{k}{p} = -\frac{k}{p^2}(x - p) | a tangente em $x = p$
+y = 0: \quad -\frac{k}{p} = -\frac{k}{p^2}(x - p) | no eixo $x$
+p = x - p \;\Rightarrow\; x = 2p | multiplique por $-\frac{p^2}{k}$ e some $p$
+x = 0: \quad y = \frac{k}{p} + \frac{k}{p} = \frac{2k}{p} | no eixo $y$: $-\frac{k}{p^2} \cdot (-p) = \frac{k}{p}$
+```
+
+Com $xy = 12$ em $(2, 6)$: os cortes são $4$ e $12$. O meio entre $(4, 0)$ e $(0, 12)$ é $(2, 6)$, o ponto de contato. A área é $\frac{4 \cdot 12}{2} = 24 = 2 \cdot 12$.
+
 - O ponto de contato é o **meio** do pedaço entre os eixos.
 - O triângulo que ela forma com os eixos tem área $\frac{1}{2} \cdot 2p \cdot \frac{2k}{p} = 2k$: **sempre a mesma**.
 
@@ -76,7 +99,17 @@ ponto lilas: p 4/p
 
 ## k negativo, e as deslocadas
 
-$xy = -6$ fica no segundo e no quarto quadrantes. E $y = \frac{ax + b}{cx + d}$ é sempre uma equilátera fora do lugar. $y = \frac{2x + 1}{x - 1}$ é $2 + \frac{3}{x - 1}$: assíntotas $x = 1$ e $y = 2$.
+$xy = -6$ fica no segundo e no quarto quadrantes. E $y = \frac{ax + b}{cx + d}$ é sempre uma equilátera fora do lugar. Por exemplo, $y = \frac{2x + 1}{x - 1}$:
+
+```conta
+Descobrir o centro da curva
+\frac{2x + 1}{x - 1} = \frac{2(x - 1) + 3}{x - 1} | escreva $2x + 1$ como $2x - 2 + 3$
+= 2 + \frac{3}{x - 1} | separe as duas frações: na primeira, $x - 1$ cancela
+y - 2 = \frac{3}{x - 1} | passe o 2
+(x - 1)(y - 2) = 3 | multiplique: é $XY = 3$, com o centro em $(1, 2)$
+```
+
+As assíntotas são $x = 1$ e $y = 2$.
 
 > [!nao] Inverso não é “diminui”
 >
@@ -99,16 +132,28 @@ $xy = -6$ fica no segundo e no quarto quadrantes. E $y = \frac{ax + b}{cx + d}$ 
 
 > [!resposta] Ver a resposta
 >
-> $(5, 5)$ e $(-5, -5)$.
+> Os vértices estão na reta $y = x$: $x \cdot x = 25$.
+>
+> $x = \pm 5$.
+>
+> **$(5, 5)$ e $(-5, -5)$**.
 
 **2.** $x^2 - y^2 = 18$ girada vira $xy = $ quanto?
 
 > [!resposta] Ver a resposta
 >
-> $9$.
+> $a^2 = 18$, e a ligação é $a^2 = 2k$.
+>
+> $k = \frac{18}{2} = 9$.
+>
+> $xy = $ **9**.
 
 **3.** 6 pedreiros levam 10 dias. E 4?
 
 > [!resposta] Ver a resposta
 >
-> $60 = 4 \cdot 15$: **15** dias.
+> Pedreiros vezes dias é constante: $6 \cdot 10 = 60$.
+>
+> $4 \cdot d = 60$, então $d = \frac{60}{4}$.
+>
+> **15 dias.**

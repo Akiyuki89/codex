@@ -70,16 +70,26 @@ texto neutro: 7.4 0.8 | contraexemplo
 
 > [!resposta] Ver a resposta
 >
-> **Indução**.
+> **Indução**. Base: $1 = 1^2$ ✓.
+>
+> Passo: some o próximo ímpar, $2n + 1$.
+>
+> $$
+> n^2 + 2n + 1 = (n + 1)^2 \;\blacksquare
+> $$
 
 **2.** E em “todo número da forma $4k + 3$ é primo”?
 
 > [!resposta] Ver a resposta
 >
-> Nenhuma: é falso. **Contraexemplo**: 15.
+> Nenhuma: é falso.
+>
+> $4 \cdot 3 + 3 = 15 = 3 \cdot 5$. **Contraexemplo**: 15.
 
 **3.** E em “se $n^3$ é par, então $n$ é par”?
 
 > [!resposta] Ver a resposta
 >
 > **Contrapositiva**: $n$ ímpar leva a $n^3$ ímpar.
+>
+> $n^3 = n \cdot n \cdot n$ é um produto de três ímpares, e ímpar vezes ímpar é ímpar.

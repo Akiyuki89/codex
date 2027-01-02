@@ -64,15 +64,20 @@ $$
 
 **De graus para radianos:** multiplique por $\frac{\pi}{180}$.
 
-$$
-150° = 150 \cdot \frac{\pi}{180} = \frac{5\pi}{6}
-$$
+```conta
+De onde vem o $\frac{\pi}{180}$: converter $150°$
+\frac{x}{150} = \frac{\pi}{180} | $x$ está para 150 como $\pi$ está para 180
+x = 150 \cdot \frac{\pi}{180} | multiplique os dois lados por 150
+x = \frac{150\pi}{180} = \frac{5\pi}{6} | simplifique por 30
+```
 
 **De radianos para graus:** se há $\pi$, troque-o por $180°$.
 
-$$
-\frac{3\pi}{4} = \frac{3 \cdot 180°}{4} = 135°
-$$
+```conta
+Converter $\frac{3\pi}{4}$
+\frac{3\pi}{4} = \frac{3 \cdot 180°}{4} | $\pi$ radianos são $180°$
+= \frac{540°}{4} = 135° | multiplique e divida
+```
 
 | Graus | $30°$ | $45°$ | $60°$ | $90°$ | $180°$ |
 | --- | --- | --- | --- | --- | --- |
@@ -82,7 +87,7 @@ $$
 >
 > $\frac{\pi}{6}$ é meia volta dividida em 6: $180° \div 6 = 30°$. Não precisa de fórmula.
 
-E um radiano pode ser um número sem $\pi$. O ângulo de **2 radianos** existe: são dois raios de arco, quase $115°$.
+E um radiano pode ser um número sem $\pi$. O ângulo de **2 radianos** existe: são dois raios de arco, $2 \cdot \frac{180°}{\pi} \approx 2 \cdot 57,3° = 114,6°$.
 
 ## Comprimento de arco e área da fatia
 
@@ -92,10 +97,19 @@ $$
 \text{arco} = r \cdot \theta \qquad\qquad \text{área da fatia} = \frac{r^2 \cdot \theta}{2}
 $$
 
+```conta
+De onde saem as duas
+\theta = \frac{\text{arco}}{r} \Rightarrow \text{arco} = r\theta | multiplique a definição por $r$
+\frac{\text{fatia}}{\pi r^2} = \frac{\theta}{2\pi} | a fatia é a mesma parte da pizza que $\theta$ é da volta
+\text{fatia} = \frac{\pi r^2 \cdot \theta}{2\pi} = \frac{r^2\theta}{2} | isole e corte o $\pi$
+```
+
 **Uma pizza de 20 cm de raio foi cortada em 8 fatias.** Cada uma tem $\frac{2\pi}{8} = \frac{\pi}{4}$:
 
-- borda: $20 \cdot \frac{\pi}{4} \approx 15,7$ cm;
-- área: $\frac{400}{2} \cdot \frac{\pi}{4} \approx 157$ cm².
+- borda: $20 \cdot \frac{\pi}{4} = 5\pi \approx 15,7$ cm;
+- área: $\frac{20^2}{2} \cdot \frac{\pi}{4} = 200 \cdot \frac{\pi}{4} = 50\pi \approx 157$ cm².
+
+Confira pela pizza inteira: $\pi \cdot 20^2 = 400\pi$, e $400\pi \div 8 = 50\pi$.
 
 > [!atencao] Só em radianos
 >
@@ -129,16 +143,24 @@ Quem está na metade do raio gira o **mesmo ângulo** e anda a **metade** da dis
 
 > [!resposta] Ver a resposta
 >
-> $210 \cdot \frac{\pi}{180} = \frac{7\pi}{6}$. E $\frac{5 \cdot 180°}{3} = 300°$.
+> $210 \cdot \frac{\pi}{180} = \frac{210\pi}{180}$. Divida por 30: **$\frac{7\pi}{6}$**.
+>
+> Na volta, troque $\pi$ por $180°$: $\frac{5 \cdot 180°}{3} = \frac{900°}{3}$ = **$300°$**.
 
 **2.** Um pêndulo de 1,2 m balança em um ângulo de $\frac{\pi}{6}$. Que distância a ponta percorre?
 
 > [!resposta] Ver a resposta
 >
-> $1,2 \cdot \frac{\pi}{6} \approx 0,63$ m.
+> O pêndulo é o raio, e a ponta percorre um arco: $r\theta$.
+>
+> $1,2 \cdot \frac{\pi}{6} = 0,2\pi$.
+>
+> $0,2 \cdot 3,14 \approx$ **0,63 m**.
 
 **3.** O que é maior: 3 radianos ou meia volta?
 
 > [!resposta] Ver a resposta
 >
-> Meia volta, que tem $3,14$ radianos.
+> Meia volta tem $\pi \approx 3,14$ radianos.
+>
+> $3 < 3,14$, então **meia volta** é maior. Em graus: $3 \cdot 57,3° \approx 172°$, contra $180°$.

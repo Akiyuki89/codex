@@ -70,7 +70,14 @@ Faça em cada componente.
 
 ## Por que o ciclo ímpar atrapalha
 
-Em um ciclo, as cores têm de alternar: verde, âmbar, verde… Com 5 vértices, o último e o primeiro ficam **iguais**, e são vizinhos. Não dá.
+```conta
+Pinte um ciclo de 5
+1: \text{verde}, \quad 2: \text{âmbar} | comece e alterne
+3: \text{verde}, \quad 4: \text{âmbar} | os ímpares saem verdes
+5: \text{verde} | o último é ímpar
+5 \text{ e } 1 \text{ são vizinhos} | os dois verdes: **não dá**
+6: \text{âmbar} | em um ciclo de 6, o último sai diferente do primeiro: **dá**
+```
 
 E o contrário? Se não há ciclo ímpar, pinte de verde quem está a distância **par** de um vértice $s$, e de âmbar quem está a distância **ímpar**. Se dois verdes fossem vizinhos, os caminhos até $s$ com essa aresta formariam um passeio fechado ímpar, e dentro dele haveria um ciclo ímpar. Contradição. $\blacksquare$
 
@@ -85,7 +92,28 @@ E o contrário? Se não há ciclo ímpar, pinte de verde quem está a distância
 
 ## Quantas arestas cabem
 
-Com $n$ vértices, o melhor é dividir ao meio: $\frac{n^2}{4}$ (arredondado para baixo). E mais: esse é o máximo de arestas de **qualquer** grafo sem triângulos. É o **teorema de Mantel**, de 1907.
+Com $n$ vértices, o melhor é dividir ao meio: $\frac{n^2}{4}$ (arredondado para baixo).
+
+```conta
+Por que ao meio
+a = \frac{n}{2} + x, \quad b = \frac{n}{2} - x | os dois lados somam $n$; $x$ é o desequilíbrio
+a \cdot b | todas as ligações de um lado para o outro
+= \left(\frac{n}{2}\right)^2 - x^2 | soma vezes diferença
+\le \frac{n^2}{4} | o $x^2$ só tira: o máximo é com $x = 0$
+n = 10: \; 5 \cdot 5 = 25 | contra $4 \cdot 6 = 24$ e $3 \cdot 7 = 21$
+```
+
+E mais: esse é o máximo de arestas de **qualquer** grafo sem triângulos. É o **teorema de Mantel**, de 1907.
+
+```conta
+A prova de Mantel
+\deg(u) + \deg(v) \le n | se $u$ e $v$ são vizinhos, um vizinho em comum faria um triângulo
+\text{soma} \le m \cdot n | some isso nas $m$ arestas
+\text{soma} = \sum \deg(v)^2 | cada vértice entra uma vez por aresta dele: $\deg$ vezes $\deg$
+\sum \deg(v)^2 \ge \frac{(2m)^2}{n} | a soma dos quadrados é mínima com todos iguais a $\frac{2m}{n}$
+\frac{4m^2}{n} \le m \cdot n | junte as duas pontas
+m \le \frac{n^2}{4} | multiplique por $n$ e divida por $4m$ $\blacksquare$
+```
 
 > [!atencao] Bipartido não é bipartido completo
 >
@@ -101,16 +129,20 @@ Com $n$ vértices, o melhor é dividir ao meio: $\frac{n^2}{4}$ (arredondado par
 
 > [!resposta] Ver a resposta
 >
-> $C_{10}$ **sim**; $C_9$ **não**.
+> Em $C_{10}$, a posição 10 é par, âmbar, e a 1 é verde: **sim**.
+>
+> Em $C_9$, a 9 é ímpar, verde como a 1, e as duas são vizinhas: **não**.
 
 **2.** Qual o máximo de arestas sem triângulo com 10 vértices?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{100}{4} = 25$
+> $\frac{10^2}{4} = \frac{100}{4} =$ **25**, com 5 de cada lado.
 
 **3.** O movimento do cavalo no xadrez dá um grafo bipartido?
 
 > [!resposta] Ver a resposta
 >
-> **Sim**: ele sempre troca a cor da casa.
+> Ele anda 2 em uma direção e 1 na outra: $2 + 1 = 3$ casas, e cada casa troca a cor.
+>
+> Três trocas são uma troca: **sim**, claras de um lado, escuras do outro.

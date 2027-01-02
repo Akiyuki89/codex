@@ -44,18 +44,42 @@ $(1, 0)$ e $(-1, 0)$
 
 Próximo passo: a [hessiana](/conceitos/teste-da-hessiana)
 
+```conta
+O sistema, resolvido
+f_x = 3x^2 - 3 = 0 | em $x$: $x^3$ vira $3x^2$, $-3x$ vira $-3$, e $y^2$ some
+3x^2 = 3 \Rightarrow x^2 = 1 | passe o 3 e divida por 3
+x = 1 \quad \text{ou} \quad x = -1 | dois números têm quadrado igual a 1
+f_y = 2y = 0 \Rightarrow y = 0 | em $y$ só há uma saída
+(1, 0) \quad \text{e} \quad (-1, 0) | cada $x$ se junta com o único $y$
+```
+
+As alturas: $f(1, 0) = 1 - 3 = -2$ e $f(-1, 0) = -1 + 3 = 2$.
+
+## Por que o gradiente zera no topo
+
+```conta
+Um topo liso, visto por dois cortes
+g(x) = f(x, b) | corte o terreno em pé, com $y = b$ parado
+g(x) \le g(a) | se $(a, b)$ é topo do terreno, também é topo deste corte
+g'(a) = 0 \Rightarrow f_x(a, b) = 0 | topo de função de uma variável: a tangente é horizontal
+f_y(a, b) = 0 | o mesmo argumento no outro corte, com $x = a$ parado
+```
+
 ## Quando o sistema é misturado
 
 **$f(x, y) = x^3 + y^3 - 3xy$.**
 
-$$
-3x^2 - 3y = 0 \quad\Rightarrow\quad y = x^2
-$$
-$$
-3y^2 - 3x = 0 \quad\Rightarrow\quad x = y^2
-$$
+```conta
+Uma equação dentro da outra
+f_x = 3x^2 - 3y = 0 \Rightarrow y = x^2 | passe o $3y$ e divida por 3
+f_y = 3y^2 - 3x = 0 \Rightarrow x = y^2 | o mesmo na segunda
+x = (x^2)^2 = x^4 | ponha o $y$ da primeira dentro da segunda
+x^4 - x = 0 \Rightarrow x(x^3 - 1) = 0 | passe tudo para um lado e ponha $x$ em evidência
+x = 0 \quad \text{ou} \quad x^3 = 1 \Rightarrow x = 1 | produto zero: um dos fatores é zero
+x = 0 \Rightarrow y = 0 \qquad x = 1 \Rightarrow y = 1 | volte em $y = x^2$: os pontos são $(0, 0)$ e $(1, 1)$
+```
 
-Junte: $x = x^4$, ou $x(x^3 - 1) = 0$. Então $x = 0$, com $y = 0$, e $x = 1$, com $y = 1$. Pontos $(0, 0)$ e $(1, 1)$.
+Prova em $(1, 1)$: $3 \cdot 1 - 3 \cdot 1 = 0$ nas duas.
 
 > [!nao] Dividir por x e perder uma solução
 >
@@ -67,7 +91,14 @@ Junte: $x = x^4$, ou $x(x^3 - 1) = 0$. Então $x = 0$, com $y = 0$, e $x = 1$, c
 
 ## Olhar as direções
 
-Em $(0, 0)$, $f = x^3 + y^3 - 3xy$. Pela diagonal $y = x$: $2x^3 - 3x^2$, negativo perto de 0. Pela outra, $y = -x$: $3x^2$, **positivo**. Um lado desce, o outro sobe: **sela**.
+```conta
+Dois caminhos pela origem em $f = x^3 + y^3 - 3xy$
+y = x: \; f = x^3 + x^3 - 3x^2 = 2x^3 - 3x^2 | uma diagonal
+x = 0,1: \; 0,002 - 0,03 = -0,028 < 0 | perto de zero o quadrado manda: **desce**
+y = -x: \; f = x^3 - x^3 + 3x^2 = 3x^2 | a outra diagonal: os cubos se cancelam
+x = 0,1: \; 3 \cdot 0,01 = 0,03 > 0 | **sobe**
+f(0, 0) = 0 \Rightarrow \text{sela} | há vizinhos mais altos e vizinhos mais baixos
+```
 
 Isso serve de prova. Para mostrar que é sela, basta exibir **duas direções** que discordam.
 
@@ -106,16 +137,30 @@ Isso mudou o jeito de pensar no treino de redes neurais. Por muito tempo, temia-
 
 > [!resposta] Ver a resposta
 >
-> $(2, -3)$.
+> $f_x = 2x - 4 = 0$ dá $x = 2$.
+>
+> $f_y = 2y + 6 = 0$ dá $y = -3$.
+>
+> Um ponto só: **$(2, -3)$**.
 
 **2.** Mostre que $(0, 0)$ é sela em $f = xy$.
 
 > [!resposta] Ver a resposta
 >
-> Em $y = x$, $f = x^2 > 0$. Em $y = -x$, $f = -x^2 < 0$.
+> É crítico: $f_x = y = 0$ e $f_y = x = 0$ na origem.
+>
+> Em $y = x$: $f = x \cdot x = x^2 > 0$, sobe.
+>
+> Em $y = -x$: $f = x \cdot (-x) = -x^2 < 0$, desce.
+>
+> Duas direções que discordam: **sela**.
 
 **3.** Pontos críticos de $f = x^2 y - y$.
 
 > [!resposta] Ver a resposta
 >
-> $2xy = 0$ e $x^2 = 1$: $(1, 0)$ e $(-1, 0)$.
+> $f_y = x^2 - 1 = 0$ dá $x = 1$ ou $x = -1$.
+>
+> $f_x = 2xy = 0$: como $x$ não é zero, $y = 0$.
+>
+> **$(1, 0)$ e $(-1, 0)$**.

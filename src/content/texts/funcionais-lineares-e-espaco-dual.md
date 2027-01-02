@@ -32,6 +32,15 @@ $$
 
 São 3 números para escolher: o dual de $\mathbb{R}^3$ tem dimensão 3, igual à do original.
 
+```conta
+Por que todo funcional é uma linha
+(x, y, z) = x\vec{e}_1 + y\vec{e}_2 + z\vec{e}_3 | todo vetor é mistura dos eixos
+f(x, y, z) = x f(\vec{e}_1) + y f(\vec{e}_2) + z f(\vec{e}_3) | $f$ é linear: passa pela soma e pelos números
+f(\vec{e}_1) = 2, \; f(\vec{e}_2) = -1, \; f(\vec{e}_3) = 5 | três valores guardam o funcional inteiro
+f(x, y, z) = 2x - y + 5z | a linha é a lista desses valores
+f(1, 3, 2) = 2 - 3 + 10 = 9 | um exemplo de medida
+```
+
 ## Exemplos fora do papel
 
 | Vetores | Funcional |
@@ -44,6 +53,14 @@ São 3 números para escolher: o dual de $\mathbb{R}^3$ tem dimensão 3, igual �
 > [!nao] Tamanho e máximo não são
 >
 > $\lVert \vec{x} \rVert$ devolve um número, e não é linear: $\lVert -\vec{x} \rVert \neq -\lVert \vec{x} \rVert$. O maior valor da lista também não é.
+
+```conta
+Testar dois candidatos
+\vec{u} = (1, 5) \quad \vec{v} = (4, 2) \quad \vec{u} + \vec{v} = (5, 7) | duas listas e a soma delas
+6 + 6 = 12 = 5 + 7 | a **soma das casas**: a medida da soma é a soma das medidas. É linear
+\max(\vec{u}) + \max(\vec{v}) = 5 + 4 = 9 | agora o **maior valor** de cada uma
+\max(5, 7) = 7 \neq 9 | a medida da soma deu outra coisa: não é linear
+```
 
 ## A base dual
 
@@ -71,7 +88,18 @@ $f_1 = 2x - y$ e $f_2 = -x + y$
 
 $f_1 = 1$, $f_2 = 2$: $(3, 5) = 1(1, 1) + 2(1, 2)$ ✓
 
-É a inversa vista de outro jeito: as linhas de $B^{-1}$ são os medidores da base.
+---
+
+```conta
+Conferir os medidores
+f_1(1, 1) = 2 \cdot 1 - 1 = 1 | $f_1$ no primeiro da base: tem de dar 1
+f_1(1, 2) = 2 \cdot 1 - 2 = 0 | $f_1$ no segundo: tem de dar 0
+f_2(1, 1) = -1 + 1 = 0 | $f_2$ no primeiro: 0
+f_2(1, 2) = -1 + 2 = 1 | $f_2$ no segundo: 1
+f_1(3, 5) = 6 - 5 = 1 \quad f_2(3, 5) = -3 + 5 = 2 | as coordenadas de $(3, 5)$ nessa base
+```
+
+É a inversa vista de outro jeito: as linhas de $B^{-1}$ são os medidores da base. A igualdade $B^{-1}B = I$ diz isso mesmo: linha $i$ com coluna $j$ dá 1 quando $i = j$, e 0 quando não.
 
 > [!sim] Você já usou uma
 >
@@ -95,16 +123,26 @@ O conjunto onde $f = 0$ é o núcleo: um [subespaço](/conceitos/subespacos-veto
 
 > [!resposta] Ver a resposta
 >
-> **Não**: $f(0, 0) = 1$.
+> No zero, um funcional linear tem de dar 0.
+>
+> Aqui, $f(0, 0) = 3 \cdot 0 + 1 = 1$.
+>
+> **Não** é linear.
 
 **2.** Dimensão do dual das matrizes $2 \times 3$.
 
 > [!resposta] Ver a resposta
 >
-> $6$.
+> O dual tem a mesma dimensão do espaço: $2 \cdot 3 =$ **6**.
+>
+> São os 6 pesos de $f(A) = p_1a_{11} + p_2a_{12} + \cdots + p_6a_{23}$.
 
 **3.** Base dual de $(2, 0)$ e $(0, 5)$.
 
 > [!resposta] Ver a resposta
 >
-> $f_1 = \frac{x}{2}$ e $f_2 = \frac{y}{5}$.
+> $B = \begin{pmatrix} 2 & 0 \\ 0 & 5 \end{pmatrix}$, e $B^{-1} = \begin{pmatrix} \frac{1}{2} & 0 \\ 0 & \frac{1}{5} \end{pmatrix}$.
+>
+> As linhas são os funcionais: **$f_1 = \frac{x}{2}$ e $f_2 = \frac{y}{5}$**.
+>
+> Confira: $f_1(2, 0) = 1$ e $f_1(0, 5) = 0$.

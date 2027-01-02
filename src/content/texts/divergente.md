@@ -50,7 +50,16 @@ $3$
 
 $\operatorname{div} \vec{F} = 3x + 3$
 
-Em $x = 2$, é 9: fonte forte. Em $x = -1$, zero. Em $x = -3$, $-6$: ralo.
+```conta
+A conta, casa por casa
+P = x^2 \Rightarrow P_x = 2x | a primeira casa, derivada em $x$
+Q = xy \Rightarrow Q_y = x | a segunda, em $y$: o $x$ é um número
+R = 3z \Rightarrow R_z = 3 | a terceira, em $z$
+\operatorname{div}\vec{F} = 2x + x + 3 = 3x + 3 | **some** as três: sai um número por ponto
+x = 2: \; 6 + 3 = 9 | fonte forte
+x = -1: \; -3 + 3 = 0 | nem fonte nem ralo
+x = -3: \; -9 + 3 = -6 | ralo
+```
 
 > [!nao] Somar todas as derivadas
 >
@@ -62,7 +71,18 @@ Em $x = 2$, é 9: fonte forte. Em $x = -1$, zero. Em $x = -3$, $-6$: ralo.
 
 ## De onde vem a fórmula
 
-Uma caixinha de largura $dx$. Na parede esquerda entra $P$. Na direita sai $P + P_x\, dx$. Saldo: $P_x\, dx$. O mesmo vale para as outras duas direções. Some, e divida pelo volume.
+Faça a contagem em uma caixinha de lados $dx$, $dy$ e $dz$:
+
+```conta
+O saldo de uma caixinha
+\text{entra pela esquerda: } P\, dy\, dz | velocidade vezes a área da parede
+\text{sai pela direita: } (P + P_x\, dx)\, dy\, dz | andando $dx$, o $P$ mudou $P_x\, dx$
+\text{sai} - \text{entra} = P_x\, dx\, dy\, dz | o $P$ cancela: fica só a mudança
+\text{nas três direções: } (P_x + Q_y + R_z)\, dx\, dy\, dz | a mesma conta nos outros pares de paredes
+\operatorname{div}\vec{F} = P_x + Q_y + R_z | divida pelo volume da caixinha
+```
+
+Com números, em $\vec{F} = (x^2, 0, 0)$ e uma caixa de $x = 2$ a $x = 2,1$, com parede de área 1: entra $4$ e sai $4,41$. Sobra $0,41$ em um volume de $0,1$, ou seja, $4,1$ por unidade de volume. A fórmula dá $2x = 4$ na parede esquerda.
 
 ```figura
 titulo: Setas que crescem: sai mais do que entra
@@ -100,11 +120,28 @@ texto lilas: 0 0 | + 2
 >
 > Em $\frac{(x, y, z)}{r^3}$, o campo da gravidade com sinal trocado, as setas se afastam e **enfraquecem** na medida exata. Divergente zero em todo ponto, menos na origem. Toda a fonte está concentrada lá.
 
+```conta
+Por que $\frac{(x, y, z)}{r^3}$ tem divergente zero
+r^2 = x^2 + y^2 + z^2 \Rightarrow r_x = \frac{x}{r} | derive: $2r\, r_x = 2x$
+\frac{\partial}{\partial x}\left(x\, r^{-3}\right) = r^{-3} + x \cdot (-3)r^{-4} \cdot \frac{x}{r} | regra do produto e cadeia
+= \frac{1}{r^3} - \frac{3x^2}{r^5} | arrume os expoentes
+\frac{3}{r^3} - \frac{3(x^2 + y^2 + z^2)}{r^5} | some as três direções: a conta é igual em $y$ e em $z$
+= \frac{3}{r^3} - \frac{3r^2}{r^5} = \frac{3}{r^3} - \frac{3}{r^3} = 0 | o parêntese é $r^2$: tudo se cancela
+```
+
 ## Propriedades
 
 - $\operatorname{div}(\vec{F} + \vec{G}) = \operatorname{div}\vec{F} + \operatorname{div}\vec{G}$
 - $\operatorname{div}(k\vec{F}) = k\operatorname{div}\vec{F}$
 - $\operatorname{div}(g\vec{F}) = g\operatorname{div}\vec{F} + \nabla g \cdot \vec{F}$
+
+```conta
+De onde vem a terceira, no plano
+\operatorname{div}(gP,\; gQ) = (gP)_x + (gQ)_y | a definição, com $g$ multiplicando cada casa
+= g_x P + g P_x + g_y Q + g Q_y | regra do produto em cada uma
+= g(P_x + Q_y) + (g_x P + g_y Q) | junte os pares
+= g\operatorname{div}\vec{F} + \nabla g \cdot \vec{F} | reconheça o divergente e o produto escalar
+```
 
 A lista completa está em [propriedades do nabla](/conceitos/propriedades-do-operador-nabla).
 
@@ -124,16 +161,22 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $3x^2 + 3y^2$.
+> $P = x^3$ em $x$: $3x^2$. $Q = y^3$ em $y$: $3y^2$.
+>
+> Some: **$3x^2 + 3y^2$**. Nunca negativo: só há fontes.
 
 **2.** Divergente de $(yz,\, xz,\, xy)$.
 
 > [!resposta] Ver a resposta
 >
-> Zero.
+> $yz$ não tem $x$: derivada 0. $xz$ não tem $y$: 0. $xy$ não tem $z$: 0.
+>
+> $0 + 0 + 0$ = **zero**.
 
 **3.** Ache $a$ para que $(ax,\, 3y,\, -5z)$ tenha divergente zero.
 
 > [!resposta] Ver a resposta
 >
-> $a + 3 - 5 = 0$: $a = 2$.
+> As derivadas são $a$, 3 e $-5$.
+>
+> $a + 3 - 5 = 0$ vira $a - 2 = 0$: **$a = 2$**.

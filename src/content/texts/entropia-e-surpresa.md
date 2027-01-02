@@ -25,6 +25,14 @@ ponto ambar: p 0-p*log2(p)-(1-p)*log2(1-p)
 
 Queremos que surpresas **independentes somem**. Duas moedas caindo cara: chance $\frac{1}{2} \cdot \frac{1}{2}$, surpresa $1 + 1 = 2$. A função que transforma produto em soma é o [logaritmo](/conceitos/propriedades-dos-logaritmos).
 
+```conta
+Produto vira soma
+\log_2\frac{1}{p \cdot q} = \log_2\left(\frac{1}{p} \cdot \frac{1}{q}\right) | a surpresa de dois eventos independentes
+= \log_2\frac{1}{p} + \log_2\frac{1}{q} | logaritmo de produto é soma de logaritmos
+\log_2(2 \cdot 2) = 1 + 1 = 2 | duas caras: 2 bits
+\log_2 6 = \frac{\ln 6}{\ln 2} = \frac{1,792}{0,693} \approx 2,58 | o dado: mudança de base
+```
+
 | Evento | Chance | Surpresa |
 | --- | --- | --- |
 | o sol nasceu | $1$ | 0 bits |
@@ -48,6 +56,15 @@ $0{,}5 + 0{,}5 + 0{,}375 + 0{,}375$
 
 $1{,}75$ bit
 
+```conta
+Cada termo da entropia
+\log_2\frac{1}{0,5} = \log_2 2 = 1 | o sol, metade dos dias
+\log_2\frac{1}{0,25} = \log_2 4 = 2 | nublado
+\log_2\frac{1}{0,125} = \log_2 8 = 3 | chuva e neve, 3 bits cada
+0,5 \cdot 1 + 0,25 \cdot 2 + 0,125 \cdot 3 + 0,125 \cdot 3 | cada surpresa com o peso da sua chance
+= 0,5 + 0,5 + 0,375 + 0,375 = 1,75 | bits por dia
+```
+
 **O que isso quer dizer?** Dê códigos curtos aos dias comuns: sol = 0, nublado = 10, chuva = 110, neve = 111. Em média, $1{,}75$ símbolo por dia, menos que os 2 de um código de tamanho fixo. E **nenhum** código sem perda faz melhor. É o teorema de Shannon, de 1948, e a razão de um arquivo zip ter um limite.
 
 ## Propriedades
@@ -57,9 +74,24 @@ $1{,}75$ bit
 - Independentes: $H(X, Y) = H(X) + H(Y)$.
 - Informação ajuda em média: $H(X \mid Y) \le H(X)$.
 
+```conta
+O máximo com $n$ opções iguais
+H = \sum_{i=1}^{n} \frac{1}{n}\log_2 n | cada chance é $\frac{1}{n}$, e a surpresa, $\log_2 n$
+= n \cdot \frac{1}{n}\log_2 n = \log_2 n | são $n$ parcelas iguais
+\log_2 4 = 2 > 1,75 | 4 climas iguais seriam mais imprevisíveis que os do exemplo
+```
+
 ## Senhas
 
 Uma senha **sorteada** de 8 letras minúsculas tem $8\log_2 26 \approx 37{,}6$ bits. Quatro palavras sorteadas de uma lista de 7776: $4 \cdot 12{,}9 \approx 51{,}7$ bits. A de palavras é mais forte **e** mais fácil de lembrar. Cada bit a mais **dobra** o trabalho de quem tenta adivinhar.
+
+```conta
+Os bits das duas senhas
+26^8 \to \log_2 26^8 = 8 \cdot \log_2 26 | todas as senhas são iguais: a entropia é o log do total
+8 \cdot 4,70 \approx 37,6 | 8 letras
+4 \cdot \log_2 7\,776 = 4 \cdot 12,925 \approx 51,7 | 4 palavras da lista
+2^{51,7 - 37,6} = 2^{14,1} \approx 17\,500 | quantas vezes mais trabalho para quem ataca
+```
 
 > [!atencao] O que conta é o sorteio
 >
@@ -79,16 +111,34 @@ Uma senha **sorteada** de 8 letras minúsculas tem $8\log_2 26 \approx 37{,}6$ b
 
 > [!resposta] Ver a resposta
 >
-> 5 bits.
+> Opções iguais: a entropia é o logaritmo do total.
+>
+> $$
+> \log_2 32 = 5 \text{ bits}
+> $$
+>
+> Pois $2^5 = 32$.
 
 **2.** Uma moeda que cai cara em 90% das vezes?
 
 > [!resposta] Ver a resposta
 >
-> $0{,}9 \cdot 0{,}152 + 0{,}1 \cdot 3{,}32 \approx 0{,}47$ bit.
+> Cara: $\log_2\frac{1}{0{,}9} \approx 0{,}152$. Coroa: $\log_2\frac{1}{0{,}1} \approx 3{,}32$.
+>
+> $$
+> 0{,}9 \cdot 0{,}152 + 0{,}1 \cdot 3{,}32 = 0{,}137 + 0{,}332
+> $$
+>
+> **Uns 0,47 bit**: menos da metade da moeda honesta.
 
 **3.** Quantas perguntas de sim ou não, no mínimo, para achar 1 entre 1000?
 
 > [!resposta] Ver a resposta
 >
-> $\log_2 1000 \approx 9{,}97$: 10 perguntas.
+> Cada pergunta corta metade. Com 9, separam-se $2^9 = 512$ casos; com 10, $2^{10} = 1\,024$.
+>
+> $$
+> \log_2 1000 \approx 9{,}97
+> $$
+>
+> **10 perguntas.**

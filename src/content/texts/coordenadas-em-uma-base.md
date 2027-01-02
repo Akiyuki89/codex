@@ -54,6 +54,17 @@ $c_2 = 1$, $c_1 = 2$
 
 $[\vec{v}]_B = (2, 1)$
 
+---
+
+```conta
+A conta do passo 3, e a conferência
+(c_1 + 2c_2) - (c_1 - c_2) = 4 - 1 | subtraia a primeira equação da segunda
+3c_2 = 3 \;\Rightarrow\; c_2 = 1 | o $c_1$ some; divida por 3
+c_1 = 1 + 1 = 2 | volte à primeira: $c_1 = 1 + c_2$
+2\,(1, 1) + 1\,(-1, 2) | use a receita encontrada
+= (2, 2) + (-1, 2) = (1, 4) | deu o vetor original
+```
+
 ## O caminho de volta
 
 Das coordenadas para o vetor não é preciso sistema: é só **misturar**. Se $[\vec{v}]_B = (3, -1)$, então $\vec{v} = 3(1, 1) - (-1, 2) = (4, 1)$.
@@ -63,6 +74,15 @@ Com a matriz $P$ que tem os vetores da base em **colunas**:
 $$
 \vec{v} = P\,[\vec{v}]_B \qquad\qquad [\vec{v}]_B = P^{-1}\vec{v}
 $$
+
+```conta
+De onde vem, e com números
+c_1\vec{b}_1 + c_2\vec{b}_2 = P\begin{pmatrix} c_1 \\ c_2 \end{pmatrix} | a mistura das colunas é a matriz vezes as medidas
+P = \begin{pmatrix} 1 & -1 \\ 1 & 2 \end{pmatrix} | $\vec{b}_1$ e $\vec{b}_2$ em pé
+P\begin{pmatrix} 3 \\ -1 \end{pmatrix} = \begin{pmatrix} 3+1 \\ 3-2 \end{pmatrix} = \begin{pmatrix} 4 \\ 1 \end{pmatrix} | do endereço $(3, -1)$ para o vetor
+P^{-1} = \frac{1}{3}\begin{pmatrix} 2 & 1 \\ -1 & 1 \end{pmatrix} | $\det P = 2 + 1 = 3$; troque a diagonal e os sinais
+P^{-1}\begin{pmatrix} 4 \\ 1 \end{pmatrix} = \frac{1}{3}\begin{pmatrix} 8+1 \\ -4+1 \end{pmatrix} = \begin{pmatrix} 3 \\ -1 \end{pmatrix} | do vetor de volta para o endereço
+```
 
 > [!nao] Qual vai para qual?
 >
@@ -76,7 +96,25 @@ $$
 c_1 = \vec{v} \cdot \vec{b}_1 \qquad c_2 = \vec{v} \cdot \vec{b}_2
 $$
 
-**$\vec{b}_1 = (0,6;\; 0,8)$ e $\vec{b}_2 = (-0,8;\; 0,6)$, com $\vec{v} = (5, 5)$:** $c_1 = 7$ e $c_2 = -1$. Confira: $7(0,6;\; 0,8) - (-0,8;\; 0,6) = (5, 5)$ ✓. São as [bases ortonormais](/conceitos/bases-ortonormais).
+```conta
+Por que o produto escalar acha a coordenada
+\vec{v} = c_1\vec{b}_1 + c_2\vec{b}_2 | a receita, com medidas desconhecidas
+\vec{v} \cdot \vec{b}_1 = c_1\,\vec{b}_1 \cdot \vec{b}_1 + c_2\,\vec{b}_2 \cdot \vec{b}_1 | produto escalar dos dois lados com $\vec{b}_1$
+\vec{b}_1 \cdot \vec{b}_1 = 1 \quad \vec{b}_2 \cdot \vec{b}_1 = 0 | tamanho 1, e perpendiculares
+\vec{v} \cdot \vec{b}_1 = c_1 | o segundo termo sumiu: sobrou a coordenada
+```
+
+**$\vec{b}_1 = (0,6;\; 0,8)$ e $\vec{b}_2 = (-0,8;\; 0,6)$, com $\vec{v} = (5, 5)$:**
+
+```conta
+Duas contas, sem sistema
+c_1 = 5 \cdot 0,6 + 5 \cdot 0,8 = 3 + 4 = 7 | produto escalar com $\vec{b}_1$
+c_2 = 5 \cdot (-0,8) + 5 \cdot 0,6 = -4 + 3 = -1 | produto escalar com $\vec{b}_2$
+7 \cdot 0,6 - 1 \cdot (-0,8) = 4,2 + 0,8 = 5 | confira a primeira posição da mistura
+7 \cdot 0,8 - 1 \cdot 0,6 = 5,6 - 0,6 = 5 | confira a segunda
+```
+
+São as [bases ortonormais](/conceitos/bases-ortonormais).
 
 ## O que não depende da base
 
@@ -87,7 +125,15 @@ O endereço muda. Estas coisas, não:
 - ser LI ou LD;
 - a [dimensão](/conceitos/dimensao-de-um-espaco-vetorial).
 
-Já o **comprimento** calculado com $\sqrt{c_1^2 + c_2^2}$ só dá certo em base ortonormal.
+Já o **comprimento** calculado com $\sqrt{c_1^2 + c_2^2}$ só dá certo em base ortonormal:
+
+```conta
+O mesmo vetor, dois “comprimentos”
+\vec{v} = (1, 4): \; \sqrt{1^2 + 4^2} = \sqrt{17} | o comprimento de verdade, perto de 4,12
+[\vec{v}]_B = (2, 1): \; \sqrt{2^2 + 1^2} = \sqrt{5} | com a base torta do começo, perto de 2,24: **errado**
+\vec{v} = (5, 5): \; \sqrt{25 + 25} = \sqrt{50} | outro vetor, nos eixos comuns
+[\vec{v}]_B = (7, -1): \; \sqrt{49 + 1} = \sqrt{50} | na base ortonormal, o comprimento se mantém
+```
 
 > [!sim] Tudo vira lista de números
 >
@@ -103,16 +149,24 @@ O computador guarda uma cor como $(r, g, b)$. A televisão usa outra base: **cla
 
 > [!resposta] Ver a resposta
 >
-> $(2, 0) + (3, 3) = (5, 3)$.
+> Misture: $2\,(1, 0) + 3\,(1, 1)$.
+>
+> $(2, 0) + (3, 3) = $ **$(5, 3)$**.
 
 **2.** Coordenadas de $(4, 0)$ na base $(1, 1)$, $(1, -1)$.
 
 > [!resposta] Ver a resposta
 >
-> $(2, 2)$.
+> $a\,(1, 1) + b\,(1, -1) = (4, 0)$ dá $a + b = 4$ e $a - b = 0$.
+>
+> Da segunda, $a = b$. Na primeira, $2a = 4$.
+>
+> Coordenadas: **$(2, 2)$**.
 
 **3.** Coordenadas de $\vec{b}_2$ na própria base $B$.
 
 > [!resposta] Ver a resposta
 >
-> $(0, 1)$, sempre.
+> $\vec{b}_2 = 0\,\vec{b}_1 + 1\,\vec{b}_2$.
+>
+> Coordenadas: **$(0, 1)$**, em qualquer base.

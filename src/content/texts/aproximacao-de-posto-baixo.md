@@ -62,17 +62,44 @@ $A - A_1 = \begin{pmatrix} 1,5 & -1,5 \\ -0,5 & 0,5 \end{pmatrix}$
 
 $\sqrt{2,25 + 2,25 + 0,25 + 0,25} = \sqrt{5} = \sigma_2$ ✓
 
+A multiplicação do passo 2, aberta:
+
+```conta
+Da camada para a tabela
+\frac{3\sqrt{5}}{\sqrt{10} \cdot \sqrt{2}} = \frac{3\sqrt{5}}{\sqrt{20}} | junte os números soltos
+= \frac{3\sqrt{5}}{2\sqrt{5}} = 1,5 | $\sqrt{20} = \sqrt{4 \cdot 5} = 2\sqrt{5}$, e a raiz cancela
+\begin{pmatrix} 1 \\ 3 \end{pmatrix}\begin{pmatrix} 1 & 1 \end{pmatrix} = \begin{pmatrix} 1 & 1 \\ 3 & 3 \end{pmatrix} | coluna vezes linha: cada número da coluna multiplica a linha toda
+A_1 = 1,5\begin{pmatrix} 1 & 1 \\ 3 & 3 \end{pmatrix} = \begin{pmatrix} 1,5 & 1,5 \\ 4,5 & 4,5 \end{pmatrix} | multiplique casa por casa
+```
+
+Será mesmo a melhor? Compare com outro palpite de posto 1: guardar só a linha de baixo, $\begin{pmatrix} 0 & 0 \\ 4 & 5 \end{pmatrix}$. O erro é a linha perdida, $(3, 0)$, de tamanho **3**. O da SVD é $\sqrt{5} \approx$ **2,24**, menor.
+
+```conta
+Por que o erro é o que foi apagado
+A - A_k = \sigma_{k+1}\vec{u}_{k+1}\vec{v}_{k+1}^{\,T} + \dots + \sigma_n\vec{u}_n\vec{v}_n^{\,T} | tire de $A$ as $k$ camadas guardadas: sobram as outras
+\text{valores singulares do erro: }\allowbreak \sigma_{k+1}, \dots, \sigma_n | o que sobrou já está escrito em forma de SVD
+\lVert A - A_k\rVert^2 = \sigma_{k+1}^2 + \dots + \sigma_n^2 | a soma dos quadrados das casas é a soma dos $\sigma^2$
+\lVert A - A_1\rVert^2 = 5 | no exemplo, sobrou só $\sigma_2^2 = (\sqrt{5})^2$
+```
+
 ## Quanto se perde
 
 $$
 \text{fração guardada} = \frac{\sigma_1^2 + \dots + \sigma_k^2}{\sigma_1^2 + \dots + \sigma_n^2}
 $$
 
-No exemplo, $\frac{45}{50} = 90\%$ com uma camada só. Para escolher $k$, desenhe os $\sigma$ em ordem: costuma haver um **cotovelo**, onde param de cair depressa.
+```conta
+A fração guardada, no exemplo
+\sigma_1^2 = (3\sqrt{5})^2 = 9 \cdot 5 = 45 | o que fica
+\sigma_1^2 + \sigma_2^2 = 45 + 5 = 50 | o total
+\frac{45}{50} = 0,90 = 90\% | com uma camada só
+```
+
+Para escolher $k$, desenhe os $\sigma$ em ordem: costuma haver um **cotovelo**, onde param de cair depressa.
 
 ## Quanto se ganha
 
-Uma $m \times n$ guarda $mn$ números. Com $k$ camadas, são $k(m + n + 1)$.
+Uma $m \times n$ guarda $mn$ números. Cada camada precisa de uma coluna $\vec{u}$ ($m$ números), uma linha $\vec{v}$ ($n$ números) e um $\sigma$. Com $k$ camadas, são $k(m + n + 1)$. Para $k = 50$ em $1000 \times 1000$: $50 \cdot (1000 + 1000 + 1) = 50 \cdot 2001 = 100.050$.
 
 | $1000 \times 1000$ | Números |
 | --- | --- |
@@ -100,16 +127,28 @@ Uma $m \times n$ guarda $mn$ números. Com $k$ camadas, são $k(m + n + 1)$.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{125}{126} \approx 99,2\%$.
+> Guardado: $10^2 + 5^2 = 125$.
+>
+> Total: $125 + 1^2 = 126$.
+>
+> $\frac{125}{126} \approx$ **$99,2\%$**.
 
 **2.** Erro de $A_1$ nesse caso, na soma dos quadrados?
 
 > [!resposta] Ver a resposta
 >
-> $\sqrt{25 + 1} \approx 5,1$.
+> Com $k = 1$, foram apagados $5$ e $1$.
+>
+> $\sqrt{5^2 + 1^2} = \sqrt{26} \approx$ **$5,1$**.
 
 **3.** Melhor posto 1 de $\begin{pmatrix} 5 & 0 \\ 0 & 2 \end{pmatrix}$.
 
 > [!resposta] Ver a resposta
 >
-> $\begin{pmatrix} 5 & 0 \\ 0 & 0 \end{pmatrix}$.
+> A matriz já é diagonal: $\sigma_1 = 5$ e $\sigma_2 = 2$. Guarde o maior e apague o outro.
+>
+> $$
+> \begin{pmatrix} 5 & 0 \\ 0 & 0 \end{pmatrix}
+> $$
+>
+> O erro é $2$, o valor apagado.

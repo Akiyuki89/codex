@@ -61,6 +61,27 @@ de $78{,}1$ a $85{,}9$
 
 “a média está entre 78 e 86, com 95% de confiança”
 
+## De onde vem a fórmula
+
+A média da amostra é quase [normal](/conceitos/teorema-central-do-limite), com centro $\mu$ e desvio $\frac{\sigma}{\sqrt{n}}$. Comece por ela e isole o $\mu$.
+
+```conta
+Isolar a média verdadeira
+P\left(-1,96 \le \frac{\bar{x} - \mu}{\sigma/\sqrt{n}} \le 1,96\right) = 0,95 | o miolo da normal padrão tem 95%
+-1,96\frac{\sigma}{\sqrt{n}} \le \bar{x} - \mu \le 1,96\frac{\sigma}{\sqrt{n}} | multiplique tudo pelo erro padrão
+-\bar{x} - 1,96\frac{\sigma}{\sqrt{n}} \le -\mu \le -\bar{x} + 1,96\frac{\sigma}{\sqrt{n}} | tire $\bar{x}$ dos três lados
+\bar{x} + 1,96\frac{\sigma}{\sqrt{n}} \ge \mu \ge \bar{x} - 1,96\frac{\sigma}{\sqrt{n}} | vezes $-1$: os sinais de desigualdade viram
+\mu \ \text{ entre } \ \bar{x} \pm 1,96\frac{\sigma}{\sqrt{n}} | a faixa depende da amostra; o $\mu$ está parado
+```
+
+```conta
+De onde vem o $1,96$
+1 - 0,95 = 0,05 | o que fica de fora
+\frac{0,05}{2} = 0,025 | metade em cada ponta
+\Phi(z) = 1 - 0,025 = 0,975 | a área até o limite de cima
+z = 1,96 | na tabela da normal, lida ao contrário
+```
+
 ## A largura
 
 $$
@@ -95,9 +116,26 @@ $$
 
 **60 de 100 aprovaram:** $0{,}6 \pm 0{,}096$, de 50% a 70%.
 
+```conta
+A conta dos 60 de 100
+\hat{p} = \frac{60}{100} = 0,6 | a fração na amostra
+\sqrt{\frac{0,6 \cdot 0,4}{100}} = \sqrt{0,0024} \approx 0,049 | o erro padrão
+1,96 \cdot 0,049 \approx 0,096 | a margem
+0,6 \pm 0,096 \to 0,504 \text{ a } 0,696 | de 50,4% a 69,6%
+```
+
 > [!sim] A regra de três
 >
 > Zero problemas em $n$ tentativas não quer dizer risco zero. O limite superior de 95% é cerca de $\frac{3}{n}$. Nenhum defeito em 300 peças: a taxa pode ser de até 1%.
+
+```conta
+De onde vem o $\frac{3}{n}$
+(1 - p)^n = 0,05 | a maior taxa $p$ que ainda daria zero defeitos em 5% das vezes
+n\ln(1 - p) = \ln 0,05 \approx -3,0 | logaritmo dos dois lados
+\ln(1 - p) \approx -p | vale quando $p$ é pequeno
+-np \approx -3 \Rightarrow p \approx \frac{3}{n} | isole o $p$
+\frac{3}{300} = 0,01 | com 300 peças: 1%
+```
 
 ## Treine
 
@@ -105,13 +143,21 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> De 44,1 a 55,9.
+> Margem: $1{,}96 \cdot 3 = 5{,}88$.
+>
+> $50 - 5{,}88 = 44{,}12$ e $50 + 5{,}88 = 55{,}88$.
+>
+> **De 44,1 a 55,9.**
 
 **2.** Com 4 vezes mais dados, como fica a largura?
 
 > [!resposta] Ver a resposta
 >
-> Metade.
+> $$
+> 2z\frac{\sigma}{\sqrt{4n}} = \frac{1}{2} \cdot 2z\frac{\sigma}{\sqrt{n}}
+> $$
+>
+> **Metade**: a raiz de 4 é 2.
 
 **3.** O intervalo da diferença entre dois remédios vai de $-1$ a 5. O que se conclui?
 

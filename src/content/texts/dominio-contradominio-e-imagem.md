@@ -71,6 +71,14 @@ Domínio: $(-2, +\infty)$.
 
 $p(x) = \frac{\sqrt{x}}{x - 5}$ exige $x \ge 0$ **e** $x \neq 5$. Quando há várias exigências, vale a **interseção**: $[0, 5) \cup (5, +\infty)$.
 
+```conta
+As exigências, resolvidas
+\frac{5}{x - 3}: \; x - 3 \ne 0 \Rightarrow x \ne 3 | em 3, a conta seria $\frac{5}{0}$
+\sqrt{x - 4}: \; x - 4 \ge 0 \Rightarrow x \ge 4 | em 4 a raiz é $\sqrt{0} = 0$: pode
+\log(x + 2): \; x + 2 > 0 \Rightarrow x > -2 | em $-2$ seria $\log 0$: não pode
+\sqrt{10 - 2x}: \; 10 \ge 2x \Rightarrow x \le 5 | mais um: aqui o $x$ tem um limite em cima
+```
+
 > [!atencao] Na vida real há outras proibições
 >
 > Se $f(x)$ é o preço de $x$ camisetas, a fórmula aceita $x = -2,5$, mas a loja não. O problema também limita o domínio.
@@ -111,11 +119,25 @@ Pergunte até onde a expressão consegue ir.
 - $f(x) = x^2 + 3$: o menor valor do quadrado é 0. Imagem: $[3, +\infty)$.
 - $f(x) = 5 - \sqrt{x}$: a raiz só tira. Imagem: $(-\infty, 5]$.
 
+```conta
+Construir a imagem de $5 - \sqrt{x}$
+\sqrt{x} \ge 0 | comece do pedaço que você conhece
+-\sqrt{x} \le 0 | vezes $-1$: o sinal vira
+5 - \sqrt{x} \le 5 | some 5
+x = 0: \; 5 \qquad x = 9: \; 2 \qquad x = 100: \; -5 | chega em 5 e desce sem parar
+```
+
 Quando não dá para ver, faça o caminho contrário: chame a saída de $y$, isole o $x$ e veja para quais $y$ a conta funciona. Em $y = \frac{x + 1}{x - 2}$:
 
-$$
-y(x - 2) = x + 1 \;\Rightarrow\; x(y - 1) = 2y + 1 \;\Rightarrow\; x = \frac{2y + 1}{y - 1}
-$$
+```conta
+Isolar o $x$
+y(x - 2) = x + 1 | multiplique os dois lados por $x - 2$
+xy - 2y = x + 1 | abra o parêntese
+xy - x = 2y + 1 | quem tem $x$ para um lado, o resto para o outro
+x(y - 1) = 2y + 1 | $x$ em evidência
+x = \frac{2y + 1}{y - 1} | divida por $y - 1$: só dá se $y \ne 1$
+y = 3: \; x = \frac{7}{2} \Rightarrow \frac{3,5 + 1}{3,5 - 2} = \frac{4,5}{1,5} = 3 | teste: o 3 é mesmo atingido
+```
 
 Só o $y = 1$ quebra. A imagem é $\mathbb{R} - \{1\}$.
 
@@ -135,6 +157,13 @@ $$
 f(a) = f(b) \;\Rightarrow\; a = b
 $$
 
+```conta
+Testar duas funções
+2a + 1 = 2b + 1 \Rightarrow 2a = 2b \Rightarrow a = b | $f(x) = 2x + 1$: saídas iguais obrigam entradas iguais. **Injetora**
+a^2 = b^2 \Rightarrow a = b \text{ ou } a = -b | $f(x) = x^2$: sobra outra saída
+3^2 = (-3)^2 = 9 | 3 e $-3$ sentaram na mesma cadeira: **não** é injetora
+```
+
 No gráfico, o teste agora é com a régua **deitada**: se alguma reta horizontal toca a curva duas vezes, há saída repetida, e a função **não** é injetora.
 
 A bijetora é a que pode ser **desfeita**, assunto da [função inversa](/conceitos/funcao-inversa). E ela serve para comparar infinitos: se dá para casar os elementos de dois conjuntos um a um, eles têm o mesmo tamanho. Os naturais e os números pares casam por $n \mapsto 2n$. Há tantos pares quanto naturais, mesmo parecendo metade.
@@ -145,7 +174,11 @@ A bijetora é a que pode ser **desfeita**, assunto da [função inversa](/concei
 
 > [!resposta] Ver a resposta
 >
-> $6 - 2x \ge 0$, então $x \le 3$. Domínio: $(-\infty, 3]$.
+> A raiz pede $6 - 2x \ge 0$.
+>
+> Some $2x$: $6 \ge 2x$. Divida por 2: $3 \ge x$.
+>
+> Domínio: **$(-\infty, 3]$**. Em 3, a raiz é $\sqrt{0}$, que pode.
 
 **2.** Ache o domínio de $g(x) = \dfrac{1}{\sqrt{x - 1}}$.
 
@@ -157,4 +190,6 @@ A bijetora é a que pode ser **desfeita**, assunto da [função inversa](/concei
 
 > [!resposta] Ver a resposta
 >
-> Nenhuma das duas. $f(3) = f(-3)$, então repete saída. E nenhum $x$ dá $-1$, então sobra cadeira.
+> Injetora? $f(3) = 9$ e $f(-3) = 9$: repete saída. **Não.**
+>
+> Sobrejetora? $x^2 = -1$ não tem solução real: o $-1$ fica sem flecha, e sobra cadeira. **Não.**

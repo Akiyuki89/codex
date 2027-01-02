@@ -48,6 +48,15 @@ $\sqrt{0{,}75} \approx 0{,}866$
 
 é como perder 13,4% em **cada** ano
 
+```conta
+Com R\$ 1000, para ver
+1\,000 \cdot 1,5 = 1\,500 | depois do ano bom
+1\,500 \cdot 0,5 = 750 | depois do ano ruim
+G \cdot G = 1,5 \cdot 0,5 = 0,75 | procuro o fator que, repetido, dá o mesmo resultado
+G = \sqrt{0,75} \approx 0,866 | a média geométrica
+1\,000 \cdot 0,866 \cdot 0,866 \approx 750 | conferência
+```
+
 A aritmética diria “0% ao ano” e esconderia o prejuízo. Para juros, inflação e crescimento, use a geométrica **dos fatores**.
 
 Ela também é a média aritmética vista pelo logaritmo:
@@ -56,6 +65,15 @@ $$
 \ln G = \frac{\ln x_1 + \cdots + \ln x_n}{n}
 $$
 
+```conta
+Da raiz ao logaritmo
+\ln G = \ln\,(x_1x_2\cdots x_n)^{1/n} | raiz $n$-ésima é potência $\frac{1}{n}$
+= \frac{1}{n}\ln\,(x_1x_2\cdots x_n) | o expoente desce na frente
+= \frac{\ln x_1 + \cdots + \ln x_n}{n} | logaritmo de produto é soma
+\frac{\ln 2 + \ln 8}{2} = \frac{0,693 + 2,079}{2} = 1,386 | com 2 e 8
+e^{1,386} \approx 4 = \sqrt{16} | voltando: a média geométrica
+```
+
 ## Harmônica: o que é “por”
 
 Use quando os valores são **taxas** (km por hora, reais por litro) e o que está fixo é o de **cima** (os quilômetros).
@@ -63,6 +81,15 @@ Use quando os valores são **taxas** (km por hora, reais por litro) e o que est�
 $$
 \frac{2}{\frac{1}{60} + \frac{1}{30}} = \frac{2}{\frac{3}{60}} = 40
 $$
+
+```conta
+De onde vem a fórmula
+v = \frac{\text{distância total}}{\text{tempo total}} = \frac{2d}{t_1 + t_2} | ida e volta, $d$ em cada trecho
+t_1 = \frac{d}{60} \qquad t_2 = \frac{d}{30} | tempo é distância sobre velocidade
+v = \frac{2d}{\frac{d}{60} + \frac{d}{30}} = \frac{2}{\frac{1}{60} + \frac{1}{30}} | o $d$ cancela: não importa onde fica a praia
+\frac{1}{60} + \frac{1}{30} = \frac{1}{60} + \frac{2}{60} = \frac{3}{60} | some as frações
+v = 2 \cdot \frac{60}{3} = 40 | km/h
+```
 
 > [!atencao] Depende do que está fixo
 >
@@ -76,7 +103,30 @@ $$
 
 Para 2 e 8: $3{,}2 \le 4 \le 5$. Só há igualdade se todos os números forem iguais.
 
-**Prova para dois:** $(\sqrt{a} - \sqrt{b})^2 \ge 0$. Abra: $a + b \ge 2\sqrt{ab}$. Divida por 2.
+```conta
+As três, para 2 e 8
+\frac{2 + 8}{2} = 5 | aritmética
+\sqrt{2 \cdot 8} = \sqrt{16} = 4 | geométrica
+\frac{2}{\frac{1}{2} + \frac{1}{8}} = \frac{2}{\frac{5}{8}} = \frac{16}{5} = 3,2 | harmônica
+```
+
+**Prova para dois:**
+
+```conta
+Geométrica $\le$ aritmética
+(\sqrt{a} - \sqrt{b})^2 \ge 0 | um quadrado nunca é negativo
+a - 2\sqrt{ab} + b \ge 0 | abra o quadrado da diferença
+a + b \ge 2\sqrt{ab} | passe o termo do meio
+\frac{a + b}{2} \ge \sqrt{ab} | divida por 2. Igual só quando $a = b$
+```
+
+```conta
+Harmônica $\le$ geométrica
+H = \frac{2}{\frac{1}{a} + \frac{1}{b}} = \frac{2ab}{a + b} | some as frações de baixo e inverta
+a + b \ge 2\sqrt{ab} | o que acabamos de provar
+H \le \frac{2ab}{2\sqrt{ab}} | trocar o de baixo por algo menor aumenta a fração
+H \le \sqrt{ab} | $\frac{ab}{\sqrt{ab}} = \sqrt{ab}$
+```
 
 > [!sim] Por que a harmônica é desconfiada
 >
@@ -88,16 +138,30 @@ Para 2 e 8: $3{,}2 \le 4 \le 5$. Só há igualdade se todos os números forem ig
 
 > [!resposta] Ver a resposta
 >
-> 6.
+> $$
+> \sqrt{4 \cdot 9} = \sqrt{36} = 6
+> $$
 
 **2.** Preços subiram 10%, 20% e 30%. Aumento médio por ano?
 
 > [!resposta] Ver a resposta
 >
-> $\sqrt[3]{1{,}716} \approx 1{,}197$: 19,7%.
+> Multiplique os fatores: $1{,}1 \cdot 1{,}2 \cdot 1{,}3 = 1{,}716$.
+>
+> $$
+> \sqrt[3]{1{,}716} \approx 1{,}197
+> $$
+>
+> **19,7% ao ano**, um pouco menos que os 20% da aritmética.
 
 **3.** Subi o morro a 4 km/h e desci a 12. Velocidade média?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{2}{\frac14 + \frac{1}{12}} = 6$ km/h.
+> Mesma distância: harmônica.
+>
+> $\frac{1}{4} + \frac{1}{12} = \frac{3}{12} + \frac{1}{12} = \frac{1}{3}$.
+>
+> $$
+> \frac{2}{\frac{1}{3}} = 6 \text{ km/h}
+> $$

@@ -52,6 +52,14 @@ Com $R = \{(1, 2), (2, 3)\}$ em $\{1, 2, 3\}$:
 
 Só o que **falta**. Nada a mais.
 
+```conta
+Conferir o transitivo
+(1, 2) \text{ e } (2, 3) | há um caminho de dois passos, de 1 a 3
+(1, 3) \notin R | falta o atalho: acrescente
+\{(1, 2), (2, 3), (1, 3)\} | procure de novo caminhos de dois passos
+1 \to 2 \to 3:\; (1, 3) \text{ está} | nada mais falta: **fechado**
+```
+
 ## Calcular o transitivo
 
 $$
@@ -59,6 +67,17 @@ R^+ = R \cup R^2 \cup R^3 \cup \cdots
 $$
 
 Com $n$ elementos, pode parar em $R^n$: um caminho mais longo passaria duas vezes por alguém, e dava para cortar a volta.
+
+Na fila da figura, com $A, B, C, D$:
+
+```conta
+Somar os caminhos, por tamanho
+R^1 = \{AB, BC, CD\} | um passo: os pares do começo
+R^2 = \{AC, BD\} | dois passos: $A \to B \to C$ e $B \to C \to D$
+R^3 = \{AD\} | três passos: $A \to B \to C \to D$
+R^4 = \varnothing | não há caminho de quatro passos
+R^+ = \{AB, BC, CD, AC, BD, AD\} | a união: 3 + 2 + 1 = **6** pares
+```
 
 > [!atencao] Uma rodada não basta
 >
@@ -79,6 +98,15 @@ idem, usando o que já foi marcado
 ### 3. Até a última
 
 acabou, com uma passada por pessoa
+
+```conta
+Warshall na mesma fila
+\text{libere } A:\; \text{ninguém chega em } A | nada a marcar
+\text{libere } B:\; A \to B \to C | marque $AC$
+\text{libere } C:\; A \to C \to D,\; B \to C \to D | marque $AD$ e $BD$; o $AC$ acabou de ser marcado
+\text{libere } D:\; \text{ninguém sai de } D | nada a marcar
+AB, BC, CD, AC, AD, BD | quatro passadas, os mesmos seis pares
+```
 
 São $n$ passadas em uma tabela $n \times n$: $n^3$ contas.
 
@@ -105,7 +133,9 @@ São $n$ passadas em uma tabela $n \times n$: $n^3$ contas.
 
 > [!resposta] Ver a resposta
 >
-> Some $(1, 1)$ e $(2, 2)$: ir e voltar é um caminho.
+> $1 \to 2 \to 1$ pede $(1, 1)$. $2 \to 1 \to 2$ pede $(2, 2)$.
+>
+> Fecho: **$\{(1, 2), (2, 1), (1, 1), (2, 2)\}$**.
 
 **3.** O fecho de uma relação que já é transitiva?
 

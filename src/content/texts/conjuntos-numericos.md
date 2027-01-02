@@ -93,15 +93,34 @@ $$
 
 As duas linhas têm a mesma cauda infinita. Subtraia uma da outra:
 
-$$
-10x - x = 7 \quad\Rightarrow\quad 9x = 7 \quad\Rightarrow\quad x = \frac{7}{9}
-$$
+```conta
+Apagar a cauda
+10x - x = 7,777\ldots - 0,777\ldots | subtraia lado a lado
+9x = 7 | as caudas são iguais: somem inteiras
+x = \frac{7}{9} | divida por 9
+```
 
-Se a parte que se repete tem **dois** algarismos, multiplique por 100. Se tem três, por 1000.
+Se a parte que se repete tem **dois** algarismos, multiplique por 100. Se tem três, por 1000. E se há algarismos **antes** da repetição, são precisas duas multiplicações:
+
+```conta
+Com um intruso: $x = 0,1666\ldots$
+10x = 1,666\ldots | ande uma casa: agora só há repetição depois da vírgula
+100x = 16,666\ldots | ande mais uma: a mesma cauda
+100x - 10x = 16,666\ldots - 1,666\ldots = 15 | subtraia: a cauda some
+90x = 15 \Rightarrow x = \frac{15}{90} = \frac{1}{6} | divida por 90 e simplifique por 15
+```
 
 > [!atencao] O caso que parece erro
 >
 > Use o truque em $0,999\ldots$ e o resultado é $\frac{9}{9} = 1$. Está certo: $0,999\ldots$ e $1$ são **o mesmo número**, escrito de dois jeitos. Entre eles não cabe nenhum outro.
+
+```conta
+A conta do $0,999\ldots$
+x = 0,999\ldots | dê um nome
+10x = 9,999\ldots | uma casa para a frente
+10x - x = 9 \Rightarrow 9x = 9 | a cauda some
+x = 1 | confira por outro caminho: $3 \cdot 0,333\ldots = 3 \cdot \frac{1}{3} = 1$
+```
 
 ## Indo mais fundo: por que raiz de 2 não é fração
 
@@ -123,6 +142,16 @@ $(2k)^2 = 2q^2$ vira $q^2 = 2k^2$. Pelo mesmo motivo, $q$ também é par.
 
 Os dois são pares, e no começo garantimos que não eram. A única coisa que pode estar errada é a suposição. Logo, $\sqrt{2}$ **não é fração**.
 
+```conta
+As contas da prova, juntas
+\sqrt{2} = \frac{p}{q} | suponha: fração já simplificada
+2 = \frac{p^2}{q^2} \Rightarrow p^2 = 2q^2 | eleve ao quadrado e multiplique por $q^2$
+p = 2k | $p^2$ é par, e ímpar vezes ímpar é ímpar: logo $p$ é par
+4k^2 = 2q^2 | ponha $p = 2k$: $(2k)^2 = 4k^2$
+q^2 = 2k^2 | divida por 2: agora é $q$ que tem de ser par
+\erro{p \text{ e } q \text{ pares}} | contradiz “já simplificada”: a suposição caiu
+```
+
 ## Treine
 
 **1.** A que famílias pertence o número $-5$?
@@ -135,11 +164,13 @@ Os dois são pares, e no começo garantimos que não eram. A única coisa que po
 
 > [!resposta] Ver a resposta
 >
-> Repetem-se dois algarismos, então multiplique por 100.
+> Repetem-se dois algarismos, então multiplique por 100: $100x = 27,2727\ldots$
 >
 > $$
-> 100x - x = 27 \;\Rightarrow\; x = \frac{27}{99} = \frac{3}{11}
+> 100x - x = 27 \;\Rightarrow\; 99x = 27 \;\Rightarrow\; x = \frac{27}{99} = \frac{3}{11}
 > $$
+>
+> A última conta divide em cima e embaixo por 9.
 
 **3.** $\sqrt{9}$ é irracional?
 

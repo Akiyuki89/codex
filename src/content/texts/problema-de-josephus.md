@@ -59,7 +59,20 @@ $$
 J(2k + 1) = 2J(k) + 1
 $$
 
-Base: $J(1) = 1$. Para 10: $J(10) = 2J(5) - 1$, $J(5) = 2J(2) + 1$, $J(2) = 2J(1) - 1 = 1$. Voltando: $J(5) = 3$, $J(10) = 5$.
+```conta
+Com 10 pessoas: desça
+J(10) = 2J(5) - 1 | 10 é par, $k = 5$
+J(5) = 2J(2) + 1 | 5 é ímpar, $5 = 2 \cdot 2 + 1$
+J(2) = 2J(1) - 1 | 2 é par, $k = 1$
+J(1) = 1 | a **base**: quem está sozinho fica
+```
+
+```conta
+E volte
+J(2) = 2 \cdot 1 - 1 = 1 | troque $J(1)$ por 1
+J(5) = 2 \cdot 1 + 1 = 3 | troque $J(2)$ por 1
+J(10) = 2 \cdot 3 - 1 = 5 | troque $J(5)$ por 3: sobra o **5**, como na figura
+```
 
 ## O padrão
 
@@ -68,6 +81,27 @@ Base: $J(1) = 1$. Para 10: $J(10) = 2J(5) - 1$, $J(5) = 2J(2) + 1$, $J(2) = 2J(1
 | $J$ | 1 | 1 | 3 | 1 | 3 | 5 | 7 | 1 | 3 | 5 |
 
 Em toda **potência de 2**, volta para 1. Depois sobe de 2 em 2. Daí a fórmula: $10 = 8 + 2$, então $J = 2 \cdot 2 + 1 = 5$.
+
+Agora a prova da fórmula, por indução. Escreva $n = 2^m + L$ e suponha que ela vale para a roda com metade do tamanho.
+
+```conta
+Se $n$ é par
+L = 2\ell | com $n$ e $2^m$ pares, $L$ também é par
+k = \frac{n}{2} = 2^{m-1} + \ell | a metade da roda
+J(k) = 2\ell + 1 | **hipótese**, na roda menor
+J(n) = 2(2\ell + 1) - 1 | a regra do par
+J(n) = 4\ell + 1 = 2L + 1 | pois $4\ell = 2L$
+```
+
+```conta
+Se $n$ é ímpar
+L = 2\ell + 1 | agora $L$ é ímpar
+k = \frac{n-1}{2} = 2^{m-1} + \ell | quantos sobram depois da volta
+J(n) = 2(2\ell + 1) + 1 | a regra do ímpar, com a mesma hipótese
+J(n) = 2L + 1 | $2\ell + 1$ é o próprio $L$ $\blacksquare$
+```
+
+A base é $n = 1 = 2^0 + 0$: $J(1) = 2 \cdot 0 + 1 = 1$.
 
 ## Por que a potência de 2 é especial
 
@@ -93,16 +127,22 @@ Com 10, elimine 2 pessoas (o 2 e o 4). Restam 8, e a vez é do **5**. A partir d
 
 > [!resposta] Ver a resposta
 >
-> **1**
+> $16 = 2^4 + 0$, então $L = 0$.
+>
+> $J = 2 \cdot 0 + 1 =$ **1**
 
 **2.** Com 41 pessoas?
 
 > [!resposta] Ver a resposta
 >
-> $41 = 32 + 9$: $2 \cdot 9 + 1 = 19$
+> A maior potência de 2 que cabe é 32.
+>
+> $41 = 32 + 9$: $2 \cdot 9 + 1 =$ **19**
 
 **3.** Com 100 pessoas?
 
 > [!resposta] Ver a resposta
 >
-> $100 = 64 + 36$: **73**
+> A maior potência de 2 que cabe é 64.
+>
+> $100 = 64 + 36$: $2 \cdot 36 + 1 =$ **73**

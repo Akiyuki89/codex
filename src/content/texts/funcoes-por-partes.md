@@ -39,9 +39,13 @@ $$
 
 Quanto custam 5 horas? O 5 está na terceira faixa:
 
-$$
-p(5) = 18 + 5 \cdot (5 - 3) = 28
-$$
+```conta
+Três preços, três linhas
+p(0,5) = 10 | $0 < 0,5 \le 1$: primeira linha
+p(2) = 18 | $1 < 2 \le 3$: segunda linha
+5 > 3 | o 5 está na terceira
+p(5) = 18 + 5 \cdot (5 - 3) = 18 + 10 = 28 | 2 horas extras, a 5 reais cada
+```
 
 > [!nao] Usar todas as linhas
 >
@@ -70,7 +74,13 @@ $$
 f(x) = \begin{cases} 2x + 1, & x \le 2 \\ mx - 3, & x > 2 \end{cases}
 $$
 
-As duas precisam empatar em $x = 2$: $5 = 2m - 3$, então $m = 4$.
+```conta
+Empatar na divisa
+2 \cdot 2 + 1 = 5 | a primeira regra, em $x = 2$
+m \cdot 2 - 3 = 2m - 3 | a segunda, no mesmo lugar
+5 = 2m - 3 | para emendar, têm de ser iguais
+2m = 8 \Rightarrow m = 4 | some 3 e divida por 2
+```
 
 ## O imposto por faixas
 
@@ -95,6 +105,14 @@ Em forma de função:
 | até 2.000 | $0$ |
 | de 2.000 a 4.000 | $0,10(x - 2000)$ |
 | acima de 4.000 | $200 + 0,20(x - 4000)$ |
+
+```conta
+De onde vem o 200, e a prova da emenda
+0,10 \cdot (4000 - 2000) = 200 | a faixa do meio, cheia: é o que já foi pago ao chegar em 4.000
+x = 2000: \; 0 \ \text{ e }\ 0,10 \cdot 0 = 0 | as duas regras empatam
+x = 4000: \; 0,10 \cdot 2000 = 200 \ \text{ e }\ 200 + 0,20 \cdot 0 = 200 | empatam também
+i(4001) = 200 + 0,20 \cdot 1 = 200,20 | um real a mais de renda: vinte centavos de imposto
+```
 
 Ela **emenda** em todas as divisas. Por isso, subir de faixa nunca faz ninguém receber menos no fim do mês.
 
@@ -130,6 +148,14 @@ $$
 f(x) = \begin{cases} -2x - 1, & x < -2 \\ 3, & -2 \le x \le 1 \\ 2x + 1, & x > 1 \end{cases}
 $$
 
+```conta
+Abrir em cada faixa
+x < -2: \; (-x + 1) + (-x - 2) = -2x - 1 | os dois de dentro são negativos: troque os dois sinais
+-2 \le x \le 1: \; (-x + 1) + (x + 2) = 3 | só o primeiro é negativo; o $x$ se cancela
+x > 1: \; (x - 1) + (x + 2) = 2x + 1 | nenhum é negativo: tire as barras
+x = -3: \; 4 + 1 = 5 \quad -2(-3) - 1 = 5 | prova em uma das faixas
+```
+
 O trecho do meio é **constante**. Faz sentido: $f(x)$ é a soma das distâncias até o 1 e até o $-2$. Entre os dois, andar para um lado aproxima de um e afasta do outro na mesma medida. O menor valor possível é 3, a distância entre eles.
 
 ## Treine
@@ -138,7 +164,11 @@ O trecho do meio é **constante**. Faz sentido: $f(x)$ é a soma das distâncias
 
 > [!resposta] Ver a resposta
 >
-> $f(-3) = 9$, $f(0) = 1$ e $f(2) = 7$.
+> $-3 < 0$: primeira linha, $f(-3) = (-3)^2$ = **9**.
+>
+> $0 \ge 0$: segunda linha, $f(0) = 3 \cdot 0 + 1$ = **1**.
+>
+> $2 \ge 0$: segunda linha, $f(2) = 3 \cdot 2 + 1$ = **7**.
 
 **2.** Essa função emenda em $x = 0$?
 
@@ -150,4 +180,8 @@ O trecho do meio é **constante**. Faz sentido: $f(x)$ é a soma das distâncias
 
 > [!resposta] Ver a resposta
 >
-> $f(x) = 15$ para $0 < x \le 2$, e $f(x) = 15 + 4(x - 2)$ para $x > 2$. Com 5 kg: $15 + 12 = 27$ reais.
+> Até 2 kg: $f(x) = 15$.
+>
+> Acima de 2 kg, passam $x - 2$ quilos: $f(x) = 15 + 4(x - 2)$.
+>
+> Com 5 kg: $15 + 4 \cdot 3 = 15 + 12$ = **27 reais**.

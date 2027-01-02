@@ -28,6 +28,15 @@ ponto ambar: b*8+(1-a-b)*3 (1-a-b)*6 | P
 
 O triângulo verde, **oposto** a $A$, tem área igual a $\alpha$ vezes a do todo.
 
+```conta
+Por que o peso é uma fração da área
+f(P) = \text{altura de } P \text{ sobre a reta } BC | uma função de primeiro grau em $x$ e $y$
+f(P) = \alpha f(A) + \beta f(B) + \gamma f(C) | com soma 1, a altura da média é a média das alturas
+f(B) = 0 \qquad f(C) = 0 | eles estão na reta
+f(P) = \alpha\,f(A) | sobra só o $A$
+\frac{\text{área } PBC}{\text{área } ABC} = \frac{f(P)}{f(A)} = \alpha | a base é a mesma: a área segue a altura
+```
+
 ## Pontos famosos
 
 | Ponto | $(\alpha, \beta, \gamma)$ |
@@ -61,11 +70,28 @@ $\alpha = 1 - \frac{1}{3} - \frac{3}{8} = \frac{7}{24}$
 
 $x = 8 \cdot \frac{3}{8} + 3 \cdot \frac{1}{3} = 4$ ✓
 
+Dá para chegar aos mesmos pesos por um sistema, sem área nenhuma:
+
+```conta
+Pela definição
+8\beta + 3\gamma = 4 | o $x$: $0 \cdot \alpha + 8\beta + 3\gamma$
+6\gamma = 2 \;\Rightarrow\; \gamma = \frac{1}{3} | o $y$: só o $C$ tem altura
+8\beta = 4 - 1 = 3 \;\Rightarrow\; \beta = \frac{3}{8} | volte na primeira
+\alpha = 1 - \frac{9}{24} - \frac{8}{24} = \frac{7}{24} | a soma é 1: **os mesmos**
+```
+
 ## Dentro ou fora
 
 - Os três positivos: **dentro**.
 - Algum zero: na borda.
 - Algum negativo: **fora**, do lado oposto àquele canto.
+
+```conta
+Testar $(6, 5)$ no mesmo triângulo
+6\gamma = 5 \;\Rightarrow\; \gamma = \frac{5}{6} | do $y$
+8\beta + \frac{5}{2} = 6 \;\Rightarrow\; \beta = \frac{7}{16} | do $x$
+\alpha = 1 - \frac{7}{16} - \frac{5}{6} = -\frac{13}{48} | negativo: **fora**, além do lado $BC$
+```
 
 É o teste que decide se o clique acertou o triângulo, ou se o [raio](/conceitos/intersecao-de-raio-com-objetos) acertou o monstro do jogo.
 
@@ -80,6 +106,14 @@ Canto $A$ vermelho, $B$ verde, $C$ azul. A cor em $P$ é a mistura com os mesmos
 $$
 \text{cor}(P) = \alpha\,\text{cor}_A + \beta\,\text{cor}_B + \gamma\,\text{cor}_C
 $$
+
+```conta
+A cor no ponto $P(4, 2)$
+\alpha \approx 0,29 \quad \beta \approx 0,38 \quad \gamma \approx 0,33 | os pesos calculados acima
+\text{vermelho} = 0,29 \cdot 255 \approx 74 | 255 é o máximo de cada cor na tela
+\text{verde} = 0,375 \cdot 255 \approx 96 | o peso de $B$, sem arredondar
+\text{azul} = 0,333 \cdot 255 \approx 85 | um cinza um pouco esverdeado
+```
 
 Vale para altura, luz, posição na textura, temperatura. Tudo o que você vê em um jogo 3D são triângulos, e cada pixel tem três pesos calculados, bilhões de vezes por segundo.
 
@@ -101,16 +135,24 @@ O químico que mistura areia, argila e silte marca a receita em um triângulo: c
 
 > [!resposta] Ver a resposta
 >
+> O peso de $A$ é zero: está na reta $BC$.
+>
+> $P = 0,25B + 0,75C$: três quartos do caminho de $B$ a $C$.
+>
 > Na aresta $BC$, mais perto de $C$.
 
 **2.** $\alpha = 0,5$ e $\beta = 0,7$. Dentro?
 
 > [!resposta] Ver a resposta
 >
-> $\gamma = -0,2$: **fora**.
+> $\gamma = 1 - 0,5 - 0,7 = -0,2$.
+>
+> Um peso negativo: **fora**, além do lado $AB$.
 
 **3.** Alturas 10, 20 e 30 nos cantos. No baricentro?
 
 > [!resposta] Ver a resposta
 >
-> $20$.
+> Os três pesos são $\frac{1}{3}$.
+>
+> $\frac{10 + 20 + 30}{3} = \frac{60}{3} = 20$.

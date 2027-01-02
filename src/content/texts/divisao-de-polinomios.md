@@ -44,21 +44,30 @@ O resto tem grau **menor** que o do divisor, ou é zero. Compare com $17 = 5 \cd
 
 Repita três ordens: **divida** os primeiros termos, **multiplique** pelo divisor e **subtraia**.
 
-### 1. Primeira volta
+```conta
+Primeira volta
+2x^3 \div x = \verde{2x^2} | divida os primeiros termos
+\verde{2x^2}(x + 3) = 2x^3 + 6x^2 | multiplique pelo divisor inteiro
+(2x^3 + 3x^2) - (2x^3 + 6x^2) = -3x^2 | subtraia: o $x^3$ some
+-3x^2 - 8x + 5 | desça o resto: é o que falta dividir
+```
 
-$2x^3 \div x = 2x^2$. Vezes o divisor: $2x^3 + 6x^2$. Subtraindo, sobra $-3x^2 - 8x + 5$.
+```conta
+Segunda volta
+-3x^2 \div x = \verde{-3x} | divida
+\verde{-3x}(x + 3) = -3x^2 - 9x | multiplique
+(-3x^2 - 8x) - (-3x^2 - 9x) = x | subtraia: menos com menos, $-8x + 9x$
+x + 5 | o que falta
+```
 
-### 2. Segunda volta
-
-$-3x^2 \div x = -3x$. Vezes o divisor: $-3x^2 - 9x$. Subtraindo, sobra $x + 5$.
-
-### 3. Terceira volta
-
-$x \div x = 1$. Vezes o divisor: $x + 3$. Subtraindo, sobra $2$.
-
-### 4. Pare
-
-$2$ tem grau 0, menor que 1. Quociente $2x^2 - 3x + 1$ e resto $2$.
+```conta
+Terceira volta
+x \div x = \verde{1} | divida
+\verde{1}(x + 3) = x + 3 | multiplique
+(x + 5) - (x + 3) = \ambar{2} | subtraia
+\ambar{2} \text{ tem grau } 0 | menor que o grau do divisor, 1: pare
+q = \verde{2x^2 - 3x + 1} \qquad r = \ambar{2} | junte os pedaços verdes: é o quociente
+```
 
 $$
 2x^3 + 3x^2 - 8x + 5 = (x + 3)(2x^2 - 3x + 1) + 2
@@ -84,6 +93,15 @@ Quando o divisor é $x - r$, dá para trabalhar só com os coeficientes. A mesma
 
 O último número é o **resto**. Os outros são o quociente, um grau abaixo: $2x^2 - 3x + 1$.
 
+```conta
+Por que o atalho funciona
+ax^3 + bx^2 + cx + d = (x - r)(Ax^2 + Bx + C) + R | o que se procura
+= Ax^3 + (B - rA)x^2 + (C - rB)x + (R - rC) | distribua e junte por potência
+a = A | os coeficientes de $x^3$ são iguais: **desça** o primeiro
+b = B - rA \Rightarrow B = b + rA | multiplique o anterior por $r$ e **some** com $b$
+C = c + rB \qquad R = d + rC | a mesma ordem, coluna por coluna
+```
+
 ## O teorema do resto
 
 Troque $x$ por $r$ em $p(x) = (x - r) \cdot q(x) + \text{resto}$. O parêntese zera, e sobra:
@@ -92,7 +110,15 @@ $$
 p(r) = \text{resto}
 $$
 
-Para saber o resto, **não precisa dividir**. No exemplo, $p(-3) = -54 + 27 + 24 + 5 = 2$. Bateu.
+Para saber o resto, **não precisa dividir**. No exemplo:
+
+```conta
+O resto por $x + 3$, sem dividir
+r = -3 | $x + 3 = x - (-3)$
+p(-3) = 2(-3)^3 + 3(-3)^2 - 8(-3) + 5 | troque $x$ por $-3$
+= 2(-27) + 3 \cdot 9 + 24 + 5 | potências primeiro
+= -54 + 27 + 24 + 5 = 2 | o mesmo resto de antes
+```
 
 E, se o resto é zero, a divisão é exata. É o **teorema do fator**:
 
@@ -102,15 +128,21 @@ $$
 
 ## Para que serve
 
-**Fatorar.** Em $x^3 - 7x + 6$, o 1 é raiz: $1 - 7 + 6 = 0$. Briot-Ruffini com coeficientes $1, 0, -7, 6$ dá quociente $x^2 + x - 6 = (x + 3)(x - 2)$. Pronto:
+**Fatorar.** Em $x^3 - 7x + 6$, o 1 é raiz: $1 - 7 + 6 = 0$.
 
-$$
-x^3 - 7x + 6 = (x - 1)(x + 3)(x - 2)
-$$
+```conta
+Briot-Ruffini com $r = 1$ e coeficientes $1, 0, -7, 6$
+1 | desça o primeiro
+0 + 1 \cdot 1 = 1 | o $x^2$ que falta entra com zero
+-7 + 1 \cdot 1 = -6 | multiplique por 1 e some
+6 + 1 \cdot (-6) = 0 | resto zero, como se esperava
+x^2 + x - 6 = (x + 3)(x - 2) | quociente: dois números com produto $-6$ e soma 1
+x^3 - 7x + 6 = (x - 1)(x + 3)(x - 2) | pronto: as raízes são 1, $-3$ e 2
+```
 
 **Achar assíntotas.** O quociente mostra que reta uma [função racional](/conceitos/funcoes-racionais) persegue.
 
-**Tirar um 0 sobre 0.** Em $\frac{x^3 - 8}{x - 2}$, com $x$ perto de 2, os dois zeram. Dividindo, vira $x^2 + 2x + 4$, que em 2 vale 12. É a manobra mais usada nos [limites](/conceitos/a-ideia-de-limite).
+**Tirar um 0 sobre 0.** Em $\frac{x^3 - 8}{x - 2}$, com $x$ perto de 2, os dois zeram. Dividindo, vira $x^2 + 2x + 4$, que em 2 vale $4 + 4 + 4 = 12$. É a manobra mais usada nos [limites](/conceitos/a-ideia-de-limite).
 
 ## Indo mais fundo: frações parciais
 
@@ -120,20 +152,18 @@ $$
 \frac{5x - 1}{(x - 1)(x + 1)} = \frac{A}{x - 1} + \frac{B}{x + 1}
 $$
 
-Multiplique tudo por $(x - 1)(x + 1)$:
+Multiplique tudo por $(x - 1)(x + 1)$. A igualdade vale para todo $x$, então escolha os que **zeram** um lado:
 
-$$
-5x - 1 = A(x + 1) + B(x - 1)
-$$
-
-Vale para todo $x$, então escolha os que **zeram** um lado:
-
-- $x = 1$: $4 = 2A$, então $A = 2$.
-- $x = -1$: $-6 = -2B$, então $B = 3$.
-
-$$
-\frac{5x - 1}{x^2 - 1} = \frac{2}{x - 1} + \frac{3}{x + 1}
-$$
+```conta
+Achar $A$ e $B$
+5x - 1 = A(x + 1) + B(x - 1) | cada fração cortou o seu denominador
+x = 1: \; 5 - 1 = A \cdot 2 + B \cdot 0 | o $B$ some
+4 = 2A \Rightarrow A = 2 | divida por 2
+x = -1: \; -5 - 1 = A \cdot 0 + B \cdot (-2) | agora some o $A$
+-6 = -2B \Rightarrow B = 3 | divida por $-2$
+\frac{5x - 1}{x^2 - 1} = \frac{2}{x - 1} + \frac{3}{x + 1} | desmontada
+x = 2: \; \frac{9}{3} = 3 \qquad 2 + 1 = 3 | prova com um número
+```
 
 > [!atencao] Antes, confira os graus
 >
@@ -145,16 +175,28 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $p(2) = 32 - 6 + 4 = 30$.
+> O resto por $x - 2$ é $p(2)$.
+>
+> $2^5 - 3 \cdot 2 + 4 = 32 - 6 + 4$.
+>
+> **30**.
 
 **2.** Divida $x^3 - 1$ por $x - 1$.
 
 > [!resposta] Ver a resposta
 >
-> Coeficientes $1, 0, 0, -1$ com $r = 1$: $1, 1, 1$ e resto 0. Quociente $x^2 + x + 1$.
+> Coeficientes $1, 0, 0, -1$, com $r = 1$.
+>
+> Desça o 1. Depois $0 + 1 = 1$, $0 + 1 = 1$ e $-1 + 1 = 0$: resto 0.
+>
+> Quociente **$x^2 + x + 1$**. Prova em $x = 2$: $7 = 1 \cdot 7$.
 
 **3.** Para que $k$ o polinômio $x^2 + kx - 10$ é divisível por $x + 2$?
 
 > [!resposta] Ver a resposta
 >
-> $p(-2) = 4 - 2k - 10 = 0$, então $k = -3$.
+> Divisível é resto zero: $p(-2) = 0$.
+>
+> $(-2)^2 + k(-2) - 10 = 4 - 2k - 10 = -6 - 2k = 0$.
+>
+> $-2k = 6$, então **$k = -3$**. Prova: $x^2 - 3x - 10 = (x + 2)(x - 5)$.

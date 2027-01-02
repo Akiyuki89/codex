@@ -50,6 +50,15 @@ $P(Z < 1{,}65 - 3) = P(Z < -1{,}35) \approx 8{,}9\%$
 
 tipo I: 1%. Tipo II: $P(Z < -0{,}67) \approx 25\%$
 
+```conta
+De onde vem o $1,65 - 3$
+X = 3 + Z | com efeito, a estatística é uma normal empurrada para o 3
+P(X < 1,65) = P(3 + Z < 1,65) | tipo II: ficar abaixo do limite, mesmo com efeito
+= P(Z < 1,65 - 3) = P(Z < -1,35) | passe o 3 para o outro lado
+\Phi(-1,35) \approx 0,089 | na tabela: 8,9%
+1 - 0,089 = 0,911 | o poder: 91%
+```
+
 ## Qual é o pior?
 
 Depende do que custa.
@@ -75,22 +84,36 @@ Se o tipo I é o pior, baixe o $\alpha$ para 1%. Se o pior é o tipo II, aceite 
 >
 > Mais dados afinam as duas curvas, e elas se separam. Medir melhor (menos ruído) faz o mesmo efeito. Mexer no limite só escolhe **quem** vai errar.
 
+```conta
+Os dois erros caem com 4 vezes mais dados
+3 \cdot \sqrt{4} = 6 | o centro da curva com efeito vai de 3 para 6 erros padrão
+\text{limite} = 3 | o meio do caminho
+P(Z > 3) \approx 0,0013 | tipo I: 0,13%
+P(Z < 3 - 6) = P(Z < -3) \approx 0,0013 | tipo II: 0,13%, também
+```
+
 ## Treine
 
 **1.** Um teste de gravidez dá positivo em um homem. Que erro?
 
 > [!resposta] Ver a resposta
 >
-> Tipo I.
+> $H_0$ é “não há gravidez”, e é verdadeira. O teste a rejeitou.
+>
+> **Tipo I**, alarme falso.
 
 **2.** $\alpha = 5\%$, 200 testes de efeitos que não existem. Quantos alarmes falsos se esperam?
 
 > [!resposta] Ver a resposta
 >
-> 10.
+> $$
+> 200 \cdot 0{,}05 = 10
+> $$
 
 **3.** O detector de fumaça não tocou no incêndio. Que erro?
 
 > [!resposta] Ver a resposta
 >
-> Tipo II.
+> $H_0$ é “não há fogo”, e é falsa. O alarme não a rejeitou.
+>
+> **Tipo II**: deixou passar.

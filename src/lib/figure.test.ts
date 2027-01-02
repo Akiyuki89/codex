@@ -48,6 +48,8 @@ function scopesOf({ controls }: Figure): Scope[] {
 
 it("divide a fórmula só fora das chaves", () => {
   expect(splitFormula("a = b \\quad\\Rightarrow\\quad \\frac{a \\to b}{2}")).toEqual(["a = b", "\\Rightarrow \\frac{a \\to b}{2}"]);
+  expect(splitFormula("a = 1\\ \\quad b = 2")).toEqual(["a = 1", "b = 2"]);
+  expect(splitFormula("A = \\begin{pmatrix} 1 & 2 \\end{pmatrix}, \\quad x = 3")).toEqual(["A = \\begin{pmatrix} 1 & 2 \\end{pmatrix},", "x = 3"]);
   expect(splitFormula("\\begin{aligned} a \\\\ \\Rightarrow b \\end{aligned}")).toHaveLength(1);
 });
 

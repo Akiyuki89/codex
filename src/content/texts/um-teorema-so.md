@@ -71,6 +71,28 @@ Do lado esquerdo, sempre uma **derivada**: $f'$, gradiente, rotacional, divergen
 
 Divida o interior em pedacinhos. Cada pedacinho tem a sua borda. Onde dois se encostam, a borda comum é contada **duas vezes, em sentidos opostos**, e se cancela. Só sobra a borda do todo.
 
+No caso mais simples, um intervalo cortado em três, dá para ver o cancelamento inteiro:
+
+```conta
+Uma soma que se desmonta
+[f(1) - f(0)] + [f(2) - f(1)] + [f(3) - f(2)] | a mudança em cada pedaço: direita menos esquerda
+= -f(0) + \verde{f(1) - f(1)} + \lilas{f(2) - f(2)} + f(3) | cada ponto do meio aparece com mais e com menos
+= f(3) - f(0) | só as pontas sobrevivem
+```
+
+Com $f(x) = x^2$: $1 + 3 + 5 = 9$, e $f(3) - f(0) = 9$. Em Green, o papel dos pontos do meio é das **linhas** do meio. Em Gauss, das **paredes**.
+
+## O mesmo campo nas três dimensões
+
+Veja a frase funcionando com contas curtas:
+
+```conta
+Interior de um lado, borda do outro
+\int_0^2 2x\, dx = 4 \quad \text{e} \quad 2^2 - 0^2 = 4 | intervalo: derivada de $x^2$ e as duas pontas
+\iint_D 2\, dA = 2\pi \quad \text{e} \quad \oint -y\, dx + x\, dy = 2\pi | disco de raio 1: rotacional 2 e a volta na borda
+\iiint_E 3\, dV = 4\pi \quad \text{e} \quad \iint_S (x, y, z) \cdot \vec{n}\, dS = 4\pi | bola de raio 1: divergente 3 e a casca de área $4\pi$
+```
+
 ## Qual usar?
 
 ### 1. O que o enunciado pede?
@@ -96,6 +118,14 @@ Gauss
 > [!sim] O teste de dez segundos
 >
 > Antes de qualquer conta, calcule o rotacional ou o divergente. Se der **zero** ou constante, o problema acabou.
+
+```conta
+O roteiro em um problema: fluxo de $(x + e^{yz},\; 2y,\; z)$ para fora de uma bola de raio 3
+\text{fluxo, casca fechada} \Rightarrow \text{Gauss} | o passo 4 do roteiro
+\nabla \cdot \vec{F} = 1 + 2 + 1 = 4 | $e^{yz}$ não tem $x$ e some
+\iiint 4\, dV = 4 \cdot \frac{4}{3}\pi \cdot 27 | constante vezes o volume
+= 4 \cdot 36\pi = 144\pi | direto na casca, seria uma página de conta
+```
 
 ## A borda da borda
 
@@ -131,16 +161,22 @@ E não é só estética. As quatro **equações de Maxwell**, que descrevem toda
 
 > [!resposta] Ver a resposta
 >
-> Gauss.
+> É fluxo, e a lata com fundo e tampa é uma superfície fechada: **Gauss**.
+>
+> Uma integral tripla do divergente no lugar de três superfícies: lateral, fundo e tampa.
 
 **2.** E para a circulação em um triângulo no plano?
 
 > [!resposta] Ver a resposta
 >
-> Green.
+> É uma volta fechada, e no plano: **Green**.
+>
+> Uma integral dupla no lugar de três segmentos.
 
 **3.** Qual é a borda de um cilindro sem tampas?
 
 > [!resposta] Ver a resposta
 >
-> Dois círculos.
+> Em cima ele termina em um círculo, e embaixo, em outro: **dois círculos**.
+>
+> Pela regra da mão direita, eles são percorridos em sentidos opostos.

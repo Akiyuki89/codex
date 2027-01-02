@@ -69,6 +69,14 @@ $$
 
 Por isso o “e” dos predicados é a interseção, e o “ou” é a união.
 
+```conta
+O “e” e o “ou”, com $x$ de 1 a 8
+P(x): x > 3 \;\to\; \{4, 5, 6, 7, 8\} | quem torna o primeiro predicado V
+Q(x): x \text{ é par} \;\to\; \{2, 4, 6, 8\} | quem torna o segundo V
+P(x) \land Q(x) \;\to\; \{4, 6, 8\} | os que estão nas **duas** listas
+P(x) \lor Q(x) \;\to\; \{2, 4, 5, 6, 7, 8\} | os que estão em pelo menos uma
+```
+
 > [!sim] Você usa isso todo dia
 >
 > O filtro da loja, “preço menor que 100 **e** cor azul”, é um predicado. O site preenche o buraco com cada produto e mostra os que dão V.
@@ -79,13 +87,17 @@ Por isso o “e” dos predicados é a interseção, e o “ou” é a união.
 
 > [!resposta] Ver a resposta
 >
-> $P(4)$: **V**. $P(5)$: **F**.
+> $12 \div 4 = 3$, exato: $P(4)$ é **V**.
+>
+> $12 \div 5$ deixa resto 2: $P(5)$ é **F**.
 
 **2.** Que conjunto $P(x)$ forma, com $x$ inteiro positivo?
 
 > [!resposta] Ver a resposta
 >
-> $\{1, 2, 3, 4, 6, 12\}$
+> Teste de 1 em 1, e pegue os pares: $1 \cdot 12$, $2 \cdot 6$, $3 \cdot 4$.
+>
+> Do 4 em diante, eles se repetem. Conjunto: **$\{1, 2, 3, 4, 6, 12\}$**.
 
 **3.** “$x < x + 1$” é predicado ou proposição?
 

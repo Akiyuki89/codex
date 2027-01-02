@@ -86,9 +86,26 @@ $\frac{-3}{1{,}03} \approx -2{,}90$
 
 $2{,}57$: rejeita. A pressão caiu
 
+```conta
+O desvio das diferenças, aberto
+-5 - 2 - 4 + 1 - 6 - 2 = -18 | a soma
+-2, \ 1, \ -1, \ 4, \ -3, \ 1 | cada diferença menos a média, que é $-3$
+4 + 1 + 1 + 16 + 9 + 1 = 32 | ao quadrado, e some
+s_d = \sqrt{\frac{32}{5}} = \sqrt{6,4} \approx 2,53 | divida por $6 - 1$
+-3 \pm 2,57 \cdot 1,03 \to -5,7 \text{ a } -0,3 | o intervalo da queda: não inclui o zero
+```
+
 ## E se eu ignorasse os pares?
 
 Pelo [teste de dois grupos](/conceitos/comparar-duas-medias): médias 81,3 e 78,3, desvios de 8,4 e 6,1. O erro padrão sobe para 4,2, e $t = 0{,}71$. **Nada** aparece.
+
+```conta
+Para onde foi a bagunça
+s_1^2 \approx 70,3 \qquad s_2^2 \approx 36,7 | as variâncias de antes e de depois
+\text{Cov} \approx 50,3 | quem tinha pressão alta antes continuou alto depois
+\text{Var}(d) = 70,3 + 36,7 - 2 \cdot 50,3 = 6,4 | a parte comum a cada pessoa cancela na subtração
+\sqrt{\frac{70,3 + 36,7}{6}} \approx 4,2 \quad \text{contra} \quad \sqrt{\frac{6,4}{6}} \approx 1,03 | os dois erros padrão
+```
 
 Os dados são os mesmos. Mudou só respeitar **quem é quem**.
 
@@ -117,13 +134,19 @@ Os dados são os mesmos. Mudou só respeitar **quem é quem**.
 
 > [!resposta] Ver a resposta
 >
-> 3 e 3 graus.
+> Média: $\frac{4 + 0 + 2 + 6}{4} = 3$. Graus: $4 - 1 = 3$.
+>
+> E o $t$: quadrados $1 + 9 + 1 + 9 = 20$, $s_d = \sqrt{\frac{20}{3}} \approx 2{,}58$, erro $\frac{2{,}58}{2} = 1{,}29$.
+>
+> $$
+> t = \frac{3}{1{,}29} \approx 2{,}32
+> $$
 
 **2.** Vinte casais: altura dele e dela. Quantos dados tem o teste?
 
 > [!resposta] Ver a resposta
 >
-> 20 diferenças.
+> **20 diferenças**, uma por casal, com $20 - 1 = 19$ graus. São 40 alturas, mas só 20 informações independentes.
 
 **3.** Dois fertilizantes, cada um em 10 vasos diferentes. Pareado?
 

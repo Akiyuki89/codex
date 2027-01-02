@@ -23,6 +23,23 @@ segmento neutro: 0 1 100 1
 ponto ambar: n 1-(1-p)^n
 ```
 
+## De onde vem a fórmula
+
+```conta
+Do contrário ao resultado
+1 - p | a chance de **falhar** uma vez
+(1-p) \cdot (1-p) \cdots (1-p) | falhar em todas: como são independentes, multiplique
+= (1-p)^n | o mesmo fator, $n$ vezes: é a chance de “nenhum”
+P(\text{pelo menos um}) = 1 - (1-p)^n | “pelo menos um” é o contrário de “nenhum”
+```
+
+```conta
+Com o pneu: $p = 0,01$ e $n = 250$
+1 - 0,01 = 0,99 | a chance de um dia sem furo
+0,99^{250} \approx 0,081 | 250 dias sem furo
+1 - 0,081 = 0,919 | a chance de furar pelo menos uma vez no ano: quase 92%
+```
+
 ## Passo a passo
 
 **Jogando um dado 4 vezes, qual a chance de sair pelo menos um 6?**
@@ -42,6 +59,13 @@ $\left(\frac{5}{6}\right)^4 \approx 0{,}482$
 ### 4. Tire de 1
 
 $\approx 51{,}8\%$
+
+```conta
+O dado, com as frações abertas
+\left(\frac{5}{6}\right)^4 = \frac{5 \cdot 5 \cdot 5 \cdot 5}{6 \cdot 6 \cdot 6 \cdot 6} = \frac{625}{1\,296} | quatro lançamentos sem 6
+\frac{625}{1\,296} \approx 0,482 | divida
+1 - 0,482 = 0,518 | o contrário: pelo menos um 6
+```
 
 > [!atencao] O erro mais comum
 >
@@ -67,6 +91,15 @@ $n = \frac{\ln 0{,}1}{\ln (5/6)} \approx 12{,}6$
 
 13 vezes
 
+```conta
+Tirar o $n$ do expoente
+\left(\frac{5}{6}\right)^n = 0,1 | queremos o expoente $n$
+\ln\left(\frac{5}{6}\right)^n = \ln 0,1 | aplique o logaritmo nos dois lados
+n \cdot \ln\frac{5}{6} = \ln 0,1 | no logaritmo, o expoente desce multiplicando
+n = \frac{\ln 0,1}{\ln (5/6)} = \frac{-2,303}{-0,1823} \approx 12,6 | divida; menos com menos dá mais
+n = 13 | 12 lançamentos ainda não chegam a 90%: dão 88,8%
+```
+
 ## A regra do 63%
 
 Com chance de 1 em $n$, faça $n$ tentativas. A chance de acertar ao menos uma vez fica perto de
@@ -76,6 +109,16 @@ $$
 $$
 
 Vale para 1 em 100 com 100 tentativas, ou para 1 em um milhão com um milhão. Nunca é 100%.
+
+```conta
+Por que aparece o número $e$
+p = \frac{1}{n} | uma chance em $n$, repetida $n$ vezes
+P = 1 - \left(1 - \frac{1}{n}\right)^n | a fórmula do pelo menos um
+\left(1 - \frac{1}{n}\right)^n \to e^{-1} | com $n$ grande, é o limite que define a exponencial
+1 - \frac{1}{e} \approx 1 - 0,368 = 0,632 | 63,2%
+```
+
+Veja com números: $n = 10$ dá 65,1%, $n = 100$ dá 63,4% e $n = 1\,000$ dá 63,2%.
 
 ## Sistemas que não podem cair
 
@@ -87,6 +130,13 @@ $$
 
 Isso é 8 em um milhão. **Mas só se forem independentes.** Três cópias no mesmo prédio podem sumir no mesmo incêndio, e a conta deixa de valer.
 
+```conta
+A conta das três cópias
+0,02 \cdot 0,02 = 0,0004 | as duas primeiras se perdem
+0,0004 \cdot 0,02 = 0,000008 | a terceira também
+1 - 0,000008 = 0,999992 | a chance de **sobrar** pelo menos uma cópia
+```
+
 > [!sim] Quando a frase tem “pelo menos um”
 >
 > Alguma, ao menos uma, no mínimo um, não falha nunca: tudo isso pede o contrário.
@@ -97,16 +147,36 @@ Isso é 8 em um milhão. **Mas só se forem independentes.** Três cópias no me
 
 > [!resposta] Ver a resposta
 >
-> $1 - \frac{1}{32} \approx 96{,}9\%$.
+> Nenhuma cara em 5: $\left(\frac{1}{2}\right)^5 = \frac{1}{32}$.
+>
+> $$
+> 1 - \frac{1}{32} = \frac{31}{32} \approx 0,969
+> $$
+>
+> Chance de **96,9%**.
 
 **2.** Um chute com 20% de acerto, 3 tentativas. Chance de acertar alguma?
 
 > [!resposta] Ver a resposta
 >
-> $1 - 0{,}8^3 = 48{,}8\%$.
+> Errar um chute: $1 - 0{,}2 = 0{,}8$.
+>
+> Errar os três: $0{,}8 \cdot 0{,}8 \cdot 0{,}8 = 0{,}512$.
+>
+> $$
+> 1 - 0{,}512 = 0{,}488 = 48{,}8\%
+> $$
 
 **3.** Uma figurinha rara vem em 5% dos pacotes. Quantos pacotes para 95% de chance?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{\ln 0{,}05}{\ln 0{,}95} \approx 58{,}4$: 59 pacotes.
+> Queremos $1 - 0{,}95^n = 0{,}95$, ou seja, $0{,}95^n = 0{,}05$.
+>
+> Com o logaritmo, o expoente desce:
+>
+> $$
+> n = \frac{\ln 0{,}05}{\ln 0{,}95} = \frac{-2,996}{-0,0513} \approx 58{,}4
+> $$
+>
+> Com 58 ainda falta um pouco. São **59** pacotes.

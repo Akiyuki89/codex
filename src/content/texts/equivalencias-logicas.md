@@ -59,11 +59,37 @@ texto verde: 7.6 1.35 | V
 | Condicional | $P \to Q \equiv \neg P \lor Q$ |
 | Contrapositiva | $P \to Q \equiv \neg Q \to \neg P$ |
 
+A contrapositiva não precisa de tabela nova. Ela sai das outras linhas:
+
+```conta
+Da condicional à contrapositiva
+P \to Q \equiv \neg P \lor Q | a linha “condicional” da tabela
+\equiv Q \lor \neg P | no “ou”, a ordem não importa
+\equiv \neg\neg Q \lor \neg P | dupla negação: pôr dois “não” não muda nada
+\equiv \neg Q \to \neg P | a condicional lida ao contrário, com $\neg Q$ no lugar de $P$
+```
+
+E a absorção, pela tabela:
+
+$$
+\begin{array}{cc|c|c} P & Q & P \land Q & P \lor (P \land Q) \\ \hline \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \\ \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} \\ \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} \\ \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} \end{array}
+$$
+
+A última coluna é V, V, F, F: **igual à coluna de $P$**.
+
 A distributiva é como $2(3 + 4) = 2 \cdot 3 + 2 \cdot 4$. Mas a lógica ganha uma de brinde: o “ou” também se distribui no “e”.
 
 $$
 P \lor (Q \land R) \equiv (P \lor Q) \land (P \lor R)
 $$
+
+Chame de $E$ o lado esquerdo e de $D$ o direito:
+
+$$
+\begin{array}{ccc|cc|ccc} P & Q & R & Q \land R & E & P \lor Q & P \lor R & D \\ \hline \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \\ \verde{\text{V}} & \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \\ \verde{\text{V}} & \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \\ \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \\ \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \\ \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} \\ \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} \\ \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} \end{array}
+$$
+
+$E$ e $D$ são iguais nas oito linhas.
 
 ## Simplificar
 
@@ -75,11 +101,18 @@ $$
 
 ### 1. Entre com o “não”
 
-Pela [lei de De Morgan](/conceitos/leis-de-de-morgan): $(P \lor \neg Q) \land P$
+Pela [lei de De Morgan](/conceitos/leis-de-de-morgan), $\neg(\neg P \land Q) \equiv \neg\neg P \lor \neg Q \equiv P \lor \neg Q$. Ficou $(P \lor \neg Q) \land P$
 
 ### 2. Absorção
 
-$P$
+```conta
+Por que sobra só o $P$
+(P \lor \neg Q) \land P | o que temos
+\equiv (P \lor \neg Q) \land (P \lor F) | $P \lor F$ é o próprio $P$
+\equiv P \lor (\neg Q \land F) | distributiva do “ou”, de trás para a frente: o $P$ sai para fora
+\equiv P \lor F | “e” com F dá sempre F
+\equiv P | sobrou uma letra
+```
 
 Uma frase torta virou uma letra.
 
@@ -97,16 +130,22 @@ Uma frase torta virou uma letra.
 
 > [!resposta] Ver a resposta
 >
-> A $P$.
+> Com $P = V$: $V \land V = V$. Com $P = F$: $F \land F = F$.
+>
+> Igual a **$P$** nas duas linhas.
 
 **2.** $\neg\neg\neg P$ equivale a quê?
 
 > [!resposta] Ver a resposta
 >
-> $\neg P$: duas negações se cancelam.
+> $\neg\neg\neg P \equiv \neg(\neg\neg P) \equiv \neg P$: as duas de dentro se cancelam.
+>
+> Sobra **$\neg P$**.
 
 **3.** $P \to Q$ e $Q \to P$ são equivalentes?
 
 > [!resposta] Ver a resposta
 >
-> **Não**: com $P$ verdadeira e $Q$ falsa, uma é F e a outra é V.
+> Com $P = V$ e $Q = F$: $P \to Q = F$, e $Q \to P = F \to V = V$.
+>
+> Uma linha diferente já decide: **não** são.

@@ -38,6 +38,14 @@ $$
 
 Vale para o triângulo fino, o gordo, o torto. A figura acima é a prova: a reta de cima é paralela à base, e por isso os ângulos de baixo se repetem nela.
 
+```conta
+A prova, pela figura
+\text{reta de cima} = 180° | no canto de cima, três ângulos lado a lado formam uma linha reta
+\verde{A} \text{ de baixo} = \verde{A} \text{ de cima} | paralelas cortadas pelo lado esquerdo repetem o ângulo
+\lilas{B} \text{ de baixo} = \lilas{B} \text{ de cima} | e pelo lado direito também
+\verde{A} + \ambar{C} + \lilas{B} = 180° | são os três ângulos do triângulo, emendados
+```
+
 Então, com dois ângulos, você já sabe o terceiro. Se dois medem $50°$ e $60°$, o outro mede $180° - 110° = 70°$.
 
 E outra consequência: só cabe **um** ângulo reto por triângulo. Com dois, já seriam $180°$, e não sobraria nada para o terceiro.
@@ -108,6 +116,14 @@ $\frac{h}{15} = \frac{1,60}{2}$
 
 $h = 15 \cdot 0,8 = 12$ m
 
+```conta
+A proporção, aberta
+\frac{h}{15} = \frac{1,60}{2} | altura sobre sombra, para a árvore e para a pessoa
+2h = 15 \cdot 1,60 = 24 | produto cruzado
+h = 12 | divida por 2
+\frac{12}{1,60} = 7,5 \qquad \frac{15}{2} = 7,5 | prova: o zoom é o mesmo nos dois lados
+```
+
 Note a conta $\frac{1,60}{2} = 0,8$. Ela é “altura dividida pela sombra” e vale para **tudo** o que está ao sol naquele instante. Você acaba de encontrar a **tangente** do ângulo do sol, antes de saber o nome.
 
 > [!nao] Parecido não é semelhante
@@ -118,6 +134,13 @@ Note a conta $\frac{1,60}{2} = 0,8$. Ela é “altura dividida pela sombra” e 
 
 Com zoom de $k$, os comprimentos ficam multiplicados por $k$, mas a **área**, por $k^2$. Dobrar os lados quadruplica a área: a largura dobrou **e** a altura dobrou.
 
+```conta
+De onde vem o $k^2$
+\text{área} = \frac{b \cdot h}{2} | o triângulo original
+\frac{(kb) \cdot (kh)}{2} = k^2 \cdot \frac{b \cdot h}{2} | com zoom, base e altura ganham um $k$ cada
+b = 6,\; h = 4: \; 12 \to k = 2: \; \frac{12 \cdot 8}{2} = 48 | com números: $48 = 4 \cdot 12$
+```
+
 É por isso que uma pizza de 40 cm não tem o dobro da de 20 cm. Ela tem **quatro vezes** mais pizza.
 
 ## Treine
@@ -126,7 +149,11 @@ Com zoom de $k$, os comprimentos ficam multiplicados por $k$, mas a **área**, p
 
 > [!resposta] Ver a resposta
 >
-> $6x = 180°$, então $x = 30°$. Ângulos de $30°$, $60°$ e $90°$: é um triângulo **retângulo**.
+> Somam 180: $x + 2x + 3x = 6x = 180°$.
+>
+> $x = \frac{180°}{6} = 30°$.
+>
+> Ângulos de **$30°$, $60°$ e $90°$**: é um triângulo **retângulo**.
 
 **2.** Um triângulo isósceles tem um ângulo de $100°$. Quanto medem os outros?
 
@@ -138,4 +165,8 @@ Com zoom de $k$, os comprimentos ficam multiplicados por $k$, mas a **área**, p
 
 > [!resposta] Ver a resposta
 >
-> $(3 + 4 + 6) \cdot 5 = 65$ km.
+> O mapa e o real são semelhantes: cada centímetro vira 5 km.
+>
+> Lados reais: 15, 20 e 30 km.
+>
+> $15 + 20 + 30$ = **65 km**. Ou de uma vez: $(3 + 4 + 6) \cdot 5$.

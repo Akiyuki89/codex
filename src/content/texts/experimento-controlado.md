@@ -154,9 +154,32 @@ mesmas consultas, mesmas perguntas
 
 dor de 4,1 contra 5,0: efeito $-0{,}9$, com IC de $-1{,}5$ a $-0{,}3$
 
+```conta
+Por que a diferença mede o efeito
+\bar{y}_T = \text{base} + \text{tempo} + \text{placebo} + \text{efeito} | o que move o grupo do tratamento
+\bar{y}_C = \text{base} + \text{tempo} + \text{placebo} | o controle tem tudo, menos o remédio
+\bar{y}_T - \bar{y}_C = \text{efeito} | o que é comum cancela; o sorteio garante que a base é a mesma, em média
+```
+
+```conta
+A conta da dor, com 100 por grupo
+4,1 - 5,0 = -0,9 | a diferença das médias
+2,2 \cdot \sqrt{\frac{2}{100}} \approx 0,31 | o erro padrão, se o desvio da dor é 2,2
+1,96 \cdot 0,31 \approx 0,6 | a margem
+-0,9 \pm 0,6 \to -1,5 \text{ a } -0,3 | o zero está fora: há efeito
+```
+
 ## Analise como sorteou
 
 20 pessoas do grupo do remédio desistiram. Tirá-las parece justo, mas talvez tenham saído **porque passaram mal**. A regra é a **intenção de tratar**: cada um é contado no grupo em que foi sorteado.
+
+```conta
+O que muda ao jogar fora quem desistiu
+\frac{60}{80} = 75\% | melhoraram, entre os 80 que ficaram no remédio
+\frac{60 + 4}{100} = 64\% | contando os 20 que saíram, dos quais 4 melhoraram
+60\% | melhora no controle, com 100 pessoas
+75 - 60 = 15 \qquad 64 - 60 = 4 | pontos de efeito: o primeiro era quase todo ilusão
+```
 
 > [!atencao] “Aleatório” precisa ser aleatório
 >
@@ -169,6 +192,13 @@ Não se sorteia quem vai fumar por 30 anos, nem que país terá uma guerra. As s
 - **Comparar vizinhos:** cidades iguais, em que só uma mudou a lei.
 - **Antes e depois, com controle:** quanto cada grupo **mudou** (diferença em diferenças).
 - **Linha de corte:** quem tirou 59 e quem tirou 60 são quase iguais, mas só um ganhou a bolsa.
+
+```conta
+Diferença em diferenças
+58 - 50 = 8 | a cidade que mudou a lei: quanto melhorou
+55 - 52 = 3 | a vizinha, que não mudou nada
+8 - 3 = 5 | o que sobra para a lei, se as duas iam no mesmo ritmo
+```
 
 São boas, e nenhuma é tão forte quanto o sorteio.
 
@@ -198,4 +228,10 @@ São boas, e nenhuma é tão forte quanto o sorteio.
 
 > [!resposta] Ver a resposta
 >
-> $4$, de 1,1 a 6,9.
+> Efeito: $72 - 68 = 4$.
+>
+> Margem: $1{,}96 \cdot 1{,}5 = 2{,}94$.
+>
+> $4 - 2{,}94 = 1{,}06$ e $4 + 2{,}94 = 6{,}94$.
+>
+> **4, de 1,1 a 6,9.**

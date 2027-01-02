@@ -25,7 +25,7 @@ ponto ambar: x y
 
 ### 1. Que lados atravessam a altura 2
 
-os que têm uma ponta acima e outra abaixo: $(6,1)$-$(5,5)$ e $(1,5)$-$(0,0)$
+os que têm uma ponta acima e outra abaixo: $(6, 1)$-$(5, 5)$ e $(1, 5)$-$(0, 0)$
 
 ### 2. Onde cortam
 
@@ -39,15 +39,42 @@ só o primeiro
 
 ímpar: **dentro**
 
+```conta
+As contas do passo 2
+(6, 1) \text{ a } (5, 5): \quad \frac{2 - 1}{5 - 1} = \frac{1}{4} | que fração da subida já foi feita na altura 2
+x = 6 + \tfrac{1}{4}(5 - 6) = 5,75 | a mesma fração, de lado
+(0, 0) \text{ a } (1, 5): \quad \frac{2 - 0}{5 - 0} = \frac{2}{5} | o outro lado que atravessa
+x = 0 + \tfrac{2}{5}(1 - 0) = 0,4 | fica à esquerda do ponto
+5,75 > 2 \quad\text{e}\quad 0,4 < 2 | o raio só encontra o primeiro: **um**
+```
+
 Só isso, para cada lado: **a ponta de cima está acima, a de baixo não**, e o corte está à direita. Um polígono de $n$ lados pede $n$ testes.
 
 > [!nao] O raio que acerta um vértice
 >
 > Passa por **dois** lados de uma vez: conta 1 ou 2? A regra que resolve: um lado conta se uma ponta tem $y$ **maior** que o do ponto e a outra tem **menor ou igual**. Assim, cada vértice pertence a um só dos dois lados, e os lados horizontais nunca contam.
 
+```conta
+A regra no vértice $(3, 3)$, com um raio na altura 3
+(5, 5) \text{ a } (3, 3): \quad 5 > 3 \text{ e } 3 \leq 3 | uma ponta acima, a outra não: **conta**
+(3, 3) \text{ a } (1, 5): \quad 5 > 3 \text{ e } 3 \leq 3 | também **conta**
+2 \text{ cruzamentos} | é um vértice em que a borda desce e volta: não muda de lado. Certo
+(6, 1): \text{ raio na altura } 1 | agora outro vértice
+(0, 0) \text{ a } (6, 1): \quad 1 > 1 \text{ é falso} | **não** conta
+(6, 1) \text{ a } (5, 5): \quad 5 > 1 \text{ e } 1 \leq 1 | **conta**: uma vez só, e ali o raio sai mesmo
+```
+
 ## Convexo é mais fácil
 
 Sem reentrâncias, ande pela borda no sentido anti-horário: o ponto está dentro se está à **[esquerda](/conceitos/orientacao-de-tres-pontos)** de todos os lados. E dá para fazer busca binária: com mil lados, uns dez testes.
+
+```conta
+$(1, 1)$ no triângulo $(0, 0)$, $(4, 0)$, $(0, 4)$
+4 \cdot 1 - 0 \cdot 1 = 4 | lado de baixo: positivo
+(-4) \cdot 1 - 4 \cdot (-3) = 8 | lado inclinado, saindo de $(4, 0)$: positivo
+0 \cdot (-3) - (-4) \cdot 1 = 4 | lado da esquerda, saindo de $(0, 4)$: positivo
+4, 8, 4 > 0 | à esquerda dos três: **dentro**
+```
 
 ## Polígonos que se cruzam
 
@@ -71,16 +98,26 @@ Um terreno com um lago: conte os cruzamentos com as **duas** bordas. A regra par
 
 > [!resposta] Ver a resposta
 >
+> Quatro é par.
+>
+> Cada par de cruzamentos entra e sai.
+>
 > **Fora**.
 
 **2.** $(3, 4)$ está no polígono do exemplo?
 
 > [!resposta] Ver a resposta
 >
-> À direita, na altura 4: $x = 4$ e $5,25$. Dois: **fora**, na reentrância.
+> Na altura 4: o lado $(6, 1)$-$(5, 5)$ dá $x = 6 - \frac{3}{4} = 5,25$; o lado $(5, 5)$-$(3, 3)$ dá $x = 4$.
+>
+> Os outros dois cruzamentos, $x = 2$ e $x = 0,8$, estão à esquerda de 3.
+>
+> Dois: **fora**, na reentrância.
 
 **3.** Muda a resposta se o raio for para cima?
 
 > [!resposta] Ver a resposta
 >
-> **Não**.
+> **Não**. Cada lado cruzado troca dentro por fora, em qualquer direção.
+>
+> Muda a quantidade de cruzamentos, e não se ela é par ou ímpar.

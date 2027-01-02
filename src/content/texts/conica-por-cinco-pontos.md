@@ -30,6 +30,12 @@ São seis letras. Mas multiplicar tudo por 2 não muda a curva: só a **proporç
 
 E, em $A, B, \dots, F$, o sistema é **linear**, por mais curva que seja a curva.
 
+```conta
+O que um ponto exige
+A \cdot 5^2 + B \cdot 5 \cdot 1 + C \cdot 1^2 + D \cdot 5 + E \cdot 1 + F = 0 | o ponto $(5, 1)$ tem de caber
+25A + 5B + C + 5D + E + F = 0 | os números se calculam: nas letras, só grau 1
+```
+
 ## O atalho: misturar retas
 
 Pegue quatro pontos. Há várias maneiras de cobri-los com um **par de retas**, e cada par é uma cônica degenerada. A mistura de dois pares passa pelos quatro. O quinto ponto escolhe a mistura.
@@ -57,6 +63,16 @@ $-1 + 5k = 0$: $k = \frac{1}{5}$
 $x^2 - 4x + 5y^2 - 10y = 0$
 
 Completando: $(x - 2)^2 + 5(y - 1)^2 = 9$. Uma **elipse** ✓.
+
+```conta
+Do quinto ponto até a elipse
+1 \cdot (1 - 2) + k \cdot 5 \cdot (5 - 4) = 0 | ponha $(5, 1)$ na mistura
+-1 + 5k = 0 \;\Rightarrow\; k = \frac{1}{5} | resolva
+5y(y - 2) + x(x - 4) = 0 | multiplique tudo por 5
+x^2 - 4x + 5y^2 - 10y = 0 | abra os parênteses
+(x^2 - 4x + 4) + 5(y^2 - 2y + 1) = 4 + 5 | complete os quadrados e compense dos dois lados
+(x - 2)^2 + 5(y - 1)^2 = 9 | uma elipse de centro $(2, 1)$
+```
 
 ## O jeito direto: determinante
 
@@ -88,16 +104,28 @@ Em 1801, Ceres foi visto por 41 dias e sumiu atrás do Sol. Órbita é cônica. 
 
 > [!resposta] Ver a resposta
 >
-> $3$, e $4$: não há $xy$.
+> Circunferência: $x^2 + y^2 + Dx + Ey + F = 0$ tem 3 letras, então **3** pontos.
+>
+> Elipse com eixos alinhados: sem $xy$, sobram $A, C, D, E, F$. São 5 letras, e só a proporção conta: **4** pontos.
 
 **2.** Cônica por $(\pm 1, 0)$, $(0, \pm 1)$ e $(2, 2)$: qual o tipo?
 
 > [!resposta] Ver a resposta
 >
-> $x^2 + y^2 + Bxy = 1$, com $8 + 4B = 1$: $B = -\frac{7}{4}$. $B^2 < 4$: **elipse**.
+> Os quatro primeiros pontos dão $x^2 + y^2 + Bxy = 1$.
+>
+> O quinto: $4 + 4 + 4B = 1$, então $B = -\frac{7}{4}$.
+>
+> $B^2 - 4AC = \frac{49}{16} - 4 < 0$.
+>
+> **Elipse.**
 
 **3.** Cinco pontos na reta $y = x$. Que cônica?
 
 > [!resposta] Ver a resposta
 >
-> Essa reta mais **qualquer** outra: não é única.
+> A cônica tem de conter a reta $y = x$: ela é um par de retas, $(x - y)(\dots) = 0$.
+>
+> O segundo fator pode ser **qualquer** reta.
+>
+> **Não é única.**

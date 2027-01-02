@@ -61,6 +61,25 @@ $-2 \neq 0$
 
 São LI **e** geram: é base
 
+---
+
+```conta
+O determinante, e o que ele garante
+\begin{vmatrix} 1 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 1 \end{vmatrix} = (0 + 0 + 0) - (0 + 1 + 1) | Sarrus
+= -2 | não é zero: a matriz tem inversa
+A\vec{x} = \vec{0} \;\Rightarrow\; \vec{x} = \vec{0} | só a mistura nula dá zero: **LI**
+A\vec{x} = \vec{b} \;\Rightarrow\; \vec{x} = A^{-1}\vec{b} | todo alvo tem receita: **geram**
+```
+
+```conta
+Um teste: a receita de $(3, 2, 5)$
+a + b = 3 \quad a + c = 2 \quad b + c = 5 | uma equação por coordenada
+2(a + b + c) = 10 | some as três
+a + b + c = 5 | divida por 2
+c = 5 - 3 = 2 | tire a primeira, $a + b$
+b = 5 - 2 = 3 \quad a = 5 - 5 = 0 | tire a segunda, e depois a terceira: receita $(0, 3, 2)$
+```
+
 > [!sim] Com a quantidade certa, um teste basta
 >
 > Com $n$ vetores em $\mathbb{R}^n$, ser LI e gerar acontecem **juntos**. Teste só um. Com quantidade errada, nem teste: não é base.
@@ -75,9 +94,24 @@ $$
 
 e, sendo LI, $a = c$ e $b = d$. Eram a mesma. Os números da receita são as [coordenadas](/conceitos/coordenadas-em-uma-base) naquela base.
 
+```conta
+Com números, na base $(1, 1)$, $(1, -1)$
+a\,(1, 1) + b\,(1, -1) = (6, 2) | quantas receitas há para $(6, 2)$?
+a + b = 6 \quad a - b = 2 | o sistema
+2a = 8 \;\Rightarrow\; a = 4 | some as duas
+b = 6 - 4 = 2 | uma receita só: $(4, 2)$
+```
+
 ## Como conseguir uma base
 
 **Enxugando.** Tem geradores demais? Coloque em colunas, [escalone](/conceitos/como-testar-independencia-linear) e fique com as colunas que têm pivô.
+
+```conta
+Enxugar quatro setas do plano
+\begin{pmatrix} 1 & 2 & 1 & 0 \\ 1 & 2 & 0 & 1 \end{pmatrix} | as setas $(1,1)$, $(2,2)$, $(1,0)$ e $(0,1)$ em colunas
+\begin{pmatrix} 1 & 2 & 1 & 0 \\ 0 & 0 & -1 & 1 \end{pmatrix} | $L_2 \to L_2 - L_1$: pivôs nas colunas 1 e 3
+(1, 1) \text{ e } (1, 0) | fique com as colunas 1 e 3 da matriz **original**: é uma base
+```
 
 **Completando.** Tem poucos, e são LI? Junte os vetores canônicos no fim, escalone, e fique com as colunas de pivô. Os seus entram primeiro, e os canônicos só preenchem os buracos.
 
@@ -87,7 +121,7 @@ $$
 (-y - z, y, z) = y(-1, 1, 0) + z(-1, 0, 1)
 $$
 
-A base é $(-1, 1, 0)$ e $(-1, 0, 1)$.
+A base é $(-1, 1, 0)$ e $(-1, 0, 1)$. As duas cumprem a equação, $-1 + 1 + 0 = 0$ e $-1 + 0 + 1 = 0$, e nenhuma é múltiplo da outra.
 
 > [!nao] O zero nunca está em uma base
 >
@@ -103,16 +137,22 @@ Porque o problema pode ser torto e a base, não. Um navio que balança tem conta
 
 > [!resposta] Ver a resposta
 >
-> **Não**: são paralelos.
+> $\begin{vmatrix} 1 & 2 \\ 2 & 4 \end{vmatrix} = 4 - 4 = 0$: LD.
+>
+> **Não**: são paralelos, e só geram uma reta.
 
 **2.** Base da reta $y = 3x$.
 
 > [!resposta] Ver a resposta
 >
-> $(1, 3)$, sozinho.
+> Um ponto da reta é $(x, 3x) = x\,(1, 3)$.
+>
+> **$(1, 3)$** gera tudo, e um vetor sozinho que não é zero é LI.
 
 **3.** Quatro vetores podem ser base de $\mathbb{R}^3$?
 
 > [!resposta] Ver a resposta
 >
-> **Nunca**: um sempre sobra.
+> **Nunca**. Com 4 vetores e 3 coordenadas, a escada tem no máximo 3 pivôs.
+>
+> Uma das 4 colunas fica sem pivô: são LD, e um sempre sobra.

@@ -105,7 +105,31 @@ os médicos davam o A, mais forte, aos casos graves
 
 com 357 pequenas e 343 grandes: A 83%, B 78%
 
+```conta
+Os totais, abertos
+A: \quad \frac{81 + 192}{87 + 263} = \frac{273}{350} = 0,78 | curados sobre tratados
+B: \quad \frac{234 + 55}{270 + 80} = \frac{289}{350} \approx 0,826 | o B parece melhor
+A: \quad \frac{87}{350} \cdot 0,931 + \frac{263}{350} \cdot 0,730 | a mesma conta, como média ponderada
+= 0,249 \cdot 0,931 + 0,751 \cdot 0,730 \approx 0,78 | 75% do peso está nos casos graves
+```
+
+```conta
+Com os mesmos pesos para os dois
+87 + 270 = 357 \qquad 263 + 80 = 343 | pedras pequenas e grandes, no estudo todo
+\frac{357}{700} = 0,51 \qquad \frac{343}{700} = 0,49 | os pesos comuns
+A: \quad 0,51 \cdot 0,931 + 0,49 \cdot 0,730 \approx 0,833 | o A, na mistura comum
+B: \quad 0,51 \cdot 0,867 + 0,49 \cdot 0,6875 \approx 0,779 | o B, na mesma mistura: agora perde
+```
+
 No passo 4, cada tratamento é aplicado à **mesma** mistura de pacientes. O paradoxo desaparece: A é melhor.
+
+```conta
+Com pesos iguais, não há paradoxo
+p_1 > q_1 \qquad p_2 > q_2 | o primeiro ganha nos dois grupos
+w\,p_1 > w\,q_1 | multiplique pelo peso $w$, que é positivo
+(1-w)\,p_2 > (1-w)\,q_2 | e pelo outro peso
+w\,p_1 + (1-w)\,p_2 > w\,q_1 + (1-w)\,q_2 | some: ganha no total. A inversão precisa de pesos diferentes
+```
 
 ## Então separar é sempre o certo?
 
@@ -135,6 +159,10 @@ Os números são idênticos nos dois casos. Quem decide é o conhecimento do ass
 > [!resposta] Ver a resposta
 >
 > A tem muito mais alunos pobres, que em média tiram notas menores.
+>
+> Exemplo: A tem notas 9 e 6, com 10% de ricos: $0{,}1 \cdot 9 + 0{,}9 \cdot 6 = 6{,}3$.
+>
+> B tem 8 e 5, com 90% de ricos: $0{,}9 \cdot 8 + 0{,}1 \cdot 5 = 7{,}7$.
 
 **2.** Se os dois grupos tivessem a mesma proporção de casos graves, o paradoxo seria possível?
 
@@ -146,4 +174,8 @@ Os números são idênticos nos dois casos. Quem decide é o conhecimento do ass
 
 > [!resposta] Ver a resposta
 >
-> João de perto (80% contra 70%) e de longe (30% contra 20%). No total, Pedro: 65% contra 35%.
+> De perto: $\frac{8}{10} = 80\%$ contra $\frac{63}{90} = 70\%$. João.
+>
+> De longe: $\frac{27}{90} = 30\%$ contra $\frac{2}{10} = 20\%$. João.
+>
+> No total: $\frac{35}{100} = 35\%$ contra $\frac{65}{100} = 65\%$. **Pedro.**

@@ -49,6 +49,22 @@ retangulo ambar: 0.5 0.1 9 1.5 | numérica
 | $\frac{x}{x + 1}$ | $1 - \frac{1}{x + 1}$ |
 | $\frac{\operatorname{sen} 2x}{\cos x}$ | $2\operatorname{sen} x$ |
 
+Veja a terceira linha inteira, porque o truque serve para muita coisa:
+
+```conta
+Arrumar e integrar $\int \frac{x}{x + 1}\, dx$
+\frac{x}{x + 1} = \frac{(x + 1) - 1}{x + 1} | some 1 e tire 1 em cima: o valor não muda
+= 1 - \frac{1}{x + 1} | separe em duas frações; a primeira é 1
+\int \left(1 - \frac{1}{x + 1}\right) dx = x - \ln\lvert x + 1 \rvert + C | as duas estão na tabela
+```
+
+```conta
+Arrumar e integrar $\int \frac{\operatorname{sen} 2x}{\cos x}\, dx$
+\sen 2x = 2\sen x\cos x | seno do dobro
+\frac{2\sen x\cos x}{\cos x} = 2\sen x | o cosseno cancela
+\int 2\sen x\, dx = -2\cos x + C | tabela
+```
+
 ## 2. Pistas
 
 | O que você vê | Tente |
@@ -74,27 +90,60 @@ Seis integrais com $x^2 + 1$ ou parente. Cada uma pede outra coisa:
 | $\int \frac{x}{\sqrt{x^2 + 1}}\, dx$ | $u = x^2 + 1$ | $\sqrt{x^2 + 1}$ |
 | $\int \frac{1}{\sqrt{x^2 + 1}}\, dx$ | $x = \tg\theta$ | $\ln\left(x + \sqrt{x^2 + 1}\right)$ |
 
+As contas, uma por uma. A primeira está na tabela. As outras:
+
+```conta
+$\int \frac{x}{x^2 + 1}\, dx$ e $\int \frac{x}{\sqrt{x^2 + 1}}\, dx$
+u = x^2 + 1 \qquad x\, dx = \frac{du}{2} | o $x$ de cima é metade da derivada do de baixo
+\frac{1}{2}\int \frac{1}{u}\, du = \frac{1}{2}\ln(x^2 + 1) + C | sem raiz: logaritmo
+\frac{1}{2}\int u^{-\frac{1}{2}}\, du = \frac{1}{2} \cdot \frac{u^{\frac{1}{2}}}{\frac{1}{2}} | com raiz: regra da potência
+= \sqrt{x^2 + 1} + C | os dois $\frac{1}{2}$ cancelam
+```
+
+```conta
+$\int \frac{x^2}{x^2 + 1}\, dx$
+\frac{x^2}{x^2 + 1} = \frac{(x^2 + 1) - 1}{x^2 + 1} = 1 - \frac{1}{x^2 + 1} | some 1 e tire 1 em cima
+\int \left(1 - \frac{1}{x^2 + 1}\right) dx = x - \arctg x + C | tabela
+```
+
+```conta
+$\int \frac{1}{x^2 - 1}\, dx$
+1 = A(x + 1) + B(x - 1) | frações parciais, com $(x - 1)(x + 1)$ embaixo
+A = \frac{1}{2} \qquad B = -\frac{1}{2} | com $x = 1$ e com $x = -1$
+\frac{1}{2}\ln\lvert x - 1 \rvert - \frac{1}{2}\ln\lvert x + 1 \rvert + C | integre as duas
+= \frac{1}{2}\ln\left\lvert \frac{x - 1}{x + 1} \right\rvert + C | diferença de logaritmos é logaritmo da divisão
+```
+
+```conta
+$\int \frac{1}{\sqrt{x^2 + 1}}\, dx$
+x = \tg\theta \qquad dx = \sec^2\theta\, d\theta | a raiz vira $\sec\theta$
+\int \frac{\sec^2\theta}{\sec\theta}\, d\theta = \int \sec\theta\, d\theta | uma secante cancela
+= \ln\lvert \sec\theta + \tg\theta \rvert + C | tabela
+= \ln\left(\sqrt{x^2 + 1} + x\right) + C | $\sec\theta$ é a raiz, e $\operatorname{tg}\theta$ é $x$
+```
+
 Um $x$ a mais em cima muda **tudo**. Por isso, não decore exemplos: aprenda a ler as pistas.
 
 ## Duas técnicas na mesma conta
 
 **$\int e^{\sqrt{x}}\, dx$.**
 
-### 1. Tire a raiz
+```conta
+Primeiro substituição, depois partes
+u = \sqrt{x} \;\Rightarrow\; x = u^2 | o pedaço feio é a raiz
+dx = 2u\, du | derive $x = u^2$
+\int e^{\sqrt{x}}\, dx = 2\int u e^u\, du | troque tudo: nasceu um produto
+\int u e^u\, du = u e^u - \int e^u\, du = u e^u - e^u | partes: derive o $u$, integre o $e^u$
+2(u e^u - e^u) = 2e^u(u - 1) | ponha $e^u$ em evidência
+= 2e^{\sqrt{x}}(\sqrt{x} - 1) + C | volte para $x$
+```
 
-$u = \sqrt{x}$, $x = u^2$, $dx = 2u\, du$
-
-### 2. Nova integral
-
-$2\int u e^u\, du$
-
-### 3. É um produto
-
-Partes: $2(u e^u - e^u)$
-
-### 4. Volte
-
-$2e^{\sqrt{x}}(\sqrt{x} - 1) + C$
+```conta
+A prova real, com $r = \sqrt{x}$ e $r' = \frac{1}{2r}$
+\big(2e^r(r - 1)\big)' = 2e^r r'(r - 1) + 2e^r r' | regra do produto, com a cadeia
+= 2e^r r'(r - 1 + 1) = 2e^r \cdot r \cdot r' | ponha $2e^r r'$ em evidência; os uns cancelam
+= 2e^r \cdot r \cdot \frac{1}{2r} = e^{\sqrt{x}} | $2r$ cancela $2r$
+```
 
 ## Empacou?
 
@@ -106,7 +155,7 @@ $2e^{\sqrt{x}}(\sqrt{x} - 1) + C$
 
 > [!nao] Aplicar partes em tudo que é produto
 >
-> $\int x e^{x^2}\, dx$ é produto, mas a pista mais forte é “função e derivada”. $u = x^2$ resolve em uma linha. Partes leva a um beco.
+> $\int x e^{x^2}\, dx$ é produto, mas a pista mais forte é “função e derivada”. $u = x^2$ dá $\frac{1}{2}\int e^u\, du = \frac{1}{2}e^{x^2} + C$. Partes leva a um beco.
 
 > [!sim] Sempre derive no fim
 >
@@ -120,22 +169,38 @@ Então por que ainda aprender as técnicas? Porque reconhecer uma cadeia escondi
 
 ## Treine
 
-Diga só a técnica.
+Diga a técnica. Depois, se quiser, vá até o fim.
 
 **1.** $\int \frac{e^{\frac{1}{x}}}{x^2}\, dx$
 
 > [!resposta] Ver a resposta
 >
-> Substituição, $u = \frac{1}{x}$. Dá $-e^{\frac{1}{x}} + C$.
+> Substituição: $u = \frac{1}{x}$, e a derivada dele, $-\frac{1}{x^2}$, está ali. Então $\frac{1}{x^2}\, dx = -du$.
+>
+> $$
+> -\int e^u\, du = -e^u + C = -e^{\frac{1}{x}} + C
+> $$
 
 **2.** $\int x^3\ln x\, dx$
 
 > [!resposta] Ver a resposta
 >
-> Partes, com $u = \ln x$.
+> Partes, com $u = \ln x$ e $dv = x^3\, dx$: $du = \frac{1}{x}\, dx$ e $v = \frac{x^4}{4}$.
+>
+> $$
+> \frac{x^4}{4}\ln x - \int \frac{x^4}{4} \cdot \frac{1}{x}\, dx = \frac{x^4}{4}\ln x - \frac{1}{4}\int x^3\, dx
+> $$
+>
+> Resultado: **$\frac{x^4}{4}\ln x - \frac{x^4}{16} + C$**.
 
 **3.** $\int \frac{x^2}{\sqrt{4 - x^2}}\, dx$
 
 > [!resposta] Ver a resposta
 >
-> Troca trigonométrica, $x = 2\operatorname{sen}\theta$.
+> Troca trigonométrica, $x = 2\operatorname{sen}\theta$: $dx = 2\cos\theta\, d\theta$, e a raiz vira $2\cos\theta$.
+>
+> $$
+> \int \frac{4\operatorname{sen}^2\theta}{2\cos\theta} \cdot 2\cos\theta\, d\theta = \int 4\operatorname{sen}^2\theta\, d\theta = 2\theta - \operatorname{sen} 2\theta + C
+> $$
+>
+> Com $\operatorname{sen} 2\theta = 2\operatorname{sen}\theta\cos\theta = 2 \cdot \frac{x}{2} \cdot \frac{\sqrt{4 - x^2}}{2}$: **$2\arcsen\frac{x}{2} - \frac{x\sqrt{4 - x^2}}{2} + C$**.

@@ -27,25 +27,28 @@ ponto ambar: 3 -22
 texto verde: 4.3 -25 | f' > 0
 ```
 
+## Por que o sinal decide
+
+```conta
+De uma derivada positiva a uma subida
+x_1 < x_2 | dois pontos quaisquer do intervalo
+f(x_2) - f(x_1) = f'(c)(x_2 - x_1) | teorema do valor médio, com $c$ entre os dois
+f'(c) > 0 \qquad x_2 - x_1 > 0 | a derivada é positiva no intervalo todo
+f(x_2) - f(x_1) > 0 | positivo vezes positivo: o da direita é mais alto
+```
+
 ## O método
 
 **$f(x) = x^3 - 3x^2 - 9x + 5$.**
 
-### 1. Derive e fatore
-
-$f'(x) = 3(x - 3)(x + 1)$
-
-### 2. Corte a reta
-
-Nos pontos críticos: $-1$ e $3$
-
-### 3. Teste cada pedaço
-
-Um número em cada um
-
-### 4. Leia
-
-Positivo sobe, negativo desce
+```conta
+Derivar, cortar, testar
+f'(x) = 3x^2 - 6x - 9 = 3(x - 3)(x + 1) | derive e fatore: o sinal fica visível
+x = -1 \text{ e } x = 3 | os zeros cortam a reta em três pedaços
+f'(-2) = 3 \cdot (-5) \cdot (-1) = 15 | antes de $-1$: dois negativos, dá positivo. **Sobe**
+f'(0) = 3 \cdot (-3) \cdot 1 = -9 | entre $-1$ e 3: um negativo só. **Desce**
+f'(4) = 3 \cdot 1 \cdot 5 = 15 | depois de 3: tudo positivo. **Sobe**
+```
 
 | Intervalo | Teste | Sinal de $f'$ | $f$ |
 | --- | --- | --- | --- |
@@ -71,7 +74,16 @@ No exemplo: topo em $x = -1$, com valor $10$. Vale em $x = 3$, com valor $-22$.
 
 ## Um com denominador
 
-**$f(x) = x + \frac{4}{x}$.** $f'(x) = 1 - \frac{4}{x^2} = \frac{x^2 - 4}{x^2}$. Corte em $-2$, $2$ e também em **0**, onde a função não existe:
+**$f(x) = x + \frac{4}{x}$.**
+
+```conta
+A derivada e os cortes
+f(x) = x + 4x^{-1} | a fração vira potência
+f'(x) = 1 - 4x^{-2} = 1 - \frac{4}{x^2} | desce o $-1$
+= \frac{x^2 - 4}{x^2} | uma fração só: o de baixo é positivo, o sinal é o de cima
+x^2 - 4 = 0 \Rightarrow x = -2 \text{ ou } x = 2 | dois cortes; o terceiro é **0**, onde a função não existe
+f'(1) = 1 - 4 = -3 \qquad f'(4) = 1 - \frac{4}{16} = 0,75 | dois testes; à esquerda do 0, os sinais se repetem
+```
 
 | Intervalo | Sinal | $f$ |
 | --- | --- | --- |
@@ -105,7 +117,16 @@ ponto ambar: 2 4 | vale 4 @ 2.6 2.4
 
 ## Provar desigualdades
 
-**Mostre que $e^x \ge x + 1$ sempre.** Estude $g(x) = e^x - x - 1$. $g'(x) = e^x - 1$: negativa antes de 0, positiva depois. Logo, $g$ desce até 0 e sobe em seguida: o menor valor é $g(0) = 0$. Se o menor é zero, $g \ge 0$ em todo lugar.
+**Mostre que $e^x \ge x + 1$ sempre.**
+
+```conta
+Passar tudo para um lado e achar o mínimo
+g(x) = e^x - x - 1 | quero mostrar que isto nunca é negativo
+g'(x) = e^x - 1 = 0 \Rightarrow x = 0 | o único ponto crítico
+g'(-1) = 0,37 - 1 < 0 \qquad g'(1) = 2,72 - 1 > 0 | desce até 0 e sobe depois: é um vale
+g(0) = 1 - 0 - 1 = 0 | o menor valor de todos
+g(x) \ge 0 \Rightarrow e^x \ge x + 1 | se o menor é zero, nenhum é negativo
+```
 
 A receita serve para muitas desigualdades: passe tudo para um lado e ache o **mínimo**.
 
@@ -121,16 +142,24 @@ Então a frase “derivada positiva implica crescente” vale, mas a volta, “c
 
 > [!resposta] Ver a resposta
 >
-> $2x - 6 > 0$: para $x > 3$.
+> $f' = 2x - 6$. Positiva quando $2x > 6$, isto é, **$x > 3$**.
+>
+> Teste: $f'(4) = 2$, sobe. $f'(0) = -6$, desce.
 
 **2.** Onde $f(x) = x e^{-x}$ cresce? O que há em $x = 1$?
 
 > [!resposta] Ver a resposta
 >
-> $f' = e^{-x}(1 - x)$. Cresce até 1 e decresce depois. Há um topo, de valor $\frac{1}{e}$.
+> Produto com cadeia: $f' = 1 \cdot e^{-x} + x \cdot (-e^{-x}) = e^{-x}(1 - x)$.
+>
+> $e^{-x}$ é sempre positivo: o sinal é o de $1 - x$. **Cresce até 1** e decresce depois.
+>
+> Em $x = 1$ há um topo, de valor $1 \cdot e^{-1} = \frac{1}{e} \approx 0,37$.
 
 **3.** $f'(x) = (x - 1)^2(x - 4)$. Classifique os pontos críticos.
 
 > [!resposta] Ver a resposta
 >
-> Em 1, o quadrado não troca o sinal: nenhum dos dois. Em 4, vai de $-$ a $+$: **vale**.
+> Críticos: 1 e 4. Teste: $f'(0) = 1 \cdot (-4) < 0$; $f'(2) = 1 \cdot (-2) < 0$; $f'(5) = 16 \cdot 1 > 0$.
+>
+> Em **1**, de $-$ para $-$: nenhum dos dois. Em **4**, de $-$ para $+$: **vale**.

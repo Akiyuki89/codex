@@ -51,6 +51,15 @@ disco neutro: 4 3.9 0.52 | 4
 disco ambar: 2 5.5 0.52 | 9
 ```
 
+```conta
+Juntando os dois menores
+A = 5, \; B = 2, \; C = 1, \; D = 1 | quantas vezes cada uma aparece
+C + D = 1 + 1 = 2 | os dois mais raros viram um par
+A = 5, \; B = 2, \; (CD) = 2 | a lista encurtou
+B + (CD) = 2 + 2 = 4 | os dois menores de novo
+A + (BCD) = 5 + 4 = 9 | sobraram dois: a **raiz**, com as 9 letras
+```
+
 ## Ler os códigos
 
 Desça da raiz: esquerda **0**, direita **1**.
@@ -62,7 +71,15 @@ Desça da raiz: esquerda **0**, direita **1**.
 | C | 1 | 110 | 3 |
 | D | 1 | 111 | 3 |
 
-Total: **15 bits**. Com 2 bits para cada letra, seriam $9 \cdot 2 = 18$.
+```conta
+Quantos bits
+5 \cdot 1 + 2 \cdot 2 + 1 \cdot 3 + 1 \cdot 3 | vezes que aparece, vezes o comprimento do código
+= 5 + 4 + 3 + 3 = 15 | com Huffman
+9 \cdot 2 = 18 | com 2 bits para cada letra
+2 + 4 + 9 = 15 | atalho: some os valores das **junções**
+```
+
+Cada letra é somada uma vez em cada junção acima dela, e essas são os seus bits. Por isso o atalho funciona.
 
 ## Por que não precisa de espaço
 
@@ -85,6 +102,16 @@ Aqui, $\frac12 + \frac14 + \frac18 + \frac18 = 1$: sem desperdício.
 ## Por que é o melhor
 
 - Na melhor árvore, os dois símbolos **mais raros** podem ficar no fundo, como irmãos. Se um mais comum estivesse abaixo de um raro, trocá-los economizaria.
+
+```conta
+O que a troca economiza
+\text{rara}: \; f = 1, \; \ell = 1 | suponha a letra rara com código curto
+\text{comum}: \; f = 5, \; \ell = 3 | e a comum lá no fundo
+1 \cdot 1 + 5 \cdot 3 = 16 | os bits das duas
+1 \cdot 3 + 5 \cdot 1 = 8 | depois de trocar os códigos
+(5 - 1)(3 - 1) = 8 | a economia: diferença de vezes, vezes diferença de comprimento, **nunca negativa**
+```
+
 - Junte os dois em um símbolo só, com a soma das frequências: o problema ficou **menor**, com a mesma forma.
 - Repita. Por [indução](/conceitos/inducao-matematica), a escolha gulosa é ótima. $\blacksquare$
 
@@ -102,16 +129,24 @@ Aqui, $\frac12 + \frac14 + \frac18 + \frac18 = 1$: sem desperdício.
 
 > [!resposta] Ver a resposta
 >
-> Todos **2**.
+> $1 + 1 = 2$ e $1 + 1 = 2$, depois $2 + 2 = 4$.
+>
+> Cada letra passa por duas junções: todos **2**.
 
 **2.** Frequências 8, 4, 2, 1, 1: quais os comprimentos?
 
 > [!resposta] Ver a resposta
 >
-> **1, 2, 3, 4, 4**
+> $1 + 1 = 2$, depois $2 + 2 = 4$, depois $4 + 4 = 8$, depois $8 + 8 = 16$.
+>
+> O 8 entra em uma junção, o 4 em duas, o 2 em três e os 1 em quatro: **1, 2, 3, 4, 4**.
+>
+> Total: $8 + 8 + 6 + 4 + 4 = 30$ bits, e as junções somam $2 + 4 + 8 + 16 = 30$.
 
 **3.** Decodifique 111010 no exemplo.
 
 > [!resposta] Ver a resposta
 >
-> 111, 0, 10: **DAB**
+> Leia da esquerda: 1, 11, 111 é D. Depois 0 é A. Depois 1, 10 é B.
+>
+> **DAB**

@@ -79,6 +79,16 @@ $$
 \begin{pmatrix} 2 & 3 \\ 1 & -1 \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} 2x + 3y \\ x - y \end{pmatrix}
 $$
 
+Veja que a conta devolve mesmo o sistema. Use a solução $x = 1$ e $y = 2$:
+
+```conta
+A matriz da definição vezes $(1, 2)$
+\begin{pmatrix} 2 & 3 \\ 1 & -1 \end{pmatrix} \begin{pmatrix} 1 \\ 2 \end{pmatrix} | a matriz dos coeficientes vezes a coluna das letras
+\text{linha 1: } 2 \cdot 1 + 3 \cdot 2 = 8 | primeiro com primeiro, segundo com segundo, e some
+\text{linha 2: } 1 \cdot 1 + (-1) \cdot 2 = -1 | o mesmo com a linha de baixo
+\begin{pmatrix} 2 & 3 \\ 1 & -1 \end{pmatrix} \begin{pmatrix} 1 \\ 2 \end{pmatrix} = \begin{pmatrix} 8 \\ -1 \end{pmatrix} | é o lado direito: $(1, 2)$ resolve
+```
+
 Cada linha é uma reta, e a solução é onde elas se cruzam.
 
 ## Ax = b, pelas colunas
@@ -89,7 +99,18 @@ $$
 x\begin{pmatrix} 2 \\ 1 \end{pmatrix} + y\begin{pmatrix} 3 \\ -1 \end{pmatrix} = \begin{pmatrix} 8 \\ -1 \end{pmatrix}
 $$
 
-A pergunta mudou: **quanto de cada coluna** é preciso misturar para dar $\vec{b}$? É uma [combinação linear](/conceitos/combinacao-linear). A resposta é a mesma: $x = 1$, $y = 2$.
+A pergunta mudou: **quanto de cada coluna** é preciso misturar para dar $\vec{b}$? É uma [combinação linear](/conceitos/combinacao-linear).
+
+```conta
+De onde vem a leitura por colunas
+\begin{pmatrix} 2x+3y \\ x-y \end{pmatrix} = \begin{pmatrix} 2x \\ x \end{pmatrix} + \begin{pmatrix} 3y \\ -y \end{pmatrix} | separe o que tem $x$ do que tem $y$
+= x\begin{pmatrix} 2 \\ 1 \end{pmatrix} + y\begin{pmatrix} 3 \\ -1 \end{pmatrix} | em cada coluna, a letra é comum: ponha em evidência
+1\begin{pmatrix} 2 \\ 1 \end{pmatrix} + 2\begin{pmatrix} 3 \\ -1 \end{pmatrix} | use $x = 1$ e $y = 2$
+= \begin{pmatrix} 2 \\ 1 \end{pmatrix} + \begin{pmatrix} 6 \\ -2 \end{pmatrix} | multiplique cada coluna pela sua medida
+= \begin{pmatrix} 8 \\ -1 \end{pmatrix} | some: a mistura dá o lado direito
+```
+
+A resposta é a mesma: $x = 1$, $y = 2$.
 
 ```figura
 titulo: Uma vez a primeira coluna, duas vezes a segunda
@@ -114,6 +135,18 @@ ponto ambar: 8 -1 | b @ 8.4 -0.5
 
 Com números, $5x = 10$ se resolve dividindo: $x = \frac{10}{5}$. Aqui, $A\vec{x} = \vec{b}$ se resolveria “dividindo por $A$”. Essa divisão existe às vezes, e se chama [matriz inversa](/conceitos/matriz-inversa): $\vec{x} = A^{-1}\vec{b}$.
 
+Lado a lado, os passos são os mesmos:
+
+```conta
+Com número e com matriz
+5x = 10 | um número vezes a letra
+\frac{1}{5} \cdot 5x = \frac{1}{5} \cdot 10 | multiplique os dois lados pelo inverso de 5
+x = 2 | $\frac{1}{5} \cdot 5 = 1$, e 1 vezes $x$ é $x$
+A\vec{x} = \vec{b} | uma matriz vezes a coluna das letras
+A^{-1}A\vec{x} = A^{-1}\vec{b} | multiplique os dois lados, **pela esquerda**, pela inversa
+\vec{x} = A^{-1}\vec{b} | $A^{-1}A$ é a matriz identidade, que faz o papel do 1
+```
+
 ## Voltar da matriz
 
 $\left(\begin{array}{rr|r} 1 & 0 & 4 \\ 0 & 1 & -2 \end{array}\right)$ lê-se: $1x + 0y = 4$ e $0x + 1y = -2$. É a **resposta pronta**: $x = 4$, $y = -2$. O objetivo do [escalonamento](/conceitos/escalonamento) é transformar qualquer matriz nesta.
@@ -124,16 +157,28 @@ $\left(\begin{array}{rr|r} 1 & 0 & 4 \\ 0 & 1 & -2 \end{array}\right)$ lê-se: $
 
 > [!resposta] Ver a resposta
 >
-> Linhas $(1, -3 \mid 2)$ e $(0, 5 \mid 10)$.
+> Na primeira, $1x - 3y = 2$: linha $(1, -3 \mid 2)$.
+>
+> Na segunda falta o $x$. Escreva $0x + 5y = 10$: linha $(0, 5 \mid 10)$.
+>
+> $$
+> \left(\begin{array}{rr|r} 1 & -3 & 2 \\ 0 & 5 & 10 \end{array}\right)
+> $$
 
 **2.** Que equação é a linha $(2, 0, -1 \mid 7)$?
 
 > [!resposta] Ver a resposta
 >
-> $2x - z = 7$.
+> Devolva as letras, na ordem $x$, $y$, $z$: $2x + 0y - 1z = 7$.
+>
+> O $0y$ some. Fica **$2x - z = 7$**.
 
 **3.** Quanto de $(1, 0)$ e de $(1, 1)$ dá $(5, 2)$?
 
 > [!resposta] Ver a resposta
 >
-> $3$ do primeiro e $2$ do segundo.
+> A mistura é $a\,(1, 0) + b\,(1, 1) = (a + b,\; b)$.
+>
+> Segunda coordenada: $b = 2$. Primeira: $a + 2 = 5$, então $a = 3$.
+>
+> **3 do primeiro e 2 do segundo.** Confira: $(3, 0) + (2, 2) = (5, 2)$.

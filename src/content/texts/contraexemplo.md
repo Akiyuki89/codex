@@ -46,10 +46,30 @@ Precisa das duas coisas: **cumprir** a hipótese e **falhar** na conclusão. É 
 | Negativos | “se $a < b$, então $a^2 < b^2$”: $-3 < 1$ |
 | Iguais | “entre dois números há outro”: e se forem o mesmo? |
 
+Cada linha, conferida:
+
+```conta
+Cinco frases derrubadas
+0^2 = 0 | não é maior que 0: cai “$x^2 > 0$ para todo $x$”
+1^2 = 1 | não é maior que 1: cai “$x^2 > x$ para todo $x > 0$”
+0,5 \cdot 0,5 = 0,25 < 0,5 | metade da metade: o quadrado **diminuiu**
+-3 < 1, \quad (-3)^2 = 9 > 1 = 1^2 | cumpre a hipótese, e a conclusão falha
+a = b = 2 | não há nenhum número entre 2 e 2
+```
+
 ## Alguns traiçoeiros
 
 - “$2^p - 1$ é primo quando $p$ é primo”: vale para 2, 3, 5, 7. Falha em $p = 11$: $2047 = 23 \cdot 89$.
 - “$n^2 + n + 41$ é primo”: vale 40 vezes. Falha em $n = 40$.
+
+```conta
+Procurar a falha em $2^p - 1$
+2^2 - 1 = 3, \quad 2^3 - 1 = 7 | primos: a frase resiste
+2^5 - 1 = 31, \quad 2^7 - 1 = 127 | primos também
+2^{11} - 1 = 2047 | o próximo primo é 11
+2047 = 23 \cdot 89 | dividindo por 3, 7, 11, 13, 17, 19, 23…: o 23 entra exato
+\text{11 é primo, e 2047 não} | cumpre a hipótese e falha na conclusão
+```
 
 > [!atencao] Não achei, logo é verdade?
 >
@@ -69,16 +89,24 @@ Precisa das duas coisas: **cumprir** a hipótese e **falhar** na conclusão. É 
 
 > [!resposta] Ver a resposta
 >
-> $a = 2$, $b = 3$.
+> $a = 2$ e $b = 3$: $ab = 6$, que é múltiplo de 6.
+>
+> Nem 2 nem 3 são múltiplos de 6. A hipótese vale, e a conclusão falha.
 
 **2.** “Todo quadrilátero com quatro lados iguais é um quadrado.”
 
 > [!resposta] Ver a resposta
 >
-> O **losango**.
+> O **losango** com ângulos de $60°$ e $120°$: tem quatro lados iguais e não tem ângulo reto.
 
 **3.** “$\sqrt{a + b} = \sqrt{a} + \sqrt{b}$.”
 
 > [!resposta] Ver a resposta
 >
-> $a = 9$, $b = 16$: $5 \ne 7$.
+> $a = 9$ e $b = 16$.
+>
+> Esquerda: $\sqrt{25} = 5$.
+>
+> Direita: $3 + 4 = 7$.
+>
+> $5 \ne 7$: a frase é falsa.

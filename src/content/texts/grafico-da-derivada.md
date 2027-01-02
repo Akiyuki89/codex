@@ -59,6 +59,22 @@ Ali a derivada tem um topo ou um vale.
 
 Com uma linha suave, se a função for lisa.
 
+## Os quatro passos em um caso
+
+**$f(x) = x^3 - 3x$.** Ela sobe até um topo, desce até um vale e sobe de novo.
+
+```conta
+Conferir o esboço com a conta
+f'(x) = 3x^2 - 3 | a derivada, pelas regras
+3x^2 - 3 = 0 \Rightarrow x = -1 \text{ ou } x = 1 | os planos: aqui o esboço marca zero
+f'(-2) = 12 - 3 = 9 | antes de $-1$: positiva, a função sobe
+f'(0) = -3 | entre $-1$ e 1: negativa, desce
+f'(2) = 9 | depois de 1: positiva de novo
+x = 0: \; f' = -3 \text{ é o ponto mais baixo} | o lugar em que a descida é mais forte
+```
+
+O desenho da derivada é uma parábola que corta o eixo em $-1$ e $1$, com vale em $(0, -3)$.
+
 ## Dois exemplos
 
 ```figura
@@ -103,6 +119,8 @@ A derivada de um polinômio tem um grau a menos:
 | reta inclinada | reta deitada |
 | reta deitada | zero |
 
+Siga uma só, descendo a escada: $x^3 \to 3x^2 \to 6x \to 6 \to 0$.
+
 E o seno vira cosseno, a mesma onda, um quarto de volta adiantada.
 
 ## Indo mais fundo: ler uma epidemia
@@ -129,16 +147,22 @@ O “pico” do noticiário é o topo da curva **âmbar**. Na verde, esse dia n�
 
 > [!resposta] Ver a resposta
 >
-> Positiva até 2, zero em 2, negativa entre 2 e 5, zero em 5, positiva depois.
+> Onde a função sobe, $f'$ é positiva; onde desce, negativa; nas viradas, zero.
+>
+> Positiva até 2, **zero em 2** (topo), negativa entre 2 e 5, **zero em 5** (vale), positiva depois.
 
 **2.** O gráfico de $f'$ é a reta horizontal $y = -3$. Como é $f$?
 
 > [!resposta] Ver a resposta
 >
-> Uma reta que desce 3 a cada 1.
+> A inclinação é $-3$ em todo ponto: é uma **reta** que desce 3 a cada 1, $f(x) = -3x + b$.
+>
+> O $b$ não dá para saber: a altura inicial se perde.
 
 **3.** $f'$ cruza o eixo em $x = 1$, de cima para baixo. O que há em $f$?
 
 > [!resposta] Ver a resposta
 >
-> Um topo, isto é, um máximo.
+> Antes de 1, $f'$ é positiva: $f$ sobe. Depois, é negativa: $f$ desce.
+>
+> Subiu e desceu: há um **máximo** em $x = 1$.

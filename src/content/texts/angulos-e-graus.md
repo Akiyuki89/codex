@@ -85,9 +85,25 @@ As letras gregas $\alpha$ (alfa), $\beta$ (beta) e $\theta$ (teta) são só os n
 >
 > **C** de complementar e de **canto** ($90°$). **S** de suplementar e de **semicírculo**, meia volta ($180°$).
 
+```conta
+Um problema com os dois: o suplementar de $x$ é o triplo do complementar
+180° - x = 3(90° - x) | traduza a frase
+180° - x = 270° - 3x | abra o parêntese
+2x = 90° \Rightarrow x = 45° | some $3x$ e tire $180°$
+180° - 45° = 135° \quad 3 \cdot 45° = 135° | prova
+```
+
 ## Ângulos que aparecem de graça
 
 Quando duas retas se cruzam, formam um “X” com quatro ângulos. Os que ficam **de frente** são iguais, e os **vizinhos** somam $180°$. Conheceu um, conheceu os quatro.
+
+```conta
+Por que os de frente são iguais
+\verde{\alpha} + \lilas{\beta} = 180° | os dois vizinhos formam uma linha reta
+\lilas{\beta} + \verde{\gamma} = 180° | o $\beta$ também é vizinho do ângulo de frente, $\gamma$
+\verde{\alpha} = 180° - \lilas{\beta} = \verde{\gamma} | os dois completam o mesmo $\beta$: são iguais
+\lilas{\beta} = 130° \Rightarrow \verde{\alpha} = \verde{\gamma} = 50° | com os números da figura
+```
 
 ```figura
 titulo: O X tem só duas medidas
@@ -116,6 +132,8 @@ $$
 30° \, 15' = 30° + \frac{15}{60}° = 30,25°
 $$
 
+Na volta, multiplique por 60: em $12,4°$, $0,4 \cdot 60 = 24$, e fica $12° \, 24'$.
+
 > [!atencao] 30°15′ não é 30,15°
 >
 > É o mesmo cuidado de 2 h 30 min, que são 2,5 horas, e não 2,30.
@@ -138,7 +156,11 @@ Consequência: dos oito ângulos que se formam, só há **duas** medidas, e elas
 
 > [!resposta] Ver a resposta
 >
-> Se o complementar é $x$, então $2x + x = 90°$ e $x = 30°$. O ângulo mede **60°**.
+> Chame o complementar de $x$. O ângulo é $2x$.
+>
+> Juntos, somam um canto: $2x + x = 90°$, então $3x = 90°$ e $x = 30°$.
+>
+> O ângulo mede $2 \cdot 30°$ = **60°**.
 
 **3.** Classifique: $89°$, $91°$, $180°$.
 

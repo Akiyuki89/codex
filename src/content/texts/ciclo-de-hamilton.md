@@ -71,6 +71,14 @@ Achar um teste rápido para Hamilton resolveria a pergunta “P é igual a NP?�
 
 Uma mesa redonda para 10 pessoas em que cada uma se dá bem com ao menos 5: dá para sentar todos entre amigos.
 
+```conta
+O teorema em ação, e o seu limite
+n = 10: \; \frac{10}{2} = 5 | com grau 5 ou mais em todos, a mesa existe
+n = 5: \; \frac{5}{2} = 2{,}5 | com 5 vértices, o grau precisa ser 3 ou mais
+2 < 2{,}5 | na gravata-borboleta (dois triângulos grudados), o menor grau é 2
+\text{centro: 2 vezes} | e ela **não** tem ciclo: para trocar de triângulo, só pelo centro
+```
+
 > [!atencao] É garantia, não exigência
 >
 > O ciclo $C_{100}$ tem graus 2, muito abaixo de 50, e **tem** ciclo de Hamilton: ele mesmo. O teorema só diz “se sim, então sim”.
@@ -82,9 +90,29 @@ Uma mesa redonda para 10 pessoas em que cada uma se dá bem com ao menos 5: dá 
 - Tire $k$ vértices e sobram **mais** que $k$ pedaços: impossível, porque um ciclo sem $k$ vértices se parte em no máximo $k$.
 - Bipartido com lados de tamanhos **diferentes**: o ciclo alterna os lados.
 
+```conta
+O terceiro teste no $K_{3,4}$
+k = 3 | tire os 3 vértices do lado menor
+4 | sobram os 4 do outro lado, soltos: não há ligação entre eles
+4 > 3 | mais pedaços que vértices tirados
+\text{ciclo} - 3 \to \text{até } 3 \text{ pedaços} | cada corte em uma roda cria no máximo um pedaço
+\text{não há ciclo} | um ciclo não daria conta de ligar os 4
+```
+
 ## O passeio do cavalo
 
-O cavalo do xadrez pode visitar as 64 casas, uma vez cada, e voltar? **Pode**, e de trilhões de jeitos. E no tabuleiro 5 por 5? São 25 casas. O cavalo alterna claro e escuro: um ciclo teria de ter comprimento par. **Não há** ciclo (mas há caminho).
+O cavalo do xadrez pode visitar as 64 casas, uma vez cada, e voltar? **Pode**, e de trilhões de jeitos. E no tabuleiro 5 por 5?
+
+```conta
+O tabuleiro 5 por 5
+5 \cdot 5 = 25 = 13 + 12 | 13 casas de uma cor, 12 da outra
+\text{claro, escuro, claro}, \dots | cada pulo do cavalo troca a cor
+\text{lances da volta} = \text{par} | para terminar na cor em que começou
+25 \text{ casas} \to 25 \text{ lances} | um ciclo por 25 casas tem 25 pulos
+25 \text{ é ímpar} | contradição: **não há** ciclo
+```
+
+Mas há caminho: sem voltar, ele começa e termina na cor que tem 13.
 
 > [!nao] O jogo
 >
@@ -100,16 +128,22 @@ O cavalo do xadrez pode visitar as 64 casas, uma vez cada, e voltar? **Pode**, e
 
 > [!resposta] Ver a resposta
 >
+> Todos são vizinhos de todos: $1, 2, \dots, n$ e de volta ao 1.
+>
 > **Sim**, qualquer ordem serve.
 
 **2.** $K_{3,4}$ tem?
 
 > [!resposta] Ver a resposta
 >
-> **Não**: lados diferentes.
+> O ciclo alterna os lados, então usaria a mesma quantidade de cada.
+>
+> $3 \ne 4$: **não**.
 
 **3.** Um grafo de 8 vértices, todos de grau 4, tem?
 
 > [!resposta] Ver a resposta
 >
-> **Sim**, por Dirac: $4 \ge \frac{8}{2}$.
+> $\frac{n}{2} = \frac{8}{2} = 4$, e todo grau é 4.
+>
+> $4 \ge 4$: **sim**, por Dirac.

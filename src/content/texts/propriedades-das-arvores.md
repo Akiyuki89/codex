@@ -37,7 +37,13 @@ disco ambar: 3.6 2 0.4 | c
 
 ## Por que $n - 1$
 
-Por indução. Um ponto: 0 arestas. Para mais pontos, há uma folha: tire-a, com a sua aresta. Sobra uma árvore com $n - 1$ vértices, que tem $n - 2$ arestas. Devolva: $n - 1$. $\blacksquare$
+```conta
+Indução no número de vértices
+n = 1: \; 0 = 1 - 1 | **base:** um ponto, nenhuma aresta
+n - 1 \text{ vértices} \to n - 2 \text{ arestas} | **hipótese:** vale para a árvore menor
+n \to n - 1 \text{ vértices} | tire uma folha, com a única aresta dela: continua árvore
+(n - 2) + 1 = n - 1 | devolva a folha: volta **uma** aresta $\blacksquare$
+```
 
 ## Por que ao menos duas folhas
 
@@ -47,7 +53,17 @@ Pegue o **caminho mais longo** da árvore. Olhe uma ponta dele. Se ela tivesse o
 
 ## Contar folhas pelos graus
 
-A soma dos graus é $2(n - 1)$. Tirando 2 de cada um:
+A soma dos graus é $2(n - 1)$. Tire 2 de cada um dos $n$ vértices:
+
+```conta
+De onde vem o $-2$
+\sum_v \deg v = 2(n - 1) | o aperto de mãos, com $n - 1$ arestas
+\sum_v (\deg v - 2) = 2(n - 1) - 2n | tirei 2, $n$ vezes
+= 2n - 2 - 2n | abra os parênteses
+= -2 | os $n$ cancelam: não depende do tamanho
+```
+
+Ou seja,
 
 $$
 \sum_v (\deg v - 2) = -2
@@ -61,9 +77,25 @@ $$
 
 Cada **bifurcação** a mais cria uma folha a mais. Uma árvore com um vértice de grau 5 e outro de grau 3 (e o resto 1 ou 2) tem $2 + 3 + 1 = 6$ folhas.
 
+```conta
+Confira na árvore de grau 5 e grau 3
+(5 - 2) + (3 - 2) = 4 | o que os dois vértices grandes contribuem
+-1 \cdot f + 4 = -2 | cada folha vale $1 - 2 = -1$; grau 2 vale zero
+f = 6 | isole o número de folhas
+5 + 3 + 6 = 14 = 2 \cdot 7 | a soma dos graus: 8 vértices e 7 arestas, **certo**
+```
+
 ## O centro
 
 Tire todas as folhas ao mesmo tempo. Repita. No fim sobra **um** vértice ou **dois vizinhos**: é o **centro**, o melhor lugar para ficar perto de todos, no pior caso.
+
+```conta
+O centro na figura
+\{a, e, f, g\} | 1ª rodada: as quatro folhas saem juntas
+b - c - d | sobrou uma fila de três
+\{b, d\} | 2ª rodada: as novas folhas
+c | sobrou o **centro**: todos estão a 2 passos ou menos dele
+```
 
 Se o caminho mais longo tem comprimento **par**, é um só; se **ímpar**, são dois.
 
@@ -81,16 +113,18 @@ Se o caminho mais longo tem comprimento **par**, é um só; se **ímpar**, são 
 
 > [!resposta] Ver a resposta
 >
-> **99**
+> $100 - 1 =$ **99**
 
 **2.** Uma árvore tem 3 vértices de grau 3 e nenhum maior. Quantas folhas?
 
 > [!resposta] Ver a resposta
 >
-> $2 + 3 = 5$
+> Cada grau 3 contribui com $3 - 2 = 1$: $2 + 1 + 1 + 1 =$ **5**
 
 **3.** Qual árvore tem exatamente duas folhas?
 
 > [!resposta] Ver a resposta
 >
-> O **caminho**.
+> Pela fórmula, $2 = 2 + \sum(\deg v - 2)$: a soma tem de ser zero.
+>
+> Então não há vértice de grau 3 ou mais: todos têm grau 1 ou 2. É o **caminho**.

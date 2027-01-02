@@ -65,6 +65,19 @@ retangulo ambar: 3.5 1 1 1 | 1
 retangulo lilas: 5 1 1 1 | 3
 ```
 
+Veja a conta completa com o sistema $x + 2y = 7$, $3x + 8y = 27$:
+
+```conta
+Da matriz até a resposta pronta
+\left(\begin{array}{rr|r} 1 & 2 & 7 \\ 3 & 8 & 27 \end{array}\right) | o sistema em forma de matriz; o pivô é o 1
+\left(\begin{array}{rr|r} 1 & 2 & 7 \\ 0 & 2 & 6 \end{array}\right) | $L_2 \to L_2 - 3L_1$: $3 - 3$, $8 - 6$ e $27 - 21$. Já é escada
+\left(\begin{array}{rr|r} 1 & 2 & 7 \\ 0 & 1 & 3 \end{array}\right) | $L_2 \to \frac{1}{2}L_2$: o pivô passa a valer 1
+\left(\begin{array}{rr|r} 1 & 0 & 1 \\ 0 & 1 & 3 \end{array}\right) | $L_1 \to L_1 - 2L_2$: zero **em cima** do pivô; $7 - 2 \cdot 3 = 1$
+x = 1 \quad y = 3 | leia direto: cada linha só tem uma letra
+```
+
+Confira: $1 + 2 \cdot 3 = 7$ e $3 \cdot 1 + 8 \cdot 3 = 27$.
+
 ## O exemplo difícil: letras livres
 
 **Resolva o sistema de matriz reduzida**
@@ -89,11 +102,46 @@ $y = s$ e $w = t$
 
 $x = 4 - 2s - 3t$, $z = 5 + t$
 
-Você escolhe $s$ e $t$ como quiser, e as outras duas se ajustam. Com $s = 1$, $t = 0$: $(2, 1, 5, 0)$. Com $s = 0$, $t = 1$: $(1, 0, 6, 1)$. **Infinitas** soluções, todas na mesma fórmula.
+---
+
+O passo 4, devagar:
+
+```conta
+Isolar as letras presas
+x + 2y + 3w = 4 | a linha 1, com as letras de volta; o 0 apaga o $z$
+x = 4 - 2y - 3w | passe as livres para a direita, com o sinal trocado
+x = 4 - 2s - 3t | use os nomes $y = s$ e $w = t$
+z - w = 5 | a linha 2
+z = 5 + t | o $-w$ passa somando
+```
+
+Você escolhe $s$ e $t$ como quiser, e as outras duas se ajustam:
+
+```conta
+Duas escolhas, duas soluções
+s = 1, \; t = 0 | primeira escolha
+x = 4 - 2 - 0 = 2 \quad z = 5 + 0 = 5 | a solução é $(2, 1, 5, 0)$
+2 + 2 \cdot 1 + 3 \cdot 0 = 4 \quad 5 - 0 = 5 | confira nas duas equações
+s = 0, \; t = 1 | segunda escolha
+x = 4 - 0 - 3 = 1 \quad z = 5 + 1 = 6 | a solução é $(1, 0, 6, 1)$
+1 + 2 \cdot 0 + 3 \cdot 1 = 4 \quad 6 - 1 = 5 | confira de novo: as duas servem
+```
+
+**Infinitas** soluções, todas na mesma fórmula.
 
 ## Escrever em vetores
 
-Separe o que é fixo, o que tem $s$ e o que tem $t$:
+Separe o que é fixo, o que tem $s$ e o que tem $t$. Escreva cada letra com os três pedaços, mesmo quando algum é zero:
+
+```conta
+Separar os três pedaços
+x = 4 - 2s - 3t | fixo 4, depois $-2$ de $s$ e $-3$ de $t$
+y = 0 + 1s + 0t | $y = s$: nada fixo, nada de $t$
+z = 5 + 0s + 1t | fixo 5 e uma vez o $t$
+w = 0 + 0s + 1t | $w = t$
+```
+
+Agora leia cada pedaço em pé, como uma coluna:
 
 $$
 \begin{pmatrix} x \\ y \\ z \\ w \end{pmatrix} = \begin{pmatrix} 4 \\ 0 \\ 5 \\ 0 \end{pmatrix} + s\begin{pmatrix} -2 \\ 1 \\ 0 \\ 0 \end{pmatrix} + t\begin{pmatrix} -3 \\ 0 \\ 1 \\ 1 \end{pmatrix}
@@ -130,16 +178,34 @@ A reduzida faz cerca de 50% mais contas. Um computador que resolve um sistema gr
 
 > [!resposta] Ver a resposta
 >
-> **Sim.** O 4 não está em coluna de pivô, e pode ficar.
+> Os pivôs são o 1 da coluna 1 e o 1 da coluna 3.
+>
+> Coluna 1: $(1, 0)$, com zero embaixo. Coluna 3: $(0, 1)$, com zero em cima.
+>
+> **Sim**, está reduzida. O 4 não está em coluna de pivô, e pode ficar.
 
 **2.** Está? $\begin{pmatrix} 1 & 0 & 2 \\ 0 & 3 & 1 \end{pmatrix}$
 
 > [!resposta] Ver a resposta
 >
-> **Não**: o segundo pivô é 3, e devia ser 1.
+> O segundo pivô é 3, e devia ser 1: **não** está.
+>
+> Falta $L_2 \to \frac{1}{3}L_2$:
+>
+> $$
+> \begin{pmatrix} 1 & 0 & 2 \\ 0 & 1 & \frac{1}{3} \end{pmatrix}
+> $$
+>
+> Agora sim.
 
 **3.** Solução de $\left(\begin{array}{rrr|r} 1 & 0 & -2 & 3 \\ 0 & 1 & 1 & 4 \end{array}\right)$.
 
 > [!resposta] Ver a resposta
 >
-> $z = t$, $x = 3 + 2t$, $y = 4 - t$: uma reta.
+> Há pivô nas colunas 1 e 2. A letra $z$ é livre: $z = t$.
+>
+> Linha 1: $x - 2t = 3$, então $x = 3 + 2t$.
+>
+> Linha 2: $y + t = 4$, então $y = 4 - t$.
+>
+> São os pontos $(3 + 2t,\; 4 - t,\; t)$: uma **reta**. Com $t = 1$, dá $(5, 3, 1)$, e $5 - 2 = 3$, $3 + 1 = 4$.

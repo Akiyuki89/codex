@@ -28,7 +28,28 @@ Em 0°, só espalha. Em 90°, só gira. Em 180°, só recolhe. No meio, faz os d
 
 ## Calcular no plano
 
-**$\vec{F} = (-y, x)$:** $Q_x - P_y = 1 - (-1) = 2$. Gira no sentido anti-horário, igual em toda parte.
+```conta
+O rotacional de $\vec{F} = (-y,\; x)$
+P = -y \Rightarrow P_y = -1 | a primeira casa, derivada em $y$
+Q = x \Rightarrow Q_x = 1 | a segunda casa, derivada em $x$
+Q_x - P_y = 1 - (-1) = 2 | menos com menos dá mais: gira no sentido anti-horário, igual em toda parte
+```
+
+## De onde vem a fórmula no plano
+
+Dê a volta em um quadradinho de lado $h$, com um canto em $(x, y)$, no sentido anti-horário:
+
+```conta
+A circulação em volta de um quadradinho
+\text{embaixo: } P(x, y)\, h | para a direita: conta o $P$
+\text{em cima: } -P(x, y + h)\, h | para a esquerda, e um pouco mais alto
+-\big[P(x, y+h) - P(x, y)\big] h \approx -P_y\, h^2 | subindo $h$, o $P$ muda $P_y\, h$
+\text{lados em pé: } \big[Q(x+h, y) - Q(x, y)\big] h \approx Q_x\, h^2 | sobe na direita e desce na esquerda
+\text{volta inteira} \approx (Q_x - P_y)\, h^2 | some os quatro lados
+\operatorname{rot}\vec{F} = Q_x - P_y | divida pela área, $h^2$: é o giro por unidade de área
+```
+
+Com $(-y, x)$ e o quadrado de $(0, 0)$ a $(1, 1)$: embaixo $0$, à direita $1$, em cima $1$, à esquerda $0$. A volta dá $2$, e a área é 1. Bateu com o rotacional, $2$.
 
 | Sinal | Giro |
 | --- | --- |
@@ -61,6 +82,18 @@ $Q_x - P_y = 2x - z$
 ### 4. Junte
 
 $\operatorname{rot} \vec{F} = (x,\, 0,\, 2x - z)$
+
+```conta
+As seis derivadas, com $P = yz$, $Q = x^2$, $R = xy$
+R_y = x \qquad Q_z = 0 | $xy$ em $y$ dá $x$; $x^2$ não tem $z$
+\text{casa 1: } R_y - Q_z = x - 0 = x | giro em torno do eixo $x$
+P_z = y \qquad R_x = y | $yz$ em $z$ dá $y$; $xy$ em $x$ dá $y$
+\text{casa 2: } P_z - R_x = y - y = 0 | em torno do eixo $y$, nada
+Q_x = 2x \qquad P_y = z | $x^2$ em $x$; $yz$ em $y$
+\text{casa 3: } Q_x - P_y = 2x - z | em torno do eixo $z$
+```
+
+No ponto $(1, 5, 0)$, por exemplo, o rotacional é $(1, 0, 2)$.
 
 > [!nao] Errar o sinal do meio
 >
@@ -107,7 +140,17 @@ O campo $\left(\frac{-y}{r^2}, \frac{x}{r^2}\right)$ dá voltas em torno do cent
 
 ## Ligação com os conservativos
 
-Se $\vec{F} = \nabla f$, o rotacional é **zero**, pelo [teorema de Schwarz](/conceitos/derivadas-parciais-de-segunda-ordem). E, em regiões sem furos, vale a volta: rotacional zero garante que o campo é [conservativo](/conceitos/campos-conservativos).
+Se $\vec{F} = \nabla f$, o rotacional é **zero**, pelo [teorema de Schwarz](/conceitos/derivadas-parciais-de-segunda-ordem).
+
+```conta
+O rotacional de um gradiente, com $f = x^2 y z$
+\nabla f = (2xyz,\; x^2 z,\; x^2 y) | o campo: derive em cada letra
+R_y - Q_z = x^2 - x^2 = 0 | $x^2y$ em $y$ e $x^2z$ em $z$
+P_z - R_x = 2xy - 2xy = 0 | $2xyz$ em $z$ e $x^2y$ em $x$
+Q_x - P_y = 2xz - 2xz = 0 | em cada casa, a mesma derivada mista aparece duas vezes
+```
+
+E, em regiões sem furos, vale a volta: rotacional zero garante que o campo é [conservativo](/conceitos/campos-conservativos).
 
 > [!atencao] Rotacional e divergente são independentes
 >
@@ -125,16 +168,30 @@ Mas o efeito existe. Em 1962, Ascher Shapiro, do MIT, encheu um tanque de quase 
 
 > [!resposta] Ver a resposta
 >
-> $3 - 2y$.
+> $P = y^2$ dá $P_y = 2y$. $Q = 3x$ dá $Q_x = 3$.
+>
+> $Q_x - P_y$ = **$3 - 2y$**.
+>
+> Abaixo de $y = 1,5$ gira anti-horário; acima, horário.
 
 **2.** Rotacional de $(x, y, z)$.
 
 > [!resposta] Ver a resposta
 >
-> $(0, 0, 0)$: só espalha.
+> $R_y - Q_z = 0 - 0$, $P_z - R_x = 0 - 0$ e $Q_x - P_y = 0 - 0$.
+>
+> **$(0, 0, 0)$**: só espalha, não gira. O divergente é $1 + 1 + 1 = 3$.
 
 **3.** Rotacional de $(0,\, 0,\, xy)$.
 
 > [!resposta] Ver a resposta
 >
-> $(x,\, -y,\, 0)$.
+> $P = 0$, $Q = 0$ e $R = xy$.
+>
+> 1ª casa: $R_y - Q_z = x - 0 = x$.
+>
+> 2ª casa: $P_z - R_x = 0 - y = -y$.
+>
+> 3ª casa: $0 - 0 = 0$.
+>
+> **$(x,\, -y,\, 0)$**.

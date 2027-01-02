@@ -70,17 +70,56 @@ $2x + 3z = 11$
 
 $k = 11$: **uma reta**. Outro $k$: **prisma**
 
+```conta
+As contas do exemplo
+1(-3 - 0) - 1(3 - 4) + 1(0 + 2) | abra o determinante pela primeira linha
+= -3 + 1 + 2 = 0 | zero: não há ponto único
+(x + y + z) + (x - y + 2z) = 6 + 5 | some as duas primeiras equações
+2x + 3z = 11 | o lado esquerdo é igual ao da terceira
+k = 11: \quad 0 = 0 | a terceira não traz nada novo: **uma reta**
+k = 20: \quad 11 = 20 | mentira: **nenhum** ponto comum
+```
+
+Para $k = 11$, a reta sai das duas primeiras. A direção é $(1, 1, 1) \times (1, -1, 2) = (3, -1, -2)$, e com $z = 1$ vem $x = 4$, $y = 1$. A reta é $(4 + 3t,\; 1 - t,\; 1 - 2t)$.
+
 É o “feixe”: a terceira página do livro é uma [mistura](/conceitos/feixe-de-planos) das duas primeiras. Empurre-a um pouco, e o livro vira barraca.
 
 ## Achar o ponto
 
-**$x = 2$, $x + y = 5$, $x + y + z = 9$:** $(2, 3, 4)$. Em geral, escalone, ou use a fórmula com produtos vetoriais, comum em computação gráfica:
+**$x = 2$, $x + y = 5$, $x + y + z = 9$:**
+
+```conta
+De cima para baixo
+x = 2 | já está pronto
+2 + y = 5 \;\Rightarrow\; y = 3 | ponha o $x$ na segunda
+2 + 3 + z = 9 \;\Rightarrow\; z = 4 | ponha os dois na terceira
+(2, 3, 4) | o ponto comum
+```
+
+Em geral, escalone, ou use a fórmula com produtos vetoriais, comum em computação gráfica:
 
 $$
 P = \frac{1}{D}\left(d_1\vec{a} + d_2\vec{b} + d_3\vec{c}\right)
 $$
 
 com $\vec{a} = \vec{n}_2 \times \vec{n}_3$, $\vec{b} = \vec{n}_3 \times \vec{n}_1$, $\vec{c} = \vec{n}_1 \times \vec{n}_2$ e $D = \vec{n}_1 \cdot \vec{a}$.
+
+```conta
+Por que a fórmula funciona
+\vec{n}_1 \cdot \vec{b} = 0 \quad \vec{n}_1 \cdot \vec{c} = 0 | $\vec{b}$ e $\vec{c}$ são vetoriais com $\vec{n}_1$: perpendiculares a ele
+\vec{n}_1 \cdot P = \frac{1}{D}(d_1\,\vec{n}_1 \cdot \vec{a} + 0 + 0) | o escalar de $\vec{n}_1$ com a fórmula: só sobra o primeiro
+\vec{n}_1 \cdot P = \frac{d_1 D}{D} = d_1 | $P$ está no primeiro plano; nos outros é igual
+```
+
+```conta
+Com os três planos do exemplo
+\vec{a} = (1, 1, 0) \times (1, 1, 1) = (1, -1, 0) | segundo normal vezes terceiro
+\vec{b} = (1, 1, 1) \times (1, 0, 0) = (0, 1, -1) | terceiro vezes primeiro
+\vec{c} = (1, 0, 0) \times (1, 1, 0) = (0, 0, 1) | primeiro vezes segundo
+D = (1, 0, 0) \cdot (1, -1, 0) = 1 | o determinante
+2(1, -1, 0) + 5(0, 1, -1) + 9(0, 0, 1) | cada $d$ com o seu vetor
+= (2, 3, 4) | o mesmo ponto
+```
 
 > [!nao] Dois paralelos já decidem
 >
@@ -100,11 +139,15 @@ com $\vec{a} = \vec{n}_2 \times \vec{n}_3$, $\vec{b} = \vec{n}_3 \times \vec{n}_
 
 > [!resposta] Ver a resposta
 >
-> O ponto $(1, 2, 3)$.
+> O determinante dos normais é 1: um ponto só.
+>
+> Cada equação já dá uma coordenada: $(1, 2, 3)$.
 
 **2.** $x + y = 1$, $x + y = 2$, $z = 0$?
 
 > [!resposta] Ver a resposta
+>
+> Subtraia as duas primeiras: $0 = 1$. Mentira.
 >
 > **Nada**: os dois primeiros são paralelos.
 
@@ -112,4 +155,8 @@ com $\vec{a} = \vec{n}_2 \times \vec{n}_3$, $\vec{b} = \vec{n}_3 \times \vec{n}_
 
 > [!resposta] Ver a resposta
 >
-> O **eixo $z$** inteiro.
+> A terceira é a soma das duas primeiras: não traz nada novo.
+>
+> Sobram $x = 0$ e $y = 0$, com $z$ livre: $(0, 0, t)$.
+>
+> O eixo $z$ inteiro.

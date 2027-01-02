@@ -41,6 +41,26 @@ texto verde: -1.05 -0.55 | 1
 texto verde: 1.05 -0.55 | 1
 ```
 
+## De onde vem o “menos”
+
+Separe as pessoas em três pedaços que não se misturam: só em A, só em B, e nos dois.
+
+```conta
+Contar os pedaços
+\lvert A \rvert + \lvert B \rvert | some as duas listas
+= (\text{só A} + \erro{\text{os dois}}) + (\text{só B} + \erro{\text{os dois}}) | cada lista contém quem está nas duas
+= \text{só A} + \text{só B} + 2 \cdot \erro{\text{os dois}} | o pedaço do meio entrou duas vezes
+\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert | tire uma das duas
+```
+
+```conta
+Com o futebol e o xadrez
+20 - 6 = 14 | só futebol
+15 - 6 = 9 | só xadrez
+14 + 9 + 6 = 29 | os três pedaços, sem repetir ninguém
+20 + 15 - 6 = 29 | a fórmula dá o mesmo
+```
+
 ## Três grupos
 
 $$
@@ -55,7 +75,16 @@ $$
 +\,|A \cap B \cap C|
 $$
 
-Com mais grupos o sinal continua alternando: some os sozinhos, tire os pares, some os trios, tire os quartetos.
+Por que **devolver** o trio? Siga uma pessoa que está nos três grupos:
+
+```conta
+Quantas vezes ela foi contada
++3 | ela está na lista de A, na de B e na de C
+3 - 3 = 0 | está também nos três pares: foi tirada três vezes
+0 + 1 = 1 | sumiu da conta; somar o trio a traz de volta uma vez
+```
+
+Quem está em exatamente dois grupos foi somado 2 vezes e tirado 1: também conta uma vez. Com mais grupos o sinal continua alternando: some os sozinhos, tire os pares, some os trios, tire os quartetos.
 
 ## Exemplo: múltiplos
 
@@ -76,6 +105,15 @@ $3$
 ### 4. Junte
 
 $103 - 32 + 3 = 74$
+
+```conta
+De onde saiu cada número
+100 \div 2 = 50,\quad 100 \div 3 = 33,3,\quad 100 \div 5 = 20 | a parte inteira conta os múltiplos: 50, 33 e 20
+100 \div 6 = 16,6,\quad 100 \div 10 = 10,\quad 100 \div 15 = 6,6 | múltiplo de 2 e 3 é múltiplo de 6: 16, 10 e 6
+100 \div 30 = 3,3 | múltiplo dos três: 30, 60 e 90
+103 - 32 = 71 | tire os pares, contados duas vezes
+71 + 3 = 74 | devolva o trio, que tinha sumido
+```
 
 E os que **não** são múltiplos de nenhum: $100 - 74 = 26$.
 
@@ -103,6 +141,18 @@ $5 + 22 + 61 = 88$
 
 $12$
 
+```conta
+Do centro para fora
+15 - 5 = 10,\quad 12 - 5 = 7,\quad 10 - 5 = 5 | tire o miolo de cada par: só A e B, só A e C, só B e C
+45 - 10 - 7 - 5 = 23 | só A: tire tudo o que A divide com alguém
+40 - 10 - 5 - 5 = 20 | só B
+35 - 7 - 5 - 5 = 18 | só C
+5 + (10 + 7 + 5) + (23 + 20 + 18) = 88 | os sete pedaços
+100 - 88 = 12 | quem não usa nenhum
+```
+
+Pela fórmula: $45 + 40 + 35 - 15 - 12 - 10 + 5 = 88$ ✓
+
 > [!atencao] “A e B” inclui quem usa os três
 >
 > Os 15 que usam A e B **contêm** os 5 do miolo. Quem escreve 15 na pétala conta gente a mais. Por isso se começa pelo centro.
@@ -117,16 +167,34 @@ $12$
 
 > [!resposta] Ver a resposta
 >
-> $18 + 15 - 7 = 26$. Sobram 4.
+> Gostam de pelo menos um: $18 + 15 - 7 = 26$. Os 7 estavam nas duas listas.
+>
+> $$
+> 30 - 26 = 4
+> $$
+>
+> **4** não gostam de nenhum.
 
 **2.** De 1 a 60, quantos são múltiplos de 4 ou de 6?
 
 > [!resposta] Ver a resposta
 >
-> $15 + 10 - 5 = 20$. A interseção são os múltiplos de 12.
+> De 4: $60 \div 4 = 15$. De 6: $60 \div 6 = 10$.
+>
+> Dos dois: múltiplos de 12, o menor múltiplo comum. $60 \div 12 = 5$.
+>
+> $$
+> 15 + 10 - 5 = 20
+> $$
 
 **3.** Quantas cartas de um baralho são vermelhas ou figuras (J, Q, K)?
 
 > [!resposta] Ver a resposta
 >
-> $26 + 12 - 6 = 32$.
+> Vermelhas: 26. Figuras: $3 \cdot 4 = 12$.
+>
+> Figuras vermelhas, contadas duas vezes: $3 \cdot 2 = 6$.
+>
+> $$
+> 26 + 12 - 6 = 32
+> $$

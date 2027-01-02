@@ -38,9 +38,26 @@ $\pi a$
 
 $\pi ab$
 
+Dá para conferir com uma integral. O pedaço do primeiro quadrante é a área embaixo de $y = \frac{b}{a}\sqrt{a^2 - x^2}$:
+
+```conta
+A área por integral
+\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 \;\Rightarrow\; y = \frac{b}{a}\sqrt{a^2 - x^2} | isole o $y$, na parte de cima
+A = 4\int_0^a \frac{b}{a}\sqrt{a^2 - x^2}\, dx | quatro pedaços iguais
+A = \frac{b}{a} \cdot 4\int_0^a \sqrt{a^2 - x^2}\, dx | $\frac{b}{a}$ é constante: sai da integral
+4\int_0^a \sqrt{a^2 - x^2}\, dx = \pi a^2 | é a área do círculo de raio $a$
+A = \frac{b}{a} \cdot \pi a^2 = \pi ab | um $a$ cancela
+```
+
 É o [determinante](/conceitos/o-que-o-determinante-mede) de $\begin{pmatrix} a & 0 \\ 0 & b \end{pmatrix}$. Se $a = b = r$, volta $\pi r^2$ ✓.
 
-**Mesa oval de 200 por 120 cm:** $\pi \cdot 100 \cdot 60 \approx 18.850$ cm², quase 1,9 m².
+```conta
+Mesa oval de 200 por 120 cm
+a = \frac{200}{2} = 100 \qquad b = \frac{120}{2} = 60 | os semieixos são metade das medidas
+A = \pi \cdot 100 \cdot 60 = 6000\pi | em centímetros quadrados
+A \approx 18850 | $6000 \cdot 3,1416$
+\frac{18850}{10000} \approx 1,9 | em metros quadrados: cada um tem 10000 cm²
+```
 
 > [!nao] Semieixos, não eixos
 >
@@ -60,6 +77,18 @@ $$
 
 com $e$ a [excentricidade](/conceitos/excentricidade). Está **provado** que ela não se escreve com as funções da escola. Ganhou nome próprio: integral **elíptica**.
 
+```conta
+De onde vem essa integral
+x = a\operatorname{sen} t \qquad y = b\cos t | uma forma de percorrer a elipse
+x' = a\cos t \qquad y' = -b\operatorname{sen} t | derive: é a velocidade em cada direção
+(x')^2 + (y')^2 = a^2\cos^2 t + b^2\operatorname{sen}^2 t | o tamanho do passo, ao quadrado, por Pitágoras
+= a^2 - (a^2 - b^2)\operatorname{sen}^2 t | troque $\cos^2 t$ por $1 - \operatorname{sen}^2 t$
+= a^2(1 - e^2\operatorname{sen}^2 t) | $a^2 - b^2 = c^2 = a^2e^2$
+P = 4\int_0^{\pi/2} a\sqrt{1 - e^2\operatorname{sen}^2 t}\;dt | some os passos de um quarto da volta, e multiplique por 4
+```
+
+Com $e = 0$, o círculo: $4a \cdot \frac{\pi}{2} = 2\pi a$. Confere.
+
 O que se usa:
 
 | Aproximação | Para $a = 5$, $b = 3$ |
@@ -75,7 +104,14 @@ $$
 P \approx \pi\left[3(a + b) - \sqrt{(3a + b)(a + 3b)}\right]
 $$
 
-**$a = 5$, $b = 3$:** $\pi[24 - \sqrt{18 \cdot 14}] = \pi(24 - 15,875) \approx 25,527$.
+```conta
+Com $a = 5$ e $b = 3$
+3(a + b) = 3 \cdot 8 = 24 | a primeira parte
+(3a + b)(a + 3b) = 18 \cdot 14 = 252 | $15 + 3$ e $5 + 9$
+\sqrt{252} \approx 15,875 | a raiz
+P \approx \pi(24 - 15,875) = \pi \cdot 8,125 | subtraia
+P \approx 25,527 | igual ao valor certo, até a terceira casa
+```
 
 Em elipses muito achatadas ela piora um pouco. Com $b = 0$, a “elipse” é um segmento percorrido duas vezes, $4a$, e a fórmula dá $3,98a$.
 
@@ -95,16 +131,24 @@ Em elipses muito achatadas ela piora um pouco. Com $b = 0$, a “elipse” é um
 
 > [!resposta] Ver a resposta
 >
-> $10\pi$.
+> $a = 5$ e $b = 2$.
+>
+> $\pi \cdot 5 \cdot 2$ = **$10\pi$**, perto de 31,4.
 
 **2.** Área de $4x^2 + 9y^2 = 36$.
 
 > [!resposta] Ver a resposta
 >
-> $a = 3$, $b = 2$: $6\pi$.
+> Divida por 36: $\frac{x^2}{9} + \frac{y^2}{4} = 1$, então $a = 3$ e $b = 2$.
+>
+> $\pi \cdot 3 \cdot 2$ = **$6\pi$**.
 
 **3.** Dobro da largura e metade da altura. A área muda?
 
 > [!resposta] Ver a resposta
 >
-> **Não**: $2 \cdot \frac{1}{2} = 1$.
+> A área nova é $\pi \cdot 2a \cdot \frac{b}{2}$.
+>
+> O 2 cancela com o $\frac{1}{2}$, e sobra $\pi ab$.
+>
+> **Não** muda.

@@ -36,6 +36,12 @@ $$
 P \leftrightarrow Q \;\equiv\; (P \to Q) \land (Q \to P)
 $$
 
+$$
+\begin{array}{cc|cc|c} P & Q & P \to Q & Q \to P & \text{os dois} \\ \hline \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \\ \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} \\ \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} \\ \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \end{array}
+$$
+
+A última coluna é V só quando $P$ e $Q$ são iguais: é a tabela do $P \leftrightarrow Q$.
+
 - “**se** $Q$” é a volta: $Q \to P$.
 - “**somente se** $Q$” é a ida: $P \to Q$.
 
@@ -52,11 +58,23 @@ Faça duas provas, uma para cada sentido.
 
 ### Ida
 
-Se $n$ é par, $n = 2k$. Então $n + 1 = 2k + 1$, que é ímpar.
+```conta
+$n$ par leva a $n + 1$ ímpar
+n = 2k | é o que “par” quer dizer: o dobro de um inteiro
+n + 1 = 2k + 1 | some 1 dos dois lados
+n + 1 \text{ é ímpar} | o dobro de um inteiro, mais 1: é a definição de ímpar
+```
 
 ### Volta
 
-Se $n + 1$ é ímpar, $n + 1 = 2k + 1$. Então $n = 2k$, que é par.
+```conta
+$n + 1$ ímpar leva a $n$ par
+n + 1 = 2k + 1 | é o que “ímpar” quer dizer
+n = 2k | tire 1 dos dois lados
+n \text{ é par} | o dobro de um inteiro
+```
+
+Com números: $n = 6$ é par, e $7 = 2 \cdot 3 + 1$ é ímpar. Ao contrário: $15$ é ímpar, e $14 = 2 \cdot 7$ é par.
 
 > [!atencao] Esquecer a volta
 >
@@ -72,13 +90,19 @@ Se $n + 1$ é ímpar, $n + 1 = 2k + 1$. Então $n = 2k$, que é par.
 
 > [!resposta] Ver a resposta
 >
-> **Falsa**: a volta falha, porque $x$ poderia ser $-3$.
+> Ida: se $x = 3$, então $x^2 = 9$. Vale.
+>
+> Volta: se $x^2 = 9$, então $x = 3$? Com $x = -3$, $(-3)^2 = 9$ e $x$ não é 3. Falhou.
+>
+> **Falsa**.
 
 **2.** $P$ é F e $Q$ é F. Quanto vale $P \leftrightarrow Q$?
 
 > [!resposta] Ver a resposta
 >
-> **V**: são iguais.
+> $(F \to F) \land (F \to F) = V \land V =$ **V**.
+>
+> Mais curto: as duas têm o mesmo valor.
 
 **3.** “Um triângulo tem três lados iguais se, e somente se, tem três ângulos iguais.” Que duas frases é preciso provar?
 

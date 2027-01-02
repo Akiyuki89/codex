@@ -65,6 +65,13 @@ $$
 
 Um liga-se ao outro: $\lceil x \rceil = -\lfloor -x \rfloor$. E o arredondamento comum, “para o mais próximo”, também sai do piso: $\left\lfloor x + \frac{1}{2} \right\rfloor$.
 
+```conta
+Conferir as duas
+-\lfloor -3,2 \rfloor = -(-4) = 4 = \lceil 3,2 \rceil | no espelho, para baixo vira para cima
+\lfloor 3,2 + 0,5 \rfloor = \lfloor 3,7 \rfloor = 3 | 3,2 arredonda para 3
+\lfloor 3,7 + 0,5 \rfloor = \lfloor 4,2 \rfloor = 4 | 3,7 arredonda para 4: passou da metade
+```
+
 ## Piso ou teto?
 
 **130 pessoas vão em ônibus de 42 lugares. Quantos ônibus?**
@@ -103,7 +110,16 @@ $$
 q = \left\lfloor \frac{a}{b} \right\rfloor \qquad\qquad r = a - b \cdot \left\lfloor \frac{a}{b} \right\rfloor
 $$
 
-**Com número negativo:** $-17$ dividido por 5. O piso de $-3,4$ é $-4$. O resto é $-17 - 5 \cdot (-4) = 3$. Continua entre 0 e 4, como prometido.
+A segunda sai da primeira linha: em $a = bq + r$, tire $bq$ dos dois lados.
+
+```conta
+Positivo e negativo
+q = \left\lfloor \frac{17}{5} \right\rfloor = \lfloor 3,4 \rfloor = 3 | quantas vezes o 5 cabe inteiro no 17
+r = 17 - 5 \cdot 3 = 2 | o que sobrou
+q = \left\lfloor \frac{-17}{5} \right\rfloor = \lfloor -3,4 \rfloor = -4 | com $-17$, o piso vai para baixo
+r = -17 - 5 \cdot (-4) = -17 + 20 = 3 | continua entre 0 e 4, como prometido
+5 \cdot (-4) + 3 = -17 | prova
+```
 
 ## Para que serve sobrar
 
@@ -148,13 +164,22 @@ ponto lilas: 14 4
 
 Fazer contas só com os restos tem nome próprio: [aritmética modular](/conceitos/aritmetica-modular).
 
+```conta
+O relógio, passo a passo
+9 + 50 = 59 | horas contadas desde a meia-noite
+59 = 24 \cdot 2 + 11 | dois dias inteiros, que não mudam o ponteiro
+r = 59 - 48 = 11 | sobram 11: serão 11 horas
+```
+
 ## Indo mais fundo: contar múltiplos
 
 Quantos números de 1 a 1.000 são divisíveis por 7? A cada 7, um:
 
 $$
-\left\lfloor \frac{1000}{7} \right\rfloor = 142
+\left\lfloor \frac{1000}{7} \right\rfloor = \lfloor 142,86 \rfloor = 142
 $$
+
+O último é $7 \cdot 142 = 994$. O próximo, 1.001, já passou.
 
 E por 3 **ou** por 5? Some e desconte quem conta duas vezes, os múltiplos de 15:
 
@@ -178,16 +203,28 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $-8$, $-7$ e $3$.
+> $-8 \le -7,01 < -7$: o piso é o de baixo, **$-8$**.
+>
+> O teto é o de cima, **$-7$**.
+>
+> $3 \le 3,14 < 4$: o piso de $\pi$ é **3**.
 
 **2.** Uma página mostra 20 resultados. Quantas páginas são precisas para 173?
 
 > [!resposta] Ver a resposta
 >
-> $\left\lceil \frac{173}{20} \right\rceil = \lceil 8,65 \rceil = 9$.
+> $\frac{173}{20} = 8,65$.
+>
+> Oito páginas mostram só 160: os 13 que sobram pedem mais uma. Teto.
+>
+> $\lceil 8,65 \rceil$ = **9 páginas**.
 
 **3.** Uma luz pisca em ciclo: verde, amarelo, vermelho, e recomeça. Qual é a cor da 200ª piscada?
 
 > [!resposta] Ver a resposta
 >
-> $200 = 3 \cdot 66 + 2$. Resto 2: a segunda cor, **amarelo**.
+> O ciclo tem 3 cores: $200 = 3 \cdot 66 + 2$.
+>
+> São 66 ciclos completos e mais 2 piscadas: verde, amarelo.
+>
+> Resto 2: a segunda cor, **amarelo**.

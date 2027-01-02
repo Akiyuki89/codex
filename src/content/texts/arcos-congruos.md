@@ -35,7 +35,13 @@ $$
 \theta + 2\pi k
 $$
 
-Para $\theta = 30°$: $k = 1$ dá $390°$, $k = 2$ dá $750°$, e $k = -1$ dá $-330°$.
+```conta
+Os primeiros da família do $30°$
+k = 1: \; 30° + 360° = 390° | uma volta a mais
+k = 2: \; 30° + 720° = 750° | duas a mais
+k = -1: \; 30° - 360° = -330° | uma a menos
+\operatorname{sen} 30° = \operatorname{sen} 390° = \operatorname{sen}(-330°) = 0,5 | o ponto é o mesmo, e o seno também
+```
 
 Como todos param no mesmo ponto, as medidas são iguais:
 
@@ -51,7 +57,7 @@ Diante de um ângulo grande, jogue fora as voltas inteiras. O que interessa é o
 
 ### 1. Divida
 
-$1000 = 360 \cdot 2 + 280$
+$1000 \div 360 \approx 2,8$: cabem 2 voltas. $360 \cdot 2 = 720$ e $1000 - 720 = 280$, ou seja, $1000 = 360 \cdot 2 + 280$.
 
 ### 2. Descarte as voltas
 
@@ -72,8 +78,10 @@ Esse ângulo entre $0°$ e $360°$ se chama **primeira determinação positiva**
 Some voltas até ficar positivo.
 
 $$
--50° + 360° = 310° \qquad\qquad -800° + 3 \cdot 360° = 280°
+-50° + 360° = 310° \qquad\qquad -800° + 3 \cdot 360° = -800° + 1080° = 280°
 $$
+
+Com duas voltas, $-800° + 720° = -80°$ ainda é negativo. Por isso são três.
 
 > [!nao] Tirar o sinal não é reduzir
 >
@@ -83,11 +91,13 @@ $$
 
 A volta é $2\pi$. Com frações, escreva a volta com o mesmo denominador. Onde para $\frac{17\pi}{4}$?
 
-$$
-2\pi = \frac{8\pi}{4} \quad\Rightarrow\quad \frac{17\pi}{4} = \frac{16\pi}{4} + \frac{\pi}{4} = 2 \text{ voltas} + \frac{\pi}{4}
-$$
-
-Para em $\frac{\pi}{4}$, ou $45°$.
+```conta
+Reduzir $\frac{17\pi}{4}$
+2\pi = \frac{8\pi}{4} | uma volta, com o mesmo denominador
+17 = 8 \cdot 2 + 1 | quantos 8 cabem em 17, e o que sobra
+\frac{17\pi}{4} = 2 \cdot \frac{8\pi}{4} + \frac{\pi}{4} | duas voltas e mais $\frac{\pi}{4}$
+\frac{17\pi}{4} \to \frac{\pi}{4} = 45° | descarte as voltas
+```
 
 > [!atencao] Cuidado com número ímpar de π
 >
@@ -97,8 +107,8 @@ Para em $\frac{\pi}{4}$, ou $45°$.
 
 Subtraia. Se der um múltiplo de $360°$, são.
 
-- $1120°$ e $400°$: diferença $720° = 2 \cdot 360°$. **Sim.**
-- $500°$ e $240°$: diferença $260°$. **Não.**
+- $1120°$ e $400°$: $1120° - 400° = 720° = 2 \cdot 360°$. **Sim**, com 2 voltas de diferença.
+- $500°$ e $240°$: $500° - 240° = 260°$, que não chega a uma volta. **Não.**
 
 ## Indo mais fundo: a tangente se repete antes
 
@@ -114,6 +124,8 @@ $$
 \frac{-\operatorname{sen} \theta}{-\cos \theta} = \frac{\operatorname{sen} \theta}{\cos \theta}
 $$
 
+Com $30°$ e $210°$: $\tg 210° = \frac{-\frac{1}{2}}{-\frac{\sqrt{3}}{2}} = \frac{1}{\sqrt{3}} = \tg 30° \approx 0,58$.
+
 Por isso, nas equações com tangente, soma-se $180°k$, e não $360°k$.
 
 ## Treine
@@ -122,16 +134,26 @@ Por isso, nas equações com tangente, soma-se $180°k$, e não $360°k$.
 
 > [!resposta] Ver a resposta
 >
-> $1845 = 360 \cdot 5 + 45$. Para em $45°$: tangente **1**.
+> $1845 \div 360 \approx 5,1$: cinco voltas, $360 \cdot 5 = 1800$.
+>
+> Sobram $1845 - 1800 = 45$.
+>
+> $\tg 1845° = \tg 45°$ = **1**.
 
 **2.** Quanto vale $\cos(-1080°)$?
 
 > [!resposta] Ver a resposta
 >
-> São 3 voltas exatas: para em $0°$. Cosseno **1**.
+> Some voltas: $-1080° + 3 \cdot 360° = -1080° + 1080° = 0°$.
+>
+> $\cos(-1080°) = \cos 0°$ = **1**.
 
 **3.** Um ponteiro girou $\frac{31\pi}{6}$. Em que ângulo da primeira volta parou?
 
 > [!resposta] Ver a resposta
 >
-> Uma volta é $\frac{12\pi}{6}$. Duas são $\frac{24\pi}{6}$, e sobram $\frac{7\pi}{6}$, ou $210°$.
+> Uma volta é $2\pi = \frac{12\pi}{6}$. Em 31 cabem dois 12: $31 = 12 \cdot 2 + 7$.
+>
+> Sobram $\frac{7\pi}{6}$.
+>
+> Em graus: $\frac{7 \cdot 180°}{6}$ = **$210°$**.

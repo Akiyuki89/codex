@@ -93,6 +93,17 @@ retangulo neutro: 6.2 0.4 1.2 1.35
 texto neutro: 6.8 1.07 | 1
 ```
 
+```conta
+Resolvendo o mini sudoku
+\text{linha 1, coluna 2}: \; 2 | vê 1 e 4 na linha, 1 e 3 na coluna
+\text{linha 1, coluna 3}: \; 3 | na linha, só falta ele
+\text{linha 2, coluna 2}: \; 4 | na coluna já há 2, 1 e 3
+\text{linha 2, coluna 1}: \; 3 | no bloco já há 1, 2 e 4
+\text{linha 2, coluna 4}: \; 2 | na linha já há 3, 4 e 1
+\text{linha 4}: \; 4, 3, \mathbf{2}, 1 | o 1 não cabe na coluna 3, que já tem um
+\text{linha 3}: \; \mathbf{2}, 1, \mathbf{4}, \mathbf{3} | o que falta em cada coluna: **pronto**
+```
+
 ## Vinte vizinhas
 
 Cada casa tem 8 na linha, 8 na coluna e 8 no bloco, mas 4 do bloco já foram contadas:
@@ -101,7 +112,16 @@ $$
 8 + 8 + 8 - 4 = 20
 $$
 
-São $\frac{81 \cdot 20}{2} = 810$ arestas, pelo [aperto de mãos](/conceitos/teorema-do-aperto-de-maos).
+```conta
+Vizinhas e arestas
+9 - 1 = 8 | na linha: as outras 8. Na coluna, também
+9 - 1 = 8 | no bloco: as outras 8
+2 + 2 = 4 | dessas, 2 estão na mesma linha e 2 na mesma coluna: já contadas
+8 + 8 + (8 - 4) = 20 | o **grau** de cada casa
+\frac{81 \cdot 20}{2} = \frac{1.620}{2} = 810 | as arestas
+```
+
+A divisão por 2 é a do [aperto de mãos](/conceitos/teorema-do-aperto-de-maos).
 
 Cada linha é um **clique** de 9. Então são precisas ao menos 9 cores, e 9 bastam: $\chi = 9$.
 
@@ -135,16 +155,20 @@ Cada linha é um **clique** de 9. Então são precisas ao menos 9 cores, e 9 bas
 
 > [!resposta] Ver a resposta
 >
-> $3 + 3 + 3 - 2 = 7$
+> 3 na linha, 3 na coluna e 3 no bloco. Do bloco, uma está na linha e uma na coluna: já contadas.
+>
+> $3 + 3 + 3 - 2 =$ **7**
 
 **2.** Uma casa tem vizinhas com 1, 2, 3, 4, 6, 7, 8, 9. O que ela vale?
 
 > [!resposta] Ver a resposta
 >
-> **5**
+> De 1 a 9, oito já foram usados: 1, 2, 3, 4, 6, 7, 8 e 9.
+>
+> O que sobra é o **5**.
 
 **3.** Quantas pistas tem, no mínimo, um sudoku com solução única?
 
 > [!resposta] Ver a resposta
 >
-> **17**
+> Com 16 nunca há solução única, e com 17 há exemplos: **17**

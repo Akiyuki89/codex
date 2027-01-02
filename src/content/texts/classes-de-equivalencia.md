@@ -33,6 +33,15 @@ $$
 
 Três classes guardam **todos** os inteiros. E $[4] = [1] = [100]$: nomes diferentes da mesma gaveta.
 
+```conta
+Em que gaveta está o 100?
+100 = 3 \cdot 33 + 1 | divida por 3: o resto é 1
+100 \in [1] | a gaveta do resto 1
+4 = 3 \cdot 1 + 1 | o 4 também deixa resto 1
+100 - 4 = 96 = 3 \cdot 32 | a diferença é múltipla de 3, como tem de ser
+[100] = [4] = [1] | três nomes, uma gaveta
+```
+
 ## Por que não se cruzam
 
 Suponha que $x$ esteja em $[a]$ e em $[b]$. Então $a \sim x$ e $x \sim b$. Pela transitiva, $a \sim b$, e as duas classes são **a mesma**. Então: ou iguais, ou sem nada em comum. $\blacksquare$
@@ -51,6 +60,14 @@ E dá para fazer conta com eles: $[1] + [2] = [3] = [0]$. É a [aritmética modu
 >
 > $[1] + [2]$ tem de dar a mesma gaveta se eu usar 4 e 5 no lugar: $4 + 5 = 9$, resto 0. Deu. Antes de definir uma operação entre classes, confira isso. Diz-se que ela está **bem definida**.
 
+```conta
+Por que está bem definida
+a' = a + 3k, \quad b' = b + 3m | outros representantes das mesmas gavetas
+a' + b' = a + b + 3k + 3m | some
+= (a + b) + 3(k + m) | a diferença para $a + b$ é múltipla de 3
+[a' + b'] = [a + b] | caiu na **mesma** gaveta
+```
+
 ## As frações são classes
 
 $\frac{1}{2}, \frac{2}{4}, \frac{3}{6}$ são escritas da mesma coisa. O número racional **é** a classe inteira, e a fração simplificada é só o representante mais elegante.
@@ -65,7 +82,9 @@ $\frac{1}{2}, \frac{2}{4}, \frac{3}{6}$ são escritas da mesma coisa. O número 
 
 > [!resposta] Ver a resposta
 >
-> **7**
+> Os restos possíveis por 7 são $0, 1, 2, 3, 4, 5, 6$.
+>
+> **$7$** classes, uma para cada.
 
 **2.** A equivalência “mesma primeira letra” em {ana, bia, ari, caio, beto}: liste as classes.
 
@@ -76,5 +95,7 @@ $\frac{1}{2}, \frac{2}{4}, \frac{3}{6}$ são escritas da mesma coisa. O número 
 **3.** $\{1, 2\}, \{2, 3\}, \{4\}$ é partição de $\{1, 2, 3, 4\}$?
 
 > [!resposta] Ver a resposta
+>
+> Os três cobrem tudo, mas $\{1, 2\} \cap \{2, 3\} = \{2\}$.
 >
 > **Não**: o 2 está em dois.

@@ -63,6 +63,14 @@ texto ambar: 7.4 0.3 | 0,20
 
 **$P(Y = 0 \mid X = 1)$:** só a linha de baixo, $\frac{0{,}30}{0{,}60} = 50\%$.
 
+```conta
+As duas margens, somadas
+P(X = 1) = 0,30 + 0,20 + 0,10 = 0,60 | a linha $X = 1$: somamos todos os valores de $Y$
+P(X = 0) = 0,10 + 0,20 + 0,10 = 0,40 | a linha $X = 0$
+0,40 + 0,60 = 1 | a margem das linhas fecha
+P(Y = 0 \mid X = 1) = \frac{0,30}{0,60} = 0,5 | a casa sobre o total da linha
+```
+
 ## Na contínua
 
 A casa vira um ponto do plano, e a tabela, uma **superfície** $f(x, y)$ de volume total 1. A chance de cair em uma região é o volume em cima dela, uma [integral dupla](/conceitos/integrais-duplas):
@@ -91,6 +99,22 @@ $\int_0^1 (x + y)\,dy = x + \frac{1}{2}$
 
 $\left[\frac{x^2}{2} + \frac{x}{2}\right]_0^{0,5} = 0{,}375$
 
+```conta
+As integrais, abertas
+\int_0^1 (x + y)\,dy = \left[xy + \frac{y^2}{2}\right]_{y=0}^{y=1} | integre em $y$; o $x$ fica parado, como se fosse um número
+= x + \frac{1}{2} | em $y = 1$; em $y = 0$ tudo é zero: é a marginal de $X$
+\int_0^1 \left(x + \frac{1}{2}\right)dx = \left[\frac{x^2}{2} + \frac{x}{2}\right]_0^1 | agora integre em $x$
+= \frac{1}{2} + \frac{1}{2} = 1 | o volume total: é densidade mesmo
+P(X < 0,5) = \frac{0,25}{2} + \frac{0,5}{2} = 0,375 | a mesma antiderivada, de 0 até $0,5$
+```
+
+```conta
+Mesmas margens, recheios diferentes
+\begin{matrix} 0,25 & 0,25 \\ 0,25 & 0,25 \end{matrix} | tabela 1: cada linha e cada coluna soma $0,5$
+\begin{matrix} 0,5 & 0 \\ 0 & 0,5 \end{matrix} | tabela 2: cada linha e cada coluna também soma $0,5$
+0,25 \ne 0,5 | a chance de os dois serem 0 muda: a margem não viu a diferença
+```
+
 > [!atencao] As margens não contam a história toda
 >
 > Duas tabelas podem ter as **mesmas** margens e recheios diferentes. Saber quantos alunos fazem música e quantos fazem inglês não diz quantos fazem os dois.
@@ -105,16 +129,38 @@ $\left[\frac{x^2}{2} + \frac{x}{2}\right]_0^{0,5} = 0{,}375$
 
 > [!resposta] Ver a resposta
 >
-> $0{,}40 + 0{,}20 = 0{,}60$.
+> Some as colunas $Y = 1$ e $Y = 2$:
+>
+> $$
+> 0{,}40 + 0{,}20 = 0{,}60
+> $$
+>
+> Ou pelo contrário: $1 - P(Y = 0) = 1 - 0{,}40 = 0{,}60$ ✓
 
 **2.** Na tabela, $E(X)$ e $E(Y)$.
 
 > [!resposta] Ver a resposta
 >
-> $E(X) = 0{,}6$; $E(Y) = 0{,}4 + 0{,}4 = 0{,}8$.
+> Use as margens.
+>
+> $$
+> E(X) = 0 \cdot 0{,}4 + 1 \cdot 0{,}6 = 0{,}6
+> $$
+>
+> $$
+> E(Y) = 0 \cdot 0{,}4 + 1 \cdot 0{,}4 + 2 \cdot 0{,}2 = 0{,}8
+> $$
 
 **3.** $f(x, y) = 4xy$ no quadrado de 0 a 1. Ache a marginal de $X$.
 
 > [!resposta] Ver a resposta
 >
-> $4x \cdot \frac{1}{2} = 2x$.
+> Integre a **outra** variável, com $x$ parado:
+>
+> $$
+> \int_0^1 4xy\,dy = 4x\left[\frac{y^2}{2}\right]_0^1
+> $$
+>
+> $$
+> 4x \cdot \frac{1}{2} = 2x
+> $$

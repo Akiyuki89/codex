@@ -724,7 +724,22 @@ segmento ambar: 99 1 100 0
 
 ## Por que raiz de n
 
-Cada passo tem média 0 e variância $1^2 = 1$. São independentes, e então as [variâncias somam](/conceitos/propriedades-da-variancia): $\text{Var}(S_n) = n$. O desvio é $\sqrt{n}$.
+São passos independentes, e então as [variâncias somam](/conceitos/propriedades-da-variancia).
+
+```conta
+De um passo a $n$ passos
+E(X_i) = 1 \cdot \frac{1}{2} + (-1) \cdot \frac{1}{2} = 0 | um passo, em média, não sai do lugar
+\text{Var}(X_i) = 1^2 \cdot \frac{1}{2} + (-1)^2 \cdot \frac{1}{2} - 0^2 = 1 | média dos quadrados menos quadrado da média
+\text{Var}(S_n) = 1 + 1 + \cdots + 1 = n | independentes: some $n$ vezes
+\sigma = \sqrt{n} | a distância típica
+```
+
+```conta
+Conferir com 2 passos
++2, \quad 0, \quad 0, \quad -2 | os quatro caminhos: ++, +−, −+, −−
+\frac{4 + 0 + 0 + 4}{4} = 2 | a média dos quadrados das posições: é a variância
+\sqrt{2} \approx 1,41 | o desvio, com $n = 2$
+```
 
 | Passos | Distância típica |
 | --- | --- |
@@ -738,9 +753,12 @@ Para ir 10 vezes mais longe, são precisos **100 vezes** mais passos.
 
 **Chance de estar no ponto de partida depois de 10 passos?** Precisa de 5 para cada lado:
 
-$$
-\frac{\binom{10}{5}}{2^{10}} = \frac{252}{1024} \approx 24{,}6\%
-$$
+```conta
+Voltar ao zero em 10 passos
+2^{10} = 1\,024 | caminhos possíveis, todos com a mesma chance
+\binom{10}{5} = \frac{10 \cdot 9 \cdot 8 \cdot 7 \cdot 6}{120} = 252 | escolha quais 5 passos são para a direita
+\frac{252}{1\,024} \approx 0,246 | 24,6%
+```
 
 É a [binomial](/conceitos/distribuicao-binomial). Depois de um número **ímpar** de passos, a chance é zero: a paridade não deixa.
 
@@ -760,7 +778,17 @@ O matemático George Pólya provou em 1921:
 
 > [!nao] Com vento a favor
 >
-> Se a chance de $+1$ é $p \ne \frac{1}{2}$, a média anda: $E(S_n) = n(2p - 1)$. Como $n$ cresce mais depressa que $\sqrt{n}$, no longo prazo o **vento vence o acaso**. É por isso que a pequena vantagem do [cassino](/conceitos/ruina-do-apostador) basta.
+> Se a chance de $+1$ é $p \ne \frac{1}{2}$, a média anda: $E(S_n) = n(2p - 1)$.
+
+```conta
+A média com vento
+E(X_i) = 1 \cdot p + (-1)(1 - p) | um passo: $+1$ com chance $p$, $-1$ com $1 - p$
+= p - 1 + p = 2p - 1 | abra o parêntese
+E(S_n) = n(2p - 1) | some $n$ passos
+p = 0,55:\quad E(S_{10\,000}) = 10\,000 \cdot 0,1 = 1\,000 | o vento, contra um desvio de uns 100
+```
+
+Como $n$ cresce mais depressa que $\sqrt{n}$, no longo prazo o **vento vence o acaso**. É por isso que a pequena vantagem do [cassino](/conceitos/ruina-do-apostador) basta.
 
 > [!sim] Onde ele aparece
 >
@@ -772,16 +800,28 @@ O matemático George Pólya provou em 1921:
 
 > [!resposta] Ver a resposta
 >
-> 20.
+> $$
+> \sqrt{400} = 20
+> $$
 
 **2.** Chance de voltar à origem no 4º passo?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{\binom{4}{2}}{16} = 37{,}5\%$.
+> Precisa de 2 passos para cada lado: $\binom{4}{2} = 6$ caminhos, em $2^4 = 16$.
+>
+> $$
+> \frac{6}{16} = 0{,}375 = 37{,}5\%
+> $$
 
 **3.** Com $p = 0{,}55$ e 10 000 passos, média e desvio?
 
 > [!resposta] Ver a resposta
 >
-> $1000$ e $\sqrt{10\,000 \cdot 0{,}99} \approx 99{,}5$.
+> Um passo tem média $2 \cdot 0{,}55 - 1 = 0{,}1$ e variância $1 - 0{,}1^2 = 0{,}99$.
+>
+> Média: $10\,000 \cdot 0{,}1 = 1\,000$.
+>
+> $$
+> \sigma = \sqrt{10\,000 \cdot 0{,}99} = \sqrt{9\,900} \approx 99{,}5
+> $$

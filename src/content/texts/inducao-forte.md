@@ -69,6 +69,14 @@ Se $n + 1$ é primo, pronto. Se não, $n + 1 = a \cdot b$, com $a$ e $b$ **menor
 
 O $12$ se apoiou no $3$ e no $4$, e não no $11$.
 
+```conta
+A prova em ação, no 60
+60 = 6 \cdot 10 | não é primo: parta em dois menores
+6 = 2 \cdot 3 | o 6 já estava garantido
+10 = 2 \cdot 5 | o 10 também
+60 = 2 \cdot 3 \cdot 2 \cdot 5 | junte os dois produtos: só primos
+```
+
 ## Selos de 4 e de 5
 
 **Todo valor a partir de 12 centavos se paga com selos de 4 e de 5.**
@@ -82,6 +90,23 @@ $12 = 4 + 4 + 4$, $\ 13 = 4 + 4 + 5$, $\ 14 = 4 + 5 + 5$, $\ 15 = 5 + 5 + 5$
 Para $n + 1 \ge 16$: tire um selo de 4. Sobra $n - 3 \ge 12$, que já sabemos pagar. Ponha o selo de volta. $\blacksquare$
 
 O apoio está **quatro** degraus abaixo, e por isso foram precisos quatro começos.
+
+```conta
+Como pagar 23 centavos
+23 - 4 = 19 | tire um selo de 4: sei pagar 19?
+19 - 4 = 15 | tire outro: sei pagar 15?
+15 = 5 + 5 + 5 | é um dos quatro começos
+19 = 5 + 5 + 5 + 4 | ponha um selo de volta
+23 = 5 + 5 + 5 + 4 + 4 | e o outro: pronto
+```
+
+```conta
+O passo, para qualquer $n + 1 \ge 16$
+n + 1 - 4 = n - 3 | tire um selo de 4
+n - 3 \ge 12 | porque $n + 1 \ge 16$: ainda está na faixa garantida
+n - 3 = 4x + 5y | a hipótese forte vale para **todos** os valores de 12 até $n$
+n + 1 = 4(x + 1) + 5y | ponha o selo de volta: também se paga $\;\blacksquare$
+```
 
 > [!atencao] Quantos começos?
 >
@@ -97,16 +122,30 @@ O apoio está **quatro** degraus abaixo, e por isso foram precisos quatro começ
 
 > [!resposta] Ver a resposta
 >
-> **Dois**.
+> **Dois**. Para chegar em $a_3$, o passo usa $a_2$ e $a_1$. Com um só começo, $a_2$ ficaria sem apoio.
 
 **2.** Uma barra de chocolate com $n$ quadradinhos é partida até sobrar só quadradinho solto. Prove que são $n - 1$ quebras.
 
 > [!resposta] Ver a resposta
 >
-> $n = 1$: zero. Quebre em pedaços $a + b = n$, menores: $1 + (a - 1) + (b - 1) = n - 1$.
+> Base: $n = 1$ já é um quadradinho, zero quebras, e $1 - 1 = 0$ ✓.
+>
+> Passo: a primeira quebra separa em $a$ e $b$, com $a + b = n$. Pela hipótese forte, eles pedem $a - 1$ e $b - 1$.
+>
+> $$
+> 1 + (a - 1) + (b - 1) = a + b - 1
+> $$
+>
+> $$
+> = n - 1 \;\blacksquare
+> $$
 
 **3.** Que valores **não** se pagam com selos de 3 e 5?
 
 > [!resposta] Ver a resposta
 >
-> 1, 2, 4 e **7**. De 8 em diante, todos.
+> Dá para pagar 3, 5 e 6. Não dá para pagar 1, 2, 4 e **7**.
+>
+> $8 = 3 + 5$, $9 = 3 + 3 + 3$ e $10 = 5 + 5$: três começos seguidos.
+>
+> Daí em diante, some um selo de 3: todos.

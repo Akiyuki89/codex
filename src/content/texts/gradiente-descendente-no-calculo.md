@@ -53,7 +53,32 @@ $(2, 1) - 0,25(4, 2) = (1;\; 0,5)$
 
 Metade a cada volta, em direção a $(0, 0)$
 
+```conta
+O primeiro passo, devagar
+\nabla f(4, 2) = (2 \cdot 4,\; 2 \cdot 2) = (8, 4) | a seta da **subida** mais íngreme
+0,25 \cdot (8, 4) = (2, 1) | encolha a seta pelo tamanho do passo
+(4, 2) - (2, 1) = (2, 1) | subtraia: andar contra a seta é descer
+f(4, 2) = 20 \to f(2, 1) = 5 | a altura caiu para um quarto
+```
+
+```conta
+Por que cai pela metade a cada volta
+x_{\text{novo}} = x - 0,25 \cdot 2x | a regra, só na coordenada $x$
+= x - 0,5x = 0,5x | ponha $x$ em evidência: $1 - 0,5$
+x_n = 0,5^n \cdot 4 | depois de $n$ voltas, a metade foi aplicada $n$ vezes
+x_{10} = \frac{4}{1024} \approx 0,004 | em dez voltas, quase no fundo
+```
+
 Note que os passos **encolhem sozinhos**: perto do fundo, o gradiente é pequeno.
+
+## Por que descer contra o gradiente
+
+```conta
+A direção de maior descida
+D_{\vec{u}} f = \lVert \nabla f \rVert \cos\theta | a inclinação ao andar em uma direção que faz ângulo $\theta$ com o gradiente
+\cos 180° = -1 | o menor cosseno que existe
+D_{\vec{u}} f = -\lVert \nabla f \rVert | no sentido oposto ao gradiente, a descida mais forte
+```
 
 ## O tamanho do passo
 
@@ -65,6 +90,25 @@ Note que os passos **encolhem sozinhos**: perto do fundo, o gradiente é pequeno
 | grande demais | cada pulo sobe mais: diverge |
 
 Em uma tigela $f = \frac{k}{2}x^2$, o limite é $\alpha < \frac{2}{k}$. Quanto mais **fechada** a tigela, menor o passo permitido.
+
+```conta
+De onde vem o limite $\frac{2}{k}$
+f' = \frac{k}{2} \cdot 2x = kx | a derivada da tigela
+x_{\text{novo}} = x - \alpha k x = (1 - \alpha k)x | cada volta multiplica o $x$ pelo mesmo fator
+\lvert 1 - \alpha k \rvert < 1 | para chegar a zero, o fator precisa encolher
+-1 < 1 - \alpha k < 1 | abra o módulo
+\alpha k < 2 \text{ e } \alpha k > 0 | o lado esquerdo dá o primeiro; o direito, o segundo
+0 < \alpha < \frac{2}{k} | divida por $k$, que é positivo
+```
+
+Na figura lá de cima, $f = 0,5x^2 + 2y^2$. Na direção $y$, $k = 4$, e o limite é $\frac{2}{4} = 0,5$. É exatamente onde ele sai voando.
+
+| $\alpha$ em $f = x^2$, com $k = 2$ | fator | a partir de $x = 3$ |
+| --- | --- | --- |
+| 0,1 | 0,8 | 3; 2,4; 1,92 |
+| 0,5 | 0 | 3; 0: chegou |
+| 0,9 | $-0,8$ | 3; $-2,4$; 1,92 |
+| 1,1 | $-1,2$ | 3; $-3,6$; 4,32: foge |
 
 > [!nao] “Passo maior chega antes”
 >
@@ -96,16 +140,26 @@ O erro de uma rede neural é uma função dos seus pesos: bilhões de variáveis
 
 > [!resposta] Ver a resposta
 >
-> $3 - 0,1 \cdot 6 = 2,4$.
+> $f'(x) = 2x$, e em 3 vale 6.
+>
+> $3 - 0,1 \cdot 6 = 3 - 0,6$ = **2,4**.
+>
+> A altura caiu de 9 para 5,76.
 
 **2.** O mesmo, com $\alpha = 1$. O que acontece?
 
 > [!resposta] Ver a resposta
 >
-> $3 - 6 = -3$, depois volta a 3: fica pulando para sempre.
+> Primeiro: $3 - 1 \cdot 6 = -3$.
+>
+> Depois, em $-3$ a derivada é $-6$: $-3 - 1 \cdot (-6) = 3$.
+>
+> **Fica pulando entre 3 e $-3$ para sempre**. O fator é $1 - 2 = -1$: troca o sinal e não encolhe.
 
 **3.** Como procurar um **máximo**?
 
 > [!resposta] Ver a resposta
 >
-> Some em vez de subtrair: ande a favor do gradiente.
+> **Some em vez de subtrair**: ande a favor do gradiente.
+>
+> Exemplo em $f = -x^2$, de $x = 3$ com $\alpha = 0,1$: $f' = -6$, e $3 + 0,1 \cdot (-6) = 2,4$. Aproximou-se do topo, em 0.

@@ -31,7 +31,17 @@ Seja $a = b$.
 4. $a + b = b$
 5. Com $a = b = 1$: $2 = 1$.
 
-**O furo:** no passo 4, dividiu-se por $a - b$, que é **zero**.
+Troque as letras por números para ver onde quebra:
+
+```conta
+Os passos, com $a = b = 1$
+1 = 1 | passo 1: $a^2 = ab$, certo
+0 = 0 | passo 2: $1 - 1 = 1 - 1$, certo
+2 \cdot 0 = 1 \cdot 0 | passo 3: $(a + b)(a - b) = b(a - b)$, certo
+2 = 1 | passo 4: **errado**. “Cortou-se” o zero dos dois lados
+```
+
+**O furo:** no passo 4, dividiu-se por $a - b$, que é **zero**. De $2 \cdot 0 = 1 \cdot 0$ não sai $2 = 1$.
 
 > [!sim] A regra
 >
@@ -42,6 +52,13 @@ Seja $a = b$.
 Por indução. **Um** cavalo: mesma cor que ele próprio. Suponha que vale para $n$. Com $n + 1$: tire o primeiro, os outros $n$ têm a mesma cor. Tire o último, os outros $n$ também. Os dois grupos se cruzam, então todos têm a mesma cor.
 
 **O furo:** com $n + 1 = 2$, os dois grupos têm um cavalo cada e **não se cruzam**. O primeiro dominó não derruba o segundo.
+
+```conta
+Onde a corrente se parte
+n + 1 = 3:\; \{A, B\} \text{ e } \{B, C\} | o $B$ está nos dois grupos: ele liga as cores
+n + 1 = 2:\; \{A\} \text{ e } \{B\} | nenhum cavalo em comum: nada liga $A$ a $B$
+1 \not\Rightarrow 2 | o passo falha logo no começo, e o resto cai junto
+```
 
 ## 3. Começar pelo fim
 
@@ -61,6 +78,8 @@ Por indução. **Um** cavalo: mesma cor que ele próprio. Suponha que vale para 
 
 $\sqrt{x^2} = x$? Com $x = -3$: $\sqrt{9} = 3$. O certo é $|x|$.
 
+Por isso, $x^2 = 9$ dá $|x| = 3$, e daí saem **duas** soluções: $x = 3$ e $x = -3$.
+
 ## 7. “É claro que…”
 
 Quando você escreve “obviamente”, pare. Metade dos erros mora nessa palavra. Se é óbvio, custa uma linha para mostrar.
@@ -79,16 +98,32 @@ Quando você escreve “obviamente”, pare. Metade dos erros mora nessa palavra
 
 > [!resposta] Ver a resposta
 >
-> Dividiu por $x$, que podia ser 0. As soluções são **0 e 5**.
+> Dividiu por $x$, que podia ser 0. O caminho certo:
+>
+> $$
+> x^2 - 5x = 0
+> $$
+>
+> $$
+> x(x - 5) = 0
+> $$
+>
+> Um dos fatores é zero: as soluções são **0 e 5**.
 
 **2.** “Se $n$ é ímpar, $n^2$ é ímpar: por exemplo, $3^2 = 9$.” O que falta?
 
 > [!resposta] Ver a resposta
 >
-> O caso geral: $n = 2k + 1$.
+> O caso geral.
+>
+> $n = 2k + 1$, e $n^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1$: ímpar.
+>
+> O exemplo do 3 ilustra, e não prova.
 
 **3.** “$a > b$, logo $ac > bc$.” Onde está o furo?
 
 > [!resposta] Ver a resposta
 >
 > Em $c$: só vale se $c > 0$.
+>
+> Com $c = -1$: $5 > 2$, mas $-5 < -2$. Com $c = 0$, dá $0 > 0$, que é falso.

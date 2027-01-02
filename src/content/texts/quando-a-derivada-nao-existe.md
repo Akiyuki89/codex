@@ -28,19 +28,27 @@ ponto ambar: 0 1.5
 
 **$f(x) = \lvert x \rvert$ em 0.** Calcule a inclinação de cada lado:
 
-$$
-\lim_{h \to 0^-} \frac{\lvert h \rvert}{h} = -1 \qquad\qquad \lim_{h \to 0^+} \frac{\lvert h \rvert}{h} = 1
-$$
+```conta
+A definição, um lado de cada vez
+\frac{f(0 + h) - f(0)}{h} = \frac{\lvert h \rvert - 0}{h} = \frac{\lvert h \rvert}{h} | a taxa de 0 até $h$
+h < 0: \; \frac{-h}{h} = -1 | à esquerda, o módulo troca o sinal
+h > 0: \; \frac{h}{h} = 1 | à direita, não muda nada
+-1 \neq 1 | sem acordo: **não há derivada** em 0
+```
 
-Sem acordo: não há derivada em 0. Em todos os outros pontos, há.
+Em todos os outros pontos, há.
 
 ## Em pé
 
 **$f(x) = \sqrt[3]{x}$ em 0.**
 
-$$
-\lim_{h \to 0} \frac{\sqrt[3]{h}}{h} = \lim_{h \to 0} \frac{1}{\sqrt[3]{h^2}} = +\infty
-$$
+```conta
+A definição em 0
+\frac{\sqrt[3]{h} - 0}{h} = \frac{h^{\frac{1}{3}}}{h^1} | a taxa; raiz cúbica é expoente $\frac{1}{3}$
+= h^{\frac{1}{3} - 1} = h^{-\frac{2}{3}} = \frac{1}{\sqrt[3]{h^2}} | divisão de potências: subtraia os expoentes
+h = 0,001: \; \frac{1}{\sqrt[3]{0,000001}} = \frac{1}{0,01} = 100 | um teste
+h \to 0 \Rightarrow +\infty | $h^2$ é positivo dos dois lados: explode para cima
+```
 
 Explode. A tangente existe como desenho, a reta $x = 0$, mas não tem inclinação.
 
@@ -77,17 +85,14 @@ $$
 f(x) = \begin{cases} x^2 & \text{se } x \le 1 \\ ax + b & \text{se } x > 1 \end{cases}
 $$
 
-### 1. Mesma altura
-
-$1 = a + b$
-
-### 2. Mesma inclinação
-
-À esquerda, $2x = 2$. À direita, $a$. Então $a = 2$
-
-### 3. Conclua
-
-$b = -1$
+```conta
+Casar altura e inclinação em $x = 1$
+1^2 = a \cdot 1 + b \Rightarrow a + b = 1 | mesma altura: sem isso, há um salto
+(x^2)' = 2x \Rightarrow 2 \cdot 1 = 2 | inclinação à esquerda, em 1
+(ax + b)' = a | inclinação à direita: é uma reta
+a = 2 | mesma inclinação: sem isso, há uma quina
+2 + b = 1 \Rightarrow b = -1 | volte na primeira: a reta é $2x - 1$
+```
 
 ```figura
 titulo: Mude a inclinação e veja a quina aparecer
@@ -136,7 +141,7 @@ Por mais zoom que se dê, ela **nunca** fica reta: há sempre mais quinas dentro
 
 > [!resposta] Ver a resposta
 >
-> Em $x = 4$, a quina.
+> Em **$x = 4$**. Para $x < 4$ ela é $-(x - 4)$, inclinação $-1$. Para $x > 4$ é $x - 4$, inclinação $1$. Há uma quina.
 
 **2.** Se $f$ é derivável em 7, pode ter um salto em 7?
 
@@ -148,4 +153,8 @@ Por mais zoom que se dê, ela **nunca** fica reta: há sempre mais quinas dentro
 
 > [!resposta] Ver a resposta
 >
-> Alturas: 4 e 4. Inclinações: 4 e 4. **É.**
+> Alturas: $2^2 = 4$ e $4 \cdot 2 - 4 = 4$. Emenda.
+>
+> Inclinações: $2x = 4$ à esquerda e $4$ à direita. Sem quina.
+>
+> **É derivável**, e $f'(2) = 4$.

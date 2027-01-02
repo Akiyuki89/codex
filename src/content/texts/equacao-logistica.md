@@ -39,13 +39,27 @@ $$
 P(t) = \frac{M}{1 + Ae^{-kt}} \qquad\qquad A = \frac{M - P_0}{P_0}
 $$
 
-De onde vem: é [separável](/conceitos/equacoes-separaveis), e a integral pede [frações parciais](/conceitos/fracoes-parciais):
+De onde vem: é [separável](/conceitos/equacoes-separaveis), e a integral pede [frações parciais](/conceitos/fracoes-parciais).
 
-$$
-\frac{M}{P(M - P)} = \frac{1}{P} + \frac{1}{M - P}
-$$
+```conta
+Separar e quebrar a fração
+\frac{dP}{dt} = kP \cdot \frac{M - P}{M} | escreva o freio com um denominador só
+\frac{M\, dP}{P(M - P)} = k\, dt | tudo que tem $P$ para a esquerda
+\frac{1}{P} + \frac{1}{M - P} = \frac{(M - P) + P}{P(M - P)} | some duas frações simples, para testar
+= \frac{M}{P(M - P)} | deu a nossa: pode trocar
+\left(\frac{1}{P} + \frac{1}{M - P}\right) dP = k\, dt | agora cada pedaço se integra sozinho
+```
 
-Integrando: $\ln\frac{P}{M - P} = kt + C$. Isole $P$, e pronto.
+```conta
+Integrar e isolar o $P$
+\ln P - \ln(M - P) = kt + C | no segundo, a derivada de $M - P$ é $-1$: aparece um menos
+\ln\frac{M - P}{P} = -kt - C | troque o sinal de tudo: a fração se inverte
+\frac{M - P}{P} = A e^{-kt} | exponencial dos dois lados, com $A = e^{-C}$
+A = \frac{M - P_0}{P_0} | a mesma linha em $t = 0$, quando $P = P_0$ e $e^0 = 1$
+\frac{M}{P} - 1 = A e^{-kt} | separe a fração: $\frac{P}{P} = 1$
+\frac{M}{P} = 1 + A e^{-kt} | passe o 1
+P = \frac{M}{1 + A e^{-kt}} | inverta e multiplique por $M$
+```
 
 ## Usar
 
@@ -67,6 +81,15 @@ $1 + 99e^{-t} = 2$
 
 $t = \ln 99 \approx 4,6$ dias
 
+```conta
+Achar o dia em que metade sabe
+500 = \frac{1000}{1 + 99e^{-t}} | metade dos 1.000 alunos
+1 + 99e^{-t} = \frac{1000}{500} = 2 | troque de lugar: multiplique e divida
+99e^{-t} = 1 \Rightarrow e^{-t} = \frac{1}{99} | passe o 1 e divida por 99
+e^{t} = 99 | inverta os dois lados
+t = \ln 99 \approx 4,6 | logaritmo dos dois lados
+```
+
 No sexto dia, já são cerca de 803. No décimo, 996.
 
 ## O ponto da virada
@@ -86,6 +109,15 @@ ponto ambar: 4.595 0.25
 ```
 
 O crescimento é máximo em $P = \frac{M}{2}$, com valor $\frac{kM}{4}$. É o [ponto de inflexão](/conceitos/concavidade-e-ponto-de-inflexao).
+
+```conta
+Por que é na metade
+v(P) = kP\left(1 - \frac{P}{M}\right) = kP - \frac{kP^2}{M} | a velocidade, como função de $P$: uma parábola virada para baixo
+v'(P) = k - \frac{2kP}{M} = 0 | o topo é onde a derivada zera
+\frac{2P}{M} = 1 \Rightarrow P = \frac{M}{2} | divida por $k$ e isole
+v\left(\frac{M}{2}\right) = k \cdot \frac{M}{2} \cdot \frac{1}{2} = \frac{kM}{4} | o freio na metade vale $1 - \frac{1}{2}$
+\frac{1 \cdot 1000}{4} = 250 | na escola: no auge, 250 alunos novos por dia
+```
 
 **Na pesca:** a população de peixes repõe mais rápido quando está na metade da capacidade. Dali se tira a maior pesca que o cardume aguenta para sempre. Pescar um pouco acima disso leva ao colapso.
 
@@ -115,6 +147,14 @@ Troque o tempo contínuo por **gerações**: insetos que nascem, põem ovos e mo
 - $r = 3,5$: um ciclo de quatro anos.
 - $r = 3,9$: **caos**. Nunca se repete, e mudar o começo na sexta casa decimal muda tudo em poucas dezenas de anos.
 
+```conta
+Os primeiros anos, com $r = 3,2$ e $x_0 = 0,5$
+x_1 = 3,2 \cdot 0,5 \cdot 0,5 = 0,8 | vezes a população e vezes o espaço que falta
+x_2 = 3,2 \cdot 0,8 \cdot 0,2 = 0,512 | um ano cheio, um ano vazio
+x_3 = 3,2 \cdot 0,512 \cdot 0,488 \approx 0,800 | voltou para o alto
+x_4 = 3,2 \cdot 0,800 \cdot 0,200 \approx 0,513 | e para baixo: fica alternando
+```
+
 Em 1976, o biólogo Robert May publicou esse resultado com um apelo: que se ensinasse essa equação nas escolas, para as pessoas perderem a ilusão de que regras simples dão resultados simples. Ecologistas viam populações subindo e descendo sem padrão e procuravam culpados: clima, doença, predador. Às vezes não há culpado. É só uma multiplicação e uma subtração.
 
 ## Treine
@@ -123,16 +163,24 @@ Em 1976, o biólogo Robert May publicou esse resultado com um apelo: que se ensi
 
 > [!resposta] Ver a resposta
 >
-> 200.
+> Compare com $kP\left(1 - \frac{P}{M}\right)$: o que divide o $P$ é o $M$.
+>
+> **200**. Confira: em $P = 200$, o freio é $1 - 1 = 0$, e a população para.
 
 **2.** Na mesma equação, qual é o maior crescimento?
 
 > [!resposta] Ver a resposta
 >
-> Em $P = 100$: $0,5 \cdot 100 \cdot 0,5 = 25$.
+> O máximo é na metade: $P = \frac{200}{2} = 100$.
+>
+> $0,5 \cdot 100 \cdot \left(1 - \frac{100}{200}\right) = 50 \cdot 0,5$ = **25** por unidade de tempo.
 
 **3.** Se $P_0 = 300$, o que acontece?
 
 > [!resposta] Ver a resposta
 >
-> O freio é negativo: desce até 200.
+> $1 - \frac{300}{200} = -0,5$.
+>
+> $P' = 0,5 \cdot 300 \cdot (-0,5) = -75$: a população cai.
+>
+> Ela **desce até 200** e estaciona ali.

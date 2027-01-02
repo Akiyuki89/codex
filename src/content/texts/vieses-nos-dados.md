@@ -35,6 +35,14 @@ A faixa se fecha com confiança cada vez maior... no lugar errado.
 
 **Voluntários.** Quem se inscreve em um estudo sobre exercício já gosta de exercício.
 
+```conta
+A sobrevivência, com dez fundos
+12, 10, 8, 6, 4, 2, 0, -2, -4, -6 | o rendimento de cada um, em %
+\frac{30}{10} = 3\% | a média verdadeira
+12, 10, 8, 6, 4 | os cinco piores fecharam e sumiram do gráfico
+\frac{40}{5} = 8\% | a média dos que sobraram: quase o triplo
+```
+
 ## Como se perguntou
 
 - **A pergunta que empurra:** “Você concorda que é importante...?”
@@ -67,6 +75,13 @@ $\frac{40}{80} = 50\%$ de satisfação
 
 $80\%$
 
+```conta
+Por que mais dados não ajudam
+\frac{0,8 \cdot 0,05}{0,8 \cdot 0,05 + 0,2 \cdot 0,20} = \frac{0,04}{0,08} = 0,5 | satisfeitos entre quem responde: o número de clientes não aparece
+0,5 - 0,8 = -0,3 | o viés: 30 pontos para baixo, sempre
+\frac{0,98}{\sqrt{80}} \approx 11\% \qquad \frac{0,98}{\sqrt{80\,000}} \approx 0,35\% | só a margem encolhe, de mil para um milhão de clientes
+```
+
 Com um milhão de clientes, a pesquisa daria 50,0%, com margem minúscula.
 
 > [!atencao] Algoritmos aprendem o viés
@@ -89,6 +104,14 @@ Com um milhão de clientes, a pesquisa daria 50,0%, com margem minúscula.
 >
 > Compare a sua amostra com o censo e dê mais [peso](/conceitos/media-ponderada) a quem faltou. Ajuda com idade e região. Não ajuda se, dentro de cada grupo, quem respondeu pensa diferente.
 
+```conta
+Dar peso a quem faltou
+70\% \text{ jovens na amostra}, \quad 40\% \text{ no censo} | os jovens responderam demais
+\text{aprovam: jovens } 60\%,\allowbreak \text{ velhos } 30\% | o resultado dentro de cada grupo
+0,7 \cdot 60 + 0,3 \cdot 30 = 51\% | a média crua
+0,4 \cdot 60 + 0,6 \cdot 30 = 42\% | com os pesos do censo
+```
+
 > [!nao] Viés tem dois sentidos
 >
 > No [estimador](/conceitos/estimadores), é uma conta: errar em média. Aqui, é um defeito da coleta. O efeito é o mesmo: puxar para um lado.
@@ -101,7 +124,9 @@ Que viés é?
 
 > [!resposta] Ver a resposta
 >
-> Sobrevivência: os que morreram cedo não viraram avôs de 95.
+> **Sobrevivência**: os que morreram cedo não viraram avôs de 95.
+>
+> Se 5 em cada 100 fumantes chegam lá, só esses 5 aparecem na conversa. Os outros 95 não estão aqui para contar.
 
 **2.** Pesquisa por telefone fixo, às 14h.
 

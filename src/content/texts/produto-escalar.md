@@ -69,7 +69,18 @@ $$
 
 Uma fórmula usa **componentes**, a outra usa **geometria**. Que as duas deem igual é o que torna o produto escalar tão útil: você calcula com uma e entende com a outra.
 
-Por exemplo, tamanhos 6 e 4 com 60° entre eles: $6 \cdot 4 \cdot 0,5 = 12$.
+Por exemplo, tamanhos 6 e 4 com 60° entre eles. O cosseno de 60° é 0,5, e a conta é $6 \cdot 4 \cdot 0,5 = 12$.
+
+Calcule o mesmo número das duas formas, com $\vec{u} = (3, 0)$ e $\vec{v} = (2, 2)$. A seta $\vec{v}$ sobe o mesmo tanto que anda, então faz 45° com $\vec{u}$.
+
+```conta
+Duas contas, um número
+\vec{u} \cdot \vec{v} = 3 \cdot 2 + 0 \cdot 2 = 6 | pelas componentes
+\lVert \vec{u} \rVert = 3 \qquad \lVert \vec{v} \rVert = \sqrt{8} | os tamanhos
+\cos 45° = \frac{1}{\sqrt{2}} | o cosseno do ângulo entre elas
+3 \cdot \sqrt{8} \cdot \frac{1}{\sqrt{2}} = 3\sqrt{4} | $\frac{\sqrt{8}}{\sqrt{2}} = \sqrt{\frac{8}{2}} = \sqrt{4}$
+= 3 \cdot 2 = 6 | o mesmo número
+```
 
 ## Por que são iguais
 
@@ -79,7 +90,22 @@ $$
 \lVert \vec{u} - \vec{v} \rVert^2 = \lVert \vec{u} \rVert^2 + \lVert \vec{v} \rVert^2 - 2\lVert \vec{u} \rVert\lVert \vec{v} \rVert\cos\theta
 $$
 
-Do outro lado, em componentes, $(a - c)^2 + (b - d)^2$ abre em $a^2 + b^2 + c^2 + d^2 - 2(ac + bd)$. Compare as duas linhas: sobra $ac + bd = \lVert \vec{u} \rVert\lVert \vec{v} \rVert\cos\theta$.
+Agora calcule o **mesmo** tamanho pelas componentes, e compare:
+
+```conta
+O mesmo quadrado, de outro jeito
+\vec{u} - \vec{v} = (a - c,\; b - d) | o terceiro lado do triângulo
+\lVert \vec{u} - \vec{v} \rVert^2 = (a - c)^2 + (b - d)^2 | o tamanho ao quadrado, por Pitágoras
+= a^2 - 2ac + c^2 + b^2 - 2bd + d^2 | abra os dois quadrados
+= \verde{(a^2 + b^2)} + \lilas{(c^2 + d^2)} - 2(ac + bd) | junte $a$ com $b$, $c$ com $d$, e ponha o $-2$ em evidência
+= \verde{\lVert \vec{u} \rVert^2} + \lilas{\lVert \vec{v} \rVert^2} - 2(ac + bd) | os parênteses coloridos são os tamanhos ao quadrado
+```
+
+```conta
+Comparar com a lei dos cossenos
+-2(ac + bd) = -2\lVert \vec{u} \rVert\lVert \vec{v} \rVert\cos\theta | as duas contas valem o mesmo; os quadrados aparecem nas duas e se cancelam
+ac + bd = \lVert \vec{u} \rVert\lVert \vec{v} \rVert\cos\theta | divida os dois lados por $-2$
+```
 
 ## Usos
 
@@ -97,16 +123,30 @@ Do outro lado, em componentes, $(a - c)^2 + (b - d)^2$ abre em $a^2 + b^2 + c^2 
 
 > [!resposta] Ver a resposta
 >
-> $6 - 7 = -1$.
+> $x$ com $x$: $2 \cdot 3 = 6$.
+>
+> $y$ com $y$: $7 \cdot (-1) = -7$.
+>
+> Some: $6 - 7$ = **$-1$**.
 
 **2.** $(5, 2) \cdot (-4, 10)$. O que isso significa?
 
 > [!resposta] Ver a resposta
 >
-> $-20 + 20 = 0$. São **perpendiculares**.
+> $5 \cdot (-4) = -20$ e $2 \cdot 10 = 20$.
+>
+> $-20 + 20 = 0$.
+>
+> Zero quer dizer cosseno zero, ou 90°: são **perpendiculares**.
 
 **3.** Módulos 5 e 8, ângulo de 120°.
 
 > [!resposta] Ver a resposta
 >
-> $5 \cdot 8 \cdot (-0,5) = -20$.
+> O cosseno de 120° é $-0,5$.
+>
+> $$
+> 5 \cdot 8 \cdot (-0,5) = 40 \cdot (-0,5)
+> $$
+>
+> **$-20$**. Negativo, porque o ângulo passa de 90°.

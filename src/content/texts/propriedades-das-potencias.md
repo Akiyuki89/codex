@@ -71,9 +71,13 @@ $$
 
 **Por quê:** são $m$ fatores ao lado de $n$ fatores, todos iguais.
 
-$$
-5^{\verde{2}} \cdot 5^{\lilas{4}} = 5^{\verde{2} + \lilas{4}} = 5^6 = 15.625
-$$
+```conta
+De onde vem, e com números
+a^{\verde{m}} \cdot a^{\lilas{n}} = \underbrace{a \cdots a}_{\verde{m}} \cdot \underbrace{a \cdots a}_{\lilas{n}} | escreva cada potência por extenso
+= \underbrace{a \cdot a \cdots a}_{\verde{m} + \lilas{n}} = a^{\verde{m} + \lilas{n}} | é uma fila só: conte os fatores
+5^{\verde{2}} \cdot 5^{\lilas{4}} = (5 \cdot 5) \cdot (5 \cdot 5 \cdot 5 \cdot 5) | com números: 2 fatores e mais 4
+= 5^6 = 15.625 | confira: $25 \cdot 625 = 15.625$
+```
 
 > [!nao] A base não muda
 >
@@ -87,9 +91,13 @@ $$
 
 **Por quê:** cada fator de baixo corta um de cima.
 
-$$
-\frac{7^{\verde{9}}}{7^{\lilas{7}}} = 7^{\verde{9} - \lilas{7}} = 7^2 = 49
-$$
+```conta
+De onde vem, e com números
+\frac{a^{\verde{m}}}{a^{\lilas{n}}} = \frac{a^{\lilas{n}} \cdot a^{\verde{m} - \lilas{n}}}{a^{\lilas{n}}} | separe em cima $n$ fatores dos $m$: sobram $m - n$
+= a^{\verde{m} - \lilas{n}} | o $a^n$ de cima corta com o de baixo
+\frac{7^{\verde{9}}}{7^{\lilas{7}}} = \frac{7^7 \cdot 7^2}{7^7} | com números: 9 fatores são 7 e mais 2
+= 7^2 = 49 | sete se cortam, dois sobram
+```
 
 > [!nao] Cuidado com o menos do menos
 >
@@ -103,9 +111,13 @@ $$
 
 **Por quê:** são $n$ grupos com $m$ fatores em cada um.
 
-$$
-(10^{\verde{3}})^{\lilas{2}} = 10^{\verde{3} \cdot \lilas{2}} = 10^6 = 1.000.000
-$$
+```conta
+De onde vem, e com números
+(a^{\verde{m}})^{\lilas{n}} = \underbrace{a^{\verde{m}} \cdot a^{\verde{m}} \cdots a^{\verde{m}}}_{\lilas{n} \text{ vezes}} | o que se repete agora é o grupo inteiro
+= a^{\overbrace{\verde{m} + \cdots + \verde{m}}^{\lilas{n}}} = a^{\verde{m} \cdot \lilas{n}} | regra 1: some os expoentes; $n$ parcelas iguais são uma multiplicação
+(10^{\verde{3}})^{\lilas{2}} = 1000 \cdot 1000 | com números
+= 1.000.000 = 10^6 | e $3 \cdot 2 = 6$
+```
 
 > [!nao] O parêntese muda tudo
 >
@@ -119,9 +131,13 @@ $$
 
 **Por quê:** $(ab)(ab)(ab)$ tem três letras $a$ e três letras $b$. A ordem não importa na multiplicação.
 
-$$
-(\verde{2}\lilas{x})^3 = \verde{2}^3 \cdot \lilas{x}^3 = 8x^3
-$$
+```conta
+Com números e letra
+(\verde{2}\lilas{x})^3 = (\verde{2}\lilas{x}) \cdot (\verde{2}\lilas{x}) \cdot (\verde{2}\lilas{x}) | escreva por extenso
+= (\verde{2 \cdot 2 \cdot 2}) \cdot (\lilas{x \cdot x \cdot x}) | troque a ordem: junte os iguais
+= \verde{2}^3 \cdot \lilas{x}^3 = 8x^3 | três de cada
+(2 \cdot 5)^3 = 1000 \quad 2^3 \cdot 5^3 = 8 \cdot 125 = 1000 | teste com $x = 5$
+```
 
 Lida ao contrário, ela facilita contas: $2^5 \cdot 5^5 = 10^5 = 100.000$.
 
@@ -134,6 +150,15 @@ Lida ao contrário, ela facilita contas: $2^5 \cdot 5^5 = 10^5 = 100.000$.
 $$
 \left(\frac{\verde{a}}{\lilas{b}}\right)^n = \frac{\verde{a}^n}{\lilas{b}^n} \qquad\qquad \left(\frac{\verde{2}}{\lilas{3}}\right)^4 = \frac{\verde{16}}{\lilas{81}}
 $$
+
+**Por quê:** na multiplicação de frações, em cima vai com em cima e embaixo com embaixo.
+
+```conta
+Fator por fator
+\left(\frac{\verde{2}}{\lilas{3}}\right)^4 = \frac{\verde{2}}{\lilas{3}} \cdot \frac{\verde{2}}{\lilas{3}} \cdot \frac{\verde{2}}{\lilas{3}} \cdot \frac{\verde{2}}{\lilas{3}} | quatro frações iguais
+= \frac{\verde{2 \cdot 2 \cdot 2 \cdot 2}}{\lilas{3 \cdot 3 \cdot 3 \cdot 3}} = \frac{\verde{2}^4}{\lilas{3}^4} | quatro em cima, quatro embaixo
+= \frac{\verde{16}}{\lilas{81}} | faça as contas
+```
 
 ## 6 e 7. Expoentes um e zero
 
@@ -161,9 +186,14 @@ $$
 
 **Por quê:** em $\frac{a^2}{a^5}$ sobram três fatores **embaixo**. Pela regra 2, o expoente é $2 - 5 = -3$.
 
-$$
-4^{-2} = \frac{1}{4^2} = \frac{1}{16} \qquad\qquad \left(\frac{2}{3}\right)^{-2} = \left(\frac{3}{2}\right)^2 = \frac{9}{4}
-$$
+```conta
+De onde vem, e com números
+a^n \cdot a^{-n} = a^{n - n} = a^0 = 1 | regra 1, e depois a 7
+a^{-n} = \frac{1}{a^n} | divida os dois lados por $a^n$
+4^{-2} = \frac{1}{4^2} = \frac{1}{16} | com números
+\left(\frac{2}{3}\right)^{-2} = \frac{1}{\left(\frac{2}{3}\right)^2} = \frac{1}{\frac{4}{9}} | a mesma regra, com uma fração na base
+= \frac{9}{4} = \left(\frac{3}{2}\right)^2 | dividir por uma fração é multiplicar pela invertida
+```
 
 > [!nao] Negativo no expoente não faz número negativo
 >
@@ -177,9 +207,14 @@ $$
 
 O de **baixo** é o índice da raiz, e o de **cima** continua como potência.
 
-$$
-27^{\frac{\verde{2}}{\lilas{3}}} = \left(\sqrt[\lilas{3}]{27}\right)^{\verde{2}} = 3^2 = 9
-$$
+```conta
+De onde vem, e com números
+\left(a^{\frac{1}{n}}\right)^n = a^{\frac{1}{n} \cdot n} = a^1 = a | regra 3: potência de potência
+a^{\frac{1}{n}} = \sqrt[n]{a} | o número que, elevado a $n$, dá $a$ é a raiz
+a^{\frac{m}{n}} = \left(a^{\frac{1}{n}}\right)^m = \left(\sqrt[n]{a}\right)^m | regra 3 de novo: $\frac{m}{n} = \frac{1}{n} \cdot m$
+27^{\frac{\verde{2}}{\lilas{3}}} = \left(\sqrt[\lilas{3}]{27}\right)^{\verde{2}} | com números: índice 3, potência 2
+= 3^2 = 9 | $3^3 = 27$, então a raiz é 3
+```
 
 > [!sim] Raiz primeiro
 >
@@ -196,6 +231,25 @@ Como raiz é expoente fracionário, elas vêm de graça das anteriores. Com $a$ 
 | potência | $\left(\sqrt[n]{a}\right)^m = \sqrt[n]{a^m}$ | $(\sqrt{5})^4 = 25$ |
 | raiz de raiz | $\sqrt[m]{\sqrt[n]{a}} = \sqrt[mn]{a}$ | $\sqrt{\sqrt{16}} = 2$ |
 | simplificar o índice | $\sqrt[kn]{a^{km}} = \sqrt[n]{a^m}$ | $\sqrt[6]{8} = \sqrt{2}$ |
+
+Troque cada raiz por expoente, e as regras de sempre fazem o resto:
+
+```conta
+As cinco, deduzidas
+\sqrt[n]{ab} = (ab)^{\frac{1}{n}} = a^{\frac{1}{n}}b^{\frac{1}{n}} = \sqrt[n]{a}\sqrt[n]{b} | produto: é a regra 4
+\sqrt[n]{\frac{a}{b}} = \left(\frac{a}{b}\right)^{\frac{1}{n}} = \frac{a^{\frac{1}{n}}}{b^{\frac{1}{n}}} = \frac{\sqrt[n]{a}}{\sqrt[n]{b}} | fração: é a regra 5
+\left(\sqrt[n]{a}\right)^m = a^{\frac{1}{n} \cdot m} = a^{\frac{m}{n}} = \sqrt[n]{a^m} | potência: regras 3 e 9
+\sqrt[m]{\sqrt[n]{a}} = \left(a^{\frac{1}{n}}\right)^{\frac{1}{m}} = a^{\frac{1}{mn}} = \sqrt[mn]{a} | raiz de raiz: multiplique os expoentes
+\sqrt[kn]{a^{km}} = a^{\frac{km}{kn}} = a^{\frac{m}{n}} = \sqrt[n]{a^m} | simplificar o índice: o $k$ cancela na fração
+```
+
+```conta
+Os exemplos da tabela, abertos
+\sqrt{12} = \sqrt{4 \cdot 3} = \sqrt{4} \cdot \sqrt{3} = 2\sqrt{3} | produto
+(\sqrt{5})^4 = \sqrt{5^4} = 5^{\frac{4}{2}} = 5^2 = 25 | potência
+\sqrt{\sqrt{16}} = \sqrt{4} = 2 = \sqrt[4]{16} | raiz de raiz: $2 \cdot 2 = 4$
+\sqrt[6]{8} = \sqrt[6]{2^3} = 2^{\frac{3}{6}} = 2^{\frac{1}{2}} = \sqrt{2} | simplificar o índice
+```
 
 ## O sinal da base
 
@@ -225,11 +279,11 @@ O padrão: **soma nunca se mistura com expoente**. Bases e expoentes diferentes 
 
 ### 1. Abra o parêntese
 
-Regras 4 e 3: $(2x^3)^2 = 4x^6$
+Regras 4 e 3: $(2x^3)^2 = 2^2 \cdot x^{3 \cdot 2} = 4x^6$
 
 ### 2. Junte em cima
 
-Regra 1: $4x^6 \cdot x^{-1} = 4x^5$
+Regra 1: $4x^6 \cdot x^{-1} = 4x^{6 - 1} = 4x^5$
 
 ### 3. Divida
 
@@ -243,11 +297,23 @@ Com $x = 2$: $\frac{16^2 \cdot \frac{1}{2}}{16} = 8 = 2^3$. Certo.
 
 Bases diferentes às vezes são a mesma, disfarçada. Escreva tudo como potência de um número só:
 
-$$
-\frac{8^2 \cdot 4^3}{16^2} = \frac{(2^3)^2 \cdot (2^2)^3}{(2^4)^2} = \frac{2^6 \cdot 2^6}{2^8} = 2^4 = 16
-$$
+```conta
+Calcular $\frac{8^2 \cdot 4^3}{16^2}$
+8 = 2^3 \quad 4 = 2^2 \quad 16 = 2^4 | tudo é potência de 2
+\frac{(2^3)^2 \cdot (2^2)^3}{(2^4)^2} | troque cada base
+= \frac{2^6 \cdot 2^6}{2^8} | potência de potência: multiplique
+= 2^{6 + 6 - 8} = 2^4 = 16 | some em cima e subtraia o de baixo
+```
 
-É também assim que se resolvem equações como $9^x = 27$: vira $3^{2x} = 3^3$, e $x = \frac{3}{2}$. Quando não dá para igualar, entram os [logaritmos](/conceitos/propriedades-dos-logaritmos).
+```conta
+Resolver $9^x = 27$
+(3^2)^x = 3^3 | os dois são potências de 3
+3^{2x} = 3^3 | potência de potência
+2x = 3 \Rightarrow x = \frac{3}{2} | bases iguais: os expoentes têm de ser iguais
+9^{\frac{3}{2}} = (\sqrt{9})^3 = 27 | prova
+```
+
+Quando não dá para igualar, entram os [logaritmos](/conceitos/propriedades-dos-logaritmos).
 
 ## Treine
 
@@ -255,25 +321,39 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $3^{7 - 2 - 3} = 3^2 = 9$.
+> Em cima: $3^7 \cdot 3^{-2} = 3^{7 - 2} = 3^5$.
+>
+> Divida: $3^{5 - 3} = 3^2$ = **9**.
 
 **2.** Simplifique $(a^2b)^3 \cdot a^{-4}$.
 
 > [!resposta] Ver a resposta
 >
-> $a^6b^3 \cdot a^{-4} = a^2b^3$.
+> Distribua o 3: $(a^2)^3 \cdot b^3 = a^6b^3$.
+>
+> Junte os $a$: $a^6 \cdot a^{-4} = a^{6 - 4} = a^2$.
+>
+> **$a^2b^3$**.
 
 **3.** Calcule $\left(\dfrac{1}{8}\right)^{-\frac{2}{3}}$.
 
 > [!resposta] Ver a resposta
 >
-> O negativo inverte: $8^{\frac{2}{3}} = (\sqrt[3]{8})^2 = 4$.
+> O negativo inverte a fração: $\left(\frac{1}{8}\right)^{-\frac{2}{3}} = 8^{\frac{2}{3}}$.
+>
+> O 3 é a raiz, o 2 a potência: $(\sqrt[3]{8})^2 = 2^2$.
+>
+> **4**.
 
 **4.** Escreva $\sqrt{x} \cdot \sqrt[3]{x}$ com um radical só, para $x > 0$.
 
 > [!resposta] Ver a resposta
 >
-> $x^{\frac{1}{2} + \frac{1}{3}} = x^{\frac{5}{6}} = \sqrt[6]{x^5}$.
+> Troque por expoentes: $x^{\frac{1}{2}} \cdot x^{\frac{1}{3}}$.
+>
+> Mesma base, some: $\frac{1}{2} + \frac{1}{3} = \frac{3}{6} + \frac{2}{6} = \frac{5}{6}$.
+>
+> $x^{\frac{5}{6}}$ = **$\sqrt[6]{x^5}$**.
 
 **5.** Verdadeiro ou falso: $2^{10} + 2^{10} = 2^{11}$?
 

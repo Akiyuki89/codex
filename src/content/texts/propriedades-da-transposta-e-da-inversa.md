@@ -44,6 +44,14 @@ retangulo neutro: 8.4 1.2 1.6 1.2 | ABx
 
 E as duas convivem bem: $(A^T)^{-1} = (A^{-1})^T$. Tanto faz qual se faz primeiro.
 
+```conta
+Transpor e inverter, em qualquer ordem
+AA^{-1} = I | a definição da inversa
+(AA^{-1})^T = I^T | transponha os dois lados
+(A^{-1})^T A^T = I | a ordem se inverte; a identidade não muda ao transpor
+(A^{-1})^T = (A^T)^{-1} | quem multiplicado por $A^T$ dá $I$ é a inversa de $A^T$
+```
+
 ## Conferir a da inversa
 
 Multiplique e veja sobrar a identidade:
@@ -54,9 +62,38 @@ $$
 
 As do **meio** se encontram e somem, depois as de fora. Na ordem errada, $A^{-1}B^{-1}$, ninguém encontra o seu par.
 
+```conta
+Com números
+A = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix} \quad B = \begin{pmatrix} 2 & 0 \\ 0 & 1 \end{pmatrix} | duas matrizes que têm inversa
+A^{-1} = \begin{pmatrix} 1 & -2 \\ 0 & 1 \end{pmatrix} \quad B^{-1} = \begin{pmatrix} \frac{1}{2} & 0 \\ 0 & 1 \end{pmatrix} | troca o sinal do 2; inverte a diagonal
+AB = \begin{pmatrix} 2 & 2 \\ 0 & 1 \end{pmatrix} | linha com coluna
+B^{-1}A^{-1} = \begin{pmatrix} \frac{1}{2} & -1 \\ 0 & 1 \end{pmatrix} | na ordem contrária
+\begin{pmatrix} 2 & 2 \\ 0 & 1 \end{pmatrix} \begin{pmatrix} \frac{1}{2} & -1 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} | $1 + 0$, $-2 + 2$, $0$ e $1$: é mesmo a inversa de $AB$
+```
+
+E a regra do número na frente, $(kA)^{-1} = \frac{1}{k}A^{-1}$:
+
+```conta
+O número vira o inverso dele
+(kA)\left(\frac{1}{k}A^{-1}\right) | multiplique a matriz pela suposta inversa
+= k \cdot \frac{1}{k} \cdot AA^{-1} | números passeiam pelo produto
+= 1 \cdot I = I | deu a identidade: é a inversa
+```
+
 ## Conferir a da transposta, pelos tamanhos
 
 $A$ é $2 \times 3$ e $B$ é $3 \times 5$. Então $AB$ é $2 \times 5$, e a transposta, $5 \times 2$. Agora, $B^T$ é $5 \times 3$ e $A^T$ é $3 \times 2$: só na ordem $B^TA^T$ os tamanhos **encaixam**.
+
+O encaixe dos tamanhos é um bom sinal, mas a prova é olhar **uma casa** qualquer:
+
+```conta
+Por que a ordem se inverte
+\left((AB)^T\right)_{ij} = (AB)_{ji} | transpor troca os dois índices
+= (\text{linha } j \text{ de } A) \cdot (\text{coluna } i \text{ de } B) | a regra do produto
+= (\text{coluna } i \text{ de } B) \cdot (\text{linha } j \text{ de } A) | produto escalar não liga para a ordem
+= (\text{linha } i \text{ de } B^T) \cdot (\text{coluna } j \text{ de } A^T) | transpor faz coluna virar linha, e linha virar coluna
+= (B^TA^T)_{ij} | isso é linha com coluna, com $B^T$ à esquerda
+```
 
 Com números: $A = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$ e $B = \begin{pmatrix} 3 & 0 \\ 1 & 1 \end{pmatrix}$.
 
@@ -92,6 +129,17 @@ $X = A^{-1}CB^{-1}$
 
 Cada uma sai **pelo lado em que está**. É como tirar o casaco e a camisa: de fora para dentro.
 
+---
+
+```conta
+O caminho inteiro, com números
+\begin{pmatrix} 2 & 0 \\ 0 & 1 \end{pmatrix} X \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 2 & 6 \\ 3 & 4 \end{pmatrix} | $A$ à esquerda, $B$ à direita
+A^{-1} = \begin{pmatrix} \frac{1}{2} & 0 \\ 0 & 1 \end{pmatrix} \quad B^{-1} = \begin{pmatrix} 1 & -1 \\ 0 & 1 \end{pmatrix} | as duas inversas
+XB = A^{-1}C = \begin{pmatrix} 1 & 3 \\ 3 & 4 \end{pmatrix} | $A^{-1}$ entra pela **esquerda**: a linha 1 cai pela metade
+X = \begin{pmatrix} 1 & 3 \\ 3 & 4 \end{pmatrix} \begin{pmatrix} 1 & -1 \\ 0 & 1 \end{pmatrix} | $B^{-1}$ entra pela **direita**
+X = \begin{pmatrix} 1 & 2 \\ 3 & 1 \end{pmatrix} | $3 - 1 = 2$ e $4 - 3 = 1$ na segunda coluna
+```
+
 ## Uma consequência que volta sempre
 
 $A^TA$ é simétrica para qualquer $A$. Agora a prova tem uma linha:
@@ -114,16 +162,28 @@ Existem matrizes em que $A^{-1} = A^T$. Inverter, que dava um trabalhão, vira s
 
 > [!resposta] Ver a resposta
 >
-> $B^{-1}A^{-1}A = B^{-1}$.
+> Abra a inversa do produto: $(AB)^{-1}A = B^{-1}A^{-1}A$.
+>
+> $A^{-1}A = I$, e a identidade some.
+>
+> Resultado: **$B^{-1}$**.
 
 **2.** $(2A)^{-1}$, se $A^{-1} = \begin{pmatrix} 4 & 0 \\ 2 & 6 \end{pmatrix}$.
 
 > [!resposta] Ver a resposta
 >
-> A metade: $\begin{pmatrix} 2 & 0 \\ 1 & 3 \end{pmatrix}$.
+> $(2A)^{-1} = \frac{1}{2}A^{-1}$: divida cada casa por 2.
+>
+> $$
+> \frac{1}{2}\begin{pmatrix} 4 & 0 \\ 2 & 6 \end{pmatrix} = \begin{pmatrix} 2 & 0 \\ 1 & 3 \end{pmatrix}
+> $$
 
 **3.** Ache $X$ em $AX = B + X$.
 
 > [!resposta] Ver a resposta
 >
-> $AX - X = B$, $(A - I)X = B$, $X = (A - I)^{-1}B$, se ela existir.
+> Junte os $X$ de um lado: $AX - X = B$.
+>
+> Ponha $X$ em evidência, pela direita. Como $X = IX$, fica $(A - I)X = B$.
+>
+> Multiplique pela esquerda: **$X = (A - I)^{-1}B$**, se essa inversa existir. Escrever $A - 1$ seria erro: não se subtrai número de matriz.

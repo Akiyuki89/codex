@@ -32,25 +32,35 @@ Troque $x$ por $-x$, simplifique e compare:
 
 **$f(x) = x^4 - 3x^2$**
 
-$$
-f(-x) = (-x)^4 - 3(-x)^2 = x^4 - 3x^2 = f(x)
-$$
+```conta
+Expoentes pares
+f(-x) = (-x)^4 - 3(-x)^2 | ponha $-x$, com parênteses, em cada $x$
+= x^4 - 3x^2 | quatro sinais de menos se cancelam, e dois também
+= f(x) | é a mesma função
+f(2) = 16 - 12 = 4 \quad f(-2) = 16 - 12 = 4 | confira com um número
+```
 
 Voltou a mesma: **par**.
 
 **$g(x) = x^3 - 5x$**
 
-$$
-g(-x) = (-x)^3 - 5(-x) = -x^3 + 5x = -(x^3 - 5x) = -g(x)
-$$
+```conta
+Expoentes ímpares
+g(-x) = (-x)^3 - 5(-x) | troque
+= -x^3 + 5x | três sinais de menos: sobra um
+= -(x^3 - 5x) = -g(x) | ponha o $-1$ em evidência
+g(3) = 27 - 15 = 12 \quad g(-3) = -27 + 15 = -12 | confira
+```
 
 Voltou com o sinal trocado: **ímpar**.
 
 **$h(x) = x^2 + x$**
 
-$$
-h(-x) = x^2 - x
-$$
+```conta
+Os dois misturados
+h(-x) = (-x)^2 + (-x) = x^2 - x | o quadrado esquece o sinal, o $x$ não
+h(1) = 1 + 1 = 2 \quad h(-1) = 1 - 1 = 0 | 0 não é 2 nem $-2$: um número derruba as duas
+```
 
 Não é $h(x)$ nem $-h(x)$: **nenhuma das duas**.
 
@@ -91,6 +101,14 @@ Funciona como o sinal na multiplicação, com par no papel do $+$ e ímpar no do
 | ímpar + ímpar | ímpar |
 | par + ímpar | nenhuma, em geral |
 
+```conta
+Três linhas da tabela, provadas
+p(-x) \cdot i(-x) = p(x) \cdot (-i(x)) = -p(x)i(x) | par vezes ímpar: sobrou um menos. Ímpar
+i(-x) \cdot j(-x) = (-i(x))(-j(x)) = i(x)j(x) | ímpar vezes ímpar: os menos se cancelam. Par
+i(-x) + j(-x) = -i(x) - j(x) = -(i(x) + j(x)) | ímpar mais ímpar: menos em evidência. Ímpar
+x^3 \cdot x^5 = x^8 \qquad x^2 \cdot x^3 = x^5 | em potências: os expoentes se somam
+```
+
 ## Indo mais fundo: toda função é uma par mais uma ímpar
 
 Parece mágica, mas qualquer função com domínio simétrico se divide em duas partes:
@@ -99,9 +117,14 @@ $$
 f(x) = \underbrace{\frac{f(x) + f(-x)}{2}}_{\verde{\text{par}}} + \underbrace{\frac{f(x) - f(-x)}{2}}_{\lilas{\text{ímpar}}}
 $$
 
-Some as duas frações: o $f(-x)$ se cancela e sobra $f(x)$. Trocando $x$ por $-x$, a primeira não muda, e a segunda troca de sinal.
+```conta
+Por que dá certo
+\frac{f(x) + f(-x) + f(x) - f(-x)}{2} = \frac{2f(x)}{2} = f(x) | a soma das duas: o $f(-x)$ se cancela
+\verde{\frac{f(-x) + f(x)}{2}} | troque $x$ por $-x$ na primeira: é a mesma soma. Par
+\lilas{\frac{f(-x) - f(x)}{2} = -\frac{f(x) - f(-x)}{2}} | na segunda, a ordem inverteu: saiu um menos. Ímpar
+```
 
-Com $f(x) = 2^x$, as partes são $\frac{2^x + 2^{-x}}{2}$ e $\frac{2^x - 2^{-x}}{2}$. Com base $e$, elas ganham nome próprio: cosseno e seno **hiperbólicos**. A primeira desenha a curva de uma corrente pendurada pelas pontas.
+Com $f(x) = 2^x$, as partes são $\frac{2^x + 2^{-x}}{2}$ e $\frac{2^x - 2^{-x}}{2}$. Em $x = 1$: $\frac{2 + 0,5}{2} = 1,25$ e $\frac{2 - 0,5}{2} = 0,75$, que somam 2, o valor de $2^1$. Com base $e$, elas ganham nome próprio: cosseno e seno **hiperbólicos**. A primeira desenha a curva de uma corrente pendurada pelas pontas.
 
 E uma utilidade que virá no Cálculo: a área sob uma função ímpar, de $-a$ até $a$, é **zero** sem fazer conta. O que está acima cancela o que está abaixo.
 
@@ -111,7 +134,9 @@ E uma utilidade que virá no Cálculo: a área sob uma função ímpar, de $-a$ 
 
 > [!resposta] Ver a resposta
 >
-> Par. Os expoentes são 6, 2 e 0, todos pares.
+> $f(-x) = 5(-x)^6 - 2(-x)^2 + 1 = 5x^6 - 2x^2 + 1 = f(x)$.
+>
+> **Par**. Os expoentes são 6, 2 e 0, todos pares.
 
 **2.** Classifique $f(x) = \dfrac{x^3}{x^2 + 1}$.
 
@@ -123,4 +148,8 @@ E uma utilidade que virá no Cálculo: a área sob uma função ímpar, de $-a$ 
 
 > [!resposta] Ver a resposta
 >
-> $f(-4) = -9$ e $f(0) = 0$, se a função existe no zero. A soma é $-9$.
+> Ímpar troca o sinal: $f(-4) = -f(4) = -9$.
+>
+> $f(0) = -f(0)$, então $f(0) = 0$, se a função existe no zero.
+>
+> $-9 + 0$ = **$-9$**.

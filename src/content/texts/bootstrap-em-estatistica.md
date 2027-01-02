@@ -82,6 +82,15 @@ pegue a de número 250 e a de número 9750
 
 de 4,0 a 10,6: o intervalo de 95%
 
+```conta
+Conferir com a fórmula
+\bar{x} = \frac{2 + 5 + 6 + 9 + 13}{5} = \frac{35}{5} = 7 | a média da amostra
+\frac{25 + 4 + 1 + 4 + 36}{5} = 14 | a variância de quem sorteia: divide-se por 5
+\sqrt{\frac{14}{5}} \approx 1,67 | o erro padrão das médias sorteadas
+7 \pm 1,96 \cdot 1,67 = 7 \pm 3,3 | quase o intervalo de 4,0 a 10,6
+\frac{5 + 13 + 6 + 5 + 13}{5} = \frac{42}{5} = 8,4 | a média do sorteio do passo 1
+```
+
 > [!atencao] Com reposição, sempre
 >
 > Sem reposição, sortear 5 de 5 devolve **a mesma amostra**, com a mesma média, dez mil vezes.
@@ -110,11 +119,28 @@ $$
 \left(1 - \frac{1}{n}\right)^n \;\longrightarrow\; \frac{1}{e} \approx 36{,}8\%
 $$
 
+```conta
+De onde vem o $36,8\%$
+1 - \frac{1}{n} | a chance de escapar de **um** sorteio
+\left(1 - \frac{1}{n}\right)^n | escapar dos $n$, que são independentes
+\ln\left(1 - \frac{1}{n}\right)^n = n\ln\left(1 - \frac{1}{n}\right) \approx n \cdot \left(-\frac{1}{n}\right) = -1 | o log de um número perto de 1
+\to e^{-1} \approx 0,368 | volte do logaritmo
+n = 5:\quad 0,8^5 \approx 0,328 | com 5 dados, já está perto
+```
+
 As florestas aleatórias usam esses 37% que sobraram para testar o modelo de graça.
 
 ## Onde ele falha
 
 - **Amostra minúscula:** com 5 dados, como no exemplo, o intervalo sai estreito demais. Serve para aprender, e não para publicar.
+
+```conta
+Por que sai estreito com 5 dados
+s = \sqrt{\frac{70}{4}} \approx 4,18 | o desvio amostral, com $n - 1$
+2,78 \cdot \frac{4,18}{\sqrt{5}} \approx 5,2 | a margem correta, pela t com 4 graus
+7 \pm 5,2 \to 1,8 \text{ a } 12,2 | contra 4,0 a 10,6 do bootstrap
+```
+
 - **Extremos:** o máximo da população nunca aparece se não está na amostra.
 - **Dados no tempo:** sortear dias soltos destrói a [dependência](/conceitos/autocorrelacao). Sorteie **blocos**.
 - **Amostra torta:** ele copia o defeito com perfeição.
@@ -133,16 +159,26 @@ As florestas aleatórias usam esses 37% que sobraram para testar o modelo de gra
 
 > [!resposta] Ver a resposta
 >
-> $3^3 = 27$.
+> Três sorteios, com 3 opções em cada:
+>
+> $$
+> 3 \cdot 3 \cdot 3 = 27
+> $$
 
 **2.** Nas 10 mil medianas, a 250ª é 14 e a 9750ª é 22. O intervalo?
 
 > [!resposta] Ver a resposta
 >
-> De 14 a 22, com 95%.
+> $2{,}5\%$ de 10 mil são 250, e $97{,}5\%$ são 9750: entre as duas ficam 95%.
+>
+> **De 14 a 22.**
 
 **3.** Com $n = 3$, chance de um dado ficar de fora?
 
 > [!resposta] Ver a resposta
 >
-> $\left(\frac{2}{3}\right)^3 \approx 29{,}6\%$.
+> Escapar de um sorteio: $1 - \frac{1}{3} = \frac{2}{3}$. Dos três:
+>
+> $$
+> \left(\frac{2}{3}\right)^3 = \frac{8}{27} \approx 29{,}6\%
+> $$

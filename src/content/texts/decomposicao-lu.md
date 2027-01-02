@@ -74,9 +74,40 @@ $L_3 - \verde{2}L_2$: $0\;0\;3$
 
 Os verdes em $L$, a escada em $U$
 
+---
+
+A matriz inteira em cada passo:
+
+```conta
+De $A$ até $U$, anotando os multiplicadores
+\begin{pmatrix} 2 & 1 & 1 \\ 4 & 5 & 3 \\ 6 & 9 & 8 \end{pmatrix} | a matriz $A$; o primeiro pivô é 2
+\begin{pmatrix} 2 & 1 & 1 \\ 0 & 3 & 1 \\ 6 & 9 & 8 \end{pmatrix} | $L_2 \to L_2 - 2L_1$: $4 \div 2 = 2$. Anote **2**
+\begin{pmatrix} 2 & 1 & 1 \\ 0 & 3 & 1 \\ 0 & 6 & 5 \end{pmatrix} | $L_3 \to L_3 - 3L_1$: $6 \div 2 = 3$. Anote **3**
+\begin{pmatrix} 2 & 1 & 1 \\ 0 & 3 & 1 \\ 0 & 0 & 3 \end{pmatrix} | $L_3 \to L_3 - 2L_2$: $6 \div 3 = 2$. Anote **2**. Este é o $U$
+L = \begin{pmatrix} 1 & 0 & 0 \\ \verde{2} & 1 & 0 \\ \verde{3} & \verde{2} & 1 \end{pmatrix} | cada anotação na casa que ela zerou
+```
+
+Agora confira que o produto devolve $A$:
+
+```conta
+Multiplicar $L$ por $U$, linha por linha
+1 \cdot (2, 1, 1) = (2, 1, 1) | linha 1 de $L$: uma vez a primeira de $U$
+2 \cdot (2, 1, 1) + (0, 3, 1) = (4, 5, 3) | linha 2 de $L$: duas vezes a primeira mais a segunda
+3 \cdot (2, 1, 1) + 2 \cdot (0, 3, 1) = (6, 9, 5) | linha 3 de $L$, começo: três da primeira, duas da segunda
+(6, 9, 5) + (0, 0, 3) = (6, 9, 8) | e mais uma da terceira: são as linhas de $A$
+```
+
 > [!nao] O sinal em L
 >
 > A jogada foi $L_2 - 2L_1$, e em $L$ entra **$+2$**. $L$ é o caminho de **volta**, de $U$ para $A$, e na volta se soma o que se tirou.
+
+```conta
+De onde vem a fórmula $A = LU$
+E_3E_2E_1A = U | cada jogada é uma matriz elementar, um carimbo à esquerda
+A = E_1^{-1}E_2^{-1}E_3^{-1}U | desfaça uma por uma: a última a entrar é a primeira a sair
+E_1^{-1}: \; L_2 + 2L_1 | desfazer $L_2 - 2L_1$ é **somar**
+L = E_1^{-1}E_2^{-1}E_3^{-1} | o produto das voltas é o $L$, com os sinais positivos
+```
 
 ## Resolver com ela
 
@@ -97,6 +128,18 @@ $$
 - $3x_3 = 1$, então $x_3 = \frac{1}{3}$;
 - $3x_2 + \frac{1}{3} = 2$, então $x_2 = \frac{5}{9}$;
 - $2x_1 + \frac{5}{9} + \frac{1}{3} = 5$, então $x_1 = \frac{37}{18}$.
+
+Por que dois sistemas bastam? Porque $A\vec{x} = L(U\vec{x})$. Chame $U\vec{x}$ de $\vec{y}$, e $A\vec{x} = \vec{b}$ vira $L\vec{y} = \vec{b}$.
+
+```conta
+A subida, com as frações abertas
+3x_3 = 1 \;\Rightarrow\; x_3 = \frac{1}{3} | última linha de $U$ com $y_3 = 1$
+3x_2 = 2 - \frac{1}{3} = \frac{5}{3} | segunda linha: passe o $x_3$; $2 = \frac{6}{3}$
+x_2 = \frac{5}{9} | divida por 3
+2x_1 = 5 - \frac{5}{9} - \frac{3}{9} | primeira linha, com $\frac{1}{3} = \frac{3}{9}$
+2x_1 = \frac{45 - 8}{9} = \frac{37}{9} | $5 = \frac{45}{9}$, menos $\frac{8}{9}$
+x_1 = \frac{37}{18} | divida por 2
+```
 
 Mudou o $\vec{b}$? Só repita as duas listas. A parte cara, achar $L$ e $U$, **não se repete**.
 
@@ -119,6 +162,13 @@ $$
 
 Com trocas, **toda** matriz quadrada tem. É a versão que os programas usam sempre, também para fugir de pivôs pequenos demais.
 
+```conta
+Trocar antes de decompor
+PA = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} 0 & 1 \\ 2 & 3 \end{pmatrix} = \begin{pmatrix} 2 & 3 \\ 0 & 1 \end{pmatrix} | $P$ troca as linhas 1 e 2
+L = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} \quad U = \begin{pmatrix} 2 & 3 \\ 0 & 1 \end{pmatrix} | já é escada: nada a zerar, e os multiplicadores são 0
+LU = \begin{pmatrix} 2 & 3 \\ 0 & 1 \end{pmatrix} = PA | a decomposição vale para a matriz trocada
+```
+
 > [!sim] De brinde, o determinante
 >
 > O determinante de $A$ é o produto da diagonal de $U$, com o sinal trocado a cada troca de linhas. No exemplo, $2 \cdot 3 \cdot 3 = 18$. É assim que os computadores calculam [determinantes](/conceitos/determinante-por-escalonamento).
@@ -129,16 +179,28 @@ Com trocas, **toda** matriz quadrada tem. É a versão que os programas usam sem
 
 > [!resposta] Ver a resposta
 >
-> $m = 4$: $L = \begin{pmatrix} 1 & 0 \\ 4 & 1 \end{pmatrix}$, $U = \begin{pmatrix} 2 & 3 \\ 0 & 5 \end{pmatrix}$.
+> O multiplicador é $8 \div 2 = 4$. A jogada $L_2 \to L_2 - 4L_1$ dá $8 - 8 = 0$ e $17 - 12 = 5$.
+>
+> $$
+> L = \begin{pmatrix} 1 & 0 \\ 4 & 1 \end{pmatrix} \quad U = \begin{pmatrix} 2 & 3 \\ 0 & 5 \end{pmatrix}
+> $$
+>
+> Confira a linha 2: $4\,(2, 3) + (0, 5) = (8, 17)$.
 
 **2.** Com ela, resolva para $\vec{b} = (5, 25)$.
 
 > [!resposta] Ver a resposta
 >
-> $y = (5, 5)$; depois $x_2 = 1$ e $x_1 = 1$.
+> Descendo: $y_1 = 5$ e $4 \cdot 5 + y_2 = 25$, então $y_2 = 5$.
+>
+> Subindo: $5x_2 = 5$ dá $x_2 = 1$. Depois $2x_1 + 3 \cdot 1 = 5$ dá $x_1 = 1$.
+>
+> Solução: **$(1, 1)$**. Confira: $2 + 3 = 5$ e $8 + 17 = 25$.
 
 **3.** Determinante dessa matriz.
 
 > [!resposta] Ver a resposta
 >
-> $2 \cdot 5 = 10$.
+> O produto da diagonal de $U$: $2 \cdot 5 = 10$.
+>
+> Pela fórmula do $2 \times 2$: $2 \cdot 17 - 3 \cdot 8 = 34 - 24 = 10$.

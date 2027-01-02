@@ -53,6 +53,15 @@ $6 - 1 = 5$
 
 limite $11{,}07$: o dado está normal. O cunhado é só sortudo
 
+```conta
+Face por face
+\frac{(8 - 10)^2}{10} = 0,4 \qquad \frac{(9 - 10)^2}{10} = 0,1 | faces 1 e 2
+\frac{(11 - 10)^2}{10} = 0,1 \qquad \frac{(7 - 10)^2}{10} = 0,9 | faces 3 e 4
+\frac{(10 - 10)^2}{10} = 0 \qquad \frac{(15 - 10)^2}{10} = 2,5 | faces 5 e 6: o seis pesa mais que todas juntas
+0,4 + 0,1 + 0,1 + 0,9 + 0 + 2,5 = 4 | o qui-quadrado
+6 - 1 = 5 | os graus: com o total fixo em 60, cinco faces decidem a sexta
+```
+
 ## Passo a passo: independência
 
 **Bebida preferida e idade:**
@@ -83,9 +92,32 @@ $(2 - 1)(2 - 1) = 1$: limite $3{,}84$
 
 $8{,}33 > 3{,}84$: há relação
 
+```conta
+Os esperados
+\frac{80 \cdot 100}{200} = 40 | jovens no café, e também no suco
+\frac{120 \cdot 100}{200} = 60 | adultos no café, e também no suco
+```
+
+```conta
+Célula a célula
+\frac{(30 - 40)^2}{40} = \frac{100}{40} = 2,5 | jovens, café: 10 a menos
+\frac{(50 - 40)^2}{40} = \frac{100}{40} = 2,5 | jovens, suco: 10 a mais
+\frac{(70 - 60)^2}{60} = \frac{100}{60} \approx 1,67 | adultos, café
+\frac{(50 - 60)^2}{60} = \frac{100}{60} \approx 1,67 | adultos, suco
+\chi^2 = 2,5 + 2,5 + 1,67 + 1,67 \approx 8,33 | a soma das quatro
+```
+
 ## Por que dividir pelo esperado
 
 Errar por 10 quando se esperam 1000 não é nada. Errar por 10 quando se esperam 5 é um escândalo. A contagem tem desvio perto de $\sqrt{E}$ ([Poisson](/conceitos/distribuicao-de-poisson)), e então cada parcela é quase um $z^2$. A soma segue a [distribuição qui-quadrado](/conceitos/distribuicao-qui-quadrado).
+
+```conta
+Com duas categorias, é exatamente $z^2$
+D = O_1 - np \qquad O_2 - nq = -D | se uma sobra, a outra falta; $q = 1 - p$
+\chi^2 = \frac{D^2}{np} + \frac{D^2}{nq} | o quadrado apaga o sinal
+= D^2 \cdot \frac{q + p}{npq} = \frac{D^2}{npq} | some as frações; $p + q = 1$
+= \left(\frac{O_1 - np}{\sqrt{npq}}\right)^2 = z^2 | distância até a média sobre o desvio da binomial
+```
 
 ## Regras de uso
 
@@ -107,16 +139,26 @@ Errar por 10 quando se esperam 1000 não é nada. Errar por 10 quando se esperam
 
 > [!resposta] Ver a resposta
 >
-> $\frac{100}{50} + \frac{100}{50} = 4$, que passa de 3,84 (é o $z = 2$ ao quadrado).
+> Esperados: 50 e 50.
+>
+> $$
+> \frac{(60 - 50)^2}{50} + \frac{(40 - 50)^2}{50} = 2 + 2 = 4
+> $$
+>
+> Passa de 3,84 (é o $z = 2$ ao quadrado).
 
 **2.** Tabela com 3 linhas e 4 colunas. Graus?
 
 > [!resposta] Ver a resposta
 >
-> $2 \cdot 3 = 6$.
+> $$
+> (3 - 1)(4 - 1) = 2 \cdot 3 = 6
+> $$
 
 **3.** Linha com total 30, coluna com total 40, geral 120. Esperado?
 
 > [!resposta] Ver a resposta
 >
-> 10.
+> $$
+> \frac{30 \cdot 40}{120} = \frac{1\,200}{120} = 10
+> $$

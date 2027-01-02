@@ -77,15 +77,40 @@ Todo caminho é trilha, e toda trilha é passeio. Um ciclo tem ao menos **3** v�
 
 A **distância** entre dois vértices é o comprimento do **menor** caminho. De $A$ a $E$: 3. A maior distância do grafo é o **diâmetro**.
 
+```conta
+As distâncias no desenho, a partir de A
+d(A, B) = 1, \quad d(A, C) = 1 | vizinhos
+d(A, D) = 2 | $A, B, D$: D não é vizinho de A
+d(A, E) = 3 | só se chega a E por D: $2 + 1$
+d(B, E) = d(C, E) = 2 | passando por D
+\text{diâmetro} = 3 | a **maior** de todas, entre A e E
+```
+
 ## Se dá para ir, dá para ir sem repetir
 
 **Se há um passeio de $u$ a $v$, há um caminho de $u$ a $v$.**
 
 Pegue o passeio mais **curto** de todos. Se ele passasse duas vezes por um vértice $x$, daria para cortar a volta entre as duas passagens, e ficaria mais curto. Contradição. Logo, não repete ninguém. É o [princípio do extremo](/conceitos/principio-do-extremo). $\blacksquare$
 
+```conta
+Cortando a volta no desenho
+A, B, C, B, D | um passeio de A a D, com 4 arestas
+A, [B, C, B], D | o B aparece duas vezes: a volta está entre colchetes
+A, B, D | troque a volta inteira por um B só
+4 - 2 = 2 | sumiram 2 arestas, e ninguém mais se repete: é um **caminho**
+```
+
 ## Contar passeios
 
 O número de passeios de comprimento $k$ de $u$ a $v$ está na casa $(u, v)$ da [matriz de adjacência](/conceitos/matriz-de-adjacencia) elevada a $k$.
+
+```conta
+Passeios de comprimento 2, de A até D
+\text{linha } A: \; (0, 1, 1, 0, 0) | os vizinhos de A são B e C (ordem A, B, C, D, E)
+\text{coluna } D: \; (0, 1, 1, 0, 1) | os vizinhos de D são B, C e E
+0 \cdot 0 + 1 \cdot 1 + 1 \cdot 1 + 0 \cdot 0 + 0 \cdot 1 | linha vezes coluna: a casa $(A, D)$ de $M^2$
+= 2 | cada 1 é um **ponto de parada** em comum: $A, B, D$ e $A, C, D$
+```
 
 > [!atencao] Os nomes mudam de livro para livro
 >
@@ -101,16 +126,22 @@ O número de passeios de comprimento $k$ de $u$ a $v$ está na casa $(u, v)$ da 
 
 > [!resposta] Ver a resposta
 >
-> **Não**: repete B. É trilha.
+> O B aparece na 2ª e na 5ª posição: **não** é caminho.
+>
+> As arestas são AB, BD, DC e CB, todas diferentes: é trilha.
 
 **2.** Qual a distância de A a D?
 
 > [!resposta] Ver a resposta
 >
-> **2**
+> AD não é aresta, então não é 1.
+>
+> $A, B, D$ tem 2 arestas: **2**
 
 **3.** Qual o maior caminho possível em um grafo com $n$ vértices?
 
 > [!resposta] Ver a resposta
 >
-> $n - 1$ arestas: passa por todos uma vez.
+> Passando por todos uma vez, são $n$ vértices em fila.
+>
+> Entre $n$ pontos em fila há $n - 1$ ligações: **$n - 1$ arestas**.

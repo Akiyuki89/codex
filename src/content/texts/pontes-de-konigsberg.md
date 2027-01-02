@@ -39,11 +39,26 @@ disco erro: 5.4 2.2 0.5 | 3
 
 ## O argumento de Euler
 
-Pense em uma terra que você **atravessa** no meio do passeio. Cada visita gasta **duas** pontes: uma para entrar, outra para sair. Então, em toda terra que não é começo nem fim, o número de pontes tem de ser **par**.
+Pense em uma terra que você **atravessa** no meio do passeio. Cada visita gasta **duas** pontes: uma para entrar, outra para sair.
+
+```conta
+Quantas pontes uma terra pode ter
+2 + 2 + \cdots = 2k | no meio do passeio, com $k$ visitas: **par**
+1 + 2k | no começo: uma ponte só para sair, mais as visitas: **ímpar**
+2k + 1 | no fim: as visitas, mais uma ponte só para entrar: **ímpar**
+1 + 2k + 1 = 2k + 2 | se começo e fim são o mesmo lugar: volta a ser par
+```
 
 Só o começo e o fim podem ser ímpares. São no máximo **dois** lugares.
 
-Em Königsberg, os **quatro** são ímpares: 3, 5, 3, 3. Impossível. $\blacksquare$
+```conta
+As pontes de cada terra
+N: \; 2 + 1 = 3 | duas para a ilha, uma para o leste
+S: \; 2 + 1 = 3 | duas para a ilha, uma para o leste
+L: \; 1 + 1 + 1 = 3 | norte, sul e ilha
+I: \; 2 + 2 + 1 = 5 | duas ao norte, duas ao sul, uma ao leste
+4 > 2 | quatro terras ímpares, e só cabem duas: **impossível** $\blacksquare$
+```
 
 A soma é 14, o dobro de 7, como manda o [aperto de mãos](/conceitos/teorema-do-aperto-de-maos).
 
@@ -60,6 +75,13 @@ O comprimento das pontes, o formato da ilha, a largura do rio. Sobraram quatro p
 - **Construa** uma ponte entre duas terras quaisquer: elas viram pares, sobram **dois** ímpares, e o passeio passa a existir, começando em um ímpar e terminando no outro.
 - Construa **duas**, sem repetir terras: todos ficam pares, e dá até para voltar ao começo.
 
+```conta
+Somando pontes
+(3, 3, 3, 5) | os graus de N, S, L e I hoje
+(4, 4, 3, 5) | uma ponte nova entre N e S: sobram **dois** ímpares, L e I
+(4, 4, 4, 6) | mais uma entre L e I: **nenhum** ímpar, dá para voltar
+```
+
 > [!nao] Hoje
 >
 > A cidade se chama Kaliningrado, na Rússia. Algumas pontes foram destruídas na guerra e outras refeitas. Com as cinco que ligam as mesmas terras, o passeio é possível, mas sem voltar ao início.
@@ -70,16 +92,22 @@ O comprimento das pontes, o formato da ilha, a largura do rio. Sobraram quatro p
 
 > [!resposta] Ver a resposta
 >
+> Ímpares: o 3 e o outro 3, dois ao todo.
+>
 > **Sim**, do vértice de grau 3 ao outro de grau 3.
 
 **2.** E com graus 3, 3, 3, 3?
 
 > [!resposta] Ver a resposta
 >
-> **Não**: quatro ímpares.
+> São quatro ímpares, e só o começo e o fim podem ser. $4 > 2$: **não**.
 
 **3.** Por que não existe caso com exatamente um ímpar?
 
 > [!resposta] Ver a resposta
 >
-> Porque os ímpares vêm aos **pares**.
+> A soma dos graus é $2|E|$, par.
+>
+> Com um ímpar só, a soma seria par + ímpar = ímpar.
+>
+> Por isso os ímpares vêm aos **pares**.

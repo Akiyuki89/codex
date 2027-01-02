@@ -65,6 +65,13 @@ ponto ambar: a ln(a)
 | $\cosh x$ | $\frac{e^x + e^{-x}}{2}$ | $\operatorname{senh} x$ |
 | $\operatorname{tgh} x$ | $\frac{\operatorname{senh} x}{\cosh x}$ | $\frac{1}{\cosh^2 x}$ |
 
+```conta
+Por que $(\operatorname{senh} x)' = \cosh x$
+(e^x)' = e^x \qquad (e^{-x})' = -e^{-x} | na segunda, a cadeia traz o $-1$
+\left(\frac{e^x - e^{-x}}{2}\right)' = \frac{e^x - (-e^{-x})}{2} | derive cada parcela; o $\frac{1}{2}$ espera fora
+= \frac{e^x + e^{-x}}{2} = \cosh x | menos com menos dá mais
+```
+
 > [!sim] As hiperbólicas não têm o sinal de menos
 >
 > $(\cosh x)' = +\operatorname{senh} x$. É a diferença mais lembrada em relação ao cosseno.
@@ -97,9 +104,14 @@ Há algo além de $x$ dentro? Multiplique por $u'$.
 
 **Exemplo: $\sqrt{x}\ln(3x)$.** Por fora, um produto:
 
-$$
-\frac{1}{2\sqrt{x}}\ln(3x) + \sqrt{x} \cdot \frac{3}{3x} = \frac{\ln(3x) + 2}{2\sqrt{x}}
-$$
+```conta
+Da tabela à resposta
+f = \sqrt{x} \Rightarrow f' = \frac{1}{2\sqrt{x}} | primeira peça, direto da tabela
+g = \ln(3x) \Rightarrow g' = \frac{3}{3x} = \frac{1}{x} | segunda peça: $\frac{u'}{u}$, com $u = 3x$
+\frac{1}{2\sqrt{x}} \cdot \ln(3x) + \sqrt{x} \cdot \frac{1}{x} | regra do produto
+= \frac{\ln(3x)}{2\sqrt{x}} + \frac{1}{\sqrt{x}} | $\frac{\sqrt{x}}{x} = \frac{1}{\sqrt{x}}$
+= \frac{\ln(3x) + 2}{2\sqrt{x}} | mesmo denominador: o segundo ganha um 2 em cima e embaixo
+```
 
 > [!nao] Decorar tudo de uma vez
 >
@@ -126,16 +138,26 @@ Perto do fundo, quase iguais. Longe, a corrente sobe mais. A explicação está 
 
 > [!resposta] Ver a resposta
 >
-> $\frac{2x}{1 + x^4}$.
+> Fora: $\frac{1}{1 + (\ldots)^2}$. Dentro: $u = x^2$, $u' = 2x$.
+>
+> $$
+> \frac{2x}{1 + (x^2)^2} = \frac{2x}{1 + x^4}
+> $$
 
 **2.** Derive $\ln(\cos x)$.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{-\operatorname{sen} x}{\cos x} = -\tg x$.
+> $u = \cos x$, $u' = -\operatorname{sen} x$. Pela linha do $\ln$:
+>
+> $$
+> \frac{u'}{u} = \frac{-\operatorname{sen} x}{\cos x} = -\tg x
+> $$
 
 **3.** Derive $5^x + x^5 + 5^5$.
 
 > [!resposta] Ver a resposta
 >
-> $5^x\ln 5 + 5x^4 + 0$.
+> São três casos: $5^x$ é exponencial, $5^x\ln 5$. $x^5$ é potência, $5x^4$. $5^5 = 3.125$ é um número, 0.
+>
+> Resposta: **$5^x\ln 5 + 5x^4$**.

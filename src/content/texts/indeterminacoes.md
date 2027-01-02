@@ -21,6 +21,15 @@ passo: x / x²: o de baixo zera mais rápido. Vai para o infinito.
 curva erro: 1/x 0.22 3
 ```
 
+```conta
+As três contas da figura, com $x = 0,01$
+\frac{2 \cdot 0,01}{0,01} = \frac{0,02}{0,01} = 2 | $\frac{2x}{x}$: empate na proporção
+\frac{0,01^2}{0,01} = \frac{0,0001}{0,01} = 0,01 | $\frac{x^2}{x}$: o de cima é muito menor, vai para 0
+\frac{0,01}{0,01^2} = \frac{0,01}{0,0001} = 100 | $\frac{x}{x^2}$: o de baixo é muito menor, dispara
+```
+
+Todas são $\frac{0}{0}$, e cada uma deu uma coisa.
+
 ## As sete formas
 
 | Forma | Quem briga |
@@ -54,21 +63,31 @@ $\frac{5}{0}$ também não é indeterminação. O tamanho explode com certeza. F
 
 **$\frac{\infty}{\infty}$: divida pelo mais forte.**
 
-$$
-\lim_{x \to \infty} \frac{4x^2 + x}{2x^2 - 3} = \lim_{x \to \infty} \frac{4 + \frac{1}{x}}{2 - \frac{3}{x^2}} = 2
-$$
+```conta
+Calcular $\lim_{x \to \infty} \frac{4x^2 + x}{2x^2 - 3}$
+\frac{\frac{4x^2}{x^2} + \frac{x}{x^2}}{\frac{2x^2}{x^2} - \frac{3}{x^2}} | o mais forte é $x^2$: divida as quatro parcelas
+= \frac{4 + \frac{1}{x}}{2 - \frac{3}{x^2}} | corte o que dá
+\to \frac{4 + 0}{2 - 0} = 2 | número dividido por gigante some
+```
 
 **$0 \cdot \infty$: vire fração.** Escreva um dos fatores no denominador, invertido:
 
-$$
-\lim_{x \to \infty} x \cdot \frac{3}{x + 1} = \lim_{x \to \infty} \frac{3x}{x + 1} = 3
-$$
+```conta
+Calcular $\lim_{x \to \infty} x \cdot \frac{3}{x + 1}$
+x \cdot \frac{3}{x + 1} = \frac{3x}{x + 1} | um fator cresce e o outro some: junte em uma fração
+= \frac{3}{1 + \frac{1}{x}} | agora é $\frac{\infty}{\infty}$: divida por $x$
+\to \frac{3}{1} = 3 | confira em $x = 1.000$: $\frac{3.000}{1.001} = 2,997$
+```
 
 **$\infty - \infty$: junte em um só.** Com frações, tire o denominador comum. Com raízes, use o conjugado:
 
-$$
-\sqrt{x^2 + 6x} - x = \frac{6x}{\sqrt{x^2 + 6x} + x} = \frac{6}{\sqrt{1 + \frac{6}{x}} + 1} \;\to\; 3
-$$
+```conta
+Calcular $\lim_{x \to \infty} \left(\sqrt{x^2 + 6x} - x\right)$
+\frac{(\sqrt{x^2 + 6x} - x)(\sqrt{x^2 + 6x} + x)}{\sqrt{x^2 + 6x} + x} | multiplique e divida pelo conjugado
+= \frac{x^2 + 6x - x^2}{\sqrt{x^2 + 6x} + x} = \frac{6x}{\sqrt{x^2 + 6x} + x} | diferença de quadrados; o $x^2$ cancela
+= \frac{6x}{x\sqrt{1 + \frac{6}{x}} + x} | tire $x^2$ de dentro da raiz: sai como $x$, que é positivo
+= \frac{6}{\sqrt{1 + \frac{6}{x}} + 1} \to \frac{6}{1 + 1} = 3 | corte o $x$; $\frac{6}{x}$ some
+```
 
 **$1^\infty$, $0^0$ e $\infty^0$: use o logaritmo.** Ele tira a variável do expoente. Dê um nome ao limite, $y = f^g$, e calcule:
 
@@ -77,6 +96,14 @@ $$
 $$
 
 Isso vira $0 \cdot \infty$, que vira fração. No fim, volte com $y = e^{(\ldots)}$.
+
+```conta
+Calcular $\lim_{x \to \infty} x^{\frac{1}{x}}$, que é $\infty^0$
+y = x^{\frac{1}{x}} \Rightarrow \ln y = \frac{1}{x} \cdot \ln x = \frac{\ln x}{x} | o expoente desce e multiplica
+\frac{\ln x}{x} \to 0 | o logaritmo é o mais lento de todos: o de baixo vence
+\ln y \to 0 \Rightarrow y \to e^0 = 1 | volte com a exponencial
+1.000^{0,001} = 1,0069 | confira em $x = 1.000$
+```
 
 ## O caso mais famoso: 1 elevado a infinito
 
@@ -117,16 +144,30 @@ Em cima vai a zero. Embaixo, também. E o resultado oscila para sempre.
 
 > [!resposta] Ver a resposta
 >
-> $0 \cdot \infty$ e $\infty^0$. As outras duas dão $\infty$.
+> $0 \cdot \infty$ e $\infty^0$: nelas, cada lado puxa para um canto.
+>
+> Em $\frac{\infty}{0^+}$, gigante dividido por quase nada é mais gigante ainda: $\infty$. Ex.: $\frac{1.000}{0,001} = 1.000.000$.
+>
+> Em $\infty + 3$, o 3 não muda nada: $\infty$.
 
 **2.** $\lim_{x \to 1} \left(\frac{1}{x - 1} - \frac{2}{x^2 - 1}\right)$
 
 > [!resposta] Ver a resposta
 >
-> Junte: $\frac{(x + 1) - 2}{(x - 1)(x + 1)} = \frac{1}{x + 1} \to \frac{1}{2}$.
+> É $\infty - \infty$. Mesmo denominador: $x^2 - 1 = (x - 1)(x + 1)$.
+>
+> $$
+> \frac{x + 1}{(x - 1)(x + 1)} - \frac{2}{(x - 1)(x + 1)} = \frac{x - 1}{(x - 1)(x + 1)} = \frac{1}{x + 1}
+> $$
+>
+> Com $x \to 1$: **$\frac{1}{2}$**.
 
 **3.** Pelo desenho do cabo de guerra, quem ganha em $\lim_{x \to 0^+} \frac{x^3}{x^2}$?
 
 > [!resposta] Ver a resposta
 >
-> O de cima zera mais rápido: vai para **0**.
+> O de cima zera mais rápido: em $x = 0,1$, $x^3 = 0,001$ e $x^2 = 0,01$.
+>
+> $$
+> \frac{x^3}{x^2} = x \to 0
+> $$

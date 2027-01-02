@@ -43,6 +43,31 @@ Com $n$ letras, compare o número de pivôs:
 
 O número de pivôs tem nome, [posto](/conceitos/posto-de-uma-matriz), e a regra se chama teorema de Rouché-Capelli.
 
+Veja os três finais saindo do **mesmo** lado esquerdo e de um parecido:
+
+```conta
+Final 1: uma solução
+\left(\begin{array}{rr|r} 1 & 2 & 3 \\ 2 & 5 & 8 \end{array}\right) | duas letras
+\left(\begin{array}{rr|r} 1 & 2 & 3 \\ 0 & 1 & 2 \end{array}\right) | $L_2 \to L_2 - 2L_1$: $2 - 2$, $5 - 4$ e $8 - 6$
+\text{2 pivôs, 2 letras} | pivô em todas as letras: **uma** solução
+y = 2 \quad x = 3 - 2 \cdot 2 = -1 | é esta, $(-1, 2)$
+```
+
+```conta
+Final 2: infinitas
+\left(\begin{array}{rr|r} 1 & 2 & 3 \\ 2 & 4 & 6 \end{array}\right) | trocamos o 5 por 4 e o 8 por 6
+\left(\begin{array}{rr|r} 1 & 2 & 3 \\ 0 & 0 & 0 \end{array}\right) | $L_2 \to L_2 - 2L_1$: a linha 2 inteira sumiu
+\text{1 pivô, 2 letras} | sobra $2 - 1 = 1$ letra livre, o $y$
+y = t \quad x = 3 - 2t | uma solução para cada $t$: com $t = 0$, $(3, 0)$
+```
+
+```conta
+Final 3: nenhuma
+\left(\begin{array}{rr|r} 1 & 2 & 3 \\ 2 & 4 & 8 \end{array}\right) | agora só o lado direito mudou, de 6 para 8
+\left(\begin{array}{rr|r} 1 & 2 & 3 \\ 0 & 0 & 2 \end{array}\right) | $L_2 \to L_2 - 2L_1$: $8 - 6 = 2$
+\erro{0 = 2} | pivô na coluna da direita: **nenhuma** solução
+```
+
 ## Passo a passo
 
 **Para que $k$ o sistema $x + 2y = 3$, $2x + 4y = k$ tem solução?**
@@ -62,6 +87,16 @@ $0 = 0$: **infinitas**
 ### 4. Se não
 
 contradição: **nenhuma**
+
+---
+
+```conta
+A eliminação do passo 1, inteira
+\left(\begin{array}{rr|r} 1 & 2 & 3 \\ 2 & 4 & k \end{array}\right) | o sistema com o $k$ na matriz
+\left(\begin{array}{rr|r} 1 & 2 & 3 \\ 0 & 0 & k-6 \end{array}\right) | $L_2 \to L_2 - 2L_1$: $2 - 2$, $4 - 4$ e $k - 2 \cdot 3$
+0 = k - 6 | o que a linha 2 exige
+k = 6 | só com este valor a exigência é verdadeira
+```
 
 Aqui nunca há solução única, qualquer que seja o $k$: as duas retas são paralelas.
 
@@ -110,22 +145,45 @@ E com mais equações que letras, como 5 equações em 2 letras? Em geral se con
 
 Se $\vec{p}$ e $\vec{q}$ são soluções, o meio do caminho também é: $A \cdot \frac{\vec{p} + \vec{q}}{2} = \frac{\vec{b} + \vec{b}}{2} = \vec{b}$. E o meio do meio, e assim por diante. Duas soluções já trazem a reta inteira.
 
+A prova para **qualquer** ponto da reta, e não só o do meio:
+
+```conta
+Todo ponto da reta resolve
+A\vec{p} = \vec{b} \qquad A\vec{q} = \vec{b} | as duas soluções que supomos ter
+\vec{x} = \vec{p} + t(\vec{q} - \vec{p}) | um ponto qualquer da reta que passa por elas
+A\vec{x} = A\vec{p} + t(A\vec{q} - A\vec{p}) | a matriz entra na soma e deixa o número $t$ sair
+= \vec{b} + t(\vec{b} - \vec{b}) | troque $A\vec{p}$ e $A\vec{q}$ por $\vec{b}$
+= \vec{b} | o parêntese é zero: vale para todo $t$
+```
+
 ## Treine
 
 **1.** $x + y = 2$ e $3x + 3y = 6$.
 
 > [!resposta] Ver a resposta
 >
-> $0 = 0$: **infinitas**, $(2 - t, t)$.
+> $L_2 \to L_2 - 3L_1$: $3 - 3 = 0$, $3 - 3 = 0$ e $6 - 6 = 0$.
+>
+> Sobra $0 = 0$, com 1 pivô e 2 letras: **infinitas**.
+>
+> Com $y = t$, a primeira dá $x = 2 - t$. As soluções são $(2 - t,\; t)$. Com $t = 5$: $-3 + 5 = 2$.
 
 **2.** A escada tem 3 pivôs, 5 letras e nenhuma contradição. Quantas livres?
 
 > [!resposta] Ver a resposta
 >
-> $5 - 3 = 2$.
+> Cada pivô prende uma letra. Letras livres: $5 - 3 = 2$.
+>
+> Como há letra livre e não há contradição, são **infinitas** soluções.
 
 **3.** Para que $a$ o sistema $x + y = 1$, $ax + 2y = 3$ tem solução única?
 
 > [!resposta] Ver a resposta
 >
-> $L_2 - aL_1$: $(2 - a)y = 3 - a$. Para todo $a \neq 2$.
+> $L_2 \to L_2 - aL_1$: $a - a = 0$, $2 - a$ e $3 - a$.
+>
+> A linha 2 diz $(2 - a)\,y = 3 - a$.
+>
+> Dá para dividir quando $2 - a \neq 0$. Logo, há solução única para todo **$a \neq 2$**.
+>
+> Com $a = 2$, a linha vira $0 = 1$: nenhuma.

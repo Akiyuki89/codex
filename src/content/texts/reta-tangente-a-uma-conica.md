@@ -55,9 +55,13 @@ $16 + 9 = 25$
 
 **Parábola $y^2 = 8x$ em $(2, 4)$.** O $x$ sozinho vira $\frac{x + 2}{2}$:
 
-$$
-4y = 8 \cdot \frac{x + 2}{2} \quad\Rightarrow\quad y = x + 2
-$$
+```conta
+Desdobrar a parábola
+4^2 = 16 = 8 \cdot 2 | confira antes: o ponto está na curva
+4 \cdot y = 8 \cdot \frac{x + 2}{2} | um dos $y$ vira 4; o $x$ sozinho vira a média
+4y = 4(x + 2) | $8 \div 2 = 4$
+y = x + 2 | divida por 4
+```
 
 > [!sim] Um desenho grátis na parábola
 >
@@ -67,11 +71,24 @@ $$
 
 A [derivação implícita](/conceitos/derivacao-implicita) explica. Na elipse:
 
-$$
-\frac{2x}{a^2} + \frac{2y\,y'}{b^2} = 0 \quad\Rightarrow\quad y' = -\frac{b^2 x_0}{a^2 y_0}
-$$
+```conta
+A inclinação em $(x_0, y_0)$
+\frac{2x}{a^2} + \frac{2y\,y'}{b^2} = 0 | derive os dois lados; o $y$ depende de $x$, então aparece $y'$
+\frac{y\,y'}{b^2} = -\frac{x}{a^2} | divida por 2 e passe o termo do $x$
+y' = -\frac{b^2\,x_0}{a^2\,y_0} | isole $y'$ e ponha o ponto
+```
 
-Ponha essa inclinação em $y - y_0 = m(x - x_0)$, arrume, e use que o ponto está na curva. Sobra a versão desdobrada. O 2 do quadrado some, e é ele que “consome” um dos dois irmãos.
+```conta
+Da inclinação para a forma desdobrada
+y - y_0 = -\frac{b^2x_0}{a^2y_0}(x - x_0) | a reta por $(x_0, y_0)$ com essa inclinação
+\frac{y_0(y - y_0)}{b^2} = -\frac{x_0(x - x_0)}{a^2} | multiplique os dois lados por $\frac{y_0}{b^2}$
+\frac{x_0x}{a^2} + \frac{y_0y}{b^2} = \frac{x_0^2}{a^2} + \frac{y_0^2}{b^2} | abra e junte as letras à esquerda
+\frac{x_0x}{a^2} + \frac{y_0y}{b^2} = 1 | o ponto está na curva: a soma da direita vale 1
+```
+
+Confira no exemplo: $y' = -\frac{9 \cdot 4}{25 \cdot 1,8} = -\frac{36}{45} = -0,8$. E de $4x + 5y = 25$ sai $y = 5 - 0,8x$. A mesma inclinação.
+
+O 2 do quadrado some, e é ele que “consome” um dos dois irmãos.
 
 ## Pela inclinação
 
@@ -81,7 +98,24 @@ $$
 n^2 = a^2 m^2 + b^2
 $$
 
-**Tangentes a $\frac{x^2}{16} + \frac{y^2}{9} = 1$ com $m = 1$:** $n^2 = 25$, então $y = x + 5$ e $y = x - 5$. São sempre duas, em lados opostos.
+```conta
+De onde vem a fórmula
+b^2x^2 + a^2(mx + n)^2 = a^2b^2 | a elipse vezes $a^2b^2$, com $y = mx + n$
+(b^2 + a^2m^2)x^2 + 2a^2mn\,x + a^2(n^2 - b^2) = 0 | abra e junte por potência de $x$
+4a^4m^2n^2 = 4(b^2 + a^2m^2)\,a^2(n^2 - b^2) | delta zero: $B^2 = 4AC$
+a^2m^2n^2 = (b^2 + a^2m^2)(n^2 - b^2) | divida os dois lados por $4a^2$
+0 = b^2n^2 - b^4 - a^2b^2m^2 | abra: o $a^2m^2n^2$ cancela
+n^2 = a^2m^2 + b^2 | divida por $b^2$ e isole o $n^2$
+```
+
+```conta
+Tangentes a $\frac{x^2}{16} + \frac{y^2}{9} = 1$ com $m = 1$
+n^2 = 16 \cdot 1^2 + 9 = 25 | $a^2 = 16$ e $b^2 = 9$
+n = \pm 5 | dois números têm quadrado 25
+y = x + 5 \quad\text{e}\quad y = x - 5 | as duas tangentes
+```
+
+São sempre duas, em lados opostos.
 
 ## Uma exceção curiosa
 
@@ -93,16 +127,28 @@ Encostar em um ponto só não garante ser tangente. Na **hipérbole**, uma reta 
 
 > [!resposta] Ver a resposta
 >
-> $2x + 8y = 20$, ou $x + 4y = 10$.
+> O ponto está na curva: $4 + 16 = 20$.
+>
+> Desdobre: $2 \cdot x + 4 \cdot 2 \cdot y = 20$.
+>
+> $2x + 8y = 20$, e dividindo por 2: **$x + 4y = 10$**.
 
 **2.** Tangente a $x^2 = 4y$ em $(4, 4)$.
 
 > [!resposta] Ver a resposta
 >
-> $4x = 2(y + 4)$, ou $y = 2x - 4$.
+> O ponto está na curva: $16 = 16$.
+>
+> Desdobre: $4x = 4 \cdot \frac{y + 4}{2} = 2(y + 4)$.
+>
+> $4x = 2y + 8$, então **$y = 2x - 4$**.
 
 **3.** Tangente a $\frac{x^2}{9} - \frac{y^2}{16} = 1$ no vértice $(3, 0)$.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{3x}{9} = 1$: $x = 3$, em pé.
+> Desdobre: $\frac{3x}{9} - \frac{0 \cdot y}{16} = 1$.
+>
+> $\frac{x}{3} = 1$.
+>
+> **$x = 3$**, uma reta em pé.

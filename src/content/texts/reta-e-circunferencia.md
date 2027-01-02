@@ -45,13 +45,17 @@ $4 > 3$
 
 ## Achar os pontos
 
-**$y = x + 1$ e $x^2 + y^2 = 25$.** Troque o $y$:
-
-$$
-x^2 + (x + 1)^2 = 25 \;\Rightarrow\; 2x^2 + 2x - 24 = 0 \;\Rightarrow\; x^2 + x - 12 = 0
-$$
-
-As raízes são $3$ e $-4$. Volte na **reta** para o $y$: os pontos são $(3, 4)$ e $(-4, -3)$.
+```conta
+Trocar o $y$ e resolver
+x^2 + (x + 1)^2 = 25 | no cruzamento, o $y$ da reta vale também no círculo
+x^2 + x^2 + 2x + 1 = 25 | abra o quadrado
+2x^2 + 2x - 24 = 0 | junte os $x^2$ e passe o 25
+x^2 + x - 12 = 0 | divida tudo por 2
+\Delta = 1^2 - 4 \cdot 1 \cdot (-12) = 49 | o delta: positivo, então são dois pontos
+x = \frac{-1 \pm 7}{2} | $\sqrt{49} = 7$
+x = 3 \quad\text{ou}\quad x = -4 | $\frac{6}{2}$ e $\frac{-8}{2}$
+(3, 4) \quad\text{e}\quad (-4, -3) | volte na **reta**, $y = x + 1$, para achar cada $y$
+```
 
 > [!nao] Volte na reta, não no círculo
 >
@@ -65,6 +69,19 @@ As raízes são $3$ e $-4$. Volte na **reta** para o $y$: os pontos são $(3, 4)
 | zero | 1 | tangente |
 | negativo | 0 | externa |
 
+Confira com o $k$ da reta $y = x + k$ e o círculo $x^2 + y^2 = 8$:
+
+```conta
+Quando o delta zera
+x^2 + (x + k)^2 = 8 | troque o $y$
+2x^2 + 2kx + k^2 - 8 = 0 | abra o quadrado e passe o 8
+\Delta = (2k)^2 - 4 \cdot 2 \cdot (k^2 - 8) | $b^2 - 4ac$, com $a = 2$, $b = 2k$, $c = k^2 - 8$
+\Delta = 4k^2 - 8k^2 + 64 = 64 - 4k^2 | abra e junte
+\Delta = 0 \;\Rightarrow\; k^2 = 16 | um ponto só: $k = 4$ ou $k = -4$
+```
+
+É o valor que a distância vai dar mais adiante, por outro caminho.
+
 > [!sim] Qual método?
 >
 > Só quer a **posição**? Distância. Quer os **pontos**? Troque e resolva.
@@ -77,17 +94,29 @@ $$
 \text{corda} = 2\sqrt{r^2 - d^2}
 $$
 
-Com $r = 5$ e $d = 3$: $2 \cdot 4 = 8$. Com $d = 0$, a reta passa no centro e a corda é o **diâmetro**.
+```conta
+De onde vem o tamanho da corda
+r^2 = d^2 + m^2 | o raio até a ponta da corda é a hipotenusa; $m$ é a metade da corda
+m^2 = r^2 - d^2 | isole a metade
+m = \sqrt{r^2 - d^2} | tire a raiz
+\text{corda} = 2\sqrt{r^2 - d^2} | são duas metades
+2\sqrt{25 - 9} = 2 \cdot 4 = 8 | com $r = 5$ e $d = 3$
+```
+
+Com $d = 0$, a reta passa no centro e a corda é o **diâmetro**.
 
 ## Que valor deixa tangente?
 
 **Para que $k$ a reta $y = x + k$ encosta em $x^2 + y^2 = 8$?**
 
-A reta é $x - y + k = 0$. Exija $d = r$:
-
-$$
-\frac{|k|}{\sqrt{2}} = \sqrt{8} \quad\Rightarrow\quad |k| = 4
-$$
+```conta
+Exigir distância igual ao raio
+x - y + k = 0 | a reta na forma geral
+d = \frac{|0 - 0 + k|}{\sqrt{1 + 1}} = \frac{|k|}{\sqrt{2}} | distância do centro $(0, 0)$ até ela
+\frac{|k|}{\sqrt{2}} = \sqrt{8} | tangente: $d = r$, e $r^2 = 8$
+|k| = \sqrt{8} \cdot \sqrt{2} = \sqrt{16} | multiplique por $\sqrt{2}$
+|k| = 4 | a raiz de 16
+```
 
 São duas: $k = 4$ e $k = -4$, uma por cima e outra por baixo. Entre elas, corta. Fora delas, passa longe.
 
@@ -101,16 +130,28 @@ O sinal da torre cobre este trecho de estrada? Quantos quilômetros? É a corda.
 
 > [!resposta] Ver a resposta
 >
-> $d = 5 = r$: **tangente**, em $(0, 5)$.
+> O centro é $(0, 0)$, e a reta $y = 5$ está a $d = 5$ dele.
+>
+> O raio é $\sqrt{25} = 5$: $d = r$.
+>
+> **Tangente**, em $(0, 5)$.
 
 **2.** Onde $x = 3$ corta $x^2 + y^2 = 25$?
 
 > [!resposta] Ver a resposta
 >
-> $y = \pm 4$: em $(3, 4)$ e $(3, -4)$.
+> Troque o $x$: $9 + y^2 = 25$.
+>
+> $y^2 = 16$, então $y = \pm 4$.
+>
+> Em **$(3, 4)$ e $(3, -4)$**.
 
 **3.** Raio 13, reta a 5 do centro. Qual é a corda?
 
 > [!resposta] Ver a resposta
 >
-> $2\sqrt{169 - 25} = 24$.
+> $$
+> 2\sqrt{13^2 - 5^2} = 2\sqrt{169 - 25} = 2\sqrt{144}
+> $$
+>
+> $2 \cdot 12$ = **24**.

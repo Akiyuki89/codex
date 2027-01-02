@@ -64,6 +64,15 @@ disco verde: 3 1.8 0.45 | C
 disco ambar: 6 0 0.45 | D
 ```
 
+```conta
+Todos os caminhos de A até D
+A, D: \; 9 | o direto
+A, B, D: \; 2 + 7 = 9 | empata com ele
+A, C, D: \; 6 + 3 = 9 | também
+A, C, B, D: \; 6 + 1 + 7 = 14 | pior
+A, B, C, D: \; 2 + 1 + 3 = 6 | três trechos baratos: o **menor**
+```
+
 ## O que o peso pode ser
 
 | Situação | Peso |
@@ -99,22 +108,39 @@ Em vez de 0 e 1, a matriz guarda os pesos. E onde **não** há aresta? Se o peso
 >
 > Se cada trecho tem uma chance de funcionar, o caminho funciona com o **produto** das chances. Use $-\log$ de cada chance como peso: o produto vira [soma](/conceitos/propriedades-dos-logaritmos), e o mais confiável vira o mais curto.
 
+Com números: um trecho direto que funciona 80% das vezes, contra dois trechos de 90% cada.
+
+```conta
+Produto vira soma
+0{,}9 \cdot 0{,}9 = 0{,}81 | a chance pelos dois trechos: melhor que 0,80
+-\log_{10} 0{,}9 \approx 0{,}0458 | o peso de cada trecho de 90%
+0{,}0458 + 0{,}0458 = 0{,}0916 | o peso do caminho com dois
+-\log_{10} 0{,}8 \approx 0{,}0969 | o peso do direto
+0{,}0916 < 0{,}0969 | o mais **curto** é o mais **confiável**: a mesma resposta
+```
+
 ## Treine
 
 **1.** No desenho, quanto custa A, B, D?
 
 > [!resposta] Ver a resposta
 >
-> $2 + 7 = 9$
+> A–B custa 2 e B–D custa 7: $2 + 7 =$ **9**
 
 **2.** Somando 10 a todos os pesos, o melhor caminho de A a D continua o mesmo?
 
 > [!resposta] Ver a resposta
 >
-> **Não**: 6 vira 36 (três arestas), e o direto vira **19**.
+> O de três arestas ganha 10 três vezes: $6 + 30 = 36$.
+>
+> O direto ganha 10 uma vez: $9 + 10 = 19$.
+>
+> **Não** continua: agora o direto vence.
 
 **3.** E multiplicando todos por 10?
 
 > [!resposta] Ver a resposta
 >
-> **Continua**: todas as somas crescem na mesma proporção.
+> $A, B, C, D$: $20 + 10 + 30 = 60$. O direto: $90$.
+>
+> Cada soma ficou 10 vezes maior, e a ordem entre elas não muda: **continua**.

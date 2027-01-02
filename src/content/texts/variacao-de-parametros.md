@@ -50,7 +50,28 @@ $u_1 = -x$ e $u_2 = \ln x$
 
 $y_p = -xe^x + xe^x\ln x$
 
+```conta
+Os passos, abertos
+r^2 - 2r + 1 = (r - 1)^2 = 0 | raiz dupla 1: por isso o $x$ em $y_2 = xe^x$
+y_1' = e^x \qquad y_2' = e^x + xe^x = (1 + x)e^x | as derivadas que o wronskiano pede
+W = e^x(1 + x)e^x - xe^x \cdot e^x | $y_1y_2' - y_2y_1'$
+= e^{2x} + xe^{2x} - xe^{2x} = e^{2x} | abra o parêntese e cancele
+u_1' = -\frac{xe^x}{e^{2x}} \cdot \frac{e^x}{x} = -\frac{e^{2x}}{e^{2x}} = -1 | $-\frac{y_2\,g}{W}$; o $x$ cancela
+u_2' = \frac{e^x}{e^{2x}} \cdot \frac{e^x}{x} = \frac{1}{x} | $\frac{y_1\,g}{W}$; as exponenciais cancelam
+u_1 = \int -1\, dx = -x \qquad u_2 = \int \frac{1}{x}\, dx = \ln x | integre, sem constantes
+y_p = -x \cdot e^x + \ln x \cdot xe^x | monte: $u_1y_1 + u_2y_2$
+```
+
 O termo $-xe^x$ já está em $y_h$ e pode ser descartado: $y_p = xe^x\ln x$.
+
+```conta
+A prova real de $y = xe^x\ln x$
+y' = (1 + \ln x + x\ln x)e^x | produto de três: $x\,e^x\ln x$; note $x \cdot \frac{1}{x} = 1$
+y'' = \left(\frac{1}{x} + 2 + 2\ln x + x\ln x\right)e^x | derive o parêntese e some o próprio parêntese
+\ln x: \; 2 - 2 = 0 \qquad x\ln x: \; 1 - 2 + 1 = 0 | em $y'' - 2y' + y$, os logaritmos somem
+\frac{1}{x} + 2 - 2 = \frac{1}{x} | o que resta no parêntese
+y'' - 2y' + y = \frac{e^x}{x} | confere
+```
 
 > [!sim] Sem + C
 >
@@ -60,12 +81,15 @@ O termo $-xe^x$ já está em $y_h$ e pode ser descartado: $y_p = xe^x\ln x$.
 
 **$y'' + y = \sec x$.** $y_1 = \cos x$, $y_2 = \operatorname{sen} x$, $W = 1$.
 
-- $u_1' = -\operatorname{sen} x\sec x = -\tg x$, logo $u_1 = \ln \lvert \cos x \rvert$.
-- $u_2' = \cos x\sec x = 1$, logo $u_2 = x$.
-
-$$
-y_p = \cos x\,\ln \lvert \cos x \rvert + x\operatorname{sen} x
-$$
+```conta
+Resolver $y'' + y = \sec x$
+W = \cos x \cdot \cos x - \operatorname{sen} x \cdot (-\operatorname{sen} x) | $y_1y_2' - y_2y_1'$
+W = \cos^2 x + \operatorname{sen}^2 x = 1 | relação fundamental
+u_1' = -\operatorname{sen} x\sec x = -\frac{\operatorname{sen} x}{\cos x} | o secante é $\frac{1}{\cos x}$
+u_1 = \int \frac{1}{w}\, dw = \ln \lvert \cos x \rvert | troque $w = \cos x$, com $dw = -\operatorname{sen} x\, dx$
+u_2' = \cos x \sec x = 1 \Rightarrow u_2 = x | o cosseno cancela
+y_p = \cos x\,\ln \lvert \cos x \rvert + x\operatorname{sen} x | $u_1y_1 + u_2y_2$
+```
 
 > [!nao] Esquecer de dividir pelo coeficiente de y''
 >
@@ -83,13 +107,29 @@ $$
 u_1' y_1 + u_2' y_2 = 0
 $$
 
-Derivando de novo e substituindo na equação, quase tudo se cancela, porque $y_1$ e $y_2$ resolvem a homogênea. Sobra:
+```conta
+Derivar e substituir
+y_p' = \ambar{u_1'y_1 + u_2'y_2} + u_1y_1' + u_2y_2' | regra do produto, duas vezes; o âmbar é o que impusemos ser zero
+y_p' = u_1y_1' + u_2y_2' | ficou curto
+y_p'' = \verde{u_1'y_1' + u_2'y_2'} + u_1y_1'' + u_2y_2'' | produto de novo
+u_1(y_1'' + py_1' + qy_1) + u_2(y_2'' + py_2' + qy_2) | em $y_p'' + py_p' + qy_p$, junte o que tem $u_1$ e o que tem $u_2$
+= u_1 \cdot 0 + u_2 \cdot 0 = 0 | $y_1$ e $y_2$ resolvem a homogênea
+\verde{u_1'y_1' + u_2'y_2'} = g | do lado esquerdo, sobrou só o verde
+```
 
-$$
-u_1' y_1' + u_2' y_2' = g
-$$
+Duas equações, duas incógnitas: $u_1'$ e $u_2'$.
 
-Duas equações, duas incógnitas. O determinante desse [sistema](/conceitos/sistemas-de-equacoes) é o wronskiano.
+```conta
+Resolver o sistema
+u_1'y_1y_2' + u_2'y_2y_2' = 0 | a primeira, vezes $y_2'$
+u_1'y_1'y_2 + u_2'y_2'y_2 = y_2\,g | a segunda, vezes $y_2$
+u_1'(y_1y_2' - y_1'y_2) = -y_2\,g | subtraia: o $u_2'$ some
+u_1' = -\frac{y_2\,g}{W} | o parêntese é o $W$
+u_2'(y_1y_2' - y_1'y_2) = y_1\,g | agora a segunda vezes $y_1$, menos a primeira vezes $y_1'$
+u_2' = \frac{y_1\,g}{W} | as duas fórmulas da definição
+```
+
+O determinante desse [sistema](/conceitos/sistemas-de-equacoes) é o wronskiano.
 
 ## Qual método escolher?
 
@@ -116,16 +156,28 @@ Na década de 1840, os números de Urano não batiam, mesmo com todas as correç
 
 > [!resposta] Ver a resposta
 >
-> $2\cos^2 2x + 2\operatorname{sen}^2 2x = 2$.
+> $y_1' = -2\operatorname{sen} 2x$ e $y_2' = 2\cos 2x$.
+>
+> $W = \cos 2x \cdot 2\cos 2x - \operatorname{sen} 2x \cdot (-2\operatorname{sen} 2x)$.
+>
+> $= 2(\cos^2 2x + \operatorname{sen}^2 2x)$ = **2**.
 
 **2.** Em $y'' + y = \tg x$, quanto vale $u_2'$?
 
 > [!resposta] Ver a resposta
 >
-> $\cos x\,\tg x = \operatorname{sen} x$.
+> $y_1 = \cos x$, $y_2 = \operatorname{sen} x$ e $W = 1$.
+>
+> $u_2' = \frac{y_1\,g}{W} = \cos x \cdot \frac{\operatorname{sen} x}{\cos x}$.
+>
+> O cosseno cancela: **$u_2' = \operatorname{sen} x$**.
 
 **3.** Vale a pena usar este método em $y'' + y = x$?
 
 > [!resposta] Ver a resposta
 >
-> Não. O chute $Ax + B$ dá $y_p = x$ em uma linha.
+> **Não.** O chute $y_p = Ax + B$ tem $y_p'' = 0$.
+>
+> $0 + Ax + B = x$, então $A = 1$ e $B = 0$: $y_p = x$.
+>
+> Com variação de parâmetros, seriam duas integrais por partes para chegar ao mesmo lugar.

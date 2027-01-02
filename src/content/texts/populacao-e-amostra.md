@@ -254,6 +254,15 @@ Letra **grega** para o que é verdade e ninguém vê. Letra **latina** para o qu
 
 $\mu$ é um número só, parado. $\bar{x}$ **muda a cada amostra**. Se você ouvir 100 pessoas hoje e outras 100 amanhã, as médias serão diferentes, e nenhuma está “errada”. O quanto elas balançam é o [erro padrão](/conceitos/erro-padrao).
 
+```conta
+Três amostras da mesma turma
+2, \quad 4, \quad 6, \quad 8 | a população: quatro notas, com $\mu = \frac{20}{4} = 5$
+\{2, 4\} \to \bar{x} = 3 | uma amostra de 2 pessoas
+\{4, 8\} \to \bar{x} = 6 | outra
+\{2, 8\} \to \bar{x} = 5 | outra: esta acertou, por sorte
+\frac{3 + 4 + 5 + 5 + 6 + 7}{6} = 5 | a média das 6 amostras possíveis é a própria $\mu$
+```
+
 ## Tamanho de quê?
 
 **Para o Brasil, com 200 milhões de pessoas, não é pouco ouvir 2 mil?** Não. A precisão depende de $n$, e quase nada de $N$. Uma colher prova tanto a panela da família quanto a do quartel, **se** estiver bem mexida.
@@ -261,6 +270,26 @@ $\mu$ é um número só, parado. $\bar{x}$ **muda a cada amostra**. Se você ouv
 $$
 \text{margem} \approx \frac{1}{\sqrt{n}} \qquad n = 2000: \; \approx 2{,}2\%
 $$
+
+```conta
+De onde vem o $\frac{1}{\sqrt{n}}$
+\sigma = \sqrt{p(1 - p)} | o desvio de uma resposta “sim” ou “não”
+p(1 - p) \le 0,5 \cdot 0,5 = 0,25 | o produto é maior quando o país está dividido ao meio
+\sigma \le 0,5 | a raiz: o pior caso
+\text{margem} = 1,96 \cdot \frac{\sigma}{\sqrt{n}} \le \frac{0,98}{\sqrt{n}} | 95% das amostras caem a até 1,96 desvio
+\approx \frac{1}{\sqrt{n}} | arredonde 0,98 para 1: o $N$ nem apareceu
+\frac{1}{\sqrt{2\,000}} \approx \frac{1}{44,7} \approx 0,022 | 2,2 pontos, para cima ou para baixo
+```
+
+O tamanho da população entra só em um fator de correção, que multiplica a margem:
+
+```conta
+Quanto o $N$ pesa, com $n = 2\,000$
+\sqrt{\frac{N - n}{N - 1}} | o fator: a parte que ficou sem ser ouvida
+N = 200\,000\,000:\quad \sqrt{0,99999} \approx 1,000 | no Brasil inteiro, não muda nada
+N = 100\,000:\quad \sqrt{\frac{98\,000}{99\,999}} \approx 0,990 | em uma cidade, a margem cai só 1%
+N = 4\,000:\quad \sqrt{\frac{2\,000}{3\,999}} \approx 0,707 | só pesa quando se ouve boa parte de todos
+```
 
 > [!atencao] Grande e torta perde de pequena e boa
 >
@@ -280,7 +309,9 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> As 10 mil, e as 50 testadas.
+> População: as 10 mil. Amostra: as 50 testadas.
+>
+> A amostra é $\frac{50}{10\,000} = 0{,}5\%$ da população.
 
 **2.** “A média das 50 foi 1980 horas.” Parâmetro ou estatística?
 
@@ -293,3 +324,5 @@ $$
 > [!resposta] Ver a resposta
 >
 > Não: só quem visita o site e quis votar.
+>
+> A margem de acaso seria mínima, $\frac{1}{\sqrt{80\,000}} \approx 0{,}35\%$. Mas ela não mede o erro de ouvir as pessoas erradas.

@@ -53,27 +53,26 @@ $$
 f(x) = \begin{cases} x^2 & \text{se } x < 3 \\ 2x + 3 & \text{se } x \ge 3 \end{cases}
 $$
 
-### 1. Esquerda
+```conta
+Um lado de cada vez
+\lim_{x \to 3^-} f(x) = \lim_{x \to 3^-} x^2 = 3^2 = 9 | à esquerda, $x < 3$: vale a regra de cima
+\lim_{x \to 3^+} f(x) = \lim_{x \to 3^+} (2x + 3) = 2 \cdot 3 + 3 = 9 | à direita, $x > 3$: vale a de baixo
+9 = 9 | os dois lados concordam
+\lim_{x \to 3} f(x) = 9 | então o limite existe
+```
 
-Menor que 3 usa a regra de cima: $3^2 = 9$
-
-### 2. Direita
-
-Maior que 3 usa a de baixo: $2 \cdot 3 + 3 = 9$
-
-### 3. Compare
-
-$9 = 9$: há acordo.
-
-### 4. Conclua
-
-$\lim_{x \to 3} f(x) = 9$
+Com números: $f(2,99) = 2,99^2 = 8,94$ e $f(3,01) = 2 \cdot 3,01 + 3 = 9,02$.
 
 As duas curvas são diferentes e se **emendam** na mesma altura.
 
 ## Exemplo 2: módulo
 
-**$\lim_{x \to 0} \frac{\lvert x \rvert}{x}$.** À direita, $\lvert x \rvert = x$, e a divisão dá $1$. À esquerda, $\lvert x \rvert = -x$, e ela dá $-1$. Sem acordo: o limite **não existe**.
+```conta
+Abrir o módulo: $\lim_{x \to 0} \frac{\lvert x \rvert}{x}$
+x > 0: \; \lvert x \rvert = x \Rightarrow \frac{x}{x} = 1 | à direita, o módulo não muda nada. Ex.: $\frac{0,1}{0,1} = 1$
+x < 0: \; \lvert x \rvert = -x \Rightarrow \frac{-x}{x} = -1 | à esquerda, ele troca o sinal. Ex.: $\frac{0,1}{-0,1} = -1$
+1 \neq -1 | sem acordo: o limite **não existe**
+```
 
 ## Exemplo 3: descobrir o número que emenda
 
@@ -83,7 +82,13 @@ $$
 f(x) = \begin{cases} kx + 2 & \text{se } x < 1 \\ x^2 + 4 & \text{se } x \ge 1 \end{cases}
 $$
 
-A esquerda dá $k + 2$. A direita dá $5$. Para concordarem, $k + 2 = 5$, então $k = 3$.
+```conta
+Forçar o acordo
+\lim_{x \to 1^-} (kx + 2) = k \cdot 1 + 2 = k + 2 | à esquerda, a regra de cima
+\lim_{x \to 1^+} (x^2 + 4) = 1 + 4 = 5 | à direita, a de baixo
+k + 2 = 5 | os dois lados precisam dar o mesmo número
+k = 3 | passe o 2. Confira: $3 \cdot 1 + 2 = 5$
+```
 
 ```figura
 titulo: Mexa no k até as duas partes se encontrarem
@@ -129,16 +134,30 @@ O imposto de renda por faixas é feito para **não** saltar: cada alíquota inci
 
 > [!resposta] Ver a resposta
 >
-> Esquerda $3$, direita $3$. Existe e vale **3**.
+> Esquerda ($x < 2$): $2 + 1 = 3$. Direita ($x \ge 2$): $5 - 2 = 3$.
+>
+> Os dois concordam: existe e vale **3**.
 
 **2.** Quanto é $\lim_{x \to 4^-} \frac{\lvert x - 4 \rvert}{x - 4}$?
 
 > [!resposta] Ver a resposta
 >
-> À esquerda de 4, $x - 4$ é negativo, e o módulo troca o sinal: **−1**.
+> À esquerda de 4, $x - 4$ é negativo. Ex.: $3,9 - 4 = -0,1$.
+>
+> O módulo de um negativo troca o sinal: $\lvert x - 4 \rvert = -(x - 4)$.
+>
+> $$
+> \frac{-(x - 4)}{x - 4} = -1
+> $$
+>
+> O lateral é **−1**.
 
 **3.** O piso de $x$ é o inteiro logo abaixo. Quanto valem os laterais dele em 3?
 
 > [!resposta] Ver a resposta
 >
-> Pela esquerda, números como $2,99$ têm piso **2**. Pela direita, $3,01$ tem piso **3**.
+> Pela esquerda: $2,9$; $2,99$; $2,999$ têm piso 2. O lateral é **2**.
+>
+> Pela direita: $3,1$; $3,01$; $3,001$ têm piso 3. O lateral é **3**.
+>
+> Como $2 \neq 3$, o limite em 3 não existe.

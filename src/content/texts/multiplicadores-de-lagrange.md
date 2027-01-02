@@ -30,7 +30,16 @@ O máximo é **6**, em $x = 3$. Ali, a reta verde só encosta na curva âmbar.
 
 ## Por que paralelos
 
-$\nabla f$ é perpendicular à curva de nível de $f$. $\nabla g$ é perpendicular à trilha. Se as duas curvas se **tangenciam**, têm a mesma perpendicular: os gradientes apontam para o mesmo lado, ou para lados opostos. Um é múltiplo do outro, e o múltiplo é $\lambda$.
+$\nabla f$ é perpendicular à curva de nível de $f$. $\nabla g$ é perpendicular à trilha. Se as duas curvas se **tangenciam**, têm a mesma perpendicular: os gradientes apontam para o mesmo lado, ou para lados opostos.
+
+```conta
+A mesma coisa, com a regra da cadeia
+h(t) = f(x(t),\, y(t)) | a altura de quem anda na trilha $\vec{r}(t)$
+h'(t) = \nabla f \cdot \vec{r}\,'(t) | a inclinação que essa pessoa sente
+h'(t) = 0 \Rightarrow \nabla f \perp \vec{r}\,' | no ponto mais alto da trilha ela é zero
+g(\vec{r}(t)) = c \Rightarrow \nabla g \perp \vec{r}\,' | na trilha $g$ não muda: derive, e dá zero também
+\nabla f = \ambar{\lambda}\, \nabla g | no plano, dois vetores perpendiculares à mesma direção estão na mesma reta
+```
 
 ## O roteiro
 
@@ -52,6 +61,29 @@ $6\lambda + 6\lambda = 12$: $\lambda = 1$
 
 $x = 3$, $y = 2$, máximo **6**
 
+```conta
+O sistema, resolvido linha a linha
+f = xy \Rightarrow \nabla f = (y,\; x) | em $x$ sobra $y$; em $y$ sobra $x$
+g = 2x + 3y \Rightarrow \nabla g = (2,\; 3) | as parciais da restrição
+y = \ambar{\lambda} \cdot 2 \qquad x = \ambar{\lambda} \cdot 3 | iguale casa por casa: $\nabla f = \lambda\nabla g$
+2(3\ambar{\lambda}) + 3(2\ambar{\lambda}) = 12 | ponha $x$ e $y$ na restrição $2x + 3y = 12$
+12\ambar{\lambda} = 12 \Rightarrow \ambar{\lambda} = 1 | $6\lambda + 6\lambda$; divida por 12
+x = 3 \cdot 1 = 3 \qquad y = 2 \cdot 1 = 2 | volte com o $\lambda$
+f(3, 2) = 3 \cdot 2 = 6 | o valor máximo
+```
+
+Confira por outro caminho, sem Lagrange:
+
+```conta
+Isolar e usar Cálculo 1
+y = \frac{12 - 2x}{3} = 4 - \frac{2x}{3} | isole o $y$ na restrição
+xy = 4x - \frac{2x^2}{3} | ponha na função: só sobrou o $x$
+4 - \frac{4x}{3} = 0 \Rightarrow x = 3 | derivada igual a zero: $4x = 12$
+y = 4 - 2 = 2 \Rightarrow xy = 6 | o mesmo ponto e o mesmo máximo
+```
+
+Vizinhos na trilha perdem: em $x = 2,7$, $y = 2,2$ e o produto é $5,94$. Em $x = 3,3$, $y = 1,8$ e dá $5,94$.
+
 São **três** equações e três incógnitas: $x$, $y$ e $\lambda$.
 
 > [!sim] Elimine o λ dividindo
@@ -62,7 +94,17 @@ São **três** equações e três incógnitas: $x$, $y$ e $\lambda$.
 
 **Pontos de $x^2 + y^2 = 25$ em que $3x + 4y$ é máximo e mínimo.**
 
-$3 = 2\lambda x$ e $4 = 2\lambda y$. Dividindo: $\frac{y}{x} = \frac{4}{3}$. Na restrição: $x^2 + \frac{16x^2}{9} = 25$, então $x = \pm 3$.
+```conta
+O sistema da reta com o círculo
+3 = \lambda \cdot 2x \qquad 4 = \lambda \cdot 2y | $\nabla f = (3, 4)$ e $\nabla g = (2x, 2y)$
+\frac{4}{3} = \frac{2\lambda y}{2\lambda x} = \frac{y}{x} | divida a segunda pela primeira: $2\lambda$ cancela
+y = \frac{4x}{3} | multiplique os dois lados por $x$
+x^2 + \frac{16x^2}{9} = 25 | ponha na restrição; $\left(\frac{4}{3}\right)^2 = \frac{16}{9}$
+\frac{25x^2}{9} = 25 \Rightarrow x^2 = 9 | $\frac{9}{9} + \frac{16}{9} = \frac{25}{9}$; divida por 25 e multiplique por 9
+x = 3,\; y = 4 \quad \text{ou} \quad x = -3,\; y = -4 | dois candidatos; o $y$ vem de $\frac{4x}{3}$
+```
+
+Pode dividir porque nem $x$ nem $\lambda$ são zero: se fossem, a primeira equação diria $3 = 0$.
 
 | Ponto | $3x + 4y$ |
 | --- | --- |
@@ -73,7 +115,17 @@ O método dá **candidatos**. Compare os valores no fim.
 
 ## Três variáveis
 
-**A maior caixa retangular com $x + y + z = 30$.** $\nabla(xyz) = (yz, xz, xy) = \lambda(1, 1, 1)$. Então $yz = xz = xy$, e $x = y = z = 10$. Volume **1000**. Um cubo.
+```conta
+A maior caixa retangular com $x + y + z = 30$
+\nabla(xyz) = (yz,\; xz,\; xy) | cada parcial deixa as outras duas letras
+yz = \lambda \qquad xz = \lambda \qquad xy = \lambda | a restrição tem gradiente $(1, 1, 1)$
+yz = xz \Rightarrow y = x | os dois valem $\lambda$; divida por $z$, que é uma medida e não é zero
+xz = xy \Rightarrow z = y | o mesmo, dividindo por $x$
+3x = 30 \Rightarrow x = 10 | as três medidas são iguais: ponha na restrição
+V = 10 \cdot 10 \cdot 10 = 1000 | a maior caixa é um **cubo**
+```
+
+Compare com outra caixa que soma 30: $9 \cdot 10 \cdot 11 = 990$. Menor.
 
 Com duas restrições, usam-se dois multiplicadores: $\nabla f = \lambda\nabla g + \mu\nabla h$.
 
@@ -97,7 +149,16 @@ $$
 \lambda = \frac{d(\text{melhor valor})}{dc}
 $$
 
-Ele diz quanto o resultado melhoraria se a restrição afrouxasse **uma unidade**. No primeiro exemplo, $\lambda = 1$. Com 13 no lugar de 12, o máximo passa de 6 para $\frac{169}{24} \approx 7,04$: subiu cerca de **1**.
+Ele diz quanto o resultado melhoraria se a restrição afrouxasse **uma unidade**. No primeiro exemplo, $\lambda = 1$. Vamos conferir com 13 no lugar de 12:
+
+```conta
+Afrouxar a restrição em uma unidade
+2x + 3y = c \Rightarrow 12\lambda = c \Rightarrow \lambda = \frac{c}{12} | o mesmo sistema, com $c$ no lugar do 12
+x = 3\lambda = \frac{c}{4} \qquad y = 2\lambda = \frac{c}{6} | as respostas, para qualquer $c$
+M(c) = xy = \frac{c}{4} \cdot \frac{c}{6} = \frac{c^2}{24} | o melhor valor que se consegue com $c$
+M(12) = \frac{144}{24} = 6 \qquad M(13) = \frac{169}{24} \approx 7,04 | subiu 1,04: cerca de **1**
+M'(c) = \frac{2c}{24} = \frac{c}{12} = \lambda | a derivada do melhor valor é o multiplicador
+```
 
 Uma fábrica maximiza o lucro com 40 horas de máquina, e a conta dá $\lambda = 300$ reais. Isso quer dizer: **uma hora extra vale 300 reais**. Se alugar uma máquina custa 200, alugue. Se custa 400, não. Economistas chamam $\lambda$ de **preço-sombra**: o valor de um recurso que não tem etiqueta. O mesmo número precifica cotas de poluição, minutos de voo e memória em um computador.
 
@@ -107,16 +168,30 @@ Uma fábrica maximiza o lucro com 40 horas de máquina, e a conta dá $\lambda =
 
 > [!resposta] Ver a resposta
 >
-> $2x = \lambda = 2y$: $(2, 2)$, mínimo **8**.
+> $(2x, 2y) = \lambda(1, 1)$: $2x = \lambda$ e $2y = \lambda$.
+>
+> Então $2x = 2y$, e $x = y$.
+>
+> Na restrição: $x + x = 4$, $x = 2$ e $y = 2$.
+>
+> $f(2, 2) = 4 + 4$ = **8**. Compare: $f(1, 3) = 1 + 9 = 10$, maior.
 
 **2.** Máximo de $x + y$, com $x^2 + y^2 = 8$.
 
 > [!resposta] Ver a resposta
 >
-> $x = y = 2$: **4**.
+> $(1, 1) = \lambda(2x, 2y)$: $1 = 2\lambda x$ e $1 = 2\lambda y$, então $x = y$.
+>
+> Na restrição: $2x^2 = 8$, $x^2 = 4$ e $x = \pm 2$.
+>
+> Em $(2, 2)$ a soma é 4. Em $(-2, -2)$ é $-4$, o mínimo.
+>
+> Máximo: **4**.
 
 **3.** Se $\lambda = 5$ e o orçamento sobe de 100 para 102, quanto melhora o resultado, mais ou menos?
 
 > [!resposta] Ver a resposta
 >
-> Cerca de 10.
+> O orçamento subiu 2. Cada unidade rende cerca de 5.
+>
+> $5 \cdot 2$ = **cerca de 10**.

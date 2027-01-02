@@ -28,9 +28,13 @@ retangulos verde: 6-abs(x-7) s-0.5 s+0.5 1 0.5
 
 Uma máquina vende balas em pacotes de 1 ou 2, e chicletes em pacotes de 1 ou 3. Levando um de cada, quantos doces ao todo?
 
-$$
-(x + x^2)(x + x^3) = x^2 + x^3 + x^4 + x^5
-$$
+```conta
+Multiplicar termo por termo
+(x + x^2)(x + x^3) | balas: 1 ou 2; chicletes: 1 ou 3
+= x \cdot x + x \cdot x^3 + x^2 \cdot x + x^2 \cdot x^3 | cada termo do primeiro com cada um do segundo
+= x^{1+1} + x^{1+3} + x^{2+1} + x^{2+3} | na multiplicação de potências, somam-se os expoentes
+= x^2 + x^3 + x^4 + x^5 | em ordem: dá para levar 2, 3, 4 ou 5 doces, de um jeito cada
+```
 
 Pegar $x^2$ do primeiro e $x^3$ do segundo dá $x^{2+3}$: 2 balas **e** 3 chicletes, 5 doces. Multiplicar potências **soma expoentes**, e é isso que faz a contagem.
 
@@ -43,6 +47,13 @@ x^2 + 2x^3 + 3x^4 + 4x^5 + 5x^6 + 6x^7 + 5x^8 + \cdots + x^{12}
 $$
 
 O 6 em $x^7$ diz: a soma 7 sai de **6 jeitos**, em 36.
+
+```conta
+De onde sai o 6 de $6x^7$
+x^1 \cdot x^6 \qquad x^2 \cdot x^5 \qquad x^3 \cdot x^4 | o primeiro dado dá 1, 2 ou 3
+x^4 \cdot x^3 \qquad x^5 \cdot x^2 \qquad x^6 \cdot x^1 | o primeiro dado dá 4, 5 ou 6
+x^7 + x^7 + x^7 + x^7 + x^7 + x^7 = 6x^7 | os seis produtos têm expoente 7
+```
 
 ## Exemplo: pagar 6 reais
 
@@ -66,11 +77,16 @@ pares (nota, moeda): $0{+}6$, $2{+}4$, $4{+}2$, $6{+}0$
 
 ## A soma infinita encolhe
 
-Pela [série geométrica](/conceitos/serie-geometrica),
+Pela [série geométrica](/conceitos/serie-geometrica), a fila infinita cabe em uma fração:
 
-$$
-1 + x + x^2 + x^3 + \cdots = \frac{1}{1 - x}
-$$
+```conta
+Encolher a soma
+G = 1 + x + x^2 + x^3 + \cdots | dê um nome à soma
+xG = x + x^2 + x^3 + \cdots | multiplique tudo por $x$: a fila anda uma casa
+G - xG = 1 | subtraia: tudo se cancela, menos o primeiro 1
+G(1 - x) = 1 | ponha $G$ em evidência
+G = \frac{1}{1 - x} | divida por $1 - x$
+```
 
 Assim, a função do troco é $\frac{1}{(1-x)(1-x^2)}$. E, com $n$ sabores de sorvete:
 
@@ -88,7 +104,18 @@ O coeficiente é a [combinação com repetição](/conceitos/combinacao-com-repe
 | pelo menos 1 | $x + x^2 + \cdots = \frac{x}{1-x}$ |
 | só quantidade par | $\frac{1}{1 - x^2}$ |
 
-**Três crianças, no máximo 2 balas cada, 4 balas iguais no total.** É o coeficiente de $x^4$ em $(1 + x + x^2)^3$, que vale 6.
+**Três crianças, no máximo 2 balas cada, 4 balas iguais no total.** É o coeficiente de $x^4$ em $(1 + x + x^2)^3$.
+
+```conta
+Abrir o cubo em duas etapas
+(1 + x + x^2)^2 = 1 + 2x + 3x^2 + 2x^3 + x^4 | duas crianças: termo por termo, somando os iguais
+\verde{x^4} \cdot 1 | as duas primeiras levam 4, a terceira leva 0: 1 jeito
+\verde{2x^3} \cdot x | as duas levam 3, a terceira leva 1: 2 jeitos
+\verde{3x^2} \cdot x^2 | as duas levam 2, a terceira leva 2: 3 jeitos
+1 + 2 + 3 = 6 | o coeficiente de $x^4$
+```
+
+Na lista: 2-2-0 em 3 ordens e 2-1-1 em 3 ordens. São 6 ✓
 
 > [!nao] O x não é incógnita
 >
@@ -104,16 +131,30 @@ O coeficiente é a [combinação com repetição](/conceitos/combinacao-com-repe
 
 > [!resposta] Ver a resposta
 >
-> Os jeitos de escolher 2 entre 5: $\binom{5}{2} = 10$.
+> São 5 parênteses $(1 + x)$. Em cada um você pega 1 (fica fora) ou $x$ (entra).
+>
+> Para dar $x^2$, escolha 2 dos 5 parênteses para pegar o $x$.
+>
+> $$
+> \binom{5}{2} = \frac{5 \cdot 4}{2} = 10
+> $$
 
 **2.** Que fator representa “0 ou 5 unidades”?
 
 > [!resposta] Ver a resposta
 >
-> $1 + x^5$.
+> Zero unidades é $x^0 = 1$. Cinco unidades é $x^5$. Uma **ou** outra: some.
+>
+> $$
+> 1 + x^5
+> $$
 
 **3.** Jeitos de pagar R\$ 7 com notas de 2 e moedas de 1.
 
 > [!resposta] Ver a resposta
 >
-> 4: com 0, 1, 2 ou 3 notas.
+> Some expoentes até 7, com notas dando 0, 2, 4, 6 e moedas dando qualquer valor:
+>
+> $0 + 7$, $2 + 5$, $4 + 3$, $6 + 1$.
+>
+> O coeficiente de $x^7$ é **4**: com 0, 1, 2 ou 3 notas.

@@ -42,23 +42,48 @@ $$
 | 3 | 1 | 3 | 1 | | 5 |
 | 4 | 1 | 7 | 6 | 1 | 15 |
 
-**Conferindo um:** $S(4, 2) = 2 \cdot S(3, 2) + S(3, 1) = 2 \cdot 3 + 1 = 7$ ✓
+```conta
+Conferindo $S(4, 2)$: chega a pessoa D
+S(3, 2) = 3 | A, B, C em dois grupos: AB-C, AC-B, BC-A
+2 \cdot S(3, 2) = 2 \cdot 3 = 6 | D entra em um dos 2 grupos, em cada uma das 3 divisões
+S(3, 1) = 1 | ou ABC estão juntos, e D fica sozinha no segundo grupo
+S(4, 2) = 6 + 1 = 7 | some os dois casos
+```
+
+```conta
+A linha 4 inteira e o número de Bell
+S(4, 1) = 1 | todos juntos
+S(4, 3) = 3 \cdot S(3, 3) + S(3, 2) = 3 \cdot 1 + 3 = 6 | a mesma regra, com $k = 3$
+S(4, 4) = 1 | todos separados
+B_4 = 1 + 7 + 6 + 1 = 15 | some a linha: todas as festas possíveis
+```
 
 ## Dois grupos tem atalho
 
 Cada pessoa escolhe um de 2 lados: $2^n$. Tire os 2 casos em que um lado ficou vazio e divida por 2, porque os lados não têm nome:
 
-$$
-S(n, 2) = 2^{n-1} - 1
-$$
+```conta
+O atalho de dois grupos
+2^n | cada pessoa vai para o lado esquerdo ou para o direito
+2^n - 2 | tire os 2 casos com um lado vazio
+\frac{2^n - 2}{2} | trocar os lados não muda a divisão: cada uma foi contada duas vezes
+S(n, 2) = 2^{n-1} - 1 | divida cada parcela por 2
+S(4, 2) = 2^3 - 1 = 7 | com $n = 4$: o mesmo 7 da tabela
+```
 
 ## Grupos com nome
 
 **Distribuir 5 brinquedos diferentes para 3 crianças, e nenhuma fica sem.** As crianças têm nome: multiplique por $3!$.
 
-$$
-3! \cdot S(5, 3) = 6 \cdot 25 = 150
-$$
+```conta
+Primeiro os montes, depois os donos
+S(4, 3) = 6 \qquad S(4, 2) = 7 | da tabela, linha 4
+S(5, 3) = 3 \cdot 6 + 7 = 25 | regra do novato: 5 brinquedos em 3 montes
+3! = 6 | jeitos de entregar os 3 montes às 3 crianças
+6 \cdot 25 = 150 | para cada divisão em montes, 6 entregas
+```
+
+Outro caminho, por [inclusão e exclusão](/conceitos/inclusao-e-exclusao): $3^5 - 3 \cdot 2^5 + 3 \cdot 1^5 = 243 - 96 + 3 = 150$ ✓
 
 ## Quando tudo é igual
 
@@ -85,16 +110,34 @@ $n$ objetos em $k$ caixas, com caixa vazia permitida:
 
 > [!resposta] Ver a resposta
 >
-> $2^4 - 1 = 15$.
+> Use o atalho $S(n, 2) = 2^{n-1} - 1$, com $n = 5$.
+>
+> $$
+> 2^{4} - 1 = 16 - 1 = 15
+> $$
+>
+> Pela regra do novato: $2 \cdot S(4,2) + S(4,1) = 2 \cdot 7 + 1 = 15$.
 
 **2.** Calcule $B_5$, sabendo $S(5, k)$: 1, 15, 25, 10, 1.
 
 > [!resposta] Ver a resposta
 >
-> 52.
+> Bell soma a linha inteira: todas as quantidades de grupos.
+>
+> $$
+> 1 + 15 + 25 + 10 + 1 = 52
+> $$
 
 **3.** Seis tarefas diferentes para 2 funcionários, e ninguém fica parado.
 
 > [!resposta] Ver a resposta
 >
-> $2^6 - 2 = 62$.
+> Cada tarefa escolhe um dos 2 funcionários: $2^6 = 64$.
+>
+> Tire os 2 casos em que um deles fica sem nada.
+>
+> $$
+> 64 - 2 = 62
+> $$
+>
+> Os funcionários têm nome, por isso não se divide por 2.

@@ -28,6 +28,25 @@ retangulo verde: 0 0 c 1/b
 segmento ambar: b/2 0 b/2 1/b
 ```
 
+## De onde vêm a densidade e a média
+
+```conta
+A altura do retângulo
+\text{base} = b - a | o tamanho do intervalo
+(b - a) \cdot h = 1 | a área de toda densidade é 1, e a altura $h$ é constante
+h = \frac{1}{b - a} | divida pela base
+P(c \le X \le d) = (d - c) \cdot \frac{1}{b - a} | um pedaço é um retângulo com a mesma altura
+= \frac{d - c}{b - a} | tamanho do pedaço sobre o tamanho todo
+```
+
+```conta
+A média é o meio
+E(X) = \int_a^b x \cdot \frac{1}{b-a}\,dx | valor vezes densidade
+= \frac{1}{b-a}\left[\frac{x^2}{2}\right]_a^b = \frac{b^2 - a^2}{2(b-a)} | a constante sai; integre $x$
+= \frac{(b - a)(b + a)}{2(b - a)} | diferença de quadrados em cima
+= \frac{a + b}{2} | $b - a$ cancela
+```
+
 ## Passo a passo
 
 **Espera uniforme entre 0 e 10 minutos.**
@@ -48,15 +67,34 @@ $5$ min e $\frac{10}{\sqrt{12}} \approx 2{,}89$ min
 
 sobraram 4 minutos, 2 deles servem: $\frac{2}{4} = 50\%$
 
+```conta
+Os números da espera
+\frac{3 - 0}{10} = 0,3 \qquad \frac{10 - 6}{10} = 0,4 | pedaço sobre total
+E(X) = \frac{0 + 10}{2} = 5 | o meio
+\text{Var}(X) = \frac{(10 - 0)^2}{12} = \frac{100}{12} \approx 8,33 | largura ao quadrado sobre 12
+\sigma = \sqrt{8,33} \approx 2,89 | a raiz
+P(X > 8 \mid X > 6) = \frac{2/10}{4/10} = \frac{1}{2} | a condicional do passo 4
+```
+
 No passo 4, a espera **tem memória**: quem já esperou sabe que o trem está mais perto. Compare com a [exponencial](/conceitos/distribuicao-exponencial), que não tem.
 
 ## De onde vem o 12
 
-$$
-\text{Var} = \int_0^1 x^2\,dx - \left(\frac{1}{2}\right)^2 = \frac{1}{3} - \frac{1}{4} = \frac{1}{12}
-$$
+Comece com a largura 1, de 0 a 1, e depois estique.
 
-Esse é o caso de largura 1. Para largura $b - a$, multiplique por $(b-a)^2$.
+```conta
+O caso de largura 1
+E(U^2) = \int_0^1 u^2\,du = \left[\frac{u^3}{3}\right]_0^1 = \frac{1}{3} | a média dos quadrados, com densidade 1
+E(U)^2 = \left(\frac{1}{2}\right)^2 = \frac{1}{4} | o quadrado da média
+\text{Var}(U) = \frac{1}{3} - \frac{1}{4} = \frac{4 - 3}{12} = \frac{1}{12} | mesmo denominador: aí nasce o 12
+```
+
+```conta
+Qualquer largura
+X = a + (b - a)U | estique por $b - a$ e desloque por $a$
+\text{Var}(X) = (b-a)^2 \cdot \text{Var}(U) | o deslocamento não conta; o fator sai ao quadrado
+= \frac{(b-a)^2}{12} | a fórmula do começo
+```
 
 ## Onde aparece
 
@@ -78,16 +116,28 @@ Esse é o caso de largura 1. Para largura $b - a$, multiplique por $(b-a)^2$.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{5}{20} = 25\%$.
+> Pedaço: de 20 a 25, tamanho 5. Total: de 5 a 25, tamanho 20.
+>
+> $$
+> \frac{5}{20} = 0{,}25 = 25\%
+> $$
 
 **2.** Média e variância dessa variável?
 
 > [!resposta] Ver a resposta
 >
-> 15 e $\frac{400}{12} \approx 33{,}3$.
+> Média: $\frac{5 + 25}{2} = 15$.
+>
+> $$
+> \text{Var}(X) = \frac{(25 - 5)^2}{12} = \frac{400}{12} \approx 33{,}3
+> $$
 
 **3.** Quebre um palito de 10 cm em um ponto ao acaso. Chance de o maior pedaço ter mais de 7 cm?
 
 > [!resposta] Ver a resposta
 >
-> O ponto cai antes de 3 ou depois de 7: 60%.
+> Se o corte cai antes de 3, o pedaço da direita passa de 7. Se cai depois de 7, é o da esquerda.
+>
+> $$
+> \frac{3}{10} + \frac{3}{10} = \frac{6}{10} = 60\%
+> $$

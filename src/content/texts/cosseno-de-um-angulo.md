@@ -53,6 +53,14 @@ $$
 \cos \theta = \operatorname{sen}(90° - \theta)
 $$
 
+```conta
+No triângulo de lados 3, 4 e 5
+\cos\lilas{\alpha} = \frac{4}{5} | do canto $\alpha$, o 4 é o **adjacente**
+\operatorname{sen}\verde{\beta} = \frac{4}{5} | do outro canto, $\beta$, o mesmo 4 é o **oposto**
+\verde{\beta} = 90° - \lilas{\alpha} | os dois agudos se completam
+\cos\lilas{\alpha} = \operatorname{sen}(90° - \lilas{\alpha}) | é a mesma fração, vista dos dois cantos
+```
+
 É daí que vem o nome: **co**sseno é o seno do ângulo **co**mplementar.
 
 ```figura
@@ -78,9 +86,12 @@ $$
 
 **Achar o chão.** Uma escada de 6 m faz $60°$ com o chão. A que distância da parede está o pé?
 
-$$
-\text{distância} = \ambar{\text{hipotenusa}} \cdot \cos \theta = 6 \cdot 0,5 = 3 \text{ m}
-$$
+```conta
+Da definição ao chão
+\cos 60° = \frac{\lilas{d}}{\ambar{6}} | adjacente sobre hipotenusa
+0,5 = \frac{\lilas{d}}{\ambar{6}} | troque o cosseno pelo valor
+\lilas{d} = 6 \cdot 0,5 = 3 | multiplique por 6: o pé está a 3 m da parede
+```
 
 **Quanto da força aproveita.** Você puxa uma mala com 50 de força, e a alça faz $40°$ com o chão. Só a parte **deitada** leva a mala para a frente:
 
@@ -117,16 +128,28 @@ Repare que os primeiros graus quase não custam nada: $\cos 5° \approx 0,996$. 
 
 > [!resposta] Ver a resposta
 >
-> O lado encostado nele é o 4: $\frac{4}{5} = 0,8$.
+> De frente para o 3, o ângulo toca o 4 e o 5.
+>
+> O 5 é a hipotenusa; o 4 é o adjacente.
+>
+> $\frac{4}{5}$ = **0,8**.
 
 **2.** Se $\operatorname{sen} 25° \approx 0,42$, qual é o cosseno de $65°$?
 
 > [!resposta] Ver a resposta
 >
-> O mesmo, $0,42$, porque $25° + 65° = 90°$.
+> $25° + 65° = 90°$: são complementares.
+>
+> $\cos 65° = \operatorname{sen}(90° - 65°) = \operatorname{sen} 25°$.
+>
+> **0,42**.
 
 **3.** Um avião voa 200 km em um rumo a $30°$ da direção leste, para o norte. Quanto ele avançou para o leste?
 
 > [!resposta] Ver a resposta
 >
-> $200 \cdot \cos 30° \approx 200 \cdot 0,866 = 173$ km.
+> Os 200 km são a hipotenusa, e o leste é o lado encostado no ângulo.
+>
+> $d = 200 \cdot \cos 30° \approx 200 \cdot 0,866$.
+>
+> **173 km**.

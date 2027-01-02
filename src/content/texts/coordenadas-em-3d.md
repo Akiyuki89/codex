@@ -72,6 +72,17 @@ No espaço, **uma** equação dá uma superfície, **duas** dão uma linha e **t
 
 **Sombra** no chão: apague o $z$. $(3, 5, 7) \to (3, 5, 0)$. A distância do ponto ao chão é $|z| = 7$.
 
+Por que o reflexo só troca um sinal? Porque o chão fica no **meio** do caminho entre o ponto e o reflexo dele:
+
+```conta
+O reflexo de $(3, 5, 7)$ no chão
+(3, 5, 0) | a sombra: fica entre o ponto e o reflexo
+\frac{7 + z'}{2} = 0 | a média das alturas é a altura do chão
+7 + z' = 0 | multiplique os dois lados por 2
+z' = -7 | desce o mesmo tanto que o ponto sobe
+(3, 5, -7) | $x$ e $y$ não mudam, porque o caminho é reto para baixo
+```
+
 **Reflexo** no chão: troque o sinal do $z$. $(3, 5, 7) \to (3, 5, -7)$.
 
 Em um eixo é diferente: a sombra no eixo $x$ guarda só o $x$, e dá $(3, 0, 0)$.
@@ -82,7 +93,33 @@ Em um eixo é diferente: a sombra no eixo $x$ guarda só o $x$, e dá $(3, 0, 0)
 
 ## Ponto médio, divisão e baricentro
 
-Tudo do plano continua, com uma linha a mais. O meio de $(1, 2, 3)$ e $(5, 0, 7)$ é $(3, 1, 5)$. Nenhuma coordenada atrapalha a outra.
+Tudo do plano continua, com uma linha a mais. Nenhuma coordenada atrapalha a outra.
+
+```conta
+O meio de $(1, 2, 3)$ e $(5, 0, 7)$
+x = \frac{1 + 5}{2} = 3 | a média dos dois $x$
+y = \frac{2 + 0}{2} = 1 | a média dos dois $y$
+z = \frac{3 + 7}{2} = 5 | a média das duas alturas
+M = (3, 1, 5) | o ponto do meio
+```
+
+O **baricentro** de um triângulo é a média de três pontos. E um ponto que divide o segmento em partes desiguais anda uma fração do caminho:
+
+```conta
+Baricentro de $(1, 2, 3)$, $(5, 0, 7)$ e $(0, 4, 2)$
+x = \frac{1 + 5 + 0}{3} = 2 | some os três $x$ e divida por 3
+y = \frac{2 + 0 + 4}{3} = 2 | o mesmo com os $y$
+z = \frac{3 + 7 + 2}{3} = 4 | e com os $z$
+G = (2, 2, 4) | o ponto em que o triângulo se equilibra
+```
+
+```conta
+A um quarto do caminho de $(1, 2, 3)$ a $(5, 0, 7)$
+(5 - 1,\; 0 - 2,\; 7 - 3) = (4, -2, 4) | o caminho inteiro: chegada menos saída
+\tfrac{1}{4}(4, -2, 4) = (1;\; -0,5;\; 1) | um quarto de cada passo
+(1 + 1;\; 2 - 0,5;\; 3 + 1) | some à saída
+(2;\; 1,5;\; 4) | o ponto procurado
+```
 
 ## A mão direita
 
@@ -98,16 +135,26 @@ Estique o indicador da mão direita na direção de $x$ e o dedo médio na de $y
 
 > [!resposta] Ver a resposta
 >
-> Zera o $x$: $(0, -1, 6)$.
+> No plano $yz$, a letra que falta é o $x$.
+>
+> Zere o $x$ e copie o resto: $(0, -1, 6)$.
 
 **2.** O que é $z = 5$ no espaço?
 
 > [!resposta] Ver a resposta
 >
-> Um plano deitado, a 5 de altura: um teto.
+> O $x$ e o $y$ não aparecem: são livres. Cabem $(0, 0, 5)$, $(8, -3, 5)$, $(100, 2, 5)$…
+>
+> Um **plano deitado**, a 5 de altura: um teto.
 
 **3.** Meio de $(2, 4, -6)$ e $(0, 8, 2)$.
 
 > [!resposta] Ver a resposta
 >
-> $(1, 6, -2)$.
+> $x$: $\frac{2 + 0}{2} = 1$.
+>
+> $y$: $\frac{4 + 8}{2} = 6$.
+>
+> $z$: $\frac{-6 + 2}{2} = -2$.
+>
+> O meio é $(1, 6, -2)$.

@@ -64,6 +64,17 @@ se em algum momento não houver nenhum livre, há um ciclo
 
 É o algoritmo de **Kahn**.
 
+```conta
+Kahn na figura
+1 \to 3, \; 2 \to 4, \; 3 \to 4, \; 3 \to 5, \; 4 \to 5 | as cinco setas
+(0, 0, 1, 2, 2) | quantas chegam em 1, 2, 3, 4 e 5
+\text{tire } 1: \; 3 \text{ cai para } 0 | sai a seta $1 \to 3$
+\text{tire } 2: \; 4 \text{ cai para } 1 | sai a seta $2 \to 4$
+\text{tire } 3: \; 4 \to 0, \; 5 \to 1 | saem duas setas
+\text{tire } 4: \; 5 \text{ cai para } 0 | sai a última
+1, 2, 3, 4, 5 | tire o 5: a **fila** está pronta
+```
+
 ## Por que sempre há um livre
 
 Suponha que todos tenham uma seta chegando. Escolha um e ande **para trás** sem parar. Como há um número finito de vértices, você repete algum: achou um ciclo. Então, sem ciclos, sempre há um livre. $\blacksquare$
@@ -90,6 +101,17 @@ Dê a cada tarefa uma **duração**. Com ajudantes à vontade, quanto demora tud
 | D | 1 | A, B | 4 |
 | E | 2 | C, D | **9** |
 
+```conta
+De onde vem a última coluna
+A = 0 + 3 = 3, \quad B = 0 + 2 = 2 | não dependem de ninguém: começam no zero
+C = 3 + 4 = 7 | começa quando A termina
+D = \max(3, 2) + 1 = 4 | espera **as duas**: vale a que termina por último
+E = \max(7, 4) + 2 = 9 | espera C e D
+3 + 4 + 2 = 9 | o caminho A, C, E soma o prazo inteiro
+```
+
+E se B atrasar um dia? $D = \max(3, 3) + 1 = 4$: nada muda. Se A atrasar um dia, $C = 4 + 4 = 8$ e $E = 8 + 2 = 10$.
+
 O caminho A, C, E dita o prazo. Atrasar A atrasa tudo; atrasar B em um dia não muda **nada**.
 
 > [!atencao] Ciclo é impasse
@@ -106,16 +128,20 @@ O caminho A, C, E dita o prazo. Atrasar A atrasa tudo; atrasar B em um dia não 
 
 > [!resposta] Ver a resposta
 >
-> **1**: A, B, C.
+> A tem de vir antes de B e de C. Depois, B antes de C.
+>
+> Cada posição tem uma opção só: **1** fila, A, B, C.
 
 **2.** E sem dependência nenhuma, com 4 tarefas?
 
 > [!resposta] Ver a resposta
 >
-> $4! = 24$
+> Qualquer ordem serve: $4! = 4 \cdot 3 \cdot 2 \cdot 1 =$ **24**
 
 **3.** No exemplo, D passa a durar 5. Qual o novo prazo?
 
 > [!resposta] Ver a resposta
 >
-> D termina em 8, E em **10**.
+> $D = \max(3, 2) + 5 = 8$
+>
+> $E = \max(7, 8) + 2 =$ **10**. O caminho crítico agora é A, D, E.

@@ -33,6 +33,24 @@ ponto verde: 5*a+b 0.9
 seta ambar: 3*a+b 0.1 3*a+b 0.6
 ```
 
+## De onde vêm as regras
+
+```conta
+A média de $y = ax + b$
+\bar{y} = \frac{(ax_1 + b) + \cdots + (ax_n + b)}{n} | some os novos e divida
+= \frac{a(x_1 + \cdots + x_n) + nb}{n} | ponha o $a$ em evidência; o $b$ aparece $n$ vezes
+= a\bar{x} + b | divida cada parte por $n$
+```
+
+```conta
+O desvio de $y = ax + b$
+y_i - \bar{y} = (ax_i + b) - (a\bar{x} + b) | quanto cada um se afasta do centro novo
+= a(x_i - \bar{x}) | o $b$ cancela: por isso somar não muda o desvio
+(y_i - \bar{y})^2 = a^2(x_i - \bar{x})^2 | ao quadrado
+s_y^2 = a^2 s_x^2 | some e divida: o $a^2$ sai em evidência
+s_y = \lvert a \rvert\, s_x | a raiz de $a^2$ é $\lvert a \rvert$, sempre positivo
+```
+
 ## A tabela
 
 | Faça com tudo | Média | Desvio |
@@ -72,6 +90,20 @@ $$
 z = \frac{x - \bar{x}}{s}
 $$
 
+```conta
+Por que dá média 0 e desvio 1
+z = \frac{1}{s} \cdot x - \frac{\bar{x}}{s} | é $ax + b$, com $a = \frac{1}{s}$ e $b = -\frac{\bar{x}}{s}$
+\bar{z} = \frac{1}{s} \cdot \bar{x} - \frac{\bar{x}}{s} = 0 | a regra da média
+s_z = \frac{1}{s} \cdot s = 1 | a regra do desvio
+```
+
+```conta
+Com 10, 12 e 14
+\bar{x} = 12 \qquad s = \sqrt{\frac{4 + 0 + 4}{2}} = 2 | média e desvio amostral
+\frac{10 - 12}{2} = -1 \quad \frac{12 - 12}{2} = 0 \quad \frac{14 - 12}{2} = 1 | os três padronizados
+\frac{-1 + 0 + 1}{3} = 0 \qquad \sqrt{\frac{1 + 0 + 1}{2}} = 1 | média 0, desvio 1
+```
+
 O resultado tem média 0 e desvio 1, em qualquer unidade. É o que permite comparar uma nota em português com uma em matemática (veja o [escore z](/conceitos/escore-z)) e é passo obrigatório em vários métodos que misturam reais com quilos.
 
 > [!atencao] Padronizar não faz virar sino
@@ -92,6 +124,21 @@ $$
 - Variância das médias: $\frac{(4-6)^2 + (8-6)^2}{2} = 4$.
 - Total: $\sigma^2 = 5$, desvio $2{,}24$.
 
+```conta
+Por que a variância se parte em duas
+x - \mu = (x - m) + (m - \mu) | $m$ é a média da turma do aluno: some e tire
+(x - \mu)^2 = (x - m)^2 + 2(x - m)(m - \mu) + (m - \mu)^2 | abra o quadrado
+\text{média de } (x - m) = 0 \ \text{ em cada turma} | desvios somam zero: o termo do meio some
+\sigma^2 = \overline{(x - m)^2} + \overline{(m - \mu)^2} | sobra “dentro” mais “entre”
+```
+
+```conta
+Conferir com 3, 5 e 7, 9
+m_A = 4 \qquad m_B = 8 \qquad \mu = \frac{24}{4} = 6 | as médias
+\frac{9 + 1 + 1 + 9}{4} = 5 | a variância direta, com distâncias até o 6
+1 + 4 = 5 | dentro mais entre: o mesmo
+```
+
 Cada turma é bem homogênea. Juntas, parecem espalhadas. Essa divisão entre “dentro” e “entre” é a semente da [ANOVA](/conceitos/anova).
 
 > [!nao] O que não passa
@@ -104,16 +151,28 @@ Cada turma é bem homogênea. Juntas, parecem espalhadas. Essa divisão entre �
 
 > [!resposta] Ver a resposta
 >
-> Média 3500, desvio 880.
+> A regra é $y = 1{,}1x + 200$.
+>
+> Média: $1{,}1 \cdot 3\,000 + 200 = 3\,500$.
+>
+> Desvio: $1{,}1 \cdot 800 = 880$. Os 200 não entram.
 
 **2.** Um dado vale 26, com média 20 e desvio 4. O $z$?
 
 > [!resposta] Ver a resposta
 >
-> $1{,}5$.
+> $$
+> z = \frac{26 - 20}{4} = \frac{6}{4} = 1{,}5
+> $$
 
 **3.** Os dados estão em metros, com variância 4. E em centímetros?
 
 > [!resposta] Ver a resposta
 >
-> $4 \cdot 100^2 = 40\,000$.
+> Multiplicar por 100 multiplica a variância por $100^2$.
+>
+> $$
+> 4 \cdot 10\,000 = 40\,000 \text{ cm}^2
+> $$
+>
+> O desvio foi de 2 m para 200 cm.

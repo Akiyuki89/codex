@@ -55,6 +55,14 @@ disco neutro: 6.4 3.4 0.4 | e
 disco neutro: 6.4 0.6 0.4 | f
 ```
 
+```conta
+Teste as arestas da figura
+\text{tire } cd: \; \{a, b, c\} \text{ e } \{d, e, f\} | 1 pedaço vira 2: é **ponte**
+\text{tire } ab: \; a, c, b | ainda se vai de $a$ a $b$ por $c$: não é ponte
+\text{tire } de: \; d, f, e | desvio por $f$: não é ponte
+7 - 1 = 6 | as outras seis estão em triângulos, e todo triângulo tem desvio
+```
+
 ## Como reconhecer uma ponte
 
 **Uma aresta é ponte exatamente quando não está em nenhum ciclo.**
@@ -70,6 +78,13 @@ Um vértice é de corte quando é passagem obrigatória entre dois outros. No de
 - A ponta de uma ponte é ponto de corte, a menos que seja uma folha.
 - Pode haver ponto de corte **sem** ponte: dois triângulos grudados em um vértice, como uma gravata-borboleta.
 
+```conta
+Agora tire vértices
+\text{tire } c: \; \{a, b\} \text{ e } \{d, e, f\} | dois pedaços: **ponto de corte**
+\text{tire } d: \; \{a, b, c\} \text{ e } \{e, f\} | dois pedaços: **ponto de corte**
+\text{tire } a: \; \{b, c, d, e, f\} | um pedaço só: não é
+```
+
 > [!atencao] Uma coisa não leva à outra
 >
 > A gravata-borboleta tem ponto de corte e **nenhuma** ponte. Duas pessoas ligadas por uma aresta têm uma ponte e **nenhum** ponto de corte: tire uma, e a outra continua um pedaço só.
@@ -84,7 +99,7 @@ A **conectividade** é o menor número de vértices que é preciso tirar para pa
 | ciclo | 2 |
 | cubo | 3 |
 
-Nunca passa do **menor grau**: basta cercar o vértice com menos vizinhos.
+Nunca passa do **menor grau**: tire todos os vizinhos do vértice com menos vizinhos, e ele fica cercado. No cubo, cada ponta tem 3 vizinhas: tirando as 3, a ponta fica sozinha de um lado e as outras $8 - 3 - 1 = 4$ do outro.
 
 > [!nao] Teorema de Menger
 >
@@ -100,16 +115,22 @@ Nunca passa do **menor grau**: basta cercar o vértice com menos vizinhos.
 
 > [!resposta] Ver a resposta
 >
-> **Não**: toda aresta está no ciclo.
+> Tirar uma aresta de um ciclo com $n$ vértices deixa um caminho com $n$ vértices, ainda em um pedaço só.
+>
+> **Não** tem.
 
 **2.** Quantas pontes tem um caminho com 7 vértices?
 
 > [!resposta] Ver a resposta
 >
-> **6**, todas.
+> São $7 - 1 = 6$ arestas, e nenhuma está em ciclo.
+>
+> Cortar qualquer uma separa a fila em duas: **6**, todas.
 
 **3.** O centro de uma estrela é ponto de corte?
 
 > [!resposta] Ver a resposta
 >
-> **Sim** (com 2 ou mais pontas).
+> Tire o centro: com $k$ pontas, sobram $k$ pontos soltos.
+>
+> De 1 pedaço para $k$: com $k \ge 2$, **sim**.

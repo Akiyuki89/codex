@@ -16,6 +16,19 @@ $$
 >
 > O carro vai de $A$ para $B$. Você, no banco de trás, vê um posto pela janela. É a janela da esquerda ou a da direita? Você não calcula ângulo nem distância: só o **lado**. O computador também não precisa de mais que isso.
 
+## De onde vem
+
+Vire a seta $\overrightarrow{AB}$ de 90° para a esquerda e pergunte se $C$ está **para aquele lado**. Quem mede “para aquele lado” é o [produto escalar](/conceitos/produto-escalar).
+
+```conta
+Do giro à fórmula
+\overrightarrow{AB} = (p, q) \qquad \overrightarrow{AC} = (u, v) | nomes curtos para as diferenças
+(p, q) \to (-q, p) | girar 90° para a esquerda
+(-q, p) \cdot (u, v) = -qu + pv | escalar com a seta até $C$
+= pv - qu | positivo: $C$ está à **esquerda**
+(x_B - x_A)(y_C - y_A) - (y_B - y_A)(x_C - x_A) | troque os nomes de volta
+```
+
 ```figura
 titulo: Mova o C
 plano: -1 8 -1 6
@@ -53,6 +66,15 @@ positivo: **esquerda**, volta anti-horária
 
 A área do triângulo é $\frac{13}{2}$.
 
+```conta
+Por que é o dobro da área
+pv - qu = |\overrightarrow{AB}| \cdot h | escalar com a seta virada: o tamanho dela vezes a altura de $C$
+|\overrightarrow{AB}| \cdot h = \text{base} \cdot \text{altura} | é o dobro da área do triângulo
+|\overrightarrow{AB}| = \sqrt{25 + 4} = \sqrt{29} \approx 5,39 | no exemplo
+h = \frac{13}{5,39} \approx 2,41 | a altura de $C$ sobre a reta $AB$
+\frac{5,39 \cdot 2,41}{2} \approx 6,5 | a área, igual a $\frac{13}{2}$
+```
+
 É a terceira casa do [produto vetorial](/conceitos/produto-vetorial): para cima ou para baixo da folha.
 
 ## O que se faz com ela
@@ -79,9 +101,22 @@ Dá para achar o lado com arco tangente. É lento, tem o problema da volta em 36
 >
 > $\operatorname{ori}(A, B, C) = -\operatorname{ori}(B, A, C)$. Rodar os três não muda: $\operatorname{ori}(B, C, A)$ é igual. São as regras do [determinante](/conceitos/propriedades-dos-determinantes).
 
+```conta
+Conferir com o exemplo
+\operatorname{ori}(B, A, C): \quad (-5)(1) - (-2)(-4) = -13 | de $B(6, 3)$ saem $(-5, -2)$ e $(-4, 1)$
+\operatorname{ori}(B, C, A): \quad (-4)(-2) - (1)(-5) = 13 | rodar os três: o mesmo sinal
+```
+
 ## Em 3D
 
 O ponto $D$ está de que lado do plano $ABC$? O sinal do [produto misto](/conceitos/produto-misto-e-volume) de $\overrightarrow{AB}$, $\overrightarrow{AC}$, $\overrightarrow{AD}$. A mesma ideia, um degrau acima.
+
+```conta
+De que lado do chão está $D(1, 1, -3)$?
+A(0, 0, 0),\; B(2, 0, 0),\; C(0, 2, 0) | três pontos do chão
+\overrightarrow{AB} \times \overrightarrow{AC} = (0, 0, 4) | a normal aponta para cima
+(0, 0, 4) \cdot (1, 1, -3) = -12 | negativo: do lado **contrário** ao da normal, embaixo
+```
 
 ## Treine
 
@@ -89,16 +124,24 @@ O ponto $D$ está de que lado do plano $ABC$? O sinal do [produto misto](/concei
 
 > [!resposta] Ver a resposta
 >
-> $-4$: **direita**.
+> De $A$ a $B$: $(4, 0)$. De $A$ a $C$: $(2, -1)$.
+>
+> $4 \cdot (-1) - 0 \cdot 2 = -4$.
+>
+> Negativo: **direita**.
 
 **2.** $(0, 0)$, $(2, 3)$, $(4, 6)$.
 
 > [!resposta] Ver a resposta
 >
-> $0$: alinhados.
+> Setas $(2, 3)$ e $(4, 6)$.
+>
+> $2 \cdot 6 - 3 \cdot 4 = 0$: **alinhados**.
 
 **3.** $\operatorname{ori}(A, B, C) = 7$. E $\operatorname{ori}(C, B, A)$?
 
 > [!resposta] Ver a resposta
 >
-> $-7$.
+> De $(A, B, C)$ para $(C, B, A)$ trocaram-se dois pontos, $A$ e $C$.
+>
+> Uma troca muda o sinal: $-7$.

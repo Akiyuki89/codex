@@ -46,9 +46,13 @@ $$
 
 Ache a função conhecida e vire a fração.
 
-- $\sec 60° = \frac{1}{\cos 60°} = \frac{1}{\frac{1}{2}} = 2$
-- $\operatorname{cossec} 45° = \frac{1}{\frac{\sqrt{2}}{2}} = \frac{2}{\sqrt{2}} = \sqrt{2}$
-- $\operatorname{cotg} 30° = \frac{1}{\frac{\sqrt{3}}{3}} = \frac{3}{\sqrt{3}} = \sqrt{3}$
+```conta
+Três viradas
+\sec 60° = 1 \div \frac{1}{2} = 1 \cdot \frac{2}{1} = 2 | dividir por uma fração é multiplicar pela invertida
+\operatorname{cossec} 45° = 1 \div \frac{\sqrt{2}}{2} = \frac{2}{\sqrt{2}} | o mesmo, com o seno de $45°$
+\frac{2}{\sqrt{2}} \cdot \frac{\sqrt{2}}{\sqrt{2}} = \frac{2\sqrt{2}}{2} = \sqrt{2} | tire a raiz de baixo
+\operatorname{cotg} 30° = 1 \div \frac{\sqrt{3}}{3} = \frac{3}{\sqrt{3}} = \sqrt{3} | a mesma limpeza: $\frac{3\sqrt{3}}{3}$
+```
 
 O **sinal** é o mesmo da função de origem. Virar uma fração não muda o sinal dela.
 
@@ -62,7 +66,7 @@ Não se divide por zero:
 | cossecante | $0°$, $180°$, … | o seno é zero |
 | cotangente | $0°$, $180°$, … | o seno é zero |
 
-E os valores: como o cosseno fica entre $-1$ e $1$, a secante fica **fora** desse intervalo. Ela é sempre maior ou igual a 1, ou menor ou igual a $-1$. O mesmo vale para a cossecante.
+E os valores: como o cosseno fica entre $-1$ e $1$, a secante fica **fora** desse intervalo. Se $\cos\theta = 0,5$, a secante é 2; se $\cos\theta = 0,1$, é 10; se $\cos\theta = 1$, é 1. Ela é sempre maior ou igual a 1, ou menor ou igual a $-1$. O mesmo vale para a cossecante.
 
 ## O gráfico conta a história
 
@@ -108,6 +112,8 @@ $$
 1^2 + \tg^2 \theta = \sec^2 \theta
 $$
 
+Com $60°$: $1 + (\sqrt{3})^2 = 1 + 3 = 4$, e $\sec^2 60° = 2^2 = 4$.
+
 O nome vem daí: *secante* é a reta que **corta** o círculo, e *tangente*, a que **toca**.
 
 ## Treine
@@ -116,16 +122,28 @@ O nome vem daí: *secante* é a reta que **corta** o círculo, e *tangente*, a q
 
 > [!resposta] Ver a resposta
 >
-> O cosseno dele é $\frac{12}{13}$. A secante é $\frac{13}{12}$.
+> O menor ângulo está de frente para o 5, então o adjacente é o 12.
+>
+> $\cos\theta = \frac{12}{13}$.
+>
+> Vire: $\sec\theta$ = **$\frac{13}{12}$** $\approx 1,08$.
 
 **2.** Calcule $\sec 180°$ e $\operatorname{cossec} 270°$.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{1}{-1} = -1$ nos dois casos.
+> $\cos 180° = -1$ (esquerda do círculo): $\sec 180° = \frac{1}{-1} = -1$.
+>
+> $\operatorname{sen} 270° = -1$ (fundo): $\operatorname{cossec} 270° = \frac{1}{-1} = -1$.
+>
+> **$-1$** nos dois casos.
 
 **3.** Simplifique $\tg \theta \cdot \cos \theta \cdot \operatorname{cossec} \theta$.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{\operatorname{sen} \theta}{\cos \theta} \cdot \cos \theta \cdot \frac{1}{\operatorname{sen} \theta} = 1$.
+> Troque tudo por seno e cosseno: $\frac{\operatorname{sen} \theta}{\cos \theta} \cdot \cos \theta \cdot \frac{1}{\operatorname{sen} \theta}$.
+>
+> O cosseno corta com o cosseno, e o seno com o seno.
+>
+> **1**, onde as três existem.

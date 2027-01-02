@@ -38,6 +38,26 @@ $99$
 
 $\frac{99}{99 + 495} = \frac{99}{594} \approx 16{,}7\%$
 
+```conta
+Cada número da conta
+10\,000 \cdot 0,01 = 100 | doentes: 1% de dez mil
+10\,000 - 100 = 9\,900 | o resto é saudável
+100 \cdot 0,99 = 99 | doentes que o teste acusa
+9\,900 \cdot 0,05 = 495 | saudáveis acusados por engano
+99 + 495 = 594 | todos os positivos
+\frac{99}{594} = \frac{1}{6} \approx 0,167 | 99 cabe 6 vezes em 594
+```
+
+O mesmo resultado, pela fórmula de [Bayes](/conceitos/teorema-de-bayes), sem imaginar ninguém:
+
+```conta
+Pela fórmula
+P(D \mid +) = \frac{P(+ \mid D)P(D)}{P(+ \mid D)P(D) + P(+ \mid \bar{D})P(\bar{D})} | $D$ é “doente”
+= \frac{0,99 \cdot 0,01}{0,99 \cdot 0,01 + 0,05 \cdot 0,99} | ponha os números
+= \frac{0,0099}{0,0099 + 0,0495} = \frac{0,0099}{0,0594} | faça cada produto e some
+\approx 0,167 | os mesmos 16,7%
+```
+
 Cinco em cada seis positivos são engano. E o teste não está quebrado: há muito mais saudáveis do que doentes, então 5% deles é **mais gente** que 99% dos doentes.
 
 ## E o negativo?
@@ -57,6 +77,13 @@ $$
 0{,}2 \cdot 19{,}8 = 3{,}96 \quad\Rightarrow\quad \frac{3{,}96}{4{,}96} \approx 80\%
 $$
 
+```conta
+Por que se divide por 4,96
+o = 3,96 | a odds depois do segundo positivo
+p = \frac{o}{1 + o} | a volta de odds para probabilidade
+p = \frac{3,96}{1 + 3,96} = \frac{3,96}{4,96} \approx 0,798 | quase 80%
+```
+
 > [!atencao] Dois testes iguais podem errar juntos
 >
 > Se o falso positivo vem de algo do seu corpo, o segundo teste erra pelo mesmo motivo. Por isso o exame de confirmação costuma ser de **outro tipo**.
@@ -64,6 +91,13 @@ $$
 > [!nao] Por que se testa quem tem sintoma
 >
 > Com sintomas, a sua chance de partida já é, digamos, 30%. O mesmo positivo passa a valer 89%. O teste é igual; mudou quem está sendo testado.
+
+```conta
+Os 89%, abertos
+0,99 \cdot 0,3 = 0,297 | doente e positivo
+0,05 \cdot 0,7 = 0,035 | saudável e positivo
+\frac{0,297}{0,297 + 0,035} = \frac{0,297}{0,332} \approx 0,89 | agora os verdadeiros são maioria
+```
 
 > [!sim] Fora da medicina
 >
@@ -75,13 +109,29 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $\frac{190}{190 + 980} \approx 16\%$.
+> Usam: $10\,000 \cdot 0{,}02 = 200$. O teste pega $200 \cdot 0{,}95 = 190$.
+>
+> Não usam: 9 800. O teste erra em $9\,800 \cdot 0{,}1 = 980$.
+>
+> $$
+> \frac{190}{190 + 980} = \frac{190}{1\,170} \approx 0,16
+> $$
+>
+> Um positivo vale só **16%**.
 
 **2.** O que melhora mais o valor do positivo em doença rara: subir a sensibilidade de 95% para 99% ou a especificidade de 95% para 99%?
 
 > [!resposta] Ver a resposta
 >
-> A especificidade: ela corta os falsos positivos em cinco vezes.
+> Veja com 10 000 pessoas e 1% de doentes: 100 e 9 900.
+>
+> Com 95% e 95%: 95 verdadeiros e 495 falsos, $\frac{95}{590} \approx 16\%$.
+>
+> Sensibilidade em 99%: 99 e 495, $\frac{99}{594} \approx 17\%$. Quase nada.
+>
+> Especificidade em 99%: 95 e 99, $\frac{95}{194} \approx 49\%$.
+>
+> **A especificidade**: ela corta os falsos positivos em cinco vezes.
 
 **3.** Se ninguém no grupo tem a doença, quanto vale um positivo?
 

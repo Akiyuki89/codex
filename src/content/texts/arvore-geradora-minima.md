@@ -61,11 +61,20 @@ Suponha pesos todos diferentes, para simplificar.
 
 *Por quê?* Se não estivesse, ponha-a: nasce um ciclo, que atravessa os lados de novo por outra aresta, **mais cara**. Tire essa. Ficou mais barato. Contradição. $\blacksquare$
 
+```conta
+A regra do corte no desenho
+\{A, C\} \;\text{ e }\; \{B, D, E\} | um jeito de dividir em dois lados
+AB = 4, \; BC = 3, \; CE = 7, \; CD = 8 | as arestas que atravessam
+\min = 3 | a mais barata: **BC está** na árvore
+2 + 4 + 6 + 5 = 17 | uma árvore sem ela, usando $AB$ para atravessar
+17 - 4 + 3 = 16 | troque $AB$ por $BC$: ficou mais barato
+```
+
 **Regra do ciclo.** Em qualquer ciclo, a aresta **mais cara** **não** está na árvore mínima.
 
 *Por quê?* Se estivesse, troque-a por outra do ciclo que religue os dois pedaços: fica mais barato. $\blacksquare$
 
-No desenho, o ciclo $A, B, C$ tem pesos 4, 2, 3: o 4 está fora.
+No desenho, o ciclo $A, B, C$ tem pesos 4, 2, 3: o 4 está fora. O ciclo $B, D, E, C$ tem pesos 6, 5, 7, 3: o 7 está fora. O ciclo $C, D, E$ tem 8, 5, 7: o 8 está fora. Sobraram 2, 3, 5 e 6.
 
 ## Guloso que dá certo
 
@@ -81,6 +90,13 @@ Em muitos problemas, pegar o mais barato agora sai caro depois (lembre do [caixe
 > [!atencao] Somar o mesmo a todos não muda
 >
 > Toda árvore geradora tem $n - 1$ arestas. Se cada peso sobe 10, todas as somas sobem $10(n - 1)$, e a melhor continua a mesma. Nos menores caminhos, isso **não** vale.
+
+```conta
+Somando 10 a cada peso
+16 + 4 \cdot 10 = 56 | a melhor árvore, com 4 arestas
+17 + 4 \cdot 10 = 57 | a outra, também com 4 arestas
+57 - 56 = 17 - 16 | a diferença entre elas **não muda**
+```
 
 ## É única?
 
@@ -100,16 +116,22 @@ Se os pesos são **todos diferentes**, sim. Com empates, pode haver várias, tod
 
 > [!resposta] Ver a resposta
 >
-> A de peso **8**.
+> É a mais cara do ciclo: a de peso **8**.
+>
+> Ficam $3 + 5 + 6 = 14$, contra 22 com todas.
 
 **2.** A aresta mais barata do grafo está sempre na árvore mínima (pesos diferentes)?
 
 > [!resposta] Ver a resposta
 >
-> **Sim**: pela regra do corte, com um lado sendo uma das pontas.
+> Chame-a de $uv$ e ponha $u$ sozinho de um lado. Ela atravessa, e é a mais barata de todas.
+>
+> Pela regra do corte, **sim**.
 
 **3.** E a mais cara nunca está?
 
 > [!resposta] Ver a resposta
 >
-> **Pode** estar: se ela for uma **ponte**, é obrigatória.
+> Se ela for uma **ponte**, tirá-la parte o grafo: é obrigatória.
+>
+> **Pode** estar. Exemplo: $AB = 1$, $BC = 2$, $AC = 3$ e $CD = 50$. A árvore é $1 + 2 + 50$.

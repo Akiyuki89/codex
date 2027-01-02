@@ -8,6 +8,17 @@ $$
 
 com $t$ **preso** entre 0 e 1.
 
+```conta
+De onde vem o $t$
+F = A + t\,\overrightarrow{AB} | um ponto da reta
+\overrightarrow{FP} = \overrightarrow{AP} - t\,\overrightarrow{AB} | dele até $P$
+(\overrightarrow{AP} - t\,\overrightarrow{AB}) \cdot \overrightarrow{AB} = 0 | o mais perto é na perpendicular
+\overrightarrow{AP} \cdot \overrightarrow{AB} = t\,(\overrightarrow{AB} \cdot \overrightarrow{AB}) | distribua e passe
+t = \frac{\overrightarrow{AP} \cdot \overrightarrow{AB}}{\overrightarrow{AB} \cdot \overrightarrow{AB}} | divida
+```
+
+Por que se pode prender? Porque a distância ao quadrado, em função de $t$, é uma parábola com o fundo nesse valor. Se o fundo fica depois de 1, dentro do intervalo ela só desce, e o menor valor é em $t = 1$.
+
 > [!analogia] O cachorro na calçada
 >
 > Você está no meio da praça, e o cachorro só pode andar em um pedaço de calçada, de $A$ até $B$. Ele quer ficar o mais perto possível de você. Se você está de frente para a calçada, ele para bem na sua direção. Se você passou do fim dela, ele fica na **ponta**, esticando o pescoço.
@@ -48,7 +59,17 @@ $F = (4, 2)$
 
 $|(3, 4) - (4, 2)| = \sqrt{5} \approx 2,24$
 
-**Agora $P(8, 5)$:** $t = \frac{24 + 8}{20} = 1,6$. Passou. Prenda em 1: $F = B$, distância $\sqrt{8} \approx 2,83$.
+As contas do passo 2: $\overrightarrow{AP} \cdot \overrightarrow{AB} = 1 \cdot 4 + 3 \cdot 2 = 10$ e $\overrightarrow{AB} \cdot \overrightarrow{AB} = 16 + 4 = 20$.
+
+**Agora $P(8, 5)$:**
+
+```conta
+Quando passa da ponta
+\overrightarrow{AP} = (6, 4) | $(8, 5) - (2, 1)$
+t = \frac{6 \cdot 4 + 4 \cdot 2}{20} = \frac{32}{20} = 1,6 | passou de 1
+t = 1 \;\Rightarrow\; F = B = (6, 3) | prenda na ponta
+\sqrt{(8 - 6)^2 + (5 - 3)^2} = \sqrt{8} \approx 2,83 | a distância até $B$
+```
 
 > [!nao] A fórmula da reta engana
 >
@@ -57,6 +78,12 @@ $|(3, 4) - (4, 2)| = \sqrt{5} \approx 2,24$
 ## Sem raiz
 
 Para saber se está a menos de 3, compare o **quadrado** com 9. Raiz é cara, e a ordem não muda.
+
+```conta
+Sem tirar raiz
+(8 - 6)^2 + (5 - 3)^2 = 8 | a distância ao quadrado
+8 < 9 | compare com $3^2$: está a **menos** de 3
+```
 
 Se $A = B$, o divisor é zero: trate antes, a distância é $|AP|$.
 
@@ -74,22 +101,41 @@ Os pontos a até $r$ de um segmento formam uma **cápsula**: um retângulo de po
 >
 > Ponto de uma **caixa** mais perto de $P$: prenda cada coordenada entre o mínimo e o máximo. De um **triângulo**: projete no plano e, se cair fora, teste os três lados.
 
+```conta
+Ponto da caixa $[0, 4] \times [0, 2]$ mais perto de $(-1, 1)$
+x = -1 \;\to\; 0 | menor que o mínimo: prenda em 0
+y = 1 \;\to\; 1 | já está entre 0 e 2: fica
+(0, 1), \quad \text{distância } 1 | o ponto mais perto
+```
+
 ## Treine
 
 **1.** $A(0, 0)$, $B(10, 0)$, $P(4, 3)$.
 
 > [!resposta] Ver a resposta
 >
-> $t = 0,4$: distância $3$.
+> $\overrightarrow{AB} = (10, 0)$ e $\overrightarrow{AP} = (4, 3)$: $t = \frac{40}{100} = 0,4$.
+>
+> $F = (4, 0)$.
+>
+> Distância: $\sqrt{0 + 9} = 3$.
 
 **2.** Mesmo segmento, $P(-3, 4)$.
 
 > [!resposta] Ver a resposta
 >
-> $t < 0$: até $A$, $5$.
+> $t = \frac{-30}{100} = -0,3$: negativo, prenda em 0.
+>
+> $F = A = (0, 0)$.
+>
+> Distância: $\sqrt{9 + 16} = 5$.
 
 **3.** Ponto da caixa $[0, 4] \times [0, 2]$ mais perto de $(7, 1)$.
 
 > [!resposta] Ver a resposta
 >
-> $(4, 1)$.
+> $x = 7$ passa de 4: prenda em 4.
+>
+> $y = 1$ está entre 0 e 2: fica.
+>
+> $(4, 1)$, a 3 de distância.

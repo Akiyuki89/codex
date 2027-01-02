@@ -58,11 +58,29 @@ $$
 
 Ele responde à pergunta “são **diferentes**?”.
 
+Dá para montá-lo com os outros três: “um ou outro, **e não** os dois”.
+
+$$
+\begin{array}{cc|cc|c} P & Q & P \lor Q & \neg(P \land Q) & \text{os dois} \\ \hline \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} \\ \verde{\text{V}} & \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \\ \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \\ \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} \end{array}
+$$
+
+A última coluna é igual à de $P \oplus Q$.
+
 ## Quem vem primeiro
 
 Como na conta em que a multiplicação vem antes da soma: primeiro o **não**, depois o **e**, depois o **ou**.
 
 $\neg P \land Q \lor R$ quer dizer $\big((\neg P) \land Q\big) \lor R$.
+
+```conta
+Calcular $\neg P \land Q \lor R$, com $P = V$, $Q = V$, $R = F$
+\neg V \land V \lor F | troque cada letra pelo valor dela
+= F \land V \lor F | primeiro o **não**: $\neg V$ é F
+= F \lor F | depois o **e**: com um F, dá F
+= F | por último o **ou**: nenhum dos dois é V
+```
+
+Com $P = F$, o começo seria $V \land V = V$, e a frase toda daria $V$.
 
 > [!sim] Na dúvida, parênteses
 >
@@ -82,7 +100,9 @@ $P$: “tenho 18 anos ou mais” (V). $Q$: “tenho carteira de motorista” (F)
 
 > [!resposta] Ver a resposta
 >
-> $F \lor V = V$
+> $\neg P = \neg V = F$ e $\neg Q = \neg F = V$.
+>
+> $F \lor V =$ **V**: basta um V no “ou”.
 
 **2.** Um cinema dá desconto a estudantes ou idosos. Um estudante idoso tem direito?
 

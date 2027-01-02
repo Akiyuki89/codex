@@ -58,7 +58,26 @@ três mediatrizes, que se encontram no **circuncentro**
 
 Interseção de semiplanos: por isso toda célula é **convexa**. As dos sítios de fora, os do [fecho convexo](/conceitos/fecho-convexo), não têm fim.
 
+```conta
+Por que é um semiplano, e não uma região curva
+|P - A|^2 \leq |P - B|^2 | “mais perto de $A$ que de $B$”
+|P|^2 - 2P \cdot A + |A|^2 \leq |P|^2 - 2P \cdot B + |B|^2 | abra os dois
+2P \cdot (B - A) \leq |B|^2 - |A|^2 | o $|P|^2$ some: sobra primeiro grau
+6x \leq 18 \;\Rightarrow\; x \leq 3 | com $A(0, 0)$ e $B(6, 0)$, dividindo por 2
+```
+
 **Sítios $(0, 0)$, $(6, 0)$, $(0, 4)$.** Mediatrizes $x = 3$ e $y = 2$. Vértice em $(3, 2)$, a $\sqrt{13}$ dos três ✓.
+
+```conta
+De onde vêm as mediatrizes
+x^2 + y^2 = (x - 6)^2 + y^2 | mesma distância de $(0, 0)$ e de $(6, 0)$
+0 = -12x + 36 \;\Rightarrow\; x = 3 | os quadrados cancelam
+x^2 + y^2 = x^2 + (y - 4)^2 | agora $(0, 0)$ e $(0, 4)$
+0 = -8y + 16 \;\Rightarrow\; y = 2 | a segunda fronteira
+(3 - 6)^2 + 2^2 = 13 = 3^2 + (2 - 4)^2 | no encontro, a terceira mediatriz passa **de graça**
+```
+
+Por que as três se encontram? Quem está à mesma distância de $A$ e $B$, e de $A$ e $C$, está à mesma distância de $B$ e $C$.
 
 ## Propriedades úteis
 
@@ -95,16 +114,28 @@ Ligue os sítios cujas células são vizinhas. Aparece a [triangulação de Dela
 
 > [!resposta] Ver a resposta
 >
+> Mesma distância: $(x - 1)^2 + (y - 1)^2 = (x - 5)^2 + (y - 1)^2$.
+>
+> $-2x + 1 = -10x + 25$, então $8x = 24$.
+>
 > $x = 3$.
 
 **2.** Sítios em uma grade de quadrados. Que forma têm as células?
 
 > [!resposta] Ver a resposta
 >
-> **Quadrados**.
+> Os vizinhos de um ponto estão a um passo para cada lado.
+>
+> As quatro mediatrizes ficam a meio passo: duas em pé e duas deitadas.
+>
+> **Quadrados**, com o sítio no centro.
 
 **3.** $(2, 2)$ está mais perto de $(0, 0)$, $(5, 2)$ ou $(2, 6)$?
 
 > [!resposta] Ver a resposta
 >
-> Distâncias $2,83$, $3$, $4$: de $(0, 0)$.
+> De $(0, 0)$: $\sqrt{4 + 4} \approx 2,83$.
+>
+> De $(5, 2)$: $\sqrt{9 + 0} = 3$. De $(2, 6)$: $\sqrt{0 + 16} = 4$.
+>
+> O menor é o primeiro: está na célula de $(0, 0)$.

@@ -79,6 +79,18 @@ retangulo neutro: 7.6 0.2 1.2 1.2 | 43
 retangulo ambar: 8.8 0.2 1.2 1.2 | 50
 ```
 
+As quatro casas da figura, uma por uma:
+
+```conta
+Linha com coluna, quatro vezes
+AB = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix} \begin{pmatrix} 5 & 6 \\ 7 & 8 \end{pmatrix} | as matrizes da figura
+c_{11} = 1 \cdot 5 + 2 \cdot 7 = 19 | linha 1 de $A$ com coluna 1 de $B$
+c_{12} = 1 \cdot 6 + 2 \cdot 8 = 22 | linha 1 com coluna 2
+c_{21} = 3 \cdot 5 + 4 \cdot 7 = 43 | linha 2 com coluna 1
+c_{22} = 3 \cdot 6 + 4 \cdot 8 = 50 | linha 2 com coluna 2
+AB = \begin{pmatrix} 19 & 22 \\ 43 & 50 \end{pmatrix} | cada resultado no seu endereço
+```
+
 ## Dá para multiplicar?
 
 Escreva os tamanhos lado a lado:
@@ -126,7 +138,30 @@ $$
 A(B\vec{x}) = (AB)\vec{x}
 $$
 
-A regra linha-com-coluna é **a única** que faz isso dar certo. E note a ordem: em $AB$, quem age primeiro é o da **direita**.
+A regra linha-com-coluna é **a única** que faz isso dar certo. Veja ela nascer, sem ter sido combinada antes:
+
+```conta
+De onde vem linha com coluna
+B\vec{x} = \begin{pmatrix} e & f \\ g & h \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} ex+fy \\ gx+hy \end{pmatrix} | primeiro age a máquina $B$
+A(B\vec{x}) = \begin{pmatrix} a & b \\ c & d \end{pmatrix} \begin{pmatrix} ex+fy \\ gx+hy \end{pmatrix} | o que saiu de $B$ entra em $A$
+\text{linha 1: } a(ex + fy) + b(gx + hy) | só a linha de cima do resultado
+= aex + afy + bgx + bhy | abra os parênteses
+= (\verde{ae + bg})x + (\lilas{af + bh})y | junte o que tem $x$ e o que tem $y$
+\verde{ae + bg} | a casa $(1, 1)$: linha $(a, b)$ com a **coluna** $(e, g)$
+\lilas{af + bh} | a casa $(1, 2)$: linha $(a, b)$ com a coluna $(f, h)$
+```
+
+A linha de baixo sai igual, com $c$ e $d$ no lugar de $a$ e $b$. Agora com números:
+
+```conta
+Duas máquinas em fila, ou uma só
+\vec{x} = (1, 2) | a entrada, com as matrizes $A$ e $B$ da figura
+B\vec{x} = \begin{pmatrix} 5 & 6 \\ 7 & 8 \end{pmatrix} \begin{pmatrix} 1 \\ 2 \end{pmatrix} = \begin{pmatrix} 17 \\ 23 \end{pmatrix} | $5 + 12$ e $7 + 16$
+A(B\vec{x}) = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix} \begin{pmatrix} 17 \\ 23 \end{pmatrix} = \begin{pmatrix} 63 \\ 143 \end{pmatrix} | $17 + 46$ e $51 + 92$
+(AB)\vec{x} = \begin{pmatrix} 19 & 22 \\ 43 & 50 \end{pmatrix} \begin{pmatrix} 1 \\ 2 \end{pmatrix} = \begin{pmatrix} 63 \\ 143 \end{pmatrix} | $19 + 44$ e $43 + 100$: o mesmo resultado
+```
+
+E note a ordem: em $AB$, quem age primeiro é o da **direita**.
 
 ```figura
 titulo: Primeiro esticar, depois girar
@@ -163,13 +198,32 @@ $-3 + 6 + 1 = 4$ e $-1 + 3 + 0 = 2$
 
 $\begin{pmatrix} 5 & 1 \\ 4 & 2 \end{pmatrix}$
 
+---
+
+```conta
+As mesmas contas, por extenso
+c_{11} = 1 \cdot 3 + 0 \cdot 2 + 2 \cdot 1 = 5 | linha $(1, 0, 2)$ com coluna $(3, 2, 1)$
+c_{12} = 1 \cdot 1 + 0 \cdot 1 + 2 \cdot 0 = 1 | a mesma linha com a coluna $(1, 1, 0)$
+c_{21} = -1 \cdot 3 + 3 \cdot 2 + 1 \cdot 1 = 4 | linha $(-1, 3, 1)$ com a primeira coluna
+c_{22} = -1 \cdot 1 + 3 \cdot 1 + 1 \cdot 0 = 2 | linha 2 com a segunda coluna
+```
+
 > [!sim] Use dois dedos
 >
 > O da esquerda corre deitado na primeira matriz. O da direita desce em pé na segunda. Eles andam juntos e, a cada par, multiplique e some.
 
 ## Quanto custa
 
-Duas matrizes $n \times n$ pedem $n^3$ multiplicações. Dobrar o tamanho multiplica o trabalho por **8**. É a conta mais repetida do mundo hoje: treinar uma inteligência artificial é fazer isso trilhões de vezes.
+```conta
+De onde vem o $n^3$
+n \text{ multiplicações por casa} | cada casa junta uma linha e uma coluna de $n$ números
+n \cdot n = n^2 \text{ casas} | o resultado também é $n \times n$
+n^2 \cdot n = n^3 | casas vezes multiplicações em cada uma
+2^3 = 8 \quad 4^3 = 64 | com $n = 2$, 8 multiplicações; com $n = 4$, 64
+(2n)^3 = 8n^3 | dobrar o tamanho multiplica o trabalho por 8
+```
+
+É a conta mais repetida do mundo hoje: treinar uma inteligência artificial é fazer isso trilhões de vezes.
 
 ## Treine
 
@@ -177,16 +231,24 @@ Duas matrizes $n \times n$ pedem $n^3$ multiplicações. Dobrar o tamanho multip
 
 > [!resposta] Ver a resposta
 >
-> $8 + 3 = 11$: um número só.
+> Tamanhos: $(1 \times 2)(2 \times 1) \to 1 \times 1$.
+>
+> A única casa: $2 \cdot 4 + 3 \cdot 1 = 8 + 3 = 11$.
+>
+> **11**, um número só.
 
 **2.** Tamanho de $(4 \times 2)(2 \times 5)$.
 
 > [!resposta] Ver a resposta
 >
-> $4 \times 5$.
+> Os de dentro são iguais, $2$ e $2$: o produto existe.
+>
+> Os de fora dão o tamanho: **$4 \times 5$**. Cada uma das 20 casas é a soma de 2 multiplicações.
 
 **3.** $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} 7 \\ 9 \end{pmatrix}$. O que essa matriz faz?
 
 > [!resposta] Ver a resposta
 >
-> Dá $(9, 7)$: ela **troca** as duas coordenadas.
+> Linha 1: $0 \cdot 7 + 1 \cdot 9 = 9$. Linha 2: $1 \cdot 7 + 0 \cdot 9 = 7$.
+>
+> Dá **$(9, 7)$**: ela **troca** as duas coordenadas.

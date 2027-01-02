@@ -37,6 +37,15 @@ ponto lilas: 8.8 1
 
 Se “passou” é 1 e “não passou” é 0, a reta prevê $1{,}3$ para quem estuda muito e $-0{,}2$ para quem não estuda. Chance de 130% não existe. O S fica preso entre 0 e 1.
 
+```conta
+Da curva ao logaritmo das odds
+p = \frac{1}{1 + e^{-z}}, \quad z = a + bx | a curva em S
+\frac{1}{p} = 1 + e^{-z} | inverta os dois lados
+\frac{1 - p}{p} = e^{-z} | tire 1: $\frac{1}{p} - 1 = \frac{1-p}{p}$
+\frac{p}{1 - p} = e^{z} | inverta de novo: são as odds
+\ln\frac{p}{1-p} = a + bx | logaritmo dos dois lados: uma reta
+```
+
 ## Passo a passo
 
 **Modelo da aprovação: $a = -6$, $b = 1{,}2$ por hora de estudo.**
@@ -57,6 +66,16 @@ $x = -\frac{a}{b} = 5$ horas
 
 as odds multiplicam por $e^{1,2} \approx 3{,}32$
 
+```conta
+Os passos 2, 3 e 4 abertos
+e^{-1,2} \approx 0,301 | primeiro a exponencial
+p = \frac{1}{1 + 0,301} = \frac{1}{1,301} \approx 0,769 | a chance com 6 horas
+p = 0,5 \Rightarrow \ln\frac{0,5}{0,5} = \ln 1 = 0 | no meio, o logit é zero
+-6 + 1,2x = 0 \Rightarrow x = \frac{6}{1,2} = 5 | o ponto de 50%
+\frac{e^{a + b(x+1)}}{e^{a + bx}} = e^{b} | odds com uma hora a mais, sobre as de antes: o resto cancela
+e^{1,2} \approx 3,32 | o multiplicador das odds
+```
+
 ## Os três jeitos de dizer a mesma coisa
 
 | Chance | [Odds](/conceitos/chance-e-odds) | Logit |
@@ -76,9 +95,26 @@ A chance vai de 0 a 1. As odds, de 0 a infinito. O **logit**, de $-\infty$ a $+\
 
 Mínimos quadrados não é o melhor aqui. Usa-se a [máxima verossimilhança](/conceitos/maxima-verossimilhanca-em-formulas): os valores que tornam os “sim” e “não” observados **mais prováveis**. Não há fórmula fechada, e o computador vai subindo o morro até o topo.
 
+```conta
+Comparar dois modelos com dois alunos
+\text{6 horas: passou} \qquad \text{4 horas: não passou} | os dados
+a = -6, \ b = 1,2:\quad 0,769 \cdot (1 - 0,231) \approx 0,59 | chance de acontecer exatamente isso
+a = -3, \ b = 0,6:\quad 0,646 \cdot (1 - 0,354) \approx 0,42 | com uma curva menos inclinada
+0,59 > 0,42 | o primeiro explica melhor: é o que a verossimilhança escolhe
+```
+
 > [!sim] Regra rápida
 >
 > Perto do meio, cada unidade de $x$ muda a chance em no máximo $\frac{b}{4}$. Com $b = 1{,}2$: até 30 pontos por hora. É a [derivada](/conceitos/o-que-e-a-derivada) do S no ponto mais inclinado.
+
+```conta
+De onde vem o $\frac{b}{4}$
+p = (1 + e^{-z})^{-1} | a curva, escrita como potência
+\frac{dp}{dx} = b\,\frac{e^{-z}}{(1 + e^{-z})^2} | regra da cadeia; $\frac{dz}{dx} = b$
+= b\,p(1 - p) | $\frac{1}{1 + e^{-z}} = p$ e $\frac{e^{-z}}{1 + e^{-z}} = 1 - p$
+p(1-p) \le 0,5 \cdot 0,5 = \frac{1}{4} | o produto é maior no meio
+\frac{dp}{dx} \le \frac{b}{4} = \frac{1,2}{4} = 0,30 | até 30 pontos por hora
+```
 
 > [!nao] Separação perfeita
 >
@@ -90,7 +126,11 @@ Mínimos quadrados não é o melhor aqui. Usa-se a [máxima verossimilhança](/c
 
 > [!resposta] Ver a resposta
 >
-> Logit 0: 50%.
+> Logit: $-2 + 0{,}5 \cdot 4 = 0$.
+>
+> $$
+> p = \frac{1}{1 + e^0} = \frac{1}{2} = 50\%
+> $$
 
 **2.** $b = 0{,}69$. O que uma unidade a mais faz com as odds?
 
@@ -103,3 +143,5 @@ Mínimos quadrados não é o melhor aqui. Usa-se a [máxima verossimilhança](/c
 > [!resposta] Ver a resposta
 >
 > O S desce: mais $x$, menos chance.
+>
+> Com $b = -0{,}69$, $e^{-0,69} \approx 0,5$: cada unidade corta as odds pela metade.

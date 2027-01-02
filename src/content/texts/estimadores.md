@@ -93,6 +93,22 @@ $2 \cdot 35{,}4 - 1 = 69{,}8$: sem viés, mas balança muito
 
 $60 + \frac{60}{5} - 1 = 71$: sem viés **e** firme
 
+```conta
+Por que o B acerta em média
+E(\bar{x}) = \frac{1 + N}{2} | a média dos números de 1 a $N$ fica no meio
+2E(\bar{x}) = 1 + N | multiplique por 2
+E(2\bar{x} - 1) = N | tire 1: sem viés
+```
+
+```conta
+Por que o C acerta em média
+N - 5 | os números que não foram sorteados
+\frac{N - 5}{6} | eles se espalham, em média por igual, nos 6 vãos em volta dos 5
+E(M) = N - \frac{N - 5}{6} = \frac{5N + 5}{6} | o maior fica um vão abaixo de $N$
+\frac{6}{5}E(M) - 1 = (N + 1) - 1 = N | vezes $\frac{6}{5}$, menos 1: é a fórmula do C
+60 \cdot \frac{6}{5} - 1 = 72 - 1 = 71 | com os tíquetes vistos
+```
+
 Na Segunda Guerra, os Aliados usaram o C nos números de série dos tanques alemães. Estimaram 246 por mês. Os espiões diziam 1400. Os documentos mostraram depois: **245**.
 
 ## O viés que vale a pena
@@ -107,6 +123,23 @@ Compare dois estimadores:
 B erra um pouco para o mesmo lado, e erra **menos** no total. É a ideia por trás da [regularização](/conceitos/regularizacao-de-minimos-quadrados) e do dilema viés e variância em aprendizado de máquina.
 
 ## A prova da conta
+
+```conta
+Viés ao quadrado mais variância
+m = E(\hat{\theta}) | dê um nome à média do estimador
+\hat{\theta} - \theta = (\hat{\theta} - m) + (m - \theta) | some e tire o $m$
+(\hat{\theta} - \theta)^2 = (\hat{\theta} - m)^2 + 2(\hat{\theta} - m)(m - \theta) + (m - \theta)^2 | abra o quadrado
+E(\hat{\theta} - m) = 0 | por definição de $m$: o termo do meio some na média
+EQM = \text{Var}(\hat{\theta}) + \text{viés}^2 | o que sobra
+```
+
+```conta
+Conferir com palpites 11 e 13, sendo $\theta = 10$
+EQM = \frac{1^2 + 3^2}{2} = 5 | a média dos erros ao quadrado, direto
+\text{viés} = 12 - 10 = 2 | a média dos palpites menos o certo
+\text{Var} = \frac{1^2 + 1^2}{2} = 1 | em volta do 12
+2^2 + 1 = 5 | o mesmo
+```
 
 Some e subtraia $E(\hat{\theta})$ dentro do quadrado. O termo cruzado tem média zero, e sobra $\text{viés}^2 + \text{variância}$. É Pitágoras de novo.
 
@@ -124,16 +157,24 @@ Some e subtraia $E(\hat{\theta})$ dentro do quadrado. O termo cruzado tem média
 
 > [!resposta] Ver a resposta
 >
-> $9 + 16 = 25$.
+> A variância é o desvio ao quadrado:
+>
+> $$
+> EQM = 3^2 + 4^2 = 9 + 16 = 25
+> $$
 
 **2.** Uma balança marca sempre 200 g a mais, com precisão. Viés ou variância?
 
 > [!resposta] Ver a resposta
 >
-> Viés.
+> **Viés** de 200 g. A variância é quase zero, então $EQM \approx 200^2$: todo o erro é torto, nada é tremido.
 
 **3.** Tíquetes 8, 20 e 14. Estime $N$ com o C.
 
 > [!resposta] Ver a resposta
 >
-> $20 + \frac{20}{3} - 1 \approx 25{,}7$.
+> O maior é 20, e são 3 tíquetes:
+>
+> $$
+> 20 + \frac{20}{3} - 1 = 19 + 6{,}67 \approx 25{,}7
+> $$

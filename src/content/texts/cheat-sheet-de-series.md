@@ -103,16 +103,30 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $\frac{4/3}{2/3} = 2$.
+> Geométrica: o primeiro termo, com $n = 1$, é $\frac{4}{3}$, e $r = \frac{1}{3}$.
+>
+> $$
+> \frac{\frac{4}{3}}{1 - \frac{1}{3}} = \frac{4}{3} \cdot \frac{3}{2} = 2
+> $$
 
 **2.** $\sum \frac{n^3}{n!}$ converge?
 
 > [!resposta] Ver a resposta
 >
-> Razão, $L = 0$: sim.
+> Há fatorial: razão.
+>
+> $$
+> \frac{(n + 1)^3}{(n + 1)!} \cdot \frac{n!}{n^3} = \left(\frac{n + 1}{n}\right)^3 \cdot \frac{1}{n + 1} \to 1 \cdot 0 = 0
+> $$
+>
+> $L = 0 < 1$: **converge**.
 
 **3.** Intervalo de convergência de $\sum \frac{x^n}{\sqrt{n}}$.
 
 > [!resposta] Ver a resposta
 >
-> $[-1, 1)$.
+> Razão: $\lvert x \rvert \cdot \sqrt{\frac{n}{n + 1}} \to \lvert x \rvert$, então $R = 1$.
+>
+> Em $x = 1$: $\sum \frac{1}{\sqrt{n}}$, com $p = \frac{1}{2}$, diverge. Em $x = -1$: alternada, e $\frac{1}{\sqrt{n}}$ desce até 0, converge.
+>
+> Intervalo: **$[-1, 1)$**.

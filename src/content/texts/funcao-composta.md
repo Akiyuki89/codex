@@ -46,15 +46,22 @@ O sinal $\circ$ se lê “**bola**”: “f bola g”. A escrita engana, porque 
 
 Com $f(x) = x^2$ e $g(x) = x + 3$. Ponha a $g$ inteira no lugar do $x$ da $f$:
 
-$$
-f(\verde{g(x)}) = (\verde{x + 3})^2 = x^2 + 6x + 9
-$$
+```conta
+$f(g(x))$: soma 3, depois eleva
+f(\verde{g(x)}) = f(\verde{x + 3}) | troque $g(x)$ pela fórmula dela
+= (\verde{x + 3})^2 | a $f$ eleva ao quadrado **tudo** o que entrou
+= x^2 + 2 \cdot 3x + 9 | quadrado da soma
+= x^2 + 6x + 9 | em $x = 2$: $4 + 12 + 9 = 25$, como na figura
+```
 
 Agora na outra ordem:
 
-$$
-g(\lilas{f(x)}) = \lilas{x^2} + 3
-$$
+```conta
+$g(f(x))$: eleva, depois soma 3
+g(\lilas{f(x)}) = g(\lilas{x^2}) | agora quem entra é o $x^2$
+= \lilas{x^2} + 3 | a $g$ soma 3
+x = 2: \; 4 + 3 = 7 | a outra resposta da figura
+```
 
 São funções diferentes. Em geral, $f \circ g \neq g \circ f$.
 
@@ -75,9 +82,13 @@ $$
 
 Primeiro o desconto, depois o cupom. A diferença é sempre de R\$ 6, porque no segundo caso o cupom também “sofre” o desconto de 20%:
 
-$$
-0,80(x - 30) - (0,80x - 30) = 6
-$$
+```conta
+De onde sai a diferença
+d(c(x)) = 0,80(x - 30) = 0,80x - 24 | cupom primeiro: o desconto pega o 30 também
+c(d(x)) = 0,80x - 30 | desconto primeiro: o cupom vale inteiro
+(0,80x - 24) - (0,80x - 30) = -24 + 30 | subtraia: o $0,80x$ some
+= 6 | 20% de 30, seja qual for o preço
+```
 
 ## O domínio da composta
 
@@ -104,9 +115,13 @@ No Cálculo, o mais importante é o caminho contrário: olhar para uma função 
 
 Dá para ligar uma máquina nela mesma. Com $f(x) = 2x + 1$:
 
-$$
-f(f(x)) = 2(2x + 1) + 1 = 4x + 3 \qquad f(f(f(x))) = 8x + 7
-$$
+```conta
+A máquina ligada nela mesma
+f(f(x)) = 2(\verde{2x + 1}) + 1 | o resultado entra de novo
+= 4x + 2 + 1 = 4x + 3 | abra e junte
+f(f(f(x))) = 2(\verde{4x + 3}) + 1 | mais uma volta
+= 8x + 6 + 1 = 8x + 7 | 2, 4, 8 na frente; 1, 3, 7 no fim
+```
 
 O padrão aparece: aplicando $n$ vezes, sai $2^n x + (2^n - 1)$. Repetir uma função é o que faz o juro composto mês a mês, e é como se estuda uma população ano a ano.
 
@@ -124,16 +139,26 @@ Os dois lados dizem a mesma coisa: aplique $h$, depois $g$, depois $f$.
 
 > [!resposta] Ver a resposta
 >
-> $f(g(2)) = f(4) = 11$. $g(f(2)) = g(5) = 25$.
+> $g(2) = 2^2 = 4$, e $f(4) = 3 \cdot 4 - 1$: $f(g(2))$ = **11**.
+>
+> $f(2) = 3 \cdot 2 - 1 = 5$, e $g(5) = 5^2$: $g(f(2))$ = **25**.
 
 **2.** Com $f(x) = \frac{1}{x}$ e $g(x) = x - 2$, ache $f(g(x))$ e o domínio.
 
 > [!resposta] Ver a resposta
 >
-> $f(g(x)) = \frac{1}{x - 2}$, com $x \neq 2$.
+> Ponha $x - 2$ no lugar do $x$ de $\frac{1}{x}$: $f(g(x)) = \frac{1}{x - 2}$.
+>
+> A $g$ aceita tudo, mas a $f$ não aceita zero: $x - 2 \ne 0$.
+>
+> **$\frac{1}{x - 2}$, com $x \neq 2$**.
 
 **3.** Se $f(g(x)) = 6x + 7$ e $f(x) = 2x + 1$, quem é $g$?
 
 > [!resposta] Ver a resposta
 >
-> $2 \cdot g(x) + 1 = 6x + 7$, então $g(x) = 3x + 3$.
+> A $f$ dobra o que entra e soma 1: $2 \cdot g(x) + 1 = 6x + 7$.
+>
+> Tire 1: $2 \cdot g(x) = 6x + 6$. Divida por 2: **$g(x) = 3x + 3$**.
+>
+> Prova: $2(3x + 3) + 1 = 6x + 7$.

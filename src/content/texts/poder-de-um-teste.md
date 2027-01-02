@@ -50,6 +50,23 @@ $2 \cdot \left(\frac{2{,}8}{0{,}5}\right)^2 = 2 \cdot 31{,}36 \approx 63$
 
 126 pessoas
 
+```conta
+De onde vem a estatística
+EP = \sqrt{\frac{\sigma^2}{n} + \frac{\sigma^2}{n}} = \sigma\sqrt{\frac{2}{n}} | a diferença de duas médias, com $n$ em cada grupo
+\frac{\mu_1 - \mu_2}{EP} = \frac{d\,\sigma}{\sigma\sqrt{2/n}} | com efeito de $d$ desvios
+= d\sqrt{\frac{n}{2}} | o $\sigma$ cancela: é o centro da curva com efeito
+\text{poder} = P\left(Z > 1,96 - d\sqrt{\tfrac{n}{2}}\right) | a chance de passar do limite
+```
+
+```conta
+Isolar o $n$
+1,96 - d\sqrt{\frac{n}{2}} = -0,84 | 80% da normal fica acima de $-0,84$
+d\sqrt{\frac{n}{2}} = 1,96 + 0,84 = 2,8 | passe os termos
+\sqrt{\frac{n}{2}} = \frac{2,8}{d} | divida por $d$
+n = 2\left(\frac{2,8}{d}\right)^2 | eleve ao quadrado e multiplique por 2
+= \frac{15,68}{d^2} \approx \frac{16}{d^2} | $2 \cdot 2,8^2 = 15,68$: a regra de bolso
+```
+
 **Regra de bolso:** $n \approx \frac{16}{d^2}$ por grupo.
 
 | Efeito $d$ | Por grupo |
@@ -74,19 +91,32 @@ $2 \cdot \left(\frac{2{,}8}{0{,}5}\right)^2 = 2 \cdot 31{,}36 \approx 63$
 >
 > Para passar de 10% para 12% de conversão, o ruído é grande e o efeito, minúsculo: são quase **4 mil por grupo**. É o susto de todo primeiro [teste A/B](/conceitos/teste-a-b).
 
+```conta
+A conta da conversão
+0,10 \cdot 0,90 + 0,12 \cdot 0,88 = 0,09 + 0,1056 = 0,1956 | as duas variâncias somadas
+n = \frac{2,8^2 \cdot 0,1956}{(0,12 - 0,10)^2} | a mesma fórmula, com a diferença em pontos
+= \frac{1,5335}{0,0004} \approx 3\,834 | por grupo: o 0,02 ao quadrado é minúsculo
+```
+
 ## Treine
 
 **1.** $\beta = 0{,}3$. O poder?
 
 > [!resposta] Ver a resposta
 >
-> 70%.
+> $$
+> 1 - \beta = 1 - 0{,}3 = 0{,}7 = 70\%
+> $$
 
 **2.** Efeito de $d = 0{,}4$. Quantos por grupo?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{16}{0{,}16} = 100$.
+> $$
+> \frac{16}{0{,}4^2} = \frac{16}{0{,}16} = 100
+> $$
+>
+> Com a fórmula inteira: $2 \cdot \left(\frac{2{,}8}{0{,}4}\right)^2 = 2 \cdot 49 = 98$.
 
 **3.** Um estudo com poder de 15% não achou nada. O que se conclui?
 

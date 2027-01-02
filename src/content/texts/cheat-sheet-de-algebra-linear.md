@@ -108,7 +108,9 @@ Para $A$ quadrada, ou valem **todas**, ou nenhuma:
 
 > [!resposta] Ver a resposta
 >
-> $4 + 25 = 29$ e $100$.
+> Os autovalores de $A^2$ são $2^2 = 4$ e $5^2 = 25$.
+>
+> Traço: $4 + 25 =$ **$29$**. Determinante: $4 \cdot 25 =$ **$100$**.
 
 **3.** 300 medidas, 4 incógnitas. Que caminho?
 

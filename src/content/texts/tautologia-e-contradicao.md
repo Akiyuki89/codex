@@ -57,9 +57,26 @@ $$
 \begin{array}{cc|c|c} P & Q & P \land Q & (P \land Q) \to P \\ \hline \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \\ \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} \\ \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} & \verde{\text{V}} \\ \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} \end{array}
 $$
 
+```conta
+O mesmo, sem tabela
+(P \land Q) \to P \equiv \neg(P \land Q) \lor P | troque a seta pelo “ou”
+\equiv \neg P \lor \neg Q \lor P | De Morgan
+\equiv (P \lor \neg P) \lor \neg Q | junte o $P$ com o $\neg P$
+\equiv V \lor \neg Q | terceiro excluído: um dos dois é sempre V
+\equiv V | “ou” com V dá V: **tautologia**
+```
+
 ## Para que servem
 
 **Tautologias são regras de raciocínio.** Um argumento é válido quando “as premissas juntas implicam a conclusão” é tautologia. Veja [argumentos válidos](/conceitos/argumentos-validos).
+
+Veja a regra “se $P$ leva a $Q$, e $P$ vale, então $Q$ vale”. Chame $(P \to Q) \land P$ de “premissas”:
+
+$$
+\begin{array}{cc|c|c|c} P & Q & P \to Q & \text{premissas} & \text{prem.} \to Q \\ \hline \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \\ \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} \\ \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \erro{\text{F}} & \verde{\text{V}} \\ \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} & \verde{\text{V}} \end{array}
+$$
+
+A última coluna é toda V: pode confiar na regra.
 
 **Equivalências também:** $A \equiv B$ quer dizer que $A \leftrightarrow B$ é tautologia.
 
@@ -68,6 +85,13 @@ $$
 > [!atencao] De uma contradição sai qualquer coisa
 >
 > $(P \land \neg P) \to Q$ é tautologia, para **qualquer** $Q$. Se um sistema de regras se contradiz, ele “prova” que 1 é igual a 2 e que você é o papa. Por isso os matemáticos morrem de medo de contradições.
+
+```conta
+Por que sai qualquer coisa
+P \land \neg P \equiv F | uma contradição é sempre falsa
+(P \land \neg P) \to Q \equiv F \to Q | ponha o F no lugar
+\equiv V | F implica qualquer coisa: vale para **todo** $Q$
+```
 
 > [!sim] Na propaganda
 >
@@ -79,16 +103,22 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> **Tautologia**: V implica V, e F implica F.
+> $V \to V = V$ e $F \to F = V$.
+>
+> V nas duas linhas: **tautologia**.
 
 **2.** $P \land Q$?
 
 > [!resposta] Ver a resposta
 >
-> **Depende**.
+> Com VV dá V; com VF dá F.
+>
+> Tem os dois: **depende** (é contingência).
 
 **3.** $\neg(P \lor \neg P)$?
 
 > [!resposta] Ver a resposta
+>
+> $P \lor \neg P$ é sempre V, e $\neg V = F$.
 >
 > **Contradição**: a negação de uma tautologia.

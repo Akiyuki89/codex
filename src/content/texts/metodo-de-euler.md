@@ -24,7 +24,15 @@ ponto ambar: 0 1
 
 ## De onde vem
 
-A derivada é, quase, $\frac{y_{n+1} - y_n}{h}$. Iguale a $f$ e isole $y_{n+1}$. É a [aproximação linear](/conceitos/aproximacao-linear), repetida.
+```conta
+Isolar o próximo $y$
+y' \approx \frac{y_{n+1} - y_n}{h} | a derivada é quase a inclinação de um trecho curto
+\frac{y_{n+1} - y_n}{h} = f(x_n, y_n) | a equação diz quanto ela vale ali
+y_{n+1} - y_n = h\,f(x_n, y_n) | multiplique por $h$
+y_{n+1} = y_n + h\,f(x_n, y_n) | o novo é o antigo mais passo vezes inclinação
+```
+
+É a [aproximação linear](/conceitos/aproximacao-linear), repetida.
 
 ## Fazer à mão
 
@@ -36,7 +44,17 @@ A derivada é, quase, $\frac{y_{n+1} - y_n}{h}$. Iguale a $f$ e isole $y_{n+1}$.
 | $0,1$ | $1,1$ | $1,2$ | $1,22$ |
 | $0,2$ | $1,22$ | $1,42$ | $1,362$ |
 
-Exato: $2e^{0,3} - 0,3 - 1 \approx 1,400$. O erro é de 0,038.
+```conta
+Linha a linha
+y_1 = 1 + 0,1 \cdot (0 + 1) = 1,1 | em $(0, 1)$ a inclinação é 1
+y_2 = 1,1 + 0,1 \cdot (0,1 + 1,1) = 1,22 | agora em $(0,1;\ 1,1)$: inclinação 1,2
+y_3 = 1,22 + 0,1 \cdot (0,2 + 1,22) = 1,362 | em $(0,2;\ 1,22)$: inclinação 1,42
+y(0,3) \approx 1,362 | três passos de 0,1
+```
+
+Esta equação é [linear](/conceitos/equacoes-lineares-de-primeira-ordem), então dá para conferir com a resposta exata, $y = 2e^x - x - 1$. Prova: $y' = 2e^x - 1$, e $x + y = 2e^x - 1$.
+
+Em 0,3: $2e^{0,3} - 0,3 - 1 \approx 2 \cdot 1,3499 - 1,3 \approx 1,400$. O erro é de $1,400 - 1,362 = 0,038$.
 
 > [!sim] Monte a tabela
 >
@@ -53,6 +71,15 @@ Para $y' = y$, $y(0) = 1$, em $x = 1$, o certo é $e \approx 2,718$:
 | 4 | 2,441 | 0,277 |
 | 8 | 2,566 | 0,152 |
 | 16 | 2,638 | 0,080 |
+
+```conta
+De onde vêm os números da tabela
+y_{n+1} = y_n + h\,y_n = (1 + h)\,y_n | com $y' = y$, cada passo multiplica por $1 + h$
+y_n = (1 + h)^n | $n$ passos a partir de 1
+h = \frac{1}{n} \Rightarrow y_n = \left(1 + \frac{1}{n}\right)^n | para chegar a $x = 1$ em $n$ passos
+n = 2: \; 1,5^2 = 2,25 | erro $2,718 - 2,25 = 0,468$
+n = 4: \; 1,25^4 \approx 2,441 | erro 0,277
+```
 
 Dobrar os passos corta o erro **pela metade**. É um método de **primeira ordem**. Para ganhar três casas decimais, mil vezes mais passos. Caro.
 
@@ -78,7 +105,17 @@ passo: h = 0,22: explode. A equação não tem culpa.
 curva erro: (-1.2)^piso(x/0.22+0.000001)*(1-10*(x-piso(x/0.22+0.000001)*0.22)) 0 1.32
 ```
 
-Para se comportar, é preciso $\lvert 1 - 10h \rvert < 1$, ou $h < 0,2$. Equações com partes muito rápidas são chamadas de **rígidas** e pedem métodos próprios, que usam a inclinação do ponto de **chegada**.
+```conta
+O passo máximo
+y_{n+1} = y_n + h \cdot (-10y_n) = (1 - 10h)\,y_n | cada passo multiplica por $1 - 10h$
+h = 0,05: \; 1 - 0,5 = 0,5 | metade a cada passo: some
+h = 0,18: \; 1 - 1,8 = -0,8 | troca de sinal, mas encolhe
+h = 0,22: \; 1 - 2,2 = -1,2 | troca de sinal e **cresce**
+-1 < 1 - 10h < 1 | para encolher, o fator tem de ficar entre $-1$ e 1
+-2 < -10h < 0 \Rightarrow 0 < h < 0,2 | tire 1 e divida por $-10$: as desigualdades viram
+```
+
+Para se comportar, é preciso $h < 0,2$. Equações com partes muito rápidas são chamadas de **rígidas** e pedem métodos próprios, que usam a inclinação do ponto de **chegada**.
 
 > [!nao] Confiar no resultado sem testar
 >
@@ -104,6 +141,15 @@ disco ambar: 0 0 0.12
 parametrica erro: exp(ln(1+h^2)*t/(2*atan(h)))*cos(t) exp(ln(1+h^2)*t/(2*atan(h)))*sen(t) 0 4*pi
 ```
 
+```conta
+Quanto o raio cresce por passo
+(x, y) \to (x - hy,\; y + hx) | no círculo, a velocidade em $(x, y)$ é $(-y, x)$
+(x - hy)^2 + (y + hx)^2 | o novo raio ao quadrado
+= x^2 + y^2 + h^2y^2 + h^2x^2 | os termos $-2hxy$ e $+2hxy$ se cancelam
+= (1 + h^2)(x^2 + y^2) | o raio é multiplicado por $\sqrt{1 + h^2}$: nunca diminui
+h = 0,12: \; 1,0072^{105} \approx 2,1 | em duas voltas são uns 105 passos: o raio dobra
+```
+
 O conserto, usado em quase todo jogo, é ridículo de simples: atualize **primeiro a velocidade** e use a velocidade **nova** para atualizar a posição. Mesmo número de contas, só a ordem trocada, e a órbita fecha para sempre. Esse “Euler de mãos trocadas” respeita uma propriedade geométrica do movimento, que o Euler comum viola. Às vezes, a precisão importa menos que respeitar a **forma** do problema.
 
 ## Treine
@@ -112,16 +158,26 @@ O conserto, usado em quase todo jogo, é ridículo de simples: atualize **primei
 
 > [!resposta] Ver a resposta
 >
-> $3 + 0,5 \cdot 6 = 6$.
+> A inclinação na partida: $f = 2 \cdot 3 = 6$.
+>
+> $y_1 = 3 + 0,5 \cdot 6 = 3 + 3$ = **6**.
+>
+> O exato seria $3e^{1} \approx 8,15$: o passo é grande demais.
 
 **2.** Se o erro com 100 passos é 0,04, qual será com 400?
 
 > [!resposta] Ver a resposta
 >
-> Cerca de 0,01.
+> Quatro vezes mais passos, passo quatro vezes menor.
+>
+> Em Euler, o erro acompanha o passo: $\frac{0,04}{4}$ = **cerca de 0,01**.
 
 **3.** Euler erra para mais ou para menos em $y' = y$? Por quê?
 
 > [!resposta] Ver a resposta
 >
-> Para menos: a curva é côncava para cima e fica acima da tangente.
+> $y'' = y' = y > 0$: a curva é côncava para cima.
+>
+> Ela fica acima de qualquer tangente, e Euler anda pela tangente.
+>
+> **Para menos**. Confira: um passo de 1 dá 2, e o certo é 2,718.

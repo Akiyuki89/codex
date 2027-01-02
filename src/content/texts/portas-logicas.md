@@ -53,6 +53,21 @@ Na coluna seguinte há três bits: $A$, $B$ e o que veio, $C$. O **somador compl
 - soma $= A \oplus B \oplus C$
 - vai um: quando pelo menos dois são 1
 
+$$
+\begin{array}{ccc|cc} A & B & C & \text{soma} & \text{vai um} \\ \hline 0 & 0 & 0 & 0 & 0 \\ 0 & 0 & 1 & 1 & 0 \\ 0 & 1 & 0 & 1 & 0 \\ 0 & 1 & 1 & 0 & 1 \\ 1 & 0 & 0 & 1 & 0 \\ 1 & 0 & 1 & 0 & 1 \\ 1 & 1 & 0 & 0 & 1 \\ 1 & 1 & 1 & 1 & 1 \end{array}
+$$
+
+**Somar $3 + 1$ em binário: $11 + 01$.**
+
+```conta
+Da direita para a esquerda
+1 + 1:\; \text{soma } 1 \oplus 1 = 0 | coluna da direita: os bits são iguais
+\text{vai um } 1 \cdot 1 = 1 | os dois são 1: sobe um para a próxima coluna
+1 + 0 + \ambar{1}:\; \text{soma } 1 \oplus 0 \oplus 1 = 0 | próxima coluna, com o que veio
+\text{vai um} = 1 | dois dos três são 1
+11 + 01 = 100 | em decimal: $3 + 1 = 4$ ✓
+```
+
 Ponha 64 em fila, cada um passando o seu “vai um” adiante, e você tem a soma de um computador atual.
 
 ## A porta que faz todas
@@ -62,6 +77,15 @@ A **NAND** é o “não” do “e”. Só com ela:
 - NÃO: $\overline{A \cdot A} = \overline{A}$
 - E: NAND seguida de NÃO
 - OU: $\overline{\overline{A} \cdot \overline{B}} = A + B$, por De Morgan
+
+```conta
+As três, com contas
+\overline{A \cdot A} = \overline{A} | NÃO: ligue o mesmo fio nas duas entradas; $A \cdot A = A$
+\overline{\overline{A \cdot B}} = A \cdot B | E: um NÃO depois da NAND desfaz a barra
+\overline{\overline{A} \cdot \overline{B}} = \overline{\overline{A}} + \overline{\overline{B}} | OU: De Morgan troca o produto pela soma
+= A + B | duas barras se cancelam
+A = 1, B = 0:\; \overline{0 \cdot 1} = \overline{0} = 1 | testando o OU em um caso: $1 + 0 = 1$ ✓
+```
 
 Uma fábrica que saiba fazer **uma** peça consegue fazer qualquer circuito.
 
@@ -87,4 +111,8 @@ Uma fábrica que saiba fazer **uma** peça consegue fazer qualquer circuito.
 
 > [!resposta] Ver a resposta
 >
-> Soma 1 e vai 1: $1 + 1 + 1 = 11$ em binário, que é 3.
+> Soma: $1 \oplus 1 \oplus 1 = 0 \oplus 1 = 1$.
+>
+> Vai um: pelo menos dois são 1, então **1**.
+>
+> Em binário, $1 + 1 + 1 = 11$, que é 3.

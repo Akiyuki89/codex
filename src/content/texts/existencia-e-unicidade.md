@@ -29,6 +29,13 @@ texto ambar: 8.4 1 | dois
 
 **Mostrando** (prova construtiva). “Existe um número que é soma de dois cubos de dois jeitos.” Aqui está: $1729 = 1^3 + 12^3 = 9^3 + 10^3$. Fim.
 
+```conta
+Conferindo o 1729
+1^3 + 12^3 = 1 + 1728 = 1729 | $12 \cdot 12 \cdot 12 = 1728$
+9^3 + 10^3 = 729 + 1000 = 1729 | $9 \cdot 9 \cdot 9 = 729$
+1729 = 1729 | o mesmo número, de dois jeitos: **existe**
+```
+
 **Sem mostrar** (não construtiva). “Entre 367 pessoas, duas fazem aniversário no mesmo dia.” Os [pombos](/conceitos/principio-da-casa-dos-pombos) garantem, e ninguém sabe quem são.
 
 ## A mais bonita das não construtivas
@@ -39,6 +46,14 @@ Olhe $\sqrt{2}^{\sqrt{2}}$.
 
 - Se ele é racional, pronto: $a = b = \sqrt{2}$.
 - Se é irracional, use $a = \sqrt{2}^{\sqrt{2}}$ e $b = \sqrt{2}$: $a^b = \sqrt{2}^{\,2} = 2$. Racional!
+
+```conta
+A conta do segundo caso
+a^b = \left(\sqrt{2}^{\sqrt{2}}\right)^{\sqrt{2}} | com $a = \sqrt{2}^{\sqrt{2}}$ e $b = \sqrt{2}$
+= \sqrt{2}^{\,\sqrt{2} \cdot \sqrt{2}} | potência de potência: multiplique os expoentes
+= \sqrt{2}^{\,2} | $\sqrt{2} \cdot \sqrt{2} = 2$
+= 2 | racional
+```
 
 Um dos dois pares serve, e a prova **não diz qual**.
 
@@ -54,9 +69,22 @@ $x = 2$: $6 + 5 = 11$.
 
 ### É única
 
-Se $x$ e $y$ resolvem, $3x + 5 = 3y + 5$. Tire 5 e divida por 3: $x = y$. $\blacksquare$
+```conta
+Suponha duas soluções, $x$ e $y$
+3x + 5 = 11, \quad 3y + 5 = 11 | as duas resolvem
+3x + 5 = 3y + 5 | as duas contas dão 11: são iguais entre si
+3x = 3y | tire 5 dos dois lados
+x = y | divida por 3, que não é zero: eram a **mesma** $\;\blacksquare$
+```
 
-**O zero da soma é único.** Se $0$ e $0'$ fossem dois neutros: $0 = 0 + 0' = 0'$. Uma linha.
+**O zero da soma é único.** Suponha dois neutros, $0$ e $0'$.
+
+```conta
+Dois neutros são o mesmo
+0 = 0 + 0' | $0'$ é neutro: somá-lo não muda o $0$
+0 + 0' = 0' | $0$ é neutro: somá-lo não muda o $0'$
+0 = 0' | os dois são iguais à mesma soma
+```
 
 > [!atencao] Achar um não é provar que é o único
 >
@@ -78,10 +106,24 @@ Se $x$ e $y$ resolvem, $3x + 5 = 3y + 5$. Tire 5 e divida por 3: $x = y$. $\blac
 
 > [!resposta] Ver a resposta
 >
-> Se $b$ e $c$ são opostos de $a$: $b = b + (a + c) = (b + a) + c = c$.
+> Suponha dois opostos de $a$: $a + b = 0$ e $a + c = 0$.
+>
+> $$
+> b = b + 0 = b + (a + c)
+> $$
+>
+> $$
+> = (b + a) + c = 0 + c = c
+> $$
+>
+> Eram o mesmo número.
 
 **3.** “Existe um único número real com $x^2 = 0$.” Verdade?
 
 > [!resposta] Ver a resposta
 >
-> **Sim**: $x = 0$ serve, e, se $x \ne 0$, então $x^2 > 0$.
+> Existe: $0^2 = 0$.
+>
+> Única: se $x \ne 0$, então $x^2 > 0$, e não serve.
+>
+> **Sim**, é verdade.

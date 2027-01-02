@@ -49,6 +49,15 @@ $$
 \exists x\, P(x) \;\equiv\; P(1) \lor P(2) \lor P(3)
 $$
 
+```conta
+Com $P(x)$: “$x^2 \le 4$”
+P(1):\; 1 \le 4 \text{ é V} | $1^2 = 1$
+P(2):\; 4 \le 4 \text{ é V} | $2^2 = 4$
+P(3):\; 9 \le 4 \text{ é F} | $3^2 = 9$
+\forall x\, P(x) = V \land V \land F = F | um só falhou: o “para todo” cai
+\exists x\, P(x) = V \lor V \lor F = V | um só bastava: o “existe” vale
+```
+
 O que você sabe de “e” e “ou” continua valendo, só que com uma fila inteira.
 
 ## Provar e derrubar
@@ -60,6 +69,16 @@ O que você sabe de “e” e “ou” continua valendo, só que com uma fila in
 
 - “Todo número ao quadrado é positivo.” Derrubada por $0^2 = 0$.
 - “Existe um primo par.” Provada pelo 2.
+
+E uma do tipo “todo” que é verdadeira: **“a soma de dois pares é par”**. Testar $2 + 4$ e $6 + 8$ não prova nada. É preciso raciocinar com dois pares **quaisquer**:
+
+```conta
+Provar para todos de uma vez
+a = 2m, \quad b = 2n | dois pares quaisquer: cada um é o dobro de um inteiro
+a + b = 2m + 2n | some
+= 2(m + n) | ponha o 2 em evidência
+a + b \text{ é par} | é o dobro de um inteiro, seja qual for o par escolhido
+```
 
 ## Restringir quem conta
 
@@ -93,16 +112,20 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> **V**
+> Somar zero nunca muda um número, seja ele qual for: **V**.
 
 **2.** $\exists x \in \mathbb{Z}$ com $2x = 7$. V ou F?
 
 > [!resposta] Ver a resposta
 >
-> **F**: 3,5 não é inteiro. Se $x$ fosse real, seria V.
+> $2x = 7$ dá $x = 3,5$, e 3,5 não é inteiro.
+>
+> **F**. Se $x$ fosse real, seria V.
 
 **3.** Escreva com símbolos: “todo aluno tem matrícula”.
 
 > [!resposta] Ver a resposta
 >
-> $\forall x\,(\text{aluno}(x) \to \text{temMatrícula}(x))$
+> “Todo” vai com seta: $\forall x\,(\text{aluno}(x) \to \text{temMatrícula}(x))$.
+>
+> Com “e” no lugar da seta, a frase diria que tudo no mundo é aluno e tem matrícula.

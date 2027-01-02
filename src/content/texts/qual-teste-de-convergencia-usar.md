@@ -73,25 +73,42 @@ Tape as duas últimas colunas e tente.
 | $\sum \frac{n!}{n^n}$ | razão | converge |
 | $\sum \frac{1}{\sqrt{n^2 + 1}}$ | comparação | diverge |
 
+As três primeiras saem de olho: $\frac{n + 1}{2n} \to \frac{1}{2}$, $r = \frac{1}{4}$ e $p = 0,9$. As outras, com a conta:
+
+```conta
+As de razão e raiz
+\frac{2^{n+1}}{(n + 1)!} \cdot \frac{n!}{2^n} = \frac{2}{n + 1} \to 0 | $\frac{2^n}{n!}$: menor que 1, **converge**
+\sqrt[n]{\left(\frac{n}{2n + 1}\right)^n} = \frac{n}{2n + 1} \to \frac{1}{2} | a raiz tira o expoente: **converge**
+\frac{(n + 1)!}{(n + 1)^{n+1}} \cdot \frac{n^n}{n!} = \left(\frac{n}{n + 1}\right)^n | $\frac{n!}{n^n}$: o $n + 1$ e o $n!$ cancelam
+= \frac{1}{\left(1 + \frac{1}{n}\right)^n} \to \frac{1}{e} \approx 0,37 | menor que 1: **converge**
+```
+
+```conta
+As de comparação e módulo
+\frac{n}{n^3 + 1} < \frac{n}{n^3} = \frac{1}{n^2} | presa embaixo de $p = 2$: **converge**
+\frac{\ln n}{n} > \frac{1}{n} \text{ para } n \ge 3 | $\ln n$ já passou de 1: empurrada pela harmônica, **diverge**
+\frac{1}{\sqrt{n^2 + 1}} \div \frac{1}{n} = \frac{n}{\sqrt{n^2 + 1}} \to 1 | mesmo destino da harmônica: **diverge**
+\left\lvert \frac{\cos n}{n^2} \right\rvert \le \frac{1}{n^2} | o cosseno não passa de 1: **converge**, absolutamente
+```
+
+```conta
+As que sobraram
+\frac{1}{\sqrt{n}} \text{ desce até } 0 | com sinais trocados, Leibniz: **converge**
+\int_2^{\infty} \frac{dx}{x(\ln x)^2} = \left[-\frac{1}{\ln x}\right]_2^{\infty} = \frac{1}{\ln 2} | com $u = \ln x$: área finita, **converge**
+```
+
 ## Como pensar em uma delas
 
 **$\sum \frac{(-1)^n n^2}{3^n}$.**
 
-### 1. Vai a zero?
-
-Sim: a exponencial vence
-
-### 2. O que chama atenção?
-
-$3^n$: razão
-
-### 3. Calcule
-
-$\left\lvert \frac{(n + 1)^2}{3n^2} \right\rvert \to \frac{1}{3}$
-
-### 4. Conclua
-
-Converge **absolutamente**. Leibniz nem foi preciso
+```conta
+Do começo ao fim
+\frac{n^2}{3^n} \to 0 | a exponencial vence a potência: não diverge de cara
+\left\lvert \frac{(-1)^n n^2}{3^n} \right\rvert = \frac{n^2}{3^n} | há sinais: ponha o módulo primeiro
+\frac{(n + 1)^2}{3^{n+1}} \cdot \frac{3^n}{n^2} = \frac{1}{3}\left(\frac{n + 1}{n}\right)^2 | $3^n$ chama a razão; $3^{n+1} = 3 \cdot 3^n$
+\to \frac{1}{3} < 1 | $\frac{n + 1}{n}$ vai a 1
+\text{converge absolutamente} | Leibniz nem foi preciso
+```
 
 > [!sim] Módulo primeiro
 >
@@ -113,7 +130,7 @@ Converge **absolutamente**. Leibniz nem foi preciso
 
 > [!atencao] Dois testes podem servir
 >
-> $\sum \frac{1}{n^2 + n}$ sai por comparação, por integral ou por telescópica. As três concordam. Use a mais curta.
+> $\sum \frac{1}{n^2 + n}$ sai por comparação, por integral ou por telescópica. As três concordam: ela é menor que $\frac{1}{n^2}$, a área de 1 a $\infty$ é $\ln 2$, e a soma telescópica fecha em 1. Use a mais curta.
 
 ## Indo mais fundo: não há um teste definitivo
 
@@ -127,22 +144,38 @@ Todas divergem, cada uma mais devagar que a anterior, para sempre. Não há uma 
 
 ## Treine
 
-Só o teste e a conclusão.
+Diga o teste e a conclusão.
 
 **1.** $\sum \frac{n^{10}}{2^n}$
 
 > [!resposta] Ver a resposta
 >
-> Razão, $L = \frac{1}{2}$: converge.
+> Há $2^n$: razão.
+>
+> $$
+> \frac{(n + 1)^{10}}{2^{n+1}} \cdot \frac{2^n}{n^{10}} = \frac{1}{2}\left(\frac{n + 1}{n}\right)^{10} \to \frac{1}{2}
+> $$
+>
+> Menor que 1: **converge**. Nem a décima potência resiste à exponencial.
 
 **2.** $\sum \frac{2n^2}{5n^2 + 1}$
 
 > [!resposta] Ver a resposta
 >
-> Divergência: os termos vão a $\frac{2}{5}$.
+> Divida tudo por $n^2$:
+>
+> $$
+> \frac{2}{5 + \frac{1}{n^2}} \to \frac{2}{5}
+> $$
+>
+> Não é zero: **diverge**, pelo teste da divergência.
 
 **3.** $\sum \frac{(-1)^n}{\ln(n + 1)}$
 
 > [!resposta] Ver a resposta
 >
-> Leibniz: converge, condicionalmente.
+> $\frac{1}{\ln(n + 1)}$ diminui e vai a zero: por Leibniz, **converge**.
+>
+> Com módulo, $\ln(n + 1) < n + 1$, então $\frac{1}{\ln(n + 1)} > \frac{1}{n + 1}$: empurrada pela harmônica, diverge.
+>
+> É **condicional**.

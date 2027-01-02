@@ -59,6 +59,14 @@ escolha 3 dos 7
 
 $\binom{7}{3} = 35$
 
+```conta
+De onde vem a combinação
+\underbrace{\_\ \_\ \_\ \_\ \_\ \_\ \_}_{7 \text{ passos}} | cada caminho preenche 7 casas com 4 D e 3 C
+\text{escolha 3 casas para os C} | os D ocupam as outras: não há mais o que decidir
+\binom{7}{3} = \frac{7 \cdot 6 \cdot 5}{3 \cdot 2 \cdot 1} = \frac{210}{6} = 35 | a ordem da escolha não importa
+\binom{7}{4} = \frac{7 \cdot 6 \cdot 5 \cdot 4}{24} = 35 | escolher as casas dos D dá o mesmo
+```
+
 ## Passando pela padaria
 
 **A padaria fica 2 à direita e 1 acima da casa. Quantos caminhos passam por ela?**
@@ -77,9 +85,30 @@ $3 \cdot 6 = 18$
 
 **E quantos evitam a padaria?** $35 - 18 = 17$.
 
+```conta
+Os dois trechos, abertos
+\binom{2 + 1}{1} = 3 | da casa à padaria: DDC, DCD, CDD
+4 - 2 = 2 \quad\text{e}\quad 3 - 1 = 2 | o que falta à direita e o que falta para cima
+\binom{4}{2} = \frac{4 \cdot 3}{2} = 6 | da padaria ao cliente
+3 \cdot 6 = 18 | cada começo combina com cada fim
+35 - 18 = 17 | o total menos os que passam: os que evitam
+```
+
 ## O triângulo de Pascal escondido
 
 Escreva em cada esquina quantos caminhos chegam nela. Só se chega vindo **da esquerda** ou **de baixo**, então cada número é a soma desses dois. Na borda, tudo é 1. É o [triângulo de Pascal](/conceitos/triangulo-de-pascal) deitado.
+
+Na grade de 4 por 3, linha por linha, de baixo para cima:
+
+```conta
+Somar esquina por esquina
+1 \quad 1 \quad 1 \quad 1 \quad 1 | a borda de baixo: um caminho reto até cada esquina
+1 \quad 2 \quad 3 \quad 4 \quad 5 | cada número é o da esquerda mais o de baixo
+1 \quad 3 \quad 6 \quad 10 \quad 15 | $1 + 2 = 3$, $3 + 3 = 6$, $6 + 4 = 10$, $10 + 5 = 15$
+1 \quad 4 \quad 10 \quad 20 \quad 35 | $1 + 3 = 4$, $4 + 6 = 10$, $10 + 10 = 20$, $20 + 15 = 35$
+```
+
+O canto do cliente mostra 35, o mesmo da fórmula.
 
 Esse jeito de somar esquina por esquina funciona mesmo quando há ruas bloqueadas, onde a fórmula falha: ponha **zero** na esquina bloqueada e continue somando.
 
@@ -97,16 +126,32 @@ Esse jeito de somar esquina por esquina funciona mesmo quando há ruas bloqueada
 
 > [!resposta] Ver a resposta
 >
-> $\binom{7}{2} = 21$.
+> São $5 + 2 = 7$ passos, e 2 deles sobem.
+>
+> $$
+> \binom{7}{2} = \frac{7 \cdot 6}{2} = 21
+> $$
 
 **2.** Quantos caminhos em um tabuleiro de 3 por 3 quadras passam pelo ponto (1, 1)?
 
 > [!resposta] Ver a resposta
 >
-> $\binom{2}{1} \cdot \binom{4}{2} = 12$, de $\binom{6}{3} = 20$.
+> Até (1, 1): 2 passos, 1 deles sobe, $\binom{2}{1} = 2$.
+>
+> De (1, 1) a (3, 3): faltam 2 e 2, $\binom{4}{2} = 6$.
+>
+> $$
+> 2 \cdot 6 = 12
+> $$
+>
+> O total da grade é $\binom{6}{3} = 20$.
 
 **3.** Na mesma grade, quantos evitam o (1, 1)?
 
 > [!resposta] Ver a resposta
 >
-> $20 - 12 = 8$.
+> Total menos os que passam por lá:
+>
+> $$
+> \binom{6}{3} - 12 = 20 - 12 = 8
+> $$

@@ -43,6 +43,28 @@ Duas regras, e só duas:
 
 O preço do mercado é linear. O preço com “leve 3, pague 2” **não é**: três não custam o triplo de um. A área de um quadrado também não: dobrar o lado quadruplica a área.
 
+Vamos testar as duas regras com números. O pão custa 3 reais, e o preço de $x$ pães é $f(x) = 3x$:
+
+```conta
+O preço do pão passa nas duas regras
+f(4) = 3 \cdot 4 = 12 | preço de 4 pães
+f(8) = 3 \cdot 8 = 24 | **dobrou** a entrada, de 4 para 8: a saída foi de 12 para 24
+f(5) = 3 \cdot 5 = 15 | preço de outra compra, de 5 pães
+f(4 + 5) = 3 \cdot 9 = 27 | preço das duas compras **juntas**
+f(4) + f(5) = 12 + 15 = 27 | soma dos dois preços: o mesmo 27
+f(x + y) = 3(x + y) = 3x + 3y | com letras: o 3 se distribui, e por isso funciona sempre
+```
+
+Agora a área do quadrado de lado $x$, que é $g(x) = x^2$:
+
+```conta
+A área do quadrado não passa
+g(4) = 4^2 = 16 | lado 4
+g(8) = 8^2 = 64 | dobrou o lado: se fosse linear, daria $2 \cdot 16 = 32$
+\frac{64}{16} = 4 | a área ficou **quatro** vezes maior, e não duas
+g(2x) = (2x)^2 = 4x^2 | com letras: o 2 também é elevado ao quadrado
+```
+
 > [!nao] Reta não basta
 >
 > $y = 2x + 3$ é uma reta, mas não obedece às regras: com $x = 0$ já sai 3, e o dobro de nada devia ser nada. Em álgebra linear, **zero vai para zero**. Ela se chama *afim*.
@@ -63,7 +85,23 @@ $$
 - **Pelas colunas:** quanto de $(2, 1)$ e quanto de $(1, -1)$ se deve misturar para dar $(5, 1)$?
 - **Pela máquina:** uma transformação levou $(x, y)$ a $(5, 1)$. De onde ele veio?
 
-A resposta é a mesma, $(2, 1)$. Aprender álgebra linear é aprender a **trocar de olhar** conforme o que for mais fácil.
+```conta
+Achar a resposta, somando as equações
+(2x + y) + (x - y) = 5 + 1 | some lado esquerdo com esquerdo e direito com direito
+3x = 6 | o $y$ e o $-y$ se cancelam
+x = 2 | divida os dois lados por 3
+2 - y = 1 | ponha 2 no lugar de $x$ na segunda equação
+y = 1 | o número que tirado de 2 dá 1
+```
+
+```conta
+Conferir pelas colunas
+2\,(2, 1) + 1\,(1, -1) | misture as colunas com as medidas 2 e 1
+= (4, 2) + (1, -1) | multiplique cada coluna pela sua medida
+= (5, 1) | some posição com posição: é o lado direito do sistema
+```
+
+A resposta é a mesma pelos três caminhos, $(2, 1)$. Aprender álgebra linear é aprender a **trocar de olhar** conforme o que for mais fácil.
 
 ## O caminho deste módulo
 
@@ -90,16 +128,26 @@ A resposta é a mesma, $(2, 1)$. Aprender álgebra linear é aprender a **trocar
 
 > [!resposta] Ver a resposta
 >
-> **Não**: com zero quilômetro já se pagam 5. É afim. Só a parte “3 por km” é linear.
+> Teste o dobro. Com 2 km: $5 + 3 \cdot 2 = 11$. Com 4 km: $5 + 3 \cdot 4 = 17$.
+>
+> O dobro de 11 é 22, e não 17. **Não** é linear. Com zero quilômetro já se pagam 5: é afim. Só a parte “3 por km” é linear.
 
 **2.** Converter metros em centímetros é linear?
 
 > [!resposta] Ver a resposta
 >
-> **Sim**: dobrar os metros dobra os centímetros, e zero dá zero.
+> A conta é $f(x) = 100x$.
+>
+> Dobro: $100 \cdot (2x) = 2 \cdot (100x)$. Soma: $100(x + y) = 100x + 100y$.
+>
+> **Sim**: as duas regras valem. Em números, 3 m são 300 cm, e 6 m são 600 cm.
 
 **3.** E elevar ao quadrado?
 
 > [!resposta] Ver a resposta
 >
-> **Não**: $(1 + 2)^2 = 9$, e $1^2 + 2^2 = 5$.
+> Juntar antes: $(1 + 2)^2 = 3^2 = 9$.
+>
+> Somar depois: $1^2 + 2^2 = 1 + 4 = 5$.
+>
+> Como $9 \neq 5$, a regra da soma falha. **Não** é linear.

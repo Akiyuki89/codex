@@ -104,7 +104,7 @@ De um conjunto com $m$ para um com $n$:
 
 > [!resposta] Ver a resposta
 >
-> $2^3 = 8$
+> Cada um dos 3 elementos escolhe entre 2 destinos: $2 \cdot 2 \cdot 2 = 2^3 =$ **$8$**.
 
 **2.** “Divide” nos naturais é equivalência ou ordem?
 
@@ -116,4 +116,6 @@ De um conjunto com $m$ para um com $n$:
 
 > [!resposta] Ver a resposta
 >
-> A diagonal é obrigatória; sobram 6 casas: $2^6 = 64$.
+> São $3 \cdot 3 = 9$ pares possíveis. Os 3 da diagonal são obrigatórios.
+>
+> Sobram 6, e cada um entra ou não: $2^6 =$ **$64$**.

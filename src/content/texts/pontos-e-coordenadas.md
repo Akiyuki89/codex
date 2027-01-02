@@ -76,6 +76,32 @@ ponto verde: 2 3 | (2, 3)
 >
 > O nome do eixo é a coordenada que **não muda**. Espelho no eixo $x$: o $x$ fica, o $y$ troca de sinal.
 
+## Por que o reflexo troca só o sinal
+
+O espelho obedece a duas regras: o ponto fica à **mesma distância** dele, do **outro lado**, em linha reta. Siga a conta para o espelho no eixo $x$:
+
+```conta
+O reflexo de $(x, y)$ no eixo $x$
+(x, 0) | o pé do ponto no espelho: desça reto até o eixo, sem andar de lado
+y - 0 = y | do pé até o ponto, a subida é $y$
+0 - y = -y | do outro lado, ande a mesma medida ao contrário
+(x, -y) | o $x$ ficou, e o $y$ trocou de sinal
+```
+
+E a diagonal $y = x$, por que troca os números de lugar? Confira com $(3, 2)$ e $(2, 3)$:
+
+```conta
+Por que $(2, 3)$ é o reflexo de $(3, 2)$ em $y = x$
+\left(\frac{3+2}{2},\; \frac{2+3}{2}\right) = (2,5;\; 2,5) | o meio entre os dois: $x$ igual a $y$, então está **no espelho**
+(2 - 3,\; 3 - 2) = (-1, 1) | a seta de um ponto ao outro: 1 para a esquerda, 1 para cima
+\frac{1}{-1} = -1 | inclinação da seta: subida dividida pelo passo de lado
+-1 \cdot 1 = -1 | o espelho tem inclinação 1; produto $-1$ quer dizer que fazem **ângulo reto**
+```
+
+O meio está no espelho e a seta o cruza de frente. É exatamente o que um reflexo faz.
+
+Juntando dois espelhos, sai o da origem: $(3, 2)$ vira $(3, -2)$ no eixo $x$ e, no eixo $y$, vira $(-3, -2)$. Trocaram os dois sinais.
+
 ## Mover um ponto
 
 Para empurrar um ponto, **some**. Mover $(3, 2)$ quatro casas para a esquerda e uma para cima dá
@@ -106,6 +132,21 @@ $k - 2 = 0$
 
 $k = 2$
 
+Confira: com $k = 2$, o ponto é $(2 - 2,\; 5) = (0, 5)$. O $x$ é zero, então está no eixo $y$.
+
+Uma pista pode pedir mais de uma coordenada. **O ponto $(a + 1,\; 7)$ é o reflexo de $(4,\; b)$ no eixo $x$. Ache $a$ e $b$.**
+
+```conta
+Duas pistas, duas equações
+(4, b) \to (4, -b) | reflexo no eixo $x$: o $x$ fica, o $y$ troca de sinal
+a + 1 = 4 | os dois pontos são o mesmo, então os $x$ são iguais
+a = 3 | passe o 1 subtraindo
+-b = 7 | os $y$ também são iguais
+b = -7 | troque o sinal dos dois lados
+```
+
+Confira: o ponto $(4, -7)$ refletido dá $(4, 7)$, que é $(3 + 1,\; 7)$.
+
 O desenho deu a pista, e a pista virou uma equação. Esse movimento se repete o módulo inteiro.
 
 ## Treine
@@ -114,16 +155,32 @@ O desenho deu a pista, e a pista virou uma equação. Esse movimento se repete o
 
 > [!resposta] Ver a resposta
 >
-> No **segundo**: $x$ negativo, $y$ positivo.
+> O $x$ é $-4$, negativo: o ponto está à **esquerda**.
+>
+> O $y$ é $7$, positivo: está **em cima**.
+>
+> Esquerda e em cima é o **segundo** quadrante.
 
 **2.** Qual é o reflexo de $(5, -1)$ no eixo $x$?
 
 > [!resposta] Ver a resposta
 >
-> $(5, 1)$. O $x$ fica.
+> Espelho no eixo $x$: o $x$ fica, o $y$ troca de sinal.
+>
+> $$
+> (5, -1) \to (5, -(-1)) = (5, 1)
+> $$
+>
+> O reflexo é **$(5, 1)$**.
 
 **3.** O ponto $(6,\; 2m + 8)$ está no eixo $x$. Quanto vale $m$?
 
 > [!resposta] Ver a resposta
 >
-> No eixo $x$, $y = 0$. Então $2m + 8 = 0$ e $m = -4$.
+> No eixo $x$, o $y$ é zero: $2m + 8 = 0$.
+>
+> Passe o 8: $2m = -8$.
+>
+> Divida por 2: **$m = -4$**.
+>
+> Confira: $2 \cdot (-4) + 8 = 0$.

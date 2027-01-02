@@ -57,6 +57,14 @@ segmento lilas: 1 b 1 a+b
 | zero | fica deitada: função constante |
 | grande | fica íngreme |
 
+```conta
+Por que o $a$ é o que sobe por passo
+f(x + 1) = a(x + 1) + b | ande 1 para a direita
+= ax + a + b | abra o parêntese
+f(x + 1) - f(x) = a | tire $ax + b$: sobra sempre o $a$, em qualquer lugar da reta
+f(5) - f(4) = 21 - 18 = 3 | no táxi, $f(x) = 3x + 6$: o quinto quilômetro custa 3, como o primeiro
+```
+
 ## Achar a reta por dois pontos
 
 **Uma reta passa por $(1, 5)$ e $(4, 11)$. Qual é a fórmula?**
@@ -79,11 +87,30 @@ $y = 2x + 3$
 
 $2 \cdot 4 + 3 = 11$. Certo.
 
+```conta
+As contas dos passos 1 e 2
+a = \frac{11 - 5}{4 - 1} = \frac{6}{3} = 2 | subiu 6 enquanto andou 3
+5 = 2 \cdot 1 + b | ponha $x = 1$ e $y = 5$ em $y = 2x + b$
+b = 5 - 2 = 3 | isole
+```
+
+E de onde sai essa divisão? Do sistema com os dois pontos:
+
+```conta
+A inclinação, deduzida
+y_2 = ax_2 + b \qquad y_1 = ax_1 + b | os dois pontos estão na reta
+y_2 - y_1 = ax_2 - ax_1 | subtraia: o $b$ some
+y_2 - y_1 = a(x_2 - x_1) | $a$ em evidência
+a = \frac{y_2 - y_1}{x_2 - x_1} | divida
+```
+
 Quando você já tem a inclinação e um ponto $(x_0, y_0)$, há um atalho, a **equação ponto-inclinação**:
 
 $$
 y - y_0 = a(x - x_0)
 $$
+
+Ela é a própria inclinação, $\frac{y - y_0}{x - x_0} = a$, com a fração desfeita. Com $a = 2$ e o ponto $(1, 5)$: $y - 5 = 2(x - 1)$, então $y = 2x - 2 + 5 = 2x + 3$. A mesma reta.
 
 > [!atencao] Mesma ordem em cima e embaixo
 >
@@ -97,7 +124,7 @@ $$
 ax + b = 0 \quad\Rightarrow\quad x = -\frac{b}{a}
 $$
 
-Em $y = 2x + 3$, a raiz é $-1,5$.
+Em $y = 2x + 3$: $2x = -3$, e a raiz é $x = -\frac{3}{2} = -1,5$. Confira: $2 \cdot (-1,5) + 3 = 0$.
 
 ## Paralelas e perpendiculares
 
@@ -122,6 +149,17 @@ segmento ambar: -2 0 -2 1 | 1 @ -2.5 0.6
 arco neutro: 0 0 0.7 63.4 153.4
 ```
 
+```conta
+Por que o produto é $-1$
+(1, a) | partindo da origem, a reta de inclinação $a$ anda 1 e sobe $a$
+(-a, 1) | gire 90 graus: a subida vira caminhada para trás, e a caminhada vira subida
+\frac{1}{-a} = -\frac{1}{a} | a inclinação da reta girada
+a \cdot \left(-\frac{1}{a}\right) = -1 | multiplique as duas
+2 \cdot \left(-\frac{1}{2}\right) = -1 | com a reta do exemplo
+```
+
+**Perpendicular a $y = 2x + 3$ passando por $(4, 1)$:** $y - 1 = -\frac{1}{2}(x - 4)$, então $y = -\frac{1}{2}x + 2 + 1 = -\frac{1}{2}x + 3$.
+
 ## Linear ou proporcional
 
 Se $b = 0$, sobra $y = ax$: a [proporção direta](/conceitos/regra-de-tres). Dobrou o $x$, dobrou o $y$. Com $b \neq 0$, isso **falha**: 10 km de táxi custam 36, e 20 km custam 66, e não 72.
@@ -136,9 +174,14 @@ Se $b = 0$, sobra $y = ax$: a [proporção direta](/conceitos/regra-de-tres). Do
 
 As duas retas se cruzam onde os preços empatam:
 
-$$
-2x + 40 = 5x + 10 \quad\Rightarrow\quad x = 10
-$$
+```conta
+Onde empatam
+2x + 40 = 5x + 10 | o preço do A igual ao do B
+40 - 10 = 5x - 2x | números de um lado, $x$ do outro
+30 = 3x \Rightarrow x = 10 | divida por 3
+2 \cdot 10 + 40 = 60 \quad 5 \cdot 10 + 10 = 60 | os dois custam 60
+x = 4: \; 48 \text{ e } 30 \qquad x = 15: \; 70 \text{ e } 85 | A e B, antes e depois do empate
+```
 
 ```figura
 titulo: O melhor plano depende de quanto você usa
@@ -158,16 +201,28 @@ Antes de 10 GB, o B está por baixo e é mais barato. Depois, o A. Quem tem o ma
 
 > [!resposta] Ver a resposta
 >
-> $a = \frac{0 - 4}{2 - 0} = -2$ e $b = 4$. Então $y = -2x + 4$.
+> Inclinação: $a = \frac{0 - 4}{2 - 0} = \frac{-4}{2} = -2$.
+>
+> O ponto $(0, 4)$ já dá a partida: $b = 4$.
+>
+> **$y = -2x + 4$**. Prova no outro ponto: $-2 \cdot 2 + 4 = 0$.
 
 **2.** Uma vela de 20 cm queima 2,5 cm por hora. Escreva a altura em função do tempo. Quando acaba?
 
 > [!resposta] Ver a resposta
 >
-> $h(t) = 20 - 2,5t$. Acaba quando $20 = 2,5t$: em **8 horas**.
+> Começa em 20 e perde 2,5 por hora: $h(t) = 20 - 2,5t$.
+>
+> Acaba quando $h = 0$: $20 = 2,5t$.
+>
+> $t = \frac{20}{2,5}$ = **8 horas**.
 
 **3.** Qual reta passa por $(3, 1)$ e é paralela a $y = 4x - 7$?
 
 > [!resposta] Ver a resposta
 >
-> $y - 1 = 4(x - 3)$, ou seja, $y = 4x - 11$.
+> Paralela: mesma inclinação, $a = 4$.
+>
+> Ponto-inclinação: $y - 1 = 4(x - 3) = 4x - 12$.
+>
+> Some 1: **$y = 4x - 11$**. Prova: $4 \cdot 3 - 11 = 1$.

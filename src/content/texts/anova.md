@@ -62,11 +62,43 @@ $\frac{12}{1} = 12$
 
 limite $5{,}14$: rejeita. Os adubos não são todos iguais
 
+```conta
+Entre os grupos
+(4 - 6)^2 = 4 \qquad (6 - 6)^2 = 0 \qquad (8 - 6)^2 = 4 | cada média até a média geral
+3 \cdot 4 + 3 \cdot 0 + 3 \cdot 4 = 24 | vezes 3, pois cada média representa 3 vasos
+\frac{24}{3 - 1} = 12 | dividida pelos graus: a variância entre
+```
+
+```conta
+Dentro dos grupos
+(3-4)^2 + (4-4)^2 + (5-4)^2 = 2 | grupo A, até a própria média
+(5-6)^2 + (6-6)^2 + (7-6)^2 = 2 | grupo B
+(7-8)^2 + (8-8)^2 + (9-8)^2 = 2 | grupo C
+\frac{2 + 2 + 2}{9 - 3} = \frac{6}{6} = 1 | a variância dentro
+F = \frac{12}{1} = 12 | entre sobre dentro
+```
+
 ## Por que analisar variância para comparar médias
 
 Se os grupos são iguais, as médias deles só diferem por acaso, e a variância “entre” estima o **mesmo** $\sigma^2$ que a “dentro”. O F fica perto de 1. Se há diferença real, só a de cima cresce.
 
 A conta fecha: $SQ_{\text{total}} = SQ_{\text{entre}} + SQ_{\text{dentro}}$. Aqui, $30 = 24 + 6$ ✓
+
+```conta
+Por que as somas fecham
+x - \bar{x} = (x - m) + (m - \bar{x}) | $m$ é a média do grupo: some e tire
+(x - \bar{x})^2 = (x-m)^2 + 2(x-m)(m-\bar{x}) + (m-\bar{x})^2 | abra o quadrado
+\sum(x - m) = 0 \ \text{ em cada grupo} | desvios somam zero: o termo do meio some
+SQ_{\text{total}} = SQ_{\text{dentro}} + SQ_{\text{entre}} | some em todos os dados
+9 + 4 + 1 + 1 + 0 + 1 + 1 + 4 + 9 = 30 | os nove vasos, até o 6: é $6 + 24$
+```
+
+```conta
+Por que “entre” também estima $\sigma^2$
+\text{Var}(m) = \frac{\sigma^2}{3} | se os grupos são iguais, as médias só balançam pelo acaso
+3 \cdot \text{Var}(m) = \sigma^2 | vezes o tamanho do grupo: volta a $\sigma^2$
+F \approx \frac{\sigma^2}{\sigma^2} = 1 | por isso o F fica perto de 1 sem efeito
+```
 
 ## Por que não testar todos os pares
 
@@ -98,6 +130,13 @@ só preocupa com grupos pequenos
 >
 > Adubo **e** luz, ao mesmo tempo? A ANOVA de dois fatores separa o efeito de cada um e ainda mostra a **interação**: talvez o adubo C só funcione com sol.
 
+```conta
+Com só A e B, $F = t^2$
+t = \frac{4 - 6}{\sqrt{\frac{1}{3} + \frac{1}{3}}} \approx \frac{-2}{0,816} \approx -2,45 | o teste t, com variância 1 nos dois
+t^2 = \frac{4}{2/3} = 6 | ao quadrado
+F = \frac{3 \cdot (1 + 1)/1}{(2 + 2)/4} = \frac{6}{1} = 6 | a ANOVA, com média geral 5
+```
+
 > [!sim] Com dois grupos
 >
 > A ANOVA dá $F = t^2$, o mesmo resultado do teste t.
@@ -108,13 +147,19 @@ só preocupa com grupos pequenos
 
 > [!resposta] Ver a resposta
 >
-> $\frac{20}{5} = 4$.
+> Entre: $\frac{60}{3} = 20$. Dentro: $\frac{80}{16} = 5$.
+>
+> $$
+> F = \frac{20}{5} = 4
+> $$
 
 **2.** Quantos grupos e quantos dados havia?
 
 > [!resposta] Ver a resposta
 >
-> 4 grupos e 20 dados.
+> $k - 1 = 3$, logo $k = 4$ grupos.
+>
+> $n - k = 16$, logo $n = 16 + 4 = 20$ dados.
 
 **3.** F deu 0,9. O que significa?
 

@@ -48,7 +48,13 @@ texto verde: 8.2 1.2 | ganha
 - Se você **acertou** de primeira ($\frac{1}{3}$), trocar **perde**.
 - Se você **errou** de primeira ($\frac{2}{3}$), trocar **ganha**, porque o outro bode já saiu.
 
-Pronto. Trocar ganha com $\frac{2}{3}$.
+```conta
+Listar os três casos, com você na porta 1
+\text{carro na 1: trocar } \erro{\text{perde}} | você tinha acertado, e largou o carro
+\text{carro na 2: trocar } \verde{\text{ganha}} | ele foi obrigado a abrir a 3; sobra a 2
+\text{carro na 3: trocar } \verde{\text{ganha}} | ele foi obrigado a abrir a 2; sobra a 3
+P = \frac{1}{3} + \frac{1}{3} = \frac{2}{3} | dois dos três casos iguais ganham
+```
 
 ## Com Bayes
 
@@ -60,9 +66,13 @@ Você escolheu a 1, e ele abriu a 3. Quão provável era ele abrir a 3 em cada c
 | 2 | $1$ (não pode abrir a 2) | $\frac{1}{3} \cdot 1 = \frac{1}{3}$ |
 | 3 | $0$ | $0$ |
 
-$$
-P(\text{carro na } 2) = \frac{1/3}{1/6 + 1/3} = \frac{2}{3}
-$$
+```conta
+Peso da porta 2 sobre o peso total
+\frac{1}{6} + \frac{1}{3} + 0 = \frac{1}{6} + \frac{2}{6} = \frac{3}{6} | a chance de ele abrir a 3, somando os casos
+P(\text{carro na } 2) = \frac{1/3}{3/6} | o peso da porta 2 dividido pelo total
+= \frac{1}{3} \cdot \frac{6}{3} = \frac{6}{9} = \frac{2}{3} | dividir é multiplicar pela inversa
+P(\text{carro na } 1) = \frac{1/6}{3/6} = \frac{1}{3} | a sua porta continua com um terço
+```
 
 > [!atencao] “Sobraram duas, então é 50%”
 >
@@ -70,7 +80,16 @@ $$
 
 ## E se ele não soubesse?
 
-Se o apresentador abrisse uma porta **ao acaso** e, por sorte, saísse um bode, a chance seria mesmo de 50%. Peso do carro na 1: $\frac{1}{3} \cdot \frac{1}{2}$. Na 2: $\frac{1}{3} \cdot \frac{1}{2}$. Iguais. A mesma cena, com outra **regra por trás**, dá outra resposta.
+Se o apresentador abrisse uma porta **ao acaso** e, por sorte, saísse um bode, a chance seria mesmo de 50%.
+
+```conta
+O apresentador distraído
+\text{carro na 1: } \frac{1}{3} \cdot \frac{1}{2} = \frac{1}{6} | abriu a 3 por sorteio, e saiu bode
+\text{carro na 2: } \frac{1}{3} \cdot \frac{1}{2} = \frac{1}{6} | também por sorteio: ele podia ter aberto a 2
+P(\text{carro na } 2) = \frac{1/6}{1/6 + 1/6} = \frac{1}{2} | pesos iguais: meio a meio
+```
+
+A mesma cena, com outra **regra por trás**, dá outra resposta.
 
 > [!sim] Se você não acredita, está em boa companhia
 >
@@ -82,16 +101,32 @@ Se o apresentador abrisse uma porta **ao acaso** e, por sorte, saísse um bode, 
 
 > [!resposta] Ver a resposta
 >
-> $\frac{3}{4} \cdot \frac{1}{2} = 37{,}5\%$, contra 25% de ficar.
+> Trocar só pode ganhar se você errou de primeira: $\frac{3}{4}$.
+>
+> Nesse caso, o carro está em uma das 2 portas fechadas que sobraram, e você escolhe uma: $\frac{1}{2}$.
+>
+> $$
+> \frac{3}{4} \cdot \frac{1}{2} = \frac{3}{8} = 37{,}5\%
+> $$
+>
+> Ficar dá 25%. Trocar ainda é melhor.
 
 **2.** Com 100 portas e 98 abertas, qual a chance ao trocar?
 
 > [!resposta] Ver a resposta
 >
-> 99%.
+> Você acerta de primeira em 1 de cada 100. Nas outras, a porta que sobrou tem o carro.
+>
+> $$
+> 1 - \frac{1}{100} = \frac{99}{100} = 99\%
+> $$
 
 **3.** Quem joga duas vezes e sempre troca ganha as duas com que chance?
 
 > [!resposta] Ver a resposta
 >
-> $\left(\frac{2}{3}\right)^2 = \frac{4}{9}$.
+> Uma partida não influi na outra: multiplique.
+>
+> $$
+> \frac{2}{3} \cdot \frac{2}{3} = \frac{4}{9} \approx 44,4\%
+> $$

@@ -36,6 +36,14 @@ o 5º de 9: $2{,}4$
 
 $\frac{46{,}8}{9} = 5{,}2$
 
+```conta
+Abrir a média
+3 \cdot 1,8 = 5,4 | os três menores salários
+5,4 + 2 + 2,4 + 3 + 4 = 16,8 | até o sétimo
+16,8 + 10 + 20 = 46,8 | os dois maiores são mais da metade da folha
+\frac{46,8}{9} = 5,2 | só 2 das 9 pessoas ganham mais que isso
+```
+
 ## Escolher
 
 | Pergunta | Use |
@@ -48,6 +56,14 @@ $\frac{46{,}8}{9} = 5{,}2$
 | qual o preço típico de uma casa? | mediana |
 
 A pergunta-chave: **o total importa?** Se sim, média, mesmo com dados tortos. Uma seguradora que cobrasse pela mediana dos sinistros (zero, na maioria dos anos) quebraria.
+
+```conta
+A seguradora, com 100 clientes
+95 \cdot 0 + 5 \cdot 20\,000 = 100\,000 | em um ano, 5 batem o carro, R\$ 20 mil cada
+\text{mediana} = 0 | mais da metade não teve nada
+\frac{100\,000}{100} = 1\,000 | a média por cliente
+100 \cdot 1\,000 = 100\,000 | cobrando a média, a conta fecha; cobrando a mediana, entra zero
+```
 
 ## Ler a diferença
 
@@ -65,6 +81,13 @@ A regra falha em alguns casos, então confirme no [histograma](/conceitos/histog
 >
 > Tire os 10% maiores e os 10% menores e faça a média do resto. Resiste a extremos e ainda usa quase todos os dados. É o que se faz nas notas de ginástica e saltos: a mais alta e a mais baixa saem.
 
+```conta
+A média aparada, com 5 notas
+6,0 \quad 8,5 \quad 9,0 \quad 9,0 \quad 9,5 | as notas dos juízes, em ordem
+\frac{6 + 8,5 + 9 + 9 + 9,5}{5} = \frac{42}{5} = 8,4 | a média comum: um juiz sozinho puxou para baixo
+\frac{8,5 + 9 + 9}{3} = \frac{26,5}{3} \approx 8,83 | sem a maior e a menor
+```
+
 > [!nao] O centro é metade da história
 >
 > Duas cidades com média de 25 °C: em uma, varia de 23 a 27. Na outra, de 5 a 45. Sem o [espalhamento](/conceitos/desvio-padrao), o centro não diz que roupa levar.
@@ -75,13 +98,17 @@ A regra falha em alguns casos, então confirme no [histograma](/conceitos/histog
 
 > [!resposta] Ver a resposta
 >
-> Para a direita.
+> $80 - 60 = 20$: a média está acima da mediana.
+>
+> Poucos valores muito altos a puxaram. A cauda vai **para a direita**.
 
 **2.** Quero estimar a conta de luz do ano. Média ou mediana dos meses?
 
 > [!resposta] Ver a resposta
 >
-> Média: vezes 12 dá o total.
+> **Média**: vezes 12 dá o total.
+>
+> Com média de R\$ 180, o ano custa $12 \cdot 180 = 2\,160$. Com a mediana, os meses de ar-condicionado sumiriam da conta.
 
 **3.** Tempo de carregamento “típico” de um site?
 

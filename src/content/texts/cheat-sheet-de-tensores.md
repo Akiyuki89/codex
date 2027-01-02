@@ -81,16 +81,22 @@ $(A \otimes B)(C \otimes D) = AC \otimes BD$. Autovalores: todos os produtos. $\
 
 > [!resposta] Ver a resposta
 >
-> $3 \times 2$, posto 1.
+> Três números na lateral e dois no topo: **$3 \times 2$**.
+>
+> As linhas são $(1, 1)$, $(2, 2)$ e $(3, 3)$, todas múltiplas: **posto 1**.
 
 **2.** Derivada de $\lVert \vec{x} \rVert^2 + \vec{a} \cdot \vec{x}$.
 
 > [!resposta] Ver a resposta
 >
-> $2\vec{x} + \vec{a}$.
+> Derive cada parcela: $\lVert\vec{x}\rVert^2 \to 2\vec{x}$ e $\vec{a} \cdot \vec{x} \to \vec{a}$.
+>
+> Soma: **$2\vec{x} + \vec{a}$**.
 
 **3.** $A_{ij}x_jy_i$ em notação de matrizes.
 
 > [!resposta] Ver a resposta
 >
-> $\vec{y}^{\,T}A\vec{x}$.
+> $A_{ij}x_j$ é a casa $i$ de $A\vec{x}$. Com $y_i$ repetindo o $i$, é o produto escalar com $\vec{y}$.
+>
+> Resultado: **$\vec{y}^{\,T}A\vec{x}$**.

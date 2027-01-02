@@ -59,6 +59,26 @@ Siga uma volta:
 
 A volta fechou. De qualquer frase se chega a qualquer outra.
 
+Veja as frases em duas matrizes, uma sã e uma doente:
+
+```conta
+A sã: $A = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$
+\det A = 2 - 1 = 1 | frase 2: não é zero
+A^{-1} = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix} | frase 1: troque a diagonal, vire os sinais, divida por 1
+\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix} \to \begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix} \to \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} | frase 3: $L_1 - L_2$, depois $L_2 - L_1$
+\text{2 pivôs} | frase 4: um em cada coluna
+A\vec{x} = \vec{0} \;\Rightarrow\; \vec{x} = A^{-1}\vec{0} = \vec{0} | frase 6: só a nula
+```
+
+```conta
+A doente: $B = \begin{pmatrix} 1 & 2 \\ 2 & 4 \end{pmatrix}$
+\det B = 4 - 4 = 0 | a frase 2 falhou
+\begin{pmatrix} 1 & 2 \\ 2 & 4 \end{pmatrix} \to \begin{pmatrix} 1 & 2 \\ 0 & 0 \end{pmatrix} | $L_2 - 2L_1$: falhou a 3, e só há 1 pivô
+2\begin{pmatrix} 1 \\ 2 \end{pmatrix} - 1\begin{pmatrix} 2 \\ 4 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \end{pmatrix} | falhou a 7: uma coluna é o dobro da outra
+B\begin{pmatrix} 2 \\ -1 \end{pmatrix} = \begin{pmatrix} 2-2 \\ 4-4 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \end{pmatrix} | falhou a 6: $(2, -1)$ também vai para zero
+x + 2y = 1 \quad 2x + 4y = 3 | falhou a 5: o dobro da primeira daria 2, e não 3
+```
+
 ## Usar
 
 **$A$ é $3 \times 3$ e a terceira coluna é a soma das duas primeiras. O sistema $A\vec{x} = \vec{0}$ tem solução não nula?**
@@ -75,7 +95,19 @@ Inclusive a de número 6
 
 **Sim**, há outras
 
-E dá para apontar uma: $(1, 1, -1)$. Coluna 1, mais coluna 2, menos coluna 3: zero.
+---
+
+E dá para apontar uma:
+
+```conta
+A solução não nula
+\vec{c}_3 = \vec{c}_1 + \vec{c}_2 | o que o problema contou sobre as colunas
+\vec{c}_1 + \vec{c}_2 - \vec{c}_3 = \vec{0} | passe $\vec{c}_3$ para o outro lado
+1\,\vec{c}_1 + 1\,\vec{c}_2 - 1\,\vec{c}_3 = A\begin{pmatrix} 1 \\ 1 \\ -1 \end{pmatrix} | matriz vezes vetor é a mistura das colunas
+A\,(1, 1, -1) = \vec{0} | os números da mistura são a solução
+```
+
+Com números: nas colunas $(1, 0, 2)$, $(3, 1, 1)$ e $(4, 1, 3)$, a terceira é a soma. E $1 + 3 - 4 = 0$, $0 + 1 - 1 = 0$, $2 + 1 - 3 = 0$.
 
 > [!sim] Escolha a mais barata
 >
@@ -93,22 +125,38 @@ Trocando cada frase pela negação, tem-se a lista da matriz **singular**: $\det
 
 No papel, o determinante é zero ou não é. No computador, há matrizes que **quase** são singulares: as colunas são quase paralelas. Um errinho em $\vec{b}$ vira um erro enorme em $\vec{x}$. O nome dessa doença em grau leve é [mau condicionamento](/conceitos/numero-de-condicao).
 
+```conta
+Um errinho que vira um errão
+x + y = 2 \quad x + 1,01y = 2 | duas retas quase paralelas
+0,01y = 0 \;\Rightarrow\; y = 0, \; x = 2 | subtraia a primeira da segunda
+x + y = 2 \quad x + 1,01y = 2,01 | agora mude só o último número, de 2 para 2,01
+0,01y = 0,01 \;\Rightarrow\; y = 1, \; x = 1 | a resposta pulou de $(2, 0)$ para $(1, 1)$
+```
+
 ## Treine
 
 **1.** $A\vec{x} = (1, 2, 3)$ tem infinitas soluções, com $A$ quadrada. Quanto é $\det A$?
 
 > [!resposta] Ver a resposta
 >
-> $0$.
+> Com $\det A \neq 0$, a frase 5 garantiria **uma** solução para todo lado direito.
+>
+> Como há infinitas, a frase 5 falhou, e a 2 falha junto: $\det A =$ **0**.
 
 **2.** $\det A = 0,001$. Tem inversa?
 
 > [!resposta] Ver a resposta
 >
-> **Sim**: não é zero.
+> **Sim**: $0,001$ é pequeno, mas não é zero.
+>
+> A inversa tem determinante $\frac{1}{0,001} = 1.000$: ela aumenta muito as áreas.
 
 **3.** $A$ e $B$ quadradas e $AB$ inversível. $A$ é inversível?
 
 > [!resposta] Ver a resposta
 >
-> **Sim**: $\det A \cdot \det B \neq 0$ obriga os dois a não serem zero.
+> Como $AB$ tem inversa, $\det(AB) \neq 0$.
+>
+> Pelo teorema de Binet, $\det A \cdot \det B \neq 0$.
+>
+> Se $\det A$ fosse 0, o produto seria 0. Logo $\det A \neq 0$: **sim**, $A$ é inversível.

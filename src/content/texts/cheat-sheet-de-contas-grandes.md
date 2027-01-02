@@ -76,7 +76,9 @@ O **direto** só dá resposta no fim, e exata. O **iterativo** melhora aos pouco
 
 > [!resposta] Ver a resposta
 >
-> Uns $6$.
+> $\log_{10} 10^{10} = 10$ algarismos perdidos.
+>
+> $16 - 10 =$ **$6$**, mais ou menos.
 
 **2.** Um milhão de equações com 5 números cada, simétrica positiva. Método?
 
@@ -88,4 +90,6 @@ O **direto** só dá resposta no fim, e exata. O **iterativo** melhora aos pouco
 
 > [!resposta] Ver a resposta
 >
-> $0,7 < 1$: **sim**.
+> Somas das linhas: $0,2 + 0,5 = 0,7$ e $0,1 + 0,6 = 0,7$.
+>
+> A norma é $0,7 < 1$: **sim**, as potências somem.

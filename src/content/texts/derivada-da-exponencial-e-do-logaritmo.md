@@ -35,11 +35,23 @@ Com $a = e$, $\ln e = 1$, e as de baixo viram as de cima. É por isso que o Cál
 
 ## Por que eˣ é a própria derivada
 
-$$
-\frac{e^{x + h} - e^x}{h} = e^x \cdot \frac{e^h - 1}{h} \;\to\; e^x \cdot 1
-$$
+```conta
+Pela definição
+\frac{e^{x + h} - e^x}{h} = \frac{e^x \cdot e^h - e^x}{h} | potência de soma vira produto
+= e^x \cdot \frac{e^h - 1}{h} | $e^x$ não tem $h$: evidência
+\to e^x \cdot 1 = e^x | o limite fundamental da exponencial vale 1
+\frac{e^{0,001} - 1}{0,001} = 1,0005 | um teste com $h = 0,001$
+```
 
-O último pedaço é um dos [limites fundamentais](/conceitos/limites-fundamentais). Para outra base, ele vai para $\ln a$, e daí sai $a^x \ln a$.
+O último pedaço é um dos [limites fundamentais](/conceitos/limites-fundamentais). Para outra base, escreva-a com $e$ e use a cadeia:
+
+```conta
+A derivada de $a^x$
+a^x = e^{x\ln a} | porque $a = e^{\ln a}$
+(e^{x\ln a})' = e^{x\ln a} \cdot \ln a | o de dentro é $x$ vezes um número, $\ln a$
+= a^x\ln a | volte para a base $a$
+(2^x)' \text{ em } x = 3: \; 8 \cdot 0,693 \approx 5,55 | usando com $a = 2$
+```
 
 | Base | Derivada em 0 |
 | --- | --- |
@@ -61,6 +73,14 @@ $$
 - $(e^{-3x})' = -3e^{-3x}$
 - $(\ln(x^2 + 1))' = \frac{2x}{x^2 + 1}$
 - $(2^x)' = 2^x \ln 2$
+
+```conta
+Derivar $\ln(x^2 + 1)$
+u = x^2 + 1 \qquad u' = 2x | o de dentro e a derivada dele
+\frac{1}{u} \cdot u' = \frac{1}{x^2 + 1} \cdot 2x | por fora, $\frac{1}{\ldots}$; depois multiplique
+= \frac{2x}{x^2 + 1} | a derivada do de dentro, sobre o de dentro
+x = 2: \; \frac{4}{5} = 0,8 | usando em $x = 2$
+```
 
 > [!sim] Abra o logaritmo antes
 >
@@ -94,11 +114,16 @@ $\frac{1}{x}$ é sempre positivo: o logaritmo **sempre sobe**. E vai para zero: 
 
 ## Por que ln x tem derivada 1/x
 
-Se $y = \ln x$, então $e^y = x$. Derive os dois lados. À esquerda, a cadeia:
+```conta
+Desfazer o logaritmo e derivar
+y = \ln x \Rightarrow e^y = x | logaritmo é a pergunta “$e$ elevado a quanto dá $x$?”
+e^y \cdot y' = 1 | derive os dois lados; à esquerda, cadeia, porque $y$ depende de $x$
+y' = \frac{1}{e^y} | isole
+y' = \frac{1}{x} | $e^y$ é o próprio $x$
+\frac{\ln 2,001 - \ln 2}{0,001} \approx 0,4999 | um teste em $x = 2$: a fórmula dá $0,5$
+```
 
-$$
-e^y \cdot y' = 1 \quad\Rightarrow\quad y' = \frac{1}{e^y} = \frac{1}{x}
-$$
+Em outra base, $\log_a x = \frac{\ln x}{\ln a}$. O $\ln a$ é um número e fica embaixo: $(\log_a x)' = \frac{1}{x\ln a}$.
 
 É a primeira amostra da [derivada da inversa](/conceitos/derivada-da-funcao-inversa).
 
@@ -127,16 +152,26 @@ E por que só ela? Suponha que $y' = ky$. Olhe para $\frac{y}{e^{kx}}$ e derive 
 
 > [!resposta] Ver a resposta
 >
-> $e^x + x e^x = (x + 1)e^x$.
+> Produto: $f = x$, $f' = 1$; $g = e^x$, $g' = e^x$.
+>
+> $$
+> 1 \cdot e^x + x \cdot e^x = (x + 1)e^x
+> $$
 
 **2.** Derive $\ln(5x)$. Por que o 5 sumiu?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{5}{5x} = \frac{1}{x}$. Porque $\ln(5x) = \ln 5 + \ln x$, e $\ln 5$ é constante.
+> Cadeia: $u = 5x$, $u' = 5$. Então $\frac{u'}{u} = \frac{5}{5x} = \frac{1}{x}$.
+>
+> O 5 sumiu porque $\ln(5x) = \ln 5 + \ln x$, e $\ln 5$ é constante: derivada zero.
 
 **3.** Em que ponto a tangente a $y = e^x$ passa pela origem?
 
 > [!resposta] Ver a resposta
 >
-> $y = e^a(1 + x - a)$. Em $x = 0$, dá $e^a(1 - a) = 0$, então $a = 1$: o ponto $(1, e)$.
+> Em $x = a$, altura e inclinação são $e^a$. A tangente: $y - e^a = e^a(x - a)$.
+>
+> Ela passa por $(0, 0)$: $-e^a = e^a(-a)$. Divida por $-e^a$: $a = 1$.
+>
+> O ponto é **$(1, e)$**, e a tangente é $y = ex$.

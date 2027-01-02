@@ -21,6 +21,22 @@ curva verde: 9604/x^2 0.97 10.5
 ponto ambar: e 9604/e^2
 ```
 
+## Isolar o n
+
+```conta
+Para a média
+E = z \cdot \frac{\sigma}{\sqrt{n}} | a margem é o crítico vezes o erro padrão
+\sqrt{n} = \frac{z\sigma}{E} | troque $\sqrt{n}$ e $E$ de lugar
+n = \left(\frac{z\sigma}{E}\right)^2 | eleve ao quadrado
+```
+
+```conta
+Para a proporção
+\sigma = \sqrt{p(1 - p)} | o desvio de um “sim ou não”
+n = \frac{z^2\,p(1-p)}{E^2} | ponha na fórmula da média: o quadrado tira a raiz
+\frac{1,96^2 \cdot 0,25}{E^2} = \frac{0,96}{E^2} \approx \frac{1}{E^2} | com $p = 0,5$: o atalho
+```
+
 ## Passo a passo: proporção
 
 **Quantos entrevistar para uma margem de 3 pontos, com 95%?**
@@ -71,6 +87,15 @@ $$
 n' = \frac{n}{1 + \frac{n-1}{N}} = \frac{385}{1 + \frac{384}{500}} \approx 218
 $$
 
+```conta
+De onde vem a correção
+E^2 = \frac{z^2p(1-p)}{n'} \cdot \frac{N - n'}{N - 1} | sem repor, a variância leva um fator a mais
+\frac{n}{n'} \cdot \frac{N - n'}{N - 1} = 1 | divida por $E^2$: $\frac{z^2p(1-p)}{E^2}$ é o $n$ de antes
+n'(N - 1) = n(N - n') | multiplique em cruz
+n' = \frac{nN}{N + n - 1} = \frac{n}{1 + \frac{n-1}{N}} | junte os $n'$ e divida por $N$
+\frac{385}{1 + 0,768} \approx 217,8 \to 218 | para cima
+```
+
 Só faz diferença quando a amostra passa de uns 5% da população.
 
 > [!atencao] Conte quem não responde
@@ -91,16 +116,30 @@ Só faz diferença quando a amostra passa de uns 5% da população.
 
 > [!resposta] Ver a resposta
 >
-> $9{,}8^2 = 96{,}04$: 97.
+> $$
+> \left(\frac{1{,}96 \cdot 20}{4}\right)^2 = 9{,}8^2 = 96{,}04
+> $$
+>
+> Para cima: **97**.
 
 **2.** Você sabe que $p$ é perto de 10%. Margem de 3 pontos?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{3{,}8416 \cdot 0{,}09}{0{,}0009} \approx 385$.
+> $p(1-p) = 0{,}1 \cdot 0{,}9 = 0{,}09$.
+>
+> $$
+> \frac{1{,}96^2 \cdot 0{,}09}{0{,}03^2} = \frac{0{,}3457}{0{,}0009} \approx 384{,}2
+> $$
+>
+> **385**, contra 1068 sem o palpite.
 
 **3.** Uma pesquisa de 600 pessoas tem margem 4. Para margem 2?
 
 > [!resposta] Ver a resposta
 >
-> 2400.
+> Metade da margem pede $2^2 = 4$ vezes mais gente.
+>
+> $$
+> 4 \cdot 600 = 2\,400
+> $$

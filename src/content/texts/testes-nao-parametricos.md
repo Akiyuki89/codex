@@ -55,6 +55,16 @@ há $\binom{6}{3} = 20$ jeitos de escolher os verdes
 
 $\frac{2}{20} = 10\%$
 
+```conta
+Os 20 embaralhamentos
+3, 5, 6, 8, 9, 12 | todos os valores, sem as etiquetas
+\binom{6}{3} = \frac{6 \cdot 5 \cdot 4}{3 \cdot 2 \cdot 1} = 20 | quais três recebem a etiqueta verde
+\{3, 5, 6\}:\quad \frac{29 - 14}{3} = 5 | o real: os três menores juntos
+\{8, 9, 12\}:\quad \frac{14 - 29}{3} = -5 | o espelho dele
+\{3, 5, 8\}:\quad \frac{27 - 16}{3} \approx 3,7 | o mais extremo depois desses: já não chega a 5
+\frac{2}{20} = 0,10 | o valor-p
+```
+
 Com três dados em cada grupo, 10% é o **menor** valor-p possível: não há como provar nada com 3 contra 3. Com muitos dados, sorteiam-se uns 10 mil embaralhamentos em vez de todos.
 
 ## Mann-Whitney: contar vitórias
@@ -64,6 +74,22 @@ Compare **cada** verde com **cada** lilás. Quem é maior?
 **Verdes 3, 5, 9 e lilases 6, 8, 12.** São $3 \cdot 3 = 9$ duelos. Os lilases ganham do 3 (três vezes), do 5 (três) e do 9 (uma): $U = 7$ de 9.
 
 $\frac{7}{9} \approx 78\%$ é a chance de um lilás sorteado ganhar de um verde sorteado. O esperado, sem diferença, é 50%.
+
+```conta
+Duelo por duelo
+6 > 3, \quad 6 > 5, \quad 6 < 9 | o lilás 6 ganha duas
+8 > 3, \quad 8 > 5, \quad 8 < 9 | o 8 ganha duas
+12 > 3, \quad 12 > 5, \quad 12 > 9 | o 12 ganha três
+U = 2 + 2 + 3 = 7 | vitórias dos lilases
+```
+
+```conta
+O mesmo pelos postos
+3, 5, 6, 8, 9, 12 \to 1, 2, 3, 4, 5, 6 | a fila de todos
+3 + 4 + 6 = 13 | os postos dos lilases 6, 8 e 12
+1 + 2 + 3 = 6 | a menor soma possível para três postos
+U = 13 - 6 = 7 | o que passa do mínimo são as vitórias sobre os verdes
+```
 
 ## Que teste no lugar de qual
 
@@ -75,6 +101,13 @@ $\frac{7}{9} \approx 78\%$ é a chance de um lilás sorteado ganhar de um verde 
 | [Pearson](/conceitos/correlacao-de-pearson) | [Spearman](/conceitos/correlacao-de-spearman) |
 
 **Teste dos sinais:** de 10 pessoas, 9 melhoraram. Se nada mudasse, seria moeda: $p = \frac{2 \cdot 11}{1024} \approx 2{,}1\%$. Só isso.
+
+```conta
+O teste dos sinais, aberto
+\binom{10}{9} + \binom{10}{10} = 10 + 1 = 11 | 9 ou 10 melhoras, em moedas honestas
+2 \cdot 11 = 22 | conte também o lado oposto: 9 ou 10 pioras
+\frac{22}{2^{10}} = \frac{22}{1\,024} \approx 0,021 | 2,1%
+```
 
 ## Quanto se perde?
 
@@ -98,13 +131,21 @@ Quase nada: com dados perfeitamente normais, Mann-Whitney precisa de uns 5% a ma
 
 > [!resposta] Ver a resposta
 >
-> $\frac{2}{256} \approx 0{,}8\%$.
+> Só 1 sequência tem 8 melhoras, e 1 tem 8 pioras, em $2^8 = 256$.
+>
+> $$
+> \frac{2}{256} \approx 0{,}8\%
+> $$
 
 **2.** Grupos de 4 e 4. Quantas colorações?
 
 > [!resposta] Ver a resposta
 >
-> $\binom{8}{4} = 70$, e o menor p dos dois lados é $\frac{2}{70} \approx 2{,}9\%$.
+> $$
+> \binom{8}{4} = \frac{8 \cdot 7 \cdot 6 \cdot 5}{24} = 70
+> $$
+>
+> O menor p dos dois lados é $\frac{2}{70} \approx 2{,}9\%$.
 
 **3.** O maior dado passa de 50 para 5000. O que muda em Mann-Whitney?
 

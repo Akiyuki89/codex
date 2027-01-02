@@ -45,11 +45,17 @@ E se der $\frac{\text{número}}{0}$, com o de cima diferente de zero? Não há o
 
 ## Ferramenta 1: fatorar
 
-**$\lim_{x \to 2} \frac{x^2 - x - 2}{x - 2}$.** Substituir dá $\frac{0}{0}$. Se zera em 2, então $(x - 2)$ é fator:
+**$\lim_{x \to 2} \frac{x^2 - x - 2}{x - 2}$.** Substituir dá $\frac{0}{0}$.
 
-$$
-\frac{x^2 - x - 2}{x - 2} = \frac{\cancel{(x - 2)}(x + 1)}{\cancel{x - 2}} = x + 1 \;\to\; 3
-$$
+```conta
+Fatorar, cortar, substituir
+2^2 - 2 - 2 = 0 \qquad 2 - 2 = 0 | deu $\frac{0}{0}$: se zera em 2, $(x - 2)$ é fator
+x^2 - x - 2 = (x - 2)(x + 1) | dois números com produto $-2$ e soma $-1$: são $-2$ e 1
+\frac{\cancel{(x - 2)}(x + 1)}{\cancel{x - 2}} = x + 1 | $x$ não é 2, então $x - 2$ não é zero: corte
+\lim_{x \to 2} (x + 1) = 3 | agora substitua
+```
+
+Teste em $x = 2,01$: $\frac{4,0401 - 2,01 - 2}{0,01} = \frac{0,0301}{0,01} = 3,01$.
 
 > [!sim] O número avisa qual é o fator
 >
@@ -57,21 +63,28 @@ $$
 
 **Um de grau 3:** $\lim_{x \to 1} \frac{x^3 - 1}{x^2 - 1}$.
 
-$$
-\frac{(x - 1)(x^2 + x + 1)}{(x - 1)(x + 1)} = \frac{x^2 + x + 1}{x + 1} \;\to\; \frac{3}{2}
-$$
+```conta
+Dois polinômios que zeram em 1
+x^3 - 1 = (x - 1)(x^2 + x + 1) | diferença de cubos; abra e confira: os termos do meio cancelam
+x^2 - 1 = (x - 1)(x + 1) | diferença de quadrados
+\frac{\cancel{(x - 1)}(x^2 + x + 1)}{\cancel{(x - 1)}(x + 1)} = \frac{x^2 + x + 1}{x + 1} | corte o fator comum
+\to \frac{1 + 1 + 1}{1 + 1} = \frac{3}{2} | substitua $x$ por 1
+```
 
 ## Ferramenta 2: conjugado
 
 O **conjugado** de $\sqrt{a} - b$ é $\sqrt{a} + b$. Multiplicando os dois, a raiz some, porque $(m - n)(m + n) = m^2 - n^2$.
 
-**$\lim_{x \to 5} \frac{\sqrt{x + 4} - 3}{x - 5}$.** Multiplique em cima e embaixo por $\sqrt{x + 4} + 3$:
+**$\lim_{x \to 5} \frac{\sqrt{x + 4} - 3}{x - 5}$.** Substituir dá $\frac{3 - 3}{0} = \frac{0}{0}$.
 
-$$
-\frac{(x + 4) - 9}{(x - 5)(\sqrt{x + 4} + 3)} = \frac{\cancel{x - 5}}{\cancel{(x - 5)}(\sqrt{x + 4} + 3)}
-$$
-
-Sobra $\frac{1}{\sqrt{x + 4} + 3}$, que vai para $\frac{1}{3 + 3} = \frac{1}{6}$.
+```conta
+Multiplicar pelo conjugado
+\frac{\sqrt{x + 4} - 3}{x - 5} \cdot \frac{\sqrt{x + 4} + 3}{\sqrt{x + 4} + 3} | a segunda fração vale 1: nada muda
+= \frac{(\sqrt{x + 4})^2 - 3^2}{(x - 5)(\sqrt{x + 4} + 3)} | em cima, $(m - n)(m + n) = m^2 - n^2$
+= \frac{x + 4 - 9}{(x - 5)(\sqrt{x + 4} + 3)} | o quadrado tira a raiz
+= \frac{\cancel{x - 5}}{\cancel{(x - 5)}(\sqrt{x + 4} + 3)} | $4 - 9 = -5$: apareceu o fator escondido
+\to \frac{1}{\sqrt{9} + 3} = \frac{1}{6} | corte e substitua $x$ por 5
+```
 
 > [!atencao] Não abra o de baixo
 >
@@ -79,21 +92,27 @@ Sobra $\frac{1}{\sqrt{x + 4} + 3}$, que vai para $\frac{1}{3 + 3} = \frac{1}{6}$
 
 ## Ferramenta 3: juntar frações
 
-**$\lim_{x \to 3} \frac{\frac{1}{x} - \frac{1}{3}}{x - 3}$.** Junte as de cima:
+**$\lim_{x \to 3} \frac{\frac{1}{x} - \frac{1}{3}}{x - 3}$.**
 
-$$
-\frac{1}{x} - \frac{1}{3} = \frac{3 - x}{3x} = \frac{-(x - 3)}{3x}
-$$
-
-Dividindo por $x - 3$, sobra $\frac{-1}{3x}$, que vai para $-\frac{1}{9}$.
+```conta
+Uma fração só
+\frac{1}{x} - \frac{1}{3} = \frac{3}{3x} - \frac{x}{3x} = \frac{3 - x}{3x} | mesmo denominador, $3x$
+\frac{3 - x}{3x} \div (x - 3) = \frac{3 - x}{3x(x - 3)} | dividir por $x - 3$ é pô-lo embaixo
+= \frac{-\cancel{(x - 3)}}{3x\cancel{(x - 3)}} = \frac{-1}{3x} | $3 - x$ é o oposto de $x - 3$: corte e fica o menos
+\to \frac{-1}{3 \cdot 3} = -\frac{1}{9} | substitua $x$ por 3
+```
 
 ## Ferramenta 4: abrir o quadrado
 
 **$\lim_{h \to 0} \frac{(4 + h)^2 - 16}{h}$.** Aqui o melhor é **expandir**:
 
-$$
-\frac{16 + 8h + h^2 - 16}{h} = \frac{\cancel{h}(8 + h)}{\cancel{h}} = 8 + h \;\to\; 8
-$$
+```conta
+Abrir, cancelar, cortar
+(4 + h)^2 = 16 + 8h + h^2 | quadrado do primeiro, o dobro do produto, quadrado do segundo
+\frac{16 + 8h + h^2 - 16}{h} = \frac{8h + h^2}{h} | o 16 cancela: sobra só quem tem $h$
+= \frac{\cancel{h}(8 + h)}{\cancel{h}} = 8 + h | $h$ em evidência; corte
+\to 8 | substitua $h$ por 0
+```
 
 Guarde essa cara. Todo limite que define uma **derivada** tem este formato.
 
@@ -124,11 +143,15 @@ $$
 m^3 - n^3 = (m - n)(m^2 + mn + n^2)
 $$
 
-**$\lim_{x \to 8} \frac{\sqrt[3]{x} - 2}{x - 8}$.** Chame $m = \sqrt[3]{x}$. Então $x = m^3$, e, quando $x \to 8$, $m \to 2$:
+**$\lim_{x \to 8} \frac{\sqrt[3]{x} - 2}{x - 8}$.**
 
-$$
-\lim_{m \to 2} \frac{m - 2}{m^3 - 8} = \lim_{m \to 2} \frac{1}{m^2 + 2m + 4} = \frac{1}{12}
-$$
+```conta
+Trocar a variável
+m = \sqrt[3]{x} \Rightarrow x = m^3 | dê um nome à raiz
+x \to 8 \Rightarrow m \to 2 | o destino também muda: $\sqrt[3]{8} = 2$
+\frac{m - 2}{m^3 - 8} = \frac{\cancel{m - 2}}{\cancel{(m - 2)}(m^2 + 2m + 4)} | diferença de cubos, com $n = 2$
+\to \frac{1}{4 + 4 + 4} = \frac{1}{12} | substitua $m$ por 2
+```
 
 A **troca de variável** transformou raízes em polinômios. Lembre-se de trocar também o número para onde a variável vai.
 
@@ -138,16 +161,28 @@ A **troca de variável** transformou raízes em polinômios. Lembre-se de trocar
 
 > [!resposta] Ver a resposta
 >
-> $\frac{(x + 3)(x + 2)}{x + 3} = x + 2 \to -1$.
+> Substituir dá $\frac{9 - 15 + 6}{0} = \frac{0}{0}$. Fatore: produto 6 e soma 5 são 2 e 3.
+>
+> $$
+> \frac{(x + 3)(x + 2)}{x + 3} = x + 2 \to -3 + 2 = -1
+> $$
 
 **2.** $\lim_{x \to 0} \frac{\sqrt{9 + x} - 3}{x}$
 
 > [!resposta] Ver a resposta
 >
-> Conjugado: $\frac{x}{x(\sqrt{9 + x} + 3)} \to \frac{1}{6}$.
+> Dá $\frac{0}{0}$, e há raiz: conjugado, $\sqrt{9 + x} + 3$.
+>
+> $$
+> \frac{(9 + x) - 9}{x(\sqrt{9 + x} + 3)} = \frac{x}{x(\sqrt{9 + x} + 3)} = \frac{1}{\sqrt{9 + x} + 3}
+> $$
+>
+> Com $x \to 0$: $\frac{1}{3 + 3}$ = **$\frac{1}{6}$**.
 
 **3.** $\lim_{x \to 4} \frac{x^2 - 16}{x + 1}$
 
 > [!resposta] Ver a resposta
 >
-> Substitua: $\frac{0}{5} = 0$. Zero em cima, sozinho, não é indeterminação.
+> Substitua: em cima $16 - 16 = 0$; embaixo $4 + 1 = 5$.
+>
+> $\frac{0}{5}$ = **0**. Zero em cima, sozinho, não é indeterminação.

@@ -47,7 +47,38 @@ $x^2$ é um número
 
 $\frac{\partial f}{\partial y} = x^2 + 6y$
 
-No passo 2, $3y^2$ sumiu: sem $x$, é constante. No passo 3, $x^2 y$ virou $x^2$, como $5y$ vira 5.
+Cada passo, aberto:
+
+```conta
+A parcial em $x$, com o $y$ parado
+f = \verde{x^2} \cdot y + 3y^2 | só o pedaço em verde depende de $x$
+\frac{\partial}{\partial x}(\verde{x^2} \cdot y) = \verde{2x} \cdot y | o $y$ multiplica, como um número: fica onde está
+\frac{\partial}{\partial x}(3y^2) = 0 | não tem $x$: é uma constante, e a derivada é zero
+\frac{\partial f}{\partial x} = 2xy | some os dois pedaços
+```
+
+```conta
+A parcial em $y$, com o $x$ parado
+f = x^2 \cdot \lilas{y} + 3\lilas{y^2} | agora os dois pedaços dependem de $y$
+\frac{\partial}{\partial y}(x^2 \cdot \lilas{y}) = x^2 \cdot \lilas{1} | $x^2$ é um número; $5y$ viraria 5
+\frac{\partial}{\partial y}(3\lilas{y^2}) = 3 \cdot \lilas{2y} = 6y | regra da potência
+\frac{\partial f}{\partial y} = x^2 + 6y | some os dois pedaços
+```
+
+## A mesma conta pela definição
+
+A regra veio do limite. Vamos conferir, uma vez, com $f(x, y) = x^2 y + 3y^2$:
+
+```conta
+Empurrar só o $x$, de $x$ para $x + h$
+f(x + h, y) = (x + h)^2 y + 3y^2 | troque $x$ por $x + h$; o $y$ não muda
+= x^2 y + 2xhy + h^2 y + 3y^2 | abra o quadrado e multiplique por $y$
+f(x + h, y) - f(x, y) = 2xhy + h^2 y | $x^2 y$ e $3y^2$ cancelam com os de $f(x, y)$
+\frac{f(x + h, y) - f(x, y)}{h} = 2xy + hy | divida por $h$: um $h$ some em cada pedaço
+h \to 0 \Rightarrow \frac{\partial f}{\partial x} = 2xy | o $hy$ vai a zero
+```
+
+Com números, em $(3, 2)$: $f(3, 2) = 18 + 12 = 30$ e $f(3,01;\ 2) = 9,0601 \cdot 2 + 12 = 30,1202$. Subiu $0,1202$ para um passo de $0,01$: inclinação $12,02$. A fórmula dá $2 \cdot 3 \cdot 2 = 12$.
 
 > [!sim] Troque mentalmente por um número
 >
@@ -62,6 +93,23 @@ No passo 2, $3y^2$ sumiu: sem $x$, é constante. No passo 3, $x^2 y$ virou $x^2$
 | $\operatorname{sen}(xy)$ | $y\cos(xy)$ | $x\cos(xy)$ |
 | $\frac{x}{y}$ | $\frac{1}{y}$ | $-\frac{x}{y^2}$ |
 | $\ln(x^2 + y)$ | $\frac{2x}{x^2 + y}$ | $\frac{1}{x^2 + y}$ |
+
+Duas linhas da tabela, com a conta:
+
+```conta
+As parciais de $\frac{x}{y}$
+\frac{x}{y} = \verde{x} \cdot \frac{1}{y} | em $x$: o $\frac{1}{y}$ é um número que multiplica
+\frac{\partial}{\partial x}\left(\frac{x}{y}\right) = \verde{1} \cdot \frac{1}{y} = \frac{1}{y} | a derivada de $x$ é 1
+\frac{x}{y} = x \cdot \lilas{y^{-1}} | em $y$: escreva como potência, e o $x$ vira o número
+\frac{\partial}{\partial y}\left(\frac{x}{y}\right) = x \cdot \lilas{(-1)y^{-2}} = -\frac{x}{y^2} | o expoente desce e perde 1
+```
+
+```conta
+As parciais de $e^{xy}$
+\frac{\partial}{\partial x} e^{\ambar{xy}} = e^{\ambar{xy}} \cdot \frac{\partial}{\partial x}(\ambar{xy}) | cadeia: a exponencial se repete, vezes a derivada de dentro
+= e^{xy} \cdot y | com $y$ parado, $xy$ deriva para $y$
+\frac{\partial}{\partial y} e^{\ambar{xy}} = e^{xy} \cdot x | com $x$ parado, $xy$ deriva para $x$
+```
 
 > [!nao] Esquecer a cadeia
 >
@@ -86,11 +134,30 @@ São a mesma coisa. O $\partial$, lido “del” ou “derrond”, avisa: *há o
 
 ## Implícita também
 
-Em $x^2 + y^2 + z^2 = 9$, $z$ depende de $x$ e $y$. Derive em $x$, com $y$ parado: $2x + 2z\frac{\partial z}{\partial x} = 0$, então $\frac{\partial z}{\partial x} = -\frac{x}{z}$.
+Em $x^2 + y^2 + z^2 = 9$, o $z$ está preso na equação, mas depende de $x$ e de $y$.
+
+```conta
+Achar $\frac{\partial z}{\partial x}$ sem isolar o $z$
+2x + 0 + 2z \cdot \frac{\partial z}{\partial x} = 0 | derive em $x$: $y^2$ e 9 dão zero; em $z^2$ entra a cadeia
+2z \cdot \frac{\partial z}{\partial x} = -2x | passe o $2x$ para o outro lado
+\frac{\partial z}{\partial x} = -\frac{2x}{2z} = -\frac{x}{z} | divida por $2z$; o 2 cancela
+(1, 2, 2): \; \frac{\partial z}{\partial x} = -\frac{1}{2} | neste ponto da esfera: $1 + 4 + 4 = 9$
+```
+
+Prova, com o $z$ isolado: $z = \sqrt{9 - x^2 - y^2}$. Em $y = 2$, $z(1) = 2$ e $z(1,01) = \sqrt{3,9799} = 1,99497$. Caiu $0,00503$ em um passo de $0,01$: perto de $-\frac{1}{2}$.
 
 > [!nao] Parcial não se simplifica como fração
 >
 > Na lei dos gases, $PV = T$, vale $\frac{\partial P}{\partial V} \cdot \frac{\partial V}{\partial T} \cdot \frac{\partial T}{\partial P} = \mathbf{-1}$. Se fosse fração, daria 1.
+
+```conta
+De onde vem esse $-1$
+P = \frac{T}{V} \Rightarrow \frac{\partial P}{\partial V} = -\frac{T}{V^2} | isole $P$ e derive com $T$ parado
+V = \frac{T}{P} \Rightarrow \frac{\partial V}{\partial T} = \frac{1}{P} | isole $V$ e derive com $P$ parado
+T = PV \Rightarrow \frac{\partial T}{\partial P} = V | agora com $V$ parado
+-\frac{T}{V^2} \cdot \frac{1}{P} \cdot V = -\frac{T}{PV} | multiplique os três; um $V$ cancela
+= -\frac{T}{T} = -1 | $PV$ é o próprio $T$
+```
 
 ## Indo mais fundo: existir não basta
 
@@ -104,16 +171,30 @@ O motivo é simples: as parciais só olham para **duas direções**, leste e nor
 
 > [!resposta] Ver a resposta
 >
-> $f_x = 12x^2 - 2y$ e $f_y = -2x + 2y$.
+> Em $x$, com $y$ parado: $4x^3 \to 12x^2$, $-2xy \to -2y$ e $y^2 \to 0$.
+>
+> **$f_x = 12x^2 - 2y$**.
+>
+> Em $y$, com $x$ parado: $4x^3 \to 0$, $-2xy \to -2x$ e $y^2 \to 2y$.
+>
+> **$f_y = -2x + 2y$**.
 
 **2.** $\frac{\partial}{\partial y}$ de $x\cos(xy)$.
 
 > [!resposta] Ver a resposta
 >
-> $-x^2\operatorname{sen}(xy)$.
+> O $x$ da frente é um número e espera. A derivada do cosseno é **menos** seno, e a de dentro, $xy$ em $y$, é $x$.
+>
+> $$
+> x \cdot (-\operatorname{sen}(xy)) \cdot x
+> $$
+>
+> Junte os dois $x$: **$-x^2\operatorname{sen}(xy)$**.
 
 **3.** $f(x, y, z) = xy^2 z^3$. Quanto é $f_z(1, 2, 1)$?
 
 > [!resposta] Ver a resposta
 >
-> $3xy^2z^2 = 12$.
+> Só o $z^3$ muda: $f_z = xy^2 \cdot 3z^2 = 3xy^2z^2$.
+>
+> Em $(1, 2, 1)$: $3 \cdot 1 \cdot 4 \cdot 1$ = **12**.

@@ -62,9 +62,27 @@ $$
 
 $u$ dá a volta e $v$ atravessa a tira. O segredo é o $\frac{u}{2}$: em uma volta inteira, a tira só virou **meia**. Em $u = 360°$, $v$ virou $-v$. É uma superfície [regrada](/conceitos/superficies-regradas): $v$ anda em reta.
 
+```conta
+Dar uma volta na fita
+u = 0: \quad \cos 0 = 1,\; \operatorname{sen}0 = 0 | no começo
+(2 + v,\; 0,\; 0) | o ponto de largura $v$
+u = 360°: \quad \cos 180° = -1,\; \operatorname{sen}180° = 0 | depois da volta, a **metade** é 180°
+(2 - v,\; 0,\; 0) | é o lugar da largura $-v$: a borda de cima encontrou a de baixo
+u = 720°: \quad \cos 360° = 1 | mais uma volta
+(2 + v,\; 0,\; 0) | agora sim, o começo
+```
+
 ## O problema do normal
 
 Em uma esfera, você escolhe “para fora” e todo ponto concorda. Na fita, escolha um normal e carregue-o por uma volta: ele chega **ao contrário**. Não há escolha que funcione na fita inteira.
+
+```conta
+O normal no meio da fita
+\vec{a} = (-\operatorname{sen}u,\; \cos u,\; 0) | a direção de andar, no meio ($v = 0$)
+\vec{b} = \left(\cos\tfrac{u}{2}\cos u,\; \cos\tfrac{u}{2}\operatorname{sen}u,\; \operatorname{sen}\tfrac{u}{2}\right) | a direção que atravessa a tira
+u = 0: \quad (0, 1, 0) \times (1, 0, 0) = (0, 0, -1) | o normal no começo
+u = 360°: \quad (0, 1, 0) \times (-1, 0, 0) = (0, 0, 1) | no **mesmo ponto**, depois da volta: o contrário
+```
 
 Consequência séria: o [fluxo](/conceitos/integrais-de-superficie) através dela não faz sentido, e o [teorema de Stokes](/conceitos/teorema-de-stokes) não se aplica. Todo livro que diz “superfície orientável” está excluindo esta.
 
@@ -91,16 +109,26 @@ Cole a borda da fita de Möbius na borda de outra igual. Ou pegue um cano e cole
 
 > [!resposta] Ver a resposta
 >
-> **Dois**: só número ímpar de meias torções dá um.
+> Duas meias torções: a ponta de cima volta para cima.
+>
+> $v$ vira $-v$ e depois $v$ de novo.
+>
+> **Dois** lados: só número ímpar de meias torções dá um.
 
 **2.** Tira de 30 cm. Tamanho da borda da Möbius?
 
 > [!resposta] Ver a resposta
 >
-> $60$ cm.
+> A borda percorre o lado de cima e depois o de baixo, sem parar.
+>
+> $30 + 30 = 60$ cm, em um fio só.
 
 **3.** Quantas voltas a formiga dá até voltar ao mesmo ponto do mesmo lado?
 
 > [!resposta] Ver a resposta
 >
-> $2$.
+> Uma volta: mesmo ponto, outro lado.
+>
+> Duas voltas: mesmo ponto, mesmo lado.
+>
+> São **duas**.

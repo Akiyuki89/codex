@@ -53,11 +53,30 @@ ou mostre que $m$ não era contraexemplo. Absurdo.
 
 **Exemplo: todo natural maior que 1 tem um divisor primo.** Suponha que não, e seja $m$ o menor sem divisor primo. $m$ não é primo (senão dividiria a si mesmo). Então $m = a \cdot b$, com $1 < a < m$. Como $a$ é menor que $m$, ele **tem** divisor primo, que também divide $m$. Absurdo. $\blacksquare$
 
+```conta
+Achar o divisor primo, descendo
+60 = 4 \cdot 15 | o 60 não é primo: olhe um fator menor, o 4
+4 = 2 \cdot 2 | o 4 também não é: olhe um fator menor, o 2
+2 | é primo: a descida parou
+60 = 2 \cdot 2 \cdot 15 = 2 \cdot 30 | o primo achado divide o número do começo
+```
+
 ## Descida infinita
 
 O mesmo golpe, em câmera lenta: “se existe uma solução, existe uma menor; e outra menor; e outra…”. Os naturais não descem para sempre. Logo, não existe solução.
 
-**$a^2 = 2b^2$ não tem solução com naturais positivos.** Se houver, $a$ é par, $a = 2c$, e então $b^2 = 2c^2$: o par $(b, c)$ também é solução, e é **menor**. Repita. A escada não tem porão. Absurdo.
+**$a^2 = 2b^2$ não tem solução com naturais positivos.**
+
+```conta
+Uma solução daria outra menor
+a^2 = 2b^2 | suponha que exista, com $a$ e $b$ positivos
+a = 2c | $a^2$ é par, então $a$ é par
+4c^2 = 2b^2 \Rightarrow b^2 = 2c^2 | ponha no lugar e divida por 2
+(b, c) \text{ também é solução} | tem a mesma forma: um quadrado igual ao dobro do outro
+b < a | porque $a^2 = 2b^2 > b^2$: é uma solução **menor**
+```
+
+Repita. A escada não tem porão. Absurdo.
 
 > [!sim] Por que os programas param
 >
@@ -79,10 +98,16 @@ O mesmo golpe, em câmera lenta: “se existe uma solução, existe uma menor; e
 
 > [!resposta] Ver a resposta
 >
-> **Não**: 3,1; 3,01; 3,001…
+> **Não**. Dado um candidato $x > 3$, a média $\frac{x + 3}{2}$ é menor que ele e ainda passa de 3.
+>
+> Por exemplo: 3,1; 3,01; 3,001…
 
 **3.** O algoritmo de Euclides troca $(a, b)$ por $(b, \text{resto})$. Por que ele para?
 
 > [!resposta] Ver a resposta
 >
-> O resto é um natural que **diminui** a cada passo.
+> O resto é sempre menor que o divisor, e nunca é negativo.
+>
+> $(48, 18) \to (18, 12) \to (12, 6) \to (6, 0)$: os restos são $12, 6, 0$.
+>
+> Um natural que **diminui** a cada passo tem de chegar ao 0.

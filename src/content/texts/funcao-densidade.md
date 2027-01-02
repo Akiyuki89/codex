@@ -37,6 +37,14 @@ $\left[\frac{x^2}{4}\right]_0^1 = \frac{1}{4}$
 
 $1 - \frac{1}{4} = \frac{3}{4}$
 
+```conta
+As três contas, abertas
+\int \frac{x}{2}\,dx = \frac{1}{2} \cdot \frac{x^2}{2} = \frac{x^2}{4} | o $\frac{1}{2}$ sai; a integral de $x$ é $\frac{x^2}{2}$
+\frac{2^2}{4} - \frac{0^2}{4} = 1 - 0 = 1 | de 0 a 2: a área toda, como se exige
+P(X < 1) = \frac{1^2}{4} - 0 = \frac{1}{4} | de 0 a 1
+P(1 \le X \le 2) = \frac{2^2}{4} - \frac{1^2}{4} = \frac{3}{4} | de 1 a 2: o mesmo que $1 - \frac{1}{4}$
+```
+
 Como a curva sobe, os tempos longos são mais prováveis.
 
 ## A altura não é a chance
@@ -48,6 +56,13 @@ Para uma faixinha estreita, vale a aproximação
 $$
 P(x \le X \le x + \Delta) \approx f(x) \cdot \Delta
 $$
+
+```conta
+Testar a aproximação com $f(x) = \frac{x}{2}$
+f(1) \cdot 0,1 = 0,5 \cdot 0,1 = 0,05 | altura em 1 vezes a largura $0,1$
+\frac{1,1^2}{4} - \frac{1^2}{4} = \frac{1,21 - 1}{4} = 0,0525 | a área de verdade entre 1 e 1,1
+0,05 \approx 0,0525 | bem perto; com fatia mais fina, mais perto ainda
+```
 
 > [!atencao] P(X = 1,70) é zero
 >
@@ -66,9 +81,14 @@ $$
 
 **$f(x) = c(4x - x^2)$ de 0 a 4. Quanto vale $c$?**
 
-$$
-c\left[2x^2 - \frac{x^3}{3}\right]_0^4 = c \cdot \frac{32}{3} = 1 \quad\Rightarrow\quad c = \frac{3}{32}
-$$
+```conta
+Exigir que a área seja 1
+\int_0^4 c(4x - x^2)\,dx = 1 | toda densidade tem área total 1
+c\left[2x^2 - \frac{x^3}{3}\right]_0^4 = 1 | $4x$ integra para $2x^2$, e $x^2$, para $\frac{x^3}{3}$
+c\left(2 \cdot 16 - \frac{64}{3}\right) = 1 | ponha 4; em 0 tudo some
+c\left(\frac{96 - 64}{3}\right) = \frac{32c}{3} = 1 | $32 = \frac{96}{3}$: mesmo denominador
+c = \frac{3}{32} | multiplique por 3 e divida por 32
+```
 
 É a curva da figura.
 
@@ -82,16 +102,30 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $[x^2]_0^{0,5} = 0{,}25$.
+> A integral de $2x$ é $x^2$.
+>
+> $$
+> \big[x^2\big]_0^{0,5} = 0{,}5^2 - 0^2 = 0{,}25
+> $$
+>
+> Pelo desenho: triângulo de base $0{,}5$ e altura $2 \cdot 0{,}5 = 1$. A área é $\frac{0{,}5 \cdot 1}{2} = 0{,}25$ ✓
 
 **2.** $f(x) = c$ entre 3 e 7. Quanto vale $c$?
 
 > [!resposta] Ver a resposta
 >
-> $4c = 1$: $c = 0{,}25$.
+> É um retângulo de largura $7 - 3 = 4$ e altura $c$. A área tem de ser 1:
+>
+> $$
+> 4c = 1 \quad\Rightarrow\quad c = \frac{1}{4} = 0{,}25
+> $$
 
 **3.** Na questão 1, $P(X > 0{,}9)$.
 
 > [!resposta] Ver a resposta
 >
-> $1 - 0{,}81 = 0{,}19$.
+> De $0{,}9$ até 1:
+>
+> $$
+> \big[x^2\big]_{0,9}^{1} = 1^2 - 0{,}9^2 = 1 - 0{,}81 = 0{,}19
+> $$

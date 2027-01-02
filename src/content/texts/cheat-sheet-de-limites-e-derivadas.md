@@ -134,16 +134,26 @@ A [tabela completa](/conceitos/tabela-de-derivadas) tem as demais.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{4x}{2x} = 2$.
+> Dá $\frac{0}{0}$. Ajuste cada pedaço aos limites fundamentais:
+>
+> $$
+> \frac{\operatorname{sen} 4x}{4x} \cdot \frac{2x}{e^{2x} - 1} \cdot \frac{4x}{2x} \to 1 \cdot 1 \cdot 2 = 2
+> $$
 
 **2.** Derive $x^2 \ln(3x)$.
 
 > [!resposta] Ver a resposta
 >
-> $2x\ln(3x) + x$.
+> Produto, com cadeia no logaritmo: $(\ln 3x)' = \frac{3}{3x} = \frac{1}{x}$.
+>
+> $$
+> 2x \cdot \ln(3x) + x^2 \cdot \frac{1}{x} = 2x\ln(3x) + x
+> $$
 
 **3.** $f'(c) = 0$ e $f''(c) = -4$. O que há em $c$?
 
 > [!resposta] Ver a resposta
 >
-> Um máximo local.
+> $f'(c) = 0$: tangente deitada. $f''(c) = -4$, negativa: boné.
+>
+> Há um **máximo local** em $c$.

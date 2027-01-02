@@ -117,6 +117,21 @@ $0{,}16 + 0{,}49 + 4 + 0{,}09 + 0{,}36 = 5{,}1$
 
 $\sqrt{\frac{5{,}1}{5 - 2}} \approx 1{,}30$
 
+```conta
+Uma linha da tabela, aberta
+\hat{y} = 0,9 + 1,7 \cdot 3 = 0,9 + 5,1 = 6,0 | o previsto para 3 horas
+e = 4 - 6,0 = -2,0 | o real menos o previsto: o aluno ficou 2 pontos abaixo
+e^2 = 4 | sozinho, é quase todo o erro de 5,1
+```
+
+```conta
+Por que eles somam zero
+\sum e_i = \sum(y_i - a - bx_i) | o resíduo é o real menos a reta
+= n\bar{y} - na - nb\bar{x} | soma é $n$ vezes a média
+= n(\bar{y} - b\bar{x} - a) | ponha o $n$ em evidência
+= n(a - a) = 0 | porque $a = \bar{y} - b\bar{x}$
+```
+
 O número do passo 3 é o **erro padrão da regressão**: as notas ficam, em geral, a 1,3 ponto da reta. Divide-se por $n - 2$ porque a reta gastou **dois** [graus de liberdade](/conceitos/distribuicao-qui-quadrado), $a$ e $b$.
 
 ## O gráfico de resíduos
@@ -137,9 +152,27 @@ O funil tem nome feio: **heterocedasticidade**. É só “o erro não é igual e
 >
 > O [R²](/conceitos/coeficiente-de-determinacao) diz **quanto** sobrou, e não **que forma** tem. Uma parábola suave tem R² de 0,97 com uma reta, e os resíduos mostram um U perfeito.
 
+```conta
+O U perfeito: reta em $y = x^2$
+1, \ 4, \ 9, \ 16, \ 25 | os valores para $x$ de 1 a 5
+b = \frac{60}{10} = 6 \qquad a = 11 - 6 \cdot 3 = -7 | a melhor reta
+-1, \ 5, \ 11, \ 17, \ 23 | o que ela prevê
+2, \ -1, \ -2, \ -1, \ 2 | os resíduos: alto, baixo, alto
+R^2 = 1 - \frac{14}{374} \approx 0,96 | parece ótimo, e o modelo está errado
+```
+
 ## Ponto influente
 
 Um ponto muito à direita funciona como uma **alavanca**: puxa a reta para si, e com isso o próprio resíduo fica pequeno. Ele não aparece no gráfico de resíduos! O teste é tirar o ponto e refazer. Se a reta muda muito, avise quem vai ler.
+
+```conta
+A alavanca em números
+(1, 2) \ (2, 1) \ (3, 2) | três pontos sem tendência: $b = 0$
+(1, 2) \ (2, 1) \ (3, 2) \ (10, 9) | entra um ponto muito à direita
+b = \frac{44}{50} = 0,88 \qquad a = 3,5 - 0,88 \cdot 4 = -0,02 | a reta nova, com médias 4 e 3,5
+\hat{y}(10) = -0,02 + 8,8 = 8,78 | o previsto para ele
+e = 9 - 8,78 = 0,22 | um resíduo minúsculo, no ponto que mudou tudo
+```
 
 > [!sim] O que precisa ser verdade
 >
@@ -151,13 +184,19 @@ Um ponto muito à direita funciona como uma **alavanca**: puxa a reta para si, e
 
 > [!resposta] Ver a resposta
 >
-> $-3$.
+> Real menos previsto:
+>
+> $$
+> 17 - 20 = -3
+> $$
 
 **2.** O resíduo positivo está acima ou abaixo da reta?
 
 > [!resposta] Ver a resposta
 >
-> Acima.
+> $y - \hat{y} > 0$ quer dizer $y > \hat{y}$: o real passou do previsto.
+>
+> **Acima.**
 
 **3.** Os resíduos começam positivos, ficam negativos no meio e voltam a positivos. O que falta no modelo?
 

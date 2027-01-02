@@ -52,6 +52,15 @@ $1{,}73$: o café parece um vilão
 
 $\frac{10}{10} = 1$ e $\frac{50}{50} = 1$: **nenhum** efeito
 
+```conta
+As contas do café
+30 \cdot 0,1 = 3 \qquad 70 \cdot 0,5 = 35 | hipertensos entre quem toma: jovens e velhos
+\frac{3 + 35}{100} = 38\% | o risco de quem toma
+70 \cdot 0,1 = 7 \qquad 30 \cdot 0,5 = 15 | entre quem não toma
+\frac{7 + 15}{100} = 22\% | o risco de quem não toma
+\frac{38}{22} \approx 1,73 | o bruto: 73% a mais, sem o café fazer nada
+```
+
 Os velhos tomam mais café **e** têm mais pressão alta. A idade era a confusão.
 
 ## Como lidar
@@ -80,6 +89,15 @@ $$
 >
 > **Consequência** do tratamento: a caminhada emagrece, e emagrecer baixa a pressão. Se você ajustar pelo peso, apaga parte do efeito da caminhada. **Efeito comum dos dois:** entre internados, duas doenças sem relação parecem ligadas, porque qualquer uma leva ao hospital. Ajustar por “estar internado” **cria** uma associação falsa.
 
+```conta
+Uma associação criada no hospital, com 1000 pessoas
+1\,000 \cdot 0,1 \cdot 0,1 = 10 | com as doenças A e B, que são independentes
+90 \qquad 90 \qquad 810 | só A, só B, nenhuma
+\frac{10}{100} = 10\% \quad \text{e} \quad \frac{90}{900} = 10\% | B entre quem tem A, e entre quem não tem: igual
+10 + 90 + 90 = 190 | internados: quem tem pelo menos uma
+\frac{10}{100} = 10\% \quad \text{e} \quad \frac{90}{90} = 100\% | só nos internados: agora parecem ligadas
+```
+
 > [!sim] Desenhe setas
 >
 > Antes das contas, faça um desenho: quem causa quem? Causa comum: ajuste. No meio do caminho: não. Efeito dos dois: não. O desenho vem do que se **sabe** do assunto. Nenhum programa adivinha pelos números.
@@ -96,7 +114,9 @@ Qual a provável confusão?
 
 > [!resposta] Ver a resposta
 >
-> O tamanho da cidade.
+> **O tamanho da cidade.** Com 10 vezes mais gente, há 10 vezes mais igrejas e 10 vezes mais crimes.
+>
+> Divida pelos habitantes: as duas taxas ficam iguais.
 
 **2.** Quem usa protetor solar tem mais queimaduras.
 

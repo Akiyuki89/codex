@@ -97,16 +97,24 @@ Perto: $a(1 - e)$. Longe: $a(1 + e)$. Veja [em polares](/conceitos/conicas-em-co
 
 > [!resposta] Ver a resposta
 >
-> $(\pm 8, 0)$.
+> Elipse: $c^2 = 100 - 36 = 64$, então $c = 8$.
+>
+> O maior está embaixo do $x$: **$(\pm 8, 0)$**.
 
 **2.** Focos de $\frac{x^2}{64} - \frac{y^2}{36} = 1$.
 
 > [!resposta] Ver a resposta
 >
-> $(\pm 10, 0)$.
+> Hipérbole: $c^2 = 64 + 36 = 100$, então $c = 10$.
+>
+> O positivo é o $x$: **$(\pm 10, 0)$**.
 
 **3.** Que curva é $y^2 + 6x - 4y = 0$?
 
 > [!resposta] Ver a resposta
 >
-> Falta $x^2$: **parábola**, abrindo para a esquerda.
+> Só o $y$ tem quadrado: **parábola**.
+>
+> Complete: $(y - 2)^2 = -6x + 4$.
+>
+> O número do $x$ é negativo: abre para a **esquerda**.

@@ -76,15 +76,46 @@ Olhe qual número de baixo é **maior**. É ali que está o eixo maior, e os foc
 - **Eixo menor:** mede $2b$.
 - **Distância focal:** entre os focos, $2c$.
 
-Por que o barbante mede $2a$? Leve o lápis à ponta direita. Até o foco da direita há $a - c$; até o outro, $a + c$. Somando, $2a$.
+```conta
+Por que o barbante mede $2a$
+\text{até o foco da direita: } a - c | leve o lápis à ponta direita, em $(a, 0)$
+\text{até o foco da esquerda: } a + c | passa pelo centro e segue mais $c$
+(a - c) + (a + c) = 2a | o $c$ cancela
+```
+
+E agora o triângulo da figura, com o lápis no alto, em $(0, b)$:
+
+```conta
+De onde vem $a^2 = b^2 + c^2$
+\text{barbante} = 2a | o comprimento não muda
+\text{cada lado} = a | no alto, os dois focos estão à mesma distância: metade para cada um
+\text{catetos: } b \text{ e } c | de $(0, b)$ desce-se $b$ até o centro, e anda-se $c$ até o foco
+a^2 = b^2 + c^2 | Pitágoras: o barbante é a hipotenusa
+```
+
+Com $a = 5$ e $b = 3$: $c^2 = 25 - 9 = 16$, e a distância de $(0, 3)$ a $(4, 0)$ é $\sqrt{16 + 9} = 5$. Metade do barbante de 10.
 
 ## Montar com as pistas
 
 **Focos em $(\pm 3, 0)$ e barbante de 10.**
 
-$2a = 10$, então $a = 5$. $c = 3$. $b^2 = 25 - 9 = 16$. A equação é $\frac{x^2}{25} + \frac{y^2}{16} = 1$.
+```conta
+Focos no eixo $x$
+2a = 10 \;\Rightarrow\; a = 5 | o barbante mede o eixo maior
+c = 3 | a distância do centro ao foco
+b^2 = a^2 - c^2 = 25 - 9 = 16 | Pitágoras, isolando o $b^2$
+\frac{x^2}{25} + \frac{y^2}{16} = 1 | o maior embaixo do $x$, que é o eixo dos focos
+```
 
-**Focos em $(0, \pm 5)$ e eixo menor 24.** $b = 12$, $c = 5$, $a^2 = 144 + 25 = 169$. Focos na vertical, então o maior vai embaixo do $y$: $\frac{x^2}{144} + \frac{y^2}{169} = 1$.
+**Focos em $(0, \pm 5)$ e eixo menor 24.**
+
+```conta
+Focos no eixo $y$
+2b = 24 \;\Rightarrow\; b = 12 | metade do eixo menor
+c = 5 | a distância do centro ao foco
+a^2 = b^2 + c^2 = 144 + 25 = 169 | agora o que falta é o maior
+\frac{x^2}{144} + \frac{y^2}{169} = 1 | os focos estão na vertical: o maior vai embaixo do $y$
+```
 
 ## O que acontece quando os focos se mexem
 
@@ -107,16 +138,28 @@ Com os pregos juntos, é um círculo. Afastando, a elipse achata. Quando chegam 
 
 > [!resposta] Ver a resposta
 >
-> $c^2 = 144$: $(\pm 12, 0)$.
+> O maior é $169$, embaixo do $x$.
+>
+> $c^2 = 169 - 25 = 144$, então $c = 12$.
+>
+> **$(\pm 12, 0)$**.
 
 **2.** Focos de $\frac{x^2}{4} + \frac{y^2}{20} = 1$.
 
 > [!resposta] Ver a resposta
 >
-> $c^2 = 16$, no eixo $y$: $(0, \pm 4)$.
+> O maior é $20$, embaixo do $y$: os focos estão no eixo $y$.
+>
+> $c^2 = 20 - 4 = 16$, então $c = 4$.
+>
+> **$(0, \pm 4)$**.
 
 **3.** Eixo maior 20 e distância focal 12. Quanto é $b$?
 
 > [!resposta] Ver a resposta
 >
-> $a = 10$, $c = 6$, $b = 8$.
+> $a = 20 \div 2 = 10$ e $c = 12 \div 2 = 6$.
+>
+> $b^2 = 100 - 36 = 64$.
+>
+> **$b = 8$**.

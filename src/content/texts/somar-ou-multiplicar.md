@@ -48,6 +48,14 @@ $6 + 20 = 26$
 
 Dentro de cada caso, multiplique. Entre os casos, some.
 
+```conta
+Por que não dá para multiplicar tudo de uma vez
+(2 + 5) \cdot (3 + 4) = 49 | misturar as 7 blusas com as 7 calças conta looks proibidos
+2 \cdot 4 = 8 | camisa social com jeans: não pode
+5 \cdot 3 = 15 | camiseta com calça social: não pode
+49 - 8 - 15 = 26 | tirando os proibidos, volta o resultado dos dois casos
+```
+
 ## Senhas de tamanhos diferentes
 
 **Um PIN pode ter 4, 5 ou 6 números. Quantos são?**
@@ -56,11 +64,26 @@ $$
 10^4 + 10^5 + 10^6 = 1\,110\,000
 $$
 
+```conta
+Cada tamanho é um caso
+10 \cdot 10 \cdot 10 \cdot 10 = 10\,000 | 4 casas, com 10 opções em cada uma
+10\,000 \cdot 10 = 100\,000 | 5 casas: uma casa a mais, dez vezes mais senhas
+100\,000 \cdot 10 = 1\,000\,000 | 6 casas: mais dez vezes
+10\,000 + 100\,000 + 1\,000\,000 = 1\,110\,000 | um tamanho **ou** outro: some
+```
+
 Um PIN não tem 4 e 5 números ao mesmo tempo: os casos não se misturam.
 
 > [!atencao] A soma que conta dobrado
 >
 > “Quantas cartas de um baralho são reis **ou** de copas?” Não é $4 + 13 = 17$. O rei de copas entrou nas duas contas. A resposta é $17 - 1 = 16$. Quando os casos têm algo em comum, use [inclusão e exclusão](/conceitos/inclusao-e-exclusao).
+
+```conta
+Conferir os 16 sem contar dobrado
+13 | todas as cartas de copas, com o rei de copas dentro
+4 - 1 = 3 | os reis que ainda não entraram: ouros, paus e espadas
+13 + 3 = 16 | agora os dois grupos não têm carta em comum
+```
 
 ## Como não se perder
 
@@ -80,16 +103,32 @@ Um PIN não tem 4 e 5 números ao mesmo tempo: os casos não se misturam.
 
 > [!resposta] Ver a resposta
 >
-> $7 + 5 = 12$.
+> Você leva um romance **ou** um de história. Depois de escolher, a tarefa acabou: some.
+>
+> $$
+> 7 + 5 = 12
+> $$
 
 **2.** E de quantos jeitos levar um de cada tipo?
 
 > [!resposta] Ver a resposta
 >
-> $7 \cdot 5 = 35$.
+> Agora são duas etapas: um romance **e** um de história. Para cada romance há 5 livros de história.
+>
+> $$
+> 7 \cdot 5 = 35
+> $$
 
 **3.** Quantas palavras de 1, 2 ou 3 letras dá para montar só com A e B?
 
 > [!resposta] Ver a resposta
 >
-> $2 + 4 + 8 = 14$.
+> Cada letra tem 2 opções.
+>
+> 1 letra: $2$.
+>
+> 2 letras: $2 \cdot 2 = 4$.
+>
+> 3 letras: $2 \cdot 2 \cdot 2 = 8$.
+>
+> Os tamanhos são casos separados, então some: $2 + 4 + 8$ = **14**.

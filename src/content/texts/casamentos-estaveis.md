@@ -68,9 +68,31 @@ e recusa os outros; o “sim” é provisório
 
 até ninguém estar livre
 
+Com as listas do desenho:
+
+```conta
+As propostas, em ordem
+A \to x, \quad B \to x, \quad C \to y | 1ª rodada: cada um no favorito
+x: \; B, C, A | a lista de $x$: B vem antes de A. Fica B, **recusa A**
+A \to y | 2ª rodada: o segundo da lista de A
+y: \; A, C, B | A vem antes de C. Fica A, **solta C**
+C \to x | 3ª rodada: o segundo de C; mas $x$ tem B, e prefere B: recusa
+C \to z | o terceiro de C: $z$ estava livre e aceita
+Ay, \; Bx, \; Cz | acabou, com $3 + 1 + 2 = 6$ propostas
+```
+
+```conta
+Procure um par bloqueador
+B \text{ tem } x | é o favorito dele: não reclama
+A \text{ tem } y, \text{ quer } x | mas $x$ tem B, e B vem antes de A na lista dela
+C \text{ tem } z, \text{ quer } y | mas $y$ tem A, e prefere A
+C \text{ tem } z, \text{ quer } x | mas $x$ tem B, e prefere B
+\text{nenhum par} | toda ligação seria recusada: **estável**
+```
+
 ## Por que termina
 
-Ninguém propõe duas vezes à mesma pessoa. Com $n$ de cada lado, são no máximo $n^2$ propostas.
+Ninguém propõe duas vezes à mesma pessoa. Com $n$ de cada lado, cada um faz no máximo $n$ propostas: $n \cdot n = n^2$ ao todo. No exemplo, o limite era $3^2 = 9$, e foram 6.
 
 E todos acabam com par: quem recebe a primeira proposta nunca mais fica livre. Se $A$ fosse recusado por todos, todos teriam par, e só há $n - 1$ outros. Impossível.
 
@@ -100,16 +122,22 @@ Pode haver vários emparelhamentos estáveis. O método dá a **cada** proponent
 
 > [!resposta] Ver a resposta
 >
-> **Uma**.
+> Cada um propõe ao seu favorito, e ninguém recebe duas propostas.
+>
+> Nenhuma recusa: **uma** rodada, com $n$ propostas.
 
 **2.** Com 10 de cada lado, qual o limite de propostas?
 
 > [!resposta] Ver a resposta
 >
-> $10^2 = 100$
+> Cada um dos 10 propõe no máximo uma vez a cada um dos 10: $10 \cdot 10 =$ **100**
 
 **3.** No desenho, C prefere x a z. Por que não bloqueia?
 
 > [!resposta] Ver a resposta
 >
-> Porque x está com B, e prefere **B** a C.
+> A lista de $x$ é $B, C, A$, e $x$ está com B.
+>
+> B vem antes de C: $x$ recusaria a ligação.
+>
+> Um bloqueio precisa que **os dois** queiram trocar.

@@ -92,6 +92,13 @@ ponto ambar: 3 6
 
 Cada linha da tabela é o dobro da área de um triângulo com um vértice na origem. O cadarço soma todos, com sinal, e o que sobra para fora se cancela.
 
+```conta
+Somar os pedaços do terreno
+\frac{\lvert 6 \cdot 4 - 0 \cdot 8\rvert}{2} = \frac{24}{2} = 12 | triângulo verde: origem, $(6, 0)$ e $(8, 4)$
+\frac{\lvert 8 \cdot 6 - 4 \cdot 3\rvert}{2} = \frac{36}{2} = 18 | triângulo lilás: origem, $(8, 4)$ e $(3, 6)$
+12 + 18 = 30 | juntos, cobrem o terreno inteiro
+```
+
 > [!sim] A ordem é a da volta
 >
 > Se você listar os vértices fora de ordem, o polígono se cruza como um laço e a área sai errada. Rabisque e siga a cerca.
@@ -100,11 +107,45 @@ Cada linha da tabela é o dobro da área de um triângulo com um vértice na ori
 
 **$(0, 0)$, $(6, 0)$ e $(2, k)$ formam um triângulo de área 15. Quanto é $k$?**
 
-$\frac{|6k - 0|}{2} = 15$, então $|6k| = 30$ e $k = 5$ **ou** $k = -5$. São dois triângulos: um para cima, outro para baixo.
+```conta
+Da área para a coordenada
+\vec{u} = (6, 0) \qquad \vec{v} = (2, k) | as duas setas que saem da origem
+\frac{\lvert 6 \cdot k - 0 \cdot 2\rvert}{2} = 15 | a fórmula da área, igualada a 15
+\lvert 6k\rvert = 30 | multiplique por 2
+6k = 30 \quad\text{ou}\quad 6k = -30 | dois números têm módulo 30
+k = 5 \quad\text{ou}\quad k = -5 | divida por 6
+```
+
+São dois triângulos: um para cima, outro para baixo. Nos dois, a base é 6 e a altura é 5: $\frac{6 \cdot 5}{2} = 15$.
 
 ## Indo mais fundo: por que o xis
 
-A caixa que envolve o paralelogramo de lados $(a, b)$ e $(c, d)$ mede $(a + c)$ por $(b + d)$. Tirando as sobras e simplificando, tudo se cancela, menos $ad - bc$. Essa conta em xis tem nome: é um **determinante**. Ele volta em Álgebra Linear como [medidor de área](/conceitos/o-que-o-determinante-mede), e em 3D como medidor de volume.
+Repita a ideia da figura com letras. O triângulo tem vértices $(0, 0)$, $(a, b)$ e $(c, d)$, com $(a, b)$ mais à direita e $(c, d)$ mais alto. A caixa mede $a$ por $d$.
+
+```conta
+A caixa menos as três sobras
+\text{caixa} = ad | largura $a$, altura $d$
+S_1 = \frac{ab}{2} | sobra de baixo: base $a$, altura $b$
+S_2 = \frac{cd}{2} | sobra da esquerda: base $c$, altura $d$
+S_3 = \frac{(a - c)(d - b)}{2} | sobra do canto: o que falta de $c$ até $a$ e de $b$ até $d$
+S_3 = \frac{ad - ab - cd + bc}{2} | abra o parêntese, cada um vezes cada um
+S_1 + S_2 + S_3 = \frac{ad + bc}{2} | $ab$ cancela com $-ab$, e $cd$ com $-cd$
+\text{Área} = ad - \frac{ad + bc}{2} | a caixa menos as sobras
+\text{Área} = \frac{2ad - ad - bc}{2} = \frac{ad - bc}{2} | mesmo denominador: sobra a conta em xis
+```
+
+Com os números da figura, $(a, b) = (6, 2)$ e $(c, d) = (2, 5)$:
+
+```conta
+As mesmas sobras, com números
+\text{caixa} = 6 \cdot 5 = 30 | largura vezes altura
+S_1 = \frac{6 \cdot 2}{2} = 6 | a de baixo
+S_2 = \frac{2 \cdot 5}{2} = 5 | a da esquerda
+S_3 = \frac{(6 - 2)(5 - 2)}{2} = \frac{12}{2} = 6 | a do canto
+30 - 6 - 5 - 6 = 13 | e a fórmula: $\frac{6 \cdot 5 - 2 \cdot 2}{2} = 13$
+```
+
+Quando o triângulo está em outra posição, a mesma conta aparece, às vezes com o sinal trocado. As barras de módulo cuidam disso. Essa conta em xis tem nome: é um **determinante**. Ele volta em Álgebra Linear como [medidor de área](/conceitos/o-que-o-determinante-mede), e em 3D como medidor de volume.
 
 ## Treine
 
@@ -112,16 +153,38 @@ A caixa que envolve o paralelogramo de lados $(a, b)$ e $(c, d)$ mede $(a + c)$ 
 
 > [!resposta] Ver a resposta
 >
-> $\frac{20}{2} = 10$.
+> As setas que saem da origem são $(5, 0)$ e $(0, 4)$.
+>
+> $$
+> \frac{|5 \cdot 4 - 0 \cdot 0|}{2} = \frac{20}{2}
+> $$
+>
+> A área é **10**. Confira: base 5 e altura 4 dão $\frac{5 \cdot 4}{2} = 10$.
 
 **2.** Área de $(2, 1)$, $(6, 3)$, $(4, 8)$.
 
 > [!resposta] Ver a resposta
 >
-> $\vec{u} = (4, 2)$, $\vec{v} = (2, 7)$. $\frac{28 - 4}{2} = 12$.
+> $\vec{u} = (6 - 2,\; 3 - 1) = (4, 2)$ e $\vec{v} = (4 - 2,\; 8 - 1) = (2, 7)$.
+>
+> $$
+> \frac{|4 \cdot 7 - 2 \cdot 2|}{2} = \frac{28 - 4}{2} = \frac{24}{2}
+> $$
+>
+> A área é **12**.
 
 **3.** Área do quadrilátero $(0, 0)$, $(4, 0)$, $(5, 3)$, $(1, 3)$.
 
 > [!resposta] Ver a resposta
 >
-> Cadarço: $0 + 12 + (15 - 3) + 0 = 24$. Área 12.
+> Cadarço, lado por lado:
+>
+> $(0, 0) \to (4, 0)$: $0$.
+>
+> $(4, 0) \to (5, 3)$: $4 \cdot 3 - 5 \cdot 0 = 12$.
+>
+> $(5, 3) \to (1, 3)$: $5 \cdot 3 - 1 \cdot 3 = 12$.
+>
+> $(1, 3) \to (0, 0)$: $0$.
+>
+> A soma é 24, e a metade é **12**.

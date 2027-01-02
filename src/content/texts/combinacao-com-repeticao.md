@@ -41,6 +41,18 @@ circulo neutro: 6 1.5 0.28
 texto ambar: 3.5 -0.1 | 6 lugares, 2 barras: 15 pedidos
 ```
 
+## De onde vem a fórmula
+
+Todo pedido vira uma fila com dois tipos de símbolo. Contar pedidos é contar filas.
+
+```conta
+Dos sabores às estrelas
+p \text{ estrelas} | uma para cada item escolhido
+n - 1 \text{ barras} | para separar $n$ colunas bastam $n - 1$ divisórias
+p + (n - 1) = n + p - 1 \text{ lugares} | o comprimento da fila
+\binom{n+p-1}{p} | escolha em quais lugares ficam as estrelas; as barras ocupam o resto
+```
+
 ## Passo a passo
 
 **4 bolas, 3 sabores.**
@@ -61,21 +73,37 @@ $4 + 2 = 6$
 
 $\binom{6}{4} = 15$
 
+```conta
+A conta e a conferência
+\binom{6}{4} = \binom{6}{2} = \frac{6 \cdot 5}{2} = 15 | escolher 4 lugares para estrelas é escolher 2 para barras
+\text{tudo de um sabor: } 3 | 4 + 0 + 0, com 3 sabores possíveis
+\text{3 + 1: } 3 \cdot 2 = 6 | qual sabor tem três bolas e qual tem uma
+\text{2 + 2: } 3 \qquad \text{2 + 1 + 1: } 3 | o sabor que fica de fora; o sabor que aparece duas vezes
+3 + 6 + 3 + 3 = 15 | a lista por tipos bate com a fórmula
+```
+
 ## O disfarce: soluções inteiras
 
 **Quantas soluções tem $x + y + z = 10$, com inteiros de 0 para cima?**
 
 É distribuir 10 estrelas em 3 colunas:
 
-$$
-\binom{10 + 2}{2} = \binom{12}{2} = 66
-$$
+```conta
+Dez estrelas, duas barras
+10 + 2 = 12 | lugares na fila
+\binom{12}{2} = \frac{12 \cdot 11}{2} = 66 | escolha onde ficam as 2 barras
+\star\star\star\vert\star\star\star\star\star\vert\star\star | um exemplo: $x = 3$, $y = 5$, $z = 2$
+```
 
 **E se cada um for pelo menos 1?** Entregue 1 para cada antes. Sobram 7 para distribuir livremente:
 
-$$
-\binom{7 + 2}{2} = \binom{9}{2} = 36
-$$
+```conta
+Cada um com pelo menos 1
+x = x' + 1,\quad y = y' + 1,\quad z = z' + 1 | o que passa do 1 obrigatório
+(x' + 1) + (y' + 1) + (z' + 1) = 10 | troque na equação
+x' + y' + z' = 10 - 3 = 7 | passe os três 1 para o outro lado; agora zero vale
+\binom{7 + 2}{2} = \binom{9}{2} = \frac{9 \cdot 8}{2} = 36 | 7 estrelas e 2 barras
+```
 
 ## Itens iguais ou diferentes?
 
@@ -98,16 +126,32 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $\binom{6 + 3}{3} = 84$.
+> 6 estrelas e $4 - 1 = 3$ barras: 9 lugares. Escolha os das barras.
+>
+> $$
+> \binom{9}{3} = \frac{9 \cdot 8 \cdot 7}{6} = \frac{504}{6} = 84
+> $$
 
 **2.** Soluções de $a + b = 7$ com inteiros a partir de 0.
 
 > [!resposta] Ver a resposta
 >
-> $\binom{8}{1} = 8$: de $0 + 7$ até $7 + 0$.
+> 7 estrelas e 1 barra: 8 lugares, e a barra escolhe um.
+>
+> $$
+> \binom{8}{1} = 8
+> $$
+>
+> A lista confirma: $0+7$, $1+6$, $2+5$, $3+4$, $4+3$, $5+2$, $6+1$, $7+0$.
 
 **3.** Dez moedas iguais para 4 pessoas, cada uma com pelo menos 2.
 
 > [!resposta] Ver a resposta
 >
-> Entregue 8, sobram 2: $\binom{5}{3} = 10$.
+> Entregue 2 a cada um antes: $4 \cdot 2 = 8$. Sobram $10 - 8 = 2$ moedas livres.
+>
+> 2 estrelas e $4 - 1 = 3$ barras: 5 lugares.
+>
+> $$
+> \binom{5}{3} = \binom{5}{2} = \frac{5 \cdot 4}{2} = 10
+> $$

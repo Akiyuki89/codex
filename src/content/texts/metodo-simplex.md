@@ -57,7 +57,7 @@ $y \leq 4$ (de $s_2$) e $y \leq 6$ (de $s_3$): para em **4**, e $s_2$ vira zero
 
 ### 3. Reescreva o lucro
 
-$3x + 5(4 - s_2) = 20 + 3x - 5s_2$
+$y = 4 - s_2$, então $3x + 5(4 - s_2) = 20 + 3x - 5s_2$
 
 ### 4. De novo: entra x
 
@@ -70,6 +70,18 @@ $x = 2 + s_2 - s_3$: lucro $= 26 - 2s_2 - 3s_3$
 ### 6. Pare
 
 os dois coeficientes são negativos: aumentar $s_2$ ou $s_3$ só **piora**
+
+O passo 5, com a conta inteira:
+
+```conta
+Reescrever o lucro com as folgas
+x = 6 - y - s_3 | o terceiro limite, com o $x$ isolado
+= 6 - (4 - s_2) - s_3 | troque $y$ por $4 - s_2$
+= 2 + s_2 - s_3 | $6 - 4 = 2$; menos com menos dá mais
+20 + 3(2 + s_2 - s_3) - 5s_2 | ponha no lucro do passo 3
+= 26 + 3s_2 - 3s_3 - 5s_2 | $20 + 6 = 26$
+= 26 - 2s_2 - 3s_3 | junte os $s_2$: $3 - 5 = -2$
+```
 
 O lucro máximo é **26**, em $(2, 4)$. A última linha é uma **prova**: como $s_2, s_3 \geq 0$, nenhum ponto passa de 26.
 
@@ -85,6 +97,16 @@ Leia de novo $26 - 2s_2 - 3s_3$. Se o terceiro limite passar de 6 para 7, o lucr
 
 Eles resolvem um segundo problema, o **dual**: minimizar $4p_1 + 4p_2 + 6p_3$. Com $(0, 2, 3)$: $8 + 18 = 26$. O mesmo número. Que os dois sempre se encontram é um dos teoremas mais bonitos da área.
 
+```conta
+Por que o dual dá um teto para o lucro
+p_1 + p_3 \geq 3, \quad p_2 + p_3 \geq 5 | os preços precisam cobrir o que $x$ e $y$ rendem
+3x + 5y \leq (p_1 + p_3)x + (p_2 + p_3)y | troque 3 e 5 por números maiores ou iguais
+= p_1x + p_2y + p_3(x + y) | arrume por preço
+\leq 4p_1 + 4p_2 + 6p_3 | use os três limites: $x \leq 4$, $y \leq 4$, $x + y \leq 6$
+(0, 2, 3):\; 0 + 8 + 18 = 26 | $0 + 3 = 3$ e $2 + 3 = 5$: esses preços servem
+\text{lucro} \leq 26 | nenhum plano passa disso, e $(2, 4)$ chega lá
+```
+
 ## Situações estranhas
 
 | O que acontece | Quer dizer |
@@ -95,7 +117,7 @@ Eles resolvem um segundo problema, o **dual**: minimizar $4p_1 + 4p_2 + 6p_3$. C
 
 > [!sim] Por que é tão bom
 >
-> Com 50 letras e 100 limites pode haver mais cantos que átomos no planeta. O simplex costuma visitar algumas centenas. Existem casos feitos de propósito em que ele passa por todos, mas na vida real quase nunca aparecem.
+> Com 50 letras e 100 limites pode haver trilhões de trilhões de cantos. O simplex costuma visitar algumas centenas. Existem casos feitos de propósito em que ele passa por todos, mas na vida real quase nunca aparecem.
 
 ## Quem usa
 
@@ -113,10 +135,16 @@ Companhias aéreas (que avião em que rota), refinarias (que mistura), hospitais
 
 > [!resposta] Ver a resposta
 >
-> $6$, em **todo** o lado entre $(2, 4)$ e $(4, 2)$.
+> Entra $y$ até 4, e depois $x$ até 2: lucro $2 + 4 = 6$.
+>
+> Com as folgas, $x + y = 6 - s_3$. O $s_2$ nem aparece: o coeficiente dele é **zero**, sinal de várias soluções.
+>
+> Máximo **$6$**, em **todo** o lado entre $(2, 4)$ e $(4, 2)$.
 
 **3.** Preço-sombra zero em um recurso. Compro mais dele?
 
 > [!resposta] Ver a resposta
 >
-> **Não**: está sobrando.
+> **Não**. Preço zero quer dizer que há folga: o recurso está sobrando.
+>
+> No exemplo, em $(2, 4)$, $s_1 = 4 - 2 = 2$. Aumentar o limite de $x$ não muda nada.

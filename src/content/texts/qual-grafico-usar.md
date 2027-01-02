@@ -95,6 +95,13 @@ Quanto mais importante o número, mais **alto** na lista ele deve estar.
 
 Serve para **duas ou três** fatias bem diferentes, somando 100%. Com oito fatias, ninguém sabe se a verde é maior que a azul. Em barras, dá para ver na hora.
 
+```conta
+Por que a pizza perde: 11% contra 13%
+0,11 \cdot 360^\circ \approx 39,6^\circ | o ângulo da fatia A
+0,13 \cdot 360^\circ \approx 46,8^\circ | o da fatia B: 7 graus a mais, viradas para lados diferentes
+\frac{13}{11} \approx 1,18 | em barras, B fica 18% mais comprida, lado a lado com A
+```
+
 ## Pequenos cuidados que mudam tudo
 
 - **Ordene** as barras por tamanho, e não por ordem alfabética (a não ser que haja uma ordem natural, como meses).
@@ -112,6 +119,14 @@ Serve para **duas ou três** fatias bem diferentes, somando 100%. Com oito fatia
 >
 > Quatro conjuntos de dados inventados por Anscombe, em 1973, têm a mesma média, a mesma variância e a mesma correlação. No gráfico, um é uma nuvem, outro é uma parábola, outro é uma reta com um ponto fora. Os resumos não contam. O olho vê na hora.
 
+```conta
+Anscombe: mesmos resumos, desenhos diferentes
+10, 8, 13, 9, 11, 14, 6, 4, 12, 7, 5 | o $x$ dos três primeiros conjuntos: média $\frac{99}{11} = 9$
+\bar{y} = \frac{82,5}{11} = 7,5 | a média do $y$, em todos os quatro
+\hat{y} = 3 + 0,5x | a reta que o computador devolve, sempre a mesma
+x = 10:\quad 3 + 5 = 8 | a previsão é igual, mesmo onde não há reta nenhuma
+```
+
 ## Treine
 
 Que gráfico?
@@ -120,16 +135,22 @@ Que gráfico?
 
 > [!resposta] Ver a resposta
 >
-> Linha.
+> Os dias têm ordem e continuidade: há um caminho entre um e o seguinte.
+>
+> **Linha.**
 
 **2.** Altura e peso de 200 pessoas.
 
 > [!resposta] Ver a resposta
 >
-> Dispersão.
+> São duas medidas de cada pessoa, e a pergunta é se uma acompanha a outra.
+>
+> **Dispersão**, com 200 pontos.
 
 **3.** Salários em cinco departamentos.
 
 > [!resposta] Ver a resposta
 >
-> Boxplots lado a lado.
+> É comparar a forma de cinco grupos, e salários têm cauda.
+>
+> **Boxplots lado a lado.**

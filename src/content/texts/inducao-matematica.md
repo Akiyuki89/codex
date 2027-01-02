@@ -74,9 +74,14 @@ $$
 
 **Passo.** Queremos chegar em $(k + 1)^2$. Some o próximo ímpar, $2k + 1$:
 
-$$
-\underbrace{1 + 3 + \cdots + (2k - 1)}_{\verde{k^2}, \text{ pela hipótese}} + (2k + 1) = k^2 + 2k + 1 = (k + 1)^2
-$$
+```conta
+De $k$ para $k + 1$
+2(k + 1) - 1 = 2k + 1 | o próximo ímpar: $k + 1$ no lugar de $n$ em $2n - 1$
+\verde{1 + 3 + \cdots + (2k - 1)} + (2k + 1) | a soma, com um termo a mais
+= \verde{k^2} + 2k + 1 | o pedaço verde vale $k^2$, **pela hipótese**
+= (k + 1)^2 | quadrado da soma: é a fórmula com $k + 1$
+k = 3: \; \verde{1 + 3 + 5} + 7 = \verde{9} + 7 = 16 = 4^2 | o mesmo passo, com números
+```
 
 Era o que faltava. Vale para todo $n \ge 1$. $\blacksquare$
 
@@ -108,9 +113,14 @@ poligono verde: 4 0 5 0 5 4 1 4 1 3 4 3 | 7 @ 4.5 3.5
 
 **Passo:** suponha que $4^k - 1 = 3m$, ou seja, $4^k = 3m + 1$. Então:
 
-$$
-4^{k+1} - 1 = 4 \cdot 4^k - 1 = 4(3m + 1) - 1 = 12m + 3 = 3(4m + 1)
-$$
+```conta
+O passo
+4^{k+1} - 1 = 4 \cdot 4^k - 1 | separe um fator 4, para usar a hipótese
+= 4(3m + 1) - 1 | troque $4^k$
+= 12m + 4 - 1 = 12m + 3 | distribua e junte
+= 3(4m + 1) | 3 vezes um inteiro
+k = 2: \; 15 = 3 \cdot 5 \;\to\; 63 = 3 \cdot (4 \cdot 5 + 1) | com números: de $4^2 - 1$ a $4^3 - 1$
+```
 
 É múltiplo de 3. $\blacksquare$
 
@@ -120,11 +130,15 @@ $$
 
 **Base:** $2 > 1$. **Passo:** se $2^k > k$, dobre:
 
-$$
-2^{k+1} = 2 \cdot 2^k > 2k = k + k \ge k + 1
-$$
+```conta
+O passo
+2^{k+1} = 2 \cdot 2^k | separe um fator 2
+2 \cdot 2^k > 2k | hipótese, $2^k > k$, com os dois lados dobrados
+2k = k + k \ge k + 1 | porque $k \ge 1$
+2^{k+1} > k + 1 | junte a corrente: é a afirmação com $k + 1$
+```
 
-A última parte usa que $k \ge 1$. $\blacksquare$
+$\blacksquare$ Com números: $2^3 = 8 > 3$, então $2^4 = 16 > 6 \ge 4$.
 
 ## Quando a prova é falsa
 
@@ -149,6 +163,8 @@ A última parte usa que $k \ge 1$. $\blacksquare$
 - Se ele é primo, acabou.
 - Se não é, $k + 1 = a \cdot b$, com $a$ e $b$ entre 2 e $k$. Pela hipótese, os dois são produtos de primos. Então o produto deles também é. $\blacksquare$
 
+Com $k + 1 = 60$: $60 = 6 \cdot 10$. Já se sabe que $6 = 2 \cdot 3$ e $10 = 2 \cdot 5$. Então $60 = 2 \cdot 3 \cdot 2 \cdot 5$.
+
 A hipótese comum só falaria do $k$, e ele não ajuda em nada a fatorar o $k + 1$.
 
 Quem já viu **recursão** em programação reconhece o desenho: um caso base e um passo que confia no caso menor. São a mesma ideia. A indução **prova**, e a recursão **calcula**.
@@ -164,7 +180,7 @@ Quem já viu **recursão** em programação reconhece o desenho: um caso base e 
 > **Passo:** some $k + 1$ à hipótese.
 >
 > $$
-> \frac{k(k + 1)}{2} + (k + 1) = \frac{(k + 1)(k + 2)}{2}
+> \frac{k(k + 1)}{2} + (k + 1) = \frac{k(k + 1) + 2(k + 1)}{2} = \frac{(k + 1)(k + 2)}{2}
 > $$
 >
 > É a fórmula com $k + 1$ no lugar de $n$.
@@ -178,7 +194,11 @@ Quem já viu **recursão** em programação reconhece o desenho: um caso base e 
 > **Passo:** abra o cubo.
 >
 > $$
-> (k + 1)^3 - (k + 1) = (k^3 - k) + 3(k^2 + k)
+> (k + 1)^3 - (k + 1) = k^3 + 3k^2 + 3k + 1 - k - 1
+> $$
+>
+> $$
+> = (k^3 - k) + 3(k^2 + k)
 > $$
 >
 > O primeiro pedaço é múltiplo de 3 pela hipótese, e o segundo, por ter o 3 na frente.
@@ -187,4 +207,10 @@ Quem já viu **recursão** em programação reconhece o desenho: um caso base e 
 
 > [!resposta] Ver a resposta
 >
-> Falha em 2, 3 e 4 ($16 = 16$) e vale de **5** em diante. A base da indução é $n = 5$: $32 > 25$.
+> Teste $2^n$ contra $n^2$. Em 2: $4 = 4$. Em 3: $8 < 9$. Em 4: $16 = 16$. Em 5: $32 > 25$.
+>
+> Vale de **5** em diante, e a base é $n = 5$.
+>
+> **Passo:** $2^{k+1} = 2 \cdot 2^k > 2k^2$. Falta $2k^2 \ge (k + 1)^2$, ou $k^2 - 2k - 1 \ge 0$.
+>
+> Isso é $(k - 1)^2 \ge 2$, verdade para todo $k \ge 3$.

@@ -54,24 +54,50 @@ $$
 r_{\text{perto}} = \frac{\ell}{1 + e} \quad (\theta = 0) \qquad\qquad r_{\text{longe}} = \frac{\ell}{1 - e} \quad (\theta = 180°)
 $$
 
-No exemplo: perto, $\frac{3}{1,5} = 2$; longe, $\frac{3}{0,5} = 6$. O eixo maior é $2 + 6 = 8$, então $a = 4$. E $c = 4 - 2 = 2$. Confira: $\frac{c}{a} = 0,5$.
+```conta
+No exemplo, $\ell = 3$ e $e = 0,5$
+r_{\text{perto}} = \frac{3}{1 + 0,5} = 2 | em $\theta = 0$, o cosseno é 1
+r_{\text{longe}} = \frac{3}{1 - 0,5} = 6 | em $\theta = 180°$, o cosseno é $-1$
+2a = 2 + 6 = 8 \;\Rightarrow\; a = 4 | os dois pontos são as pontas do eixo maior
+c = a - r_{\text{perto}} = 4 - 2 = 2 | do centro ao foco
+\frac{c}{a} = \frac{2}{4} = 0,5 | confira: é a excentricidade
+```
 
 E o $\ell$? É o $r$ em $\theta = 90°$, onde o cosseno é zero: a distância do foco até a curva, medida em ângulo reto com o eixo. Vale $\frac{b^2}{a}$.
+
+```conta
+Por que $\ell = \frac{b^2}{a}$
+2a = \frac{\ell}{1 + e} + \frac{\ell}{1 - e} | perto mais longe é o eixo maior
+2a = \frac{\ell(1 - e) + \ell(1 + e)}{(1 + e)(1 - e)} | mesmo denominador
+2a = \frac{2\ell}{1 - e^2} | em cima, $-\ell e$ cancela com $+\ell e$; embaixo, soma pela diferença
+\ell = a(1 - e^2) | isole o $\ell$
+\ell = \frac{a^2(1 - e^2)}{a} = \frac{b^2}{a} | na elipse, $b^2 = a^2(1 - e^2)$
+```
+
+No exemplo: $b^2 = 16 - 4 = 12$, e $\frac{12}{4} = 3$. Confere.
 
 ## E se a curva não fecha?
 
 - **$e = 1$:** em $\theta = 180°$ o denominador é zero. $r$ cresce sem limite: é a parábola indo embora.
 - **$e > 1$:** o denominador zera antes, em $\cos\theta = -\frac{1}{e}$. Esses ângulos são as direções das [assíntotas](/conceitos/assintotas-da-hiperbole).
 
+Por exemplo, com $e = 2$: $1 + 2\cos\theta = 0$ dá $\cos\theta = -\frac{1}{2}$, ou $\theta = 120°$. A curva foge nessa direção, e em $-120°$ também.
+
 ## De onde vem
 
-Use a definição por [foco e diretriz](/conceitos/excentricidade): distância ao foco igual a $e$ vezes a distância à reta. Com o foco na origem e a diretriz em $x = d$, a distância à reta é $d - r\cos\theta$. Logo
+Use a definição por [foco e diretriz](/conceitos/excentricidade): distância ao foco igual a $e$ vezes a distância à reta. Ponha o foco na origem e a diretriz em $x = d$.
 
-$$
-r = e(d - r\cos\theta) \quad\Rightarrow\quad r(1 + e\cos\theta) = ed
-$$
+```conta
+De foco e diretriz para a fórmula
+x = r\cos\theta | em polares, é o quanto o ponto está para o lado
+\text{distância à reta} = d - r\cos\theta | da posição do ponto até a reta em pé
+r = e\,(d - r\cos\theta) | distância ao foco é $e$ vezes a distância à reta
+r + er\cos\theta = ed | abra e junte os $r$
+r(1 + e\cos\theta) = ed | ponha o $r$ em evidência
+r = \frac{\ell}{1 + e\cos\theta} | divida, e chame $ed$ de $\ell$
+```
 
-e $\ell = ed$. Três linhas, sem nenhum quadrado. Em coordenadas comuns, a mesma dedução dava duas raízes e uma página.
+Sem nenhum quadrado. Em coordenadas comuns, a mesma dedução dava duas raízes e uma página.
 
 ## As variações
 
@@ -90,16 +116,26 @@ e $\ell = ed$. Três linhas, sem nenhum quadrado. Em coordenadas comuns, a mesma
 
 > [!resposta] Ver a resposta
 >
-> $e = 1$: **parábola**, a 2 do foco no ponto mais próximo.
+> O termo sozinho já é 1, e o número do cosseno é $e = 1$: **parábola**.
+>
+> O ponto mais próximo é em $\theta = 0$: $\frac{4}{1 + 1} = 2$ do foco.
 
 **2.** E $r = \frac{10}{2 - 3\cos\theta}$?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{5}{1 - 1,5\cos\theta}$: $e = 1,5$, **hipérbole**.
+> Divida em cima e embaixo por 2: $r = \frac{5}{1 - 1,5\cos\theta}$.
+>
+> $e = 1,5$, maior que 1.
+>
+> **Hipérbole.**
 
 **3.** Perto 4 e longe 12. Ache $e$.
 
 > [!resposta] Ver a resposta
 >
-> $a = 8$, $c = 4$: $e = 0,5$.
+> Eixo maior: $4 + 12 = 16$, então $a = 8$.
+>
+> $c = 8 - 4 = 4$.
+>
+> **$e = \frac{4}{8} = 0,5$**.

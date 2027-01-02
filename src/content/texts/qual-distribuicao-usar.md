@@ -64,6 +64,26 @@ texto lilas: 7.4 1.4 | taxa: beta
 
 **“Vou jogar na rifa toda semana até ganhar.”** Conta tentativas até a primeira: geométrica.
 
+```conta
+O call center, até o fim
+\lambda = \frac{90}{60} = 1,5 | passe a média para **um minuto**, o intervalo da pergunta
+P(3) = \frac{e^{-1,5} \cdot 1,5^3}{3!} | Poisson com $k = 3$
+= \frac{0,2231 \cdot 3,375}{6} \approx 0,1255 | $e^{-1,5} \approx 0,2231$ e $1,5^3 = 3,375$
+```
+
+```conta
+Os ovos: chance de exatamente 1 rachado
+\binom{12}{4} = \frac{12 \cdot 11 \cdot 10 \cdot 9}{24} = 495 | todos os jeitos de pegar 4
+\binom{3}{1}\binom{9}{3} = 3 \cdot 84 = 252 | 1 dos 3 rachados e 3 dos 9 bons
+P = \frac{252}{495} \approx 0,509 | hipergeométrica: 50,9%
+```
+
+```conta
+A rifa: chance de 1 em 50 por semana
+E(X) = \frac{1}{p} = \frac{1}{1/50} = 50 | geométrica: 50 semanas até ganhar, em média
+P(X > 50) = \left(\frac{49}{50}\right)^{50} \approx 0,364 | e mais de um terço das pessoas espera além disso
+```
+
 ## As parecidas
 
 - **Binomial ou Poisson?** Se existe um máximo ($n$ tentativas), binomial. Se dá para acontecer “quantas vezes quiser”, Poisson.
@@ -87,16 +107,22 @@ Diga a distribuição.
 
 > [!resposta] Ver a resposta
 >
-> Binomial.
+> Conta; o número de tentativas é fixo (40 alunos); cada um falta ou não. **Binomial**.
+>
+> A média: $40 \cdot 0{,}05 = 2$ faltas.
 
 **2.** O tempo até o próximo raio cair na cidade.
 
 > [!resposta] Ver a resposta
 >
-> Exponencial.
+> Mede um tempo, e os raios vêm ao acaso. **Exponencial**.
+>
+> Com um raio a cada 30 dias, em média, a taxa é $\lambda = \frac{1}{30}$ por dia.
 
 **3.** O número de estrelas cadentes em uma noite.
 
 > [!resposta] Ver a resposta
 >
-> Poisson.
+> Conta ocorrências em um tempo fixo, sem um máximo. **Poisson**.
+>
+> Com média de 10 por hora, uma noite de 8 horas tem $\lambda = 80$.

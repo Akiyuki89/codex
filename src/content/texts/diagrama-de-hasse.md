@@ -71,7 +71,13 @@ $2 \mid 12$ sai de $2 \mid 4$ e $4 \mid 12$: apague
 
 e troque as setas por traços
 
-Eram 18 pares. Ficaram **7** traços.
+```conta
+De 18 pares a 7 traços
+1 + 2 + 2 + 3 + 4 + 6 = 18 | quantos divisores têm 1, 2, 3, 4, 6 e 12: são os pares da relação
+18 - 6 = 12 | tire os 6 laços: $1 \mid 1$, $2 \mid 2$…
+1 \mid 4,\; 1 \mid 6,\; 1 \mid 12,\; 2 \mid 12,\; 3 \mid 12 | os 5 atalhos: dá para chegar subindo por outro
+12 - 5 = 7 | sobram os degraus: **7** traços
+```
 
 ## O que se lê nele
 
@@ -79,6 +85,8 @@ Eram 18 pares. Ficaram **7** traços.
 - **Máximo:** o ponto a que todos chegam (o 12).
 - **MDC de 4 e 6:** desça dos dois até se encontrarem, o mais alto possível: **2**.
 - **MMC de 2 e 3:** suba dos dois até se encontrarem, o mais baixo possível: **6**.
+
+Confira o MDC de 4 e 6: descendo do 4, chega-se a $\{2, 1\}$. Descendo do 6, a $\{2, 3, 1\}$. Em comum: $\{1, 2\}$, e o mais alto é o **2**.
 
 Quando quaisquer dois têm sempre esse encontro de cima e de baixo, a ordem se chama **reticulado**.
 
@@ -98,13 +106,17 @@ Quando quaisquer dois têm sempre esse encontro de cima e de baixo, a ordem se c
 
 > [!resposta] Ver a resposta
 >
-> 1, 2, 4, 8 em fila: **3**.
+> Os divisores são 1, 2, 4 e 8, e cada um divide o seguinte: uma fila.
+>
+> 4 pontos em fila têm $4 - 1 =$ **$3$** traços.
 
 **2.** Nos divisores de 12, qual é o encontro de baixo de 4 e 3?
 
 > [!resposta] Ver a resposta
 >
-> **1**, o MDC.
+> Abaixo do 4: $\{4, 2, 1\}$. Abaixo do 3: $\{3, 1\}$.
+>
+> Em comum, só o **1**, que é o MDC.
 
 **3.** Por que não se desenha a linha do 1 ao 4?
 

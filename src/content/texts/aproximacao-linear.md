@@ -27,21 +27,14 @@ ponto lilas: x 2+(x-4)/4
 
 **Quanto é $\sqrt{26}$?**
 
-### 1. Um vizinho fácil
-
-$a = 25$, $\sqrt{25} = 5$
-
-### 2. A inclinação
-
-$\frac{1}{2\sqrt{25}} = 0,1$
-
-### 3. A correção
-
-$0,1 \cdot (26 - 25) = 0,1$
-
-### 4. Some
-
-$\sqrt{26} \approx 5,1$
+```conta
+De 25 até 26, pela reta
+f(x) = \sqrt{x} \qquad a = 25 | o vizinho em que a conta é fácil
+f(25) = 5 | o valor conhecido
+f'(x) = \frac{1}{2\sqrt{x}} \Rightarrow f'(25) = \frac{1}{10} = 0,1 | a inclinação ali
+f'(a)(x - a) = 0,1 \cdot (26 - 25) = 0,1 | a correção
+\sqrt{26} \approx 5 + 0,1 = 5,1 | valor mais correção
+```
 
 O valor real é $5,0990$. Erro de **um milésimo**.
 
@@ -57,6 +50,17 @@ Perto de $x = 0$:
 | $\ln(1 + x)$ | $x$ |
 | $(1 + x)^n$ | $1 + nx$ |
 | $\frac{1}{1 + x}$ | $1 - x$ |
+
+Duas linhas da tabela, deduzidas:
+
+```conta
+Com $a = 0$: $f(x) \approx f(0) + f'(0) \cdot x$
+f(x) = (1 + x)^n \Rightarrow f(0) = 1 | o valor conhecido
+f'(x) = n(1 + x)^{n-1} \Rightarrow f'(0) = n | cadeia; $1^{n-1} = 1$
+(1 + x)^n \approx 1 + nx | monte a reta
+f(x) = \sen x: \; f(0) = 0, \; f'(0) = \cos 0 = 1 | agora o seno
+\sen x \approx 0 + 1 \cdot x = x | por exemplo, $\operatorname{sen} 0,1 = 0,0998$
+```
 
 Com elas: $1,02^5 \approx 1 + 5 \cdot 0,02 = 1,10$. O exato é $1,104$. E $\frac{1}{1,03} \approx 0,97$. O exato é $0,9709$.
 
@@ -95,11 +99,13 @@ segmento erro: 3.6 3.928 3.6 4.747 | erro @ 3 4.6
 
 **O raio de uma esfera mede 10 cm, com erro de até 0,1 cm. Qual é o erro no volume?**
 
-$V = \frac{4}{3}\pi r^3$, então:
-
-$$
-dV = 4\pi r^2\, dr = 4\pi \cdot 100 \cdot 0,1 = 40\pi \approx 126 \text{ cm}^3
-$$
+```conta
+Do erro no raio ao erro no volume
+V = \frac{4}{3}\pi r^3 \Rightarrow dV = 4\pi r^2\, dr | a derivada vezes o passinho
+dV = 4\pi \cdot 100 \cdot 0,1 = 40\pi \approx 126\ \text{cm}^3 | $r = 10$ e $dr = 0,1$
+\frac{dV}{V} = \frac{4\pi r^2\, dr}{\frac{4}{3}\pi r^3} = 3\frac{dr}{r} | compare com o volume: quase tudo cancela
+= 3 \cdot \frac{0,1}{10} = 3\% | três vezes o erro relativo do raio
+```
 
 Em porcentagem, o erro no raio é 1%, e no volume, **3%**. O expoente multiplica o erro relativo.
 
@@ -111,7 +117,17 @@ $$
 \lvert \text{erro} \rvert \le \frac{M}{2}(x - a)^2
 $$
 
-$M$ é o maior valor de $\lvert f'' \rvert$ no caminho. O quadrado é a boa notícia: na **metade** da distância, o erro é um **quarto**.
+$M$ é o maior valor de $\lvert f'' \rvert$ no caminho. No exemplo de $\sqrt{26}$:
+
+```conta
+O teto do erro
+f''(x) = \left(\frac{1}{2}x^{-\frac{1}{2}}\right)' = -\frac{1}{4}x^{-\frac{3}{2}} | derive de novo
+\lvert f''(25) \rvert = \frac{1}{4 \cdot 125} = 0,002 | entre 25 e 26, o maior valor está no 25
+\frac{0,002}{2} \cdot 1^2 = 0,001 | a fórmula, com distância 1
+5,1 - 5,09902 = 0,00098 | o erro real: dentro do teto
+```
+
+O quadrado é a boa notícia: na **metade** da distância, o erro é um **quarto**.
 
 E o sinal de $f''$ diz o lado: em uma tigela, a reta passa **por baixo**, e a estimativa é menor que o real. Em um boné, como a raiz, é maior.
 
@@ -135,16 +151,22 @@ O ângulo não aparece: por isso o pêndulo serve de **relógio**. Mas é uma ap
 
 > [!resposta] Ver a resposta
 >
-> $a = 100$: $10 + \frac{1}{20}(-2) = 9,9$. O exato é $9,8995$.
+> $a = 100$: $\sqrt{100} = 10$ e $f'(100) = \frac{1}{2 \cdot 10} = 0,05$.
+>
+> $10 + 0,05 \cdot (98 - 100) = 10 - 0,1$ = **9,9**. O exato é $9,8995$.
 
 **2.** Estime $e^{0,05}$.
 
 > [!resposta] Ver a resposta
 >
-> $1,05$. O exato é $1,0513$.
+> $a = 0$: $e^0 = 1$ e a derivada também é 1.
+>
+> $1 + 1 \cdot 0,05$ = **1,05**. O exato é $1,0513$.
 
 **3.** A estimativa de $\ln(1,1)$ pela reta dá mais ou menos que o real?
 
 > [!resposta] Ver a resposta
 >
-> $0,1$. O logaritmo é um boné, a reta passa por cima: dá **mais**. O exato é $0,0953$.
+> Pela reta: $\ln(1 + x) \approx x$, e dá $0,1$. O exato é $0,0953$: a estimativa dá **mais**.
+>
+> O motivo: $(\ln x)'' = -\frac{1}{x^2}$ é negativa. É um boné, e a tangente passa por cima.

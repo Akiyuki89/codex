@@ -43,6 +43,14 @@ Arraste o $a$. A altura do ponto lilás é sempre a **inclinação** do segmento
 
 Só as duas primeiras precisam ser decoradas. As outras saem do [quociente](/conceitos/regra-do-quociente).
 
+```conta
+A derivada da secante, pelo quociente
+\sec x = \frac{1}{\cos x} | a definição
+\left(\frac{1}{\cos x}\right)' = -\frac{-\sen x}{\cos^2 x} | derivada de $\frac{1}{g}$ é $-\frac{g'}{g^2}$, e $(\cos x)' = -\operatorname{sen} x$
+= \frac{1}{\cos x} \cdot \frac{\sen x}{\cos x} | menos com menos dá mais; separe em dois
+= \sec x \tg x | dê os nomes de volta
+```
+
 ## O ciclo de quatro
 
 $$
@@ -60,25 +68,26 @@ A [cadeia](/conceitos/regra-da-cadeia) aparece o tempo todo:
 - $(\operatorname{sen}^3 x)' = 3\operatorname{sen}^2 x \cos x$
 - $(\tg 5x)' = 5\sec^2 5x$
 
+```conta
+Derivar $\operatorname{sen}^3 x$
+\sen^3 x = (\sen x)^3 | escreva com parêntese: por fora há um cubo
+3(\sen x)^2 | derive por fora, com o seno intacto
+(\sen x)' = \cos x | derive o de dentro
+3\sen^2 x\cos x | multiplique
+```
+
 ## Exemplo: a onda da maré
 
 A altura da água é $h(t) = 3 + 2\cos\left(\frac{\pi}{6}t\right)$ metros, com $t$ em horas. Com que rapidez ela muda às 3 h?
 
-### 1. Derive
-
-$h'(t) = -2 \cdot \frac{\pi}{6}\operatorname{sen}\left(\frac{\pi}{6}t\right)$
-
-### 2. Substitua
-
-$t = 3$: $\operatorname{sen}\frac{\pi}{2} = 1$
-
-### 3. Calcule
-
-$-\frac{\pi}{3} \approx -1,05$
-
-### 4. Leia
-
-A água **desce** cerca de 1 metro por hora.
+```conta
+A maré às 3 horas
+\left(\frac{\pi}{6}t\right)' = \frac{\pi}{6} | o de dentro do cosseno
+h'(t) = 0 + 2 \cdot \left(-\sen\frac{\pi t}{6}\right) \cdot \frac{\pi}{6} | o 3 é constante; cosseno vira menos seno, vezes a de dentro
+= -\frac{\pi}{3}\sen\frac{\pi t}{6} | $2 \cdot \frac{\pi}{6} = \frac{\pi}{3}$
+h'(3) = -\frac{\pi}{3}\sen\frac{\pi}{2} = -\frac{\pi}{3} | $\frac{\pi}{6} \cdot 3 = \frac{\pi}{2}$, e o seno ali é 1
+\approx -1,05\ \text{m por hora} | o sinal diz que a água **desce**, cerca de 1 metro por hora
+```
 
 ## Os erros
 
@@ -94,11 +103,21 @@ A água **desce** cerca de 1 metro por hora.
 
 Pela definição, com o [seno da soma](/conceitos/soma-e-diferenca-de-angulos):
 
-$$
-\frac{\operatorname{sen}(x + h) - \operatorname{sen} x}{h} = \operatorname{sen} x \cdot \underbrace{\frac{\cos h - 1}{h}}_{\to\, 0} + \cos x \cdot \underbrace{\frac{\operatorname{sen} h}{h}}_{\to\, 1}
-$$
+```conta
+Do seno ao cosseno
+\sen(x + h) = \sen x\cos h + \cos x\sen h | seno da soma
+\frac{\sen x\cos h + \cos x\sen h - \sen x}{h} | monte a definição
+= \sen x \cdot \frac{\cos h - 1}{h} + \cos x \cdot \frac{\sen h}{h} | junte os dois que têm $\operatorname{sen} x$
+\to \sen x \cdot 0 + \cos x \cdot 1 = \cos x | os dois limites fundamentais: 0 e 1
+```
 
-Sobra $\cos x$.
+Do cosseno, é a mesma conta com uma troca: $\cos x = \operatorname{sen}\left(\frac{\pi}{2} - x\right)$.
+
+```conta
+Do cosseno ao menos seno
+\left[\sen\left(\tfrac{\pi}{2} - x\right)\right]' = \cos\left(\tfrac{\pi}{2} - x\right) \cdot (-1) | cadeia: o de dentro tem derivada $-1$
+= -\sen x | o cosseno do complementar é o seno
+```
 
 No círculo, dá para **ver**. Um ponto gira no raio 1. A velocidade dele aponta sempre a $90°$ do raio. O raio é $(\cos t, \operatorname{sen} t)$. Girado $90°$, vira $(-\operatorname{sen} t, \cos t)$. São as duas derivadas, de uma vez só, com o sinal de menos no lugar certo.
 
@@ -120,16 +139,22 @@ seta lilas: cos(t) sen(t) cos(t)-0.8*sen(t) sen(t)+0.8*cos(t)
 
 > [!resposta] Ver a resposta
 >
-> $\operatorname{sen} x + x\cos x$.
+> Produto: $f = x$, $f' = 1$; $g = \operatorname{sen} x$, $g' = \cos x$.
+>
+> $1 \cdot \operatorname{sen} x + x \cdot \cos x$ = **$\operatorname{sen} x + x\cos x$**.
 
 **2.** Derive $e^{\cos x}$.
 
 > [!resposta] Ver a resposta
 >
-> $-\operatorname{sen} x \cdot e^{\cos x}$.
+> Fora: $e^{\ldots}$, que não muda. Dentro: $(\cos x)' = -\operatorname{sen} x$.
+>
+> Multiplique: **$-\operatorname{sen} x \cdot e^{\cos x}$**.
 
 **3.** Qual é a 27ª derivada de $\operatorname{sen} x$?
 
 > [!resposta] Ver a resposta
 >
-> $27 = 4 \cdot 6 + 3$. A terceira do ciclo: $-\cos x$.
+> A cada 4, volta ao começo. $27 = 4 \cdot 6 + 3$: resto 3.
+>
+> Ande três casas: $\cos x$, $-\operatorname{sen} x$, $-\cos x$. Resposta: **$-\cos x$**.

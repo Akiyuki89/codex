@@ -60,9 +60,13 @@ Teste com $150°$: $\operatorname{sen} 150° = \frac{1}{2}$, e $\arcsen \frac{1}
 
 Uma rampa sobe 0,5 m em 6 m de chão. Qual é a inclinação?
 
-$$
-\tg \theta = \frac{0,5}{6} \approx 0,0833 \quad\Rightarrow\quad \theta = \arctg 0,0833 \approx 4,8°
-$$
+```conta
+O ângulo da rampa
+\tg\theta = \frac{0,5}{6} \approx 0,0833 | oposto sobre adjacente
+\theta = \arctg 0,0833 | que ângulo tem essa tangente?
+\theta \approx 0,0831 \text{ rad} \approx 4,8° | tecla da inversa; em graus, multiplique por 57,3
+\tg 4,8° \approx 0,084 | prova: voltou, a menos do arredondamento
+```
 
 Em triângulos, não há susto: os ângulos agudos moram na faixa das três funções. E o arco cosseno resolve até os obtusos, porque vai a $180°$. É por isso que a lei dos cossenos nunca tem duas respostas.
 
@@ -72,9 +76,13 @@ Em triângulos, não há susto: os ângulos agudos moram na faixa das três fun�
 
 A calculadora dá $\arcsen 0,4 \approx 0,41$. O outro ponto do círculo com a mesma altura é o espelho:
 
-$$
-x_1 \approx 0,41 \qquad\qquad x_2 = \pi - 0,41 \approx 2,73
-$$
+```conta
+As duas respostas
+x_1 = \arcsen 0,4 \approx 0,41 | o que a calculadora entrega: 1.º quadrante
+x_2 = \pi - x_1 | mesma altura, do outro lado do círculo
+x_2 \approx 3,14 - 0,41 = 2,73 | 2.º quadrante
+\operatorname{sen} 0,41 \approx 0,40 \quad \operatorname{sen} 2,73 \approx 0,40 | prova
+```
 
 | Equação | As outras soluções |
 | --- | --- |
@@ -94,6 +102,8 @@ $$
 \theta = \begin{cases} \arctg \frac{y}{x}, & x > 0 \\ \arctg \frac{y}{x} + \pi, & x < 0 \end{cases}
 $$
 
+Na seta até $(-3, 3)$, o $x$ é negativo: $\arctg(-1) + 180° = -45° + 180° = 135°$.
+
 Com $x = 0$, o ponto está em cima do eixo: $90°$ ou $-90°$.
 
 ```figura
@@ -108,7 +118,7 @@ tracejado lilas: -8 -pi/2 8 -pi/2 | −π/2 @ 6.8 -1.25
 
 ## Indo mais fundo: compor sem calculadora
 
-**Quanto vale $\cos\left(\arcsen \frac{3}{5}\right)$?** Desenhe. O $\arcsen \frac{3}{5}$ é um ângulo com oposto 3 e hipotenusa 5. Por Pitágoras, o adjacente é 4:
+**Quanto vale $\cos\left(\arcsen \frac{3}{5}\right)$?** Desenhe. O $\arcsen \frac{3}{5}$ é um ângulo com oposto 3 e hipotenusa 5. Por Pitágoras, o adjacente é $\sqrt{5^2 - 3^2} = \sqrt{16} = 4$:
 
 $$
 \cos\left(\arcsen \frac{3}{5}\right) = \frac{4}{5}
@@ -116,9 +126,21 @@ $$
 
 O mesmo desenho, com letras, troca trigonometria por raízes:
 
-$$
-\cos(\arcsen x) = \sqrt{1 - x^2} \qquad\qquad \operatorname{sen}(\arctg x) = \frac{x}{\sqrt{1 + x^2}}
-$$
+```conta
+Cosseno do arco seno
+\text{oposto } x, \text{ hipotenusa } 1 | o ângulo $\arcsen x$ tem seno $\frac{x}{1}$
+\text{adjacente} = \sqrt{1 - x^2} | Pitágoras
+\cos(\arcsen x) = \sqrt{1 - x^2} | adjacente sobre hipotenusa 1
+x = 0,6: \; \sqrt{1 - 0,36} = \sqrt{0,64} = 0,8 | com números, é o $\frac{4}{5}$ de cima
+```
+
+```conta
+Seno do arco tangente
+\text{oposto } x, \text{ adjacente } 1 | o ângulo $\arctg x$ tem tangente $\frac{x}{1}$
+\text{hipotenusa} = \sqrt{1 + x^2} | Pitágoras
+\operatorname{sen}(\arctg x) = \frac{x}{\sqrt{1 + x^2}} | oposto sobre hipotenusa
+x = 2: \; \frac{2}{\sqrt{5}} \approx 0,89 | com números
+```
 
 E uma relação bonita: $\arcsen x + \arccos x = \frac{\pi}{2}$. Os dois ângulos agudos de um triângulo retângulo são complementares, e o seno de um é o cosseno do outro.
 
@@ -128,13 +150,19 @@ E uma relação bonita: $\arcsen x + \arccos x = \frac{\pi}{2}$. Os dois ângulo
 
 > [!resposta] Ver a resposta
 >
-> $120°$ (está entre $0°$ e $180°$) e $45°$.
+> O cosseno de $60°$ é $\frac{1}{2}$. Com o menos, é o suplementar: $180° - 60°$ = **$120°$**, que está entre $0°$ e $180°$.
+>
+> $\tg 45° = 1$, então $\arctg 1$ = **$45°$**.
 
 **2.** Qual é o ângulo da seta até $(-1, -\sqrt{3})$, entre $0°$ e $360°$?
 
 > [!resposta] Ver a resposta
 >
-> $\arctg \sqrt{3} = 60°$, e $x$ é negativo: $60° + 180° = 240°$.
+> $\frac{y}{x} = \frac{-\sqrt{3}}{-1} = \sqrt{3}$, e $\arctg \sqrt{3} = 60°$.
+>
+> O $x$ é negativo: some $180°$.
+>
+> $60° + 180°$ = **$240°$**, 3º quadrante, como o ponto.
 
 **3.** Quanto vale $\arcsen(\operatorname{sen} 200°)$?
 

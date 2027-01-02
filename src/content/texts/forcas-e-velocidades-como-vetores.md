@@ -45,14 +45,32 @@ $3 \cdot 20 = 60$ m rio abaixo
 >
 > O tempo depende só da parte que aponta para a outra margem. O rio pode dobrar de força: continua 20 s, e você só chega mais longe.
 
-**Para chegar bem em frente**, aponte rio acima o bastante para anular o 3: $\operatorname{sen}\alpha = \frac{3}{4}$, uns 49°. Para a frente sobra $\sqrt{16 - 9} \approx 2,65$ m/s. Demora mais.
+**Para chegar bem em frente**, aponte rio acima. O barco continua com 4 m/s, e uma parte disso tem de anular os 3 m/s do rio:
+
+```conta
+O ângulo e a velocidade que sobra
+4\operatorname{sen}\alpha = 3 | a parte do barco contra a correnteza anula o rio
+\operatorname{sen}\alpha = \frac{3}{4} = 0,75 | divida por 4
+\alpha = \arcsen(0,75) \approx 49° | quanto virar o bico para rio acima
+4^2 = 3^2 + v^2 | os 4 m/s são a hipotenusa; $v$ é a parte que atravessa
+v = \sqrt{16 - 9} = \sqrt{7} \approx 2,65 | em metros por segundo
+\frac{80}{2,65} \approx 30 | o tempo, em segundos: antes eram 20
+```
+
+Chega no lugar certo, e demora mais.
 
 ## Partir uma força em duas
 
 Uma corda puxa com 100 N, a 30° do chão. Quanto **arrasta** e quanto **levanta**?
 
-- para a frente: $100\cos 30° \approx 87$ N;
-- para cima: $100\operatorname{sen}30° = 50$ N.
+```conta
+As duas partes da força
+\cos 30° = \frac{F_x}{100} | a força é a hipotenusa; a parte deitada encosta no ângulo
+F_x = 100\cos 30° \approx 87 | para a frente, em newtons
+\operatorname{sen} 30° = \frac{F_y}{100} | a parte em pé está de frente para o ângulo
+F_y = 100\operatorname{sen} 30° = 50 | para cima, em newtons
+\sqrt{87^2 + 50^2} \approx 100 | confira: juntas, refazem a força inteira
+```
 
 ## A rampa: gire os eixos
 
@@ -76,6 +94,16 @@ seta verde: 3 3*tan(g*pi/180) 3-2.4*sen(g*pi/180)*cos(g*pi/180) 3*tan(g*pi/180)-
 seta lilas: 3 3*tan(g*pi/180) 3+2.4*cos(g*pi/180)*sen(g*pi/180) 3*tan(g*pi/180)-2.4*cos(g*pi/180)*cos(g*pi/180)
 ```
 
+```conta
+Por que o ângulo da rampa aparece no peso
+90° - \theta | o ângulo entre o peso, que é vertical, e a rampa, que sobe $\theta$
+P_{\text{desce}} = P\cos(90° - \theta) | a parte ao longo da rampa encosta nesse ângulo
+P_{\text{desce}} = P\operatorname{sen}\theta | o cosseno do que falta para 90° é o seno
+P_{\text{aperta}} = P\operatorname{sen}(90° - \theta) = P\cos\theta | a outra parte, de frente para a rampa
+```
+
+Com um peso de 100 N: a 30°, $100 \cdot 0,5 = 50$ N. A 5°, $100 \cdot 0,087 = 8,7$ N.
+
 Em 30°, metade do peso puxa rampa abaixo. Em 5°, só 9%: é por isso que rampa de cadeira de rodas é tão deitada.
 
 ## Equilíbrio
@@ -96,11 +124,29 @@ $2T\operatorname{sen}30° = 20$
 
 $T = 20$ N em **cada** fio
 
-Quanto mais esticado o fio, pior. A 5°, $T = \frac{20}{2\operatorname{sen}5°} \approx 115$ N. Um varal nunca fica reto: precisaria de força infinita.
+```conta
+De onde sai a tensão
+T\operatorname{sen}30° + T\operatorname{sen}30° = 20 | cada fio puxa para cima com essa parte; juntos, seguram o quadro
+2T \cdot 0,5 = 20 | $\operatorname{sen}30° = 0,5$
+T = 20 | $2 \cdot 0,5 = 1$
+2T\operatorname{sen}5° = 20 | o mesmo quadro, com o fio quase reto
+T = \frac{20}{2 \cdot 0,0872} \approx 115 | o seno ficou pequeno, e a tensão cresceu
+```
+
+Quanto mais esticado o fio, pior: a 5°, são 115 N em cada lado. Um varal nunca fica reto: precisaria de força infinita.
 
 ## Velocidade é relativa
 
-O que A vê de B é $\vec{v}_B - \vec{v}_A$. Dois carros a 100 e a 90, na mesma pista: um vê o outro a 10. De frente: 190. Correndo na chuva que cai reta, ela vem **de frente** para você: por isso se inclina o guarda-chuva.
+O que A vê de B é $\vec{v}_B - \vec{v}_A$.
+
+```conta
+Dois carros na estrada
+100 - 90 = 10 | mesmo sentido: quem vai a 90 vê o outro se afastar a 10
+-100 - 90 = -190 | sentidos opostos: um deles tem sinal negativo
+|-190| = 190 | de frente, eles se aproximam a 190
+```
+
+Correndo na chuva que cai reta, ela vem **de frente** para você: por isso se inclina o guarda-chuva.
 
 ## Treine
 
@@ -108,16 +154,30 @@ O que A vê de B é $\vec{v}_B - \vec{v}_A$. Dois carros a 100 e a 90, na mesma 
 
 > [!resposta] Ver a resposta
 >
-> $10$ N.
+> Em ângulo reto, a resultante é a hipotenusa:
+>
+> $$
+> \sqrt{6^2 + 8^2} = \sqrt{36 + 64} = \sqrt{100}
+> $$
+>
+> **10 N**.
 
 **2.** Avião a 200 para o norte, vento a 50 para o sul. Velocidade no chão?
 
 > [!resposta] Ver a resposta
 >
-> $150$ para o norte.
+> Ponha o norte como positivo: o avião é $(0, 200)$ e o vento, $(0, -50)$.
+>
+> $$
+> (0, 200) + (0, -50) = (0, 150)
+> $$
+>
+> **150** para o norte.
 
 **3.** Três forças em equilíbrio: $(3, 1)$, $(-5, 2)$ e qual?
 
 > [!resposta] Ver a resposta
 >
-> $(2, -3)$.
+> A soma das três é zero. As duas dadas somam $(3 - 5,\; 1 + 2) = (-2, 3)$.
+>
+> A terceira é o oposto disso: **$(2, -3)$**.

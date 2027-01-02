@@ -48,6 +48,23 @@ $v' = \frac{1}{x}$: $v = \ln x + C$
 
 $y = x\ln x + Cx$
 
+```conta
+A conta inteira
+y = vx \Rightarrow y' = v' \cdot x + v \cdot 1 | regra do produto: $v$ também depende de $x$
+\frac{x + y}{x} = \frac{x}{x} + \frac{y}{x} = 1 + v | o lado direito, com $v$ no lugar de $\frac{y}{x}$
+v + xv' = 1 + v | iguale os dois lados
+xv' = 1 \Rightarrow v' = \frac{1}{x} | o $v$ cancela; divida por $x$
+v = \ln x + C | integre
+y = vx = x\ln x + Cx | volte: multiplique por $x$
+```
+
+```conta
+A prova real
+y' = \ln x + x \cdot \frac{1}{x} + C = \ln x + 1 + C | derive $x\ln x + Cx$
+\frac{x + y}{x} = 1 + \frac{x\ln x + Cx}{x} = 1 + \ln x + C | o lado direito
+\ln x + 1 + C = 1 + \ln x + C | iguais, para qualquer $C$
+```
+
 > [!sim] Como reconhecer
 >
 > Some os expoentes de cada termo. Em $\frac{x^2 + y^2}{xy}$, todos têm grau 2. Graus iguais em cima e embaixo: divida por $x^2$, e só sobra $\frac{y}{x}$.
@@ -80,6 +97,33 @@ $u = 1 + Ce^x$
 
 $y = \frac{1}{1 + Ce^x}$
 
+```conta
+Da equação torta à linear
+\frac{y'}{y^2} + \frac{y}{y^2} = \frac{y^2}{y^2} | divida tudo por $y^2$
+\frac{y'}{y^2} + \frac{1}{y} = 1 | simplificou: apareceu o $\frac{1}{y}$, que é o $u$
+u = y^{-1} \Rightarrow u' = -y^{-2}\, y' = -\frac{y'}{y^2} | cadeia: $y$ depende de $x$
+-u' + u = 1 | troque os dois pedaços
+u' - u = -1 | multiplique por $-1$: forma padrão
+```
+
+```conta
+Resolver e voltar
+\mu = e^{\int -1\, dx} = e^{-x} | fator integrante, com $p = -1$
+(e^{-x}u)' = -e^{-x} | multiplique
+e^{-x}u = e^{-x} + C | integre: a derivada de $e^{-x}$ é $-e^{-x}$
+u = 1 + Ce^x | multiplique por $e^x$
+y = \frac{1}{u} = \frac{1}{1 + Ce^x} | a troca era $u = \frac{1}{y}$: inverta
+```
+
+E por que o expoente $1 - n$?
+
+```conta
+Por que $u = y^{1-n}$ deixa qualquer Bernoulli linear
+\frac{y'}{y^n} + p\,y^{1-n} = q | divida $y' + py = qy^n$ por $y^n$
+u = y^{1-n} \Rightarrow u' = (1 - n)\,y^{-n}\,y' | cadeia: o expoente desce e perde 1
+\frac{u'}{1 - n} + p\,u = q | $\frac{y'}{y^n}$ é $\frac{u'}{1-n}$: não sobrou potência nenhuma
+```
+
 A [equação logística](/conceitos/equacao-logistica) é de Bernoulli: $P' - kP = -\frac{k}{M}P^2$. É outro jeito de chegar à curva em S, sem frações parciais.
 
 > [!atencao] A solução perdida
@@ -88,11 +132,16 @@ A [equação logística](/conceitos/equacao-logistica) é de Bernoulli: $P' - kP
 
 ## Só aparece uma combinação
 
-**$y' = (x + y)^2$.** Chame $u = x + y$, com $u' = 1 + y'$:
-
-$$
-u' = 1 + u^2 \qquad\Rightarrow\qquad \arctg u = x + C \qquad\Rightarrow\qquad y = \tg(x + C) - x
-$$
+```conta
+Resolver $y' = (x + y)^2$
+u = x + y \Rightarrow u' = 1 + y' | chame a combinação de $u$ e derive
+y' = u' - 1 | isole o $y'$
+u' - 1 = u^2 \Rightarrow u' = 1 + u^2 | ponha na equação: o $x$ sumiu
+\frac{du}{1 + u^2} = dx | separe
+\arctg u = x + C | a integral de $\frac{1}{1 + u^2}$ é o arco tangente
+u = \tg(x + C) | a tangente desfaz o arco tangente
+y = \tg(x + C) - x | volte: $y = u - x$
+```
 
 ## Que método usar?
 
@@ -149,16 +198,32 @@ Se o cão é mais rápido que o rio, chega, fazendo uma barriga. Se é igual, en
 
 > [!resposta] Ver a resposta
 >
-> $v + xv' = \frac{1}{v} + v$, logo $xv' = \frac{1}{v}$.
+> Separe a fração: $\frac{x^2}{xy} + \frac{y^2}{xy} = \frac{x}{y} + \frac{y}{x} = \frac{1}{v} + v$.
+>
+> À esquerda, $y' = v + xv'$.
+>
+> $v + xv' = \frac{1}{v} + v$, e o $v$ cancela: **$xv' = \frac{1}{v}$**.
+>
+> Separa: $v\, dv = \frac{dx}{x}$.
 
 **2.** Que $u$ usar em $y' + 2y = xy^3$?
 
 > [!resposta] Ver a resposta
 >
-> $u = y^{-2}$.
+> É Bernoulli com $n = 3$: $u = y^{1 - 3}$ = **$y^{-2}$**.
+>
+> Vira $-\frac{u'}{2} + 2u = x$, que é linear.
 
 **3.** Resolva $y' = x + y$ com $u = x + y$.
 
 > [!resposta] Ver a resposta
 >
-> $u' = 1 + u$: $u = Ce^x - 1$. $y = Ce^x - x - 1$.
+> $u' = 1 + y' = 1 + u$.
+>
+> Separe: $\frac{du}{1 + u} = dx$, e $\ln\lvert 1 + u \rvert = x + C$.
+>
+> $1 + u = Ce^x$, então $u = Ce^x - 1$.
+>
+> Volte com $y = u - x$: **$y = Ce^x - x - 1$**.
+>
+> Prova: $y' = Ce^x - 1$ e $x + y = Ce^x - 1$.

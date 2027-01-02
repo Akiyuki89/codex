@@ -33,21 +33,36 @@ ponto ambar: 1.4621 0 | 1,46 @ 1.5 -0.9
 
 ## De onde vem a fórmula
 
-É a [aproximação linear](/conceitos/aproximacao-linear) igualada a zero. A tangente no ponto $x_0$ é:
+É a [aproximação linear](/conceitos/aproximacao-linear) igualada a zero.
 
-$$
-y = f(x_0) + f'(x_0)(x - x_0)
-$$
-
-Faça $y = 0$ e isole $x$. Pronto.
+```conta
+Onde a tangente corta o eixo
+y = f(x_0) + f'(x_0)(x - x_0) | a tangente no ponto $x_0$
+0 = f(x_0) + f'(x_0)(x - x_0) | no eixo, a altura é zero
+f'(x_0)(x - x_0) = -f(x_0) | passe a altura para o outro lado
+x - x_0 = -\frac{f(x_0)}{f'(x_0)} | divida pela inclinação, que não pode ser zero
+x = x_0 - \frac{f(x_0)}{f'(x_0)} | o próximo chute
+```
 
 ## Usar: a raiz de 2
 
 $f(x) = x^2 - 2$ e $f'(x) = 2x$. Então:
 
-$$
-x_{\text{novo}} = x - \frac{x^2 - 2}{2x} = \frac{1}{2}\left(x + \frac{2}{x}\right)
-$$
+```conta
+Arrumar a fórmula
+x - \frac{x^2 - 2}{2x} = \frac{2x^2 - x^2 + 2}{2x} | mesmo denominador; o menos pega os dois
+= \frac{x^2 + 2}{2x} | junte
+= \frac{1}{2}\left(x + \frac{2}{x}\right) | separe: a média entre $x$ e $\frac{2}{x}$
+```
+
+```conta
+Duas voltas, começando em 1,5
+\frac{2}{1,5} = 1,33333 | o par do chute
+\frac{1,5 + 1,33333}{2} = 1,41667 | primeira volta: a média
+\frac{2}{1,41667} = 1,41176 | o par do novo chute
+\frac{1,41667 + 1,41176}{2} = 1,41422 | segunda volta
+1,41422^2 = 2,00002 | ao quadrado, quase 2
+```
 
 | Passo | $x$ | Casas certas |
 | --- | --- | --- |
@@ -66,21 +81,14 @@ As casas certas **dobram** a cada volta. A [bissecção](/conceitos/teorema-do-v
 
 **$\cos x = x$.** $f(x) = \cos x - x$ e $f'(x) = -\operatorname{sen} x - 1$. Começando em 1:
 
-### 1. Primeiro
-
-$1 - \frac{0,5403 - 1}{-1,8415} = 0,7504$
-
-### 2. Segundo
-
-$0,7391$
-
-### 3. Terceiro
-
-$0,739085$
-
-### 4. Parou de mudar
-
-É a resposta, com 6 casas.
+```conta
+Três voltas a partir de 1
+f(1) = 0,5403 - 1 = -0,4597 | a altura no chute, com $\cos 1 = 0,5403$
+f'(1) = -0,8415 - 1 = -1,8415 | a inclinação, com $\operatorname{sen} 1 = 0,8415$
+1 - \frac{-0,4597}{-1,8415} = 1 - 0,2496 = 0,7504 | primeira volta
+0,7504 - \frac{-0,0190}{-1,6819} = 0,7391 | segunda: $\cos 0,7504 = 0,7314$ e $\operatorname{sen} 0,7504 = 0,6819$
+0,739085 | terceira, e a quarta não muda mais: é a resposta, com 6 casas
+```
 
 ## Quando parar
 
@@ -125,6 +133,8 @@ $$
 \text{erro}_{\text{novo}} \approx \frac{f''(r)}{2f'(r)} \cdot \text{erro}^2
 $$
 
+Para $x^2 - 2$, a fração da frente vale $\frac{2}{2 \cdot 2\sqrt{2}} \approx 0,35$. O chute $1,41667$ erra $0,00245$, e a conta prevê $0,35 \cdot 0,00245^2 \approx 0,0000021$. O chute seguinte, $1,4142157$, erra exatamente isso.
+
 O erro vai ao **quadrado**. $0,01$ vira $0,0001$, que vira $0,00000001$. Em cada volta, o número de zeros depois da vírgula dobra. Isso se chama **convergência quadrática**.
 
 Se o chute inicial é decisivo, uma pergunta natural é: quais chutes levam a qual raiz? Para $x^3 = 1$ com [números complexos](/conceitos/numeros-complexos), há três raízes. Pinte cada ponto do plano com a cor da raiz a que ele chega. As fronteiras entre as cores formam um desenho **infinitamente** detalhado, um fractal. Perto delas, um milionésimo de diferença no chute muda o destino. Uma conta simples, repetida, esconde um caos.
@@ -135,16 +145,26 @@ Se o chute inicial é decisivo, uma pergunta natural é: quais chutes levam a qu
 
 > [!resposta] Ver a resposta
 >
-> $\frac{1}{2}\left(3 + \frac{10}{3}\right) = 3,1667$. O exato é $3,1623$.
+> $f = x^2 - 10$ e $f' = 2x$. Em 3: $f(3) = -1$ e $f'(3) = 6$.
+>
+> $3 - \frac{-1}{6} = 3 + 0,1667$ = **3,1667**. O exato é $3,1623$.
 
 **2.** Monte a fórmula para a raiz cúbica de 5.
 
 > [!resposta] Ver a resposta
 >
-> $f = x^3 - 5$: $x - \frac{x^3 - 5}{3x^2} = \frac{2x + \frac{5}{x^2}}{3}$.
+> $f = x^3 - 5$ e $f' = 3x^2$:
+>
+> $$
+> x - \frac{x^3 - 5}{3x^2} = \frac{3x^3 - x^3 + 5}{3x^2} = \frac{2x + \frac{5}{x^2}}{3}
+> $$
+>
+> Começando em 2: $\frac{4 + 1,25}{3} = 1,75$. O exato é $1,71$.
 
 **3.** Por que não começar em $x = 0$ para $x^2 - 2$?
 
 > [!resposta] Ver a resposta
 >
-> $f'(0) = 0$: a tangente é deitada, e a conta divide por zero.
+> $f'(0) = 2 \cdot 0 = 0$: a conta pediria $\frac{-2}{0}$, que não existe.
+>
+> No desenho, a tangente em 0 é deitada e nunca chega ao eixo.

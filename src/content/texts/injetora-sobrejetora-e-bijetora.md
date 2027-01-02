@@ -44,11 +44,23 @@ disco verde: 3 1.6 0.4 | c
 
 **Injetora:** suponha $f(a) = f(b)$ e conclua $a = b$.
 
-$f(x) = 3x + 1$: se $3a + 1 = 3b + 1$, então $a = b$. Injetora.
+```conta
+$f(x) = 3x + 1$ é injetora
+f(a) = f(b) | suponha duas entradas com a mesma saída
+3a + 1 = 3b + 1 | troque pela fórmula
+3a = 3b | tire 1 dos dois lados
+a = b | divida por 3: eram a **mesma** entrada
+```
 
 **Sobrejetora:** pegue um $y$ qualquer do destino e **fabrique** um $x$ que chegue nele.
 
-$f(x) = 3x + 1$ nos reais: dado $y$, use $x = \frac{y - 1}{3}$. Sobrejetora.
+```conta
+$f(x) = 3x + 1$ é sobrejetora nos reais
+3x + 1 = y | quero chegar em um $y$ qualquer
+x = \frac{y - 1}{3} | isole o $x$: é um número real, sempre
+f\left(\frac{y - 1}{3}\right) = 3 \cdot \frac{y - 1}{3} + 1 | confira, pondo na função
+= y - 1 + 1 = y | chegou: todo $y$ é saída de alguém
+```
 
 ## Como derrubar
 
@@ -58,6 +70,8 @@ $f(x) = 3x + 1$ nos reais: dado $y$, use $x = \frac{y - 1}{3}$. Sobrejetora.
 > [!atencao] Depende de onde sai e onde chega
 >
 > $x^2$ de $[0, \infty)$ para $[0, \infty)$ é **bijetora**. A mesma fórmula, com outros conjuntos, muda tudo. E $3x + 1$ de $\mathbb{Z}$ para $\mathbb{Z}$ não é sobrejetora: ninguém chega no 2.
+
+Veja o 2, com $3x + 1 = 2$: daria $x = \frac{1}{3}$. Nos reais, serve. Nos inteiros, não existe.
 
 ## Para conjuntos finitos
 
@@ -75,6 +89,8 @@ E um presente: se $A$ e $B$ são finitos e do **mesmo tamanho**, injetora e sobr
 
 Só dá para virar todas as setas se nenhum destino tem duas (senão, para qual voltar?) e nenhum fica sem (de onde sairia?). Por isso **$f$ tem [inversa](/conceitos/funcao-inversa) exatamente quando é bijetora**.
 
+A conta do “sobrejetora” já entregou a inversa de $3x + 1$: é $f^{-1}(y) = \frac{y - 1}{3}$. Com números: $f(4) = 13$, e $f^{-1}(13) = \frac{12}{3} = 4$ ✓.
+
 > [!sim] No dia a dia
 >
 > CPF para pessoa: injetora, uma senha para cada um. Resumo de arquivo (hash): **não** é injetora, pois há infinitos arquivos e um número finito de resumos. Criptografia: tem de ser bijetora, ou ninguém decifra.
@@ -85,13 +101,19 @@ Só dá para virar todas as setas se nenhum destino tem duas (senão, para qual 
 
 > [!resposta] Ver a resposta
 >
+> Injetora: $a^3 = b^3$ dá $a = b$, porque a raiz cúbica é uma só, com sinal e tudo.
+>
+> Sobrejetora: dado $y$, use $x = \sqrt[3]{y}$. Para $y = -8$, $x = -2$.
+>
 > **Bijetora**.
 
 **2.** De 5 elementos para 3, pode ser injetora?
 
 > [!resposta] Ver a resposta
 >
-> **Não**: algum destino se repete.
+> Os três primeiros podem ir para destinos diferentes. O quarto já encontra todos ocupados.
+>
+> $5 > 3$: **não** pode.
 
 **3.** “Pessoa → mês em que nasceu”, em uma escola grande: qual tipo?
 

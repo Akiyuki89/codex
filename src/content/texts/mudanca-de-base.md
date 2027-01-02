@@ -68,11 +68,29 @@ $(5 - 3,\; -5 + 6)$
 
 $[\vec{v}]_B = (2, 1)$
 
+---
+
+```conta
+As contas dos passos 2 e 3
+\det P = 2 \cdot 1 - 1 \cdot 1 = 1 | o número de baixo da inversa
+P^{-1} = \begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix} | troque a diagonal, vire os outros sinais
+\begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix} \begin{pmatrix} 5 \\ 3 \end{pmatrix} = \begin{pmatrix} 5-3 \\ -5+6 \end{pmatrix} = \begin{pmatrix} 2 \\ 1 \end{pmatrix} | traduza o vetor comum para a base $B$
+2\,(2, 1) + 1\,(1, 1) = (5, 3) | confira: a receita $(2, 1)$ refaz o vetor
+```
+
 ## Entre duas quaisquer
 
 $$
 P_{B \to C} = Q^{-1}P
 $$
+
+```conta
+De onde vem
+\vec{v} = P\,[\vec{v}]_B | com os vetores de $B$ em $P$
+\vec{v} = Q\,[\vec{v}]_C | e os de $C$ em $Q$: é o **mesmo** vetor
+Q\,[\vec{v}]_C = P\,[\vec{v}]_B | iguale as duas
+[\vec{v}]_C = Q^{-1}P\,[\vec{v}]_B | tire o $Q$ pela esquerda: a matriz que traduz é $Q^{-1}P$
+```
 
 Suba para a comum com $P$ e desça para $C$ com $Q^{-1}$. Na hora da conta, escalone os dois juntos, e a resposta aparece à direita:
 
@@ -85,6 +103,15 @@ $$
 $$
 P_{B \to C} = \begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix}
 $$
+
+```conta
+O mesmo, por linhas, e um teste
+\left(\begin{array}{rr|rr} 1 & 1 & 2 & 1 \\ 0 & 1 & 1 & 1 \end{array}\right) | $C$ em colunas à esquerda, $B$ à direita
+\left(\begin{array}{rr|rr} 1 & 0 & 1 & 0 \\ 0 & 1 & 1 & 1 \end{array}\right) | $L_1 \to L_1 - L_2$: a direita é a matriz que procuramos
+[\vec{v}]_B = (2, 1) | teste com o vetor $(5, 3)$, que já conhecemos
+\begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix} \begin{pmatrix} 2 \\ 1 \end{pmatrix} = \begin{pmatrix} 2 \\ 3 \end{pmatrix} | o endereço dele em $C$
+2\,(1, 0) + 3\,(1, 1) = (5, 3) | confira com os vetores de $C$: é o mesmo vetor
+```
 
 > [!nao] A direção parece trocada
 >
@@ -100,6 +127,14 @@ $$
 
 São as fórmulas de [rotação de eixos](/conceitos/rotacao-de-eixos) das cônicas. E a inversa é a transposta, porque a base é [ortonormal](/conceitos/bases-ortonormais).
 
+```conta
+Girar os eixos 90° e achar o endereço novo
+P = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} | $\cos 90° = 0$ e $\operatorname{sen} 90° = 1$: o eixo novo aponta para cima
+P^{-1} = P^T = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} | em base ortonormal, transponha
+\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} \begin{pmatrix} 3 \\ 5 \end{pmatrix} = \begin{pmatrix} 5 \\ -3 \end{pmatrix} | o ponto comum $(3, 5)$ no endereço novo
+5\,(0, 1) - 3\,(-1, 0) = (3, 5) | confira: 5 no eixo que sobe, $-3$ no que vai para a esquerda
+```
+
 ## Mover o objeto ou a câmera
 
 A mesma matriz tem duas leituras. Em uma, o **vetor** se move e a grade fica. Na outra, o vetor fica e a **grade** muda. Em um jogo, andar para a direita ou deslocar o mundo para a esquerda produzem a mesma imagem. A mudança de base é a segunda leitura.
@@ -110,7 +145,17 @@ A mesma matriz tem duas leituras. Em uma, o **vetor** se move e a grade fica. Na
 
 ## E as matrizes, mudam?
 
-Também. Se uma transformação é $A$ nos eixos comuns, na base $B$ ela é $P^{-1}AP$: traduza, transforme, traduza de volta. É o assunto das [matrizes semelhantes](/conceitos/matrizes-semelhantes), e o caminho para a [diagonalização](/conceitos/diagonalizar-uma-matriz).
+Também. Se uma transformação é $A$ nos eixos comuns, na base $B$ ela é $P^{-1}AP$: traduza, transforme, traduza de volta.
+
+```conta
+Com números
+A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix} \quad P = \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix} | a transformação, e a base $(1, 1)$, $(1, -1)$
+AP = \begin{pmatrix} 3 & 1 \\ 3 & -1 \end{pmatrix} | o que $A$ faz com cada vetor da base
+P^{-1} = \frac{1}{2}\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix} | $\det P = -2$
+P^{-1}AP = \frac{1}{2}\begin{pmatrix} 6 & 0 \\ 0 & 2 \end{pmatrix} = \begin{pmatrix} 3 & 0 \\ 0 & 1 \end{pmatrix} | na base nova, a matriz ficou diagonal
+```
+
+É o assunto das [matrizes semelhantes](/conceitos/matrizes-semelhantes), e o caminho para a [diagonalização](/conceitos/diagonalizar-uma-matriz).
 
 ## Treine
 
@@ -118,16 +163,28 @@ Também. Se uma transformação é $A$ nos eixos comuns, na base $B$ ela é $P^{
 
 > [!resposta] Ver a resposta
 >
-> $\begin{pmatrix} 3 & 0 \\ 1 & 2 \end{pmatrix}$.
+> Ponha cada vetor em pé, na ordem:
+>
+> $$
+> \begin{pmatrix} 3 & 0 \\ 1 & 2 \end{pmatrix}
+> $$
+>
+> Nenhuma conta.
 
 **2.** Com ela, quem é o vetor de endereço $(1, 2)$?
 
 > [!resposta] Ver a resposta
 >
-> $(3, 1) + (0, 4) = (3, 5)$.
+> $$
+> \begin{pmatrix} 3 & 0 \\ 1 & 2 \end{pmatrix} \begin{pmatrix} 1 \\ 2 \end{pmatrix} = \begin{pmatrix} 3+0 \\ 1+4 \end{pmatrix} = \begin{pmatrix} 3 \\ 5 \end{pmatrix}
+> $$
+>
+> O mesmo que $1\,(3, 1) + 2\,(0, 2)$.
 
 **3.** Se $P$ traduz de $B$ para $C$, o que traduz de $C$ para $B$?
 
 > [!resposta] Ver a resposta
 >
-> $P^{-1}$.
+> De $[\vec{v}]_C = P\,[\vec{v}]_B$, multiplique pela esquerda: $P^{-1}[\vec{v}]_C = [\vec{v}]_B$.
+>
+> É **$P^{-1}$**, o dicionário ao contrário.

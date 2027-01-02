@@ -97,7 +97,7 @@ export const arquitetura: Career[] = [
       {
         title: "Peças de nuvem",
         goal: "Conhecer os blocos prontos e as diferenças entre provedores.",
-        steps: ["o-que-e-computacao-em-nuvem", "aws", "gcp-1", "azure-1", "iam-na-aws", "amazon-s3", "aws-lambda"],
+        steps: ["o-que-e-computacao-em-nuvem", "aws", "aws-22", "gcp-1", "azure-1"],
       },
       {
         title: "Ligar tudo",
@@ -154,13 +154,13 @@ export const arquitetura: Career[] = [
       {
         title: "Uma nuvem a fundo",
         goal: "Dominar um provedor antes do segundo.",
-        steps: ["aws", "gcp", "azure", "gcp-1", "hierarquia-do-azure", "azure-3"],
+        steps: ["aws", "aws-20", "aws-22", "aws-23", "aws-28", "gcp", "azure", "azure-3"],
       },
       {
         title: "Identidade e regras",
         goal: "Dizer quem pode o quê, desde o início.",
         steps: [
-          "iam-na-aws",
+          "aws-3",
           "azure-2",
           "gcp-2",
           "workload-identity-federation",

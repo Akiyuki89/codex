@@ -22,6 +22,24 @@ ponto ambar: p p*(1-p)
 tracejado ambar: p 0 p p*(1-p)
 ```
 
+## De onde vêm a média e a variância
+
+```conta
+Com a letra $p$
+E(X) = 1 \cdot p + 0 \cdot (1 - p) = p | cada valor vezes a chance dele
+E(X^2) = 1^2 \cdot p + 0^2 \cdot (1 - p) = p | 1 e 0 não mudam ao quadrado
+\text{Var}(X) = p - p^2 | média dos quadrados menos quadrado da média
+= p(1 - p) | ponha o $p$ em evidência
+```
+
+```conta
+Por que o máximo é no meio a meio
+v(p) = p - p^2 | a variância como função de $p$
+v'(p) = 1 - 2p | derive
+1 - 2p = 0 \Rightarrow p = \frac{1}{2} | no topo, a derivada é zero
+v\left(\tfrac{1}{2}\right) = \frac{1}{2} \cdot \frac{1}{2} = 0,25 | a maior variância possível
+```
+
 ## Por que usar 0 e 1
 
 Porque **somar conta**. Pergunte a 5 pessoas se gostam de café: 1, 0, 1, 1, 0. A soma é 3: três gostam. A média é $\frac{3}{5} = 0{,}6$: 60% gostam. Uma **proporção é uma média de zeros e uns**, e por isso toda a teoria das médias serve para porcentagens.
@@ -69,16 +87,34 @@ $0{,}3$
 
 > [!resposta] Ver a resposta
 >
-> $p = 0{,}5$, a maior possível.
+> $p(1 - p) = 0{,}25$ vira $p^2 - p + 0{,}25 = 0$.
+>
+> $$
+> (p - 0{,}5)^2 = 0 \quad\Rightarrow\quad p = 0{,}5
+> $$
+>
+> É a maior variância possível.
 
 **2.** Se $\text{Var}(X) = 0{,}21$, quanto pode valer $p$?
 
 > [!resposta] Ver a resposta
 >
-> $p(1-p) = 0{,}21$: $0{,}3$ ou $0{,}7$.
+> $p - p^2 = 0{,}21$, ou $p^2 - p + 0{,}21 = 0$.
+>
+> $\Delta = 1 - 0{,}84 = 0{,}16$, com raiz $0{,}4$.
+>
+> $$
+> p = \frac{1 \pm 0{,}4}{2}
+> $$
+>
+> **$0{,}3$ ou $0{,}7$**. Prova: $0{,}3 \cdot 0{,}7 = 0{,}21$.
 
 **3.** De 200 pessoas, a soma das respostas (1 = sim) deu 58. Proporção de sim?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{58}{200} = 29\%$.
+> A proporção é a média dos zeros e uns:
+>
+> $$
+> \frac{58}{200} = \frac{29}{100} = 29\%
+> $$

@@ -164,7 +164,7 @@ export const infraestrutura: Career[] = [
       {
         title: "Rede na nuvem",
         goal: "Levar o mesmo desenho para o provedor.",
-        steps: ["gcp-3", "azure-3", "digitalocean-4", "lab-hub-and-spoke-no-azure", "lab-shared-vpc-no-gcp"],
+        steps: ["aws-5", "gcp-3", "azure-3", "digitalocean-4", "lab-hub-and-spoke-no-azure", "lab-shared-vpc-no-gcp"],
       },
       {
         title: "Rede de contêineres",
@@ -239,7 +239,7 @@ export const infraestrutura: Career[] = [
       {
         title: "Uma nuvem",
         goal: "Aplicar tudo em um provedor.",
-        steps: ["aws", "gcp-12", "azure-12", "oidc-no-github-actions"],
+        steps: ["aws", "aws-17", "aws-8", "gcp-12", "azure-12", "github-actions-com-a-aws"],
       },
     ],
     similar: [
@@ -406,7 +406,13 @@ export const infraestrutura: Career[] = [
       {
         title: "Um provedor a fundo",
         goal: "Dominar máquina, rede, banco e identidade.",
-        steps: ["gcp", "azure", "aws", "iam-na-aws", "amazon-s3", "aws-lambda"],
+        steps: ["gcp", "azure", "aws", "aws-3", "aws-5", "aws-7", "aws-10", "aws-11"],
+      },
+      {
+        title: "Projetos de ponta a ponta",
+        goal: "Montar sistemas inteiros, com rede, custo e plano de volta.",
+        steps: ["aws-25", "aws-26", "aws-27", "aws-28", "projetos-para-o-portfolio-na-aws"],
+        project: "projetos-para-o-portfolio-na-aws",
       },
       shared.conteineres,
       {
@@ -417,7 +423,7 @@ export const infraestrutura: Career[] = [
       {
         title: "Operar",
         goal: "Vigiar, proteger e economizar.",
-        steps: ["gcp-11", "azure-11", "seguranca-na-nuvem", "otimizacao-de-custos-no-azure", "projeto-final-gcp"],
+        steps: ["aws-16", "aws-21", "gcp-11", "azure-11", "seguranca-na-nuvem", "otimizacao-de-custos-no-azure", "projeto-final-gcp"],
         project: "projeto-final-gcp",
       },
     ],
@@ -521,12 +527,12 @@ export const infraestrutura: Career[] = [
       {
         title: "Achar desperdício",
         goal: "Cortar sem piorar o serviço.",
-        steps: ["gcp-14", "azure-14", "descontos-no-gcp", "reservas-e-savings-plan", "reduzir-custos-na-digitalocean"],
+        steps: ["aws-19", "gcp-14", "azure-14", "descontos-no-gcp", "reservas-e-savings-plan", "reduzir-custos-na-digitalocean"],
       },
       {
         title: "Custos escondidos",
         goal: "Olhar além da máquina ligada.",
-        steps: ["custo-do-bigquery", "custos-do-kubernetes", "tags-e-locks-no-azure", "custo-em-tokens"],
+        steps: ["custos-escondidos-nat-trafego-e-logs-na-aws", "custo-do-bigquery", "custos-do-kubernetes", "tags-e-locks-no-azure", "custo-em-tokens"],
       },
       {
         title: "Mostrar",

@@ -49,7 +49,7 @@ aberto erro: 2.5 4
 ponto erro: 2.5 1
 ```
 
-- **Intervalo fechado:** as pontas fazem parte. Em $f(x) = x$ com $0 < x < 4$, os valores chegam tão perto de 4 quanto se queira, e nenhum é o **maior**. Dê um candidato, $3,99$, e eu respondo $3,995$.
+- **Intervalo fechado:** as pontas fazem parte. Em $f(x) = x$ com $0 < x < 4$, os valores chegam tão perto de 4 quanto se queira, e nenhum é o **maior**. Dê um candidato, $3,99$, e eu respondo $3,995$, o meio do caminho até o 4: $\frac{3,99 + 4}{2}$. Isso nunca acaba.
 - **Contínua:** sem buracos nem paredes.
 
 > [!nao] “Se falta uma condição, não há máximo”
@@ -65,7 +65,15 @@ Ele não diz onde está o máximo. Diz que **existe**, e isso muda o jogo. Quand
 3. As duas **pontas** entram na lista.
 4. Compare os valores. O maior da lista **é** o máximo.
 
-**Exemplo.** $f(x) = x^2 - 4x$ em $[0, 5]$. O vértice está em $x = 2$. Candidatos:
+**Exemplo.** $f(x) = x^2 - 4x$ em $[0, 5]$. É contínua e o intervalo é fechado: os dois extremos existem.
+
+```conta
+A lista de candidatos
+x = -\frac{b}{2a} = -\frac{-4}{2 \cdot 1} = 2 | o vértice da parábola
+f(2) = 2^2 - 4 \cdot 2 = 4 - 8 = -4 | a altura no vértice
+f(0) = 0 - 0 = 0 | a ponta esquerda
+f(5) = 25 - 20 = 5 | a ponta direita
+```
 
 | $x$ | $0$ | $2$ | $5$ |
 | --- | --- | --- | --- |
@@ -85,6 +93,8 @@ $$
 f \text{ contínua em } [a, b] \quad\Rightarrow\quad \text{a imagem é exatamente } [m, M]
 $$
 
+No exemplo acima, o menor valor é $-4$ e o maior é $5$: a imagem de $[0, 5]$ é $[-4, 5]$. O valor $2$, por exemplo, tem de aparecer. E aparece: $x^2 - 4x = 2$ dá $x = 2 + \sqrt{6} \approx 4,45$.
+
 A sombra de um intervalo fechado, por uma função contínua, é **outro intervalo fechado**. Não se rasga, não perde as pontas, não foge para o infinito. Quase todos os teoremas grandes do Cálculo, do [valor médio](/conceitos/teorema-do-valor-medio) ao [fundamental](/conceitos/teorema-fundamental-do-calculo), usam esse fato em algum passo da prova.
 
 ## Treine
@@ -93,13 +103,17 @@ A sombra de um intervalo fechado, por uma função contínua, é **outro interva
 
 > [!resposta] Ver a resposta
 >
-> Em $[1, 4]$, sim: contínua e fechado; o máximo é 1. Em $]0, 4]$, não: perto do zero ela explode.
+> Em $[1, 4]$, sim: contínua e fechado. Ela desce, então o máximo está na ponta esquerda: $\frac{1}{1} = 1$.
+>
+> Em $]0, 4]$, **não**: $\frac{1}{0,1} = 10$, $\frac{1}{0,001} = 1.000$… Perto do zero ela passa de qualquer número.
 
 **2.** Ache o máximo e o mínimo de $f(x) = 2x + 1$ em $[-1, 3]$.
 
 > [!resposta] Ver a resposta
 >
-> Reta que sobe: mínimo $-1$ em $x = -1$, máximo $7$ em $x = 3$.
+> A reta sobe: os extremos ficam nas pontas.
+>
+> $f(-1) = 2 \cdot (-1) + 1 = -1$ é o **mínimo**. $f(3) = 2 \cdot 3 + 1 = 7$ é o **máximo**.
 
 **3.** A temperatura de hoje, da 0 h às 24 h, teve um valor máximo? Por quê?
 

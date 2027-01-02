@@ -83,6 +83,15 @@ até o maior dado dentro: **18**, e não 26,5
 
 32
 
+```conta
+Do quartil ao ponto solto
+Q_1 = 9 \quad Q_2 = 12 \quad Q_3 = 16 | são 11 dados: o terceiro, o sexto e o nono
+\text{IQR} = 16 - 9 = 7 | a caixa
+16 + 1,5 \cdot 7 = 26,5 | a cerca de cima
+18 \le 26,5 < 32 | o 18 é o último dentro: o bigode para nele
+9 - 1,5 \cdot 7 = -1,5 | a cerca de baixo: o bigode vai até o 7
+```
+
 > [!atencao] O bigode para em um dado
 >
 > Ele não vai até a cerca. Vai até o último valor **real** antes dela. A cerca nem aparece no desenho.
@@ -93,6 +102,13 @@ até o maior dado dentro: **18**, e não 26,5
 - **Mediana fora do meio da caixa:** dados tortos.
 - **Bigode de cima comprido:** cauda para a direita.
 - Cada pedaço (bigode, meia caixa, meia caixa, bigode) tem uns **25%** dos dados. Pedaço comprido não tem mais dados: tem dados mais **espalhados**.
+
+```conta
+Ler a caixa do exemplo
+12 - 9 = 3 \qquad 16 - 12 = 4 | as duas metades da caixa: parecidas
+9 - 7 = 2 \qquad 18 - 16 = 2 | os dois bigodes: iguais
+\frac{2 + 3}{2 + 4} = \frac{5}{6} | de baixo contra de cima: sem o 32, os dados são quase simétricos
+```
 
 ## Onde ele brilha: comparar
 
@@ -133,13 +149,21 @@ O A é o mais rápido. O C é mais lento e **previsível**. O B tem mediana boa,
 
 > [!resposta] Ver a resposta
 >
+> São 7: a mediana é o quarto, 8.
+>
+> Abaixo: 3, **5**, 6. Acima: 9, **11**, 15.
+>
 > $3, 5, 8, 11, 15$.
 
 **2.** Nesse caso, há atípicos?
 
 > [!resposta] Ver a resposta
 >
-> IQR 6: cercas em $-4$ e 20. Não há.
+> IQR: $11 - 5 = 6$, e $1{,}5 \cdot 6 = 9$.
+>
+> $5 - 9 = -4$ e $11 + 9 = 20$.
+>
+> Todos os dados estão entre $-4$ e 20: **não há**.
 
 **3.** Duas caixas não se sobrepõem nem um pouco. O que sugere?
 

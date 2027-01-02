@@ -38,6 +38,14 @@ $$
 \binom{7}{3} = 35
 $$
 
+```conta
+De onde vem o 35
+\text{DDCDCCD} | um caminho, escrito como palavra de 7 letras
+\binom{7}{3} | escolha em quais 3 das 7 posições ficam os C; o resto é D
+= \frac{7 \cdot 6 \cdot 5}{3 \cdot 2 \cdot 1} | 7, 6 e 5 opções; divida pelas ordens das três, que não importam
+= \frac{210}{6} = 35 | caminhos
+```
+
 ## Exemplo 2: o torneio
 
 **Um torneio de mata-mata tem 64 times. Quantos jogos?**
@@ -49,6 +57,18 @@ Com 1.000 times? 999. Sem somar rodada nenhuma.
 ## Exemplo 3: tantos pares quanto ímpares
 
 Em um conjunto com ao menos um elemento, há tantas partes de tamanho **par** quanto de tamanho **ímpar**. Escolha um elemento especial, a **Ana**. Case cada parte sem Ana com a mesma parte **mais** a Ana. O tamanho muda de 1: um é par, o outro é ímpar. Pares perfeitos.
+
+Com Ana, Beto e Caio, os pares são:
+
+```conta
+Casar as oito partes
+\varnothing \leftrightarrow \{A\} | tamanhos 0 e 1
+\{B\} \leftrightarrow \{A, B\} | tamanhos 1 e 2
+\{C\} \leftrightarrow \{A, C\} | tamanhos 1 e 2
+\{B, C\} \leftrightarrow \{A, B, C\} | tamanhos 2 e 3
+4 \text{ pares}, \quad 4 \text{ ímpares} | em cada casal há um de cada
+1 - 3 + 3 - 1 = 0 | o mesmo, contado por tamanho: linha 3 de Pascal
+```
 
 $$
 \binom{n}{0} - \binom{n}{1} + \binom{n}{2} - \cdots = 0
@@ -77,16 +97,26 @@ Se você sabe ir e sabe voltar, acabou.
 
 > [!resposta] Ver a resposta
 >
-> $23 - 1 = 22$
+> Cada jogo elimina um time. Com 23 times, sobra 1 campeão.
+>
+> $23 - 1 =$ **$22$** jogos.
 
 **2.** Quantas diagonais tem um octógono? Case com pares de vértices.
 
 > [!resposta] Ver a resposta
 >
-> Pares: $\binom{8}{2} = 28$. Tire os 8 lados: **20**.
+> Cada segmento entre dois vértices é um par: $\binom{8}{2} = \frac{8 \cdot 7}{2} = 28$.
+>
+> 8 deles são os lados.
+>
+> $28 - 8 =$ **$20$** diagonais.
 
 **3.** Quantos caminhos em uma grade 5 por 5?
 
 > [!resposta] Ver a resposta
 >
-> $\binom{10}{5} = 252$
+> São palavras com 5 D e 5 C: $$\binom{10}{5} = \frac{10 \cdot 9 \cdot 8 \cdot 7 \cdot 6}{5 \cdot 4 \cdot 3 \cdot 2 \cdot 1}$$
+>
+> $$
+> = \frac{30.240}{120} = 252
+> $$

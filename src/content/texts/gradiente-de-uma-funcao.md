@@ -48,15 +48,28 @@ $\sqrt{16 + 1} = \sqrt{17} \approx 4,12$
 
 Sobe mais na direção $(4, 1)$, com inclinação $4,12$
 
+```conta
+A conta, letra por letra
+f_x = 2x + y = 2 \cdot 1 + 2 = 4 | em $x$: $x^2$ vira $2x$, e $xy$ vira $y$
+f_y = 0 + x = 1 | em $y$: $x^2$ some, e $xy$ vira $x$
+\nabla f(1, 2) = (4, 1) | junte as duas em um vetor
+\lVert \nabla f \rVert = \sqrt{4^2 + 1^2} = \sqrt{17} \approx 4,12 | o tamanho, por Pitágoras
+```
+
+Compare com outras direções, no mesmo ponto: para o leste, $4 \cdot 1 + 1 \cdot 0 = 4$. Para o nordeste, $\frac{4 + 1}{\sqrt{2}} \approx 3,54$. Nenhuma passa de $4,12$.
+
 ## Por que aponta para a maior subida
 
 A [derivada direcional](/conceitos/derivada-direcional) é um produto escalar:
 
-$$
-D_{\vec{u}} f = \nabla f \cdot \vec{u} = \lVert \nabla f \rVert \cos\theta
-$$
-
-$\theta$ é o ângulo entre o passo e o gradiente. O maior cosseno é 1, com $\theta = 0$: andar **na direção** dele.
+```conta
+Onde a inclinação é a maior possível
+D_{\vec{u}} f = \nabla f \cdot \vec{u} | a inclinação na direção $\vec{u}$
+= \lVert \nabla f \rVert \cdot \lVert \vec{u} \rVert \cdot \cos\theta | produto escalar: tamanho, tamanho e cosseno do ângulo entre os dois
+= \lVert \nabla f \rVert \cos\theta | $\vec{u}$ mede 1 e some da conta
+-1 \le \cos\theta \le 1 | o cosseno nunca passa de 1
+\theta = 0 \Rightarrow D_{\vec{u}} f = \lVert \nabla f \rVert | o máximo acontece andando **na direção** do gradiente
+```
 
 | Direção | $\cos\theta$ | Inclinação |
 | --- | --- | --- |
@@ -68,7 +81,19 @@ As três frases saem da mesma fórmula.
 
 ## Perpendicular às curvas de nível
 
-Andando em cima de uma curva de nível, a altura não muda: inclinação **zero**. Pela tabela, essa direção é perpendicular ao gradiente. Logo, o gradiente **fura** as curvas de nível em ângulo reto.
+Andando em cima de uma curva de nível, a altura não muda: inclinação **zero**.
+
+```conta
+A prova, com a regra da cadeia
+f(x(t),\, y(t)) = k | ande pela curva de nível: a altura é sempre $k$
+f_x \cdot x'(t) + f_y \cdot y'(t) = 0 | derive em $t$: cadeia à esquerda, constante à direita
+\nabla f \cdot \vec{r}\,'(t) = 0 | é o produto escalar do gradiente com a velocidade
+\nabla f \perp \vec{r}\,' | produto escalar zero: 90 graus
+```
+
+Com números, no círculo $x^2 + y^2 = 25$, no ponto $(3, 4)$: o gradiente é $(6, 8)$, e andar no círculo é ir para $(-4, 3)$. Conta: $6 \cdot (-4) + 8 \cdot 3 = -24 + 24 = 0$.
+
+Logo, o gradiente **fura** as curvas de nível em ângulo reto.
 
 É por isso que a água da chuva desce cortando as linhas do mapa de frente.
 
@@ -92,6 +117,13 @@ $$
 
 São as [regras de derivação](/conceitos/propriedades-das-derivadas), em versão vetor.
 
+```conta
+A regra do produto, testada com $f = x$ e $g = xy$
+f\nabla g + g\nabla f = x\,(y,\; x) + xy\,(1,\; 0) | $\nabla g = (y, x)$ e $\nabla f = (1, 0)$
+= (xy + xy,\; x^2 + 0) = (2xy,\; x^2) | multiplique e some casa por casa
+\nabla(fg) = \nabla(x^2 y) = (2xy,\; x^2) | direto: o produto é $x^2 y$, e dá o mesmo
+```
+
 ## O gradiente zero
 
 $\nabla f = (0, 0)$: o plano tangente é horizontal. Pode ser um topo, um vale ou uma [sela](/conceitos/pontos-criticos-em-varias-variaveis). É o “$f' = 0$” de várias variáveis.
@@ -112,16 +144,28 @@ Uma bactéria não enxerga a comida. Ela nada um pouco, compara a concentração
 
 > [!resposta] Ver a resposta
 >
-> $(2, 3)$.
+> $f_x = 2xy^3$ e $f_y = 3x^2y^2$.
+>
+> Em $(1, 1)$: $2 \cdot 1 \cdot 1 = 2$ e $3 \cdot 1 \cdot 1 = 3$.
+>
+> **$(2, 3)$**.
 
 **2.** Se $\nabla f = (3, -4)$, qual é a maior inclinação? E em que direção ela é zero?
 
 > [!resposta] Ver a resposta
 >
-> 5. Zero em $(4, 3)$ ou $(-4, -3)$, perpendiculares.
+> A maior inclinação é o tamanho: $\sqrt{3^2 + (-4)^2} = \sqrt{25}$ = **5**.
+>
+> Zero é nas perpendiculares. Troque a ordem e um sinal: $(4, 3)$.
+>
+> Confira: $3 \cdot 4 + (-4) \cdot 3 = 0$. Serve **$(4, 3)$** ou o oposto, **$(-4, -3)$**.
 
 **3.** Vetor perpendicular ao círculo $x^2 + y^2 = 25$ em $(3, 4)$.
 
 > [!resposta] Ver a resposta
 >
-> $\nabla = (6, 8)$, na direção do raio.
+> O círculo é uma curva de nível de $f = x^2 + y^2$, e $\nabla f = (2x, 2y)$.
+>
+> Em $(3, 4)$: **$(6, 8)$**.
+>
+> É o dobro de $(3, 4)$: aponta na direção do raio, para fora.

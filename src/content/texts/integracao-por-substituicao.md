@@ -25,6 +25,18 @@ area lilas: x^0.25 1 4
 texto lilas: 5.6 2.6 | em u
 ```
 
+## De onde vem
+
+É a [regra da cadeia](/conceitos/regra-da-cadeia) lida de trás para a frente. Chame de $F$ uma antiderivada de $f$.
+
+```conta
+A cadeia ao contrário
+\big(F(g(x))\big)' = F'(g(x)) \cdot g'(x) | regra da cadeia: deriva por fora e multiplica pela derivada de dentro
+\big(F(g(x))\big)' = f(g(x)) \cdot g'(x) | $F$ é antiderivada de $f$, então $F' = f$
+\int f(g(x))\, g'(x)\, dx = F(g(x)) + C | integre os dois lados: integrar desfaz a derivada
+\int f(u)\, du = F(u) + C | a mesma frase, com o apelido $u = g(x)$ e $du = g'(x)\, dx$
+```
+
 ## O roteiro
 
 **$\int 2x(x^2 + 1)^5\, dx$.**
@@ -45,15 +57,36 @@ $\int u^5\, du = \frac{u^6}{6} + C$
 
 $\frac{(x^2 + 1)^6}{6} + C$
 
+Escrito de uma vez só, com a cor mostrando o que virou o quê:
+
+```conta
+A troca, pedaço por pedaço
+\int \verde{(x^2 + 1)}^5 \cdot \lilas{2x\, dx} | mude a ordem dos fatores: dá para ver os dois pedaços
+= \int \verde{u}^5\, \lilas{du} | o parêntese virou $u$; o $2x\, dx$ virou $du$
+= \frac{u^6}{6} + C | regra da potência: some 1 e divida
+= \frac{(x^2 + 1)^6}{6} + C | desfaça o apelido
+```
+
+```conta
+A prova real
+\left(\frac{(x^2 + 1)^6}{6}\right)' = \frac{6(x^2 + 1)^5}{6} \cdot 2x | derive por fora e multiplique pela derivada de dentro
+= 2x(x^2 + 1)^5 | o 6 cancela: voltou à função do começo
+```
+
 Abrir a quinta potência daria uma página. A troca deu uma linha.
 
 ## Quando falta um número
 
-**$\int x^2 e^{x^3}\, dx$.** $u = x^3$, $du = 3x^2\, dx$. Mas só há $x^2\, dx$. Sem problema: $x^2\, dx = \frac{du}{3}$.
+**$\int x^2 e^{x^3}\, dx$.** O de dentro é $x^3$. A derivada dele é $3x^2$, mas só há $x^2$: falta o 3.
 
-$$
-\int e^u \cdot \frac{du}{3} = \frac{1}{3}e^{x^3} + C
-$$
+```conta
+Arrumar o número que falta
+u = x^3 \qquad du = 3x^2\, dx | o expoente é o pedaço de dentro
+x^2\, dx = \frac{du}{3} | divida por 3: isso é exatamente o que temos na integral
+\int e^{u} \cdot \frac{du}{3} = \frac{1}{3}\int e^u\, du | o $\frac{1}{3}$ é constante e sai
+= \frac{1}{3}e^{u} + C = \frac{1}{3}e^{x^3} + C | a exponencial é a própria integral; volte para $x$
+\left(\frac{1}{3}e^{x^3}\right)' = \frac{1}{3}e^{x^3} \cdot 3x^2 = x^2 e^{x^3} | prova real: o 3 da cadeia cancela o $\frac{1}{3}$
+```
 
 > [!atencao] Número pode faltar, x não
 >
@@ -69,27 +102,59 @@ $$
 | $\frac{\text{algo}'}{\text{algo}}$ | o de baixo |
 | $\ln x$ e $\frac{1}{x}$ | $\ln x$ |
 
-**$\int \frac{\ln x}{x}\, dx$.** $u = \ln x$, $du = \frac{1}{x}\, dx$: $\int u\, du = \frac{(\ln x)^2}{2} + C$.
+```conta
+Logaritmo com $\frac{1}{x}$ ao lado: $\int \frac{\ln x}{x}\, dx$
+u = \ln x \qquad du = \frac{1}{x}\, dx | a derivada do logaritmo está ali, no denominador
+\int u\, du = \frac{u^2}{2} + C | regra da potência
+= \frac{(\ln x)^2}{2} + C | volte para $x$
+\left(\frac{(\ln x)^2}{2}\right)' = \frac{2\ln x}{2} \cdot \frac{1}{x} = \frac{\ln x}{x} | prova real
+```
 
-**$\int \tg x\, dx = \int \frac{\operatorname{sen} x}{\cos x}\, dx$.** $u = \cos x$, $du = -\operatorname{sen} x\, dx$: $-\int \frac{1}{u}\, du = -\ln\lvert \cos x \rvert + C$.
+```conta
+Derivada sobre a função: $\int \operatorname{tg} x\, dx$
+\tg x = \frac{\sen x}{\cos x} | escreva a tangente como fração
+u = \cos x \qquad du = -\sen x\, dx | $u$ é o de baixo; a derivada dele aparece em cima, com sinal trocado
+\sen x\, dx = -du | passe o menos para o outro lado
+\int \frac{-du}{u} = -\ln\lvert u \rvert + C | a integral de $\frac{1}{u}$ é o logaritmo
+= -\ln\lvert \cos x \rvert + C | volte para $x$
+```
 
 ## Quando sobra um x
 
-**$\int x\sqrt{x + 1}\, dx$.** $u = x + 1$, $du = dx$. Sobrou o $x$: escreva-o com $u$, $x = u - 1$.
+**$\int x\sqrt{x + 1}\, dx$.** Com $u = x + 1$, fica $du = dx$, e sobra um $x$ do lado de fora. Escreva-o com $u$ também.
 
-$$
-\int (u - 1)\sqrt{u}\, du = \int \left(u^{\frac{3}{2}} - u^{\frac{1}{2}}\right) du = \frac{2}{5}(x + 1)^{\frac{5}{2}} - \frac{2}{3}(x + 1)^{\frac{3}{2}} + C
-$$
+```conta
+Trocar o $x$ que sobrou
+u = x + 1 \;\Rightarrow\; x = u - 1 | isole o $x$ na própria troca
+\int (u - 1)\,u^{\frac{1}{2}}\, du | agora só há $u$; a raiz virou expoente $\frac{1}{2}$
+= \int \left(u^{\frac{3}{2}} - u^{\frac{1}{2}}\right) du | distribua: $u \cdot u^{\frac{1}{2}} = u^{\frac{3}{2}}$
+= \frac{2}{5}u^{\frac{5}{2}} - \frac{2}{3}u^{\frac{3}{2}} + C | some 1 a cada expoente e divida por ele
+= \frac{2}{5}(x + 1)^{\frac{5}{2}} - \frac{2}{3}(x + 1)^{\frac{3}{2}} + C | volte para $x$
+```
+
+```conta
+Com números: de 0 a 3
+u(0) = 1 \qquad u(3) = 4 | os limites passam para $u$
+\frac{2}{5} \cdot 4^{\frac{5}{2}} - \frac{2}{3} \cdot 4^{\frac{3}{2}} = \frac{64}{5} - \frac{16}{3} | $\sqrt{4} = 2$; $2^5 = 32$ e $2^3 = 8$
+\frac{2}{5} - \frac{2}{3} | a ponta de baixo, com $u = 1$
+\frac{62}{5} - \frac{14}{3} = \frac{186 - 70}{15} = \frac{116}{15} | subtraia quintos de quintos e terços de terços; dá perto de 7,73
+```
 
 ## Com limites
 
 Troque os limites **junto**. Aí não é preciso desfazer o apelido.
 
-**$\int_0^2 x(x^2 + 1)^3\, dx$.** $u = x^2 + 1$. Quando $x = 0$, $u = 1$. Quando $x = 2$, $u = 5$:
+```conta
+Calcular $\int_0^2 x(x^2 + 1)^3\, dx$
+u = x^2 + 1 \qquad du = 2x\, dx | o de dentro do parêntese
+x\, dx = \frac{du}{2} | falta o 2: divida
+x = 0 \Rightarrow u = 1 \qquad x = 2 \Rightarrow u = 5 | os limites mudam de língua junto
+\frac{1}{2}\int_1^5 u^3\, du = \frac{1}{2}\left[\frac{u^4}{4}\right]_1^5 | nenhum $x$ sobrou; integre em $u$
+= \frac{1}{8}\left(5^4 - 1^4\right) = \frac{625 - 1}{8} | $\frac{1}{2} \cdot \frac{1}{4} = \frac{1}{8}$
+= \frac{624}{8} = 78 | pronto, sem voltar para $x$
+```
 
-$$
-\frac{1}{2}\int_1^5 u^3\, du = \frac{1}{8}\left[u^4\right]_1^5 = \frac{624}{8} = 78
-$$
+Pelo outro caminho, voltando para $x$: $\left[\frac{(x^2 + 1)^4}{8}\right]_0^2 = \frac{625}{8} - \frac{1}{8} = 78$. O mesmo número.
 
 > [!nao] Misturar limites de x com função de u
 >
@@ -97,7 +162,13 @@ $$
 
 > [!nao] Esquecer de trocar o dx
 >
-> $dx$ não é $du$. $\int \cos(5x)\, dx$ com $u = 5x$ pede $dx = \frac{du}{5}$. É daí que vem o $\frac{1}{5}$.
+> $dx$ não é $du$. $\int \cos(5x)\, dx$ com $u = 5x$ pede $dx = \frac{du}{5}$.
+>
+> $$
+> \int \cos u \cdot \frac{du}{5} = \frac{1}{5}\operatorname{sen} u + C = \frac{1}{5}\operatorname{sen}(5x) + C
+> $$
+>
+> É daí que vem o $\frac{1}{5}$.
 
 ## Indo mais fundo: o du é uma régua
 
@@ -113,16 +184,34 @@ Em duas dimensões, o fator de esticamento é de **área**, e se chama [jacobian
 
 > [!resposta] Ver a resposta
 >
-> $u = \operatorname{sen} x$: $e^{\operatorname{sen} x} + C$.
+> O expoente é o de dentro: $u = \operatorname{sen} x$ e $du = \cos x\, dx$. Está tudo ali.
+>
+> $$
+> \int e^u\, du = e^u + C = e^{\operatorname{sen} x} + C
+> $$
+>
+> Derivando: $e^{\operatorname{sen} x} \cdot \cos x$. Voltou.
 
 **2.** $\int \frac{x}{x^2 + 9}\, dx$
 
 > [!resposta] Ver a resposta
 >
-> $u = x^2 + 9$: $\frac{1}{2}\ln(x^2 + 9) + C$.
+> O de baixo: $u = x^2 + 9$ e $du = 2x\, dx$. Só há $x\, dx$, então $x\, dx = \frac{du}{2}$.
+>
+> $$
+> \int \frac{1}{u} \cdot \frac{du}{2} = \frac{1}{2}\ln\lvert u \rvert + C
+> $$
+>
+> Como $x^2 + 9$ é sempre positivo, o módulo pode sair: **$\frac{1}{2}\ln(x^2 + 9) + C$**.
 
 **3.** $\int_0^1 3x^2(x^3 + 1)^4\, dx$
 
 > [!resposta] Ver a resposta
 >
-> $\int_1^2 u^4\, du = \frac{32 - 1}{5} = \frac{31}{5}$.
+> $u = x^3 + 1$ e $du = 3x^2\, dx$: o 3 já está lá. Limites: $x = 0$ dá $u = 1$; $x = 1$ dá $u = 2$.
+>
+> $$
+> \int_1^2 u^4\, du = \left[\frac{u^5}{5}\right]_1^2 = \frac{32}{5} - \frac{1}{5}
+> $$
+>
+> Resultado: **$\frac{31}{5}$**, ou 6,2.

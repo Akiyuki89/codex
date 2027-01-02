@@ -56,9 +56,14 @@ $$
 
 Monte a proporção e multiplique **cruzado**:
 
-$$
-\frac{5}{8} = \frac{32}{x} \quad\Rightarrow\quad 5x = 8 \cdot 32 \quad\Rightarrow\quad x = \frac{256}{5} = 51,20
-$$
+```conta
+Da proporção ao preço
+\frac{5}{8} = \frac{32}{x} | quilos sobre quilos, reais sobre reais
+5 \cdot x = 8 \cdot 32 | multiplique cruzado
+5x = 256 | faça a conta
+x = \frac{256}{5} = 51,20 | divida por 5: 51 reais e 20 centavos
+\frac{32}{5} = 6,40 \quad \frac{51,20}{8} = 6,40 | prova: o preço por quilo não mudou
+```
 
 > [!sim] Confira pelo unitário
 >
@@ -70,9 +75,12 @@ $$
 
 Menos gente, mais tempo: é inversa. Agora a multiplicação é que fica parada. Multiplique **em linha**:
 
-$$
-4 \cdot 6 = 3 \cdot x \quad\Rightarrow\quad x = \frac{24}{3} = 8 \text{ horas}
-$$
+```conta
+Dividir o mesmo trabalho
+4 \cdot 6 = 24 | a mudança inteira pede 24 horas de trabalho
+3 \cdot x = 24 | com 3 pessoas, o total é o mesmo
+x = \frac{24}{3} = 8 | cada uma trabalha 8 horas
+```
 
 > [!nao] Cruzar sem pensar
 >
@@ -93,6 +101,13 @@ Comece dos 5 dias e multiplique por uma fração para cada uma. Se a mudança **
 $$
 x = 5 \cdot \underbrace{\frac{8}{10}}_{\text{pessoas}} \cdot \underbrace{\frac{6}{8}}_{\text{horas}} \cdot \underbrace{\frac{400}{240}}_{\text{metros}} = 5
 $$
+
+```conta
+Uma mudança de cada vez
+5 \cdot \frac{8}{10} = 4 | de 8 para 10 pessoas: menos dias, o menor em cima
+4 \cdot \frac{6}{8} = 3 | de 6 para 8 horas por dia: menos dias
+3 \cdot \frac{400}{240} = \frac{1200}{240} = 5 | de 240 para 400 m²: mais dias, o maior em cima
+```
 
 Continuam **5 dias**: a parede cresceu, e a força de trabalho cresceu na mesma medida.
 
@@ -120,7 +135,14 @@ $$
 \text{dias} = k \cdot \frac{\text{metros}}{\text{pessoas} \cdot \text{horas}}
 $$
 
-O valor $k = 1$ sai do primeiro caso, porque $5 = k \cdot \frac{240}{8 \cdot 6}$. Aqui, cada pessoa pinta 1 m² por hora.
+```conta
+Achar o $k$ e usar
+5 = k \cdot \frac{240}{8 \cdot 6} = k \cdot \frac{240}{48} = 5k | ponha o primeiro caso na fórmula
+k = 1 | cada pessoa pinta 1 m² por hora
+\text{dias} = 1 \cdot \frac{400}{10 \cdot 8} = \frac{400}{80} = 5 | o segundo caso: a mesma resposta
+```
+
+Com números: uma corrida cobra 6 reais de bandeirada e 3 por quilômetro. Para 5 km, são $6 + 15 = 21$. Para 10 km, $6 + 30 = 36$, e não 42. A regra de três não serve ali.
 
 ## Treine
 
@@ -128,16 +150,28 @@ O valor $k = 1$ sai do primeiro caso, porque $5 = k \cdot \frac{240}{8 \cdot 6}$
 
 > [!resposta] Ver a resposta
 >
-> Direta. $x = \frac{150 \cdot 3}{36} = 12,5$ litros.
+> Mais quilômetros, mais litros: direta.
+>
+> $\frac{36}{150} = \frac{3}{x}$, então $36x = 150 \cdot 3 = 450$.
+>
+> $x = \frac{450}{36}$ = **12,5 litros**. Prova: $12$ km por litro nos dois casos.
 
 **2.** A 80 km/h, a viagem leva 3 horas. E a 100 km/h?
 
 > [!resposta] Ver a resposta
 >
-> Inversa: $80 \cdot 3 = 100 \cdot x$, então $x = 2,4$ horas, ou 2 h 24 min. A distância, 240 km, é a constante.
+> Mais rápido, menos tempo: inversa. A distância é a constante: $80 \cdot 3 = 240$ km.
+>
+> $100 \cdot x = 240$, então $x = 2,4$ horas.
+>
+> $0,4 \cdot 60 = 24$ minutos: **2 h 24 min**.
 
 **3.** 3 torneiras enchem 2 tanques em 4 horas. Quantas horas levam 6 torneiras para encher 5 tanques?
 
 > [!resposta] Ver a resposta
 >
-> Torneiras: inversa. Tanques: direta. $x = 4 \cdot \frac{3}{6} \cdot \frac{5}{2} = 5$ horas.
+> Torneiras: mais torneiras, menos horas. Inversa: $4 \cdot \frac{3}{6} = 2$.
+>
+> Tanques: mais tanques, mais horas. Direta: $2 \cdot \frac{5}{2} = 5$.
+>
+> **5 horas**.

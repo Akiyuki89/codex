@@ -19,7 +19,18 @@ segmento ambar: 0 0 espera 0
 ponto lilas: 0 0
 ```
 
-A equação é $y' = 3y^{2/3}$, com $y(0) = 0$. A função zero serve. $y = x^3$ também. E dá para ficar parado o tempo que quiser e subir depois. São **infinitas** soluções. O culpado: a derivada em $y$ é $2y^{-1/3}$, que explode em $y = 0$.
+A equação é $y' = 3y^{2/3}$, com $y(0) = 0$.
+
+```conta
+Duas soluções para o mesmo começo
+y = 0: \; y' = 0 \quad \text{e} \quad 3 \cdot 0^{2/3} = 0 | a função zero satisfaz, e vale 0 em $x = 0$
+y = x^3: \; y' = 3x^2 | agora teste esta: derive
+3y^{2/3} = 3(x^3)^{2/3} = 3x^2 | o lado direito: $3 \cdot \frac{2}{3} = 2$ no expoente. Também satisfaz
+\frac{\partial f}{\partial y} = 3 \cdot \frac{2}{3}\, y^{-1/3} = \frac{2}{\sqrt[3]{y}} | a derivada em $y$, que o teorema manda olhar
+y \to 0 \Rightarrow \frac{2}{\sqrt[3]{y}} \to \infty | ela explode em zero: a condição falha, e a unicidade também
+```
+
+E dá para ficar parado o tempo que quiser e subir depois. São **infinitas** soluções.
 
 ## As duas perguntas
 
@@ -44,7 +55,15 @@ $x\cos y$: contínua também
 
 Uma solução, e só uma
 
-**$y' = \frac{y}{x}$, $y(0) = 1$:** $f$ não existe em $x = 0$. Sem garantia. E, de fato, as soluções são $y = Cx$, e nenhuma passa por $(0, 1)$.
+**$y' = \frac{y}{x}$, $y(0) = 1$:** $f$ não existe em $x = 0$. Sem garantia.
+
+```conta
+E de fato não há solução
+y = Cx \Rightarrow y' = C | uma reta pela origem, derivada
+\frac{y}{x} = \frac{Cx}{x} = C | o lado direito dá o mesmo: as retas resolvem a equação
+y(0) = C \cdot 0 = 0 | mas todas passam pelo zero
+0 \ne 1 | nenhuma passa por $(0, 1)$
+```
 
 ## O que se ganha
 
@@ -58,7 +77,17 @@ Uma solução, e só uma
 
 ## Garantia só por perto
 
-**$y' = y^2$, $y(0) = 1$.** A função $y^2$ é a mais comportada possível. Solução: $y = \frac{1}{1 - x}$. Em $x = 1$, ela **explode**.
+**$y' = y^2$, $y(0) = 1$.** A função $y^2$ é a mais comportada possível.
+
+```conta
+Resolver, e ver a explosão
+\frac{dy}{y^2} = dx | passe o $y^2$ dividindo: cada letra de um lado
+-\frac{1}{y} = x + C | integre: a antiderivada de $y^{-2}$ é $-y^{-1}$
+-1 = 0 + C \Rightarrow C = -1 | use $y(0) = 1$
+\frac{1}{y} = 1 - x \Rightarrow y = \frac{1}{1 - x} | troque o sinal dos dois lados e inverta
+y' = \frac{1}{(1 - x)^2} = y^2 | prova real, pela cadeia
+x = 0,99: \; y = \frac{1}{0,01} = 100 | perto de $x = 1$, ela **explode**
+```
 
 ```figura
 titulo: A equação é mansa, e a solução explode
@@ -84,7 +113,16 @@ $$
 y_{n+1}(x) = b + \int_a^x f\big(t, y_n(t)\big)\, dt
 $$
 
-Para $y' = y$, $y(0) = 1$: $1$, depois $1 + x$, depois $1 + x + \frac{x^2}{2}$… É a [série de Taylor](/conceitos/series-de-taylor-e-maclaurin) de $e^x$, nascendo sozinha.
+```conta
+A máquina de Picard em $y' = y$, com $y(0) = 1$
+y_0 = 1 | o primeiro palpite: a constante da condição inicial
+y_1 = 1 + \int_0^x 1\, dt = 1 + x | ponha $y_0$ dentro da integral
+y_2 = 1 + \int_0^x (1 + t)\, dt = 1 + x + \frac{x^2}{2} | agora ponha $y_1$
+y_3 = 1 + \int_0^x \left(1 + t + \frac{t^2}{2}\right) dt = 1 + x + \frac{x^2}{2} + \frac{x^3}{6} | e $y_2$: cada volta ganha um termo
+y_3(1) = 1 + 1 + 0,5 + 0,167 = 2,667 | a resposta certa é $e \approx 2,718$: já está perto
+```
+
+É a [série de Taylor](/conceitos/series-de-taylor-e-maclaurin) de $e^x$, nascendo sozinha.
 
 ## Indo mais fundo: o balde vazio e o demônio de Laplace
 
@@ -98,16 +136,28 @@ Em 1814, **Laplace** imaginou uma inteligência que soubesse a posição e a vel
 
 > [!resposta] Ver a resposta
 >
-> Sim: $f$ e $2y$ são contínuas.
+> $f = x^2 + y^2$ é contínua em toda parte: existe solução.
+>
+> $\frac{\partial f}{\partial y} = 2y$ também é contínua: a solução é **única**.
+>
+> **Sim**.
 
 **2.** E $y' = \sqrt{y}$, $y(0) = 0$?
 
 > [!resposta] Ver a resposta
 >
-> Sem garantia. De fato, $y = 0$ e $y = \frac{x^2}{4}$ servem.
+> $\frac{\partial f}{\partial y} = \frac{1}{2\sqrt{y}}$, que explode em $y = 0$. **Sem garantia.**
+>
+> De fato, há duas. $y = 0$: $0 = \sqrt{0}$.
+>
+> $y = \frac{x^2}{4}$, para $x \ge 0$: $y' = \frac{x}{2}$ e $\sqrt{y} = \frac{x}{2}$. Também serve.
 
 **3.** $y = 2$ é solução de uma equação bem comportada. Se $y(0) = 1$, pode ser $y(5) = 3$?
 
 > [!resposta] Ver a resposta
 >
-> Não: teria de cruzar a curva $y = 2$.
+> Para ir de 1 a 3, a curva teria de passar pela altura 2 em algum momento.
+>
+> Ali ela encontraria a solução $y = 2$, e um mesmo ponto teria duas saídas. A unicidade proíbe.
+>
+> **Não**.

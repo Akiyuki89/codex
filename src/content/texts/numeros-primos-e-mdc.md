@@ -47,7 +47,16 @@ texto lilas: 10.2 0.5 | 7 = 1 · 7
 
 Teste divisores só até a **raiz quadrada**. Se $n = a \cdot b$, os dois não podem ser maiores que $\sqrt{n}$: o produto passaria de $n$.
 
-**97 é primo?** $\sqrt{97} \approx 9,8$. Basta testar 2, 3, 5 e 7. Nenhum divide. É primo.
+**97 é primo?** $\sqrt{97} \approx 9,8$. Teste os primos até 9:
+
+```conta
+Quatro divisões e acabou
+97 = 2 \cdot 48 + 1 | não é par
+97 = 3 \cdot 32 + 1 | sobra 1
+97 = 5 \cdot 19 + 2 | sobra 2
+97 = 7 \cdot 13 + 6 | sobra 6
+11^2 = 121 > 97 | o próximo primo já passou da raiz: 97 **é primo**
+```
 
 **91 é primo?** $\sqrt{91} \approx 9,5$. Por 7: $91 = 7 \cdot 13$. **Não** é, e engana muita gente.
 
@@ -67,7 +76,16 @@ $$
 360 = 2^3 \cdot 3^2 \cdot 5
 $$
 
-De brinde, a **quantidade de divisores**: some 1 a cada expoente e multiplique. São $(3 + 1)(2 + 1)(1 + 1) = 24$ divisores.
+De brinde, a **quantidade de divisores**: some 1 a cada expoente e multiplique.
+
+```conta
+Por que somar 1 a cada expoente
+2^a \cdot 3^b \cdot 5^c | todo divisor de 360 usa só essas peças
+a = 0, 1, 2, 3 | quantos 2 levar: **4** escolhas
+b = 0, 1, 2 | quantos 3: 3 escolhas
+c = 0, 1 | quantos 5: 2 escolhas
+4 \cdot 3 \cdot 2 = 24 | as escolhas se multiplicam: 24 divisores
+```
 
 ## MDC e MMC
 
@@ -87,7 +105,14 @@ $$
 \mdc(a, b) \cdot \mmc(a, b) = a \cdot b
 $$
 
-Confira: $12 \cdot 72 = 864 = 24 \cdot 36$.
+```conta
+Por que vale, com 24 e 36
+24 = 2^3 \cdot 3^1 \qquad 36 = 2^2 \cdot 3^2 | os dois desmontados
+\mdc = 2^2 \cdot 3^1 \qquad \mmc = 2^3 \cdot 3^2 | o menor expoente vai para um, o maior, para o outro
+\mdc \cdot \mmc = 2^{2 + 3} \cdot 3^{1 + 2} | os mesmos expoentes, só trocados de lugar
+24 \cdot 36 = 2^{3 + 2} \cdot 3^{1 + 2} | a soma é a mesma
+12 \cdot 72 = 864 = 24 \cdot 36 | confira
+```
 
 ### Qual dos dois o problema pede?
 
@@ -109,9 +134,14 @@ $$
 
 Repita até o resto ser zero. **MDC de 252 e 105:**
 
-$$
-\begin{aligned} 252 &= 105 \cdot 2 + 42 \\ 105 &= 42 \cdot 2 + 21 \\ 42 &= \verde{21} \cdot 2 + 0 \end{aligned}
-$$
+```conta
+Dividir, descer, repetir
+252 = 105 \cdot 2 + 42 | o resto é 42: agora o par é (105, 42)
+105 = 42 \cdot 2 + 21 | o resto é 21: o par é (42, 21)
+42 = \verde{21} \cdot 2 + 0 | resto zero: pare
+\mdc(252, 105) = \verde{21} | o último resto que não é zero
+252 = 21 \cdot 12 \qquad 105 = 21 \cdot 5 | prova: divide os dois, e 12 e 5 não têm fator comum
+```
 
 O último resto que não é zero é a resposta: $\verde{21}$.
 
@@ -148,9 +178,14 @@ Escreva $a = bq + r$. Se $d$ divide $a$ e $b$, divide também $a - bq = r$. E se
 
 Voltando pelas contas, o MDC sempre pode ser escrito como uma combinação dos dois números, a **identidade de Bézout**:
 
-$$
-21 = 105 - 42 \cdot 2 = 105 - (252 - 105 \cdot 2) \cdot 2 = 5 \cdot 105 - 2 \cdot 252
-$$
+```conta
+Subir de volta
+21 = 105 - 42 \cdot 2 | da segunda divisão
+42 = 252 - 105 \cdot 2 | da primeira
+21 = 105 - (252 - 105 \cdot 2) \cdot 2 | troque o 42
+21 = 105 - 2 \cdot 252 + 4 \cdot 105 | distribua o $-2$
+21 = 5 \cdot 105 - 2 \cdot 252 | junte: $525 - 504 = 21$
+```
 
 É assim que se acha o inverso na [aritmética modular](/conceitos/aritmetica-modular).
 
@@ -162,16 +197,28 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $84 = 2^2 \cdot 3 \cdot 7$. Divisores: $3 \cdot 2 \cdot 2 = 12$.
+> $84 \div 2 = 42$, $42 \div 2 = 21$, $21 \div 3 = 7$ e $7 \div 7 = 1$.
+>
+> **$84 = 2^2 \cdot 3 \cdot 7$**.
+>
+> Some 1 a cada expoente: $(2 + 1)(1 + 1)(1 + 1)$ = **12** divisores.
 
 **2.** Ache o MDC de 414 e 662 pelo método de Euclides.
 
 > [!resposta] Ver a resposta
 >
-> $662 = 414 + 248$, $414 = 248 + 166$, $248 = 166 + 82$, $166 = 82 \cdot 2 + 2$ e $82 = 2 \cdot 41$. MDC: **2**.
+> $662 = 414 \cdot 1 + 248$ e $414 = 248 \cdot 1 + 166$.
+>
+> $248 = 166 \cdot 1 + 82$ e $166 = 82 \cdot 2 + 2$.
+>
+> $82 = 2 \cdot 41 + 0$: resto zero. MDC: **2**.
 
 **3.** Três luzes piscam a cada 4, 6 e 10 segundos. Piscaram juntas agora. Quando de novo?
 
 > [!resposta] Ver a resposta
 >
-> $\mmc(4, 6, 10) = 2^2 \cdot 3 \cdot 5 = 60$ segundos.
+> Coincidir de novo é MMC. $4 = 2^2$, $6 = 2 \cdot 3$ e $10 = 2 \cdot 5$.
+>
+> Todos os primos, com o maior expoente: $2^2 \cdot 3 \cdot 5$.
+>
+> **60 segundos**. Prova: $60 = 4 \cdot 15 = 6 \cdot 10 = 10 \cdot 6$.

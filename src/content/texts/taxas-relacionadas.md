@@ -25,21 +25,15 @@ Perto do chão, o topo **dispara**, com o pé sempre no mesmo passo.
 
 **O pé se afasta a 1 m/s. Com que rapidez o topo desce, quando o pé está a 3 m da parede?**
 
-### 1. A relação
-
-Pitágoras: $x^2 + y^2 = 25$
-
-### 2. Derive no tempo
-
-$2x\frac{dx}{dt} + 2y\frac{dy}{dt} = 0$
-
-### 3. Os números do instante
-
-$x = 3$, $y = 4$, $\frac{dx}{dt} = 1$
-
-### 4. Resolva
-
-$6 + 8\frac{dy}{dt} = 0$: $-0,75$ m/s
+```conta
+Da escada à velocidade do topo
+x^2 + y^2 = 5^2 = 25 | a relação, válida em qualquer instante: Pitágoras
+2x\frac{dx}{dt} + 2y\frac{dy}{dt} = 0 | derive no tempo; cada letra traz a sua taxa
+3^2 + y^2 = 25 \Rightarrow y = 4 | agora os números do instante: falta a altura
+2 \cdot 3 \cdot 1 + 2 \cdot 4 \cdot \frac{dy}{dt} = 0 | troque $x = 3$, $y = 4$ e $\frac{dx}{dt} = 1$
+8\frac{dy}{dt} = -6 | isole
+\frac{dy}{dt} = -\frac{6}{8} = -0,75\ \text{m/s} | o topo desce a 75 cm por segundo
+```
 
 O sinal negativo diz que **desce**.
 
@@ -61,15 +55,16 @@ $$
 
 **Entra ar a 100 cm³ por segundo. Com que rapidez o raio cresce, quando é de 5 cm?**
 
-$$
-V = \frac{4}{3}\pi r^3 \;\Rightarrow\; \frac{dV}{dt} = 4\pi r^2 \frac{dr}{dt}
-$$
+```conta
+Do ar que entra ao raio que cresce
+V = \frac{4}{3}\pi r^3 | a relação entre volume e raio
+\frac{dV}{dt} = \frac{4}{3}\pi \cdot 3r^2 \cdot \frac{dr}{dt} = 4\pi r^2\frac{dr}{dt} | derive no tempo, com a cadeia
+100 = 4\pi \cdot 5^2 \cdot \frac{dr}{dt} | os números do instante
+100 = 100\pi\frac{dr}{dt} | $4 \cdot 25 = 100$
+\frac{dr}{dt} = \frac{1}{\pi} \approx 0,32\ \text{cm/s} | divida
+```
 
-$$
-100 = 4\pi \cdot 25 \cdot \frac{dr}{dt} \;\Rightarrow\; \frac{dr}{dt} = \frac{1}{\pi} \approx 0,32 \text{ cm/s}
-$$
-
-Com raio 10, a mesma entrada de ar daria um **quarto** disso. O balão grande parece crescer mais devagar, e cresce mesmo.
+Com raio 10, $100 = 400\pi\frac{dr}{dt}$: a mesma entrada de ar daria um **quarto** disso, $0,08$ cm/s. O balão grande parece crescer mais devagar, e cresce mesmo.
 
 ## Exemplo 3: o funil
 
@@ -88,13 +83,16 @@ segmento ambar: 0 12 4 12 | 4 @ 2 12.8
 segmento verde: -3 0 -3 6 | h @ -3.8 3
 ```
 
-O volume é $\frac{1}{3}\pi r^2 h$, com duas letras. Por [semelhança](/conceitos/triangulos-e-semelhanca), $\frac{r}{h} = \frac{4}{12}$, então $r = \frac{h}{3}$:
+O volume é $\frac{1}{3}\pi r^2 h$, com duas letras. Elimine o $r$ por [semelhança](/conceitos/triangulos-e-semelhanca).
 
-$$
-V = \frac{\pi h^3}{27} \;\Rightarrow\; \frac{dV}{dt} = \frac{\pi h^2}{9} \cdot \frac{dh}{dt}
-$$
-
-Com $h = 6$: $2 = 4\pi\frac{dh}{dt}$, então $\frac{dh}{dt} = \frac{1}{2\pi} \approx 0,16$ cm/s.
+```conta
+Do volume ao nível
+\frac{r}{h} = \frac{4}{12} \Rightarrow r = \frac{h}{3} | o cone de água é uma cópia menor do funil
+V = \frac{1}{3}\pi\left(\frac{h}{3}\right)^2 h = \frac{\pi h^3}{27} | uma letra só: $3 \cdot 9 = 27$
+\frac{dV}{dt} = \frac{3\pi h^2}{27}\frac{dh}{dt} = \frac{\pi h^2}{9}\frac{dh}{dt} | derive no tempo e simplifique
+2 = \frac{36\pi}{9}\frac{dh}{dt} = 4\pi\frac{dh}{dt} | $h = 6$ e entram 2 cm³ por segundo
+\frac{dh}{dt} = \frac{2}{4\pi} = \frac{1}{2\pi} \approx 0,16\ \text{cm/s} | isole
+```
 
 > [!sim] Diminua as letras
 >
@@ -115,9 +113,14 @@ Com $h = 6$: $2 = 4\pi\frac{dh}{dt}$, então $\frac{dh}{dt} = \frac{1}{2\pi} \ap
 
 Uma viatura parada a 30 m da estrada mede a rapidez com que a **distância** até você muda. Não é a sua velocidade. Se você está 40 m adiante, a distância é $\sqrt{30^2 + 40^2} = 50$:
 
-$$
-z^2 = 30^2 + x^2 \;\Rightarrow\; z\frac{dz}{dt} = x\frac{dx}{dt} \;\Rightarrow\; \frac{dz}{dt} = \frac{40}{50}\frac{dx}{dt}
-$$
+```conta
+O que o radar lê
+z^2 = 30^2 + x^2 | Pitágoras: o 30 não muda
+2z\frac{dz}{dt} = 2x\frac{dx}{dt} | derive no tempo; a constante some
+\frac{dz}{dt} = \frac{x}{z} \cdot \frac{dx}{dt} | isole e corte o 2
+= \frac{40}{50} \cdot \frac{dx}{dt} = 0,8\frac{dx}{dt} | no instante dado
+0,8 \cdot 100 = 80\ \text{km/h} | um carro a 100 aparece a 80 no visor
+```
 
 O aparelho lê só **80%** da velocidade real. Quanto mais de lado, menos lê. Quando você passa bem em frente, $x = 0$, e ele marcaria **zero**. É o “efeito cosseno”: o radar sempre erra a favor do motorista, e por isso é instalado o mais perto possível da direção da pista.
 
@@ -127,16 +130,24 @@ O aparelho lê só **80%** da velocidade real. Quanto mais de lado, menos lê. Q
 
 > [!resposta] Ver a resposta
 >
-> $\frac{dA}{dt} = 2x\frac{dx}{dt} = 28$ cm²/s.
+> $A = x^2$. Derive no tempo: $\frac{dA}{dt} = 2x\frac{dx}{dt}$.
+>
+> Com $x = 7$ e $\frac{dx}{dt} = 2$: $2 \cdot 7 \cdot 2$ = **28 cm²/s**.
 
 **2.** Dois carros saem do mesmo cruzamento, um para o norte a 60 km/h, outro para o leste a 80. Com que rapidez se afastam?
 
 > [!resposta] Ver a resposta
 >
-> Em 1 h: 60 e 80, distância 100. $100z' = 60 \cdot 60 + 80 \cdot 80 = 10000$: **100 km/h**.
+> $z^2 = x^2 + y^2$, então $z\frac{dz}{dt} = x\frac{dx}{dt} + y\frac{dy}{dt}$.
+>
+> Depois de 1 h: $x = 80$, $y = 60$ e $z = \sqrt{6.400 + 3.600} = 100$.
+>
+> $100z' = 80 \cdot 80 + 60 \cdot 60 = 10.000$: **100 km/h**.
 
 **3.** Na escada, quem anda mais rápido quando $x = y$?
 
 > [!resposta] Ver a resposta
 >
-> Empatam: $\frac{dy}{dt} = -\frac{x}{y}\frac{dx}{dt} = -\frac{dx}{dt}$.
+> $2x\frac{dx}{dt} + 2y\frac{dy}{dt} = 0$ dá $\frac{dy}{dt} = -\frac{x}{y} \cdot \frac{dx}{dt}$.
+>
+> Com $x = y$, a fração vale 1: $\frac{dy}{dt} = -\frac{dx}{dt}$. **Empatam**: um se afasta tanto quanto o outro desce.

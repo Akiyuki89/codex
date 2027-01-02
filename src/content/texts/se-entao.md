@@ -29,6 +29,17 @@ $$
 
 As duas últimas linhas estranham todo mundo. Pense na promessa: se o quarto continuou bagunçado, a mãe **não pode** ter mentido.
 
+Com números fica mais claro. **“Se um número é múltiplo de 4, então ele é par.”** É uma frase verdadeira para todo número. Veja em que linha da tabela cada um cai:
+
+```conta
+Testar a frase com três números
+8:\; V \to V | é múltiplo de 4, e é par: linha 1
+6:\; F \to V | não é múltiplo de 4, e é par: linha 3, sem problema
+7:\; F \to F | nem múltiplo de 4, nem par: linha 4, sem problema
+V \to F:\; \text{nenhum} | um múltiplo de 4 **ímpar** não existe
+\text{a frase vale sempre} | as linhas 3 e 4 têm de ser V, senão o 6 e o 7 a estragariam
+```
+
 > [!sim] “Se 2 é ímpar, então eu sou o rei da Espanha”
 >
 > É **verdadeira**! A condição nunca acontece, e uma promessa que nunca é cobrada nunca é quebrada. Diz-se que ela é verdadeira por vacuidade.
@@ -65,7 +76,11 @@ $$
 P \to Q \;\equiv\; \neg P \lor Q
 $$
 
-“Arrume o quarto ou fique sem sorvete.” Mesma tabela, outra roupa.
+$$
+\begin{array}{cc|c|c|c} P & Q & \neg P & \neg P \lor Q & P \to Q \\ \hline \verde{\text{V}} & \verde{\text{V}} & \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} \\ \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} \\ \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \\ \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \end{array}
+$$
+
+As duas últimas colunas são iguais. “Arrume o quarto ou fique sem sorvete”: mesma tabela, outra roupa.
 
 ## Treine
 
@@ -73,16 +88,22 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> **Não**. Só seria falsa se chovesse e a rua ficasse seca.
+> **Não**. $P$ (“choveu”) é F, e $Q$ (“molhou”) é V.
+>
+> $F \to V = V$. Só seria falsa se chovesse e a rua ficasse seca.
 
 **2.** Qual o valor de “se $3 > 5$, então $1 = 2$”?
 
 > [!resposta] Ver a resposta
 >
-> **V**: F implica qualquer coisa.
+> $3 > 5$ é F, e $1 = 2$ também é F.
+>
+> $F \to F =$ **V**: F implica qualquer coisa.
 
 **3.** “Para passar, é necessário ter 75% de presença.” Escreva com se… então.
 
 > [!resposta] Ver a resposta
 >
-> Se passou, então teve 75% de presença. (Só a presença não garante passar.)
+> O necessário vai **depois** da seta: “se passou, então teve 75% de presença”.
+>
+> A seta contrária seria “quem tem presença passa”, e a frase não prometeu isso.

@@ -26,6 +26,21 @@ texto ambar: 0 -1.5 | 2πr
 texto lilas: -3.2 0 | h
 ```
 
+## De onde vem
+
+Um tubo é um cilindro maior menos um menor. Chame de $r$ o raio de dentro, de $\Delta$ a espessura e de $h$ a altura.
+
+```conta
+O volume de um tubo fino
+\pi(r + \Delta)^2 h - \pi r^2 h | cilindro de fora menos o de dentro
+= \pi h\left(r^2 + 2r\Delta + \Delta^2 - r^2\right) | abra o quadrado e ponha $\pi h$ em evidência
+= 2\pi r h\,\Delta + \pi h\,\Delta^2 | os $r^2$ cancelam
+\approx 2\pi r h\,\Delta | com $\Delta$ minúsculo, $\Delta^2$ é minúsculo ao quadrado: some no limite
+V = 2\pi\int_a^b x\, f(x)\, dx | some todos os tubos: raio $x$, altura $f(x)$, espessura $dx$
+```
+
+Com números: raio 2, altura 3 e espessura $0,01$. O volume exato do tubo é $0,3779$, e a folha aberta, $2\pi \cdot 2 \cdot 3 \cdot 0,01 = 0,3770$.
+
 ## O roteiro
 
 **Gire a região embaixo de $y = 2x - x^2$, de 0 a 2, em torno do eixo $y$.**
@@ -46,21 +61,15 @@ retangulo ambar: -0.72 0 0.12 0.89
 parametrica ambar: 0.66*cos(t) 0.89+0.12*sen(t) 0 2*pi
 ```
 
-### 1. Raio da casca
-
-$x$, a distância até o eixo
-
-### 2. Altura
-
-$2x - x^2$
-
-### 3. Monte
-
-$2\pi\int_0^2 x(2x - x^2)\, dx$
-
-### 4. Integre
-
-$2\pi\left[\frac{2x^3}{3} - \frac{x^4}{4}\right]_0^2 = \frac{8\pi}{3}$
+```conta
+Montar e calcular
+\lilas{\text{raio}} = x \qquad \verde{\text{altura}} = 2x - x^2 | a distância da tirinha até o eixo $y$, e o tamanho dela
+V = 2\pi\int_0^2 \lilas{x}\,\verde{(2x - x^2)}\, dx | volta vezes altura vezes espessura
+= 2\pi\int_0^2 (2x^2 - x^3)\, dx | distribua o $x$
+= 2\pi\left[\frac{2x^3}{3} - \frac{x^4}{4}\right]_0^2 | antiderive
+= 2\pi\left(\frac{16}{3} - 4\right) | $2^3 = 8$ e $2^4 = 16$
+= 2\pi \cdot \frac{4}{3} = \frac{8\pi}{3} \approx 8,38 | $4 = \frac{12}{3}$
+```
 
 Com discos, seria preciso isolar $x$ em $y = 2x - x^2$, com Bhaskara, e lidar com um anel. As cascas evitam tudo isso.
 
@@ -82,13 +91,19 @@ Se a conta ficar feia, tente o outro. O resultado tem de ser o mesmo, e isso ser
 
 **Região embaixo de $y = x^2$, de 0 a 2, em torno do eixo $y$.**
 
-**Cascas:** $2\pi\int_0^2 x \cdot x^2\, dx = 2\pi \cdot 4 = 8\pi$.
+```conta
+Por cascas
+2\pi\int_0^2 x \cdot x^2\, dx = 2\pi\int_0^2 x^3\, dx | raio $x$, altura $x^2$
+= 2\pi\left[\frac{x^4}{4}\right]_0^2 = 2\pi \cdot \frac{16}{4} | antiderive e ponha as pontas
+= 2\pi \cdot 4 = 8\pi | pronto
+```
 
-**Anéis**, em $y$ de 0 a 4: fora, raio 2. Dentro, $\sqrt{y}$.
-
-$$
-\pi\int_0^4 (4 - y)\, dy = \pi(16 - 8) = 8\pi
-$$
+```conta
+Por anéis, em $y$ de 0 a 4
+R = 2 \qquad r = \sqrt{y} | fora, a parede $x = 2$; dentro, a parábola
+\pi\int_0^4 (2^2 - y)\, dy = \pi\left[4y - \frac{y^2}{2}\right]_0^4 | $(\sqrt{y})^2 = y$
+= \pi(16 - 8) = 8\pi | o mesmo volume, por outro caminho
+```
 
 ## Entre duas curvas e outros eixos
 
@@ -97,11 +112,15 @@ $$
 
 **A mesma região, em torno da reta $x = 3$:**
 
-$$
-2\pi\int_0^2 (3 - x) \cdot x^2\, dx = 2\pi(8 - 4) = 8\pi
-$$
+```conta
+Só o raio muda
+\text{raio} = 3 - x | da tirinha até a reta: $x$ vai de 0 a 2, sempre à esquerda do 3
+2\pi\int_0^2 (3 - x)\,x^2\, dx = 2\pi\int_0^2 (3x^2 - x^3)\, dx | distribua o $x^2$
+= 2\pi\left[x^3 - \frac{x^4}{4}\right]_0^2 | antiderive
+= 2\pi(8 - 4) = 8\pi | ponha as pontas
+```
 
-Deu igual por coincidência. Não conte com isso.
+Deu igual porque o [centro](/conceitos/centro-de-massa) desta região está em $x = 1,5$, à mesma distância dos dois eixos. Com a reta $x = 4$ daria outro número.
 
 > [!nao] Trocar raio por altura
 >
@@ -115,9 +134,13 @@ Deu igual por coincidência. Não conte com isso.
 
 Use a mesma ideia em duas dimensões. Um disco é feito de anéis finos, como o tronco de uma árvore. Cada anel, aberto, é uma tira de comprimento $2\pi r$. Empilhe as tiras, da menor à maior: forma-se um **triângulo**, de base $2\pi R$ e altura $R$.
 
-$$
-A = \int_0^R 2\pi r\, dr = \pi R^2
-$$
+```conta
+Somar os anéis
+2\pi r \cdot dr | um anel aberto: comprimento da volta vezes a largura
+A = \int_0^R 2\pi r\, dr = 2\pi\left[\frac{r^2}{2}\right]_0^R | some do centro até a borda
+= \pi R^2 | o 2 cancela
+\frac{2\pi R \cdot R}{2} = \pi R^2 | confira pelo triângulo: base vezes altura, sobre 2
+```
 
 E leia ao contrário: a derivada da **área** do círculo é o **comprimento** dele, $(\pi r^2)' = 2\pi r$. Com a esfera acontece o mesmo: $\left(\frac{4}{3}\pi r^3\right)' = 4\pi r^2$, a área da superfície. Faz sentido: ao crescer um tiquinho, o volume ganha uma **casca**. Muita gente decora essas quatro fórmulas sem perceber que são duas, e as derivadas delas.
 
@@ -127,16 +150,28 @@ E leia ao contrário: a derivada da **área** do círculo é o **comprimento** d
 
 > [!resposta] Ver a resposta
 >
-> $2\pi\int_0^3 x^2\, dx = 18\pi$.
+> Raio $x$, altura $x$.
+>
+> $$
+> 2\pi\int_0^3 x \cdot x\, dx = 2\pi\left[\frac{x^3}{3}\right]_0^3 = 2\pi \cdot 9 = 18\pi
+> $$
+>
+> Confira: é um cilindro de raio 3 e altura 3 menos um cone, $27\pi - 9\pi = 18\pi$.
 
 **2.** Gire a região embaixo de $y = \frac{1}{x}$, de 1 a 4, em torno do eixo $y$.
 
 > [!resposta] Ver a resposta
 >
-> $2\pi\int_1^4 1\, dx = 6\pi$.
+> Raio $x$, altura $\frac{1}{x}$: o produto é 1, e a conta encolhe.
+>
+> $$
+> 2\pi\int_1^4 x \cdot \frac{1}{x}\, dx = 2\pi\int_1^4 1\, dx = 2\pi \cdot 3 = 6\pi
+> $$
 
 **3.** Tirinhas deitadas, girando em torno do eixo $x$. Disco ou casca?
 
 > [!resposta] Ver a resposta
 >
-> Paralelas ao eixo: **casca**, com $dy$.
+> Tirinha deitada corre na mesma direção do eixo $x$: é **paralela** a ele. Ao girar, vira um tubo.
+>
+> É **casca**. A espessura é $dy$, o raio é $y$, e a altura é o comprimento da tirinha: direita menos esquerda.

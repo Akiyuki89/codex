@@ -44,6 +44,18 @@ $(4,5 + 3t,\; 1,5 - t,\; -2t)$
 
 Teste em $t = 1$: $(7,5;\; 0,5;\; -2)$ dá $6$ no primeiro e $7,5 - 0,5 - 4 = 3$ no segundo. Certo.
 
+As contas, passo a passo:
+
+```conta
+A direção e um ponto
+(1, 1, 1) \times (1, -1, 2) | as duas normais
+= (2 + 1,\; -(2 - 1),\; -1 - 1) | tampe cada coluna
+= (3, -1, -2) | a direção da quina
+x + y = 6 \quad\text{e}\quad x - y = 3 | os dois planos com $z = 0$
+2x = 9 \;\Rightarrow\; x = 4,5 | some as duas: o $y$ some
+y = 6 - 4,5 = 1,5 | volte na primeira
+```
+
 > [!sim] Escolha o zero que ajuda
 >
 > Zerar o $z$ quase sempre funciona. Se não houver solução, a reta é paralela ao chão: zere outra letra. E, se quiser números inteiros, experimente $z = 1$: aqui dá $(3, 2, 1)$.
@@ -65,11 +77,37 @@ $$
 d = \frac{|d_1 - d_2|}{\lVert \vec{n} \rVert}
 $$
 
-Entre $x + 2y + 2z = 3$ e $x + 2y + 2z = 15$: $\frac{12}{3} = 4$.
+```conta
+De onde vem
+\vec{n} \cdot P = d_1 | $P$ é um ponto do primeiro plano
+P + t\,\vec{n} | ande na direção da normal, que é reto para o outro
+\vec{n} \cdot P + t\,\vec{n} \cdot \vec{n} = d_2 | quando chega ao segundo plano
+d_1 + t\lVert \vec{n} \rVert^2 = d_2 | troque pelos valores
+t = \frac{d_2 - d_1}{\lVert \vec{n} \rVert^2} | isole o $t$
+d = |t| \cdot \lVert \vec{n} \rVert = \frac{|d_1 - d_2|}{\lVert \vec{n} \rVert} | o caminho andado mede $t$ vezes o tamanho de $\vec{n}$
+```
+
+Entre $x + 2y + 2z = 3$ e $x + 2y + 2z = 15$:
+
+```conta
+Com números, pelos dois caminhos
+\lVert (1, 2, 2) \rVert = \sqrt{1 + 4 + 4} = 3 | o tamanho da normal
+d = \frac{|3 - 15|}{3} = \frac{12}{3} = 4 | a fórmula
+(3, 0, 0) + t(1, 2, 2) | agora andando: $(3, 0, 0)$ é do primeiro plano
+3 + 9t = 15 \;\Rightarrow\; t = \frac{4}{3} | o momento de chegar ao segundo
+\frac{4}{3} \cdot 3 = 4 | $t$ vezes o tamanho da normal: **igual**
+```
 
 ## Perpendiculares
 
 Quando as **normais** são perpendiculares: $\vec{n}_1 \cdot \vec{n}_2 = 0$. Parede e chão. O ângulo entre planos é o ângulo entre as normais, e o assunto continua em [ângulos no espaço](/conceitos/angulos-no-espaco).
+
+```conta
+Dois planos em 90°
+x + 2y - z = 1 \quad\text{e}\quad 3x - y + z = 4 | dois planos
+(1, 2, -1) \cdot (3, -1, 1) = 3 - 2 - 1 | o escalar das normais
+= 0 | **perpendiculares**
+```
 
 ## Três planos
 
@@ -83,6 +121,18 @@ Junte mais um, e aparecem todos os finais possíveis de um [sistema](/conceitos/
 | dois paralelos e um torto | nenhuma |
 | o mesmo três vezes | o plano todo |
 
+Veja o canto da sala, com a quina que já temos e um terceiro plano, $x + y = 3$:
+
+```conta
+Três planos, um ponto
+(4,5 + 3t) + (1,5 - t) = 3 | ponha a quina no terceiro plano
+6 + 2t = 3 \;\Rightarrow\; t = -1,5 | junte e isole
+x = 4,5 - 4,5 = 0 | volte na quina
+y = 1,5 + 1,5 = 3 | o mesmo com o $y$
+z = -2 \cdot (-1,5) = 3 | e com o $z$
+(0, 3, 3) | confira: $0+3+3 = 6$; $0-3+6 = 3$; $0+3 = 3$
+```
+
 No caso da barraca, cada par se cruza, mas as três quinas são paralelas e nunca se juntam. É assim que um sistema fica sem solução sem ter planos paralelos.
 
 > [!nao] Um ponto pede três planos
@@ -95,16 +145,28 @@ No caso da barraca, cada par se cruza, mas as três quinas são paralelas e nunc
 
 > [!resposta] Ver a resposta
 >
-> $(1, 0, 0) \times (0, 1, 0) = (0, 0, 1)$: em pé.
+> As normais são $(1, 0, 0)$ e $(0, 1, 0)$.
+>
+> O produto vetorial é $(0, 0, 1)$.
+>
+> A quina é a reta em pé $(2, 5, t)$.
 
 **2.** $2x - y + z = 1$ e $x + 3y + z = 4$ são perpendiculares?
 
 > [!resposta] Ver a resposta
 >
-> $2 - 3 + 1 = 0$. **Sim.**
+> Normais $(2, -1, 1)$ e $(1, 3, 1)$.
+>
+> $2 \cdot 1 + (-1) \cdot 3 + 1 \cdot 1 = 2 - 3 + 1 = 0$.
+>
+> **Sim.**
 
 **3.** Reta comum a $x + y = 4$ e $z = 1$.
 
 > [!resposta] Ver a resposta
+>
+> O $z$ já está preso: $z = 1$.
+>
+> Chame $y = t$: então $x = 4 - t$.
 >
 > $(4 - t, t, 1)$, por exemplo.

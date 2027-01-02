@@ -64,19 +64,33 @@ $$
 
 No triângulo 3, 4, 5: seno $0,6$, cosseno $0,8$ e tangente $\frac{0,6}{0,8} = 0,75$. É o mesmo que $\frac{3}{4}$.
 
+```conta
+A tangente dos três ângulos mais usados
+\tg 30° = \frac{0,5}{0,866} \approx 0,577 | seno dividido por cosseno
+\tg 45° = \frac{0,707}{0,707} = 1 | subida e avanço iguais
+\tg 60° = \frac{0,866}{0,5} \approx 1,732 | sobe mais do que anda
+\tg 90° = \frac{1}{0} | não existe: o cosseno é zero
+```
+
 ## Usar a tangente
 
 **Achar a altura.** De um ponto a 30 m de uma torre, você vê o topo a $40°$. Com $\tg 40° \approx 0,839$:
 
-$$
-\text{altura} = \lilas{\text{distância}} \cdot \tg \theta = 30 \cdot 0,839 \approx 25,2 \text{ m}
-$$
+```conta
+A altura da torre
+\tg 40° = \frac{\verde{h}}{\lilas{30}} | oposto sobre adjacente
+\verde{h} = 30 \cdot \tg 40° | multiplique os dois lados por 30
+\verde{h} \approx 30 \cdot 0,839 \approx 25,2 | em metros
+```
 
 **Achar a distância.** De cima de um farol de 50 m, um barco é visto de modo que a linha de visão faz $10°$ com o mar. Com $\tg 10° \approx 0,176$:
 
-$$
-\text{distância} = \frac{50}{0,176} \approx 284 \text{ m}
-$$
+```conta
+A distância do barco
+\tg 10° = \frac{\verde{50}}{\lilas{d}} | o farol é o oposto, o mar é o adjacente
+\lilas{d} \cdot \tg 10° = 50 | multiplique por $d$
+\lilas{d} = \frac{50}{\tg 10°} \approx \frac{50}{0,176} \approx 284 | divida pela tangente: 284 m
+```
 
 ## Porcentagem não é grau
 
@@ -104,16 +118,26 @@ Já o nome vem do latim *tangere*, “tocar”: no círculo, ela é medida em um
 
 > [!resposta] Ver a resposta
 >
-> $\frac{6}{8} = 0,75$.
+> Subiu 6 (oposto) e avançou 8 (adjacente).
+>
+> $\tg\theta = \frac{6}{8}$ = **0,75**: sobe 75 cm por metro.
 
 **2.** Se $\operatorname{sen} \theta = \frac{5}{13}$ e $\cos \theta = \frac{12}{13}$, quanto é $\tg \theta$?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{5}{12}$. O 13 se cancela.
+> $\tg\theta = \frac{\operatorname{sen}\theta}{\cos\theta} = \frac{5}{13} \div \frac{12}{13}$.
+>
+> Dividir é multiplicar pela invertida: $\frac{5}{13} \cdot \frac{13}{12}$. O 13 se cancela.
+>
+> **$\frac{5}{12}$**.
 
 **3.** A que distância de um muro de 2 m você precisa estar para ver o topo a $45°$, com os olhos no chão?
 
 > [!resposta] Ver a resposta
 >
-> A tangente é 1, então a distância é igual à altura: **2 m**.
+> $\tg 45° = \frac{2}{d} = 1$.
+>
+> Uma fração vale 1 quando em cima e embaixo são iguais: $d = 2$.
+>
+> **2 m**.

@@ -229,6 +229,13 @@ $\frac{14 + 12 + 16}{3} = 14$
 
 $\frac{12 + 16 + 20}{3} = 16$
 
+```conta
+Um atalho para não somar tudo de novo
+M_t - M_{t-1} = \frac{y_t - y_{t-k}}{k} | os do meio estão nas duas médias e cancelam
+12 + \frac{16 - 10}{3} = 12 + 2 = 14 | quarto dia: entra 16, sai 10
+14 + \frac{20 - 14}{3} = 14 + 2 = 16 | quinto dia: entra 20, sai 14
+```
+
 Os dois primeiros dias ficam sem média: ainda não há três valores.
 
 ## A escolha da janela
@@ -239,6 +246,14 @@ Os dois primeiros dias ficam sem média: ainda não há três valores.
 | grande | some | grande |
 
 O ruído cai com $\sqrt{k}$, e o atraso é de $\frac{k-1}{2}$ períodos. Não há como ganhar dos dois lados.
+
+```conta
+De onde vêm o ruído e o atraso
+\text{Var}(M) = \frac{k\sigma^2}{k^2} = \frac{\sigma^2}{k} | a média de $k$ ruídos independentes
+\text{desvio} = \frac{\sigma}{\sqrt{k}} | a raiz: janela de 9 corta o ruído por 3
+\frac{0 + 1 + \cdots + (k-1)}{k} = \frac{k - 1}{2} | a idade média dos dados da janela é o atraso
+\frac{7 - 1}{2} = 3 | com 7 dias, a média fala de 3 dias atrás
+```
 
 > [!sim] Mate a sazonalidade
 >
@@ -262,6 +277,22 @@ $$
 
 É uma [série geométrica](/conceitos/serie-geometrica), que soma 1. Com $\alpha = 0{,}2$: 20%, 16%, 12,8%, 10,2%...
 
+```conta
+Abrir a recorrência
+S_t = \alpha y_t + (1-\alpha)S_{t-1} | a regra
+S_{t-1} = \alpha y_{t-1} + (1-\alpha)S_{t-2} | a mesma regra, um passo antes
+S_t = \alpha y_t + \alpha(1-\alpha)y_{t-1} + (1-\alpha)^2S_{t-2} | ponha uma na outra, e continue
+\alpha + \alpha(1-\alpha) + \cdots = \frac{\alpha}{1 - (1-\alpha)} = 1 | soma da série geométrica de razão $1 - \alpha$
+```
+
+```conta
+A janela equivalente
+\frac{1 - \alpha}{\alpha} | a idade média dos dados na suavização
+\frac{k - 1}{2} = \frac{1 - \alpha}{\alpha} | iguale à idade média da janela
+k = \frac{2(1-\alpha)}{\alpha} + 1 = \frac{2}{\alpha} - 1 | isole o $k$
+\frac{2}{0,2} - 1 = 9 | com $\alpha = 0,2$
+```
+
 Equivale mais ou menos a uma janela de $\frac{2}{\alpha} - 1$: aqui, 9.
 
 ## Com tendência
@@ -271,6 +302,14 @@ Se os dados sobem sempre, as duas ficam eternamente **para trás**. O método de
 > [!atencao] Suavizar inventa padrões
 >
 > Passe uma média móvel em **puro acaso** e aparecem ondas suaves, com cara de ciclo. Elas foram criadas pela média: valores vizinhos usam quase os mesmos dados. Nunca calcule [correlação](/conceitos/correlacao-de-pearson) entre séries suavizadas.
+
+```conta
+De onde saem as ondas falsas
+M_t = \frac{y_t + y_{t-1} + y_{t-2}}{3} | janela de 3, em puro acaso de variância $\sigma^2$
+M_{t+1} = \frac{y_{t+1} + y_t + y_{t-1}}{3} | a média vizinha: dois dados são os mesmos
+\text{Cov} = \frac{\sigma^2 + \sigma^2}{9} = \frac{2\sigma^2}{9} | só os repetidos contribuem
+r = \frac{2\sigma^2/9}{\sigma^2/3} = \frac{2}{3} | correlação alta, criada pela conta
+```
 
 > [!nao] Um extremo entra e sai
 >
@@ -282,16 +321,22 @@ Se os dados sobem sempre, as duas ficam eternamente **para trás**. O método de
 
 > [!resposta] Ver a resposta
 >
-> 5 e $7{,}5$.
+> Quarto dia: $\frac{2 + 6 + 4 + 8}{4} = \frac{20}{4} = 5$.
+>
+> Quinto: sai o 2, entra o 12. $\frac{6 + 4 + 8 + 12}{4} = \frac{30}{4} = 7{,}5$.
 
 **2.** $\alpha = 0{,}5$, anterior 100, novo 80. O próximo?
 
 > [!resposta] Ver a resposta
 >
-> 90.
+> $$
+> 0{,}5 \cdot 80 + 0{,}5 \cdot 100 = 40 + 50 = 90
+> $$
 
 **3.** $\alpha$ perto de 1 faz o quê?
 
 > [!resposta] Ver a resposta
 >
 > Quase não suaviza: segue o último dado.
+>
+> Com $\alpha = 0{,}95$, anterior 100 e novo 80: $0{,}95 \cdot 80 + 0{,}05 \cdot 100 = 81$.

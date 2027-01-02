@@ -45,7 +45,28 @@ $\vec{v}_\perp\cos\theta + (\hat{k} \times \vec{v})\operatorname{sen}\theta$
 
 e arrume
 
+---
+
+```conta
+As quatro etapas juntas
+\vec{v} = \vec{v}_\parallel + \vec{v}_\perp | a parte do eixo e a parte de fora
+\vec{v}_\parallel = (\hat{k} \cdot \vec{v})\hat{k} | a projeção no eixo
+\vec{v}_\perp = \vec{v} - \vec{v}_\parallel | o que sobra
+\hat{k} \times \vec{v} = \hat{k} \times \vec{v}_\perp | a parte do eixo é paralela a $\hat{k}$, e dá zero
+\vec{v}\,' = \vec{v}_\parallel + \vec{v}_\perp\cos\theta + (\hat{k} \times \vec{v})\operatorname{sen}\theta | o eixo fica, e o resto gira no plano dele
+= \vec{v}\cos\theta + (\hat{k} \times \vec{v})\operatorname{sen}\theta + \vec{v}_\parallel(1 - \cos\theta) | troque $\vec{v}_\perp$ por $\vec{v} - \vec{v}_\parallel$ e junte
+```
+
 É um giro comum, feito em um plano inclinado, com o [produto vetorial](/conceitos/produto-vetorial) no papel do eixo $y$.
+
+```conta
+Testar no eixo $z$, com $(3, 1, 5)$ e 90°
+\hat{k} = (0, 0, 1) | o eixo, já unitário; $\cos 90° = 0$ e $\operatorname{sen} 90° = 1$
+\hat{k} \times \vec{v} = (-1, 3, 0) | o produto vetorial: a parte do plano, girada
+\hat{k}(\hat{k} \cdot \vec{v}) = (0, 0, 5) | a altura no eixo
+(0, 0, 0) + (-1, 3, 0) + (0, 0, 5) = (-1, 3, 5) | some os três termos
+(3, 1) \;\to\; (-1, 3) | é o giro de 90° do plano, com a altura 5 intacta
+```
 
 ## Um giro bonito
 
@@ -67,6 +88,18 @@ $\frac{1}{3}(1, 1, 1) \cdot \frac{3}{2} = \left(\frac{1}{2}, \frac{1}{2}, \frac{
 
 $(0, 1, 0)$
 
+---
+
+```conta
+O produto vetorial e a soma
+(1, 1, 1) \times (1, 0, 0) | a fórmula: $(k_2v_3 - k_3v_2, \; k_3v_1 - k_1v_3, \; k_1v_2 - k_2v_1)$
+= (0 - 0, \; 1 - 0, \; 0 - 1) = (0, 1, -1) | casa a casa
+\frac{1}{\sqrt{3}} \cdot \frac{\sqrt{3}}{2} = \frac{1}{2} | as raízes se cancelam: o segundo termo é $\left(0, \frac{1}{2}, -\frac{1}{2}\right)$
+-\frac{1}{2} + 0 + \frac{1}{2} = 0 | a primeira casa da soma dos três termos
+0 + \frac{1}{2} + \frac{1}{2} = 1 | a segunda
+0 - \frac{1}{2} + \frac{1}{2} = 0 | a terceira: deu $(0, 1, 0)$
+```
+
 O eixo $x$ foi para o $y$. É girar um cubo pela diagonal: os três eixos trocam de lugar em roda.
 
 ## Em matriz
@@ -76,6 +109,15 @@ Com $K = \begin{pmatrix} 0 & -k_z & k_y \\ k_z & 0 & -k_x \\ -k_y & k_x & 0 \end
 $$
 R = I + \operatorname{sen}\theta\,K + (1 - \cos\theta)\,K^2
 $$
+
+```conta
+De onde vem o $K^2$
+K^2\vec{v} = \hat{k} \times (\hat{k} \times \vec{v}) | $K$ duas vezes é fazer o produto vetorial duas vezes
+= -\vec{v}_\perp | cada um gira 90° no plano: dois giros dão o oposto
+\vec{v}_\parallel = \vec{v} - \vec{v}_\perp = \vec{v} + K^2\vec{v} | a parte do eixo, escrita com $K$
+\vec{v}\cos\theta + K\vec{v}\operatorname{sen}\theta + (\vec{v} + K^2\vec{v})(1 - \cos\theta) | troque na fórmula de Rodrigues
+= \vec{v} + \operatorname{sen}\theta\,K\vec{v} + (1 - \cos\theta)K^2\vec{v} | os $\vec{v}\cos\theta$ se cancelam
+```
 
 É também $R = e^{\theta K}$, a [exponencial](/conceitos/exponencial-de-uma-matriz) da matriz.
 
@@ -94,7 +136,18 @@ Dada $R$ [ortogonal](/conceitos/matrizes-ortogonais) com $\det = 1$:
 - **ângulo:** $\cos\theta = \frac{\operatorname{tr}R - 1}{2}$;
 - **eixo:** o vetor com $R\hat{k} = \hat{k}$, autovetor de 1.
 
+**De onde vem a do ângulo:** o traço não depende da base. Na base feita do eixo e de dois vetores perpendiculares a ele, $R$ tem na diagonal $1$, $\cos\theta$ e $\cos\theta$. Então $\operatorname{tr}R = 1 + 2\cos\theta$, e isolando sai a fórmula.
+
 **$\begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}$:** traço 0, $\cos\theta = -\frac{1}{2}$: 120°. Eixo: $(1, 1, 1)$ ✓. É o giro de cima.
+
+```conta
+Ângulo e eixo desta matriz
+\operatorname{tr}R = 0 + 0 + 0 = 0 | a soma da diagonal
+\cos\theta = \frac{0 - 1}{2} = -\frac{1}{2} \;\Rightarrow\; \theta = 120° | o ângulo
+R(x, y, z) = (z, x, y) | as três linhas da matriz vezes o vetor
+(z, x, y) = (x, y, z) | o eixo não se mexe
+z = x \quad x = y \quad y = z | as três casas iguais: o eixo é a direção $(1, 1, 1)$
+```
 
 Que **toda** rotação do espaço tenha um eixo é o teorema de Euler. O motivo: $3$ é ímpar, e uma matriz real de tamanho ímpar tem autovalor real, que aqui só pode ser 1.
 
@@ -118,16 +171,24 @@ A trava (*gimbal lock*) acontece quando dois dos três eixos se alinham: perde-s
 
 > [!resposta] Ver a resposta
 >
+> A altura 5 fica. No plano, $(1, 0)$ gira 90° e vai para $(0, 1)$.
+>
 > $(0, 1, 5)$.
 
 **2.** Uma rotação tem traço 3. Que giro é?
 
 > [!resposta] Ver a resposta
 >
-> $\cos\theta = 1$: **nenhum**, é $I$.
+> $\cos\theta = \frac{3 - 1}{2} = 1$, então $\theta = 0°$.
+>
+> **Nenhum**: é $I$.
 
 **3.** Gire $\hat{k}$ em torno de $\hat{k}$.
 
 > [!resposta] Ver a resposta
+>
+> Na fórmula: $\hat{k} \times \hat{k} = \vec{0}$ e $\hat{k} \cdot \hat{k} = 1$.
+>
+> $\hat{k}\cos\theta + \vec{0} + \hat{k}(1 - \cos\theta) = \hat{k}$.
 >
 > Continua $\hat{k}$.

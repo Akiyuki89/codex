@@ -33,6 +33,18 @@ Encostam por fora em $d = 4$ e por dentro em $d = 1$.
 
 Quando $d = 0$, os centros coincidem: são **concêntricas**, como um alvo.
 
+## Por que soma e diferença
+
+```conta
+Os dois momentos em que elas encostam
+\text{por fora: centro} \to \text{contato} \to \text{centro} | os três pontos ficam na mesma linha
+d = R + r | o caminho é um raio inteiro e depois o outro
+\text{por dentro: } R = d + r | do centro grande até o contato passa pelo centro pequeno
+d = R - r | passe o $r$ para o outro lado
+```
+
+Com $R = 5$ e $r = 2$, elas encostam por fora com os centros a 7, e por dentro com os centros a 3. Entre 3 e 7, cortam em dois pontos.
+
 ## Passo a passo
 
 **$(x - 1)^2 + (y - 1)^2 = 4$ e $(x - 4)^2 + (y - 5)^2 = 9$.**
@@ -61,13 +73,18 @@ $5 = 5$
 
 **$x^2 + y^2 = 25$ e $(x - 6)^2 + y^2 = 13$.**
 
-Abra a segunda: $x^2 - 12x + 36 + y^2 = 13$. **Subtraia** as equações. Os quadrados desaparecem:
+```conta
+Subtrair para sumir os quadrados
+x^2 - 12x + 36 + y^2 = 13 | abra a segunda
+x^2 + y^2 - (x^2 - 12x + 36 + y^2) = 25 - 13 | primeira menos segunda
+12x - 36 = 12 | $x^2$ e $y^2$ cancelam; os outros trocam de sinal
+12x = 48 \;\Rightarrow\; x = 4 | some 36 e divida por 12
+4^2 + y^2 = 25 | volte na primeira equação
+y^2 = 9 \;\Rightarrow\; y = \pm 3 | $25 - 16 = 9$
+(4, 3) \quad\text{e}\quad (4, -3) | os dois cortes
+```
 
-$$
-12x - 36 = 12 \quad\Rightarrow\quad x = 4
-$$
-
-Volte na primeira: $16 + y^2 = 25$, então $y = \pm 3$. Os cortes são $(4, 3)$ e $(4, -3)$.
+Confira o primeiro na segunda: $(4 - 6)^2 + 3^2 = 4 + 9 = 13$.
 
 ```figura
 titulo: A subtração revela uma reta
@@ -96,22 +113,40 @@ Uma torre diz: “ele está a 5 km de mim”. Isso é uma circunferência, e voc
 >
 > Com três círculos, subtraia o primeiro dos outros dois: sobram duas **retas**, e cruzar retas é fácil. Um problema de segundo grau virou de primeiro.
 
+```conta
+Onde está o celular?
+x^2 + y^2 = 25 | a 5 km da torre em $(0, 0)$
+(x - 8)^2 + y^2 = 41 | a $\sqrt{41}$ km da torre em $(8, 0)$
+x^2 + (y - 6)^2 = 13 | a $\sqrt{13}$ km da torre em $(0, 6)$
+16x - 64 = -16 \;\Rightarrow\; x = 3 | primeira menos segunda: $25 - 41 = -16$
+12y - 36 = 12 \;\Rightarrow\; y = 4 | primeira menos terceira: $25 - 13 = 12$
+(3, 4) | confira na primeira: $9 + 16 = 25$
+```
+
 ## Treine
 
 **1.** Raios 7 e 3, centros a 4 de distância.
 
 > [!resposta] Ver a resposta
 >
-> $4 = 7 - 3$: tangentes **por dentro**.
+> Soma: $7 + 3 = 10$. Diferença: $7 - 3 = 4$.
+>
+> A distância é 4, igual à diferença: tangentes **por dentro**.
 
 **2.** Raios 5 e 2, centros a 6.
 
 > [!resposta] Ver a resposta
 >
-> Entre 3 e 7: cortam em **dois** pontos.
+> Diferença: $5 - 2 = 3$. Soma: $5 + 2 = 7$.
+>
+> $3 < 6 < 7$: cortam em **dois** pontos.
 
 **3.** Que raio, com centro $(8, 6)$, encosta por fora em $x^2 + y^2 = 16$?
 
 > [!resposta] Ver a resposta
 >
-> $d = 10$, então $r = 10 - 4 = 6$.
+> Distância entre os centros: $\sqrt{64 + 36} = 10$.
+>
+> Por fora: $10 = 4 + r$.
+>
+> **$r = 6$**.

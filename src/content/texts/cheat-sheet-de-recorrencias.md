@@ -79,16 +79,26 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> Característica: raízes 1 e 3, $a_n = A + B \cdot 3^n$.
+> Característica: $r^2 = 4r - 3$, ou $r^2 - 4r + 3 = 0$.
+>
+> Somam 4 e multiplicam 3: raízes 1 e 3.
+>
+> $a_n = A \cdot 1^n + B \cdot 3^n =$ **$A + B \cdot 3^n$**
 
 **2.** E para $T(n) = T(n - 1) + n^2$?
 
 > [!resposta] Ver a resposta
 >
-> Desenrolar: soma dos quadrados, $\Theta(n^3)$.
+> Desenrolar: $T(n) = T(0) + 1^2 + 2^2 + \cdots + n^2$.
+>
+> A soma dos quadrados é $\frac{n(n+1)(2n+1)}{6}$, que cresce como $\frac{2n^3}{6}$.
+>
+> **$\Theta(n^3)$**
 
 **3.** $a_n = \frac{1}{3}a_{n-1} + 4$ se aproxima de quê?
 
 > [!resposta] Ver a resposta
 >
-> Empate: **6**
+> Empate: $x = \frac13 x + 4$, então $\frac23 x = 4$.
+>
+> $x = 4 \cdot \frac32 =$ **6**. Como $\frac13 < 1$, a distância encolhe.

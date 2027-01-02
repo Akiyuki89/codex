@@ -75,9 +75,27 @@ texto neutro: 3.5 1 | 1
 
 A linha 5 é 1, 5, 10, 10, 5, 1. Então $\binom{5}{0} = 1$, $\binom{5}{1} = 5$, $\binom{5}{2} = 10$ e assim por diante. **Contamos a partir do zero**, tanto a linha quanto a posição.
 
+Para escrever a linha seguinte, some os vizinhos e ponha 1 nas pontas. Da linha 5 para a linha 6:
+
+```conta
+Montar a linha 6
+1 + 5 = 6 | os dois primeiros da linha 5
+5 + 10 = 15 | o segundo e o terceiro
+10 + 10 = 20 | os dois do meio
+10 + 5 = 15 \qquad 5 + 1 = 6 | daqui em diante, o espelho
+1,\ 6,\ 15,\ 20,\ 15,\ 6,\ 1 | com 1 nas duas pontas
+```
+
 ## Os segredos do triângulo
 
-**Linhas somam potências de 2.** Linha 4: $1 + 4 + 6 + 4 + 1 = 16 = 2^4$.
+**Linhas somam potências de 2.** Linha 4: $1 + 4 + 6 + 4 + 1 = 16 = 2^4$. Cada número da linha 4 desce para **dois** números da linha 5:
+
+```conta
+Por que a soma dobra a cada linha
+1 + (1+4) + (4+6) + (6+4) + (4+1) + 1 | a linha 5, escrita com os números da linha 4
+= 2 \cdot (1 + 4 + 6 + 4 + 1) | cada número da linha 4 aparece duas vezes
+= 2 \cdot 16 = 32 | a soma da linha 5 é o dobro da soma da linha 4
+```
 
 **É simétrico.** Ler da esquerda ou da direita dá no mesmo.
 
@@ -89,6 +107,15 @@ $$
 \binom{p}{p} + \binom{p+1}{p} + \cdots + \binom{n}{p} = \binom{n+1}{p+1}
 $$
 
+```conta
+Por que a coluna soma assim
+\binom{2}{2} + \binom{3}{2} + \binom{4}{2} | a coluna 2, da linha 2 até a linha 4
+= \verde{\binom{3}{3} + \binom{3}{2}} + \binom{4}{2} | troque $\binom{2}{2}$ por $\binom{3}{3}$: os dois valem 1
+= \verde{\binom{4}{3}} + \binom{4}{2} | dois vizinhos da linha 3 somam o de baixo (Stifel)
+= \binom{5}{3} | de novo Stifel, agora na linha 4
+1 + 3 + 6 = 10 | com números: e $\binom{5}{3}$ é mesmo 10
+```
+
 **Diagonais inclinadas dão Fibonacci:** 1, 1, 2, 3, 5, 8...
 
 ## Usar para somar sequências
@@ -98,6 +125,13 @@ $$
 $$
 \binom{1}{1} + \binom{2}{1} + \cdots + \binom{100}{1} = \binom{101}{2} = 5050
 $$
+
+```conta
+Ler a soma na coluna 1
+\binom{k}{1} = k | escolher 1 entre $k$: por isso a coluna 1 é 1, 2, 3, 4...
+\binom{1}{1} + \binom{2}{1} + \cdots + \binom{100}{1} = \binom{101}{2} | teorema das colunas, com $p = 1$ e $n = 100$
+\binom{101}{2} = \frac{101 \cdot 100}{2} = 101 \cdot 50 = 5\,050 | abra a combinação
+```
 
 > [!sim] Abrir potências
 >
@@ -113,16 +147,30 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> 1, 6, 15, 20, 15, 6, 1.
+> Some os vizinhos da linha 5 (1, 5, 10, 10, 5, 1):
+>
+> $1+5 = 6$, $5+10 = 15$, $10+10 = 20$, $10+5 = 15$, $5+1 = 6$.
+>
+> Com as pontas: **1, 6, 15, 20, 15, 6, 1**.
 
 **2.** Some $\binom{2}{2} + \binom{3}{2} + \binom{4}{2} + \binom{5}{2} + \binom{6}{2}$.
 
 > [!resposta] Ver a resposta
 >
-> $\binom{7}{3} = 35$.
+> É a coluna 2, da linha 2 até a 6. A resposta fica uma linha abaixo, uma posição à direita.
+>
+> $$
+> \binom{7}{3} = \frac{7 \cdot 6 \cdot 5}{6} = 35
+> $$
+>
+> Somando na mão: $1 + 3 + 6 + 10 + 15 = 35$.
 
 **3.** Quanto soma a linha 10?
 
 > [!resposta] Ver a resposta
 >
-> $2^{10} = 1024$.
+> A linha 0 soma 1, e cada linha dobra a anterior: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1 024.
+>
+> $$
+> 2^{10} = 1\,024
+> $$

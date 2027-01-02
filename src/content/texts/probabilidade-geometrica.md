@@ -28,17 +28,24 @@ segmento ambar: 0 0 1 1
 
 **O ônibus passa a cada 20 minutos. Você chega sem saber a hora. Qual a chance de esperar menos de 5?**
 
-$$
-P = \frac{5}{20} = 25\%
-$$
+```conta
+A espera do ônibus
+\text{total} = 20 | você pode cair em qualquer ponto do intervalo de 20 minutos
+\text{favorável} = 5 | espera menos de 5 quem chega nos 5 minutos finais, de 15 a 20
+P = \frac{5}{20} = 0,25 | comprimento bom sobre comprimento total: 25%
+```
 
 ## Em uma área: o alvo
 
 **Um alvo de raio 30 cm tem um centro de raio 10 cm. Acertando o alvo ao acaso, qual a chance de ser no centro?**
 
-$$
-P = \frac{\pi \cdot 10^2}{\pi \cdot 30^2} = \frac{1}{9}
-$$
+```conta
+Centro sobre alvo
+\pi \cdot 10^2 = 100\pi | a área do centro: pi vezes raio ao quadrado
+\pi \cdot 30^2 = 900\pi | a área do alvo inteiro
+P = \frac{100\pi}{900\pi} | área favorável sobre área total
+= \frac{1}{9} \approx 11,1\% | o pi cancela, e 100 cabe 9 vezes em 900
+```
 
 Um terço do raio, mas **um nono** da área. A chance segue a área.
 
@@ -62,11 +69,33 @@ dois triângulos que, juntos, formam um quadrado de lado $\frac{3}{4}$
 
 $1 - \frac{9}{16} = \frac{7}{16} \approx 43{,}8\%$
 
+```conta
+De onde vem o lado $\frac{3}{4}$
+15 \text{ min} = \frac{1}{4} \text{ hora} | ponha tudo na mesma unidade
+y > x + \frac{1}{4} | o canto de cima: o segundo chega tarde demais
+1 - \frac{1}{4} = \frac{3}{4} | o triângulo desse canto tem base e altura $\frac{3}{4}$
+2 \cdot \frac{1}{2} \cdot \frac{3}{4} \cdot \frac{3}{4} = \frac{9}{16} | dois triângulos iguais: o outro canto é o espelho
+P = 1 - \frac{9}{16} = \frac{7}{16} | o quadrado vale 1; tire os dois desencontros
+```
+
+Com 30 minutos, o lado do canto vira $\frac{1}{2}$, e a chance, $1 - \frac{1}{4} = \frac{3}{4}$.
+
 Mexa no controle da figura: com 30 minutos de paciência, a chance passa para 75%.
 
 ## Estimar pi com dardos
 
-Em um quadrado de lado 2, desenhe o círculo de raio 1. A chance de um dardo cair no círculo é $\frac{\pi}{4} \approx 78{,}5\%$. Atire milhares, veja a fração que caiu dentro e multiplique por 4. É a [simulação de Monte Carlo](/conceitos/simulacao-de-monte-carlo).
+Em um quadrado de lado 2, desenhe o círculo de raio 1. Atire milhares de dardos, veja a fração que caiu dentro e multiplique por 4.
+
+```conta
+Por que multiplicar por 4
+\pi \cdot 1^2 = \pi | a área do círculo de raio 1
+2 \cdot 2 = 4 | a área do quadrado
+P = \frac{\pi}{4} \approx 0,785 | a chance de cair no círculo
+\pi = 4P | multiplique os dois lados por 4
+4 \cdot \frac{7\,860}{10\,000} = 3,144 | se 7 860 de 10 000 dardos caíram dentro, a estimativa é esta
+```
+
+ É a [simulação de Monte Carlo](/conceitos/simulacao-de-monte-carlo).
 
 > [!atencao] Chance zero não é impossível
 >
@@ -82,16 +111,36 @@ Em um quadrado de lado 2, desenhe o círculo de raio 1. A chance de um dardo cai
 
 > [!resposta] Ver a resposta
 >
-> $\frac{40}{100} = 40\%$.
+> O ciclo inteiro dura $40 + 60 = 100$ segundos, e 40 deles são verdes.
+>
+> $$
+> \frac{40}{100} = 40\%
+> $$
 
 **2.** Um ponto ao acaso em um quadrado de lado 4. Chance de estar a menos de 1 do centro?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{\pi}{16} \approx 19{,}6\%$.
+> Favorável: o círculo de raio 1 em volta do centro, de área $\pi \cdot 1^2 = \pi$.
+>
+> Total: $4 \cdot 4 = 16$.
+>
+> $$
+> \frac{\pi}{16} \approx \frac{3,1416}{16} \approx 0,196
+> $$
+>
+> Chance de **19,6%**.
 
 **3.** $x$ e $y$ ao acaso entre 0 e 1. Chance de $x + y < 1$?
 
 > [!resposta] Ver a resposta
 >
-> Metade do quadrado: 50%.
+> A reta $x + y = 1$ liga os cantos $(0, 1)$ e $(1, 0)$: é uma diagonal do quadrado.
+>
+> Embaixo dela fica um triângulo de base 1 e altura 1:
+>
+> $$
+> \frac{1 \cdot 1}{2} = 0,5
+> $$
+>
+> O quadrado tem área 1, então a chance é **50%**.

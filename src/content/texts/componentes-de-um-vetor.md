@@ -60,7 +60,23 @@ $$
 
 O símbolo $\lVert \vec{v} \rVert$ é o tamanho da seta, e $\theta$ é o ângulo com o eixo $x$.
 
-**Força 10 a 30°:** $v_x = 10 \cdot 0,87 = 8,7$ e $v_y = 10 \cdot 0,5 = 5$. Dos 10 de esforço, 8,7 puxam para a frente e 5 levantam.
+```conta
+De onde vêm o cosseno e o seno
+\cos\theta = \frac{\text{cateto encostado}}{\text{hipotenusa}} = \frac{v_x}{\lVert \vec{v} \rVert} | a definição de cosseno; o lado deitado encosta no ângulo
+v_x = \lVert \vec{v} \rVert \cos\theta | multiplique os dois lados pelo tamanho da seta
+\operatorname{sen}\theta = \frac{\text{cateto de frente}}{\text{hipotenusa}} = \frac{v_y}{\lVert \vec{v} \rVert} | a definição de seno; o lado em pé está de frente para o ângulo
+v_y = \lVert \vec{v} \rVert \operatorname{sen}\theta | multiplique outra vez pelo tamanho
+```
+
+```conta
+Força 10 a 30°
+v_x = 10 \cdot \cos 30° | a parte deitada usa o cosseno
+v_x \approx 10 \cdot 0,87 = 8,7 | $\cos 30°$ vale perto de 0,87
+v_y = 10 \cdot \operatorname{sen} 30° = 10 \cdot 0,5 = 5 | a parte em pé usa o seno
+\sqrt{8,7^2 + 5^2} \approx 10 | confira: as duas partes montam a seta de tamanho 10 outra vez
+```
+
+Dos 10 de esforço, 8,7 puxam para a frente e 5 levantam.
 
 > [!atencao] E o ângulo medido com a vertical?
 >
@@ -68,9 +84,16 @@ O símbolo $\lVert \vec{v} \rVert$ é o tamanho da seta, e $\theta$ é o ângulo
 
 ## Voltar: das componentes ao ângulo
 
-Com $(4, 3)$, a tangente do ângulo é $\frac{3}{4}$, e $\theta = \arctan(0,75) \approx 37°$.
+```conta
+O ângulo de $(4, 3)$
+\operatorname{tg}\theta = \frac{v_y}{v_x} | tangente: cateto de frente dividido pelo encostado
+\operatorname{tg}\theta = \frac{3}{4} = 0,75 | ponha as componentes
+\theta = \arctan(0,75) \approx 37° | a pergunta ao contrário: que ângulo tem tangente 0,75?
+```
 
 Mas cuidado: $(-4, -3)$ dá a **mesma** fração, $\frac{-3}{-4} = 0,75$, e aponta para o lado oposto. Some 180° quando $x$ for negativo.
+
+No caso de $(-4, -3)$: $37° + 180° = 217°$. A seta aponta para baixo e para a esquerda, que é onde 217° fica.
 
 ## Os passos unitários
 
@@ -85,6 +108,13 @@ $\vec{i}$ é um passo para a direita; $\vec{j}$, um passo para cima. Com eles, a
 $$
 (4, 3) = 4\vec{i} + 3\vec{j}
 $$
+
+```conta
+Conferir a receita
+4\vec{i} = 4\,(1, 0) = (4, 0) | quatro passos de lado: o zero continua zero
+3\vec{j} = 3\,(0, 1) = (0, 3) | três passos para cima
+(4, 0) + (0, 3) = (4, 3) | some: um não mexe no número do outro
+```
 
 “Quatro passos de lado, três para cima.” Livros de engenharia escrevem quase tudo assim.
 
@@ -102,16 +132,34 @@ Porque **as direções não se misturam**. Uma bola chutada tem um movimento par
 
 > [!resposta] Ver a resposta
 >
-> $(4, 5)$.
+> Chegada menos saída.
+>
+> $x$: $3 - (-1) = 3 + 1 = 4$.
+>
+> $y$: $9 - 4 = 5$.
+>
+> **$(4, 5)$**.
 
 **2.** Um vetor de tamanho 6 faz 60° com o eixo $x$. Quais são as componentes?
 
 > [!resposta] Ver a resposta
 >
-> $(6 \cdot 0,5;\; 6 \cdot 0,87) \approx (3;\; 5,2)$.
+> $v_x = 6 \cdot \cos 60° = 6 \cdot 0,5 = 3$.
+>
+> $v_y = 6 \cdot \operatorname{sen} 60° \approx 6 \cdot 0,87 \approx 5,2$.
+>
+> As componentes são **$(3;\; 5,2)$**, com a segunda aproximada.
 
 **3.** $\overrightarrow{AB} = (2, -6)$ e $B = (5, 0)$. Onde está $A$?
 
 > [!resposta] Ver a resposta
 >
-> $A = B - \overrightarrow{AB} = (3, 6)$.
+> De $\overrightarrow{AB} = B - A$ sai $A = B - \overrightarrow{AB}$.
+>
+> $$
+> A = (5 - 2,\; 0 - (-6)) = (3, 6)
+> $$
+>
+> Confira: $(3, 6) + (2, -6) = (5, 0)$, que é $B$.
+>
+> **$A = (3, 6)$**.

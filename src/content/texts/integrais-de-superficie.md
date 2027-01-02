@@ -55,15 +55,31 @@ $\sqrt{3}\int_0^2\int_0^{2-x} (2 - x - y)\, dy\, dx$
 
 $\sqrt{3} \cdot \frac{4}{3} = \frac{4\sqrt{3}}{3}$
 
+```conta
+A conta inteira
+\sqrt{1 + (-1)^2 + (-1)^2} = \sqrt{3} | o fator: as duas inclinações são $-1$
+\int_0^{2-x} (2 - x - y)\, dy = \left[(2 - x)y - \frac{y^2}{2}\right]_0^{2-x} | em $y$; $2 - x$ é um número aqui
+= (2 - x)^2 - \frac{(2-x)^2}{2} = \frac{(2-x)^2}{2} | troque $y$ por $2 - x$
+\int_0^2 \frac{(2-x)^2}{2}\, dx = \left[-\frac{(2-x)^3}{6}\right]_0^2 | em $x$: a derivada de $2 - x$ é $-1$
+= 0 + \frac{8}{6} = \frac{4}{3} | em $x = 2$ dá 0; em $x = 0$, $\frac{2^3}{6}$
+\iint_S z\, dS = \frac{4\sqrt{3}}{3} \approx 2,31 | multiplique pelo fator
+```
+
 ## Quando a superfície é redonda
 
 Use os ângulos. **$\iint_S z\, dS$ na metade de cima da esfera de raio 1:**
 
-$$
-\int_0^{2\pi}\int_0^{\frac{\pi}{2}} \cos\varphi \cdot \operatorname{sen}\varphi\, d\varphi\, d\theta = 2\pi \cdot \frac{1}{2} = \pi
-$$
+```conta
+A soma das alturas na meia esfera
+z = \cos\varphi \qquad dS = \operatorname{sen}\varphi\, d\varphi\, d\theta | com $R = 1$; em cima, $\varphi$ vai de 0 a $\frac{\pi}{2}$
+\int_0^{\pi/2} \cos\varphi\operatorname{sen}\varphi\, d\varphi | a de dentro
+u = \operatorname{sen}\varphi,\; du = \cos\varphi\, d\varphi | substituição: $u$ vai de 0 a 1
+= \int_0^1 u\, du = \frac{1}{2} | uma integral curta
+\frac{1}{2} \cdot 2\pi = \pi | a volta inteira
+\frac{\pi}{2\pi} = \frac{1}{2} | dividida pela área da casca, $2\pi$: a **altura média**
+```
 
-**Altura média da casca:** divida pela área, $2\pi$. Dá $\frac{1}{2}$. É o centro de massa de uma tigela: fica bem no meio da altura.
+A altura média da casca é $\frac{1}{2}$. É o centro de massa de uma tigela: fica bem no meio da altura.
 
 ## O paralelo com as curvas
 
@@ -81,6 +97,14 @@ $$
 > [!sim] Simetria
 >
 > Na esfera inteira, $\iint x\, dS = 0$. E $\iint x^2\, dS = \iint y^2\, dS = \iint z^2\, dS$: cada uma é um terço de $\iint R^2\, dS$.
+
+```conta
+O truque do terço, conferido na esfera de raio 1
+\iint (x^2 + y^2 + z^2)\, dS = \iint 1\, dS = 4\pi | na esfera, a soma dos quadrados é 1
+\iint z^2\, dS = \frac{4\pi}{3} | três parcelas iguais: uma é a terça parte
+2\pi\int_0^{\pi} \cos^2\varphi\operatorname{sen}\varphi\, d\varphi = 2\pi\left[-\frac{\cos^3\varphi}{3}\right]_0^{\pi} | agora direto, com $z = \cos\varphi$
+= 2\pi\left(\frac{1}{3} + \frac{1}{3}\right) = \frac{4\pi}{3} | o mesmo valor
+```
 
 > [!nao] Confundir dS com dA
 >
@@ -106,16 +130,26 @@ O segredo: a força cai com $\frac{1}{r^2}$, e a área de casca que você vê em
 
 > [!resposta] Ver a resposta
 >
-> $20\pi$.
+> O 5 é constante e sai. Sobra a área, $4\pi \cdot 1^2 = 4\pi$.
+>
+> $5 \cdot 4\pi$ = **$20\pi$**.
 
 **2.** $\iint_S (x^2 + y^2)\, dS$ na lateral do cilindro de raio 2 e altura 3.
 
 > [!resposta] Ver a resposta
 >
-> $4 \cdot 12\pi = 48\pi$.
+> Na lateral, $x^2 + y^2 = 2^2 = 4$, constante.
+>
+> Área da lateral: volta vezes altura, $4\pi \cdot 3 = 12\pi$.
+>
+> $4 \cdot 12\pi$ = **$48\pi$**.
 
 **3.** $\iint_S x^2\, dS$ na esfera de raio 1.
 
 > [!resposta] Ver a resposta
 >
-> Um terço de $4\pi$: $\frac{4\pi}{3}$.
+> Por simetria, $x^2$, $y^2$ e $z^2$ dão o mesmo valor.
+>
+> A soma das três é $\iint 1\, dS = 4\pi$.
+>
+> Uma delas: **$\frac{4\pi}{3}$**.

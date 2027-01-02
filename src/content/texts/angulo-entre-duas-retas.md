@@ -53,7 +53,23 @@ $$
 \tan(\alpha_1 - \alpha_2) = \frac{\tan\alpha_1 - \tan\alpha_2}{1 + \tan\alpha_1 \tan\alpha_2}
 $$
 
-Troque cada tangente pela inclinação. As barras de módulo escolhem o lado agudo.
+```conta
+Da trigonometria para a fórmula
+\theta = \alpha_1 - \alpha_2 | o que uma reta gira a mais que a outra
+\tan\alpha_1 = m_1 \qquad \tan\alpha_2 = m_2 | a inclinação é a tangente do ângulo com o eixo $x$
+\tan\theta = \frac{m_1 - m_2}{1 + m_1 m_2} | troque cada tangente pela inclinação
+\tan\theta = \left|\frac{m_1 - m_2}{1 + m_1 m_2}\right| | o módulo fica com o ângulo agudo, que tem tangente positiva
+```
+
+Confira com duas retas de ângulo conhecido, $y = \sqrt{3}\,x$, a 60°, e $y = x$, a 45°. A diferença tem de dar 15°:
+
+```conta
+60° menos 45°
+m_1 - m_2 = \sqrt{3} - 1 \approx 0,732 | a diferença das inclinações
+1 + m_1m_2 = 1 + \sqrt{3} \approx 2,732 | um mais o produto
+\frac{0,732}{2,732} \approx 0,268 | divida
+\theta \approx 15° | o arco tangente de 0,268
+```
 
 ## Os casos especiais
 
@@ -69,7 +85,14 @@ $$
 \cos\theta = \frac{|\vec{v}_1 \cdot \vec{v}_2|}{\lVert \vec{v}_1 \rVert \lVert \vec{v}_2 \rVert}
 $$
 
-**Entre $x = 3$ e $y = x$:** direções $(0, 1)$ e $(1, 1)$. $\cos\theta = \frac{1}{\sqrt{2}}$, então 45°.
+```conta
+Entre $x = 3$ e $y = x$
+\vec{v}_1 = (0, 1) \qquad \vec{v}_2 = (1, 1) | em pé só sobe; $y = x$ anda 1 e sobe 1
+|\vec{v}_1 \cdot \vec{v}_2| = |0 \cdot 1 + 1 \cdot 1| = 1 | o produto escalar, sem sinal
+\lVert \vec{v}_1 \rVert = 1 \qquad \lVert \vec{v}_2 \rVert = \sqrt{2} | os tamanhos
+\cos\theta = \frac{1}{1 \cdot \sqrt{2}} \approx 0,71 | divida
+\theta = 45° | é o cosseno de 45°
+```
 
 > [!nao] Por que o módulo aqui e não lá
 >
@@ -81,11 +104,16 @@ $$
 
 ## Que retas fazem 45° com esta?
 
-**Com $y = 2x$, por qualquer ponto.** Quer-se $\left|\frac{m - 2}{1 + 2m}\right| = 1$. Há dois jeitos:
+**Com $y = 2x$, por qualquer ponto.** Quer-se $\left|\frac{m - 2}{1 + 2m}\right| = 1$. Um módulo igual a 1 tem dois jeitos: a fração vale $1$ ou vale $-1$.
 
-$$
-m - 2 = 1 + 2m \;\Rightarrow\; m = -3 \qquad\qquad m - 2 = -(1 + 2m) \;\Rightarrow\; m = \frac{1}{3}
-$$
+```conta
+Os dois casos
+m - 2 = 1 + 2m | caso 1: a fração vale 1, então cima é igual a baixo
+m = -3 | passe $2m$ para a esquerda e o $-2$ para a direita: $-m = 3$
+m - 2 = -(1 + 2m) | caso 2: a fração vale $-1$
+m - 2 = -1 - 2m | o menos troca os dois sinais
+3m = 1 \;\Rightarrow\; m = \frac{1}{3} | junte os $m$ e divida por 3
+```
 
 São **duas** respostas, uma de cada lado. E entre si elas são perpendiculares: $-3 \cdot \frac{1}{3} = -1$. Faz sentido: 45° mais 45°.
 
@@ -101,16 +129,32 @@ São **duas** respostas, uma de cada lado. E entre si elas são perpendiculares:
 
 > [!resposta] Ver a resposta
 >
-> $\tan\theta = 1$: 45°.
+> Inclinações 1 e 0.
+>
+> $$
+> \tan\theta = \left|\frac{1 - 0}{1 + 1 \cdot 0}\right| = 1
+> $$
+>
+> **45°**.
 
 **2.** $y = 2x$ e $y = -\frac{1}{2}x + 3$.
 
 > [!resposta] Ver a resposta
 >
-> Produto $-1$: 90°.
+> O produto é $2 \cdot \left(-\frac{1}{2}\right) = -1$.
+>
+> O denominador é $1 + (-1) = 0$: não há tangente.
+>
+> **90°**.
 
 **3.** $y = \sqrt{3}\,x$ e o eixo $x$.
 
 > [!resposta] Ver a resposta
 >
-> $\tan\theta = \sqrt{3}$: 60°.
+> O eixo $x$ tem $m = 0$.
+>
+> $$
+> \tan\theta = \left|\frac{\sqrt{3} - 0}{1 + 0}\right| = \sqrt{3}
+> $$
+>
+> **60°**.

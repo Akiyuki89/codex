@@ -46,6 +46,14 @@ As partes têm a mesma **quantidade** de dados, e não a mesma largura. Em dados
 
 $41 - 21 = 20$ anos
 
+```conta
+As posições, com 11 dados
+\frac{11 + 1}{2} = 6 | a posição da mediana: o sexto, 28
+6 - 1 = 5 | sobram 5 dados abaixo dela e 5 acima
+\frac{5 + 1}{2} = 3 | a mediana de cada metade é a terceira: 21 e 41
+\text{IQR} = 41 - 21 = 20 | o tamanho da metade central
+```
+
 > [!atencao] Programas podem discordar
 >
 > Existem pelo menos **nove** regras para o quartil. Uma planilha pode dar 22 e 37,5 para os mesmos dados. Todas valem. Com muitos dados, a diferença some.
@@ -56,11 +64,25 @@ Para o percentil $p$ em $n$ dados ordenados, uma regra simples: a posição é $
 
 **P90 de 50 tempos de espera:** posição $45$. Pegue o 45º menor.
 
+```conta
+Percentis nos 11 dados do exemplo
+P_{90}:\quad \frac{90}{100} \cdot 11 = 9,9 \to 10 | arredonde para cima: o décimo, 52
+P_{40}:\quad \frac{40}{100} \cdot 11 = 4,4 \to 5 | o quinto, 25
+\frac{9}{11} \approx 82\% \qquad \frac{10}{11} \approx 91\% | até o nono não chega a 90%; até o décimo, chega
+```
+
 ## Por que o IQR é útil
 
 Ele ignora os 25% de cada ponta. Troque o 60 por 600: a amplitude vai de 42 para 582, o desvio dispara, e o IQR continua **20**.
 
 Em um sino, $\text{IQR} \approx 1{,}35\,\sigma$.
+
+```conta
+De onde vem o $1,35$
+P(Z \le z) = 0,75 \Rightarrow z = 0,6745 | na tabela da normal, ao contrário
+Q_3 = \mu + 0,6745\,\sigma \qquad Q_1 = \mu - 0,6745\,\sigma | o sino é simétrico
+Q_3 - Q_1 = 2 \cdot 0,6745\,\sigma \approx 1,35\,\sigma | o $\mu$ cancela
+```
 
 ## Percentis altos: quem sofre
 
@@ -69,6 +91,13 @@ Um site responde com mediana de 80 ms. Parece ótimo. Mas o **P99** é 4 segundo
 $$
 1 - 0{,}99^{50} \approx 39{,}5\%
 $$
+
+```conta
+Por que 50 pedidos pioram tudo
+0,99 | a chance de um pedido ser rápido
+0,99^{50} \approx 0,605 | os 50 rápidos, se forem independentes: multiplique
+1 - 0,605 = 0,395 | pelo menos um lento: 39,5% das páginas
+```
 
 Por isso se acompanham os [percentis de latência](/conceitos/percentis-de-latencia), e não a média.
 
@@ -86,7 +115,11 @@ Por isso se acompanham os [percentis de latência](/conceitos/percentis-de-laten
 
 > [!resposta] Ver a resposta
 >
-> $Q_1 = 4$, $Q_2 = 8$, $Q_3 = 12$.
+> São 7: a mediana é o quarto, $Q_2 = 8$.
+>
+> Metade de baixo: 2, **4**, 6. Metade de cima: 10, **12**, 14.
+>
+> $Q_1 = 4$ e $Q_3 = 12$.
 
 **2.** Você acertou 60% da prova e ficou no percentil 90. Foi bem?
 
@@ -98,4 +131,8 @@ Por isso se acompanham os [percentis de latência](/conceitos/percentis-de-laten
 
 > [!resposta] Ver a resposta
 >
-> Não: a parte de cima é bem mais esticada.
+> Não. Compare as duas metades da caixa:
+>
+> $12 - 10 = 2$ e $25 - 12 = 13$.
+>
+> A parte de cima é bem mais esticada.

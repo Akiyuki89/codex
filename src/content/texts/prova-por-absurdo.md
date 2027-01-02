@@ -38,6 +38,16 @@ $4c^2 = 2b^2$, então $b^2 = 2c^2$. Logo $b$ é par também.
 
 $a$ e $b$ são os dois pares: têm o fator 2 em comum. Mas a fração estava simplificada! Contradição. $\blacksquare$
 
+```conta
+As contas dos passos 2 e 3
+\sqrt{2} = \frac{a}{b} \Rightarrow 2 = \frac{a^2}{b^2} | eleve os dois lados ao quadrado
+a^2 = 2b^2 | multiplique por $b^2$: $a^2$ é o dobro de um inteiro
+a \text{ é par}:\; a = 2c | se $a$ fosse ímpar, $a^2$ seria ímpar
+(2c)^2 = 2b^2 | ponha $2c$ no lugar de $a$
+4c^2 = 2b^2 \Rightarrow b^2 = 2c^2 | divida por 2: agora $b^2$ é par
+b \text{ é par} | pelo mesmo motivo de antes: os **dois** são pares
+```
+
 ## Outro clássico: há infinitos primos
 
 Suponha que sejam **finitos**: $p_1, p_2, \dots, p_n$ e mais nenhum. Faça
@@ -46,7 +56,17 @@ $$
 N = p_1 \cdot p_2 \cdots p_n + 1
 $$
 
-Dividir $N$ por qualquer primo da lista deixa resto 1. Mas todo número maior que 1 tem algum divisor primo. Ele não está na lista, que era completa. Absurdo. $\blacksquare$
+```conta
+Por que $N$ deixa resto 1
+N = p_1 \cdot (p_2 \cdots p_n) + 1 | separe o primeiro primo
+N = p_1 \cdot \text{inteiro} + 1 | é a divisão por $p_1$: sobra 1
+\text{o mesmo para } p_2, \dots, p_n | qualquer um da lista pode ser separado
+\text{nenhum divide } N | e a lista tinha **todos** os primos
+```
+
+Mas todo número maior que 1 tem algum divisor primo. Ele não está na lista, que era completa. Absurdo. $\blacksquare$
+
+**Com uma lista pequena:** se os únicos primos fossem 2, 3 e 5, $N = 2 \cdot 3 \cdot 5 + 1 = 31$. E $31 = 2 \cdot 15 + 1 = 3 \cdot 10 + 1 = 5 \cdot 6 + 1$: nenhum dos três divide. Apareceu um primo que não estava na lista, o próprio 31.
 
 > [!atencao] $N$ não precisa ser primo
 >
@@ -73,16 +93,34 @@ Dividir $N$ por qualquer primo da lista deixa resto 1. Mas todo número maior qu
 
 > [!resposta] Ver a resposta
 >
-> Que **existe**: chame-o de $M$. Mas $M + 1$ é inteiro e maior. Absurdo.
+> Que **existe**: chame-o de $M$.
+>
+> $M + 1$ também é inteiro, e $M + 1 > M$.
+>
+> Então $M$ não era o maior. Absurdo.
 
 **2.** Prove: $\log_2 3$ não é fração.
 
 > [!resposta] Ver a resposta
 >
-> Suponha $\log_2 3 = \frac{a}{b}$, com $a, b > 0$. Então $2^a = 3^b$: um par igual a um ímpar. Absurdo.
+> Suponha $\log_2 3 = \frac{a}{b}$, com $a$ e $b$ inteiros positivos.
+>
+> $$
+> 2^{a/b} = 3
+> $$
+>
+> $$
+> 2^a = 3^b
+> $$
+>
+> À esquerda, um número **par**. À direita, produto de ímpares: **ímpar**. Absurdo.
 
 **3.** Prove: se cada um de 5 amigos tem no máximo 3 figurinhas, eles não têm 16 juntas.
 
 > [!resposta] Ver a resposta
 >
-> Suponha 16. Mas 5 vezes 3 dá no máximo 15. Absurdo.
+> Suponha que tenham 16 ou mais.
+>
+> Cada um tem no máximo 3: o total é no máximo $3 + 3 + 3 + 3 + 3 = 15$.
+>
+> $16 \le 15$ é falso. Absurdo.

@@ -65,6 +65,21 @@ $$
 RR = \frac{a/(a+b)}{c/(c+d)} = 0{,}25 \qquad OR = \frac{ad}{bc} = \frac{2400}{11\,400} \approx 0{,}21
 $$
 
+```conta
+De onde vem o $\frac{ad}{bc}$
+\text{odds com vacina} = \frac{a}{b} = \frac{30}{570} | doentes para cada não doente
+\text{odds sem} = \frac{c}{d} = \frac{20}{80} | o mesmo na outra linha
+OR = \frac{a/b}{c/d} = \frac{a}{b} \cdot \frac{d}{c} | dividir por fração é multiplicar pela invertida
+= \frac{ad}{bc} = \frac{30 \cdot 80}{570 \cdot 20} \approx 0,21 | a multiplicação em cruz
+```
+
+```conta
+Por que OR e RR se aproximam no evento raro
+\frac{a}{a + b} \approx \frac{a}{b} \ \text{ se } a \text{ é pequeno} | somar poucos doentes ao total quase não muda nada
+RR = \frac{1\%}{2\%} = 0,5 | riscos de 1% e 2%
+OR = \frac{1/99}{2/98} = \frac{98}{198} \approx 0,495 | quase o mesmo número
+```
+
 - **1** quer dizer nenhuma diferença.
 - O **RR** se lê direto: “um quarto do risco”.
 - A **razão de chances** compara [odds](/conceitos/chance-e-odds). Ela aparece na [regressão logística](/conceitos/regressao-logistica-em-formulas) e em estudos que começam pelos doentes. Se o evento é raro, é quase igual ao RR.
@@ -72,6 +87,14 @@ $$
 ## Diferença absoluta
 
 $20\% - 5\% = 15$ pontos. Ou seja: a cada 100 vacinados, 15 casos evitados. Para evitar **um**, vacinam-se $\frac{1}{0{,}15} \approx 7$. Diga sempre as duas medidas: “metade do risco” pode ser de 40% para 20% ou de 2 para 1 em um milhão.
+
+```conta
+Quantos vacinar para evitar um caso
+0,20 - 0,05 = 0,15 | casos evitados por pessoa vacinada
+0,15 \cdot n = 1 | queremos evitar exatamente um
+n = \frac{1}{0,15} \approx 6,7 \to 7 | isole o $n$ e arredonde para cima
+\frac{1}{0,000002 - 0,000001} = 1\,000\,000 | se o risco cai de 2 para 1 em um milhão
+```
 
 ## Seria acaso?
 
@@ -81,6 +104,14 @@ $$
 E = \frac{\text{total da linha} \cdot \text{total da coluna}}{\text{total geral}}
 $$
 
+```conta
+De onde vem o esperado
+P(\text{vacina}) = \frac{600}{700} \qquad P(\text{doente}) = \frac{50}{700} | as fatias de cada total
+P(\text{os dois}) = \frac{600}{700} \cdot \frac{50}{700} | independentes: multiplique
+E = 700 \cdot \frac{600}{700} \cdot \frac{50}{700} | vezes o número de pessoas
+= \frac{600 \cdot 50}{700} \approx 42,9 | um 700 cancela: linha vezes coluna sobre total
+```
+
 Para vacinados doentes: $\frac{600 \cdot 50}{700} \approx 42{,}9$, contra 30 observados. Se a distância é grande demais para ser sorte, quem diz é o [teste qui-quadrado](/conceitos/teste-qui-quadrado).
 
 ## Treine
@@ -89,16 +120,28 @@ Para vacinados doentes: $\frac{600 \cdot 50}{700} \approx 42{,}9$, contra 30 obs
 
 > [!resposta] Ver a resposta
 >
-> A: 80% contra 60%.
+> A: $\frac{40}{50} = 80\%$. B: $\frac{60}{100} = 60\%$.
+>
+> **O curso A**, mesmo com menos aprovados no total.
 
 **2.** O risco cai de 4% para 3%. RR e diferença?
 
 > [!resposta] Ver a resposta
 >
-> $0{,}75$ e 1 ponto percentual.
+> $$
+> RR = \frac{3}{4} = 0{,}75
+> $$
+>
+> Diferença: $4 - 3 = 1$ ponto percentual.
+>
+> É preciso tratar $\frac{1}{0{,}01} = 100$ pessoas para evitar um caso.
 
 **3.** Odds de adoecer com 20% de risco?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{20}{80} = 0{,}25$.
+> De cada 100, 20 adoecem e 80 não:
+>
+> $$
+> \frac{20}{80} = 0{,}25
+> $$

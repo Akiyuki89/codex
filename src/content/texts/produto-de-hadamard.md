@@ -55,6 +55,15 @@ $A \odot B = \begin{pmatrix} 6 & 0 \\ 7 & 8 \end{pmatrix}$
 
 $AB = \begin{pmatrix} 41 & 10 \\ 31 & 8 \end{pmatrix}$
 
+```conta
+As duas contas, casa por casa
+2 \cdot 3 = 6, \quad 5 \cdot 0 = 0, \quad 1 \cdot 7 = 7, \quad 4 \cdot 2 = 8 | Hadamard: cada número só encontra o do **mesmo lugar**
+2 \cdot 3 + 5 \cdot 7 = 41 | comum: linha 1 de $A$ com coluna 1 de $B$
+2 \cdot 0 + 5 \cdot 2 = 10 | linha 1 com coluna 2
+1 \cdot 3 + 4 \cdot 7 = 31 | linha 2 com coluna 1
+1 \cdot 0 + 4 \cdot 2 = 8 | linha 2 com coluna 2
+```
+
 São perguntas diferentes. O [comum](/conceitos/multiplicacao-de-matrizes) **encadeia** transformações. O de Hadamard **ajusta** números, um por um.
 
 > [!nao] Hadamard não compõe
@@ -74,6 +83,17 @@ $A \odot I$ fica só com a **diagonal** de $A$.
 
 Um teorema surpreendente, de Schur: se $A$ e $B$ são [positivas definidas](/conceitos/matrizes-positivas-definidas), $A \odot B$ também é.
 
+```conta
+Por que o teorema de Schur vale
+B = \vec{v}_1\vec{v}_1^{\,T} + \vec{v}_2\vec{v}_2^{\,T} + \dots | toda positiva é soma de camadas assim: são as colunas de $L$, de Cholesky
+\vec{x}^{\,T}(A \odot \vec{v}\vec{v}^{\,T})\vec{x} = \sum a_{ij}v_iv_jx_ix_j | abra a conta com uma camada só
+= \sum a_{ij}(v_ix_i)(v_jx_j) | junte as letras de mesmo índice
+= \vec{w}^{\,T}A\vec{w}, \quad \vec{w} = \vec{v} \odot \vec{x} | virou a forma quadrática de $A$, com outro vetor
+\geq 0 | $A$ é positiva; somando todas as camadas, o total é maior que zero
+```
+
+**Com números:** $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix} \odot \begin{pmatrix} 3 & 2 \\ 2 & 3 \end{pmatrix} = \begin{pmatrix} 6 & 2 \\ 2 & 6 \end{pmatrix}$. Os cantos são $6 > 0$ e $36 - 4 = 32 > 0$: positiva definida ✓.
+
 ## Máscaras
 
 Uma matriz só de 0 e 1 liga e desliga casas:
@@ -90,13 +110,27 @@ $$
 >
 > $\vec{u} \odot \vec{v}$ é o mesmo que $\operatorname{diag}(\vec{u})\,\vec{v}$. Isso permite trocar um Hadamard por um produto comum dentro de uma conta, e usar as regras de sempre.
 
+```conta
+Um exemplo com $\vec{u} = (2, 5)$ e $\vec{v} = (3, 4)$
+\vec{u} \odot \vec{v} = (6, 20) | casa a casa
+\begin{pmatrix} 2 & 0 \\ 0 & 5 \end{pmatrix}\begin{pmatrix} 3 \\ 4 \end{pmatrix} = \begin{pmatrix} 2 \cdot 3 + 0 \\ 0 + 5 \cdot 4 \end{pmatrix} | o mesmo $\vec{u}$, posto na diagonal
+= \begin{pmatrix} 6 \\ 20 \end{pmatrix} | os zeros apagam a mistura: deu igual
+```
+
 ## Uma ligação com o traço
 
 $$
 \text{soma de todas as casas de } A \odot B = \operatorname{tr}(A^TB)
 $$
 
-É o [produto interno](/conceitos/produto-interno) de matrizes. No exemplo: $6 + 0 + 7 + 8 = 21$, e $A^TB$ tem diagonal $13$ e $8$ ✓.
+```conta
+Por que o traço soma todas as casas
+(A^TB)_{jj} = a_{1j}b_{1j} + a_{2j}b_{2j} + \dots | casa $j$ da diagonal: coluna $j$ de $A$ com coluna $j$ de $B$
+\operatorname{tr}(A^TB) = \sum_j\sum_i a_{ij}b_{ij} | o traço soma a diagonal: passa por todas as colunas
+= \text{soma das casas de } A \odot B | cada par $(i, j)$ apareceu uma vez
+```
+
+É o [produto interno](/conceitos/produto-interno) de matrizes. No exemplo: $6 + 0 + 7 + 8 = 21$. E a diagonal de $A^TB$ é $2 \cdot 3 + 1 \cdot 7 = 13$ e $5 \cdot 0 + 4 \cdot 2 = 8$, com $13 + 8 = 21$ ✓.
 
 ## Treine
 
@@ -104,7 +138,13 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $\begin{pmatrix} 4 & -8 \\ 12 & 0 \end{pmatrix}$: o mesmo que $4A$.
+> $1 \cdot 4 = 4$, $-2 \cdot 4 = -8$, $3 \cdot 4 = 12$, $0 \cdot 4 = 0$.
+>
+> $$
+> \begin{pmatrix} 4 & -8 \\ 12 & 0 \end{pmatrix}
+> $$
+>
+> É o mesmo que $4A$.
 
 **2.** $(2 \times 3) \odot (3 \times 2)$ existe?
 
@@ -116,4 +156,8 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $\begin{pmatrix} 7 & 0 \\ 0 & 5 \end{pmatrix}$.
+> Multiplique por $\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$, casa a casa: $7 \cdot 1$, $9 \cdot 0$, $2 \cdot 0$, $5 \cdot 1$.
+>
+> $$
+> \begin{pmatrix} 7 & 0 \\ 0 & 5 \end{pmatrix}
+> $$

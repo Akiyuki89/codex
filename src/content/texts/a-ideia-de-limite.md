@@ -39,6 +39,14 @@ Lê-se: “o limite, quando $x$ **tende** a 2, é 4”. A seta $\to$ quer dizer 
 | --- | --- | --- | --- | --- | --- |
 | $f(x)$ | $3,9$ | $3,99$ | $3,999$ | $4,001$ | $4,01$ |
 
+```conta
+De onde saem os números da tabela
+f(1,9) = \frac{1,9^2 - 4}{1,9 - 2} = \frac{3,61 - 4}{-0,1} | troque $x$ por 1,9
+= \frac{-0,39}{-0,1} = 3,9 | menos com menos, mais
+f(2,1) = \frac{4,41 - 4}{0,1} = 4,1 | do outro lado do 2
+\frac{(x - 2)(x + 2)}{x - 2} = x + 2 | por que dá tão redondo: a conta toda é $x + 2$, para $x \neq 2$
+```
+
 > [!nao] Limite não é o valor no ponto
 >
 > A função acima **não existe** em 2, e o limite é 4. Ela poderia até valer 100 em $x = 2$, por capricho: o limite continuaria sendo 4.
@@ -84,17 +92,26 @@ Funções assim, sem buraco nem salto, se chamam **contínuas**: dá para desenh
 
 ### Fatorar
 
-$$
-\lim_{x \to 3} \frac{x^2 - 9}{x - 3} = \lim_{x \to 3} \frac{\cancel{(x - 3)}(x + 3)}{\cancel{x - 3}} = 6
-$$
+```conta
+O limite de $\frac{x^2 - 9}{x - 3}$ em 3
+\frac{3^2 - 9}{3 - 3} = \frac{0}{0} | tente substituir: indeterminado
+\frac{x^2 - 9}{x - 3} = \frac{\cancel{(x - 3)}(x + 3)}{\cancel{x - 3}} | diferença de quadrados, e corte
+\lim_{x \to 3} (x + 3) | sobrou uma função contínua
+= 3 + 3 = 6 | agora a substituição funciona
+```
 
 Pode cortar porque $x$ chega perto de 3, mas **não é** 3.
 
 ### Multiplicar pelo conjugado
 
-$$
-\lim_{x \to 0} \frac{\sqrt{x + 4} - 2}{x} = \lim_{x \to 0} \frac{(x + 4) - 4}{x(\sqrt{x + 4} + 2)} = \lim_{x \to 0} \frac{1}{\sqrt{x + 4} + 2} = \frac{1}{4}
-$$
+```conta
+O limite de $\frac{\sqrt{x + 4} - 2}{x}$ em 0
+\frac{\sqrt{4} - 2}{0} = \frac{0}{0} | substituir não resolve
+\frac{\sqrt{x + 4} - 2}{x} \cdot \frac{\sqrt{x + 4} + 2}{\sqrt{x + 4} + 2} | o parceiro, com o sinal trocado
+= \frac{(x + 4) - 4}{x(\sqrt{x + 4} + 2)} | $(p - q)(p + q) = p^2 - q^2$: a raiz sumiu de cima
+= \frac{x}{x(\sqrt{x + 4} + 2)} = \frac{1}{\sqrt{x + 4} + 2} | $4 - 4 = 0$; corte o $x$
+\to \frac{1}{\sqrt{4} + 2} = \frac{1}{4} | agora troque $x$ por 0
+```
 
 > [!atencao] O que o resultado diz
 >
@@ -110,15 +127,20 @@ $$
 
 Em frações de polinômios, divida tudo pela maior potência de baixo, e as migalhas somem:
 
-$$
-\lim_{x \to \infty} \frac{3x^2 + 5x}{x^2 - 7} = \lim_{x \to \infty} \frac{3 + \frac{5}{x}}{1 - \frac{7}{x^2}} = \frac{3 + 0}{1 - 0} = 3
-$$
+```conta
+O limite de $\frac{3x^2 + 5x}{x^2 - 7}$ no infinito
+\frac{3x^2}{x^2} = 3 \qquad \frac{5x}{x^2} = \frac{5}{x} \qquad \frac{7}{x^2} | divida cada termo por $x^2$
+\frac{3 + \frac{5}{x}}{1 - \frac{7}{x^2}} | a mesma fração, arrumada
+\frac{5}{x} \to 0 \qquad \frac{7}{x^2} \to 0 | número fixo sobre algo enorme
+\frac{3 + 0}{1 - 0} = 3 | o limite
+x = 1000: \; \frac{3.005.000}{999.993} \approx 3,005 | prova com um $x$ grande
+```
 
 É a [assíntota horizontal](/conceitos/funcoes-racionais) com outro nome.
 
 > [!nao] Infinito menos infinito não é zero
 >
-> $\infty - \infty$, $\frac{\infty}{\infty}$, $0 \cdot \infty$ e $1^\infty$ também são **indeterminações**. O caso mais famoso: $\left(1 + \frac{1}{x}\right)^x$ parece $1^\infty = 1$ e vai para $e \approx 2,718$.
+> $\infty - \infty$, $\frac{\infty}{\infty}$, $0 \cdot \infty$ e $1^\infty$ também são **indeterminações**. O caso mais famoso: $\left(1 + \frac{1}{x}\right)^x$ parece $1^\infty = 1$ e vai para $e \approx 2,718$. Veja: $1,1^{10} \approx 2,594$, $1,01^{100} \approx 2,705$ e $1,001^{1000} \approx 2,717$.
 
 ## A pergunta que criou o Cálculo
 
@@ -126,11 +148,17 @@ Qual é a **velocidade** de um carro **neste instante**? Velocidade é distânci
 
 A saída é o limite. Para uma pedra que caiu $d(t) = 5t^2$ metros, meça a velocidade média entre 2 segundos e um tiquinho depois, $2 + h$:
 
-$$
-\frac{5(2 + h)^2 - 5 \cdot 2^2}{h} = \frac{20h + 5h^2}{h} = 20 + 5h
-$$
+```conta
+A velocidade média entre $2$ e $2 + h$
+\frac{d(2 + h) - d(2)}{h} = \frac{5(2 + h)^2 - 5 \cdot 2^2}{h} | distância percorrida sobre tempo
+= \frac{5(4 + 4h + h^2) - 20}{h} | abra o quadrado
+= \frac{20 + 20h + 5h^2 - 20}{h} = \frac{20h + 5h^2}{h} | distribua; o 20 se cancela
+= 20 + 5h | divida os dois termos por $h$, que não é zero
+h = 0,1: \; 20,5 \qquad h = 0,01: \; 20,05 | tempos cada vez menores
+\lim_{h \to 0} (20 + 5h) = 20 | encolha o $h$ até o fim
+```
 
-Agora encolha o $h$: com $h \to 0$, sobra $20$. No instante $t = 2$, a pedra vai a **20 metros por segundo**.
+No instante $t = 2$, a pedra vai a **20 metros por segundo**.
 
 ```figura
 titulo: A reta gira até encostar na curva
@@ -159,11 +187,16 @@ Se eu **sempre** consigo responder, o limite é $L$.
 
 **Exemplo:** $\lim_{x \to 2} (3x + 1) = 7$. Você exige erro menor que $\varepsilon$:
 
-$$
-\lvert (3x + 1) - 7 \rvert = 3\lvert x - 2 \rvert < \varepsilon \quad\Leftrightarrow\quad \lvert x - 2 \rvert < \frac{\varepsilon}{3}
-$$
+```conta
+Do erro na saída à distância na entrada
+\lvert (3x + 1) - 7 \rvert < \varepsilon | o que você exige
+\lvert 3x - 6 \rvert < \varepsilon | $1 - 7 = -6$
+3\lvert x - 2 \rvert < \varepsilon | 3 em evidência
+\lvert x - 2 \rvert < \frac{\varepsilon}{3} | divida por 3
+\delta = \frac{\varepsilon}{3} | a minha resposta, pronta para qualquer pedido
+```
 
-Respondo $\delta = \frac{\varepsilon}{3}$. Pediu erro de $0,003$? Fique a $0,001$ do 2. Vale para qualquer pedido. $\blacksquare$
+Pediu erro de $0,003$? Fique a $0,001$ do 2. Vale para qualquer pedido. $\blacksquare$
 
 Repare no $0 <$ do começo: ele exclui o próprio $x = a$. É a tradução exata de “não importa o que acontece no ponto”.
 
@@ -173,7 +206,16 @@ $$
 \lim_{x \to 0} \frac{\operatorname{sen} x}{x} = 1
 $$
 
-Para ângulos pequenos, o seno e o ângulo são quase iguais. Veja: $\operatorname{sen} 0,1 \approx 0,0998$. Dele sai a derivada do seno.
+```conta
+Apertar entre duas áreas, no círculo de raio 1
+\frac{\operatorname{sen} x}{2} < \frac{x}{2} < \frac{\tg x}{2} | triângulo de dentro, fatia de pizza, triângulo de fora
+1 < \frac{x}{\operatorname{sen} x} < \frac{1}{\cos x} | multiplique por 2 e divida por $\operatorname{sen} x$, positivo
+\cos x < \frac{\operatorname{sen} x}{x} < 1 | vire as frações: as desigualdades viram junto
+\cos x \to 1 | quando $x \to 0$, a ponta de baixo encosta em 1
+\frac{\operatorname{sen} x}{x} \to 1 | preso entre 1 e 1, não tem outra saída
+```
+
+Para ângulos pequenos, o seno e o ângulo são quase iguais. Veja: $\operatorname{sen} 0,1 \approx 0,0998$, e $\frac{0,0998}{0,1} = 0,998$. Dele sai a derivada do seno.
 
 ## Treine
 
@@ -181,16 +223,28 @@ Para ângulos pequenos, o seno e o ângulo são quase iguais. Veja: $\operatorna
 
 > [!resposta] Ver a resposta
 >
-> $\frac{(x - 1)(x + 2)}{x - 1} = x + 2$, que vai para **3**.
+> Substituir dá $\frac{0}{0}$: fatore. Dois números com produto $-2$ e soma 1: 2 e $-1$.
+>
+> $\frac{(x - 1)(x + 2)}{x - 1} = x + 2$.
+>
+> Em $x \to 1$: $1 + 2$ = **3**.
 
 **2.** Calcule $\displaystyle\lim_{x \to \infty} \frac{2x + 1}{x^2}$.
 
 > [!resposta] Ver a resposta
 >
-> O de baixo tem grau maior: **0**.
+> Divida tudo por $x^2$: $\frac{\frac{2}{x} + \frac{1}{x^2}}{1}$.
+>
+> As duas frações vão para zero.
+>
+> $\frac{0 + 0}{1}$ = **0**. O de baixo tem grau maior e vence.
 
 **3.** Existe $\displaystyle\lim_{x \to 0} \frac{\lvert x \rvert}{x}$?
 
 > [!resposta] Ver a resposta
 >
-> **Não.** Pela direita, dá 1. Pela esquerda, $-1$. Os lados não concordam.
+> Pela direita, $x > 0$ e $\lvert x \rvert = x$: $\frac{x}{x} = 1$.
+>
+> Pela esquerda, $x < 0$ e $\lvert x \rvert = -x$: $\frac{-x}{x} = -1$.
+>
+> Os lados não concordam: **não existe**.

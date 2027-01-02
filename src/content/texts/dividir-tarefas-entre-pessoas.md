@@ -59,11 +59,29 @@ texto verde: 8.1 1.2 | 30
 
 ## Por que não testar tudo
 
-São $n!$ divisões. Com 3 pessoas, 6. Com 20, mais de dois quintilhões.
+São $n!$ divisões. Com 20 pessoas, mais de dois quintilhões. Com 3, são só 6, e dá para ver todas:
+
+```conta
+Ana, Beto e Caio, nessa ordem
+10 + 50 + 30 = 90 | louça, chão, roupa: o do impulso
+10 + 40 + 60 = 110 | louça, roupa, chão
+20 + 15 + 30 = 65 | chão, louça, roupa: o **menor**
+20 + 40 + 20 = 80 | chão, roupa, louça
+30 + 15 + 60 = 105 | roupa, louça, chão
+30 + 50 + 20 = 100 | roupa, chão, louça
+```
 
 ## A ideia do método húngaro
 
 **Tirar o mesmo valor de uma linha inteira não muda quem ganha.** Alguém daquela linha vai fazer exatamente uma tarefa, então **toda** divisão cai no mesmo tanto. Vale também para colunas. Então fabrique zeros:
+
+```conta
+Tirando 15 da linha do Beto
+15, \; 50, \; 40 \;\to\; 0, \; 35, \; 25 | os custos dele, menos 15
+20 + 15 + 30 = 65 \;\to\; 50 | a melhor caiu 15
+10 + 50 + 30 = 90 \;\to\; 75 | a do impulso também caiu 15
+90 - 65 = 75 - 50 | a distância entre elas é a **mesma**
+```
 
 ### 1. Tire de cada linha o menor dela
 
@@ -87,7 +105,15 @@ há um grupo apertado, como no [teorema de Hall](/conceitos/teorema-de-hall); aj
 
 Se a tabela só tem números $\ge 0$ e você achou uma escolha que soma **zero**, não há melhor. Está provado.
 
-O que foi tirado, $10 + 15 + 20$ das linhas e $0 + 10 + 10$ das colunas, soma **65**: é o custo.
+```conta
+A prova de que 65 é o mínimo
+10 + 15 + 20 = 45 | tirado das linhas
+0 + 10 + 10 = 20 | tirado das colunas
+\text{custo} = 65 + \text{custo na tabela nova} | toda divisão perdeu esses $45 + 20 = 65$
+\text{custo na tabela nova} \ge 0 | não há número negativo nela
+\text{custo} \ge 65 | nenhuma divisão sai por menos
+65 + 0 = 65 | e os três zeros **alcançam** esse valor
+```
 
 > [!atencao] Guloso falha
 >
@@ -113,16 +139,22 @@ O que foi tirado, $10 + 15 + 20$ das linhas e $0 + 10 + 10$ das colunas, soma **
 
 > [!resposta] Ver a resposta
 >
-> A em Y e B em X: $2 + 3 = 5$. A outra dá 10.
+> A em X e B em Y: $1 + 9 = 10$.
+>
+> A em Y e B em X: $2 + 3 = 5$.
+>
+> A segunda: **A em Y e B em X**, mesmo com A longe do seu melhor.
 
 **2.** Somar 100 a toda a linha do Beto muda a melhor divisão?
 
 > [!resposta] Ver a resposta
 >
-> **Não**, só o total.
+> Beto faz exatamente uma tarefa, então toda divisão sobe 100: 65 vira 165, 90 vira 190.
+>
+> **Não** muda, só o total.
 
 **3.** Quantas divisões há com 6 pessoas?
 
 > [!resposta] Ver a resposta
 >
-> $6! = 720$
+> $6! = 6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 =$ **720**

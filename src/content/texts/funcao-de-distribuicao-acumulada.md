@@ -41,7 +41,15 @@ $$
 
 A densidade é a [derivada](/conceitos/o-que-e-a-derivada) da acumulada: onde $F$ sobe depressa, há muita chance junta.
 
-**Com $f(x) = \frac{x}{2}$ de 0 a 2:** $F(x) = \frac{x^2}{4}$.
+**Com $f(x) = \frac{x}{2}$ de 0 a 2:**
+
+```conta
+Da densidade à acumulada, e de volta
+F(x) = \int_0^x \frac{t}{2}\,dt | junte a área desde o começo, em 0, até $x$
+= \left[\frac{t^2}{4}\right]_0^x = \frac{x^2}{4} - 0 | a integral de $\frac{t}{2}$ é $\frac{t^2}{4}$
+F(0) = 0 \qquad F(2) = \frac{4}{4} = 1 | começa vazia e termina cheia
+F'(x) = \frac{2x}{4} = \frac{x}{2} | derive: volta a densidade
+```
 
 ## Para que serve
 
@@ -57,9 +65,26 @@ $P(X > a) = 1 - F(a)$
 
 resolva $F(x) = 0{,}9$
 
-**No exemplo:** $\frac{x^2}{4} = 0{,}9$ dá $x = \sqrt{3{,}6} \approx 1{,}90$. Noventa por cento das tarefas terminam em até 1,90 hora: é o **percentil 90**.
+Por que a primeira conta é uma subtração: a acumulada até $b$ contém a acumulada até $a$.
 
-A **mediana** é onde $F(x) = 0{,}5$: $x = \sqrt{2} \approx 1{,}41$.
+```conta
+Chance entre dois valores
+P(X \le b) = P(X \le a) + P(a < X \le b) | até $b$: o pedaço até $a$, mais o pedaço do meio
+F(b) = F(a) + P(a < X \le b) | escreva com a acumulada
+P(a < X \le b) = F(b) - F(a) | passe $F(a)$ para o outro lado
+F(1,5) - F(1) = \frac{2,25}{4} - \frac{1}{4} = 0,3125 | no exemplo, entre 1 h e 1,5 h: 31,25%
+```
+
+```conta
+O percentil 90 do exemplo
+\frac{x^2}{4} = 0,9 | que $x$ deixa 90% abaixo?
+x^2 = 3,6 | multiplique por 4
+x = \sqrt{3,6} \approx 1,90 | tire a raiz; o valor negativo não está entre 0 e 2
+```
+
+Noventa por cento das tarefas terminam em até 1,90 hora: é o **percentil 90**.
+
+A **mediana** é onde $F(x) = 0{,}5$: $\frac{x^2}{4} = 0{,}5$, então $x^2 = 2$ e $x = \sqrt{2} \approx 1{,}41$.
 
 ## Propriedades
 
@@ -71,6 +96,13 @@ A **mediana** é onde $F(x) = 0{,}5$: $x = \sqrt{2} \approx 1{,}41$.
 >
 > $P(2 \le X \le 5)$ no dado é $F(5) - F(\mathbf{1})$, e não $F(5) - F(2)$. Quem tira $F(2)$ joga fora o próprio 2.
 
+```conta
+De 2 a 5 no dado, com o 2 dentro
+F(5) - F(1) = \frac{5}{6} - \frac{1}{6} = \frac{4}{6} | tire tudo o que fica **abaixo** de 2
+\{2, 3, 4, 5\} | a lista confirma: 4 lados
+F(5) - F(2) = \frac{5}{6} - \frac{2}{6} = \erro{\frac{3}{6}} | esta conta perdeu o 2
+```
+
 > [!sim] Onde você já viu
 >
 > “90% dos pedidos respondem em até 300 ms” é uma frase sobre $F$: $F(300) = 0{,}9$. Toda [tabela da normal](/conceitos/tabela-da-normal) também é uma lista de valores de $F$.
@@ -81,13 +113,21 @@ A **mediana** é onde $F(x) = 0{,}5$: $x = \sqrt{2} \approx 1{,}41$.
 
 > [!resposta] Ver a resposta
 >
-> $0{,}35$.
+> Acumulada de cima menos a de baixo:
+>
+> $$
+> F(8) - F(3) = 0{,}75 - 0{,}4 = 0{,}35
+> $$
 
 **2.** $F(x) = x^2$ entre 0 e 1. Qual é a mediana?
 
 > [!resposta] Ver a resposta
 >
-> $\sqrt{0{,}5} \approx 0{,}707$.
+> A mediana deixa metade abaixo: $F(x) = 0{,}5$.
+>
+> $$
+> x^2 = 0{,}5 \quad\Rightarrow\quad x = \sqrt{0{,}5} \approx 0{,}707
+> $$
 
 **3.** Pode existir $F(2) = 0{,}6$ e $F(5) = 0{,}5$?
 

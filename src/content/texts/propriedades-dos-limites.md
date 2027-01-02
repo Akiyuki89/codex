@@ -50,17 +50,31 @@ Com $\lim f = 4$ e $\lim g = 3$:
 - **produto:** $\lim (f \cdot g) = 4 \cdot 3 = 12$
 - **divisão:** $\lim \frac{f}{g} = \frac{4}{3}$
 - **raiz:** $\lim \sqrt{f} = \sqrt{4} = 2$
-- **tudo junto:** $\lim \frac{2f - g}{f + 1} = \frac{8 - 3}{5} = 1$
+- **tudo junto:**
+
+```conta
+$\lim \frac{2f - g}{f + 1}$
+\lim (2f - g) = 2 \cdot 4 - 3 = 5 | em cima: múltiplo e diferença
+\lim (f + 1) = 4 + 1 = 5 | embaixo: soma com uma constante; não é zero, pode dividir
+\lim \frac{2f - g}{f + 1} = \frac{5}{5} = 1 | divisão dos limites
+```
 
 ## Por que substituir funciona
 
 Calcule $\lim_{x \to 2} (3x^2 - 5x + 1)$ **só** com a lista:
 
-$$
-\begin{aligned} &= \lim 3x^2 - \lim 5x + \lim 1 \\ &= 3(\lim x)^2 - 5 \lim x + 1 \\ &= 3 \cdot 2^2 - 5 \cdot 2 + 1 = 3 \end{aligned}
-$$
+```conta
+Usando uma propriedade por linha
+\lim 3x^2 - \lim 5x + \lim 1 | soma e diferença: um limite para cada pedaço
+= 3\lim x^2 - 5\lim x + 1 | as constantes saem; o limite de 1 é 1
+= 3(\lim x)^2 - 5\lim x + 1 | potência: o quadrado sai do limite
+= 3 \cdot 2^2 - 5 \cdot 2 + 1 | o limite de $x$ é 2
+= 12 - 10 + 1 = 3 | faça a conta
+```
 
-É o mesmo que trocar $x$ por 2 desde o começo. As propriedades **provam** que, em polinômios, basta substituir:
+Confira perto do 2: em $x = 2,001$, a expressão vale $3,007$.
+
+É o mesmo que trocar $x$ por 2 desde o começo. As propriedades **provam** que, em polinômios, pode substituir direto:
 
 $$
 \lim_{x \to a} p(x) = p(a)
@@ -76,7 +90,14 @@ $$
 \lim_{x \to a} f(g(x)) = f\left(\lim_{x \to a} g(x)\right)
 $$
 
-Exemplo: $\lim_{x \to 3} \sqrt{x^2 + 7} = \sqrt{\lim_{x \to 3} (x^2 + 7)} = \sqrt{16} = 4$. É essa que você usa sem perceber quando o limite “passa para dentro” do logaritmo.
+```conta
+Calcular $\lim_{x \to 3} \sqrt{x^2 + 7}$
+\sqrt{\lim_{x \to 3} (x^2 + 7)} | a raiz é contínua: o limite entra nela
+= \sqrt{3^2 + 7} = \sqrt{16} | dentro há um polinômio: substitua
+= 4 | confira em $x = 3,01$: $\sqrt{16,0601} = 4,0075$
+```
+
+É essa que você usa sem perceber quando o limite “passa para dentro” do logaritmo.
 
 ## As condições não são enfeite
 
@@ -96,11 +117,13 @@ Exemplo: $\lim_{x \to 3} \sqrt{x^2 + 7} = \sqrt{\lim_{x \to 3} (x^2 + 7)} = \sqr
 
 Se $\lim_{x \to 1} \frac{f(x) + 2}{x} = 7$, quanto é $\lim_{x \to 1} f(x)$?
 
-Escreva $f(x) = x \cdot \frac{f(x) + 2}{x} - 2$. Agora todos os pedaços têm limite conhecido:
-
-$$
-\lim_{x \to 1} f(x) = 1 \cdot 7 - 2 = 5
-$$
+```conta
+Isolar o $f$ dentro do que se conhece
+q(x) = \frac{f(x) + 2}{x} | dê um nome à divisão, que tem limite 7
+x \cdot q(x) = f(x) + 2 | multiplique por $x$
+f(x) = x \cdot q(x) - 2 | isole $f(x)$: agora todo pedaço tem limite conhecido
+\lim_{x \to 1} f(x) = 1 \cdot 7 - 2 = 5 | produto e diferença
+```
 
 ## Indo mais fundo: por que a da soma é verdade
 
@@ -112,6 +135,18 @@ $$
 \lvert (f + g) - (L + M) \rvert \le \lvert f - L \rvert + \lvert g - M \rvert < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
 $$
 
+Com números: $x^2$ vai para 4 e $3x$ vai para 6 quando $x \to 2$. Em $x = 2,001$, $x^2 = 4,004$ (erro $0,004$) e $3x = 6,003$ (erro $0,003$). A soma é $10,007$: erro $0,007$.
+
+O do produto usa o mesmo espírito, com um truque:
+
+```conta
+Por que o limite do produto é o produto
+fg - LM = fg - fM + fM - LM | tire e ponha $fM$: nada mudou
+= f \cdot (g - M) + M \cdot (f - L) | ponha em evidência em cada par
+\to L \cdot 0 + M \cdot 0 = 0 | os dois parênteses vão a zero, e $f$ vai para $L$
+fg \to LM | a diferença até $LM$ some
+```
+
 O “no pior caso, se somam” é a [desigualdade triangular](/conceitos/modulo-valor-absoluto): o módulo da soma nunca passa da soma dos módulos.
 
 ## Treine
@@ -120,13 +155,19 @@ O “no pior caso, se somam” é a [desigualdade triangular](/conceitos/modulo-
 
 > [!resposta] Ver a resposta
 >
-> $4 + 15 = 19$.
+> Potência: $\lim f^2 = (-2)^2 = 4$. Múltiplo: $\lim 3g = 3 \cdot 5 = 15$.
+>
+> Soma: $4 + 15$ = **19**.
 
 **2.** Calcule $\lim_{x \to -1} \frac{x^3 + 4}{2x + 5}$.
 
 > [!resposta] Ver a resposta
 >
-> O de baixo vai para $3$, que não é zero. Substitua: $\frac{-1 + 4}{3} = 1$.
+> Embaixo: $2 \cdot (-1) + 5 = 3$, que não é zero. Pode substituir.
+>
+> Em cima: $(-1)^3 + 4 = -1 + 4 = 3$.
+>
+> $\frac{3}{3}$ = **1**.
 
 **3.** Pode existir $\lim (f + g)$ sem existir $\lim f$ nem $\lim g$?
 

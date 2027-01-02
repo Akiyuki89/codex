@@ -93,6 +93,15 @@ $$
 (A \cup B)^c = A^c \cap B^c
 $$
 
+```conta
+Conferir entre os números de 1 a 9
+A \cup B = \{1, 2, 3, 4, 5\} | junte $A = \{1, 2, 3, 4\}$ e $B = \{3, 4, 5\}$
+(A \cup B)^c = \{6, 7, 8, 9\} | quem sobrou: o lado esquerdo
+A^c = \{5, 6, 7, 8, 9\} | quem não está em $A$
+B^c = \{1, 2, 6, 7, 8, 9\} | quem não está em $B$
+A^c \cap B^c = \{6, 7, 8, 9\} | quem está nas duas listas: deu igual
+```
+
 O complementar precisa de um **universo** combinado antes. “Quem não está em $A$” entre os números de 1 a 6 é $\{5, 6\}$. Entre todos os números, é uma lista sem fim.
 
 ## Contar sem repetir ninguém
@@ -105,15 +114,33 @@ $$
 n(A \cup B) = n(A) + n(B) - n(A \cap B)
 $$
 
-$$
-18 + 12 - 5 = 25
-$$
+```conta
+A mesma conta, pedaço por pedaço
+18 - 5 = 13 | só café: tire quem também toma chá
+12 - 5 = 7 | só chá
+13 + 5 + 7 = 25 | só café, os dois e só chá: cada pessoa uma vez
+18 + 12 - 5 = 25 | pela fórmula: o 5 foi somado duas vezes, tire uma
+```
 
 Com três grupos, o desconto passa do ponto, e quem está nos três precisa **voltar**:
 
 $$
 n(A \cup B \cup C) = \underbrace{n(A) + n(B) + n(C)}_{\text{soma tudo}} - \underbrace{n(A \cap B) - n(A \cap C) - n(B \cap C)}_{\text{tira os pares}} + \underbrace{n(A \cap B \cap C)}_{\text{devolve}}
 $$
+
+```conta
+Por que devolver: siga uma pessoa que está nos três
++1 +1 +1 = 3 | ela foi contada em $n(A)$, em $n(B)$ e em $n(C)$
+3 - 1 - 1 - 1 = 0 | está nos três pares, e cada um tirou uma
+0 + 1 = 1 | a última parcela a traz de volta: contada **uma** vez
+```
+
+```conta
+Com números: café, chá e suco
+18 + 12 + 10 = 40 | 18 no café, 12 no chá, 10 no suco
+40 - 5 - 4 - 3 = 28 | 5 em café e chá, 4 em café e suco, 3 em chá e suco
+28 + 2 = 30 | 2 tomam os três: são 30 pessoas
+```
 
 ## Intervalos: pedaços da reta
 
@@ -152,13 +179,24 @@ $$
 
 De $\{a, b\}$ saem quatro: $\varnothing$, $\{a\}$, $\{b\}$ e $\{a, b\}$. O vazio e o próprio conjunto contam.
 
+```conta
+Um elemento a mais dobra a lista
+\{a, b\}: \; 2^2 = 4 | os quatro de cima, todos sem o $c$
+\{c\},\ \{a, c\},\ \{b, c\},\ \{a, b, c\} | os mesmos quatro, agora com o $c$
+4 + 4 = 8 = 2^3 | entrou um elemento, e o total dobrou
+```
+
 ## Treine
 
 **1.** Com $A = \{1, 3, 5, 7\}$ e $B = \{5, 7, 9\}$, ache $A \cup B$, $A \cap B$ e $B - A$.
 
 > [!resposta] Ver a resposta
 >
-> $A \cup B = \{1, 3, 5, 7, 9\}$, $A \cap B = \{5, 7\}$ e $B - A = \{9\}$.
+> União: todos, sem repetir o 5 e o 7. $A \cup B = \{1, 3, 5, 7, 9\}$.
+>
+> Interseção: quem está nas duas listas. $A \cap B = \{5, 7\}$.
+>
+> Diferença: comece em $B$ e tire o 5 e o 7, que estão em $A$. $B - A = \{9\}$.
 
 **2.** Em uma turma de 40 pessoas, 25 gostam de rock, 20 de samba e 10 dos dois. Quantas não gostam de nenhum?
 

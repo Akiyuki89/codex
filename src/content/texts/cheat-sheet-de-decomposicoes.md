@@ -84,16 +84,22 @@ $A^+ = V\Sigma^+U^T$. [Impossível](/conceitos/pseudoinversa): dá mínimos quad
 
 > [!resposta] Ver a resposta
 >
-> Cantos $1$ e $4$: **sim**.
+> Matriz $\begin{pmatrix} 1 & 1 \\ 1 & 5 \end{pmatrix}$. Cantos: $1 > 0$ e $1 \cdot 5 - 1 \cdot 1 = 4 > 0$: **sim**.
 
 **2.** $\sigma = 6, 2$. $|\det|$ e condição?
 
 > [!resposta] Ver a resposta
 >
-> $12$ e $3$.
+> $\lvert\det\rvert = 6 \cdot 2 =$ **$12$**.
+>
+> Condição: $\frac{6}{2} =$ **$3$**.
 
 **3.** Cholesky de $\begin{pmatrix} 1 & 2 \\ 2 & 8 \end{pmatrix}$.
 
 > [!resposta] Ver a resposta
 >
-> $\begin{pmatrix} 1 & 0 \\ 2 & 2 \end{pmatrix}$.
+> $p = \sqrt{1} = 1$; $q = \frac{2}{1} = 2$; $r = \sqrt{8 - 2^2} = 2$.
+>
+> $$
+> \begin{pmatrix} 1 & 0 \\ 2 & 2 \end{pmatrix}
+> $$

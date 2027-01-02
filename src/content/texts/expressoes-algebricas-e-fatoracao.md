@@ -67,9 +67,14 @@ $$
 
 Com dois parênteses, cada um do primeiro visita cada um do segundo:
 
-$$
-(x + 2)(x + 5) = x^2 + 5x + 2x + 10 = x^2 + 7x + 10
-$$
+```conta
+Multiplicar $(x + 2)(x + 5)$
+\verde{x}(x + 5) + \lilas{2}(x + 5) | cada um do primeiro leva o segundo inteiro
+\verde{x} \cdot x + \verde{x} \cdot 5 + \lilas{2} \cdot x + \lilas{2} \cdot 5 | distribua: são quatro visitas
+x^2 + 5x + 2x + 10 | faça cada produto
+x^2 + 7x + 10 | junte os semelhantes
+x = 1: \; 3 \cdot 6 = 18 \quad 1 + 7 + 10 = 18 | prova com um número
+```
 
 > [!atencao] O menos na frente troca tudo
 >
@@ -85,7 +90,24 @@ Três multiplicações aparecem tanto que vale reconhecer de longe:
 | quadrado da diferença | $(a - b)^2 = a^2 - 2ab + b^2$ |
 | soma pela diferença | $(a + b)(a - b) = a^2 - b^2$ |
 
-Na última, os termos do meio, $-ab$ e $+ab$, se anulam. Ela serve até para conta de cabeça:
+As três saem da distributiva:
+
+```conta
+De onde vêm
+(a + b)^2 = (a + b)(a + b) | quadrado é ele vezes ele mesmo
+= a^2 + ab + ba + b^2 = a^2 + 2ab + b^2 | quatro visitas; $ab$ e $ba$ são iguais
+(a - b)^2 = a^2 - ab - ba + b^2 = a^2 - 2ab + b^2 | menos com menos, no fim, dá mais
+(a + b)(a - b) = a^2 - ab + ba - b^2 | na terceira, os do meio têm sinais opostos
+= a^2 - b^2 | eles se anulam
+```
+
+```conta
+Com números
+(x + 5)^2 = x^2 + 2 \cdot x \cdot 5 + 5^2 = x^2 + 10x + 25 | $a = x$ e $b = 5$
+(2x - 3)^2 = (2x)^2 - 2 \cdot 2x \cdot 3 + 3^2 = 4x^2 - 12x + 9 | $a = 2x$: o 2 também vai ao quadrado
+```
+
+A última serve até para conta de cabeça:
 
 $$
 103 \cdot 97 = (100 + 3)(100 - 3) = 10000 - 9 = 9991
@@ -119,6 +141,15 @@ Procure dois números que **somados** dão o do meio e **multiplicados** dão o 
 
 $x^2 + 7x + 12$: são 3 e 4. Então $(x + 3)(x + 4)$.
 
+```conta
+Por que soma e produto
+(x + p)(x + q) = x^2 + qx + px + pq | abra com letras
+= x^2 + \verde{(p + q)}x + \lilas{pq} | o do meio é a **soma**, o último é o **produto**
+\lilas{pq = 12}: \; 1 \cdot 12,\; 2 \cdot 6,\; 3 \cdot 4 | comece pelo produto: são poucas opções
+\verde{3 + 4 = 7} | só este par dá a soma certa
+x^2 + 7x + 12 = (x + 3)(x + 4) | pronto
+```
+
 > [!sim] Confira sempre
 >
 > Abra os parênteses do resultado. Se voltar ao que era, está certo. Outro teste rápido: troque $x$ por um número qualquer nos dois lados.
@@ -130,6 +161,8 @@ Para **cortar**. Uma fração só simplifica quando em cima e embaixo há **mult
 $$
 \frac{x^2 - 9}{x + 3} = \frac{\cancel{(x + 3)}(x - 3)}{\cancel{(x + 3)}} = x - 3 \qquad (x \neq -3)
 $$
+
+Teste com $x = 5$: $\frac{25 - 9}{8} = \frac{16}{8} = 2$, e $5 - 3 = 2$.
 
 > [!nao] Cortar pedaço de soma
 >
@@ -151,6 +184,15 @@ $$
 x^2 + 6x + 2 = \underbrace{x^2 + 6x + \lilas{9}}_{(x + 3)^2} - \lilas{9} + 2 = (x + 3)^2 - 7
 $$
 
+```conta
+De onde vem o 9
+(x + k)^2 = x^2 + 2kx + k^2 | o quadrado da soma que queremos imitar
+2k = 6 \Rightarrow k = 3 | o termo do meio tem de ser $6x$
+k^2 = 9 | é o pedaço que falta
+x^2 + 6x + 9 - 9 + 2 | some e tire 9: nada mudou
+= (x + 3)^2 - 7 | feche o quadrado; $-9 + 2 = -7$
+```
+
 O $\lilas{9}$ é a metade do 6, ao quadrado. Essa técnica é a mãe da fórmula de Bhaskara, na [equação do 2º grau](/conceitos/equacoes-do-segundo-grau).
 
 **Soma e diferença de cubos:**
@@ -159,19 +201,35 @@ $$
 a^3 + b^3 = (a + b)(a^2 - ab + b^2) \qquad a^3 - b^3 = (a - b)(a^2 + ab + b^2)
 $$
 
+```conta
+Conferir a primeira, e usar
+a(a^2 - ab + b^2) = a^3 - a^2b + ab^2 | o $a$ visita os três
+b(a^2 - ab + b^2) = a^2b - ab^2 + b^3 | o $b$ também
+a^3 + b^3 | some: $a^2b$ e $ab^2$ se cancelam
+x^3 + 27 = x^3 + 3^3 = (x + 3)(x^2 - 3x + 9) | com $a = x$ e $b = 3$
+```
+
 ## Treine
 
 **1.** Abra e simplifique $(x + 3)^2 - (x - 3)^2$.
 
 > [!resposta] Ver a resposta
 >
-> $(x^2 + 6x + 9) - (x^2 - 6x + 9) = 12x$. O menos trocou todos os sinais do segundo parêntese.
+> Abra os dois: $(x^2 + 6x + 9) - (x^2 - 6x + 9)$.
+>
+> O menos troca **todos** os sinais do segundo: $x^2 + 6x + 9 - x^2 + 6x - 9$.
+>
+> Os $x^2$ e os 9 se cancelam: **$12x$**.
 
 **2.** Fatore $2x^2 - 50$.
 
 > [!resposta] Ver a resposta
 >
-> Primeiro o fator comum, depois a diferença de quadrados: $2(x^2 - 25) = 2(x + 5)(x - 5)$.
+> Fator comum primeiro: $2x^2 - 50 = 2(x^2 - 25)$.
+>
+> Agora é diferença de quadrados, com $25 = 5^2$: $x^2 - 5^2 = (x + 5)(x - 5)$.
+>
+> **$2(x + 5)(x - 5)$**.
 
 **3.** Simplifique $\dfrac{x^2 - 5x + 6}{x - 2}$.
 

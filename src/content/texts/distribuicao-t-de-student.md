@@ -59,15 +59,29 @@ $4$: limite $2{,}78$
 
 $2{,}24 < 2{,}78$: ainda pode ser 10
 
+```conta
+Os números no lugar
+\sqrt{5} \approx 2,236 | a raiz do tamanho da amostra
+\frac{s}{\sqrt{n}} = \frac{2}{2,236} \approx 0,894 | o erro padrão
+t = \frac{12 - 10}{0,894} \approx 2,24 | a distância até 10, medida em erros padrão
+12 \pm 2,78 \cdot 0,894 = 12 \pm 2,49 | outra forma de ver: a faixa vai de 9,5 a 14,5
+9,5 < 10 < 14,5 | o 10 está dentro: não dá para descartar
+```
+
 Com a normal, o limite seria $1{,}96$, e você teria concluído errado que a média não é 10.
 
 ## Por que as caudas engordam
 
 Na fração, o **numerador** balança, como sempre. Agora o **denominador** também: em algumas amostras, $s$ sai pequeno demais por azar, e a divisão dispara. Esses disparos enchem as pontas.
 
-$$
-t = \frac{Z}{\sqrt{\chi^2_\nu / \nu}}
-$$
+```conta
+Da conta do $t$ à razão
+t = \frac{\bar{x} - \mu}{s/\sqrt{n}} | a definição
+= \frac{(\bar{x} - \mu)/(\sigma/\sqrt{n})}{s/\sigma} | divida em cima e embaixo por $\frac{\sigma}{\sqrt{n}}$
+\frac{\bar{x} - \mu}{\sigma/\sqrt{n}} = Z | o numerador é um escore z comum
+\frac{s^2}{\sigma^2} = \frac{\chi^2_\nu}{\nu} | pois $\frac{(n-1)s^2}{\sigma^2}$ é qui-quadrado, com $\nu = n - 1$
+t = \frac{Z}{\sqrt{\chi^2_\nu/\nu}} | ponha os dois no lugar: o $\sigma$ desconhecido sumiu
+```
 
 É uma normal dividida pela raiz de uma [qui-quadrado](/conceitos/distribuicao-qui-quadrado) média.
 
@@ -85,7 +99,9 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> 9 graus, $2{,}26$.
+> Graus: $n - 1 = 10 - 1 = 9$.
+>
+> Na tabela, a linha 9 traz **$2{,}26$**.
 
 **2.** Se $\sigma$ for **conhecido**, usa-se t ou normal?
 
@@ -97,4 +113,10 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> $\frac{2}{1{,}5} \approx 1{,}33$: dentro do comum.
+> Erro padrão: $\frac{6}{\sqrt{16}} = \frac{6}{4} = 1{,}5$.
+>
+> $$
+> t = \frac{52 - 50}{1{,}5} = \frac{2}{1{,}5} \approx 1{,}33
+> $$
+>
+> Com 15 graus, o limite é $2{,}13$: **dentro do comum**.

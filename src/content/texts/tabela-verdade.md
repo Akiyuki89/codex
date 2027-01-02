@@ -58,11 +58,34 @@ $$
 \begin{array}{cc|cc|c} P & Q & P \lor Q & \neg P & \text{os dois} \\ \hline \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} \\ \verde{\text{V}} & \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} \\ \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \\ \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} \end{array}
 $$
 
+```conta
+Uma linha inteira: $P = F$, $Q = V$
+P \lor Q = F \lor V = V | basta um V no “ou”
+\neg P = \neg F = V | o “não” troca F por V
+V \land V = V | o “e” das duas colunas: as duas são V
+```
+
+```conta
+Outra linha: $P = V$, $Q = V$
+P \lor Q = V \lor V = V | o “ou” aceita os dois
+\neg P = \neg V = F | o “não” troca V por F
+V \land F = F | faltou um: o “e” dá F
+```
+
 ## Ler o resultado
 
 Só há um V, na linha $P$ falsa e $Q$ verdadeira. Faz sentido: “um dos dois é verdade, e não é o $P$”. Sobrou o $Q$.
 
 ## Quantas linhas
+
+```conta
+Por que são $2^n$ linhas
+2 | com uma letra: V ou F
+2 \cdot 2 = 4 | a segunda letra abre duas opções para **cada** linha que já havia
+2 \cdot 2 \cdot 2 = 8 | a terceira dobra de novo
+2^n | uma multiplicação por 2 para cada letra
+2^{10} = 1.024 | dez letras já passam de mil linhas
+```
 
 | Letras | Linhas |
 | --- | --- |
@@ -84,22 +107,34 @@ $$
 \begin{array}{ccc|c|c} P & Q & R & Q \lor R & P \land (Q \lor R) \\ \hline \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \\ \verde{\text{V}} & \verde{\text{V}} & \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} \\ \verde{\text{V}} & \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} \\ \verde{\text{V}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} \\ \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \verde{\text{V}} & \erro{\text{F}} \\ \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} & \verde{\text{V}} & \erro{\text{F}} \\ \erro{\text{F}} & \erro{\text{F}} & \verde{\text{V}} & \verde{\text{V}} & \erro{\text{F}} \\ \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} & \erro{\text{F}} \end{array}
 $$
 
+Leia a quarta linha, $VFF$: $Q \lor R = F \lor F = F$, e então $P \land F = V \land F = F$. As quatro últimas dão F sem conta nenhuma, porque $P$ é F e o “e” precisa dos dois.
+
 ## Treine
 
 **1.** Quantas linhas tem a tabela de $(P \to Q) \lor (R \land S)$?
 
 > [!resposta] Ver a resposta
 >
-> Quatro letras: $2^4 = 16$.
+> São quatro letras: $P$, $Q$, $R$ e $S$.
+>
+> $2 \cdot 2 \cdot 2 \cdot 2 = 2^4 =$ **$16$** linhas.
 
 **2.** Em quantas linhas $P \land \neg Q$ é verdadeira?
 
 > [!resposta] Ver a resposta
 >
-> Em **uma**: $P$ verdadeira e $Q$ falsa.
+> VV: $V \land F = F$.
+>
+> VF: $V \land V = V$.
+>
+> FV e FF: o $P$ é F, então dá F.
+>
+> Em **uma** linha.
 
 **3.** Monte a última coluna de $\neg(P \land Q)$, na ordem VV, VF, FV, FF.
 
 > [!resposta] Ver a resposta
 >
-> **F, V, V, V**: o contrário do “e”.
+> $P \land Q$ dá V, F, F, F.
+>
+> Troque cada um: **F, V, V, V**.

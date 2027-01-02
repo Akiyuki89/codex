@@ -50,7 +50,7 @@ ponto ambar: n 1/raiz(n)
 
 > [!atencao] Onde se tropeça
 >
-> A lei dos grandes números não compensa nada. O teorema central fala da **média**, e não dos dados. E os dois pedem independência e variância finita.
+> A lei dos grandes números não compensa nada. O teorema central fala da **média**, e não dos dados. Os dois pedem independência. A lei pede também que a média exista. O teorema central pede mais: variância finita.
 
 > [!sim] A raiz manda em tudo
 >

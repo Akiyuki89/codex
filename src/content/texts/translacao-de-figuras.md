@@ -26,7 +26,15 @@ seta lilas: 1 2 1+h 2+k
 
 ## Mover pontos
 
-**Triângulo $(0, 0)$, $(3, 0)$, $(1, 2)$ pelo vetor $(4, 2)$:** $(4, 2)$, $(7, 2)$, $(5, 4)$. Só isso.
+**Triângulo $(0, 0)$, $(3, 0)$, $(1, 2)$ pelo vetor $(4, 2)$:**
+
+```conta
+Some o mesmo vetor em cada canto
+(0 + 4,\; 0 + 2) = (4, 2) | o primeiro
+(3 + 4,\; 0 + 2) = (7, 2) | o segundo
+(1 + 4,\; 2 + 2) = (5, 4) | o terceiro
+(7 - 4,\; 2 - 2) = (3, 0) | o lado de baixo, depois: o mesmo de antes
+```
 
 ## Mover uma curva
 
@@ -48,6 +56,15 @@ $Y - 1 = (X - 3)^2$
 
 o vértice foi de $(0, 0)$ para $(3, 1)$ ✓
 
+```conta
+Conferir com outro ponto
+(2, 4): \quad 4 = 2^2 | está na parábola velha
+(2 + 3,\; 4 + 1) = (5, 5) | mova o ponto
+5 - 1 = (5 - 3)^2 | ponha na equação nova
+4 = 4 | está na parábola nova
+y = x^2 - 6x + 10 | aberta: $(x - 3)^2 + 1$
+```
+
 > [!nao] Direita é menos
 >
 > $(x - 3)^2$ vai para a **direita**. O motivo está no passo 2: para saber se o ponto novo está na curva nova, você **volta** e pergunta à curva velha. Voltar é subtrair.
@@ -55,6 +72,13 @@ o vértice foi de $(0, 0)$ para $(3, 1)$ ✓
 ## O que não muda
 
 Tamanho, forma, ângulos, e também a **inclinação** das retas: toda reta vira uma paralela a ela. Vetores nem sentem: $\overrightarrow{P'Q'} = \overrightarrow{PQ}$, porque o deslocamento se cancela.
+
+```conta
+Por que o deslocamento se cancela
+P' = P + \vec{v} \qquad Q' = Q + \vec{v} | os dois andam o mesmo tanto
+Q' - P' = Q + \vec{v} - P - \vec{v} | chegada menos saída
+Q' - P' = Q - P | o mesmo vetor: mesmo tamanho e mesma direção
+```
 
 ## Mover a figura ou mover os eixos
 
@@ -72,11 +96,23 @@ $(h_1, k_1)$ e depois $(h_2, k_2)$: anda $(h_1 + h_2,\; k_1 + k_2)$. A ordem nã
 >
 > Refletir em uma reta e depois em outra paralela dá uma translação, pelo **dobro** da distância entre elas. É o corredor infinito do elevador espelhado.
 
+```conta
+Espelhos em $x = 2$ e $x = 5$
+x \to 2 \cdot 2 - x = 4 - x | o primeiro espelho
+4 - x \to 2 \cdot 5 - (4 - x) | o segundo, aplicado no resultado
+= 10 - 4 + x = x + 6 | o sinal do $x$ voltou: é translação
+6 = 2 \cdot (5 - 2) | o **dobro** da distância entre os espelhos
+```
+
 ## Treine
 
 **1.** $(2, -5)$ pelo vetor $(-3, 1)$.
 
 > [!resposta] Ver a resposta
+>
+> $x$: $2 + (-3) = -1$.
+>
+> $y$: $-5 + 1 = -4$.
 >
 > $(-1, -4)$.
 
@@ -84,10 +120,18 @@ $(h_1, k_1)$ e depois $(h_2, k_2)$: anda $(h_1 + h_2,\; k_1 + k_2)$. A ordem nã
 
 > [!resposta] Ver a resposta
 >
+> Troque $x$ por $x - 5$ e $y$ por $y - (-2) = y + 2$.
+>
 > $(x - 5)^2 + (y + 2)^2 = 4$.
+>
+> O centro foi de $(0, 0)$ para $(5, -2)$.
 
 **3.** $y = 2x$ levada 3 para cima.
 
 > [!resposta] Ver a resposta
 >
+> Troque $y$ por $y - 3$: $y - 3 = 2x$.
+>
 > $y = 2x + 3$.
+>
+> A inclinação continua 2.

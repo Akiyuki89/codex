@@ -65,6 +65,13 @@ texto verde: 9 1 | 1/4
 
 **No dado:** $P(X = 4) = \frac{1}{6}$ e $P(X \le 4) = \frac{4}{6}$.
 
+```conta
+Os casos, um por um
+P(X \le 4) = P(1) + P(2) + P(3) + P(4) | 4 ou menos: o próprio 4 entra
+= \frac{1}{6} + \frac{1}{6} + \frac{1}{6} + \frac{1}{6} = \frac{4}{6} | quatro lados, cada um com um sexto
+P(X < 4) = P(1) + P(2) + P(3) = \frac{3}{6} | menos que 4: o 4 fica fora
+```
+
 > [!atencao] Menor ou menor e igual
 >
 > Na discreta, $P(X < 4) = \frac{3}{6}$ e $P(X \le 4) = \frac{4}{6}$ são diferentes. Na contínua, são iguais, porque um valor exato tem chance zero.
@@ -74,6 +81,15 @@ texto verde: 9 1 | 1/4
 De dois dados você pode tirar: $X$ = a soma, $Y$ = o maior, $Z$ = a diferença. O experimento é um só. A variável é a **pergunta** que você faz a ele.
 
 **Chance de o maior dos dois ser 3?** Os casos: (1,3), (2,3), (3,3), (3,2), (3,1). São $\frac{5}{36}$.
+
+```conta
+Montar a variável “o maior dos dois dados”
+Y(1, 3) = 3 \qquad Y(3, 2) = 3 \qquad Y(4, 4) = 4 | a regra: olhe o par e escreva o maior número
+Y \le 3:\quad 3 \cdot 3 = 9 \text{ pares} | os dois dados mostram 1, 2 ou 3
+Y \le 2:\quad 2 \cdot 2 = 4 \text{ pares} | os dois mostram 1 ou 2
+Y = 3:\quad 9 - 4 = 5 \text{ pares} | no máximo 3, mas não no máximo 2
+P(Y = 3) = \frac{5}{36} \approx 13,9\% | sobre os 36 pares possíveis
+```
 
 > [!nao] Não é incógnita
 >
@@ -101,4 +117,14 @@ De dois dados você pode tirar: $X$ = a soma, $Y$ = o maior, $Z$ = a diferença.
 
 > [!resposta] Ver a resposta
 >
-> $-3$, $-1$, $1$ e $3$.
+> Conte as caras e tire as coroas:
+>
+> 0 cara: $0 - 3 = -3$.
+>
+> 1 cara: $1 - 2 = -1$.
+>
+> 2 caras: $2 - 1 = 1$.
+>
+> 3 caras: $3 - 0 = 3$.
+>
+> São **$-3$, $-1$, $1$ e $3$**.

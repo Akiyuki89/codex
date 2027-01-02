@@ -47,6 +47,24 @@ $\exists y\, \forall x\, (y > x)$:
 - Ele responde $x = 2.000$. Perdeu.
 - Não há $y$ que ganhe sempre. **Falsa**: não existe o maior número.
 
+Em um universo pequeno dá para testar tudo. **$x$ e $y$ em $\{1, 2, 3\}$, com a condição $x + y = 4$.**
+
+```conta
+$\forall x\, \exists y$: cada $x$ acha o seu?
+x = 1:\; y = 3 | $1 + 3 = 4$
+x = 2:\; y = 2 | $2 + 2 = 4$
+x = 3:\; y = 1 | $3 + 1 = 4$
+\text{V} | todos acharam, cada um com um $y$ **diferente**
+```
+
+```conta
+$\exists y\, \forall x$: algum $y$ serve para todos?
+y = 1:\; x = 1 \text{ dá } 2 | falhou: só serve para $x = 3$
+y = 2:\; x = 1 \text{ dá } 3 | falhou: só serve para $x = 2$
+y = 3:\; x = 2 \text{ dá } 5 | falhou: só serve para $x = 1$
+\text{F} | acabaram os candidatos, e nenhum serve para todos
+```
+
 > [!sim] Quem escolhe por último leva vantagem
 >
 > Ele já viu a jogada do outro.
@@ -67,9 +85,12 @@ $$
 
 Vá trocando um por um, da esquerda para a direita:
 
-$$
-\neg\,\forall x\, \exists y\, P(x, y) \equiv \exists x\, \forall y\, \neg P(x, y)
-$$
+```conta
+Um quantificador de cada vez
+\neg\,\forall x\, \exists y\, P(x, y) | o que queremos negar
+\equiv \exists x\, \neg\,\exists y\, P(x, y) | o “não” passa pelo primeiro e o troca
+\equiv \exists x\, \forall y\, \neg P(x, y) | passa pelo segundo e o troca também
+```
 
 “Todo cadeado tem uma chave que o abre.” Negação: “existe um cadeado que **nenhuma** chave abre”.
 
@@ -83,16 +104,20 @@ A [definição de limite](/conceitos/definicao-formal-de-limite) é: **para todo
 
 > [!resposta] Ver a resposta
 >
-> **V**: responda $y = -x$.
+> Ele escolhe $x$, e você responde $y = -x$: $x + (-x) = 0$. Sempre há resposta: **V**.
 
 **2.** E $\exists y\, \forall x\,(x + y = 0)$?
 
 > [!resposta] Ver a resposta
 >
-> **F**: um só $y$ não anula todos.
+> Agora o $y$ vem primeiro. Com $y$ fixo, só $x = -y$ funciona; o adversário joga outro, como $x = -y + 1$, e a soma dá 1.
+>
+> **F**.
 
 **3.** E $\exists y\, \forall x\,(x \cdot y = 0)$?
 
 > [!resposta] Ver a resposta
 >
-> **V**: $y = 0$ serve para todos.
+> Escolha $y = 0$: $x \cdot 0 = 0$ para todo $x$.
+>
+> **V**: um só serve para todos.

@@ -45,6 +45,26 @@ Se $a\,R\,b$ e $b\,R\,a$, então $a = b$. Em outras palavras: ida e volta **só*
 
 “Irmão de” não é transitiva? Eu sou irmão da Ana, a Ana é irmã **minha**. Pela regra, eu seria irmão de mim.
 
+E a linha “divide”, demonstrada para números positivos:
+
+```conta
+“Divide” é transitiva
+b = a \cdot m | $a$ divide $b$
+c = b \cdot n | $b$ divide $c$
+c = a \cdot (mn) | troque $b$: $a$ divide $c$
+3 \mid 6 \;\text{ e }\; 6 \mid 24 \Rightarrow 3 \mid 24 | com números: $24 = 3 \cdot 8$
+```
+
+```conta
+“Divide” é antissimétrica
+b = a \cdot m, \quad a = b \cdot n | ida e volta: um divide o outro
+a = a \cdot m \cdot n | troque $b$ na segunda
+mn = 1 | divida por $a$, que não é zero
+m = n = 1 \Rightarrow a = b | entre inteiros positivos, só $1 \cdot 1$ dá 1
+```
+
+Não é simétrica: 2 divide 6, e 6 não divide 2.
+
 ## Ver na tabela de 0 e 1
 
 - **Reflexiva:** a diagonal é toda de 1.
@@ -65,6 +85,8 @@ Todas começam com “para todo”. Então **um** [contraexemplo](/conceitos/con
 
 > [!resposta] Ver a resposta
 >
+> Ana tem a altura de Ana. Se Ana tem a de Beto, Beto tem a de Ana. Se Ana $=$ Beto e Beto $=$ Caio, Ana $=$ Caio.
+>
 > **Reflexiva, simétrica e transitiva**.
 
 **2.** “É pai de” é transitiva?
@@ -77,4 +99,6 @@ Todas começam com “para todo”. Então **um** [contraexemplo](/conceitos/con
 
 > [!resposta] Ver a resposta
 >
-> **Não**: falta $(3, 3)$.
+> Seria preciso ter $(1, 1)$, $(2, 2)$ e $(3, 3)$.
+>
+> Falta $(3, 3)$: **não** é.

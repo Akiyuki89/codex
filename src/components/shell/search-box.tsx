@@ -22,24 +22,40 @@ const kinds: Partial<Record<SearchEntry["kind"], string>> = {
 
 type Index = { status: "carregando" | "pronto" | "falhou"; entries: SearchEntry[] };
 
-/** Baixa o índice ao usar a busca, e não em toda página. Depois de uma falha, tenta de novo. */
+async function download<T>(path: string): Promise<T> {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(response.statusText);
+  return response.json();
+}
+
+/**
+ * Baixa o índice ao usar a busca, e não em toda página. Os títulos chegam primeiro e já respondem;
+ * os outros nomes e as palavras-chave completam em seguida. Depois de uma falha, tenta de novo.
+ */
 function useSearchIndex() {
   const [index, setIndex] = useState<Index>({ status: "carregando", entries: [] });
   const request = useRef<Promise<void>>(undefined);
 
+  async function fill() {
+    const terms = download<[aliases: string[], keywords: string[]][]>("/busca-termos.json");
+    terms.catch(() => {}); // tratado no `await` abaixo, mesmo que a falha venha antes dos títulos
+    const titles = (await download<Omit<SearchEntry, "aliases" | "keywords">[]>("/busca.json")).map(
+      (entry): SearchEntry => ({ ...entry, aliases: [], keywords: [] }),
+    );
+    setIndex({ status: "carregando", entries: titles });
+    const more = await terms;
+    const entries = titles.map((entry, i): SearchEntry => ({ ...entry, aliases: more[i][0], keywords: more[i][1] }));
+    entries.forEach(prepare);
+    setIndex({ status: "pronto", entries });
+  }
+
   function load() {
     if (request.current) return;
-    if (index.status === "falhou") setIndex({ status: "carregando", entries: [] });
-    request.current = fetch("/busca.json")
-      .then((response) => (response.ok ? response.json() : Promise.reject(new Error(response.statusText))))
-      .then((entries: SearchEntry[]) => {
-        entries.forEach(prepare);
-        setIndex({ status: "pronto", entries });
-      })
-      .catch(() => {
-        request.current = undefined;
-        setIndex({ status: "falhou", entries: [] });
-      });
+    if (index.status === "falhou") setIndex({ status: "carregando", entries: index.entries });
+    request.current = fill().catch(() => {
+      request.current = undefined;
+      setIndex(({ entries }) => ({ status: "falhou", entries }));
+    });
   }
   return { ...index, load };
 }

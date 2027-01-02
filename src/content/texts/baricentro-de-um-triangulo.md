@@ -79,11 +79,26 @@ ponto ambar: 3 2 | G @ 2.4 2.2
 ponto neutro: 3 0
 ```
 
-Por quê? Vá do vértice $C$ até o meio $M = \frac{A + B}{2}$, e pare em $\frac{2}{3}$ do caminho. Pela [divisão de um segmento](/conceitos/dividir-um-segmento):
+Por quê? Vá do vértice $C$ até o meio do lado oposto, e pare em $\frac{2}{3}$ do caminho. Use a [divisão de um segmento](/conceitos/dividir-um-segmento):
 
-$$
-\frac{1}{3}\,C + \frac{2}{3} \cdot \frac{A + B}{2} = \frac{A + B + C}{3}
-$$
+```conta
+De onde vem a média dos três
+M = \frac{A + B}{2} | o meio do lado oposto a $C$
+P = (1 - t)\,C + t\,M | um ponto da mediana: saiu de $C$, rumo a $M$
+P = \frac{1}{3}\,C + \frac{2}{3} \cdot \frac{A + B}{2} | pare em $t = \frac{2}{3}$; então $1 - t = \frac{1}{3}$
+P = \frac{C}{3} + \frac{A + B}{3} | o 2 de cima cancela com o 2 de baixo
+P = \frac{A + B + C}{3} | mesmo denominador: junte. É a média dos três
+```
+
+Com os números do passo a passo, $A = (1, 2)$, $B = (7, 4)$ e $C = (4, 9)$:
+
+```conta
+Descer a mediana que sai de $C$
+M = \left(\frac{1 + 7}{2},\; \frac{2 + 4}{2}\right) = (4, 3) | o meio de $A$ e $B$
+M - C = (4 - 4,\; 3 - 9) = (0, -6) | a mediana inteira: desce 6
+\frac{2}{3}\,(0, -6) = (0, -4) | dois terços dela
+G = (4 + 0,\; 9 - 4) = (4, 5) | o mesmo ponto que a média deu
+```
 
 A resposta é **a mesma** se você começar por $A$ ou por $B$. É por isso que as três medianas passam pelo mesmo ponto: não é sorte.
 
@@ -91,7 +106,17 @@ A resposta é **a mesma** se você começar por $A$ ou por $B$. É por isso que 
 
 **Dois vértices são $(1, 1)$ e $(5, 3)$. O baricentro é $(3, 4)$. Ache o terceiro.**
 
-A soma dos três $x$ vale $3 \cdot 3 = 9$. Já há $1 + 5 = 6$, então falta $3$. A soma dos $y$ vale $12$. Há $4$, falta $8$. O vértice é $(3, 8)$.
+```conta
+O vértice que falta
+\frac{1 + 5 + x}{3} = 3 | a média dos $x$ é o $x$ do baricentro
+6 + x = 9 | multiplique por 3
+x = 3 | tire 6 dos dois lados
+\frac{1 + 3 + y}{3} = 4 | a média dos $y$ é o $y$ do baricentro
+4 + y = 12 | multiplique por 3
+y = 8 | tire 4: o vértice é $(3, 8)$
+```
+
+Em uma linha, com o ponto inteiro de cada vez:
 
 $$
 C = 3G - A - B
@@ -104,6 +129,15 @@ $$
 ## Áreas iguais
 
 Ligue $G$ aos três vértices. O triângulo se parte em **três triângulos de mesma área**, mesmo que tenham formatos bem diferentes. É o que o equilíbrio pede: cada parte pesa igual.
+
+```conta
+Conferir com $A = (0, 0)$, $B = (6, 0)$, $C = (3, 9)$
+G = \left(\frac{0+6+3}{3},\; \frac{0+0+9}{3}\right) = (3, 3) | a média dos vértices
+\text{Área } ABC = \frac{6 \cdot 9}{2} = 27 | base 6 no chão, altura 9
+\text{Área } ABG = \frac{6 \cdot 3}{2} = 9 | mesma base, e $G$ está na altura 3
+\text{Área } BCG = \frac{\lvert -3 \cdot 3 - 9 \cdot (-3)\rvert}{2} = 9 | setas de $B$: $(-3, 9)$ até $C$ e $(-3, 3)$ até $G$, na conta em xis
+\text{Área } ACG = 27 - 9 - 9 = 9 | o que sobra: as três partes são iguais
+```
 
 ## Não confunda os centros
 
@@ -128,16 +162,30 @@ A média serve para qualquer quantidade de pontos: com $n$ pontos de mesmo peso,
 
 > [!resposta] Ver a resposta
 >
-> $(3, 3)$.
+> $x$: $\frac{0 + 6 + 3}{3} = \frac{9}{3} = 3$.
+>
+> $y$: $\frac{0 + 0 + 9}{3} = \frac{9}{3} = 3$.
+>
+> **$G = (3, 3)$**.
 
 **2.** Baricentro de $(-2, 5)$, $(4, 1)$, $(1, -3)$.
 
 > [!resposta] Ver a resposta
 >
-> $(1, 1)$.
+> $x$: $\frac{-2 + 4 + 1}{3} = \frac{3}{3} = 1$.
+>
+> $y$: $\frac{5 + 1 - 3}{3} = \frac{3}{3} = 1$.
+>
+> **$G = (1, 1)$**.
 
 **3.** Uma mediana mede 12. Qual é a distância do vértice ao baricentro?
 
 > [!resposta] Ver a resposta
 >
-> Dois terços de 12: **8**.
+> O pedaço que sai do vértice é $\frac{2}{3}$ da mediana.
+>
+> $$
+> \frac{2}{3} \cdot 12 = \frac{24}{3} = 8
+> $$
+>
+> A distância é **8**, e sobram 4 até o lado.

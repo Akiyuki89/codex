@@ -55,6 +55,15 @@ $\lambda = \frac{60}{1200} = 0{,}05$
 
 $k = 60 \cdot 0{,}05 = 3$
 
+```conta
+Resolver as duas equações
+\frac{k}{\lambda} = 60 \qquad \frac{k}{\lambda^2} = 1\,200 | média e variância da gama
+\frac{k/\lambda}{k/\lambda^2} = \lambda | dividindo, o $k$ cancela
+\lambda = \frac{60}{1\,200} = 0,05 | os números dos dados
+k = 60\lambda = 60 \cdot 0,05 = 3 | volte à primeira
+\frac{3}{0,05^2} = \frac{3}{0,0025} = 1\,200 | conferência pela segunda
+```
+
 Pela [máxima verossimilhança](/conceitos/maxima-verossimilhanca-em-formulas), a gama não tem fórmula: exige computador. Aqui, foram duas linhas.
 
 ## Uma beta para uma proporção
@@ -65,11 +74,28 @@ $$
 a + b = \frac{m(1-m)}{v} - 1 = \frac{0{,}21}{0{,}01} - 1 = 20
 $$
 
+```conta
+De onde vem essa fórmula
+m = \frac{a}{a + b} \qquad v = \frac{ab}{(a+b)^2(a+b+1)} | média e variância da beta
+\frac{a}{a+b} \cdot \frac{b}{a+b} = m(1 - m) | porque $\frac{b}{a+b} = 1 - m$
+v = \frac{m(1-m)}{a + b + 1} | troque na variância
+a + b = \frac{m(1-m)}{v} - 1 | isole
+a = 0,7 \cdot 20 = 14 \qquad b = 0,3 \cdot 20 = 6 | reparta a soma com $m$ e $1 - m$
+```
+
 Logo $a = 14$ e $b = 6$.
 
 ## Quando dá errado
 
 **Uniforme de 0 a $b$, com dados 1, 2 e 9.** A média teórica é $\frac{b}{2}$. Iguale: $\hat{b} = 2 \cdot 4 = 8$. Mas o **9 apareceu**! O método só olhou a média e deu uma resposta impossível.
+
+```conta
+Os dois métodos na uniforme
+\bar{x} = \frac{1 + 2 + 9}{3} = 4 | a média dos dados
+\hat{b} = 2 \cdot 4 = 8 < 9 | momentos: impossível, o 9 saiu
+L(b) = \frac{1}{b^3} \ \text{ se } b \ge 9, \qquad 0 \ \text{ se } b < 9 | a verossimilhança: cada dado tem densidade $\frac{1}{b}$
+\hat{b} = 9 | quanto menor o $b$ permitido, maior o $L$: o maior dado
+```
 
 ## Comparar os dois métodos
 
@@ -93,13 +119,21 @@ Logo $a = 14$ e $b = 6$.
 
 > [!resposta] Ver a resposta
 >
-> 2.
+> Na Poisson, $E(X) = \lambda$.
+>
+> $$
+> \hat{\lambda} = \frac{2 + 0 + 4 + 2}{4} = 2
+> $$
 
 **2.** Uniforme de 0 a $b$, média 7. Estime $b$.
 
 > [!resposta] Ver a resposta
 >
-> 14.
+> Média teórica $\frac{b}{2}$. Iguale:
+>
+> $$
+> \frac{b}{2} = 7 \quad\Rightarrow\quad \hat{b} = 14
+> $$
 
 **3.** Geométrica (tentativas até acertar) com média 5. Estime $p$.
 

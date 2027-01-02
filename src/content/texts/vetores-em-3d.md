@@ -48,7 +48,18 @@ Com $\vec{u} = (1, 2, 2)$ e $\vec{v} = (4, 0, -3)$:
 | $\lVert \vec{v} \rVert$ | $\sqrt{16 + 0 + 9} = 5$ |
 | $\vec{u} \cdot \vec{v}$ | $4 + 0 - 6 = -2$ |
 
-De $A$ a $B$ ainda é **chegada menos saída**. O unitário ainda é dividir pelo tamanho: $\hat{u} = \left(\frac{1}{3}, \frac{2}{3}, \frac{2}{3}\right)$.
+O módulo é a distância da origem até a ponta da seta, e por isso usa [Pitágoras duas vezes](/conceitos/distancia-no-espaco):
+
+```conta
+As contas da tabela, abertas
+3\vec{u} = (3 \cdot 1,\; 3 \cdot 2,\; 3 \cdot 2) = (3, 6, 6) | o número multiplica cada componente
+\lVert \vec{u} \rVert = \sqrt{1^2 + 2^2 + 2^2} = \sqrt{9} = 3 | três quadrados, uma raiz
+\lVert \vec{v} \rVert = \sqrt{4^2 + 0^2 + (-3)^2} = \sqrt{25} = 5 | o quadrado de $-3$ é $+9$
+\vec{u} \cdot \vec{v} = 1 \cdot 4 + 2 \cdot 0 + 2 \cdot (-3) | multiplique em pares e some
+\vec{u} \cdot \vec{v} = 4 + 0 - 6 = -2 | o resultado é um número
+```
+
+De $A$ a $B$ ainda é **chegada menos saída**. O unitário ainda é dividir pelo tamanho: $\hat{u} = \left(\frac{1}{3}, \frac{2}{3}, \frac{2}{3}\right)$. Confira o tamanho dele: $\frac{1}{9} + \frac{4}{9} + \frac{4}{9} = 1$.
 
 ## O ângulo
 
@@ -57,6 +68,19 @@ $$
 $$
 
 A fórmula é a do [plano](/conceitos/angulo-entre-vetores), e não por sorte: duas setas saindo do mesmo ponto sempre cabem em **uma folha**, mesmo que a folha esteja inclinada no espaço. O ângulo é medido nela.
+
+Nessa folha, as duas setas e a ligação entre as pontas formam um triângulo. A [lei dos cossenos](/conceitos/lei-dos-cossenos) faz o resto:
+
+```conta
+De onde vem o cosseno
+\lVert \vec{u} - \vec{v} \rVert^2 = \lVert \vec{u} \rVert^2 + \lVert \vec{v} \rVert^2 - 2\lVert \vec{u} \rVert \lVert \vec{v} \rVert \cos\theta | lei dos cossenos no triângulo
+(u_1 - v_1)^2 = u_1^2 - 2u_1v_1 + v_1^2 | o lado esquerdo soma três destes, um por eixo
+\lVert \vec{u} - \vec{v} \rVert^2 = \lVert \vec{u} \rVert^2 + \lVert \vec{v} \rVert^2 - 2\,\vec{u} \cdot \vec{v} | os do meio somam o produto escalar
+-2\,\vec{u} \cdot \vec{v} = -2\lVert \vec{u} \rVert \lVert \vec{v} \rVert \cos\theta | compare as duas linhas: o resto é igual
+\cos\theta = \frac{\vec{u} \cdot \vec{v}}{\lVert \vec{u} \rVert \lVert \vec{v} \rVert} | divida por $-2$ e pelos tamanhos
+```
+
+Nos números do exemplo, $\vec{u} - \vec{v} = (-3, 2, 5)$, de tamanho ao quadrado $9 + 4 + 25 = 38$. Do outro lado, $9 + 25 - 2 \cdot (-2) = 38$. Bate.
 
 ## Paralelos e perpendiculares
 
@@ -77,7 +101,16 @@ Por isso “vire a seta 90°” deixou de ter resposta única. Mas dadas **duas*
 
 **Uma caixa é puxada por $(3, 1, 0)$, $(-1, 4, 2)$ e pelo peso $(0, 0, -5)$. Que força a segura parada?**
 
-A soma é $(2, 5, -3)$. É preciso o oposto: $(-2, -5, 3)$. Três contas separadas, uma por eixo, e o problema acabou.
+```conta
+Somar eixo por eixo
+x: \quad 3 - 1 + 0 = 2 | os três primeiros números
+y: \quad 1 + 4 + 0 = 5 | os três do meio
+z: \quad 0 + 2 - 5 = -3 | os três últimos
+(2, 5, -3) + \vec{F} = (0, 0, 0) | parada quer dizer soma zero
+\vec{F} = (-2, -5, 3) | o oposto da soma
+```
+
+Três contas separadas, uma por eixo, e o problema acabou.
 
 > [!sim] O 3D é menos assustador do que parece
 >
@@ -89,16 +122,24 @@ A soma é $(2, 5, -3)$. É preciso o oposto: $(-2, -5, 3)$. Três contas separad
 
 > [!resposta] Ver a resposta
 >
-> $\sqrt{16 + 16 + 49} = 9$.
+> $4^2 + 4^2 + 7^2 = 16 + 16 + 49 = 81$.
+>
+> $\sqrt{81} = 9$.
 
 **2.** $(1, 2, 3) \cdot (3, 0, -1)$.
 
 > [!resposta] Ver a resposta
 >
-> $3 - 3 = 0$: perpendiculares.
+> $1 \cdot 3 + 2 \cdot 0 + 3 \cdot (-1) = 3 + 0 - 3 = 0$.
+>
+> Produto zero: são **perpendiculares**.
 
 **3.** Ache $k$ para $(k, 3, -6)$ ser paralelo a $(2, -1, 2)$.
 
 > [!resposta] Ver a resposta
 >
-> A razão é $-3$: $k = -6$.
+> As razões conhecidas: $\frac{3}{-1} = -3$ e $\frac{-6}{2} = -3$. Combinam.
+>
+> O $k$ tem de seguir a mesma razão: $\frac{k}{2} = -3$.
+>
+> $k = -6$.

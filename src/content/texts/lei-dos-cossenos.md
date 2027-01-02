@@ -55,11 +55,13 @@ No último caso, “menos um número negativo” vira **mais**.
 
 **Dois barcos saem do mesmo porto, com $60°$ entre os rumos. Um anda 5 km, e o outro, 8 km. A que distância estão?**
 
-$$
-\begin{aligned} a^2 &= 5^2 + 8^2 - 2 \cdot 5 \cdot 8 \cdot \cos 60° \\ &= 25 + 64 - 80 \cdot \tfrac{1}{2} \\ &= 49 \end{aligned}
-$$
-
-Então $a = 7$ km.
+```conta
+A distância entre os barcos
+a^2 = 5^2 + 8^2 - 2 \cdot 5 \cdot 8 \cdot \cos 60° | dois lados e o ângulo entre eles
+a^2 = 25 + 64 - 80 \cdot \frac{1}{2} | quadrados e o produto $2bc$
+a^2 = 89 - 40 = 49 | a multiplicação vem antes da subtração
+a = \sqrt{49} = 7 | estão a 7 km
+```
 
 > [!nao] A ordem das contas
 >
@@ -69,17 +71,23 @@ Então $a = 7$ km.
 
 Com os três lados, isole o cosseno:
 
-$$
-\cos A = \frac{b^2 + c^2 - a^2}{2bc}
-$$
+```conta
+Isolar o cosseno
+a^2 = b^2 + c^2 - 2bc\cos A | a lei
+2bc\cos A = b^2 + c^2 - a^2 | o ajuste vai para a esquerda, o $a^2$ para a direita
+\cos A = \frac{b^2 + c^2 - a^2}{2bc} | divida por $2bc$
+```
 
 O lado que entra com **menos** é o que está **de frente** para o ângulo procurado.
 
 **Lados 3, 5 e 7. Qual é o maior ângulo?** Ele está de frente para o 7:
 
-$$
-\cos A = \frac{9 + 25 - 49}{2 \cdot 3 \cdot 5} = \frac{-15}{30} = -\frac{1}{2} \;\Rightarrow\; A = 120°
-$$
+```conta
+O ângulo de frente para o 7
+\cos A = \frac{3^2 + 5^2 - 7^2}{2 \cdot 3 \cdot 5} | o 7 entra com menos
+= \frac{9 + 25 - 49}{30} = \frac{-15}{30} = -\frac{1}{2} | faça as contas
+A = 180° - 60° = 120° | $\cos 60° = \frac{1}{2}$; com o menos, é o suplementar
+```
 
 O sinal já avisa: cosseno negativo, ângulo maior que $90°$. Aqui **não há** segunda resposta para testar, ao contrário da lei dos senos.
 
@@ -105,15 +113,14 @@ Ponha o canto $A$ no zero do plano, com o lado $c$ deitado. As outras duas ponta
 
 O lado $a$ é a **distância** entre elas. Pitágoras:
 
-$$
-a^2 = (b\cos A - c)^2 + (b\operatorname{sen} A)^2
-$$
-
-Abra o primeiro quadrado e junte os termos com $b^2$:
-
-$$
-a^2 = b^2(\underbrace{\cos^2 A + \operatorname{sen}^2 A}_{1}) - 2bc\cos A + c^2
-$$
+```conta
+Da distância à lei
+a^2 = (b\cos A - c)^2 + (b\operatorname{sen} A - 0)^2 | quanto anda para o lado e quanto sobe, ao quadrado
+= b^2\cos^2 A - 2bc\cos A + c^2 + b^2\operatorname{sen}^2 A | abra os dois quadrados
+= b^2(\cos^2 A + \operatorname{sen}^2 A) - 2bc\cos A + c^2 | junte os termos com $b^2$
+= b^2 \cdot 1 - 2bc\cos A + c^2 | seno ao quadrado mais cosseno ao quadrado dá 1
+a^2 = b^2 + c^2 - 2bc\cos A | ponha em ordem
+```
 
 A soma que vale 1 é a [relação fundamental](/conceitos/relacao-fundamental-da-trigonometria). Sobrou a lei.
 
@@ -129,16 +136,28 @@ A regra geral é a **desigualdade triangular**: cada lado tem de ser menor que a
 
 > [!resposta] Ver a resposta
 >
-> $a^2 = 49 + 9 - 42 \cdot \frac{1}{2} = 37$, então $a \approx 6,08$.
+> $a^2 = 7^2 + 3^2 - 2 \cdot 7 \cdot 3 \cdot \cos 60°$.
+>
+> $a^2 = 49 + 9 - 42 \cdot \frac{1}{2} = 58 - 21 = 37$.
+>
+> $a = \sqrt{37} \approx$ **6,08**.
 
 **2.** Um relógio tem ponteiros de 6 cm e 10 cm. Qual é a distância entre as pontas às 4 h?
 
 > [!resposta] Ver a resposta
 >
-> O ângulo é $120°$: $36 + 100 + 60 = 196$. Distância **14 cm**.
+> Às 4 h, são quatro espaços de $30°$: $120°$, com $\cos 120° = -\frac{1}{2}$.
+>
+> $d^2 = 6^2 + 10^2 - 2 \cdot 6 \cdot 10 \cdot \left(-\frac{1}{2}\right) = 36 + 100 + 60 = 196$.
+>
+> $d = \sqrt{196}$ = **14 cm**.
 
 **3.** Lados 5, 6 e 7. O ângulo maior é agudo ou obtuso?
 
 > [!resposta] Ver a resposta
 >
-> De frente para o 7: $\cos A = \frac{25 + 36 - 49}{60} = 0,2$. Positivo: **agudo**, cerca de $78°$.
+> O maior ângulo está de frente para o 7.
+>
+> $\cos A = \frac{5^2 + 6^2 - 7^2}{2 \cdot 5 \cdot 6} = \frac{25 + 36 - 49}{60} = \frac{12}{60} = 0,2$.
+>
+> Cosseno positivo: **agudo**, cerca de $78°$.

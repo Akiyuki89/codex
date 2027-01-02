@@ -63,6 +63,45 @@ Deu certo: o ponto **está** na reta
 
 E o ponto $(3, 6)$? A conta seria $6 = 2 \cdot 3 + 1 = 7$. Deu errado, então ele **não está**. Sem desenhar nada.
 
+## De onde vem a equação de uma figura
+
+Uma equação de figura é a **regra do desenho** escrita com $x$ e $y$. Veja como a regra “ficar a 3 passos do centro” vira conta. O centro é $(0, 0)$ e o ponto é $(x, y)$:
+
+```conta
+Da frase para a equação
+\text{distância até } (0, 0) = 3 | a regra do círculo de raio 3, em palavras
+\text{catetos: } x \text{ e } y | para chegar ao ponto, ande $x$ de lado e $y$ para cima: isso forma um ângulo reto
+x^2 + y^2 = 3^2 | Pitágoras: a soma dos quadrados dos catetos é o quadrado da distância
+x^2 + y^2 = 9 | $3^2 = 9$: esta é a equação do círculo
+```
+
+Agora teste os pontos da figura. Quem é do círculo precisa dar **9**:
+
+```conta
+O ponto $(2,4;\; 1,8)$ está no círculo?
+x = 2,4 \qquad y = 1,8 | separe os dois números
+2,4^2 = 5,76 | o quadrado do $x$
+1,8^2 = 3,24 | o quadrado do $y$
+5,76 + 3,24 = 9 | deu 9: o ponto **está** no círculo
+```
+
+## Duas figuras que se cruzam
+
+Onde a reta $y = x + 1$ corta o círculo $x^2 + y^2 = 25$? O ponto do cruzamento está nas **duas** figuras, então as duas equações valem juntas.
+
+```conta
+O cruzamento, sem régua
+x^2 + (x + 1)^2 = 25 | na reta, $y$ vale $x + 1$: ponha isso no lugar do $y$
+x^2 + x^2 + 2x + 1 = 25 | abra o quadrado: $(x + 1)^2 = x^2 + 2x + 1$
+2x^2 + 2x - 24 = 0 | junte os $x^2$ e passe o 25 para a esquerda: $1 - 25 = -24$
+x^2 + x - 12 = 0 | divida tudo por 2
+(x - 3)(x + 4) = 0 | dois números que somam 1 e multiplicam $-12$: são $4$ e $-3$
+x = 3 \quad\text{ou}\quad x = -4 | um produto é zero quando um dos fatores é zero
+(3, 4) \quad\text{e}\quad (-4, -3) | ache o $y$ de cada um com $y = x + 1$
+```
+
+Confira o primeiro: $3^2 + 4^2 = 9 + 16 = 25$. E o segundo: $16 + 9 = 25$. Os dois estão no círculo.
+
 ## Por que não confiar só no desenho
 
 O lápis engana. Duas retas que parecem paralelas podem se cruzar daqui a 200 metros. Três pontos que parecem alinhados podem estar um milímetro tortos. A conta não tem esse problema: ou dá zero, ou não dá.
@@ -92,16 +131,30 @@ O mapa do celular, um jogo, o corte de uma máquina e o desenho de uma letra na 
 
 > [!resposta] Ver a resposta
 >
-> $3 \cdot 1 + 1 = 4$. **Sim.**
+> Ponha $x = 1$ na conta: $3 \cdot 1 + 1 = 4$.
+>
+> O $y$ do ponto é 4, igual ao resultado.
+>
+> **Sim**, está na reta.
 
 **2.** O ponto $(3, 4)$ está no círculo $x^2 + y^2 = 25$?
 
 > [!resposta] Ver a resposta
 >
-> $9 + 16 = 25$. **Sim.**
+> Ponha $x = 3$ e $y = 4$:
+>
+> $$
+> 3^2 + 4^2 = 9 + 16 = 25
+> $$
+>
+> Deu o 25 que a equação pede. **Sim.**
 
 **3.** E o ponto $(5, 1)$, no mesmo círculo?
 
 > [!resposta] Ver a resposta
 >
-> $25 + 1 = 26$, e não 25. **Não:** está um tiquinho para fora.
+> $$
+> 5^2 + 1^2 = 25 + 1 = 26
+> $$
+>
+> A equação pede 25, e veio 26. **Não:** está um tiquinho para fora, porque 26 é maior que 25.

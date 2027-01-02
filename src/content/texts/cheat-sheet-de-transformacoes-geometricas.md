@@ -113,16 +113,24 @@ Troque $(x, y)$ pelo ponto de **antes**:
 
 > [!resposta] Ver a resposta
 >
+> Giro de 90°: $(-y, x)$, então $(5, 2) \to (-2, 5)$.
+>
+> Eixo $x$: troque o sinal do $y$.
+>
 > $(-2, 5) \to (-2, -5)$.
 
 **2.** $y = x^2$ girada de 90°.
 
 > [!resposta] Ver a resposta
 >
-> $-x = y^2$: abre para a esquerda.
+> Troque pelo ponto de antes: $x \to y$ e $y \to -x$.
+>
+> $-x = y^2$, ou $x = -y^2$: abre para a esquerda.
 
 **3.** Homotetia de razão 3 em um círculo de área 2.
 
 > [!resposta] Ver a resposta
 >
-> Área $18$.
+> A área multiplica por $k^2 = 9$.
+>
+> $2 \cdot 9 = 18$.

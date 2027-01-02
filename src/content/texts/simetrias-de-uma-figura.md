@@ -53,6 +53,14 @@ segmento ambar: 2.425 -1.4 -2.425 1.4
 
 O polígono regular de $n$ lados tem um canto “marcado”. Ele pode ir para $n$ lugares. Depois disso, o vizinho fica de um lado ou do outro: **2** opções. $n \cdot 2 = 2n$. Se $n$ é ímpar, cada eixo passa por um canto e pelo meio do lado oposto. Se é par, há dois tipos.
 
+```conta
+O quadrado, contado
+4 \text{ lugares para o canto marcado} | um giro de 0°, 90°, 180° ou 270° o leva a cada um
+\times\, 2 \text{ lados para o vizinho} | o vizinho fica à direita ou à esquerda
+= 8 | os outros dois cantos já não têm escolha
+\frac{360°}{4} = 90° | o menor giro
+```
+
 ## As simetrias se combinam
 
 Gire o quadrado 90° e depois espelhe: o resultado é **outra** das 8. Sempre. E:
@@ -69,6 +77,14 @@ $(-1, 2)$, e o espelho no eixo $x$ dá $(-1, -2)$
 ### 2. Ao contrário
 
 $(2, -1)$, e o giro dá $(1, 2)$
+
+```conta
+Com letras, as duas ordens
+(x, y) \to (-y, x) \to (-y, -x) | gire e depois espelhe no eixo $x$
+(x, y) \to (x, -y) \to (y, x) | espelhe e depois gire
+(-y, -x): \text{ espelho em } y = -x | o primeiro é uma das 8
+(y, x): \text{ espelho em } y = x | o segundo é **outra** das 8
+```
 
 ### 3. Compare
 
@@ -88,6 +104,13 @@ Escrita na frente da ambulância, a palavra vai espelhada para ser lida no retro
 >
 > Uma função simétrica no eixo $y$ tem a [integral](/conceitos/integral-definida) de $-a$ a $a$ igual ao dobro da de $0$ a $a$. Se é ímpar, dá zero. Químicos descobrem quais vibrações de uma molécula aparecem no laboratório só pelo grupo de simetria dela.
 
+```conta
+Com números
+\int_{-3}^{3}x^2\,dx = 2\int_0^3x^2\,dx | $x^2$ é simétrica no eixo $y$
+= 2 \cdot \frac{27}{3} = 18 | a antiderivada é $\frac{x^3}{3}$
+\int_{-3}^{3}x^3\,dx = \frac{81}{4} - \frac{81}{4} = 0 | $x^3$ é ímpar: um lado cancela o outro
+```
+
 > [!atencao] A ideia mais funda
 >
 > Em 1918, Emmy Noether provou que cada simetria contínua das leis da física corresponde a algo que se **conserva**. As leis são as mesmas hoje e amanhã: energia. Aqui e ali: quantidade de movimento. Em qualquer direção: giro.
@@ -98,16 +121,24 @@ Escrita na frente da ambulância, a palavra vai espelhada para ser lida no retro
 
 > [!resposta] Ver a resposta
 >
-> $10$.
+> Polígono regular de $n = 5$ lados: $2n = 10$.
+>
+> Cinco giros (de 72° em 72°) e cinco espelhos.
 
 **2.** Do losango que não é quadrado.
 
 > [!resposta] Ver a resposta
 >
-> $4$: dois eixos, a meia-volta e nada.
+> Espelhos: as duas diagonais.
+>
+> Giros: 0° e 180°.
+>
+> Total **4**.
 
 **3.** Uma figura tem dois eixos que se cruzam a 30°. Que giro ela tem?
 
 > [!resposta] Ver a resposta
 >
-> $60°$.
+> Dois espelhos seguidos giram o dobro do ângulo entre eles.
+>
+> $2 \cdot 30° = 60°$.

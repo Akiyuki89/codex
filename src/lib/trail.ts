@@ -7,8 +7,12 @@ const loosePages = [INDEX_PAGE, ABOUT_PAGE];
 
 /** Página do índice que junta números e símbolos. */
 export const OTHER_LETTERS = "0-9";
-/** `a` vira “Letra A”. */
-export const letterLabel = (slug: string) => (slug === OTHER_LETTERS ? "0–9 e símbolos" : `Letra ${slug.toUpperCase()}`);
+/** `a` vira “Letra A”, e `co`, uma parte da letra C, “Letra C, desde Co”. */
+export function letterLabel(slug: string): string {
+  if (slug === OTHER_LETTERS) return "0–9 e símbolos";
+  const letter = slug[0].toUpperCase();
+  return slug.length > 1 ? `Letra ${letter}, desde ${letter}${slug.slice(1)}` : `Letra ${letter}`;
+}
 
 const articleHref = (slug: string) => `/conceitos/${slug}`;
 

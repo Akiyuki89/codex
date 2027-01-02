@@ -60,6 +60,26 @@ $$
 
 **$x' = -y + 8$, $y' = x$:** $Q$ é o giro de 90°. Centro: $c_1 + c_2 = 8$ e $c_2 = c_1$. $C = (4, 4)$ ✓: é a figura.
 
+```conta
+O centro do giro
+x = -y + 8 \qquad y = x | no centro, o ponto é igual à imagem
+x = -x + 8 | troque o $y$ por $x$
+x = 4,\; y = 4 | o alfinete
+(4, 4) \to (-4 + 8,\; 4) = (4, 4) | confira: ele não sai do lugar
+```
+
+E um caso com avesso, **$x' = y + 3$, $y' = x + 1$**:
+
+```conta
+Reflexão ou deslizamento?
+\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}: \quad \det = -1 | virou do avesso; é o espelho $y = x$
+\vec{b} = (3, 1) | o deslocamento
+\vec{b} \cdot (1, 1) = 4 \neq 0 | tem parte **ao longo** do espelho: deslizamento
+\frac{4}{2}(1, 1) = (2, 2) | essa parte: é o passo
+(3, 1) - (2, 2) = (1, -1) | o resto só empurra o espelho
+\left(\tfrac{x + y + 3}{2},\; \tfrac{y + x + 1}{2}\right) | os meios: todos em $y = x - 1$, o eixo
+```
+
 ## Por que só quatro
 
 **Teorema dos três espelhos.** Leve $A$ a $A'$ com um espelho (a [mediatriz](/conceitos/mediatriz-e-bissetriz)). Ajuste $B$ com outro, que passe por $A'$. Falta $C$: ou já está certo, ou um último espelho por $A'$ e $B'$ resolve. **No máximo três**. E então:
@@ -70,6 +90,18 @@ $$
 | 2 paralelos | translação |
 | 2 cruzados | rotação |
 | 3 | reflexão ou deslizamento |
+
+Veja o teorema funcionando no giro de cima, com $A(0, 0) \to (8, 0)$, $B(2, 0) \to (8, 2)$ e $C(0, 3) \to (5, 0)$:
+
+```conta
+Dois espelhos bastam para ele
+x = 4: \quad A(0, 0) \to (8, 0) | a mediatriz de $AA'$ acerta o $A$
+B(2, 0) \to (6, 0) \qquad C(0, 3) \to (8, 3) | o primeiro espelho leva os outros para cá
+(6, 0) \to (8, 2): \quad \text{espelho } x + y = 8 | passa por $(8, 0)$, e por isso não estraga o $A$
+(8, 3) \to (8 - 3,\; 8 - 8) = (5, 0) | nesse espelho, $(x, y)$ vira $(8 - y,\; 8 - x)$: o $C$ **já** caiu no lugar
+```
+
+Dois espelhos que se cruzam: é uma rotação. Eles se cruzam em $x = 4$ e $x + y = 8$, no ponto $(4, 4)$: o centro. O ângulo entre eles é 45°, e o giro é o dobro, 90°.
 
 > [!nao] Direta tem número par de espelhos
 >
@@ -89,16 +121,24 @@ São **seis**: as versões 3D dessas quatro, mais o **parafuso** (girar e avanç
 
 > [!resposta] Ver a resposta
 >
-> **Rotação** em torno dele (ou nada).
+> Direta com ponto parado: na tabela, **rotação**.
+>
+> Ou nada, se todos os pontos ficaram parados.
 
 **2.** Rotação de 90° seguida de reflexão. Direta ou inversa?
 
 > [!resposta] Ver a resposta
 >
-> **Inversa**.
+> Rotação: $\det = 1$. Reflexão: $\det = -1$.
+>
+> O produto é $1 \cdot (-1) = -1$: **inversa**.
 
 **3.** Cinco espelhos seguidos. Dá para fazer com quantos?
 
 > [!resposta] Ver a resposta
 >
-> Com 1 ou 3.
+> Cinco é ímpar: o resultado é inverso.
+>
+> No máximo três bastam, e o número tem de continuar ímpar.
+>
+> Com **1 ou 3**.

@@ -35,10 +35,24 @@ $$
 
 **Por que $n - 1$?** Do 1º ao 5º termo há **quatro** passos, e não cinco. São os espaços entre os dedos da mão.
 
+```conta
+Contar os passos até o 5.º termo
+a_2 = a_1 + r | um passo
+a_3 = a_2 + r = a_1 + 2r | dois passos
+a_5 = a_1 + 4r | quatro passos, sempre um a menos que a posição
+a_n = a_1 + (n - 1)r | para qualquer posição
+a_5 = a_1 \cdot q \cdot q \cdot q \cdot q = a_1q^4 | na PG, os mesmos passos, multiplicando
+```
+
 **Exemplos.**
 
-- PA $4, 7, 10, \ldots$: o 20º termo é $4 + 19 \cdot 3 = 61$.
-- PG $5, 10, 20, \ldots$: o 8º termo é $5 \cdot 2^7 = 640$.
+```conta
+O 20.º termo de $4, 7, 10, \ldots$ e o 8.º de $5, 10, 20, \ldots$
+r = 7 - 4 = 3 | PA: a razão sai da subtração
+a_{20} = 4 + (20 - 1) \cdot 3 = 4 + 57 = 61 | 19 passos de 3
+q = 10 \div 5 = 2 | PG: a razão sai da divisão
+a_8 = 5 \cdot 2^{8 - 1} = 5 \cdot 128 = 640 | 7 passos, dobrando
+```
 
 Para achar a razão, compare dois vizinhos: **subtraia** na PA, **divida** na PG, sempre o de depois com o de antes.
 
@@ -56,7 +70,7 @@ $$
 1 + 100 = 101 \qquad 2 + 99 = 101 \qquad 3 + 98 = 101 \qquad \ldots
 $$
 
-São 50 pares que valem 101: $5.050$.
+São 50 pares que valem 101: $50 \cdot 101 = 5.050$.
 
 ```figura
 titulo: Duas escadas iguais formam um retângulo
@@ -84,9 +98,16 @@ texto neutro: 7.4 3 | 5 · 6 = 30
 texto neutro: 7.4 2 | metade: 15
 ```
 
-$$
-S_n = \frac{(a_1 + a_n) \cdot n}{2}
-$$
+```conta
+O truque de Gauss, com letras
+S = a_1 + a_2 + \cdots + a_n | a soma, na ordem
+S = a_n + a_{n-1} + \cdots + a_1 | a mesma, ao contrário
+2S = (a_1 + a_n) + (a_1 + a_n) + \cdots | some em colunas: um sobe $r$, o outro desce $r$
+2S = n(a_1 + a_n) | são $n$ colunas iguais
+S_n = \frac{(a_1 + a_n) \cdot n}{2} | divida por 2
+```
+
+**Exemplo:** os 20 primeiros termos de $4, 7, 10, \ldots, 61$ somam $\frac{(4 + 61) \cdot 20}{2} = \frac{1300}{2} = 650$.
 
 Em palavras: a **média** entre o primeiro e o último, vezes **quantos** são.
 
@@ -98,13 +119,21 @@ $$
 \begin{aligned} S &= a_1 + a_1q + a_1q^2 + \cdots + a_1q^{n-1} \\ qS &= \phantom{a_1 + {}} a_1q + a_1q^2 + \cdots + a_1q^{n} \end{aligned}
 $$
 
-Subtraia. Quase tudo se cancela, e sobram as pontas: $qS - S = a_1q^n - a_1$. Então:
+Subtraia. Quase tudo se cancela, e sobram as pontas:
 
-$$
-S_n = a_1 \cdot \frac{q^n - 1}{q - 1} \qquad (q \neq 1)
-$$
+```conta
+Isolar a soma
+qS - S = a_1q^n - a_1 | só o último de baixo e o primeiro de cima não têm par
+S(q - 1) = a_1(q^n - 1) | ponha $S$ e $a_1$ em evidência
+S_n = a_1 \cdot \frac{q^n - 1}{q - 1} | divida por $q - 1$, que não pode ser zero
+```
 
-**Exemplo:** $1 + 2 + 4 + \cdots + 512$, com 10 termos: $\frac{2^{10} - 1}{2 - 1} = 1023$.
+```conta
+Somar $1 + 2 + 4 + \cdots + 512$
+512 = 2^9 \Rightarrow n = 10 | o expoente é a posição menos 1
+S = 1 \cdot \frac{2^{10} - 1}{2 - 1} | $a_1 = 1$ e $q = 2$
+S = \frac{1024 - 1}{1} = 1023 | falta 1 para a próxima potência de 2
+```
 
 ## Infinitos termos, soma finita
 
@@ -142,6 +171,14 @@ $$
 S_\infty = \frac{a_1}{1 - q} \qquad (\lvert q \rvert < 1)
 $$
 
+```conta
+De uma fórmula para a outra
+S_n = a_1 \cdot \frac{q^n - 1}{q - 1} = a_1 \cdot \frac{1 - q^n}{1 - q} | troque os sinais em cima e embaixo
+\left(\frac{1}{2}\right)^{10} \approx 0,001 \quad \left(\frac{1}{2}\right)^{20} \approx 0,000001 | com $\lvert q \rvert < 1$, a potência some
+S_\infty = a_1 \cdot \frac{1 - 0}{1 - q} = \frac{a_1}{1 - q} | no limite
+\frac{\frac{1}{2}}{1 - \frac{1}{2}} = \frac{1}{2} \div \frac{1}{2} = 1 | o bolo: $a_1 = \frac{1}{2}$ e $q = \frac{1}{2}$
+```
+
 > [!atencao] Só com a razão entre −1 e 1
 >
 > Em $1 + 2 + 4 + \cdots$, a fórmula daria $\frac{1}{1 - 2} = -1$, um absurdo. A soma cresce sem parar, e a fórmula não vale.
@@ -153,7 +190,7 @@ $$
 **Dízimas.** $0,777\ldots = \frac{7}{10} + \frac{7}{100} + \cdots$ é uma PG infinita com $q = \frac{1}{10}$:
 
 $$
-\frac{\frac{7}{10}}{1 - \frac{1}{10}} = \frac{7}{9}
+\frac{\frac{7}{10}}{1 - \frac{1}{10}} = \frac{7}{10} \div \frac{9}{10} = \frac{7}{10} \cdot \frac{10}{9} = \frac{7}{9}
 $$
 
 **Prestações.** Um empréstimo de $V$ em $n$ parcelas fixas, com juro $i$ por mês, é uma soma de PG. A parcela é:
@@ -162,7 +199,18 @@ $$
 P = V \cdot \frac{i}{1 - (1 + i)^{-n}}
 $$
 
-R\$ 1.000 em 12 vezes a 3% ao mês: $P \approx 100,46$. No total, R\$ 1.205,55.
+**R\$ 1.000 em 12 vezes a 3% ao mês:**
+
+```conta
+Da fórmula ao boleto
+1,03^{-12} = \frac{1}{1,03^{12}} \approx \frac{1}{1,42576} \approx 0,70138 | comece pela potência
+1 - 0,70138 = 0,29862 | o denominador
+P \approx 1000 \cdot \frac{0,03}{0,29862} \approx 1000 \cdot 0,10046 | $V = 1000$ e $i = 0,03$
+P \approx 100,46 | cada parcela, em reais
+12 \cdot 100,46 = 1205,52 | o total pago: cerca de 205 reais de juros
+```
+
+Com a parcela sem arredondar, o total dá R\$ 1.205,55.
 
 ## Indo mais fundo: de onde vem a fórmula da parcela
 
@@ -172,11 +220,15 @@ $$
 V = \frac{P}{1 + i} + \frac{P}{(1 + i)^2} + \cdots + \frac{P}{(1 + i)^n}
 $$
 
-É uma PG com primeiro termo $\frac{P}{1 + i}$ e razão $\frac{1}{1 + i}$. Somando e simplificando:
+É uma PG com primeiro termo $\frac{P}{1 + i}$ e razão $\frac{1}{1 + i}$:
 
-$$
-V = P \cdot \frac{1 - (1 + i)^{-n}}{i}
-$$
+```conta
+Somar e simplificar
+V = \frac{P}{1 + i} \cdot \frac{1 - (1 + i)^{-n}}{1 - \frac{1}{1 + i}} | soma da PG, com a razão menor que 1
+1 - \frac{1}{1 + i} = \frac{1 + i - 1}{1 + i} = \frac{i}{1 + i} | arrume o de baixo
+V = \frac{P}{1 + i} \cdot \frac{1 + i}{i} \cdot \big(1 - (1 + i)^{-n}\big) | dividir é multiplicar pela invertida
+V = P \cdot \frac{1 - (1 + i)^{-n}}{i} | o $1 + i$ se cancela
+```
 
 Isole o $P$ e aparece a fórmula de cima. Todo carnê de parcela fixa sai daqui.
 
@@ -186,16 +238,28 @@ Isole o $P$ e aparece a fórmula de cima. Todo carnê de parcela fixa sai daqui.
 
 > [!resposta] Ver a resposta
 >
-> São 100 termos: $\frac{(3 + 300) \cdot 100}{2} = 15.150$.
+> Quantos são: $300 = 3 + (n - 1) \cdot 3$, então $n = 100$.
+>
+> $S = \frac{(3 + 300) \cdot 100}{2} = \frac{30.300}{2}$.
+>
+> **15.150**.
 
 **2.** Em uma PG, $a_1 = 3$ e $a_4 = 81$. Qual é a razão?
 
 > [!resposta] Ver a resposta
 >
-> $81 = 3 \cdot q^3$, então $q^3 = 27$ e $q = 3$.
+> Do 1º ao 4º são três passos: $81 = 3 \cdot q^3$.
+>
+> $q^3 = 27$, e $3 \cdot 3 \cdot 3 = 27$.
+>
+> **$q = 3$**. Prova: $3, 9, 27, 81$.
 
 **3.** Uma bola cai de 10 m e, a cada quique, sobe 60% da altura anterior. Quanto ela percorre no total?
 
 > [!resposta] Ver a resposta
 >
-> Desce 10. Depois sobe e desce $6$, $3,6$, …: $2 \cdot \frac{6}{1 - 0,6} = 30$. Total: **40 m**.
+> Desce 10. Depois sobe e desce a mesma altura: $6$, $3,6$, $2,16$…
+>
+> As alturas são uma PG infinita, $a_1 = 6$ e $q = 0,6$: $\frac{6}{1 - 0,6} = \frac{6}{0,4} = 15$.
+>
+> Ida e volta: $2 \cdot 15 = 30$. Com a primeira queda, $10 + 30$ = **40 m**.

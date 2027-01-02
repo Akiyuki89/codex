@@ -30,6 +30,13 @@ $$
 \frac{d}{dx}(7) = 0
 $$
 
+```conta
+Por que a constante dá zero
+f(x) = 7 \qquad f(x + h) = 7 | a função responde 7 para qualquer entrada
+\frac{f(x + h) - f(x)}{h} = \frac{7 - 7}{h} = \frac{0}{h} = 0 | não houve mudança nenhuma
+h \to 0 \Rightarrow (7)' = 0 | já era zero antes de encolher
+```
+
 O gráfico é uma reta deitada. Não sobe nem desce. Vale para qualquer número: $\pi$, $\sqrt{2}$, $e^5$, $\ln 3$.
 
 > [!nao] Constante disfarçada
@@ -42,15 +49,27 @@ $$
 \frac{d}{dx}(5x^2) = 5 \cdot 2x = 10x
 $$
 
+```conta
+Por que a constante sai
+\frac{5f(x + h) - 5f(x)}{h} | a definição, com a função $5f$
+= 5 \cdot \frac{f(x + h) - f(x)}{h} | o 5 está nas duas parcelas: ponha em evidência
+\to 5 \cdot f'(x) | a fração é a definição de $f'$
+(5x^2)' = 5 \cdot 2x = 10x | com $f = x^2$: em $x = 3$, a inclinação é 30, e não 6
+```
+
 Esticar o gráfico 5 vezes para cima estica as inclinações 5 vezes. Vale também quando divide: $\frac{x^3}{4}$ é $\frac{1}{4} \cdot x^3$, e a derivada é $\frac{3x^2}{4}$.
 
 ## 3. Soma e diferença
 
 Derive **termo a termo** e mantenha os sinais:
 
-$$
-\frac{d}{dx}(x^3 - 4x^2 + 7x - 9) = 3x^2 - 8x + 7
-$$
+```conta
+Derivar $x^3 - 4x^2 + 7x - 9$
+(x^3)' - 4(x^2)' + 7(x)' - (9)' | cada termo sozinho; os múltiplos 4 e 7 saem
+= 3x^2 - 4 \cdot 2x + 7 \cdot 1 - 0 | derive cada um: a constante dá zero
+= 3x^2 - 8x + 7 | multiplique
+x = 2: \; 12 - 16 + 7 = 3 | usando: em $x = 2$ a curva sobe 3 para cada 1
+```
 
 O $-9$ sumiu: levantar ou baixar a curva inteira não muda nenhuma inclinação.
 
@@ -98,9 +117,12 @@ Na última, $y = f(x)$.
 
 Se $f'(2) = 3$ e $g'(2) = -1$, qual é a derivada de $4f - 5g + 10$ em 2?
 
-$$
-4 \cdot 3 - 5 \cdot (-1) + 0 = 17
-$$
+```conta
+Só com as propriedades
+(4f - 5g + 10)' = 4f' - 5g' + 0 | soma, múltiplo e constante
+= 4 \cdot 3 - 5 \cdot (-1) | troque os valores em $x = 2$
+= 12 + 5 = 17 | menos com menos dá mais
+```
 
 Nem foi preciso saber quem são $f$ e $g$.
 
@@ -108,11 +130,15 @@ Nem foi preciso saber quem são $f$ e $g$.
 
 Separe o limite em dois:
 
-$$
-\frac{(f + g)(x + h) - (f + g)(x)}{h} = \frac{f(x + h) - f(x)}{h} + \frac{g(x + h) - g(x)}{h}
-$$
+```conta
+A derivada da soma
+\frac{[f(x + h) + g(x + h)] - [f(x) + g(x)]}{h} | a definição, com a função $f + g$
+= \frac{[f(x + h) - f(x)] + [g(x + h) - g(x)]}{h} | reagrupe: cada função com ela mesma
+= \frac{f(x + h) - f(x)}{h} + \frac{g(x + h) - g(x)}{h} | separe a fração em duas
+\to f'(x) + g'(x) | cada pedaço é a definição de uma derivada
+```
 
-O primeiro pedaço vai para $f'$, e o segundo, para $g'$. É a [propriedade da soma dos limites](/conceitos/propriedades-dos-limites), herdada pela derivada.
+É a [propriedade da soma dos limites](/conceitos/propriedades-dos-limites), herdada pela derivada.
 
 Uma operação que respeita somas e múltiplos se chama **linear**. É um elogio: quer dizer que um problema grande pode ser quebrado em pequenos, resolvido e somado de volta. A integral também é linear. O logaritmo, o seno e o quadrado **não** são, e daí vêm tantos erros de álgebra.
 
@@ -122,16 +148,24 @@ Uma operação que respeita somas e múltiplos se chama **linear**. É um elogio
 
 > [!resposta] Ver a resposta
 >
-> $12x - 11$.
+> Termo a termo: $(6x^2)' = 6 \cdot 2x = 12x$; $(11x)' = 11$; $(4)' = 0$.
+>
+> $12x - 11 + 0$ = **$12x - 11$**.
 
 **2.** Derive $f(x) = \frac{x^4}{2} + e^3$.
 
 > [!resposta] Ver a resposta
 >
-> $2x^3$. O $e^3$ é constante.
+> $\frac{x^4}{2} = \frac{1}{2}x^4$, com derivada $\frac{1}{2} \cdot 4x^3 = 2x^3$.
+>
+> $e^3$ é um número, cerca de $20,09$: derivada 0.
+>
+> Resposta: **$2x^3$**.
 
 **3.** Se $f$ e $g$ têm a mesma derivada em todo lugar, elas são iguais?
 
 > [!resposta] Ver a resposta
 >
-> Não necessariamente. Podem diferir por uma constante, como $x^2$ e $x^2 + 3$.
+> Não necessariamente. $(x^2)' = 2x$ e $(x^2 + 3)' = 2x + 0 = 2x$.
+>
+> Mesma derivada, funções diferentes. Elas podem diferir por uma **constante**.

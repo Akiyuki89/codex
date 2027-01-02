@@ -32,25 +32,16 @@ curva erro: -10 0 4 | gravidade @ 1 -14.5
 
 **$s(t) = 20t - 5t^2$, em metros e segundos.**
 
-$$
-v(t) = 20 - 10t \qquad\qquad a(t) = -10
-$$
-
-### 1. Velocidade inicial
-
-$v(0) = 20$ m/s, para cima
-
-### 2. Ponto mais alto
-
-$v(t) = 0$ em $t = 2$
-
-### 3. Altura máxima
-
-$s(2) = 20$ m
-
-### 4. Volta ao chão
-
-$s(t) = 0$ em $t = 4$, com $v(4) = -20$
+```conta
+O voo inteiro, com duas derivadas
+v(t) = s'(t) = 20 - 10t | derive a posição
+a(t) = v'(t) = -10 | derive a velocidade: a gravidade, constante
+v(0) = 20\ \text{m/s} | sai para cima a 20 metros por segundo
+20 - 10t = 0 \Rightarrow t = 2\ \text{s} | no ponto mais alto, a velocidade é zero
+s(2) = 40 - 20 = 20\ \text{m} | a altura máxima
+20t - 5t^2 = 5t(4 - t) = 0 \Rightarrow t = 4\ \text{s} | volta ao chão: posição zero
+v(4) = 20 - 40 = -20\ \text{m/s} | o sinal diz que está descendo
+```
 
 Volta com a **mesma rapidez** com que saiu, no sentido contrário.
 
@@ -81,14 +72,23 @@ Depende dos **dois** sinais:
 
 ## Quando muda de sentido
 
-**$s(t) = t^3 - 6t^2 + 9t$, com $t \ge 0$.** $v(t) = 3(t - 1)(t - 3)$. Ela troca de sinal em 1 e em 3: a partícula vai, volta e vai de novo.
+**$s(t) = t^3 - 6t^2 + 9t$, com $t \ge 0$.**
+
+```conta
+Achar as viradas
+v(t) = 3t^2 - 12t + 9 | derive a posição
+= 3(t^2 - 4t + 3) = 3(t - 1)(t - 3) | evidência; soma 4, produto 3
+v = 0 \text{ em } t = 1 \text{ e } t = 3 | os instantes em que para
+v(0) = 9 \quad v(2) = -3 \quad v(4) = 9 | vai, volta e vai de novo
+s(1) = 1 - 6 + 9 = 4 \qquad s(3) = 27 - 54 + 27 = 0 | onde estava em cada virada
+```
 
 | $t$ | $0$ | $1$ | $3$ | $4$ |
 | --- | --- | --- | --- | --- |
 | $s$ | $0$ | $4$ | $0$ | $4$ |
 
 - **Deslocamento** de 0 a 4: $4 - 0 = 4$ m.
-- **Distância percorrida**: $4 + 4 + 4 = 12$ m.
+- **Distância percorrida**: $\lvert 4 - 0 \rvert + \lvert 0 - 4 \rvert + \lvert 4 - 0 \rvert = 12$ m.
 
 > [!atencao] São coisas diferentes
 >
@@ -98,9 +98,15 @@ Depende dos **dois** sinais:
 
 Um peso em uma mola tem $s(t) = A\cos(\omega t)$. Derive duas vezes:
 
-$$
-v = -A\omega\operatorname{sen}(\omega t) \qquad\qquad a = -A\omega^2\cos(\omega t) = -\omega^2 s
-$$
+```conta
+Duas derivadas da mola
+s = A\cos(\omega t) | $A$ e $\omega$ são números fixos
+v = A \cdot (-\sen(\omega t)) \cdot \omega = -A\omega\sen(\omega t) | cosseno vira menos seno, vezes a derivada de dentro
+a = -A\omega \cdot \cos(\omega t) \cdot \omega = -A\omega^2\cos(\omega t) | derive de novo: outro $\omega$ sai
+a = -\omega^2 s | o que sobrou é a própria posição
+```
+
+Com $A = 3$ cm e $\omega = 2$: na ponta, $s = 3$ e $a = -4 \cdot 3 = -12$ cm/s². No centro, $s = 0$ e $a = 0$.
 
 A aceleração é sempre **contrária** à posição, e proporcional a ela. Quanto mais longe do centro, mais forte o puxão de volta. Essa frase, $s'' = -\omega^2 s$, descreve toda [oscilação](/conceitos/massa-mola-e-amortecimento).
 
@@ -122,7 +128,9 @@ O Cálculo nasceu para isso. Newton precisava dele para escrever essa frase.
 
 > [!resposta] Ver a resposta
 >
-> $v = 2t - 8 = 0$ em $t = 4$. Aceleração **2**, constante.
+> $v = 2t - 8$. Para quando $2t - 8 = 0$: **$t = 4$**.
+>
+> $a = v' = $ **2**, constante.
 
 **2.** Em um instante, $v = -3$ e $a = -2$. Está freando?
 
@@ -134,4 +142,6 @@ O Cálculo nasceu para isso. Newton precisava dele para escrever essa frase.
 
 > [!resposta] Ver a resposta
 >
-> $s = 0$ em $t = 4$. $v(4) = -40$ m/s.
+> Chega ao chão quando $80 - 5t^2 = 0$: $t^2 = 16$, $t = 4$ s.
+>
+> $v(t) = -10t$, então $v(4)$ = **−40 m/s**. São 144 km/h, para baixo.

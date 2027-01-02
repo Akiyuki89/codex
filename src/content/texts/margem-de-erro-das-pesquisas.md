@@ -32,6 +32,15 @@ tracejado ambar: n 0 n 98/raiz(n)
 | 2 000 | 2,2 |
 | 10 000 | 1,0 |
 
+```conta
+De onde vem o pior caso
+f(p) = p(1 - p) = p - p^2 | a variância de uma resposta
+f'(p) = 1 - 2p = 0 \Rightarrow p = 0,5 | o ponto de máximo
+ME = 1,96\sqrt{\frac{0,25}{n}} = \frac{0,98}{\sqrt{n}} | $\sqrt{0,25} = 0,5$, e $1,96 \cdot 0,5 = 0,98$
+\frac{0,98}{\sqrt{1\,000}} \approx \frac{0,98}{31,6} \approx 0,031 | mil pessoas: 3,1 pontos
+\frac{0,98}{\sqrt{2\,000}} \approx \frac{0,98}{44,7} \approx 0,022 | o dobro de gente, só 0,9 ponto a menos
+```
+
 O tamanho do **país** não entra na conta: 2 mil servem para Portugal e para a Índia.
 
 ## Passo a passo: o empate técnico
@@ -60,6 +69,16 @@ $\frac{4}{2{,}0} = 2{,}0$
 
 A chance de A estar mesmo na frente é alta, perto de 98%
 
+```conta
+De onde vem o erro da diferença
+\text{Var}(\hat{a} - \hat{b}) = \text{Var}(\hat{a}) + \text{Var}(\hat{b}) - 2\,\text{Cov}(\hat{a}, \hat{b}) | a regra da subtração
+\text{Cov}(\hat{a}, \hat{b}) = -\frac{ab}{n} | negativa: quem vota em A não vota em B
+= \frac{a(1-a) + b(1-b) + 2ab}{n} | junte tudo sobre $n$
+= \frac{a + b - (a - b)^2}{n} | pois $-a^2 - b^2 + 2ab = -(a-b)^2$
+\sqrt{\frac{0,80 - 0,0016}{2\,000}} \approx \sqrt{0,000399} \approx 0,020 | com 42% e 38%
+1,96 \cdot 0,020 \approx 0,039 | a margem da diferença: quase 4 pontos
+```
+
 > [!atencao] “Empate técnico” não é empate
 >
 > Intervalos que se encostam não querem dizer “tanto faz”. No exemplo, A é claramente o favorito. E a margem da **diferença** é de quase 4 pontos, e não de 2,2: quando um sobe, o outro costuma descer.
@@ -87,13 +106,21 @@ Estudos com centenas de eleições mostram que o erro real costuma ser umas **du
 
 > [!resposta] Ver a resposta
 >
-> $\frac{98}{25} \approx 3{,}9$ pontos.
+> $\sqrt{625} = 25$.
+>
+> $$
+> \frac{98}{25} \approx 3{,}9 \text{ pontos}
+> $$
 
 **2.** Um candidato foi de 20% para 21,5%, com margem de 2. Subiu?
 
 > [!resposta] Ver a resposta
 >
-> Não dá para dizer: a variação cabe no acaso.
+> São duas pesquisas: a margem da diferença é perto de $\sqrt{2^2 + 2^2} \approx 2{,}8$ pontos.
+>
+> A variação foi de $21{,}5 - 20 = 1{,}5$.
+>
+> **Não dá para dizer**: cabe no acaso.
 
 **3.** Para 1% com 2000 entrevistas, a margem é 2,2?
 

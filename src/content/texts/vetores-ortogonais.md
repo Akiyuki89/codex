@@ -35,6 +35,24 @@ $$
 \lVert \vec{v}_1 + \dots + \vec{v}_k \rVert^2 = \lVert \vec{v}_1 \rVert^2 + \dots + \lVert \vec{v}_k \rVert^2
 $$
 
+```conta
+Com dois, e depois com três
+\lVert \vec{u} + \vec{v} \rVert^2 = \lVert \vec{u} \rVert^2 + 2\langle \vec{u}, \vec{v} \rangle + \lVert \vec{v} \rVert^2 | abra o quadrado
+= \lVert \vec{u} \rVert^2 + \lVert \vec{v} \rVert^2 | o do meio é zero: são ortogonais
+\langle \vec{u} + \vec{v}, \; \vec{w} \rangle = 0 + 0 | o terceiro é ortogonal aos dois, e à soma deles
+\lVert (\vec{u} + \vec{v}) + \vec{w} \rVert^2 = \lVert \vec{u} + \vec{v} \rVert^2 + \lVert \vec{w} \rVert^2 | use de novo o caso de dois
+= \lVert \vec{u} \rVert^2 + \lVert \vec{v} \rVert^2 + \lVert \vec{w} \rVert^2 | e assim por diante, para quantos houver
+```
+
+```conta
+Com os dois vetores de $\mathbb{R}^4$ acima
+1 + 4 + 1 + 9 = 15 | o primeiro, ao quadrado
+16 + 1 + 25 + 1 = 43 | o segundo
+(1, 2, -1, 3) + (4, -1, 5, 1) = (5, 1, 4, 4) | a soma
+25 + 1 + 16 + 16 = 58 | a soma, ao quadrado
+15 + 43 = 58 | **Pitágoras**, em quatro dimensões
+```
+
 Os termos cruzados são todos zero e somem. Em estatística, o mesmo teorema se chama “a variância da soma é a soma das variâncias”, para coisas sem relação entre si.
 
 ## Ortogonais são independentes
@@ -44,6 +62,14 @@ Suponha $a\vec{u} + b\vec{v} + c\vec{w} = \vec{0}$, com os três ortogonais e n�
 $$
 a\,\lVert \vec{u} \rVert^2 + 0 + 0 = 0 \;\Rightarrow\; a = 0
 $$
+
+```conta
+De onde vêm os dois zeros
+\langle a\vec{u} + b\vec{v} + c\vec{w}, \; \vec{u} \rangle = \langle \vec{0}, \vec{u} \rangle | os dois lados com $\vec{u}$
+a\langle \vec{u}, \vec{u} \rangle + b\langle \vec{v}, \vec{u} \rangle + c\langle \vec{w}, \vec{u} \rangle = 0 | linearidade
+a\lVert \vec{u} \rVert^2 + b \cdot 0 + c \cdot 0 = 0 | $\vec{v}$ e $\vec{w}$ são ortogonais a $\vec{u}$
+a = 0 | $\lVert \vec{u} \rVert^2$ não é zero: pode dividir
+```
 
 O mesmo com $\vec{v}$ e $\vec{w}$. Todos zero: [independentes](/conceitos/dependencia-linear). Sem escalonar nada.
 
@@ -71,7 +97,18 @@ $\frac{\vec{w} \cdot \vec{v}}{\vec{v} \cdot \vec{v}} = \frac{1}{5} = 0,2$
 
 $(7,2 - 0,2;\; 3,6 + 0,4) = (7, 4)$ ✓
 
-Cada coeficiente saiu **sozinho**, sem sistema. Se os vetores não fossem ortogonais, isso daria errado.
+---
+
+```conta
+Por que o coeficiente sai sozinho
+\vec{w} = a\vec{u} + b\vec{v} | o que se procura
+\vec{w} \cdot \vec{u} = a(\vec{u} \cdot \vec{u}) + b(\vec{v} \cdot \vec{u}) | produto escalar com $\vec{u}$ nos dois lados
+\vec{w} \cdot \vec{u} = a(\vec{u} \cdot \vec{u}) | $\vec{v} \cdot \vec{u} = -2 + 2 = 0$: o $b$ sumiu
+a = \frac{7 \cdot 2 + 4 \cdot 1}{2^2 + 1^2} = \frac{18}{5} = 3,6 | isole o $a$
+b = \frac{7 \cdot (-1) + 4 \cdot 2}{(-1)^2 + 2^2} = \frac{1}{5} = 0,2 | o mesmo com $\vec{v}$
+```
+
+Cada coeficiente saiu **sozinho**, sem sistema. Se os vetores não fossem ortogonais, isso daria errado. Com $(1, 0)$ e $(1, 1)$, por exemplo, $(7, 4)$ é $3(1, 0) + 4(1, 1)$, mas o atalho daria $7$ e $5,5$.
 
 ## Quase ortogonais
 
@@ -89,16 +126,24 @@ Em dimensões altas acontece algo que a intuição não espera: vetores **ao aca
 
 > [!resposta] Ver a resposta
 >
-> $3k - 2 + 5 = 0$: $k = -1$.
+> Produto escalar: $k \cdot 3 + 2 \cdot (-1) + 1 \cdot 5 = 3k + 3$.
+>
+> $3k + 3 = 0$, então $k = -1$.
+>
+> Confira: $-3 - 2 + 5 = 0$ ✓.
 
 **2.** $\vec{u} \perp \vec{v}$, com tamanhos 5 e 12. Tamanho de $\vec{u} - \vec{v}$?
 
 > [!resposta] Ver a resposta
 >
-> $13$.
+> $\lVert \vec{u} - \vec{v} \rVert^2 = 5^2 - 2 \cdot 0 + 12^2 = 25 + 144 = 169$.
+>
+> Tamanho: $\sqrt{169} = 13$. O mesmo de $\vec{u} + \vec{v}$.
 
 **3.** Um vetor ortogonal a si mesmo?
 
 > [!resposta] Ver a resposta
+>
+> $\langle \vec{v}, \vec{v} \rangle = \lVert \vec{v} \rVert^2 = 0$ pede tamanho zero.
 >
 > Só o **zero**.

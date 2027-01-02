@@ -47,11 +47,21 @@ Quanto é $\lim_{x \to 1} \frac{x^2 - 1}{x - 1}$? Em $x = 1$ dá $\frac{0}{0}$, 
 | --- | --- | --- | --- | --- | --- |
 | $f(x)$ | $1,9$ | $1,99$ | ? | $2,01$ | $2,1$ |
 
-Dos dois lados, os resultados vão para **2**.
+```conta
+Uma coluna da tabela: $x = 1,01$
+1,01^2 - 1 = 1,0201 - 1 = 0,0201 | o de cima: quase zero
+1,01 - 1 = 0,01 | o de baixo: também quase zero
+\frac{0,0201}{0,01} = 2,01 | a divisão dos dois não é quase zero: é quase **2**
+```
 
-$$
-\lim_{x \to 1} \frac{x^2 - 1}{x - 1} = 2
-$$
+Dos dois lados, os resultados vão para **2**. A álgebra confirma o palpite:
+
+```conta
+Ter certeza
+x^2 - 1 = (x - 1)(x + 1) | diferença de quadrados
+\frac{(x - 1)(x + 1)}{x - 1} = x + 1 | $x$ está perto de 1, mas **não é** 1: pode cortar $x - 1$
+\lim_{x \to 1} \frac{x^2 - 1}{x - 1} = 1 + 1 = 2 | agora dá para pôr 1 no lugar do $x$
+```
 
 > [!atencao] A tabela sugere, não prova
 >
@@ -59,7 +69,7 @@ $$
 
 ## O que quer dizer “se aproxima”
 
-A distância entre $f(x)$ e $L$ fica **tão pequena quanto se queira**, bastando chegar perto o suficiente de $a$. Erro menor que $0,1$? Dá. Menor que um milionésimo? Também.
+A distância entre $f(x)$ e $L$ fica **tão pequena quanto se queira**, bastando chegar perto o suficiente de $a$. Erro menor que $0,1$? Dá. Menor que um milionésimo? Também. No exemplo, a distância até o limite é $\lvert (x + 1) - 2 \rvert = \lvert x - 1 \rvert$: para errar menos de um milionésimo, fique a menos de um milionésimo de 1.
 
 E “sem ser $a$” é parte da regra. É o que permite cortar $x - 1$ em cima e embaixo: se $x$ não é 1, então $x - 1$ não é zero.
 
@@ -93,16 +103,24 @@ Em um instante, nada anda, e nenhum tempo passa. A conta direta não faz sentido
 
 > [!resposta] Ver a resposta
 >
-> **7**. O valor no ponto não interfere.
+> **7**. O limite olha só para os vizinhos: $4,99$, $5,01$… O valor no ponto, 10, não interfere.
 
 **2.** Complete a tabela com calculadora e dê o palpite: $\lim_{x \to 0} \frac{\operatorname{sen} x}{x}$, em radianos, com $x = 0,1$ e $x = 0,01$.
 
 > [!resposta] Ver a resposta
 >
-> $0,99833$ e $0,99998$. O limite é **1**.
+> $\operatorname{sen}(0,1) = 0,0998334$, e $\frac{0,0998334}{0,1} = 0,99833$.
+>
+> $\operatorname{sen}(0,01) = 0,00999983$, e $\frac{0,00999983}{0,01} = 0,99998$.
+>
+> Está indo para **1**.
 
 **3.** Se $\lim_{x \to 3} f(x) = 8$, é certo que $f(3) = 8$?
 
 > [!resposta] Ver a resposta
 >
-> Não. $f(3)$ pode ser outro número ou nem existir. Quando os dois são iguais, a função é **contínua** em 3.
+> Não. Veja $f(x) = \frac{(x - 3)(x + 5)}{x - 3}$. Perto de 3 ela vale $x + 5$, e o limite é 8.
+>
+> Mas em $x = 3$ dá $\frac{0}{0}$: $f(3)$ **nem existe**.
+>
+> Quando os dois são iguais, a função é **contínua** em 3.

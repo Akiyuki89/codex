@@ -39,6 +39,20 @@ ponto ambar: 2 3 | (2, 3) @ 1.5 2.5
 
 **$3x + y = 9$, $x + 2y = 8$.** Isole: $x = \frac{9 - y}{3}$, $y = \frac{8 - x}{2}$. Comece em $(0, 0)$.
 
+```conta
+Três voltas de Jacobi
+x = \frac{9 - 0}{3} = 3, \quad y = \frac{8 - 0}{2} = 4 | volta 1: ponha $(0, 0)$ nas duas fórmulas
+x = \frac{9 - 4}{3} \approx 1,67, \quad y = \frac{8 - 3}{2} = 2,5 | volta 2: use os **dois** valores da volta anterior
+x = \frac{9 - 2,5}{3} \approx 2,17, \quad y = \frac{8 - 1,67}{2} \approx 3,17 | volta 3: de novo, com $(1,67;\; 2,5)$
+```
+
+```conta
+Três voltas de Gauss-Seidel
+x = \frac{9 - 0}{3} = 3, \quad y = \frac{8 - 3}{2} = 2,5 | volta 1: o $y$ já usa o $x = 3$ que acabou de sair
+x = \frac{9 - 2,5}{3} \approx 2,17, \quad y = \frac{8 - 2,17}{2} \approx 2,92 | volta 2: $x$ com o $y$ velho, $y$ com o $x$ novo
+x = \frac{9 - 2,92}{3} \approx 2,03, \quad y = \frac{8 - 2,03}{2} \approx 2,99 | volta 3: já está perto de $(2, 3)$
+```
+
 | Volta | Jacobi | Gauss-Seidel |
 | --- | --- | --- |
 | 1 | $(3;\; 4)$ | $(3;\; 2,5)$ |
@@ -58,7 +72,27 @@ A resposta é $(2, 3)$. **Gauss-Seidel** usa o $x$ que acabou de sair do forno p
 
 ## Por que, em uma linha
 
-O erro obedece $\vec{e}_{k+1} = M\vec{e}_k$, com $M$ uma matriz fixa. É um [sistema dinâmico](/conceitos/sistemas-dinamicos-discretos): converge se todos os autovalores de $M$ são menores que 1 em módulo. O maior deles é a **velocidade**: $0,9$ é lento, $0,1$ é um foguete.
+O erro obedece $\vec{e}_{k+1} = M\vec{e}_k$, com $M$ uma matriz fixa. No exemplo dá para ver:
+
+```conta
+O erro de Jacobi, volta a volta
+x_{\text{novo}} = \frac{9 - y}{3} \quad\text{e}\quad 2 = \frac{9 - 3}{3} | a conta do método e a mesma conta com a resposta certa
+x_{\text{novo}} - 2 = -\frac{y - 3}{3} | subtraia: o 9 cancela
+e_x^{\text{novo}} = -\frac{1}{3}e_y, \quad e_y^{\text{novo}} = -\frac{1}{2}e_x | chame de $e$ a distância até a resposta; faça igual para o $y$
+e_x^{\text{duas voltas}} = -\tfrac{1}{3} \cdot \left(-\tfrac{1}{2}\right)e_x = \frac{1}{6}e_x | em **duas** voltas, o erro cai para um sexto
+```
+
+Em Gauss-Seidel, as duas etapas acontecem na mesma volta: o erro cai para um sexto em **uma**. É por isso que ele foi duas vezes mais rápido. Na ordem trocada do aviso, a conta é $(-2) \cdot (-3) = 6$: o erro cresce 6 vezes a cada duas voltas.
+
+```conta
+Por que a diagonal dominante garante
+e_i^{\text{novo}} = -\frac{1}{a_{ii}}\sum_{j \neq i} a_{ij}e_j | o mesmo desconto, em uma linha qualquer
+\lvert e_i^{\text{novo}}\rvert \leq \frac{\sum_{j \neq i}\lvert a_{ij}\rvert}{\lvert a_{ii}\rvert}\,\max\lvert e_j\rvert | troque cada erro pelo maior deles
+\frac{\sum_{j \neq i}\lvert a_{ij}\rvert}{\lvert a_{ii}\rvert} < 1 | é o que a diagonal dominante diz
+\text{maior erro novo} < \text{maior erro velho} | encolhe a cada volta, sempre pelo menos no mesmo fator
+```
+
+É um [sistema dinâmico](/conceitos/sistemas-dinamicos-discretos): converge se todos os autovalores de $M$ são menores que 1 em módulo. O maior deles é a **velocidade**: $0,9$ é lento, $0,1$ é um foguete.
 
 ## Quando parar
 
@@ -78,16 +112,26 @@ Divida uma chapa de metal em mil quadradinhos. A temperatura de cada um é a **m
 
 > [!resposta] Ver a resposta
 >
-> $(2, 2)$.
+> Isole: $x = \frac{10 - y}{5}$ e $y = \frac{8 - x}{4}$.
+>
+> Com $(0, 0)$: $x = \frac{10}{5} = 2$ e $y = \frac{8}{4} = 2$.
+>
+> Resultado: **$(2, 2)$**.
 
 **2.** A primeira volta de Gauss-Seidel no mesmo.
 
 > [!resposta] Ver a resposta
 >
-> $x = 2$, $y = \frac{8 - 2}{4} = 1,5$.
+> $x = \frac{10 - 0}{5} = 2$.
+>
+> O $y$ já usa esse $x$: $y = \frac{8 - 2}{4} = 1,5$.
+>
+> Resultado: **$(2;\; 1,5)$**.
 
 **3.** $\begin{pmatrix} 1 & 5 \\ 4 & 1 \end{pmatrix}$: como garantir a convergência?
 
 > [!resposta] Ver a resposta
 >
-> **Troque** as linhas: $4 > 1$ e $5 > 1$.
+> Como está, $1 < 5$ e $1 < 4$: a diagonal perde nas duas linhas.
+>
+> **Troque** as linhas: $\begin{pmatrix} 4 & 1 \\ 1 & 5 \end{pmatrix}$, com $4 > 1$ e $5 > 1$.

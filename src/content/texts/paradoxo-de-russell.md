@@ -46,6 +46,17 @@ $$
 
 “Os $x$ **de dentro de $A$** com a propriedade $P$.” Com isso, o paradoxo vira um teorema tranquilo: **não existe o conjunto de todos os conjuntos**.
 
+```conta
+O paradoxo que vira teorema
+S = \{x \in A \mid x \notin x\} | recorte de um conjunto $A$ qualquer
+\text{suponha } S \in A | será que ele está dentro de $A$?
+S \in S \Rightarrow S \notin S | se está em si, não cumpre a regra
+S \notin S \Rightarrow S \in S | se não está, e está em $A$, cumpre a regra e entra
+S \notin A | a suposição caiu: para **todo** $A$, há um conjunto fora dele
+```
+
+**Exemplo pequeno:** $A = \{1, 2\}$. Nem o 1 nem o 2 são elementos de si mesmos, então $S = \{1, 2\}$. E $\{1, 2\}$ não é elemento de $\{1, 2\}$: os elementos de lá são só o 1 e o 2. De fato, $S \notin A$.
+
 > [!sim] O mesmo truque, em outros lugares
 >
 > “Esta frase é falsa.” A [diagonal de Cantor](/conceitos/diagonal-de-cantor). A prova de Turing de que nenhum programa decide se todo programa para. Em todos, algo fala **de si mesmo** com um “não” no meio.
@@ -66,10 +77,14 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> **Não**: recorta de um conjunto que já existe.
+> **Não**: recorta de um conjunto que já existe, o $\mathbb{N}$.
+>
+> O resultado é $\{6, 7, 8, \dots\}$, sem nenhuma volta sobre si mesmo.
 
 **3.** Troque a vila: o barbeiro mora em **outra** cidade. Há paradoxo?
 
 > [!resposta] Ver a resposta
 >
-> **Não**: a regra só fala dos moradores, e ele não é um.
+> **Não**. A regra diz “todos **da vila** que não fazem a própria barba”.
+>
+> Ele mora em outra cidade: pode fazer a própria barba ou não, e nenhuma das duas desmente a regra.

@@ -54,21 +54,17 @@ Faça $h \to 0$ no que sobrou.
 
 **$f(x) = 3x^2 - 5x$.**
 
-$$
-f(x + h) = 3(x + h)^2 - 5(x + h) = 3x^2 + 6xh + 3h^2 - 5x - 5h
-$$
+```conta
+Os quatro passos em $3x^2 - 5x$
+f(x + h) = 3(x + h)^2 - 5(x + h) | troque todo $x$ por $x + h$
+= 3(x^2 + 2xh + h^2) - 5x - 5h | abra o quadrado; distribua o $-5$
+= 3x^2 + 6xh + 3h^2 - 5x - 5h | distribua o 3
+f(x + h) - f(x) = 6xh + 3h^2 - 5h | subtraia $3x^2 - 5x$: tudo sem $h$ **some**
+\frac{h(6x + 3h - 5)}{h} = 6x + 3h - 5 | $h$ em evidência; corte
+h \to 0 \Rightarrow f'(x) = 6x - 5 | só o $3h$ desaparece
+```
 
-Subtraia $f(x)$. Tudo o que não tem $h$ **some**:
-
-$$
-6xh + 3h^2 - 5h
-$$
-
-Divida por $h$ e encolha:
-
-$$
-6x + 3h - 5 \;\to\; f'(x) = 6x - 5
-$$
+Usando: em $x = 2$, a inclinação é $6 \cdot 2 - 5 = 7$. Confira com um passinho de $0,001$: $f(2,001) - f(2) = 2,007003 - 2 = 0,007003$, e $\frac{0,007003}{0,001} = 7,003$.
 
 > [!sim] O teste do meio do caminho
 >
@@ -78,15 +74,15 @@ $$
 
 **$f(x) = \frac{1}{x}$.**
 
-$$
-\frac{1}{x + h} - \frac{1}{x} = \frac{x - (x + h)}{x(x + h)} = \frac{-h}{x(x + h)}
-$$
-
-Dividindo por $h$: $\frac{-1}{x(x + h)}$. Encolhendo:
-
-$$
-f'(x) = -\frac{1}{x^2}
-$$
+```conta
+Os quatro passos em $\frac{1}{x}$
+\frac{1}{x + h} - \frac{1}{x} | troque e subtraia
+= \frac{x - (x + h)}{x(x + h)} | mesmo denominador: cada um multiplica o de baixo do outro
+= \frac{-h}{x(x + h)} | o $x$ cancela; cuidado com o parêntese
+\frac{-h}{x(x + h)} \cdot \frac{1}{h} = \frac{-1}{x(x + h)} | dividir por $h$ é multiplicar por $\frac{1}{h}$
+h \to 0 \Rightarrow f'(x) = -\frac{1}{x^2} | $x + h$ vira $x$
+f'(2) = -\frac{1}{4} | usando: em $x = 2$, desce $0,25$ para cada 1
+```
 
 É sempre negativa: a curva $\frac{1}{x}$ **desce** em todo lugar.
 
@@ -94,23 +90,28 @@ $$
 
 **$f(x) = \sqrt{x}$.** Aqui entra o conjugado:
 
-$$
-\frac{\sqrt{x + h} - \sqrt{x}}{h} = \frac{(x + h) - x}{h(\sqrt{x + h} + \sqrt{x})} = \frac{1}{\sqrt{x + h} + \sqrt{x}}
-$$
-
-Encolhendo:
-
-$$
-f'(x) = \frac{1}{2\sqrt{x}}
-$$
+```conta
+Os quatro passos em $\sqrt{x}$
+\frac{\sqrt{x + h} - \sqrt{x}}{h} | troque, subtraia e ponha sobre $h$: dá $\frac{0}{0}$
+\cdot\; \frac{\sqrt{x + h} + \sqrt{x}}{\sqrt{x + h} + \sqrt{x}} | multiplique pelo conjugado, que vale 1
+= \frac{(x + h) - x}{h(\sqrt{x + h} + \sqrt{x})} | diferença de quadrados: as raízes de cima somem
+= \frac{h}{h(\sqrt{x + h} + \sqrt{x})} = \frac{1}{\sqrt{x + h} + \sqrt{x}} | o $x$ cancela, e o $h$ se corta
+h \to 0 \Rightarrow f'(x) = \frac{1}{2\sqrt{x}} | duas raízes iguais somadas
+f'(9) = \frac{1}{2 \cdot 3} = \frac{1}{6} | usando em $x = 9$
+```
 
 ## Exemplo 4: em um ponto só
 
 **$f(x) = x^3$, em $x = 2$.** Se só querem um ponto, use o número desde o começo:
 
-$$
-\frac{(2 + h)^3 - 8}{h} = \frac{12h + 6h^2 + h^3}{h} = 12 + 6h + h^2 \;\to\; 12
-$$
+```conta
+Os quatro passos em $x^3$, no ponto 2
+(2 + h)^3 = 2^3 + 3 \cdot 2^2 h + 3 \cdot 2h^2 + h^3 | cubo de uma soma: coeficientes 1, 3, 3, 1
+= 8 + 12h + 6h^2 + h^3 | faça as contas
+(2 + h)^3 - 8 = 12h + 6h^2 + h^3 | tire $f(2) = 8$
+\frac{12h + 6h^2 + h^3}{h} = 12 + 6h + h^2 | divida cada parcela por $h$
+h \to 0 \Rightarrow f'(2) = 12 | sobra quem não tem mais $h$
+```
 
 ## Os erros mais comuns
 
@@ -144,7 +145,16 @@ $$
 \frac{d}{dx} x^n = n x^{n - 1}
 $$
 
-O motivo está no [binômio](/conceitos/binomio-de-newton). Ao abrir $(x + h)^n$, o primeiro termo é $x^n$, que se cancela. O segundo é $n x^{n - 1} h$, que sobrevive. Todos os outros têm $h^2$ ou mais e morrem quando $h$ encolhe. Essa é a [regra da potência](/conceitos/regra-da-potencia).
+O motivo está no [binômio](/conceitos/binomio-de-newton). Ao abrir $(x + h)^n$, o primeiro termo é $x^n$, que se cancela. O segundo é $n x^{n - 1} h$, que sobrevive. Todos os outros têm $h^2$ ou mais e morrem quando $h$ encolhe. Com $n = 3$:
+
+```conta
+A derivada de $x^3$ em qualquer ponto
+(x + h)^3 = x^3 + 3x^2h + 3xh^2 + h^3 | abra o cubo
+\frac{3x^2h + 3xh^2 + h^3}{h} = 3x^2 + 3xh + h^2 | tire $x^3$ e divida por $h$
+h \to 0 \Rightarrow 3x^2 | confira com o exemplo 4: $3 \cdot 2^2 = 12$
+```
+
+Essa é a [regra da potência](/conceitos/regra-da-potencia).
 
 ## Treine
 
@@ -152,16 +162,28 @@ O motivo está no [binômio](/conceitos/binomio-de-newton). Ao abrir $(x + h)^n$
 
 > [!resposta] Ver a resposta
 >
+> $f(x + h) = 7x + 7h + 4$. Subtraia $7x + 4$: sobra $7h$.
+>
 > $\frac{7h}{h} = 7$. A derivada é **7**.
 
 **2.** $f(x) = x^2 + 3x$, pela definição.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{2xh + h^2 + 3h}{h} = 2x + h + 3 \to 2x + 3$.
+> $f(x + h) = x^2 + 2xh + h^2 + 3x + 3h$. Subtraia $x^2 + 3x$:
+>
+> $$
+> \frac{2xh + h^2 + 3h}{h} = 2x + h + 3 \to 2x + 3
+> $$
 
 **3.** De que função é esta derivada, e em que ponto? $\lim_{h \to 0} \frac{\sqrt{16 + h} - 4}{h}$
 
 > [!resposta] Ver a resposta
 >
-> De $\sqrt{x}$ em $x = 16$. Vale $\frac{1}{2 \cdot 4} = \frac{1}{8}$.
+> Compare com $\frac{f(a + h) - f(a)}{h}$: $f(a + h) = \sqrt{16 + h}$ e $f(a) = 4 = \sqrt{16}$.
+>
+> É a derivada de **$\sqrt{x}$ em $x = 16$**.
+>
+> $$
+> \frac{1}{2\sqrt{16}} = \frac{1}{2 \cdot 4} = \frac{1}{8}
+> $$

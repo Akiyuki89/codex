@@ -20,6 +20,14 @@ tracejado3 neutro: 1 1.4 h 1 1.4 0
 seta3 ambar: 0 0 0 1 1.4 0
 ```
 
+```conta
+Por que o núcleo é um subespaço
+A\vec{0} = \vec{0} | o zero está lá
+A(\vec{u} + \vec{v}) = A\vec{u} + A\vec{v} | some dois vetores do núcleo e aplique a matriz
+= \vec{0} + \vec{0} = \vec{0} | a soma também vai para zero
+A(k\vec{u}) = k\,A\vec{u} = k\vec{0} = \vec{0} | e o múltiplo também
+```
+
 ## Achar o núcleo
 
 **$A = \begin{pmatrix} 1 & 2 & 1 & 4 \\ 2 & 4 & 3 & 9 \end{pmatrix}$.**
@@ -40,6 +48,26 @@ $x_1 = -2s - 3t$ e $x_3 = -t$
 
 $s(-2, 1, 0, 0) + t(-3, 0, -1, 1)$
 
+---
+
+```conta
+Os passos 1 e 3, abertos
+\begin{pmatrix} 1 & 2 & 1 & 4 \\ 2 & 4 & 3 & 9 \end{pmatrix} | a matriz $A$
+\begin{pmatrix} 1 & 2 & 1 & 4 \\ 0 & 0 & 1 & 1 \end{pmatrix} | $L_2 \to L_2 - 2L_1$: $4 - 4$, $3 - 2$ e $9 - 8$
+\begin{pmatrix} 1 & 2 & 0 & 3 \\ 0 & 0 & 1 & 1 \end{pmatrix} | $L_1 \to L_1 - L_2$: a forma reduzida
+x_1 + 2x_2 + 3x_4 = 0 | linha 1, com o lado direito zero
+x_1 = -2s - 3t | passe as livres, com o sinal trocado
+x_3 + x_4 = 0 \;\Rightarrow\; x_3 = -t | linha 2
+```
+
+```conta
+Separar e conferir
+(-2s - 3t,\; s,\; -t,\; t) | as quatro letras, na ordem
+= s\,(-2, 1, 0, 0) + t\,(-3, 0, -1, 1) | o que tem $s$ e o que tem $t$
+\begin{pmatrix} 1 & 2 & 1 & 4 \\ 2 & 4 & 3 & 9 \end{pmatrix} \begin{pmatrix} -2 \\ 1 \\ 0 \\ 0 \end{pmatrix} = \begin{pmatrix} -2+2 \\ -4+4 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \end{pmatrix} | o primeiro vai para zero
+\begin{pmatrix} 1 & 2 & 1 & 4 \\ 2 & 4 & 3 & 9 \end{pmatrix} \begin{pmatrix} -3 \\ 0 \\ -1 \\ 1 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \end{pmatrix} | $-3 - 1 + 4$ e $-6 - 3 + 9$: o segundo também
+```
+
 A base do núcleo tem dois vetores, **um para cada letra livre**.
 
 > [!sim] O atalho
@@ -55,6 +83,13 @@ A(\vec{x} + \vec{n}) = \vec{b} + \vec{0} = \vec{b}
 $$
 
 Duas entradas, a mesma saída. Todas as soluções de um sistema são **uma solução mais o núcleo**.
+
+```conta
+Com números: $A = \begin{pmatrix} 1 & 2 \\ 2 & 4 \end{pmatrix}$
+A\begin{pmatrix} -2 \\ 1 \end{pmatrix} = \begin{pmatrix} -2+2 \\ -4+4 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \end{pmatrix} | $(-2, 1)$ está no núcleo
+A\begin{pmatrix} 3 \\ 0 \end{pmatrix} = \begin{pmatrix} 3 \\ 6 \end{pmatrix} | uma entrada e a sua saída
+A\begin{pmatrix} 1 \\ 1 \end{pmatrix} = \begin{pmatrix} 1+2 \\ 2+4 \end{pmatrix} = \begin{pmatrix} 3 \\ 6 \end{pmatrix} | $(3, 0) + (-2, 1) = (1, 1)$: outra entrada, a mesma saída
+```
 
 | Núcleo | O que significa |
 | --- | --- |
@@ -89,16 +124,22 @@ A dimensão do núcleo se chama **nulidade**. É o número de letras livres. No 
 
 > [!resposta] Ver a resposta
 >
-> $x = y$: a reta de $(1, 1)$.
+> $1x - 1y = 0$ dá $x = y$.
+>
+> Os vetores são $(y, y) = y\,(1, 1)$: a **reta de $(1, 1)$**.
 
 **2.** Núcleo de $\begin{pmatrix} 1 & 2 \\ 3 & 7 \end{pmatrix}$.
 
 > [!resposta] Ver a resposta
 >
-> $\det = 1$: só o **zero**.
+> $\det = 1 \cdot 7 - 2 \cdot 3 = 1$: tem inversa.
+>
+> De $A\vec{x} = \vec{0}$ vem $\vec{x} = A^{-1}\vec{0} = \vec{0}$.
+>
+> O núcleo é só o **zero**.
 
 **3.** $A$ tem 7 colunas e 4 pivôs. Nulidade?
 
 > [!resposta] Ver a resposta
 >
-> $7 - 4 = 3$.
+> Cada coluna sem pivô é uma letra livre: $7 - 4 =$ **3**.

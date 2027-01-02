@@ -49,11 +49,41 @@ $-2e^{-2x} + 2e^{-2x}$
 
 $0 = 0$. É solução
 
+```conta
+A prova real, aberta
+y = e^{\verde{-2x}} | a função que se quer testar
+y' = e^{\verde{-2x}} \cdot (\verde{-2}) = -2e^{-2x} | cadeia: a exponencial se repete, vezes a derivada do expoente
+y' + 2y = \underbrace{-2e^{-2x}}_{y'} + \underbrace{2e^{-2x}}_{2y} | ponha $y'$ e $y$ no lado esquerdo da equação
+= 0 | os dois são opostos e se cancelam: igual ao lado direito
+```
+
+```conta
+E um candidato que **não** serve: $y = x^2$
+y' = 2x | derive
+y' + 2y = 2x + 2x^2 | ponha na mesma equação
+x = 1: \; 2 + 2 = 4 \ne 0 | um ponto em que falha já derruba
+```
+
 Nunca entregue uma resposta sem fazer isso. É de graça.
 
 ## De onde vem a constante
 
-$y' = 2x$ é só uma integral: $y = x^2 + C$. Toda equação de primeira ordem deixa **uma** constante. De segunda ordem, **duas**.
+Toda equação de primeira ordem deixa **uma** constante. De segunda ordem, **duas**. Cada integral traz a sua:
+
+```conta
+Uma integral, uma constante
+y' = 2x | a inclinação em cada ponto
+\int y'\, dx = \int 2x\, dx | integre os dois lados: à esquerda, a derivada se desfaz
+y = x^2 + C | qualquer $C$ serve, porque a derivada dele é zero
+```
+
+```conta
+Duas integrais, duas constantes
+y'' = 6x | agora se conhece a derivada da derivada
+y' = 3x^2 + C_1 | primeira integral
+y = x^3 + C_1 x + C_2 | segunda integral: a constante $C_1$ vira $C_1x$, e nasce outra
+y'' = (3x^2 + C_1)' = 6x | prova real: derive duas vezes
+```
 
 - **Solução geral:** com as constantes. É a família inteira.
 - **Solução particular:** com números no lugar delas.
@@ -62,7 +92,14 @@ $y' = 2x$ é só uma integral: $y = x^2 + C$. Toda equação de primeira ordem d
 
 Equação mais condição inicial é um **problema de valor inicial**, ou PVI.
 
-**$y' = 2x$, $y(1) = 5$.** Geral: $y = x^2 + C$. Em $x = 1$: $1 + C = 5$, logo $C = 4$. Resposta: $y = x^2 + 4$.
+```conta
+Resolver $y' = 2x$, com $y(1) = 5$
+y = x^2 + C | a solução geral, integrando
+5 = 1^2 + C | use a condição: quando $x = 1$, $y$ vale 5
+C = 4 | passe o 1 para o outro lado
+y = x^2 + 4 | a solução particular
+y' = 2x \quad \text{e} \quad y(1) = 1 + 4 = 5 | prova real: a equação **e** a partida
+```
 
 > [!atencao] Quantas condições?
 >
@@ -111,16 +148,26 @@ Em bom português: **vale a pena resolver equações diferenciais**. Newton perc
 
 > [!resposta] Ver a resposta
 >
-> 3.
+> A maior derivada é $y'''$, a terceira. O expoente 5 não conta: ele está em cima de $y'$.
+>
+> Ordem **3**.
 
 **2.** $y = 3e^{5x}$ resolve $y' = 5y$?
 
 > [!resposta] Ver a resposta
 >
-> Sim: $y' = 15e^{5x} = 5 \cdot 3e^{5x}$.
+> Lado esquerdo: $y' = 3 \cdot 5e^{5x} = 15e^{5x}$.
+>
+> Lado direito: $5y = 5 \cdot 3e^{5x} = 15e^{5x}$.
+>
+> Iguais: **sim**.
 
 **3.** Resolva $y' = \cos x$, $y(0) = 2$.
 
 > [!resposta] Ver a resposta
 >
-> $y = \operatorname{sen} x + 2$.
+> Integre: $y = \operatorname{sen} x + C$.
+>
+> Em $x = 0$: $\operatorname{sen} 0 + C = 2$, então $C = 2$.
+>
+> **$y = \operatorname{sen} x + 2$**. Confira: $y' = \cos x$ e $y(0) = 2$.

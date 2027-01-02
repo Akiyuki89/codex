@@ -45,21 +45,15 @@ $$
 
 **$\lim_{x \to 0} x^2 \operatorname{sen}\frac{1}{x}$.** As propriedades não ajudam, porque $\lim \operatorname{sen}\frac{1}{x}$ não existe.
 
-### 1. A faixa
+```conta
+Prender e fechar
+-1 \le \sen\frac{1}{x} \le 1 | o seno de qualquer coisa fica nessa faixa
+-x^2 \le x^2\sen\frac{1}{x} \le x^2 | multiplique por $x^2$, que nunca é negativo: os sinais $\le$ não viram
+-x^2 \to 0 \qquad x^2 \to 0 | as duas de fora vão para o mesmo lugar
+\lim_{x \to 0} x^2\sen\frac{1}{x} = 0 | a do meio vai junto
+```
 
-$-1 \le \operatorname{sen}\frac{1}{x} \le 1$
-
-### 2. Multiplique
-
-Por $x^2$, que não é negativo: $-x^2 \le x^2 \operatorname{sen}\frac{1}{x} \le x^2$
-
-### 3. As de fora
-
-$-x^2 \to 0$ e $x^2 \to 0$
-
-### 4. Conclua
-
-A do meio vai para **0**.
+Com $x = 0,01$: a função está presa entre $-0,0001$ e $0,0001$, por mais que o seno oscile.
 
 > [!atencao] Multiplicar por negativo vira a desigualdade
 >
@@ -81,15 +75,17 @@ $$
 
 ## No infinito também
 
-**$\lim_{x \to \infty} \frac{\cos x}{x}$.** O cosseno está entre $-1$ e $1$:
+**$\lim_{x \to \infty} \frac{\cos x}{x}$.**
 
-$$
--\frac{1}{x} \le \frac{\cos x}{x} \le \frac{1}{x}
-$$
+```conta
+Prender uma oscilação que não acaba
+-1 \le \cos x \le 1 | a faixa do cosseno
+-\frac{1}{x} \le \frac{\cos x}{x} \le \frac{1}{x} | divida por $x$, que é positivo lá longe
+-\frac{1}{x} \to 0 \qquad \frac{1}{x} \to 0 | as duas de fora somem
+\lim_{x \to \infty} \frac{\cos x}{x} = 0 | a do meio também
+```
 
-Os dois de fora vão para 0. Então o do meio também.
-
-**$\lim_{x \to \infty} \frac{5x + \operatorname{sen} x}{x}$.** Separe: $5 + \frac{\operatorname{sen} x}{x} \to 5 + 0 = 5$. A oscilação continua para sempre, mas, dividida por $x$, fica invisível.
+**$\lim_{x \to \infty} \frac{5x + \operatorname{sen} x}{x}$.** Separe: $\frac{5x}{x} + \frac{\operatorname{sen} x}{x} = 5 + \frac{\operatorname{sen} x}{x} \to 5 + 0 = 5$. A oscilação continua para sempre, mas, dividida por $x$, fica invisível.
 
 ## O que o teorema exige
 
@@ -114,6 +110,16 @@ poligono lilas: 1 0 cos(pi/6) 0.5 0.5 cos(pi/6) 0 1 -0.5 cos(pi/6) -cos(pi/6) 0.
 circulo ambar: 0 0 1.035
 ```
 
+```conta
+O primeiro passo dele, com 6 lados e raio 1
+6 \cdot 1 = 6 | o hexágono de dentro: cada lado é igual ao raio
+6 \cdot \frac{2}{\sqrt{3}} = 4\sqrt{3} \approx 6,93 | o de fora: o raio é a **altura** de cada triângulo, e o lado vale $\frac{2}{\sqrt{3}}$
+6 < 2\pi < 6,93 | a volta do círculo mede $2\pi$ e está presa entre as duas
+3 < \pi < 3,47 | divida por 2
+```
+
+Depois ele dobrou os lados: 12, 24, 48, 96. A cada vez, as duas de fora se aproximam.
+
 Com 96 lados, ele obteve pelos perímetros:
 
 $$
@@ -128,13 +134,21 @@ Ou seja, entre $3,1408$ e $3,1429$. Dois mil anos antes do Cálculo, era o teore
 
 > [!resposta] Ver a resposta
 >
-> As duas de fora vão para 4. Logo, **4**.
+> $\lim_{x \to 0} (4 - x^2) = 4 - 0 = 4$ e $\lim_{x \to 0} (4 + x^2) = 4 + 0 = 4$.
+>
+> As duas de fora vão para o mesmo número. Logo, $f$ também: **4**.
 
 **2.** $\lim_{x \to 0} x \cos\frac{3}{x}$
 
 > [!resposta] Ver a resposta
 >
-> Zero vezes limitada: **0**.
+> $\left\lvert \cos\frac{3}{x} \right\rvert \le 1$. Multiplique por $\lvert x \rvert$:
+>
+> $$
+> 0 \le \left\lvert x\cos\frac{3}{x} \right\rvert \le \lvert x \rvert
+> $$
+>
+> Os dois de fora vão a zero: o limite é **0**.
 
 **3.** Dá para usar “zero vezes limitada” em $\lim_{x \to 0} x \cdot \ln x$?
 

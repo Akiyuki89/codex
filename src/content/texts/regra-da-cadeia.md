@@ -32,27 +32,36 @@ seta verde: 6 1.5 7.8 1.5 | × 2 @ 6.9 2.2
 seta ambar: 1.2 -0.4 8.8 -0.4 | × 6 @ 5 -1
 ```
 
+## De onde vem
+
+```conta
+Por que se multiplica
+\frac{f(g(x + h)) - f(g(x))}{h} | a definição, com a composta
+\cdot\; \frac{g(x + h) - g(x)}{g(x + h) - g(x)} | multiplique por 1: aqui entra a mudança do de dentro
+= \frac{f(g(x + h)) - f(g(x))}{g(x + h) - g(x)} \cdot \frac{g(x + h) - g(x)}{h} | troque os de baixo de lugar
+\to f'(g(x)) \cdot g'(x) | taxa da de fora em relação à de dentro, vezes taxa da de dentro
+```
+
+> [!atencao] Um detalhe da prova
+>
+> Se $g(x + h) = g(x)$, a fração do meio seria $\frac{0}{0}$. A prova completa contorna esse caso, e a fórmula continua a mesma.
+
 ## O método da caixa
 
 Tape o de dentro com a mão. O que sobra é a função de **fora**.
 
 **Derive $(3x + 1)^5$.**
 
-### 1. Tape
+```conta
+De fora para dentro
+(\ldots)^5 | tape o de dentro: por fora há uma potência
+5(\ldots)^4 = 5(3x + 1)^4 | derive por fora, com o de dentro **igual**
+(3x + 1)' = 3 | derive o de dentro
+5(3x + 1)^4 \cdot 3 = 15(3x + 1)^4 | multiplique os dois
+x = 0: \; 15 \cdot 1^4 = 15 | usando: a inclinação em $x = 0$
+```
 
-Vejo $(\ldots)^5$
-
-### 2. Derive por fora
-
-$5(\ldots)^4$, com o de dentro **igual**: $5(3x + 1)^4$
-
-### 3. Derive por dentro
-
-$(3x + 1)' = 3$
-
-### 4. Multiplique
-
-$15(3x + 1)^4$
+Dá para conferir com um caso menor, que se abre. $(3x + 1)^2 = 9x^2 + 6x + 1$ tem derivada $18x + 6$. Pela cadeia: $2(3x + 1) \cdot 3 = 18x + 6$. Igual.
 
 ## Mais exemplos
 
@@ -62,6 +71,16 @@ $15(3x + 1)^4$
 | $e^{5x}$ | $e^{\ldots}$ | $5$ | $5e^{5x}$ |
 | $\sqrt{x^2 + 9}$ | $\frac{1}{2\sqrt{\ldots}}$ | $2x$ | $\frac{x}{\sqrt{x^2 + 9}}$ |
 | $\ln(x^3)$ | $\frac{1}{\ldots}$ | $3x^2$ | $\frac{3}{x}$ |
+
+A terceira linha da tabela, aberta:
+
+```conta
+Derivar $\sqrt{x^2 + 9}$
+(\ldots)^{\frac{1}{2}} \;\to\; \frac{1}{2\sqrt{\ldots}} | por fora: derivada da raiz
+(x^2 + 9)' = 2x | por dentro
+\frac{1}{2\sqrt{x^2 + 9}} \cdot 2x = \frac{x}{\sqrt{x^2 + 9}} | multiplique; o 2 se corta
+x = 4: \; \frac{4}{\sqrt{25}} = 0,8 | usando em $x = 4$
+```
 
 ## Qual é a de fora?
 
@@ -84,9 +103,14 @@ $$
 
 **Derive $x^2 e^{-x}$.** Por fora há um produto. Dentro do segundo fator, uma cadeia:
 
-$$
-2x \cdot e^{-x} + x^2 \cdot (-e^{-x}) = x e^{-x}(2 - x)
-$$
+```conta
+Produto por fora, cadeia por dentro
+f = x^2 \qquad g = e^{-x} | os dois fatores
+f' = 2x | potência
+g' = e^{-x} \cdot (-1) = -e^{-x} | cadeia: o de dentro é $-x$, com derivada $-1$
+2x \cdot e^{-x} + x^2 \cdot (-e^{-x}) | regra do produto
+= xe^{-x}(2 - x) | $xe^{-x}$ em evidência: zera em $x = 0$ e $x = 2$
+```
 
 ## Os erros
 
@@ -126,16 +150,28 @@ E ela traz junto um problema. Se cada camada multiplica por algo como $0,5$, dep
 
 > [!resposta] Ver a resposta
 >
-> $3(x^2 - 4)^2 \cdot 2x = 6x(x^2 - 4)^2$.
+> Fora: $(\ldots)^3 \to 3(\ldots)^2$. Dentro: $(x^2 - 4)' = 2x$.
+>
+> $$
+> 3(x^2 - 4)^2 \cdot 2x = 6x(x^2 - 4)^2
+> $$
 
 **2.** Derive $\cos(4x)$.
 
 > [!resposta] Ver a resposta
 >
-> $-4\operatorname{sen}(4x)$.
+> Fora: $\cos(\ldots) \to -\operatorname{sen}(\ldots)$. Dentro: $(4x)' = 4$.
+>
+> $-\operatorname{sen}(4x) \cdot 4$ = **$-4\operatorname{sen}(4x)$**.
 
 **3.** Um balão tem raio 10 cm, crescendo a 2 cm por segundo. O volume é $V = \frac{4}{3}\pi r^3$. Com que rapidez ele cresce?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{dV}{dt} = 4\pi r^2 \cdot \frac{dr}{dt} = 400\pi \cdot 2 = 800\pi \approx 2513$ cm³ por segundo.
+> O raio depende do tempo: é uma cadeia.
+>
+> $$
+> \frac{dV}{dt} = \frac{4}{3}\pi \cdot 3r^2 \cdot \frac{dr}{dt} = 4\pi r^2 \cdot \frac{dr}{dt}
+> $$
+>
+> Com $r = 10$ e $\frac{dr}{dt} = 2$: $4\pi \cdot 100 \cdot 2 = 800\pi \approx$ **2.513 cm³ por segundo**.

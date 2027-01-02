@@ -73,6 +73,15 @@ $$
 - São $n + 1$ termos.
 - Os coeficientes são uma linha do **triângulo de Pascal**.
 
+```conta
+Abrir $(a + b)^3$ e ver nascer o 3
+(a + b)^3 = (a + b)(a + b)^2 | separe um parêntese
+= (a + b)(a^2 + 2ab + b^2) | o quadrado já é conhecido
+= a^3 + 2a^2b + ab^2 + a^2b + 2ab^2 + b^3 | distribua o $a$, depois o $b$
+= a^3 + (2 + 1)a^2b + (1 + 2)ab^2 + b^3 | junte: cada coeficiente soma dois vizinhos da linha de cima
+= a^3 + 3a^2b + 3ab^2 + b^3 | é a linha 3 do triângulo
+```
+
 > [!nao] O erro mais comum da álgebra
 >
 > $(a + b)^2$ **não é** $a^2 + b^2$. Falta o $2ab$: há duas maneiras de pegar um $a$ e um $b$.
@@ -87,9 +96,13 @@ $$
 
 O **fatorial** $n!$ multiplica de $n$ até 1, e $0! = 1$ por convenção. O coeficiente conta de quantos jeitos dá para escolher $k$ coisas entre $n$, sem ligar para a ordem.
 
-$$
-\binom{5}{2} = \frac{5!}{2! \cdot 3!} = \frac{5 \cdot 4 \cdot \cancel{3!}}{2 \cdot \cancel{3!}} = 10
-$$
+```conta
+De onde vem a divisão: escolher 2 entre 5
+5 \cdot 4 = 20 | 5 opções para o primeiro, 4 para o segundo: **filas** de 2
+\text{AB e BA são a mesma escolha} | cada dupla foi contada duas vezes
+\frac{20}{2!} = 10 | divida pelas ordens possíveis
+\frac{5!}{2! \cdot 3!} = \frac{5 \cdot 4 \cdot \cancel{3!}}{2 \cdot \cancel{3!}} = 10 | a fórmula faz a mesma conta
+```
 
 > [!sim] O atalho
 >
@@ -105,13 +118,16 @@ $$
 
 **Abra $(x + 2)^4$.** Linha 4: $1, 4, 6, 4, 1$.
 
-$$
-x^4 + 4 \cdot x^3 \cdot 2 + 6 \cdot x^2 \cdot 4 + 4 \cdot x \cdot 8 + 16
-$$
-
-$$
-= x^4 + 8x^3 + 24x^2 + 32x + 16
-$$
+```conta
+Termo a termo, com $a = x$ e $b = 2$
+1 \cdot x^4 \cdot 2^0 = x^4 | o $x$ começa com tudo
+4 \cdot x^3 \cdot 2^1 = 8x^3 | o expoente do $x$ desce, o do 2 sobe
+6 \cdot x^2 \cdot 2^2 = 24x^2 | $6 \cdot 4$
+4 \cdot x^1 \cdot 2^3 = 32x | $4 \cdot 8$
+1 \cdot x^0 \cdot 2^4 = 16 | o 2 termina com tudo
+x^4 + 8x^3 + 24x^2 + 32x + 16 | some
+x = 1: \; 1 + 8 + 24 + 32 + 16 = 81 = 3^4 | prova: $(1 + 2)^4$
+```
 
 > [!atencao] Com menos, os sinais alternam
 >
@@ -129,7 +145,7 @@ $$
 
 ### 1. Escreva o termo geral
 
-$\binom{6}{k} x^{6-k} \cdot x^{-k} = \binom{6}{k} x^{6 - 2k}$
+Como $\frac{1}{x} = x^{-1}$: $\binom{6}{k} x^{6-k} \cdot x^{-k} = \binom{6}{k} x^{6 - 2k}$
 
 ### 2. Zere o expoente
 
@@ -137,7 +153,7 @@ $6 - 2k = 0$, então $k = 3$
 
 ### 3. Calcule
 
-$\binom{6}{3} = 20$
+$\binom{6}{3} = \frac{6 \cdot 5 \cdot 4}{3 \cdot 2 \cdot 1} = 20$
 
 ## Segredos do triângulo
 
@@ -146,13 +162,26 @@ $\binom{6}{3} = 20$
 - **Soma alternada:** 0. Ponha $a = 1$ e $b = -1$.
 - **Regra de Pascal:** $\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$.
 
+```conta
+Conferir os quatro na linha 4: $1, 4, 6, 4, 1$
+\binom{4}{1} = 4 = \binom{4}{3} | simetria
+1 + 4 + 6 + 4 + 1 = 16 = 2^4 | soma da linha: $(1 + 1)^4$
+1 - 4 + 6 - 4 + 1 = 0 | soma alternada: $(1 - 1)^4$
+\binom{4}{2} = \binom{3}{1} + \binom{3}{2} = 3 + 3 = 6 | regra de Pascal: os dois de cima
+```
+
 A regra de Pascal tem uma prova sem conta: separe uma pessoa do grupo, a Ana. As equipes de $k$ se dividem em **com a Ana**, $\binom{n-1}{k-1}$, e **sem a Ana**, $\binom{n-1}{k}$.
 
 ## Contas de cabeça e aproximações
 
-$$
-1,01^{5} = (1 + 0,01)^5 = 1 + 5 \cdot 0,01 + 10 \cdot 0,0001 + \cdots \approx 1,051
-$$
+```conta
+Calcular $1,01^5$
+(1 + 0,01)^5 | linha 5: $1, 5, 10, 10, 5, 1$
+1 + 5 \cdot 0,01 = 1,05 | os dois primeiros termos
+10 \cdot 0,01^2 = 0,001 | o terceiro já é pequeno
+10 \cdot 0,01^3 = 0,00001 | o quarto, quase nada
+1,01^5 \approx 1,05101 | some
+```
 
 Quando $x$ é pequeno, os termos com $x^2$ em diante quase somem:
 
@@ -170,7 +199,7 @@ $$
 \sum_{k=0}^{n} \binom{n}{k} \frac{1}{n^k} \qquad\text{e}\qquad \binom{n}{k}\frac{1}{n^k} = \frac{1}{k!} \cdot \frac{n(n-1)\cdots(n-k+1)}{n^k}
 $$
 
-Com $n$ enorme, a última fração vai para 1: em cima e embaixo há $k$ fatores quase iguais. Sobra:
+Com $n$ enorme, a última fração vai para 1: em cima e embaixo há $k$ fatores quase iguais. Com $k = 2$ e $n = 1000$, ela vale $\frac{1000 \cdot 999}{1000^2} = 0,999$. Sobra:
 
 $$
 e = 1 + 1 + \frac{1}{2!} + \frac{1}{3!} + \frac{1}{4!} + \cdots
@@ -186,16 +215,28 @@ Newton foi além e mostrou que a fórmula funciona com expoente **fracionário o
 
 > [!resposta] Ver a resposta
 >
-> $8x^3 - 12x^2 + 6x - 1$.
+> Linha 3: $1, 3, 3, 1$, com $a = 2x$ e $b = -1$.
+>
+> $(2x)^3 + 3(2x)^2(-1) + 3(2x)(-1)^2 + (-1)^3$.
+>
+> **$8x^3 - 12x^2 + 6x - 1$**. Prova em $x = 1$: $8 - 12 + 6 - 1 = 1 = 1^3$.
 
 **2.** Qual é o coeficiente de $x^3$ em $(x + 2)^5$?
 
 > [!resposta] Ver a resposta
 >
-> $\binom{5}{2} \cdot x^3 \cdot 2^2 = 10 \cdot 4 = 40$.
+> O termo geral é $\binom{5}{k}x^{5-k}2^k$. Para $x^3$: $5 - k = 3$, então $k = 2$.
+>
+> $\binom{5}{2} = \frac{5 \cdot 4}{2} = 10$ e $2^2 = 4$.
+>
+> $10 \cdot 4$ = **40**.
 
 **3.** De quantos jeitos se escolhem 6 números entre 60?
 
 > [!resposta] Ver a resposta
 >
-> $\binom{60}{6} = 50.063.860$.
+> A ordem não importa: $\binom{60}{6} = \frac{60 \cdot 59 \cdot 58 \cdot 57 \cdot 56 \cdot 55}{6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1}$.
+>
+> $= \frac{36.045.979.200}{720}$.
+>
+> **50.063.860** jeitos.

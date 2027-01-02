@@ -67,6 +67,13 @@ Para $n \times n$, em número de contas:
 
 Os números da última linha variam com o método. O que importa: todos crescem com $n^3$. Dobrar o tamanho custa **8 vezes** mais.
 
+```conta
+Por que dobrar o tamanho custa 8 vezes
+\text{custo}(n) = c\,n^3 | $c$ é o número da tabela: $\frac{1}{3}$, $\frac{2}{3}$...
+\text{custo}(2n) = c\,(2n)^3 = c \cdot 8n^3 | o expoente vale para o 2 também: $2^3 = 8$
+\frac{\text{custo}(2n)}{\text{custo}(n)} = 8 | o $c\,n^3$ cancela, seja qual for a decomposição
+```
+
 > [!nao] Não calcule a inversa
 >
 > $A^{-1}\vec{b}$ custa o triplo de uma LU e erra mais. Fórmula com inversa, em um livro, quer dizer “resolva o sistema”.
@@ -75,9 +82,26 @@ Os números da última linha variam com o método. O que importa: todos crescem 
 >
 > Tem mil vetores $\vec{b}$ e uma $A$? Decomponha **uma** vez e reaproveite. A decomposição custa $n^3$, e cada $\vec{b}$ depois custa só $n^2$.
 
+```conta
+Quanto se economiza, com $n = 1000$ e mil vetores $\vec{b}$
+\tfrac{2}{3}n^3 \approx 667 \text{ milhões} | uma LU
+1000 \times 667 \text{ milhões} = 667 \text{ bilhões} | refazendo a LU para cada $\vec{b}$
+2n^2 = 2 \text{ milhões} | descer e subir as duas escadas, para um $\vec{b}$
+1000 \times 2 \text{ milhões} = 2 \text{ bilhões} | as escadas dos mil vetores
+0,667 + 2 \approx 2,7 \text{ bilhões} | uma LU só, mais todas as escadas
+\frac{667}{2,667} \approx 250 | **250 vezes** menos contas
+```
+
 ## Todas são a mesma ideia
 
 Triangular se resolve subindo a escada. Ortogonal se inverte virando a tabela. Diagonal se faz número por número. Toda decomposição escreve uma matriz difícil com essas **três peças fáceis**.
+
+```conta
+As três peças, com o mesmo lado direito $(4, 3)$
+\begin{pmatrix} 2 & 0 \\ 0 & 5 \end{pmatrix}:\; x = \tfrac{4}{2} = 2,\; y = \tfrac{3}{5} = 0,6 | diagonal: uma divisão por letra
+\begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}:\; y = 1,\; 2x + 1 = 4 \Rightarrow x = 1,5 | triangular: comece pela linha de uma letra só
+\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}:\; \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}\begin{pmatrix} 4 \\ 3 \end{pmatrix} = \begin{pmatrix} 3 \\ -4 \end{pmatrix} | ortogonal: multiplique pela transposta
+```
 
 ## E quando a matriz é enorme
 
@@ -96,9 +120,13 @@ Com milhões de linhas e quase tudo zero, decompor enche a memória de números 
 > [!resposta] Ver a resposta
 >
 > **LU** (ou Cholesky) uma vez, e reaproveitar.
+>
+> O circuito é a matriz $A$, que não muda. As 300 tensões são 300 vetores $\vec{b}$, e cada um custa só descer e subir as escadas.
 
 **3.** Quero saber quantos fatores de verdade há em uma pesquisa de 40 perguntas.
 
 > [!resposta] Ver a resposta
 >
 > **SVD**: conte os $\sigma$ grandes.
+>
+> Se saírem, por exemplo, $90, 60, 35, 4, 3, 3, \dots$, há três fatores de verdade, e o resto é ruído.

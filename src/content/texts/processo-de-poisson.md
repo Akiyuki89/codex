@@ -75,6 +75,14 @@ texto ambar: 6 2.4 | vãos curtos e compridos
 
 E mais uma, bonita: sabendo que houve **um** evento em uma hora, o instante dele é **uniforme** nessa hora.
 
+```conta
+Por que o instante é uniforme
+\frac{P(\text{1 evento até } s \text{ e 0 depois})}{P(\text{1 evento em 1 hora})} | a chance de ele ter sido antes de $s$, sabendo que houve um
+= \frac{\lambda s\,e^{-\lambda s} \cdot e^{-\lambda(1-s)}}{\lambda e^{-\lambda}} | Poisson em cada pedaço; são independentes
+= \frac{\lambda s\,e^{-\lambda}}{\lambda e^{-\lambda}} | some os expoentes de cima: $-\lambda s - \lambda + \lambda s = -\lambda$
+= s | tudo cancela: metade da hora, metade da chance
+```
+
 ## Passo a passo
 
 **Um servidor recebe 3 pedidos por segundo.**
@@ -91,11 +99,28 @@ Poisson(3): $1 - P(X \le 5) \approx 8{,}4\%$
 
 $1 - e^{-0,3} \approx 25{,}9\%$
 
+```conta
+As três contas abertas
+\lambda t = 3 \cdot 0,5 = 1,5 \Rightarrow P(0) = e^{-1,5} \approx 0,223 | a média do intervalo, e zero eventos
+P(X \le 5) = e^{-3}(1 + 3 + 4,5 + 4,5 + 3,375 + 2,025) | os termos $\frac{3^k}{k!}$, de 0 a 5
+= 0,0498 \cdot 18,4 \approx 0,916 | some e multiplique
+1 - 0,916 = 0,084 | passar de 5: 8,4%
+1 - e^{-3 \cdot 0,1} = 1 - 0,741 = 0,259 | o próximo antes de 0,1 s: exponencial
+```
+
 O passo 2 explica por que servidor dimensionado pela **média** cai: mesmo com chegadas perfeitamente comportadas, um em cada 12 segundos passa de 5 pedidos.
 
 ## Juntar e separar
 
 **Juntar:** carros chegam a 4 por minuto, motos, a 2. Os veículos chegam a **6** por minuto, em um novo processo de Poisson. A chance de o próximo ser moto é $\frac{2}{6}$.
+
+```conta
+Por que as taxas se somam
+P(\text{nenhum até } t) = e^{-4t} \cdot e^{-2t} | nenhum carro **e** nenhuma moto, independentes
+= e^{-6t} | some os expoentes: é a exponencial de taxa 6
+\int_0^{\infty} 2e^{-2t} \cdot e^{-4t}\,dt | a moto chega em $t$, e nenhum carro chegou antes
+= 2\int_0^{\infty} e^{-6t}\,dt = \frac{2}{6} | a integral de $e^{-6t}$ de 0 ao infinito é $\frac{1}{6}$
+```
 
 **Separar:** de cada pedido, 10% são compras, sorteadas independentes. As compras são um processo com taxa $0{,}1\lambda$, e o mais surpreendente: compras e não compras são **independentes** entre si.
 
@@ -113,16 +138,30 @@ O passo 2 explica por que servidor dimensionado pela **média** cai: mesmo com c
 
 > [!resposta] Ver a resposta
 >
-> $e^{-2,5} \approx 8{,}2\%$.
+> 15 minutos são $\frac{1}{4}$ de hora: $\lambda t = 10 \cdot \frac{1}{4} = 2{,}5$.
+>
+> $$
+> P(0) = e^{-2,5} \approx 0,082 = 8{,}2\%
+> $$
 
 **2.** Processos com taxas 5 e 3 juntos: tempo médio até o próximo evento?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{1}{8}$ da unidade de tempo.
+> Juntar soma as taxas: $5 + 3 = 8$.
+>
+> A espera média é o inverso da taxa:
+>
+> $$
+> \frac{1}{8} \text{ da unidade de tempo}
+> $$
 
 **3.** Dos 60 visitantes por hora, 5% compram. Distribuição das compras em 2 horas?
 
 > [!resposta] Ver a resposta
 >
-> Poisson com média 6.
+> Separando, a taxa das compras é $60 \cdot 0{,}05 = 3$ por hora.
+>
+> Em 2 horas: $3 \cdot 2 = 6$.
+>
+> **Poisson com média 6.**

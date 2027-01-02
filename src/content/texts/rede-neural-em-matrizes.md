@@ -33,27 +33,46 @@ A dobra mais usada é a **ReLU**: $\sigma(z) = z$ se $z > 0$, e $0$ se não. Neg
 
 ### 1. Multiplique
 
-$W\vec{x} = (-1, 4, -3)$
+$2 \cdot 1 - 1 \cdot 3 = -1$; $\;1 \cdot 1 + 1 \cdot 3 = 4$; $\;-3 \cdot 1 + 0 \cdot 3 = -3$
+
+Então $W\vec{x} = (-1, 4, -3)$
 
 ### 2. Some b
 
-$(-1, 3, -1)$
+$(-1 + 0,\; 4 - 1,\; -3 + 2) = (-1, 3, -1)$
 
 ### 3. Dobre
 
-$\vec{y} = (0, 3, 0)$
+os dois negativos viram zero: $\vec{y} = (0, 3, 0)$
 
 Entraram 2 números, saíram 3. O formato de $W$ é (saídas) $\times$ (entradas). São $6 + 3 = 9$ números para aprender.
 
 ## Por que a dobra é obrigatória
 
-Sem $\sigma$, duas camadas são $W_2(W_1\vec{x} + \vec{b}_1) + \vec{b}_2 = (W_2W_1)\vec{x} + \dots$, uma **única** transformação [afim](/conceitos/transformacoes-afins). Empilhar não acrescenta nada. Com a dobra, cada camada multiplica as possibilidades.
+Sem $\sigma$, duas camadas valem por uma:
+
+```conta
+Duas camadas sem dobra
+\vec{y} = W_2(W_1\vec{x} + \vec{b}_1) + \vec{b}_2 | a saída da primeira entra na segunda
+= W_2W_1\vec{x} + W_2\vec{b}_1 + \vec{b}_2 | distribua o $W_2$
+= W\vec{x} + \vec{b} | chame $W_2W_1$ de $W$ e o resto de $\vec{b}$: é **uma** camada só
+```
+
+Com números: $W_1 = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$ e $W_2 = \begin{pmatrix} 1 & 1 \end{pmatrix}$ dão $W_2W_1 = \begin{pmatrix} 1 & 3 \end{pmatrix}$. Em $(1, 1)$, passo a passo: $(3, 1)$ e depois $4$. Direto: $1 + 3 = 4$. É uma única transformação [afim](/conceitos/transformacoes-afins). Com a dobra, cada camada multiplica as possibilidades.
 
 O clássico é o **ou exclusivo**: responder 1 em $(0, 1)$ e $(1, 0)$, e 0 em $(0, 0)$ e $(1, 1)$. Nenhuma reta separa os dois grupos. Com duas dobras, sai:
 
 $$
 y = \sigma(x_1 + x_2) - 2\,\sigma(x_1 + x_2 - 1)
 $$
+
+```conta
+Conferindo os quatro casos
+(0, 0):\; \sigma(0) - 2\sigma(-1) = 0 - 0 = 0 | as duas dobras ficam em zero
+(1, 0):\; \sigma(1) - 2\sigma(0) = 1 - 0 = 1 | só a primeira acende
+(0, 1):\; \sigma(1) - 2\sigma(0) = 1 | a soma é a mesma: deu igual
+(1, 1):\; \sigma(2) - 2\sigma(1) = 2 - 2 = 0 | a segunda dobra acende e **cancela** a primeira
+```
 
 ## Muitos exemplos de uma vez
 
@@ -79,6 +98,18 @@ milhões de vezes, com exemplos diferentes
 
 $\eta$ é o tamanho do passo. Pequeno demais, não chega nunca. Grande demais, pula o vale.
 
+```conta
+Uma volta completa, com um peso só
+y = wx, \quad w = 1,\; x = 2,\; t = 3 | a rede mais simples possível; $t$ é a resposta certa
+y = 1 \cdot 2 = 2, \quad E = (2 - 3)^2 = 1 | ida: a saída e o erro
+\frac{\partial E}{\partial w} = 2(y - t) \cdot x | volta: regra da cadeia
+= 2 \cdot (-1) \cdot 2 = -4 | negativo: aumentar $w$ diminui o erro
+w \leftarrow 1 - 0,1 \cdot (-4) = 1,4 | passo, com $\eta = 0,1$
+y = 2,8, \quad E = (-0,2)^2 = 0,04 | o erro caiu de 1 para $0,04$
+```
+
+Com $\eta = 1$, o passo seria $w = 1 + 4 = 5$, a saída $10$ e o erro $49$: pulou o vale.
+
 > [!nao] “A rede entende”
 >
 > Ela é uma função com muitos números ajustáveis. Se os exemplos não cobrem uma situação, a resposta ali é um **chute** com cara de certeza. A matemática garante que ela pode imitar qualquer função contínua. Não garante que imitou a **certa**.
@@ -97,16 +128,22 @@ São a mesma coisa com $W$ de formato especial. [Convolução](/conceitos/convol
 
 > [!resposta] Ver a resposta
 >
-> $(0, 0, 5)$.
+> $-2$ é negativo: vira 0. $0$ continua 0. $5$ é positivo: fica.
+>
+> **$(0, 0, 5)$**.
 
 **2.** Formato de $W$ para ir de 100 entradas a 20 saídas.
 
 > [!resposta] Ver a resposta
 >
-> $20 \times 100$.
+> (saídas) $\times$ (entradas): **$20 \times 100$**.
+>
+> Confira: $(20 \times 100)(100 \times 1) = 20 \times 1$.
 
 **3.** Dez camadas sem dobra. Quantas camadas valem?
 
 > [!resposta] Ver a resposta
 >
-> **Uma**.
+> $W_{10} \cdots W_2W_1$ é uma matriz só.
+>
+> **Uma** camada.

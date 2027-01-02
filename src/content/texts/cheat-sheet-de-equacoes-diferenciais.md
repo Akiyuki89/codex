@@ -103,16 +103,26 @@ Autovalores: $r^2 - (a + d)r + (ad - bc) = 0$. Partes reais negativas: [estável
 
 > [!resposta] Ver a resposta
 >
-> Separável.
+> O lado direito é $x$ vezes $\frac{1}{y}$: **separável**.
+>
+> $y\, dy = x\, dx$, então $\frac{y^2}{2} = \frac{x^2}{2} + C$.
+>
+> $y^2 = x^2 + C$, com outro $C$.
 
 **2.** E em $y'' + y = \tg x$?
 
 > [!resposta] Ver a resposta
 >
-> Variação de parâmetros.
+> Os coeficientes são constantes, mas $\tg x$ não está na tabela dos chutes: derivando, nunca se repete.
+>
+> **Variação de parâmetros**, com $y_1 = \cos x$, $y_2 = \operatorname{sen} x$ e $W = 1$.
 
 **3.** E em $y' = \operatorname{sen}(xy)$?
 
 > [!resposta] Ver a resposta
 >
-> Nenhuma fórmula: campo de direções e RK4.
+> Não separa: $x$ e $y$ estão presos dentro do seno.
+>
+> Não é linear: o $y$ está dentro do seno.
+>
+> **Nenhuma fórmula**: campo de direções para ver a forma e RK4 para os números.

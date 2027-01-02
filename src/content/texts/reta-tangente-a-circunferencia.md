@@ -49,7 +49,25 @@ $$
 >
 > O raio $(x_0, y_0)$ é a seta [perpendicular](/conceitos/equacao-geral-da-reta) à tangente. Na equação geral, os coeficientes **são** essa seta. Se o centro é $(a, b)$, use a seta do centro ao ponto.
 
-**Com centro fora da origem:** em $(x - 1)^2 + (y - 2)^2 = 25$, no ponto $(4, 6)$, a seta é $(3, 4)$. A tangente é $3x + 4y + c = 0$, com $c = -(12 + 24) = -36$.
+```conta
+De onde vem $x_0x + y_0y = r^2$
+\vec{n} = (x_0, y_0) | o raio, do centro $(0, 0)$ ao ponto de contato: é perpendicular à tangente
+x_0x + y_0y + c = 0 | na forma geral, o normal dá os dois coeficientes
+x_0 \cdot x_0 + y_0 \cdot y_0 + c = 0 | o ponto de contato está na tangente
+c = -(x_0^2 + y_0^2) = -r^2 | o ponto também está no círculo: a soma dos quadrados é $r^2$
+x_0x + y_0y = r^2 | passe o $c$ para a direita
+```
+
+**Com centro fora da origem:** em $(x - 1)^2 + (y - 2)^2 = 25$, no ponto $(4, 6)$, a seta do centro ao ponto é $(4 - 1,\; 6 - 2) = (3, 4)$.
+
+```conta
+A tangente em $(4, 6)$
+3x + 4y + c = 0 | a seta dá os coeficientes
+3 \cdot 4 + 4 \cdot 6 + c = 0 | o ponto $(4, 6)$ tem de caber
+12 + 24 + c = 0 | faça as contas
+c = -36 | a tangente é $3x + 4y - 36 = 0$
+\frac{|3 \cdot 1 + 4 \cdot 2 - 36|}{5} = \frac{25}{5} = 5 | confira: a distância do centro $(1, 2)$ é o raio
+```
 
 ## Por um ponto de fora
 
@@ -76,13 +94,25 @@ texto neutro: 0.45 1.25 | 2,4
 texto neutro: 2.95 1.3 | 3,2
 ```
 
-O comprimento é $\sqrt{d^2 - r^2}$: aqui, $\sqrt{16 - 5,76} = 3,2$.
+```conta
+Quanto mede a tangente
+d^2 = r^2 + t^2 | raio e tangente fazem ângulo reto: a linha até o centro é a hipotenusa
+t^2 = d^2 - r^2 | isole
+t = \sqrt{d^2 - r^2} | vale para as duas: por isso são iguais
+t = \sqrt{16 - 5,76} = \sqrt{10,24} = 3,2 | na figura, $d = 4$ e $r = 2,4$
+```
 
 **Achar as equações: de $P = (0, 5)$ a $x^2 + y^2 = 9$.** Toda reta por $P$ é $y = mx + 5$, ou $mx - y + 5 = 0$. Exija distância ao centro igual ao raio:
 
-$$
-\frac{5}{\sqrt{m^2 + 1}} = 3 \;\Rightarrow\; m^2 + 1 = \frac{25}{9} \;\Rightarrow\; m = \pm\frac{4}{3}
-$$
+```conta
+Achar as duas inclinações
+\frac{|m \cdot 0 - 0 + 5|}{\sqrt{m^2 + 1}} = 3 | distância do centro $(0, 0)$ à reta, igual ao raio
+5 = 3\sqrt{m^2 + 1} | multiplique pela raiz
+25 = 9(m^2 + 1) | eleve ao quadrado
+m^2 + 1 = \frac{25}{9} | divida por 9
+m^2 = \frac{25}{9} - \frac{9}{9} = \frac{16}{9} | tire 1
+m = \pm\frac{4}{3} | duas inclinações, duas tangentes
+```
 
 As tangentes são $y = \frac{4}{3}x + 5$ e $y = -\frac{4}{3}x + 5$.
 
@@ -104,22 +134,41 @@ O ponto de contato é o ponto da reta **mais próximo** do centro, porque todos 
 
 A [derivada](/conceitos/derivacao-implicita) concorda: em $x^2 + y^2 = r^2$ ela dá $y' = -\frac{x}{y}$, o inverso e oposto de $\frac{y}{x}$, que é o raio.
 
+```conta
+A conta da derivada
+2x + 2y \cdot y' = 0 | derive os dois lados; $y$ depende de $x$, então aparece $y'$
+y' = -\frac{2x}{2y} = -\frac{x}{y} | isole o $y'$; o 2 cancela
+\frac{y}{x} \cdot \left(-\frac{x}{y}\right) = -1 | inclinação do raio vezes a da tangente: **perpendiculares**
+```
+
+Em $(3, 4)$: $y' = -\frac{3}{4}$, a mesma inclinação achada no começo.
+
 ## Treine
 
 **1.** Tangente a $x^2 + y^2 = 169$ em $(5, 12)$.
 
 > [!resposta] Ver a resposta
 >
-> $5x + 12y = 169$.
+> Use $x_0x + y_0y = r^2$, com o ponto $(5, 12)$ e $r^2 = 169$.
+>
+> **$5x + 12y = 169$**.
+>
+> Confira: $5 \cdot 5 + 12 \cdot 12 = 25 + 144 = 169$.
 
 **2.** Tangente a $x^2 + y^2 = 4$ em $(-2, 0)$.
 
 > [!resposta] Ver a resposta
 >
-> $-2x = 4$, ou $x = -2$: em pé.
+> $-2 \cdot x + 0 \cdot y = 4$, ou $-2x = 4$.
+>
+> Divida por $-2$: **$x = -2$**, uma reta em pé.
 
 **3.** Raio 7, ponto a 25 do centro. Comprimento da tangente?
 
 > [!resposta] Ver a resposta
 >
-> $\sqrt{625 - 49} = 24$.
+> $$
+> \sqrt{25^2 - 7^2} = \sqrt{625 - 49} = \sqrt{576}
+> $$
+>
+> **24**.

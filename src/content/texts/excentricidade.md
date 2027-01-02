@@ -40,7 +40,14 @@ $c^2 = 25 - 16 = 9$
 
 $e = \frac{3}{5} = 0,6$
 
-Para a hipérbole, só muda o passo 2. $\frac{x^2}{9} - \frac{y^2}{16} = 1$: $c^2 = 25$ e $e = \frac{5}{3} \approx 1,67$.
+Para a hipérbole, só muda o passo 2: lá se soma.
+
+```conta
+A excentricidade de $\frac{x^2}{9} - \frac{y^2}{16} = 1$
+a = \sqrt{9} = 3 | embaixo do termo positivo
+c^2 = 9 + 16 = 25 \;\Rightarrow\; c = 5 | na hipérbole, $c^2 = a^2 + b^2$
+e = \frac{5}{3} \approx 1,67 | maior que 1
+```
 
 ## A escala
 
@@ -52,6 +59,19 @@ Para a hipérbole, só muda o passo 2. $\frac{x^2}{9} - \frac{y^2}{16} = 1$: $c^
 | maior que $1$ | hipérbole |
 
 Na elipse, $c < a$, então $e < 1$. Na hipérbole, $c > a$, então $e > 1$. A conta já embute a classificação.
+
+## Da excentricidade para o achatamento
+
+```conta
+De onde vem $\frac{b}{a} = \sqrt{1 - e^2}$
+b^2 = a^2 - c^2 | na elipse
+c = e\,a | de $e = \frac{c}{a}$, multiplicando por $a$
+b^2 = a^2 - e^2a^2 | troque o $c$
+\frac{b^2}{a^2} = 1 - e^2 | divida tudo por $a^2$
+\frac{b}{a} = \sqrt{1 - e^2} | tire a raiz
+```
+
+Com $e = 0,6$: $\sqrt{1 - 0,36} = \sqrt{0,64} = 0,8$. Na elipse do exemplo, $\frac{b}{a} = \frac{4}{5} = 0,8$. Confere.
 
 > [!nao] Excentricidade não é achatamento visível
 >
@@ -78,6 +98,16 @@ $$
 
 Se $e = 1$, as distâncias são iguais: é a [definição da parábola](/conceitos/parabola-foco-e-diretriz). Se $e = \frac{1}{2}$, o ponto fica sempre duas vezes mais perto do foco: elipse. Se $e = 2$, duas vezes mais longe: hipérbole. As três curvas são **a mesma ideia** com um número diferente.
 
+Na elipse, isso sai da própria dedução da [equação](/conceitos/elipse), que passou por $aR = a^2 - cx$, com $R$ sendo a distância ao foco da direita:
+
+```conta
+Por que a razão é sempre $e$
+R = a - \frac{c}{a}\,x = a - ex | divida $aR = a^2 - cx$ por $a$
+D = \frac{a}{e} - x | distância do ponto até a reta em pé $x = \frac{a}{e}$
+eD = a - ex | multiplique por $e$
+eD = R \;\Rightarrow\; \frac{R}{D} = e | as duas contas deram o mesmo: a razão é $e$ em **todo** ponto
+```
+
 Confira na elipse de $a = 5$, $c = 3$, com a diretriz em $x = \frac{a}{e} = \frac{25}{3}$. O vértice $(5, 0)$ dista $2$ do foco e $\frac{10}{3}$ da reta: a razão é $0,6$. Certo.
 
 ## No céu
@@ -93,7 +123,12 @@ A órbita da Terra é quase um círculo. A do Halley é um charuto: ele passa pe
 
 ## Achar a curva pela excentricidade
 
-**Elipse com $a = 10$ e $e = 0,8$.** $c = 8$ e $b^2 = 100 - 64 = 36$: $\frac{x^2}{100} + \frac{y^2}{36} = 1$.
+```conta
+Elipse com $a = 10$ e $e = 0,8$
+c = e \cdot a = 0,8 \cdot 10 = 8 | de $e = \frac{c}{a}$
+b^2 = 100 - 64 = 36 | $b^2 = a^2 - c^2$
+\frac{x^2}{100} + \frac{y^2}{36} = 1 | monte a equação
+```
 
 ## Treine
 
@@ -101,16 +136,26 @@ A órbita da Terra é quase um círculo. A do Halley é um charuto: ele passa pe
 
 > [!resposta] Ver a resposta
 >
-> $c = 5$: $e = \frac{5}{13} \approx 0,38$.
+> $c^2 = 169 - 144 = 25$, então $c = 5$. E $a = 13$.
+>
+> **$e = \frac{5}{13} \approx 0,38$**.
 
 **2.** Qual é $e$ de uma hipérbole equilátera?
 
 > [!resposta] Ver a resposta
 >
-> $c^2 = 2a^2$: $e = \sqrt{2} \approx 1,41$, sempre.
+> Equilátera quer dizer $a = b$: $c^2 = a^2 + a^2 = 2a^2$.
+>
+> $c = a\sqrt{2}$, e $\frac{c}{a} = \sqrt{2}$.
+>
+> **$e = \sqrt{2} \approx 1,41$**, sempre.
 
 **3.** Uma curva tem $c = 6$ e $a = 4$. O que é?
 
 > [!resposta] Ver a resposta
 >
-> $e = 1,5$: **hipérbole**.
+> $$
+> e = \frac{6}{4} = 1,5
+> $$
+>
+> Maior que 1: **hipérbole**.

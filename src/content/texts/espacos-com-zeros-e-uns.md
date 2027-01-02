@@ -58,6 +58,14 @@ $$
 1011 + 0110 = 1101
 $$
 
+```conta
+Casa por casa, sem “vai um”
+1 + 0 = 1 | primeira casa
+0 + 1 = 1 | segunda
+1 + 1 = 0 | terceira: dois apertos se anulam, e nada passa para o lado
+1 + 0 = 1 | quarta: o resultado é $1101$
+```
+
 É o **ou exclusivo** (XOR), a operação mais rápida de um computador. E menos é igual a mais: $\vec{v} + \vec{v} = \vec{0}$, então $-\vec{v} = \vec{v}$.
 
 ## Tudo continua valendo
@@ -82,9 +90,37 @@ $x = 1$
 
 $1 + 0 + 1 = 0$ ✓
 
+---
+
+```conta
+As somas dos passos, abertas
+(x + y + z) + (x + y) = 0 + 1 | terceira mais primeira
+z = 1 | $x + x = 0$ e $y + y = 0$: cada letra repetida some
+y + 1 = 1 | a segunda equação, com $z = 1$
+y = 1 + 1 = 0 | some 1 dos dois lados: aqui somar e subtrair são a mesma coisa
+x + 0 = 1 \;\Rightarrow\; x = 1 | a primeira equação: a solução é $(1, 0, 1)$
+```
+
+```conta
+O mesmo, escalonando
+\left(\begin{array}{rrr|r} 1 & 1 & 0 & 1 \\ 0 & 1 & 1 & 1 \\ 1 & 1 & 1 & 0 \end{array}\right) | os coeficientes e o lado direito
+\left(\begin{array}{rrr|r} 1 & 1 & 0 & 1 \\ 0 & 1 & 1 & 1 \\ 0 & 0 & 1 & 1 \end{array}\right) | some a linha 1 na 3: $1 + 1 = 0$, $1 + 1 = 0$, $1 + 0$ e $0 + 1$
+\left(\begin{array}{rrr|r} 1 & 1 & 0 & 1 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 1 \end{array}\right) | some a linha 3 na 2: $1 + 1 = 0$ duas vezes
+\left(\begin{array}{rrr|r} 1 & 0 & 0 & 1 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 1 \end{array}\right) | some a linha 2 na 1: leia $x = 1$, $y = 0$, $z = 1$
+```
+
 ## Dá para contar tudo
 
 Um subespaço de dimensão $k$ tem exatamente $2^k$ vetores: cada um dos $k$ da base entra ou não entra. “Infinitas soluções” vira “$2^k$ soluções”.
+
+```conta
+Listar um subespaço de dimensão 2
+\vec{u} = 110 \quad \vec{v} = 011 | dois vetores independentes
+0\vec{u} + 0\vec{v} = 000 | nenhum dos dois
+1\vec{u} + 0\vec{v} = 110 \quad 0\vec{u} + 1\vec{v} = 011 | um de cada vez
+1\vec{u} + 1\vec{v} = 101 | os dois: $1$, $1 + 1 = 0$ e $1$
+2 \cdot 2 = 2^2 = 4 | duas escolhas para cada vetor da base: quatro vetores ao todo
+```
 
 > [!nao] Perpendicular fica esquisito
 >
@@ -96,7 +132,7 @@ Em uma grade de lâmpadas, apertar uma muda ela e as vizinhas. Quais apertar par
 
 ## Onde isso trabalha
 
-- **Discos:** com três discos de dados, um quarto guarda a **soma** dos três. Queimou um? Some os outros: $a = (a + b + c) + b + c$.
+- **Discos:** com três discos de dados, um quarto guarda a **soma** dos três. Queimou um? Some os outros: $a = (a + b + c) + b + c$. Com $a = 1$, $b = 0$ e $c = 1$, o quarto guarda $1 + 0 + 1 = 0$. Sem o $a$, a soma $0 + 0 + 1 = 1$ o devolve.
 - **[Correção de erros](/conceitos/codigo-de-hamming):** a internet, o QR code, os satélites.
 - **Criptografia:** somar a mensagem a uma chave de bits ao acaso, do mesmo tamanho e usada uma única vez, é a única cifra com segurança **provada**.
 
@@ -110,16 +146,20 @@ Em uma grade de lâmpadas, apertar uma muda ela e as vizinhas. Quais apertar par
 
 > [!resposta] Ver a resposta
 >
-> $01100$.
+> Casa por casa: $1 + 1 = 0$, $1 + 0 = 1$, $0 + 1 = 1$, $1 + 1 = 0$ e $0 + 0 = 0$.
+>
+> **$01100$**.
 
 **2.** Quantos vetores tem um subespaço de dimensão 5?
 
 > [!resposta] Ver a resposta
 >
-> $32$.
+> Cada um dos 5 da base entra ou não entra: $2 \cdot 2 \cdot 2 \cdot 2 \cdot 2 = 2^5 =$ **32**.
 
 **3.** $110$, $011$, $101$ são independentes?
 
 > [!resposta] Ver a resposta
 >
-> **Não**: a soma dos três é $000$.
+> Some os três, casa por casa: $1 + 0 + 1 = 0$, $1 + 1 + 0 = 0$ e $0 + 1 + 1 = 0$.
+>
+> A mistura dá $000$ com medidas que não são zero. **Não** são independentes.

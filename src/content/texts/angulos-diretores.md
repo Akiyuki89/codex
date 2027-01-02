@@ -35,6 +35,14 @@ poligono3 verde: 0 0 0 0 0 2.7 2 2.5 2.7
 
 Cada triângulo verde tem ângulo reto **no eixo**. O cateto encostado é a componente; a hipotenusa é o vetor.
 
+```conta
+De onde vem $\cos\alpha = \frac{a}{\lVert \vec{v} \rVert}$
+\vec{v} \cdot \vec{i} = a \cdot 1 + b \cdot 0 + c \cdot 0 = a | $\vec{i} = (1, 0, 0)$ é a seta do eixo $x$
+\vec{v} \cdot \vec{i} = \lVert \vec{v} \rVert \cdot 1 \cdot \cos\alpha | o mesmo produto, pelo ângulo; $\vec{i}$ mede 1
+\lVert \vec{v} \rVert \cos\alpha = a | são duas contas da mesma coisa
+\cos\alpha = \frac{a}{\lVert \vec{v} \rVert} | divida pelo tamanho; com $\vec{j}$ e $\vec{k}$ saem os outros dois
+```
+
 ## Passo a passo
 
 **$\vec{v} = (2, -1, 2)$.**
@@ -61,6 +69,14 @@ $$
 \cos^2\alpha + \cos^2\beta + \cos^2\gamma = 1
 $$
 
+```conta
+Por que a soma dos quadrados é 1
+\cos^2\alpha + \cos^2\beta + \cos^2\gamma = \frac{a^2}{\lVert \vec{v} \rVert^2} + \frac{b^2}{\lVert \vec{v} \rVert^2} + \frac{c^2}{\lVert \vec{v} \rVert^2} | eleve cada cosseno ao quadrado
+= \frac{a^2 + b^2 + c^2}{\lVert \vec{v} \rVert^2} | o número de baixo é o mesmo: junte
+= \frac{\lVert \vec{v} \rVert^2}{\lVert \vec{v} \rVert^2} = 1 | $a^2 + b^2 + c^2$ é o módulo ao quadrado
+\left(\tfrac{2}{3}\right)^2 + \left(-\tfrac{1}{3}\right)^2 + \left(\tfrac{2}{3}\right)^2 = \tfrac{4 + 1 + 4}{9} = 1 | confira no exemplo $(2, -1, 2)$
+```
+
 É a [relação fundamental](/conceitos/relacao-fundamental-da-trigonometria) com um passageiro a mais. No plano, $\beta = 90° - \alpha$, e a fórmula vira $\cos^2\alpha + \operatorname{sen}^2\alpha = 1$.
 
 > [!nao] Os ângulos não somam 180°
@@ -71,9 +87,15 @@ $$
 
 **Um vetor faz 60° com $x$ e 45° com $y$. E com $z$?**
 
-$$
-\cos^2\gamma = 1 - \frac{1}{4} - \frac{1}{2} = \frac{1}{4} \quad\Rightarrow\quad \gamma = 60° \text{ ou } 120°
-$$
+```conta
+O terceiro ângulo
+\cos^2 60° = \left(\tfrac{1}{2}\right)^2 = \tfrac{1}{4} | o cosseno de 60° é $\frac{1}{2}$
+\cos^2 45° = \left(\tfrac{\sqrt{2}}{2}\right)^2 = \tfrac{1}{2} | $\frac{2}{4} = \frac{1}{2}$
+\tfrac{1}{4} + \tfrac{1}{2} + \cos^2\gamma = 1 | a soma dos três é 1
+\cos^2\gamma = \tfrac{1}{4} | passe o $\frac{3}{4}$ para o outro lado
+\cos\gamma = \pm\tfrac{1}{2} | a raiz tem dois sinais
+\gamma = 60° \text{ ou } 120° | um para cada sinal
+```
 
 Uma opção aponta para cima, a outra para baixo. A pista não decide.
 
@@ -81,11 +103,20 @@ Uma opção aponta para cima, a outra para baixo. A pista não decide.
 
 > [!sim] Montar o vetor pelos ângulos
 >
-> Multiplique os cossenos pelo tamanho. Tamanho 10, com 60°, 45° e 60°: $(5;\; 7,07;\; 5)$.
+> Multiplique os cossenos pelo tamanho. Tamanho 10, com 60°, 45° e 60°: $10 \cdot 0,5 = 5$; $10 \cdot 0,707 = 7,07$; $10 \cdot 0,5 = 5$. O vetor é $(5;\; 7,07;\; 5)$.
 
 ## A diagonal do cubo
 
-O vetor $(1, 1, 1)$ faz o **mesmo** ângulo com os três eixos: $\cos\alpha = \frac{1}{\sqrt{3}}$, cerca de $54,7°$. Muita gente chuta 45°, e erra. 45° é a diagonal de **uma face**.
+O vetor $(1, 1, 1)$ faz o **mesmo** ângulo com os três eixos:
+
+```conta
+O ângulo da diagonal com a aresta
+\lVert (1, 1, 1) \rVert = \sqrt{1 + 1 + 1} = \sqrt{3} | o tamanho
+\cos\alpha = \frac{1}{\sqrt{3}} \approx 0,577 | componente dividida pelo tamanho
+\alpha \approx 54,7° | a calculadora desfaz o cosseno
+```
+
+Muita gente chuta 45°, e erra. 45° é a diagonal de **uma face**.
 
 ## Precisa de três?
 
@@ -97,16 +128,26 @@ Uma direção no espaço tem só **duas** liberdades: girar em volta e inclinar.
 
 > [!resposta] Ver a resposta
 >
-> $0,6$, $0,8$ e $0$: faz 90° com o eixo $z$, porque está deitado no chão.
+> Tamanho: $\sqrt{9 + 16 + 0} = 5$.
+>
+> Cossenos: $\frac{3}{5} = 0,6$; $\frac{4}{5} = 0,8$; $\frac{0}{5} = 0$.
+>
+> Faz 90° com o eixo $z$, porque está deitado no chão.
 
 **2.** Dois ângulos são 90°. E o terceiro?
 
 > [!resposta] Ver a resposta
 >
-> O cosseno é $\pm 1$: 0° ou 180°. Está em cima do eixo.
+> $\cos 90° = 0$, então $0 + 0 + \cos^2\gamma = 1$.
+>
+> $\cos\gamma = \pm 1$: **0° ou 180°**. Está em cima do eixo.
 
 **3.** Pode haver 45°, 45° e 90°?
 
 > [!resposta] Ver a resposta
 >
-> $\frac{1}{2} + \frac{1}{2} + 0 = 1$. **Sim**: a direção $(1, 1, 0)$.
+> $\cos^2 45° = \frac{1}{2}$ e $\cos^2 90° = 0$.
+>
+> $\frac{1}{2} + \frac{1}{2} + 0 = 1$.
+>
+> **Sim**: a direção $(1, 1, 0)$.

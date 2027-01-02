@@ -25,21 +25,15 @@ segmento ambar: 6 2.94 10 3.45
 
 **Derive $\frac{x^2}{x + 1}$.**
 
-### 1. Dê nomes
-
-$f = x^2$ e $g = x + 1$
-
-### 2. Derive cada uma
-
-$f' = 2x$ e $g' = 1$
-
-### 3. Monte
-
-$\frac{2x(x + 1) - x^2 \cdot 1}{(x + 1)^2}$
-
-### 4. Simplifique em cima
-
-$\frac{x^2 + 2x}{(x + 1)^2}$
+```conta
+De cima a baixo
+f = x^2 \qquad g = x + 1 | o de cima e o de baixo
+f' = 2x \qquad g' = 1 | derive cada um
+\frac{f'g - fg'}{g^2} = \frac{2x(x + 1) - x^2 \cdot 1}{(x + 1)^2} | monte, começando pela derivada do de cima
+= \frac{2x^2 + 2x - x^2}{(x + 1)^2} | distribua o $2x$
+= \frac{x^2 + 2x}{(x + 1)^2} | junte os parecidos
+x = 2: \; \frac{4 + 4}{9} = \frac{8}{9} | usando: a inclinação em $x = 2$
+```
 
 > [!sim] A cantiga
 >
@@ -65,15 +59,27 @@ Um teste rápido: $\frac{1}{x}$ desce, então a derivada tem de ser negativa. $\
 | $\frac{7}{x^2}$ | $7x^{-2}$ | $-\frac{14}{x^3}$ |
 | $\frac{x^2 + 3}{x}$ | $x + 3x^{-1}$ | $1 - \frac{3}{x^2}$ |
 
+Para comparar, a última das duas formas:
+
+```conta
+$\frac{x^2 + 3}{x}$ pelos dois caminhos
+\frac{x^2}{x} + \frac{3}{x} = x + 3x^{-1} \;\to\; 1 - 3x^{-2} | separando a fração: uma linha
+\frac{2x \cdot x - (x^2 + 3) \cdot 1}{x^2} | pela regra do quociente
+= \frac{2x^2 - x^2 - 3}{x^2} = \frac{x^2 - 3}{x^2} | o menos pega o parêntese inteiro
+= 1 - \frac{3}{x^2} | a mesma resposta, com mais trabalho
+```
+
 Ela funcionaria em todas. Só dá mais trabalho e mais chance de erro.
 
 ## Um clássico: a derivada da tangente
 
-$$
-\left(\frac{\operatorname{sen} x}{\cos x}\right)' = \frac{\cos x \cdot \cos x - \operatorname{sen} x \cdot (-\operatorname{sen} x)}{\cos^2 x} = \frac{1}{\cos^2 x}
-$$
-
-O de cima virou $\cos^2 x + \operatorname{sen}^2 x = 1$. A derivada da tangente é $\sec^2 x$.
+```conta
+Derivar $\tg x = \frac{\operatorname{sen} x}{\cos x}$
+f' = \cos x \qquad g' = -\sen x | as derivadas do de cima e do de baixo
+\frac{\cos x \cdot \cos x - \sen x \cdot (-\sen x)}{\cos^2 x} | monte $\frac{f'g - fg'}{g^2}$
+= \frac{\cos^2 x + \sen^2 x}{\cos^2 x} | menos com menos dá mais
+= \frac{1}{\cos^2 x} = \sec^2 x | a soma dos quadrados é 1
+```
 
 ## Um caso útil: 1 dividido por algo
 
@@ -83,23 +89,32 @@ $$
 \left(\frac{1}{g}\right)' = -\frac{g'}{g^2}
 $$
 
-$\frac{1}{x^2 + 4}$ tem derivada $-\frac{2x}{(x^2 + 4)^2}$.
+A conta: $\frac{0 \cdot g - 1 \cdot g'}{g^2} = -\frac{g'}{g^2}$.
+
+Por exemplo, em $\frac{1}{x^2 + 4}$, $g' = 2x$, e a derivada é $-\frac{2x}{(x^2 + 4)^2}$. Em $x = 1$: $-\frac{2}{25} = -0,08$.
 
 ## Indo mais fundo: vem do produto
 
-Não é preciso provar do zero. Chame $q = \frac{f}{g}$. Então $f = q \cdot g$, uma multiplicação:
+Não é preciso provar do zero.
 
-$$
-f' = q'g + qg' \quad\Rightarrow\quad q' = \frac{f' - qg'}{g}
-$$
+```conta
+Do produto ao quociente
+q = \frac{f}{g} \Rightarrow f = q \cdot g | uma divisão é uma multiplicação ao contrário
+f' = q'g + qg' | regra do produto
+q' = \frac{f' - qg'}{g} | isole $q'$, que é o que se quer
+= \frac{f' - \frac{f}{g}g'}{g} | troque $q$ por $\frac{f}{g}$
+= \frac{f'g - fg'}{g^2} | multiplique em cima e embaixo por $g$
+```
 
-Troque $q$ por $\frac{f}{g}$, junte as frações e aparece a regra. Se um dia esquecer a fórmula, refaça essas duas linhas.
+Se um dia esquecer a fórmula, refaça essas linhas.
 
 Um uso: **quando o custo médio para de cair?** O custo médio é $\frac{C(x)}{x}$. A derivada é zero quando $C'(x) \cdot x - C(x) = 0$, isto é:
 
 $$
 C'(x) = \frac{C(x)}{x}
 $$
+
+Com números: $C(x) = x^2 + 100$. Então $2x = \frac{x^2 + 100}{x}$, que dá $2x^2 = x^2 + 100$ e $x = 10$. Nesse ponto, a próxima peça custa cerca de $2 \cdot 10 = 20$, e a média é $\frac{200}{10} = 20$.
 
 O custo médio é mínimo quando a **próxima** peça custa exatamente a **média**. Se a próxima custa menos que a média, ela puxa a média para baixo. Se custa mais, para cima. É assim também com a sua nota média: ela sobe só quando a próxima prova supera a média.
 
@@ -109,16 +124,26 @@ O custo médio é mínimo quando a **próxima** peça custa exatamente a **médi
 
 > [!resposta] Ver a resposta
 >
-> $\frac{(x^2 + 1) - 2x^2}{(x^2 + 1)^2} = \frac{1 - x^2}{(x^2 + 1)^2}$.
+> $f = x$, $f' = 1$. $g = x^2 + 1$, $g' = 2x$.
+>
+> $$
+> \frac{1 \cdot (x^2 + 1) - x \cdot 2x}{(x^2 + 1)^2} = \frac{x^2 + 1 - 2x^2}{(x^2 + 1)^2} = \frac{1 - x^2}{(x^2 + 1)^2}
+> $$
 
 **2.** Derive $\frac{e^x}{x}$.
 
 > [!resposta] Ver a resposta
 >
-> $\frac{e^x \cdot x - e^x}{x^2} = \frac{e^x(x - 1)}{x^2}$.
+> $f = e^x$, $f' = e^x$. $g = x$, $g' = 1$.
+>
+> $$
+> \frac{e^x \cdot x - e^x \cdot 1}{x^2} = \frac{e^x(x - 1)}{x^2}
+> $$
 
 **3.** Onde a derivada do item 1 é zero?
 
 > [!resposta] Ver a resposta
 >
-> Quando $1 - x^2 = 0$: em $x = 1$ e $x = -1$.
+> Uma fração só é zero quando o **de cima** é zero.
+>
+> $1 - x^2 = 0$, então $x^2 = 1$: em **$x = 1$ e $x = -1$**.

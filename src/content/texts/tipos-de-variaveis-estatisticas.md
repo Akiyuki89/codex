@@ -62,12 +62,28 @@ Cada linha também pode usar o que está acima dela.
 
 “Ruim, regular, bom, ótimo” costuma virar 1, 2, 3, 4, e sai uma média de 3,2. Isso supõe que a distância de ruim a regular é **igual** à de bom a ótimo. Ninguém garante. A saída segura é mostrar as porcentagens e a mediana.
 
+```conta
+A média muda com os números que você escolheu
+A: \text{ruim e ótimo} \qquad B: \text{regular e bom} | duas lojas, duas opiniões em cada uma
+A = \frac{1 + 4}{2} = 2,5 \qquad B = \frac{2 + 3}{2} = 2,5 | códigos 1, 2, 3, 4: empate
+A = \frac{1 + 10}{2} = 5,5 \qquad B = \frac{2 + 3}{2} = 2,5 | códigos 1, 2, 3, 10: a ordem é a mesma, e agora A ganha
+```
+
 ## O zero de verdade
 
 Entre as quantitativas, mais uma divisão:
 
 - **Zero verdadeiro** (peso, preço, tempo): zero é nada, e “o dobro” faz sentido.
 - **Zero combinado** (temperatura em °C, ano): 20 °C não é “o dobro” de 10 °C. Em Fahrenheit, são 68 e 50.
+
+```conta
+O “dobro” some quando a escala muda
+F = 1,8 \cdot C + 32 | de Celsius para Fahrenheit
+1,8 \cdot 20 + 32 = 36 + 32 = 68 | o dia de 20 °C
+1,8 \cdot 10 + 32 = 18 + 32 = 50 | o dia de 10 °C
+\frac{20}{10} = 2 \qquad \frac{68}{50} = 1,36 | mesmo par de dias, duas razões: “dobro” não quer dizer nada aqui
+20 \text{ kg} = 20\,000 \text{ g}, \quad \frac{20\,000}{10\,000} = 2 | no peso, a razão não muda: o zero é de verdade
+```
 
 ## Treine
 
@@ -77,16 +93,22 @@ Classifique.
 
 > [!resposta] Ver a resposta
 >
-> Qualitativa ordinal.
+> “Médio menos fundamental” não é uma conta: é qualitativa. Mas há ordem.
+>
+> **Qualitativa ordinal.**
 
 **2.** Número de filhos.
 
 > [!resposta] Ver a resposta
 >
-> Quantitativa discreta.
+> $3 - 1 = 2$ filhos faz sentido: é quantitativa. Entre 1 e 2 não há valor no meio.
+>
+> **Quantitativa discreta.**
 
 **3.** Tipo sanguíneo.
 
 > [!resposta] Ver a resposta
 >
-> Qualitativa nominal.
+> Não dá para subtrair “A” de “O”, e nenhum vem antes do outro.
+>
+> **Qualitativa nominal.**

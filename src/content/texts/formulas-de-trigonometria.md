@@ -158,16 +158,28 @@ $$
 
 > [!resposta] Ver a resposta
 >
-> Referência $60°$, à esquerda: $-\frac{1}{2}$.
+> $120°$ está no 2º quadrante. Referência: $180° - 120° = 60°$.
+>
+> À esquerda, o cosseno é negativo: $-\cos 60°$.
+>
+> **$-\frac{1}{2}$**.
 
 **2.** Um triângulo tem lados 6 e 10, com $60°$ entre eles. Qual fórmula dá o terceiro lado?
 
 > [!resposta] Ver a resposta
 >
-> Lei dos cossenos: $36 + 100 - 60 = 76$, então $\sqrt{76} \approx 8,7$.
+> Dois lados e o ângulo entre eles: **lei dos cossenos**.
+>
+> $a^2 = 6^2 + 10^2 - 2 \cdot 6 \cdot 10 \cdot \frac{1}{2} = 36 + 100 - 60 = 76$.
+>
+> $a = \sqrt{76} \approx$ **8,7**.
 
 **3.** Quanto é $\operatorname{sen} 40°\cos 5° + \cos 40°\operatorname{sen} 5°$?
 
 > [!resposta] Ver a resposta
 >
-> Seno da soma: $\operatorname{sen} 45° = \frac{\sqrt{2}}{2}$.
+> É o seno da soma, com $a = 40°$ e $b = 5°$.
+>
+> $\operatorname{sen}(40° + 5°) = \operatorname{sen} 45°$.
+>
+> **$\frac{\sqrt{2}}{2}$** $\approx 0,71$.

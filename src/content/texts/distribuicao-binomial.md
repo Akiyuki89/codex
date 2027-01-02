@@ -43,6 +43,54 @@ AAAEEEEEEE: $0{,}25^3 \cdot 0{,}75^7 \approx 0{,}00209$
 
 $120 \cdot 0{,}00209 \approx 25\%$
 
+```conta
+Os números de cada passo
+0,25^3 = 0,015625 | três acertos
+0,75^7 \approx 0,13348 | sete erros
+0,015625 \cdot 0,13348 \approx 0,002086 | uma ordem: independentes, multiplique
+\binom{10}{3} = \frac{10 \cdot 9 \cdot 8}{6} = 120 | quantas ordens têm 3 acertos
+120 \cdot 0,002086 \approx 0,2503 | some as 120 ordens, todas com a mesma chance
+```
+
+Com letras, é igual: uma ordem com $k$ sucessos e $n - k$ fracassos vale $p^k(1-p)^{n-k}$, e há $\binom{n}{k}$ ordens.
+
+```conta
+As chances somam 1
+\sum_{k=0}^{n}\binom{n}{k}p^k(1-p)^{n-k} | todas as barras juntas
+= \big(p + (1 - p)\big)^n | é o binômio de Newton, com $a = p$ e $b = 1 - p$
+= 1^n = 1 | nenhum caso ficou de fora
+```
+
+## De onde saem a média e a variância
+
+$X$ conta os sucessos, então é a soma de $n$ [Bernoullis](/conceitos/distribuicao-de-bernoulli): cada tentativa contribui com 1 ou 0.
+
+```conta
+Somar $n$ sins ou nãos
+X = I_1 + I_2 + \cdots + I_n | uma variável 0 ou 1 para cada tentativa
+E(X) = p + p + \cdots + p = np | a média da soma é a soma das médias
+\text{Var}(X) = p(1-p) + \cdots + p(1-p) | independentes: as variâncias se somam
+\text{Var}(X) = np(1-p) | são $n$ parcelas iguais
+```
+
+Dá para chegar à média também pela fórmula das barras, sem falar em soma de variáveis:
+
+```conta
+A média, direto da definição
+E(X) = \sum_{k=1}^{n} k\binom{n}{k}p^k q^{n-k} | cada valor vezes a chance; $q = 1 - p$, e $k = 0$ não contribui
+k\binom{n}{k} = n\binom{n-1}{k-1} | escolher o time e o capitão, ou o capitão e o resto
+E(X) = np\sum_{k=1}^{n}\binom{n-1}{k-1}p^{k-1}q^{n-k} | tire $n$ e um $p$ para fora
+= np\,(p + q)^{n-1} = np \cdot 1 | a soma é o binômio de Newton com $n - 1$
+E(X) = np | o mesmo resultado
+```
+
+```conta
+Na prova de 10 questões no chute
+E(X) = 10 \cdot 0,25 = 2,5 | acertos, em média
+\text{Var}(X) = 10 \cdot 0,25 \cdot 0,75 = 1,875 | $np(1-p)$
+\sigma = \sqrt{1,875} \approx 1,37 | o número de acertos costuma ficar entre 1 e 4
+```
+
 ## Os quatro testes
 
 É binomial se responder **sim** a tudo:
@@ -67,6 +115,15 @@ $$
 P(X \le 4) = P(0) + P(1) + P(2) + P(3) + P(4) \approx 7{,}1\%
 $$
 
+```conta
+As cinco barras
+P(0) = 0,92^{105} \approx 0,0002 | ninguém falta
+P(1) = 105 \cdot 0,08 \cdot 0,92^{104} \approx 0,0014 | uma falta, em 105 lugares possíveis
+P(2) \approx 0,0065 \qquad P(3) \approx 0,0194 | $\binom{105}{2} = 5\,460$ e $\binom{105}{3} = 187\,460$ jeitos
+P(4) \approx 0,0431 | $\binom{105}{4} = 4\,780\,230$ jeitos
+0,0002 + 0,0014 + 0,0065 + 0,0194 + 0,0431 = 0,0706 | some: 7,1%
+```
+
 A média de faltas é $8{,}4$. Em 93% dos voos, vender a mais dá certo. Nos outros, alguém reclama no balcão.
 
 > [!atencao] “Exatamente” e “pelo menos”
@@ -83,16 +140,32 @@ A média de faltas é $8{,}4$. Em 93% dos voos, vender a mais dá certo. Nos out
 
 > [!resposta] Ver a resposta
 >
-> $\frac{\binom{8}{4}}{2^8} = \frac{70}{256} \approx 27{,}3\%$.
+> $\binom{8}{4} = \frac{8 \cdot 7 \cdot 6 \cdot 5}{24} = 70$ ordens, cada uma com chance $\left(\frac{1}{2}\right)^8 = \frac{1}{256}$.
+>
+> $$
+> \frac{70}{256} \approx 0,273 = 27{,}3\%
+> $$
 
 **2.** 5% das peças têm defeito. Em 20, chance de nenhuma ter?
 
 > [!resposta] Ver a resposta
 >
-> $0{,}95^{20} \approx 35{,}8\%$.
+> Ponha $k = 0$: $\binom{20}{0} = 1$ e $0{,}05^0 = 1$.
+>
+> $$
+> 1 \cdot 1 \cdot 0{,}95^{20} \approx 0,358
+> $$
+>
+> **35,8%**: as 20 peças boas, uma atrás da outra.
 
 **3.** Em 200 tentativas com $p = 0{,}1$, média e desvio?
 
 > [!resposta] Ver a resposta
 >
-> $20$ e $\sqrt{18} \approx 4{,}24$.
+> Média: $200 \cdot 0{,}1 = 20$.
+>
+> Variância: $200 \cdot 0{,}1 \cdot 0{,}9 = 18$.
+>
+> $$
+> \sigma = \sqrt{18} \approx 4{,}24
+> $$

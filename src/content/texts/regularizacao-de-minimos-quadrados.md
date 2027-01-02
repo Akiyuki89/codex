@@ -8,6 +8,14 @@ $$
 
 e a solução é $(A^TA + \lambda I)\,\hat{x} = A^T\vec{b}$. O número $\lambda \geq 0$ é o peso da multa.
 
+```conta
+Por que o $\lambda$ entra na diagonal
+\lVert \vec{b} - A\vec{x} \rVert^2 + \lVert \vec{0} - \sqrt{\lambda}\,\vec{x} \rVert^2 | a multa é um erro a mais: $\sqrt{\lambda}\,\vec{x}$ querendo ser zero
+\begin{pmatrix} A \\ \sqrt{\lambda}\,I \end{pmatrix}\vec{x} = \begin{pmatrix} \vec{b} \\ \vec{0} \end{pmatrix} | tudo vira um sistema só, mais alto
+(A^TA + \sqrt{\lambda}I \cdot \sqrt{\lambda}I)\,\hat{x} = A^T\vec{b} + \sqrt{\lambda}I\,\vec{0} | as equações normais dele
+(A^TA + \lambda I)\,\hat{x} = A^T\vec{b} | $\sqrt{\lambda} \cdot \sqrt{\lambda} = \lambda$, e o resto é zero
+```
+
 > [!analogia] O cachorro na guia
 >
 > Sem guia, ele corre atrás de qualquer cheiro: um passarinho, um papel. Com a guia curta demais, não anda. Com a guia certa, ele explora sem fugir. Os coeficientes são o cachorro, os cheiros são o ruído dos dados, e $\lambda$ é o quanto você encurta a guia.
@@ -45,11 +53,47 @@ $2,01$ no lugar de $2,03$: $x = (1, 1)$
 
 nos dois casos, cerca de $(1, 1)$
 
+---
+
+```conta
+Sem multa, com os dois valores de $\vec{b}$
+x_1 + x_2 = 2 \quad x_1 + 1,01x_2 = 2,03 | as duas equações
+0,01x_2 = 0,03 \;\Rightarrow\; x_2 = 3 | subtraia: dividir por 0,01 multiplica por 100
+x_1 = 2 - 3 = -1 | volte na primeira
+0,01x_2 = 0,01 \;\Rightarrow\; x_2 = 1, \; x_1 = 1 | agora com 2,01: outra resposta
+```
+
+```conta
+Com a multa $\lambda = 0,1$ e $b_2 = 2,03$
+A^TA = \begin{pmatrix} 2 & 2,01 \\ 2,01 & 2,0201 \end{pmatrix} | os encontros das colunas
+2,1x_1 + 2,01x_2 = 4,03 | some 0,1 à diagonal; à direita, $2 + 2,03$
+2,01x_1 + 2,1201x_2 = 4,0503 | à direita, $2 + 1,01 \cdot 2,03$
+2,1 \cdot 2,1201 - 2,01^2 \approx 0,4121 | o determinante: longe de zero, e isso segura a resposta
+x_1 \approx \frac{0,4029}{0,4121} \approx 0,98 | regra de Cramer, com $4,03 \cdot 2,1201 - 2,01 \cdot 4,0503$
+x_2 \approx \frac{0,4053}{0,4121} \approx 0,98 | com $2,1 \cdot 4,0503 - 2,01 \cdot 4,03$
+```
+
 Mudar um centésimo em um dado virou $(-1, 3)$ em $(1, 1)$: a solução pura é um **barco leve** em mar agitado. A multa é o lastro.
 
 ## Por que sempre tem solução
 
 $A^TA$ pode ser singular, e $A^TA + \lambda I$ **nunca** é, para $\lambda > 0$: soma-se $\lambda$ a todos os [autovalores](/conceitos/propriedades-dos-autovalores), e nenhum fica zero.
+
+```conta
+Ver com duas colunas iguais
+A^TA = \begin{pmatrix} 2 & 2 \\ 2 & 2 \end{pmatrix} | de $A$ com quatro números 1
+2 \cdot 2 - 2 \cdot 2 = 0 | determinante zero: sem multa, há infinitas respostas
+A^TA + 1 \cdot I = \begin{pmatrix} 3 & 2 \\ 2 & 3 \end{pmatrix} | com $\lambda = 1$
+3 \cdot 3 - 2 \cdot 2 = 5 | agora há **uma** resposta
+```
+
+```conta
+Na figura, cada direção encolhe do seu jeito
+4x = 16 \;\Rightarrow\; x = 4 | a direção em que os dados informam muito
+(4 + \lambda)x = 16 \;\Rightarrow\; x = \frac{16}{4 + \lambda} | com a multa
+\lambda = 1: \; \frac{16}{5} = 3,2 | de 4 para 3,2: perdeu 20%
+(1 + \lambda)y = 3: \; \frac{3}{2} = 1,5 | a direção fraca, também com $\lambda = 1$: de 3 para 1,5, **metade**
+```
 
 ## Ridge ou lasso
 
@@ -61,6 +105,15 @@ $A^TA$ pode ser singular, e $A^TA + \lambda I$ **nunca** é, para $\lambda > 0$:
 | Bom para | colunas parecidas | escolher o que importa |
 
 O lasso zera por causa dos **bicos** do losango, como se viu em [normas](/conceitos/normas-de-vetores). Se você mediu 200 coisas e quer saber quais 8 interessam, é ele.
+
+```conta
+As duas multas em um coeficiente só
+(1 - x)^2 + 4x^2 | ridge com $\lambda = 4$: o dado pede $x = 1$
+-2(1 - x) + 8x = 0 \;\Rightarrow\; x = \frac{2}{10} = 0,2 | derivada zero: encolheu, e não zerou
+(1 - x)^2 + 4|x| | lasso com o mesmo $\lambda$
+x > 0: \; -2(1 - x) + 4 = 2 + 2x | a derivada é sempre positiva: andar para a direita só piora
+x = 0 | para a esquerda também piora: o mínimo é exatamente **zero**
+```
 
 > [!nao] Ponha tudo na mesma escala antes
 >
@@ -89,11 +142,19 @@ O erro nos dados usados sempre **aumenta** com $\lambda$. O erro nos dados novos
 
 > [!resposta] Ver a resposta
 >
-> $\frac{15}{5 + 5} = 1,5$. Sem multa seria 3.
+> $A^TA = 1 + 4 = 5$ e $A^T\vec{b} = 1 \cdot 3 + 2 \cdot 6 = 15$.
+>
+> $(5 + 5)x = 15$: $x = 1,5$.
+>
+> Sem multa, $5x = 15$: seria 3.
 
 **2.** Aumentei $\lambda$. O erro nos dados de treino sobe ou desce?
 
 > [!resposta] Ver a resposta
+>
+> Sem multa, o ajuste já tem o **menor** erro possível nesses dados. Qualquer outro coeficiente erra igual ou mais.
+>
+> Na questão 1: com $x = 3$ o erro é 0. Com $x = 1,5$, $(3 - 1,5)^2 + (6 - 3)^2 = 2,25 + 9 = 11,25$.
 >
 > **Sobe**, sempre (ou fica igual).
 

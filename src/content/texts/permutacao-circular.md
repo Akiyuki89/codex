@@ -32,6 +32,14 @@ $$
 \frac{n!}{n} = (n-1)!
 $$
 
+```conta
+Por que $n$ giros viram uma roda
+ABCD,\ BCDA,\ \allowbreak CDAB,\ DABC | quatro filas; na roda, todas têm os mesmos vizinhos
+\frac{4!}{4} = \frac{24}{4} = 6 | 24 filas, agrupadas de 4 em 4
+\frac{n!}{n} = \frac{\cancel{n} \cdot (n-1)!}{\cancel{n}} | com $n$ pessoas: $n!$ filas, $n$ giros; abra o $n!$
+= (n-1)! | o $n$ cancela; com $n = 4$, dá $3! = 6$
+```
+
 **Prendendo alguém.** Sente a Ana em qualquer cadeira. Ela vira a referência. Os outros $n - 1$ agora têm “à direita da Ana”, “dois à direita da Ana”: é uma fila comum, $(n-1)!$.
 
 O segundo jeito é o melhor para problemas com exigências.
@@ -56,6 +64,13 @@ $\times\, 2$
 
 $48$
 
+```conta
+As contas da mesa
+6 - 1 = 5 | o casal vira um bloco só: 4 amigos mais 1 bloco
+(5 - 1)! = 4! = 24 | roda de 5 blocos: prenda um e arrume os outros 4
+24 \cdot 2 = 48 | em cada roda, o casal pode trocar de lado
+```
+
 ## Colar e pulseira
 
 Um colar pode ser **virado** na mão, como um espelho. A roda no sentido horário e a mesma no anti-horário viram o mesmo colar. Divida por 2:
@@ -64,7 +79,12 @@ $$
 \frac{(n-1)!}{2} \quad (n \ge 3)
 $$
 
-Com 5 contas diferentes: $4! \div 2 = 12$ colares.
+```conta
+Cinco contas diferentes em um colar
+(5 - 1)! = 4! = 24 | as rodas, como em uma mesa
+ABCDE \text{ e } AEDCB | virar o colar na mão troca o sentido: as duas são o mesmo colar
+24 \div 2 = 12 | as rodas formam pares: divida por 2
+```
 
 > [!atencao] Mesa com lugar marcado
 >
@@ -76,16 +96,34 @@ Com 5 contas diferentes: $4! \div 2 = 12$ colares.
 
 > [!resposta] Ver a resposta
 >
-> $6! = 720$.
+> Prenda uma pessoa como referência. As outras $7 - 1 = 6$ formam uma fila a partir dela.
+>
+> $$
+> (7-1)! = 6! = 720
+> $$
 
 **2.** Seis contas de cores diferentes: quantas pulseiras?
 
 > [!resposta] Ver a resposta
 >
-> $5! \div 2 = 60$.
+> Em roda: $(6-1)! = 5! = 120$.
+>
+> A pulseira pode ser virada, então cada uma foi contada duas vezes.
+>
+> $$
+> 120 \div 2 = 60
+> $$
 
 **3.** Cinco pessoas na mesa redonda, com Ana e Bia **separadas**.
 
 > [!resposta] Ver a resposta
 >
-> Total $4! = 24$. Juntas: $3! \cdot 2 = 12$. Separadas: 12.
+> Total: $(5-1)! = 4! = 24$.
+>
+> Juntas: grude as duas, ficam 4 blocos. A roda tem $(4-1)! = 6$ jeitos, e elas trocam entre si: $6 \cdot 2 = 12$.
+>
+> $$
+> 24 - 12 = 12
+> $$
+>
+> **12** jeitos com as duas separadas.

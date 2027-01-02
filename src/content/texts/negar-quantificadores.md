@@ -66,6 +66,14 @@ $$
 \neg\big(P(1) \land P(2) \land P(3)\big) \equiv \neg P(1) \lor \neg P(2) \lor \neg P(3)
 $$
 
+```conta
+Com números: “todo $x$ em $\{1, 2, 3\}$ tem $x^2 < 9$”
+P(1) = V, \quad P(2) = V, \quad P(3) = F | $1 < 9$, $4 < 9$, mas $9 < 9$ é falso
+\forall x\, P(x) = V \land V \land F = F | a frase é falsa
+\exists x\, \neg P(x) = F \lor F \lor V = V | a negação é verdadeira: achamos o 3
+\forall x\, \neg P(x) = F \land F \land V = F | “ninguém cumpre” também é falsa: **não** é a negação
+```
+
 ## Com o “se” no meio
 
 Negue “todo cachorro late”:
@@ -79,6 +87,8 @@ $\neg\,\forall x\,(C(x) \to L(x))$
 $\exists x\,\neg(C(x) \to L(x))$
 
 ### 3. Negue o “se”
+
+$C \to L$ só é falsa com $C$ verdadeira e $L$ falsa, então $\neg(C \to L) \equiv C \land \neg L$:
 
 $\exists x\,(C(x) \land \neg L(x))$
 
@@ -98,16 +108,22 @@ $\exists x\,(C(x) \land \neg L(x))$
 
 > [!resposta] Ver a resposta
 >
+> $\neg\,\forall x\,(P(x) \to M(x)) \equiv \exists x\,(P(x) \land \neg M(x))$.
+>
 > Existe um político que **não** mente.
 
 **2.** Negue “existe um número real cujo quadrado é negativo”.
 
 > [!resposta] Ver a resposta
 >
-> Para todo real $x$, $x^2 \ge 0$. (E é esta que é verdadeira.)
+> $\neg\,\exists x\,(x^2 < 0) \equiv \forall x\,(x^2 \ge 0)$.
+>
+> Para todo real $x$, $x^2 \ge 0$. E é esta que é verdadeira.
 
 **3.** Negue “nenhum aluno colou”.
 
 > [!resposta] Ver a resposta
 >
-> **Algum** aluno colou.
+> “Nenhum colou” é $\forall x\,\neg C(x)$.
+>
+> Negue: $\exists x\,\neg\neg C(x) \equiv \exists x\, C(x)$. **Algum** aluno colou.

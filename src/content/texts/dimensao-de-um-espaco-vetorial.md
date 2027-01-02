@@ -61,7 +61,25 @@ $a$, $b$, $c$
 
 **3**
 
-**O subespaço de $\mathbb{R}^4$ com $x + y = 0$ e $z = w$.** Livres: $y$ e $w$. Dimensão 2. Quatro letras, menos duas condições.
+---
+
+```conta
+A base das simétricas
+\begin{pmatrix} a & b \\ b & c \end{pmatrix} | o número $b$ aparece duas vezes, e é uma letra só
+= \begin{pmatrix} a & 0 \\ 0 & 0 \end{pmatrix} + \begin{pmatrix} 0 & b \\ b & 0 \end{pmatrix} + \begin{pmatrix} 0 & 0 \\ 0 & c \end{pmatrix} | separe por letra
+= a\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix} + b\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} + c\begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix} | ponha cada letra em evidência
+\text{3 matrizes na base} | dimensão **3**
+```
+
+**O subespaço de $\mathbb{R}^4$ com $x + y = 0$ e $z = w$:**
+
+```conta
+Contar e mostrar a base
+x = -y \quad z = w | isole uma letra em cada condição
+(x, y, z, w) = (-y, y, w, w) | sobram livres $y$ e $w$
+= y\,(-1, 1, 0, 0) + w\,(0, 0, 1, 1) | separe: dois vetores na base
+4 - 2 = 2 | quatro letras menos duas condições: dimensão 2
+```
 
 > [!sim] A conta da liberdade
 >
@@ -79,7 +97,19 @@ E um subespaço nunca é maior que o espaço. Se tem a **mesma** dimensão, é o
 
 ## Por que toda base tem o mesmo tamanho
 
-Suponha uma base com 2 vetores e outra com 3. Escreva cada um dos 3 usando os 2: são receitas com duas coordenadas. Três listas de dois números são sempre dependentes: um [sistema homogêneo](/conceitos/sistemas-homogeneos) com mais letras que equações tem solução não nula. Então os 3 seriam dependentes, e não uma base. Contradição.
+Suponha uma base com 2 vetores, $\vec{u}$ e $\vec{v}$, e outra com 3. Escreva cada um dos 3 usando os 2:
+
+```conta
+Três não cabem onde dois bastam
+\vec{w}_1 = a_1\vec{u} + b_1\vec{v} \quad \ldots \quad \vec{w}_3 = a_3\vec{u} + b_3\vec{v} | cada $\vec{w}$ é mistura da base de 2
+x\vec{w}_1 + y\vec{w}_2 + z\vec{w}_3 = \vec{0} | procure uma mistura dos três que dê zero
+a_1x + a_2y + a_3z = 0 | o que multiplica $\vec{u}$ tem de ser zero
+b_1x + b_2y + b_3z = 0 | o que multiplica $\vec{v}$ também
+\text{2 equações, 3 letras} | sobra letra livre: há solução que não é zero
+\vec{w}_1, \vec{w}_2, \vec{w}_3 \text{ são LD} | então não formavam uma base: contradição
+```
+
+O passo decisivo é o do [sistema homogêneo](/conceitos/sistemas-homogeneos): mais letras que equações. Com quaisquer outros tamanhos diferentes, a conta é a mesma.
 
 ## Dimensão escondida
 
@@ -97,16 +127,22 @@ Achar essa dimensão escondida é um dos truques centrais da ciência de dados. 
 
 > [!resposta] Ver a resposta
 >
-> $3 - 1 = 2$.
+> Três letras, uma equação: $3 - 1 =$ **2**.
+>
+> A base confirma: $y = 2x + z$ dá $(x, 2x + z, z) = x\,(1, 2, 0) + z\,(0, 1, 1)$.
 
 **2.** Dimensão das matrizes diagonais $4 \times 4$.
 
 > [!resposta] Ver a resposta
 >
-> $4$.
+> Fora da diagonal tudo é 0. Livres, só as 4 casas da diagonal: dimensão **4**.
 
 **3.** Dimensão do gerado por $(1, 1, 0)$, $(2, 2, 0)$ e $(0, 0, 3)$.
 
 > [!resposta] Ver a resposta
 >
-> $2$: o segundo sobra.
+> $(2, 2, 0) = 2\,(1, 1, 0)$: o segundo sobra.
+>
+> $(1, 1, 0)$ e $(0, 0, 3)$ não são paralelos: LI.
+>
+> Dimensão **2**.

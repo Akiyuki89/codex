@@ -46,6 +46,8 @@ $30° < x < 150°$
 
 As pontas ficam de **fora**, porque o sinal é $>$. Com $\ge$, entrariam.
 
+Teste um ângulo de cada pedaço: $\operatorname{sen} 90° = 1 > \frac{1}{2}$, dentro; $\operatorname{sen} 200° \approx -0,34$, fora.
+
 ## Com o cosseno, a linha fica em pé
 
 **$\cos x \le \frac{1}{2}$, entre $0°$ e $360°$.**
@@ -55,6 +57,8 @@ As fronteiras são $60°$ e $300°$. “Menor” é à **esquerda** da linha. In
 $$
 60° \le x \le 300°
 $$
+
+Teste: $\cos 180° = -1$, que é menor que $\frac{1}{2}$. Está dentro. E $\cos 0° = 1$ está fora.
 
 ```figura
 titulo: Onde cos x é menor ou igual a 1/2
@@ -122,11 +126,15 @@ $$
 
 **$2\operatorname{sen}^2 x - \operatorname{sen} x < 0$, entre $0°$ e $360°$.**
 
-Ponha em evidência: $\operatorname{sen} x(2\operatorname{sen} x - 1) < 0$. Um produto é negativo quando os fatores têm sinais **diferentes**, e isso acontece quando o seno está entre as raízes:
-
-$$
-0 < \operatorname{sen} x < \frac{1}{2}
-$$
+```conta
+Do produto à faixa
+\operatorname{sen} x(2\operatorname{sen} x - 1) < 0 | o seno em evidência
+\operatorname{sen} x = 0 \ \text{ ou }\ \operatorname{sen} x = \frac{1}{2} | as raízes: onde cada fator zera
+\operatorname{sen} x = -0,2: \; (-0,2)(-1,4) = 0,28 | abaixo do zero: menos com menos, positivo
+\operatorname{sen} x = 0,2: \; 0,2 \cdot (-0,6) = -0,12 | entre as raízes: **negativo**, é o que se quer
+\operatorname{sen} x = 0,8: \; 0,8 \cdot 0,6 = 0,48 | acima de meio: positivo
+0 < \operatorname{sen} x < \frac{1}{2} | fica só a faixa do meio
+```
 
 É a faixa de alturas entre o chão e a linha. No círculo, são **dois** arcos:
 
@@ -138,9 +146,15 @@ $$
 
 A duração do dia em uma cidade segue, aproximadamente, uma onda. Digamos $d(t) = 12 + 2\operatorname{sen}(\ldots)$ horas ao longo do ano. Em que **parte do ano** o dia passa de 13 horas?
 
-$$
-12 + 2\operatorname{sen} u > 13 \;\Rightarrow\; \operatorname{sen} u > \frac{1}{2} \;\Rightarrow\; 30° < u < 150°
-$$
+```conta
+Do dia ao arco
+12 + 2\operatorname{sen} u > 13 | $u$ é o ângulo do dia do ano
+2\operatorname{sen} u > 1 | tire 12
+\operatorname{sen} u > \frac{1}{2} | divida por 2, positivo: o sinal não vira
+30° < u < 150° | o arco do primeiro exemplo
+\frac{150° - 30°}{360°} = \frac{120°}{360°} = \frac{1}{3} | a parte da volta
+\frac{1}{3} \cdot 12 = 4 \text{ meses} | a mesma parte do ano
+```
 
 O arco tem $120°$, **um terço** da volta. Logo, durante um terço do ano, uns 4 meses, o dia tem mais de 13 horas. O tamanho do arco virou uma fração do tempo, e nem foi preciso saber em que data começa.
 
@@ -150,16 +164,28 @@ O arco tem $120°$, **um terço** da volta. Logo, durante um terço do ano, uns 
 
 > [!resposta] Ver a resposta
 >
-> Embaixo do chão: $180° < x < 360°$.
+> Fronteiras: $\operatorname{sen} x = 0$ em $0°$, $180°$ e $360°$.
+>
+> Menor que zero é embaixo do eixo.
+>
+> **$180° < x < 360°$**. Teste: $\operatorname{sen} 270° = -1$.
 
 **2.** Resolva $\cos x \ge \frac{\sqrt{3}}{2}$ entre $-180°$ e $180°$.
 
 > [!resposta] Ver a resposta
 >
-> Fronteiras $\pm 30°$, do lado direito: $-30° \le x \le 30°$.
+> Fronteiras: $\cos x = \frac{\sqrt{3}}{2}$ em $30°$ e $-30°$.
+>
+> Maior é à direita da linha, e o $\ge$ inclui as pontas.
+>
+> **$-30° \le x \le 30°$**. Teste: $\cos 0° = 1$.
 
 **3.** Em que fração da volta o seno é maior que $\frac{\sqrt{2}}{2}$?
 
 > [!resposta] Ver a resposta
 >
-> De $45°$ a $135°$ são $90°$: **um quarto**.
+> Fronteiras: $45°$ e $180° - 45° = 135°$.
+>
+> O arco de cima tem $135° - 45° = 90°$.
+>
+> $\frac{90°}{360°}$ = **um quarto**.

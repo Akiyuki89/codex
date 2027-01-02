@@ -62,7 +62,12 @@ disco neutro: 5.6 1.7 0.45 | E
 | $D$ | 1 | 1 |
 | $E$ | 2 | 0 |
 
-As duas colunas somam 7, o número de setas.
+```conta
+Por que as duas somas dão 7
+AB, BC, CD, DA, AC, CE, BE | as 7 setas
+\text{saídas: } 2 + 2 + 2 + 1 + 0 = 7 | cada seta tem **uma** letra inicial
+\text{entradas: } 1 + 1 + 2 + 1 + 2 = 7 | e **uma** letra final
+```
 
 - **Fonte:** entrada 0. Ninguém chega nela.
 - **Sorvedouro:** saída 0. Dali não se sai.
@@ -70,6 +75,14 @@ As duas colunas somam 7, o número de setas.
 ## Fortemente conexo
 
 Um pedaço em que **de qualquer um se chega a qualquer outro**, respeitando as setas, é uma **componente forte**. No desenho, $\{A, B, C, D\}$ é uma: todos estão no ciclo. $E$ fica sozinho: chega-se a ele, mas não se volta.
+
+```conta
+Confira que os quatro se alcançam
+A \to B \to C \to D | de A se chega a todos
+D \to A | e de D se volta ao começo
+B \to C \to D \to A | logo, de B também se volta a A
+E \to \; ? | de E não sai seta: ele **não** entra no grupo
+```
 
 > [!atencao] Conexo por fora, travado por dentro
 >
@@ -100,16 +113,24 @@ Na matriz de adjacência, a linha $u$ mostra para onde $u$ aponta; a coluna $u$,
 
 > [!resposta] Ver a resposta
 >
-> $5 \cdot 4 = 20$
+> Cada vértice pode apontar para os outros 4: $5 \cdot 4 =$ **20**.
+>
+> Não divida por 2: $u \to v$ e $v \to u$ são setas diferentes.
 
 **2.** “É pai de” pode ter ciclo?
 
 > [!resposta] Ver a resposta
 >
-> **Não**: ninguém é antepassado de si mesmo. É um DAG.
+> Um ciclo $A \to B \to C \to A$ diria que A é pai de B, B de C e C de A: A seria bisavô de si mesmo.
+>
+> **Não** pode. É um DAG.
 
 **3.** Todo DAG finito tem uma fonte?
 
 > [!resposta] Ver a resposta
 >
-> **Sim**: ande para trás; sem ciclo e com fim, você para em uma.
+> Comece em qualquer vértice e ande para trás pelas setas.
+>
+> Com $n$ vértices, depois de $n$ passos você teria repetido algum, e isso seria um ciclo.
+>
+> Como não há ciclo, você trava antes, em um vértice sem setas chegando. **Sim**.

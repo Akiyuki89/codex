@@ -28,7 +28,16 @@ Combine a ordem: constante, $x$, $x^2$. Então, em $P_2$:
 | $x^2 + 4$ | $(4, 0, 1)$ |
 | $7x$ | $(0, 7, 0)$ |
 
-Some os dois primeiros: $6x^2 - 3x + 6$. Some as fichas: $(6, -3, 6)$. É a mesma conta. Por isso $P_2$ se comporta **exatamente** como $\mathbb{R}^3$.
+```conta
+Somar de dois jeitos
+(5x^2 - 3x + 2) + (x^2 + 4) | os dois primeiros polinômios da tabela
+= 6x^2 - 3x + 6 | junte os termos de mesmo grau
+(2, -3, 5) + (4, 0, 1) | agora as fichas: constante, $x$, $x^2$
+= (6, -3, 6) | some posição com posição
+6 - 3x + 6x^2 | leia a ficha de volta: o mesmo polinômio
+```
+
+É a mesma conta. Por isso $P_2$ se comporta **exatamente** como $\mathbb{R}^3$.
 
 > [!nao] O zero que falta conta
 >
@@ -53,6 +62,17 @@ $a = 3$, $b = -2$
 ### 4. Confira
 
 $3x^2 + 3x - 2x^2 + 2x = x^2 + 5x$ ✓
+
+---
+
+```conta
+De onde veio o sistema, e a solução
+a(x^2 + x) + b(x^2 - x) | a mistura, com medidas desconhecidas
+= (a + b)x^2 + (a - b)x | junte os $x^2$ e os $x$
+a + b = 1 \quad a - b = 5 | tem de ser igual a $1x^2 + 5x$: compare os coeficientes
+2a = 6 \;\Rightarrow\; a = 3 | some as duas equações
+b = 1 - 3 = -2 | volte à primeira
+```
 
 Problema de polinômio, resolvido com um sistema linear.
 
@@ -79,6 +99,14 @@ As duas são **combinações lineares** com infinitos ingredientes.
 
 A segunda linha pega muita gente: $x^2 + (-x^2) = 0$, que não tem grau 2. A soma **escapou**.
 
+```conta
+Por que $f(0) = 0$ passa e $f(0) = 1$ não
+(f + g)(0) = f(0) + g(0) | somar funções é somar os valores em cada ponto
+0 + 0 = 0 | com a condição $f(0) = 0$: a soma continua no conjunto
+k \cdot f(0) = k \cdot 0 = 0 | e o múltiplo também
+1 + 1 = 2 \neq 1 | com a condição $f(0) = 1$: a soma vale 2 em zero, e escapou
+```
+
 ## Derivar é linear
 
 $(f + g)' = f' + g'$ e $(kf)' = kf'$. Logo, a [derivada](/conceitos/propriedades-das-derivadas) é uma [transformação linear](/conceitos/o-que-e-uma-transformacao-linear), e em $P_2$ ela tem uma **matriz**:
@@ -86,6 +114,14 @@ $(f + g)' = f' + g'$ e $(kf)' = kf'$. Logo, a [derivada](/conceitos/propriedades
 $$
 \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 2 \\ 0 & 0 & 0 \end{pmatrix}\begin{pmatrix} 2 \\ -3 \\ 5 \end{pmatrix} = \begin{pmatrix} -3 \\ 10 \\ 0 \end{pmatrix}
 $$
+
+```conta
+De onde vem essa matriz
+p(x) = c_0 + c_1x + c_2x^2 | um polinômio qualquer, de ficha $(c_0, c_1, c_2)$
+p'(x) = c_1 + 2c_2x | derive cada termo; a constante some
+(c_0, c_1, c_2) \to (c_1,\; 2c_2,\; 0) | as fichas de antes e de depois
+\begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 2 \\ 0 & 0 & 0 \end{pmatrix} \begin{pmatrix} c_0 \\ c_1 \\ c_2 \end{pmatrix} = \begin{pmatrix} c_1 \\ 2c_2 \\ 0 \end{pmatrix} | cada linha pega o que precisa: a 1 pega $c_1$, a 2 pega o dobro de $c_2$
+```
 
 Lendo a ficha de volta: $-3 + 10x$, que é a derivada de $5x^2 - 3x + 2$. Derivar virou multiplicar matriz.
 
@@ -99,16 +135,22 @@ Lendo a ficha de volta: $-3 + 10x$, que é a derivada de $5x^2 - 3x + 2$. Deriva
 
 > [!resposta] Ver a resposta
 >
-> $(4, 0, -1)$.
+> Constante: 4. Termo em $x$: não há, então 0. Termo em $x^2$: $-1$.
+>
+> Ficha: **$(4, 0, -1)$**.
 
 **2.** Quantos números tem a ficha de um polinômio de grau até 5?
 
 > [!resposta] Ver a resposta
 >
-> **Seis**: não esqueça a constante.
+> Constante, $x$, $x^2$, $x^3$, $x^4$ e $x^5$: $5 + 1 =$ **6** números. Não esqueça a constante.
 
 **3.** As funções com $f(1) = f(2)$ formam espaço vetorial?
 
 > [!resposta] Ver a resposta
 >
-> **Sim**: a soma e os múltiplos mantêm a igualdade, e a função zero também serve.
+> Zero: a função nula vale 0 nos dois pontos, $0 = 0$.
+>
+> Soma: $f(1) + g(1) = f(2) + g(2)$, porque cada parte é igual. Múltiplo: $kf(1) = kf(2)$.
+>
+> **Sim.**

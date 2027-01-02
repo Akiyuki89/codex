@@ -62,6 +62,17 @@ Só plano, sela e hiperboloide de uma folha têm mais de uma.
 
 $z = xy$. Fixe $x = 2$: $z = 2y$, uma **reta**. Fixe $y = 3$: $z = 3x$, outra. A sela é uma grade de retas nas duas direções.
 
+```conta
+As duas retas por $(2, 3, 6)$
+2 \cdot 3 = 6 | o ponto está em $z = xy$
+x = 2: \quad z = 2y | trave o $x$ do ponto
+(2, t, 2t) | uma reta: passa por $(2, 0, 0)$ na direção $(0, 1, 2)$
+y = 3: \quad z = 3x | trave o $y$ do ponto
+(t, 3, 3t) | a outra: passa por $(0, 3, 0)$ na direção $(1, 0, 3)$
+```
+
+Em $t = 3$ na primeira e $t = 2$ na segunda, as duas dão $(2, 3, 6)$.
+
 ```figura
 titulo: A sela é uma grade de retas
 plano: -3 3 -2.4 2.4
@@ -116,11 +127,28 @@ $x - z = 1 - y$ e $x + z = 1 + y$
 
 $x = 1$, $z = y$: a reta $(1, t, t)$
 
+```conta
+Resolver o passo 4
+x - z = 1 - y | o primeiro par de fatores
+x + z = 1 + y | o segundo par
+2x = 2 \;\Rightarrow\; x = 1 | some os dois: $z$ e $y$ somem
+2z = 2y \;\Rightarrow\; z = y | subtraia: $x$ some
+(1, t, t) | chame $y = t$
+```
+
+Por que isso garante que a reta inteira está na superfície? Se $x - z$ é igual a $1 - y$ e $x + z$ é igual a $1 + y$, os **produtos** também são iguais. E o produto é a equação da superfície.
+
 ### 5. Confira
 
 $1 + t^2 - t^2 = 1$ ✓
 
 Trocando os pares, a outra: $(1, t, -t)$. Gire as duas em torno do eixo e aparecem todas.
+
+```conta
+Uma reta girada de 90°
+(1, t, t) \to (-t, 1, t) | girar 90° em torno de $z$: $(x, y)$ vira $(-y, x)$
+(-t)^2 + 1^2 - t^2 = 1 | continua na superfície
+```
 
 > [!sim] Por que torre de usina é assim
 >
@@ -134,6 +162,20 @@ Cilindro e cone se desenrolam em papel **sem esticar**: são **desenvolvíveis**
 >
 > Toda desenvolvível é regrada. O contrário é falso. O teste: ao andar em **uma** reta da superfície, o [plano tangente](/conceitos/plano-tangente) continua o mesmo? No cilindro, sim. Na sela, ele vai torcendo.
 
+```conta
+O normal ao longo da reta $(2, t, 2t)$ da sela
+F = xy - z = 0 | a sela
+\nabla F = (y, x, -1) | o normal em cada ponto
+t = 0: \quad (0, 2, -1) | no começo da reta
+t = 5: \quad (5, 2, -1) | mais adiante: **outro** normal, o plano torceu
+```
+
+```conta
+E no cilindro $x^2 + y^2 = 1$, pela reta $(1, 0, t)$
+\nabla F = (2x, 2y, 0) | o normal do cilindro
+(2, 0, 0) \text{ para todo } t | não depende da altura: o plano fica parado
+```
+
 A esfera não é nem uma coisa nem outra: por isso todo mapa do mundo mente em algum lugar. E por isso saias, calhas, cascos de barco de compensado e fachadas de titânio são desenhados com desenvolvíveis: saem de chapas planas.
 
 ## Treine
@@ -142,16 +184,28 @@ A esfera não é nem uma coisa nem outra: por isso todo mapa do mundo mente em a
 
 > [!resposta] Ver a resposta
 >
-> $(2, t, 2t)$ e $(t, 3, 3t)$.
+> Trave o $x$: $z = 2y$, a reta $(2, t, 2t)$.
+>
+> Trave o $y$: $z = 3x$, a reta $(t, 3, 3t)$.
+>
+> As duas passam por $(2, 3, 6)$.
 
 **2.** O cone $x^2 + y^2 = z^2$: reta por $(3, 4, 5)$.
 
 > [!resposta] Ver a resposta
 >
-> $(3t, 4t, 5t)$.
+> No cone, toda reta passa pelo vértice, a origem.
+>
+> Direção $(3, 4, 5)$: a reta é $(3t, 4t, 5t)$.
+>
+> Confira: $9t^2 + 16t^2 = 25t^2$.
 
 **3.** Quais destas se abrem no plano: esfera, cone, sela?
 
 > [!resposta] Ver a resposta
+>
+> A esfera não tem retas; a sela tem, mas o plano tangente torce.
+>
+> No cone, o plano tangente fica parado ao longo de cada reta.
 >
 > Só o **cone**.

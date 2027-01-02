@@ -27,6 +27,27 @@ seta lilas: 0 0 b d
 
 O quadradinho cinza tem área 1. O verde é o que a matriz faz com ele. As duas setas são as **colunas** da matriz.
 
+De onde sai o $ad - bc$? Ponha o paralelogramo dentro de um retângulo, e tire o que sobra em volta. As setas são $(a, c)$ e $(b, d)$:
+
+```conta
+O retângulo menos as sobras
+(a + b)(c + d) | o retângulo que contém tudo: soma das larguras vezes soma das alturas
+= ac + ad + bc + bd | abra os parênteses
+2 \cdot \frac{ac}{2} = ac | sobram dois triângulos de lados $a$ e $c$
+2 \cdot \frac{bd}{2} = bd | e dois triângulos de lados $b$ e $d$
+2 \cdot bc | e dois retângulos de lados $b$ e $c$ nos cantos
+ac + ad + bc + bd - ac - bd - 2bc | o retângulo grande menos todas as sobras
+= ad - bc | $ac$ e $bd$ se cancelam, e $bc - 2bc = -bc$
+```
+
+```conta
+Com números: as setas $(3, 1)$ e $(1, 2)$
+(3 + 1)(1 + 2) = 12 | o retângulo que contém o paralelogramo
+3 \cdot 1 + 1 \cdot 2 + 2 \cdot 1 \cdot 1 = 7 | as sobras: triângulos de 3 e de 2, retângulos de 2
+12 - 7 = 5 | a área do paralelogramo
+3 \cdot 2 - 1 \cdot 1 = 5 | a fórmula $ad - bc$: o mesmo 5
+```
+
 ## Ler o número
 
 | Determinante | O que aconteceu |
@@ -43,6 +64,16 @@ O quadradinho cinza tem área 1. O verde é o que a matriz faz com ele. As duas 
 - **Girar**: $\det = 1$. Girar não muda área.
 - **Espelhar**: $\det = -1$.
 - **[Cisalhar](/conceitos/cisalhamento)**, como empurrar um baralho de lado: $\det = 1$. A base e a altura são as mesmas.
+
+As quatro contas, uma por linha:
+
+```conta
+Os determinantes da lista
+\begin{vmatrix} 2 & 0 \\ 0 & 3 \end{vmatrix} = 2 \cdot 3 - 0 \cdot 0 = 6 | esticar: o quadrado vira um retângulo de 2 por 3
+\begin{vmatrix} 0 & -1 \\ 1 & 0 \end{vmatrix} = 0 \cdot 0 - (-1) \cdot 1 = 1 | girar 90°: menos com menos dá mais
+\begin{vmatrix} -1 & 0 \\ 0 & 1 \end{vmatrix} = -1 \cdot 1 - 0 = -1 | espelhar na vertical: o sinal avisa a virada
+\begin{vmatrix} 1 & 5 \\ 0 & 1 \end{vmatrix} = 1 \cdot 1 - 5 \cdot 0 = 1 | empurrar 5 para o lado: a área não muda
+```
 
 ## Passo a passo
 
@@ -75,6 +106,14 @@ Se as duas colunas são **paralelas**, o paralelogramo não tem miolo. O plano i
 $$
 \det A \neq 0 \iff A \text{ tem inversa}
 $$
+
+```conta
+Paralelas dão zero
+(a, c) \quad (ka, kc) | a segunda coluna é $k$ vezes a primeira: mesma direção
+\begin{vmatrix} a & ka \\ c & kc \end{vmatrix} = a \cdot kc - ka \cdot c | o xis
+= kac - kac = 0 | as duas parcelas são iguais: a área sumiu
+\begin{vmatrix} 1 & 3 \\ 2 & 6 \end{vmatrix} = 1 \cdot 6 - 3 \cdot 2 = 0 | com números: $(3, 6)$ é o triplo de $(1, 2)$
+```
 
 Por isso o nome: ele **determina** se o sistema tem solução única.
 
@@ -109,16 +148,26 @@ seta3 verde: 0 0 0 0.5 0.5 k
 
 > [!resposta] Ver a resposta
 >
-> $8$: multiplica por oito.
+> $$
+> \begin{vmatrix} 4 & 0 \\ 0 & 2 \end{vmatrix} = 4 \cdot 2 - 0 \cdot 0 = 8
+> $$
+>
+> Toda área fica **8 vezes** maior. Um terreno de 10 m² vira um de 80 m².
 
 **2.** Colunas $(1, 2)$ e $(3, 6)$.
 
 > [!resposta] Ver a resposta
 >
-> $6 - 6 = 0$: são paralelas, tudo cai em uma reta.
+> $$
+> \begin{vmatrix} 1 & 3 \\ 2 & 6 \end{vmatrix} = 1 \cdot 6 - 3 \cdot 2 = 0
+> $$
+>
+> As colunas são paralelas, porque $(3, 6) = 3\,(1, 2)$: tudo cai em **uma reta**.
 
 **3.** Uma matriz tem $\det = -1$. Mudou a área?
 
 > [!resposta] Ver a resposta
 >
-> **Não**, só virou a figura do avesso.
+> A área é multiplicada por $|-1| = 1$: continua igual.
+>
+> **Não** mudou a área. O sinal de menos avisa que a figura virou do avesso.
