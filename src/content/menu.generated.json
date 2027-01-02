@@ -360,6 +360,10 @@
     "href": "/tecnologias/cpp"
    },
    {
+    "label": "Linguagem C#",
+    "href": "/tecnologias/csharp"
+   },
+   {
     "label": "Linguagem Lua",
     "href": "/tecnologias/lua"
    },

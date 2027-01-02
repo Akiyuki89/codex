@@ -20882,22 +20882,101 @@ export const curriculum = {
       title: "Fundamentos da linguagem C++",
       sections: [
         {
+          title: "Conhecer o C++",
           topics: [
-            { planned: "O que é C++ e onde ele é usado" },
-            { planned: "Instalar um compilador: GCC, Clang e MSVC" },
-            { planned: "O primeiro programa" },
+            "o-que-e-cpp-e-onde-ele-e-usado",
+            "por-que-os-jogos-usam-cpp",
+            "a-historia-e-as-versoes-do-cpp-98-ao-cpp-26",
+            "o-caminho-do-primeiro-programa-ao-desenvolvedor-de-jogos",
+          ],
+        },
+        {
+          title: "Preparar o computador",
+          topics: [
+            "instalar-um-compilador-gcc-clang-e-msvc-em-cpp",
+            "escolher-o-editor-vs-code-visual-studio-em-cpp",
+            "o-primeiro-programa-em-cpp",
             "compilacao-em-cpp",
-            { planned: "Variáveis e tipos fundamentais" },
-            { planned: "const e constexpr" },
-            { planned: "auto e inferência de tipos" },
-            { planned: "Operadores e conversões" },
-            { planned: "Entrada e saída com iostream e std::print" },
-            { planned: "Condicionais e laços" },
-            { planned: "Funções, parâmetros e sobrecarga" },
-            { planned: "Arquivos .h e .cpp" },
-            { planned: "Namespaces" },
-            { planned: "Módulos do C++20" },
-            { planned: "Comportamento indefinido: o que é e por que evitar" },
+            "como-ler-um-erro-do-compilador-em-cpp",
+            "avisos-ligados-wall-wextra-e-werror-em-cpp",
+            "comentarios-e-estilo-de-codigo-em-cpp",
+          ],
+        },
+        {
+          title: "Guardar valores",
+          topics: [
+            "variaveis-e-tipos-fundamentais-em-cpp",
+            "inteiros-tamanhos-e-estouro-em-cpp",
+            "numeros-com-virgula-float-e-double-em-cpp",
+            "char-bool-e-a-tabela-de-caracteres-em-cpp",
+            "inicializar-com-chaves-parenteses-e-igual-em-cpp",
+            "const-e-constexpr-em-cpp",
+            "auto-e-inferencia-de-tipos-em-cpp",
+            "escopo-e-tempo-de-vida-em-cpp",
+          ],
+        },
+        {
+          title: "Contas e conversa com a tela",
+          topics: [
+            "operadores-e-conversoes-em-cpp",
+            "operadores-logicos-e-de-comparacao-em-cpp",
+            "operadores-de-bits-e-flags-em-cpp",
+            "entrada-e-saida-com-iostream-e-print-em-cpp",
+            "validar-o-que-a-pessoa-digitou-em-cpp",
+          ],
+        },
+        {
+          title: "Decidir e repetir",
+          topics: [
+            "if-else-e-o-operador-ternario-em-cpp",
+            "switch-e-enum-class-em-cpp",
+            "while-do-while-e-for-em-cpp",
+            "break-continue-e-lacos-dentro-de-lacos-em-cpp",
+          ],
+        },
+        {
+          title: "Funções",
+          topics: [
+            "funcoes-parametros-e-retorno-em-cpp",
+            "parametros-por-valor-e-por-referencia-em-cpp",
+            "sobrecarga-e-valores-padrao-em-cpp",
+            "recursao-e-a-pilha-de-chamadas-em-cpp",
+            "variaveis-static-e-funcoes-inline-em-cpp",
+          ],
+        },
+        {
+          title: "Juntar dados",
+          topics: [
+            "arrays-no-estilo-c-e-por-que-evitar-em-cpp",
+            "primeiro-contato-com-string-em-cpp",
+            "primeiro-contato-com-vector-em-cpp",
+            "struct-juntar-dados-que-andam-juntos-em-cpp",
+            "desestruturar-com-structured-bindings-em-cpp",
+          ],
+        },
+        {
+          title: "Dividir o programa",
+          topics: [
+            "arquivos-h-e-cpp",
+            "a-regra-de-uma-definicao-odr-e-o-linker-em-cpp",
+            "namespaces-em-cpp",
+            "o-pre-processador-include-define-e-guardas-em-cpp",
+            "modulos-do-cpp-20",
+          ],
+        },
+        {
+          title: "As armadilhas",
+          topics: [
+            "comportamento-indefinido-o-que-e-e-por-que-evitar-em-cpp",
+            "os-dez-erros-de-quem-esta-comecando-em-cpp",
+          ],
+        },
+        {
+          title: "Prática",
+          topics: [
+            "pratica-adivinhe-o-numero-em-cpp",
+            "pratica-batalha-por-turnos-no-terminal-em-cpp",
+            "pratica-jogo-da-forca-em-cpp",
           ],
         },
       ],
@@ -20906,20 +20985,51 @@ export const curriculum = {
       title: "Gerenciamento de memória",
       sections: [
         {
+          title: "Onde os dados moram",
           topics: [
-            { planned: "Stack e heap" },
+            "stack-e-heap-em-cpp",
+            "enderecos-de-memoria-em-cpp",
             "referencias-e-ponteiros",
-            { planned: "Aritmética de ponteiros" },
-            { planned: "new e delete, e por que quase não usar" },
+            "nullptr-e-ponteiro-pendurado-em-cpp",
+            "aritmetica-de-ponteiros-em-cpp",
+            "ponteiros-const-e-ponteiro-para-funcao-em-cpp",
+          ],
+        },
+        {
+          title: "Pedir e devolver memória",
+          topics: [
+            "new-e-delete-e-por-que-quase-nao-usar-em-cpp",
             "raii-em-cpp",
-            { planned: "unique_ptr" },
-            { planned: "shared_ptr e weak_ptr" },
-            { planned: "Cópia e movimentação" },
-            { planned: "Regra dos zero, três e cinco" },
-            { planned: "Alinhamento e padding" },
-            { planned: "Alocadores: arena, pool e stack" },
-            { planned: "Erros clássicos: vazamento, uso após liberar e estouro" },
-            { planned: "AddressSanitizer e Valgrind" },
+            "unique-ptr-em-cpp",
+            "shared-ptr-e-weak-ptr-em-cpp",
+            "quem-e-o-dono-posse-e-emprestimo-em-cpp",
+          ],
+        },
+        {
+          title: "Copiar e mover",
+          topics: [
+            "copia-e-movimentacao-em-cpp",
+            "lvalue-rvalue-e-move-em-cpp",
+            "regra-dos-zero-tres-e-cinco-em-cpp",
+            "elisao-de-copia-e-retorno-de-objetos-em-cpp",
+          ],
+        },
+        {
+          title: "Por baixo do capô",
+          topics: [
+            "alinhamento-e-padding-em-cpp",
+            "alocadores-arena-pool-e-stack-em-cpp",
+            "placement-new-e-o-ciclo-de-vida-do-objeto-em-cpp",
+            "pmr-alocadores-da-biblioteca-padrao-em-cpp",
+            "fragmentacao-de-memoria-em-jogos",
+          ],
+        },
+        {
+          title: "Achar os erros",
+          topics: [
+            "erros-classicos-vazamento-uso-apos-liberar-em-cpp",
+            "addresssanitizer-e-valgrind-em-cpp",
+            "pratica-inventario-sem-vazamento-em-cpp",
           ],
         },
       ],
@@ -20928,21 +21038,75 @@ export const curriculum = {
       title: "Orientação a objetos e C++ moderno",
       sections: [
         {
+          title: "Classes",
           topics: [
-            { planned: "Classes e structs" },
-            { planned: "Construtores e destrutores" },
-            { planned: "Encapsulamento e const em métodos" },
-            { planned: "Herança" },
-            { planned: "Funções virtuais e polimorfismo" },
-            { planned: "Classes abstratas e interfaces" },
-            { planned: "Composição no lugar da herança" },
-            { planned: "Sobrecarga de operadores" },
-            { planned: "Templates de função e de classe" },
-            { planned: "Concepts" },
-            { planned: "Lambdas" },
-            { planned: "std::optional, std::variant e std::expected" },
-            { planned: "Exceções e noexcept" },
-            { planned: "O que mudou do C++11 ao C++26" },
+            "classes-e-structs-em-cpp",
+            "construtores-e-destrutores-em-cpp",
+            "lista-de-inicializacao-e-ordem-dos-membros-em-cpp",
+            "encapsulamento-e-const-em-metodos-em-cpp",
+            "o-ponteiro-this-e-metodos-encadeados-em-cpp",
+            "membros-estaticos-em-cpp",
+            "friend-quando-abrir-a-porta-em-cpp",
+          ],
+        },
+        {
+          title: "Famílias de classes",
+          topics: [
+            "heranca-em-cpp",
+            "funcoes-virtuais-e-polimorfismo-em-cpp",
+            "a-vtable-como-a-chamada-virtual-acontece-em-cpp",
+            "override-final-e-destrutor-virtual-em-cpp",
+            "classes-abstratas-e-interfaces-em-cpp",
+            "heranca-multipla-e-o-problema-do-diamante-em-cpp",
+            "composicao-no-lugar-da-heranca-em-cpp",
+            "static-cast-dynamic-cast-e-os-outros-casts-em-cpp",
+          ],
+        },
+        {
+          title: "Objetos que parecem da linguagem",
+          topics: [
+            "sobrecarga-de-operadores-em-cpp",
+            "comparar-com-o-operador-nave-espacial-em-cpp",
+            "objetos-funcao-e-operator-em-cpp",
+          ],
+        },
+        {
+          title: "Templates",
+          topics: [
+            "templates-de-funcao-e-de-classe-em-cpp",
+            "especializacao-de-templates-em-cpp",
+            "templates-variadicos-e-fold-expressions-em-cpp",
+            "concepts-em-cpp",
+            "if-constexpr-e-decisoes-na-compilacao-em-cpp",
+            "constexpr-consteval-e-constinit-em-cpp",
+            "type-traits-em-cpp",
+            "perfect-forwarding-e-forward-em-cpp",
+          ],
+        },
+        {
+          title: "Recursos modernos",
+          topics: [
+            "lambdas-em-cpp",
+            "function-e-callbacks-em-cpp",
+            "optional-variant-e-expected-em-cpp",
+            "visit-e-o-lugar-do-polimorfismo-em-cpp",
+            "tuple-e-pair-em-cpp",
+          ],
+        },
+        {
+          title: "Quando dá errado",
+          topics: [
+            "excecoes-e-noexcept-em-cpp",
+            "garantias-de-seguranca-em-excecoes-em-cpp",
+            "asserts-e-static-assert-em-cpp",
+          ],
+        },
+        {
+          title: "Panorama e prática",
+          topics: [
+            "o-que-mudou-do-cpp-11-ao-cpp-26",
+            "pratica-familia-de-inimigos-em-cpp",
+            "pratica-vetor-de-tres-dimensoes-com-operadores-em-cpp",
           ],
         },
       ],
@@ -20951,21 +21115,113 @@ export const curriculum = {
       title: "Standard Library e estruturas de dados",
       sections: [
         {
+          title: "Texto",
           topics: [
-            { planned: "std::string e std::string_view" },
-            { planned: "std::vector" },
-            { planned: "std::array e std::span" },
-            { planned: "std::deque e std::list" },
-            { planned: "std::map e std::set" },
-            { planned: "std::unordered_map e std::unordered_set" },
-            { planned: "Pilha, fila e fila de prioridade" },
-            { planned: "Iteradores" },
-            { planned: "Algoritmos da biblioteca padrão" },
-            { planned: "Ranges e views" },
-            { planned: "std::chrono" },
-            { planned: "std::filesystem" },
-            { planned: "Números aleatórios com random" },
-            { planned: "Como escolher o contêiner" },
+            "string-e-string-view-em-cpp",
+            "format-e-a-formatacao-de-texto-em-cpp",
+            "converter-entre-texto-e-numero-em-cpp",
+            "acentos-e-utf-8-em-cpp",
+          ],
+        },
+        {
+          title: "Contêineres em sequência",
+          topics: [
+            "vector-em-cpp",
+            "capacidade-reserve-e-invalidacao-de-iteradores-em-cpp",
+            "array-e-span-em-cpp",
+            "deque-e-list-em-cpp",
+            "mdspan-grades-e-matrizes-em-cpp",
+          ],
+        },
+        {
+          title: "Contêineres por chave",
+          topics: [
+            "map-e-set-em-cpp",
+            "unordered-map-e-unordered-set-em-cpp",
+            "chave-propria-hash-e-comparacao-em-cpp",
+            "flat-map-e-flat-set-em-cpp",
+          ],
+        },
+        {
+          title: "Filas e pilhas",
+          topics: [
+            "pilha-fila-e-fila-de-prioridade-em-cpp",
+            "fila-circular-feita-a-mao-em-cpp",
+          ],
+        },
+        {
+          title: "Percorrer e transformar",
+          topics: [
+            "iteradores-em-cpp",
+            "algoritmos-da-biblioteca-padrao-em-cpp",
+            "ordenar-e-buscar-com-algoritmos-em-cpp",
+            "remover-elementos-erase-if-e-a-troca-com-o-ultimo-em-cpp",
+            "ranges-e-views-em-cpp",
+          ],
+        },
+        {
+          title: "Tempo, arquivos e sorte",
+          topics: [
+            "chrono-em-cpp",
+            "ler-e-gravar-arquivos-com-fstream-em-cpp",
+            "filesystem-em-cpp",
+            "numeros-aleatorios-com-random-em-cpp",
+            "bitset-e-conjuntos-de-flags-em-cpp",
+          ],
+        },
+        {
+          title: "Escolher",
+          topics: [
+            "como-escolher-o-conteiner-em-cpp",
+            "pratica-placar-de-recordes-em-arquivo-em-cpp",
+            "pratica-mapa-do-jogo-lido-de-um-arquivo",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Primeiros jogos em 2D com raylib",
+      sections: [
+        {
+          title: "A primeira janela",
+          topics: [
+            "o-que-e-a-raylib-e-por-que-comecar-por-ela",
+            "instalar-a-raylib-com-cmake",
+            "abrir-uma-janela-e-desenhar",
+            "o-laco-do-jogo-na-pratica",
+            "o-sistema-de-coordenadas-da-tela",
+          ],
+        },
+        {
+          title: "Mexer e reagir",
+          topics: [
+            "ler-teclado-mouse-e-controle",
+            "mover-com-delta-time",
+            "bater-em-retangulos-e-circulos",
+            "gravidade-e-pulo-em-jogos",
+          ],
+        },
+        {
+          title: "Dar cara ao jogo",
+          topics: [
+            "carregar-imagens-e-desenhar-sprites",
+            "animar-um-sprite-com-folha-de-quadros",
+            "mapas-de-ladrilhos-tilemaps",
+            "camera-2d-que-segue-o-heroi",
+            "sons-e-musica-em-jogos",
+            "texto-placar-e-menu",
+            "telas-do-jogo-titulo-partida-e-fim",
+          ],
+        },
+        {
+          title: "Os clássicos, um por um",
+          topics: [
+            "projeto-pong",
+            "projeto-snake-a-cobrinha",
+            "projeto-breakout-o-quebra-tijolos",
+            "projeto-flappy-um-botao-so",
+            "projeto-asteroids-girar-e-atirar",
+            "projeto-tetris",
           ],
         },
       ],
@@ -20974,19 +21230,55 @@ export const curriculum = {
       title: "Matemática aplicada ao desenvolvimento de jogos",
       sections: [
         {
+          title: "Vetores",
           topics: [
-            { planned: "Vetores 2D e 3D" },
-            { planned: "Produto escalar e produto vetorial" },
-            { planned: "Normalizar e medir distância" },
-            { planned: "Matrizes e transformações" },
-            { planned: "Translação, rotação e escala" },
-            { planned: "Espaços de coordenadas: local, mundo, câmera e tela" },
-            { planned: "Ângulos de Euler e gimbal lock" },
-            { planned: "Quatérnions" },
-            { planned: "Interpolação: lerp, slerp e easing" },
-            { planned: "Curvas de Bézier e splines" },
-            { planned: "Interseções: raio, plano, esfera e caixa" },
-            { planned: "Ponto flutuante e precisão" },
+            "vetores-2d-e-3d",
+            "somar-subtrair-e-multiplicar-vetores",
+            "normalizar-e-medir-distancia",
+            "produto-escalar-e-produto-vetorial",
+            "projetar-e-refletir-vetores",
+          ],
+        },
+        {
+          title: "Ângulos",
+          topics: [
+            "angulos-radianos-seno-e-cosseno-em-jogos",
+            "atan2-virar-para-o-alvo",
+            "angulos-de-euler-e-gimbal-lock",
+            "quaternions-em-jogos",
+          ],
+        },
+        {
+          title: "Matrizes",
+          topics: [
+            "matrizes-e-transformacoes-em-jogos",
+            "translacao-rotacao-e-escala",
+            "espacos-de-coordenadas-local-mundo-camera-e-tela",
+            "da-tela-para-o-mundo-o-clique-que-acerta-o-objeto",
+          ],
+        },
+        {
+          title: "Movimento suave",
+          topics: [
+            "interpolacao-lerp-slerp-e-easing",
+            "lerp-que-nao-depende-dos-quadros-por-segundo",
+            "curvas-de-bezier-e-splines",
+          ],
+        },
+        {
+          title: "Perguntas de geometria",
+          topics: [
+            "intersecoes-raio-plano-esfera-e-caixa",
+            "ponto-dentro-de-triangulo-e-coordenadas-baricentricas",
+          ],
+        },
+        {
+          title: "Precisão",
+          topics: [
+            "ponto-flutuante-e-precisao",
+            "comparar-numeros-com-tolerancia",
+            "ponto-fixo-e-contas-repetiveis",
+            "glm-a-biblioteca-de-matematica-pronta",
           ],
         },
       ],
@@ -20995,19 +21287,48 @@ export const curriculum = {
       title: "Engenharia de performance e otimização",
       sections: [
         {
+          title: "Medir",
           topics: [
-            { planned: "Medir antes de otimizar" },
-            { planned: "Profilers: perf, Tracy e VTune" },
-            { planned: "Cache da CPU e localidade" },
-            { planned: "Data-Oriented Design" },
-            { planned: "AoS e SoA" },
-            { planned: "Predição de desvio" },
-            { planned: "SIMD" },
-            { planned: "Inlining e otimizações do compilador" },
-            { planned: "Evitar alocações no quadro" },
-            { planned: "Orçamento de tempo por quadro" },
-            { planned: "Benchmarks com Google Benchmark" },
-            { planned: "LTO e PGO" },
+            "medir-antes-de-otimizar-em-cpp",
+            "profilers-perf-tracy-e-vtune-em-cpp",
+            "benchmarks-com-google-benchmark-em-cpp",
+            "um-marcador-de-tempo-feito-a-mao-em-cpp",
+          ],
+        },
+        {
+          title: "A memória manda",
+          topics: [
+            "cache-da-cpu-e-localidade-em-cpp",
+            "data-oriented-design-em-cpp",
+            "aos-e-soa-em-cpp",
+            "falso-compartilhamento-em-cpp",
+            "evitar-alocacoes-no-quadro-em-cpp",
+          ],
+        },
+        {
+          title: "O processador",
+          topics: [
+            "predicao-de-desvio-em-cpp",
+            "simd-em-cpp",
+            "inlining-e-otimizacoes-do-compilador-em-cpp",
+            "ler-o-assembly-no-compiler-explorer-em-cpp",
+            "hash-divisao-e-raiz-contas-que-custam-caro-em-cpp",
+          ],
+        },
+        {
+          title: "O quadro",
+          topics: [
+            "orcamento-de-tempo-por-quadro-em-cpp",
+            "travadinhas-a-media-engana-em-cpp",
+            "gargalo-de-cpu-ou-de-gpu-em-cpp",
+          ],
+        },
+        {
+          title: "A compilação",
+          topics: [
+            "niveis-o0-o2-e-o3-em-cpp",
+            "lto-e-pgo-em-cpp",
+            "pratica-dez-mil-inimigos-no-mesmo-quadro-em-cpp",
           ],
         },
       ],
@@ -21016,19 +21337,43 @@ export const curriculum = {
       title: "Concorrência e processamento paralelo",
       sections: [
         {
+          title: "Threads",
           topics: [
-            { planned: "Threads com std::jthread" },
-            { planned: "Mutex, lock_guard e scoped_lock" },
-            { planned: "Condição de corrida e deadlock" },
-            { planned: "Variáveis de condição" },
-            { planned: "std::atomic" },
-            { planned: "Ordem de memória" },
-            { planned: "Futures, promises e async" },
-            { planned: "Pool de threads" },
-            { planned: "Job system para jogos" },
-            { planned: "Filas sem trava (lock-free)" },
-            { planned: "Corrotinas" },
-            { planned: "ThreadSanitizer" },
+            "threads-com-jthread-em-cpp",
+            "parar-uma-thread-com-stop-token-em-cpp",
+            "mutex-lock-guard-e-scoped-lock-em-cpp",
+            "condicao-de-corrida-e-deadlock-em-cpp",
+            "variaveis-de-condicao-em-cpp",
+            "semaforos-latch-e-barrier-em-cpp",
+          ],
+        },
+        {
+          title: "Sem trava",
+          topics: [
+            "atomic-em-cpp",
+            "ordem-de-memoria-em-cpp",
+            "filas-sem-trava-lock-free-em-cpp",
+          ],
+        },
+        {
+          title: "Tarefas",
+          topics: [
+            "futures-promises-e-async-em-cpp",
+            "pool-de-threads-em-cpp",
+            "job-system-para-jogos",
+            "dependencias-entre-tarefas-em-cpp",
+            "algoritmos-paralelos-da-biblioteca-padrao-em-cpp",
+            "corrotinas-em-cpp",
+            "generator-e-sequencias-preguicosas-em-cpp",
+          ],
+        },
+        {
+          title: "Nos jogos",
+          topics: [
+            "a-thread-do-jogo-e-a-thread-de-desenho",
+            "carregar-em-segundo-plano-sem-travar-em-cpp",
+            "threadsanitizer-em-cpp",
+            "pratica-particulas-em-todos-os-nucleos-em-cpp",
           ],
         },
       ],
@@ -21037,19 +21382,47 @@ export const curriculum = {
       title: "Arquitetura de software em C++",
       sections: [
         {
+          title: "Organizar",
           topics: [
-            { planned: "Organizar um projeto grande" },
-            { planned: "Interfaces e dependências" },
-            { planned: "Pimpl e tempo de compilação" },
-            { planned: "SOLID em C++" },
-            { planned: "Injeção de dependência" },
-            { planned: "Observer e sistema de eventos" },
-            { planned: "State e Command" },
-            { planned: "Factory e registro de tipos" },
-            { planned: "CRTP e polimorfismo estático" },
-            { planned: "Bibliotecas estáticas e dinâmicas" },
-            { planned: "Estabilidade de ABI" },
-            { planned: "Tratamento de erros em um projeto" },
+            "organizar-um-projeto-grande-em-cpp",
+            "interfaces-e-dependencias-em-cpp",
+            "pimpl-e-tempo-de-compilacao-em-cpp",
+            "bibliotecas-estaticas-e-dinamicas-em-cpp",
+            "estabilidade-de-abi-em-cpp",
+          ],
+        },
+        {
+          title: "Princípios",
+          topics: [
+            "solid-em-cpp",
+            "injecao-de-dependencia-em-cpp",
+            "tratamento-de-erros-em-um-projeto-em-cpp",
+            "arquitetura-limpa-em-um-jogo",
+          ],
+        },
+        {
+          title: "Padrões que os jogos usam",
+          topics: [
+            "observer-e-sistema-de-eventos-em-cpp",
+            "state-e-command-em-cpp",
+            "factory-e-registro-de-tipos-em-cpp",
+            "strategy-e-comportamentos-trocaveis-em-cpp",
+            "object-pool-reaproveitar-balas-e-particulas-em-cpp",
+            "flyweight-mil-arvores-um-modelo-em-cpp",
+            "dirty-flag-recalcular-so-o-que-mudou-em-cpp",
+            "double-buffer-ler-um-escrever-no-outro-em-cpp",
+            "service-locator-e-singleton-cuidado-em-cpp",
+            "spatial-partition-quem-esta-perto-de-mim-em-cpp",
+            "type-object-tipos-criados-por-dados-em-cpp",
+          ],
+        },
+        {
+          title: "Técnicas de C++",
+          topics: [
+            "crtp-e-polimorfismo-estatico-em-cpp",
+            "type-erasure-em-cpp",
+            "interfaces-fluentes-e-builder-em-cpp",
+            "pratica-refatorar-um-jogo-que-cresceu-sem-plano",
           ],
         },
       ],
@@ -21058,18 +21431,49 @@ export const curriculum = {
       title: "Fundamentos de Game Engine Architecture",
       sections: [
         {
+          title: "O mapa",
           topics: [
-            { planned: "O que é uma game engine" },
-            { planned: "As camadas de uma engine" },
-            { planned: "O game loop" },
-            { planned: "Passo de tempo fixo e variável" },
-            { planned: "Janela, entrada e plataforma" },
-            { planned: "Cena e grafo de cena" },
-            { planned: "Entidades e componentes" },
-            { planned: "Entity Component System (ECS)" },
-            { planned: "Gerenciador de recursos" },
-            { planned: "Sistema de eventos da engine" },
-            { planned: "Inicialização e encerramento dos subsistemas" },
+            "o-que-e-uma-game-engine",
+            "as-camadas-de-uma-engine",
+            "inicializacao-e-encerramento-dos-subsistemas",
+          ],
+        },
+        {
+          title: "O coração",
+          topics: [
+            "o-game-loop",
+            "passo-de-tempo-fixo-e-variavel",
+            "interpolar-entre-dois-passos",
+            "pausa-camera-lenta-e-tempo-do-jogo",
+          ],
+        },
+        {
+          title: "Janela e entrada",
+          topics: [
+            "janela-entrada-e-plataforma",
+            "acoes-no-lugar-de-teclas",
+          ],
+        },
+        {
+          title: "O mundo do jogo",
+          topics: [
+            "cena-e-grafo-de-cena",
+            "hierarquia-de-transformacoes-em-jogos",
+            "entidades-e-componentes-em-jogos",
+            "entity-component-system-ecs",
+            "ecs-na-pratica-com-entt",
+            "arquetipos-e-conjuntos-esparsos",
+            "ordem-dos-sistemas-em-jogos",
+          ],
+        },
+        {
+          title: "Serviços",
+          topics: [
+            "gerenciador-de-recursos-em-jogos",
+            "sistema-de-eventos-da-engine",
+            "configuracao-e-variaveis-de-console",
+            "pratica-um-game-loop-completo",
+            "pratica-um-ecs-pequeno-em-cem-linhas",
           ],
         },
       ],
@@ -21078,22 +21482,64 @@ export const curriculum = {
       title: "Computação gráfica e renderização",
       sections: [
         {
+          title: "Como a imagem nasce",
           topics: [
-            { planned: "Como a GPU desenha um quadro" },
-            { planned: "O pipeline gráfico" },
-            { planned: "OpenGL, Vulkan, DirectX 12 e Metal" },
-            { planned: "Vertex e fragment shaders" },
-            { planned: "GLSL e HLSL" },
-            { planned: "Texturas, filtros e mipmaps" },
-            { planned: "Câmera e projeção" },
-            { planned: "Iluminação: Phong e PBR" },
-            { planned: "Sombras" },
-            { planned: "Renderização forward e deferred" },
-            { planned: "Pós-processamento: bloom, tone mapping e anti-aliasing" },
-            { planned: "Culling e nível de detalhe (LOD)" },
-            { planned: "Compute shaders" },
-            { planned: "Ray tracing: a ideia" },
-            { planned: "Depurar com RenderDoc" },
+            "como-a-gpu-desenha-um-quadro",
+            "o-pipeline-grafico-em-jogos",
+            "triangulos-vertices-e-indices",
+            "rasterizacao-do-triangulo-ao-pixel",
+            "buffer-de-profundidade-em-jogos",
+          ],
+        },
+        {
+          title: "APIs",
+          topics: [
+            "opengl-vulkan-directx-12-e-metal",
+            "um-triangulo-em-opengl",
+            "buffers-vao-e-layout-dos-vertices",
+            "vulkan-por-que-tanto-codigo",
+            "webgpu-e-as-camadas-que-escondem-a-api",
+          ],
+        },
+        {
+          title: "Shaders",
+          topics: [
+            "vertex-e-fragment-shaders",
+            "glsl-e-hlsl-em-jogos",
+            "uniforms-e-dados-para-o-shader",
+            "compute-shaders-em-jogos",
+          ],
+        },
+        {
+          title: "Superfície e luz",
+          topics: [
+            "texturas-filtros-e-mipmaps",
+            "camera-e-projecao-em-jogos",
+            "iluminacao-phong-e-pbr",
+            "normal-maps-relevo-sem-geometria",
+            "sombras-em-jogos",
+            "oclusao-de-ambiente-e-luz-global",
+            "cor-gama-e-hdr",
+          ],
+        },
+        {
+          title: "O quadro completo",
+          topics: [
+            "renderizacao-forward-e-deferred",
+            "transparencia-e-mistura-em-jogos",
+            "ceu-neblina-e-agua",
+            "pos-processamento-bloom-tone-mapping-e-anti-aliasing",
+            "desenhar-texto-e-interface",
+          ],
+        },
+        {
+          title: "Desempenho gráfico",
+          topics: [
+            "draw-calls-lotes-e-instancing",
+            "culling-e-nivel-de-detalhe-lod",
+            "upscaling-dlss-fsr-e-xess",
+            "ray-tracing-a-ideia",
+            "depurar-com-renderdoc-em-jogos",
           ],
         },
       ],
@@ -21102,20 +21548,54 @@ export const curriculum = {
       title: "Física, colisões e simulação",
       sections: [
         {
+          title: "Movimento",
           topics: [
-            { planned: "Posição, velocidade e aceleração" },
-            { planned: "Integração: Euler e Verlet" },
-            { planned: "Corpos rígidos" },
-            { planned: "Formas de colisão" },
-            { planned: "Broad phase e narrow phase" },
-            { planned: "AABB, OBB e o teorema do eixo separador" },
-            { planned: "GJK e EPA" },
-            { planned: "Resposta à colisão, atrito e restituição" },
-            { planned: "Raycast e consultas" },
-            { planned: "Juntas e restrições" },
-            { planned: "Objetos rápidos: colisão contínua" },
-            { planned: "Bibliotecas: Box2D, Jolt e PhysX" },
-            { planned: "Tecido, fluidos e partículas" },
+            "posicao-velocidade-e-aceleracao",
+            "forcas-massa-e-impulso",
+            "integracao-euler-e-verlet",
+            "corpos-rigidos-em-jogos",
+            "rotacao-torque-e-inercia",
+          ],
+        },
+        {
+          title: "Detectar",
+          topics: [
+            "formas-de-colisao-em-jogos",
+            "broad-phase-e-narrow-phase",
+            "grade-uniforme-quadtree-e-bvh",
+            "aabb-obb-e-o-teorema-do-eixo-separador",
+            "gjk-e-epa-em-jogos",
+            "pontos-de-contato-e-manifold",
+            "objetos-rapidos-colisao-continua",
+          ],
+        },
+        {
+          title: "Responder",
+          topics: [
+            "resposta-a-colisao-atrito-e-restituicao",
+            "empilhar-sem-tremer-o-solver-iterativo",
+            "dormir-e-acordar-corpos",
+            "juntas-e-restricoes-em-jogos",
+          ],
+        },
+        {
+          title: "Usar no jogo",
+          topics: [
+            "raycast-e-consultas-em-jogos",
+            "camadas-de-colisao-e-gatilhos",
+            "controlador-de-personagem-com-colisao",
+            "plataformas-moveis-e-rampas",
+            "veiculos-rodas-e-suspensao",
+          ],
+        },
+        {
+          title: "Além do rígido",
+          topics: [
+            "tecido-fluidos-e-particulas",
+            "destruicao-de-objetos-em-jogos",
+            "bibliotecas-box2d-jolt-e-physx",
+            "box2d-na-pratica-em-jogos",
+            "pratica-motor-de-fisica-2d-pequeno",
           ],
         },
       ],
@@ -21124,19 +21604,54 @@ export const curriculum = {
       title: "Gameplay Programming",
       sections: [
         {
+          title: "O jogador",
           topics: [
-            { planned: "Entrada do jogador e mapeamento de ações" },
-            { planned: "Movimento de personagem" },
-            { planned: "Câmera em primeira e terceira pessoa" },
-            { planned: "Máquina de estados do personagem" },
-            { planned: "Sistema de vida e dano" },
-            { planned: "Inventário e itens" },
-            { planned: "Habilidades e tempo de recarga" },
-            { planned: "Missões e diálogos" },
-            { planned: "Interface do jogo (HUD)" },
-            { planned: "Resposta ao jogador: game feel" },
-            { planned: "Balanceamento guiado por dados" },
-            { planned: "Protótipo rápido e teste com jogadores" },
+            "entrada-do-jogador-e-mapeamento-de-acoes",
+            "movimento-de-personagem-em-jogos",
+            "pulo-que-responde-bem-coyote-time-e-buffer",
+            "correr-deslizar-e-escalar",
+            "camera-em-primeira-e-terceira-pessoa",
+            "camera-que-nao-atravessa-parede",
+            "maquina-de-estados-do-personagem",
+          ],
+        },
+        {
+          title: "Combate",
+          topics: [
+            "sistema-de-vida-e-dano",
+            "armas-hitscan-e-projetil",
+            "combate-corpo-a-corpo-hitbox-e-hurtbox",
+            "habilidades-e-tempo-de-recarga",
+            "efeitos-de-estado-veneno-gelo-e-fogo",
+          ],
+        },
+        {
+          title: "Progresso",
+          topics: [
+            "inventario-e-itens-em-jogos",
+            "fabricacao-e-receitas-em-jogos",
+            "experiencia-nivel-e-arvore-de-talentos",
+            "missoes-e-dialogos-em-jogos",
+            "economia-loja-e-saque",
+            "pontos-de-controle-e-fases",
+          ],
+        },
+        {
+          title: "A experiência",
+          topics: [
+            "interface-do-jogo-hud",
+            "resposta-ao-jogador-game-feel",
+            "tremor-de-camera-hit-stop-e-particulas",
+            "tutorial-que-ensina-jogando",
+            "acessibilidade-em-jogos",
+          ],
+        },
+        {
+          title: "Produzir",
+          topics: [
+            "balanceamento-guiado-por-dados",
+            "prototipo-rapido-e-teste-com-jogadores",
+            "documento-de-design-do-papel-ao-codigo",
           ],
         },
       ],
@@ -21145,19 +21660,56 @@ export const curriculum = {
       title: "Inteligência artificial para jogos",
       sections: [
         {
+          title: "Decidir",
           topics: [
-            { planned: "Máquinas de estados finitos" },
-            { planned: "Árvores de comportamento" },
-            { planned: "Utility AI" },
-            { planned: "GOAP: planejamento por objetivos" },
-            { planned: "Busca de caminho com A*" },
-            { planned: "NavMesh" },
-            { planned: "Steering behaviors" },
-            { planned: "Percepção: visão, audição e memória" },
-            { planned: "Comportamento de grupo" },
-            { planned: "Dificuldade adaptativa" },
-            { planned: "Aprendizado de máquina em jogos" },
-            { planned: "Depurar a IA com desenho na tela" },
+            "maquinas-de-estados-finitos",
+            "maquinas-de-estados-hierarquicas",
+            "arvores-de-comportamento-em-jogos",
+            "blackboard-a-memoria-compartilhada",
+            "utility-ai-em-jogos",
+            "goap-planejamento-por-objetivos",
+          ],
+        },
+        {
+          title: "Andar",
+          topics: [
+            "grafos-e-dijkstra-no-mapa-do-jogo",
+            "busca-de-caminho-em-jogos",
+            "campos-de-fluxo-para-multidoes",
+            "navmesh-em-jogos",
+            "steering-behaviors-em-jogos",
+            "desviar-de-outros-agentes",
+          ],
+        },
+        {
+          title: "Perceber",
+          topics: [
+            "percepcao-visao-audicao-e-memoria",
+            "mapas-de-influencia-em-jogos",
+          ],
+        },
+        {
+          title: "Jogar em grupo",
+          topics: [
+            "comportamento-de-grupo-em-jogos",
+            "bandos-o-algoritmo-boids",
+            "diretor-de-jogo-e-ritmo",
+          ],
+        },
+        {
+          title: "Jogos de tabuleiro",
+          topics: [
+            "minimax-e-poda-alfa-beta",
+            "busca-monte-carlo-em-arvore",
+          ],
+        },
+        {
+          title: "Ajustar",
+          topics: [
+            "dificuldade-adaptativa-em-jogos",
+            "aprendizado-de-maquina-em-jogos",
+            "depurar-a-ia-com-desenho-na-tela",
+            "pratica-guarda-que-patrulha-ve-e-persegue",
           ],
         },
       ],
@@ -21166,19 +21718,46 @@ export const curriculum = {
       title: "Animação e sistemas audiovisuais",
       sections: [
         {
+          title: "Animação de personagens",
           topics: [
-            { planned: "Animação por quadros e por esqueleto" },
-            { planned: "Skinning" },
-            { planned: "Mistura de animações (blending)" },
-            { planned: "Máquina de estados de animação" },
-            { planned: "Root motion" },
-            { planned: "Cinemática inversa (IK)" },
-            { planned: "Animação procedural" },
-            { planned: "Sistema de partículas" },
-            { planned: "Áudio: fontes, canais e mixagem" },
-            { planned: "Som em 3D" },
-            { planned: "FMOD e Wwise" },
-            { planned: "Cutscenes e linha do tempo" },
+            "animacao-por-quadros-e-por-esqueleto",
+            "ossos-poses-e-hierarquia",
+            "skinning-em-jogos",
+            "curvas-e-quadros-chave",
+            "mistura-de-animacoes-blending",
+            "maquina-de-estados-de-animacao",
+            "camadas-e-mascaras-de-animacao",
+            "eventos-dentro-da-animacao",
+            "root-motion-em-jogos",
+            "cinematica-inversa-ik-em-jogos",
+            "motion-matching-em-jogos",
+            "animacao-facial-e-sincronia-labial",
+            "animacao-procedural-em-jogos",
+          ],
+        },
+        {
+          title: "Efeitos",
+          topics: [
+            "sistema-de-particulas-em-jogos",
+            "rastros-decalques-e-flashes",
+          ],
+        },
+        {
+          title: "Som",
+          topics: [
+            "como-o-som-digital-funciona",
+            "audio-fontes-canais-e-mixagem",
+            "som-em-3d-em-jogos",
+            "musica-que-reage-ao-jogo",
+            "audio-sem-falhas-a-thread-de-som",
+            "fmod-e-wwise-em-jogos",
+          ],
+        },
+        {
+          title: "Narrativa",
+          topics: [
+            "cutscenes-e-linha-do-tempo",
+            "legendas-e-idiomas-em-jogos",
           ],
         },
       ],
@@ -21187,21 +21766,53 @@ export const curriculum = {
       title: "Desenvolvimento multiplayer e networking",
       sections: [
         {
+          title: "A base da rede",
           topics: [
-            { planned: "TCP e UDP em jogos" },
-            { planned: "Cliente-servidor e ponto a ponto" },
-            { planned: "Servidor com autoridade" },
-            { planned: "Replicação de estado" },
-            { planned: "Latência, jitter e perda de pacotes" },
-            { planned: "Predição no cliente e reconciliação" },
-            { planned: "Interpolação de entidades" },
-            { planned: "Compensação de lag" },
-            { planned: "Rollback netcode" },
-            { planned: "Lockstep determinístico" },
-            { planned: "Compactar e priorizar dados" },
-            { planned: "Matchmaking e salas" },
-            { planned: "Proteção contra trapaça no servidor" },
-            { planned: "Servidores dedicados na nuvem" },
+            "tcp-e-udp-em-jogos",
+            "sockets-em-cpp",
+            "mensagens-pacotes-e-serializacao-de-rede",
+            "confiabilidade-sobre-udp-em-jogos",
+            "cliente-servidor-e-ponto-a-ponto",
+          ],
+        },
+        {
+          title: "Manter todos iguais",
+          topics: [
+            "servidor-com-autoridade-em-jogos",
+            "taxa-de-atualizacao-e-snapshots",
+            "replicacao-de-estado-em-jogos",
+            "latencia-jitter-e-perda-de-pacotes",
+            "relogio-compartilhado-em-jogos",
+          ],
+        },
+        {
+          title: "Esconder a distância",
+          topics: [
+            "predicao-no-cliente-e-reconciliacao",
+            "interpolacao-de-entidades-em-jogos",
+            "compensacao-de-lag-em-jogos",
+            "rollback-netcode-em-jogos",
+            "lockstep-deterministico-em-jogos",
+          ],
+        },
+        {
+          title: "Crescer",
+          topics: [
+            "compactar-e-priorizar-dados",
+            "area-de-interesse-em-jogos",
+            "matchmaking-e-salas-em-jogos",
+            "nat-relay-e-conexao-entre-casas",
+            "servidores-dedicados-na-nuvem",
+            "migracao-de-anfitriao-e-reconexao",
+          ],
+        },
+        {
+          title: "Segurança e testes",
+          topics: [
+            "protecao-contra-trapaca-no-servidor",
+            "simular-rede-ruim-em-jogos",
+            "bibliotecas-enet-gamenetworkingsockets-e-steam",
+            "pratica-dois-jogadores-na-mesma-sala",
           ],
         },
       ],
@@ -21210,19 +21821,51 @@ export const curriculum = {
       title: "Mundos abertos e geração procedural",
       sections: [
         {
+          title: "Mundos grandes",
           topics: [
-            { planned: "Carregar o mundo em pedaços (streaming)" },
-            { planned: "Nível de detalhe em terreno" },
-            { planned: "Mapas de altura" },
-            { planned: "Ruído de Perlin e Simplex" },
-            { planned: "Geração de terreno e biomas" },
-            { planned: "Geração de masmorras" },
-            { planned: "Wave Function Collapse" },
-            { planned: "Sementes e resultados repetíveis" },
-            { planned: "Vegetação com instancing" },
-            { planned: "Origem flutuante e mundos enormes" },
-            { planned: "Ciclo de dia, noite e clima" },
-            { planned: "Voxels" },
+            "carregar-o-mundo-em-pedacos-streaming",
+            "nivel-de-detalhe-em-terreno",
+            "origem-flutuante-e-mundos-enormes",
+            "vegetacao-com-instancing-em-jogos",
+            "ciclo-de-dia-noite-e-clima",
+            "simular-o-que-esta-longe",
+          ],
+        },
+        {
+          title: "Criar com regras",
+          topics: [
+            "sementes-e-resultados-repetiveis",
+            "ruido-de-perlin-e-simplex",
+            "somar-oitavas-fbm-em-jogos",
+            "mapas-de-altura-em-jogos",
+            "geracao-de-terreno-e-biomas",
+            "erosao-em-jogos",
+            "rios-estradas-e-cidades",
+            "distribuir-objetos-com-poisson",
+          ],
+        },
+        {
+          title: "Espaços fechados",
+          topics: [
+            "geracao-de-masmorras-em-jogos",
+            "automatos-celulares-cavernas-em-jogos",
+            "labirintos-em-jogos",
+            "wave-function-collapse-em-jogos",
+            "gramaticas-e-l-systems",
+          ],
+        },
+        {
+          title: "Voxels",
+          topics: [
+            "voxels-em-jogos",
+            "malha-de-voxels-greedy-meshing-e-marching-cubes",
+          ],
+        },
+        {
+          title: "Cuidar do resultado",
+          topics: [
+            "garantir-que-a-fase-tem-solucao",
+            "nomes-itens-e-missoes-gerados",
           ],
         },
       ],
@@ -21231,19 +21874,41 @@ export const curriculum = {
       title: "Serialização, persistência e Asset Pipeline",
       sections: [
         {
+          title: "Guardar o jogo",
           topics: [
-            { planned: "O que é serialização" },
-            { planned: "JSON e formatos binários" },
-            { planned: "FlatBuffers e Protocol Buffers" },
-            { planned: "Versões do arquivo de save" },
-            { planned: "Salvar sem corromper" },
-            { planned: "Reflexão em C++" },
-            { planned: "O caminho de um asset até o jogo" },
-            { planned: "Importar modelos com glTF e FBX" },
-            { planned: "Compressão de texturas" },
-            { planned: "Empacotar assets" },
-            { planned: "Recarregar assets com o jogo aberto (hot reload)" },
-            { planned: "Carregamento assíncrono" },
+            "o-que-e-serializacao",
+            "json-e-formatos-binarios",
+            "flatbuffers-e-protocol-buffers",
+            "versoes-do-arquivo-de-save",
+            "salvar-sem-corromper-em-jogos",
+            "save-na-nuvem-e-conflitos",
+            "detectar-save-alterado-em-jogos",
+          ],
+        },
+        {
+          title: "Descrever tipos",
+          topics: [
+            "reflexao-em-cpp",
+            "identificadores-handles-guid-e-hash-de-nome",
+          ],
+        },
+        {
+          title: "Do artista ao jogo",
+          topics: [
+            "o-caminho-de-um-asset-ate-o-jogo",
+            "importar-modelos-com-gltf-e-fbx",
+            "compressao-de-texturas-em-jogos",
+            "compressao-de-audio-e-de-malhas",
+            "empacotar-assets-em-jogos",
+            "dependencias-e-cache-de-assets",
+          ],
+        },
+        {
+          title: "Em execução",
+          topics: [
+            "recarregar-assets-com-o-jogo-aberto-hot-reload",
+            "carregamento-assincrono-em-jogos",
+            "pratica-save-com-versao-e-verificacao",
           ],
         },
       ],
@@ -21252,18 +21917,38 @@ export const curriculum = {
       title: "Scripting, extensibilidade e modding",
       sections: [
         {
+          title: "Por que scripts",
           topics: [
-            { planned: "Por que usar uma linguagem de script" },
-            { planned: "Embutir Lua com sol2" },
-            { planned: "Expor classes e funções ao script" },
-            { planned: "Corrotinas no gameplay" },
-            { planned: "Isolar scripts (sandbox)" },
-            { planned: "Recarregar scripts em execução" },
-            { planned: "Sistema de plugins" },
-            { planned: "API pública para mods" },
-            { planned: "Carregar mods e resolver conflitos" },
-            { planned: "Scripting visual" },
-            { planned: "Versões e compatibilidade de mods" },
+            "por-que-usar-uma-linguagem-de-script",
+            "comparar-lua-python-angelscript-e-csharp",
+          ],
+        },
+        {
+          title: "Lua dentro do C++",
+          topics: [
+            "embutir-lua-com-sol2",
+            "expor-classes-e-funcoes-ao-script",
+            "corrotinas-no-gameplay-em-jogos",
+            "isolar-scripts-sandbox-em-jogos",
+            "recarregar-scripts-em-execucao",
+            "o-custo-de-atravessar-a-fronteira",
+          ],
+        },
+        {
+          title: "Abrir o jogo",
+          topics: [
+            "sistema-de-plugins-em-jogos",
+            "api-publica-para-mods",
+            "carregar-mods-e-resolver-conflitos",
+            "versoes-e-compatibilidade-de-mods",
+            "mods-na-steam-workshop-e-cuidados-legais",
+          ],
+        },
+        {
+          title: "Sem escrever código",
+          topics: [
+            "scripting-visual-em-jogos",
+            "uma-maquina-virtual-pequena",
           ],
         },
       ],
@@ -21272,18 +21957,28 @@ export const curriculum = {
       title: "Game Engine Editor e ferramentas",
       sections: [
         {
+          title: "O editor",
           topics: [
-            { planned: "O que um editor de engine faz" },
-            { planned: "Interface com Dear ImGui" },
-            { planned: "Hierarquia de cena e inspetor" },
-            { planned: "Gizmos: mover, girar e escalar" },
-            { planned: "Desfazer e refazer" },
-            { planned: "Prefabs" },
-            { planned: "Rodar o jogo dentro do editor" },
-            { planned: "Editor de materiais" },
-            { planned: "Ferramentas para designers de fase" },
-            { planned: "Automatizar tarefas repetidas" },
-            { planned: "Erros e avisos que ajudam a equipe" },
+            "o-que-um-editor-de-engine-faz",
+            "interface-com-dear-imgui",
+            "hierarquia-de-cena-e-inspetor",
+            "gizmos-mover-girar-e-escalar",
+            "selecionar-objetos-com-o-mouse",
+            "desfazer-e-refazer-em-jogos",
+            "prefabs-em-jogos",
+            "rodar-o-jogo-dentro-do-editor",
+          ],
+        },
+        {
+          title: "Ferramentas da equipe",
+          topics: [
+            "editor-de-materiais-em-jogos",
+            "editor-de-mapas-tiled-e-ldtk",
+            "ferramentas-para-designers-de-fase",
+            "console-e-comandos-de-depuracao",
+            "automatizar-tarefas-repetidas-em-jogos",
+            "erros-e-avisos-que-ajudam-a-equipe",
+            "linha-de-comando-e-processamento-em-lote",
           ],
         },
       ],
@@ -21292,17 +21987,32 @@ export const curriculum = {
       title: "Desenvolvimento multiplataforma",
       sections: [
         {
+          title: "Sistemas",
           topics: [
-            { planned: "Diferenças entre Windows, Linux e macOS" },
-            { planned: "Camada de abstração de plataforma" },
-            { planned: "SDL e GLFW" },
-            { planned: "Ordem dos bytes e tamanho dos tipos" },
-            { planned: "Compilação cruzada" },
-            { planned: "Consoles: o que muda" },
-            { planned: "Celulares: toque, bateria e memória" },
-            { planned: "WebAssembly com Emscripten" },
-            { planned: "Controles e formatos de tela" },
-            { planned: "Testar em vários aparelhos" },
+            "diferencas-entre-windows-linux-e-macos",
+            "camada-de-abstracao-de-plataforma",
+            "sdl-e-glfw-em-jogos",
+            "ordem-dos-bytes-e-tamanho-dos-tipos",
+            "caminhos-pastas-do-usuario-e-idiomas",
+            "compilacao-cruzada-em-jogos",
+          ],
+        },
+        {
+          title: "Aparelhos",
+          topics: [
+            "consoles-o-que-muda",
+            "steam-deck-e-linux-com-proton",
+            "celulares-toque-bateria-e-memoria",
+            "webassembly-com-emscripten-em-jogos",
+            "realidade-virtual-e-aumentada",
+          ],
+        },
+        {
+          title: "Adaptar",
+          topics: [
+            "controles-e-formatos-de-tela",
+            "opcoes-graficas-e-escala-de-qualidade",
+            "testar-em-varios-aparelhos",
           ],
         },
       ],
@@ -21311,19 +22021,40 @@ export const curriculum = {
       title: "Build Systems, tooling e DevOps",
       sections: [
         {
+          title: "CMake",
           topics: [
-            { planned: "CMake do zero" },
-            { planned: "CMake moderno: targets e propriedades" },
-            { planned: "Ninja e Make" },
-            { planned: "Dependências com vcpkg e Conan" },
-            { planned: "CMake Presets" },
-            { planned: "clang-format e clang-tidy" },
-            { planned: "ccache e builds rápidas" },
-            { planned: "Cabeçalhos pré-compilados" },
-            { planned: "Integração contínua para C++" },
-            { planned: "Git LFS e arquivos grandes" },
-            { planned: "Empacotar e distribuir" },
-            { planned: "Símbolos de depuração e versões" },
+            "cmake-do-zero-em-cpp",
+            "cmake-moderno-targets-e-propriedades",
+            "dependencias-com-fetchcontent-em-cpp",
+            "cmake-presets-em-cpp",
+            "instalar-e-exportar-uma-biblioteca",
+            "ninja-e-make-em-cpp",
+            "outros-sistemas-premake-meson-bazel-e-xmake",
+          ],
+        },
+        {
+          title: "Dependências e qualidade",
+          topics: [
+            "dependencias-com-vcpkg-e-conan",
+            "clang-format-e-clang-tidy",
+          ],
+        },
+        {
+          title: "Compilar mais rápido",
+          topics: [
+            "ccache-e-builds-rapidas",
+            "cabecalhos-pre-compilados-em-cpp",
+            "unity-builds-e-include-enxuto",
+          ],
+        },
+        {
+          title: "Entregar",
+          topics: [
+            "integracao-continua-para-cpp",
+            "git-lfs-e-arquivos-grandes",
+            "perforce-e-equipes-de-jogos",
+            "empacotar-e-distribuir-em-cpp",
+            "simbolos-de-depuracao-e-versoes",
           ],
         },
       ],
@@ -21332,19 +22063,35 @@ export const curriculum = {
       title: "Testes, debugging e observabilidade",
       sections: [
         {
+          title: "Testar",
           topics: [
-            { planned: "Testes com GoogleTest e Catch2" },
-            { planned: "Testar código de jogo" },
-            { planned: "Mocks em C++" },
-            { planned: "GDB e LLDB" },
-            { planned: "Depurar no Visual Studio" },
-            { planned: "Sanitizers: endereço, thread e comportamento indefinido" },
-            { planned: "Análise estática" },
-            { planned: "Fuzzing" },
-            { planned: "Logs em uma engine" },
-            { planned: "Relatórios de falha (crash dumps)" },
-            { planned: "Telemetria do jogo" },
-            { planned: "Desenho de depuração na tela" },
+            "testes-com-googletest-e-catch2",
+            "testar-codigo-de-jogo",
+            "mocks-em-cpp",
+            "gravar-e-repetir-uma-partida",
+            "testes-de-imagem-e-de-desempenho",
+            "fuzzing-em-cpp",
+          ],
+        },
+        {
+          title: "Depurar",
+          topics: [
+            "gdb-e-lldb-em-cpp",
+            "depurar-no-visual-studio",
+            "pontos-de-parada-que-ajudam-de-verdade",
+            "sanitizers-endereco-thread-e-comportamento-indefinido",
+            "analise-estatica-em-cpp",
+            "cacar-um-erro-que-some-quando-se-olha",
+          ],
+        },
+        {
+          title: "Ver o que aconteceu",
+          topics: [
+            "logs-em-uma-engine",
+            "relatorios-de-falha-crash-dumps",
+            "ler-uma-pilha-de-chamadas",
+            "telemetria-do-jogo",
+            "desenho-de-depuracao-na-tela",
           ],
         },
       ],
@@ -21353,25 +22100,70 @@ export const curriculum = {
       title: "Unreal Engine com C++",
       sections: [
         {
+          title: "Começar",
           topics: [
-            { planned: "Instalar e criar um projeto C++" },
-            { planned: "A estrutura de um projeto Unreal" },
-            { planned: "UObject e o sistema de reflexão" },
-            { planned: "UCLASS, UPROPERTY e UFUNCTION" },
-            { planned: "Actors, Components e Pawns" },
-            { planned: "O ciclo de vida de um Actor" },
-            { planned: "C++ e Blueprints juntos" },
-            { planned: "Enhanced Input" },
-            { planned: "Coletor de lixo e ponteiros da Unreal" },
-            { planned: "Delegates e eventos" },
-            { planned: "Gameplay Framework: GameMode, PlayerController e GameState" },
-            { planned: "Gameplay Ability System" },
-            { planned: "Replicação na Unreal" },
-            { planned: "Behavior Trees na Unreal" },
-            { planned: "UMG e interface" },
-            { planned: "Nanite e Lumen" },
-            { planned: "Profiling com Unreal Insights" },
-            { planned: "Empacotar o jogo" },
+            "instalar-e-criar-um-projeto-na-unreal",
+            "a-estrutura-de-um-projeto-unreal",
+            "modulos-target-e-build-cs-na-unreal",
+            "o-cpp-da-unreal-e-diferente",
+          ],
+        },
+        {
+          title: "O sistema de objetos",
+          topics: [
+            "uobject-e-o-sistema-de-reflexao-na-unreal",
+            "uclass-uproperty-e-ufunction-na-unreal",
+            "coletor-de-lixo-e-ponteiros-da-unreal",
+            "fstring-fname-e-ftext-na-unreal",
+            "tarray-tmap-e-tset-na-unreal",
+          ],
+        },
+        {
+          title: "O mundo",
+          topics: [
+            "actors-components-e-pawns-na-unreal",
+            "o-ciclo-de-vida-de-um-actor-na-unreal",
+            "gameplay-framework-gamemode-playercontroller-e-gamestate-na-unreal",
+            "cpp-e-blueprints-juntos",
+            "delegates-e-eventos-na-unreal",
+            "timers-e-tick-na-unreal",
+            "subsystems-na-unreal",
+            "carregar-assets-referencias-fortes-e-fracas-na-unreal",
+            "data-assets-e-data-tables-na-unreal",
+          ],
+        },
+        {
+          title: "Jogabilidade",
+          topics: [
+            "enhanced-input-na-unreal",
+            "movimento-com-o-character-na-unreal",
+            "colisao-canais-e-traces-na-unreal",
+            "animation-blueprints-e-montagens-na-unreal",
+            "gameplay-ability-system-na-unreal",
+            "gameplay-tags-na-unreal",
+            "behavior-trees-na-unreal",
+            "statetree-e-mass-na-unreal",
+            "umg-e-interface-na-unreal",
+            "salvar-com-savegame-na-unreal",
+          ],
+        },
+        {
+          title: "Gráficos e rede",
+          topics: [
+            "materiais-e-niagara-na-unreal",
+            "nanite-e-lumen-na-unreal",
+            "world-partition-na-unreal",
+            "replicacao-na-unreal",
+            "rpcs-e-predicao-de-movimento-na-unreal",
+          ],
+        },
+        {
+          title: "Entregar",
+          topics: [
+            "profiling-com-unreal-insights",
+            "testes-automaticos-na-unreal",
+            "erros-comuns-na-unreal",
+            "empacotar-o-jogo-na-unreal",
           ],
         },
       ],
@@ -21380,17 +22172,30 @@ export const curriculum = {
       title: "Outras engines e frameworks",
       sections: [
         {
+          title: "Engines completas",
           topics: [
-            { planned: "Godot com C++ (GDExtension)" },
-            { planned: "Unity e plugins nativos" },
-            { planned: "raylib" },
-            { planned: "SFML" },
-            { planned: "SDL" },
-            { planned: "Cocos2d-x e Axmol" },
-            { planned: "O3DE" },
-            { planned: "bgfx e outras camadas gráficas" },
-            { planned: "EnTT: ECS pronto" },
-            { planned: "Como escolher uma engine" },
+            "godot-com-cpp-gdextension",
+            "unity-e-plugins-nativos",
+            "o3de-em-jogos",
+            "cocos2d-x-e-axmol",
+          ],
+        },
+        {
+          title: "Bibliotecas",
+          topics: [
+            "sdl-em-jogos",
+            "sfml-em-jogos",
+            "raylib-por-dentro",
+            "bgfx-e-outras-camadas-graficas",
+            "entt-ecs-pronto-em-jogos",
+          ],
+        },
+        {
+          title: "Decidir",
+          topics: [
+            "como-escolher-uma-engine",
+            "comparacao-das-engines",
+            "trocar-de-engine-no-meio-do-projeto",
           ],
         },
       ],
@@ -21399,20 +22204,43 @@ export const curriculum = {
       title: "Arquitetura de uma Game Engine própria",
       sections: [
         {
+          title: "Plano",
           topics: [
-            { planned: "Definir o escopo da engine" },
-            { planned: "Estrutura de pastas e módulos" },
-            { planned: "Núcleo: log, memória e tempo" },
-            { planned: "Camada de plataforma" },
-            { planned: "Abstração do renderizador" },
-            { planned: "Render graph" },
-            { planned: "ECS próprio" },
-            { planned: "Gerenciador de recursos com handles" },
-            { planned: "Integração com física e áudio" },
-            { planned: "Scripting na engine" },
-            { planned: "Editor da engine" },
-            { planned: "Documentar e versionar a engine" },
-            { planned: "Quando usar uma engine pronta" },
+            "definir-o-escopo-da-engine",
+            "estrutura-de-pastas-e-modulos",
+          ],
+        },
+        {
+          title: "Núcleo",
+          topics: [
+            "nucleo-log-memoria-e-tempo",
+            "camada-de-plataforma-em-jogos",
+            "gerenciador-de-recursos-com-handles",
+            "ecs-proprio-em-jogos",
+          ],
+        },
+        {
+          title: "Imagem",
+          topics: [
+            "abstracao-do-renderizador-em-jogos",
+            "render-graph-em-jogos",
+            "materiais-e-shaders-na-engine",
+          ],
+        },
+        {
+          title: "Integrar",
+          topics: [
+            "integracao-com-fisica-e-audio",
+            "scripting-na-engine",
+            "editor-da-engine",
+          ],
+        },
+        {
+          title: "Manter",
+          topics: [
+            "testes-de-uma-engine",
+            "documentar-e-versionar-a-engine",
+            "quando-usar-uma-engine-pronta",
           ],
         },
       ],
@@ -21421,18 +22249,91 @@ export const curriculum = {
       title: "Projetos práticos e consolidação",
       sections: [
         {
+          title: "Começar pequeno",
           topics: [
-            { planned: "Projeto: jogo de terminal" },
-            { planned: "Projeto: Pong" },
-            { planned: "Projeto: plataforma 2D" },
-            { planned: "Projeto: renderizador por software" },
-            { planned: "Projeto: motor de física 2D" },
-            { planned: "Projeto: jogo multiplayer com servidor" },
-            { planned: "Projeto: terreno procedural" },
-            { planned: "Projeto: mini game engine" },
-            { planned: "Projeto: jogo em Unreal com C++" },
-            { planned: "Montar um portfólio de jogos" },
-            { planned: "Cheat sheet de C++" },
+            "projeto-jogo-de-terminal",
+            "projeto-plataforma-2d",
+            "projeto-roguelike-com-masmorra-gerada",
+            "projeto-tower-defense",
+          ],
+        },
+        {
+          title: "Por dentro da máquina",
+          topics: [
+            "projeto-renderizador-por-software",
+            "projeto-raycaster-ao-estilo-dos-anos-90",
+            "projeto-motor-de-fisica-2d",
+            "projeto-terreno-procedural",
+          ],
+        },
+        {
+          title: "Ir longe",
+          topics: [
+            "projeto-jogo-multiplayer-com-servidor",
+            "projeto-mini-game-engine",
+            "projeto-jogo-em-unreal-com-cpp",
+            "montar-um-portfolio-de-jogos",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Carreira e publicação de jogos",
+      sections: [
+        {
+          title: "A profissão",
+          topics: [
+            "o-que-faz-um-desenvolvedor-de-jogos",
+            "as-areas-gameplay-engine-graficos-rede-ia-e-ferramentas",
+            "como-e-uma-equipe-de-jogo",
+            "entrevistas-para-programador-de-jogos",
+            "game-jams-aprender-com-prazo",
+            "trabalhar-sem-se-esgotar",
+          ],
+        },
+        {
+          title: "Publicar",
+          topics: [
+            "terminar-um-jogo-cortar-o-escopo",
+            "publicar-na-steam-em-jogos",
+            "publicar-no-itch-io-e-em-outras-lojas",
+            "pagina-da-loja-trailer-e-demo",
+            "preco-modelos-de-receita-e-loot-boxes",
+            "classificacao-indicativa-no-brasil",
+            "direitos-autorais-licencas-e-marcas",
+            "dados-dos-jogadores-e-lgpd",
+            "depois-do-lancamento-correcoes-e-comunidade",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          title: "Linguagem",
+          topics: [
+            "cheat-sheet-de-cpp",
+            "cheat-sheet-da-biblioteca-padrao",
+            "cheat-sheet-de-ponteiros-referencias-e-posse",
+            "cheat-sheet-de-cpp-moderno-versao-por-versao",
+            "cheat-sheet-de-erros-do-compilador-e-do-linker",
+          ],
+        },
+        {
+          title: "Ferramentas",
+          topics: [
+            "cheat-sheet-de-compilador-cmake-e-gdb",
+          ],
+        },
+        {
+          title: "Jogos",
+          topics: [
+            "cheat-sheet-de-matematica-para-jogos",
+            "cheat-sheet-de-padroes-e-arquitetura-de-jogos",
+            "cheat-sheet-de-graficos-e-shaders",
+            "cheat-sheet-de-unreal-com-cpp",
+            "glossario-de-jogos",
           ],
         },
       ],
@@ -21461,6 +22362,983 @@ export const curriculum = {
           topics: [
             "particulas-em-cpp-desempenho",
             "particulas-em-cpp-testes-e-entrega",
+          ],
+        },
+      ],
+    },
+  ],
+  csharp: [
+    {
+      title: "Primeiros passos",
+      sections: [
+        {
+          title: "Conhecer o C#",
+          topics: [
+            "o-que-e-csharp-e-onde-ele-e-usado",
+            "csharp-dotnet-e-aspnet-quem-e-quem",
+            "como-o-dotnet-funciona-il-clr-e-jit",
+            "versoes-do-dotnet-lts-sts-e-qual-usar",
+            "dotnet-framework-dotnet-core-e-dotnet-a-historia",
+            "o-caminho-do-zero-ao-back-end-em-producao-em-csharp",
+          ],
+        },
+        {
+          title: "Preparar o computador",
+          topics: [
+            "instalar-o-sdk-do-dotnet",
+            "escolher-o-editor-vs-code-visual-studio-em-csharp",
+            "a-linha-de-comando-dotnet",
+          ],
+        },
+        {
+          title: "O primeiro programa",
+          topics: [
+            "ola-mundo-um-arquivo-so-em-csharp",
+            "projeto-solucao-e-o-arquivo-csproj-em-csharp",
+            "instrucoes-de-nivel-superior-e-o-metodo-main-em-csharp",
+            "como-ler-um-erro-do-compilador-csharp",
+            "comentarios-e-convencoes-de-nome-em-csharp",
+          ],
+        },
+      ],
+    },
+    {
+      title: "A base da linguagem",
+      sections: [
+        {
+          title: "Guardar valores",
+          topics: [
+            "variaveis-constantes-e-var-em-csharp",
+            "tipos-numericos-e-quando-usar-decimal-em-csharp",
+            "bool-char-e-string-em-csharp",
+            "tipos-por-valor-e-por-referencia-em-csharp",
+            "null-e-tipos-anulaveis-em-csharp",
+            "conversao-entre-tipos-em-csharp",
+          ],
+        },
+        {
+          title: "Contas e comparações",
+          topics: [
+            "operadores-aritmeticos-e-de-atribuicao-em-csharp",
+            "comparacao-logica-e-curto-circuito-em-csharp",
+            "estouro-de-numero-e-checked-em-csharp",
+            "operadores-de-bits-em-csharp",
+          ],
+        },
+        {
+          title: "Texto",
+          topics: [
+            "trabalhar-com-string-em-csharp",
+            "interpolacao-e-formatacao-de-texto-em-csharp",
+            "textos-longos-raw-strings-e-stringbuilder-em-csharp",
+            "cultura-acentos-e-comparacao-de-texto-em-csharp",
+            "expressoes-regulares-em-csharp",
+          ],
+        },
+        {
+          title: "Conversar com a pessoa",
+          topics: [
+            "ler-e-escrever-no-console-em-csharp",
+            "converter-com-tryparse-em-csharp",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Decisões, laços e métodos",
+      sections: [
+        {
+          title: "Decidir",
+          topics: [
+            "if-else-e-o-ternario-em-csharp",
+            "switch-e-a-expressao-switch-em-csharp",
+          ],
+        },
+        {
+          title: "Repetir",
+          topics: [
+            "for-while-e-do-while-em-csharp",
+            "foreach-e-como-ele-funciona-em-csharp",
+            "break-continue-e-return-em-csharp",
+          ],
+        },
+        {
+          title: "Métodos",
+          topics: [
+            "criar-e-chamar-metodos-em-csharp",
+            "parametros-opcionais-nomeados-e-params-em-csharp",
+            "ref-out-e-in-em-csharp",
+            "sobrecarga-de-metodos-em-csharp",
+            "metodos-locais-e-recursao-em-csharp",
+            "tuplas-e-varios-retornos-em-csharp",
+          ],
+        },
+        {
+          title: "Prática",
+          topics: [
+            "depurar-com-pontos-de-parada-em-csharp",
+            "pratica-calculadora-de-precos-da-lavanderia-em-csharp",
+            "pratica-jogo-de-adivinhacao-em-csharp",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Coleções",
+      sections: [
+        {
+          title: "Guardar muitos",
+          topics: [
+            "arrays-em-csharp",
+            "list-a-lista-que-cresce-em-csharp",
+            "dictionary-achar-pela-chave-em-csharp",
+            "hashset-sem-repeticao-em-csharp",
+            "queue-stack-e-priorityqueue-em-csharp",
+            "linkedlist-sorteddictionary-e-sortedset-em-csharp",
+          ],
+        },
+        {
+          title: "Jeitos modernos",
+          topics: [
+            "expressoes-de-colecao-e-espalhamento-em-csharp",
+            "indices-e-intervalos-em-csharp",
+            "colecoes-imutaveis-e-congeladas-em-csharp",
+            "colecoes-para-varias-threads-em-csharp",
+          ],
+        },
+        {
+          title: "Interfaces e escolha",
+          topics: [
+            "ienumerable-icollection-e-ireadonlylist-em-csharp",
+            "yield-produzir-um-item-por-vez-em-csharp",
+            "como-escolher-a-colecao-em-csharp",
+            "pratica-cesto-de-roupas-com-colecoes-em-csharp",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Orientação a objetos em C#",
+      sections: [
+        {
+          title: "Classes",
+          topics: [
+            "classes-e-objetos-em-csharp",
+            "construtores-e-construtor-primario-em-csharp",
+            "propriedades-init-e-required-em-csharp",
+            "a-palavra-field-nas-propriedades-em-csharp",
+            "modificadores-de-acesso-em-csharp",
+            "membros-e-classes-static-em-csharp",
+            "classes-parciais-e-organizacao-em-csharp",
+          ],
+        },
+        {
+          title: "Famílias",
+          topics: [
+            "heranca-em-csharp",
+            "virtual-override-e-new-em-csharp",
+            "classes-abstratas-em-csharp",
+            "interfaces-em-csharp",
+            "membros-padrao-e-estaticos-em-interfaces-em-csharp",
+            "sealed-fechar-a-familia-em-csharp",
+            "composicao-em-vez-de-heranca-em-csharp",
+          ],
+        },
+        {
+          title: "Comportamento dos objetos",
+          topics: [
+            "igualdade-equals-gethashcode-em-csharp",
+            "tostring-e-a-exibicao-de-objetos-em-csharp",
+            "sobrecarga-de-operadores-em-csharp",
+            "indexadores-em-csharp",
+            "idisposable-e-a-instrucao-using-em-csharp",
+            "pratica-modelar-a-lavanderia-com-objetos-em-csharp",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Tipos modernos",
+      sections: [
+        {
+          title: "Tipos para dados",
+          topics: [
+            "struct-e-quando-usar-em-csharp",
+            "record-e-record-struct-em-csharp",
+            "copia-com-with-em-csharp",
+            "enum-e-flags-em-csharp",
+            "tipos-anonimos-em-csharp",
+          ],
+        },
+        {
+          title: "Casar padrões",
+          topics: [
+            "pattern-matching-is-e-switch-em-csharp",
+            "padroes-de-propriedade-lista-e-relacao-em-csharp",
+            "unioes-um-tipo-ou-outro-em-csharp",
+            "null-seguro-em-csharp",
+          ],
+        },
+        {
+          title: "Ampliar tipos",
+          topics: [
+            "metodos-de-extensao-em-csharp",
+            "blocos-extension-e-propriedades-de-extensao-em-csharp",
+            "conversoes-implicitas-e-explicitas-em-csharp",
+            "genericos-em-csharp",
+            "restricoes-de-genericos-em-csharp",
+            "covariancia-e-contravariancia-em-csharp",
+            "matematica-generica-em-csharp",
+          ],
+        },
+        {
+          title: "Panorama",
+          topics: [
+            "o-que-mudou-do-csharp-1-ao-csharp-15",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Funções como valores e LINQ",
+      sections: [
+        {
+          title: "Delegates",
+          topics: [
+            "delegates-func-e-action-em-csharp",
+            "lambdas-em-csharp",
+            "closures-e-captura-de-variaveis-em-csharp",
+            "eventos-em-csharp",
+          ],
+        },
+        {
+          title: "LINQ",
+          topics: [
+            "o-que-e-linq",
+            "where-select-e-orderby-em-csharp",
+            "groupby-join-e-zip-em-csharp",
+            "somar-e-resumir-sum-count-e-aggregate-em-csharp",
+            "first-single-any-e-all-em-csharp",
+            "execucao-adiada-a-consulta-que-ainda-nao-rodou-em-csharp",
+            "sintaxe-de-consulta-e-sintaxe-de-metodo-em-csharp",
+            "iqueryable-e-arvores-de-expressao-em-csharp",
+            "armadilhas-de-desempenho-do-linq",
+            "pratica-relatorio-do-mes-com-linq",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Erros, arquivos e a biblioteca padrão",
+      sections: [
+        {
+          title: "Erros",
+          topics: [
+            "try-catch-e-finally-em-csharp",
+            "lancar-e-criar-excecoes-em-csharp",
+            "filtros-de-excecao-e-boas-praticas-em-csharp",
+            "erros-sem-excecao-o-tipo-result-em-csharp",
+          ],
+        },
+        {
+          title: "Datas",
+          topics: [
+            "datetime-datetimeoffset-e-dateonly-em-csharp",
+            "fusos-horarios-em-csharp",
+            "timespan-medir-tempo-e-timeprovider-em-csharp",
+          ],
+        },
+        {
+          title: "Arquivos e dados",
+          topics: [
+            "ler-e-gravar-arquivos-em-csharp",
+            "streams-em-csharp",
+            "json-com-system-text-json-em-csharp",
+            "json-sem-reflexao-geradores-de-codigo-em-csharp",
+            "xml-e-csv-em-csharp",
+            "compactar-e-criptografar-dados-em-csharp",
+            "guid-e-numeros-aleatorios-em-csharp",
+          ],
+        },
+        {
+          title: "Prática",
+          topics: [
+            "pratica-diario-de-lavagens-em-arquivo-em-csharp",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Async e concorrência",
+      sections: [
+        {
+          title: "Esperar sem travar",
+          topics: [
+            "por-que-assincrono-em-csharp",
+            "async-await-e-task-no-dotnet",
+            "o-que-o-compilador-faz-com-async-no-dotnet",
+            "varias-tarefas-whenall-whenany-e-wheneach-no-dotnet",
+            "cancelar-com-cancellationtoken-no-dotnet",
+            "erros-em-codigo-assincrono-em-csharp",
+            "valuetask-e-quando-usar-no-dotnet",
+            "streams-assincronos-iasyncenumerable-no-dotnet",
+            "armadilhas-async-void-result-e-deadlock-no-dotnet",
+          ],
+        },
+        {
+          title: "Fazer ao mesmo tempo",
+          topics: [
+            "threads-e-o-pool-de-threads-do-dotnet",
+            "parallel-e-plinq-no-dotnet",
+            "condicao-de-corrida-em-csharp",
+            "lock-monitor-e-o-tipo-lock-no-dotnet",
+            "semaphoreslim-mutex-e-readerwriterlockslim-no-dotnet",
+            "interlocked-e-volatile-em-csharp",
+            "channels-a-esteira-entre-tarefas-no-dotnet",
+            "pratica-maquinas-de-lavar-em-paralelo-no-dotnet",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Por dentro do .NET",
+      sections: [
+        {
+          title: "Execução",
+          topics: [
+            "assemblies-e-carregamento-no-dotnet",
+            "jit-em-camadas-e-pgo-dinamico-no-dotnet",
+            "native-aot-no-dotnet",
+          ],
+        },
+        {
+          title: "Memória",
+          topics: [
+            "stack-heap-e-boxing-em-csharp",
+            "o-coletor-de-lixo-do-dotnet",
+            "span-e-memory-no-dotnet",
+            "arraypool-e-reuso-de-objetos-no-dotnet",
+            "vazamento-de-memoria-no-dotnet",
+          ],
+        },
+        {
+          title: "Código que lê código",
+          topics: [
+            "reflexao-em-csharp",
+            "atributos-no-dotnet",
+            "geradores-de-codigo-fonte-no-dotnet",
+            "analisadores-roslyn-no-dotnet",
+            "codigo-unsafe-e-interoperabilidade-nativa-no-dotnet",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projetos, pacotes e ferramentas",
+      sections: [
+        {
+          title: "Projetos",
+          topics: [
+            "organizar-uma-solucao-dotnet",
+            "bibliotecas-de-classes-no-dotnet",
+            "directory-build-props-e-configuracao-comum-no-dotnet",
+            "versoes-centrais-de-pacotes-no-dotnet",
+          ],
+        },
+        {
+          title: "Pacotes",
+          topics: [
+            "nuget-usar-pacotes-no-dotnet",
+            "criar-e-publicar-um-pacote-nuget-no-dotnet",
+            "auditar-vulnerabilidades-dos-pacotes-no-dotnet",
+          ],
+        },
+        {
+          title: "Qualidade",
+          topics: [
+            "editorconfig-e-dotnet-format",
+            "analisadores-e-avisos-como-erros-no-dotnet",
+            "ferramentas-globais-e-locais-do-dotnet",
+            "publicar-dependente-do-runtime-autossuficiente-e-arquivo-no-dotnet",
+            "hot-reload-e-dotnet-watch",
+          ],
+        },
+      ],
+    },
+    {
+      title: "ASP.NET Core: os primeiros passos",
+      sections: [
+        {
+          title: "A base da web",
+          topics: [
+            "o-que-e-aspnet",
+            "http-para-quem-nunca-viu-com-o-aspnet",
+            "a-primeira-api-no-aspnet",
+            "kestrel-o-servidor-por-dentro-no-aspnet",
+          ],
+        },
+        {
+          title: "O que acontece com um pedido",
+          topics: [
+            "o-caminho-de-uma-requisicao-middlewares-no-aspnet",
+            "criar-um-middleware-no-aspnet",
+            "a-ordem-dos-middlewares-no-aspnet",
+            "roteamento-no-aspnet",
+          ],
+        },
+        {
+          title: "As peças",
+          topics: [
+            "injecao-de-dependencia-no-aspnet",
+            "tempo-de-vida-singleton-scoped-e-transient-no-aspnet",
+            "servicos-com-chave-e-varias-implementacoes-no-aspnet",
+            "configuracao-appsettings-ambiente-e-segredos-no-aspnet",
+            "o-padrao-options-no-aspnet",
+            "ambientes-development-staging-e-production-no-aspnet",
+            "logs-com-ilogger-no-aspnet",
+            "arquivos-estaticos-no-aspnet",
+            "host-generico-e-ciclo-de-vida-da-aplicacao-no-aspnet",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Minimal APIs",
+      sections: [
+        {
+          title: "Construir",
+          topics: [
+            "minimal-apis-rotas-e-verbos-no-aspnet",
+            "ler-rota-query-cabecalho-e-corpo-no-aspnet",
+            "devolver-respostas-com-typedresults-no-aspnet",
+            "grupos-de-rotas-no-aspnet",
+            "organizar-endpoints-em-arquivos-no-aspnet",
+            "filtros-de-endpoint-no-aspnet",
+          ],
+        },
+        {
+          title: "Receber e enviar",
+          topics: [
+            "enviar-e-receber-arquivos-no-aspnet",
+            "server-sent-events-no-aspnet",
+            "json-nas-respostas-nomes-enums-e-ciclos-no-aspnet",
+            "pratica-api-da-lavanderia-com-minimal-apis-no-aspnet",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Controllers e API REST",
+      sections: [
+        {
+          title: "Controllers",
+          topics: [
+            "controllers-e-acoes-no-aspnet",
+            "model-binding-no-aspnet",
+            "filtros-do-mvc-no-aspnet",
+            "negociacao-de-conteudo-no-aspnet",
+            "minimal-apis-ou-controllers-no-aspnet",
+          ],
+        },
+        {
+          title: "Desenho da API",
+          topics: [
+            "rest-na-pratica-com-aspnet",
+            "dtos-e-mapeamento-no-aspnet",
+            "paginacao-filtro-e-ordenacao-no-aspnet",
+            "versionar-a-api-no-aspnet",
+            "idempotencia-no-aspnet",
+            "etag-e-concorrencia-em-http-com-aspnet",
+            "patch-e-atualizacao-parcial-no-aspnet",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Validação, erros e documentação",
+      sections: [
+        {
+          title: "Validar",
+          topics: [
+            "validacao-com-atributos-no-aspnet",
+            "validacao-embutida-nas-minimal-apis-no-aspnet",
+            "fluentvalidation-no-aspnet",
+            "validacao-de-formato-e-regra-de-negocio-no-aspnet",
+          ],
+        },
+        {
+          title: "Errar direito",
+          topics: [
+            "problem-details-no-aspnet",
+            "tratamento-global-de-excecoes-com-iexceptionhandler-no-aspnet",
+          ],
+        },
+        {
+          title: "Documentar",
+          topics: [
+            "openapi-no-aspnet",
+            "scalar-e-swagger-ui-no-aspnet",
+            "arquivos-http-e-testes-manuais-no-aspnet",
+            "gerar-cliente-a-partir-do-openapi-em-csharp",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Banco de dados com Entity Framework Core",
+      sections: [
+        {
+          title: "Começar",
+          topics: [
+            "o-que-e-um-orm-e-o-que-e-o-ef-core",
+            "dbcontext-e-dbset-no-ef-core",
+            "conectar-ao-postgresql-com-ef-core",
+            "modelar-entidades-e-chaves-no-ef-core",
+            "fluent-api-e-configuracao-por-classe-no-ef-core",
+            "migrations-no-ef-core",
+          ],
+        },
+        {
+          title: "Ler e gravar",
+          topics: [
+            "inserir-atualizar-e-remover-com-ef-core",
+            "consultar-com-linq-no-ef-core",
+            "relacionamentos-no-ef-core",
+            "carregar-dados-relacionados-include-e-projecao-no-ef-core",
+            "rastreamento-de-mudancas-e-asnotracking-no-ef-core",
+            "transacoes-no-ef-core",
+          ],
+        },
+        {
+          title: "Modelos ricos",
+          topics: [
+            "value-objects-e-tipos-complexos-no-ef-core",
+            "conversores-de-valor-e-enums-no-banco-no-ef-core",
+            "colunas-json-no-ef-core",
+            "heranca-no-banco-de-dados-com-ef-core",
+            "filtros-globais-exclusao-logica-e-multilocatario-no-ef-core",
+            "interceptadores-e-auditoria-automatica-no-ef-core",
+          ],
+        },
+        {
+          title: "Desempenho e cuidado",
+          topics: [
+            "o-problema-n-1-no-ef-core",
+            "atualizar-em-massa-executeupdate-e-executedelete-no-ef-core",
+            "concorrencia-otimista-no-ef-core",
+            "sql-a-mao-no-ef-core",
+            "indices-e-planos-de-consulta-com-ef-core",
+            "migrations-em-producao-no-ef-core",
+            "resiliencia-de-conexao-e-pool-de-dbcontext-no-ef-core",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Outros jeitos de guardar dados",
+      sections: [
+        {
+          title: "SQL direto",
+          topics: [
+            "ado-net-e-npgsql",
+            "dapper-no-aspnet",
+            "ef-core-ou-dapper",
+            "sql-server-e-sqlite-com-dotnet",
+          ],
+        },
+        {
+          title: "Cache e documentos",
+          topics: [
+            "cache-em-memoria-no-aspnet",
+            "hybridcache-e-redis-no-aspnet",
+            "output-caching-no-aspnet",
+            "mongodb-com-csharp-no-aspnet",
+            "guardar-arquivos-em-s3-e-azure-blob-com-csharp",
+            "busca-com-elasticsearch-e-dotnet",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Autenticação e autorização",
+      sections: [
+        {
+          title: "Quem é você",
+          topics: [
+            "autenticacao-e-autorizacao-no-aspnet",
+            "cookies-no-aspnet",
+            "jwt-no-aspnet",
+            "refresh-token-no-aspnet",
+            "aspnet-identity",
+            "passkeys-no-aspnet",
+            "login-com-google-e-openid-connect-no-aspnet",
+            "keycloak-e-microsoft-entra-com-aspnet",
+            "chaves-de-api-no-aspnet",
+          ],
+        },
+        {
+          title: "O que você pode",
+          topics: [
+            "papeis-claims-e-policies-no-dotnet",
+            "autorizacao-por-recurso-no-dotnet",
+            "multilocatario-cada-cliente-ve-o-que-e-seu-no-dotnet",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segurança no ASP.NET Core",
+      sections: [
+        {
+          title: "Entradas",
+          topics: [
+            "sql-injection-e-parametros-em-csharp",
+            "xss-e-csrf-no-aspnet",
+            "cors-no-aspnet",
+            "mass-assignment-e-excesso-de-dados-no-aspnet",
+            "upload-seguro-no-aspnet",
+          ],
+        },
+        {
+          title: "Defesas",
+          topics: [
+            "https-hsts-e-cabecalhos-de-seguranca-no-aspnet",
+            "limite-de-requisicoes-no-aspnet",
+            "guardar-senhas-em-csharp",
+            "data-protection-no-aspnet",
+            "segredos-em-producao-no-dotnet",
+            "lista-de-verificacao-de-seguranca-do-aspnet",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Testes em .NET",
+      sections: [
+        {
+          title: "Unidade",
+          topics: [
+            "testes-com-xunit-no-dotnet",
+            "assercoes-teorias-e-organizacao-no-dotnet",
+            "dubles-com-nsubstitute-e-moq-no-dotnet",
+            "testar-tempo-sorte-e-codigo-assincrono-no-dotnet",
+            "tunit-nunit-e-a-microsoft-testing-platform-no-dotnet",
+          ],
+        },
+        {
+          title: "Integração",
+          topics: [
+            "testar-a-api-com-webapplicationfactory-no-dotnet",
+            "testar-com-banco-real-usando-testcontainers-no-dotnet",
+            "testar-autenticacao-no-aspnet",
+            "testes-de-arquitetura-em-csharp",
+            "testes-de-aprovacao-com-verify-no-dotnet",
+          ],
+        },
+        {
+          title: "Qualidade",
+          topics: [
+            "cobertura-e-testes-de-mutacao-em-dotnet",
+            "testes-de-ponta-a-ponta-com-playwright-para-dotnet",
+            "testes-de-carga-em-uma-api-aspnet",
+            "tdd-em-csharp",
+          ],
+        },
+      ],
+    },
+    {
+      title: "SOLID, padrões e arquitetura limpa em C#",
+      sections: [
+        {
+          title: "SOLID",
+          topics: [
+            "responsabilidade-unica-em-csharp",
+            "aberto-e-fechado-em-csharp",
+            "substituicao-de-liskov-em-csharp",
+            "segregacao-de-interfaces-em-csharp",
+            "inversao-de-dependencia-em-csharp",
+          ],
+        },
+        {
+          title: "Padrões no dia a dia do .NET",
+          topics: [
+            "strategy-e-factory-com-injecao-de-dependencia-no-dotnet",
+            "decorator-em-csharp",
+            "builder-em-csharp",
+            "observer-e-eventos-de-dominio-em-csharp",
+            "repository-e-unit-of-work-com-ef-core",
+          ],
+        },
+        {
+          title: "Arquiteturas",
+          topics: [
+            "arquitetura-em-camadas-no-dotnet",
+            "arquitetura-limpa-no-aspnet",
+            "casos-de-uso-em-csharp",
+            "ports-and-adapters-em-csharp",
+            "vertical-slices-no-aspnet",
+            "monolito-modular-em-dotnet",
+            "como-escolher-a-arquitetura-no-dotnet",
+            "pratica-refatorar-um-controller-gigante-no-dotnet",
+          ],
+        },
+      ],
+    },
+    {
+      title: "DDD, CQRS e mensagens",
+      sections: [
+        {
+          title: "Domínio",
+          topics: [
+            "entidades-e-value-objects-em-csharp",
+            "agregados-e-invariantes-em-csharp",
+            "servicos-e-eventos-de-dominio-em-csharp",
+            "contextos-delimitados-em-uma-solucao-dotnet",
+          ],
+        },
+        {
+          title: "Comandos e consultas",
+          topics: [
+            "cqrs-em-csharp",
+            "mediador-mediatr-e-as-alternativas-no-dotnet",
+            "pipeline-de-comportamentos-no-dotnet",
+          ],
+        },
+        {
+          title: "Mensagens",
+          topics: [
+            "rabbitmq-com-dotnet",
+            "masstransit-wolverine-e-licencas-no-dotnet",
+            "outbox-em-csharp",
+            "consumidor-idempotente-em-csharp",
+            "sagas-em-dotnet",
+            "kafka-com-dotnet",
+            "event-sourcing-em-csharp",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Segundo plano e comunicação entre serviços",
+      sections: [
+        {
+          title: "Segundo plano",
+          topics: [
+            "backgroundservice-e-tarefas-hospedadas-no-dotnet",
+            "hangfire-e-quartz-net",
+            "fila-em-memoria-com-channels-no-aspnet",
+            "desligamento-gracioso-no-aspnet",
+          ],
+        },
+        {
+          title: "Chamar outros serviços",
+          topics: [
+            "httpclient-e-ihttpclientfactory-no-dotnet",
+            "resiliencia-timeout-retry-e-circuit-breaker-no-dotnet",
+            "refit-api-como-interface-no-dotnet",
+            "grpc-com-aspnet",
+            "graphql-com-hot-chocolate-no-dotnet",
+          ],
+        },
+        {
+          title: "Tempo real e serviços",
+          topics: [
+            "signalr-no-aspnet",
+            "websocket-no-aspnet",
+            "webhooks-enviar-e-receber-com-seguranca-em-csharp",
+            "yarp-um-gateway-em-dotnet",
+            "microsservicos-com-dotnet-quando-valem-a-pena",
+            "e-mail-e-mensagens-com-dotnet",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Páginas com ASP.NET Core",
+      sections: [
+        {
+          title: "No servidor",
+          topics: [
+            "razor-html-com-csharp",
+            "razor-pages-no-aspnet",
+            "mvc-com-views-no-aspnet",
+            "tag-helpers-e-componentes-no-aspnet",
+            "formularios-e-validacao-na-pagina-no-aspnet",
+          ],
+        },
+        {
+          title: "Blazor",
+          topics: [
+            "o-que-e-blazor-e-os-modos-de-renderizacao",
+            "componentes-parametros-e-eventos-no-blazor",
+            "estado-e-formularios-no-blazor",
+            "javascript-junto-com-blazor",
+            "react-angular-ou-vue-com-api-aspnet",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Observabilidade e .NET Aspire",
+      sections: [
+        {
+          title: "Enxergar",
+          topics: [
+            "logs-estruturados-com-serilog-no-aspnet",
+            "logs-de-alto-desempenho-com-loggermessage-no-aspnet",
+            "metricas-no-dotnet",
+            "rastreamento-com-opentelemetry-no-dotnet",
+            "health-checks-no-aspnet",
+            "diagnostico-dotnet-counters-dump-e-trace",
+          ],
+        },
+        {
+          title: "Aspire",
+          topics: [
+            "o-que-e-o-aspire",
+            "apphost-subir-tudo-com-um-comando-no-aspnet",
+            "painel-e-integracoes-do-aspire",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Desempenho no .NET",
+      sections: [
+        {
+          title: "Medir",
+          topics: [
+            "medir-com-benchmarkdotnet",
+            "achar-o-gargalo-de-uma-api-aspnet",
+          ],
+        },
+        {
+          title: "Melhorar",
+          topics: [
+            "menos-alocacoes-mais-velocidade-no-dotnet",
+            "comparar-formas-de-montar-texto-e-listas-no-dotnet",
+            "compressao-e-http-3-no-aspnet",
+            "consultas-rapidas-compiladas-e-projetadas-no-dotnet",
+            "pool-threads-presas-e-assincrono-de-ponta-a-ponta-no-dotnet",
+            "native-aot-em-uma-api-no-dotnet",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Publicar e operar",
+      sections: [
+        {
+          title: "Empacotar",
+          topics: [
+            "publicar-uma-api-aspnet",
+            "dockerfile-para-aspnet",
+            "imagem-sem-dockerfile-com-dotnet-publish",
+            "docker-compose-para-api-e-banco-em-dotnet",
+          ],
+        },
+        {
+          title: "Entregar",
+          topics: [
+            "integracao-e-entrega-continuas-com-github-actions-no-dotnet",
+            "aspnet-em-um-servidor-linux-com-nginx",
+            "aspnet-no-kubernetes",
+            "aspnet-no-azure",
+            "aspnet-na-aws",
+            "dotnet-serverless-azure-functions-e-lambda",
+            "iis-e-servidores-windows-no-dotnet",
+          ],
+        },
+        {
+          title: "Viver em produção",
+          topics: [
+            "configuracao-por-ambiente-e-feature-flags-no-dotnet",
+            "atualizar-a-versao-do-dotnet",
+            "migrar-do-dotnet-framework",
+            "checklist-de-producao-do-aspnet",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Prática, carreira e IA",
+      sections: [
+        {
+          title: "Projetos",
+          topics: [
+            "projeto-lista-de-tarefas-com-aspnet",
+            "projeto-encurtador-de-links-em-csharp",
+            "projeto-loja-com-pagamento-e-estoque-em-csharp",
+            "projeto-chat-em-tempo-real-com-signalr",
+          ],
+        },
+        {
+          title: "Inteligência artificial",
+          topics: [
+            "ia-no-dotnet-microsoft-extensions-ai",
+            "busca-por-significado-com-vetores-em-csharp",
+            "servidor-mcp-em-csharp",
+          ],
+        },
+        {
+          title: "Carreira",
+          topics: [
+            "o-que-estudar-para-vagas-de-back-end-dotnet",
+            "perguntas-de-entrevista-de-csharp-e-aspnet",
+            "ler-codigo-e-contribuir-com-o-ecossistema-dotnet",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Cheat sheet",
+      sections: [
+        {
+          title: "Linguagem",
+          topics: [
+            "cheat-sheet-de-csharp",
+            "cheat-sheet-de-linq",
+            "cheat-sheet-de-colecoes-do-dotnet",
+            "cheat-sheet-de-async-em-csharp",
+            "cheat-sheet-de-csharp-versao-por-versao",
+          ],
+        },
+        {
+          title: "Web e dados",
+          topics: [
+            "cheat-sheet-de-aspnet",
+            "cheat-sheet-de-ef-core",
+            "cheat-sheet-da-cli-dotnet",
+            "erros-comuns-do-compilador-e-do-aspnet",
+            "glossario-de-dotnet",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Projeto integrador",
+      sections: [
+        {
+          title: "O projeto",
+          topics: [
+            "lavanderia-em-rede-o-desafio",
+            "lavanderia-em-rede-arquitetura-limpa",
+          ],
+        },
+        {
+          title: "A construção",
+          topics: [
+            "lavanderia-em-rede-o-dominio-e-as-regras",
+            "lavanderia-em-rede-banco-concorrencia-e-dinheiro",
+            "lavanderia-em-rede-a-api-e-a-seguranca",
+            "lavanderia-em-rede-outbox-fila-e-avisos",
+          ],
+        },
+        {
+          title: "Pronto para o mundo",
+          topics: [
+            "lavanderia-em-rede-desempenho-medido",
+            "lavanderia-em-rede-testes-e-entrega",
           ],
         },
       ],

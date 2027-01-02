@@ -172,6 +172,12 @@ export const desenvolvimento: Career[] = [
         steps: ["php-1", "php-6", "php-7", "php-14", "php-15", "php-19", "php-26"],
         project: "php-26",
       },
+      {
+        title: "Caminho C#",
+        goal: "O mesmo servidor, com .NET e ASP.NET Core.",
+        steps: ["csharp-1", "csharp-5", "csharp-12", "csharp-14", "csharp-16", "csharp-18", "csharp-20", "csharp-30"],
+        project: "csharp-30",
+      },
       shared.sql,
       shared.seguro,
       {
@@ -191,8 +197,8 @@ export const desenvolvimento: Career[] = [
       shared.observar,
     ],
     beyond: [
-      "Escolher UM caminho para começar: JavaScript, Java ou PHP. O segundo fica muito mais fácil",
-      "Outra linguagem de servidor, como Go ou C#, conforme as vagas da sua região",
+      "Escolher UM caminho para começar: JavaScript, Java, PHP ou C#. O segundo fica muito mais fácil",
+      "Outra linguagem de servidor, como Go ou Kotlin, conforme as vagas da sua região",
     ],
     similar: [
       { career: "engenheiro-de-dados", difference: "move dados entre sistemas, em vez de atender telas" },
@@ -406,18 +412,23 @@ export const desenvolvimento: Career[] = [
       {
         title: "Perto da máquina",
         goal: "Entender memória e custo por quadro.",
-        steps: ["cpp", "referencias-e-ponteiros", "raii-em-cpp", "cpp-6", "cpp-7", "particulas-em-cpp"],
+        steps: ["cpp-1", "cpp-2", "cpp-5", "cpp-6", "cpp-7", "cpp-8", "particulas-em-cpp"],
         project: "particulas-em-cpp",
       },
       {
         title: "O motor por dentro",
         goal: "Saber o que a engine faz por você.",
-        steps: ["cpp-9", "cpp-10", "cpp-11", "cpp-12", "cpp-13", "cpp-23"],
+        steps: ["cpp-10", "cpp-11", "cpp-12", "cpp-13", "cpp-14", "cpp-24", "cpp-25"],
       },
       {
         title: "Jogar junto",
         goal: "Levar o jogo para a rede.",
-        steps: ["cpp-15", "websocket-1", "websocket-6", "servidores-de-jogos-no-gke", "scripts-no-redis-em-lua"],
+        steps: ["cpp-16", "websocket-1", "websocket-6", "servidores-de-jogos-no-gke", "scripts-no-redis-em-lua"],
+      },
+      {
+        title: "Terminar e publicar",
+        goal: "Montar o portfólio e colocar um jogo na loja.",
+        steps: ["cpp-27", "cpp-28"],
       },
       shared.ferramentas,
     ],

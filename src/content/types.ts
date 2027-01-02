@@ -75,6 +75,7 @@ export const trackSlugs = [
   "trafego-pago",
   "python",
   "cpp",
+  "csharp",
   "lua",
   "go",
   "rust",
@@ -160,6 +161,10 @@ export type CodeLanguage =
   | "Bicep"
   | "XML"
   | "KQL"
+  | "CMake"
+  | "GLSL"
+  | "HLSL"
+  | "Razor"
   | "Properties"
   | "HTML"
   | "CSS"

@@ -607,6 +607,17 @@ export const tracks: Record<TrackSlug, Track> = {
     aliases: ["C++", "CPP"],
     keywords: ["compilada", "memória", "jogos"],
   },
+  csharp: {
+    slug: "csharp",
+    title: "Linguagem C#",
+    domain: "variantes-do-programador",
+    description: "Do zero ao back-end profissional com ASP.NET Core.",
+    intro:
+      "C# é a linguagem da plataforma .NET. Com ela e o ASP.NET Core dá para construir APIs, conversar com bancos de dados, processar filas e atender milhares de pessoas ao mesmo tempo.",
+    prerequisites: ["condicionais", "funcoes"],
+    aliases: ["C#", "CSharp", "C Sharp", ".NET", "ASP.NET Core", "ASP.NET"],
+    keywords: ["dotnet", "back-end", "API", "EF Core", "LINQ", "Blazor", "Minimal APIs", "SignalR"],
+  },
   lua: {
     slug: "lua",
     title: "Linguagem Lua",

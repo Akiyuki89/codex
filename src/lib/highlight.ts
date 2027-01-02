@@ -45,6 +45,10 @@ const grammars: Partial<Record<CodeLanguage, BundledLanguage | "promql">> = {
   Bicep: "bicep",
   XML: "xml",
   KQL: "kusto",
+  CMake: "cmake",
+  GLSL: "glsl",
+  HLSL: "hlsl",
+  Razor: "razor",
   PromQL: "promql",
   LogQL: "promql",
 };
